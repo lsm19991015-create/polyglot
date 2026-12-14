@@ -29,7 +29,7 @@ function tr(text){
  if(date)return new Intl.DateTimeFormat({en:"en-US",ja:"ja-JP",zh:"zh-CN"}[lang],{dateStyle:"full"}).format(new Date(+date[1],date[2]-1,+date[3]));
  return null;
 }
-const SKIP="script,style,textarea,ruby,[data-no-i18n]";
+const SKIP="script,style,textarea,ruby,[data-no-i18n],[lang]:not(html)";
 function textNode(n){
  const p=n.parentElement;if(!p||p.closest(SKIP))return;
  const raw=n.data,m=/^(\s*)([\s\S]*?)(\s*)$/.exec(raw),core=m[2].replace(/\s+/g," ");
@@ -38,14 +38,24 @@ function textNode(n){
  if(core.length===1&&KO_DAYS.includes(core)&&p.closest(".week-days"))out=DAYS[lang]?.[KO_DAYS.indexOf(core)];
  else out=tr(core);
  if(out!=null&&out!==core)n.data=m[1]+out+m[3];
+ else if(out==null)globalThis.PolyglotAuto?.want(n);
 }
 const ATTRS=["placeholder","aria-label","title"];
 function element(el){
  if(el.closest(SKIP))return;
- for(const a of ATTRS){const v=el.getAttribute(a);if(v){const out=tr(v);if(out!=null)el.setAttribute(a,out);}}
+ for(const a of ATTRS){const v=el.getAttribute(a);if(v){const out=tr(v);if(out!=null)el.setAttribute(a,out);else globalThis.PolyglotAuto?.wantAttr(el,a);}}
+}
+/* Text in the language being studied keeps its lang attribute; mark it so no translator touches it,
+   including the browser's own page translation. */
+function protect(root){
+ if(root.nodeType!==1)return;
+ if((root.hasAttribute("lang")&&root!==document.documentElement)||root.tagName==="RUBY")root.setAttribute("translate","no");
+ root.querySelectorAll("[lang],ruby").forEach(el=>el.setAttribute("translate","no"));
 }
 function translate(root){
- if(lang==="ko"||!root)return;
+ if(!root)return;
+ protect(root);
+ if(lang==="ko")return;
  if(root.nodeType===3){textNode(root);return;}
  if(root.nodeType!==1)return;
  element(root);
@@ -56,9 +66,10 @@ function translate(root){
 function title(){const t=tr(document.title);if(t!=null&&t!==document.title)document.title=t;}
 /* Translate whatever the app renders next. */
 let queued=new Set(),frame=0;
-function flush(){frame=0;const list=[...queued];queued.clear();for(const n of list)if(n.isConnected)translate(n);title();}
+function flush(){frame=0;const list=[...queued];queued.clear();for(const n of list)if(n.isConnected)translate(n);if(lang!=="ko")title();}
 const watcher=new MutationObserver(records=>{
  for(const r of records){
+  if(lang==="ko"&&r.type!=="childList")continue;
   if(r.type==="characterData")queued.add(r.target);
   else if(r.type==="attributes")queued.add(r.target);
   else r.addedNodes.forEach(n=>queued.add(n));
@@ -67,8 +78,9 @@ const watcher=new MutationObserver(records=>{
 });
 function start(){
  document.documentElement.dataset.ui=lang;
- if(lang==="ko")return;
- translate(document.body);title();
+ translate(document.body);
+ if(lang==="ko"){watcher.observe(document.body,{childList:true,subtree:true});return;}
+ title();
  watcher.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:ATTRS});
  const t=document.querySelector("title");if(t)new MutationObserver(title).observe(t,{childList:true,characterData:true,subtree:true});
 }

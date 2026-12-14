@@ -71,3 +71,25 @@
 .ui-lang-field{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
 /* A level whose illustration has not been added yet: layered hills in the level's colour. */
 .road-image.no-art{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 120' preserveAspectRatio='none'%3E%3Cpath d='M0 78 Q40 52 82 70 T170 58 T300 66 V120 H0Z' fill='%23fff' fill-opacity='.16'/%3E%3Cpath d='M0 96 Q60 74 120 90 T230 84 T300 92 V120 H0Z' fill='%23fff' fill-opacity='.2'/%3E%3Ccircle cx='238' cy='34' r='13' fill='%23fff' fill-opacity='.35'/%3E%3C/svg%3E") center bottom/100% 100% no-repeat,linear-gradient(170deg,color-mix(in srgb,var(--course-color) 62%,#f3e6cf),var(--course-color))}
+/* Translation remote (autotr.js) */
+.tr-remote{position:fixed;right:20px;bottom:20px;z-index:40;font-size:13px;color:#273a39}
+.tr-fab{display:flex;align-items:center;gap:7px;height:42px;padding:0 15px 0 13px;border:1px solid #dcd8cc;border-radius:21px;background:#fffdf8;box-shadow:0 6px 18px #1d2d3624;font-weight:650;cursor:pointer;color:inherit}
+.tr-fab:hover{border-color:#bebcae}.tr-fab svg{color:var(--red,#b8513a)}
+.tr-dot{width:8px;height:8px;border-radius:50%;background:#c9c6ba}.tr-dot.on{background:#3e8a5e;box-shadow:0 0 0 3px #3e8a5e2e}
+.tr-remote.attention .tr-fab{border-color:var(--red,#b8513a);box-shadow:0 0 0 4px #b8513a24,0 6px 18px #1d2d3624}
+.tr-panel{display:none;position:absolute;right:0;bottom:52px;width:296px;padding:16px;border:1px solid #e2e0d7;border-radius:14px;background:#fffdf8;box-shadow:0 14px 34px #1d2d3630}
+.tr-remote.open .tr-panel{display:block}
+.tr-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.tr-head b{font-size:15px}
+.tr-close{border:0;background:none;font-size:20px;line-height:1;color:#7a817a;cursor:pointer;padding:2px 6px}
+.tr-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid #efece4}
+.tr-row span{flex:1;line-height:1.4}
+.tr-row select{border:1px solid #dcd8cc;border-radius:7px;background:#fff;padding:6px 8px;font:inherit}
+.tr-switch input{position:absolute;opacity:0;width:1px;height:1px}
+.tr-switch i{flex:0 0 40px;height:23px;border-radius:12px;background:#d6d3c8;position:relative;transition:background .15s;cursor:pointer}
+.tr-switch i:after{content:"";position:absolute;left:3px;top:3px;width:17px;height:17px;border-radius:50%;background:#fff;box-shadow:0 1px 2px #0003;transition:transform .15s}
+.tr-switch input:checked+i{background:#3e8a5e}.tr-switch input:checked+i:after{transform:translateX(17px)}
+.tr-switch input:focus-visible+i{outline:2px solid #3f708d;outline-offset:2px}
+.tr-note{font-size:11.5px;color:#7a817a;margin-top:6px;line-height:1.45}
+.tr-status{font-size:12px;color:#3f708d;margin-top:6px;line-height:1.45;min-height:1em}
+@media(max-width:760px){.tr-remote{right:12px;bottom:12px}.tr-fab span{display:none}.tr-fab{width:44px;height:44px;padding:0;justify-content:center;position:relative}.tr-fab .tr-dot{position:absolute;right:7px;top:7px}.tr-panel{width:min(296px,calc(100vw - 24px))}}
+@media print{.tr-remote{display:none}}

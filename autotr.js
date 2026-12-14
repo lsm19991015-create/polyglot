@@ -1,0 +1,160 @@
+"use strict";
+/* Translation remote: a floating button that turns automatic translation of the whole page on and off.
+   The interface dictionary (i18n.js) handles menus and buttons; this translates whatever Korean is left,
+   such as explanations, lesson notes and word meanings, with the browser's on-device translator
+   (the Translator API in current desktop Chrome). Text in the language being studied carries a lang
+   attribute and is never translated. Turning it off reloads the page, which brings the Korean back. */
+(()=>{
+const KEY="polyglot-auto-tr",UIKEY="polyglot-ui-lang";
+const TARGETS=["en","ja","zh"],NAMES={ko:"한국어",en:"English",ja:"日本語",zh:"中文"};
+const HANGUL=/[가-힣]/;
+const NO_AUTO='[lang]:not(html),[translate="no"],script,style,textarea,ruby,.tr-remote,[data-no-auto]';
+const T={
+ ko:{btn:"번역",title:"자동 번역",lang:"번역할 언어",on:"해설·단어 뜻까지 자동 번역",note:"학습 중인 언어의 문장은 그대로 둡니다.",
+   unsupported:"이 브라우저는 자동 번역을 지원하지 않습니다. PC용 Chrome 최신 버전에서 쓸 수 있습니다. 다른 브라우저에서는 브라우저 메뉴의 ‘번역’을 이용해 주세요. 학습 문장은 번역되지 않도록 표시해 두었습니다.",
+   unavailable:"이 언어로는 기기 내 번역을 쓸 수 없습니다.",download:"번역 모델을 내려받는 중… ",start:"눌러서 번역 시작",busy:"번역 중… 남은 문장 ",done:"번역 완료",fail:"번역하지 못했습니다. 다시 시도해 주세요.",off:"꺼짐"},
+ en:{btn:"Translate",title:"Auto translation",lang:"Translate into",on:"Also translate explanations and word meanings",note:"Sentences in the language you are studying stay as they are.",
+   unsupported:"This browser has no built-in translator. It works in the latest desktop Chrome. In other browsers, use the browser's own Translate menu; study sentences are marked so they are not translated.",
+   unavailable:"On-device translation is not available for this language.",download:"Downloading the translation model… ",start:"Tap to start translating",busy:"Translating… sentences left ",done:"Translated",fail:"Could not translate. Please try again.",off:"Off"},
+ ja:{btn:"翻訳",title:"自動翻訳",lang:"翻訳する言語",on:"解説や単語の意味も自動翻訳",note:"学習中の言語の文はそのまま残します。",
+   unsupported:"このブラウザは自動翻訳に対応していません。PC版の最新Chromeで使えます。ほかのブラウザでは、ブラウザのメニューの「翻訳」をお使いください。学習用の文は翻訳されないよう指定してあります。",
+   unavailable:"この言語では端末内の翻訳を使えません。",download:"翻訳モデルをダウンロード中… ",start:"タップして翻訳を開始",busy:"翻訳中… 残り ",done:"翻訳しました",fail:"翻訳できませんでした。もう一度お試しください。",off:"オフ"},
+ zh:{btn:"翻译",title:"自动翻译",lang:"翻译成",on:"讲解和词义也自动翻译",note:"正在学习的语言的句子保持原样。",
+   unsupported:"此浏览器不支持内置翻译。请使用最新版电脑端 Chrome。其他浏览器可使用浏览器菜单中的“翻译”，学习用的句子已标记为不翻译。",
+   unavailable:"此语言无法使用设备端翻译。",download:"正在下载翻译模型… ",start:"点击开始翻译",busy:"正在翻译… 剩余 ",done:"翻译完成",fail:"无法翻译，请重试。",off:"关闭"}
+};
+const ui=()=>globalThis.PolyglotI18n?.lang||"ko";
+const words=()=>T[ui()]||T.ko;
+const api=()=>globalThis.Translator;
+let on=false;try{on=localStorage.getItem(KEY)==="1";}catch{}
+let pending="en",translator=null,status="",queue=[],queued=new WeakSet(),running=false,total=0;
+const cache=new Map(),originals=new WeakMap();
+const target=()=>TARGETS.includes(ui())?ui():"en";
+
+/* Text the dictionary did not translate comes here (see i18n.js). */
+function want(node){
+ if(!on||queued.has(node))return;
+ const p=node.parentElement;if(!p||p.closest(NO_AUTO))return;
+ if(!HANGUL.test(node.data))return;
+ queued.add(node);queue.push(node);total++;
+ if(translator)pump();
+}
+function wantAttr(el,name){
+ if(!on||el.closest(NO_AUTO))return;
+ const v=el.getAttribute(name);if(!v||!HANGUL.test(v))return;
+ queue.push({el,name});total++;if(translator)pump();
+}
+function visible(n){
+ const el=n.el||n.parentElement;if(!el)return false;
+ const r=el.getBoundingClientRect();return r.bottom>-200&&r.top<innerHeight+400&&r.width>0;
+}
+async function one(text){
+ const key=text.trim();if(!key)return text;
+ if(!cache.has(key))cache.set(key,translator.translate(key).catch(()=>null));
+ const out=await cache.get(key);if(out==null)return text;
+ return text.replace(key,out);
+}
+async function pump(){
+ if(running||!translator)return;running=true;
+ try{
+  while(queue.length){
+   let i=queue.findIndex((n,k)=>k<60&&visible(n));if(i<0)i=0;
+   const item=queue.splice(i,1)[0];
+   if(item.el){if(!item.el.isConnected)continue;const v=item.el.getAttribute(item.name);if(v&&HANGUL.test(v))item.el.setAttribute(item.name,await one(v));}
+   else{
+    const n=item;queued.delete(n);
+    if(!n.isConnected||!HANGUL.test(n.data))continue;
+    const before=n.data,out=await one(before);
+    if(n.isConnected&&n.data===before&&out!==before){originals.set(n,before);n.data=out;}
+   }
+   if(queue.length%10===0)paint(words().busy+queue.length);
+  }
+  paint(words().done);
+ }finally{running=false;}
+}
+function scan(root=document.body){
+ const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;
+ while((n=w.nextNode()))want(n);
+ root.querySelectorAll?.("[placeholder],[title],[aria-label]").forEach(el=>["placeholder","title","aria-label"].forEach(a=>wantAttr(el,a)));
+}
+/* Some browsers expose the API but never answer; give up after a few seconds. */
+const within=(promise,ms,fallback)=>Promise.race([promise,new Promise(r=>setTimeout(()=>r(fallback),ms))]);
+async function availability(t){
+ try{return await within(api().availability({sourceLanguage:"ko",targetLanguage:t}),5000,"unavailable");}catch{return "unavailable";}
+}
+/* Starting may need a click: the first time, the browser downloads the language model. */
+async function start(fromClick){
+ if(!api()){paint(words().unsupported);return false;}
+ const t=target(),a=await availability(t);
+ if(a==="unavailable"){paint(words().unavailable);return false;}
+ if(a!=="available"&&!fromClick){paint(words().start,true);return false;}
+ try{
+  translator=await api().create({sourceLanguage:"ko",targetLanguage:t,monitor(m){m.addEventListener("downloadprogress",e=>paint(words().download+Math.round((e.loaded||0)*100)+"%"));}});
+ }catch{paint(words().fail);return false;}
+ scan();pump();return true;
+}
+/* The remote itself. */
+let box=null;
+function paint(msg,attention){
+ status=msg;if(!box)return;
+ const s=box.querySelector(".tr-status");if(s)s.textContent=msg||"";
+ box.classList.toggle("attention",!!attention);
+}
+function render(){
+ const w=words(),cur=ui();
+ box.innerHTML=
+ '<button type="button" class="tr-fab" data-tr="toggle-panel" aria-expanded="'+box.classList.contains("open")+'" aria-label="'+w.title+'">'+
+  '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c1 4 3.6 6.6 7 8M11 5c-.8 3.6-3 6.4-6.5 8"/><path d="m12.5 21 4-9 4 9M14 18h5"/></svg>'+
+  '<span>'+w.btn+'</span><i class="tr-dot'+(on?" on":"")+'"></i></button>'+
+ '<div class="tr-panel" role="dialog" aria-label="'+w.title+'">'+
+  '<div class="tr-head"><b>'+w.title+'</b><button type="button" class="tr-close" data-tr="close" aria-label="×">×</button></div>'+
+  '<label class="tr-row"><span>'+w.lang+'</span><select data-tr="lang">'+TARGETS.map(c=>'<option value="'+c+'"'+(c===(cur==="ko"?pending:cur)?" selected":"")+'>'+NAMES[c]+'</option>').join("")+(cur==="ko"?'':'<option value="ko">'+NAMES.ko+'</option>')+'</select></label>'+
+  '<label class="tr-row tr-switch"><span>'+w.on+'</span><input type="checkbox" data-tr="on"'+(on?" checked":"")+'><i aria-hidden="true"></i></label>'+
+  '<p class="tr-note">'+w.note+'</p><p class="tr-status" role="status">'+(status||(on?"":w.off))+'</p>'+
+ '</div>';
+}
+function mount(){
+ box=document.createElement("div");box.className="tr-remote";box.setAttribute("data-no-i18n","");box.setAttribute("translate","no");
+ render();document.body.appendChild(box);
+ box.addEventListener("click",async e=>{
+  const b=e.target.closest("[data-tr]");if(!b)return;
+  const k=b.dataset.tr;
+  if(k==="toggle-panel"){box.classList.toggle("open");b.setAttribute("aria-expanded",box.classList.contains("open"));if(on&&!translator)await start(true);}
+  else if(k==="close"){box.classList.remove("open");}
+ });
+ box.addEventListener("change",async e=>{
+  const el=e.target;
+  if(el.dataset.tr==="lang"){
+   /* The language here is the same setting as the display language. */
+   const v=el.value;
+   if(ui()==="ko"){pending=v;return;}
+   if(v==="ko"){try{localStorage.setItem(KEY,"0");}catch{}}
+   else if(on&&api()){try{await api().create({sourceLanguage:"ko",targetLanguage:v});}catch{}}
+   globalThis.PolyglotI18n?.set(v);
+  }else if(el.dataset.tr==="on"){
+   if(!el.checked){try{localStorage.setItem(KEY,"0");}catch{}location.reload();return;}
+   if(!api()){el.checked=false;paint(words().unsupported);return;}
+   if(ui()==="ko"){
+    /* Korean screen: switch the display language to the chosen one, then translate after the reload. */
+    if(await availability(pending)==="unavailable"){el.checked=false;paint(words().unavailable);return;}
+    paint(words().download+"0%");
+    try{await api().create({sourceLanguage:"ko",targetLanguage:pending,monitor(m){m.addEventListener("downloadprogress",ev=>paint(words().download+Math.round((ev.loaded||0)*100)+"%"));}});}
+    catch{el.checked=false;paint(words().unavailable);return;}
+    try{localStorage.setItem(KEY,"1");}catch{}
+    globalThis.PolyglotI18n?.set(pending);return;
+   }
+   on=true;try{localStorage.setItem(KEY,"1");}catch{}
+   box.querySelector(".tr-dot")?.classList.add("on");
+   await start(true);
+  }
+ });
+ document.addEventListener("click",e=>{if(box.classList.contains("open")&&!box.contains(e.target))box.classList.remove("open");});
+}
+function boot(){
+ mount();
+ if(ui()==="ko")on=false;
+ if(on)start(false);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot,{once:true});else boot();
+globalThis.PolyglotAuto={want,wantAttr,get on(){return on;},scan};
+})();

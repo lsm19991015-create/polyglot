@@ -208,7 +208,7 @@
   }
   function langTabs(route){
     const keep=/^(courses|dialogues|reading|words)$/.test(route.split('/')[0])?route.split('/')[0]:'';
-    return '<nav class="ks-langs" aria-label="학습 언어">'+langOrder.map(c=>'<a href="'+href(keep,c)+'" lang="ko" '+(c===lang?'aria-current="true"':'')+'>'+LANGS[c].name+'</a>').join('')+'</nav>';
+    return '<nav class="ks-langs" aria-label="학습 언어">'+langOrder.map(c=>'<a href="'+href(keep,c)+'" '+(c===lang?'aria-current="true"':'')+'>'+LANGS[c].name+'</a>').join('')+'</nav>';
   }
   function nav(route){
     const toggle=lang==='ja'?'<label class="ks-ruby"><input id="ks-ruby" type="checkbox" '+(showRuby?'checked':'')+'> '+L.toggle+'</label>':lang==='zh'?'<label class="ks-ruby"><input id="ks-pinyin" type="checkbox" '+(showPinyin?'checked':'')+'> '+L.toggle+'</label>':'';
@@ -441,7 +441,6 @@
     const activeElement=document.activeElement;
     const action=activeElement?.dataset?.ksAction, value=activeElement?.dataset?.value;
     node.innerHTML=nav(route)+body;
-    node.lang='ko';
     node.dataset.lang=code;
     node.classList.toggle('ks-no-ruby',code==='ja'&&!showRuby);
     if(!standalone)document.title=L.name+' '+({courses:'레슨',dialogues:'대화 재생',reading:'긴 지문',words:'단어장',lesson:'레슨'}[page]||'학습')+' · 폴리글롯';
