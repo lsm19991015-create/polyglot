@@ -122,3 +122,17 @@ font{font:inherit;color:inherit;vertical-align:inherit}
  .course-scene{width:110px;height:91px}
  .lx-card.has-scene .lx-card-top{height:80px}
 }
+/* Compact meaning pictures: a small square beside the word, so items with and without a picture keep one layout. */
+.ks-art.ks-art-thumb{flex:none;width:84px;max-width:none;margin:0}
+.ks-art.ks-art-thumb>div{aspect-ratio:1/1;max-height:none;border-radius:12px}
+.ks-art-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.ks-art-head>div:first-child{flex:1;min-width:0}
+#kotoba-studio .ks-word-head{min-height:84px}
+#kotoba-studio .ks-word-head h3{overflow-wrap:anywhere}
+#kotoba-studio .ks-word-answer .ks-art-thumb{width:56px}
+#kotoba-studio .ks-point-list .ks-art-thumb{width:60px}
+#kotoba-studio .ks-today>.ks-art-thumb{width:84px;max-width:none}
+.word-row .ks-art.ks-art-thumb{width:54px;margin:-6px 0}
+.review-row .ks-art.ks-art-thumb{width:50px}
+@media(max-width:540px){.ks-art.ks-art-thumb{width:72px}#kotoba-studio .ks-word-head{min-height:72px}.word-row .ks-art.ks-art-thumb{width:46px}}
+.word-row .ks-art-thumb+.meaning{min-width:5.5em;text-align:right}

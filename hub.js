@@ -91,9 +91,9 @@ function sceneSection(code){
  const pre="studio/"+(code==="ja"?"":code+"/"),info=S.tracksInfo(code),colors=["#527a67","#3f7d7a","#4f7891","#9f5d43","#6a6b9c"];
  return '<section class="dashboard-section">'+titleBlock("장면 레슨","여행·일상·비즈니스·직무 장면을 그림, 대화, 긴 지문과 확인 문제로 익혀요.",link("전체 레슨 보기",pre+"courses"))+
  '<div class="lx-grid hub-tracks">'+info.map((t,i)=>{const pct=t.total?Math.round(100*t.done/t.total):0;
-  const pic=sceneById(TRACK_SCENE[t.id]||"conversation");
+  const pic=sceneById(TRACK_SCENE[t.id]||"conversation","ui:"+code+":track:"+t.id);
   return '<a class="lx-card'+(pic?' has-scene':'')+'" href="'+attr(t.href)+'" style="--course-color:'+colors[i%colors.length]+'"><span class="lx-card-top">'+pic+'<span>'+esc(t.name)+'</span><i aria-hidden="true">'+(i+1)+'</i></span><span class="lx-card-body"><b>'+esc(t.name)+(i===0?" 단계별 레슨":" 레슨")+'</b><small>'+esc(t.desc)+'</small><span class="lx-card-meta"><span>'+ic("book",13)+(t.total?t.total+'개 레슨':'불러오는 중')+'</span><em>'+pct+'%</em></span><span class="bar"><i style="width:'+pct+'%"></i></span></span></a>';}).join("")+'</div>'+
- '<div class="panel quick-panel hub-practice">'+[["headphones","대화 재생","역할을 맡아 대화를 듣고 따라 말해요","dialogues","conversation"],["book","긴 지문","단계별 지문을 읽고 문제로 확인해요","reading","newspaper"],["list","단어장","하루 10개 단어와 단어 퀴즈","words","vocabulary"]].map(([icon,t,s,r,sc])=>'<a class="quick-row" href="#'+pre+r+'">'+(sceneById(sc)?'<span class="quick-icon quick-scene" aria-hidden="true">'+sceneById(sc)+'</span>':'<span class="quick-icon">'+ic(icon,22)+'</span>')+'<span><b>'+t+'</b><small>'+s+'</small></span>'+ic("chev",16)+'</a>').join("")+'</div></section>';
+ '<div class="panel quick-panel hub-practice">'+[["headphones","대화 재생","역할을 맡아 대화를 듣고 따라 말해요","dialogues","conversation"],["book","긴 지문","단계별 지문을 읽고 문제로 확인해요","reading","newspaper"],["list","단어장","하루 10개 단어와 단어 퀴즈","words","vocabulary"]].map(([icon,t,s,r,sc])=>'<a class="quick-row" href="#'+pre+r+'">'+(sceneById(sc,"ui:"+code+":practice:"+r)?'<span class="quick-icon quick-scene" aria-hidden="true">'+sceneById(sc,"ui:"+code+":practice:"+r)+'</span>':'<span class="quick-icon">'+ic(icon,22)+'</span>')+'<span><b>'+t+'</b><small>'+s+'</small></span>'+ic("chev",16)+'</a>').join("")+'</div></section>';
 }
 /* Every language home has the same parts: today's lesson, a level roadmap, practice courses,
    a phrase of the day and the scene lessons. Only the content differs. */
@@ -160,7 +160,7 @@ function langHub(code){
  '<p class="hero-progress">'+esc(m.name)+' 전체 진도 '+s.done+' / '+s.total+' 레슨 · '+s.pct+'%</p></div></section>'+
  '<section class="dashboard-section">'+titleBlock(h.road,"기초부터 고급까지, 내 수준에 맞는 단계를 선택하세요.",link("전체 코스 보기",h.all))+hubRoadmap(code)+'</section>'+(globalThis.PolyglotBook?.hubStrip(code)||"")+
  '<div class="lower-grid"><section class="panel quick-panel">'+titleBlock("상황별 실전 연습","")+
- practiceItems(code).map(([href,icon,t,d],i)=>'<a class="quick-row '+(i?"business":"daily")+'" href="'+attr(href)+'">'+(sceneById(i?"meeting":"cafe")?'<span class="quick-icon quick-scene" aria-hidden="true">'+sceneById(i?"meeting":"cafe")+'</span>':'<span class="quick-icon">'+ic(icon,23)+'</span>')+'<span><b>'+esc(t)+'</b><small>'+esc(d)+'</small></span>'+ic("chev",16)+'</a>').join("")+
+ practiceItems(code).map(([href,icon,t,d],i)=>'<a class="quick-row '+(i?"business":"daily")+'" href="'+attr(href)+'">'+(sceneById(i?"meeting":"cafe","ui:"+code+":quick:"+(i?"business":"daily"))?'<span class="quick-icon quick-scene" aria-hidden="true">'+sceneById(i?"meeting":"cafe","ui:"+code+":quick:"+(i?"business":"daily"))+'</span>':'<span class="quick-icon">'+ic(icon,23)+'</span>')+'<span><b>'+esc(t)+'</b><small>'+esc(d)+'</small></span>'+ic("chev",16)+'</a>').join("")+
  '</section>'+hubPhrasePanel(code)+'</div>'+
  sceneSection(code);
 }

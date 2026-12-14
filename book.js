@@ -81,7 +81,7 @@ function contents(lang,level){
  outline.forEach((o,i)=>{
   if(o.part!==part||(i%10===0&&!o.part)){if(part!==null)html+=review(partNo)+'</section>';part=o.part;partNo++;html+='<section class="panel bk-part"><h2>'+esc(o.part||(partNo+"부"))+'</h2>';}
   const u=units.get(o.no);
-  html+=u?row("#book/"+lang+"/"+level+"/"+o.no,String(o.no),o.title,u.grammar.map(g=>T(lang,g.pattern,"bk-mini")).join(" · "),unitKey(lang,level,o.no),typeof sceneThumb==="function"?sceneThumb(o.title+" "+(o.scene||u.dialogue?.scene||"")):"")
+  html+=u?row("#book/"+lang+"/"+level+"/"+o.no,String(o.no),o.title,u.grammar.map(g=>T(lang,g.pattern,"bk-mini")).join(" · "),unitKey(lang,level,o.no),typeof sceneThumb==="function"?sceneThumb(o.title+" "+(o.scene||u.dialogue?.scene||""),"","book:"+lang+"/"+level+"/"+o.no):"")
    :'<div class="bk-row soon"><span class="bk-no">'+o.no+'</span><span class="grow"><b>'+esc(o.title)+'</b><small>준비 중</small></span></div>';
  });
  function review(n){const r=bk.reviews.find(x=>x.no==="r"+n);return r?row("#book/"+lang+"/"+level+"/r"+n,"R"+n,r.title,"문제 "+r.exercises.length+"개",unitKey(lang,level,"r"+n)):"";}
@@ -132,7 +132,7 @@ function unitPage(lang,level,bk,u){
  const sec=(id,icon,title,body,extra="")=>'<section class="panel bk-sec" id="bk-'+id+'"><div class="bk-sec-head"><h2>'+ic(icon,18)+esc(title)+'</h2>'+extra+'</div>'+body+'</section>';
  return head(lang,level,u.no+"과 · "+u.title+(u.title_en?" ("+u.title_en+")":""),u.goal,toolbar())+
  '<nav class="bk-jump" aria-label="단원 안 이동">'+[["grammar","문법"],["vocab","단어"],["dialogue","대화"],["reading","읽기"],["quiz","연습 문제"]].map(([id,t])=>'<a href="#book/'+lang+'/'+level+'/'+u.no+'" data-bk-jump="bk-'+id+'">'+t+'</a>').join("")+'</nav>'+
- (globalThis.PolyglotScene?PolyglotScene.banner(u.title+" "+(d.scene||"")+" "+(u.reading?.title||"")):"")+
+ (globalThis.PolyglotScene?PolyglotScene.banner(u.title+" "+(d.scene||"")+" "+(u.reading?.title||""),"","book:"+lang+"/"+level+"/"+u.no):"")+
  '<div class="bk-unit'+study+'">'+sec("grammar","target","핵심 문법",grammar)+sec("vocab","list","단어 "+u.vocab.length+"개",vocab)+
  sec("dialogue","chat","대화",dialogue,sayBtn(lang,all,"대화 전체 듣기"))+sec("reading","book","읽기",reading,sayBtn(lang,r.text,"지문 듣기"))+'</div>'+
  quiz(lang,key,u.exercises,"연습 문제")+nav(lang,level,bk,u.no);

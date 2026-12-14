@@ -14,7 +14,7 @@ function openLesson(c,i){
  if(currentKey!==key){currentKey=key;showTranslation=l.kind!=="청해";showTranscript=false;kanaSet=c==="N5"&&i===1?1:0;state.last=key;session(key);activity();}
  const s=session(key),step=s.step||0;
  return '<div class="lesson-top"><a href="#'+(LEVELS.includes(c)?"courses/"+c:c)+'">'+ic("left",15)+badge(c)+' 목록</a><span class="tag">'+esc(l.kind)+' · '+esc(l.minutes)+'분</span></div>'+
- pageHead(l.title,l.goal,sceneHead(l.title+" "+(l.goal||""),l.kind))+'<div class="steps" aria-label="레슨 단계">'+STEP_LABELS.map((t,n)=>'<button data-step="'+n+'" '+(n>(s.max||0)?"disabled":"")+' class="'+(step===n?"on":"")+'" '+(step===n?'aria-current="step"':'')+'><span>'+num(n+1)+'</span>'+t+'</button>').join("")+'</div><article class="panel study">'+[concept,examples,quiz,output][step](l,s,c,i)+'</article>';
+ pageHead(l.title,l.goal,sceneHead(l.title+" "+(l.goal||""),l.kind,"ja:"+key))+'<div class="steps" aria-label="레슨 단계">'+STEP_LABELS.map((t,n)=>'<button data-step="'+n+'" '+(n>(s.max||0)?"disabled":"")+' class="'+(step===n?"on":"")+'" '+(step===n?'aria-current="step"':'')+'><span>'+num(n+1)+'</span>'+t+'</button>').join("")+'</div><article class="panel study">'+[concept,examples,quiz,output][step](l,s,c,i)+'</article>';
 }
 function footer(step,disabled=false){return '<div class="study-footer"><span>'+num(step+1)+' / 04</span><button class="btn primary" data-do="advance" '+(disabled?"disabled":"")+'>'+STEP_LABELS[step+1]+'로 '+ic("arrow",16)+'</button></div>';}
 function concept(l,s,c,i){return '<h2>핵심 개념</h2><p class="explain">'+esc(l.teach)+'</p>'+(c==="N5"&&i<2?kanaChart():"")+

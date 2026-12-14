@@ -97,9 +97,9 @@ function lessonRoute(key){return "lesson/"+key.replace("-","/");}
 function doneCount(){return Object.keys(state.done).filter(k=>itemFor(k)).length;}
 function badge(c){return LEVELS.includes(c)?"JLPT "+c:COURSES[c][0];}
 /* Situation pictures (scene-pick.js). */
-const sceneThumb=(text,kind)=>globalThis.PolyglotScene?PolyglotScene.thumb(text,kind):"";
-const sceneHead=(text,kind)=>globalThis.PolyglotScene?'<span class="scene-head" aria-hidden="true">'+PolyglotScene.svg(text,kind)+'</span>':"";
-const sceneById=id=>globalThis.PolyglotScene?PolyglotScene.scene(id):"";
+const sceneThumb=(text,kind,key)=>globalThis.PolyglotScene?PolyglotScene.thumb(text,kind,key):"";
+const sceneHead=(text,kind,key)=>globalThis.PolyglotScene?'<span class="scene-head" aria-hidden="true">'+PolyglotScene.svg(text,kind,key)+'</span>':"";
+const sceneById=(id,key)=>globalThis.PolyglotScene?PolyglotScene.sceneFor(key,id):"";
 function titleBlock(title,sub,extra=""){return '<div class="section-head"><div><h2>'+esc(title)+'</h2>'+(sub?'<p>'+esc(sub)+'</p>':'')+'</div>'+extra+'</div>';}
 const expressions=[
  ["お疲れさまです。","おつかれさまです","수고하십니다.","직장 동료에게 인사할 때"],

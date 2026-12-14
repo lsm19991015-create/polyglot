@@ -85,7 +85,7 @@ function track(lang,t){
  head(level(t)?badge:m.eng,name,desc,'',color)+
  '<section class="panel lx-list" style="--course-color:'+attr(color)+'"><div class="lx-list-head"><h2>레슨 목록</h2><span class="micro">'+d+' / '+list.length+' 완료</span></div>'+
  list.map((l,i)=>{const s=store()[lkey(lang,t,i)],state_=s?.done?"완료":s?"학습 중":"";
-  return '<a class="lx-row" href="#'+routeOf(lang,t,i)+'"><span class="row-num'+(s?.done?' lx-ok':'')+'">'+(s?.done?ic("check",15):num(i+1))+'</span>'+sceneThumb(l.title+" "+(l.goal||""),l.kind)+'<span class="grow"><b>'+esc(l.title)+'</b><small>'+esc(l.kind)+' · '+esc(l.minutes)+'분 · '+esc(l.goal)+'</small></span>'+(state_?'<span class="tag">'+state_+'</span>':'')+ic("chev",16)+'</a>';}).join("")+'</section>'+
+  return '<a class="lx-row" href="#'+routeOf(lang,t,i)+'"><span class="row-num'+(s?.done?' lx-ok':'')+'">'+(s?.done?ic("check",15):num(i+1))+'</span>'+sceneThumb(l.title+" "+(l.goal||""),l.kind,lang+":"+t+"-"+i)+'<span class="grow"><b>'+esc(l.title)+'</b><small>'+esc(l.kind)+' · '+esc(l.minutes)+'분 · '+esc(l.goal)+'</small></span>'+(state_?'<span class="tag">'+state_+'</span>':'')+ic("chev",16)+'</a>';}).join("")+'</section>'+
  '<nav class="lx-pager" aria-label="코스 이동">'+(prev?'<a href="#'+lang+'/'+prev[0]+'">'+ic("left",15)+esc(fullName(prev))+'</a>':'<span></span>')+(next?'<a href="#'+lang+'/'+next[0]+'">'+esc(fullName(next))+ic("arrow",15)+'</a>':'')+'</nav>';
 }
 
@@ -94,7 +94,7 @@ function lesson(lang,t,i){
  if(current!==k){current=k;sess(k);store()[lang+":last"]=t+"/"+i;showKo=true;showPy=true;activity();}
  const s=sess(k),step=Math.min(Math.max(s.step||0,0),3);
  return '<div class="lx-top"><a href="#'+lang+'/'+t+'">'+ic("left",15)+esc(badge)+' 목록</a><span class="tag">'+esc(l.kind)+' · '+esc(l.minutes)+'분</span></div>'+
- head(badge+" · LESSON "+num(i+1),l.title,l.goal,(s.done?'<span class="tag lx-done-tag">'+ic("check",13)+' 완료한 레슨</span>':'')+sceneHead(l.title+" "+(l.goal||""),l.kind),color)+
+ head(badge+" · LESSON "+num(i+1),l.title,l.goal,(s.done?'<span class="tag lx-done-tag">'+ic("check",13)+' 완료한 레슨</span>':'')+sceneHead(l.title+" "+(l.goal||""),l.kind,lang+":"+t+"-"+i),color)+
  '<div class="steps" aria-label="레슨 단계">'+LABELS.map((x,n)=>'<button type="button" data-lx-step="'+n+'" '+(n>(s.max||0)?"disabled":"")+' class="'+(step===n?"on":"")+'" '+(step===n?'aria-current="step"':'')+'><span>'+num(n+1)+'</span>'+x+'</button>').join("")+'</div>'+
  '<article class="panel lx-study lx-'+lang+'">'+[concept,examples,quiz,output][step](lang,l,s)+'</article>';
 }

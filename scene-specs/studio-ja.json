@@ -1,0 +1,1925 @@
+{
+ "studio:ja:travel-train": {
+  "place": "station-platform",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 4,
+    "item": "ticket",
+    "facing": "right"
+   },
+   {
+    "pose": "point",
+    "look": 10,
+    "facing": "left"
+   }
+  ],
+  "wall": [
+   "route-map"
+  ],
+  "floor": [
+   "suitcase"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:travel-hotel": {
+  "place": "hotel-front",
+  "people": [
+   {
+    "pose": "stand",
+    "look": 1,
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 22,
+    "item": "luggage-tag",
+    "facing": "left"
+   }
+  ],
+  "wall": [
+   "clock"
+  ],
+  "floor": [
+   "suitcase",
+   "backpack"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "suitcase"
+  }
+ },
+ "studio:ja:travel-restaurant": {
+  "place": "restaurant",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 20,
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 8,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "rice-bowl",
+   "menu"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:travel-lost": {
+  "place": "ticket-gate",
+  "people": [
+   {
+    "pose": "sorry",
+    "look": 0,
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 10,
+    "item": "clipboard",
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "umbrella",
+   "kind": "think"
+  }
+ },
+ "studio:ja:daily-plans": {
+  "place": "park",
+  "people": [
+   {
+    "pose": "wave",
+    "look": 0,
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 1,
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "time"
+  }
+ },
+ "studio:ja:daily-delivery": {
+  "place": "entrance-genkan",
+  "people": [
+   {
+    "pose": "phone",
+    "look": 2,
+    "facing": "right"
+   }
+  ],
+  "table": [
+   "envelope"
+  ],
+  "floor": [
+   "slippers"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "parcel"
+  }
+ },
+ "studio:ja:daily-phone": {
+  "place": "train-inside",
+  "time": "evening",
+  "people": [
+   {
+    "pose": "sit-phone",
+    "look": 4
+   },
+   {
+    "pose": "sit",
+    "look": 14
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "sweat",
+   "kind": "think"
+  }
+ },
+ "studio:ja:daily-returns": {
+  "place": "clothes-shop",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 0,
+    "item": "shirt",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 8,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "receipt",
+   "price-tag"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:biz-attachment": {
+  "place": "office-desk",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 6
+   }
+  ],
+  "table": [
+   "laptop",
+   "folder"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "envelope"
+  }
+ },
+ "studio:ja:biz-meeting": {
+  "place": "phone-call",
+  "people": [
+   {
+    "pose": "phone",
+    "look": 6
+   },
+   {
+    "pose": "phone",
+    "look": 7
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "calendar"
+  }
+ },
+ "studio:ja:biz-followup": {
+  "place": "video-call",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 7
+   }
+  ],
+  "table": [
+   "documents",
+   "calendar"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "time"
+  }
+ },
+ "studio:ja:biz-phone": {
+  "place": "office-desk",
+  "people": [
+   {
+    "pose": "phone",
+    "look": 7
+   }
+  ],
+  "table": [
+   "phone",
+   "monitor"
+  ],
+  "wall": [
+   "sticky-notes"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "dots"
+  }
+ },
+ "studio:ja:career-sales": {
+  "place": "meeting-room",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 6
+   },
+   {
+    "pose": "sit",
+    "look": 20
+   }
+  ],
+  "table": [
+   "documents",
+   "calendar"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "calendar"
+  }
+ },
+ "studio:ja:career-valves": {
+  "place": "office-desk",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 5
+   },
+   {
+    "pose": "point",
+    "look": 7,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "floor-plan",
+   "monitor"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "question"
+  }
+ },
+ "studio:ja:career-shipping": {
+  "place": "warehouse",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 4,
+    "item": "documents",
+    "facing": "right"
+   },
+   {
+    "pose": "phone",
+    "look": 6,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "documents"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "cross"
+  }
+ },
+ "studio:ja:career-hospitality": {
+  "place": "hotel-front",
+  "people": [
+   {
+    "pose": "stand",
+    "look": 16,
+    "facing": "right"
+   },
+   {
+    "pose": "bow",
+    "look": 22,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "hotel-key"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "sleep-zzz",
+   "kind": "think"
+  }
+ },
+ "studio:ja:career-it": {
+  "place": "video-call",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 17,
+    "item": "headset"
+   }
+  ],
+  "table": [
+   "laptop"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "warning"
+  }
+ },
+ "studio:ja:career-clinic": {
+  "place": "hospital-reception",
+  "people": [
+   {
+    "pose": "stand",
+    "look": 2,
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 19,
+    "item": "clipboard",
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "pen"
+  ],
+  "wall": [
+   "clock"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:career-quality": {
+  "place": "factory-floor",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 3,
+    "item": "camera",
+    "facing": "right"
+   },
+   {
+    "pose": "point",
+    "look": 21,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "box"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "warning"
+  }
+ },
+ "studio:ja:career-retail": {
+  "place": "clothes-shop",
+  "people": [
+   {
+    "pose": "stand",
+    "look": 1,
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 8,
+    "item": "shirt",
+    "facing": "left"
+   }
+  ],
+  "floor": [
+   "clothes-rack",
+   "mirror"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:jlpt-n5-library": {
+  "place": "library",
+  "people": [
+   {
+    "pose": "point",
+    "look": 0,
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 3,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "books"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "time"
+  }
+ },
+ "studio:ja:jlpt-n5-weekend": {
+  "place": "market-street",
+  "people": [
+   {
+    "pose": "phone",
+    "look": 4,
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 0,
+    "item": "umbrella-open",
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "bread"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:jlpt-n4-recycle": {
+  "place": "home-living",
+  "people": [
+   {
+    "pose": "carry",
+    "look": 2,
+    "item": "shopping-bag",
+    "facing": "right"
+   },
+   {
+    "pose": "point",
+    "look": 3,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "shirt",
+   "dress"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "shirt"
+  }
+ },
+ "studio:ja:jlpt-n4-neighbor": {
+  "place": "entrance-genkan",
+  "time": "night",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 13,
+    "item": "envelope",
+    "facing": "right"
+   },
+   {
+    "pose": "bow",
+    "look": 1,
+    "facing": "left"
+   }
+  ],
+  "floor": [
+   "washing-machine"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "sleep-zzz"
+  }
+ },
+ "studio:ja:jlpt-n3-shared-room": {
+  "place": "meeting-room",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 2,
+    "item": "laptop",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 1,
+    "facing": "left"
+   }
+  ],
+  "wall": [
+   "clock"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "time"
+  }
+ },
+ "studio:ja:jlpt-n3-cafe": {
+  "place": "cafe",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 20,
+    "item": "cup",
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 8,
+    "item": "coins",
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:jlpt-n2-workbench": {
+  "place": "factory-floor",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 17,
+    "item": "clipboard",
+    "facing": "right"
+   },
+   {
+    "pose": "point",
+    "look": 21,
+    "facing": "left"
+   }
+  ],
+  "wall": [
+   "notice-board"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "pen"
+  }
+ },
+ "studio:ja:jlpt-n2-remote": {
+  "place": "video-call",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 2
+   }
+  ],
+  "table": [
+   "laptop",
+   "documents"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "time"
+  }
+ },
+ "studio:ja:jlpt-n1-museum": {
+  "place": "museum",
+  "people": [
+   {
+    "pose": "point",
+    "look": 5,
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 7,
+    "item": "clipboard",
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:jlpt-n1-exception": {
+  "place": "office-desk",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 4
+   },
+   {
+    "pose": "stand",
+    "look": 21,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "documents",
+   "calendar"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "warning"
+  }
+ },
+ "studio:ja:jlpt-n5-rental-bicycle": {
+  "place": "city-street",
+  "people": [
+   {
+    "pose": "stand",
+    "look": 1,
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 8,
+    "item": "key",
+    "facing": "left"
+   }
+  ],
+  "floor": [
+   "bicycle"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "time"
+  }
+ },
+ "studio:ja:jlpt-n5-bento": {
+  "place": "phone-call",
+  "people": [
+   {
+    "pose": "phone",
+    "look": 8
+   },
+   {
+    "pose": "phone",
+    "look": 7
+   }
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "bento"
+  }
+ },
+ "studio:ja:jlpt-n4-umbrella-return": {
+  "place": "ticket-gate",
+  "time": "evening",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 23,
+    "item": "umbrella",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 4,
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "time"
+  }
+ },
+ "studio:ja:jlpt-n4-community-kitchen": {
+  "place": "kitchen",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 2,
+    "item": "bento",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 12,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "pot",
+   "knife-board"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "calendar"
+  }
+ },
+ "studio:ja:jlpt-n3-subscription": {
+  "place": "warehouse",
+  "people": [
+   {
+    "pose": "stand",
+    "look": 5,
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 8,
+    "item": "clipboard",
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "box"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "calendar"
+  }
+ },
+ "studio:ja:jlpt-n3-food-rescue": {
+  "place": "supermarket",
+  "time": "evening",
+  "people": [
+   {
+    "pose": "phone",
+    "look": 4,
+    "facing": "right"
+   },
+   {
+    "pose": "carry",
+    "look": 1,
+    "item": "shopping-bag",
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "bread"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "time"
+  }
+ },
+ "studio:ja:jlpt-n2-notifications": {
+  "place": "office-desk",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 6,
+    "item": "smartphone",
+    "facing": "right"
+   },
+   {
+    "pose": "point",
+    "look": 7,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "monitor"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "exclaim"
+  }
+ },
+ "studio:ja:jlpt-n2-metrics": {
+  "place": "city-office-counter",
+  "people": [
+   {
+    "pose": "stand",
+    "look": 22,
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 5,
+    "item": "clipboard",
+    "facing": "left"
+   }
+  ],
+  "wall": [
+   "chart-board"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "time"
+  }
+ },
+ "studio:ja:jlpt-n1-editing-archive": {
+  "place": "library",
+  "people": [
+   {
+    "pose": "sit-read",
+    "look": 20,
+    "item": "book-open"
+   },
+   {
+    "pose": "stand",
+    "look": 13,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "glasses"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:jlpt-n1-hygiene-of-choice": {
+  "place": "presentation-stage",
+  "people": [
+   {
+    "pose": "present",
+    "look": 7
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "smartphone"
+  }
+ },
+ "studio:ja:travel-rail-disruption": {
+  "place": "station-platform",
+  "people": [
+   {
+    "pose": "think",
+    "look": 5,
+    "facing": "right"
+   },
+   {
+    "pose": "point",
+    "look": 10,
+    "facing": "left"
+   }
+  ],
+  "wall": [
+   "timetable",
+   "clock"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "warning"
+  }
+ },
+ "studio:ja:daily-shared-house-fridge": {
+  "place": "kitchen",
+  "people": [
+   {
+    "pose": "point",
+    "look": 2,
+    "facing": "right"
+   },
+   {
+    "pose": "sorry",
+    "look": 4,
+    "facing": "left"
+   }
+  ],
+  "wall": [
+   "sticky-notes"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:business-correction-mail": {
+  "place": "meeting-room",
+  "people": [
+   {
+    "pose": "sit-read",
+    "look": 21,
+    "item": "documents"
+   },
+   {
+    "pose": "sit",
+    "look": 6
+   }
+  ],
+  "table": [
+   "documents",
+   "laptop"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "check"
+  }
+ },
+ "studio:ja:career-help-desk-handoff": {
+  "place": "office-desk",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 2,
+    "item": "headset"
+   },
+   {
+    "pose": "hold",
+    "look": 1,
+    "item": "clipboard",
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "monitor"
+  ],
+  "wall": [
+   "sticky-notes"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "time"
+  }
+ },
+ "studio:ja:w2-n5-pool": {
+  "place": "gym",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 4,
+    "item": "towel",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 1,
+    "facing": "left"
+   }
+  ],
+  "floor": [
+   "swim-ring"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "time"
+  }
+ },
+ "studio:ja:w2-n5-desk": {
+  "place": "bedroom",
+  "people": [
+   {
+    "pose": "carry",
+    "look": 1,
+    "item": "box",
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 0,
+    "item": "alarm-clock",
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "textbook"
+  ]
+ },
+ "studio:ja:w2-n5-bus": {
+  "place": "bus-stop",
+  "people": [
+   {
+    "pose": "point",
+    "look": 23,
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 17,
+    "facing": "left"
+   }
+  ],
+  "wall": [
+   "timetable"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "time"
+  }
+ },
+ "studio:ja:w2-n5-photo": {
+  "place": "phone-call",
+  "people": [
+   {
+    "pose": "phone",
+    "look": 13
+   },
+   {
+    "pose": "phone",
+    "look": 11
+   }
+  ],
+  "floor": [
+   "dog"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "dog"
+  }
+ },
+ "studio:ja:w2-n5-morning": {
+  "place": "cafe",
+  "people": [
+   {
+    "pose": "point",
+    "look": 15,
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 8,
+    "item": "tea",
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "bread"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "tea"
+  }
+ },
+ "studio:ja:w2-n5-stationery": {
+  "place": "classroom",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 15
+   },
+   {
+    "pose": "sit",
+    "look": 23
+   }
+  ],
+  "table": [
+   "pencil",
+   "notebook"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:w2-n4-bike-sign": {
+  "place": "city-street",
+  "people": [
+   {
+    "pose": "stand",
+    "look": 14,
+    "facing": "right"
+   },
+   {
+    "pose": "point",
+    "look": 10,
+    "facing": "left"
+   }
+  ],
+  "wall": [
+   "arrow-sign"
+  ],
+  "floor": [
+   "bicycle"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:w2-n4-history-walk": {
+  "place": "temple-garden",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 0,
+    "item": "umbrella-open",
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 3,
+    "item": "smartphone",
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "rain"
+  }
+ },
+ "studio:ja:w2-n4-film-club": {
+  "place": "cinema",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 4
+   },
+   {
+    "pose": "sit",
+    "look": 20
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "time"
+  }
+ },
+ "studio:ja:w2-n4-plant-label": {
+  "place": "home-living",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 2,
+    "item": "water",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 0,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "plant",
+   "vase"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "check"
+  }
+ },
+ "studio:ja:w2-n4-gym-locker": {
+  "place": "gym",
+  "people": [
+   {
+    "pose": "think",
+    "look": 1,
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 8,
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "key",
+   "kind": "think"
+  }
+ },
+ "studio:ja:w2-n3-translation-guide": {
+  "place": "museum",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 7,
+    "item": "map",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 6,
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "speech"
+  }
+ },
+ "studio:ja:w2-n3-shuttle-route": {
+  "place": "bus-stop",
+  "people": [
+   {
+    "pose": "stand",
+    "look": 13,
+    "facing": "right"
+   },
+   {
+    "pose": "point",
+    "look": 10,
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "time"
+  }
+ },
+ "studio:ja:w2-n3-job-shadow": {
+  "place": "factory-floor",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 15,
+    "item": "notebook",
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 3,
+    "item": "clipboard",
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "box"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question",
+   "kind": "think"
+  }
+ },
+ "studio:ja:w2-n3-shoemaker": {
+  "place": "market-street",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 20,
+    "item": "shoes",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 8,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "shoes"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "calendar"
+  }
+ },
+ "studio:ja:w2-n3-tree-survey": {
+  "place": "park",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 17,
+    "item": "clipboard",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 2,
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "sun"
+  }
+ },
+ "studio:ja:w2-n2-custom-order": {
+  "place": "clothes-shop",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 0,
+    "item": "smartphone",
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 8,
+    "item": "documents",
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "price-tag"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:w2-n2-bus-trial": {
+  "place": "bus-stop",
+  "time": "night",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 7,
+    "item": "clipboard",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 17,
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:w2-n2-review-window": {
+  "place": "meeting-room",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 1
+   },
+   {
+    "pose": "sit-read",
+    "look": 7,
+    "item": "documents"
+   }
+  ],
+  "table": [
+   "stamp"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "money"
+  }
+ },
+ "studio:ja:w2-n2-cafe-news": {
+  "place": "cafe-table",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 2
+   },
+   {
+    "pose": "stand",
+    "look": 14,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "laptop"
+  ],
+  "wall": [
+   "notice-board"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "check"
+  }
+ },
+ "studio:ja:w2-n2-returnable-bins": {
+  "place": "warehouse",
+  "people": [
+   {
+    "pose": "carry",
+    "look": 3,
+    "item": "box",
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 7,
+    "item": "clipboard",
+    "facing": "left"
+   }
+  ],
+  "floor": [
+   "box",
+   "cart"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:w2-n1-map-omission": {
+  "place": "mountain-trail",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 4,
+    "item": "map",
+    "facing": "right"
+   }
+  ],
+  "floor": [
+   "signpost"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:w2-n1-evidence-publish": {
+  "place": "office-desk",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 5
+   },
+   {
+    "pose": "point",
+    "look": 2,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "documents"
+  ],
+  "wall": [
+   "chart-board",
+   "calendar"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "calendar"
+  }
+ },
+ "studio:ja:w2-n1-repair-contract": {
+  "place": "electronics-shop",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 0,
+    "item": "receipt",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 8,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "box"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "question"
+  }
+ },
+ "studio:ja:w2-n1-fair-queue": {
+  "place": "city-office-counter",
+  "people": [
+   {
+    "pose": "stand",
+    "look": 13,
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 3,
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 22,
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "question"
+  }
+ },
+ "studio:ja:w2-n1-audit-log": {
+  "place": "meeting-room",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 0
+   },
+   {
+    "pose": "sit",
+    "look": 21
+   },
+   {
+    "pose": "sit",
+    "look": 3
+   }
+  ],
+  "table": [
+   "notebook"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "warning"
+  }
+ },
+ "studio:ja:w2-travel-coin-locker": {
+  "place": "ticket-gate",
+  "people": [
+   {
+    "pose": "carry",
+    "look": 17,
+    "item": "suitcase",
+    "facing": "right"
+   },
+   {
+    "pose": "point",
+    "look": 10,
+    "facing": "left"
+   }
+  ],
+  "wall": [
+   "arrow-sign"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "key",
+   "kind": "think"
+  }
+ },
+ "studio:ja:w2-travel-weather-boat": {
+  "place": "beach",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 20,
+    "item": "credit-card",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 10,
+    "facing": "left"
+   }
+  ],
+  "floor": [
+   "suitcase",
+   "umbrella-open"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "rain"
+  }
+ },
+ "studio:ja:w2-travel-inn-bath": {
+  "place": "hotel-front",
+  "time": "evening",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 2,
+    "item": "towel",
+    "facing": "right"
+   },
+   {
+    "pose": "point",
+    "look": 22,
+    "facing": "left"
+   }
+  ],
+  "wall": [
+   "notice-board"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "time"
+  }
+ },
+ "studio:ja:w2-travel-ic-card": {
+  "place": "ticket-gate",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 23,
+    "item": "credit-card",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 10,
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "coins"
+  }
+ },
+ "studio:ja:w2-daily-library-book": {
+  "place": "library",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 15,
+    "item": "book-open",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 22,
+    "facing": "left"
+   }
+  ],
+  "table": [
+   "books"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "calendar"
+  }
+ },
+ "studio:ja:w2-daily-noise-call": {
+  "place": "entrance-genkan",
+  "time": "night",
+  "people": [
+   {
+    "pose": "stand",
+    "look": 13,
+    "facing": "right"
+   },
+   {
+    "pose": "sorry",
+    "look": 17,
+    "item": "headphones",
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "music"
+  }
+ },
+ "studio:ja:w2-daily-mini-move": {
+  "place": "home-living",
+  "people": [
+   {
+    "pose": "point",
+    "look": 3,
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 14,
+    "item": "clipboard",
+    "facing": "left"
+   }
+  ],
+  "wall": [
+   "calendar"
+  ],
+  "floor": [
+   "bookshelf",
+   "box"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "time"
+  }
+ },
+ "studio:ja:w2-daily-window-condensation": {
+  "place": "bedroom",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 20,
+    "item": "smartphone",
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "rain"
+  }
+ },
+ "studio:ja:w2-business-split-shipment": {
+  "place": "warehouse",
+  "people": [
+   {
+    "pose": "phone",
+    "look": 7,
+    "facing": "right"
+   },
+   {
+    "pose": "carry",
+    "look": 17,
+    "item": "box",
+    "facing": "left"
+   }
+  ],
+  "floor": [
+   "box",
+   "cart"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "money"
+  }
+ },
+ "studio:ja:w2-business-minutes": {
+  "place": "meeting-room",
+  "people": [
+   {
+    "pose": "sit",
+    "look": 4
+   },
+   {
+    "pose": "write",
+    "look": 6
+   },
+   {
+    "pose": "sit",
+    "look": 21
+   }
+  ],
+  "table": [
+   "documents"
+  ],
+  "wall": [
+   "whiteboard"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "pencil"
+  }
+ },
+ "studio:ja:w2-business-sample-cost": {
+  "place": "phone-call",
+  "people": [
+   {
+    "pose": "phone",
+    "look": 3
+   },
+   {
+    "pose": "phone",
+    "look": 6
+   }
+  ],
+  "floor": [
+   "parcel"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "money"
+  }
+ },
+ "studio:ja:w2-business-visit-scope": {
+  "place": "factory-floor",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 6,
+    "item": "camera",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 21,
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "warning"
+  }
+ },
+ "studio:ja:w2-career-warehouse-count": {
+  "place": "warehouse",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 3,
+    "item": "clipboard",
+    "facing": "right"
+   },
+   {
+    "pose": "point",
+    "look": 7,
+    "facing": "left"
+   }
+  ],
+  "floor": [
+   "box",
+   "cart"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "camera"
+  }
+ },
+ "studio:ja:w2-career-engineering-change": {
+  "place": "factory-floor",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 17,
+    "item": "documents",
+    "facing": "right"
+   },
+   {
+    "pose": "phone",
+    "look": 6,
+    "facing": "left"
+   }
+  ],
+  "wall": [
+   "floor-plan"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "cross"
+  }
+ },
+ "studio:ja:w2-career-hotel-billing": {
+  "place": "hotel-front",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 6,
+    "item": "credit-card",
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 22,
+    "item": "receipt",
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "receipt"
+  }
+ },
+ "studio:ja:w2-career-help-desk-outage": {
+  "place": "phone-call",
+  "people": [
+   {
+    "pose": "phone",
+    "look": 2
+   },
+   {
+    "pose": "phone",
+    "look": 17
+   }
+  ],
+  "wall": [
+   "clock"
+  ],
+  "bubble": {
+   "from": 0,
+   "icon": "time"
+  }
+ },
+ "studio:ja:w2-career-event-registration": {
+  "place": "city-office-counter",
+  "people": [
+   {
+    "pose": "hold",
+    "look": 6,
+    "item": "smartphone",
+    "facing": "right"
+   },
+   {
+    "pose": "stand",
+    "look": 22,
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "question"
+  }
+ },
+ "studio:ja:w2-career-training-shift": {
+  "place": "supermarket",
+  "people": [
+   {
+    "pose": "stand",
+    "look": 8,
+    "facing": "right"
+   },
+   {
+    "pose": "hold",
+    "look": 7,
+    "item": "clipboard",
+    "facing": "left"
+   }
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "calendar"
+  }
+ }
+}
