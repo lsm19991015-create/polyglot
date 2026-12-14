@@ -8,7 +8,8 @@ const ROOT=path.join(__dirname),SITE=path.join(__dirname,"..");
 const LEVELS={ja:["N5","N4","N3","N2","N1"],ko:["TOPIK1","TOPIK2","TOPIK3","TOPIK4","TOPIK5","TOPIK6"],en:["A1","A2","B1","B2","C1"],zh:["HSK1","HSK2","HSK3","HSK4","HSK5","HSK6"]};
 const SCRIPT={ja:/[぀-ヿ一-鿿]/,ko:/[가-힣]/,en:/[A-Za-z]/,zh:/[一-鿿]/};
 const HANGUL=/[가-힣]/;
-const arg=process.argv[2]||"";
+const CHECK=process.argv.includes("--check");
+const arg=process.argv.slice(2).find(a=>!a.startsWith("--"))||"";
 let errors=0,warnings=0;
 const say=(lvl,file,msg)=>{console.log((lvl==="E"?"ERROR ":"warn  ")+file+": "+msg);lvl==="E"?errors++:warnings++;};
 
@@ -124,10 +125,10 @@ function buildLevel(lang,level){
   outline:(syllabus?.units||[]).map(s=>({no:s.no,title:s.title,part:s.part||""})),
   units,reviews,tests};
  const out=path.join(SITE,"book-"+lang+"-"+level+".js");
- if(units.length||reviews.length||tests.length){
+ if(!CHECK&&(units.length||reviews.length||tests.length)){
   fs.writeFileSync(out,'"use strict";\n(globalThis.PolyglotBooks??={})['+JSON.stringify(lang+"/"+level)+']='+JSON.stringify(book)+';\n');
  }
- console.log(lang+"/"+level+": "+units.length+" units, "+reviews.length+" reviews, "+tests.length+" tests built"+(bad?", "+bad+" files with errors":"")+(units.length?" → "+path.basename(out)+" ("+Math.round(fs.statSync(out).size/1024)+" KB)":""));
+ console.log(lang+"/"+level+": "+units.length+" units, "+reviews.length+" reviews, "+tests.length+" tests built"+(bad?", "+bad+" files with errors":"")+(units.length&&!CHECK?" → "+path.basename(out)+" ("+Math.round(fs.statSync(out).size/1024)+" KB)":""));
  return {lang,level,units:units.length,reviews:reviews.length,tests:tests.length};
 }
 const [onlyLang,onlyLevel]=arg.split("/");
@@ -140,6 +141,7 @@ for(const [lang,levels] of Object.entries(LEVELS)){
  }
 }
 /* Which books exist, so the site shows only the ones that are ready. Kept across partial builds. */
+if(CHECK){console.log(errors+" errors, "+warnings+" warnings");process.exit(errors?1:0);}
 const mf=path.join(SITE,"book-index.js");
 let all={};try{const s=fs.readFileSync(mf,"utf8");all=JSON.parse(s.slice(s.indexOf("=")+1).replace(/;\s*$/,""));}catch{}
 Object.assign(all,manifest);
