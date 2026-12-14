@@ -14,10 +14,10 @@ const LMETA={
   sub:"HSK 급수별 코스로 발음과 문형을 익히고, 병음과 함께 여행·일상·비즈니스·직무 장면 레슨을 학습하세요."}
 };
 const LANG_MENU={
- ja:[["ja","home","일본어 홈"],["courses","map","JLPT 커리큘럼"],["daily","chat","일상 회화"],["business","brief","실무 일본어"],["book/ja","textbook","JLPT 교재"],["studio/courses","layers","장면 레슨"],["studio/dialogues","headphones","대화 재생"],["studio/reading","book","긴 지문"],["studio/words","list","단어장"]],
- ko:[["ko","home","한국어 홈"],["studio/ko/courses/topik","map","TOPIK 코스"],["book/ko","textbook","TOPIK 교재"],["studio/ko/courses","layers","장면 레슨"],["studio/ko/dialogues","headphones","대화 재생"],["studio/ko/reading","book","긴 지문"],["studio/ko/words","list","단어장"]],
- en:[["en","home","영어 홈"],["en/courses","map","CEFR 코스"],["book/en","textbook","CEFR 교재"],["studio/en/courses","layers","장면 레슨"],["studio/en/dialogues","headphones","대화 재생"],["studio/en/reading","book","긴 지문"],["studio/en/words","list","단어장"]],
- zh:[["zh","home","중국어 홈"],["zh/courses","map","HSK 코스"],["book/zh","textbook","HSK 교재"],["studio/zh/courses","layers","장면 레슨"],["studio/zh/dialogues","headphones","대화 재생"],["studio/zh/reading","book","긴 지문"],["studio/zh/words","list","단어장"]]
+ ja:[["ja","home","일본어 홈"],["script/ja","letters","히라가나·가타카나"],["courses","map","JLPT 커리큘럼"],["daily","chat","일상 회화"],["business","brief","실무 일본어"],["book/ja","textbook","JLPT 교재"],["studio/courses","layers","장면 레슨"],["studio/dialogues","headphones","대화 재생"],["studio/reading","book","긴 지문"],["studio/words","list","단어장"]],
+ ko:[["ko","home","한국어 홈"],["script/ko","letters","한글 기초"],["studio/ko/courses/topik","map","TOPIK 코스"],["book/ko","textbook","TOPIK 교재"],["studio/ko/courses","layers","장면 레슨"],["studio/ko/dialogues","headphones","대화 재생"],["studio/ko/reading","book","긴 지문"],["studio/ko/words","list","단어장"]],
+ en:[["en","home","영어 홈"],["script/en","letters","알파벳·파닉스"],["en/courses","map","CEFR 코스"],["book/en","textbook","CEFR 교재"],["studio/en/courses","layers","장면 레슨"],["studio/en/dialogues","headphones","대화 재생"],["studio/en/reading","book","긴 지문"],["studio/en/words","list","단어장"]],
+ zh:[["zh","home","중국어 홈"],["script/zh","letters","병음·성조·필획"],["zh/courses","map","HSK 코스"],["book/zh","textbook","HSK 교재"],["studio/zh/courses","layers","장면 레슨"],["studio/zh/dialogues","headphones","대화 재생"],["studio/zh/reading","book","긴 지문"],["studio/zh/words","list","단어장"]]
 };
 /* Which language a route belongs to; null for shared pages (home, review, records, admin). */
 function langOfRoute(route){
@@ -25,7 +25,7 @@ function langOfRoute(route){
  if(p==="ja"||p==="courses"||p==="daily"||p==="business"||p==="lesson")return "ja";
  if(p==="ko"||p==="en"||p==="zh")return p;
  if(p==="studio")return ["ko","en","zh"].includes(a)?a:"ja";
- if(p==="book")return LANG_CODES.includes(a)?a:null;
+ if(p==="book"||p==="script")return LANG_CODES.includes(a)?a:null;
  return null;
 }
 function currentLang(route){return langOfRoute(route)||(LANG_CODES.includes(state.settings.lang)?state.settings.lang:"ja");}
@@ -34,6 +34,7 @@ function menuKey(route){
  const parts=route.split("/"),[p,a]=parts;
  if(p==="lesson")return LEVELS.includes(a)?"courses":a;
  if((p==="en"||p==="zh")&&a)return p+"/courses";
+ if(p==="script")return "script/"+a;
  if(p==="studio"){
   const code=["ko","en","zh"].includes(a)?a:"",rest=parts.slice(code?2:1),pre="studio/"+(code?code+"/":"");
   return pre+(rest[0]==="lesson"?"courses":rest.join("/"));
@@ -158,7 +159,7 @@ function langHub(code){
  (n?'<div class="hero-meta"><span>'+esc(n.label)+'</span></div><h2>'+esc(n.title)+'</h2>'+(lead?'<p>'+esc(lead)+'</p>':'')+primary(n.started?"이어서 학습하기":"학습 시작하기",n.href.slice(1)):
   !s.loaded?'<h2>레슨 정보를 불러오는 중이에요</h2><p>잠시만 기다려 주세요.</p>':'<h2>모든 레슨을 마쳤습니다</h2><p>복습 노트에서 저장한 표현을 다시 연습해 보세요.</p>'+primary("복습 노트","review"))+
  '<p class="hero-progress">'+esc(m.name)+' 전체 진도 '+s.done+' / '+s.total+' 레슨 · '+s.pct+'%</p></div></section>'+
- '<section class="dashboard-section">'+titleBlock(h.road,"기초부터 고급까지, 내 수준에 맞는 단계를 선택하세요.",link("전체 코스 보기",h.all))+hubRoadmap(code)+'</section>'+(globalThis.PolyglotBook?.hubStrip(code)||"")+
+ '<section class="dashboard-section">'+titleBlock(h.road,"기초부터 고급까지, 내 수준에 맞는 단계를 선택하세요.",link("전체 코스 보기",h.all))+hubRoadmap(code)+'</section>'+(globalThis.PolyglotScript?.hubStrip(code)||"")+(globalThis.PolyglotBook?.hubStrip(code)||"")+
  '<div class="lower-grid"><section class="panel quick-panel">'+titleBlock("상황별 실전 연습","")+
  practiceItems(code).map(([href,icon,t,d],i)=>'<a class="quick-row '+(i?"business":"daily")+'" href="'+attr(href)+'">'+(sceneById(i?"meeting":"cafe","ui:"+code+":quick:"+(i?"business":"daily"))?'<span class="quick-icon quick-scene" aria-hidden="true">'+sceneById(i?"meeting":"cafe","ui:"+code+":quick:"+(i?"business":"daily"))+'</span>':'<span class="quick-icon">'+ic(icon,23)+'</span>')+'<span><b>'+esc(t)+'</b><small>'+esc(d)+'</small></span>'+ic("chev",16)+'</a>').join("")+
  '</section>'+hubPhrasePanel(code)+'</div>'+

@@ -23,6 +23,7 @@ function render(scroll=true){
  else if((page==="en"||page==="zh")&&a==="courses"&&!b)content=levelCourses(page);
  else if((page==="en"||page==="zh")&&globalThis.KotobaLang)content=KotobaLang.page(page,a,b);
  else if(page==="book"&&globalThis.PolyglotBook)content=PolyglotBook.page(a,b,c);
+ else if(page==="script"&&globalThis.PolyglotScript)content=PolyglotScript.page(a,b);
  else if(page==="courses")content=courses(a);
  else if(page==="daily"||page==="business")content=coursePage(page);
  else if(page==="review")content=review();
@@ -35,6 +36,7 @@ function render(scroll=true){
  if(!scroll&&chartOpen&&document.querySelector("#kana-chart"))document.querySelector("#kana-chart").open=true;
  if(scroll){window.scrollTo(0,0);}else{window.scrollTo(0,prev);}
  if(page==="studio")globalThis.KotobaStudio?.render();
+ if(page==="script")globalThis.PolyglotScript?.mount();
  document.title=(document.querySelector("main h1")?.textContent||"학습 홈")+" · 폴리글롯";
  if(page==="admin"&&viewer.role==="owner")loadMembers();
 }
