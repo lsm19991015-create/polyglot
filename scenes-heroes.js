@@ -33,9 +33,10 @@ const jpPagoda=()=>{let o=rect(-36,-14,72,14,stone,3),yb=-14;
   return o+path(`M0 ${yb}V${yb-44}`)+path([8,15,22,29,36].map(d=>`M-5 ${yb-d}h10`).join(""))+circ(0,yb-48,4,butter);};
 const shinkansen=len=>{let o=path(`M0-2C4-18 36-34 110-38H${len}V0H6Q0 0 0-2Z`,white)+flat(`M14-11H${len}V-5H9Z`,"#3d6fc0")+path("M50-22Q68-31 100-33V-24Z","#33415e");
   for(let x=126;x<len-8;x+=17)o+=rect(x,-29,9,9,"#33415e",2,"none");return o+path([270,450].map(x=>`M${x}-37V-1`).join(""));};
+const flower=(x,y,k)=>`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${k})">${[0,72,144,216,288].map(d=>`<circle cx="0" cy="-3.2" r="2.7" fill="#fff6f8" transform="rotate(${d})"/>`).join("")}<circle r="1.6" fill="${rose}"/></g>`;
 const puff=(a,fill)=>a.map(([x,y,r])=>circ(x,y,r,fill)).join("")+a.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r-1.5}" fill="${fill}"/>`).join("");
-const blossoms=a=>puff(a,pink)+puff(a.map(([x,y,r])=>[x-r*.2,y-r*.22,r*.62]),pink2).replace(/ stroke="#38475a"/g,' stroke="none"')+
-  a.map(([x,y,r],i)=>`<circle cx="${(x+r*.35*((i%3)-1)).toFixed(1)}" cy="${(y+r*.3).toFixed(1)}" r="${(r*.1+1).toFixed(1)}" fill="${rose}"/><circle cx="${(x-r*.4).toFixed(1)}" cy="${(y-r*.35).toFixed(1)}" r="${(r*.08+1).toFixed(1)}" fill="${white}"/>`).join("");
+const blossoms=a=>(a=a.map(([x,y,r])=>[x,y,r*1.3]),puff(a,pink))+puff(a.map(([x,y,r])=>[x-r*.2,y-r*.22,r*.62]),pink2).split(` stroke="${ink}"`).join(' stroke="none"')+
+  a.map(([x,y,r],i)=>flower(x+r*(.3-(i%3)*.25),y+r*(i%2?.25:-.2),r>18?1:.75)).join("");
 
 S.add("hero-ja",()=>hero([[0,"#1d2f57"],[.48,"#3a5690"],[.72,"#8d7aa8"],[.88,"#eaa79c"]],
   dots([[80,66],[205,128],[330,58],[455,104],[540,168],[655,62],[900,70],[1150,214],[1105,40],[260,200,1.2]])+star(150,104,1.2)+star(420,66,.8)+star(980,92,.9)+star(610,150,.6)+
@@ -72,8 +73,6 @@ const dots5=(x,y,w)=>{let o="";for(let i=0;i<w-30;i+=14)o+=`<circle cx="${x+i}" 
 const seoulTower=()=>rect(-18,-14,36,14,ivory,3)+path("M-7-14-4-112H4L7-14Z",ivory)+rect(-24,-124,48,11,blue,5)+rect(-19,-139,38,15,lilac,6)+
   rect(-12,-146,24,7,ivory,3)+path("M0-146V-192")+rect(-3,-182,6,22,ivory,2)+circ(0,-195,3.5,rose);
 const hanok=(cx,yb,w)=>rect(cx-w*.36,yb-34,w*.72,34,ivory,2)+path(`M${cx-w*.36} ${yb-17}H${cx+w*.36}M${cx-w*.12} ${yb-34}V${yb}M${cx+w*.12} ${yb-34}V${yb}`,"none","#8a5a44")+roof(cx,yb-31,w,30,slate,9)+ridge(cx,yb-61,w*.5);
-const pine=()=>line("M0 0Q-6-30 6-56T-4-104",ink,11)+line("M0 0Q-6-30 6-56T-4-104",bark,6)+
-  [[-4,-108,34,12],[18,-78,30,10],[-22,-64,26,10]].map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#2f6352" stroke="${ink}"/>`).join("");
 
 S.add("hero-ko",()=>hero([[0,"#132c45"],[.46,"#235a6d"],[.72,"#5a8f86"],[.88,"#e7ad7d"]],
   dots([[70,58],[190,120],[320,70],[470,110],[560,54],[640,150],[860,46],[1120,70],[1180,150],[250,196,1.2]])+star(130,96,1.1)+star(400,150,.7)+star(1010,130,.9)+
@@ -110,7 +109,7 @@ const taxi=()=>{let o=path("M4-14V-34Q4-40 12-41L28-43 42-62Q45-66 52-66H86Q92-6
   return o+circ(113,-27,3,ivory)+rect(5,-31,4,7,rose,1,"none")+circ(26,-12,11,ink)+circ(26,-12,4,"#c9cbd6")+circ(96,-12,11,ink)+circ(96,-12,4,"#c9cbd6");};
 const phoneBox=()=>rect(-14,-70,28,70,red,3)+rect(-17,-78,34,9,red,4)+rect(-11,-68,22,6,ivory,1)+rect(-10,-57,20,38,glass,2)+path("M-10-45H10M-10-32H10M0-57V-19");
 const wheel=(cx,cy,r,gy,wc="#d7d1ee")=>{let o=line(`M${cx} ${cy}L${cx-r*.6} ${gy}M${cx} ${cy}L${cx+r*.6} ${gy}`,wc,6,.85),sp="",cap="";
-  for(let i=0;i<16;i++){const a=i*Math.PI/8,x=cx+Math.cos(a)*r,y=cy+Math.sin(a)*r;sp+=`M${cx} ${cy}L${x.toFixed(1)} ${y.toFixed(1)}`;cap+=`<ellipse cx="${x.toFixed(1)}" cy="${(y+5).toFixed(1)}" rx="7" ry="6" fill="${ivory}" stroke="${ink}" stroke-width="1.6"/>`;}
+  for(let i=0;i<16;i++){const a=i*Math.PI/8,x=cx+Math.cos(a)*r,y=cy+Math.sin(a)*r;sp+=`M${cx} ${cy}L${x.toFixed(1)} ${y.toFixed(1)}`;cap+=`<ellipse cx="${x.toFixed(1)}" cy="${(y+r*.05).toFixed(1)}" rx="${(r*.073).toFixed(1)}" ry="${(r*.063).toFixed(1)}" fill="${ivory}" stroke="${ink}" stroke-width="1.6"/>`;}
   return o+line(sp,wc,1.2,.7)+`<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${wc}" stroke-width="4" stroke-opacity=".9"/><circle cx="${cx}" cy="${cy}" r="${r-9}" fill="none" stroke="${wc}" stroke-width="1.5" stroke-opacity=".7"/>`+circ(cx,cy,9,lilac)+cap;};
 const skyline=()=>{let o="";const b=[[470,46,60],[520,40,98],[566,52,72],[790,44,130],[838,58,92],[900,40,176],[946,60,120],[1010,48,84],[1124,46,140],[1170,50,96]];
   for(const[x,w,h]of b){const top=318-h;o+=flat(`M${x} ${top}h${w}V318H${x}Z`,"#3c3c72");
