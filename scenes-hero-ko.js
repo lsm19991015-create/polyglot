@@ -20,26 +20,31 @@ const R=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join("");
 
 /* ---------- hero-ko-2: Bukchon hanok alley at dusk ---------- */
 const house=(cx,yb,w)=>{const a=w*.38;
-  return rect(cx-a,yb-46,a*2,46,wallC,2)+rect(cx-a,yb-15,a*2,15,stoneC,2)+line(`M${cx-a+12} ${yb-8}h14m10 0h16m10 0h14m10 0h16M${cx-a+4} ${yb-8}`,ink,1.2,.3)+
-    rect(cx-a*.78,yb-40,a*.62,21,paper,2)+rect(cx+a*.16,yb-40,a*.62,21,paper,2)+
-    line(`M${cx-a*.47} ${yb-40}v21M${cx+a*.47} ${yb-40}v21M${cx-a*.78} ${yb-29.5}h${a*.62}M${cx+a*.16} ${yb-29.5}h${a*.62}`,"#a0703f",1.3)+
-    path(`M${cx-a} ${yb-15}V${yb-46}M${cx} ${yb-15}V${yb-46}M${cx+a} ${yb-15}V${yb-46}`,"none","#6e4a3a")+
-    roof(cx,yb-42,w,30,slate,8)+ridge(cx,yb-72,w*.5);};
-const skyline=()=>flat("M380 262V212h34v-40h30v50h26v-70h40v86h22v-34h36v18h28v-62h34v80h30v-46h26v30h40v-96h34v104h26v-38h34v-54h30v76h28v-30h40v-78h26v48h36v-22h30v68h40V262Z","#6f6f9e",.55)+
+  return rect(cx-a,yb-48,a*2,48,wallC,2)+rect(cx-a,yb-16,a*2,16,stoneC,2)+line(`M${cx-a+8} ${yb-8}h${a*.5}m8 0h${a*.5}m8 0h${a*.5}m8 0h${a*.3}`,ink,1.2,.3)+
+    rect(cx-a*.8,yb-42,a*.64,22,paper,2)+rect(cx+a*.16,yb-42,a*.64,22,paper,2)+
+    line(`M${cx-a*.48} ${yb-42}v22M${cx+a*.48} ${yb-42}v22M${cx-a*.8} ${yb-31}h${a*.64}M${cx+a*.16} ${yb-31}h${a*.64}`,"#a0703f",1.3)+
+    path(`M${cx-a} ${yb-16}V${yb-48}M${cx} ${yb-16}V${yb-48}M${cx+a} ${yb-16}V${yb-48}`,"none","#6e4a3a")+
+    roof(cx,yb-44,w,32,slate,8)+ridge(cx,yb-76,w*.5);};
+const gy=x=>300-(x-430)*.13;
+const skyline=()=>flat("M380 262V212h34v-40h30v50h26v-70h40v86h22v-34h36v18h28v-62h34v80h30v-46h26v30h40v-96h34v104h26v-38h34v-54h30v76h28v-30h40v-78h26v48h36v-22h30v68h40V262Z","#6f6f9e",.5)+
   dots([[456,160,1.2],[512,190,1.2],[664,178,1.2],[808,140,1.2],[878,170,1.2],[1004,150,1.2],[1094,180,1.2],[1150,200,1.2]]);
-S.add("hero-ko-2",()=>hero([[0,"#1b2546"],[.42,"#3b3f72"],[.66,"#8a6a96"],[.84,"#eaa07e"]],
+S.add("hero-ko-2",()=>hero([[0,"#1b2546"],[.36,"#3b3f72"],[.56,"#8a6a96"],[.72,"#eaa07e"]],
   dots([[80,60],[210,118],[340,64],[500,96],[640,52],[780,92],[1150,44],[300,190,1.2]])+star(150,100,1)+star(980,70,.8)+star(560,140,.6)+
-  glow(1060,96,16,"#fff1c8")+cloud(120,170,1.1,white,.08)+cloud(700,110,.8,white,.1)+
+  glow(1060,86,16,"#fff1c8")+cloud(120,170,1.1,white,.08)+cloud(700,110,.8,white,.1)+
   skyline()+
-  flat("M0 318Q260 304 430 300L1200 196V400H0Z","#2e3558")+
-  house(1145,214,150)+house(1015,232,150)+house(885,250,150)+house(755,268,150)+house(625,286,150)+house(500,302,140)+
-  flat("M430 318L1200 214V262L430 346Z","#8f8697")+
-  line(R(16,i=>`M${470+i*46} ${(310-i*6.1).toFixed(1)}l-4 30`),ink,1.2,.25)+
-  path("M400 352L1200 252V300L400 372Z",stoneC)+line(R(14,i=>`M${430+i*56} ${(360-i*7).toFixed(1)}h22`)+R(13,i=>`M${452+i*56} ${(368-i*7).toFixed(1)}h22`),ink,1.2,.3)+
-  path("M394 356L1206 254V242L394 344Z",slate)+
-  [[560,320],[820,284],[1080,250]].map(([x,y])=>path(`M${x} ${y}v-38`,"none",ink)+glow(x,y-44,6,paper)).join("")+
-  layer(0,0,1,roof(980,402,260,34,slate,9)+ridge(980,368,130)+roof(1180,388,240,32,slate,9)+ridge(1180,356,120))+
-  path("M0 372Q200 362 400 372V400H0Z","#232a47")));
+  flat("M0 318Q260 306 420 302L1200 196V400H0Z","#2e3558")+
+  [1150,1010,870,730,590,460].map(x=>house(x,gy(x),170)).join("")+
+  [1220,1080,940,800,660,520].map(x=>house(x,gy(x)+58,190)).join("")+
+  path(`M400 ${gy(400)+58}L1200 ${gy(1200)+58}V${gy(1200)+86}L400 ${gy(400)+86}Z`,"#a99a8a")+
+  line(R(26,i=>{const x=420+i*31;return `M${x} ${(gy(x)+60).toFixed(1)}l-3 24`;}),ink,1.2,.3)+
+  [600,860,1120].map(x=>{const y=gy(x)+78;return path(`M${x} ${y}V${y-40}`,"none",ink)+glow(x,y-46,9,paper)+rect(x-6,y-53,12,14,paper,3);}).join("")+
+  path(`M380 ${gy(380)+86}L1200 ${gy(1200)+86}V${gy(1200)+122}L380 ${gy(380)+122}Z`,stoneC)+
+  line(R(16,i=>{const x=400+i*52;return `M${x} ${(gy(x)+98).toFixed(1)}h24M${x+26} ${(gy(x)+110).toFixed(1)}h24`;}),ink,1.2,.3)+
+  path(`M372 ${gy(372)+92}L1208 ${gy(1208)+82}V${gy(1208)+72}L372 ${gy(372)+82}Z`,slate)+
+  line(R(28,i=>{const x=380+i*30;return `M${x} ${(gy(x)+88).toFixed(1)}l2-8`;}),white,1.2,.25)+
+  flat(`M380 ${gy(380)+123}L1200 ${gy(1200)+123}V400H380Z`,"#2a3152")+
+  [1170,990,820].map(x=>house(x,gy(x)+200,200)).join("")+
+  path("M0 372Q200 362 380 374V400H0Z","#232a47")));
 
 /* ---------- hero-ko-3: Busan, Gwangan bridge at night ---------- */
 const cab=(x0,y0,cx,cy,x1,y1,t)=>[(1-t)*(1-t)*x0+2*(1-t)*t*cx+t*t*x1,(1-t)*(1-t)*y0+2*(1-t)*t*cy+t*t*y1];
