@@ -4,7 +4,7 @@
   const jaLessons = globalThis.KotobaCurriculum?.lessons || [];
   const jaWords = globalThis.KotobaVocabulary || [];
   const art = globalThis.KotobaScene || (() => '');
-  const semantic = args => {const own=globalThis.KotobaSemanticArt?.(args);return own?.quality==='matched'?own:globalThis.KotobaPictogramArt?.(args)||own;};
+  const semantic = (args,free) => globalThis.KotobaSemanticArt?.pick?.(args,free)||null;
   const common = {travel:'여행',daily:'일상',business:'비즈니스',career:'직무'};
   const commonDesc = {travel:'교통·숙박·주문, 현지에서 바로 쓰는 표현',daily:'약속·쇼핑·일상 대화',business:'메일·회의·협상과 예절',career:'해외영업·물류·접객·IT·제조'};
   const LANGS = {
@@ -80,17 +80,36 @@
     const a=packs[code]?.lessons?'done':load('studio-'+code+'.js'), b=packs[code]?.words?'done':load('studio-'+code+'-words.js');
     return a==='error'||b==='error'?'error':a==='done'&&b==='done'?'done':'pending';
   }
-  function studyArt(text,meaning,kind,context,hint){
+  /* Meaning pictures. A picture is shown only when it really depicts the word (or a thing the sentence names);
+     there is no generic fallback. One page never shows the same picture twice: `artPool` is reset at the start
+     of every page render, word pictures may claim their picture first (claimArt), later repeats get nothing. */
+  let artPool={claims:new Map(),shown:new Set()};
+  function artReset(){artPool={claims:new Map(),shown:new Set()};}
+  function homonym(text){
+    if(lang!=='ko')return false;
+    const c=cache[lang]||(cache[lang]={});
+    if(!c.hom||c.homFor!==words){c.hom=new Map();for(const w of words)c.hom.set(w.ja,(c.hom.get(w.ja)||0)+1);c.homFor=words;}
+    return (c.hom.get(text)||0)>1;
+  }
+  function artQuery(text,meaning,kind){
     const ja=lang==='ja'?text:'', ko=lang==='ja'?meaning:lang==='ko'?text:meaning;
-    let a=semantic({ja,ko,kind,context,hint});
-    if(a?.quality==='concept'&&kind!=='word'&&['station','airport','hotel','restaurant','shopping','phone','shipping','factory','clinic','code','email','meeting','support'].includes(hint)){
-      const svg=art(hint);
-      if(svg)a={quality:'context',label:'해당 레슨의 상황 그림',svg};
-    }
+    return {ja,ko,kind,lang,text,meaning,homonym:kind==='word'&&homonym(text)};
+  }
+  const artOwner=(text,meaning,kind)=>kind+'\u0001'+text+'\u0001'+meaning;
+  function claimArt(text,meaning,kind,pool=artPool){
+    const owner=artOwner(text,meaning,kind);
+    const a=semantic(artQuery(text,meaning,kind),key=>!pool.claims.has(key));
+    if(a&&!pool.claims.has(a.key))pool.claims.set(a.key,owner);
+  }
+  function studyArt(text,meaning,kind,context,hint,pool=artPool){
+    if(!text)return '';
+    const owner=artOwner(text,meaning,kind);
+    const free=key=>!pool.shown.has(key)&&(!pool.claims.has(key)||pool.claims.get(key)===owner);
+    const a=semantic(artQuery(text,meaning,kind),free);
     if(!a?.svg)return '';
-    const labels={matched:'뜻을 보여주는 그림',context:'상황을 보여주는 그림',concept:'개념을 떠올리는 그림'};
-    const label=labels[a.quality]||'학습 그림';
-    return '<figure class="ks-art ks-art-'+kind+'"><div role="img" aria-label="'+safe(kind==='word'?'뜻을 떠올리는 그림':a.label||label)+'">'+a.svg+'</div><figcaption>'+label+'</figcaption></figure>';
+    pool.shown.add(a.key);pool.claims.set(a.key,owner);
+    const caption=kind==='word'?'뜻을 보여주는 그림':(kind==='passage'?'지문':'문장')+' 속 ‘'+a.term+'’';
+    return '<figure class="ks-art ks-art-'+kind+'" data-art-key="'+safe(a.key)+'"><div role="img" aria-label="'+safe(kind==='word'?'뜻을 보여주는 그림':caption+' 그림')+'">'+a.svg+'</div><figcaption>'+safe(caption)+'</figcaption></figure>';
   }
   const id = 'kotoba-studio';
   const standalone = !!document.getElementById('studio-standalone');
@@ -391,6 +410,8 @@
     const due=w=>{const k=saved.known[encodeURIComponent(wordKey(w))];return k&&k.due<=dateNo();};
     const studyPool=wordLevel==='all'?filter.filter(w=>w.level!=='ungraded'||wordTrack==='dictionary'):filter;
     const subset=wordMode==='saved'?filter.filter(w=>saved.favorites[encodeURIComponent(wordKey(w))]):wordMode==='review'?filter.filter(due):wordMode==='today'?dayScroll(studyPool,10):filter;
+    // word pictures claim theirs first, so an opened example sentence never takes a later card's picture
+    for(const w of subset.slice(0,limit))claimArt(w.ja,w.ko,'word');
     return '<p class="ks-count">'+(wordMode==='today'?'한국시간 기준 매일 바뀌는 단어 · ':'')+subset.length.toLocaleString('ko-KR')+'개</p><div class="ks-grid ks-word-grid">'+
       (subset.slice(0,limit).map(wordCard).join('')||'<p>조건에 맞는 단어가 없어요. 다른 조건으로 검색해 보세요.</p>')+'</div>'+
       (subset.length>limit?'<button type="button" class="ks-button ks-more" data-ks-action="more">40개 더 보기</button>':'');
@@ -437,6 +458,7 @@
     let slug=sub||'';try{slug=decodeURIComponent(slug);}catch{}
     const l=page==='lesson'?lessons.find(x=>x.id===slug):null;
     if(current!==(l?.id||'')){role='';current=l?.id||'';showTranslations=false;}
+    artReset();
     const body=ready!=='done'&&page!=='words'?loadingPanel(ready):page==='courses'?coursePage(sub):page==='dialogues'?practiceList('dialogue'):page==='reading'?practiceList('reading'):page==='words'?wordsPage():l?lessonPage(l,first):home();
     const activeElement=document.activeElement;
     const action=activeElement?.dataset?.ksAction, value=activeElement?.dataset?.value;
@@ -514,7 +536,7 @@
     if(e.target.id==='ks-word-search'){
       term=e.target.value.trim().toLowerCase();limit=40;vocabQuiz=null;
       if(term&&wordMode==='today')wordMode='all';
-      const r=document.getElementById('ks-word-results');if(r)r.innerHTML=wordResults();
+      const r=document.getElementById('ks-word-results');if(r){artReset();r.innerHTML=wordResults();}
       e.target.closest('#'+id)?.querySelectorAll('[data-ks-action="wordMode"]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.value===wordMode)));
     }
   });
@@ -527,6 +549,8 @@
     const main=document.querySelector('#main');
     if(!main||location.hash.startsWith('#studio'))return;
     const keep=lang;lang='ja';L=LANGS.ja;
+    // the page's own pictures so far: a picture already on this page is not drawn again
+    const pool={claims:new Map(),shown:new Set([...main.querySelectorAll('.ks-art[data-art-key]')].map(f=>f.dataset.artKey))};
     try{
     for(const [selector,j,k,kind] of [
       ['.word-row','b[lang=ja]','.meaning','word'],
@@ -539,7 +563,7 @@
         const src=row.querySelector(j),ja=plain(src),ko=k?plain(row.querySelector(k)):'';
         if(!ja)continue;
         row.dataset.kotobaArt='1';
-        const html=studyArt(ja,ko,kind,plain(main.querySelector('h1')));
+        const html=studyArt(ja,ko,kind,plain(main.querySelector('h1')),undefined,pool);
         if(html){const block=document.createElement('template');block.innerHTML=html;(src.closest('.grow')||src.parentElement).append(block.content);}
       }
     }
