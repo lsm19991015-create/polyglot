@@ -2,10 +2,10 @@
 
 let currentRoute="",adminView={status:"all",page:0,q:""},adminItems=[],adminLoad=0;
 const STATUS_NAME={pending:"승인 대기",approved:"이용 중",declined:"가입 거절",revoked:"이용 정지"};
-function sidebar(section,sub=false){
+function sidebar(section,route=""){
  const weeks=getWeek(),weekCount=weeks.filter(d=>state.activity[todayKey(d)]).length;
  const nav=a=>'<a href="#'+a[0]+'" class="nav-item '+(section===a[0]?"active":"")+'" '+(section===a[0]?'aria-current="page"':'')+'>'+ic(a[1],18)+esc(a[2])+'</a>';
- return '<aside id="sidebar" class="sidebar" aria-label="주 메뉴"><a href="#home" class="brand"><img src="assets/mark.svg" alt=""><span><strong>폴리글롯</strong><small>POLYGLOT</small></span></a><nav><div class="nav-group"><span class="nav-title">일본어 학습</span>'+NAV.slice(0,4).map(nav).join("")+'</div><div class="nav-group"><span class="nav-title">외국어 학습</span>'+nav(["studio","book","확장 학습실"])+nav(["en","latin","영어"])+nav(["zh","hanzi","중국어"])+'</div><div class="nav-group"><span class="nav-title">나의 학습</span>'+NAV.slice(4).map(nav).join("")+'</div>'+(viewer?.role==="owner"?'<div class="nav-group"><span class="nav-title">학습실 관리</span>'+nav(["admin","settings","회원 관리"])+'</div>':'')+'</nav><div class="sidebar-bottom"><div class="week-box"><div class="week-top"><b>'+ic("flame",15)+'이번 주 학습</b><small>'+weekCount+' / '+state.settings.days+'일</small></div><div class="week-days">'+weeks.map((d,i)=>'<span class="'+(todayKey(d)===todayKey()?"today ":"")+(state.activity[todayKey(d)]?"yes":"")+'" title="'+todayKey(d)+(state.activity[todayKey(d)]?" 학습함":"")+'">'+"월화수목금토일"[i]+'</span>').join("")+'</div></div><div class="user-row"><span class="avatar">'+esc(state.settings.name.slice(0,1))+'</span><span><b>'+esc(state.settings.name)+'</b><small>'+(viewer?.role==="owner"?"학습실 관리자":"학습 회원")+'</small></span><button class="round" data-do="settings" aria-label="학습 설정" title="학습 설정">'+ic("settings",17)+'</button></div></div></aside>';
+ return '<aside id="sidebar" class="sidebar" aria-label="주 메뉴"><a href="#home" class="brand"><img src="assets/mark.svg" alt=""><span><strong>폴리글롯</strong><small>POLYGLOT</small></span></a>'+langSwitch(langOfRoute(route)?currentLang(route):"")+'<nav><div class="nav-group lang-group"><span class="nav-title">'+esc(LMETA[currentLang(route)].name)+' 학습</span>'+langMenu(currentLang(route),route)+'</div><div class="nav-group"><span class="nav-title">나의 학습</span>'+nav(["home","globe","언어 선택"])+NAV.slice(4).map(nav).join("")+'</div>'+(viewer?.role==="owner"?'<div class="nav-group"><span class="nav-title">학습실 관리</span>'+nav(["admin","settings","회원 관리"])+'</div>':'')+'</nav><div class="sidebar-bottom"><div class="week-box"><div class="week-top"><b>'+ic("flame",15)+'이번 주 학습</b><small>'+weekCount+' / '+state.settings.days+'일</small></div><div class="week-days">'+weeks.map((d,i)=>'<span class="'+(todayKey(d)===todayKey()?"today ":"")+(state.activity[todayKey(d)]?"yes":"")+'" title="'+todayKey(d)+(state.activity[todayKey(d)]?" 학습함":"")+'">'+"월화수목금토일"[i]+'</span>').join("")+'</div></div><div class="user-row"><span class="avatar">'+esc(state.settings.name.slice(0,1))+'</span><span><b>'+esc(state.settings.name)+'</b><small>'+(viewer?.role==="owner"?"학습실 관리자":"학습 회원")+'</small></span><button class="round" data-do="settings" aria-label="학습 설정" title="학습 설정">'+ic("settings",17)+'</button></div></div></aside>';
 }
 function render(scroll=true){
  if(!viewer)return;
@@ -13,8 +13,14 @@ function render(scroll=true){
  if(currentRoute!==route){if(!route.startsWith("lesson/"))currentKey="";if(page!=="review")reviewRun=null;courseFilter="all";stopSpeech();}
  currentRoute=route;
  let content,section=page;
+ const code=langOfRoute(route);
+ if(code&&state.settings.lang!==code){state.settings.lang=code;persist();}
+ if(page==="studio"&&(!a||(["ko","en","zh"].includes(a)&&!b))){location.replace("#"+(a||"ja"));return;}
  if(page==="home")content=home();
+ else if(page==="ja"||page==="ko")content=langHub(page);
  else if(page==="studio")content='';
+ else if((page==="en"||page==="zh")&&!a)content=langHub(page);
+ else if((page==="en"||page==="zh")&&a==="courses"&&!b)content=levelCourses(page);
  else if((page==="en"||page==="zh")&&globalThis.KotobaLang)content=KotobaLang.page(page,a,b);
  else if(page==="courses")content=courses(a);
  else if(page==="daily"||page==="business")content=coursePage(page);
@@ -24,7 +30,7 @@ function render(scroll=true){
  else if(page==="admin"&&viewer.role==="owner")content=adminPage();
  else{section="home";content=home();}
  const chartOpen=document.querySelector("#kana-chart")?.open;const prev=window.scrollY;
- document.querySelector("#layout").innerHTML=sidebar(section)+'<button class="scrim" data-do="menu" aria-label="메뉴 닫기"></button><div class="main-shell"><div class="mobile-bar"><a href="#home"><img src="assets/mark.svg" alt="">폴리글롯</a><a class="ks-mobile-link" href="#studio">확장 학습실</a><button data-do="menu" aria-label="메뉴 열기" aria-controls="sidebar" aria-expanded="false">'+ic("menu",22)+'</button></div><main id="main" tabindex="-1">'+content+'</main></div>';
+ document.querySelector("#layout").innerHTML=sidebar(section,route)+'<button class="scrim" data-do="menu" aria-label="메뉴 닫기"></button><div class="main-shell"><div class="mobile-bar"><a href="#home"><img src="assets/mark.svg" alt="">폴리글롯</a>'+(code?'<a class="lang-chip" href="#'+code+'" style="--lang-color:'+LMETA[code].color+'">'+esc(LMETA[code].name)+'</a>':'')+'<button data-do="menu" aria-label="메뉴 열기" aria-controls="sidebar" aria-expanded="false">'+ic("menu",22)+'</button></div><main id="main" tabindex="-1">'+content+'</main></div>';
  if(!scroll&&chartOpen&&document.querySelector("#kana-chart"))document.querySelector("#kana-chart").open=true;
  if(scroll){window.scrollTo(0,0);}else{window.scrollTo(0,prev);}
  if(page==="studio")globalThis.KotobaStudio?.render();

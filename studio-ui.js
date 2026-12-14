@@ -9,7 +9,7 @@
   const commonDesc = {travel:'교통·숙박·주문, 현지에서 바로 쓰는 표현',daily:'약속·쇼핑·일상 대화',business:'메일·회의·협상과 예절',career:'해외영업·물류·접객·IT·제조'};
   const LANGS = {
     ja:{name:'일본어',attr:'ja',voice:'ja-JP',voiceRe:/^ja[-_]/i,trans:'한국어',gloss:'한국어 풀이',toggle:'요미가나 표시',
-      tracks:{jlpt:'JLPT',...common},levels:['N5','N4','N3','N2','N1'],wordLevels:['N5','N4','N3','N2','N1','ungraded'],dictionary:'확장 사전',
+      tracks:{jlpt:'JLPT',...common},levels:['N5','N4','N3','N2','N1'],wordLevels:['N5','N4','N3','N2','N1','ungraded'],dictionary:'사전 단어',
       hero:['그림으로 만나고, 일본어로 말해요.','여행부터 실무까지. 지금 필요한 장면을 골라 읽고, 듣고, 직접 말해 보세요.'],
       trackDesc:{jlpt:'N5부터 N1까지 단계별 학습',...commonDesc,business:'메일·회의·협상과 경어'},
       readDesc:'일본어 지문을 읽고 한국어 풀이로 확인한 뒤 문제에 답해 보세요.',readHint:'먼저 일본어로 읽고, 막히는 부분에서만 풀이를 열어 보세요.',
@@ -69,8 +69,8 @@
   function load(file){
     if(loading.has(file))return loading.get(file);
     const s=document.createElement('script');s.src=file;s.defer=true;
-    s.onload=()=>{loading.set(file,'done');render();};
-    s.onerror=()=>{loading.set(file,'error');render();};
+    s.onload=()=>{loading.set(file,'done');render();document.dispatchEvent(new CustomEvent('polyglot:pack',{detail:file}));};
+    s.onerror=()=>{loading.set(file,'error');render();document.dispatchEvent(new CustomEvent('polyglot:pack',{detail:file}));};
     loading.set(file,'pending');document.head.append(s);
     return 'pending';
   }
@@ -212,7 +212,7 @@
   }
   function nav(route){
     const toggle=lang==='ja'?'<label class="ks-ruby"><input id="ks-ruby" type="checkbox" '+(showRuby?'checked':'')+'> '+L.toggle+'</label>':lang==='zh'?'<label class="ks-ruby"><input id="ks-pinyin" type="checkbox" '+(showPinyin?'checked':'')+'> '+L.toggle+'</label>':'';
-    return langTabs(route)+'<div class="ks-nav-area">'+toggle+'<nav class="ks-tabs" aria-label="확장 학습 메뉴">'+[['','학습실'],['courses','코스 탐색'],['dialogues','대화 재생'],['reading','긴 지문'],['words','매일 단어장']].map(([d,caption])=>'<a href="'+href(d)+'" '+((route===d||d==='courses'&&route.startsWith('lesson/'))?'aria-current="page"':'')+'>'+caption+'</a>').join('')+'</nav></div>';
+    return langTabs(route)+'<div class="ks-nav-area">'+toggle+'<nav class="ks-tabs" aria-label="'+L.name+' 레슨 메뉴">'+[['',L.name+' 홈'],['courses','코스 탐색'],['dialogues','대화 재생'],['reading','긴 지문'],['words','매일 단어장']].map(([d,caption])=>'<a href="'+(d?href(d):'#'+lang)+'" '+((route===d||d==='courses'&&route.startsWith('lesson/'))?'aria-current="page"':'')+'>'+caption+'</a>').join('')+'</nav></div>';
   }
   function wordOfDay(){
     if(lang!=='ja'&&!(packs[lang]?.words&&packs[lang]?.lessons))return '';   // the word file is large: only show it once the word page loaded it
@@ -224,7 +224,7 @@
     const reading=lessons.filter(x=>x.reading?.length).length;
     const dialogue=lessons.filter(x=>x.dialogue?.length).length;
     const count=lang==='ja'?words.length:(packs[lang]?.wordCount||words.length);
-    return '<section class="ks-hero"><div>'+featureHeading('폴리글롯 확장 학습실 · '+L.name,L.hero[0],L.hero[1])+
+    return '<section class="ks-hero"><div>'+featureHeading(L.name+' · 장면 레슨',L.hero[0],L.hero[1])+
     '<div class="ks-row"><a class="ks-primary" href="'+href('courses')+'">맞춤 코스 찾기 →</a><a class="ks-button" href="'+href('dialogues')+'">대화 시작</a></div></div>'+sceneMarkup(lang==='ja'?'station':'airport')+'</section>'+
     '<div class="ks-metrics" aria-label="학습 자료 수">'+[['레슨',lessons.length],['문제',total],['대화',dialogue],['긴 지문',reading],['단어',count]].map(([n,c])=>'<div><strong>'+c.toLocaleString('ko-KR')+'</strong><span>'+n+'</span></div>').join('')+'</div>'+
     '<section class="ks-grid ks-categories" aria-label="학습 주제">'+Object.entries(tracks()).map(([k,v])=>'<a class="ks-card" href="'+href('courses/'+k)+'">'+sceneMarkup({jlpt:'jlpt',topik:'jlpt',cefr:'jlpt',hsk:'jlpt',travel:'airport',daily:'home',business:'meeting',career:'shipping'}[k])+'<div><h2>'+v+'</h2><p>'+safe(L.trackDesc[k]||'')+'</p></div></a>').join('')+wordOfDay()+'</section>';
@@ -408,16 +408,6 @@
   function loadingPanel(state){
     return '<section class="ks-panel ks-loading" role="status">'+(state==='error'?'<p>'+L.name+' 자료를 불러오지 못했어요. 연결을 확인한 뒤 <a href="'+href('')+'">다시 열어</a> 주세요.</p>':'<p>'+L.name+' 자료를 불러오는 중이에요…</p>')+'</section>';
   }
-  function mountNav(){
-    if(standalone)return;
-    const aside=document.querySelector('.sidebar nav');
-    if(aside&&!aside.querySelector('[data-ks-link]')){
-      const a=document.createElement('a');a.dataset.ksLink='1';a.className='ks-main-link';a.href=href('');a.textContent='확장 학습실';
-      aside.prepend(a);
-    }
-    const m=document.querySelector('.mobile-bar');
-    if(m&&!m.querySelector('[data-ks-link]')){const a=document.createElement('a');a.dataset.ksLink='1';a.className='ks-mobile-link';a.href=href('');a.textContent='확장 학습실';m.insertBefore(a,m.lastElementChild);}
-  }
   function parse(){
     const path=location.hash.replace(/^#\/?/,'');
     const isStudio=path==='studio'||path.startsWith('studio/');
@@ -452,7 +442,7 @@
     node.lang='ko';
     node.dataset.lang=code;
     node.classList.toggle('ks-no-ruby',code==='ja'&&!showRuby);
-    if(!standalone)document.title=(code==='ja'?'':L.name+' ')+'확장 학습실 · 폴리글롯';
+    if(!standalone)document.title=L.name+' '+({courses:'레슨',dialogues:'대화 재생',reading:'긴 지문',words:'단어장',lesson:'레슨'}[page]||'학습')+' · 폴리글롯';
     if(action&&!scroll){[...node.querySelectorAll('[data-ks-action]')].find(x=>x.dataset.ksAction===action&&x.dataset.value===value)?.focus({preventScroll:true});}
     if(scroll)window.scrollTo(0,0);
     if(focus){const h=node.querySelector('h1');h?.setAttribute('tabindex','-1');h?.focus({preventScroll:true});}
@@ -558,7 +548,24 @@
     const init=()=>{const shell=document.querySelector('#layout');if(shell){const ob=new MutationObserver(enrichLegacy);ob.observe(shell,{subtree:true,childList:true});enrichLegacy();}};
     if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
   }
-  globalThis.KotobaStudio={render,languages:langOrder};
+  /* Progress for the language hubs. Lesson ids of the ko/en/zh packs start with their language code. */
+  const FALLBACK_TOTAL={ko:88,en:88,zh:88};
+  const mine=code=>id=>code==='ja'?!/^(ko|en|zh)-/.test(id):id.startsWith(code+'-');
+  function stats(code){
+    bootstrapSync();
+    const loaded=code==='ja'||!!packs[code]?.lessons, list=lessonsOf(code), main=Object.keys(LANGS[code].tracks)[0], lv=LANGS[code].levels;
+    const done=loaded?list.filter(l=>saved.done[l.id]).length:Object.keys(saved.done).filter(mine(code)).length;
+    const next=loaded?[...list].sort((a,b)=>(a.track===main?0:1)-(b.track===main?0:1)||lv.indexOf(a.level)-lv.indexOf(b.level)).find(l=>!saved.done[l.id]):null;
+    return {loaded,done,total:loaded?list.length:FALLBACK_TOTAL[code]||0,
+      next:next?{href:href('lesson/'+encodeURIComponent(next.id),code),title:next.title,label:(LANGS[code].tracks[next.track]||next.track)+' · '+next.level,meta:next.description||''}:null};
+  }
+  function tracksInfo(code){
+    bootstrapSync();
+    const list=lessonsOf(code);
+    return Object.entries(LANGS[code].tracks).map(([k,name])=>{const ls=list.filter(l=>l.track===k);
+      return {id:k,name,desc:LANGS[code].trackDesc[k]||'',total:ls.length,done:ls.filter(l=>saved.done[l.id]).length,href:href('courses/'+k,code)};});
+  }
+  globalThis.KotobaStudio={render,languages:langOrder,stats,tracksInfo,ensure:code=>need(code,'lessons'),names:Object.fromEntries(langOrder.map(c=>[c,LANGS[c].name]))};
   if(standalone){
     if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>render(),{once:true});else render();
   }

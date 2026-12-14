@@ -70,8 +70,11 @@ function home(lang){
  return head(m.eng,m.name+" 학습",m.sub,nx?primary(started?"이어서 학습":"첫 레슨 시작",routeOf(lang,...nx)):'')+
  '<section class="lx-summary"><div class="lx-glyph" lang="'+m.lang+'" aria-hidden="true">'+esc(m.glyph)+'</div><div class="lx-sum-body"><span class="micro">전체 진도</span><h2>'+done+' / '+seq.length+' <small>레슨 완료</small></h2><div class="bar"><i style="width:'+(100*done/(seq.length||1))+'%"></i></div></div>'+
  (nl?'<a class="lx-next" href="#'+routeOf(lang,...nx)+'"><span class="micro">'+(started?"다음 레슨":"추천 첫 레슨")+'</span><b>'+esc(label(lang,nx[0])+" · "+nl.title)+'</b><small>'+esc(nl.kind)+' · '+esc(nl.minutes)+'분</small></a>':'<div class="lx-next"><span class="micro">축하합니다</span><b>모든 레슨을 마쳤습니다</b><small>복습하고 싶은 레슨을 다시 열어 보세요.</small></div>')+'</section>'+
- '<div class="section-head"><div><h2>코스 선택</h2><p>수준과 목적에 맞는 코스를 골라 4단계 레슨으로 학습하세요.</p></div></div>'+
- '<div class="lx-grid">'+tracks.map(([id,badge,name,desc,color])=>{const n=data(lang)[id].length,d=doneIn(lang,id);
+ '<div class="section-head"><div><h2>코스 선택</h2><p>수준과 목적에 맞는 코스를 골라 4단계 레슨으로 학습하세요.</p></div></div>'+grid(lang);
+}
+function grid(lang){
+ const tracks=tracksOf(lang);
+ return '<div class="lx-grid">'+tracks.map(([id,badge,name,desc,color])=>{const n=data(lang)[id].length,d=doneIn(lang,id);
   return '<a class="lx-card" href="#'+lang+'/'+id+'" style="--course-color:'+attr(color)+'"><span class="lx-card-top"><span>'+esc(badge)+'</span><i aria-hidden="true">'+esc(id.startsWith("HSK")?id.slice(3):id.length<3?id:"")+'</i></span><span class="lx-card-body"><b>'+esc(name)+'</b><small>'+esc(desc)+'</small><span class="lx-card-meta"><span>'+ic("book",13)+n+'개 레슨</span><em>'+Math.round(100*d/(n||1))+'%</em></span><span class="bar"><i style="width:'+(100*d/(n||1))+'%"></i></span></span></a>';}).join("")+'</div>';
 }
 
@@ -174,5 +177,12 @@ document.addEventListener("input",e=>{
  const f=document.querySelector('[data-lx-act="finish"]');if(f)f.disabled=!canFinish(c.l,c.s);
 });
 window.addEventListener("hashchange",()=>{const [lang,,i]=location.hash.slice(1).split("/");if(!META[lang]||i===undefined)current="";});
-globalThis.KotobaLang={page,meta:META};
+/* Progress for the language hub: done / total and the next lesson to open. */
+function stats(lang){
+ if(!data(lang))return {done:0,total:0,next:null,started:false};
+ const seq=sequence(lang),nx=nextLesson(lang),l=nx&&data(lang)[nx[0]][nx[1]];
+ return {done:seq.filter(x=>isDone(lang,...x)).length,total:seq.length,started:Object.keys(store()).some(k=>k.startsWith(lang+":")&&k!==lang+":last"),
+  next:nx?{href:"#"+routeOf(lang,...nx),title:l.title,label:label(lang,nx[0])+" · LESSON "+num(nx[1]+1),meta:l.kind+" · "+l.minutes+"분"}:null};
+}
+globalThis.KotobaLang={page,meta:META,grid,stats};
 })();
