@@ -38,6 +38,7 @@ const tag=(x,y,s=1,c=white,a=0)=>layer(x,y,s,rot(a,0,0,path('M0 0h38l10 13-10 13
 const phoneArt=(x,y,s=1,c=lilac)=>layer(x,y,s,rect(0,0,28,48,c,6)+rect(4,7,20,32,white,3)+path('M11 3h6m-4 40h2'));
 const clipboard=(x,y,s=1,c=butter)=>layer(x,y,s,rect(0,4,40,52,c,5)+rect(5,10,30,40,white,2)+rect(12,0,16,9,slate,3)+path('M10 20h20m-20 9h20m-20 9h13'));
 const chair=(x,y,c=lilac)=>rect(x-30,y,60,62,c,14);
+const drop=(x,y,a=0)=>rot(a,x,y,path(`M${x} ${y-9}c6 7 7 12 0 15-7-3-6-8 0-15Z`,ink,'none'));
 const tick=(x,y,s=1,c=ink)=>layer(x,y,s,path('M0 0l5 5 9-11','none',c));
 
 S.add('cafe',()=>frame('#fdf0e3','#f2dfcc',ground(288,197,198)+
@@ -128,13 +129,13 @@ S.add('party',()=>frame('#fdeef3','#f0dae2',
   star(282,52,1.1)+star(232,72,.6)+star(334,70,.6)));
 
 S.add('trip',()=>frame('#e6f2fb','#d8e6ee',ground(285,197,200)+
-  person(178,96,.66,rose)+person(388,96,.66,mint,true)+
-  table(132,150,302,butter)+
-  path('M196 150 220 110h128l26 40Z',ivory)+path('M238 110l-6 40m50-40v40m44-40 6 40')+
-  path('M226 136q10-14 26-10t10 14Z',leaf+'99','none')+path('M300 118q16-4 30 4t-6 14q-16 0-24-18Z',blue,'none')+
-  dash('M214 142q22-22 52-14t44-6 28-10',red,2.6,'5 4')+path('M338 108c-6 0-9 4-9 8 0 6 9 12 9 12s9-6 9-12c0-4-3-8-9-8Z',red)+circ(338,116,2.5,white,'none')+
-  arm(196,124,230,138,rose,4)+arm(370,124,334,134,mint,-4)+
-  camera(392,126,.6,lilac)+
+  person(170,90,.68,rose)+person(396,90,.68,mint,true)+
+  table(112,150,340,butter)+
+  path('M172 150 200 100h166l28 50Z',ivory)+path('M255 100l-8 50m64-50 8 50')+
+  path('M206 140q10-18 30-12t12 16Z',leaf+'99','none')+path('M290 108q18-4 34 4t-6 16q-20 0-28-20Z',blue,'none')+path('M330 132q14-6 30 2t-2 12h-26Z',butter+'aa','none')+
+  dash('M196 142q26-26 60-16t50-8 34-14',red,2.8,'6 5')+path('M346 96c-7 0-10 5-10 9 0 7 10 14 10 14s10-7 10-14c0-4-3-9-10-9Z',red)+circ(346,105,2.8,white,'none')+
+  arm(190,119,224,136,rose,4)+arm(376,119,352,130,mint,-4)+
+  camera(118,128,.55,lilac)+
   layer(446,96,1,rect(0,22,46,76,blue,8)+path('M14 22V8h18v14')+path('M10 36v48m13-48v48m13-48v48')+circ(10,100,4,ink)+circ(36,100,4,ink))));
 
 S.add('calendar',()=>frame('#f6f1e6','#e8dfcd',ground(290,197,196)+
@@ -231,11 +232,11 @@ S.add('kitchen',()=>frame('#ecf6f5','#d9e7e5',ground(284,198,196)+
   person(232,82,.7,rose)+path('M214 74q-6-24 18-24t18 24Z',white)+path('M213 74h38')+
   rect(130,128,320,60,white,8)+rect(124,120,332,10,ivory,4)+
   rect(300,140,84,40,'#e9f3fb',5)+path('M318 148h48')+
-  path('M140 140v42m70-42v42m100 0','none','#c9d3dc')+path('M172 158h8m54 0h8')+
+  path('M140 140v42m70-42v42','none','#c9d3dc')+path('M172 158h8m54 0h8')+
   pot(312,84,1)+path('M302 120h74','none',slate)+
-  rect(158,112,88,9,tan,3)+arm(214,114,206,112,rose)+
+  rect(158,112,88,9,tan,3)+arm(213,112,200,114,rose,3)+
   path('M168 106q14-8 30 2l-30 4Z',rose)+path('M168 106l-6-6m6 6-8 0',leaf)+circ(226,104,7,red)+path('M224 97l3 2','none',leaf)+
-  path('M244 104l18-4 4 6-20 4Z',ivory)+arm(250,114,246,106,rose,-2)+
+  path('M240 104l18-4 4 6-20 4Z',ivory)+arm(251,112,262,104,rose,-3)+
   circ(396,136,4,slate,'none')+circ(408,136,4,slate,'none')+star(440,90,.7)));
 
 S.add('documents',()=>frame('#f1f0fb','#e2e0f1',ground(284,198,200)+
@@ -269,12 +270,12 @@ S.add('kana',()=>{
   const cell=(x,y)=>rect(x,y,62,62,white,2,'#c9b9a9')+dash(`M${x+31} ${y+4}v54M${x+4} ${y+31}h54`,'#e0c9c0',1.4,'4 4');
   return frame('#fbf3e7','#efe2cf',ground(286,198,200)+
     rect(168,22,216,152,ivory,6)+cell(178,32)+cell(245,32)+cell(312,32)+cell(178,102)+cell(245,102)+cell(312,102)+
-    path('M190 50q10 4 18 0t14 6q4 8-6 12-12 4-18 14 8 6 22 2','none',ink).replace('stroke="#38475a"','stroke="#38475a" stroke-width="6"')+path('M194 44l6 6-4 2Z',ink)+
-    W('M258 46q18-6 34 6M262 66q14 8 30-4M262 86l28-6',6)+
-    path('M330 52c6-6 16-2 14 6-2 8 6 12 10 6',)+W('M330 52c6-6 16-2 14 6-2 8 6 12 10 6',6)+circ(340,82,4,ink,'none')+circ(356,76,3,ink,'none')+
-    W('M192 128q14-10 26 2',5,'#8a9bb4')+circ(204,148,3,'#8a9bb4','none')+
-    rot(-12,110,110,rect(82,82,56,70,rose,6)+W('M96 106q12-10 26 4',5)+circ(110,132,3,ink,'none'))+
-    rot(8,124,140,rect(100,110,52,64,butter,6)+W('M114 132q10 8 22-6',5)+circ(126,154,3,ink,'none'))+
+    W('M221.2 48.4A19 19 0 1 1 212.3 44.3',7)+
+    W('M252 72q11-20 23-5t22-8',6.5)+
+    drop(330,50,15)+drop(352,58,-20)+drop(336,80,5)+
+    W('M186 142q11-20 23-5t22-8',5,'#c3cbd8')+
+    rot(-12,110,110,rect(82,82,56,70,rose,6)+W('M117.1 101.6A11 11 0 1 1 111.9 99.2',5))+
+    rot(8,124,140,rect(100,110,52,64,butter,6)+drop(114,142,0)+drop(126,142,0)+drop(138,142,0))+
     layer(410,148,1,rect(0,10,72,30,slate,10)+`<ellipse cx="22" cy="22" rx="14" ry="6" fill="#2f3b4b" stroke="${ink}"/>`)+
     rot(-38,440,90,rect(436,40,9,84,tan,3)+path('M436 124h9l-2 16-2.5 6-2.5-6Z',ink)));});
 
