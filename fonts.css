@@ -1,0 +1,32 @@
+/* One typeface family for the whole site: Pretendard (Korean, English and the interface) and
+   Pretendard JP (Japanese), self-hosted and loaded in small pieces as the page needs them.
+   Chinese uses the system's Simplified Chinese font, which matches it in weight and shape.
+   --font-ui is the font for the interface and explanations; it follows the display language,
+   so text the auto translation writes in looks the same as the rest of the page. */
+:root{
+ --font-ko:"Pretendard Variable","Pretendard","Pretendard JP Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+ --font-ja:"Pretendard JP Variable","Pretendard Variable","Hiragino Sans","Yu Gothic UI","Meiryo","Noto Sans JP",system-ui,sans-serif;
+ --font-zh:"PingFang SC","Microsoft YaHei UI","Microsoft YaHei","Noto Sans SC","Source Han Sans SC","Pretendard Variable",system-ui,sans-serif;
+ --font-ui:var(--font-ko);
+}
+html[data-ui="ja"]{--font-ui:var(--font-ja)}
+html[data-ui="zh"]{--font-ui:var(--font-zh)}
+html{font-family:var(--font-ui);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+body,button,input,select,textarea{font-family:var(--font-ui)}
+/* Text in a given language keeps that language's font, whatever the display language. */
+:is(body,#kotoba-studio) [lang|="ko"]{font-family:var(--font-ko)}
+:is(body,#kotoba-studio) [lang|="en"]{font-family:var(--font-ko)}
+:is(body,#kotoba-studio) [lang|="ja"]{font-family:var(--font-ja)}
+:is(body,#kotoba-studio) [lang|="zh"]{font-family:var(--font-zh)}
+/* Korean and English break between words; Japanese and Chinese text keeps its normal line breaking. */
+html:is([data-ui="ko"],[data-ui="en"]) body{word-break:keep-all;overflow-wrap:break-word}
+:is([lang|="ja"],[lang|="zh"]){word-break:normal}
+/* Numbers line up in counters and progress. */
+.road-meta,.stat h2,.pick-progress,.lx-card-meta,.mp-meta{font-variant-numeric:tabular-nums}
+/* Bold text that sets no weight of its own: a little lighter than the browser's bold, which is heavy in Pretendard. */
+:where(h1,h2,h3,h4,b,strong,th,dt,summary){font-weight:650}
+/* Long site names (ポリグロット) stay on one line in the sidebar. */
+.brand strong{white-space:nowrap}
+html[data-ui="ja"] .brand strong{font-size:21px}
+/* Room at the end of each page so the translate button does not cover the last row. */
+main{padding-bottom:88px}

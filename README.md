@@ -34,7 +34,7 @@
 | 중국어 단어 | hanjadict (CC BY-SA 4.0, CC-CEDICT 기반), complete-hsk-vocabulary (MIT) |
 | Firebase JS SDK (`vendor/`) | Apache License 2.0 |
 | 한국어 로드맵·배너 그림 (`assets/ko-*.webp`, `assets/hero-ko.webp`) | Canva AI로 생성 |
-| 글꼴 | 고운돋움, Zen Maru Gothic (SIL OFL 1.1, `licenses/`) |
+| 글꼴 | Pretendard, Pretendard JP (SIL OFL 1.1, `assets/fonts/`, `licenses/`) |
 
 - 영어 단어의 A1~C1 등급은 빈도로 나눈 추정치이며 공식 CEFR 분류가 아닙니다.
 - 중국어 단어의 한국어 뜻은 CC-CEDICT를 기계 번역한 자료라 일부 어색할 수 있습니다.

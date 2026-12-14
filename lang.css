@@ -2,13 +2,13 @@
 /* English and Chinese rooms. Mirrors the Japanese lesson look with lx-* classes. */
 .lx-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:23px}
 .lx-head p{color:var(--muted);font-size:14px;margin-top:7px;letter-spacing:-.025em;line-height:1.6;max-width:680px}
-.lx-eyebrow{display:block;font:750 11px/1 "Inter",Arial,sans-serif;letter-spacing:.14em;color:var(--course-color,var(--red));margin-bottom:10px}
+.lx-eyebrow{display:block;font:700 11px/1 var(--font-ui);letter-spacing:.14em;color:var(--course-color,var(--red));margin-bottom:10px}
 .lx-head .btn{flex:none}
 .lx-done-tag{gap:5px;align-items:center;background:#eaf1e6;color:#4d6b52;flex:none}
-[lang="zh-CN"]{font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",sans-serif}
+[lang="zh-CN"]{font-family:var(--font-zh)}
 
 .lx-summary{display:flex;align-items:stretch;border:1px solid var(--line);background:#f1f2eb;border-radius:12px;overflow:hidden;margin-bottom:30px}
-.lx-glyph{display:grid;place-items:center;width:120px;flex:none;background:#e1e9d9;color:#597660;font:760 38px/1 "Inter",Arial,sans-serif;letter-spacing:-.04em}
+.lx-glyph{display:grid;place-items:center;width:120px;flex:none;background:#e1e9d9;color:#597660;font:700 38px/1 var(--font-ui);letter-spacing:-.04em}
 .lx-sum-body{flex:1;padding:18px 24px;min-width:0}
 .lx-sum-body h2{font-size:25px;margin:4px 0 10px}
 .lx-sum-body h2 small{font-size:14px;font-weight:500;color:var(--muted)}
@@ -22,14 +22,14 @@ a.lx-next:hover{background:#faf7ef}
 .lx-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;background:var(--paper);overflow:hidden;transition:transform .16s,border-color .16s,box-shadow .16s}
 .lx-card:hover{transform:translateY(-3px);border-color:#bebcae;box-shadow:0 6px 14px #24302b0d}
 .lx-card-top{position:relative;height:74px;background:var(--course-color);overflow:hidden;display:block}
-.lx-card-top>span{position:absolute;left:12px;top:10px;background:#fffaf0ec;color:#273a39;padding:3px 8px;border-radius:5px;font:750 12px/17px "Inter",Arial,sans-serif;letter-spacing:.2px}
-.lx-card-top i{position:absolute;right:12px;bottom:-12px;font:800 58px/1 "Inter",Arial,sans-serif;font-style:normal;color:#ffffff30;letter-spacing:-.05em}
+.lx-card-top>span{position:absolute;left:12px;top:10px;background:#fffaf0ec;color:#273a39;padding:3px 8px;border-radius:5px;font:700 12px/17px var(--font-ui);letter-spacing:.2px}
+.lx-card-top i{position:absolute;right:12px;bottom:-12px;font:700 58px/1 var(--font-ui);font-style:normal;color:#ffffff30;letter-spacing:-.03em}
 .lx-card-body{display:flex;flex-direction:column;padding:13px 14px 14px;flex:1}
 .lx-card-body b{font-size:17px}
 .lx-card-body small{font-size:12px;color:#727971;line-height:1.45;margin-top:3px}
 .lx-card-meta{display:flex;align-items:center;justify-content:space-between;font-size:11px;margin:auto 0 7px;padding-top:16px;color:#737c75}
 .lx-card-meta span{display:flex;align-items:center;gap:5px}
-.lx-card-meta em{font-style:normal;color:var(--course-color);font:700 11px Arial,sans-serif}
+.lx-card-meta em{font-style:normal;color:var(--course-color);font:650 11px var(--font-ui)}
 
 .lx-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
 .lx-top a{display:flex;gap:6px;align-items:center;color:var(--muted);font-size:13px}
@@ -53,11 +53,11 @@ a.lx-next:hover{background:#faf7ef}
 .lx-study .explain{white-space:pre-line}
 .lx-word{display:flex;align-items:center;border-top:1px solid var(--line);gap:8px;padding:12px 0}
 .lx-word b{font-size:19px;letter-spacing:0;margin:0}
-.lx-pron{font-family:"Segoe UI","Lucida Sans Unicode","DejaVu Sans","Noto Sans",Arial,sans-serif;font-size:12px!important;color:var(--muted);margin-top:3px}
+.lx-pron{font-family:var(--font-ko);font-size:12px!important;color:var(--muted);margin-top:3px}
 .lx-mean{margin:0 14px;font-size:13px;text-align:right}
 .lx-line{border-top:1px solid var(--line);padding:16px 0;display:flex;gap:12px;align-items:flex-start}
 .lx-line .lx-t{font-size:17px;line-height:1.7}
-.lx-study .lx-py{font-size:13px;color:#6f6a5f;margin-top:2px;line-height:1.6;font-family:"Segoe UI","Noto Sans",Arial,sans-serif}
+.lx-study .lx-py{font-size:13px;color:#6f6a5f;margin-top:2px;line-height:1.6;font-family:var(--font-ko)}
 .lx-study .lx-ko{font-size:13px;color:var(--muted);margin-top:5px;line-height:1.6}
 .lx-zh .lx-line .lx-t{font-size:19px}
 .lx-zh .lx-word b{font-size:22px}
