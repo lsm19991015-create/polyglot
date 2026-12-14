@@ -61,10 +61,21 @@ function pick(text,kind){
 }
 /* Scenes are drawn to fill their box: cropped, never letterboxed. */
 const fill=m=>String(m||"").replace('preserveAspectRatio="xMidYMid meet"','preserveAspectRatio="xMidYMid slice"');
-const svg=(text,kind)=>globalThis.KotobaScene?fill(KotobaScene(pick(text,kind))):"";
+/* A lesson with its own composed picture (scene-specs.js) shows that; the keyword pick is the fallback. */
+const MEMO=new Map();
+function byKey(key){
+ if(!key)return "";
+ if(MEMO.has(key))return MEMO.get(key);
+ const spec=globalThis.PolyglotSceneSpecs?.[key],C=globalThis.PolyglotCompose;
+ const out=spec&&C?fill(C.render(spec)):"";
+ MEMO.set(key,out);return out;
+}
+const svg=(text,kind,key)=>byKey(key)||(globalThis.KotobaScene?fill(KotobaScene(pick(text,kind))):"");
 /* A small picture for list rows; a wide one for page headers. */
-const thumb=(text,kind)=>'<span class="scene-thumb" aria-hidden="true">'+svg(text,kind)+'</span>';
-const banner=(text,kind)=>'<div class="scene-banner" aria-hidden="true">'+svg(text,kind)+'</div>';
+const thumb=(text,kind,key)=>'<span class="scene-thumb" aria-hidden="true">'+svg(text,kind,key)+'</span>';
+const banner=(text,kind,key)=>'<div class="scene-banner" aria-hidden="true">'+svg(text,kind,key)+'</div>';
 const scene=id=>has(id)?fill(KotobaScene(id)):"";
-globalThis.PolyglotScene={pick,svg,thumb,banner,scene};
+/* A fixed scene id, unless the key has its own picture. */
+const sceneFor=(key,id)=>byKey(key)||scene(id);
+globalThis.PolyglotScene={pick,svg,thumb,banner,scene,byKey,sceneFor};
 })();

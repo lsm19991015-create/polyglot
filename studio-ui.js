@@ -232,7 +232,8 @@
     const groups=[['station',/환승|역에서|기차|전철|철도|지하철|승차|버스|시간표|고속철|교통 카드|교통카드/],['airport',/공항|수하물|항공|입국/],['hotel',/호텔|체크인|숙박|객실/],['restaurant',/식당|카페|식사|메뉴|알레르기|주문|빵 가게|베이커리|식재료|분식|국숫집|면 요리/],['shopping',/쇼핑|편의점|계산|반품|교환|장보기|장바구니|시장/],['phone',/전화|통화|음성 안내/],['shipping',/출하|선적|선박|포장|인보이스|견적|납기|물류|통관|배송/],['factory',/공장|품질|검사|제조|생산|불량/],['clinic',/병원|약국|진료|의료|환자|건강 검진|증상/],['code',/소프트웨어|개발|로그|장애|보안|배포|서버|버그|시스템/],['email',/메일|회신|답장|사진을 보내/],['meeting',/회의|면접|발표/],['support',/고객|상담|접수|불만/]];
     return groups.find(([,r])=>r.test(t))?.[0] || levelScene[l.track] || 'home';
   }
-  function sceneMarkup(code){return '<div class="ks-scene" aria-hidden="true">'+art(code)+'</div>';}
+  function sceneMarkup(code,key){const own=globalThis.PolyglotScene?.byKey?.(key);return '<div class="ks-scene" aria-hidden="true">'+(own||art(code))+'</div>';}
+  const uiKey=part=>'ui:'+lang+':'+part, lessonKey=l=>'studio:'+lang+':'+l.id;
   function tag(x){return '<span class="ks-pill">'+safe(x)+'</span>';}
   function featureHeading(label,title,desc,extra=''){return '<header class="ks-header"><p class="ks-kicker">'+safe(label)+'</p><h1>'+safe(title)+'</h1><p>'+safe(desc)+'</p>'+extra+'</header>';}
   function filters(items,selected,kind,allLabel){
@@ -257,12 +258,12 @@
     const dialogue=lessons.filter(x=>x.dialogue?.length).length;
     const count=lang==='ja'?words.length:(packs[lang]?.wordCount||words.length);
     return '<section class="ks-hero"><div>'+featureHeading(L.name+' · 장면 레슨',L.hero[0],L.hero[1])+
-    '<div class="ks-row"><a class="ks-primary" href="'+href('courses')+'">맞춤 코스 찾기 →</a><a class="ks-button" href="'+href('dialogues')+'">대화 시작</a></div></div>'+sceneMarkup(lang==='ja'?'station':'airport')+'</section>'+
+    '<div class="ks-row"><a class="ks-primary" href="'+href('courses')+'">맞춤 코스 찾기 →</a><a class="ks-button" href="'+href('dialogues')+'">대화 시작</a></div></div>'+sceneMarkup(lang==='ja'?'station':'airport',uiKey('studio-hero'))+'</section>'+
     '<div class="ks-metrics" aria-label="학습 자료 수">'+[['레슨',lessons.length],['문제',total],['대화',dialogue],['긴 지문',reading],['단어',count]].map(([n,c])=>'<div><strong>'+c.toLocaleString('ko-KR')+'</strong><span>'+n+'</span></div>').join('')+'</div>'+
-    '<section class="ks-grid ks-categories" aria-label="학습 주제">'+Object.entries(tracks()).map(([k,v])=>'<a class="ks-card" href="'+href('courses/'+k)+'">'+sceneMarkup({jlpt:'jlpt',topik:'jlpt',cefr:'jlpt',hsk:'jlpt',travel:'airport',daily:'home',business:'meeting',career:'shipping'}[k])+'<div><h2>'+v+'</h2><p>'+safe(L.trackDesc[k]||'')+'</p></div></a>').join('')+wordOfDay()+'</section>';
+    '<section class="ks-grid ks-categories" aria-label="학습 주제">'+Object.entries(tracks()).map(([k,v])=>'<a class="ks-card" href="'+href('courses/'+k)+'">'+sceneMarkup({jlpt:'jlpt',topik:'jlpt',cefr:'jlpt',hsk:'jlpt',travel:'airport',daily:'home',business:'meeting',career:'shipping'}[k],uiKey('track:'+k))+'<div><h2>'+v+'</h2><p>'+safe(L.trackDesc[k]||'')+'</p></div></a>').join('')+wordOfDay()+'</section>';
   }
   function lessonCard(l,destination=''){
-    return '<a class="ks-card ks-lesson-card" href="'+href('lesson/'+encodeURIComponent(l.id)+(destination?'/'+destination:''))+'">'+sceneMarkup(scene(l))+'<div><div class="ks-tags">'+tag(l.level)+tag(tracks()[l.track]||l.track)+(saved.done[l.id]?tag('완료'):'')+'</div><h2>'+safe(l.title)+'</h2><p>'+safe(l.description)+'</p><small>'+[l.dialogue?.length?'대화':null,l.reading?.length?'긴 지문':null,l.questions?.length?l.questions.length+'문제':null].filter(Boolean).map(x=>'<span>'+x+'</span>').join(' · ')+'</small></div></a>';
+    return '<a class="ks-card ks-lesson-card" href="'+href('lesson/'+encodeURIComponent(l.id)+(destination?'/'+destination:''))+'">'+sceneMarkup(scene(l),lessonKey(l))+'<div><div class="ks-tags">'+tag(l.level)+tag(tracks()[l.track]||l.track)+(saved.done[l.id]?tag('완료'):'')+'</div><h2>'+safe(l.title)+'</h2><p>'+safe(l.description)+'</p><small>'+[l.dialogue?.length?'대화':null,l.reading?.length?'긴 지문':null,l.questions?.length?l.questions.length+'문제':null].filter(Boolean).map(x=>'<span>'+x+'</span>').join(' · ')+'</small></div></a>';
   }
   function coursePage(sub){
     const tr=tracks()[sub]?sub:track;
@@ -372,7 +373,7 @@
   function lessonPage(l,first){
     const points=(l.points||[]).map(x=>'<li><div class="ks-art-head"><div>'+line(x.ja,'','p','ks-word-ja')+'<p>'+safe(x.reading)+' · <span'+(lang==='ko'?' lang="en"':'')+'>'+safe(x.ko)+'</span></p></div>'+artThumb(x.ja,x.ko,'word')+'</div><p class="ks-muted">'+safe(x.note)+'</p></li>').join('');
     const reading=readSection(l), dialog=dialogueSection(l);
-    return '<section class="ks-hero ks-lesson-head"><div>'+featureHeading(L.name+' · '+(tracks()[l.track]||l.track)+' · '+l.level,l.title,l.description,'<div class="ks-tags">'+tag(l.level)+tag(tracks()[l.track]||l.track)+(saved.done[l.id]?tag('완료'):'')+'</div>')+'</div>'+sceneMarkup(scene(l))+'</section>'+
+    return '<section class="ks-hero ks-lesson-head"><div>'+featureHeading(L.name+' · '+(tracks()[l.track]||l.track)+' · '+l.level,l.title,l.description,'<div class="ks-tags">'+tag(l.level)+tag(tracks()[l.track]||l.track)+(saved.done[l.id]?tag('완료'):'')+'</div>')+'</div>'+sceneMarkup(scene(l),lessonKey(l))+'</section>'+
     (first==='reading'?reading+dialog:dialog+reading)+
     (points?'<section class="ks-panel"><h2>핵심 표현</h2><ul class="ks-point-list">'+points+'</ul></section>':'')+quizSection(l)+writingSection(l);
   }
@@ -412,7 +413,7 @@
     const {deck,w,index,choices,correct,picked}=vocabQuiz;
     const meaningLang=lang==='ko'?' lang="en"':'';
     return '<section class="ks-panel ks-vocab-quiz"><h2>'+(wordMode==='bank'?'단어 문제은행':'오늘의 단어 퀴즈')+'</h2><p class="ks-muted">'+(index+1).toLocaleString('ko-KR')+' / '+deck.length.toLocaleString('ko-KR')+' · 단어장에 등록된 뜻을 고르세요.</p>'+
-      '<div class="ks-quiz-visual">'+(picked>=0?studyArt(w.ja,w.ko,'word',{scene:w.scene,category:w.category,definition:w.definitionKo},w.scene):sceneMarkup('vocabulary'))+'<div><h3 lang="'+L.attr+'">'+wordMarkup(w)+'</h3><p>'+safe(readingLine(w))+'</p></div></div>'+
+      '<div class="ks-quiz-visual">'+(picked>=0?studyArt(w.ja,w.ko,'word',{scene:w.scene,category:w.category,definition:w.definitionKo},w.scene):sceneMarkup('vocabulary',uiKey('quiz')))+'<div><h3 lang="'+L.attr+'">'+wordMarkup(w)+'</h3><p>'+safe(readingLine(w))+'</p></div></div>'+
       '<div class="ks-choices">'+choices.map((c,i)=>'<button type="button"'+meaningLang+' class="'+(picked>=0&&i===correct?'ks-right':picked===i?'ks-wrong':'')+'" data-ks-action="vocAnswer" data-value="'+i+'">'+safe(c)+'</button>').join('')+'</div>'+
       '<p class="ks-feedback" role="status">'+(picked<0?'':(picked===correct?'정답이에요. ':'정답은 '+safe(w.ko)+'입니다. ')+(w.exampleJa?safe(w.exampleJa)+(w.exampleKo?' · '+safe(w.exampleKo):''):''))+'</p>'+
       (picked>=0?'<button type="button" class="ks-button" data-ks-action="vocNext">'+(index+1<deck.length?'다음 단어 →':'퀴즈 다시 시작')+'</button>':'')+'</section>';
@@ -431,7 +432,7 @@
   }
   function wordsPage(){
     const ready=need(lang,'words');
-    const head='<section class="ks-hero"><div>'+featureHeading('이미지 단어장',L.wordHead,'오늘의 단어로 시작하고, 검색과 저장으로 나만의 복습 목록을 만드세요.')+'</div>'+sceneMarkup(wordTrack==='all'?'vocabulary':{jlpt:'jlpt',topik:'jlpt',cefr:'jlpt',hsk:'jlpt',travel:'station',daily:'home',business:'meeting',career:'shipping',dictionary:'vocabulary'}[wordTrack])+'</section>';
+    const head='<section class="ks-hero"><div>'+featureHeading('이미지 단어장',L.wordHead,'오늘의 단어로 시작하고, 검색과 저장으로 나만의 복습 목록을 만드세요.')+'</div>'+sceneMarkup(wordTrack==='all'?'vocabulary':{jlpt:'jlpt',topik:'jlpt',cefr:'jlpt',hsk:'jlpt',travel:'station',daily:'home',business:'meeting',career:'shipping',dictionary:'vocabulary'}[wordTrack],wordTrack==='all'||wordTrack==='dictionary'?uiKey('words-head'):uiKey('track:'+wordTrack))+'</section>';
     if(ready!=='done')return head+loadingPanel(ready);
     return head+
       filters([['today','오늘 10개'],['all','전체 단어'],['saved','저장한 단어'],['review','오늘 복습'],['quiz','오늘의 퀴즈'],['bank','단어 문제은행']].filter(([k])=>k!=='all'),wordMode,'wordMode','전체 단어')+
