@@ -97,5 +97,10 @@
     const draw = typeof id === 'string' ? scenes[id] : null;
     return (draw || scenes.vocabulary)();
   };
+  /* Other files add scenes with the same drawing kit, so every picture shares one style. */
+  globalThis.KotobaScene.add = (id, draw) => { scenes[id] = draw; };
+  globalThis.KotobaScene.has = id => typeof id === 'string' && !!scenes[id];
+  globalThis.KotobaScene.ids = () => Object.keys(scenes);
+  globalThis.KotobaScene.kit = {ink,mint,rose,blue,butter,ivory,lilac,skin,hair,white,rect,circ,path,layer,ground,person,windowArt,plant,bag,box,star,frame,laptop,speech,clock,table,envelope,pot,pages};
 })();
 

@@ -75,7 +75,8 @@ function home(){
  if(globalThis.KotobaStudio)LANG_CODES.forEach(c=>{if(c==="ja")return;const st=KotobaStudio.stats(c);if(!st.loaded&&st.done>0)KotobaStudio.ensure(c);});
  return pageHead("어떤 언어를 공부할까요?",state.settings.name+"님, 언어를 고르면 그 언어의 모든 과정이 한곳에 모여 있어요.",datePill()).replace("<p>","<p data-private>")+
  '<div class="pick-grid">'+LANG_CODES.map(c=>{const m=LMETA[c],s=langStats(c);
-  return '<article class="pick-card'+(c===last?" recent":"")+'" style="--lang-color:'+m.color+';--lang-tint:'+m.tint+'">'+
+  const pic=sceneById("card-"+c);
+  return '<article class="pick-card'+(c===last?" recent":"")+'" style="--lang-color:'+m.color+';--lang-tint:'+m.tint+'">'+(pic?'<a class="pick-art" href="#'+c+'" tabindex="-1" aria-hidden="true">'+pic+'</a>':'')+
   '<a class="pick-main" href="#'+c+'"><span class="pick-glyph" lang="'+m.attr+'" aria-hidden="true">'+esc(m.glyph)+'</span><span class="pick-body"><span class="pick-eng">'+m.eng+(c===last?'<em>최근 학습</em>':'')+'</span><b>'+esc(m.name)+'</b><small>'+esc(m.tag)+'</small></span></a>'+
   '<div class="pick-progress"><span>'+s.done+' / '+s.total+' 레슨 완료</span><b>'+s.pct+'%</b></div><div class="bar"><i style="width:'+s.pct+'%"></i></div>'+
   '<a class="pick-next" href="'+attr(s.next?.href||"#"+c)+'">'+(s.next?'<span><small>'+(s.done?"이어서 학습":"첫 레슨")+'</small>'+esc(s.next.title)+'</span>':'<span><small>'+(s.done?"이어서 학습":"시작하기")+'</small>'+esc(m.name)+' 코스 둘러보기</span>')+ic("arrow",16)+'</a></article>';}).join("")+'</div>'+
@@ -83,13 +84,15 @@ function home(){
 }
 
 /* Scene lessons of one language: track cards and practice shortcuts. */
+const TRACK_SCENE={jlpt:"jlpt",topik:"jlpt",cefr:"jlpt",hsk:"jlpt",travel:"airport",daily:"home",business:"meeting",career:"office"};
 function sceneSection(code){
  const S=globalThis.KotobaStudio;if(!S)return "";
  const pre="studio/"+(code==="ja"?"":code+"/"),info=S.tracksInfo(code),colors=["#527a67","#3f7d7a","#4f7891","#9f5d43","#6a6b9c"];
  return '<section class="dashboard-section">'+titleBlock("장면 레슨","여행·일상·비즈니스·직무 장면을 그림, 대화, 긴 지문과 확인 문제로 익혀요.",link("전체 레슨 보기",pre+"courses"))+
  '<div class="lx-grid hub-tracks">'+info.map((t,i)=>{const pct=t.total?Math.round(100*t.done/t.total):0;
-  return '<a class="lx-card" href="'+attr(t.href)+'" style="--course-color:'+colors[i%colors.length]+'"><span class="lx-card-top"><span>'+esc(t.name)+'</span><i aria-hidden="true">'+(i+1)+'</i></span><span class="lx-card-body"><b>'+esc(t.name)+(i===0?" 단계별 레슨":" 레슨")+'</b><small>'+esc(t.desc)+'</small><span class="lx-card-meta"><span>'+ic("book",13)+(t.total?t.total+'개 레슨':'불러오는 중')+'</span><em>'+pct+'%</em></span><span class="bar"><i style="width:'+pct+'%"></i></span></span></a>';}).join("")+'</div>'+
- '<div class="panel quick-panel hub-practice">'+[["headphones","대화 재생","역할을 맡아 대화를 듣고 따라 말해요","dialogues"],["book","긴 지문","단계별 지문을 읽고 문제로 확인해요","reading"],["list","단어장","하루 10개 단어와 단어 퀴즈","words"]].map(([icon,t,s,r])=>'<a class="quick-row" href="#'+pre+r+'"><span class="quick-icon">'+ic(icon,22)+'</span><span><b>'+t+'</b><small>'+s+'</small></span>'+ic("chev",16)+'</a>').join("")+'</div></section>';
+  const pic=sceneById(TRACK_SCENE[t.id]||"conversation");
+  return '<a class="lx-card'+(pic?' has-scene':'')+'" href="'+attr(t.href)+'" style="--course-color:'+colors[i%colors.length]+'"><span class="lx-card-top">'+pic+'<span>'+esc(t.name)+'</span><i aria-hidden="true">'+(i+1)+'</i></span><span class="lx-card-body"><b>'+esc(t.name)+(i===0?" 단계별 레슨":" 레슨")+'</b><small>'+esc(t.desc)+'</small><span class="lx-card-meta"><span>'+ic("book",13)+(t.total?t.total+'개 레슨':'불러오는 중')+'</span><em>'+pct+'%</em></span><span class="bar"><i style="width:'+pct+'%"></i></span></span></a>';}).join("")+'</div>'+
+ '<div class="panel quick-panel hub-practice">'+[["headphones","대화 재생","역할을 맡아 대화를 듣고 따라 말해요","dialogues","conversation"],["book","긴 지문","단계별 지문을 읽고 문제로 확인해요","reading","newspaper"],["list","단어장","하루 10개 단어와 단어 퀴즈","words","vocabulary"]].map(([icon,t,s,r,sc])=>'<a class="quick-row" href="#'+pre+r+'">'+(sceneById(sc)?'<span class="quick-icon quick-scene" aria-hidden="true">'+sceneById(sc)+'</span>':'<span class="quick-icon">'+ic(icon,22)+'</span>')+'<span><b>'+t+'</b><small>'+s+'</small></span>'+ic("chev",16)+'</a>').join("")+'</div></section>';
 }
 /* Every language home has the same parts: today's lesson, a level roadmap, practice courses,
    a phrase of the day and the scene lessons. Only the content differs. */
@@ -144,13 +147,13 @@ function langHub(code){
  let lead=n?.meta||"";
  if(code==="ja"){const key=recommended();if(n&&n.href==="#"+lessonRoute(key))lead=key==="N5-0"?"일본어의 다섯 모음을 읽고, 소리 내어 연습해 보세요.":itemFor(key)?.goal||lead;}
  return '<header class="lx-head" style="--course-color:'+m.color+'"><div><span class="lx-eyebrow">'+m.eng+'</span><h1>'+esc(m.name)+' 학습</h1><p>'+esc(m.sub)+'</p></div>'+datePill()+'</header>'+
- '<section class="hero hero-'+code+'" style="background-image:'+(art(h.hero)?'url('+h.hero+'),':'')+'linear-gradient(120deg,#163246,#2c4b5e)"><div class="hero-copy'+(code==="ja"?'':' no-furi')+'"><span class="hero-label">'+ic("sun",15)+' 오늘의 추천 학습</span>'+
+ '<section class="hero hero-'+code+'" style="background-image:linear-gradient(120deg,#163246,#2c4b5e)">'+(sceneById("hero-"+code)?'<div class="hero-art" aria-hidden="true">'+sceneById("hero-"+code)+'</div>':'')+'<div class="hero-copy'+(code==="ja"?'':' no-furi')+'"><span class="hero-label">'+ic("sun",15)+' 오늘의 추천 학습</span>'+
  (n?'<div class="hero-meta"><span>'+esc(n.label)+'</span></div><h2>'+esc(n.title)+'</h2>'+(lead?'<p>'+esc(lead)+'</p>':'')+primary(n.started?"이어서 학습하기":"학습 시작하기",n.href.slice(1)):
   !s.loaded?'<h2>레슨 정보를 불러오는 중이에요</h2><p>잠시만 기다려 주세요.</p>':'<h2>모든 레슨을 마쳤습니다</h2><p>복습 노트에서 저장한 표현을 다시 연습해 보세요.</p>'+primary("복습 노트","review"))+
  '<p class="hero-progress">'+esc(m.name)+' 전체 진도 '+s.done+' / '+s.total+' 레슨 · '+s.pct+'%</p></div></section>'+
  '<section class="dashboard-section">'+titleBlock(h.road,"기초부터 고급까지, 내 수준에 맞는 단계를 선택하세요.",link("전체 코스 보기",h.all))+hubRoadmap(code)+'</section>'+
  '<div class="lower-grid"><section class="panel quick-panel">'+titleBlock("상황별 실전 연습","")+
- practiceItems(code).map(([href,icon,t,d],i)=>'<a class="quick-row '+(i?"business":"daily")+'" href="'+attr(href)+'"><span class="quick-icon">'+ic(icon,23)+'</span><span><b>'+esc(t)+'</b><small>'+esc(d)+'</small></span>'+ic("chev",16)+'</a>').join("")+
+ practiceItems(code).map(([href,icon,t,d],i)=>'<a class="quick-row '+(i?"business":"daily")+'" href="'+attr(href)+'">'+(sceneById(i?"meeting":"cafe")?'<span class="quick-icon quick-scene" aria-hidden="true">'+sceneById(i?"meeting":"cafe")+'</span>':'<span class="quick-icon">'+ic(icon,23)+'</span>')+'<span><b>'+esc(t)+'</b><small>'+esc(d)+'</small></span>'+ic("chev",16)+'</a>').join("")+
  '</section>'+hubPhrasePanel(code)+'</div>'+
  sceneSection(code);
 }
