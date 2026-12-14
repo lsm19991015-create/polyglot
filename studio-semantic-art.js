@@ -72,7 +72,7 @@ add('rail','전철과 기차','travel','電車|列車|新幹線|地下鉄|特急
 add('platform','역','travel','駅|駅前|駅舎|終着駅|停車駅|ホーム*|プラットホーム|えき!','역!|기차역|전철역|지하철역|승강장|플랫폼',()=>bus(B)+r(-41,-40,32,15,C,3)+p('M-26-37v8m-10-4h21M-44 28h88'));
 add('ticket','표와 티켓','travel','切符|乗車券|入場券|搭乗券|回数券|チケット|整理券|定期券|優待券|きっぷ!','승차권|입장권|탑승권|정기권|티켓|차표|기차표|버스표|입장표|승차표',()=>p('M-36-20h72v13a7 7 0 0 0 0 14v13h-72V7a7 7 0 0 0 0-14Z',C)+p('M18-15v5m0 6v6m0 5v7m-44-22h33m-33 10h24'));
 add('bus','버스','travel','バス*|高速バス|路線バス|夜行バス|観光バス|市バス','버스|시외버스|고속버스|시내버스|관광버스|마을버스',()=>bus());
-add('car','자동차','travel','車!|自動車|乗用車|マイカー|レンタカー|カー*|くるま!','자동차|승용차|렌터카|자가용|차량!',car);
+add('car','자동차','travel','車!|自動車|乗用車|マイカー|レンタカー|カー*|くるま!','자동차|승용차|렌터카',car);
 add('taxi','택시','travel','タクシー','택시',taxi);
 add('plane','비행기와 공항','travel','飛行機|航空機|旅客機|ジェット機|空港|エアポート|飛行場|フライト!|ひこうき!','비행기|항공기|여객기|공항|비행장',()=>p('M-40 2-20 7-6 2 11-18 9-2-7 18 28-8 9 4-7 8-29 9-13 22-9 1 6-17-19 4-17-13Z',B)+cloud(-16,29,.35));
 add('boat','배와 항구','travel','船|船舶|客船|フェリー|汽船|旅客船|港!|ふね!','선박|여객선|페리|유람선|항구|여객 터미널!',()=>p('M-39 9h78L26 28h-54Z',B)+r(-21,-6,38,15,W,3)+r(-12,-17,14,10,R,1)+p('M-42 35q7-5 14 0t14 0t14 0t14 0t14 0t14 0'));
@@ -83,7 +83,7 @@ add('hotel','호텔과 숙소','travel','ホテル|旅館|宿|宿泊|宿泊施�
 add('calendar','달력','time','カレンダー|暦!|日付!|日にち!|予定表|こよみ!','달력|캘린더|날짜!|일정표',calendar);
 add('key','열쇠','home','鍵|合鍵|合い鍵|スペアキー|カギ!|かぎ!','열쇠|보조 열쇠|여벌 열쇠|키 홀더',()=>c(-17,-1,17,Y)+c(-19,-2,6,W)+p('M-1-6h39v9h-7v9h-8V4H-1Z',Y)+r(12,-27,24,14,C,3));
 add('padlock','자물쇠','home','南京錠|錠前','자물쇠',()=>p('M-17-7v-10q0-16 17-16t17 16v10')+r(-27,-8,54,40,L,6)+c(0,8,4,Y)+p('M0 12v8'));
-add('bag','여행 가방과 짐','travel','荷物|手荷物|スーツケース|キャリーバッグ|キャリーケース|旅行かばん|旅行鞄|にもつ!','짐!|수하물|여행 가방|캐리어|여행용 가방|트렁크',()=>p('M-11-20v-9h22v9')+r(-25,-20,50,49,L,7)+p('M-12-13v33m24-33v33')+c(-15,32,3,D)+c(15,32,3,D));
+add('bag','여행 가방과 짐','travel','荷物|手荷物|スーツケース|キャリーバッグ|キャリーケース|旅行かばん|旅行鞄|にもつ!','짐!|수하물|여행 가방|캐리어|여행용 가방',()=>p('M-11-20v-9h22v9')+r(-25,-20,50,49,L,7)+p('M-12-13v33m24-33v33')+c(-15,32,3,D)+c(15,32,3,D));
 add('money','돈','work','お金|現金|紙幣|硬貨|小銭|お札|お釣り|釣り銭|コイン!|おかね!','돈|현금|동전|지폐|잔돈|거스름돈|화폐',()=>r(-39,-22,62,39,M,4)+c(-8,-3,13,W)+p('M-18-5h21m-16 4h11')+c(24,16,16,Y)+p('M20 10l4 5 5-5m-9 9h9m-5-3v10'));
 add('shop','가게','food','店|店舗|商店|売店|小売店|お店|販売店|スーパー|スーパーマーケット|コンビニ|コンビニエンスストア|百貨店|デパート|みせ!','가게|상점|점포|슈퍼마켓|슈퍼|편의점|백화점|구멍가게|소매점',()=>build()+p('M-35-25-30-36h59l6 11v9q-7 6-14 0-7 6-14 0-7 6-14 0-7 6-14 0-7 6-14 0Z',R)+p('M-21-36v20m14-20v20m14-20v20m14-20v20'));
 add('shop-inside','가게 안','food','店内|売り場|店の中|店内飲食|イートイン','매장 안|가게 안|점내|매장 내|가게 내부|매장 내 식사',shopInside);
@@ -172,7 +172,7 @@ add('shelves','선반과 재고','work','在庫|棚!|商品棚|陳列棚|倉庫|
 add('helmet','안전모','work','ヘルメット|安全帽|安全ヘルメット','헬멧|안전모',()=>p('M-34 13q0-38 34-38 32 0 34 38Z',Y)+r(-42,11,84,10,C,3)+p('M-7-24v25m14-25v25'));
 add('drawing','도면','work','図面|設計図|製作図|承認図|図面番号','도면|설계도|도면 번호|제작 도면',()=>paper(-34,-27,62,57,B)+c(-5,-4,13,W)+p('M-20-4h30M-5-19v30m12 10 19-27 10 8-19 27Z',C));
 add('welding','용접','work','溶接|溶接作業','용접|용접 작업',()=>p('M-30 4-12-17l17 14-18 25Zm13-17 15-14 18 15-15 15Z',B)+spark(24,11,1.2)+spark(31,-18,.64)+spark(8,27,.7));
-add('speaker','소리와 스피커','people','音!|音声!|音量!|おと!','소리!|음량!|볼륨!|스피커!',()=>p('M-31-10h15L3-27v54l-19-17h-15Z',L)+p('M11-13q15 13 0 26m9-36q24 23 0 46')+spark(-28,-28,.55));
+add('speaker','소리와 스피커','people','音!|音声!|音量!|おと!','소리!|음량!|스피커!',()=>p('M-31-10h15L3-27v54l-19-17h-15Z',L)+p('M11-13q15 13 0 26m9-36q24 23 0 46')+spark(-28,-28,.55));
 add('fireworks','불꽃놀이','people','花火|花火大会|打ち上げ花火|はなび!','불꽃놀이|폭죽|불꽃놀이 축제',()=>spark(-22,-14,1.6)+spark(15,-19,1.1)+spark(24,14,1.1)+p('M-14 28q5-16 19-24m13 24q1-6 6-8'));
 add('police','경찰서와 파출소','people','警察署|交番|警察|駐在所|派出所|けいさつ!','경찰서|파출소|경찰|지구대',()=>build(B)+p('M0-38l12 5v6q-2 9-12 15-10-6-12-15v-6Z',Y)+c(0,-27,3,W));
 
@@ -180,7 +180,7 @@ const asText=x=>typeof x==='string'?x.slice(0,16000):Array.isArray(x)?x.filter(a
 /* only these single kanji are safe to search for inside a Japanese sentence (their compounds stay on topic) */
 const sentenceSingles=new Set(['駅','傘','猫','犬']);
 /* Chinese/English headwords whose first Korean gloss is archaic, figurative or a data error */
-const glossDeny={zh:new Set(['店','伙','朵','图','谱','把手','户','住户','舱','水域','入门','礼','洋','风云','人身','汹涌']),en:new Set(['load'])};
+const glossDeny={zh:new Set(['店','伙','朵','图','谱','把手','户','住户','舱','水域','入门','礼','洋','风云','人身','汹涌','故乡','家园','券','出路','幕','卫生间','日']),en:new Set(['load','laundering']),ja:new Set(['洗浄'])};
 /* Korean gloss → meaning atoms. Parenthesised notes are dropped first; "A·B" is split only when it is a plain list,
    not inside a phrase like "기차·기회 등을 놓치다". */
 function glossAtoms(ko){
@@ -207,7 +207,7 @@ function matchWord(q){
    }
    // gloss only: kana and loanwords carry many dictionary errors, and a Sino-Korean gloss may be a mere homophone
    // (工員→공원, 懐疑→회의), so the headword must share a kanji with this picture's own Japanese words.
-   if(!first||first.key.homograph||isKana(ja)||![...ja].some(ch=>first.item.han.has(ch)))return null;
+   if(!first||first.key.homograph||glossDeny.ja.has(ja)||isKana(ja)||![...ja].some(ch=>first.item.han.has(ch)))return null;
    return {item:first.item,term:first.key.raw};
  }
  if(lang==='ko'){
@@ -296,8 +296,11 @@ function render(kind,item){
 const result=(kind,m)=>({key:m.item.id,label:m.item.label,term:m.term,quality:'matched',topics:[m.item.id],svg:render(kind,m.item)});
 /* Emoji pictograms (studio-pictograms.js, CLDR names) for words the drawings above do not cover.
    Only the headword itself may match a CLDR name: Korean glosses of other languages are full of homographs (배, 눈, 차 …). */
-const emojiDeny=new Set(['기도','기호','기타','주의','코트','바위','다리','관','자','배','눈','차','개','밤','양','말','병','김','굴','팔','발','이','손','상','장','감','파','공','못','벌','솔','종','줄','풀','핀','판','통','칼','털','펜','점','침','천','달','돌','별','불','비','새','소','쥐','곰','게','귤','꿀','꽃','물','빵','쌀','책','초','콩','탑','표','해','혀','활','금','은','동','성','왕','차례','전철','반지','시계']);
-const emojiJaDeny=new Set(['いざ','くだ','ぐう','かさ','はし','かみ','き','は','め','ひ','て','あし','チョキ','パー','グー','イズム','バッチ','カー','タク','プラント','メトロ']);
+const emojiDeny=new Set(['기도','기호','기타','주의','코트','바위','다리','관','자','배','눈','차','개','밤','양','말','병','김','굴','팔','발','이','손','상','장','감','파','공','못','벌','솔','종','줄','풀','핀','판','통','칼','털','펜','점','침','천','달','돌','별','불','비','새','소','쥐','곰','게','귤','꿀','꽃','물','빵','쌀','책','초','콩','탑','표','해','혀','활','금','은','동','성','왕','차례','전철','반지','시계','다이아몬드','음료수','풍경','고리','대머리','곱슬머리','사리','종료','중지','장미','무선']);
+const emojiJaDeny=new Set(['いざ','くだ','ぐう','かさ','はし','かみ','き','は','め','ひ','て','あし','チョキ','パー','グー','イズム','バッチ','カー','タク','プラント','メトロ','ダイヤ','ショーツ','コート','クラブ','スピーカー']);
+/* Emoji newer than Emoji 12 are missing from many phones and Windows: they would show as empty boxes. */
+const emojiTooNew=cp=>(cp>=0x1FA70&&cp<=0x1FAFF&&!((cp>=0x1FA70&&cp<=0x1FA73)||(cp>=0x1FA78&&cp<=0x1FA7A)||(cp>=0x1FA80&&cp<=0x1FA82)||(cp>=0x1FA90&&cp<=0x1FA95)))||
+ [0x1F6D6,0x1F6D7,0x1F6D8,0x1F6DC,0x1F6DD,0x1F6DE,0x1F6DF,0x1F6FB,0x1F6FC,0x1F972,0x1F977,0x1F978,0x1F979,0x1F9A3,0x1F9A4,0x1F9AB,0x1F9AC,0x1F9AD,0x1F9CB,0x1F9CC,0x1F7F0,0x1F90C,0x26A7].includes(cp);
 function emoji(q){
  const P=globalThis.KotobaPictogramArt;if(typeof P!=='function')return null;
  const lang=q.lang||(q.ja?'ja':'ko'), norm=s=>String(s||'').normalize('NFKC').trim();
@@ -313,7 +316,8 @@ function emoji(q){
    hit=P({ko,kind:'word'});
  }
  if(!hit)return null;
- const sym=(hit.svg.match(/font-size="86">([^<]*)<\/text>/)||[])[1]||hit.svg;
+ const sym=(hit.svg.match(/font-size="86">([^<]*)<\/text>/)||[])[1];
+ if(!sym||[...sym].some(ch=>emojiTooNew(ch.codePointAt(0))))return null;
  return {key:'emoji:'+sym,label:'표제어 그림',term:'',quality:'matched',topics:[],svg:hit.svg};
 }
 /* pick(query, free): the first picture whose key free(key) accepts (pages use it to avoid repeats). */
