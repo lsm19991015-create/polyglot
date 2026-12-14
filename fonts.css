@@ -1,12 +1,15 @@
 /* One typeface family for the whole site: Pretendard (Korean, English and the interface) and
    Pretendard JP (Japanese), self-hosted and loaded in small pieces as the page needs them.
-   Chinese uses the system's Simplified Chinese font, which matches it in weight and shape.
+   Chinese uses Noto Sans SC, also self-hosted, so every device shows the same Chinese glyphs instead of
+   borrowing characters from whatever fonts it has (which mixed bold and light glyphs in one line).
    --font-ui is the font for the interface and explanations; it follows the display language,
    so text the auto translation writes in looks the same as the rest of the page. */
+/* Latin letters and digits in Chinese screens use Pretendard too, like every other screen. */
+@font-face{font-family:"Poly Latin";font-style:normal;font-display:swap;font-weight:45 920;src:url(assets/fonts/pretendard/woff2-dynamic-subset/PretendardVariable.subset.91.woff2) format("woff2-variations");unicode-range:U+0020-007E}
 :root{
  --font-ko:"Pretendard Variable","Pretendard","Pretendard JP Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
  --font-ja:"Pretendard JP Variable","Pretendard Variable","Hiragino Sans","Yu Gothic UI","Meiryo","Noto Sans JP",system-ui,sans-serif;
- --font-zh:"PingFang SC","Microsoft YaHei UI","Microsoft YaHei","Noto Sans SC","Source Han Sans SC","Pretendard Variable",system-ui,sans-serif;
+ --font-zh:"Poly Latin","Noto Sans SC Variable","PingFang SC","Microsoft YaHei UI","Microsoft YaHei","Noto Sans SC","Source Han Sans SC","Pretendard Variable",system-ui,sans-serif;
  --font-ui:var(--font-ko);
 }
 html[data-ui="ja"]{--font-ui:var(--font-ja)}

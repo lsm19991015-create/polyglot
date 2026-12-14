@@ -37,7 +37,7 @@ function textNode(n){
  let out=null;
  if(core.length===1&&KO_DAYS.includes(core)&&p.closest(".week-days"))out=DAYS[lang]?.[KO_DAYS.indexOf(core)];
  else out=tr(core);
- if(out!=null&&out!==core)n.data=m[1]+out+m[3];
+ if(out!=null&&out!==core){n.data=m[1]+out+m[3];p.setAttribute("data-i18n","");}
  else if(out==null)globalThis.PolyglotAuto?.want(n);
 }
 const ATTRS=["placeholder","aria-label","title"];
@@ -78,6 +78,9 @@ const watcher=new MutationObserver(records=>{
 });
 function start(){
  document.documentElement.dataset.ui=lang;
+ /* The page language follows the display language, so the browser picks the right glyph shapes,
+    punctuation and line breaking for translated text. */
+ if(lang!=="ko")document.documentElement.lang={en:"en",ja:"ja",zh:"zh-CN"}[lang];
  translate(document.body);
  if(lang==="ko"){watcher.observe(document.body,{childList:true,subtree:true});return;}
  title();

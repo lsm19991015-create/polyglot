@@ -155,7 +155,7 @@ function finishLesson(){const l=itemFor(currentKey),s=session(currentKey);if(!ca
       const parent=node.parentElement;
       const question=parent.closest('.question');
       if(parent.closest('h3') && question && !question.querySelector('.feedback.good') && /어떻게 읽|읽는 법/.test(parent.textContent))continue;
-      if(han.test(node.data) && !parent.closest('ruby,textarea,input,select,svg,script,style,[contenteditable]'))nodes.push(node);
+      if(han.test(node.data) && !parent.closest('ruby,textarea,input,select,svg,script,style,[contenteditable],[data-auto-tr],[data-i18n]'))nodes.push(node);
     }
     for(const node of nodes){
       const fragment=document.createDocumentFragment();

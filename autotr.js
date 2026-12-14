@@ -31,13 +31,56 @@ let pending="en",translator=null,status="",queue=[],queued=new WeakSet(),running
 const cache=new Map(),originals=new WeakMap();
 const target=()=>TARGETS.includes(ui())?ui():"en";
 
+/* Sentences are translated whole. A paragraph such as "「時間」은 시간입니다" holds a Japanese word with
+   furigana in the middle; translating the Korean pieces on either side separately gives broken text.
+   So the nearest element whose content is plain text and inline markup is sent as one sentence, with
+   each protected piece (furigana, words in the language being studied, icons) replaced by a marker
+   ⟦n⟧ that is put back after translation. If the translator drops a marker, the pieces are translated
+   one by one as before. */
+const INLINE=new Set(["B","STRONG","EM","I","U","SPAN","SMALL","MARK","SUB","SUP","Q","CITE","ABBR","TIME","S","DEL","INS"]);
+const KEEP='ruby,[lang]:not(html),[translate="no"],img,svg,br,code,kbd,wbr';
+const units=new WeakSet(),done=new WeakSet();
+/* Only true running text counts: a span shown as its own line (a label above a title, say) is a separate item. */
+function simple(el){
+ for(const c of el.children){
+  if(c.matches(KEEP))continue;
+  if(!INLINE.has(c.tagName)||c.hasAttribute("data-i18n")||!getComputedStyle(c).display.startsWith("inline")||!simple(c))return false;
+ }
+ return true;
+}
+function unitFor(node){
+ let el=node.parentElement;
+ while(el&&INLINE.has(el.tagName)&&!el.matches(KEEP))el=el.parentElement;
+ if(!el||el===document.body||el.closest(NO_AUTO))return null;
+ if(el.childNodes.length<2||!simple(el))return null;
+ return el;
+}
+function serialize(el,keep){
+ let out="";
+ for(const c of el.childNodes){
+  if(c.nodeType===3)out+=c.data;
+  else if(c.nodeType===1){if(c.matches(KEEP)){out+="⟦"+keep.length+"⟧";keep.push(c);}else out+=serialize(c,keep);}
+ }
+ return out;
+}
+function rebuild(el,text,keep){
+ const parts=text.split(/⟦\s*(\d+)\s*⟧/),seen=new Set(),nodes=[];
+ for(let i=0;i<parts.length;i++){
+  if(i%2){const k=+parts[i];if(!keep[k]||seen.has(k))return false;seen.add(k);nodes.push(keep[k]);}
+  else if(parts[i])nodes.push(document.createTextNode(parts[i]));
+ }
+ if(seen.size!==keep.length)return false;
+ el.replaceChildren(...nodes);return true;
+}
 /* Text the dictionary did not translate comes here (see i18n.js). */
 function want(node){
  if(!on||queued.has(node))return;
  const p=node.parentElement;if(!p||p.closest(NO_AUTO))return;
  if(!HANGUL.test(node.data))return;
- queued.add(node);queue.push(node);total++;
- if(translator)pump();
+ const u=unitFor(node);
+ if(u){if(done.has(u)||units.has(u))return;units.add(u);queue.push({unit:u});}
+ else{queued.add(node);queue.push(node);}
+ total++;if(translator)pump();
 }
 function wantAttr(el,name){
  if(!on||el.closest(NO_AUTO))return;
@@ -45,7 +88,7 @@ function wantAttr(el,name){
  queue.push({el,name});total++;if(translator)pump();
 }
 function visible(n){
- const el=n.el||n.parentElement;if(!el)return false;
+ const el=n.unit||n.el||n.parentElement;if(!el)return false;
  const r=el.getBoundingClientRect();return r.bottom>-200&&r.top<innerHeight+400&&r.width>0;
 }
 async function one(text){
@@ -54,18 +97,36 @@ async function one(text){
  const out=await cache.get(key);if(out==null)return text;
  return text.replace(key,out);
 }
+/* Translated text is marked so the furigana pass (study.js) leaves it alone. */
+const mark=el=>el&&el.setAttribute("data-auto-tr","");
+async function translateUnit(el){
+ units.delete(el);
+ if(!el.isConnected)return;
+ const keep=[],before=serialize(el,keep);
+ if(!HANGUL.test(before.replace(/⟦\d+⟧/g,"")))return;
+ const out=await one(before.replace(/\s+/g," "));
+ if(!el.isConnected)return;
+ const check=[];if(serialize(el,check)!==before)return;
+ done.add(el);mark(el);
+ if(rebuild(el,out,keep))return;
+ /* The translator lost a marker: translate each piece on its own instead. */
+ const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest(KEEP)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+ const list=[];let n;while((n=w.nextNode()))if(HANGUL.test(n.data))list.push(n);
+ for(const t of list){const b=t.data,o=await one(b);if(t.isConnected&&t.data===b)t.data=o;}
+}
 async function pump(){
  if(running||!translator)return;running=true;
  try{
   while(queue.length){
    let i=queue.findIndex((n,k)=>k<60&&visible(n));if(i<0)i=0;
    const item=queue.splice(i,1)[0];
-   if(item.el){if(!item.el.isConnected)continue;const v=item.el.getAttribute(item.name);if(v&&HANGUL.test(v))item.el.setAttribute(item.name,await one(v));}
+   if(item.unit)await translateUnit(item.unit);
+   else if(item.el){if(!item.el.isConnected)continue;const v=item.el.getAttribute(item.name);if(v&&HANGUL.test(v))item.el.setAttribute(item.name,await one(v));}
    else{
     const n=item;queued.delete(n);
     if(!n.isConnected||!HANGUL.test(n.data))continue;
     const before=n.data,out=await one(before);
-    if(n.isConnected&&n.data===before&&out!==before){originals.set(n,before);n.data=out;}
+    if(n.isConnected&&n.data===before&&out!==before){originals.set(n,before);n.data=out;mark(n.parentElement);}
    }
    if(queue.length%10===0)paint(words().busy+queue.length);
   }
