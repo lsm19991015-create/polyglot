@@ -184,5 +184,10 @@ function stats(lang){
  return {done:seq.filter(x=>isDone(lang,...x)).length,total:seq.length,started:Object.keys(store()).some(k=>k.startsWith(lang+":")&&k!==lang+":last"),
   next:nx?{href:"#"+routeOf(lang,...nx),title:l.title,label:label(lang,nx[0])+" · LESSON "+num(nx[1]+1),meta:l.kind+" · "+l.minutes+"분"}:null};
 }
-globalThis.KotobaLang={page,meta:META,grid,stats};
+/* Courses of one language: level courses feed the roadmap, the others the practice panel. */
+function courses(lang){
+ if(!data(lang))return [];
+ return tracksOf(lang).map(([id,badge,name,desc,color])=>({id,badge,name,desc,color,level:level(id),total:data(lang)[id].length,done:doneIn(lang,id),href:"#"+lang+"/"+id}));
+}
+globalThis.KotobaLang={page,meta:META,grid,stats,courses,say};
 })();

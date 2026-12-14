@@ -1,6 +1,6 @@
 /* Sign-in, sign-up request and status screens shown before the app opens. */
 .acc-shell{min-height:100vh;background:radial-gradient(1200px 520px at 85% -10%,#f6e3d9 0,transparent 60%),var(--bg)}
-.acc-nav{max-width:1180px;margin:0 auto;padding:22px clamp(18px,3vw,48px)}
+.acc-nav{max-width:1180px;margin:0 auto;padding:22px clamp(18px,3vw,48px);display:flex;align-items:center;justify-content:space-between;gap:12px}
 .acc-nav .brand{margin:0}
 .acc-main{max-width:1180px;margin:0 auto;padding:8px clamp(18px,3vw,48px) 48px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,420px);gap:clamp(24px,5vw,72px);align-items:center}
 .acc-label{display:inline-block;font-size:13px;font-weight:700;color:var(--red);background:#fff4ee;border:1px solid #f1d6c9;border-radius:99px;padding:5px 12px}

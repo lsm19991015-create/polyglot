@@ -8,18 +8,6 @@ function roadmap(){
   return '<a class="road-card lvl-'+c+'" href="#courses/'+c+'"><div class="road-image"><img src="assets/'+c.toLowerCase()+'.webp" alt=""><span>'+c+'</span></div><div class="road-body"><h3>'+COURSES[c][0]+'</h3><p>'+COURSES[c][1]+'</p><div class="road-meta"><span>'+ic("book",13)+total+'개 레슨</span><b>'+pct+'%</b></div><div class="bar"><i style="width:'+pct+'%"></i></div></div></a>';
  }).join("")+'</div>';
 }
-/* Japanese hub: the original JLPT dashboard plus the Japanese scene lessons. */
-function jaHub(){
- const st=langStats("ja"),n=st.next,key=recommended();
- const lead=n&&n.href==="#"+lessonRoute(key)?(key==="N5-0"?"일본어의 다섯 모음을 읽고, 소리 내어 연습해 보세요.":itemFor(key)?.goal||""):n?.meta||"";
- const p=phraseToday();return '<header class="lx-head" style="--course-color:'+LMETA.ja.color+'"><div><span class="lx-eyebrow">JAPANESE</span><h1>일본어 학습</h1><p>'+esc(LMETA.ja.sub)+'</p></div>'+datePill()+'</header>'+
- '<section class="hero"><div class="hero-copy"><span class="hero-label">'+ic("sun",15)+' 오늘의 추천 학습</span>'+(n?'<div class="hero-meta"><span>'+esc(n.label)+'</span></div><h2>'+esc(n.title)+'</h2><p>'+esc(lead)+'</p>'+primary(n.started?"이어서 학습하기":"학습 시작하기",n.href.slice(1)):'<h2>모든 레슨을 마쳤습니다</h2><p>복습 노트에서 저장한 표현을 다시 연습해 보세요.</p>'+primary("복습 노트","review"))+'<p class="hero-progress">일본어 전체 진도 '+st.done+' / '+st.total+' 레슨 · '+st.pct+'%</p></div></section>'+
- '<section class="dashboard-section">'+titleBlock("JLPT 학습 로드맵","기초부터 고급까지, 내 수준에 맞는 코스를 선택하세요.",link("전체 코스 보기","courses"))+roadmap()+'</section>'+
- '<div class="lower-grid"><section class="panel quick-panel">'+titleBlock("상황별 실전 연습","")+
- [["daily","chat","일상 회화","인사, 식당, 여행 등 생활 속 대화"],["business","brief","실무 일본어","메일, 견적, 납기 조율 등 업무 표현"]].map(([k,icon,t,s])=>'<a class="quick-row '+k+'" href="#'+k+'"><span class="quick-icon">'+ic(icon,23)+'</span><span><b>'+t+'</b><small>'+s+'</small></span>'+ic("chev",16)+'</a>').join("")+
- '</section><section class="panel phrase-panel"><div class="phrase-head"><h2>오늘의 한마디</h2><div>'+audioButton(p[0])+bookmarkButton(p[0],p[1],p[2])+'</div></div><div class="phrase-context"><i></i>'+esc(p[3])+'</div><div class="phrase-jp" lang="ja">'+esc(p[0])+'</div><div class="reading" lang="ja">'+esc(p[1])+'</div><p class="phrase-kr">'+esc(p[2])+'</p></section></div>'+
- sceneSection("ja");
-}
 function courses(c){
  if(LEVELS.includes(c))return coursePage(c);
  return pageHead("JLPT 커리큘럼","문자와 문법을 익히고, 독해와 청해를 거쳐 나만의 문장으로 표현해 보세요.")+roadmap()+

@@ -33,7 +33,7 @@ const msg=e=>ERR[e?.code]||"문제가 생겼습니다. 다시 시도해 주세�
 const MARK='<img src="assets/mark.svg" alt="">';
 const LANGS=[["あ","일본어","JLPT N5~N1 · 회화 · 실무","#bc5139"],["한","한국어","TOPIK 1~6급 · 여행 · 직무","#3a6d8c"],["En","영어","CEFR A1~C1 · 회화 · 비즈니스","#4d7a5e"],["中","중국어","HSK 1~6급 · 회화 · 비즈니스","#9a4f5c"]];
 function shell(panel){
- return '<div class="acc-shell"><header class="acc-nav"><a class="brand" href="./">'+MARK+'<span><strong>폴리글롯</strong><small>POLYGLOT</small></span></a></header>'+
+ return '<div class="acc-shell"><header class="acc-nav"><a class="brand" href="./">'+MARK+'<span><strong>폴리글롯</strong><small>POLYGLOT</small></span></a>'+(globalThis.PolyglotI18n?PolyglotI18n.picker("acc-ui-lang"):"")+'</header>'+
  '<main id="main" class="acc-main"><section class="acc-hero"><span class="acc-label">폴리글롯 외국어 학습실</span><h1>첫 글자부터<br>실무 외국어까지</h1>'+
  '<p>일본어·한국어·영어·중국어를 장면으로 읽고 듣고 말하며, 나의 속도로 익히는 사내 학습실입니다.</p>'+
  '<ul class="acc-langs">'+LANGS.map(([g,n,d,c])=>'<li style="--c:'+c+'"><b aria-hidden="true">'+h(g)+'</b><span><strong>'+n+'</strong><small>'+d+'</small></span></li>').join("")+'</ul></section>'+

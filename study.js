@@ -175,7 +175,7 @@ function finishLesson(){const l=itemFor(currentKey),s=session(currentKey);if(!ca
     function refresh(){
       const main=layout.querySelector('main');
       if(!main || location.hash.startsWith('#admin'))return;
-      for(const node of main.querySelectorAll('.study, .phrase-jp, .flash, .review-row, .lesson-row, .hero-copy, .page-head h1, .lesson-top + .page-head p'))annotate(node);
+      for(const node of main.querySelectorAll('.study, .phrase-jp:not(.no-furi), .flash, .review-row, .lesson-row, .hero-copy:not(.no-furi), .page-head h1, .lesson-top + .page-head p'))annotate(node);
     }
     refresh();
     new MutationObserver(refresh).observe(layout,{childList:true});

@@ -429,6 +429,8 @@
     words=wordsOf(code);
     const [page,sub,first]=route.split('/');
     courseSub=page==='courses'?sub||'':'';
+    /* #studio/<lang>/courses/<track>/<level> opens a track already filtered to one level (roadmap cards). */
+    if(page==='courses'&&first){let lv=first;try{lv=decodeURIComponent(first);}catch{}if(L.levels.includes(lv))level=lv;}
     let node=document.getElementById(id);
     if(!node){node=document.createElement('section');node.id=id;host.append(node);}
     if(!standalone)[...host.children].filter(x=>x!==node&&!x.hidden).forEach(x=>{x.dataset.ksHidden='1';x.hidden=true;});
@@ -565,7 +567,14 @@
     return Object.entries(LANGS[code].tracks).map(([k,name])=>{const ls=list.filter(l=>l.track===k);
       return {id:k,name,desc:LANGS[code].trackDesc[k]||'',total:ls.length,done:ls.filter(l=>saved.done[l.id]).length,href:href('courses/'+k,code)};});
   }
-  globalThis.KotobaStudio={render,languages:langOrder,stats,tracksInfo,ensure:code=>need(code,'lessons'),names:Object.fromEntries(langOrder.map(c=>[c,LANGS[c].name]))};
+  /* Lessons of the main (level) track grouped by level, for the roadmap on each language home. */
+  function levelsInfo(code){
+    bootstrapSync();
+    const list=lessonsOf(code),main=Object.keys(LANGS[code].tracks)[0];
+    return LANGS[code].levels.map(lv=>{const ls=list.filter(l=>l.track===main&&l.level===lv);
+      return {level:lv,total:ls.length,done:ls.filter(l=>saved.done[l.id]).length,href:href('courses/'+main+'/'+encodeURIComponent(lv),code)};});
+  }
+  globalThis.KotobaStudio={render,languages:langOrder,stats,tracksInfo,levelsInfo,ensure:code=>need(code,'lessons'),names:Object.fromEntries(langOrder.map(c=>[c,LANGS[c].name]))};
   if(standalone){
     if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>render(),{once:true});else render();
   }

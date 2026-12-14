@@ -57,3 +57,15 @@
 @media(max-width:900px){.hub-practice{grid-template-columns:1fr}.hub-practice .quick-row+.quick-row{border-top:1px solid #e9e6dd}}
 @media(max-width:760px){.pick-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick-main{padding:14px 14px 4px;gap:10px}.pick-glyph{width:48px;height:48px;font-size:23px;border-radius:12px}.pick-body b{font-size:19px}.pick-body small{font-size:11.5px}.pick-progress{padding:10px 14px 6px;font-size:11px}.pick-card .bar{margin:0 14px}.pick-next{padding:11px 14px;font-size:13px;margin-top:12px}.pick-stats{grid-template-columns:1fr;gap:8px}.pick-stat{padding:11px 14px}}
 @media(max-width:380px){.pick-grid{grid-template-columns:1fr}}
+/* Unified language homes */
+.road-grid{grid-template-columns:repeat(var(--road-n,5),minmax(0,1fr))}
+.hero{background-color:#19384c}
+.phrase-ko{font-family:"Gowun Dodum","Noto Serif KR","Nanum Myeongjo",serif}
+.phrase-en{font-family:Georgia,"Times New Roman",serif}
+.phrase-zh{font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif}
+.sidebar{overflow-y:auto}.sidebar>nav{flex-shrink:0}
+/* Interface language menu */
+.ui-lang{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--paper);border-radius:9px;padding:0 4px 0 10px;color:var(--muted);min-height:40px}
+.ui-lang select{border:0;background:transparent;font:inherit;font-size:14px;color:var(--ink);padding:8px 6px;cursor:pointer;min-height:38px}
+.ui-lang select:focus-visible{outline:2px solid #e3a58f;border-radius:6px}
+.ui-lang-field{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
