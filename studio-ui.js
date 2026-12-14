@@ -230,7 +230,7 @@
     '<section class="ks-grid ks-categories" aria-label="학습 주제">'+Object.entries(tracks()).map(([k,v])=>'<a class="ks-card" href="'+href('courses/'+k)+'">'+sceneMarkup({jlpt:'jlpt',topik:'jlpt',cefr:'jlpt',hsk:'jlpt',travel:'airport',daily:'home',business:'meeting',career:'shipping'}[k])+'<div><h2>'+v+'</h2><p>'+safe(L.trackDesc[k]||'')+'</p></div></a>').join('')+wordOfDay()+'</section>';
   }
   function lessonCard(l,destination=''){
-    return '<a class="ks-card ks-lesson-card" href="'+href('lesson/'+encodeURIComponent(l.id)+(destination?'/'+destination:''))+'">'+sceneMarkup(scene(l))+'<div><div class="ks-tags">'+tag(l.level)+tag(tracks()[l.track]||l.track)+(saved.done[l.id]?tag('완료'):'')+'</div><h2>'+safe(l.title)+'</h2><p>'+safe(l.description)+'</p><small>'+[l.dialogue?.length?'대화':null,l.reading?.length?'긴 지문':null,l.questions?.length?l.questions.length+'문제':null].filter(Boolean).join(' · ')+'</small></div></a>';
+    return '<a class="ks-card ks-lesson-card" href="'+href('lesson/'+encodeURIComponent(l.id)+(destination?'/'+destination:''))+'">'+sceneMarkup(scene(l))+'<div><div class="ks-tags">'+tag(l.level)+tag(tracks()[l.track]||l.track)+(saved.done[l.id]?tag('완료'):'')+'</div><h2>'+safe(l.title)+'</h2><p>'+safe(l.description)+'</p><small>'+[l.dialogue?.length?'대화':null,l.reading?.length?'긴 지문':null,l.questions?.length?l.questions.length+'문제':null].filter(Boolean).map(x=>'<span>'+x+'</span>').join(' · ')+'</small></div></a>';
   }
   function coursePage(sub){
     const tr=tracks()[sub]?sub:track;

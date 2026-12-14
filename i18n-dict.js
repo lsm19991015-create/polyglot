@@ -1,1 +1,3029 @@
-globalThis.POLYGLOT_I18N={};
+/* Interface translations for i18n.js: Korean text → English, Japanese, Chinese. Digits in the Korean text appear as {0}, {1}…; {name} is the learner's name. */
+globalThis.POLYGLOT_I18N={
+"이용 정지하기": {"en": "Suspend", "ja": "利用を停止", "zh": "停用"},
+"/ {0}개 레슨 완료": {
+"en": "/ {0} lessons completed",
+"ja": "/ {0}レッスン完了",
+"zh": "/ {0} 课已完成"
+},
+"A{0}부터 C{1}까지 단계별 학습": {
+"en": "Step-by-step from A{0} to C{1}",
+"ja": "A{0}からC{1}まで段階的に学習",
+"zh": "从 A{0} 到 C{1} 循序渐进"
+},
+"CEFR A{0} · 기초 영어": {
+"en": "CEFR A{0} · Basic English",
+"ja": "CEFR A{0} · 基礎英語",
+"zh": "CEFR A{0} · 基础英语"
+},
+"CEFR A{0} 목록": {
+"en": "CEFR A{0} list",
+"ja": "CEFR A{0} 一覧",
+"zh": "CEFR A{0} 列表"
+},
+"CEFR A{0}~C{1} · 회화 · 비즈니스": {
+"en": "CEFR A{0}–C{1} · Conversation · Business",
+"ja": "CEFR A{0}～C{1} · 会話 · ビジネス",
+"zh": "CEFR A{0}～C{1} · 会话 · 商务"
+},
+"CEFR A{0}–C{1} · 회화 · 비즈니스": {
+"en": "CEFR A{0}–C{1} · Conversation · Business",
+"ja": "CEFR A{0}–C{1} · 会話 · ビジネス",
+"zh": "CEFR A{0}–C{1} · 会话 · 商务"
+},
+"CEFR 단계별 레슨": {
+"en": "CEFR lessons by level",
+"ja": "CEFRレベル別レッスン",
+"zh": "CEFR 分级课程"
+},
+"CEFR 단계별 코스": {
+"en": "CEFR courses by level",
+"ja": "CEFRレベル別コース",
+"zh": "CEFR 分级课程"
+},
+"CEFR 단계별 코스 · 폴리글롯": {
+"en": "CEFR courses by level · Polyglot",
+"ja": "CEFRレベル別コース · ポリグロット",
+"zh": "CEFR 分级课程 · Polyglot"
+},
+"CEFR 단계별 코스로 문법과 표현을 익히고, 여행·일상·비즈니스·직무 장면 레슨으로 실전 영어를 연습하세요.": {
+"en": "Learn grammar and expressions through CEFR-level courses, and practice real-world English with travel, daily-life, business and job-role scene lessons.",
+"ja": "CEFRレベル別コースで文法と表現を身につけ、旅行・日常・ビジネス・職種別のシーンレッスンで実践英語を練習しましょう。",
+"zh": "通过 CEFR 分级课程掌握语法和表达，并用旅行、日常、商务和岗位情景课程练习实用英语。"
+},
+"CEFR 코스": {
+"en": "CEFR courses",
+"ja": "CEFRコース",
+"zh": "CEFR 课程"
+},
+"CEFR 학습 로드맵": {
+"en": "CEFR learning roadmap",
+"ja": "CEFR学習ロードマップ",
+"zh": "CEFR 学习路线图"
+},
+"Google 계정으로 가입 신청": {
+"en": "Request to sign up with Google",
+"ja": "Googleアカウントで登録申請",
+"zh": "使用 Google 账户申请注册"
+},
+"Google 계정으로 로그인": {
+"en": "Log in with Google",
+"ja": "Googleアカウントでログイン",
+"zh": "使用 Google 账户登录"
+},
+"Google 로그인 창이 닫혔습니다.": {
+"en": "The Google sign-in window was closed.",
+"ja": "Googleのログイン画面が閉じられました。",
+"zh": "Google 登录窗口已关闭。"
+},
+"HSK {0}~{1}급 · 회화 · 비즈니스": {
+"en": "HSK Levels {0}–{1} · Conversation · Business",
+"ja": "HSK {0}～{1}級 · 会話 · ビジネス",
+"zh": "HSK {0}～{1}级 · 会话 · 商务"
+},
+"HSK {0}–{1}급 · 회화 · 비즈니스": {
+"en": "HSK Levels {0}–{1} · Conversation · Business",
+"ja": "HSK {0}–{1}級 · 会話 · ビジネス",
+"zh": "HSK {0}–{1}级 · 会话 · 商务"
+},
+"HSK {0}급": {
+"en": "HSK Level {0}",
+"ja": "HSK {0}級",
+"zh": "HSK {0}级"
+},
+"HSK {0}급 · LESSON {1}": {
+"en": "HSK Level {0} · LESSON {1}",
+"ja": "HSK {0}級 · LESSON {1}",
+"zh": "HSK {0}级 · LESSON {1}"
+},
+"HSK {0}급 · 기초 중국어": {
+"en": "HSK Level {0} · Basic Chinese",
+"ja": "HSK {0}級 · 基礎中国語",
+"zh": "HSK {0}级 · 基础中文"
+},
+"HSK {0}급 목록": {
+"en": "HSK Level {0} list",
+"ja": "HSK {0}級 一覧",
+"zh": "HSK {0}级 列表"
+},
+"HSK {0}급부터 {1}급까지 단계별 학습": {
+"en": "Step-by-step from HSK Level {0} to Level {1}",
+"ja": "HSK {0}級から{1}級まで段階的に学習",
+"zh": "从 HSK {0} 级到 {1} 级循序渐进"
+},
+"HSK 급수별 코스": {
+"en": "HSK courses by level",
+"ja": "HSK級別コース",
+"zh": "HSK 分级课程"
+},
+"HSK 급수별 코스 · 폴리글롯": {
+"en": "HSK courses by level · Polyglot",
+"ja": "HSK級別コース · ポリグロット",
+"zh": "HSK 分级课程 · Polyglot"
+},
+"HSK 급수별 코스로 발음과 문형을 익히고, 병음과 함께 여행·일상·비즈니스·직무 장면 레슨을 학습하세요.": {
+"en": "Learn pronunciation and sentence patterns through HSK-level courses, and study travel, daily-life, business and job-role scene lessons with pinyin.",
+"ja": "HSK級別コースで発音と文型を身につけ、ピンインと一緒に旅行・日常・ビジネス・職種別のシーンレッスンを学習しましょう。",
+"zh": "通过 HSK 分级课程掌握发音和句型，并借助拼音学习旅行、日常、商务和岗位情景课程。"
+},
+"HSK 단계별 레슨": {
+"en": "HSK lessons by level",
+"ja": "HSKレベル別レッスン",
+"zh": "HSK 分级课程"
+},
+"HSK 코스": {
+"en": "HSK courses",
+"ja": "HSKコース",
+"zh": "HSK 课程"
+},
+"HSK 학습 로드맵": {
+"en": "HSK learning roadmap",
+"ja": "HSK学習ロードマップ",
+"zh": "HSK 学习路线图"
+},
+"HSK{0}급": {
+"en": "HSK Level {0}",
+"ja": "HSK{0}級",
+"zh": "HSK{0}级"
+},
+"JLPT N{0} 목록": {
+"en": "JLPT N{0} list",
+"ja": "JLPT N{0} 一覧",
+"zh": "JLPT N{0} 列表"
+},
+"JLPT N{0}~N{1} · 회화 · 실무": {
+"en": "JLPT N{0}–N{1} · Conversation · Workplace",
+"ja": "JLPT N{0}～N{1} · 会話 · 実務",
+"zh": "JLPT N{0}～N{1} · 会话 · 职场"
+},
+"JLPT N{0}–N{1} · 회화 · 실무": {
+"en": "JLPT N{0}–N{1} · Conversation · Workplace",
+"ja": "JLPT N{0}–N{1} · 会話 · 実務",
+"zh": "JLPT N{0}–N{1} · 会话 · 职场"
+},
+"JLPT N{0}부터 N{1}까지의 커리큘럼, 일상 회화와 실무 일본어, 장면 레슨을 한곳에서 학습하세요.": {
+"en": "Study the JLPT N{0}–N{1} curriculum, everyday conversation, workplace Japanese and scene lessons all in one place.",
+"ja": "JLPT N{0}からN{1}までのカリキュラム、日常会話と実務日本語、シーンレッスンを一か所で学習しましょう。",
+"zh": "在一处学习 JLPT N{0} 至 N{1} 课程体系、日常会话、职场日语和情景课程。"
+},
+"JLPT 공식 수준 안내 ↗": {
+"en": "official JLPT level summary ↗",
+"ja": "JLPT公式のレベル案内 ↗",
+"zh": "JLPT 官方级别说明 ↗"
+},
+"JLPT 단계별 레슨": {
+"en": "JLPT lessons by level",
+"ja": "JLPTレベル別レッスン",
+"zh": "JLPT 分级课程"
+},
+"JLPT 커리큘럼": {
+"en": "JLPT curriculum",
+"ja": "JLPTカリキュラム",
+"zh": "JLPT 课程体系"
+},
+"JLPT 커리큘럼 · 폴리글롯": {
+"en": "JLPT curriculum · Polyglot",
+"ja": "JLPTカリキュラム · ポリグロット",
+"zh": "JLPT 课程体系 · Polyglot"
+},
+"JLPT 학습 로드맵": {
+"en": "JLPT learning roadmap",
+"ja": "JLPT学習ロードマップ",
+"zh": "JLPT 学习路线图"
+},
+"JLPT·회화·실무": {
+"en": "JLPT · Conversation · Workplace",
+"ja": "JLPT・会話・実務",
+"zh": "JLPT · 会话 · 职场"
+},
+"N{0} 입문 일본어": {
+"en": "N{0} Introductory Japanese",
+"ja": "N{0} 入門日本語",
+"zh": "N{0} 入门日语"
+},
+"N{0} 입문 일본어 · 폴리글롯": {
+"en": "N{0} Introductory Japanese · Polyglot",
+"ja": "N{0} 入門日本語 · ポリグロット",
+"zh": "N{0} 入门日语 · Polyglot"
+},
+"N{0}부터 N{1}까지 단계별 학습": {
+"en": "Step-by-step from N{0} to N{1}",
+"ja": "N{0}からN{1}まで段階的に学習",
+"zh": "从 N{0} 到 N{1} 循序渐进"
+},
+"TOPIK {0}~{1}급 · 여행 · 직무": {
+"en": "TOPIK Levels {0}–{1} · Travel · Job roles",
+"ja": "TOPIK {0}～{1}級 · 旅行 · 職種別",
+"zh": "TOPIK {0}～{1}级 · 旅行 · 岗位"
+},
+"TOPIK {0}–{1}급 · 여행 · 직무": {
+"en": "TOPIK Levels {0}–{1} · Travel · Job roles",
+"ja": "TOPIK {0}–{1}級 · 旅行 · 職種別",
+"zh": "TOPIK {0}–{1}级 · 旅行 · 岗位"
+},
+"TOPIK · {0}급": {
+"en": "TOPIK · Level {0}",
+"ja": "TOPIK · {0}級",
+"zh": "TOPIK · {0}级"
+},
+"TOPIK 단계별 레슨": {
+"en": "TOPIK lessons by level",
+"ja": "TOPIKレベル別レッスン",
+"zh": "TOPIK 分级课程"
+},
+"TOPIK 코스": {
+"en": "TOPIK courses",
+"ja": "TOPIKコース",
+"zh": "TOPIK 课程"
+},
+"TOPIK 학습 로드맵": {
+"en": "TOPIK learning roadmap",
+"ja": "TOPIK学習ロードマップ",
+"zh": "TOPIK 学习路线图"
+},
+"{0} / {1} · 단어장에 등록된 뜻을 고르세요.": {
+"en": "{0} / {1} · Choose the meaning listed in the vocabulary.",
+"ja": "{0} / {1} · 単語帳に登録された意味を選んでください。",
+"zh": "{0} / {1} · 请选择单词本中登记的释义。"
+},
+"{0} / {1} 레슨 완료": {
+"en": "{0} / {1} lessons completed",
+"ja": "{0} / {1} レッスン完了",
+"zh": "已完成 {0} / {1} 课"
+},
+"{0} / {1} 완료": {
+"en": "{0} / {1} completed",
+"ja": "{0} / {1} 完了",
+"zh": "已完成 {0} / {1}"
+},
+"{0} / {1}일": {
+"en": "{0} / {1} days",
+"ja": "{0} / {1}日",
+"zh": "{0} / {1} 天"
+},
+"{0}-{1}-{2} 복습 예정": {
+"en": "Review due {0}-{1}-{2}",
+"ja": "{0}-{1}-{2} 復習予定",
+"zh": "{0}-{1}-{2} 待复习"
+},
+"{0}-{1}-{2} 학습함": {
+"en": "Studied on {0}-{1}-{2}",
+"ja": "{0}-{1}-{2} 学習済み",
+"zh": "{0}-{1}-{2} 已学习"
+},
+"{0}개": {
+"en": "{0}",
+"ja": "{0}個",
+"zh": "{0} 个"
+},
+"{0}개 대화": {
+"en": "{0} dialogues",
+"ja": "{0}件の会話",
+"zh": "{0} 段对话"
+},
+"{0}개 더 보기": {
+"en": "Show {0} more",
+"ja": "さらに{0}件表示",
+"zh": "再显示 {0} 个"
+},
+"{0}개 레슨": {
+"en": "{0} lessons",
+"ja": "{0}レッスン",
+"zh": "{0} 课"
+},
+"{0}개 지문": {
+"en": "{0} passages",
+"ja": "{0}件の文章",
+"zh": "{0} 篇文章"
+},
+"{0}급": {
+"en": "Level {0}",
+"ja": "{0}級",
+"zh": "{0}级"
+},
+"{0}급부터 {1}급까지 단계별 학습": {
+"en": "Step-by-step from Level {0} to Level {1}",
+"ja": "{0}級から{1}級まで段階的に学習",
+"zh": "从 {0} 级到 {1} 级循序渐进"
+},
+"{0}명": {
+"en": "{0}",
+"ja": "{0}人",
+"zh": "{0} 人"
+},
+"{0}문단 영어 번역": {
+"en": "Paragraph {0}: English translation",
+"ja": "第{0}段落の英語訳",
+"zh": "第 {0} 段英语翻译"
+},
+"{0}문단 일본어 번역": {
+"en": "Paragraph {0}: Japanese translation",
+"ja": "第{0}段落の日本語訳",
+"zh": "第 {0} 段日语翻译"
+},
+"{0}문단 중국어 번역": {
+"en": "Paragraph {0}: Chinese translation",
+"ja": "第{0}段落の中国語訳",
+"zh": "第 {0} 段中文翻译"
+},
+"{0}문단 한국어 번역": {
+"en": "Paragraph {0}: Korean translation",
+"ja": "第{0}段落の韓国語訳",
+"zh": "第 {0} 段韩语翻译"
+},
+"{0}번째 대사 듣기": {
+"en": "Play line {0}",
+"ja": "{0}番目のセリフを聞く",
+"zh": "收听第 {0} 句"
+},
+"{0}일": {
+"en": "{0} days",
+"ja": "{0}日",
+"zh": "{0} 天"
+},
+"{0}자 이상": {
+"en": "At least {0} characters",
+"ja": "{0}文字以上",
+"zh": "至少 {0} 个字符"
+},
+"{0}장": {
+"en": "{0} cards",
+"ja": "{0}枚",
+"zh": "{0} 张"
+},
+"{0}장의 카드를 확인했습니다.": {
+"en": "You reviewed {0} cards.",
+"ja": "{0}枚のカードを確認しました。",
+"zh": "已复习 {0} 张卡片。"
+},
+"{email} · 학습 기록은 계정에 저장되어 어느 기기에서나 이어집니다.": {
+"en": "{email} · Your learning history is saved to your account and continues on any device.",
+"ja": "{email} · 学習記録はアカウントに保存され、どの端末からでも続けられます。",
+"zh": "{email} · 学习记录保存在账户中，可在任何设备上继续。"
+},
+"{email} 계정으로 신청합니다. 관리자가 이름과 이메일을 확인한 뒤 승인합니다.": {
+"en": "You're applying with the account {email}. An administrator will check your name and email before approving.",
+"ja": "{email} のアカウントで申請します。管理者が名前とメールアドレスを確認してから承認します。",
+"zh": "您将使用 {email} 账户申请。管理员确认姓名和邮箱后予以批准。"
+},
+"{name}님, 언어를 고르면 그 언어의 모든 과정이 한곳에 모여 있어요.": {
+"en": "{name}, pick a language to see all of its courses in one place.",
+"ja": "{name}さん、言語を選ぶと、その言語のすべてのコースが一か所にまとまっています。",
+"zh": "{name}，选择一种语言，即可在一处查看该语言的全部课程。"
+},
+"▶ 대화 재생": {
+"en": "▶ Play dialogue",
+"ja": "▶ 会話を再生",
+"zh": "▶ 播放对话"
+},
+"あ a 발음": {
+"en": "あ (a) pronunciation",
+"ja": "あ（a）の発音",
+"zh": "あ（a）的发音"
+},
+"い i 발음": {
+"en": "い (i) pronunciation",
+"ja": "い（i）の発音",
+"zh": "い（i）的发音"
+},
+"う u 발음": {
+"en": "う (u) pronunciation",
+"ja": "う（u）の発音",
+"zh": "う（u）的发音"
+},
+"え e 발음": {
+"en": "え (e) pronunciation",
+"ja": "え（e）の発音",
+"zh": "え（e）的发音"
+},
+"お o 발음": {
+"en": "お (o) pronunciation",
+"ja": "お（o）の発音",
+"zh": "お（o）的发音"
+},
+"か ka 발음": {
+"en": "か (ka) pronunciation",
+"ja": "か（ka）の発音",
+"zh": "か（ka）的发音"
+},
+"が ga 발음": {
+"en": "が (ga) pronunciation",
+"ja": "が（ga）の発音",
+"zh": "が（ga）的发音"
+},
+"き ki 발음": {
+"en": "き (ki) pronunciation",
+"ja": "き（ki）の発音",
+"zh": "き（ki）的发音"
+},
+"ぎ gi 발음": {
+"en": "ぎ (gi) pronunciation",
+"ja": "ぎ（gi）の発音",
+"zh": "ぎ（gi）的发音"
+},
+"く ku 발음": {
+"en": "く (ku) pronunciation",
+"ja": "く（ku）の発音",
+"zh": "く（ku）的发音"
+},
+"ぐ gu 발음": {
+"en": "ぐ (gu) pronunciation",
+"ja": "ぐ（gu）の発音",
+"zh": "ぐ（gu）的发音"
+},
+"け ke 발음": {
+"en": "け (ke) pronunciation",
+"ja": "け（ke）の発音",
+"zh": "け（ke）的发音"
+},
+"げ ge 발음": {
+"en": "げ (ge) pronunciation",
+"ja": "げ（ge）の発音",
+"zh": "げ（ge）的发音"
+},
+"こ ko 발음": {
+"en": "こ (ko) pronunciation",
+"ja": "こ（ko）の発音",
+"zh": "こ（ko）的发音"
+},
+"ご go 발음": {
+"en": "ご (go) pronunciation",
+"ja": "ご（go）の発音",
+"zh": "ご（go）的发音"
+},
+"さ sa 발음": {
+"en": "さ (sa) pronunciation",
+"ja": "さ（sa）の発音",
+"zh": "さ（sa）的发音"
+},
+"ざ za 발음": {
+"en": "ざ (za) pronunciation",
+"ja": "ざ（za）の発音",
+"zh": "ざ（za）的发音"
+},
+"し shi 발음": {
+"en": "し (shi) pronunciation",
+"ja": "し（shi）の発音",
+"zh": "し（shi）的发音"
+},
+"じ ji 발음": {
+"en": "じ (ji) pronunciation",
+"ja": "じ（ji）の発音",
+"zh": "じ（ji）的发音"
+},
+"す su 발음": {
+"en": "す (su) pronunciation",
+"ja": "す（su）の発音",
+"zh": "す（su）的发音"
+},
+"ず zu 발음": {
+"en": "ず (zu) pronunciation",
+"ja": "ず（zu）の発音",
+"zh": "ず（zu）的发音"
+},
+"せ se 발음": {
+"en": "せ (se) pronunciation",
+"ja": "せ（se）の発音",
+"zh": "せ（se）的发音"
+},
+"ぜ ze 발음": {
+"en": "ぜ (ze) pronunciation",
+"ja": "ぜ（ze）の発音",
+"zh": "ぜ（ze）的发音"
+},
+"そ so 발음": {
+"en": "そ (so) pronunciation",
+"ja": "そ（so）の発音",
+"zh": "そ（so）的发音"
+},
+"ぞ zo 발음": {
+"en": "ぞ (zo) pronunciation",
+"ja": "ぞ（zo）の発音",
+"zh": "ぞ（zo）的发音"
+},
+"た ta 발음": {
+"en": "た (ta) pronunciation",
+"ja": "た（ta）の発音",
+"zh": "た（ta）的发音"
+},
+"だ da 발음": {
+"en": "だ (da) pronunciation",
+"ja": "だ（da）の発音",
+"zh": "だ（da）的发音"
+},
+"ち chi 발음": {
+"en": "ち (chi) pronunciation",
+"ja": "ち（chi）の発音",
+"zh": "ち（chi）的发音"
+},
+"ぢ ji 발음": {
+"en": "ぢ (ji) pronunciation",
+"ja": "ぢ（ji）の発音",
+"zh": "ぢ（ji）的发音"
+},
+"つ tsu 발음": {
+"en": "つ (tsu) pronunciation",
+"ja": "つ（tsu）の発音",
+"zh": "つ（tsu）的发音"
+},
+"づ zu 발음": {
+"en": "づ (zu) pronunciation",
+"ja": "づ（zu）の発音",
+"zh": "づ（zu）的发音"
+},
+"て te 발음": {
+"en": "て (te) pronunciation",
+"ja": "て（te）の発音",
+"zh": "て（te）的发音"
+},
+"で de 발음": {
+"en": "で (de) pronunciation",
+"ja": "で（de）の発音",
+"zh": "で（de）的发音"
+},
+"と to 발음": {
+"en": "と (to) pronunciation",
+"ja": "と（to）の発音",
+"zh": "と（to）的发音"
+},
+"ど do 발음": {
+"en": "ど (do) pronunciation",
+"ja": "ど（do）の発音",
+"zh": "ど（do）的发音"
+},
+"な na 발음": {
+"en": "な (na) pronunciation",
+"ja": "な（na）の発音",
+"zh": "な（na）的发音"
+},
+"に ni 발음": {
+"en": "に (ni) pronunciation",
+"ja": "に（ni）の発音",
+"zh": "に（ni）的发音"
+},
+"ぬ nu 발음": {
+"en": "ぬ (nu) pronunciation",
+"ja": "ぬ（nu）の発音",
+"zh": "ぬ（nu）的发音"
+},
+"ね ne 발음": {
+"en": "ね (ne) pronunciation",
+"ja": "ね（ne）の発音",
+"zh": "ね（ne）的发音"
+},
+"の no 발음": {
+"en": "の (no) pronunciation",
+"ja": "の（no）の発音",
+"zh": "の（no）的发音"
+},
+"は ha 발음": {
+"en": "は (ha) pronunciation",
+"ja": "は（ha）の発音",
+"zh": "は（ha）的发音"
+},
+"ば ba 발음": {
+"en": "ば (ba) pronunciation",
+"ja": "ば（ba）の発音",
+"zh": "ば（ba）的发音"
+},
+"ぱ pa 발음": {
+"en": "ぱ (pa) pronunciation",
+"ja": "ぱ（pa）の発音",
+"zh": "ぱ（pa）的发音"
+},
+"ひ hi 발음": {
+"en": "ひ (hi) pronunciation",
+"ja": "ひ（hi）の発音",
+"zh": "ひ（hi）的发音"
+},
+"び bi 발음": {
+"en": "び (bi) pronunciation",
+"ja": "び（bi）の発音",
+"zh": "び（bi）的发音"
+},
+"ぴ pi 발음": {
+"en": "ぴ (pi) pronunciation",
+"ja": "ぴ（pi）の発音",
+"zh": "ぴ（pi）的发音"
+},
+"ふ fu 발음": {
+"en": "ふ (fu) pronunciation",
+"ja": "ふ（fu）の発音",
+"zh": "ふ（fu）的发音"
+},
+"ぶ bu 발음": {
+"en": "ぶ (bu) pronunciation",
+"ja": "ぶ（bu）の発音",
+"zh": "ぶ（bu）的发音"
+},
+"ぷ pu 발음": {
+"en": "ぷ (pu) pronunciation",
+"ja": "ぷ（pu）の発音",
+"zh": "ぷ（pu）的发音"
+},
+"へ he 발음": {
+"en": "へ (he) pronunciation",
+"ja": "へ（he）の発音",
+"zh": "へ（he）的发音"
+},
+"べ be 발음": {
+"en": "べ (be) pronunciation",
+"ja": "べ（be）の発音",
+"zh": "べ（be）的发音"
+},
+"ぺ pe 발음": {
+"en": "ぺ (pe) pronunciation",
+"ja": "ぺ（pe）の発音",
+"zh": "ぺ（pe）的发音"
+},
+"ほ ho 발음": {
+"en": "ほ (ho) pronunciation",
+"ja": "ほ（ho）の発音",
+"zh": "ほ（ho）的发音"
+},
+"ぼ bo 발음": {
+"en": "ぼ (bo) pronunciation",
+"ja": "ぼ（bo）の発音",
+"zh": "ぼ（bo）的发音"
+},
+"ぽ po 발음": {
+"en": "ぽ (po) pronunciation",
+"ja": "ぽ（po）の発音",
+"zh": "ぽ（po）的发音"
+},
+"ま ma 발음": {
+"en": "ま (ma) pronunciation",
+"ja": "ま（ma）の発音",
+"zh": "ま（ma）的发音"
+},
+"み mi 발음": {
+"en": "み (mi) pronunciation",
+"ja": "み（mi）の発音",
+"zh": "み（mi）的发音"
+},
+"む mu 발음": {
+"en": "む (mu) pronunciation",
+"ja": "む（mu）の発音",
+"zh": "む（mu）的发音"
+},
+"め me 발음": {
+"en": "め (me) pronunciation",
+"ja": "め（me）の発音",
+"zh": "め（me）的发音"
+},
+"も mo 발음": {
+"en": "も (mo) pronunciation",
+"ja": "も（mo）の発音",
+"zh": "も（mo）的发音"
+},
+"や ya 발음": {
+"en": "や (ya) pronunciation",
+"ja": "や（ya）の発音",
+"zh": "や（ya）的发音"
+},
+"ゆ yu 발음": {
+"en": "ゆ (yu) pronunciation",
+"ja": "ゆ（yu）の発音",
+"zh": "ゆ（yu）的发音"
+},
+"よ yo 발음": {
+"en": "よ (yo) pronunciation",
+"ja": "よ（yo）の発音",
+"zh": "よ（yo）的发音"
+},
+"ら ra 발음": {
+"en": "ら (ra) pronunciation",
+"ja": "ら（ra）の発音",
+"zh": "ら（ra）的发音"
+},
+"り ri 발음": {
+"en": "り (ri) pronunciation",
+"ja": "り（ri）の発音",
+"zh": "り（ri）的发音"
+},
+"る ru 발음": {
+"en": "る (ru) pronunciation",
+"ja": "る（ru）の発音",
+"zh": "る（ru）的发音"
+},
+"れ re 발음": {
+"en": "れ (re) pronunciation",
+"ja": "れ（re）の発音",
+"zh": "れ（re）的发音"
+},
+"ろ ro 발음": {
+"en": "ろ (ro) pronunciation",
+"ja": "ろ（ro）の発音",
+"zh": "ろ（ro）的发音"
+},
+"わ wa 발음": {
+"en": "わ (wa) pronunciation",
+"ja": "わ（wa）の発音",
+"zh": "わ（wa）的发音"
+},
+"を o 발음": {
+"en": "を (o) pronunciation",
+"ja": "を（o）の発音",
+"zh": "を（o）的发音"
+},
+"ん n 발음": {
+"en": "ん (n) pronunciation",
+"ja": "ん（n）の発音",
+"zh": "ん（n）的发音"
+},
+"가나와 기초 표현을 읽고, 짧은 문장으로 나를 소개해 보세요.": {
+"en": "Read kana and basic expressions, and introduce yourself in short sentences.",
+"ja": "かなと基礎表現を読み、短い文で自己紹介してみましょう。",
+"zh": "阅读假名和基础表达，用简短的句子介绍自己。"
+},
+"가입 거절": {
+"en": "Declined",
+"ja": "登録拒否",
+"zh": "已拒绝注册"
+},
+"가입 승인 대기 중": {
+"en": "Waiting for approval",
+"ja": "登録承認待ち",
+"zh": "等待注册审批"
+},
+"가입 신청": {
+"en": "Sign up",
+"ja": "登録申請",
+"zh": "注册申请"
+},
+"가입 신청을 거절할까요?": {
+"en": "Decline this sign-up request?",
+"ja": "登録申請を拒否しますか？",
+"zh": "要拒绝此注册申请吗？"
+},
+"가입 신청을 승인하고, 회원별 학습 진도를 확인하세요.": {
+"en": "Approve sign-up requests and check each member's progress.",
+"ja": "登録申請を承認し、メンバーごとの学習進度を確認しましょう。",
+"zh": "审批注册申请，并查看每位成员的学习进度。"
+},
+"가입 신청이 거절되었습니다": {
+"en": "Your sign-up request was declined",
+"ja": "登録申請は承認されませんでした",
+"zh": "您的注册申请已被拒绝"
+},
+"가입 신청하기": {
+"en": "Request to sign up",
+"ja": "登録を申請する",
+"zh": "申请注册"
+},
+"가입되지 않은 이메일입니다.": {
+"en": "This email isn't registered.",
+"ja": "登録されていないメールアドレスです。",
+"zh": "该邮箱尚未注册。"
+},
+"각 레슨은 네 단계로 진행됩니다.": {
+"en": "Each lesson has four steps.",
+"ja": "各レッスンは4つのステップで進みます。",
+"zh": "每课分四个步骤进行。"
+},
+"같은 이메일로 다른 방식의 계정이 있습니다. 처음 가입한 방식으로 로그인해 주세요.": {
+"en": "An account with this email already exists using a different sign-in method. Please log in the way you originally signed up.",
+"ja": "同じメールアドレスで別の方法のアカウントがあります。最初に登録した方法でログインしてください。",
+"zh": "该邮箱已通过其他方式注册了账户。请使用最初注册的方式登录。"
+},
+"개념 익히기": {
+"en": "Learn the concepts",
+"ja": "ポイントを学ぶ",
+"zh": "掌握要点"
+},
+"거절": {
+"en": "Decline",
+"ja": "拒否",
+"zh": "拒绝"
+},
+"검색": {
+"en": "Search",
+"ja": "検索",
+"zh": "搜索"
+},
+"견적 문의부터 납기 조율과 회신 메일까지, 거래처와 주고받는 일본어를 연습하세요.": {
+"en": "From quote requests to delivery scheduling and reply emails, practice the Japanese you use with clients.",
+"ja": "見積もりの問い合わせから納期調整、返信メールまで、取引先とやり取りする日本語を練習しましょう。",
+"zh": "从询价到交期协调和回复邮件，练习与客户往来的日语。"
+},
+"경험, 조건, 의견 말하기": {
+"en": "Talking about experiences, conditions and opinions",
+"ja": "経験・条件・意見を話す",
+"zh": "谈论经历、条件和意见"
+},
+"계정을 확인하는 중입니다": {
+"en": "Checking your account",
+"ja": "アカウントを確認しています",
+"zh": "正在验证您的账户"
+},
+"계정을 확인하는 중입니다…": {
+"en": "Checking your account…",
+"ja": "アカウントを確認しています…",
+"zh": "正在验证您的账户…"
+},
+"고급 영어": {
+"en": "Advanced English",
+"ja": "上級英語",
+"zh": "高级英语"
+},
+"고급 영어 · 폴리글롯": {
+"en": "Advanced English · Polyglot",
+"ja": "上級英語 · ポリグロット",
+"zh": "高级英语 · Polyglot"
+},
+"고급 일본어": {
+"en": "Advanced Japanese",
+"ja": "上級日本語",
+"zh": "高级日语"
+},
+"고급 일본어 · 폴리글롯": {
+"en": "Advanced Japanese · Polyglot",
+"ja": "上級日本語 · ポリグロット",
+"zh": "高级日语 · Polyglot"
+},
+"고급 중국어": {
+"en": "Advanced Chinese",
+"ja": "上級中国語",
+"zh": "高级中文"
+},
+"고급 중국어 · 폴리글롯": {
+"en": "Advanced Chinese · Polyglot",
+"ja": "上級中国語 · ポリグロット",
+"zh": "高级中文 · Polyglot"
+},
+"고급 한국어": {
+"en": "Advanced Korean",
+"ja": "上級韓国語",
+"zh": "高级韩语"
+},
+"고급 한국어 · 폴리글롯": {
+"en": "Advanced Korean · Polyglot",
+"ja": "上級韓国語 · ポリグロット",
+"zh": "高级韩语 · Polyglot"
+},
+"과거, 계획, 비교 표현": {
+"en": "Past, plans and comparisons",
+"ja": "過去・予定・比較の表現",
+"zh": "过去、计划、比较的表达"
+},
+"관리자": {
+"en": "Administrator",
+"ja": "管理者",
+"zh": "管理员"
+},
+"관리자가 신청을 확인하고 있습니다. 승인되면 이 화면이 자동으로 학습실로 바뀝니다.": {
+"en": "An administrator is reviewing your request. Once approved, this screen will switch to Polyglot automatically.",
+"ja": "管理者が申請を確認しています。承認されると、この画面は自動的に学習サイトに切り替わります。",
+"zh": "管理员正在审核您的申请。批准后此页面将自动进入学习平台。"
+},
+"교통·숙박·주문, 현지에서 바로 쓰는 표현": {
+"en": "Transport, lodging, ordering: expressions you can use right away",
+"ja": "交通・宿泊・注文など、現地ですぐ使える表現",
+"zh": "交通、住宿、点餐，当地马上能用的表达"
+},
+"국립국어원 사전 출처 및 라이선스": {
+"en": "National Institute of Korean Language dictionary: source and license",
+"ja": "国立国語院辞書の出典とライセンス",
+"zh": "国立国语院词典的出处与许可"
+},
+"국립국어원 한국어기초사전 출처 및 라이선스": {
+"en": "NIKL Basic Korean Dictionary: source and license",
+"ja": "国立国語院『韓国語基礎辞典』の出典とライセンス",
+"zh": "国立国语院《韩国语基础词典》的出处与许可"
+},
+"권한이 없습니다. 관리자 승인 상태를 확인해 주세요.": {
+"en": "You don't have permission. Please check your approval status.",
+"ja": "権限がありません。管理者の承認状況をご確認ください。",
+"zh": "您没有权限。请确认管理员审批状态。"
+},
+"급수별 목표는": {
+"en": "Level goals are based on the",
+"ja": "級ごとの目標は",
+"zh": "各级目标参考了"
+},
+"기기에서 일본어 음성을 추가하면 발음을 들을 수 있습니다.": {
+"en": "Add a Japanese voice on your device to hear pronunciation.",
+"ja": "端末に日本語の音声を追加すると、発音を聞くことができます。",
+"zh": "在设备上添加日语语音即可收听发音。"
+},
+"기본 코스와 장면 레슨을 합친 진도입니다.": {
+"en": "Progress across core courses and scene lessons combined.",
+"ja": "基本コースとシーンレッスンを合わせた進度です。",
+"zh": "基础课程与情景课程的合计进度。"
+},
+"기사와 생활 상담": {
+"en": "Articles and everyday consultations",
+"ja": "記事と生活相談",
+"zh": "新闻报道与生活咨询"
+},
+"기사와 업무 대화에서 핵심을 읽고 상황에 맞는 표현을 골라 보세요.": {
+"en": "Pick out the key points in articles and work conversations, and choose expressions that fit the situation.",
+"ja": "記事や業務の会話から要点を読み取り、場面に合った表現を選んでみましょう。",
+"zh": "从新闻和工作对话中抓住要点，并选择适合场景的表达。"
+},
+"기초 영어": {
+"en": "Basic English",
+"ja": "基礎英語",
+"zh": "基础英语"
+},
+"기초 영어 · 폴리글롯": {
+"en": "Basic English · Polyglot",
+"ja": "基礎英語 · ポリグロット",
+"zh": "基础英语 · Polyglot"
+},
+"기초 일본어": {
+"en": "Basic Japanese",
+"ja": "基礎日本語",
+"zh": "基础日语"
+},
+"기초 일본어 · 폴리글롯": {
+"en": "Basic Japanese · Polyglot",
+"ja": "基礎日本語 · ポリグロット",
+"zh": "基础日语 · Polyglot"
+},
+"기초 중국어": {
+"en": "Basic Chinese",
+"ja": "基礎中国語",
+"zh": "基础中文"
+},
+"기초 중국어 · 폴리글롯": {
+"en": "Basic Chinese · Polyglot",
+"ja": "基礎中国語 · ポリグロット",
+"zh": "基础中文 · Polyglot"
+},
+"기초 한국어": {
+"en": "Basic Korean",
+"ja": "基礎韓国語",
+"zh": "基础韩语"
+},
+"기초 한국어 · 폴리글롯": {
+"en": "Basic Korean · Polyglot",
+"ja": "基礎韓国語 · ポリグロット",
+"zh": "基础韩语 · Polyglot"
+},
+"기초부터 고급까지, 내 수준에 맞는 단계를 선택하세요.": {
+"en": "From basic to advanced, choose the level that fits you.",
+"ja": "基礎から上級まで、自分のレベルに合った段階を選びましょう。",
+"zh": "从基础到高级，选择适合自己水平的阶段。"
+},
+"긴 지문": {
+"en": "Long readings",
+"ja": "長文読解",
+"zh": "长篇阅读"
+},
+"긴 지문 읽기": {
+"en": "Long reading",
+"ja": "長文を読む",
+"zh": "长篇阅读"
+},
+"나의 학습": {
+"en": "My learning",
+"ja": "マイ学習",
+"zh": "我的学习"
+},
+"난이도": {
+"en": "Difficulty",
+"ja": "難易度",
+"zh": "难度"
+},
+"난이도 미지정": {
+"en": "Unrated",
+"ja": "難易度未設定",
+"zh": "未定难度"
+},
+"내 역할": {
+"en": "My role",
+"ja": "自分の役",
+"zh": "我的角色"
+},
+"논리와 의도 파악하기": {
+"en": "Grasping logic and intent",
+"ja": "論理と意図をつかむ",
+"zh": "把握逻辑与意图"
+},
+"다른 계정으로 로그인": {
+"en": "Log in with a different account",
+"ja": "別のアカウントでログイン",
+"zh": "使用其他账户登录"
+},
+"다시 시도": {
+"en": "Try again",
+"ja": "再試行",
+"zh": "重试"
+},
+"다시 연습 · 내일": {
+"en": "Practice again · Tomorrow",
+"ja": "もう一度練習 · 明日",
+"zh": "再练一次 · 明天"
+},
+"다시 열기": {
+"en": "Reopen",
+"ja": "再度開く",
+"zh": "重新打开"
+},
+"단계별 긴 지문": {
+"en": "Graded long readings",
+"ja": "レベル別の長文",
+"zh": "分级长篇阅读"
+},
+"단계별 긴 지문 · 폴리글롯": {
+"en": "Graded long readings · Polyglot",
+"ja": "レベル別の長文 · ポリグロット",
+"zh": "分级长篇阅读 · Polyglot"
+},
+"단계별 지문을 읽고 문제로 확인해요": {
+"en": "Read graded passages and check with questions",
+"ja": "レベル別の文章を読み、問題で確認します",
+"zh": "阅读分级文章并做题检验"
+},
+"단어 검색": {
+"en": "Search words",
+"ja": "単語検索",
+"zh": "搜索单词"
+},
+"단어 등급은 사용 빈도를 바탕으로 한 추정 등급입니다.": {
+"en": "Word levels are estimates based on frequency of use.",
+"ja": "単語のレベルは使用頻度に基づく推定レベルです。",
+"zh": "单词等级是根据使用频率估算的等级。"
+},
+"단어 문제은행": {
+"en": "Word question bank",
+"ja": "単語問題バンク",
+"zh": "单词题库"
+},
+"단어장": {
+"en": "Vocabulary",
+"ja": "単語帳",
+"zh": "单词本"
+},
+"닫기": {
+"en": "Close",
+"ja": "閉じる",
+"zh": "关闭"
+},
+"담화 흐름과 설득하는 글": {
+"en": "Discourse flow and persuasive writing",
+"ja": "談話の流れと説得力のある文章",
+"zh": "语篇脉络与说服性写作"
+},
+"답 확인하기": {
+"en": "Show answer",
+"ja": "答えを確認する",
+"zh": "查看答案"
+},
+"대화": {
+"en": "Dialogue",
+"ja": "会話",
+"zh": "对话"
+},
+"대화 재생": {
+"en": "Dialogue playback",
+"ja": "会話再生",
+"zh": "对话播放"
+},
+"대화의 맥락과 글의 요점을 파악하고 자신의 의견을 전해 보세요.": {
+"en": "Grasp the context of conversations and the main points of texts, and share your own opinion.",
+"ja": "会話の文脈と文章の要点をつかみ、自分の意見を伝えてみましょう。",
+"zh": "理解对话的语境和文章的要点，并表达自己的意见。"
+},
+"또는": {
+"en": "or",
+"ja": "または",
+"zh": "或"
+},
+"뜻을 떠올려 보는 개념 도식": {
+"en": "Concept diagram to help recall the meaning",
+"ja": "意味を思い浮かべるための概念図",
+"zh": "帮助联想词义的概念图"
+},
+"뜻을 떠올리는 그림": {
+"en": "Picture to help recall the meaning",
+"ja": "意味を思い浮かべるためのイラスト",
+"zh": "帮助联想词义的图片"
+},
+"레슨 검색": {
+"en": "Search lessons",
+"ja": "レッスン検索",
+"zh": "搜索课程"
+},
+"레슨 단계": {
+"en": "Lesson steps",
+"ja": "レッスンのステップ",
+"zh": "课程步骤"
+},
+"레슨 목록": {
+"en": "Lesson list",
+"ja": "レッスン一覧",
+"zh": "课程列表"
+},
+"레슨 상태 필터": {
+"en": "Lesson status filter",
+"ja": "レッスンの状態で絞り込み",
+"zh": "课程状态筛选"
+},
+"레슨 정보를 불러오는 중이에요": {
+"en": "Loading lesson information",
+"ja": "レッスン情報を読み込んでいます",
+"zh": "正在加载课程信息"
+},
+"로그아웃": {
+"en": "Log out",
+"ja": "ログアウト",
+"zh": "退出登录"
+},
+"로그인": {
+"en": "Log in",
+"ja": "ログイン",
+"zh": "登录"
+},
+"로그인 기능을 불러오지 못했습니다. 새로고침해 주세요.": {
+"en": "Couldn't load the login feature. Please refresh the page.",
+"ja": "ログイン機能を読み込めませんでした。ページを再読み込みしてください。",
+"zh": "无法加载登录功能。请刷新页面。"
+},
+"를 참고했습니다. 회화와 작문은 폴리글롯의 별도 실습입니다.": {
+"en": ". Conversation and writing are separate Polyglot exercises.",
+"ja": "を参考にしました。会話と作文はポリグロット独自の練習です。",
+"zh": "。会话和写作是 Polyglot 的独立练习。"
+},
+"매일 단어장": {
+"en": "Daily vocabulary",
+"ja": "毎日の単語帳",
+"zh": "每日单词本"
+},
+"맥락과 뉘앙스 읽기": {
+"en": "Reading context and nuance",
+"ja": "文脈とニュアンスを読む",
+"zh": "理解语境与语气"
+},
+"먼저 답을 떠올린 다음 펼쳐서 확인하세요.": {
+"en": "Think of the answer first, then expand to check.",
+"ja": "まず答えを思い浮かべてから、開いて確認しましょう。",
+"zh": "先想好答案，再展开核对。"
+},
+"먼저 영어로 읽고, 막히는 부분에서만 번역을 열어 보세요.": {
+"en": "Read it in English first, and open the translation only where you get stuck.",
+"ja": "まず英語で読み、つまずいたところだけ訳を開いてみましょう。",
+"zh": "请先用英语阅读，遇到困难的地方再打开翻译。"
+},
+"먼저 일본어로 읽고, 막히는 부분에서만 번역을 열어 보세요.": {
+"en": "Read it in Japanese first, and open the translation only where you get stuck.",
+"ja": "まず日本語で読み、つまずいたところだけ訳を開いてみましょう。",
+"zh": "请先用日语阅读，遇到困难的地方再打开翻译。"
+},
+"먼저 중국어로 읽고, 막히는 부분에서만 번역을 열어 보세요.": {
+"en": "Read it in Chinese first, and open the translation only where you get stuck.",
+"ja": "まず中国語で読み、つまずいたところだけ訳を開いてみましょう。",
+"zh": "请先用中文阅读，遇到困难的地方再打开翻译。"
+},
+"먼저 한국어로 읽고, 막히는 부분에서만 번역을 열어 보세요.": {
+"en": "Read it in Korean first, and open the translation only where you get stuck.",
+"ja": "まず韓国語で読み、つまずいたところだけ訳を開いてみましょう。",
+"zh": "请先用韩语阅读，遇到困难的地方再打开翻译。"
+},
+"메뉴 닫기": {
+"en": "Close menu",
+"ja": "メニューを閉じる",
+"zh": "关闭菜单"
+},
+"메뉴 열기": {
+"en": "Open menu",
+"ja": "メニューを開く",
+"zh": "打开菜单"
+},
+"메일, 견적, 납기 조율 등 업무 표현": {
+"en": "Work expressions for emails, quotes, delivery scheduling and more",
+"ja": "メール、見積もり、納期調整などの業務表現",
+"zh": "邮件、报价、交期协调等工作用语"
+},
+"메일, 회의, 일정, 견적": {
+"en": "Email, meetings, schedules, quotes",
+"ja": "メール、会議、日程、見積もり",
+"zh": "邮件、会议、日程、报价"
+},
+"메일·회의·협상과 경어": {
+"en": "Email, meetings, negotiation and honorifics",
+"ja": "メール・会議・交渉と敬語",
+"zh": "邮件、会议、谈判与敬语"
+},
+"메일·회의·협상과 예절": {
+"en": "Email, meetings, negotiation and etiquette",
+"ja": "メール・会議・交渉とマナー",
+"zh": "邮件、会议、谈判与礼仪"
+},
+"메일을 보내지 못했습니다. 잠시 뒤 다시 시도해 주세요.": {
+"en": "Couldn't send the email. Please try again shortly.",
+"ja": "メールを送信できませんでした。しばらくしてからもう一度お試しください。",
+"zh": "邮件发送失败。请稍后重试。"
+},
+"명함, 회의, 메일, 협상": {
+"en": "Business cards, meetings, email, negotiation",
+"ja": "名刺、会議、メール、交渉",
+"zh": "名片、会议、邮件、谈判"
+},
+"모든 레슨을 마쳤습니다": {
+"en": "You've completed all lessons",
+"ja": "すべてのレッスンを終えました",
+"zh": "您已完成全部课程"
+},
+"모든 형식": {
+"en": "All formats",
+"ja": "すべての形式",
+"zh": "全部形式"
+},
+"목록으로": {
+"en": "Back to list",
+"ja": "一覧へ",
+"zh": "返回列表"
+},
+"문법 · {0}분": {
+"en": "Grammar · {0} min",
+"ja": "文法 · {0}分",
+"zh": "语法 · {0} 分钟"
+},
+"문자 · {0}분": {
+"en": "Script · {0} min",
+"ja": "文字 · {0}分",
+"zh": "文字 · {0} 分钟"
+},
+"문자부터 첫 문장까지": {
+"en": "From letters to your first sentences",
+"ja": "文字から最初の文まで",
+"zh": "从文字到第一句话"
+},
+"문자와 문법을 익히고, 독해와 청해를 거쳐 나만의 문장으로 표현해 보세요.": {
+"en": "Learn the script and grammar, work through reading and listening, then express yourself in your own sentences.",
+"ja": "文字と文法を身につけ、読解と聴解を経て、自分の言葉で表現してみましょう。",
+"zh": "掌握文字和语法，经过阅读和听力练习，用自己的句子来表达。"
+},
+"문장을 듣고 뜻과 쓰임을 살핍니다.": {
+"en": "Listen to sentences and look at their meaning and usage.",
+"ja": "文を聞いて、意味と使い方を確認します。",
+"zh": "听句子，了解其含义和用法。"
+},
+"문제가 생겼습니다. 다시 시도해 주세요.": {
+"en": "Something went wrong. Please try again.",
+"ja": "問題が発生しました。もう一度お試しください。",
+"zh": "出现问题。请重试。"
+},
+"미완료": {
+"en": "Not completed",
+"ja": "未完了",
+"zh": "未完成"
+},
+"발음 · {0}분": {
+"en": "Pronunciation · {0} min",
+"ja": "発音 · {0}分",
+"zh": "发音 · {0} 分钟"
+},
+"배운 내용을 사용해 과제를 완성합니다.": {
+"en": "Use what you learned to complete a task.",
+"ja": "学んだ内容を使って課題を完成させます。",
+"zh": "运用所学内容完成任务。"
+},
+"병음 표시": {
+"en": "Show pinyin",
+"ja": "ピンインを表示",
+"zh": "显示拼音"
+},
+"보고, 회의, 협상과 존댓말": {
+"en": "Reports, meetings, negotiation and honorifics",
+"ja": "報告、会議、交渉と敬語",
+"zh": "汇报、会议、谈判与敬语"
+},
+"보고·회의·협상과 존댓말": {
+"en": "Reports, meetings, negotiation and honorifics",
+"ja": "報告・会議・交渉と敬語",
+"zh": "汇报、会议、谈判与敬语"
+},
+"보통": {
+"en": "Normal",
+"ja": "普通",
+"zh": "正常"
+},
+"복사할 주소": {
+"en": "Link to copy",
+"ja": "コピーするURL",
+"zh": "要复制的链接"
+},
+"복습 노트": {
+"en": "Review notes",
+"ja": "復習ノート",
+"zh": "复习笔记"
+},
+"복습 노트 · 폴리글롯": {
+"en": "Review notes · Polyglot",
+"ja": "復習ノート · ポリグロット",
+"zh": "复习笔记 · Polyglot"
+},
+"복습 노트에 저장": {
+"en": "Save to review notes",
+"ja": "復習ノートに保存",
+"zh": "保存到复习笔记"
+},
+"복습 노트에 저장했습니다.": {
+"en": "Saved to review notes.",
+"ja": "復習ノートに保存しました。",
+"zh": "已保存到复习笔记。"
+},
+"복습 노트에서 빼기": {
+"en": "Remove from review notes",
+"ja": "復習ノートから外す",
+"zh": "从复习笔记中移除"
+},
+"복습 노트에서 뺐습니다.": {
+"en": "Removed from review notes.",
+"ja": "復習ノートから外しました。",
+"zh": "已从复习笔记中移除。"
+},
+"복습 노트에서 저장한 표현을 다시 연습해 보세요.": {
+"en": "Practice your saved expressions again in Review notes.",
+"ja": "復習ノートで保存した表現をもう一度練習してみましょう。",
+"zh": "在复习笔记中再次练习已保存的表达。"
+},
+"복습 시작": {
+"en": "Start review",
+"ja": "復習を始める",
+"zh": "开始复习"
+},
+"복습 카드": {
+"en": "Review cards",
+"ja": "復習カード",
+"zh": "复习卡片"
+},
+"복습 카드를 삭제할까요?": {
+"en": "Delete this review card?",
+"ja": "復習カードを削除しますか？",
+"zh": "要删除这张复习卡片吗？"
+},
+"복잡한 글의 논지와 숨은 의도를 읽고 설득력 있게 의견을 써 보세요.": {
+"en": "Read the arguments and hidden intent of complex texts, and write your opinion persuasively.",
+"ja": "複雑な文章の論旨と隠れた意図を読み取り、説得力のある意見を書いてみましょう。",
+"zh": "读懂复杂文章的论点和隐含意图，并有说服力地写出自己的意见。"
+},
+"본문으로 이동": {
+"en": "Skip to main content",
+"ja": "本文へ移動",
+"zh": "跳到正文"
+},
+"불러오는 중": {
+"en": "Loading",
+"ja": "読み込み中",
+"zh": "加载中"
+},
+"비밀번호": {
+"en": "Password",
+"ja": "パスワード",
+"zh": "密码"
+},
+"비밀번호 변경 메일": {
+"en": "Password change email",
+"ja": "パスワード変更メール",
+"zh": "密码修改邮件"
+},
+"비밀번호 변경 메일을 보냈습니다. 메일함을 확인해 주세요.": {
+"en": "We've sent a password change email. Please check your inbox.",
+"ja": "パスワード変更メールを送信しました。受信トレイをご確認ください。",
+"zh": "已发送密码修改邮件。请查收邮箱。"
+},
+"비밀번호 재설정 메일을 보냈습니다. 메일함을 확인해 주세요.": {
+"en": "We've sent a password reset email. Please check your inbox.",
+"ja": "パスワード再設定メールを送信しました。受信トレイをご確認ください。",
+"zh": "已发送密码重置邮件。请查收邮箱。"
+},
+"비밀번호는 {0}자 이상으로 정해 주세요.": {
+"en": "Your password must be at least {0} characters.",
+"ja": "パスワードは{0}文字以上で設定してください。",
+"zh": "密码请设置为至少 {0} 个字符。"
+},
+"비밀번호를 입력해 주세요.": {
+"en": "Please enter your password.",
+"ja": "パスワードを入力してください。",
+"zh": "请输入密码。"
+},
+"비밀번호를 잊으셨나요?": {
+"en": "Forgot your password?",
+"ja": "パスワードをお忘れですか？",
+"zh": "忘记密码了吗？"
+},
+"비밀번호를 재설정할 이메일을 먼저 입력해 주세요.": {
+"en": "Please enter the email for the password reset first.",
+"ja": "パスワードを再設定するメールアドレスを先に入力してください。",
+"zh": "请先输入要重置密码的邮箱。"
+},
+"비즈니스": {
+"en": "Business",
+"ja": "ビジネス",
+"zh": "商务"
+},
+"비즈니스 레슨": {
+"en": "Business lessons",
+"ja": "ビジネスレッスン",
+"zh": "商务课程"
+},
+"비즈니스 영어": {
+"en": "Business English",
+"ja": "ビジネス英語",
+"zh": "商务英语"
+},
+"비즈니스 일본어": {
+"en": "Business Japanese",
+"ja": "ビジネス日本語",
+"zh": "商务日语"
+},
+"비즈니스 중국어": {
+"en": "Business Chinese",
+"ja": "ビジネス中国語",
+"zh": "商务中文"
+},
+"비즈니스 한국어": {
+"en": "Business Korean",
+"ja": "ビジネス韓国語",
+"zh": "商务韩语"
+},
+"사용이 중지된 계정입니다. 관리자에게 문의해 주세요.": {
+"en": "This account has been disabled. Please contact an administrator.",
+"ja": "利用が停止されたアカウントです。管理者にお問い合わせください。",
+"zh": "该账户已被停用。请联系管理员。"
+},
+"사전 단어": {
+"en": "Dictionary words",
+"ja": "辞書の単語",
+"zh": "词典单词"
+},
+"삭제": {
+"en": "Delete",
+"ja": "削除",
+"zh": "删除"
+},
+"상태 다시 확인": {
+"en": "Check status again",
+"ja": "状態を再確認",
+"zh": "重新检查状态"
+},
+"상태를 변경하지 못했습니다. 다시 시도해 주세요.": {
+"en": "Couldn't change the status. Please try again.",
+"ja": "状態を変更できませんでした。もう一度お試しください。",
+"zh": "无法更改状态。请重试。"
+},
+"상황 속 역할극": {
+"en": "Role-play in context",
+"ja": "場面の中のロールプレイ",
+"zh": "情景角色扮演"
+},
+"상황별 실전 연습": {
+"en": "Practice by situation",
+"ja": "場面別の実践練習",
+"zh": "分场景实战练习"
+},
+"상황별 코스": {
+"en": "Courses by situation",
+"ja": "場面別コース",
+"zh": "分场景课程"
+},
+"상황별 회화 연습": {
+"en": "Conversation practice by situation",
+"ja": "場面別の会話練習",
+"zh": "分场景会话练习"
+},
+"상황을 보여주는 그림": {
+"en": "Picture showing the situation",
+"ja": "場面を表すイラスト",
+"zh": "展示情景的图片"
+},
+"생활 속 공공시설 이용": {
+"en": "Using public facilities in daily life",
+"ja": "生活の中の公共施設の利用",
+"zh": "日常生活中使用公共设施"
+},
+"생활 속 기본 표현": {
+"en": "Basic everyday expressions",
+"ja": "生活の基本表現",
+"zh": "生活基本表达"
+},
+"서면어와 논리적인 글": {
+"en": "Written language and logical writing",
+"ja": "書き言葉と論理的な文章",
+"zh": "书面语与逻辑性写作"
+},
+"서버에 연결하지 못했습니다. 인터넷 연결을 확인해 주세요.": {
+"en": "Couldn't connect to the server. Please check your internet connection.",
+"ja": "サーバーに接続できませんでした。インターネット接続をご確認ください。",
+"zh": "无法连接到服务器。请检查网络连接。"
+},
+"선택지를 고르고 해설을 확인합니다.": {
+"en": "Choose an answer and read the explanation.",
+"ja": "選択肢を選び、解説を確認します。",
+"zh": "选择答案并查看解析。"
+},
+"설정 저장": {
+"en": "Save settings",
+"ja": "設定を保存",
+"zh": "保存设置"
+},
+"성조, 숫자, 기본 인사": {
+"en": "Tones, numbers, basic greetings",
+"ja": "声調・数字・基本のあいさつ",
+"zh": "声调、数字、基本问候"
+},
+"속도": {
+"en": "Speed",
+"ja": "速度",
+"zh": "语速"
+},
+"수동태, 가정법, 반박하기": {
+"en": "Passive voice, subjunctive, rebuttals",
+"ja": "受動態・仮定法・反論",
+"zh": "被动语态、虚拟语气、反驳"
+},
+"수준과 목적에 맞는 코스를 골라 {0}단계 레슨으로 학습하세요.": {
+"en": "Choose a course that fits your level and goals, and learn through {0}-step lessons.",
+"ja": "レベルと目的に合ったコースを選び、{0}ステップのレッスンで学習しましょう。",
+"zh": "选择适合您水平和目标的课程，通过 {0} 个步骤的课程学习。"
+},
+"승인": {
+"en": "Approve",
+"ja": "承認",
+"zh": "批准"
+},
+"승인 대기": {
+"en": "Pending approval",
+"ja": "承認待ち",
+"zh": "待审批"
+},
+"승인된 계정으로 로그인하세요. 처음이라면 가입 신청을 해 주세요.": {
+"en": "Log in with an approved account. If you're new, please request to sign up.",
+"ja": "承認済みのアカウントでログインしてください。初めての方は登録申請をしてください。",
+"zh": "请使用已批准的账户登录。首次使用请申请注册。"
+},
+"시도가 너무 많았습니다. 잠시 뒤 다시 시도해 주세요.": {
+"en": "Too many attempts. Please try again shortly.",
+"ja": "試行回数が多すぎます。しばらくしてからもう一度お試しください。",
+"zh": "尝试次数过多。请稍后重试。"
+},
+"시작하기": {
+"en": "Get started",
+"ja": "始める",
+"zh": "开始"
+},
+"시제와 문형을 연결해 일상 속 부탁과 경험을 이야기해 보세요.": {
+"en": "Combine tenses and sentence patterns to talk about everyday requests and experiences.",
+"ja": "時制と文型をつなげて、日常の頼みごとや経験を話してみましょう。",
+"zh": "结合时态和句型，谈谈日常的请求和经历。"
+},
+"식당, 택시, 쇼핑, 전화": {
+"en": "Restaurants, taxis, shopping, phone calls",
+"ja": "レストラン、タクシー、買い物、電話",
+"zh": "餐厅、出租车、购物、电话"
+},
+"신청하면 관리자가 확인한 뒤 승인합니다. 승인 후 같은 계정으로 로그인하면 바로 학습을 시작할 수 있어요.": {
+"en": "An administrator will review and approve your request. Once approved, log in with the same account to start learning right away.",
+"ja": "申請すると管理者が確認してから承認します。承認後、同じアカウントでログインするとすぐに学習を始められます。",
+"zh": "提交申请后，管理员会审核并批准。批准后使用同一账户登录即可立即开始学习。"
+},
+"실무": {
+"en": "Workplace",
+"ja": "実務",
+"zh": "职场"
+},
+"실무 외국어까지": {
+"en": "to languages for work",
+"ja": "実務の外国語まで",
+"zh": "到职场外语"
+},
+"실무 일본어": {
+"en": "Workplace Japanese",
+"ja": "実務日本語",
+"zh": "职场日语"
+},
+"실무 일본어 · 폴리글롯": {
+"en": "Workplace Japanese · Polyglot",
+"ja": "実務日本語 · ポリグロット",
+"zh": "职场日语 · Polyglot"
+},
+"아직 복습 카드가 없습니다": {
+"en": "No review cards yet",
+"ja": "まだ復習カードがありません",
+"zh": "还没有复习卡片"
+},
+"아직 학습 기록이 없습니다.": {
+"en": "No learning history yet.",
+"ja": "まだ学習記録がありません。",
+"zh": "还没有学习记录。"
+},
+"안내문 읽고 신청하기": {
+"en": "Reading notices and applying",
+"ja": "案内文を読んで申し込む",
+"zh": "阅读通知并办理申请"
+},
+"약속, 쇼핑, 동네 생활 속 대화": {
+"en": "Plans, shopping and neighborhood conversations",
+"ja": "約束、買い物、近所の生活の中の会話",
+"zh": "约会、购物和社区生活对话"
+},
+"약속·쇼핑·일상 대화": {
+"en": "Plans, shopping and everyday conversation",
+"ja": "約束・買い物・日常会話",
+"zh": "约会、购物和日常对话"
+},
+"양보, 반어문, 성어": {
+"en": "Concessions, rhetorical questions, idioms",
+"ja": "譲歩・反語文・成語",
+"zh": "让步、反问句、成语"
+},
+"어떤 언어를 공부할까요?": {
+"en": "Which language would you like to study?",
+"ja": "どの言語を勉強しますか？",
+"zh": "您想学习哪种语言？"
+},
+"어떤 언어를 공부할까요? · 폴리글롯": {
+"en": "Which language would you like to study? · Polyglot",
+"ja": "どの言語を勉強しますか？ · ポリグロット",
+"zh": "您想学习哪种语言？ · Polyglot"
+},
+"언어 선택": {
+"en": "Choose a language",
+"ja": "言語を選ぶ",
+"zh": "选择语言"
+},
+"언어별 진도": {
+"en": "Progress by language",
+"ja": "言語別の進度",
+"zh": "各语言进度"
+},
+"업무 상황별 실습": {
+"en": "Workplace practice by situation",
+"ja": "業務場面別の実習",
+"zh": "分职场场景实练"
+},
+"여행": {
+"en": "Travel",
+"ja": "旅行",
+"zh": "旅行"
+},
+"여행 레슨": {
+"en": "Travel lessons",
+"ja": "旅行レッスン",
+"zh": "旅行课程"
+},
+"여행·일상·비즈니스·직무 장면을 그림, 대화, 긴 지문과 확인 문제로 익혀요.": {
+"en": "Learn travel, daily-life, business and job-role scenes through pictures, dialogues, long readings and check questions.",
+"ja": "旅行・日常・ビジネス・職種別の場面を、イラスト、会話、長文、確認問題で身につけます。",
+"zh": "通过图片、对话、长篇阅读和练习题，掌握旅行、日常、商务和岗位场景。"
+},
+"역할별 대화": {
+"en": "Dialogue by role",
+"ja": "役割別の会話",
+"zh": "分角色对话"
+},
+"역할별 대화 재생": {
+"en": "Dialogue playback by role",
+"ja": "役割別の会話再生",
+"zh": "分角色对话播放"
+},
+"역할별 대화 재생 · 폴리글롯": {
+"en": "Dialogue playback by role · Polyglot",
+"ja": "役割別の会話再生 · ポリグロット",
+"zh": "分角色对话播放 · Polyglot"
+},
+"역할을 맡아 대화를 듣고 따라 말해요": {
+"en": "Take a role, listen to the dialogue and speak along",
+"ja": "役を担当して会話を聞き、まねして話します",
+"zh": "扮演角色，听对话并跟着说"
+},
+"역할을 맡으면 내 차례는 음성 대신 잠시 멈춰요. 각 줄만 들을 수도 있어요.": {
+"en": "When you take a role, playback pauses on your turn instead of playing audio. You can also play each line on its own.",
+"ja": "役を担当すると、自分の番では音声の代わりに少し止まります。1行ずつ聞くこともできます。",
+"zh": "扮演角色时，轮到您时会暂停而不播放语音。也可以单独收听每一句。"
+},
+"연결을 확인한 뒤 다시 시도해 주세요.": {
+"en": "Please check your connection and try again.",
+"ja": "接続を確認してから、もう一度お試しください。",
+"zh": "请检查网络连接后重试。"
+},
+"영어": {
+"en": "English",
+"ja": "英語",
+"zh": "英语"
+},
+"영어 {0}/{1}": {
+"en": "English {0}/{1}",
+"ja": "英語 {0}/{1}",
+"zh": "英语 {0}/{1}"
+},
+"영어 · CEFR · A{0}": {
+"en": "English · CEFR · A{0}",
+"ja": "英語 · CEFR · A{0}",
+"zh": "英语 · CEFR · A{0}"
+},
+"영어 단어 목록 출처 및 라이선스": {
+"en": "English word list: source and license",
+"ja": "英単語リストの出典とライセンス",
+"zh": "英语单词表的出处与许可"
+},
+"영어 단어나 한국어 뜻으로 검색": {
+"en": "Search by English word or Korean meaning",
+"ja": "英単語または韓国語の意味で検索",
+"zh": "用英语单词或韩语释义搜索"
+},
+"영어 단어장 · 폴리글롯": {
+"en": "English vocabulary · Polyglot",
+"ja": "英語単語帳 · ポリグロット",
+"zh": "英语单词本 · Polyglot"
+},
+"영어 듣기": {
+"en": "Listen in English",
+"ja": "英語で聞く",
+"zh": "听英语"
+},
+"영어 레슨 메뉴": {
+"en": "English lesson menu",
+"ja": "英語レッスンメニュー",
+"zh": "英语课程菜单"
+},
+"영어 보기": {
+"en": "Show English",
+"ja": "英語を表示",
+"zh": "显示英语"
+},
+"영어 전체 진도 {0} / {1} 레슨 · {2}%": {
+"en": "English overall progress: {0} / {1} lessons · {2}%",
+"ja": "英語の全体進度 {0} / {1} レッスン · {2}%",
+"zh": "英语总进度 {0} / {1} 课 · {2}%"
+},
+"영어 코스 둘러보기": {
+"en": "Browse English courses",
+"ja": "英語コースを見てみる",
+"zh": "浏览英语课程"
+},
+"영어 코스 탐색": {
+"en": "Explore English courses",
+"ja": "英語コースを探す",
+"zh": "浏览英语课程"
+},
+"영어 코스 탐색 · 폴리글롯": {
+"en": "Explore English courses · Polyglot",
+"ja": "英語コースを探す · ポリグロット",
+"zh": "浏览英语课程 · Polyglot"
+},
+"영어 코스별 진도": {
+"en": "English progress by course",
+"ja": "英語のコース別進度",
+"zh": "英语各课程进度"
+},
+"영어 학습": {
+"en": "Learn English",
+"ja": "英語学習",
+"zh": "学习英语"
+},
+"영어 학습 · 폴리글롯": {
+"en": "Learn English · Polyglot",
+"ja": "英語学習 · ポリグロット",
+"zh": "学习英语 · Polyglot"
+},
+"영어 홈": {
+"en": "English home",
+"ja": "英語ホーム",
+"zh": "英语首页"
+},
+"예: 지하철, 회의, 납기": {
+"en": "e.g. subway, meeting, delivery date",
+"ja": "例：地下鉄、会議、納期",
+"zh": "例如：地铁、会议、交期"
+},
+"예: 지하철, 회의, 병원": {
+"en": "e.g. subway, meeting, hospital",
+"ja": "例：地下鉄、会議、病院",
+"zh": "例如：地铁、会议、医院"
+},
+"예: 환승, 면접, 납기": {
+"en": "e.g. transfer, interview, delivery date",
+"ja": "例：乗り換え、面接、納期",
+"zh": "例如：换乘、面试、交期"
+},
+"예문 연습": {
+"en": "Example practice",
+"ja": "例文練習",
+"zh": "例句练习"
+},
+"오늘 {0}개": {
+"en": "Today's {0}",
+"ja": "今日の{0}語",
+"zh": "今日 {0} 个"
+},
+"오늘 복습": {
+"en": "Today's review",
+"ja": "今日の復習",
+"zh": "今日复习"
+},
+"오늘 복습할 카드": {
+"en": "Cards to review today",
+"ja": "今日復習するカード",
+"zh": "今日待复习卡片"
+},
+"오늘의 단어 퀴즈": {
+"en": "Today's word quiz",
+"ja": "今日の単語クイズ",
+"zh": "今日单词测验"
+},
+"오늘의 단어로 시작하고, 검색과 저장으로 나만의 복습 목록을 만드세요.": {
+"en": "Start with today's words, then search and save to build your own review list.",
+"ja": "今日の単語から始めて、検索と保存で自分だけの復習リストを作りましょう。",
+"zh": "从今日单词开始，通过搜索和保存建立自己的复习列表。"
+},
+"오늘의 복습을 마쳤습니다": {
+"en": "You've finished today's review",
+"ja": "今日の復習を終えました",
+"zh": "您已完成今日复习"
+},
+"오늘의 추천 학습": {
+"en": "Today's pick",
+"ja": "今日のおすすめ学習",
+"zh": "今日推荐学习"
+},
+"오늘의 퀴즈": {
+"en": "Today's quiz",
+"ja": "今日のクイズ",
+"zh": "今日测验"
+},
+"오늘의 한마디": {
+"en": "Phrase of the day",
+"ja": "今日のひとこと",
+"zh": "每日一句"
+},
+"오답": {
+"en": "Mistakes",
+"ja": "間違えた問題",
+"zh": "错题"
+},
+"완료": {
+"en": "Completed",
+"ja": "完了",
+"zh": "已完成"
+},
+"완료 {0}개 · 최근 학습 {1}-{2}-{3}": {
+"en": "{0} completed · Last studied {1}-{2}-{3}",
+"ja": "完了 {0}件 · 最近の学習 {1}-{2}-{3}",
+"zh": "已完成 {0} 个 · 最近学习 {1}-{2}-{3}"
+},
+"완료, 진행, 비교 표현": {
+"en": "Completion, progressive and comparisons",
+"ja": "完了・進行・比較の表現",
+"zh": "完成、进行、比较的表达"
+},
+"완료한 레슨": {
+"en": "Completed lessons",
+"ja": "完了したレッスン",
+"zh": "已完成课程"
+},
+"완료한 레슨과 이번 주 학습 일수를 확인하세요.": {
+"en": "See your completed lessons and how many days you studied this week.",
+"ja": "完了したレッスンと今週の学習日数を確認しましょう。",
+"zh": "查看已完成的课程和本周学习天数。"
+},
+"외국인 학습자를 위한 한국어. TOPIK {0}~{1}급 레슨과 여행·일상·비즈니스·직무 장면을 쉬운 설명과 영어 번역으로 익혀요.": {
+"en": "Korean for international learners. Learn TOPIK Level {0}–{1} lessons and travel, daily-life, business and job-role scenes with easy explanations and English translations.",
+"ja": "外国人学習者のための韓国語。TOPIK {0}～{1}級のレッスンと旅行・日常・ビジネス・職種別の場面を、やさしい解説と英語訳で身につけます。",
+"zh": "面向外国学习者的韩语。通过简明讲解和英语翻译，学习 TOPIK {0}～{1} 级课程以及旅行、日常、商务和岗位场景。"
+},
+"요미가나 표시": {
+"en": "Show furigana",
+"ja": "読み仮名を表示",
+"zh": "显示假名注音"
+},
+"위키낱말사전 출처 및 라이선스": {
+"en": "Korean Wiktionary: source and license",
+"ja": "ウィクショナリー（韓国語版）の出典とライセンス",
+"zh": "韩语维基词典的出处与许可"
+},
+"이 브라우저에서는 음성 재생을 지원하지 않습니다.": {
+"en": "This browser doesn't support audio playback.",
+"ja": "このブラウザは音声再生に対応していません。",
+"zh": "此浏览器不支持语音播放。"
+},
+"이 브라우저에서는 일본어 음성 재생을 지원하지 않습니다.": {
+"en": "This browser doesn't support Japanese audio playback.",
+"ja": "このブラウザは日本語の音声再生に対応していません。",
+"zh": "此浏览器不支持日语语音播放。"
+},
+"이 상태에 해당하는 레슨이 없습니다.": {
+"en": "No lessons match this status.",
+"ja": "この状態に該当するレッスンはありません。",
+"zh": "没有符合此状态的课程。"
+},
+"이 주소에서는 로그인을 사용할 수 없습니다. 관리자에게 알려 주세요.": {
+"en": "Login isn't available at this address. Please let an administrator know.",
+"ja": "このURLではログインを利用できません。管理者にお知らせください。",
+"zh": "此地址无法使用登录功能。请告知管理员。"
+},
+"이름": {
+"en": "Name",
+"ja": "名前",
+"zh": "姓名"
+},
+"이름 또는 이메일": {
+"en": "Name or email",
+"ja": "名前またはメールアドレス",
+"zh": "姓名或邮箱"
+},
+"이름을 입력해 주세요.": {
+"en": "Please enter your name.",
+"ja": "名前を入力してください。",
+"zh": "请输入姓名。"
+},
+"이메일": {
+"en": "Email",
+"ja": "メールアドレス",
+"zh": "邮箱"
+},
+"이메일 또는 비밀번호가 맞지 않습니다.": {
+"en": "Incorrect email or password.",
+"ja": "メールアドレスまたはパスワードが正しくありません。",
+"zh": "邮箱或密码不正确。"
+},
+"이메일 주소 형식이 올바르지 않습니다.": {
+"en": "Please enter a valid email address.",
+"ja": "メールアドレスの形式が正しくありません。",
+"zh": "邮箱地址格式不正确。"
+},
+"이메일을 입력해 주세요.": {
+"en": "Please enter your email.",
+"ja": "メールアドレスを入力してください。",
+"zh": "请输入邮箱。"
+},
+"이미 가입된 이메일입니다. 로그인해 주세요.": {
+"en": "This email is already registered. Please log in.",
+"ja": "すでに登録済みのメールアドレスです。ログインしてください。",
+"zh": "该邮箱已注册。请登录。"
+},
+"이미지 단어장": {
+"en": "Picture vocabulary",
+"ja": "イラスト単語帳",
+"zh": "图片单词本"
+},
+"이번 주 학습": {
+"en": "This week",
+"ja": "今週の学習",
+"zh": "本周学习"
+},
+"이어서 학습": {
+"en": "Continue",
+"ja": "続きから学習",
+"zh": "继续学习"
+},
+"이어서 학습하기": {
+"en": "Continue learning",
+"ja": "続きから学習する",
+"zh": "继续学习"
+},
+"이용 재개는 학습실 관리자에게 문의해 주세요.": {
+"en": "To restore access, please contact the site admin.",
+"ja": "利用の再開はサイト管理者にお問い合わせください。",
+"zh": "如需恢复使用，请联系站点管理员。"
+},
+"이용 정지": {
+"en": "Suspended",
+"ja": "利用停止",
+"zh": "已停用"
+},
+"이용 중": {
+"en": "Active",
+"ja": "利用中",
+"zh": "使用中"
+},
+"이용 허용": {
+"en": "Allow access",
+"ja": "利用を許可",
+"zh": "允许使用"
+},
+"이용을 원하시면 학습실 관리자에게 문의해 주세요.": {
+"en": "If you'd like access, please contact the site admin.",
+"ja": "利用をご希望の場合は、サイト管理者にお問い合わせください。",
+"zh": "如需使用，请联系站点管理员。"
+},
+"이해 확인": {
+"en": "Comprehension check",
+"ja": "理解度チェック",
+"zh": "理解检测"
+},
+"인사, 식당, 여행 등 생활 속 대화": {
+"en": "Greetings, restaurants, travel and other everyday conversations",
+"ja": "あいさつ、食事、旅行など生活の中の会話",
+"zh": "问候、餐厅、旅行等日常对话"
+},
+"인터넷 연결을 확인해 주세요.": {
+"en": "Please check your internet connection.",
+"ja": "インターネット接続をご確認ください。",
+"zh": "请检查网络连接。"
+},
+"일본어": {
+"en": "Japanese",
+"ja": "日本語",
+"zh": "日语"
+},
+"일본어 {0}/{1}": {
+"en": "Japanese {0}/{1}",
+"ja": "日本語 {0}/{1}",
+"zh": "日语 {0}/{1}"
+},
+"일본어 · 여행 · N{0}": {
+"en": "Japanese · Travel · N{0}",
+"ja": "日本語 · 旅行 · N{0}",
+"zh": "日语 · 旅行 · N{0}"
+},
+"일본어 단어장 · 폴리글롯": {
+"en": "Japanese vocabulary · Polyglot",
+"ja": "日本語単語帳 · ポリグロット",
+"zh": "日语单词本 · Polyglot"
+},
+"일본어 듣기": {
+"en": "Listen in Japanese",
+"ja": "日本語で聞く",
+"zh": "听日语"
+},
+"일본어 레슨 메뉴": {
+"en": "Japanese lesson menu",
+"ja": "日本語レッスンメニュー",
+"zh": "日语课程菜单"
+},
+"일본어 보기": {
+"en": "Show Japanese",
+"ja": "日本語を表示",
+"zh": "显示日语"
+},
+"일본어 음성 속도": {
+"en": "Japanese audio speed",
+"ja": "日本語音声の速度",
+"zh": "日语语音速度"
+},
+"일본어 음성을 재생하지 못했습니다. 기기의 음성 설정을 확인해 주세요.": {
+"en": "Couldn't play Japanese audio. Please check your device's voice settings.",
+"ja": "日本語の音声を再生できませんでした。端末の音声設定をご確認ください。",
+"zh": "无法播放日语语音。请检查设备的语音设置。"
+},
+"일본어 전체 진도 {0} / {1} 레슨 · {2}%": {
+"en": "Japanese overall progress: {0} / {1} lessons · {2}%",
+"ja": "日本語の全体進度 {0} / {1} レッスン · {2}%",
+"zh": "日语总进度 {0} / {1} 课 · {2}%"
+},
+"일본어 지문을 읽고 한국어 풀이로 확인한 뒤 문제에 답해 보세요.": {
+"en": "Read the Japanese passage, check it with the Korean explanation, then answer the questions.",
+"ja": "日本語の文章を読み、韓国語の解説で確認してから問題に答えてみましょう。",
+"zh": "阅读日语文章，用韩语讲解核对后回答问题。"
+},
+"일본어 코스 둘러보기": {
+"en": "Browse Japanese courses",
+"ja": "日本語コースを見てみる",
+"zh": "浏览日语课程"
+},
+"일본어 코스 탐색": {
+"en": "Explore Japanese courses",
+"ja": "日本語コースを探す",
+"zh": "浏览日语课程"
+},
+"일본어 코스 탐색 · 폴리글롯": {
+"en": "Explore Japanese courses · Polyglot",
+"ja": "日本語コースを探す · ポリグロット",
+"zh": "浏览日语课程 · Polyglot"
+},
+"일본어 코스별 진도": {
+"en": "Japanese progress by course",
+"ja": "日本語のコース別進度",
+"zh": "日语各课程进度"
+},
+"일본어 학습": {
+"en": "Learn Japanese",
+"ja": "日本語学習",
+"zh": "学习日语"
+},
+"일본어 학습 · 폴리글롯": {
+"en": "Learn Japanese · Polyglot",
+"ja": "日本語学習 · ポリグロット",
+"zh": "学习日语 · Polyglot"
+},
+"일본어 홈": {
+"en": "Japanese home",
+"ja": "日本語ホーム",
+"zh": "日语首页"
+},
+"일본어, 읽는 법 또는 한국어로 검색": {
+"en": "Search in Japanese, by reading, or in Korean",
+"ja": "日本語、読み方、または韓国語で検索",
+"zh": "用日语、读音或韩语搜索"
+},
+"일본어·한국어·영어·중국어를 장면으로 읽고 듣고 말하며, 나의 속도로 익히는 사내 학습실입니다.": {
+"en": "Our in-house learning space for reading, listening to and speaking Japanese, Korean, English and Chinese through real-life scenes, at your own pace.",
+"ja": "日本語・韓国語・英語・中国語を場面で読み、聞き、話しながら、自分のペースで身につける社内学習サイトです。",
+"zh": "这是公司内部学习平台，通过情景读、听、说日语、韩语、英语和中文，按自己的节奏学习。"
+},
+"일상": {
+"en": "Daily life",
+"ja": "日常",
+"zh": "日常"
+},
+"일상 레슨": {
+"en": "Daily-life lessons",
+"ja": "日常レッスン",
+"zh": "日常课程"
+},
+"일상 영어": {
+"en": "Everyday English",
+"ja": "日常英語",
+"zh": "日常英语"
+},
+"일상 일본어": {
+"en": "Everyday Japanese",
+"ja": "日常日本語",
+"zh": "日常日语"
+},
+"일상 중국어": {
+"en": "Everyday Chinese",
+"ja": "日常中国語",
+"zh": "日常中文"
+},
+"일상 한국어": {
+"en": "Everyday Korean",
+"ja": "日常韓国語",
+"zh": "日常韩语"
+},
+"일상 회화": {
+"en": "Everyday conversation",
+"ja": "日常会話",
+"zh": "日常会话"
+},
+"일상 회화 · 폴리글롯": {
+"en": "Everyday conversation · Polyglot",
+"ja": "日常会話 · ポリグロット",
+"zh": "日常会话 · Polyglot"
+},
+"일상에서 의견 나누기": {
+"en": "Sharing opinions in daily life",
+"ja": "日常で意見を交わす",
+"zh": "在日常中交流意见"
+},
+"입문 영어": {
+"en": "Introductory English",
+"ja": "入門英語",
+"zh": "入门英语"
+},
+"입문 영어 · 폴리글롯": {
+"en": "Introductory English · Polyglot",
+"ja": "入門英語 · ポリグロット",
+"zh": "入门英语 · Polyglot"
+},
+"입문 일본어": {
+"en": "Introductory Japanese",
+"ja": "入門日本語",
+"zh": "入门日语"
+},
+"입문 일본어 · 폴리글롯": {
+"en": "Introductory Japanese · Polyglot",
+"ja": "入門日本語 · ポリグロット",
+"zh": "入门日语 · Polyglot"
+},
+"입문 중국어": {
+"en": "Introductory Chinese",
+"ja": "入門中国語",
+"zh": "入门中文"
+},
+"입문 중국어 · 폴리글롯": {
+"en": "Introductory Chinese · Polyglot",
+"ja": "入門中国語 · ポリグロット",
+"zh": "入门中文 · Polyglot"
+},
+"입문 한국어": {
+"en": "Introductory Korean",
+"ja": "入門韓国語",
+"zh": "入门韩语"
+},
+"입문 한국어 · 폴리글롯": {
+"en": "Introductory Korean · Polyglot",
+"ja": "入門韓国語 · ポリグロット",
+"zh": "入门韩语 · Polyglot"
+},
+"자기소개와 기초 문형": {
+"en": "Self-introductions and basic sentence patterns",
+"ja": "自己紹介と基礎文型",
+"zh": "自我介绍与基础句型"
+},
+"자기소개와 일상 기초": {
+"en": "Self-introductions and daily-life basics",
+"ja": "自己紹介と日常の基礎",
+"zh": "自我介绍与日常基础"
+},
+"자연스러운 속도": {
+"en": "Natural speed",
+"ja": "自然な速度",
+"zh": "自然语速"
+},
+"자연스럽게": {
+"en": "Natural",
+"ja": "自然に",
+"zh": "自然"
+},
+"잠시만 기다려 주세요.": {
+"en": "Please wait a moment.",
+"ja": "少々お待ちください。",
+"zh": "请稍候。"
+},
+"장면 레슨": {
+"en": "Scene lessons",
+"ja": "シーンレッスン",
+"zh": "情景课程"
+},
+"재생을 누르면 첫 대사부터 들을 수 있어요.": {
+"en": "Press play to listen from the first line.",
+"ja": "再生を押すと最初のセリフから聞けます。",
+"zh": "点击播放即可从第一句开始收听。"
+},
+"저장됨": {
+"en": "Saved",
+"ja": "保存済み",
+"zh": "已保存"
+},
+"저장한 단어": {
+"en": "Saved words",
+"ja": "保存した単語",
+"zh": "已保存单词"
+},
+"저장한 표현": {
+"en": "Saved expressions",
+"ja": "保存した表現",
+"zh": "已保存的表达"
+},
+"저장한 표현과 틀린 문제를 일정에 맞춰 다시 연습하세요.": {
+"en": "Practice saved expressions and missed questions again on schedule.",
+"ja": "保存した表現と間違えた問題を、スケジュールに合わせてもう一度練習しましょう。",
+"zh": "按计划再次练习已保存的表达和做错的题目。"
+},
+"전체": {
+"en": "All",
+"ja": "すべて",
+"zh": "全部"
+},
+"전체 단계": {
+"en": "All levels",
+"ja": "すべてのレベル",
+"zh": "全部级别"
+},
+"전체 단어": {
+"en": "All words",
+"ja": "すべての単語",
+"zh": "全部单词"
+},
+"전체 대화를 듣거나 한 역할을 맡아 직접 말해 보세요.": {
+"en": "Listen to the whole dialogue, or take one role and speak it yourself.",
+"ja": "会話全体を聞くか、1つの役を担当して実際に話してみましょう。",
+"zh": "收听完整对话，或扮演其中一个角色亲自说。"
+},
+"전체 듣기": {
+"en": "Listen to all",
+"ja": "すべて聞く",
+"zh": "全部收听"
+},
+"전체 레슨": {
+"en": "All lessons",
+"ja": "すべてのレッスン",
+"zh": "全部课程"
+},
+"전체 레슨 보기": {
+"en": "View all lessons",
+"ja": "すべてのレッスンを見る",
+"zh": "查看全部课程"
+},
+"전체 상태": {
+"en": "All statuses",
+"ja": "すべての状態",
+"zh": "全部状态"
+},
+"전체 주제": {
+"en": "All topics",
+"ja": "すべてのテーマ",
+"zh": "全部主题"
+},
+"전체 코스": {
+"en": "All courses",
+"ja": "すべてのコース",
+"zh": "全部课程"
+},
+"전체 코스 보기": {
+"en": "View all courses",
+"ja": "すべてのコースを見る",
+"zh": "查看全部课程"
+},
+"정답과 해설을 확인해 보세요. 모든 문제를 맞히면 완료로 기록됩니다.": {
+"en": "Check the answers and explanations. The lesson is marked complete when you get every question right.",
+"ja": "正解と解説を確認してみましょう。すべての問題に正解すると完了として記録されます。",
+"zh": "请查看答案和解析。全部答对后将记录为已完成。"
+},
+"정지": {
+"en": "Stop",
+"ja": "停止",
+"zh": "停止"
+},
+"정지·거절": {
+"en": "Suspended / declined",
+"ja": "停止・拒否",
+"zh": "已停用 / 已拒绝"
+},
+"조건에 맞는 회원이 없습니다.": {
+"en": "No members match these filters.",
+"ja": "条件に合うメンバーはいません。",
+"zh": "没有符合条件的成员。"
+},
+"주 {0}일": {
+"en": "{0} days a week",
+"ja": "週{0}日",
+"zh": "每周 {0} 天"
+},
+"주 메뉴": {
+"en": "Main menu",
+"ja": "メインメニュー",
+"zh": "主菜单"
+},
+"주간 학습 목표": {
+"en": "Weekly learning goal",
+"ja": "週間学習目標",
+"zh": "每周学习目标"
+},
+"주제": {
+"en": "Topic",
+"ja": "テーマ",
+"zh": "主题"
+},
+"주제와 난이도를 조합해서 나에게 맞는 레슨을 찾으세요.": {
+"en": "Combine topics and levels to find lessons that suit you.",
+"ja": "テーマと難易度を組み合わせて、自分に合ったレッスンを見つけましょう。",
+"zh": "组合主题和难度，找到适合您的课程。"
+},
+"중국어": {
+"en": "Chinese",
+"ja": "中国語",
+"zh": "中文"
+},
+"중국어 {0}/{1}": {
+"en": "Chinese {0}/{1}",
+"ja": "中国語 {0}/{1}",
+"zh": "中文 {0}/{1}"
+},
+"중국어 · HSK · HSK{0}": {
+"en": "Chinese · HSK · HSK{0}",
+"ja": "中国語 · HSK · HSK{0}",
+"zh": "中文 · HSK · HSK{0}"
+},
+"중국어 단어장 · 폴리글롯": {
+"en": "Chinese vocabulary · Polyglot",
+"ja": "中国語単語帳 · ポリグロット",
+"zh": "中文单词本 · Polyglot"
+},
+"중국어 듣기": {
+"en": "Listen in Chinese",
+"ja": "中国語で聞く",
+"zh": "听中文"
+},
+"중국어 레슨 메뉴": {
+"en": "Chinese lesson menu",
+"ja": "中国語レッスンメニュー",
+"zh": "中文课程菜单"
+},
+"중국어 보기": {
+"en": "Show Chinese",
+"ja": "中国語を表示",
+"zh": "显示中文"
+},
+"중국어 전체 진도 {0} / {1} 레슨 · {2}%": {
+"en": "Chinese overall progress: {0} / {1} lessons · {2}%",
+"ja": "中国語の全体進度 {0} / {1} レッスン · {2}%",
+"zh": "中文总进度 {0} / {1} 课 · {2}%"
+},
+"중국어 코스 둘러보기": {
+"en": "Browse Chinese courses",
+"ja": "中国語コースを見てみる",
+"zh": "浏览中文课程"
+},
+"중국어 코스 탐색": {
+"en": "Explore Chinese courses",
+"ja": "中国語コースを探す",
+"zh": "浏览中文课程"
+},
+"중국어 코스 탐색 · 폴리글롯": {
+"en": "Explore Chinese courses · Polyglot",
+"ja": "中国語コースを探す · ポリグロット",
+"zh": "浏览中文课程 · Polyglot"
+},
+"중국어 코스별 진도": {
+"en": "Chinese progress by course",
+"ja": "中国語のコース別進度",
+"zh": "中文各课程进度"
+},
+"중국어 학습": {
+"en": "Learn Chinese",
+"ja": "中国語学習",
+"zh": "学习中文"
+},
+"중국어 학습 · 폴리글롯": {
+"en": "Learn Chinese · Polyglot",
+"ja": "中国語学習 · ポリグロット",
+"zh": "学习中文 · Polyglot"
+},
+"중국어 홈": {
+"en": "Chinese home",
+"ja": "中国語ホーム",
+"zh": "中文首页"
+},
+"중급": {
+"en": "Intermediate",
+"ja": "中級",
+"zh": "中级"
+},
+"중급 영어": {
+"en": "Intermediate English",
+"ja": "中級英語",
+"zh": "中级英语"
+},
+"중급 영어 · 폴리글롯": {
+"en": "Intermediate English · Polyglot",
+"ja": "中級英語 · ポリグロット",
+"zh": "中级英语 · Polyglot"
+},
+"중급 일본어": {
+"en": "Intermediate Japanese",
+"ja": "中級日本語",
+"zh": "中级日语"
+},
+"중급 일본어 · 폴리글롯": {
+"en": "Intermediate Japanese · Polyglot",
+"ja": "中級日本語 · ポリグロット",
+"zh": "中级日语 · Polyglot"
+},
+"중급 중국어": {
+"en": "Intermediate Chinese",
+"ja": "中級中国語",
+"zh": "中级中文"
+},
+"중급 중국어 · 폴리글롯": {
+"en": "Intermediate Chinese · Polyglot",
+"ja": "中級中国語 · ポリグロット",
+"zh": "中级中文 · Polyglot"
+},
+"중급 한국어": {
+"en": "Intermediate Korean",
+"ja": "中級韓国語",
+"zh": "中级韩语"
+},
+"중급 한국어 · 폴리글롯": {
+"en": "Intermediate Korean · Polyglot",
+"ja": "中級韓国語 · ポリグロット",
+"zh": "中级韩语 · Polyglot"
+},
+"중상급 영어": {
+"en": "Upper-intermediate English",
+"ja": "中上級英語",
+"zh": "中高级英语"
+},
+"중상급 영어 · 폴리글롯": {
+"en": "Upper-intermediate English · Polyglot",
+"ja": "中上級英語 · ポリグロット",
+"zh": "中高级英语 · Polyglot"
+},
+"중상급 일본어": {
+"en": "Upper-intermediate Japanese",
+"ja": "中上級日本語",
+"zh": "中高级日语"
+},
+"중상급 일본어 · 폴리글롯": {
+"en": "Upper-intermediate Japanese · Polyglot",
+"ja": "中上級日本語 · ポリグロット",
+"zh": "中高级日语 · Polyglot"
+},
+"중상급 중국어": {
+"en": "Upper-intermediate Chinese",
+"ja": "中上級中国語",
+"zh": "中高级中文"
+},
+"중상급 중국어 · 폴리글롯": {
+"en": "Upper-intermediate Chinese · Polyglot",
+"ja": "中上級中国語 · ポリグロット",
+"zh": "中高级中文 · Polyglot"
+},
+"중상급 한국어": {
+"en": "Upper-intermediate Korean",
+"ja": "中上級韓国語",
+"zh": "中高级韩语"
+},
+"중상급 한국어 · 폴리글롯": {
+"en": "Upper-intermediate Korean · Polyglot",
+"ja": "中上級韓国語 · ポリグロット",
+"zh": "中高级韩语 · Polyglot"
+},
+"직무": {
+"en": "Job roles",
+"ja": "職種別",
+"zh": "岗位"
+},
+"직무 레슨": {
+"en": "Job-role lessons",
+"ja": "職種別レッスン",
+"zh": "岗位课程"
+},
+"직접 표현": {
+"en": "Express it yourself",
+"ja": "自分で表現",
+"zh": "亲自表达"
+},
+"처리, 결과, 경험 표현": {
+"en": "Disposal, result and experience expressions",
+"ja": "処置・結果・経験の表現",
+"zh": "处置、结果、经历的表达"
+},
+"처음 만난 사람과의 인사부터 약속 잡기까지, 일본어로 직접 대답해 보세요.": {
+"en": "From greeting someone new to making plans, try answering in Japanese yourself.",
+"ja": "初対面のあいさつから約束の取り付けまで、日本語で実際に答えてみましょう。",
+"zh": "从与初次见面的人打招呼到约定时间，试着用日语亲自回答。"
+},
+"천천히": {
+"en": "Slow",
+"ja": "ゆっくり",
+"zh": "慢速"
+},
+"천천히 읽기": {
+"en": "Read slowly",
+"ja": "ゆっくり読む",
+"zh": "慢慢阅读"
+},
+"첫 글자부터": {
+"en": "From your very first letters",
+"ja": "最初の文字から",
+"zh": "从第一个字母开始"
+},
+"첫 레슨": {
+"en": "First lesson",
+"ja": "最初のレッスン",
+"zh": "第一课"
+},
+"첫 레슨을 완료하면 여기에 기록됩니다.": {
+"en": "Your lessons will be recorded here once you complete your first one.",
+"ja": "最初のレッスンを完了すると、ここに記録されます。",
+"zh": "完成第一课后将记录在这里。"
+},
+"초급": {
+"en": "Beginner",
+"ja": "初級",
+"zh": "初级"
+},
+"초중급 영어": {
+"en": "Pre-intermediate English",
+"ja": "初中級英語",
+"zh": "初中级英语"
+},
+"초중급 영어 · 폴리글롯": {
+"en": "Pre-intermediate English · Polyglot",
+"ja": "初中級英語 · ポリグロット",
+"zh": "初中级英语 · Polyglot"
+},
+"초중급 일본어": {
+"en": "Pre-intermediate Japanese",
+"ja": "初中級日本語",
+"zh": "初中级日语"
+},
+"초중급 일본어 · 폴리글롯": {
+"en": "Pre-intermediate Japanese · Polyglot",
+"ja": "初中級日本語 · ポリグロット",
+"zh": "初中级日语 · Polyglot"
+},
+"초중급 중국어": {
+"en": "Pre-intermediate Chinese",
+"ja": "初中級中国語",
+"zh": "初中级中文"
+},
+"초중급 중국어 · 폴리글롯": {
+"en": "Pre-intermediate Chinese · Polyglot",
+"ja": "初中級中国語 · ポリグロット",
+"zh": "初中级中文 · Polyglot"
+},
+"초중급 한국어": {
+"en": "Pre-intermediate Korean",
+"ja": "初中級韓国語",
+"zh": "初中级韩语"
+},
+"초중급 한국어 · 폴리글롯": {
+"en": "Pre-intermediate Korean · Polyglot",
+"ja": "初中級韓国語 · ポリグロット",
+"zh": "初中级韩语 · Polyglot"
+},
+"최근 완료한 레슨": {
+"en": "Recently completed lessons",
+"ja": "最近完了したレッスン",
+"zh": "最近完成的课程"
+},
+"최근 학습": {
+"en": "Recent",
+"ja": "最近の学習",
+"zh": "最近学习"
+},
+"취소": {
+"en": "Cancel",
+"ja": "キャンセル",
+"zh": "取消"
+},
+"카드 복습": {
+"en": "Card review",
+"ja": "カード復習",
+"zh": "卡片复习"
+},
+"카드 삭제": {
+"en": "Delete card",
+"ja": "カードを削除",
+"zh": "删除卡片"
+},
+"카페, 호텔, 약속, 병원": {
+"en": "Cafés, hotels, appointments, hospitals",
+"ja": "カフェ、ホテル、約束、病院",
+"zh": "咖啡馆、酒店、约会、医院"
+},
+"칼럼과 사회 이슈": {
+"en": "Columns and social issues",
+"ja": "コラムと社会問題",
+"zh": "专栏与社会议题"
+},
+"코스 이동": {
+"en": "Course navigation",
+"ja": "コースの移動",
+"zh": "课程导航"
+},
+"코스 진도": {
+"en": "Course progress",
+"ja": "コースの進度",
+"zh": "课程进度"
+},
+"코스 탐색": {
+"en": "Browse courses",
+"ja": "コースを探す",
+"zh": "浏览课程"
+},
+"토론과 논리적인 글": {
+"en": "Debate and logical writing",
+"ja": "討論と論理的な文章",
+"zh": "辩论与逻辑性写作"
+},
+"폴리글롯": {
+"en": "Polyglot",
+"ja": "ポリグロット",
+"zh": "Polyglot"
+},
+"폴리글롯 · 외국어 학습실": {
+"en": "Polyglot · Language learning",
+"ja": "ポリグロット · 外国語学習サイト",
+"zh": "Polyglot · 外语学习平台"
+},
+"폴리글롯 외국어 학습실": {
+"en": "Polyglot language learning",
+"ja": "ポリグロット外国語学習サイト",
+"zh": "Polyglot 外语学习平台"
+},
+"표현": {
+"en": "Expression",
+"ja": "表現",
+"zh": "表达"
+},
+"표현 옆의 책갈피를 누르면 여기에 저장됩니다. 확인 문제에서 틀린 항목도 자동으로 모입니다.": {
+"en": "Tap the bookmark next to an expression to save it here. Questions you miss in check questions are collected here automatically.",
+"ja": "表現の横のブックマークを押すとここに保存されます。確認問題で間違えた項目も自動的に集まります。",
+"zh": "点击表达旁的书签即可保存到这里。练习题中答错的题目也会自动收集到这里。"
+},
+"피동문과 조건 표현": {
+"en": "Passive sentences and conditionals",
+"ja": "受身文と条件表現",
+"zh": "被动句与条件表达"
+},
+"하루 {0}개 단어와 단어 퀴즈": {
+"en": "{0} words a day plus a word quiz",
+"ja": "1日{0}語の単語と単語クイズ",
+"zh": "每天 {0} 个单词和单词测验"
+},
+"하루 {0}개, 매일 영어": {
+"en": "{0} words a day: English every day",
+"ja": "1日{0}語、毎日英語",
+"zh": "每天 {0} 个词，天天学英语"
+},
+"하루 {0}개, 매일 영어 · 폴리글롯": {
+"en": "{0} words a day: English every day · Polyglot",
+"ja": "1日{0}語、毎日英語 · ポリグロット",
+"zh": "每天 {0} 个词，天天学英语 · Polyglot"
+},
+"하루 {0}개, 매일 일본어": {
+"en": "{0} words a day: Japanese every day",
+"ja": "1日{0}語、毎日日本語",
+"zh": "每天 {0} 个词，天天学日语"
+},
+"하루 {0}개, 매일 일본어 · 폴리글롯": {
+"en": "{0} words a day: Japanese every day · Polyglot",
+"ja": "1日{0}語、毎日日本語 · ポリグロット",
+"zh": "每天 {0} 个词，天天学日语 · Polyglot"
+},
+"하루 {0}개, 매일 중국어": {
+"en": "{0} words a day: Chinese every day",
+"ja": "1日{0}語、毎日中国語",
+"zh": "每天 {0} 个词，天天学中文"
+},
+"하루 {0}개, 매일 중국어 · 폴리글롯": {
+"en": "{0} words a day: Chinese every day · Polyglot",
+"ja": "1日{0}語、毎日中国語 · ポリグロット",
+"zh": "每天 {0} 个词，天天学中文 · Polyglot"
+},
+"하루 {0}개, 매일 한국어": {
+"en": "{0} words a day: Korean every day",
+"ja": "1日{0}語、毎日韓国語",
+"zh": "每天 {0} 个词，天天学韩语"
+},
+"하루 {0}개, 매일 한국어 · 폴리글롯": {
+"en": "{0} words a day: Korean every day · Polyglot",
+"ja": "1日{0}語、毎日韓国語 · ポリグロット",
+"zh": "每天 {0} 个词，天天学韩语 · Polyglot"
+},
+"학습 기록": {
+"en": "Learning history",
+"ja": "学習記録",
+"zh": "学习记录"
+},
+"학습 기록 · 폴리글롯": {
+"en": "Learning history · Polyglot",
+"ja": "学習記録 · ポリグロット",
+"zh": "学习记录 · Polyglot"
+},
+"학습 기록 저장 대기 중 · 다시 시도": {
+"en": "Learning history not yet saved · Retry",
+"ja": "学習記録の保存待ち · 再試行",
+"zh": "学习记录待保存 · 重试"
+},
+"학습 기록과 연습 문제를 사용하려면 브라우저에서 자바스크립트를 켜 주세요.": {
+"en": "Please enable JavaScript in your browser to use learning history and practice exercises.",
+"ja": "学習記録と練習問題を使うには、ブラウザでJavaScriptを有効にしてください。",
+"zh": "要使用学习记录和练习题，请在浏览器中启用 JavaScript。"
+},
+"학습 기록은 계정에 저장되어 어느 기기에서나 이어집니다.": {
+"en": "Your learning history is saved to your account and continues on any device.",
+"ja": "学習記録はアカウントに保存され、どの端末からでも続けられます。",
+"zh": "学习记录保存在账户中，可在任何设备上继续。"
+},
+"학습 설정": {
+"en": "Learning settings",
+"ja": "学習設定",
+"zh": "学习设置"
+},
+"학습 설정을 저장했습니다.": {
+"en": "Learning settings saved.",
+"ja": "学習設定を保存しました。",
+"zh": "已保存学习设置。"
+},
+"학습 순서": {
+"en": "How lessons work",
+"ja": "学習の流れ",
+"zh": "学习顺序"
+},
+"학습 시작하기": {
+"en": "Start learning",
+"ja": "学習を始める",
+"zh": "开始学习"
+},
+"학습 언어": {
+"en": "Learning language",
+"ja": "学習言語",
+"zh": "学习语言"
+},
+"학습 홈": {
+"en": "Home",
+"ja": "学習ホーム",
+"zh": "学习首页"
+},
+"학습 회원": {
+"en": "Member",
+"ja": "学習メンバー",
+"zh": "学习成员"
+},
+"학습실 관리": {
+"en": "Site management",
+"ja": "サイト管理",
+"zh": "站点管理"
+},
+"학습실 관리자": {
+"en": "Site admin",
+"ja": "サイト管理者",
+"zh": "站点管理员"
+},
+"학습실 이용을 승인할까요?": {
+"en": "Approve access to Polyglot?",
+"ja": "このサイトの利用を承認しますか？",
+"zh": "要批准使用 Polyglot 吗？"
+},
+"학습실 이용을 정지할까요?": {
+"en": "Suspend access to Polyglot?",
+"ja": "このサイトの利用を停止しますか？",
+"zh": "要停用 Polyglot 的使用权限吗？"
+},
+"학습실 주소": {
+"en": "Site link",
+"ja": "サイトのURL",
+"zh": "网站链接"
+},
+"학습실 주소 복사": {
+"en": "Copy site link",
+"ja": "サイトのURLをコピー",
+"zh": "复制网站链接"
+},
+"학습실 주소를 복사했습니다. 가입은 이 주소에서 신청합니다.": {
+"en": "Site link copied. New members can sign up at this link.",
+"ja": "サイトのURLをコピーしました。登録申請はこのURLから行います。",
+"zh": "已复制网站链接。新成员可通过此链接申请注册。"
+},
+"학습실을 여는 중입니다…": {
+"en": "Opening Polyglot…",
+"ja": "学習サイトを開いています…",
+"zh": "正在打开 Polyglot…"
+},
+"학습실을 열지 못했습니다": {
+"en": "Couldn't open Polyglot",
+"ja": "学習サイトを開けませんでした",
+"zh": "无法打开 Polyglot"
+},
+"학습자": {
+"en": "Learner",
+"ja": "学習者",
+"zh": "学习者"
+},
+"학습하러 가기": {
+"en": "Go study",
+"ja": "学習へ進む",
+"zh": "去学习"
+},
+"한국시간 기준 매일 바뀌는 단어 · {0}개": {
+"en": "Words change daily (Korea time) · {0}",
+"ja": "韓国時間で毎日変わる単語 · {0}語",
+"zh": "按韩国时间每日更新的单词 · {0} 个"
+},
+"한국어": {
+"en": "Korean",
+"ja": "韓国語",
+"zh": "韩语"
+},
+"한국어 {0}/{1}": {
+"en": "Korean {0}/{1}",
+"ja": "韓国語 {0}/{1}",
+"zh": "韩语 {0}/{1}"
+},
+"한국어 · TOPIK · {0}급": {
+"en": "Korean · TOPIK · Level {0}",
+"ja": "韓国語 · TOPIK · {0}級",
+"zh": "韩语 · TOPIK · {0}级"
+},
+"한국어 단어장 · 폴리글롯": {
+"en": "Korean vocabulary · Polyglot",
+"ja": "韓国語単語帳 · ポリグロット",
+"zh": "韩语单词本 · Polyglot"
+},
+"한국어 듣기": {
+"en": "Listen in Korean",
+"ja": "韓国語で聞く",
+"zh": "听韩语"
+},
+"한국어 레슨 메뉴": {
+"en": "Korean lesson menu",
+"ja": "韓国語レッスンメニュー",
+"zh": "韩语课程菜单"
+},
+"한국어 보기": {
+"en": "Show Korean",
+"ja": "韓国語を表示",
+"zh": "显示韩语"
+},
+"한국어 전체 진도 {0} / {1} 레슨 · {2}%": {
+"en": "Korean overall progress: {0} / {1} lessons · {2}%",
+"ja": "韓国語の全体進度 {0} / {1} レッスン · {2}%",
+"zh": "韩语总进度 {0} / {1} 课 · {2}%"
+},
+"한국어 지문을 읽고 영어 번역으로 확인한 뒤 문제에 답해 보세요.": {
+"en": "Read the Korean passage, check it with the English translation, then answer the questions.",
+"ja": "韓国語の文章を読み、英語訳で確認してから問題に答えてみましょう。",
+"zh": "阅读韩语文章，用英语翻译核对后回答问题。"
+},
+"한국어 코스 둘러보기": {
+"en": "Browse Korean courses",
+"ja": "韓国語コースを見てみる",
+"zh": "浏览韩语课程"
+},
+"한국어 코스 탐색": {
+"en": "Explore Korean courses",
+"ja": "韓国語コースを探す",
+"zh": "浏览韩语课程"
+},
+"한국어 코스 탐색 · 폴리글롯": {
+"en": "Explore Korean courses · Polyglot",
+"ja": "韓国語コースを探す · ポリグロット",
+"zh": "浏览韩语课程 · Polyglot"
+},
+"한국어 코스별 진도": {
+"en": "Korean progress by course",
+"ja": "韓国語のコース別進度",
+"zh": "韩语各课程进度"
+},
+"한국어 학습": {
+"en": "Learn Korean",
+"ja": "韓国語学習",
+"zh": "学习韩语"
+},
+"한국어 학습 · 폴리글롯": {
+"en": "Learn Korean · Polyglot",
+"ja": "韓国語学習 · ポリグロット",
+"zh": "学习韩语 · Polyglot"
+},
+"한국어 홈": {
+"en": "Korean home",
+"ja": "韓国語ホーム",
+"zh": "韩语首页"
+},
+"한국어, 로마자 또는 영어 뜻으로 검색": {
+"en": "Search in Korean, romanization, or English meaning",
+"ja": "韓国語、ローマ字、または英語の意味で検索",
+"zh": "用韩语、罗马字或英语释义搜索"
+},
+"해외영업·물류·접객·IT·제조": {
+"en": "Overseas sales · Logistics · Hospitality · IT · Manufacturing",
+"ja": "海外営業・物流・接客・IT・製造",
+"zh": "海外销售 · 物流 · 接待 · IT · 制造"
+},
+"핵심 문형과 새 어휘를 익힙니다.": {
+"en": "Learn key sentence patterns and new vocabulary.",
+"ja": "重要な文型と新しい語彙を身につけます。",
+"zh": "学习核心句型和新词汇。"
+},
+"핵심 표현": {
+"en": "Key expressions",
+"ja": "重要表現",
+"zh": "核心表达"
+},
+"현재 이용이 정지되었습니다": {
+"en": "Your access is currently suspended",
+"ja": "現在、利用が停止されています",
+"zh": "您的使用权限目前已被停用"
+},
+"홍길동": {
+"en": "Jane Doe",
+"ja": "山田 太郎",
+"zh": "张三"
+},
+"화면에 표시할 이름": {
+"en": "Display name",
+"ja": "表示名",
+"zh": "显示名称"
+},
+"확인": {
+"en": "OK",
+"ja": "確認",
+"zh": "确定"
+},
+"확인 문제": {
+"en": "Check questions",
+"ja": "確認問題",
+"zh": "练习题"
+},
+"회원 관리": {
+"en": "Members",
+"ja": "メンバー管理",
+"zh": "成员管理"
+},
+"회원 관리 · 폴리글롯": {
+"en": "Members · Polyglot",
+"ja": "メンバー管理 · ポリグロット",
+"zh": "成员管理 · Polyglot"
+},
+"회원 목록": {
+"en": "Member list",
+"ja": "メンバー一覧",
+"zh": "成员列表"
+},
+"회원 목록을 불러오는 중입니다.": {
+"en": "Loading members…",
+"ja": "メンバー一覧を読み込んでいます。",
+"zh": "正在加载成员列表。"
+},
+"회원 목록을 불러오지 못했습니다.": {
+"en": "Couldn't load the member list.",
+"ja": "メンバー一覧を読み込めませんでした。",
+"zh": "无法加载成员列表。"
+},
+"회원 상태": {
+"en": "Member status",
+"ja": "メンバーの状態",
+"zh": "成员状态"
+},
+"회원 상태를 변경했습니다.": {
+"en": "Member status updated.",
+"ja": "メンバーの状態を変更しました。",
+"zh": "已更改成员状态。"
+},
+"{0}문제": {"en": "{0} questions", "ja": "{0}問", "zh": "{0}道题"},
+"신청 {0}-{1}-{2}": {"en": "Requested {0}-{1}-{2}", "ja": "申請 {0}-{1}-{2}", "zh": "申请于 {0}-{1}-{2}"},
+"완료 {0}개": {"en": "{0} completed", "ja": "完了 {0}件", "zh": "已完成 {0} 项"},
+"최근 학습 {0}-{1}-{2}": {"en": "Last studied {0}-{1}-{2}", "ja": "最終学習 {0}-{1}-{2}", "zh": "最近学习 {0}-{1}-{2}"},
+"화면 언어": {"en": "Display language", "ja": "表示言語", "zh": "界面语言"}
+};

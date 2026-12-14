@@ -93,6 +93,9 @@ function sceneSection(code){
 }
 /* Every language home has the same parts: today's lesson, a level roadmap, practice courses,
    a phrase of the day and the scene lessons. Only the content differs. */
+/* Illustrations that exist in assets/. A level or banner without one is drawn in its colour instead. */
+const ART=new Set(["hero.webp","hero-ko.webp","n5.webp","n4.webp","n3.webp","n2.webp","n1.webp","ko-1.webp","ko-2.webp","ko-3.webp","ko-4.webp","ko-5.webp"]);
+const art=p=>ART.has(p.replace("assets/",""))?p:"";
 const HUB={
  ja:{road:"JLPT 학습 로드맵",all:"courses",hero:"assets/hero.webp"},
  ko:{road:"TOPIK 학습 로드맵",all:"studio/ko/courses/topik",hero:"assets/hero-ko.webp"},
@@ -120,7 +123,7 @@ const ROAD_COLORS=["#487963","#9c7537","#3f708d","#58774a","#a5603d","#78657e"];
 function hubRoadmap(code){
  const items=roadItems(code);
  return '<div class="road-grid" style="--road-n:'+items.length+'">'+items.map((r,i)=>{const pct=r.total?Math.round(100*r.done/r.total):0;
-  return '<a class="road-card" href="'+attr(r.href)+'" style="--course-color:'+ROAD_COLORS[items.length===6?i:i+(i>3?1:0)]+'"><div class="road-image"><img src="'+attr(r.img)+'" alt="" loading="lazy"><span>'+esc(r.badge)+'</span></div><div class="road-body"><h3>'+esc(r.name)+'</h3><p>'+esc(r.desc)+'</p><div class="road-meta"><span>'+ic("book",13)+(r.total?r.total+'개 레슨':'불러오는 중')+'</span><b>'+pct+'%</b></div><div class="bar"><i style="width:'+pct+'%"></i></div></div></a>';}).join("")+'</div>';
+  return '<a class="road-card" href="'+attr(r.href)+'" style="--course-color:'+ROAD_COLORS[items.length===6?i:i+(i>3?1:0)]+'">'+(art(r.img)?'<div class="road-image"><img src="'+attr(r.img)+'" alt="" loading="lazy">':'<div class="road-image no-art">')+'<span>'+esc(r.badge)+'</span></div><div class="road-body"><h3>'+esc(r.name)+'</h3><p>'+esc(r.desc)+'</p><div class="road-meta"><span>'+ic("book",13)+(r.total?r.total+'개 레슨':'불러오는 중')+'</span><b>'+pct+'%</b></div><div class="bar"><i style="width:'+pct+'%"></i></div></div></a>';}).join("")+'</div>';
 }
 /* Situational practice: the daily and business courses of each language. */
 function practiceItems(code){
@@ -141,7 +144,7 @@ function langHub(code){
  let lead=n?.meta||"";
  if(code==="ja"){const key=recommended();if(n&&n.href==="#"+lessonRoute(key))lead=key==="N5-0"?"일본어의 다섯 모음을 읽고, 소리 내어 연습해 보세요.":itemFor(key)?.goal||lead;}
  return '<header class="lx-head" style="--course-color:'+m.color+'"><div><span class="lx-eyebrow">'+m.eng+'</span><h1>'+esc(m.name)+' 학습</h1><p>'+esc(m.sub)+'</p></div>'+datePill()+'</header>'+
- '<section class="hero hero-'+code+'" style="background-image:url('+h.hero+')"><div class="hero-copy'+(code==="ja"?'':' no-furi')+'"><span class="hero-label">'+ic("sun",15)+' 오늘의 추천 학습</span>'+
+ '<section class="hero hero-'+code+'" style="background-image:'+(art(h.hero)?'url('+h.hero+'),':'')+'linear-gradient(120deg,#163246,#2c4b5e)"><div class="hero-copy'+(code==="ja"?'':' no-furi')+'"><span class="hero-label">'+ic("sun",15)+' 오늘의 추천 학습</span>'+
  (n?'<div class="hero-meta"><span>'+esc(n.label)+'</span></div><h2>'+esc(n.title)+'</h2>'+(lead?'<p>'+esc(lead)+'</p>':'')+primary(n.started?"이어서 학습하기":"학습 시작하기",n.href.slice(1)):
   !s.loaded?'<h2>레슨 정보를 불러오는 중이에요</h2><p>잠시만 기다려 주세요.</p>':'<h2>모든 레슨을 마쳤습니다</h2><p>복습 노트에서 저장한 표현을 다시 연습해 보세요.</p>'+primary("복습 노트","review"))+
  '<p class="hero-progress">'+esc(m.name)+' 전체 진도 '+s.done+' / '+s.total+' 레슨 · '+s.pct+'%</p></div></section>'+

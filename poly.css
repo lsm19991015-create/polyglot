@@ -69,3 +69,5 @@
 .ui-lang select{border:0;background:transparent;font:inherit;font-size:14px;color:var(--ink);padding:8px 6px;cursor:pointer;min-height:38px}
 .ui-lang select:focus-visible{outline:2px solid #e3a58f;border-radius:6px}
 .ui-lang-field{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+/* A level whose illustration has not been added yet: layered hills in the level's colour. */
+.road-image.no-art{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 120' preserveAspectRatio='none'%3E%3Cpath d='M0 78 Q40 52 82 70 T170 58 T300 66 V120 H0Z' fill='%23fff' fill-opacity='.16'/%3E%3Cpath d='M0 96 Q60 74 120 90 T230 84 T300 92 V120 H0Z' fill='%23fff' fill-opacity='.2'/%3E%3Ccircle cx='238' cy='34' r='13' fill='%23fff' fill-opacity='.35'/%3E%3C/svg%3E") center bottom/100% 100% no-repeat,linear-gradient(170deg,color-mix(in srgb,var(--course-color) 62%,#f3e6cf),var(--course-color))}
