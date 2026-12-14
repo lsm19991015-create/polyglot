@@ -45,7 +45,7 @@ S.add("hero-en-2",()=>hero([[0,"#1f2450"],[.42,"#3f4383"],[.62,"#91699a"],[.74,"
   glow(968,262,26,"#ffd9a0")+cloud(110,160,1.2,white,.07)+cloud(500,120,.8,white,.1)+cloud(1080,190,.7,white,.12)+
   nySky()+
   flat("M0 270H1200V322H0Z","#3d4a85")+line("M700 284h70M780 292h90M1000 284h60M1060 300h80M300 292h70M140 284h60",ivory,2,.3)+line("M940 278h60M950 286h40",butter,2,.45)+
-  layer(600,306,1.05,liberty())+wake(500,312,60)+
+  layer(600,296,1.05,liberty())+wake(500,312,60)+
   path("M-5 314H1205V326H-5Z","#6d6c96")+path("M-5 326H1205V405H-5Z","#34355a")+line("M20 372H80M150 372H210M280 372H340M410 372H470M540 372H600M670 372H730M800 372H860M930 372H990M1060 372H1120",ivory,4,.5)+
   line("M-5 300H1205",ink,2)+line([...Array(40)].map((_,i)=>`M${i*31} 300V314`).join(""),ink,2)+
   lamp(440,314,46)+lamp(740,314,46)+lamp(1160,314,46)+
@@ -62,13 +62,12 @@ const harbourBridge=()=>{const L=790,R=1200,M=(L+R)/2;let o="",tr="",hg="";
   o+=rect(700,232,520,10,"#7b7ea6",2)+line("M700 237H1220",ink,1,.4);
   for(const x of[742,1180])o+=rect(x,184,52,116,"#d8c39e",3)+rect(x-3,176,58,10,"#d8c39e",2)+path(`M${x+14} 200v28M${x+38} 200v28M${x} 258h52`)+rect(x+12,268,28,32,"#c4ad88",2);
   return o;};
-const shell=(x,b,w,h,lean)=>{const tx=x+lean,ty=b-h;
-  return path(`M${x} ${b}Q${x+w*.05} ${b-h*.55} ${tx} ${ty}Q${x+w*.72} ${b-h*.78} ${x+w} ${b}Z`,ivory)+
-    line(`M${tx+3} ${ty+8}Q${x+w*.08} ${b-h*.5} ${x+5} ${b-4}`,white,2.5,.9)+
-    flat(`M${tx} ${ty}Q${x+w*.72} ${b-h*.78} ${x+w} ${b}H${x+w*.8}Q${x+w*.62} ${b-h*.6} ${tx} ${ty}Z`,"#dfe1ee",.8);};
-const opera=()=>rect(430,292,380,14,"#e7cfa8",3)+path("M450 306h340","none")+rect(470,280,300,13,"#6f5a7e",2)+
-  shell(706,282,64,62,-18)+shell(662,282,80,88,-24)+shell(610,282,92,112,-28)+
-  shell(570,282,56,52,-14)+shell(530,282,70,78,-20)+shell(478,282,84,104,-26);
+const shell=(x,b,w,h,o)=>{const tx=x-o,ty=b-h,back=`Q${x+w*.6} ${b-h*.9} ${x+w} ${b}`;
+  return path(`M${x} ${b}Q${x-o*.1} ${b-h*.55} ${tx} ${ty}${back}Z`,ivory)+flat(`M${tx} ${ty}${back}H${x+w*.8}Q${x+w*.45} ${b-h*.68} ${tx} ${ty}Z`,"#dcdfee",.9)+
+    path(`M${x} ${b}Q${x-o*.1} ${b-h*.55} ${tx} ${ty}Q${x-o*.95} ${b-h*.45} ${x-o*.5} ${b}Z`,"#5e4f78");};
+const opera=()=>rect(430,292,380,14,"#e7cfa8",3)+rect(456,280,310,13,"#6f5a7e",2)+
+  shell(584,282,48,52,12)+shell(540,282,64,80,18)+shell(486,282,80,112,26)+
+  shell(738,282,44,56,12)+shell(694,282,62,86,18)+shell(636,282,80,120,26);
 const ferry=()=>{let o=path("M0-14H170L160 4H12Z","#3d8a5e")+line("M4-6H166",butter,3)+rect(22,-40,126,26,ivory,4);
   for(let x=32;x<136;x+=16)o+=rect(x,-34,10,10,glass,2);
   return o+rect(64,-56,42,16,"#f2d58a",3)+rect(72,-52,26,8,glass,2)+path("M85-56V-74")+path("M85-74h14l-4 4 4 4H85",rose);};
