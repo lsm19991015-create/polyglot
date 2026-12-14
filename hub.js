@@ -123,6 +123,12 @@ function roadItems(code){
  return (globalThis.KotobaLang?.courses(code)||[]).filter(c=>c.level).map(c=>({badge:code==="en"?c.id:c.badge.replace("HSK ","HSK"),img:"assets/"+code+"-"+c.id.toLowerCase().replace("hsk","")+".webp",name:c.name,desc:c.desc,total:c.total,done:c.done,href:c.href}));
 }
 /* The Japanese level colours, with a sunset orange added for six-level languages. */
+/* "오늘의 추천 학습" banner: one of the country's hero pictures, chosen at random once per page load. */
+const HERO_PICK={};
+function heroArt(code){if(HERO_PICK[code])return HERO_PICK[code];
+ const S=globalThis.KotobaScene,base="hero-"+code;if(!S?.ids)return "";
+ const all=S.ids().filter(id=>id===base||id.startsWith(base+"-"));if(!all.length)return "";
+ return HERO_PICK[code]=all[Math.floor(Math.random()*all.length)];}
 const ROAD_COLORS=["#487963","#9c7537","#3f708d","#58774a","#a5603d","#78657e"];
 function hubRoadmap(code){
  const items=roadItems(code);
@@ -148,7 +154,7 @@ function langHub(code){
  let lead=n?.meta||"";
  if(code==="ja"){const key=recommended();if(n&&n.href==="#"+lessonRoute(key))lead=key==="N5-0"?"일본어의 다섯 모음을 읽고, 소리 내어 연습해 보세요.":itemFor(key)?.goal||lead;}
  return '<header class="lx-head" style="--course-color:'+m.color+'"><div><span class="lx-eyebrow">'+m.eng+'</span><h1>'+esc(m.name)+' 학습</h1><p>'+esc(m.sub)+'</p></div>'+datePill()+'</header>'+
- '<section class="hero hero-'+code+'" style="background-image:linear-gradient(120deg,#163246,#2c4b5e)">'+(sceneById("hero-"+code)?'<div class="hero-art" aria-hidden="true">'+sceneById("hero-"+code)+'</div>':'')+'<div class="hero-copy'+(code==="ja"?'':' no-furi')+'"><span class="hero-label">'+ic("sun",15)+' 오늘의 추천 학습</span>'+
+ '<section class="hero hero-'+code+'" style="background-image:linear-gradient(120deg,#163246,#2c4b5e)">'+(heroArt(code)?'<div class="hero-art" aria-hidden="true" data-hero="'+heroArt(code)+'">'+sceneById(heroArt(code))+'</div>':'')+'<div class="hero-copy'+(code==="ja"?'':' no-furi')+'"><span class="hero-label">'+ic("sun",15)+' 오늘의 추천 학습</span>'+
  (n?'<div class="hero-meta"><span>'+esc(n.label)+'</span></div><h2>'+esc(n.title)+'</h2>'+(lead?'<p>'+esc(lead)+'</p>':'')+primary(n.started?"이어서 학습하기":"학습 시작하기",n.href.slice(1)):
   !s.loaded?'<h2>레슨 정보를 불러오는 중이에요</h2><p>잠시만 기다려 주세요.</p>':'<h2>모든 레슨을 마쳤습니다</h2><p>복습 노트에서 저장한 표현을 다시 연습해 보세요.</p>'+primary("복습 노트","review"))+
  '<p class="hero-progress">'+esc(m.name)+' 전체 진도 '+s.done+' / '+s.total+' 레슨 · '+s.pct+'%</p></div></section>'+
