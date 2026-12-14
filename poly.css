@@ -113,7 +113,7 @@ font{font:inherit;color:inherit;vertical-align:inherit}
 .lx-card.has-scene .lx-card-top i{z-index:1;color:#ffffffb0;text-shadow:0 1px 6px #0003}
 .scene-thumb{display:block;flex:none;width:96px;height:44px;border-radius:8px;overflow:hidden;background:#eef1ec;border:1px solid #e4e1d7}
 .scene-head{display:block;flex:none;width:clamp(170px,22vw,260px);aspect-ratio:560/230;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#eef1ec}
-.scene-banner{border-radius:14px;overflow:hidden;aspect-ratio:560/190;border:1px solid var(--line);margin-bottom:16px}
+.scene-banner{border-radius:14px;overflow:hidden;aspect-ratio:560/190;max-height:190px;border:1px solid var(--line);margin-bottom:16px}
 @media(max-width:760px){
  .scene-thumb{width:64px;height:36px}
  .page-head:has(.scene-head),.lx-head:has(.scene-head){flex-wrap:wrap}
