@@ -175,6 +175,18 @@ add('welding','용접','work','溶接|溶接作業','용접|용접 작업',()=>p
 add('speaker','소리와 스피커','people','音!|音声!|音量!|おと!','소리!|음량!|스피커!',()=>p('M-31-10h15L3-27v54l-19-17h-15Z',L)+p('M11-13q15 13 0 26m9-36q24 23 0 46')+spark(-28,-28,.55));
 add('fireworks','불꽃놀이','people','花火|花火大会|打ち上げ花火|はなび!','불꽃놀이|폭죽|불꽃놀이 축제',()=>spark(-22,-14,1.6)+spark(15,-19,1.1)+spark(24,14,1.1)+p('M-14 28q5-16 19-24m13 24q1-6 6-8'));
 add('police','경찰서와 파출소','people','警察署|交番|警察|駐在所|派出所|けいさつ!','경찰서|파출소|경찰|지구대',()=>build(B)+p('M0-38l12 5v6q-2 9-12 15-10-6-12-15v-6Z',Y)+c(0,-27,3,W));
+/* people and everyday things that learners meet early (drawn here instead of platform emoji) */
+const uniformPerson=(body,extra)=>p('M-26 33V19Q-24-1 0-1t26 20v14Z',body)+extra+c(0,-14,15,S)+p('M-5-12h.8m9 0h.8m-9 6q3 2 6 0');
+add('officer','경찰관','people','警察官|警官|お巡りさん|おまわりさん|巡査|婦人警官|婦警','경찰관|순경|여경|경찰관 아저씨',()=>uniformPerson(B,p('M-7 0l7 9 7-9')+c(13,15,4,Y))+p('M-17-22q1-17 17-17t17 17Z',D)+r(-21,-26,42,7,D,3)+c(0,-31,3.5,Y),{en:'police officer|policeman|policewoman|officer|cop',zh:'警察|警官|民警'});
+add('doctor','의사','people','医者|医師|お医者さん|内科医|外科医|主治医|女医|いしゃ!','의사~!|의사 선생님|내과 의사|외과 의사|주치의|여의사',()=>uniformPerson(W,p('M-7 0l7 11 7-11Z',M)+p('M0 11v22M-13 2q-3 17 7 18 9 0 9-10')+c(3,8,3.2,D))+p('M-15-16q0-17 15-17t15 17q-5-8-15-8t-15 8Z',D),{en:'doctor|physician|surgeon|medical doctor',zh:'医生|大夫|医师'});
+add('tomato','토마토','food','トマト|ミニトマト|プチトマト','토마토|방울토마토',()=>c(0,7,28,V)+p('M-17 0q3-9 11-12')+p('M0-21l5 6 9-3-5 7 7 5-10-1-6 6-6-6-10 1 7-5-5-7 9 3Z',G)+p('M0-21v-9'),{en:'tomato|tomatoes|cherry tomato',zh:'西红柿|番茄'});
+add('banana','바나나','food','バナナ','바나나',()=>t(0,4,1,p('M-32-22q-8 48 32 50 27 0 36-22-12 9-32 5-30-6-36-33Z',Y)+p('M-25-7q5 19 26 22')+p('M-33-21l-2-9h7l-1 8Z',O)+p('M36 6l4 1')),{en:'banana|bananas',zh:'香蕉'});
+add('scissors','가위','home','はさみ!|ハサミ|鋏','가위~!',()=>p('M-11 15 12-35q2-4 5-2L3 7Z',W)+p('M11 15-12-35q-2-4-5-2L-3 7Z',W)+c(-13,24,10,R)+c(-13,24,4.5,W)+c(13,24,10,R)+c(13,24,4.5,W)+c(0,5,2.6,D),{en:'scissors|shears',zh:'剪刀|剪子'});
+add('tv','텔레비전','home','テレビ|テレビ受像機|液晶テレビ|テレビ画面|てれび!','텔레비전|티브이|티비|tv|텔레비전 수상기',()=>p('M-10-25-20-38m30 13 10-13')+r(-38,-25,76,50,D,6)+r(-32,-19,64,38,B,3)+p('M-24-10l7-6m-7 14 15-13',W)+p('M-14 25l-5 9m33-9 5 9m-38 0h48'),{en:'television|tv|television set',zh:'电视|电视机'});
+add('newspaper','신문','work','新聞|新聞紙|朝刊|夕刊|日刊紙|しんぶん!','신문~|신문지|조간신문|석간신문|일간지|일간 신문',()=>r(26,-24,12,56,C,2)+r(-36,-30,66,62,W,3)+r(-29,-24,52,8,D,2)+r(-29,-10,22,20,B,2)+p('M0-8h23M0 0h23M0 8h17m-46 10h52m-52 7h38'),{en:'newspaper|newspapers|paper|daily paper',zh:'报纸|报|日报'});
+add('receipt','영수증','work','レシート|領収書|領収証|りょうしゅうしょ!','영수증|카드 영수증|간이 영수증|구매 영수증',()=>p('M-22-36h44v66l-5.5-5-5.5 5-5.5-5-5.5 5-5.5-5-5.5 5-5.5-5-5.5 5Z',W)+p('M-13-24h26m-26 9h18m-18 9h22')+r(-14,5,28,9,C,2)+p('M-9 9.5h18'),{en:'receipt|receipts',zh:'收据|小票|发票'});
+add('ambulance','구급차','health','救急車|きゅうきゅうしゃ!','구급차|앰뷸런스|응급차',()=>t(0,1,.9,r(-21,-31,12,7,V,2)+r(-40,-24,52,44,W,5)+p('M12-12h14l14 16v16H12Z',W)+p('M17-7h8l9 11H17Z',B)+r(-40,9,80,5,V,0)+p('M-19-14h7v7h7v7h-7v7h-7V0h-7v-7h7Z',V)+wheel(-24,22)+wheel(24,22)),{en:'ambulance',zh:'救护车'});
+add('medal','금메달','time','メダル|金メダル','메달|금메달',()=>p('M-17-39h12l9 25H-8Z',B)+p('M17-39H5l-9 25H8Z',R)+c(0,13,22,Y)+c(0,13,14,'#fbe6ae')+p('M0 4l3 6 6 1-4.5 4 1 6-5.5-3-5.5 3 1-6-4.5-4 6-1Z',Y),{en:'gold medal|medal|medals',zh:'金牌|奖牌'});
 
 const asText=x=>typeof x==='string'?x.slice(0,16000):Array.isArray(x)?x.filter(a=>typeof a==='string').slice(0,10).join(' ').slice(0,16000):'';
 /* only these single kanji are safe to search for inside a Japanese sentence (their compounds stay on topic) */
@@ -293,40 +305,20 @@ function render(kind,item){
  const ornaments=spark(cx-(kind==='word'?85:195),41,.9)+spark(cx+(kind==='word'?83:198),h-41,.67)+dotPattern(18,17)+dotPattern(w-48,h-26);
  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+w+' '+h+'" width="'+w+'" height="'+h+'" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="'+w+'" height="'+h+'" fill="'+theme[0]+'"/><path d="M0 '+(h-34)+'Q'+w*.3+' '+(h-52)+' '+w*.6+' '+(h-29)+'T'+w+' '+(h-37)+'V'+h+'H0Z" fill="'+theme[1]+'"/><g stroke="'+I+'" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round">'+ornaments+picture+'</g></svg>';
 }
-const result=(kind,m)=>({key:m.item.id,label:m.item.label,term:m.term,quality:'matched',topics:[m.item.id],svg:render(kind,m.item)});
-/* Emoji pictograms (studio-pictograms.js, CLDR names) for words the drawings above do not cover.
-   Only the headword itself may match a CLDR name: Korean glosses of other languages are full of homographs (배, 눈, 차 …). */
-const emojiDeny=new Set(['기도','기호','기타','주의','코트','바위','다리','관','자','배','눈','차','개','밤','양','말','병','김','굴','팔','발','이','손','상','장','감','파','공','못','벌','솔','종','줄','풀','핀','판','통','칼','털','펜','점','침','천','달','돌','별','불','비','새','소','쥐','곰','게','귤','꿀','꽃','물','빵','쌀','책','초','콩','탑','표','해','혀','활','금','은','동','성','왕','차례','전철','반지','시계','다이아몬드','음료수','풍경','고리','대머리','곱슬머리','사리','종료','중지','장미','무선']);
-const emojiJaDeny=new Set(['いざ','くだ','ぐう','かさ','はし','かみ','き','は','め','ひ','て','あし','チョキ','パー','グー','イズム','バッチ','カー','タク','プラント','メトロ','ダイヤ','ショーツ','コート','クラブ','スピーカー']);
-/* Emoji newer than Emoji 12 are missing from many phones and Windows: they would show as empty boxes. */
-const emojiTooNew=cp=>(cp>=0x1FA70&&cp<=0x1FAFF&&!((cp>=0x1FA70&&cp<=0x1FA73)||(cp>=0x1FA78&&cp<=0x1FA7A)||(cp>=0x1FA80&&cp<=0x1FA82)||(cp>=0x1FA90&&cp<=0x1FA95)))||
- [0x1F6D6,0x1F6D7,0x1F6D8,0x1F6DC,0x1F6DD,0x1F6DE,0x1F6DF,0x1F6FB,0x1F6FC,0x1F972,0x1F977,0x1F978,0x1F979,0x1F9A3,0x1F9A4,0x1F9AB,0x1F9AC,0x1F9AD,0x1F9CB,0x1F9CC,0x1F7F0,0x1F90C,0x26A7].includes(cp);
-function emoji(q){
- const P=globalThis.KotobaPictogramArt;if(typeof P!=='function')return null;
- const lang=q.lang||(q.ja?'ja':'ko'), norm=s=>String(s||'').normalize('NFKC').trim();
- let hit=null;
- if(lang==='ja'){
-   const ja=norm(asText(q.ja));
-   if(!ja||emojiJaDeny.has(ja))return null;
-   hit=P({ja,kind:'word'});
-   if(hit){const other=P({ko:asText(q.ko),kind:'word'});if(other&&other.svg!==hit.svg)return null;}
- }else{
-   const ko=lang==='ko'?norm(asText(q.ko)):norm(glossAtoms(asText(q.ko)).length===1?asText(q.ko):'');
-   if(!ko||q.homonym||[...ko].length<2||emojiDeny.has(ko))return null;
-   hit=P({ko,kind:'word'});
- }
- if(!hit)return null;
- const sym=(hit.svg.match(/font-size="86">([^<]*)<\/text>/)||[])[1];
- if(!sym||[...sym].some(ch=>emojiTooNew(ch.codePointAt(0))))return null;
- return {key:'emoji:'+sym,label:'표제어 그림',term:'',quality:'matched',topics:[],svg:hit.svg};
+/* compact square version (word cards and key-word rows): the same drawing on its coloured disc, no ornaments */
+function square(item){
+ const theme=palette[item.color];
+ return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" aria-hidden="true" focusable="false"><rect width="120" height="120" fill="'+theme[0]+'"/>'+
+  '<g stroke="none">'+c(60,60,51,theme[2])+'</g><g stroke="'+I+'" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round">'+t(60,59,1.02,item.draw())+'</g></svg>';
 }
+const result=(kind,m,shape)=>({key:m.item.id,label:m.item.label,term:m.term,quality:'matched',topics:[m.item.id],svg:shape==='square'?square(m.item):render(kind,m.item)});
 /* pick(query, free): the first picture whose key free(key) accepts (pages use it to avoid repeats). */
 function pick(query,free=()=>true){
  const q=query&&typeof query==='object'?query:{};
  const kind=q.kind==='sentence'||q.kind==='passage'?q.kind:'word';
  const list=candidates(q);
- for(const m of list){if(free(m.item.id))return result(kind,m);}
- if(kind==='word'&&!list.length){const x=emoji(q);if(x&&free(x.key))return x;}
+ const shape=q.shape==='square'?'square':'';
+ for(const m of list){if(free(m.item.id))return result(kind,m,shape);}
  return null;
 }
 globalThis.KotobaSemanticArt=function(q){return pick(q);};

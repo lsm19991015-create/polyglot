@@ -101,13 +101,26 @@
     const a=semantic(artQuery(text,meaning,kind),key=>!pool.claims.has(key));
     if(a&&!pool.claims.has(a.key))pool.claims.set(a.key,owner);
   }
-  function studyArt(text,meaning,kind,context,hint,pool=artPool){
-    if(!text)return '';
+  function artPick(text,meaning,kind,pool,shape){
     const owner=artOwner(text,meaning,kind);
     const free=key=>!pool.shown.has(key)&&(!pool.claims.has(key)||pool.claims.get(key)===owner);
-    const a=semantic(artQuery(text,meaning,kind),free);
-    if(!a?.svg)return '';
+    const a=semantic({...artQuery(text,meaning,kind),shape},free);
+    if(!a?.svg)return null;
     pool.shown.add(a.key);pool.claims.set(a.key,owner);
+    return a;
+  }
+  /* compact square beside a word (word cards, key-word rows): no caption, the label is for screen readers */
+  function artThumb(text,meaning,kind='word',pool=artPool){
+    if(!text)return '';
+    const a=artPick(text,meaning,kind,pool,'square');
+    if(!a)return '';
+    const label=kind==='word'?'뜻을 보여주는 그림':(kind==='passage'?'지문':'문장')+' 속 ‘'+a.term+'’ 그림';
+    return '<figure class="ks-art ks-art-thumb" data-art-key="'+safe(a.key)+'"><div role="img" aria-label="'+safe(label)+'">'+a.svg+'</div></figure>';
+  }
+  function studyArt(text,meaning,kind,context,hint,pool=artPool){
+    if(!text)return '';
+    const a=artPick(text,meaning,kind,pool,'');
+    if(!a)return '';
     const caption=kind==='word'?'뜻을 보여주는 그림':(kind==='passage'?'지문':'문장')+' 속 ‘'+a.term+'’';
     return '<figure class="ks-art ks-art-'+kind+'" data-art-key="'+safe(a.key)+'"><div role="img" aria-label="'+safe(kind==='word'?'뜻을 보여주는 그림':caption+' 그림')+'">'+a.svg+'</div><figcaption>'+safe(caption)+'</figcaption></figure>';
   }
@@ -236,7 +249,7 @@
   function wordOfDay(){
     if(lang!=='ja'&&!(packs[lang]?.words&&packs[lang]?.lessons))return '';   // the word file is large: only show it once the word page loaded it
     const w=dayScroll(words.filter(w=>w.level!=='ungraded'&&w.track==='dictionary'||lang==='ja'&&w.level!=='ungraded'),10)[0]; if(!w)return '';
-    return '<a class="ks-today" href="'+href('words')+'"><div><span>오늘의 한 단어</span><strong lang="'+L.attr+'">'+wordMarkup(w)+'</strong><small>'+safe(readingLine(w))+' · '+safe(w.ko)+'</small></div>'+studyArt(w.ja,w.ko,'word',w.definitionKo||'',w.scene)+'</a>';
+    return '<a class="ks-today" href="'+href('words')+'"><div><span>오늘의 한 단어</span><strong lang="'+L.attr+'">'+wordMarkup(w)+'</strong><small>'+safe(readingLine(w))+' · '+safe(w.ko)+'</small></div>'+artThumb(w.ja,w.ko,'word')+'</a>';
   }
   function home(){
     const total=lessons.reduce((a,x)=>a+(x.questions||[]).length,0);
@@ -357,7 +370,7 @@
        '<h3>스스로 점검하기</h3><ul>'+(w.checks||[]).map(x=>'<li>'+safe(x)+'</li>').join('')+'</ul></div>':'')+'</section>';
   }
   function lessonPage(l,first){
-    const points=(l.points||[]).map(x=>'<li>'+line(x.ja,'','p','ks-word-ja')+studyArt(x.ja,x.ko,'word','',x.scene)+'<p>'+safe(x.reading)+' · <span'+(lang==='ko'?' lang="en"':'')+'>'+safe(x.ko)+'</span></p><p class="ks-muted">'+safe(x.note)+'</p></li>').join('');
+    const points=(l.points||[]).map(x=>'<li><div class="ks-art-head"><div>'+line(x.ja,'','p','ks-word-ja')+'<p>'+safe(x.reading)+' · <span'+(lang==='ko'?' lang="en"':'')+'>'+safe(x.ko)+'</span></p></div>'+artThumb(x.ja,x.ko,'word')+'</div><p class="ks-muted">'+safe(x.note)+'</p></li>').join('');
     const reading=readSection(l), dialog=dialogueSection(l);
     return '<section class="ks-hero ks-lesson-head"><div>'+featureHeading(L.name+' · '+(tracks()[l.track]||l.track)+' · '+l.level,l.title,l.description,'<div class="ks-tags">'+tag(l.level)+tag(tracks()[l.track]||l.track)+(saved.done[l.id]?tag('완료'):'')+'</div>')+'</div>'+sceneMarkup(scene(l))+'</section>'+
     (first==='reading'?reading+dialog:dialog+reading)+
@@ -368,9 +381,9 @@
     const opened=revealed.has(key);
     const fav=!!saved.favorites[key], known=!!saved.known[key];
     const meaningLang=lang==='ko'?' lang="en"':'';
-    return '<article class="ks-word">'+studyArt(w.ja,w.ko,'word',{scene:w.scene,category:w.category,definition:w.definitionKo},w.scene)+'<div class="ks-tags">'+tag(levelName(w.level))+tag(wordTracks()[w.track]||w.track)+(known?tag('복습 완료'):'')+'</div>'+
-    '<h3 lang="'+L.attr+'">'+wordMarkup(w)+'</h3><p class="ks-reading"'+(lang==='ja'?' lang="ja"':'')+'>'+safe(readingLine(w))+'</p>'+
-    '<div class="ks-word-answer">'+(opened?'<p'+meaningLang+'><b>'+safe(w.ko)+'</b></p>'+(w.definitionKo?'<p>'+safe(w.definitionKo)+'</p>':'')+(w.source==='krdict'&&/^\d+$/.test(w.sourceId)?'<a class="ks-word-source" target="_blank" rel="noopener" href="https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo='+safe(w.sourceId)+'">국립국어원 원문</a>':'')+(w.exampleJa?line(w.exampleJa,'')+studyArt(w.exampleJa,w.exampleKo,'sentence','',w.scene)+(w.exampleKo?'<p>'+safe(w.exampleKo)+'</p>':''):''):'<p class="ks-muted">의미를 떠올려 보세요.</p>')+'</div>'+
+    return '<article class="ks-word"><div class="ks-art-head ks-word-head"><div><div class="ks-tags">'+tag(levelName(w.level))+tag(wordTracks()[w.track]||w.track)+(known?tag('복습 완료'):'')+'</div>'+
+    '<h3 lang="'+L.attr+'">'+wordMarkup(w)+'</h3><p class="ks-reading"'+(lang==='ja'?' lang="ja"':'')+'>'+safe(readingLine(w))+'</p></div>'+artThumb(w.ja,w.ko,'word')+'</div>'+
+    '<div class="ks-word-answer">'+(opened?'<p'+meaningLang+'><b>'+safe(w.ko)+'</b></p>'+(w.definitionKo?'<p>'+safe(w.definitionKo)+'</p>':'')+(w.source==='krdict'&&/^\d+$/.test(w.sourceId)?'<a class="ks-word-source" target="_blank" rel="noopener" href="https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo='+safe(w.sourceId)+'">국립국어원 원문</a>':'')+(w.exampleJa?'<div class="ks-art-head"><div>'+line(w.exampleJa,'')+'</div>'+artThumb(w.exampleJa,w.exampleKo,'sentence')+'</div>'+(w.exampleKo?'<p>'+safe(w.exampleKo)+'</p>':''):''):'<p class="ks-muted">의미를 떠올려 보세요.</p>')+'</div>'+
     '<div class="ks-row"><button type="button" class="ks-button" data-ks-action="reveal" data-value="'+key+'" aria-expanded="'+opened+'">'+(opened?'가리기':'뜻 확인')+'</button><button type="button" class="ks-button" data-ks-action="speak-word" data-value="'+key+'">▷ 듣기</button><button type="button" class="ks-button" data-ks-action="fav" data-value="'+key+'" aria-pressed="'+fav+'">'+(fav?'★ 저장됨':'☆ 저장')+'</button>'+
     (opened?'<button type="button" class="ks-button" data-ks-action="known" data-value="'+key+'" aria-pressed="'+known+'">'+(known?'복습 완료':'외웠어요')+'</button>':'')+'</div></article>';
   }
@@ -563,8 +576,15 @@
         const src=row.querySelector(j),ja=plain(src),ko=k?plain(row.querySelector(k)):'';
         if(!ja)continue;
         row.dataset.kotobaArt='1';
-        const html=studyArt(ja,ko,kind,plain(main.querySelector('h1')),undefined,pool);
-        if(html){const block=document.createElement('template');block.innerHTML=html;(src.closest('.grow')||src.parentElement).append(block.content);}
+        const block=document.createElement('template');
+        if(kind==='word'){
+          // key-word rows: a small square right after the word, so rows with and without a picture keep one layout
+          block.innerHTML=artThumb(ja,ko,'word',pool);
+          if(block.content.firstChild)(src.closest('.grow')||src).after(block.content);
+        }else{
+          block.innerHTML=studyArt(ja,ko,kind,plain(main.querySelector('h1')),undefined,pool);
+          if(block.content.firstChild)(src.closest('.grow')||src.parentElement).append(block.content);
+        }
       }
     }
     }finally{lang=keep;L=LANGS[keep];}
