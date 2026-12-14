@@ -2,7 +2,7 @@
 /* Extra Korean hero banners: Bukchon hanok alley, Busan Gwangan bridge night, Jeju spring. Same flat-ink style as scenes-heroes.js. */
 const S=globalThis.KotobaScene;if(!S?.kit)return;
 const {ink,butter,ivory,lilac,mint,rose,white,rect,circ,path,layer,star}=S.kit;
-const slate="#3d4766",stoneC="#b8ab94",paper="#ffd98a",wallC="#eadcbf",yellow="#f2c94c",basalt="#3a3d46";
+const slate="#3d4766",stoneC="#b8ab94",paper="#ffd98a",wallC="#eadcbf",yellow="#f2c94c",basalt="#5a5f6c";
 let uid=0;
 const svg=(w,h,body)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" style="display:block;width:100%;height:100%">${body}</svg>`;
 const G=s=>`<g stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">${s}</g>`;
@@ -56,11 +56,11 @@ const towers=()=>{let o="";for(const[x,w,h]of[[880,34,150],[920,30,112],[985,40,
   o+=rect(x,262-h,w,h+8,"#38427a",3);for(let y=262-h+12;y<255;y+=16)for(let k=7;k<w-6;k+=10)if((x+y+k)%3)o+=`<rect x="${x+k}" y="${y}" width="4" height="6" fill="${butter}" opacity=".7"/>`;}return o;};
 S.add("hero-ko-3",()=>hero([[0,"#111a3a"],[.45,"#222f66"],[.64,"#3f4a86"],[.7,"#8e6f9c"]],
   dots([[70,60],[200,120],[330,58],[470,100],[600,46],[720,120],[860,52],[1150,40],[260,190,1.2]])+star(140,96,1.1)+star(420,150,.7)+star(760,70,.8)+
-  glow(1000,90,26,"#fff1c8")+cloud(110,170,1.2,white,.07)+cloud(1080,140,.7,white,.1)+
+  glow(760,84,24,"#fff1c8")+cloud(110,170,1.2,white,.07)+cloud(1080,140,.7,white,.1)+
   flat("M0 262Q120 220 240 232T460 210Q560 200 640 230T840 222V262Z","#2c3566")+
   towers()+
   flat("M0 262H1200V400H0Z","#1b2852")+
-  line(R(7,i=>`M${1000-40+i*4} ${282+i*9}h${80-i*8}`),"#fff1c8",3,.5)+
+  line(R(7,i=>`M${720+i*4} ${284+i*8}h${80-i*8}`),"#fff1c8",3,.5)+
   line("M380 298h60M520 310h50M700 296h70M860 318h40M240 304h40M1080 350h50",white,2,.15)+
   pylon(620)+pylon(900)+
   span([300,258,470,248,620,150],[butter,lilac,mint])+span([620,150,760,290,900,150],[butter,lilac,mint])+span([900,150,1060,250,1220,256],[butter,lilac,mint])+
@@ -73,10 +73,10 @@ S.add("hero-ko-3",()=>hero([[0,"#111a3a"],[.45,"#222f66"],[.64,"#3f4a86"],[.7,"#
   layer(560,372,1,path("M-14 0V-40","none",ink)+path("M-30-34Q-14-54 2-34Z",mint))));
 
 /* ---------- hero-ko-4: Jeju spring, Hallasan, canola, stone walls, dol hareubang ---------- */
-const wall=pts=>{let o="";for(let s=0;s<pts.length-1;s++){const[x0,y0]=pts[s],[x1,y1]=pts[s+1],n=Math.ceil(Math.hypot(x1-x0,y1-y0)/10);
-  for(let i=0;i<n;i++){const t=i/n,x=x0+(x1-x0)*t,y=y0+(y1-y0)*t;o+=`<ellipse cx="${x.toFixed(1)}" cy="${(y-(i%2)*3).toFixed(1)}" rx="${5+(i%3)}" ry="4.6" fill="${basalt}" stroke="${ink}" stroke-width="1.3"/>`;}}return o;};
+const wall=pts=>{let o="";for(let s=0;s<pts.length-1;s++){const[x0,y0]=pts[s],[x1,y1]=pts[s+1],n=Math.ceil(Math.hypot(x1-x0,y1-y0)/13);
+  for(let i=0;i<n;i++)for(const k of[0,1]){const t=(i+k*.5)/n,x=x0+(x1-x0)*t,y=y0+(y1-y0)*t-k*6.5;o+=`<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="${(4.4+((i+k)%3)*.9)*(1-k*.2)}" ry="${3.6+(i%2)*.7}" fill="${basalt}" stroke="${ink}" stroke-width="1"/>`;}}return o;};
 const canola=(x0,x1,y0,y1,n)=>R(n,i=>{const x=x0+((i*137)%(x1-x0)),y=y0+((i*61)%(y1-y0));return `<circle cx="${x}" cy="${y}" r="${2+(i%3)}" fill="#ffe680" opacity=".85"/>`;});
-const hareubang=()=>{const g="#6c707b";
+const hareubang=()=>{const g="#767b86";
   return rect(-30,-10,60,12,"#5a5e68",4)+path("M-25-10V-62Q-26-72-20-74H20Q26-72 25-62V-10Z",g)+
     path("M-22-70Q-27-104 0-106Q27-104 22-70Z",g)+path("M-25-98Q-26-128 0-130Q26-128 25-98Q0-92-25-98Z",g)+path("M-25-98Q0-104 25-98","none",ink)+
     circ(-9,-88,6,"#8a8e98")+circ(9,-88,6,"#8a8e98")+circ(-9,-88,1.8,ink,"none")+circ(9,-88,1.8,ink,"none")+
@@ -87,16 +87,16 @@ S.add("hero-ko-4",()=>hero([[0,"#26375d"],[.4,"#476796"],[.62,"#9ca6c6"],[.78,"#
   dots([[80,60],[220,110],[360,56],[520,92],[700,48],[1160,52]])+star(150,96,1)+star(640,120,.7)+star(1000,64,.8)+
   glow(1120,120,20,"#ffe7b0")+cloud(140,150,1.1,white,.1)+cloud(520,120,.9,white,.14)+cloud(1020,170,.7,white,.16)+
   flat("M0 262H700V400H0Z","#3f6f99")+line("M60 284h70M220 300h90M120 330h60M360 290h60M300 352h80",white,2,.2)+
-  flat("M90 262Q110 236 150 234Q176 236 190 262Z","#4c6a86",.8)+
-  path("M520 296Q660 220 760 160Q790 140 812 134L836 140Q856 146 876 140L900 134Q926 140 956 160Q1060 220 1260 300Z","#5f8193")+
-  flat("M876 140 900 134Q926 140 956 160Q1060 220 1260 300H980Q940 210 876 140Z","#4d6e82",.8)+
-  path("M790 146Q812 134 812 134L836 140Q856 146 876 140L900 134Q912 136 926 146Q900 150 878 152Q856 156 834 150Q812 146 790 146Z",ivory)+
+    path("M470 300Q640 236 740 188Q796 160 836 152L862 150Q878 160 900 160Q922 160 938 150L964 152Q1004 160 1060 188Q1160 236 1320 300Z","#5d8592")+
+  flat("M938 150 964 152Q1004 160 1060 188Q1160 236 1320 300H1040Q1000 220 938 150Z","#4b7080",.8)+
+  path("M836 152 862 150Q878 160 900 160Q922 160 938 150L964 152Q972 160 950 166Q900 174 850 166Q828 160 836 152Z","#9cbcb4")+
+  line("M780 190Q770 220 790 250M880 180 870 236M990 190Q1010 220 1000 260",ink,1.6,.3)+
   path("M640 300Q690 262 740 300ZM1060 296Q1110 250 1170 296Z","#557f6c")+
-  path("M440 400V300Q560 280 760 292T1200 280V400Z","#4f8a5c")+
-  path("M470 400Q560 326 760 324T1200 316V400Z",yellow)+canola(500,1200,330,398,90)+
+  path("M396 400Q410 330 470 308Q600 284 760 292T1200 280V400Z","#4f8a5c")+line("M392 396Q406 330 466 306",white,3,.4)+flat("M780 300Q900 290 1000 298L960 318Q860 322 790 318Z","#62a06a")+
+  path("M470 400Q560 326 760 324T1200 316V400Z",yellow)+canola(500,1200,330,398,110)+line("M520 380q30-18 60-20m80 30q40-24 90-26m200 26q50-22 120-24","#d9a830",2,.6)+
   path("M640 400Q760 360 1200 352V400Z","#f7d660")+canola(700,1200,364,398,40)+
   wall([[470,328],[600,318],[760,322],[960,316],[1200,312]])+wall([[640,372],[800,356],[1000,350],[1200,346]])+
-  wall([[760,322],[820,340]])+
-  layer(560,354,.82,hareubang())+
-  line("M0 262Q200 266 440 300",white,3,.35)));
+  wall([[760,322],[820,340]])+wall([[1200,280],[1000,296],[800,300]])+
+  layer(700,374,1.08,hareubang())+
+  ""));
 })();
