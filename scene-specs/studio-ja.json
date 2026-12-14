@@ -207,9 +207,6 @@
     "look": 7
    }
   ],
-  "wall": [
-   "calendar"
-  ],
   "bubble": {
    "from": 0,
    "icon": "calendar"
@@ -305,13 +302,13 @@
     "facing": "right"
    },
    {
-    "pose": "stand",
+    "pose": "phone",
     "look": 6,
     "facing": "left"
    }
   ],
-  "floor": [
-   "box"
+  "table": [
+   "documents"
   ],
   "bubble": {
    "from": 0,
@@ -448,9 +445,6 @@
   "table": [
    "books"
   ],
-  "wall": [
-   "clock"
-  ],
   "bubble": {
    "from": 0,
    "icon": "time"
@@ -541,9 +535,6 @@
     "look": 1,
     "facing": "left"
    }
-  ],
-  "table": [
-   "calendar"
   ],
   "wall": [
    "clock"
@@ -827,8 +818,7 @@
    }
   ],
   "wall": [
-   "chart-board",
-   "clock"
+   "chart-board"
   ],
   "bubble": {
    "from": 1,
@@ -1569,17 +1559,17 @@
     "facing": "right"
    },
    {
-    "pose": "hold",
+    "pose": "stand",
     "look": 10,
-    "item": "umbrella-open",
     "facing": "left"
    }
   ],
   "floor": [
-   "suitcase"
+   "suitcase",
+   "umbrella-open"
   ],
   "bubble": {
-   "from": 0,
+   "from": 1,
    "icon": "rain"
   }
  },

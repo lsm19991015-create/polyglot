@@ -5,19 +5,22 @@
    {
     "pose": "bow",
     "look": 6,
-    "facing": "right"
+    "facing": "left",
+    "spot": 1
    },
    {
     "pose": "bow",
     "look": 1,
     "item": "id-badge",
-    "facing": "left"
+    "facing": "right",
+    "spot": 2
    },
    {
     "pose": "stand",
     "look": 20,
     "item": "id-badge",
-    "facing": "left"
+    "facing": "right",
+    "spot": 3
    }
   ]
  },
@@ -286,6 +289,9 @@
     "spot": 1
    }
   ],
+  "table": [
+   "coffee"
+  ],
   "bubble": {
    "from": 1,
    "icon": "ball"
@@ -361,6 +367,9 @@
     "pose": "cheer",
     "look": 2
    }
+  ],
+  "wall": [
+   "painting"
   ],
   "floor": [
    "plant"
@@ -525,6 +534,9 @@
     "item": "envelope",
     "facing": "left"
    }
+  ],
+  "wall": [
+   "calendar"
   ],
   "bubble": {
    "from": 0,
@@ -732,6 +744,9 @@
     "look": 20
    }
   ],
+  "floor": [
+   "file-cabinet"
+  ],
   "bubble": {
    "from": 0,
    "icon": "question"
@@ -753,6 +768,9 @@
   ],
   "table": [
    "laptop"
+  ],
+  "wall": [
+   "sticky-notes"
   ],
   "bubble": {
    "from": 0,
@@ -947,12 +965,14 @@
   "place": "cafe-table",
   "people": [
    {
-    "pose": "sit",
+    "pose": "sit-phone",
     "look": 0
    },
    {
-    "pose": "sit",
-    "look": 14
+    "pose": "stand",
+    "look": 14,
+    "facing": "left",
+    "spot": 4
    }
   ],
   "table": [
@@ -1324,13 +1344,17 @@
     "look": 0
    },
    {
-    "pose": "stand",
+    "pose": "hold",
     "look": 17,
+    "item": "smartphone",
     "facing": "left"
    }
   ],
+  "table": [
+   "coffee"
+  ],
   "bubble": {
-   "from": 0,
+   "from": 2,
    "icon": "ramen"
   }
  },
@@ -2002,6 +2026,7 @@
    {
     "pose": "stand",
     "look": 6,
+    "item": "id-badge",
     "spot": 3
    },
    {
@@ -2021,20 +2046,22 @@
   "people": [
    {
     "pose": "sit",
-    "look": 1
+    "look": 2
    },
    {
-    "pose": "sit",
-    "look": 7
+    "pose": "stand",
+    "look": 7,
+    "facing": "left",
+    "spot": 5
    },
    {
     "pose": "stand",
     "look": 3,
-    "facing": "left"
+    "spot": 3
    }
   ],
   "table": [
-   "cake"
+   "tissue"
   ],
   "bubble": {
    "from": 0,
@@ -2160,6 +2187,9 @@
     "pose": "phone",
     "look": 22
    }
+  ],
+  "floor": [
+   "file-cabinet"
   ],
   "bubble": {
    "from": 0,

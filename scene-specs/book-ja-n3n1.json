@@ -682,21 +682,18 @@
   }
  },
  "book:ja/N3/30": {
-  "place": "office-desk",
+  "place": "park",
   "people": [
    {
-    "pose": "hold",
+    "pose": "sit",
     "look": 1,
     "item": "ticket"
    },
    {
-    "pose": "sit",
-    "look": 7
+    "pose": "sit-eat",
+    "look": 7,
+    "item": "bento"
    }
-  ],
-  "table": [
-   "onigiri",
-   "coffee"
   ],
   "bubble": {
    "from": 0,
@@ -938,7 +935,7 @@
   }
  },
  "book:ja/N3/41": {
-  "place": "meeting-room",
+  "place": "cafe-table",
   "people": [
    {
     "pose": "sit",
@@ -1618,30 +1615,29 @@
   }
  },
  "book:ja/N2/20": {
-  "place": "meeting-room",
+  "place": "festival-night",
+  "time": "evening",
   "people": [
    {
-    "pose": "sit",
-    "look": 14
+    "pose": "hold",
+    "look": 14,
+    "item": "clipboard"
    },
    {
-    "pose": "sit",
-    "look": 13
+    "pose": "carry",
+    "look": 17,
+    "item": "box"
    },
    {
     "pose": "stand",
-    "look": 17
+    "look": 13
    }
   ],
   "wall": [
    "lantern"
   ],
-  "table": [
-   "documents",
-   "flag"
-  ],
   "bubble": {
-   "from": 2,
+   "from": 0,
    "icon": "fireworks"
   }
  },
@@ -1686,18 +1682,14 @@
   }
  },
  "book:ja/N2/23": {
-  "place": "meeting-room",
+  "place": "office-desk",
   "people": [
    {
-    "pose": "sit",
+    "pose": "write",
     "look": 3
    },
    {
-    "pose": "write",
-    "look": 0
-   },
-   {
-    "pose": "stand",
+    "pose": "point",
     "look": 21
    }
   ],
@@ -1706,7 +1698,7 @@
    "laptop"
   ],
   "bubble": {
-   "from": 0,
+   "from": 1,
    "icon": "check"
   }
  },
@@ -2113,16 +2105,23 @@
   }
  },
  "book:ja/N2/42": {
-  "place": "presentation-stage",
+  "place": "meeting-room",
   "people": [
    {
     "pose": "present",
     "look": 20
    },
    {
-    "pose": "applaud",
+    "pose": "sit",
     "look": 6
+   },
+   {
+    "pose": "sit",
+    "look": 3
    }
+  ],
+  "wall": [
+   "projector-screen"
   ],
   "bubble": {
    "from": 0,
@@ -2563,10 +2562,10 @@
   }
  },
  "book:ja/N1/11": {
-  "place": "meeting-room",
+  "place": "presentation-stage",
   "people": [
    {
-    "pose": "sit",
+    "pose": "stand",
     "look": 5
    },
    {
@@ -2575,13 +2574,12 @@
     "item": "microphone"
    },
    {
-    "pose": "sit",
+    "pose": "stand",
     "look": 16
    }
   ],
   "table": [
-   "water",
-   "plant"
+   "water"
   ],
   "bubble": {
    "from": 1,
@@ -2922,6 +2920,7 @@
  },
  "book:ja/N1/26": {
   "place": "meeting-room",
+  "time": "evening",
   "people": [
    {
     "pose": "sit",
@@ -3025,7 +3024,8 @@
    }
   ],
   "table": [
-   "books"
+   "books",
+   "bouquet"
   ],
   "bubble": {
    "from": 0,
@@ -3154,19 +3154,15 @@
   }
  },
  "book:ja/N1/36": {
-  "place": "meeting-room",
+  "place": "video-call",
   "people": [
    {
     "pose": "sit",
     "look": 3
    },
    {
-    "pose": "sit",
-    "look": 7
-   },
-   {
     "pose": "stand",
-    "look": 17
+    "look": 7
    }
   ],
   "table": [
@@ -3291,7 +3287,11 @@
    }
   ],
   "table": [
-   "folder"
+   "folder",
+   "pen"
+  ],
+  "wall": [
+   "notice-board"
   ],
   "bubble": {
    "from": 0,
@@ -3451,20 +3451,24 @@
   }
  },
  "book:ja/N1/49": {
-  "place": "presentation-stage",
+  "place": "office-desk",
   "people": [
    {
     "pose": "bow",
     "look": 6
+   },
+   {
+    "pose": "applaud",
+    "look": 7
+   },
+   {
+    "pose": "applaud",
+    "look": 1
    }
   ],
   "table": [
-   "microphone"
-  ],
-  "bubble": {
-   "from": 0,
-   "icon": "speech"
-  }
+   "bouquet"
+  ]
  },
  "book:ja/N1/50": {
   "place": "presentation-stage",
