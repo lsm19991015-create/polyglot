@@ -40,24 +40,38 @@ function render(scroll=true){
 function openDialog(html){const d=document.querySelector("#modal");d.innerHTML=html;if(!d.open)d.showModal();}
 function closeDialog(){document.querySelector("#modal").close();}
 function settings(){
- openDialog('<div class="modal-top"><h2>학습 설정</h2><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div><form id="settings-form"><label class="field">화면에 표시할 이름<input type="text" id="user-name" required maxlength="50" value="'+attr(state.settings.name)+'"></label><label class="field">주간 학습 목표<select id="goal-days">'+[1,2,3,4,5,6,7].map(n=>'<option value="'+n+'" '+(state.settings.days===n?"selected":"")+'>주 '+n+'일</option>').join("")+'</select></label><label class="field">일본어 음성 속도<select id="voice-rate">'+[[.7,"천천히"],[.85,"보통"],[1,"자연스러운 속도"]].map(([v,t])=>'<option value="'+v+'" '+(state.settings.speed===v?"selected":"")+'>'+t+'</option>').join("")+'</select></label><p class="foot-note">학습 기록은 이 브라우저에만 저장됩니다. 다른 기기로 옮길 때는 기록 파일을 내보낸 뒤 가져오세요.</p><div class="group"><button class="plain" type="button" data-backup="export">기록 내보내기</button><button class="plain" type="button" data-backup="import">기록 가져오기</button><button class="btn primary" type="submit">설정 저장</button></div></form>');
+ openDialog('<div class="modal-top"><h2>학습 설정</h2><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div><form id="settings-form"><label class="field">화면에 표시할 이름<input type="text" id="user-name" required maxlength="50" value="'+attr(state.settings.name)+'"></label><label class="field">주간 학습 목표<select id="goal-days">'+[1,2,3,4,5,6,7].map(n=>'<option value="'+n+'" '+(state.settings.days===n?"selected":"")+'>주 '+n+'일</option>').join("")+'</select></label><label class="field">일본어 음성 속도<select id="voice-rate">'+[[.7,"천천히"],[.85,"보통"],[1,"자연스러운 속도"]].map(([v,t])=>'<option value="'+v+'" '+(state.settings.speed===v?"selected":"")+'>'+t+'</option>').join("")+'</select></label><p class="foot-note">'+esc(viewer.email)+' · 학습 기록은 계정에 저장되어 어느 기기에서나 이어집니다.</p><div class="group"><button class="plain" type="button" data-do="logout">로그아웃</button>'+(globalThis.PolyglotAccount?.canResetPassword()?'<button class="plain" type="button" data-do="password">비밀번호 변경 메일</button>':'')+'<button class="btn primary" type="submit">설정 저장</button></div></form>');
 }
 function adminPage(){
- return pageHead("회원 관리","가입 신청을 검토하고 학습실 이용 권한을 관리하세요.",'<button class="btn" data-do="copy-link">'+ic("chat",15)+'가입 링크 복사</button>')+
- '<div id="member-counts" class="stat-grid"></div><section class="panel list-panel member-panel"><div class="table-head"><h2>회원 목록</h2><select id="member-filter" aria-label="회원 상태">'+[["all","전체 상태"],...Object.entries(STATUS_NAME)].map(([v,t])=>'<option value="'+v+'" '+(adminView.status===v?"selected":"")+'>'+t+'</option>').join("")+'</select></div><form id="member-search"><input id="member-query" type="search" placeholder="이름 또는 아이디" aria-label="이름 또는 아이디" value="'+attr(adminView.q)+'"><button class="btn">검색</button></form><div id="member-list"><p class="empty-small">회원 목록을 불러오는 중입니다.</p></div></section>';
+ return pageHead("회원 관리","가입 신청을 승인하고, 회원별 학습 진도를 확인하세요.",'<button class="btn" data-do="copy-link">'+ic("chat",15)+'학습실 주소 복사</button>')+
+ '<div id="member-counts" class="stat-grid"></div><section class="panel list-panel member-panel"><div class="table-head"><h2>회원 목록</h2><select id="member-filter" aria-label="회원 상태">'+[["all","전체 상태"],...Object.entries(STATUS_NAME)].map(([v,t])=>'<option value="'+v+'" '+(adminView.status===v?"selected":"")+'>'+t+'</option>').join("")+'</select></div><form id="member-search"><input id="member-query" type="search" placeholder="이름 또는 이메일" aria-label="이름 또는 이메일" value="'+attr(adminView.q)+'"><button class="btn">검색</button></form><div id="member-list"><p class="empty-small">회원 목록을 불러오는 중입니다.</p></div></section>';
+}
+const LANG_SHORT=[["ja","일본어"],["ko","한국어"],["en","영어"],["zh","중국어"]];
+function memberProgress(m){
+ const s=m.summary;if(m.status!=="approved")return "";
+ if(!s)return '<div class="member-progress"><small class="muted">아직 학습 기록이 없습니다.</small></div>';
+ const done=LANG_SHORT.reduce((n,[c])=>n+(s[c]?.done||0),0);
+ return '<div class="member-progress">'+LANG_SHORT.map(([c,n])=>{const p=s[c]||{done:0,total:0},pct=p.total?Math.round(100*p.done/p.total):0;
+  return '<span class="mp-lang"><small>'+n+' '+p.done+'/'+(p.total||"-")+'</small><i><b style="width:'+pct+'%"></b></i></span>';}).join("")+
+  '<small class="mp-meta">완료 '+done+'개'+(s.lastDay?' · 최근 학습 '+esc(s.lastDay):'')+'</small></div>';
 }
 async function loadMembers(){
  const id=++adminLoad;const area=document.querySelector("#member-list");if(!area)return;
- try{const r=await fetch("/api/admin/members?"+new URLSearchParams(adminView));if(!r.ok)throw Error();const data=await r.json();if(id!==adminLoad||!area.isConnected)return;adminItems=data.items;
- const counts=data.counts||{};document.querySelector("#member-counts").innerHTML=[["가입 신청",counts.pending||0],["이용 중",counts.approved||0],["정지·거절",(counts.revoked||0)+(counts.declined||0)]].map(([t,n])=>'<div class="panel stat"><p>'+t+'</p><h2>'+n+'명</h2></div>').join("");
- area.innerHTML=(data.items.length?data.items.map((m,i)=>'<div class="member-row"><div class="grow"><b>'+esc(m.name)+'</b><small>'+esc(m.email)+'</small></div><span class="tag">'+STATUS_NAME[m.status]+'</span><div class="group">'+(m.status==="pending"?'<button class="btn" data-member="'+i+'" data-to="declined">거절</button>':'')+'<button class="btn '+(m.status!=="approved"?"primary":"")+'" data-member="'+i+'" data-to="'+(m.status==="approved"?"revoked":"approved")+'">'+(m.status==="approved"?"이용 정지":m.status==="pending"?"승인":"이용 허용")+'</button></div></div>').join(""):'<div class="empty-small">조건에 맞는 회원이 없습니다.</div>')+
- '<div class="pagination"><button class="plain" data-page="-1" '+(!adminView.page?"disabled":"")+'>이전</button><span>'+(adminView.page+1)+'페이지</span><button class="plain" data-page="1" '+(!data.more?"disabled":"")+'>다음</button></div>';
- }catch{if(area.isConnected)area.innerHTML='<p class="empty-small">회원 목록을 불러오지 못했습니다. <button class="plain" data-do="reload-members">다시 시도</button></p>';}
+ try{const all=await PolyglotAccount.members();if(id!==adminLoad||!area.isConnected)return;
+  const counts={};all.forEach(m=>counts[m.status]=(counts[m.status]||0)+1);
+  const q=adminView.q.toLowerCase();
+  adminItems=all.filter(m=>(adminView.status==="all"||m.status===adminView.status)&&(!q||m.name.toLowerCase().includes(q)||m.email.toLowerCase().includes(q)));
+  document.querySelector("#member-counts").innerHTML=[["가입 신청",counts.pending||0],["이용 중",counts.approved||0],["정지·거절",(counts.revoked||0)+(counts.declined||0)]].map(([t,n])=>'<div class="panel stat"><p>'+t+'</p><h2>'+n+'명</h2></div>').join("");
+  area.innerHTML=adminItems.length?adminItems.map((m,i)=>'<div class="member-row"><div class="grow"><b>'+esc(m.name)+(m.id===viewer.id?' <span class="tag">관리자</span>':'')+'</b><small>'+esc(m.email)+(m.provider==="google"?' · Google':'')+(m.created?' · 신청 '+todayKey(new Date(m.created)):'')+'</small>'+memberProgress(m)+'</div><span class="tag">'+STATUS_NAME[m.status]+'</span><div class="group">'+
+   (m.id===viewer.id?'':(m.status==="pending"?'<button class="btn" data-member="'+i+'" data-to="declined">거절</button>':'')+'<button class="btn '+(m.status!=="approved"?"primary":"")+'" data-member="'+i+'" data-to="'+(m.status==="approved"?"revoked":"approved")+'">'+(m.status==="approved"?"이용 정지":m.status==="pending"?"승인":"이용 허용")+'</button>')+'</div></div>').join(""):'<div class="empty-small">조건에 맞는 회원이 없습니다.</div>';
+ }catch(e){console.warn(e);if(area.isConnected)area.innerHTML='<p class="empty-small">회원 목록을 불러오지 못했습니다. <button class="plain" data-do="reload-members">다시 시도</button></p>';}
 }
 function statusConfirm(index,to){const m=adminItems[index];if(!m)return;const title=to==="revoked"?"학습실 이용을 정지할까요?":to==="declined"?"가입 신청을 거절할까요?":"학습실 이용을 승인할까요?";
  openDialog('<h2>'+title+'</h2><p class="explain">'+esc(m.name)+' · '+esc(m.email)+'</p><div class="group"><button class="btn" data-dismiss>취소</button><button class="btn primary" data-apply="'+index+'" data-to="'+to+'">확인</button></div>');}
 async function applyMember(btn){
- const m=adminItems[Number(btn.dataset.apply)];btn.disabled=true;try{const r=await fetch("/api/admin/status",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:m.id,from:m.status,to:btn.dataset.to})});const data=await r.json();closeDialog();toast(r.ok?"회원 상태를 변경했습니다.":data.error);await loadMembers();}catch{btn.disabled=false;toast("상태를 변경하지 못했습니다. 다시 시도해 주세요.");}
+ const m=adminItems[Number(btn.dataset.apply)];if(!m)return;btn.disabled=true;
+ try{await PolyglotAccount.setStatus(m.id,btn.dataset.to);closeDialog();toast("회원 상태를 변경했습니다.");await loadMembers();}
+ catch{btn.disabled=false;toast("상태를 변경하지 못했습니다. 다시 시도해 주세요.");}
 }
 function handleAction(act){
  if(act==="menu"){const el=document.querySelector(".sidebar"),on=el.classList.toggle("open");document.querySelector(".scrim").classList.toggle("shown",on);document.querySelector(".mobile-bar button").setAttribute("aria-expanded",String(on));}
@@ -67,9 +81,11 @@ function handleAction(act){
  if(act==="review-end"){reviewRun=null;render();}
  if(act==="review-reveal"){reviewRun.show=true;render(false);}
  if(act==="reload-members")loadMembers();
- if(act==="copy-link"){const url=new URL("/join",location.origin).href;navigator.clipboard?.writeText(url).then(()=>toast("가입 링크를 복사했습니다.")).catch(()=>copyDialog(url));if(!navigator.clipboard)copyDialog(url);}
+ if(act==="logout"){closeDialog();PolyglotAccount.signOut();}
+ if(act==="password"){PolyglotAccount.resetPassword().then(()=>toast("비밀번호 변경 메일을 보냈습니다. 메일함을 확인해 주세요.")).catch(()=>toast("메일을 보내지 못했습니다. 잠시 뒤 다시 시도해 주세요."));}
+ if(act==="copy-link"){const url=location.origin+location.pathname;navigator.clipboard?.writeText(url).then(()=>toast("학습실 주소를 복사했습니다. 가입은 이 주소에서 신청합니다.")).catch(()=>copyDialog(url));if(!navigator.clipboard)copyDialog(url);}
 }
-function copyDialog(url){openDialog('<h2>가입 링크</h2><label class="field">복사할 주소<input type="text" value="'+attr(url)+'" readonly></label><button class="btn" data-dismiss>닫기</button>');document.querySelector("dialog input").select();}
+function copyDialog(url){openDialog('<h2>학습실 주소</h2><label class="field">복사할 주소<input type="text" value="'+attr(url)+'" readonly></label><button class="btn" data-dismiss>닫기</button>');document.querySelector("dialog input").select();}
 document.addEventListener("click",e=>{
  const t=e.target.closest("button,a");if(!t)return;const x=t.dataset;
  if(x.dismiss!==undefined){closeDialog();return;}
@@ -85,8 +101,7 @@ document.addEventListener("click",e=>{
  else if(x.rating&&reviewRun){const v=state.cards[reviewRun.keys[reviewRun.index]];v.stage=x.rating==="good"?Math.min(4,v.stage+1):0;v.due=todayKey(dayShift([1,3,7,14,30][v.stage]));reviewRun.index++;reviewRun.show=false;activity();render(false);}
  else if(x.member!==undefined)statusConfirm(Number(x.member),x.to);
  else if(x.apply!==undefined)applyMember(t);
- else if(x.page!==undefined){adminView.page=Math.max(0,adminView.page+Number(x.page));loadMembers();}
-});
+ });
 document.addEventListener("change",e=>{
  const t=e.target;if(t.id==="course-filter"){courseFilter=t.value;render(false);}
  if(t.id==="translations"){showTranslation=t.checked;render(false);}
@@ -96,7 +111,7 @@ document.addEventListener("change",e=>{
 });
 document.addEventListener("input",e=>{if(e.target.id==="draft"){const s=session(currentKey);s.draft=e.target.value;persist();const b=document.querySelector('[data-do="sample"]');if(b)b.disabled=!s.draft.trim();const f=document.querySelector('[data-do="finish"]');if(f)f.disabled=!canFinish(itemFor(currentKey),s);}});
 document.addEventListener("submit",e=>{
- if(e.target.id==="settings-form"){e.preventDefault();const name=document.querySelector("#user-name").value.trim();if(!name)return;Object.assign(state.settings,{name,days:Number(document.querySelector("#goal-days").value),speed:Number(document.querySelector("#voice-rate").value)});persist();closeDialog();render(false);toast("학습 설정을 저장했습니다.");}
+ if(e.target.id==="settings-form"){e.preventDefault();const name=document.querySelector("#user-name").value.trim();if(!name)return;Object.assign(state.settings,{name,days:Number(document.querySelector("#goal-days").value),speed:Number(document.querySelector("#voice-rate").value)});persist();globalThis.PolyglotAccount?.rename(name);closeDialog();render(false);toast("학습 설정을 저장했습니다.");}
  if(e.target.id==="member-search"){e.preventDefault();adminView.q=document.querySelector("#member-query").value.trim();adminView.page=0;loadMembers();}
 });
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.querySelector(".sidebar.open"))handleAction("menu");});
@@ -104,15 +119,10 @@ window.addEventListener("hashchange",()=>{const d=document.querySelector("dialog
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"){stopSpeech();flush();}});
 window.addEventListener("pagehide",flush);
 async function boot(){
- try{viewer={id:"local",role:"member",name:"",email:""};let saved={};try{saved=JSON.parse(localStorage.getItem("polyglot-learning-state-v1")||"{}")||{};}catch{}
- state={...structuredClone(EMPTY),...saved,settings:{...EMPTY.settings,...saved.settings}};baseline=snapshot();render();
+ try{PolyglotAccount.start(({viewer:v,saved})=>{viewer=v;saved=saved&&typeof saved==="object"?saved:{};
+ state={...structuredClone(EMPTY),...saved,settings:{...EMPTY.settings,name:v.name||EMPTY.settings.name,...saved.settings}};baseline=snapshot();render();});
  }catch{document.querySelector("#layout").innerHTML='<main><section class="empty-panel"><h1>학습실을 열지 못했습니다</h1><p>연결을 확인한 뒤 다시 시도해 주세요.</p><a class="btn" href="./">다시 열기</a></section></main>';}
 }
 globalThis.KotobaStudioSync={get:()=>state.studio,write(key,value){if(!viewer)return;if(value===undefined)delete state.studio[key];else state.studio[key]=value;persist();},activity(){if(viewer)activity();}};
-// Backup: move learning records between browsers as a JSON file.
-document.addEventListener("click",e=>{const b=e.target.closest("[data-backup]");if(!b)return;
- if(b.dataset.backup==="export"){const blob=new Blob([JSON.stringify({app:"polyglot",version:1,saved:new Date().toISOString(),state},null,1)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="polyglot-record-"+todayKey()+".json";document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1000);toast("학습 기록 파일을 저장했습니다.");return;}
- const input=document.createElement("input");input.type="file";input.accept="application/json,.json";input.onchange=async()=>{try{const data=JSON.parse(await input.files[0].text());const next=data&&data.app==="polyglot"?data.state:null;if(!next||typeof next!=="object")throw Error();
-  state={...structuredClone(EMPTY),...next,settings:{...EMPTY.settings,...next.settings}};localStorage.setItem("polyglot-learning-state-v1",JSON.stringify(state));baseline=snapshot();closeDialog();render();toast("학습 기록을 가져왔습니다.");}catch{toast("폴리글롯 학습 기록 파일이 아닙니다.");}};input.click();});
 boot();
 

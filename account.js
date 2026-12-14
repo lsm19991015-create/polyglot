@@ -1,0 +1,183 @@
+"use strict";
+/* Accounts for Polyglot: sign-in (email or Google), sign-up requests approved by the admin,
+   and each member's learning state saved in Firestore (members/{uid}, states/{uid}). */
+(()=>{
+const cfg=globalThis.POLYGLOT_FIREBASE;
+const h=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const LEGACY="polyglot-learning-state-v1";
+let auth,db,user=null,admin=false,stateRef=null,unwatch=null,started=false,onReady=null,applyName="",mode="login",busy=false;
+const layout=()=>document.querySelector("#layout");
+const ERR={
+ "auth/invalid-email":"이메일 주소 형식이 올바르지 않습니다.",
+ "auth/missing-email":"이메일을 입력해 주세요.",
+ "auth/email-already-in-use":"이미 가입된 이메일입니다. 로그인해 주세요.",
+ "auth/weak-password":"비밀번호는 6자 이상으로 정해 주세요.",
+ "auth/missing-password":"비밀번호를 입력해 주세요.",
+ "auth/invalid-credential":"이메일 또는 비밀번호가 맞지 않습니다.",
+ "auth/invalid-login-credentials":"이메일 또는 비밀번호가 맞지 않습니다.",
+ "auth/wrong-password":"이메일 또는 비밀번호가 맞지 않습니다.",
+ "auth/user-not-found":"가입되지 않은 이메일입니다.",
+ "auth/user-disabled":"사용이 중지된 계정입니다. 관리자에게 문의해 주세요.",
+ "auth/too-many-requests":"시도가 너무 많았습니다. 잠시 뒤 다시 시도해 주세요.",
+ "auth/network-request-failed":"인터넷 연결을 확인해 주세요.",
+ "auth/popup-closed-by-user":"Google 로그인 창이 닫혔습니다.",
+ "auth/cancelled-popup-request":"Google 로그인 창이 닫혔습니다.",
+ "auth/unauthorized-domain":"이 주소에서는 로그인을 사용할 수 없습니다. 관리자에게 알려 주세요.",
+ "auth/account-exists-with-different-credential":"같은 이메일로 다른 방식의 계정이 있습니다. 처음 가입한 방식으로 로그인해 주세요.",
+ "permission-denied":"권한이 없습니다. 관리자 승인 상태를 확인해 주세요.",
+ "unavailable":"서버에 연결하지 못했습니다. 인터넷 연결을 확인해 주세요."
+};
+const msg=e=>ERR[e?.code]||"문제가 생겼습니다. 다시 시도해 주세요.";
+
+/* ---------- screens before the app opens ---------- */
+const MARK='<img src="assets/mark.svg" alt="">';
+const LANGS=[["あ","일본어","JLPT N5~N1 · 회화 · 실무","#bc5139"],["한","한국어","TOPIK 1~6급 · 여행 · 직무","#3a6d8c"],["En","영어","CEFR A1~C1 · 회화 · 비즈니스","#4d7a5e"],["中","중국어","HSK 1~6급 · 회화 · 비즈니스","#9a4f5c"]];
+function shell(panel){
+ return '<div class="acc-shell"><header class="acc-nav"><a class="brand" href="./">'+MARK+'<span><strong>폴리글롯</strong><small>POLYGLOT</small></span></a></header>'+
+ '<main id="main" class="acc-main"><section class="acc-hero"><span class="acc-label">폴리글롯 외국어 학습실</span><h1>첫 글자부터<br>실무 외국어까지</h1>'+
+ '<p>일본어·한국어·영어·중국어를 장면으로 읽고 듣고 말하며, 나의 속도로 익히는 사내 학습실입니다.</p>'+
+ '<ul class="acc-langs">'+LANGS.map(([g,n,d,c])=>'<li style="--c:'+c+'"><b aria-hidden="true">'+h(g)+'</b><span><strong>'+n+'</strong><small>'+d+'</small></span></li>').join("")+'</ul></section>'+
+ '<section class="acc-card" aria-live="polite">'+panel+'</section></main></div>';
+}
+function show(panel){const l=layout();if(l)l.innerHTML=shell(panel);document.title="폴리글롯 · 외국어 학습실";}
+function note(text,kind="error"){const n=document.querySelector("#acc-note");if(n){n.textContent=text;n.className="acc-note "+kind;n.hidden=!text;}}
+const googleBtn=label=>'<button type="button" class="acc-google" data-acc="google"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.8c4.3-4 6.9-9.9 6.9-17.2z"/><path fill="#FBBC05" d="M10.6 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.8c-2.1 1.4-4.8 2.3-8.5 2.3-6.2 0-11.5-4.1-13.4-9.8l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg>'+label+'</button>';
+function loginPanel(){
+ const join=mode==="join";
+ return '<div class="acc-tabs" role="tablist"><button type="button" role="tab" data-acc="tab-login" aria-selected="'+!join+'">로그인</button><button type="button" role="tab" data-acc="tab-join" aria-selected="'+join+'">가입 신청</button></div>'+
+ (join?'<h2>가입 신청</h2><p class="acc-sub">신청하면 관리자가 확인한 뒤 승인합니다. 승인 후 같은 계정으로 로그인하면 바로 학습을 시작할 수 있어요.</p>':'<h2>로그인</h2><p class="acc-sub">승인된 계정으로 로그인하세요. 처음이라면 가입 신청을 해 주세요.</p>')+
+ '<form id="acc-form" novalidate>'+(join?'<label class="acc-field">이름<input id="acc-name" type="text" required maxlength="50" autocomplete="name" placeholder="홍길동"></label>':'')+
+ '<label class="acc-field">이메일<input id="acc-email" type="email" required autocomplete="email" placeholder="name@company.com"></label>'+
+ '<label class="acc-field">비밀번호<input id="acc-password" type="password" required minlength="6" autocomplete="'+(join?"new-password":"current-password")+'" placeholder="'+(join?"6자 이상":"")+'"></label>'+
+ '<p id="acc-note" class="acc-note" hidden></p>'+
+ '<button class="acc-primary" type="submit">'+(join?"가입 신청하기":"로그인")+'</button></form>'+
+ (join?'':'<button type="button" class="acc-link" data-acc="reset">비밀번호를 잊으셨나요?</button>')+
+ '<div class="acc-or"><span>또는</span></div>'+googleBtn(join?"Google 계정으로 가입 신청":"Google 계정으로 로그인");
+}
+function statusPanel(m){
+ const info={pending:["가입 승인 대기 중","관리자가 신청을 확인하고 있습니다. 승인되면 이 화면이 자동으로 학습실로 바뀝니다."],declined:["가입 신청이 거절되었습니다","이용을 원하시면 학습실 관리자에게 문의해 주세요."],revoked:["현재 이용이 정지되었습니다","이용 재개는 학습실 관리자에게 문의해 주세요."]}[m.status]||["계정을 확인하는 중입니다",""];
+ return '<h2>'+info[0]+'</h2><p class="acc-sub">'+h(m.name)+' · '+h(m.email||user?.email)+'</p><p>'+info[1]+'</p><div class="acc-actions"><button type="button" class="acc-secondary" data-acc="recheck">상태 다시 확인</button><button type="button" class="acc-link" data-acc="logout">다른 계정으로 로그인</button></div>';
+}
+function applyPanel(){
+ return '<h2>가입 신청</h2><p class="acc-sub">'+h(user.email)+' 계정으로 신청합니다. 관리자가 이름과 이메일을 확인한 뒤 승인합니다.</p><form id="acc-apply"><label class="acc-field">이름<input id="acc-name" type="text" required maxlength="50" autocomplete="name" value="'+h(user.displayName||"")+'"></label><p id="acc-note" class="acc-note" hidden></p><button class="acc-primary">가입 신청하기</button></form><div class="acc-actions"><button type="button" class="acc-link" data-acc="logout">다른 계정으로 로그인</button></div>';
+}
+const loading=t=>show('<div class="acc-loading"><span class="acc-spin" aria-hidden="true"></span><p>'+h(t)+'</p></div>');
+
+/* ---------- sign-in flow ---------- */
+const provider=u=>u?.providerData?.[0]?.providerId==="google.com"?"google":"password";
+async function checkAdmin(){try{await db.collection("members").limit(1).get();return true;}catch{return false;}}
+async function enter(u){
+ user=u;loading("계정을 확인하는 중입니다…");
+ try{
+  admin=await checkAdmin();
+  const ref=db.collection("members").doc(u.uid);let snap=await ref.get();
+  if(!snap.exists){
+   const name=(applyName||u.displayName||"").trim();
+   if(!admin&&!name){applyName="";show(applyPanel());return;}
+   await ref.set({name:(name||u.email.split("@")[0]).slice(0,50),email:u.email||"",status:admin?"approved":"pending",provider:provider(u),createdAt:firebase.firestore.FieldValue.serverTimestamp()});
+   applyName="";snap=await ref.get();
+  }
+  let m=snap.data();
+  if(admin&&m.status!=="approved"){await ref.update({status:"approved"});m={...m,status:"approved"};}
+  if(m.status!=="approved"){show(statusPanel(m));watch(ref,"approved");return;}
+  ref.update({lastSeen:firebase.firestore.FieldValue.serverTimestamp()}).catch(()=>{});
+  stateRef=db.collection("states").doc(u.uid);
+  const saved=await loadState();
+  watch(ref,"left");
+  const viewer={id:u.uid,role:admin?"owner":"member",name:m.name,email:u.email||""};
+  if(!started){started=true;onReady({viewer,saved});}else location.reload();
+ }catch(e){console.warn(e);show('<h2>학습실을 열지 못했습니다</h2><p>'+h(msg(e))+'</p><div class="acc-actions"><button type="button" class="acc-secondary" data-acc="recheck">다시 시도</button><button type="button" class="acc-link" data-acc="logout">로그아웃</button></div>');}
+}
+/* Pending members open the app as soon as they are approved; approved members leave it if access is revoked. */
+function watch(ref,kind){
+ unwatch?.();
+ unwatch=ref.onSnapshot(s=>{const st=s.data()?.status;if(kind==="approved"&&st==="approved")enter(user);if(kind==="left"&&st!=="approved")location.reload();},()=>{});
+}
+async function loadState(){
+ const cacheKey="polyglot-cache:"+user.uid;let server=null,cache=null;
+ const doc=await stateRef.get();
+ if(doc.exists){try{server={t:doc.data().updatedAt||0,data:JSON.parse(doc.data().data||"{}")};}catch{}}
+ try{cache=JSON.parse(localStorage.getItem(cacheKey)||"null");}catch{}
+ if(cache&&(!server||cache.t>server.t)){queue(cache.data);return cache.data;}
+ if(server)return server.data;
+ /* First sign-in: bring over records kept in this browser before accounts existed. */
+ try{const old=JSON.parse(localStorage.getItem(LEGACY)||"null");if(old&&typeof old==="object"){cache(old);queue(old);localStorage.removeItem(LEGACY);return old;}}catch{}
+ return {};
+}
+
+/* ---------- saving ---------- */
+let timer=null,queued=null,last=0,writing=false;
+function summary(st){
+ const out={updated:Date.now()};
+ try{for(const c of ["ja","ko","en","zh"]){const s=globalThis.langStats?.(c);if(s)out[c]={done:s.done,total:s.total};}}catch{}
+ const days=Object.keys(st.activity||{}).sort();out.lastDay=days[days.length-1]||"";
+ return out;
+}
+function cache(st){try{localStorage.setItem("polyglot-cache:"+user.uid,JSON.stringify({t:Date.now(),data:st}));}catch{}}
+function queue(st){queued=st;if(!timer)timer=setTimeout(write,Math.max(0,2000-(Date.now()-last)));}
+function save(st){if(!stateRef)return;cache(st);queue(st);}
+async function write(){
+ timer=null;if(!queued||!stateRef)return;if(writing){timer=setTimeout(write,500);return;}
+ const st=queued;queued=null;last=Date.now();writing=true;
+ try{await stateRef.set({data:JSON.stringify(st),summary:summary(st),updatedAt:Date.now()});document.querySelector(".sync-error")?.remove();}
+ catch(e){console.warn(e);if(!queued)queued=st;if(!document.querySelector(".sync-error")){const n=document.createElement("button");n.className="sync-error";n.textContent="학습 기록 저장 대기 중 · 다시 시도";n.onclick=()=>{clearTimeout(timer);write();};document.body.append(n);}timer=setTimeout(write,8000);}
+ finally{writing=false;}
+}
+function flushNow(){if(queued){clearTimeout(timer);write();}}
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")flushNow();});
+addEventListener("pagehide",flushNow);
+
+/* ---------- events on the sign-in screens ---------- */
+document.addEventListener("click",async e=>{
+ const b=e.target.closest("[data-acc]");if(!b||!auth)return;const act=b.dataset.acc;
+ if(act==="tab-login"||act==="tab-join"){mode=act==="tab-join"?"join":"login";show(loginPanel());return;}
+ if(act==="logout"){unwatch?.();await auth.signOut();return;}
+ if(act==="recheck"){if(user)enter(user);return;}
+ if(act==="reset"){const email=document.querySelector("#acc-email")?.value.trim();if(!email){note("비밀번호를 재설정할 이메일을 먼저 입력해 주세요.");return;}
+  try{await auth.sendPasswordResetEmail(email);note("비밀번호 재설정 메일을 보냈습니다. 메일함을 확인해 주세요.","ok");}catch(err){note(msg(err));}return;}
+ if(act==="google"){if(busy)return;busy=true;
+  if(mode==="join")applyName="";
+  try{await auth.signInWithPopup(new firebase.auth.GoogleAuthProvider());}
+  catch(err){if(err?.code==="auth/popup-blocked"||err?.code==="auth/operation-not-supported-in-this-environment"){await auth.signInWithRedirect(new firebase.auth.GoogleAuthProvider()).catch(x=>note(msg(x)));}else note(msg(err));}
+  finally{busy=false;}}
+});
+document.addEventListener("submit",async e=>{
+ if(e.target.id==="acc-apply"){e.preventDefault();const name=document.querySelector("#acc-name").value.trim();if(!name){note("이름을 입력해 주세요.");return;}applyName=name;enter(user);return;}
+ if(e.target.id!=="acc-form")return;e.preventDefault();if(busy)return;
+ const email=document.querySelector("#acc-email").value.trim(),pw=document.querySelector("#acc-password").value,name=document.querySelector("#acc-name")?.value.trim();
+ if(mode==="join"&&!name){note("이름을 입력해 주세요.");return;}
+ const btn=e.target.querySelector("button[type=submit]");busy=true;btn.disabled=true;note("");
+ try{
+  if(mode==="join"){applyName=name;const c=await auth.createUserWithEmailAndPassword(email,pw);c.user.updateProfile({displayName:name}).catch(()=>{});}
+  else await auth.signInWithEmailAndPassword(email,pw);
+ }catch(err){applyName="";note(msg(err));btn.disabled=false;}
+ finally{busy=false;}
+});
+
+/* ---------- API used by the app ---------- */
+globalThis.PolyglotAccount={
+ start(ready){
+  onReady=ready;
+  if(!cfg||!globalThis.firebase){show('<h2>학습실을 열지 못했습니다</h2><p>로그인 기능을 불러오지 못했습니다. 새로고침해 주세요.</p>');return;}
+  firebase.initializeApp(cfg);auth=firebase.auth();db=firebase.firestore();auth.languageCode="ko";
+  const emu=new URLSearchParams(location.search).get("emulator");
+  if(emu&&/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){auth.useEmulator("http://127.0.0.1:9099",{disableWarnings:true});db.useEmulator("127.0.0.1",8080);}
+  loading("학습실을 여는 중입니다…");
+  auth.getRedirectResult().catch(err=>{if(err?.code)note(msg(err));});
+  auth.onAuthStateChanged(u=>{if(u)enter(u);else{user=null;unwatch?.();if(started){location.reload();return;}show(loginPanel());}});
+ },
+ save,
+ isAdmin:()=>admin,
+ email:()=>user?.email||"",
+ canResetPassword:()=>provider(user)==="password",
+ async rename(name){if(user)await db.collection("members").doc(user.uid).update({name}).catch(()=>{});},
+ async resetPassword(){await auth.sendPasswordResetEmail(user.email);},
+ async signOut(){flushNow();await new Promise(r=>setTimeout(r,300));await auth.signOut();},
+ async members(){
+  const [ms,ss]=await Promise.all([db.collection("members").get(),db.collection("states").get()]);
+  const sums=Object.fromEntries(ss.docs.map(d=>[d.id,d.data().summary||null]));
+  return ms.docs.map(d=>{const m=d.data();return {id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sums[d.id]};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
+ },
+ async setStatus(id,to){await db.collection("members").doc(id).update({status:to});}
+};
+})();

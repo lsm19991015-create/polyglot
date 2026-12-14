@@ -65,7 +65,7 @@ function persist(){
  baseline=next;clearTimeout(saveTimer);if(pending.size)saveTimer=setTimeout(flush,350);
 }
 async function flush(){
- if(!pending.size)return;try{localStorage.setItem("polyglot-learning-state-v1",JSON.stringify(state));pending.clear();document.querySelector(".sync-error")?.remove();}catch{if(!document.querySelector(".sync-error")){const n=document.createElement("button");n.className="sync-error";n.textContent="이 브라우저에 학습 기록을 저장하지 못했습니다";n.onclick=flush;document.body.append(n);}}return;
+ if(!pending.size)return;pending.clear();globalThis.PolyglotAccount?.save(state);return;
  if(saving||!pending.size)return;saving=true;const batch=Array.from(pending).slice(0,25);
  try{const r=await fetch("/api/state",{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify({ops:batch.map(x=>x[1])}),keepalive:true});
   if(r.status===401||r.status===403){location.replace("/");return;}if(!r.ok)throw Error();
