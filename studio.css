@@ -1,0 +1,151 @@
+
+@font-face{font-family:"Gowun Dodum";src:url("assets/gowun-dodum.woff2") format("woff2");font-display:swap;font-weight:400;font-style:normal}
+@font-face{font-family:"Zen Maru Gothic";src:url("assets/zen-maru-gothic.woff2") format("woff2");font-display:swap;font-weight:400;font-style:normal}
+/* Kotoba practice studio. The existing classroom CSS and routes are kept intact. */
+:root{--ks-ko:"Gowun Dodum","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;--ks-ja:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}
+body.ks-preview{margin:0;background:#faf8f0;color:#223932;font-family:var(--ks-ko)}
+.ks-preview-header{border-bottom:1px solid #e3e5d8;background:#fffdf7}
+.ks-preview-header>div{box-sizing:border-box;max-width:1220px;margin:auto;padding:15px clamp(16px,3vw,35px);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ks-preview-header strong{font-size:1.35rem;color:#1d523f}.ks-preview-header span{font-size:.85rem;color:#52655a}.ks-preview-header a{color:#1d523f;text-decoration:none}
+#studio-standalone{max-width:1220px;margin:auto}
+#kotoba-studio{--ks-bg:#fffef9;--ks-tint:#eef5e8;--ks-ink:#203930;--ks-muted:#4b6358;--ks-line:#dbe3d9;--ks-green:#1d5b45;--ks-accent:#b74c37;color:var(--ks-ink);font-family:var(--ks-ko);box-sizing:border-box;max-width:1230px;margin-inline:auto;padding:clamp(14px,2.3vw,32px);line-height:1.6}
+#kotoba-studio *,#kotoba-studio *::before,#kotoba-studio *::after{box-sizing:border-box}
+#kotoba-studio :is(a,button,input,select,summary):focus-visible,.ks-main-link:focus-visible,.ks-mobile-link:focus-visible{outline:3px solid #bd6948;outline-offset:3px}
+#kotoba-studio :is(button,select,input){font:inherit}
+#kotoba-studio :is(h1,h2,h3,p){margin:0;letter-spacing:normal}
+#kotoba-studio [lang=ja]{font-family:var(--ks-ja);word-break:normal;overflow-wrap:anywhere;line-break:strict}
+#kotoba-studio [hidden]{display:none!important}
+#kotoba-studio a{color:inherit;text-decoration:none}
+#kotoba-studio .ks-tabs{display:flex;gap:6px;align-items:center;overflow-x:auto;padding:3px 3px 10px;margin-bottom:20px;border-bottom:1px solid var(--ks-line);scrollbar-width:thin}
+#kotoba-studio .ks-tabs a{font-weight:700;white-space:nowrap;padding:7px 13px;border-radius:99px;color:var(--ks-muted);font-size:.93rem}
+#kotoba-studio .ks-tabs a:hover,#kotoba-studio .ks-tabs a[aria-current=page]{background:var(--ks-tint);color:var(--ks-green)}
+#kotoba-studio .ks-hero{display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(12px,2.2vw,22px);align-items:center;padding:clamp(15px,3vw,34px);border:1px solid var(--ks-line);border-radius:24px;margin-bottom:22px;background:#f0f3e7}
+#kotoba-studio .ks-header{padding:0;margin:0 0 16px}#kotoba-studio .ks-hero .ks-header:last-child{margin-bottom:0}
+#kotoba-studio .ks-header h1{font-size:clamp(1.65rem,3.6vw,3.15rem);font-weight:800;line-height:1.2;word-break:keep-all;margin:.25em 0 .27em;color:#183d30}
+#kotoba-studio .ks-header p:not(.ks-kicker){color:var(--ks-muted);max-width:49ch;word-break:keep-all}
+#kotoba-studio .ks-kicker{font-weight:800;font-size:.9rem;color:var(--ks-accent)}
+#kotoba-studio .ks-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#kotoba-studio :is(.ks-primary,.ks-button,.ks-filters button){cursor:pointer;border:1px solid var(--ks-line);background:#fffdf7;border-radius:10px;color:var(--ks-ink);padding:7px 13px;font-weight:700;font-size:.91rem;line-height:1.35;min-height:39px;display:inline-flex;align-items:center;justify-content:center;gap:5px;text-align:center}
+#kotoba-studio .ks-primary{background:var(--ks-green);color:#fff;border-color:var(--ks-green)}
+#kotoba-studio :is(.ks-button,.ks-filters button):hover{background:var(--ks-tint)}#kotoba-studio .ks-primary:hover{background:#133f30}
+#kotoba-studio .ks-scene{border-radius:15px;overflow:hidden;min-height:98px;aspect-ratio:560/230;background:#e9efe0}
+#kotoba-studio .ks-scene svg{display:block;width:100%;height:100%}
+#kotoba-studio .ks-metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:21px}
+#kotoba-studio .ks-metrics div{border:1px solid var(--ks-line);border-radius:13px;background:var(--ks-bg);padding:12px 6px;text-align:center;display:grid;gap:3px}
+#kotoba-studio .ks-metrics strong{line-height:1;font-size:clamp(1.15rem,2.1vw,1.65rem);color:var(--ks-green)}
+#kotoba-studio .ks-metrics span{font-size:.79rem;color:var(--ks-muted);white-space:nowrap}
+#kotoba-studio .ks-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,245px),1fr));gap:14px}
+#kotoba-studio .ks-card{min-width:0;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--ks-line);border-radius:17px;background:var(--ks-bg);transition:border-color .15s,box-shadow .15s}
+#kotoba-studio .ks-card:hover{border-color:#7ea38b;box-shadow:0 7px 18px #193b2510}
+#kotoba-studio .ks-card>.ks-scene{border-radius:0}
+#kotoba-studio .ks-card>div:not(.ks-scene){padding:12px 14px}
+#kotoba-studio .ks-card h2{font-size:1.12rem;line-height:1.4;word-break:keep-all;margin:.1em 0}
+#kotoba-studio :is(.ks-card p,.ks-card small,.ks-muted,.ks-count){font-size:.9rem;color:var(--ks-muted)}
+#kotoba-studio .ks-card p{line-height:1.5;word-break:keep-all}#kotoba-studio .ks-card small{display:inline-block;margin-top:5px;color:var(--ks-green)}
+#kotoba-studio .ks-today{background:#fff3d5;border:1px solid #efe0b7;border-radius:16px;display:flex;justify-content:space-between;padding:16px;gap:12px;align-items:center;min-height:122px}
+#kotoba-studio .ks-today div{display:grid;gap:4px}#kotoba-studio .ks-today span{color:#674d20;font-size:.85rem}#kotoba-studio .ks-today strong{font-size:1.6rem}
+#kotoba-studio .ks-tags{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 5px}
+#kotoba-studio .ks-hero .ks-tags{margin:.55em 0 0}
+#kotoba-studio .ks-pill{background:var(--ks-tint);color:var(--ks-green);padding:2px 8px;border-radius:99px;font-weight:700;font-size:.77rem;line-height:1.55}
+#kotoba-studio .ks-filters{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 9px}
+#kotoba-studio .ks-filters button{border-radius:99px;padding:5px 11px;min-height:34px;font-size:.85rem}
+#kotoba-studio .ks-filters button[aria-pressed=true]{background:var(--ks-green);color:#fff;border-color:var(--ks-green)}
+#kotoba-studio .ks-count{margin:12px 0 9px}
+#kotoba-studio .ks-panel{padding:clamp(14px,2.5vw,26px);border:1px solid var(--ks-line);border-radius:20px;margin:0 0 15px;background:var(--ks-bg)}
+#kotoba-studio .ks-panel h2{font-size:1.35rem;margin-bottom:4px}
+#kotoba-studio .ks-paragraph{border-top:1px solid var(--ks-line);padding:15px 0 4px}
+#kotoba-studio .ks-paragraph:first-of-type{margin-top:12px}
+#kotoba-studio .ks-paragraph>p{font-size:1.08rem;line-height:1.95;max-width:50em}
+#kotoba-studio .ks-paragraph details{margin:8px 0 5px}#kotoba-studio .ks-paragraph details p{margin-top:4px;color:var(--ks-muted)}
+#kotoba-studio summary{width:fit-content;cursor:pointer;color:var(--ks-green)}
+#kotoba-studio .ks-controls{margin:12px 0 6px}#kotoba-studio .ks-controls label{font-size:.9rem;display:inline-flex;align-items:center;gap:6px}
+#kotoba-studio .ks-controls select,#kotoba-studio .ks-search input{padding:6px 9px;border:1px solid var(--ks-line);border-radius:8px;color:var(--ks-ink);background:#fffefa}
+#kotoba-studio .ks-dialogue{padding:0;display:grid;gap:7px;margin:10px 0 0;list-style:none}
+#kotoba-studio .ks-dialogue li{display:flex;gap:8px;justify-content:space-between;align-items:center;background:#f5f7ef;border:1px solid transparent;padding:9px 11px;border-radius:11px}
+#kotoba-studio .ks-dialogue li.ks-speaking{border-color:#3e8569;background:#e5f3e9}
+#kotoba-studio .ks-dialogue li:nth-child(2n):not(.ks-speaking){background:#fcf3df}
+#kotoba-studio .ks-dialogue li b{font-size:.82rem;color:var(--ks-green)}#kotoba-studio .ks-dialogue li .ks-button{white-space:nowrap}
+#kotoba-studio .ks-translation{font-size:.85rem;margin-top:3px!important;color:var(--ks-muted)}
+#kotoba-studio .ks-point-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));list-style:none;padding:0;margin:10px 0 0;gap:9px}
+#kotoba-studio .ks-point-list li{padding:10px;background:#f2f6ee;border-radius:9px}
+#kotoba-studio .ks-word-ja{font-size:1.1rem;font-weight:700}
+#kotoba-studio .ks-quiz{margin:16px 0 0;padding:9px;border:1px solid var(--ks-line);border-radius:9px;min-width:0}
+#kotoba-studio .ks-quiz legend{padding:0 4px;font-weight:700}
+#kotoba-studio .ks-choices{display:grid;gap:5px}#kotoba-studio .ks-choices button{text-align:left;color:var(--ks-ink);border:1px solid var(--ks-line);border-radius:7px;background:#fafbf6;padding:8px;cursor:pointer}
+#kotoba-studio .ks-choices button:hover{background:var(--ks-tint)}#kotoba-studio .ks-choices button.ks-right{background:#e6f5eb;border-color:#669479}#kotoba-studio .ks-choices button.ks-wrong{background:#fff0ec;border-color:#c06450}
+#kotoba-studio .ks-feedback{margin:6px 0 0;font-size:.9rem;color:var(--ks-muted)}#kotoba-studio .ks-feedback:empty,#kotoba-studio #ks-quiz-finished:empty{display:none}
+#kotoba-studio #ks-quiz-finished{color:var(--ks-green);font-weight:700;padding-top:10px}
+#kotoba-studio .ks-search{display:grid;gap:4px;max-width:500px;margin-top:12px;font-size:.9rem;font-weight:700}
+#kotoba-studio .ks-search input{width:100%;min-height:44px}
+#kotoba-studio .ks-word{background:var(--ks-bg);border:1px solid var(--ks-line);border-radius:14px;padding:12px;min-width:0}
+#kotoba-studio .ks-word h3{font-size:clamp(1.22rem,2.3vw,1.55rem);color:#183d30}
+#kotoba-studio .ks-word-answer{padding:6px 0;min-height:44px;overflow-wrap:anywhere}
+#kotoba-studio .ks-word .ks-button{font-size:.8rem;min-height:35px;padding:4px 7px}
+#kotoba-studio .ks-word .ks-button[aria-pressed=true]{background:#fff4d8}
+#kotoba-studio .ks-more{margin:12px auto 0;display:flex}
+#main [data-ks-hidden]{display:none!important}
+.ks-main-link,.ks-mobile-link{font-family:var(--ks-ko);font-weight:700;color:#1d5b45;background:#e8f4e9;border-radius:9px;text-decoration:none}
+.ks-main-link{display:block;margin:0 0 12px;padding:9px 11px}.ks-mobile-link{font-size:.78rem;padding:5px 7px;margin-left:auto;margin-right:6px}
+@media(max-width:680px){
+ #kotoba-studio .ks-hero{grid-template-columns:1fr}
+ #kotoba-studio .ks-hero .ks-scene{max-height:165px}
+ #kotoba-studio .ks-metrics{gap:4px}
+ #kotoba-studio .ks-metrics div{border-radius:9px;padding:9px 3px}
+ #kotoba-studio .ks-metrics span{font-size:.67rem}
+ #kotoba-studio .ks-tabs{margin-bottom:13px}.ks-preview-header span{font-size:.72rem}
+}
+@media(prefers-reduced-motion:reduce){#kotoba-studio *{transition:none!important}}
+/* Korean and Japanese typography on both legacy and additional learning views. */
+body{font-family:var(--ks-ko)}
+body :is(button,select,input,textarea){font-family:inherit}
+body :is([lang=ja],.jp,.ja,.japanese,.kana-letter,.phrase-jp){font-family:var(--ks-ja)}
+#kotoba-studio .ks-word>.ks-scene{min-height:0;max-height:95px;margin-bottom:9px;border-radius:8px}
+#kotoba-studio .ks-vocab-quiz{max-width:600px}
+#kotoba-studio .ks-vocab-quiz>.ks-button{margin-top:9px}
+#kotoba-studio .ks-quiz-visual{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.65fr);align-items:center;gap:14px;margin:12px 0}
+#kotoba-studio .ks-quiz-visual .ks-scene{min-height:70px}
+#kotoba-studio .ks-quiz-visual h3{font-size:clamp(1.25rem,4vw,2rem)}
+.ks-preview-license{max-width:1160px;margin:8px auto 20px;padding:0 16px;color:#52655a;font-size:.8rem}
+.ks-preview-license summary{cursor:pointer}
+.ks-preview-license pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.75rem}
+#kotoba-studio :is(a,button).ks-primary{background:var(--ks-green);border-color:var(--ks-green);color:#fff}
+#kotoba-studio :is(a,button).ks-primary:hover{background:#133f30}
+@media(max-width:680px){
+ #kotoba-studio .ks-tabs{flex-wrap:wrap;gap:4px}
+ #kotoba-studio .ks-tabs a{padding:6px 7px;font-size:.82rem}
+}
+
+.lesson-body .explain,.explain{white-space:pre-line}
+.ks-mobile-link{display:none}
+@media(max-width:890px){.mobile-bar .ks-mobile-link{display:inline-block;width:auto;padding:4px 7px;color:#1d5b45;font-size:.78rem}}
+#kotoba-studio .ks-nav-area{display:flex;align-items:baseline;gap:10px;flex-direction:row-reverse;justify-content:space-between}
+#kotoba-studio .ks-tabs{flex:1}
+#kotoba-studio .ks-ruby{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;font-size:.85rem}
+#kotoba-studio ruby{ruby-position:over}
+#kotoba-studio rt{font-size:.57em;line-height:1.2;color:#376b54}
+#kotoba-studio.ks-no-ruby rt{display:none}
+#kotoba-studio .ks-writing-source,#kotoba-studio .ks-writing-model{white-space:pre-wrap;overflow-wrap:anywhere;padding:10px 12px;background:#eef5ea;border-radius:10px;margin:10px 0}
+#kotoba-studio .ks-writing textarea{display:block;width:100%;min-height:110px;resize:vertical;border:1px solid var(--ks-line);border-radius:9px;padding:8px 10px;background:#fffefa;color:var(--ks-ink)}
+#kotoba-studio .ks-writing label{display:block;margin:8px 0 3px;font-weight:bold}
+#kotoba-studio .ks-writing .ks-button{margin-top:8px}
+@media(max-width:680px){#kotoba-studio .ks-nav-area{display:block}#kotoba-studio .ks-ruby{display:flex;width:fit-content;margin:0 0 4px auto}}
+#kotoba-studio.ks-no-ruby :is(rt,.ks-reading){display:none}
+#kotoba-studio .ks-vocab-credit{margin:14px 0 0;color:#45685a;text-decoration:underline;font-size:.88rem}
+
+/* Kotoba Studio release 20261126-v2 */
+/* Meaning-level teaching illustrations; independent from the answer controls. */
+.ks-art{margin:8px 0 2px;min-width:0;width:min(100%,220px);display:block}
+.ks-art>div{overflow:hidden;aspect-ratio:16/8;border-radius:10px;background:#eef3e8}
+.ks-art svg{display:block;width:100%;height:100%}
+.ks-art figcaption{font-size:.75rem;line-height:1.45;color:#51645b;margin-top:2px}
+.ks-art-word{width:min(100%,235px)}
+.ks-art-passage{width:min(100%,315px)}
+.ks-word>.ks-art{width:100%;margin:0 0 8px;max-width:100%}
+.ks-word>.ks-art>div{max-height:116px}
+.ks-quiz-visual .ks-art{width:100%;margin:0}
+.ks-dialogue li>.ks-button{align-self:flex-start}
+.word-row .ks-art{max-width:148px}
+@media(max-width:680px){.ks-art{max-width:178px}.ks-word>.ks-art{max-width:100%}.ks-art-passage{width:min(100%,258px)}}
+#kotoba-studio .ks-today>.ks-art{max-width:min(55%,155px);margin:0}
+#kotoba-studio .ks-today>.ks-art figcaption{display:none}
+#kotoba-studio .ks-word-source{display:inline-block;color:#45685a;text-decoration:underline;font-size:.79rem;margin:4px 0}

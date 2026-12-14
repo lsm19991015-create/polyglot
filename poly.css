@@ -1,0 +1,11 @@
+/* Polyglot: language switcher and target-language details for the extended studio. */
+#kotoba-studio .ks-langs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+#kotoba-studio .ks-langs a{font-weight:700;padding:6px 14px;border-radius:99px;border:1px solid var(--ks-line,#dbe3d9);color:var(--ks-muted,#4b6358);background:var(--ks-bg,#fffef9);font-size:.9rem;text-decoration:none}
+#kotoba-studio .ks-langs a:hover{border-color:var(--ks-green,#1d5b45);color:var(--ks-green,#1d5b45)}
+#kotoba-studio .ks-langs a[aria-current=true]{background:var(--ks-green,#1d5b45);border-color:var(--ks-green,#1d5b45);color:#fff}
+#kotoba-studio .ks-pron{margin:.1em 0 .35em;color:var(--ks-muted,#4b6358);font-size:.86em;letter-spacing:.01em}
+#kotoba-studio .ks-level-note{margin:-4px 0 10px;font-size:.85rem}
+#kotoba-studio .ks-loading{text-align:center;padding:28px 18px}
+#kotoba-studio [lang|=zh]{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",var(--ks-ko,system-ui),sans-serif}
+#kotoba-studio [lang=en]{font-family:var(--ks-ko,system-ui),system-ui,sans-serif}
+@media (max-width:640px){.ks-langs a{padding:5px 11px;font-size:.84rem}}

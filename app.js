@@ -1,0 +1,112 @@
+"use strict";
+
+let currentRoute="",adminView={status:"all",page:0,q:""},adminItems=[],adminLoad=0;
+const STATUS_NAME={pending:"승인 대기",approved:"이용 중",declined:"가입 거절",revoked:"이용 정지"};
+function sidebar(section,sub=false){
+ const weeks=getWeek(),weekCount=weeks.filter(d=>state.activity[todayKey(d)]).length;
+ const nav=a=>'<a href="#'+a[0]+'" class="nav-item '+(section===a[0]?"active":"")+'" '+(section===a[0]?'aria-current="page"':'')+'>'+ic(a[1],18)+esc(a[2])+'</a>';
+ return '<aside id="sidebar" class="sidebar" aria-label="주 메뉴"><a href="#home" class="brand"><img src="assets/mark.svg" alt=""><span><strong>폴리글롯</strong><small>POLYGLOT</small></span></a><nav><div class="nav-group"><span class="nav-title">일본어 학습</span>'+NAV.slice(0,4).map(nav).join("")+'</div><div class="nav-group"><span class="nav-title">외국어 학습</span>'+nav(["studio","book","확장 학습실"])+nav(["en","latin","영어"])+nav(["zh","hanzi","중국어"])+'</div><div class="nav-group"><span class="nav-title">나의 학습</span>'+NAV.slice(4).map(nav).join("")+'</div>'+(viewer?.role==="owner"?'<div class="nav-group"><span class="nav-title">학습실 관리</span>'+nav(["admin","settings","회원 관리"])+'</div>':'')+'</nav><div class="sidebar-bottom"><div class="week-box"><div class="week-top"><b>'+ic("flame",15)+'이번 주 학습</b><small>'+weekCount+' / '+state.settings.days+'일</small></div><div class="week-days">'+weeks.map((d,i)=>'<span class="'+(todayKey(d)===todayKey()?"today ":"")+(state.activity[todayKey(d)]?"yes":"")+'" title="'+todayKey(d)+(state.activity[todayKey(d)]?" 학습함":"")+'">'+"월화수목금토일"[i]+'</span>').join("")+'</div></div><div class="user-row"><span class="avatar">'+esc(state.settings.name.slice(0,1))+'</span><span><b>'+esc(state.settings.name)+'</b><small>'+(viewer?.role==="owner"?"학습실 관리자":"학습 회원")+'</small></span><button class="round" data-do="settings" aria-label="학습 설정" title="학습 설정">'+ic("settings",17)+'</button></div></div></aside>';
+}
+function render(scroll=true){
+ if(!viewer)return;
+ const route=(location.hash.slice(1)||"home").replace(/^\//,""),[page,a,b]=route.split("/");
+ if(currentRoute!==route){if(!route.startsWith("lesson/"))currentKey="";if(page!=="review")reviewRun=null;courseFilter="all";stopSpeech();}
+ currentRoute=route;
+ let content,section=page;
+ if(page==="home")content=home();
+ else if(page==="studio")content='';
+ else if((page==="en"||page==="zh")&&globalThis.KotobaLang)content=KotobaLang.page(page,a,b);
+ else if(page==="courses")content=courses(a);
+ else if(page==="daily"||page==="business")content=coursePage(page);
+ else if(page==="review")content=review();
+ else if(page==="records")content=records();
+ else if(page==="lesson"&&COURSES[a]&&/^\d+$/.test(b||"")){section=LEVELS.includes(a)?"courses":a;content=openLesson(a,Number(b));}
+ else if(page==="admin"&&viewer.role==="owner")content=adminPage();
+ else{section="home";content=home();}
+ const chartOpen=document.querySelector("#kana-chart")?.open;const prev=window.scrollY;
+ document.querySelector("#layout").innerHTML=sidebar(section)+'<button class="scrim" data-do="menu" aria-label="메뉴 닫기"></button><div class="main-shell"><div class="mobile-bar"><a href="#home"><img src="assets/mark.svg" alt="">폴리글롯</a><a class="ks-mobile-link" href="#studio">확장 학습실</a><button data-do="menu" aria-label="메뉴 열기" aria-controls="sidebar" aria-expanded="false">'+ic("menu",22)+'</button></div><main id="main" tabindex="-1">'+content+'</main></div>';
+ if(!scroll&&chartOpen&&document.querySelector("#kana-chart"))document.querySelector("#kana-chart").open=true;
+ if(scroll){window.scrollTo(0,0);}else{window.scrollTo(0,prev);}
+ if(page==="studio")globalThis.KotobaStudio?.render();
+ document.title=(document.querySelector("main h1")?.textContent||"학습 홈")+" · 폴리글롯";
+ if(page==="admin"&&viewer.role==="owner")loadMembers();
+}
+function openDialog(html){const d=document.querySelector("#modal");d.innerHTML=html;if(!d.open)d.showModal();}
+function closeDialog(){document.querySelector("#modal").close();}
+function settings(){
+ openDialog('<div class="modal-top"><h2>학습 설정</h2><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div><form id="settings-form"><label class="field">화면에 표시할 이름<input type="text" id="user-name" required maxlength="50" value="'+attr(state.settings.name)+'"></label><label class="field">주간 학습 목표<select id="goal-days">'+[1,2,3,4,5,6,7].map(n=>'<option value="'+n+'" '+(state.settings.days===n?"selected":"")+'>주 '+n+'일</option>').join("")+'</select></label><label class="field">일본어 음성 속도<select id="voice-rate">'+[[.7,"천천히"],[.85,"보통"],[1,"자연스러운 속도"]].map(([v,t])=>'<option value="'+v+'" '+(state.settings.speed===v?"selected":"")+'>'+t+'</option>').join("")+'</select></label><p class="foot-note">학습 기록은 이 브라우저에만 저장됩니다. 다른 기기로 옮길 때는 기록 파일을 내보낸 뒤 가져오세요.</p><div class="group"><button class="plain" type="button" data-backup="export">기록 내보내기</button><button class="plain" type="button" data-backup="import">기록 가져오기</button><button class="btn primary" type="submit">설정 저장</button></div></form>');
+}
+function adminPage(){
+ return pageHead("회원 관리","가입 신청을 검토하고 학습실 이용 권한을 관리하세요.",'<button class="btn" data-do="copy-link">'+ic("chat",15)+'가입 링크 복사</button>')+
+ '<div id="member-counts" class="stat-grid"></div><section class="panel list-panel member-panel"><div class="table-head"><h2>회원 목록</h2><select id="member-filter" aria-label="회원 상태">'+[["all","전체 상태"],...Object.entries(STATUS_NAME)].map(([v,t])=>'<option value="'+v+'" '+(adminView.status===v?"selected":"")+'>'+t+'</option>').join("")+'</select></div><form id="member-search"><input id="member-query" type="search" placeholder="이름 또는 아이디" aria-label="이름 또는 아이디" value="'+attr(adminView.q)+'"><button class="btn">검색</button></form><div id="member-list"><p class="empty-small">회원 목록을 불러오는 중입니다.</p></div></section>';
+}
+async function loadMembers(){
+ const id=++adminLoad;const area=document.querySelector("#member-list");if(!area)return;
+ try{const r=await fetch("/api/admin/members?"+new URLSearchParams(adminView));if(!r.ok)throw Error();const data=await r.json();if(id!==adminLoad||!area.isConnected)return;adminItems=data.items;
+ const counts=data.counts||{};document.querySelector("#member-counts").innerHTML=[["가입 신청",counts.pending||0],["이용 중",counts.approved||0],["정지·거절",(counts.revoked||0)+(counts.declined||0)]].map(([t,n])=>'<div class="panel stat"><p>'+t+'</p><h2>'+n+'명</h2></div>').join("");
+ area.innerHTML=(data.items.length?data.items.map((m,i)=>'<div class="member-row"><div class="grow"><b>'+esc(m.name)+'</b><small>'+esc(m.email)+'</small></div><span class="tag">'+STATUS_NAME[m.status]+'</span><div class="group">'+(m.status==="pending"?'<button class="btn" data-member="'+i+'" data-to="declined">거절</button>':'')+'<button class="btn '+(m.status!=="approved"?"primary":"")+'" data-member="'+i+'" data-to="'+(m.status==="approved"?"revoked":"approved")+'">'+(m.status==="approved"?"이용 정지":m.status==="pending"?"승인":"이용 허용")+'</button></div></div>').join(""):'<div class="empty-small">조건에 맞는 회원이 없습니다.</div>')+
+ '<div class="pagination"><button class="plain" data-page="-1" '+(!adminView.page?"disabled":"")+'>이전</button><span>'+(adminView.page+1)+'페이지</span><button class="plain" data-page="1" '+(!data.more?"disabled":"")+'>다음</button></div>';
+ }catch{if(area.isConnected)area.innerHTML='<p class="empty-small">회원 목록을 불러오지 못했습니다. <button class="plain" data-do="reload-members">다시 시도</button></p>';}
+}
+function statusConfirm(index,to){const m=adminItems[index];if(!m)return;const title=to==="revoked"?"학습실 이용을 정지할까요?":to==="declined"?"가입 신청을 거절할까요?":"학습실 이용을 승인할까요?";
+ openDialog('<h2>'+title+'</h2><p class="explain">'+esc(m.name)+' · '+esc(m.email)+'</p><div class="group"><button class="btn" data-dismiss>취소</button><button class="btn primary" data-apply="'+index+'" data-to="'+to+'">확인</button></div>');}
+async function applyMember(btn){
+ const m=adminItems[Number(btn.dataset.apply)];btn.disabled=true;try{const r=await fetch("/api/admin/status",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:m.id,from:m.status,to:btn.dataset.to})});const data=await r.json();closeDialog();toast(r.ok?"회원 상태를 변경했습니다.":data.error);await loadMembers();}catch{btn.disabled=false;toast("상태를 변경하지 못했습니다. 다시 시도해 주세요.");}
+}
+function handleAction(act){
+ if(act==="menu"){const el=document.querySelector(".sidebar"),on=el.classList.toggle("open");document.querySelector(".scrim").classList.toggle("shown",on);document.querySelector(".mobile-bar button").setAttribute("aria-expanded",String(on));}
+ if(act==="settings")settings();if(act==="advance")advance();if(act==="finish")finishLesson();
+ if(act==="sample"){const s=session(currentKey);if(s.draft.trim()){s.seen=true;persist();render(false);}}
+ if(act==="review-start"){const keys=Object.keys(state.cards).filter(k=>state.cards[k].due<=todayKey());if(keys.length){reviewRun={keys,index:0,show:false};render();}}
+ if(act==="review-end"){reviewRun=null;render();}
+ if(act==="review-reveal"){reviewRun.show=true;render(false);}
+ if(act==="reload-members")loadMembers();
+ if(act==="copy-link"){const url=new URL("/join",location.origin).href;navigator.clipboard?.writeText(url).then(()=>toast("가입 링크를 복사했습니다.")).catch(()=>copyDialog(url));if(!navigator.clipboard)copyDialog(url);}
+}
+function copyDialog(url){openDialog('<h2>가입 링크</h2><label class="field">복사할 주소<input type="text" value="'+attr(url)+'" readonly></label><button class="btn" data-dismiss>닫기</button>');document.querySelector("dialog input").select();}
+document.addEventListener("click",e=>{
+ const t=e.target.closest("button,a");if(!t)return;const x=t.dataset;
+ if(x.dismiss!==undefined){closeDialog();return;}
+ if(x.do)handleAction(x.do);
+ else if(x.speak!==undefined)speak(x.speak);
+ else if(x.save!==undefined)toggleWord(x.save,x.reading,x.meaning);
+ else if(x.step!==undefined)setStep(Number(x.step));
+ else if(x.kana!==undefined){kanaSet=Number(x.kana);render(false);document.querySelector("#kana-chart").open=true;}
+ else if(x.quiz!==undefined)pickAnswer(Number(x.quiz),Number(x.choice));
+ else if(x.reviewFilter){reviewFilter=x.reviewFilter;render(false);}
+ else if(x.remove!==undefined){openDialog('<h2>복습 카드를 삭제할까요?</h2><p class="explain">'+esc(state.cards[x.remove]?.front)+'</p><div class="group"><button class="btn" data-dismiss>취소</button><button class="btn primary" data-delete-card="'+attr(x.remove)+'">삭제</button></div>');}
+ else if(x.deleteCard!==undefined){delete state.cards[x.deleteCard];persist();closeDialog();render(false);}
+ else if(x.rating&&reviewRun){const v=state.cards[reviewRun.keys[reviewRun.index]];v.stage=x.rating==="good"?Math.min(4,v.stage+1):0;v.due=todayKey(dayShift([1,3,7,14,30][v.stage]));reviewRun.index++;reviewRun.show=false;activity();render(false);}
+ else if(x.member!==undefined)statusConfirm(Number(x.member),x.to);
+ else if(x.apply!==undefined)applyMember(t);
+ else if(x.page!==undefined){adminView.page=Math.max(0,adminView.page+Number(x.page));loadMembers();}
+});
+document.addEventListener("change",e=>{
+ const t=e.target;if(t.id==="course-filter"){courseFilter=t.value;render(false);}
+ if(t.id==="translations"){showTranslation=t.checked;render(false);}
+ if(t.id==="transcript"){showTranscript=t.checked;render(false);}
+ if(t.dataset.criterion!==undefined){const s=session(currentKey);s.checks[t.dataset.criterion]=t.checked;persist();document.querySelector('[data-do="finish"]').disabled=!canFinish(itemFor(currentKey),s);}
+ if(t.id==="member-filter"){adminView.status=t.value;adminView.page=0;loadMembers();}
+});
+document.addEventListener("input",e=>{if(e.target.id==="draft"){const s=session(currentKey);s.draft=e.target.value;persist();const b=document.querySelector('[data-do="sample"]');if(b)b.disabled=!s.draft.trim();const f=document.querySelector('[data-do="finish"]');if(f)f.disabled=!canFinish(itemFor(currentKey),s);}});
+document.addEventListener("submit",e=>{
+ if(e.target.id==="settings-form"){e.preventDefault();const name=document.querySelector("#user-name").value.trim();if(!name)return;Object.assign(state.settings,{name,days:Number(document.querySelector("#goal-days").value),speed:Number(document.querySelector("#voice-rate").value)});persist();closeDialog();render(false);toast("학습 설정을 저장했습니다.");}
+ if(e.target.id==="member-search"){e.preventDefault();adminView.q=document.querySelector("#member-query").value.trim();adminView.page=0;loadMembers();}
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.querySelector(".sidebar.open"))handleAction("menu");});
+window.addEventListener("hashchange",()=>{const d=document.querySelector("dialog");if(d.open)d.close();render();});
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"){stopSpeech();flush();}});
+window.addEventListener("pagehide",flush);
+async function boot(){
+ try{viewer={id:"local",role:"member",name:"",email:""};let saved={};try{saved=JSON.parse(localStorage.getItem("polyglot-learning-state-v1")||"{}")||{};}catch{}
+ state={...structuredClone(EMPTY),...saved,settings:{...EMPTY.settings,...saved.settings}};baseline=snapshot();render();
+ }catch{document.querySelector("#layout").innerHTML='<main><section class="empty-panel"><h1>학습실을 열지 못했습니다</h1><p>연결을 확인한 뒤 다시 시도해 주세요.</p><a class="btn" href="./">다시 열기</a></section></main>';}
+}
+globalThis.KotobaStudioSync={get:()=>state.studio,write(key,value){if(!viewer)return;if(value===undefined)delete state.studio[key];else state.studio[key]=value;persist();},activity(){if(viewer)activity();}};
+// Backup: move learning records between browsers as a JSON file.
+document.addEventListener("click",e=>{const b=e.target.closest("[data-backup]");if(!b)return;
+ if(b.dataset.backup==="export"){const blob=new Blob([JSON.stringify({app:"polyglot",version:1,saved:new Date().toISOString(),state},null,1)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="polyglot-record-"+todayKey()+".json";document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1000);toast("학습 기록 파일을 저장했습니다.");return;}
+ const input=document.createElement("input");input.type="file";input.accept="application/json,.json";input.onchange=async()=>{try{const data=JSON.parse(await input.files[0].text());const next=data&&data.app==="polyglot"?data.state:null;if(!next||typeof next!=="object")throw Error();
+  state={...structuredClone(EMPTY),...next,settings:{...EMPTY.settings,...next.settings}};localStorage.setItem("polyglot-learning-state-v1",JSON.stringify(state));baseline=snapshot();closeDialog();render();toast("학습 기록을 가져왔습니다.");}catch{toast("폴리글롯 학습 기록 파일이 아닙니다.");}};input.click();});
+boot();
+
