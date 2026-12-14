@@ -2111,10 +2111,10 @@ globalThis.POLYGLOT_I18N={
 "ja": "日本語、読み方、または韓国語で検索",
 "zh": "用日语、读音或韩语搜索"
 },
-"일본어·한국어·영어·중국어를 장면으로 읽고 듣고 말하며, 나의 속도로 익히는 사내 학습실입니다.": {
-"en": "Our in-house learning space for reading, listening to and speaking Japanese, Korean, English and Chinese through real-life scenes, at your own pace.",
-"ja": "日本語・韓国語・英語・中国語を場面で読み、聞き、話しながら、自分のペースで身につける社内学習サイトです。",
-"zh": "这是公司内部学习平台，通过情景读、听、说日语、韩语、英语和中文，按自己的节奏学习。"
+"일본어·한국어·영어·중국어를 장면으로 읽고 듣고 말하며, 나의 속도로 익히는 외국어 학습실입니다.": {
+"en": "A language learning space for reading, listening to and speaking Japanese, Korean, English and Chinese through real-life scenes, at your own pace.",
+"ja": "日本語・韓国語・英語・中国語を場面で読み、聞き、話しながら、自分のペースで身につける外国語学習サイトです。",
+"zh": "通过情景读、听、说日语、韩语、英语和中文，按自己的节奏学习外语的学习平台。"
 },
 "일상": {
 "en": "Daily life",

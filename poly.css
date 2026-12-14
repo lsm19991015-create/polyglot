@@ -99,3 +99,26 @@ body>.skiptranslate,iframe.skiptranslate,.goog-te-banner-frame,#goog-gt-tt,[id^=
 html.translated-ltr body,html.translated-rtl body,body{top:0!important}
 .goog-text-highlight,.VIpgJd-yAWNEb-VIpgJd-fmcmS-sn54Q{background:none!important;box-shadow:none!important}
 font{font:inherit;color:inherit;vertical-align:inherit}
+/* Situation pictures (scene-pick.js, studio-scenes.js, scenes-more.js, scenes-heroes.js) */
+:is(.scene-thumb,.scene-head,.scene-banner,.quick-scene,.course-scene,.pick-art,.hero-art,.lx-card-top) svg{display:block;width:100%!important;height:100%!important}
+.hero-art{position:absolute;inset:0;z-index:0}
+.hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0f2738e0 0%,#112d42b3 38%,#112d4233 70%,transparent 90%)}
+.hero:has(.hero-art):before{display:none}
+.pick-art{display:block;height:112px;overflow:hidden;background:var(--lang-tint);border-bottom:1px solid var(--line)}
+.quick-icon.quick-scene{width:78px;height:50px;border-radius:10px;overflow:hidden;background:#eef1ec;padding:0}
+.course-scene{display:block;flex:none;width:clamp(150px,24%,280px);height:112px;overflow:hidden}
+.lx-card.has-scene .lx-card-top{height:104px}
+.lx-card.has-scene .lx-card-top>svg{position:absolute;inset:0}
+.lx-card.has-scene .lx-card-top>span{z-index:1}
+.lx-card.has-scene .lx-card-top i{z-index:1;color:#ffffffb0;text-shadow:0 1px 6px #0003}
+.scene-thumb{display:block;flex:none;width:96px;height:44px;border-radius:8px;overflow:hidden;background:#eef1ec;border:1px solid #e4e1d7}
+.scene-head{display:block;flex:none;width:clamp(170px,22vw,260px);aspect-ratio:560/230;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#eef1ec}
+.scene-banner{border-radius:14px;overflow:hidden;aspect-ratio:560/190;border:1px solid var(--line);margin-bottom:16px}
+@media(max-width:760px){
+ .scene-thumb{width:64px;height:36px}
+ .page-head:has(.scene-head),.lx-head:has(.scene-head){flex-wrap:wrap}
+ .scene-head{width:100%;max-height:150px;aspect-ratio:560/200;order:-1}
+ .pick-art{height:84px}
+ .course-scene{width:110px;height:91px}
+ .lx-card.has-scene .lx-card-top{height:80px}
+}
