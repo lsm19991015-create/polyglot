@@ -16,6 +16,7 @@ const NAV = [
   ["business","brief","실무 일본어"],["review","bookmarked","복습 노트"],["records","chart","학습 기록"]
 ];
 const PATHS = {
+ textbook:'<path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3M9 7h6M9 10.5h4"/>',
  home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/>',
  map:'<path d="m3 5 6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15m6-12v15"/>',
  chat:'<path d="M21 11a8 8 0 0 1-8 8H8l-5 3 1-6a8 8 0 0 1-1-5 8 8 0 0 1 8-8h2a8 8 0 0 1 8 8Z"/><path d="M7.5 10.5h.1m4.2 0h.1m4.2 0h.1" stroke-width="2.8"/>',
@@ -47,7 +48,7 @@ const itemFor = key => {const [c,i] = (key||"").split("-");return DATABASE[c]?.[
 const todayKey=(date=new Date())=>date.getFullYear()+"-"+num(date.getMonth()+1)+"-"+num(date.getDate());
 function dayShift(n,origin=new Date()){const d=new Date(origin);d.setDate(d.getDate()+n);return d;}
 function getWeek(){const off=(new Date().getDay()+6)%7;return Array.from({length:7},(_,i)=>dayShift(i-off));}
-const EMPTY={lang:{},studio:{},done:{},sessions:{},cards:{},activity:{},last:"",settings:{name:"학습자",days:4,speed:0.85}};
+const EMPTY={lang:{},studio:{},book:{},done:{},sessions:{},cards:{},activity:{},last:"",settings:{name:"학습자",days:4,speed:0.85}};
 let state=structuredClone(EMPTY);
 let viewer=null, baseline=new Map(), pending=new Map(), saveTimer, saving=false;
 function snapshot(){

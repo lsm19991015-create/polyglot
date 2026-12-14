@@ -1,0 +1,210 @@
+"use strict";
+/* Textbooks: one book per exam level (JLPT, TOPIK, CEFR, HSK), built from books/<lang>/<level>/ by
+   books/build.cjs into book-<lang>-<level>.js, which is loaded the first time the book is opened.
+   Routes: #book/<lang> (shelf), #book/<lang>/<level> (contents), #book/<lang>/<level>/<unit>
+   where <unit> is 1–50, r1–r5 (reviews) or t1–t2 (mock tests).
+   Progress: state.book["<lang>/<level>/<unit>"] = {s: score, n: questions, d: "YYYY-MM-DD"}. */
+(()=>{
+const BOOKS={
+ ja:{exam:"JLPT",levels:["N5","N4","N3","N2","N1"],attr:"ja",trans:"한국어 해석"},
+ ko:{exam:"TOPIK",levels:["TOPIK1","TOPIK2","TOPIK3","TOPIK4","TOPIK5","TOPIK6"],attr:"ko",trans:"English"},
+ en:{exam:"CEFR",levels:["A1","A2","B1","B2","C1"],attr:"en",trans:"한국어 해석"},
+ zh:{exam:"HSK",levels:["HSK1","HSK2","HSK3","HSK4","HSK5","HSK6"],attr:"zh-CN",trans:"한국어 해석"}
+};
+const label=(lang,level)=>lang==="ko"?level.replace("TOPIK","")+"급":lang==="zh"?level.replace("HSK","HSK "):level;
+const ARTS={ja:l=>"assets/"+l.toLowerCase()+".webp",ko:l=>"assets/ko-"+l.replace("TOPIK","")+".webp",en:l=>"assets/en-"+l.toLowerCase()+".webp",zh:l=>"assets/zh-"+l.replace("HSK","")+".webp"};
+const cover=(lang,l)=>{const p=ARTS[lang](l);return art(p)?'<img src="'+p+'" alt="" loading="lazy">':'';};
+const index=()=>globalThis.PolyglotBookIndex||{};
+const data=(lang,level)=>(globalThis.PolyglotBooks||{})[lang+"/"+level];
+const store=()=>state.book||(state.book={});
+const unitKey=(lang,level,no)=>lang+"/"+level+"/"+no;
+let showTrans=true;
+/* The TOPIK book explains Korean in English: keep those parts out of the Korean-to-X translator. */
+const EX=lang=>lang==="ko"?' lang="en"':'';
+const answers=new Map();
+
+/* Load a book file once; the page renders again when it arrives. */
+const loading=new Set();
+function ensure(lang,level){
+ if(data(lang,level)||loading.has(lang+"/"+level))return;
+ loading.add(lang+"/"+level);
+ const s=document.createElement("script");
+ s.src="book-"+lang+"-"+level+".js?v="+(index()[lang+"/"+level]?.units||0);
+ s.onload=()=>{loading.delete(lang+"/"+level);render(false);};
+ s.onerror=()=>{loading.delete(lang+"/"+level);toast("교재를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.");};
+ document.head.appendChild(s);
+}
+/* Progress of one book, from the index alone (no need to load the book). */
+function progress(lang,level){
+ const info=index()[lang+"/"+level];if(!info)return null;
+ const total=info.units+info.reviews+info.tests,pre=lang+"/"+level+"/";
+ const done=Object.keys(store()).filter(k=>k.startsWith(pre)).length;
+ return {done:Math.min(done,total),total,pct:total?Math.round(100*Math.min(done,total)/total):0,units:info.units};
+}
+function available(lang){return BOOKS[lang].levels.filter(l=>index()[lang+"/"+l]);}
+
+/* ---------- pieces ---------- */
+const T=(lang,text,cls="")=>'<span class="bk-t'+(cls?" "+cls:"")+'" lang="'+BOOKS[lang].attr+'">'+esc(text)+'</span>';
+const P=p=>p?'<span class="bk-p" lang="'+(p.match(/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/)?"zh-Latn":"ko-Latn")+'">'+esc(p)+'</span>':"";
+const K=(lang,k)=>k?'<span class="bk-k"'+(lang==="ko"?' lang="en"':'')+(showTrans?'':' hidden')+'>'+esc(k)+'</span>':"";
+const sayBtn=(lang,text,lbl="듣기")=>'<button type="button" class="round bk-say" data-bk-say="'+attr(text)+'" data-bk-lang="'+lang+'" aria-label="'+attr(lbl)+'" title="'+attr(lbl)+'">'+ic("volume",15)+'</button>';
+function sayText(lang,text){
+ if(lang==="ja"){speak(text);return;}
+ if(lang!=="ko"&&globalThis.KotobaLang){KotobaLang.say(text,lang);return;}
+ if(!("speechSynthesis" in window)){toast("이 브라우저에서는 음성 재생을 지원하지 않습니다.");return;}
+ stopSpeech();const u=new SpeechSynthesisUtterance(text);u.lang="ko-KR";
+ const v=speechSynthesis.getVoices().find(x=>/^ko[-_]/i.test(x.lang));if(v)u.voice=v;u.rate=state.settings.speed||.85;speechSynthesis.speak(u);
+}
+function head(lang,level,title,sub,side=""){
+ return '<nav class="bk-crumbs" aria-label="교재 위치"><a href="#book/'+lang+'">'+esc(LMETA[lang].name)+' 교재</a>'+(level?'<span>›</span><a href="#book/'+lang+'/'+level+'">'+esc(BOOKS[lang].exam)+' '+esc(label(lang,level))+'</a>':'')+'</nav>'+pageHead(title,sub,side);
+}
+
+/* ---------- shelf: every level of one language ---------- */
+function shelf(lang){
+ const b=BOOKS[lang],ready=available(lang);
+ return head(lang,"",LMETA[lang].name+" 교재","레벨마다 50개 단원과 복습, 모의고사로 이루어진 교재입니다.")+
+ '<div class="bk-shelf">'+b.levels.map(l=>{
+  const p=progress(lang,l);
+  const inner='<span class="bk-cover">'+cover(lang,l)+'<b>'+esc(b.exam)+'</b><strong>'+esc(label(lang,l))+'</strong></span>'+
+   '<span class="bk-shelf-body">'+(p?'<small>'+p.units+'개 단원 · 복습 · 모의고사</small><span class="bar"><i style="width:'+p.pct+'%"></i></span><em>'+p.done+' / '+p.total+' 완료</em>':'<small>준비 중입니다</small>')+'</span>';
+  return p?'<a class="bk-shelf-item" href="#book/'+lang+'/'+l+'">'+inner+'</a>':'<div class="bk-shelf-item soon" aria-disabled="true">'+inner+'</div>';
+ }).join("")+'</div>'+(ready.length?'':'<p class="empty-small">교재를 준비하고 있습니다.</p>');
+}
+
+/* ---------- contents of one book ---------- */
+function contents(lang,level){
+ const bk=data(lang,level);if(!bk){ensure(lang,level);return head(lang,level,BOOKS[lang].exam+" "+label(lang,level)+" 교재","교재를 불러오는 중입니다…");}
+ const p=progress(lang,level)||{done:0,total:0,pct:0};
+ const units=new Map(bk.units.map(u=>[u.no,u])),outline=bk.outline.length?bk.outline:bk.units.map(u=>({no:u.no,title:u.title,part:""}));
+ const row=(href,no,title,sub,key)=>{const r=store()[key];return '<a class="bk-row'+(r?" done":"")+'" href="'+href+'"><span class="bk-no">'+(r?ic("check",16):esc(no))+'</span><span class="grow"><b>'+esc(title)+'</b>'+(sub?'<small>'+sub+'</small>':'')+'</span>'+(r?'<em>'+r.s+' / '+r.n+'</em>':'')+ic("chev",16)+'</a>';};
+ let html="",part=null,partNo=0;
+ outline.forEach((o,i)=>{
+  if(o.part!==part||(i%10===0&&!o.part)){if(part!==null)html+=review(partNo)+'</section>';part=o.part;partNo++;html+='<section class="panel bk-part"><h2>'+esc(o.part||(partNo+"부"))+'</h2>';}
+  const u=units.get(o.no);
+  html+=u?row("#book/"+lang+"/"+level+"/"+o.no,String(o.no),o.title,u.grammar.map(g=>T(lang,g.pattern,"bk-mini")).join(" · "),unitKey(lang,level,o.no))
+   :'<div class="bk-row soon"><span class="bk-no">'+o.no+'</span><span class="grow"><b>'+esc(o.title)+'</b><small>준비 중</small></span></div>';
+ });
+ function review(n){const r=bk.reviews.find(x=>x.no==="r"+n);return r?row("#book/"+lang+"/"+level+"/r"+n,"R"+n,r.title,"문제 "+r.exercises.length+"개",unitKey(lang,level,"r"+n)):"";}
+ if(part!==null)html+=review(partNo)+'</section>';
+ const tests=bk.tests.length?'<section class="panel bk-part"><h2>모의고사</h2>'+bk.tests.map(t=>row("#book/"+lang+"/"+level+"/"+t.no,t.no.toUpperCase(),t.title,"제한 시간 "+t.minutes+"분 · "+t.sections.reduce((n,s)=>n+s.exercises.length,0)+"문제",unitKey(lang,level,t.no))).join("")+'</section>':"";
+ const next=outline.find(o=>units.has(o.no)&&!store()[unitKey(lang,level,o.no)]);
+ return head(lang,level,bk.title||BOOKS[lang].exam+" "+label(lang,level)+" 교재",bk.intro||"")+
+ '<section class="bk-summary">'+cover(lang,level)+'<div><span class="micro">교재 진도</span><h2>'+p.done+' <small>/ '+p.total+' 완료</small></h2><div class="bar"><i style="width:'+p.pct+'%"></i></div>'+
+ (next?'<a class="btn primary" href="#book/'+lang+'/'+level+'/'+next.no+'">'+'<span>'+(p.done?'이어서 공부하기':'처음부터 시작하기')+'</span><span>'+next.no+'과</span>'+ic("arrow",15)+'</a>':'')+'</div></section>'+html+tests;
+}
+
+/* ---------- one unit ---------- */
+function exercise(lang,key,x,i,passages){
+ const a=answers.get(key)||{},picked=a[i],done=picked!=null;
+ const passage=x.passage!=null&&passages?.[x.passage]?'<p class="bk-ref">'+ic("book",13)+'지문 '+(x.passage+1)+'</p>':"";
+ return '<li class="bk-q'+(done?(picked===x.answer?" good":" bad"):"")+'" data-no-furi>'+passage+'<p class="bk-qtext" lang="'+BOOKS[lang].attr+'">'+esc(x.q)+'</p><div class="bk-options">'+
+  x.options.map((o,j)=>'<button type="button" class="bk-opt'+(done&&j===x.answer?" right":"")+(done&&j===picked&&j!==x.answer?" wrong":"")+'" data-bk-pick="'+i+'" data-bk-opt="'+j+'" data-bk-key="'+attr(key)+'"'+(done?" disabled":"")+'><span class="bk-n">'+(j+1)+'</span><span lang="'+BOOKS[lang].attr+'">'+esc(o)+'</span></button>').join("")+
+  '</div>'+(done?'<p class="bk-explain">'+(picked===x.answer?'<b>정답입니다.</b> ':'<b>정답은 '+(x.answer+1)+'번입니다.</b> ')+'<span'+EX(lang)+'>'+esc(x.explain)+'</span></p>':'')+'</li>';
+}
+function quiz(lang,key,list,title,passages){
+ const a=answers.get(key)||{},count=Object.keys(a).length,score=list.filter((x,i)=>a[i]===x.answer).length,rec=store()[key];
+ return '<section class="panel bk-sec bk-quiz" id="bk-quiz"><div class="bk-sec-head"><h2>'+ic("pen",18)+esc(title)+'</h2><span class="bk-score">'+(count===list.length?score+' / '+list.length+'점':count+' / '+list.length+' 풀이')+'</span></div>'+
+ (rec&&!count?'<p class="bk-note">지난 기록: '+rec.n+'문제 중 '+rec.s+'개 정답 ('+esc(rec.d)+')</p>':'')+
+ '<ol class="bk-qs">'+list.map((x,i)=>exercise(lang,key,x,i,passages)).join("")+'</ol>'+
+ (count===list.length?'<div class="bk-result"><b>'+list.length+'문제 중 '+score+'개를 맞혔습니다.</b><button type="button" class="btn" data-bk-reset="'+attr(key)+'">'+ic("repeat",15)+'다시 풀기</button></div>':'')+'</section>';
+}
+function nav(lang,level,bk,no){
+ const order=[];bk.outline.forEach((o,i)=>{order.push(String(o.no));if((i+1)%10===0)order.push("r"+((i+1)/10));});bk.tests.forEach(t=>order.push(t.no));
+ const have=s=>/^\d+$/.test(s)?bk.units.some(u=>String(u.no)===s):s.startsWith("r")?bk.reviews.some(r=>r.no===s):bk.tests.some(t=>t.no===s);
+ const list=order.filter(have),i=list.indexOf(String(no));
+ const link=(s,txt)=>s?'<a class="btn" href="#book/'+lang+'/'+level+'/'+s+'">'+txt+'</a>':'<span></span>';
+ const name=s=>s?(/^\d+$/.test(s)?s+"과":s.startsWith("r")?"복습 "+s.slice(1):"모의고사 "+s.slice(1)):"";
+ return '<div class="bk-nav">'+link(list[i-1],ic("left",15)+'<span>'+name(list[i-1])+'</span>')+'<a class="btn" href="#book/'+lang+'/'+level+'">목차</a>'+link(list[i+1],'<span>'+name(list[i+1])+'</span>'+ic("arrow",15))+'</div>';
+}
+function toolbar(){
+ return '<div class="bk-tools"><label class="bk-toggle"><input type="checkbox" data-bk-trans'+(showTrans?" checked":"")+'><span>해석 보기</span></label></div>';
+}
+function unitPage(lang,level,bk,u){
+ const key=unitKey(lang,level,u.no),study=lang==="ja"?" study":"";
+ const grammar=u.grammar.map((g,i)=>'<article class="bk-gram"><div class="bk-gram-head"><span class="bk-gno">'+(i+1)+'</span><div><h3>'+T(lang,g.pattern)+'</h3><p class="bk-meaning"'+EX(lang)+'>'+esc(g.meaning)+'</p></div></div><p class="bk-explain-text"'+EX(lang)+'>'+esc(g.explain)+'</p>'+
+  '<ul class="bk-examples">'+g.examples.map(x=>'<li><div class="grow">'+T(lang,x.t)+P(x.p)+K(lang,x.k)+'</div>'+sayBtn(lang,x.t)+'</li>').join("")+'</ul></article>').join("");
+ const vocab='<div class="bk-vocab">'+u.vocab.map(v=>'<div class="bk-word"><div class="grow"><b lang="'+BOOKS[lang].attr+'" data-no-furi>'+esc(v.w)+'</b>'+(v.r?'<small lang="'+(lang==="zh"?"zh-Latn":BOOKS[lang].attr)+'">'+esc(v.r)+'</small>':'')+'<span'+(lang==="ko"?' lang="en"':'')+'>'+esc(v.k)+'</span></div>'+sayBtn(lang,v.w)+'</div>').join("")+'</div>';
+ const d=u.dialogue,all=d.lines.map(l=>l.t).join("\n");
+ const dialogue='<p class="bk-scene"'+EX(lang)+'>'+ic("info",14)+esc(d.scene)+'</p><ol class="bk-lines">'+d.lines.map(l=>'<li><span class="bk-speaker" lang="'+BOOKS[lang].attr+'">'+esc(l.s)+'</span><div class="grow">'+T(lang,l.t)+P(l.p)+K(lang,l.k)+'</div>'+sayBtn(lang,l.t)+'</li>').join("")+'</ol>';
+ const r=u.reading;
+ const reading='<h3 class="bk-rtitle">'+T(lang,r.title)+'</h3><div class="bk-passage">'+r.text.split(/\n+/).map(p=>'<p lang="'+BOOKS[lang].attr+'">'+esc(p)+'</p>').join("")+'</div>'+(r.p?'<p class="bk-p-block">'+P(r.p)+'</p>':'')+
+  '<details class="bk-trans"'+(showTrans?"":"")+'><summary>'+esc(BOOKS[lang].trans)+' 보기</summary>'+r.k.split(/\n+/).map(p=>'<p'+(lang==="ko"?' lang="en"':'')+'>'+esc(p)+'</p>').join("")+'</details>';
+ const sec=(id,icon,title,body,extra="")=>'<section class="panel bk-sec" id="bk-'+id+'"><div class="bk-sec-head"><h2>'+ic(icon,18)+esc(title)+'</h2>'+extra+'</div>'+body+'</section>';
+ return head(lang,level,u.no+"과 · "+u.title+(u.title_en?" ("+u.title_en+")":""),u.goal,toolbar())+
+ '<nav class="bk-jump" aria-label="단원 안 이동">'+[["grammar","문법"],["vocab","단어"],["dialogue","대화"],["reading","읽기"],["quiz","연습 문제"]].map(([id,t])=>'<a href="#book/'+lang+'/'+level+'/'+u.no+'" data-bk-jump="bk-'+id+'">'+t+'</a>').join("")+'</nav>'+
+ '<div class="bk-unit'+study+'">'+sec("grammar","target","핵심 문법",grammar)+sec("vocab","list","단어 "+u.vocab.length+"개",vocab)+
+ sec("dialogue","chat","대화",dialogue,sayBtn(lang,all,"대화 전체 듣기"))+sec("reading","book","읽기",reading,sayBtn(lang,r.text,"지문 듣기"))+'</div>'+
+ quiz(lang,key,u.exercises,"연습 문제")+nav(lang,level,bk,u.no);
+}
+function reviewPage(lang,level,bk,r){
+ const key=unitKey(lang,level,r.no);
+ return head(lang,level,r.title,r.covers?r.covers[0]+"과부터 "+r.covers[1]+"과까지 배운 문법을 정리하고 문제로 확인합니다.":"")+
+ '<section class="panel bk-sec"><div class="bk-sec-head"><h2>'+ic("list",18)+'문법 정리</h2></div><table class="bk-table"><tbody>'+r.summary.map(s=>'<tr><th>'+T(lang,s.pattern)+'</th><td'+EX(lang)+'>'+esc(s.meaning)+'</td></tr>').join("")+'</tbody></table></section>'+
+ quiz(lang,key,r.exercises,"복습 문제")+nav(lang,level,bk,r.no);
+}
+function testPage(lang,level,bk,t){
+ const key=unitKey(lang,level,t.no);
+ let offset=0;
+ const sections=t.sections.map((s,si)=>{
+  const passages=(s.passages||[]).map((p,i)=>'<article class="bk-passage-box"><span class="micro">지문 '+(i+1)+'</span><div class="bk-passage">'+p.text.split(/\n+/).map(x=>'<p lang="'+BOOKS[lang].attr+'">'+esc(x)+'</p>').join("")+'</div>'+(p.p?'<p class="bk-p-block">'+P(p.p)+'</p>':'')+(p.k?'<details class="bk-trans"><summary>'+esc(BOOKS[lang].trans)+' 보기</summary><p'+(lang==="ko"?' lang="en"':'')+'>'+esc(p.k)+'</p></details>':'')+'</article>').join("");
+  const sub=quiz(lang,key+"#"+si,s.exercises,(si+1)+". "+s.name,s.passages).replace('id="bk-quiz"','').replace('<ol class="bk-qs">','<ol class="bk-qs" start="'+(offset+1)+'">'+passages);
+  offset+=s.exercises.length;return sub;
+ }).join("");
+ return head(lang,level,t.title,"실제 시험처럼 "+t.minutes+"분 안에 풀어 보세요. 모든 영역을 풀면 점수가 기록됩니다.")+
+ '<div class="bk-timer" data-bk-timer="'+t.minutes+'"><button type="button" class="btn" data-bk-timer-start>'+ic("clock",15)+t.minutes+'분 타이머 시작</button><span class="bk-time" aria-live="polite"></span></div>'+sections+nav(lang,level,bk,t.no);
+}
+
+/* ---------- entry ---------- */
+function page(lang,level,unit){
+ if(!BOOKS[lang])return home();
+ if(!level)return shelf(lang);
+ if(!BOOKS[lang].levels.includes(level))return shelf(lang);
+ if(unit==null||unit==="")return contents(lang,level);
+ const bk=data(lang,level);if(!bk){ensure(lang,level);return head(lang,level,"교재를 불러오는 중입니다…","");}
+ if(/^\d+$/.test(unit)){const u=bk.units.find(x=>x.no===Number(unit));if(u)return unitPage(lang,level,bk,u);}
+ if(/^r\d$/.test(unit)){const r=bk.reviews.find(x=>x.no===unit);if(r)return reviewPage(lang,level,bk,r);}
+ if(/^t\d$/.test(unit)){const t=bk.tests.find(x=>x.no===unit);if(t)return testPage(lang,level,bk,t);}
+ return contents(lang,level);
+}
+
+/* ---------- actions ---------- */
+function record(key){
+ /* A mock test is recorded when every section is answered. */
+ const [base]=key.split("#");const parts=base.split("/");const [lang,level,no]=parts;const bk=data(lang,level);if(!bk)return;
+ let lists;
+ if(/^t\d$/.test(no)){const t=bk.tests.find(x=>x.no===no);lists=t.sections.map((s,i)=>[base+"#"+i,s.exercises]);}
+ else{const u=/^\d+$/.test(no)?bk.units.find(x=>x.no===Number(no)):bk.reviews.find(x=>x.no===no);lists=[[base,u.exercises]];}
+ let s=0,n=0;
+ for(const [k,list] of lists){const a=answers.get(k)||{};if(Object.keys(a).length<list.length)return;list.forEach((x,i)=>{n++;if(a[i]===x.answer)s++;});}
+ store()[base]={s,n,d:todayKey()};activity();persist();
+}
+document.addEventListener("click",e=>{
+ const pick=e.target.closest("[data-bk-pick]");
+ if(pick){
+  const key=pick.dataset.bkKey,i=Number(pick.dataset.bkPick),j=Number(pick.dataset.bkOpt);
+  const a=answers.get(key)||{};if(a[i]!=null)return;a[i]=j;answers.set(key,a);record(key);
+  const y=window.scrollY;render(false);window.scrollTo(0,y);return;
+ }
+ const reset=e.target.closest("[data-bk-reset]");
+ if(reset){answers.delete(reset.dataset.bkReset);const y=window.scrollY;render(false);window.scrollTo(0,y);return;}
+ const say=e.target.closest("[data-bk-say]");
+ if(say){sayText(say.dataset.bkLang,say.dataset.bkSay);return;}
+ const jump=e.target.closest("[data-bk-jump]");
+ if(jump){e.preventDefault();document.getElementById(jump.dataset.bkJump)?.scrollIntoView({behavior:"smooth",block:"start"});return;}
+ const start=e.target.closest("[data-bk-timer-start]");
+ if(start){
+  const box=start.closest("[data-bk-timer]"),out=box.querySelector(".bk-time");let left=Number(box.dataset.bkTimer)*60;start.remove();
+  const tick=()=>{if(!out.isConnected){clearInterval(timer);return;}out.textContent="남은 시간 "+Math.floor(left/60)+":"+String(left%60).padStart(2,"0");if(left--<=0){clearInterval(timer);out.textContent="시간이 끝났습니다.";toast("모의고사 시간이 끝났습니다.");}};
+  const timer=setInterval(tick,1000);tick();
+ }
+});
+document.addEventListener("change",e=>{
+ if(e.target.matches("[data-bk-trans]")){showTrans=e.target.checked;document.querySelectorAll(".bk-k").forEach(k=>k.hidden=!showTrans);}
+});
+function hubStrip(lang){
+ const ready=BOOKS[lang]?available(lang):[];if(!ready.length)return "";
+ return '<section class="dashboard-section">'+titleBlock(BOOKS[lang].exam+" 교재","레벨마다 50개 단원, 복습과 모의고사까지 책 한 권 분량으로 공부하세요.",link("교재 전체 보기","book/"+lang))+
+  '<div class="hub-books">'+ready.map(l=>{const p=progress(lang,l);return '<a href="#book/'+lang+'/'+l+'">'+ic("textbook",16)+esc(BOOKS[lang].exam)+' '+esc(label(lang,l))+'<small>'+p.done+'/'+p.total+'</small></a>';}).join("")+'</div></section>';
+}
+globalThis.PolyglotBook={hubStrip,page,progress,available,label,levels:l=>BOOKS[l]?.levels||[]};
+})();
