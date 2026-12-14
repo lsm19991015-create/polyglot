@@ -48,13 +48,14 @@
   "people": [
    {
     "pose": "bow",
-    "look": 1
+    "look": 1,
+    "spot": 3
    },
    {
     "pose": "hold",
     "look": 7,
     "item": "business-card",
-    "facing": "left"
+    "spot": 1
    }
   ],
   "wall": [
@@ -294,7 +295,7 @@
   "people": [
    {
     "pose": "hold",
-    "look": 0,
+    "look": 2,
     "item": "camera"
    },
    {
@@ -395,16 +396,12 @@
   "people": [
    {
     "pose": "phone",
-    "look": 4
-   },
-   {
-    "pose": "hold",
-    "look": 11,
-    "item": "umbrella"
+    "look": 4,
+    "spot": 2
    }
   ],
-  "wall": [
-   "bus-sign"
+  "floor": [
+   "umbrella"
   ],
   "bubble": {
    "from": 0,
@@ -514,7 +511,8 @@
    {
     "pose": "write",
     "look": 0,
-    "item": "pen"
+    "item": "pen",
+    "spot": 3
    }
   ],
   "table": [
@@ -534,13 +532,14 @@
   "place": "home-living",
   "people": [
    {
-    "pose": "point",
+    "pose": "sit",
     "look": 20
    },
    {
     "pose": "hold",
     "look": 1,
-    "item": "umbrella"
+    "item": "umbrella",
+    "spot": 3
    }
   ],
   "table": [
@@ -626,21 +625,17 @@
   }
  },
  "ja:N3-7": {
-  "place": "park",
+  "place": "city-street",
+  "time": "evening",
   "people": [
    {
     "pose": "hold",
     "look": 0,
-    "item": "umbrella-open"
-   },
-   {
-    "pose": "stand",
-    "look": 3,
-    "facing": "left"
+    "item": "bouquet"
    }
   ],
-  "floor": [
-   "picnic-basket"
+  "wall": [
+   "clock"
   ],
   "bubble": {
    "from": 0,
@@ -817,6 +812,9 @@
     "look": 2,
     "item": "textbook"
    }
+  ],
+  "wall": [
+   "notice-board"
   ],
   "bubble": {
    "from": 0,
@@ -1170,6 +1168,7 @@
   ],
   "table": [
    "laptop",
+   "documents",
    "calendar"
   ],
   "wall": [
@@ -1177,7 +1176,7 @@
   ],
   "bubble": {
    "from": 0,
-   "icon": "envelope"
+   "icon": "calendar"
   }
  },
  "ja:daily-0": {
@@ -1375,14 +1374,19 @@
   "place": "meeting-room",
   "people": [
    {
-    "pose": "hold",
+    "pose": "sit",
     "look": 1,
     "item": "business-card"
    },
    {
-    "pose": "bow",
-    "look": 21
+    "pose": "sit",
+    "look": 21,
+    "item": "business-card",
+    "spot": 2
    }
+  ],
+  "table": [
+   "documents"
   ]
  },
  "ja:business-1": {
@@ -1601,40 +1605,44 @@
   "time": "evening",
   "people": [
    {
-    "pose": "sit",
-    "look": 4
+    "pose": "think",
+    "look": 4,
+    "spot": 1
    }
   ],
   "table": [
-   "laptop",
+   "floor-plan",
    "calculator",
    "calendar"
   ],
-  "bubble": {
-   "from": 0,
-   "icon": "money",
-   "kind": "think"
-  }
- },
- "ja:business-13": {
-  "place": "phone-call",
-  "people": [
-   {
-    "pose": "phone",
-    "look": 6
-   },
-   {
-    "pose": "phone",
-    "look": 21
-   }
-  ],
   "wall": [
-   "calendar",
    "clock"
   ],
   "bubble": {
    "from": 0,
-   "icon": "warning"
+   "icon": "calendar",
+   "kind": "think"
+  }
+ },
+ "ja:business-13": {
+  "place": "meeting-room",
+  "people": [
+   {
+    "pose": "sit-read",
+    "look": 21,
+    "item": "documents"
+   },
+   {
+    "pose": "sorry",
+    "look": 22
+   }
+  ],
+  "table": [
+   "documents"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "check"
   }
  },
  "en:A1-0": {
@@ -1868,7 +1876,7 @@
     "look": 5
    },
    {
-    "pose": "point",
+    "pose": "sit",
     "look": 0
    }
   ],
@@ -2362,18 +2370,21 @@
   }
  },
  "zh:HSK3-2": {
-  "place": "entrance-genkan",
+  "place": "home-living",
   "time": "evening",
   "people": [
    {
-    "pose": "hold",
-    "look": 23,
-    "item": "umbrella-open"
+    "pose": "sit-phone",
+    "look": 23
    }
+  ],
+  "floor": [
+   "umbrella"
   ],
   "bubble": {
    "from": 0,
-   "icon": "sad"
+   "icon": "rain",
+   "kind": "think"
   }
  },
  "zh:HSK3-3": {
@@ -2517,8 +2528,11 @@
    {
     "pose": "walk",
     "look": 6,
-    "item": "bicycle"
+    "item": "backpack"
    }
+  ],
+  "floor": [
+   "bicycle"
   ],
   "bubble": {
    "from": 0,
@@ -2697,19 +2711,23 @@
   }
  },
  "zh:business-0": {
-  "place": "meeting-room",
+  "place": "office-desk",
   "people": [
    {
     "pose": "hold",
     "look": 6,
-    "item": "business-card"
+    "item": "business-card",
+    "spot": 2
    },
    {
     "pose": "hold",
     "look": 20,
     "item": "business-card",
-    "facing": "left"
+    "spot": 3
    }
+  ],
+  "wall": [
+   "picture-frame"
   ]
  },
  "zh:business-1": {
@@ -2865,18 +2883,20 @@
   ]
  },
  "ui:ja:practice:dialogues": {
-  "place": "home-living",
+  "place": "cafe-table",
   "people": [
    {
-    "pose": "stand",
+    "pose": "sit",
     "look": 0,
     "item": "headphones"
    },
    {
-    "pose": "stand",
-    "look": 3,
-    "facing": "left"
+    "pose": "sit",
+    "look": 3
    }
+  ],
+  "table": [
+   "juice"
   ],
   "bubble": {
    "from": 0,
@@ -2904,7 +2924,8 @@
    {
     "pose": "write",
     "look": 1,
-    "item": "pencil"
+    "item": "pencil",
+    "spot": 3
    }
   ],
   "table": [
@@ -2984,15 +3005,12 @@
   }
  },
  "ui:ja:quiz": {
-  "place": "cafe-table",
+  "place": "train-inside",
   "people": [
    {
     "pose": "sit-phone",
     "look": 0
    }
-  ],
-  "table": [
-   "coffee"
   ],
   "bubble": {
    "from": 0,
@@ -3062,15 +3080,18 @@
   "place": "office-desk",
   "people": [
    {
-    "pose": "hold",
-    "look": 6,
-    "item": "business-card"
+    "pose": "sit",
+    "look": 7
    },
    {
-    "pose": "bow",
-    "look": 7,
-    "facing": "left"
+    "pose": "point",
+    "look": 21,
+    "spot": 1
    }
+  ],
+  "table": [
+   "monitor",
+   "documents"
   ]
  },
  "ui:ko:track:career": {
@@ -3088,7 +3109,7 @@
   ]
  },
  "ui:ko:practice:dialogues": {
-  "place": "cafe-table",
+  "place": "park",
   "people": [
    {
     "pose": "sit",
@@ -3210,7 +3231,7 @@
   ]
  },
  "ui:ko:quiz": {
-  "place": "train-inside",
+  "place": "bus-stop",
   "people": [
    {
     "pose": "sit-phone",
@@ -3307,7 +3328,7 @@
   ]
  },
  "ui:en:practice:dialogues": {
-  "place": "park",
+  "place": "home-living",
   "people": [
    {
     "pose": "sit",
@@ -3417,12 +3438,15 @@
   ]
  },
  "ui:en:quiz": {
-  "place": "bus-stop",
+  "place": "cafe-table",
   "people": [
    {
     "pose": "sit-phone",
     "look": 2
    }
+  ],
+  "table": [
+   "coffee"
   ],
   "bubble": {
    "from": 0,
@@ -3493,15 +3517,22 @@
   "place": "meeting-room",
   "people": [
    {
-    "pose": "hold",
-    "look": 21,
-    "item": "business-card"
+    "pose": "sit",
+    "look": 21
    },
    {
-    "pose": "bow",
+    "pose": "sit",
     "look": 4
    }
-  ]
+  ],
+  "table": [
+   "documents",
+   "laptop"
+  ],
+  "bubble": {
+   "from": 1,
+   "icon": "speech"
+  }
  },
  "ui:zh:track:career": {
   "place": "hotel-front",
@@ -3521,7 +3552,7 @@
   ]
  },
  "ui:zh:practice:dialogues": {
-  "place": "home-living",
+  "place": "classroom",
   "people": [
    {
     "pose": "sit",
@@ -3539,16 +3570,13 @@
   }
  },
  "ui:zh:practice:reading": {
-  "place": "library",
+  "place": "park",
   "people": [
    {
     "pose": "sit-read",
     "look": 14,
     "item": "book-open"
    }
-  ],
-  "table": [
-   "tea"
   ]
  },
  "ui:zh:practice:words": {
@@ -3620,10 +3648,10 @@
   ]
  },
  "ui:zh:words-head": {
-  "place": "classroom",
+  "place": "library",
   "people": [
    {
-    "pose": "read",
+    "pose": "sit-read",
     "look": 4,
     "item": "textbook"
    }
