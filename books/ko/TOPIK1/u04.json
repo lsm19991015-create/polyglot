@@ -1,0 +1,396 @@
+{
+  "no": 4,
+  "title": "편의점이 어디에 있어요?",
+  "title_en": "Where's the Convenience Store?",
+  "goal": "Ask and say where places and things are.",
+  "grammar": [
+    {
+      "pattern": "N이/가",
+      "meaning": "subject particle",
+      "explain": "이/가 marks the subject of a sentence: 이 after a consonant (화장실이), 가 after a vowel (카페가). It is used for new information, with question words, and very often with 있다/없다: 편의점이 어디에 있어요? With 가, 저 becomes 제가 and 나 becomes 내가, so ×저가 is wrong. Compare 은/는 (Unit 1): once something is the known topic, Koreans switch to 은/는, as in the answer 편의점은 정문 옆에 있어요. A useful rule for beginners: ask with 이/가, answer about the same thing with 은/는.",
+      "examples": [
+        {
+          "t": "화장실이 어디에 있어요?",
+          "p": "Hwajangsiri eodie isseoyo?",
+          "k": "Where is the restroom?"
+        },
+        {
+          "t": "여기가 우리 학교예요.",
+          "p": "Yeogiga uri hakgyoyeyo.",
+          "k": "This is our school."
+        },
+        {
+          "t": "제가 박지은이에요. 한국어 선생님이에요.",
+          "p": "Jega Bakjieunieyo. Hangugeo seonsaengnimieyo.",
+          "k": "I'm Park Jieun. I'm the Korean teacher."
+        },
+        {
+          "t": "식당이 정문 앞에 있어요.",
+          "p": "Sikdangi jeongmun ape isseoyo.",
+          "k": "There's a restaurant in front of the main gate."
+        }
+      ]
+    },
+    {
+      "pattern": "N에 있다·없다",
+      "meaning": "N is/isn't (located) at …; there is/isn't …; to have / not have",
+      "explain": "Put 에 after a place and then 있어요 (is there, exists) or 없어요 (is not there): 은행이 정문 옆에 있어요. The question has the same form with a rising tone: 카페가 있어요? Without a place, N이/가 있어요/없어요 means 'I have / don't have N': 지우개 있어요? (Do you have an eraser?). Learners sometimes use 에서 with 있다 (×도서관에서 있어요): 있다 and 없다 always take 에. Also keep 이에요 and 있어요 apart: 저는 학생이에요 says what something is, 학생이 교실에 있어요 says where it is.",
+      "examples": [
+        {
+          "t": "편의점은 정문 옆에 있어요.",
+          "p": "Pyeonuijeomeun jeongmun yeope isseoyo.",
+          "k": "The convenience store is next to the main gate."
+        },
+        {
+          "t": "학교에 도서관이 있어요.",
+          "p": "Hakgyoe doseogwani isseoyo.",
+          "k": "There's a library at the school."
+        },
+        {
+          "t": "이 건물에는 엘리베이터가 없어요.",
+          "p": "I geonmureneun ellibeiteoga eopseoyo.",
+          "k": "There's no elevator in this building."
+        },
+        {
+          "t": "A: 지우개 있어요? B: 네, 있어요.",
+          "p": "A: Jiugae isseoyo? B: Ne, isseoyo.",
+          "k": "A: Do you have an eraser? B: Yes, I do."
+        }
+      ]
+    },
+    {
+      "pattern": "위·아래·앞·뒤·옆·안·밖",
+      "meaning": "on/above, under/below, in front of, behind, next to, inside, outside",
+      "explain": "Position words are nouns, and they come after the thing they relate to, then 에: 책상 위에 (on the desk), 건물 뒤에 (behind the building). The word order is the opposite of English, so ×위 책상에 is wrong. 아래 has a common spoken twin 밑, and 안 means 'inside' (가방 안에), while 밖 is 'outside'. Do not forget 에 before 있어요: 의자 옆에 있어요. You can use the words alone too: 밖에 있어요 (It's outside).",
+      "examples": [
+        {
+          "t": "가방은 의자 위에 있어요.",
+          "p": "Gabangeun uija wie isseoyo.",
+          "k": "The bag is on the chair."
+        },
+        {
+          "t": "고양이가 책상 아래에 있어요.",
+          "p": "Goyangiga chaeksang araee isseoyo.",
+          "k": "There's a cat under the desk."
+        },
+        {
+          "t": "카페는 서점 안에 있어요.",
+          "p": "Kapeneun seojeom ane isseoyo.",
+          "k": "The café is inside the bookstore."
+        },
+        {
+          "t": "주차장은 건물 뒤에 있어요.",
+          "p": "Juchajangeun geonmul dwie isseoyo.",
+          "k": "The parking lot is behind the building."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "편의점",
+      "r": "pyeonuijeom",
+      "k": "convenience store"
+    },
+    {
+      "w": "서점",
+      "r": "seojeom",
+      "k": "bookstore"
+    },
+    {
+      "w": "화장실",
+      "r": "hwajangsil",
+      "k": "restroom, toilet"
+    },
+    {
+      "w": "엘리베이터",
+      "r": "ellibeiteo",
+      "k": "elevator"
+    },
+    {
+      "w": "계단",
+      "r": "gyedan",
+      "k": "stairs"
+    },
+    {
+      "w": "카페",
+      "r": "kape",
+      "k": "café"
+    },
+    {
+      "w": "식당",
+      "r": "sikdang",
+      "k": "restaurant, cafeteria"
+    },
+    {
+      "w": "도서관",
+      "r": "doseogwan",
+      "k": "library"
+    },
+    {
+      "w": "교실",
+      "r": "gyosil",
+      "k": "classroom"
+    },
+    {
+      "w": "사무실",
+      "r": "samusil",
+      "k": "office"
+    },
+    {
+      "w": "학교",
+      "r": "hakgyo",
+      "k": "school"
+    },
+    {
+      "w": "대학교",
+      "r": "daehakgyo",
+      "k": "university"
+    },
+    {
+      "w": "매점",
+      "r": "maejeom",
+      "k": "snack shop, kiosk (at a school or facility)"
+    },
+    {
+      "w": "은행",
+      "r": "eunhaeng",
+      "k": "bank"
+    },
+    {
+      "w": "건물",
+      "r": "geonmul",
+      "k": "building"
+    },
+    {
+      "w": "주차장",
+      "r": "juchajang",
+      "k": "parking lot"
+    },
+    {
+      "w": "정문",
+      "r": "jeongmun",
+      "k": "main gate, main entrance"
+    },
+    {
+      "w": "여기",
+      "r": "yeogi",
+      "k": "here"
+    },
+    {
+      "w": "거기",
+      "r": "geogi",
+      "k": "there (near you)"
+    },
+    {
+      "w": "저기",
+      "r": "jeogi",
+      "k": "over there"
+    }
+  ],
+  "dialogue": {
+    "scene": "The information desk in the lobby of a large bookstore in Gwanghwamun, Seoul: Aziz, who works in Seoul and is from Uzbekistan, asks a staff member for directions",
+    "lines": [
+      {
+        "s": "아지즈",
+        "t": "저, 실례합니다. 한국어 교과서가 어디에 있어요?",
+        "p": "Jeo, sillyehamnida. Hangugeo gyogwaseoga eodie isseoyo?",
+        "k": "Excuse me. Where are the Korean textbooks?"
+      },
+      {
+        "s": "직원",
+        "t": "외국어 책은 저기 계단 옆에 있어요.",
+        "p": "Oegugeo chaegeun jeogi gyedan yeope isseoyo.",
+        "k": "Foreign-language books are over there, next to the stairs."
+      },
+      {
+        "s": "아지즈",
+        "t": "아, 저기요? 화장실도 여기에 있어요?",
+        "p": "A, jeogiyo? Hwajangsildo yeogie isseoyo?",
+        "k": "Oh, over there? Is there a restroom here too?"
+      },
+      {
+        "s": "직원",
+        "t": "네, 있어요. 화장실은 엘리베이터 뒤에 있어요.",
+        "p": "Ne, isseoyo. Hwajangsireun ellibeiteo dwie isseoyo.",
+        "k": "Yes, there is. The restroom is behind the elevator."
+      },
+      {
+        "s": "아지즈",
+        "t": "서점 안에 카페가 있어요?",
+        "p": "Seojeom ane kapega isseoyo?",
+        "k": "Is there a café in the bookstore?"
+      },
+      {
+        "s": "직원",
+        "t": "아니요, 서점 안에는 카페가 없어요. 카페는 건물 밖에 있어요.",
+        "p": "Aniyo, seojeom aneneun kapega eopseoyo. Kapeneun geonmul bakke isseoyo.",
+        "k": "No, there's no café inside the bookstore. The café is outside the building."
+      },
+      {
+        "s": "아지즈",
+        "t": "건물 밖이요?",
+        "p": "Geonmul bakkiyo?",
+        "k": "Outside the building?"
+      },
+      {
+        "s": "직원",
+        "t": "네, 정문 앞에 은행이 있어요. 카페는 은행 옆에 있어요.",
+        "p": "Ne, jeongmun ape eunhaengi isseoyo. Kapeneun eunhaeng yeope isseoyo.",
+        "k": "Yes. There's a bank in front of the main entrance. The café is next to the bank."
+      },
+      {
+        "s": "아지즈",
+        "t": "편의점은요? 편의점도 밖에 있어요?",
+        "p": "Pyeonuijeomeunyo? Pyeonuijeomdo bakke isseoyo?",
+        "k": "And the convenience store? Is it outside too?"
+      },
+      {
+        "s": "직원",
+        "t": "아니요, 편의점은 아래층에 있어요.",
+        "p": "Aniyo, pyeonuijeomeun araecheunge isseoyo.",
+        "k": "No, the convenience store is downstairs."
+      },
+      {
+        "s": "아지즈",
+        "t": "아래층이요? 감사합니다!",
+        "p": "Araecheungiyo? Gamsahamnida!",
+        "k": "Downstairs? Thank you!"
+      },
+      {
+        "s": "직원",
+        "t": "네, 안녕히 가세요.",
+        "p": "Ne, annyeonghi gaseyo.",
+        "k": "You're welcome. Goodbye."
+      }
+    ]
+  },
+  "reading": {
+    "title": "한강쇼핑몰 안내",
+    "text": "1층: 편의점, 카페, 은행이 있어요. 편의점은 정문 옆에 있어요. 카페는 편의점 뒤에 있어요.\n2층: 서점하고 식당이 있어요. 식당은 서점 앞에 있어요. 서점 안에는 카페가 없어요.\n3층: 영화관이 있어요. 영화관 밖에 아이스크림 가게가 있어요.\n화장실은 엘리베이터 옆에 있어요. 주차장은 건물 뒤에 있어요. 건물 안에는 주차장이 없어요.",
+    "p": "Ilcheung: pyeonuijeom, kape, eunhaengi isseoyo. Pyeonuijeomeun jeongmun yeope isseoyo. Kapeneun pyeonuijeom dwie isseoyo.\nIcheung: seojeomhago sikdangi isseoyo. Sikdangeun seojeom ape isseoyo. Seojeom aneneun kapega eopseoyo.\nSamcheung: yeonghwagwani isseoyo. Yeonghwagwan bakke aiseukeurim gagega isseoyo.\nHwajangsireun ellibeiteo yeope isseoyo. Juchajangeun geonmul dwie isseoyo. Geonmul aneneun juchajangi eopseoyo.",
+    "k": "1st floor: There's a convenience store, a café and a bank. The convenience store is next to the main entrance. The café is behind the convenience store.\n2nd floor: There's a bookstore and a restaurant. The restaurant is in front of the bookstore. There's no café inside the bookstore.\n3rd floor: There's a movie theater. Outside the theater there's an ice-cream shop.\nThe restrooms are next to the elevators. The parking lot is behind the building. There's no parking inside the building."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n화장실(　) 어디에 있어요?",
+      "options": [
+        "이",
+        "가",
+        "를",
+        "의"
+      ],
+      "answer": 0,
+      "explain": "화장실 ends in the consonant ㄹ, so the subject particle is 이: 화장실이 어디에 있어요? 가 follows a vowel, 를 is an object particle, and 의 must be followed by a noun."
+    },
+    {
+      "type": "grammar",
+      "q": "Someone asks which person is Maria. You are Maria. Choose the best answer.\n(　) 마리아예요.",
+      "options": [
+        "저가",
+        "제는",
+        "제가",
+        "저의"
+      ],
+      "answer": 2,
+      "explain": "With the subject particle 가, 저 changes to 제: 제가 마리아예요 (I'm Maria). ×저가 and ×제는 do not exist, and 저의 means 'my'."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best answer for the blank.\n책은 가방 (　) 있어요.",
+      "options": [
+        "안이",
+        "안에",
+        "안은",
+        "안을"
+      ],
+      "answer": 1,
+      "explain": "With 있다, the place takes 에: 가방 안에 있어요 (It's in the bag). 안이, 안은 and 안을 would make 'inside' the subject, topic or object."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct sentence.",
+      "options": [
+        "고양이가 아래 의자에 있어요.",
+        "고양이가 의자 아래 있어요에.",
+        "고양이가 의자 아래에서 있어요.",
+        "고양이가 의자 아래에 있어요."
+      ],
+      "answer": 3,
+      "explain": "The position word comes after the noun and before 에: 의자 아래에. ×아래 의자에 has the wrong order, 에 cannot come after the verb, and 있다 takes 에, not 에서."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n(　)에 책이 많이 있어요. 한국어 책도 있어요.",
+      "options": [
+        "화장실",
+        "주차장",
+        "계단",
+        "도서관"
+      ],
+      "answer": 3,
+      "explain": "A place with many books, including Korean books, is a library (도서관). Restrooms, parking lots and stairs are not places for books."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\nA: 차가 어디에 있어요?\nB: (　)에 있어요.",
+      "options": [
+        "교실",
+        "주차장",
+        "서점",
+        "화장실"
+      ],
+      "answer": 1,
+      "explain": "A car (차) is in the parking lot (주차장). It cannot be in a classroom, a bookstore or a restroom."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the word with the opposite meaning.\n안",
+      "options": [
+        "밖",
+        "위",
+        "옆",
+        "앞"
+      ],
+      "answer": 0,
+      "explain": "안 means 'inside', and its opposite is 밖 (outside). 위 (on/above) is the opposite of 아래, and 앞 (in front) of 뒤."
+    },
+    {
+      "type": "usage",
+      "q": "A bag is on a chair. Which sentence describes it?",
+      "options": [
+        "의자가 가방 위에 있어요.",
+        "가방이 의자 아래에 있어요.",
+        "가방이 의자 위에 있어요.",
+        "가방이 의자 위에 없어요."
+      ],
+      "answer": 2,
+      "explain": "The bag is on the chair: 가방이 의자 위에 있어요. The other sentences put the chair on the bag, the bag under the chair, or say the bag is not there."
+    },
+    {
+      "type": "reading",
+      "q": "According to the floor guide, which is true?",
+      "options": [
+        "카페는 2층에 있어요.",
+        "식당은 서점 앞에 있어요.",
+        "영화관은 1층에 있어요.",
+        "주차장은 건물 안에 있어요."
+      ],
+      "answer": 1,
+      "explain": "The 2nd-floor line says 식당은 서점 앞에 있어요. The café is on the 1st floor, the movie theater on the 3rd, and there is no parking inside the building."
+    },
+    {
+      "type": "reading",
+      "q": "Where is the convenience store?",
+      "options": [
+        "1층 정문 옆",
+        "1층 카페 뒤",
+        "2층 서점 안",
+        "3층 영화관 밖"
+      ],
+      "answer": 0,
+      "explain": "The guide says 편의점은 정문 옆에 있어요 on the 1st floor. The café is behind the convenience store, not the other way around."
+    }
+  ]
+}

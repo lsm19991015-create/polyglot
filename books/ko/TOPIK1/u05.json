@@ -1,0 +1,363 @@
+{
+  "no": 5,
+  "title": "전화번호가 몇 번이에요?",
+  "title_en": "What's Your Phone Number?",
+  "goal": "Say phone numbers, floors and room numbers with Sino-Korean numbers.",
+  "grammar": [
+    {
+      "pattern": "일·이·삼 …",
+      "meaning": "Sino-Korean numbers: 1, 2, 3 …",
+      "explain": "Korean has two sets of numbers. The Sino-Korean set is 일 1, 이 2, 삼 3, 사 4, 오 5, 육 6, 칠 7, 팔 8, 구 9, 십 10, and bigger numbers are built like 십일 11, 이십 20, 이십오 25, 백 100, 삼백사 304. This set is used for phone numbers, floors, room numbers, money, dates and minutes. In phone numbers 0 is read 공, each digit is read separately, and the hyphen can be read as 에: 010-1234 → 공일공(에) 일이삼사. Watch the pronunciation of 16 (십육 [심뉵]), and do not use the native numbers 하나, 둘 (Unit 6) here: ×스물다섯 층 is wrong for the 25th floor.",
+      "examples": [
+        {
+          "t": "제 전화번호는 010-1234-5678이에요.",
+          "p": "Je jeonhwabeonhoneun gongilgong-irisamsa-oyukchilparieyo.",
+          "k": "My phone number is 010-1234-5678."
+        },
+        {
+          "t": "사무실은 5층이에요.",
+          "p": "Samusireun ocheungieyo.",
+          "k": "The office is on the 5th floor."
+        },
+        {
+          "t": "기숙사 방은 12호예요.",
+          "p": "Gisuksa bangeun sibihoyeyo.",
+          "k": "My dorm room is number 12."
+        },
+        {
+          "t": "우리 집은 304호예요.",
+          "p": "Uri jibeun sambaeksa-hoyeyo.",
+          "k": "Our apartment is number 304."
+        }
+      ]
+    },
+    {
+      "pattern": "몇 + 번·층·호",
+      "meaning": "what number? which floor? which room?",
+      "explain": "몇 asks for a number and is always followed by a counter: 몇 번 (what number), 몇 층 (which floor), 몇 호 (which room number). Answer with a Sino-Korean number and the same counter: {3|삼}층, {207|이백칠-}호, {23|이십삼-}번. Learners often say ×뭐 층 or ×어디 호; use 몇 for any question whose answer is a number. Write 몇 and the counter with a space (몇 층), but a number in digits is written together with its counter (5층).",
+      "examples": [
+        {
+          "t": "A: 전화번호가 몇 번이에요? B: 010-2345-6789예요.",
+          "p": "A: Jeonhwabeonhoga myeot beonieyo? B: Gongilgong-isamsao-yukchilpalguyeyo.",
+          "k": "A: What's your phone number? B: It's 010-2345-6789."
+        },
+        {
+          "t": "A: 화장실이 몇 층에 있어요? B: 3층에 있어요.",
+          "p": "A: Hwajangsiri myeot cheunge isseoyo? B: Samcheunge isseoyo.",
+          "k": "A: Which floor is the restroom on? B: It's on the 3rd floor."
+        },
+        {
+          "t": "A: 방이 몇 호예요? B: 207호예요.",
+          "p": "A: Bangi myeot hoyeyo? B: Ibaekchil-hoyeyo.",
+          "k": "A: What's your room number? B: It's 207."
+        },
+        {
+          "t": "A: 마리아 씨는 몇 번이에요? B: 23번이에요.",
+          "p": "A: Maria ssineun myeot beonieyo? B: Isipsam-beonieyo.",
+          "k": "A: What number are you, Maria? B: I'm number 23."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "전화번호",
+      "r": "jeonhwabeonho",
+      "k": "phone number"
+    },
+    {
+      "w": "휴대폰",
+      "r": "hyudaepon",
+      "k": "mobile phone"
+    },
+    {
+      "w": "전화",
+      "r": "jeonhwa",
+      "k": "telephone, phone call"
+    },
+    {
+      "w": "번호",
+      "r": "beonho",
+      "k": "number"
+    },
+    {
+      "w": "문자",
+      "r": "munja",
+      "k": "text message"
+    },
+    {
+      "w": "주소",
+      "r": "juso",
+      "k": "address"
+    },
+    {
+      "w": "집",
+      "r": "jip",
+      "k": "house, home"
+    },
+    {
+      "w": "방",
+      "r": "bang",
+      "k": "room"
+    },
+    {
+      "w": "기숙사",
+      "r": "gisuksa",
+      "k": "dormitory"
+    },
+    {
+      "w": "관리실",
+      "r": "gwallisil",
+      "k": "management office"
+    },
+    {
+      "w": "숫자",
+      "r": "sutja",
+      "k": "number, digit"
+    },
+    {
+      "w": "공",
+      "r": "gong",
+      "k": "zero (in phone numbers)"
+    },
+    {
+      "w": "명함",
+      "r": "myeongham",
+      "k": "business card"
+    },
+    {
+      "w": "모임",
+      "r": "moim",
+      "k": "meeting, gathering"
+    },
+    {
+      "w": "한국어",
+      "r": "hangugeo",
+      "k": "Korean (language)"
+    },
+    {
+      "w": "영어",
+      "r": "yeongeo",
+      "k": "English (language)"
+    },
+    {
+      "w": "외국인",
+      "r": "oegugin",
+      "k": "foreigner"
+    },
+    {
+      "w": "이메일",
+      "r": "imeil",
+      "k": "email"
+    },
+    {
+      "w": "메모",
+      "r": "memo",
+      "k": "memo, note"
+    },
+    {
+      "w": "아파트",
+      "r": "apateu",
+      "k": "apartment (building)"
+    }
+  ],
+  "dialogue": {
+    "scene": "A language-exchange meetup at a café in Hongdae, Seoul: Lee Doyun, Emma from Australia and Rahul from India swap contact details",
+    "lines": [
+      {
+        "s": "도윤",
+        "t": "엠마 씨, 전화번호가 몇 번이에요?",
+        "p": "Emma ssi, jeonhwabeonhoga myeot beonieyo?",
+        "k": "Emma, what's your phone number?"
+      },
+      {
+        "s": "엠마",
+        "t": "제 휴대폰 번호요? 010-4827-3561이에요.",
+        "p": "Je hyudaepon beonhoyo? Gongilgong-saparichil-samoyugirieyo.",
+        "k": "My mobile number? It's 010-4827-3561."
+      },
+      {
+        "s": "도윤",
+        "t": "공일공, 사팔이칠, 삼오육일이에요?",
+        "p": "Gongilgong, saparichil, samoyugirieyo?",
+        "k": "Zero-one-zero, four-eight-two-seven, three-five-six-one?"
+      },
+      {
+        "s": "엠마",
+        "t": "네, 맞아요.",
+        "p": "Ne, majayo.",
+        "k": "Yes, that's right."
+      },
+      {
+        "s": "라훌",
+        "t": "도윤 씨, 저는 지금 휴대폰이 없어요. 휴대폰이 집에 있어요.",
+        "p": "Doyun ssi, jeoneun jigeum hyudaeponi eopseoyo. Hyudaeponi jibe isseoyo.",
+        "k": "Doyun, I don't have my phone with me. It's at home."
+      },
+      {
+        "s": "도윤",
+        "t": "아, 그래요? 이메일 주소 있어요?",
+        "p": "A, geuraeyo? Imeil juso isseoyo?",
+        "k": "Oh, really? Do you have an email address?"
+      },
+      {
+        "s": "라훌",
+        "t": "네, 있어요. 여기 제 명함이에요.",
+        "p": "Ne, isseoyo. Yeogi je myeonghamieyo.",
+        "k": "Yes, I do. Here's my business card."
+      },
+      {
+        "s": "도윤",
+        "t": "고마워요. 라훌 씨 사무실은 몇 층이에요?",
+        "p": "Gomawoyo. Rahul ssi samusireun myeot cheungieyo?",
+        "k": "Thanks. Which floor is your office on, Rahul?"
+      },
+      {
+        "s": "라훌",
+        "t": "9층이에요. 905호예요.",
+        "p": "Gucheungieyo. Gubaego-hoyeyo.",
+        "k": "The 9th floor. Room 905."
+      },
+      {
+        "s": "도윤",
+        "t": "어? 제 사무실도 그 건물에 있어요! 6층이에요.",
+        "p": "Eo? Je samusildo geu geonmure isseoyo! Yukcheungieyo.",
+        "k": "Huh? My office is in that building too! On the 6th floor."
+      },
+      {
+        "s": "엠마",
+        "t": "와, 정말요?",
+        "p": "Wa, jeongmaryo?",
+        "k": "Wow, really?"
+      }
+    ]
+  },
+  "reading": {
+    "title": "새봄 기숙사 안내",
+    "text": "기숙사 관리실은 1층 101호예요. 관리실 전화번호는 042-123-4567이에요.\n2층하고 3층은 여학생 방이에요. 4층하고 5층은 남학생 방이에요.\n방 번호는 층 숫자하고 방 숫자예요. 305호는 3층 5번 방이에요.\n휴게실은 3층 310호예요. 휴게실에 텔레비전하고 정수기가 있어요.\n세탁실은 1층에 있어요. 관리실 옆에 있어요.",
+    "p": "Gisuksa gwallisireun ilcheung baegil-hoyeyo. Gwallisil jeonhwabeonhoneun gongsai-irisam-saoyukchirieyo.\nIcheunghago samcheungeun yeohaksaeng bangieyo. Sacheunghago ocheungeun namhaksaeng bangieyo.\nBang beonhoneun cheung sutjahago bang sutjayeyo. Sambaego-honeun samcheung obeon bangieyo.\nHyugesireun samcheung sambaeksip-hoyeyo. Hyugesire tellebijeonhago jeongsugiga isseoyo.\nSetaksireun ilcheunge isseoyo. Gwallisil yeope isseoyo.",
+    "k": "The dormitory management office is in room 101 on the 1st floor. Its phone number is 042-123-4567.\nThe 2nd and 3rd floors are for female students. The 4th and 5th floors are for male students.\nA room number is the floor number plus the room's own number. Room 305 is room 5 on the 3rd floor.\nThe lounge is room 310 on the 3rd floor. It has a TV and a water purifier.\nThe laundry room is on the 1st floor, next to the management office."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "How do you read the number?\n사무실은 25층이에요.",
+      "options": [
+        "스물다섯 층",
+        "이오 층",
+        "이십오 층",
+        "이십다섯 층"
+      ],
+      "answer": 2,
+      "explain": "Floors use Sino-Korean numbers: 25 = 이십오. 스물다섯 is the native Korean number, 이오 reads the digits one by one (only done in phone numbers), and 이십다섯 mixes the two systems."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\nA: 방이 (　) 호예요?\nB: 307호예요.",
+      "options": [
+        "몇",
+        "뭐",
+        "어디",
+        "누구"
+      ],
+      "answer": 0,
+      "explain": "The answer is a number, so the question uses 몇: 몇 호예요? 뭐 (what), 어디 (where) and 누구 (who) cannot be followed by a counter like 호."
+    },
+    {
+      "type": "grammar",
+      "q": "How do you read this phone number?\n010-3958-2746",
+      "options": [
+        "공일공-삼구오팔-이칠사칠",
+        "공일공-삼구오팔-이칠육사",
+        "공십-삼구오팔-이칠사육",
+        "공일공-삼구오팔-이칠사육"
+      ],
+      "answer": 3,
+      "explain": "Phone numbers are read digit by digit with Sino-Korean numbers and 0 = 공: 공일공-삼구오팔-이칠사육. The other options change the last digits or read 10 as 십."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best answer.\nA: 화장실이 몇 층에 있어요?\nB: (　)",
+      "options": [
+        "4호에 있어요.",
+        "4층에 있어요.",
+        "4번이에요.",
+        "네, 있어요."
+      ],
+      "answer": 1,
+      "explain": "몇 층 asks for a floor, so the answer uses 층: 4층에 있어요. 호 is a room number, 번 an ordinary number, and 네, 있어요 answers a yes/no question."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\nA: 이메일 (　)가 뭐예요?\nB: emma22@mail.com이에요.",
+      "options": [
+        "주소",
+        "번호",
+        "숫자",
+        "명함"
+      ],
+      "answer": 0,
+      "explain": "An email address is 이메일 주소. 번호 and 숫자 are numbers, and 명함 is a business card, which does not fit 이메일."
+    },
+    {
+      "type": "vocab",
+      "q": "What is this about?\n공일공-이삼사오-육칠팔구예요.",
+      "options": [
+        "주소",
+        "방",
+        "이름",
+        "전화번호"
+      ],
+      "answer": 3,
+      "explain": "A number that starts with 010 and is read digit by digit is a mobile phone number (전화번호)."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n제 (　)은 301호예요. 기숙사 3층에 있어요.",
+      "options": [
+        "휴대폰",
+        "이메일",
+        "방",
+        "명함"
+      ],
+      "answer": 2,
+      "explain": "A thing with a number like 301호 on the 3rd floor of a dormitory is a room (방). Phones, emails and business cards do not have room numbers."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the word with the most similar meaning.\n휴대폰",
+      "options": [
+        "전화번호",
+        "핸드폰",
+        "문자",
+        "이메일"
+      ],
+      "answer": 1,
+      "explain": "휴대폰 and 핸드폰 both mean 'mobile phone'. 전화번호 is a phone number, 문자 a text message, and 이메일 an email."
+    },
+    {
+      "type": "reading",
+      "q": "According to the notice, which is true?",
+      "options": [
+        "관리실은 2층에 있어요.",
+        "4층은 여학생 방이에요.",
+        "휴게실은 1층에 있어요.",
+        "305호는 3층에 있어요."
+      ],
+      "answer": 3,
+      "explain": "The notice says 305호는 3층 5번 방이에요. The office is on the 1st floor, the 4th floor is for male students, and the lounge is on the 3rd floor."
+    },
+    {
+      "type": "reading",
+      "q": "Where is the management office?",
+      "options": [
+        "1층 101호",
+        "1층 세탁실 뒤",
+        "3층 310호",
+        "5층 305호"
+      ],
+      "answer": 0,
+      "explain": "The first sentence says 관리실은 1층 101호예요. 310호 is the lounge, and the notice never puts the office behind the laundry room; they are next to each other."
+    }
+  ]
+}

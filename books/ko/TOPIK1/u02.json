@@ -1,0 +1,357 @@
+{
+  "no": 2,
+  "title": "이게 뭐예요?",
+  "title_en": "What's This?",
+  "goal": "Ask and answer what things are, near you and far away.",
+  "grammar": [
+    {
+      "pattern": "이것·그것·저것",
+      "meaning": "this (near me), that (near you), that over there",
+      "explain": "이것 is something near the speaker, 그것 is something near the listener (or something just mentioned), and 저것 is something far from both. In speech they are shortened to 이거·그거·저거; with the topic particle they become 이건·그건·저건, and in the question 이게 뭐예요? (What is this?) 이게 is short for 이것이. Before a noun drop 것: 이 책 (this book), 저 사람 (that person over there), so ×이것 책 is wrong. Learners often answer 이거요? when the thing is in the other person's hand; if it is near them, you ask about it with 그거.",
+      "examples": [
+        {
+          "t": "이것은 한국어 책이에요.",
+          "p": "Igeoseun hangugeo chaegieyo.",
+          "k": "This is a Korean book."
+        },
+        {
+          "t": "A: 그게 뭐예요? B: 이거요? 필통이에요.",
+          "p": "A: Geuge mwoyeyo? B: Igeoyo? Piltongieyo.",
+          "k": "A: What's that? B: This? It's a pencil case."
+        },
+        {
+          "t": "저건 시계예요.",
+          "p": "Jeogeon sigyeyeyo.",
+          "k": "That over there is a clock."
+        },
+        {
+          "t": "저 사람은 선생님이에요.",
+          "p": "Jeo sarameun seonsaengnimieyo.",
+          "k": "That person over there is the teacher."
+        }
+      ]
+    },
+    {
+      "pattern": "N이/가 아니에요",
+      "meaning": "is not N (negative of 이에요/예요)",
+      "explain": "To say that something is not N, use N이 아니에요 after a consonant and N가 아니에요 after a vowel: 책이 아니에요, 의자가 아니에요. The question form is the same with a question mark. It is the negative only of 이에요/예요, so you cannot use it with other verbs. A very common spelling mistake is ×아니예요; the correct form is 아니에요. Do not mix it up with 아니요, which simply means 'no' at the start of an answer: 아니요, 사전이 아니에요.",
+      "examples": [
+        {
+          "t": "이것은 볼펜이 아니에요. 연필이에요.",
+          "p": "Igeoseun bolpeni anieyo. Yeonpirieyo.",
+          "k": "This isn't a ballpoint pen. It's a pencil."
+        },
+        {
+          "t": "저는 학생이 아니에요. 회사원이에요.",
+          "p": "Jeoneun haksaengi anieyo. Hoesawonieyo.",
+          "k": "I'm not a student. I'm an office worker."
+        },
+        {
+          "t": "A: 이게 사전이에요? B: 아니요, 사전이 아니에요. 교과서예요.",
+          "p": "A: Ige sajeonieyo? B: Aniyo, sajeoni anieyo. Gyogwaseoyeyo.",
+          "k": "A: Is this a dictionary? B: No, it isn't. It's a textbook."
+        },
+        {
+          "t": "저건 모자가 아니에요. 가방이에요.",
+          "p": "Jeogeon mojaga anieyo. Gabangieyo.",
+          "k": "That over there isn't a hat. It's a bag."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "책",
+      "r": "chaek",
+      "k": "book"
+    },
+    {
+      "w": "공책",
+      "r": "gongchaek",
+      "k": "notebook"
+    },
+    {
+      "w": "교과서",
+      "r": "gyogwaseo",
+      "k": "textbook"
+    },
+    {
+      "w": "사전",
+      "r": "sajeon",
+      "k": "dictionary"
+    },
+    {
+      "w": "연필",
+      "r": "yeonpil",
+      "k": "pencil"
+    },
+    {
+      "w": "볼펜",
+      "r": "bolpen",
+      "k": "ballpoint pen"
+    },
+    {
+      "w": "지우개",
+      "r": "jiugae",
+      "k": "eraser"
+    },
+    {
+      "w": "필통",
+      "r": "piltong",
+      "k": "pencil case"
+    },
+    {
+      "w": "종이",
+      "r": "jongi",
+      "k": "paper"
+    },
+    {
+      "w": "가방",
+      "r": "gabang",
+      "k": "bag"
+    },
+    {
+      "w": "책상",
+      "r": "chaeksang",
+      "k": "desk"
+    },
+    {
+      "w": "의자",
+      "r": "uija",
+      "k": "chair"
+    },
+    {
+      "w": "칠판",
+      "r": "chilpan",
+      "k": "blackboard, whiteboard"
+    },
+    {
+      "w": "시계",
+      "r": "sigye",
+      "k": "clock, watch"
+    },
+    {
+      "w": "우산",
+      "r": "usan",
+      "k": "umbrella"
+    },
+    {
+      "w": "지갑",
+      "r": "jigap",
+      "k": "wallet"
+    },
+    {
+      "w": "안경",
+      "r": "angyeong",
+      "k": "glasses"
+    },
+    {
+      "w": "모자",
+      "r": "moja",
+      "k": "hat, cap"
+    },
+    {
+      "w": "열쇠",
+      "r": "yeolsoe",
+      "k": "key"
+    },
+    {
+      "w": "물건",
+      "r": "mulgeon",
+      "k": "thing, item"
+    }
+  ],
+  "dialogue": {
+    "scene": "After class at a language institute in Seoul: Sophie from France and Li Wei from China sort out a pile of mixed-up things on the desks",
+    "lines": [
+      {
+        "s": "소피",
+        "t": "리웨이 씨, 이게 뭐예요?",
+        "p": "Riwei ssi, ige mwoyeyo?",
+        "k": "Li Wei, what's this?"
+      },
+      {
+        "s": "리웨이",
+        "t": "그거요? 필통이에요.",
+        "p": "Geugeoyo? Piltongieyo.",
+        "k": "That? It's a pencil case."
+      },
+      {
+        "s": "소피",
+        "t": "아, 필통이에요. 이건요? 이건 지갑이에요?",
+        "p": "A, piltongieyo. Igeonyo? Igeon jigabieyo?",
+        "k": "Oh, a pencil case. And this one? Is this a wallet?"
+      },
+      {
+        "s": "리웨이",
+        "t": "아니요, 그건 지갑이 아니에요. 필통이에요.",
+        "p": "Aniyo, geugeon jigabi anieyo. Piltongieyo.",
+        "k": "No, that's not a wallet. It's a pencil case."
+      },
+      {
+        "s": "소피",
+        "t": "또 필통이에요? 저건 뭐예요? 우산이에요?",
+        "p": "Tto piltongieyo? Jeogeon mwoyeyo? Usanieyo?",
+        "k": "Another pencil case? What's that over there? An umbrella?"
+      },
+      {
+        "s": "리웨이",
+        "t": "네, 우산이에요. 하산 씨 우산이에요.",
+        "p": "Ne, usanieyo. Hasan ssi usanieyo.",
+        "k": "Yes, it's an umbrella. It's Hassan's."
+      },
+      {
+        "s": "소피",
+        "t": "이 공책은요? 하산 씨 공책이에요?",
+        "p": "I gongchaegeunyo? Hasan ssi gongchaegieyo?",
+        "k": "What about this notebook? Is it Hassan's?"
+      },
+      {
+        "s": "리웨이",
+        "t": "아니요, 하산 씨 공책이 아니에요. 여기, 소피 씨 이름이에요.",
+        "p": "Aniyo, Hasan ssi gongchaegi anieyo. Yeogi, Sopi ssi ireumieyo.",
+        "k": "No, it's not Hassan's. Look, here's your name."
+      },
+      {
+        "s": "소피",
+        "t": "어, 정말이에요! 고마워요, 리웨이 씨.",
+        "p": "Eo, jeongmarieyo! Gomawoyo, Riwei ssi.",
+        "k": "Oh, you're right! Thanks, Li Wei."
+      },
+      {
+        "s": "리웨이",
+        "t": "천만에요.",
+        "p": "Cheonmaneyo.",
+        "k": "You're welcome."
+      }
+    ]
+  },
+  "reading": {
+    "title": "이건 뭐예요?",
+    "text": "안녕하세요? 저는 나디아예요. 모로코 사람이에요. 오늘은 가방 속 물건 이야기예요.\n이것은 지갑이에요. 모로코 지갑이에요. 이것은 한국어 교과서예요. 이건 공책이에요. 사전이 아니에요.\n이건 뭐예요? 필통이 아니에요. 안경집이에요.\n이것은 열쇠예요. 집 열쇠가 아니에요. 회사 열쇠예요.\n여러분 가방 속 물건은 뭐예요?",
+    "p": "Annyeonghaseyo? Jeoneun Nadiayeyo. Moroko saramieyo. Oneureun gabang sok mulgeon iyagiyeyo.\nIgeoseun jigabieyo. Moroko jigabieyo. Igeoseun hangugeo gyogwaseoyeyo. Igeon gongchaegieyo. Sajeoni anieyo.\nIgeon mwoyeyo? Piltongi anieyo. Angyeongjibieyo.\nIgeoseun yeolsoeyeyo. Jip yeolsoega anieyo. Hoesa yeolsoeyeyo.\nYeoreobun gabang sok mulgeoneun mwoyeyo?",
+    "k": "Hello! I'm Nadia. I'm from Morocco. Today's post is about the things in my bag.\nThis is my wallet. It's a Moroccan wallet. This is my Korean textbook. This one is a notebook, not a dictionary.\nWhat's this? It's not a pencil case. It's a glasses case.\nThis is a key. It's not my house key. It's my office key.\nWhat's in your bag, everyone?"
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n(Li Wei is holding a bag.)\nA: 리웨이 씨, (　) 뭐예요?\nB: 이거요? 가방이에요.",
+      "options": [
+        "이게",
+        "저게",
+        "그게",
+        "여기"
+      ],
+      "answer": 2,
+      "explain": "The bag is near the listener, Li Wei, so A says 그게 (= 그것이). That is why Li Wei answers 이거요? (This?). 이게 is for something near the speaker, and 저게 for something far from both."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best answer for the blank.\n이것은 볼펜(　). 연필이에요.",
+      "options": [
+        "이 아니에요",
+        "가 아니에요",
+        "이에요",
+        "예요"
+      ],
+      "answer": 0,
+      "explain": "The second sentence says it is a pencil, so the first must be negative. 볼펜 ends in a consonant, so it takes 이 아니에요. 가 아니에요 follows vowels, and 이에요/예요 would contradict the second sentence."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best answer for the blank.\n저는 간호사(　). 은행원이에요.",
+      "options": [
+        "이 아니에요",
+        "예요",
+        "는",
+        "가 아니에요"
+      ],
+      "answer": 3,
+      "explain": "The speaker is a bank clerk, so he is not a nurse. 간호사 ends in a vowel, so it takes 가 아니에요. 예요 would mean 'I'm a nurse', which contradicts the next sentence."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct sentence.",
+      "options": [
+        "이것 책은 사전이에요.",
+        "이 책은 사전이에요.",
+        "이 책은 사전이 아니예요.",
+        "이것은 책이 안이에요."
+      ],
+      "answer": 1,
+      "explain": "Before a noun you use 이 without 것: 이 책. The negative is spelled 아니에요, never ×아니예요 or ×안이에요."
+    },
+    {
+      "type": "vocab",
+      "q": "What is this about?\n연필이에요. 지우개예요. 공책이에요.",
+      "options": [
+        "나라",
+        "물건",
+        "직업",
+        "이름"
+      ],
+      "answer": 1,
+      "explain": "A pencil, an eraser and a notebook are all things (물건). The sentences mention no countries, jobs or names."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word.\nIt holds your money and cards: (　)",
+      "options": [
+        "필통",
+        "안경",
+        "모자",
+        "지갑"
+      ],
+      "answer": 3,
+      "explain": "You keep money and cards in a 지갑 (wallet). A 필통 holds pencils, 안경 are glasses and a 모자 is a hat."
+    },
+    {
+      "type": "usage",
+      "q": "You and a friend are at a desk. There is a clock on the far wall. What do you say?",
+      "options": [
+        "저건 시계예요.",
+        "이건 시계예요.",
+        "그건 시계예요.",
+        "저건 시계가 아니에요."
+      ],
+      "answer": 0,
+      "explain": "The clock is far from both of you, so you use 저것 (저건 = 저것은). 이건 is for things near you, 그건 for things near your friend, and 시계가 아니에요 says it is not a clock."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the sentence with the most similar meaning.\n이게 뭐예요?",
+      "options": [
+        "저건 뭐예요?",
+        "그건 뭐예요?",
+        "이건 뭐예요?",
+        "이건 누구예요?"
+      ],
+      "answer": 2,
+      "explain": "이게 뭐예요? and 이건 뭐예요? both ask 'What is this?' about something near the speaker. 저건 and 그건 ask about other things, and 누구 asks 'who'."
+    },
+    {
+      "type": "reading",
+      "q": "According to the reading, which is true?",
+      "options": [
+        "나디아 씨는 한국 사람이에요.",
+        "가방 속 공책은 사전이에요.",
+        "안경집은 필통이에요.",
+        "나디아 씨 열쇠는 회사 열쇠예요."
+      ],
+      "answer": 3,
+      "explain": "Nadia writes 집 열쇠가 아니에요. 회사 열쇠예요. She is from Morocco, the notebook is not a dictionary, and the glasses case is not a pencil case."
+    },
+    {
+      "type": "reading",
+      "q": "What is Nadia's post about?",
+      "options": [
+        "가방 속 물건",
+        "모로코 음식",
+        "한국어 수업",
+        "회사 사람"
+      ],
+      "answer": 0,
+      "explain": "She writes 오늘은 가방 속 물건 이야기예요 and shows the things in her bag one by one."
+    }
+  ]
+}

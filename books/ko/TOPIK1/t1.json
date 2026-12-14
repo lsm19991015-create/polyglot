@@ -1,0 +1,595 @@
+{
+ "no": "t1",
+ "title": "모의고사 1",
+ "title_en": "Mock Test 1",
+ "minutes": 60,
+ "sections": [
+  {
+   "name": "어휘·문법 (Vocabulary and Grammar)",
+   "exercises": [
+    {
+     "type": "vocab",
+     "q": "What is this about? Choose the best answer.\n사과는 삼천 원이에요. 포도는 오천 원이에요.",
+     "options": [
+      "날짜",
+      "주소",
+      "가격",
+      "나이"
+     ],
+     "answer": 2,
+     "explain": "Both sentences say how much fruit costs (삼천 원, 오천 원), so the topic is 가격 (price). 날짜 is a date, 주소 an address and 나이 an age; the numbers here are amounts of money, not any of these."
+    },
+    {
+     "type": "vocab",
+     "q": "What is this about? Choose the best answer.\n저는 수영을 좋아해요. 형은 축구를 좋아해요.",
+     "options": [
+      "계절",
+      "운동",
+      "직업",
+      "음식"
+     ],
+     "answer": 1,
+     "explain": "수영 (swimming) and 축구 (soccer) are both sports, so the topic is 운동 (sports, exercise). The text says nothing about seasons (계절), jobs (직업) or food (음식)."
+    },
+    {
+     "type": "vocab",
+     "q": "What is this about? Choose the best answer.\n오늘은 비가 와요. 바람도 많이 불어요.",
+     "options": [
+      "여행",
+      "주말",
+      "장소",
+      "날씨"
+     ],
+     "answer": 3,
+     "explain": "Rain (비가 와요) and wind (바람이 불어요) describe the weather, 날씨. 오늘 is not about the weekend (주말), and nothing is said about a trip (여행) or a place (장소)."
+    },
+    {
+     "type": "grammar",
+     "q": "Choose the best answer for the blank.\n목이 마릅니다. 물(　) 마십니다.",
+     "options": [
+      "을",
+      "에",
+      "의",
+      "로"
+     ],
+     "answer": 0,
+     "explain": "물 is the object of 마십니다 and ends in the consonant ㄹ, so it takes the object particle 을: 물을 마십니다. 에 marks a place or time, 의 means 'of', and 로 means 'by/with', so none of them works with 마시다 here."
+    },
+    {
+     "type": "vocab",
+     "q": "Choose the best answer for the blank.\n책을 빌리고 싶어요. 그래서 (　)에 가요.",
+     "options": [
+      "우체국",
+      "병원",
+      "도서관",
+      "식당"
+     ],
+     "answer": 2,
+     "explain": "You borrow books (책을 빌리다) at a library, 도서관. At a post office (우체국) you send parcels, at a hospital (병원) you see a doctor, and at a restaurant (식당) you eat."
+    },
+    {
+     "type": "vocab",
+     "q": "Choose the best answer for the blank.\n날씨가 아주 추워요. 그래서 두꺼운 옷을 (　).",
+     "options": [
+      "벗어요",
+      "입어요",
+      "팔아요",
+      "씻어요"
+     ],
+     "answer": 1,
+     "explain": "When it is cold you put on (입어요) thick clothes. 벗어요 (take off) is the opposite of what you do in the cold, and 팔아요 (sell) and 씻어요 (wash) do not follow from 'it is cold'."
+    },
+    {
+     "type": "vocab",
+     "q": "Choose the best answer for the blank.\n내일 시험이 있어요. 그래서 오늘 (　) 공부할 거예요.",
+     "options": [
+      "아까",
+      "벌써",
+      "열심히",
+      "별로"
+     ],
+     "answer": 2,
+     "explain": "Because there is an exam tomorrow, the speaker will study hard: 열심히 공부할 거예요. 아까 (a moment ago) and 벌써 (already) refer to the past and clash with the future -(으)ㄹ 거예요, and 별로 must be followed by a negative (별로 안 …)."
+    },
+    {
+     "type": "vocab",
+     "q": "Choose the best answer for the blank.\n이 가방은 너무 (　). 더 싼 가방을 보여 주세요.",
+     "options": [
+      "가벼워요",
+      "작아요",
+      "비싸요",
+      "싸요"
+     ],
+     "answer": 2,
+     "explain": "The customer asks for a cheaper (더 싼) bag, so this one must be too expensive: 너무 비싸요. If it were 싸요 (cheap) there would be no reason to ask for a cheaper one, and 가벼워요 (light) or 작아요 (small) are not about price."
+    },
+    {
+     "type": "grammar",
+     "q": "Choose the best answer for the blank.\n할머니께서 방에서 (　).",
+     "options": [
+      "주무세요",
+      "자요",
+      "먹어요",
+      "있어요"
+     ],
+     "answer": 0,
+     "explain": "The subject is an elder marked with the honorific particle 께서, so the verb must be honorific: 주무세요 (honorific of 자다, sleep). 자요 is not honorific, 먹어요 needs an object and is also not honorific, and 'is in the room' would be 방에 계세요, not 방에서 있어요."
+    }
+   ]
+  },
+  {
+   "name": "짧은 글 읽기 (Short Texts)",
+   "passages": [
+    {
+     "text": "〈한국어 말하기 대회〉\n날짜: 5월 20일(토) 오후 2시\n장소: 한국대학교 학생회관 3층\n신청: 5월 13일까지 이메일로 신청하세요.\n※ 한국어를 공부하는 외국인 학생만 신청하세요.",
+     "p": "<Hangugeo malhagi daehoe>\nNaljja: owol isibil (to) ohu dusi\nJangso: Hanguk Daehakgyo haksaenghoegwan samcheung\nSincheong: owol sipsamilkkaji imeillo sincheonghaseyo.\n* Hangugeoreul gongbuhaneun oegugin haksaengman sincheonghaseyo.",
+     "k": "<Korean Speech Contest>\nDate: Saturday, May 20, 2 p.m.\nPlace: Hanguk University Student Union, 3rd floor\nHow to apply: apply by email by May 13.\n* Only international students who are studying Korean may apply."
+    },
+    {
+     "text": "레나 씨, 저 민준이에요.\n오늘 저녁 약속 시간을 7시에서 8시로 바꿔도 돼요? 회사 일이 아직 안 끝났어요. 정말 미안해요.\n8시에 식당 앞에서 만나요.",
+     "p": "Rena ssi, jeo Minjunieyo.\nOneul jeonyeok yaksok siganeul ilgopsieseo yeodeolssiro bakkwodo dwaeyo? Hoesa iri ajik an kkeunnasseoyo. Jeongmal mianhaeyo.\nYeodeolssie sikdang apeseo mannayo.",
+     "k": "Lena, it's Minjun.\nCan we change the time of our dinner tonight from 7 to 8? I haven't finished my work at the office yet. I'm really sorry.\nLet's meet in front of the restaurant at 8."
+    },
+    {
+     "text": "행복 빵집\n여는 시간: 오전 8시 ~ 오후 9시\n매주 월요일은 쉽니다.\n★ 저녁 8시부터 모든 빵 30% 할인 ★",
+     "p": "Haengbok Ppangjip\nYeoneun sigan: ojeon yeodeolssi ~ ohu ahopsi\nMaeju woryoireun swimnida.\nJeonyeok yeodeolssibuteo modeun ppang samsip peosenteu harin",
+     "k": "Haengbok Bakery\nOpening hours: 8 a.m. to 9 p.m.\nClosed every Monday.\n★ From 8 p.m., 30% off all bread ★"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "reading",
+     "passage": 0,
+     "q": "Read the text and choose the statement that is NOT true.",
+     "options": [
+      "토요일에 대회가 있습니다.",
+      "학생회관 3층에서 합니다.",
+      "전화로 신청합니다.",
+      "외국인 학생이 신청합니다."
+     ],
+     "answer": 2,
+     "explain": "The notice says to apply by email (이메일로 신청하세요), not by phone, so 전화로 신청합니다 is not true. The contest is on Saturday (토), on the 3rd floor of the student union, and only international students apply, so the other three are true."
+    },
+    {
+     "type": "reading",
+     "passage": 1,
+     "q": "Read the text and choose the statement that is NOT true.",
+     "options": [
+      "민준 씨는 아직 일을 하고 있습니다.",
+      "두 사람은 7시에 식당 앞에서 만납니다.",
+      "두 사람은 오늘 저녁에 만납니다.",
+      "민준 씨는 약속 시간을 바꾸고 싶어 합니다."
+     ],
+     "answer": 1,
+     "explain": "Minjun asks to move the meeting from 7 to 8 and says 8시에 식당 앞에서 만나요, so they will meet at 8, not 7. His work is not finished yet (아직 안 끝났어요), the appointment is tonight, and he wants to change the time, so the other three are true."
+    },
+    {
+     "type": "reading",
+     "passage": 2,
+     "q": "Read the text and choose the statement that is NOT true.",
+     "options": [
+      "이 빵집은 아침 8시에 문을 엽니다.",
+      "월요일에는 문을 열지 않습니다.",
+      "저녁 8시부터는 빵 값이 쌉니다.",
+      "이 빵집은 일요일에 쉽니다."
+     ],
+     "answer": 3,
+     "explain": "The bakery is closed on Mondays (매주 월요일은 쉽니다), not Sundays. It opens at 8 a.m., it does not open on Mondays, and bread is 30% off from 8 p.m., so those three statements are true."
+    },
+    {
+     "type": "reading",
+     "q": "Choose the statement that matches the text.\n저는 주말마다 친구하고 테니스를 칩니다. 테니스장은 집 근처에 있습니다. 다음 주에는 형도 같이 칠 겁니다.",
+     "options": [
+      "저는 혼자 테니스를 칩니다.",
+      "저는 주말에 테니스를 칩니다.",
+      "테니스장은 집에서 멉니다.",
+      "형은 테니스를 안 좋아합니다."
+     ],
+     "answer": 1,
+     "explain": "주말마다 means 'every weekend', so the writer plays tennis on weekends. They play with a friend (친구하고), not alone; the court is near home (집 근처), not far; and the older brother will join next week, so nothing suggests he dislikes tennis."
+    },
+    {
+     "type": "reading",
+     "q": "Choose the statement that matches the text.\n저는 회사원입니다. 회사까지 지하철로 사십 분쯤 걸립니다. 지하철에서는 보통 책을 읽습니다.",
+     "options": [
+      "저는 지하철에서 책을 읽습니다.",
+      "저는 버스를 타고 회사에 갑니다.",
+      "회사까지 한 시간쯤 걸립니다.",
+      "저는 학생입니다."
+     ],
+     "answer": 0,
+     "explain": "The writer usually reads books on the subway (지하철에서는 보통 책을 읽습니다). They go by subway, not bus; it takes about 40 minutes (사십 분쯤), not an hour; and they are an office worker (회사원), not a student."
+    },
+    {
+     "type": "reading",
+     "q": "Choose the statement that matches the text.\n어제는 동생 생일이었습니다. 저는 동생에게 모자를 선물했습니다. 동생이 아주 좋아했습니다.",
+     "options": [
+      "오늘은 동생 생일입니다.",
+      "저는 동생에게 선물을 줬습니다.",
+      "동생이 저에게 모자를 줬습니다.",
+      "동생은 선물을 좋아하지 않았습니다."
+     ],
+     "answer": 1,
+     "explain": "The writer gave a hat to the younger sibling (동생에게 모자를 선물했습니다), so 'I gave my sibling a present' matches. The birthday was yesterday (어제), not today; 동생에게 means the sibling received it, not gave it; and the sibling liked it very much."
+    },
+    {
+     "type": "reading",
+     "q": "Choose the writer's main idea.\n저는 아침에 일찍 일어납니다. 아침에 운동을 하면 하루 종일 기분이 좋습니다. 그래서 매일 아침 공원에서 달립니다.",
+     "options": [
+      "아침에 운동을 하면 좋습니다.",
+      "저는 공원에 자주 가고 싶습니다.",
+      "저는 저녁에 운동을 하고 싶습니다.",
+      "공원은 집에서 가깝습니다."
+     ],
+     "answer": 0,
+     "explain": "The key sentence is 아침에 운동을 하면 하루 종일 기분이 좋습니다: exercising in the morning is good. The writer already goes to the park every morning, so 'I want to go to the park often' misses the point; evening exercise and the distance to the park are not mentioned."
+    },
+    {
+     "type": "reading",
+     "q": "Choose the writer's main idea.\n이 식당은 음식이 맛있습니다. 그런데 사람이 너무 많고 시끄럽습니다. 저는 조용한 식당이 좋습니다.",
+     "options": [
+      "저는 맛있는 음식을 좋아합니다.",
+      "이 식당에 자주 오고 싶습니다.",
+      "이 식당은 음식이 맛없습니다.",
+      "저는 사람이 적은 식당에 가고 싶습니다."
+     ],
+     "answer": 3,
+     "explain": "The writer complains that the place is crowded and noisy and says 저는 조용한 식당이 좋습니다, so the main idea is wanting a quieter restaurant with fewer people. The food here is tasty (so 맛없습니다 is wrong), the writer does not want to come often, and liking tasty food is only a detail, not the main point."
+    },
+    {
+     "type": "reading",
+     "q": "Choose the writer's main idea.\n저는 한국 친구가 많지 않습니다. 하지만 한국어로 이야기를 많이 하고 싶습니다. 그래서 다음 달부터 언어 교환 모임에 갈 겁니다.",
+     "options": [
+      "한국어로 많이 이야기하고 싶습니다.",
+      "언어 교환 모임은 재미없습니다.",
+      "저는 한국 친구가 많습니다.",
+      "한국어 공부는 어렵습니다."
+     ],
+     "answer": 0,
+     "explain": "The writer wants to speak Korean a lot (한국어로 이야기를 많이 하고 싶습니다) and will join a language exchange for that reason. They have not been to the meetup yet, so they cannot call it boring; they say they do NOT have many Korean friends; and difficulty is never mentioned."
+    }
+   ]
+  },
+  {
+   "name": "긴 글 읽기 (Longer Texts)",
+   "passages": [
+    {
+     "text": "저는 지난주에 처음으로 한국 친구 집에 갔습니다. 친구 부모님께서 저에게 맛있는 음식을 많이 주셨습니다. 저는 한국 음식을 잘 (　). 하지만 김치는 아직 조금 맵습니다. 친구 부모님께서는 아주 친절하셨습니다. 다음 달에 또 친구 집에 갈 겁니다.",
+     "p": "Jeoneun jinanjue cheoeumeuro Hanguk chingu jibe gatseumnida. Chingu bumonimkkeseo jeoege masinneun eumsigeul mani jusyeotseumnida. Jeoneun Hanguk eumsigeul jal (　). Hajiman gimchineun ajik jogeum maepseumnida. Chingu bumonimkkeseoneun aju chinjeolhasyeotseumnida. Daeum dare tto chingu jibe gal geomnida.",
+     "k": "Last week I went to a Korean friend's home for the first time. My friend's parents gave me lots of delicious food. I (　) Korean food well. But kimchi is still a little spicy for me. My friend's parents were very kind. I'm going to my friend's home again next month."
+    },
+    {
+     "text": "서울의 지하철역이나 공원 앞에 가면 자전거가 많이 있습니다. 이 자전거는 누구나 빌려도 됩니다. 먼저 휴대폰에 자전거 앱을 받으세요. 그리고 앱에서 돈을 내세요. 한 시간에 천 원입니다. 자전거를 다 (　) 후에는 다른 지하철역 앞에 돌려줘도 됩니다. 값도 싸고 아주 편합니다.",
+     "p": "Seourui jihacheoryeogina gongwon ape gamyeon jajeongeoga mani itseumnida. I jajeongeoneun nuguna billyeodo doemnida. Meonjeo hyudaepone jajeongeo aebeul badeuseyo. Geurigo aebeseo doneul naeseyo. Han sigane cheon wonimnida. Jajeongeoreul da (　) hueneun dareun jihacheoryeok ape dollyeojwodo doemnida. Gapdo ssago aju pyeonhamnida.",
+     "k": "If you go to the front of a subway station or a park in Seoul, you will find many bicycles. Anyone may borrow these bikes. First, download the bike app on your phone. Then pay in the app. It costs 1,000 won per hour. After you (　) the bike, you may return it in front of a different subway station. It is cheap and very convenient."
+    },
+    {
+     "text": "저는 요즘 주말마다 요리 학원에 다닙니다. 처음에는 칼을 잘 쓰지 못했습니다. 그래서 요리 시간이 아주 오래 걸렸습니다. 지금은 (　) 빨리 요리합니다. 지난 토요일에는 친구들에게 불고기를 만들어 줬습니다. 친구들이 아주 맛있게 먹었습니다. 다음에는 잡채를 만들어 볼 겁니다.",
+     "p": "Jeoneun yojeum jumalmada yori hagwone danimnida. Cheoeumeneun kareul jal sseuji motaetseumnida. Geuraeseo yori sigani aju orae geollyeotseumnida. Jigeumeun (　) ppalli yorihamnida. Jinan toyoireneun chingudeurege bulgogireul mandeureo jwotseumnida. Chingudeuri aju masitge meogeotseumnida. Daeumeneun japchaereul mandeureo bol geomnida.",
+     "k": "These days I go to a cooking school every weekend. At first I couldn't use a knife well. So cooking took a very long time. Now I cook faster (　). Last Saturday I made bulgogi for my friends. They ate it with great pleasure. Next time I'm going to try making japchae."
+    },
+    {
+     "text": "한국 사람들은 집 안에서 신발을 신지 않습니다. 집에 들어가기 전에 문 앞에서 신발을 벗습니다. 그리고 한국의 집은 겨울에 바닥이 따뜻합니다. (　) 바닥에 앉거나 바닥에서 자는 사람도 많습니다. 외국 사람들에게는 처음에 이것이 조금 불편합니다.",
+     "p": "Hanguk saramdeureun jip aneseo sinbareul sinji anseumnida. Jibe deureogagi jeone mun apeseo sinbareul beotseumnida. Geurigo Hangugui jibeun gyeoure badagi ttatteutamnida. (　) Badage angeona badageseo janeun saramdo manseumnida. Oeguk saramdeuregeneun cheoeume igeosi jogeum bulpyeonhamnida.",
+     "k": "Koreans do not wear shoes inside the house. Before they go in, they take off their shoes at the door. Also, in Korean homes the floor is warm in winter. (　) many people sit on the floor or sleep on the floor. For foreigners this is a little uncomfortable at first."
+    },
+    {
+     "text": "저는 지난 주말에 가족하고 부산에 여행을 갔습니다. (㉠) 서울에서 부산까지 기차로 세 시간쯤 걸렸습니다. (㉡) 첫날에는 해운대 바다에 갔습니다. 바다가 정말 아름다웠습니다. (㉢) 저녁에는 자갈치 시장에서 생선회를 먹었습니다. (㉣) 다음에는 친구들하고 같이 또 가고 싶습니다.",
+     "p": "Jeoneun jinan jumare gajokago Busane yeohaengeul gatseumnida. (㉠) Seoureseo Busankkaji gicharo se siganjjeum geollyeotseumnida. (㉡) Cheonnareneun Haeundae badae gatseumnida. Badaga jeongmal areumdawotseumnida. (㉢) Jeonyeogeneun Jagalchi sijangeseo saengseonhoereul meogeotseumnida. (㉣) Daeumeneun chingudeulhago gachi tto gago sipseumnida.",
+     "k": "Last weekend I went on a trip to Busan with my family. (㉠) It took about three hours by train from Seoul to Busan. (㉡) On the first day we went to Haeundae Beach. The sea was really beautiful. (㉢) In the evening we ate raw fish at Jagalchi Market. (㉣) Next time I want to go again with my friends."
+    },
+    {
+     "text": "제 동생은 요즘 매일 피아노를 칩니다. 동생은 피아니스트가 (　) 싶어 합니다. 그래서 아침에 학교에 가기 전에 한 시간씩 연습합니다. 그리고 학교가 끝난 후에도 두 시간쯤 연습합니다. 동생은 다음 달에 피아노 대회에 나갑니다. 저도 가족들과 같이 그 대회에 갈 겁니다.",
+     "p": "Je dongsaengeun yojeum maeil pianoreul chimnida. Dongsaengeun pianiseuteuga (　) sipeo hamnida. Geuraeseo achime hakgyoe gagi jeone han siganssik yeonseupamnida. Geurigo hakgyoga kkeunnan huedo du siganjjeum yeonseupamnida. Dongsaengeun daeum dare piano daehoee nagamnida. Jeodo gajokdeulgwa gachi geu daehoee gal geomnida.",
+     "k": "My younger sibling plays the piano every day these days. My sibling wants to (　) a pianist. So every morning, before going to school, my sibling practices for an hour. And after school my sibling practices for about two more hours. Next month my sibling will take part in a piano competition. I'm going to the competition too, with the rest of the family."
+    },
+    {
+     "text": "행복아파트 주민 여러분, 안녕하십니까? 관리사무소입니다.\n이번 주 목요일 오전 10시부터 오후 2시까지 엘리베이터를 고칩니다. 이 시간에는 엘리베이터를 타지 마십시오. 계단을 이용해 주십시오.\n무거운 물건이 있으면 관리사무소로 전화해 주십시오. 감사합니다.",
+     "p": "Haengbok Apateu jumin yeoreobun, annyeonghasimnikka? Gwallisamusoimnida.\nIbeon ju mogyoil ojeon yeolsibuteo ohu dusikkaji ellibeiteoreul gochimnida. I siganeneun ellibeiteoreul taji masipsio. Gyedaneul iyonghae jusipsio.\nMugeoun mulgeoni isseumyeon gwallisamusoro jeonhwahae jusipsio. Gamsahamnida.",
+     "k": "Dear residents of Haengbok Apartments, hello. This is the management office.\nThis Thursday, from 10 a.m. to 2 p.m., we will be repairing the elevator. Please do not use the elevator during this time. Please use the stairs.\nIf you have something heavy to carry, please call the management office. Thank you."
+    },
+    {
+     "text": "설날은 한국의 큰 명절입니다. 설날에는 가족들이 모두 할아버지, 할머니 댁에 갑니다. 아침에는 떡국을 먹고 어른들께 새해 인사를 드립니다. 그러면 어른들께서 아이들에게 돈을 주십니다. 그래서 아이들은 설날을 아주 (　). 그리고 설날에는 한복을 입는 사람도 많습니다.",
+     "p": "Seollareun Hangugui keun myeongjeorimnida. Seollareneun gajokdeuri modu harabeoji, halmeoni daege gamnida. Achimeneun tteokgugeul meokgo eoreundeulkke saehae insareul deurimnida. Geureomyeon eoreundeulkkeseo aideurege doneul jusimnida. Geuraeseo aideureun seollareul aju (　). Geurigo seollareneun hanbogeul imneun saramdo manseumnida.",
+     "k": "Seollal (Lunar New Year) is a big holiday in Korea. On Seollal the whole family goes to the grandparents' home. In the morning they eat tteokguk (rice-cake soup) and give New Year's greetings to the elders. Then the elders give the children money. So children (　) Seollal very much. Also, many people wear hanbok on Seollal."
+    },
+    {
+     "text": "한국에는 편의점이 아주 많습니다. 편의점은 보통 24시간 문을 엽니다. 편의점에서는 물건을 사고 소포도 보냅니다. 그리고 편의점 도시락은 식당 음식보다 (　). 그래서 학생들과 회사원들이 편의점에서 점심을 많이 먹습니다.",
+     "p": "Hangugeneun pyeonuijeomi aju manseumnida. Pyeonuijeomeun botong isipsa sigan muneul yeomnida. Pyeonuijeomeseoneun mulgeoneul sago sopodo bonaemnida. Geurigo pyeonuijeom dosirageun sikdang eumsikboda (　). Geuraeseo haksaengdeulgwa hoesawondeuri pyeonuijeomeseo jeomsimeul mani meokseumnida.",
+     "k": "There are a great many convenience stores in Korea. They are usually open 24 hours a day. At a convenience store you can buy things and also send parcels. And convenience-store lunch boxes are (　) than restaurant food. So many students and office workers eat lunch at convenience stores."
+    },
+    {
+     "text": "저는 일 년 전에 한국에 왔습니다. 처음에는 한국어를 잘 못했습니다. 그래서 식당에서 음식을 주문하지 못했습니다. 그때 옆집 할머니께서 저를 많이 도와주셨습니다. 할머니께서는 저에게 한국어를 가르쳐 주시고 맛있는 반찬도 주셨습니다. 저는 할머니께 감사 인사를 (　). 그래서 다음 주에 고향에 돌아가기 전에 할머니께 편지를 쓸 겁니다.",
+     "p": "Jeoneun il nyeon jeone Hanguge watseumnida. Cheoeumeneun Hangugeoreul jal motaetseumnida. Geuraeseo sikdangeseo eumsigeul jumunhaji motaetseumnida. Geuttae yeopjip halmeonikkeseo jeoreul mani dowajusyeotseumnida. Halmeonikkeseoneun jeoege Hangugeoreul gareuchyeo jusigo masinneun banchando jusyeotseumnida. Jeoneun halmeonikke gamsa insareul (　). Geuraeseo daeum jue gohyange doragagi jeone halmeonikke pyeonjireul sseul geomnida.",
+     "k": "I came to Korea a year ago. At first I couldn't speak Korean well, so I wasn't able to order food in restaurants. Back then the grandmother next door helped me a lot. She taught me Korean and also gave me delicious side dishes. I (　) to thank her. So next week, before I go back to my home country, I'm going to write her a letter."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "grammar",
+     "passage": 0,
+     "q": "Choose the best answer for (　) in the text.",
+     "options": [
+      "먹으세요",
+      "먹을까요",
+      "먹습니다",
+      "먹지 마세요"
+     ],
+     "answer": 2,
+     "explain": "The writer is describing their own eating habits, and the next sentence (하지만 김치는 아직 조금 맵습니다) contrasts with it: 'I eat Korean food well, but kimchi is still spicy.' 먹으세요 and 먹지 마세요 are requests to someone else, and 먹을까요 is a suggestion or question, so they cannot describe the writer."
+    },
+    {
+     "type": "reading",
+     "passage": 0,
+     "q": "Choose the statement that matches the text.",
+     "options": [
+      "저는 김치를 아주 잘 먹습니다.",
+      "친구 부모님께서 음식을 주셨습니다.",
+      "저는 친구 집에 자주 갑니다.",
+      "저는 친구 집에 다시 가지 않을 겁니다."
+     ],
+     "answer": 1,
+     "explain": "친구 부모님께서 저에게 맛있는 음식을 많이 주셨습니다 matches. Kimchi is still a little spicy for the writer, it was the first visit (처음으로), and the writer will go again next month (다음 달에 또 … 갈 겁니다)."
+    },
+    {
+     "type": "grammar",
+     "passage": 1,
+     "q": "Choose the best answer for (　) in the text.",
+     "options": [
+      "타는",
+      "타고",
+      "타기",
+      "탄"
+     ],
+     "answer": 3,
+     "explain": "Before 후에 ('after') a verb takes -(으)ㄴ: 타다 → 탄 후에, 'after riding'. 타는 is the present modifier and cannot come before 후에, 타기 goes with 전에 ('before'), not 후에, and 타고 후에 is not a Korean form."
+    },
+    {
+     "type": "reading",
+     "passage": 1,
+     "q": "What is this text about?",
+     "options": [
+      "자전거를 고치는 방법",
+      "자전거를 빌리는 방법",
+      "자전거를 파는 곳",
+      "자전거를 타는 사람"
+     ],
+     "answer": 1,
+     "explain": "The text explains how to borrow a bike: download the app, pay, ride, and return it. Nothing is said about repairing bikes (고치는 방법) or shops that sell bikes (파는 곳), and it does not describe particular riders (타는 사람)."
+    },
+    {
+     "type": "grammar",
+     "passage": 2,
+     "q": "Choose the best answer for (　) in the text.",
+     "options": [
+      "처음처럼",
+      "처음까지",
+      "처음보다",
+      "처음부터"
+     ],
+     "answer": 2,
+     "explain": "At first cooking was slow; now the writer cooks faster than at the beginning, so the comparison particle 보다 is needed: 처음보다 빨리. 처음처럼 ('like at first') would mean still slow, 처음부터 ('from the start') contradicts 처음에는 칼을 잘 쓰지 못했습니다, and 처음까지 makes no sense."
+    },
+    {
+     "type": "reading",
+     "passage": 2,
+     "q": "Choose the statement that matches the text.",
+     "options": [
+      "저는 친구들에게 음식을 만들어 줬습니다.",
+      "저는 매일 요리 학원에 갑니다.",
+      "저는 처음에 요리를 빨리 했습니다.",
+      "친구들은 불고기를 먹지 않았습니다."
+     ],
+     "answer": 0,
+     "explain": "Last Saturday the writer made bulgogi for friends (친구들에게 불고기를 만들어 줬습니다). The writer goes to the school every weekend (주말마다), not every day; cooking was slow at first; and the friends ate the bulgogi with pleasure."
+    },
+    {
+     "type": "vocab",
+     "passage": 3,
+     "q": "Choose the best answer for (　) in the text.",
+     "options": [
+      "하지만",
+      "그래서",
+      "그러면",
+      "그런데"
+     ],
+     "answer": 1,
+     "explain": "The warm floor is the reason many people sit and sleep on it, so the result connector 그래서 ('so') fits. 하지만 and 그런데 introduce a contrast or a change of topic, and 그러면 means 'in that case, if so', which needs a condition before it."
+    },
+    {
+     "type": "reading",
+     "passage": 3,
+     "q": "Choose the statement that matches the text.",
+     "options": [
+      "한국 사람들은 집에서 신발을 신습니다.",
+      "한국의 집은 겨울에 바닥이 차갑습니다.",
+      "한국에는 바닥에서 자는 사람이 있습니다.",
+      "외국 사람들은 처음부터 바닥이 편합니다."
+     ],
+     "answer": 2,
+     "explain": "바닥에서 자는 사람도 많습니다 matches. Koreans do NOT wear shoes inside, the floor is warm (not cold) in winter, and foreigners find it a little uncomfortable at first."
+    },
+    {
+     "type": "order",
+     "q": "Put the sentences in the correct order.\n(가) 그래서 오늘 아침에 병원에 갔습니다.\n(나) 어제 저녁부터 머리가 아팠습니다.\n(다) 의사 선생님께서 약을 주셨습니다.\n(라) 약을 먹은 후에 지금은 괜찮습니다.",
+     "options": [
+      "(나)-(다)-(가)-(라)",
+      "(가)-(나)-(라)-(다)",
+      "(가)-(다)-(나)-(라)",
+      "(나)-(가)-(다)-(라)"
+     ],
+     "answer": 3,
+     "explain": "(가) begins with 그래서, so it cannot come first; it follows the reason in (나), the headache. At the hospital the doctor gives medicine (다), and after taking it the writer feels fine (라): (나)-(가)-(다)-(라)."
+    },
+    {
+     "type": "order",
+     "q": "Put the sentences in the correct order.\n(가) 그런데 가게에 사과가 없었습니다.\n(나) 그래서 사과 말고 배를 세 개 샀습니다.\n(다) 저는 사과를 사러 시장에 갔습니다.\n(라) 배는 아주 달고 맛있었습니다.",
+     "options": [
+      "(다)-(라)-(가)-(나)",
+      "(다)-(가)-(나)-(라)",
+      "(가)-(다)-(라)-(나)",
+      "(가)-(나)-(다)-(라)"
+     ],
+     "answer": 1,
+     "explain": "The story starts with the purpose of the trip (다): going to the market to buy apples. 그런데 (가) brings the problem — no apples — and 그래서 (나) the result: buying pears instead. Only after buying them can the writer say how they tasted (라)."
+    },
+    {
+     "type": "reading",
+     "passage": 4,
+     "q": "Where does this sentence fit best?\n회가 조금 비쌌지만 아주 맛있었습니다.",
+     "options": [
+      "㉠",
+      "㉡",
+      "㉢",
+      "㉣"
+     ],
+     "answer": 3,
+     "explain": "The sentence talks about 회 (raw fish), so it must come right after the raw fish is first mentioned: 저녁에는 자갈치 시장에서 생선회를 먹었습니다. That is position ㉣. At ㉠, ㉡ and ㉢ the fish has not been mentioned yet."
+    },
+    {
+     "type": "reading",
+     "passage": 4,
+     "q": "Choose the statement that matches the text.",
+     "options": [
+      "저는 혼자 부산에 갔습니다.",
+      "부산까지 비행기를 탔습니다.",
+      "저는 다시 부산에 가고 싶지 않습니다.",
+      "저는 부산에서 바다를 봤습니다."
+     ],
+     "answer": 3,
+     "explain": "On the first day the writer went to Haeundae and found the sea beautiful, so 'I saw the sea in Busan' matches. The writer went with family (가족하고), by train (기차로), and wants to go again with friends next time."
+    },
+    {
+     "type": "grammar",
+     "passage": 5,
+     "q": "Choose the best answer for (　) in the text.",
+     "options": [
+      "되고",
+      "돼서",
+      "되면",
+      "되지"
+     ],
+     "answer": 0,
+     "explain": "'Want to become' is N이/가 되고 싶다; for someone else, -고 싶어 하다: 피아니스트가 되고 싶어 합니다. 싶다 always follows -고, so 돼서, 되면 and 되지 cannot come before 싶어 합니다."
+    },
+    {
+     "type": "reading",
+     "passage": 5,
+     "q": "Choose the statement that matches the text.",
+     "options": [
+      "동생은 가끔 피아노를 칩니다.",
+      "동생은 학교가 끝난 후에 연습하지 않습니다.",
+      "동생은 하루에 세 시간쯤 연습합니다.",
+      "저는 다음 달에 피아노 대회에 나갑니다."
+     ],
+     "answer": 2,
+     "explain": "The sibling practices one hour before school and about two hours after school, so about three hours a day. They play every day (매일), not sometimes (가끔); they do practice after school; and it is the sibling, not the writer, who enters the competition."
+    },
+    {
+     "type": "reading",
+     "passage": 6,
+     "q": "What is the purpose of this notice?",
+     "options": [
+      "새 엘리베이터 소개",
+      "계단 청소 시간 안내",
+      "엘리베이터를 고치는 시간 안내",
+      "관리사무소 전화번호 안내"
+     ],
+     "answer": 2,
+     "explain": "The notice tells residents when the elevator will be repaired (목요일 오전 10시부터 오후 2시까지) and asks them not to use it then. It does not introduce a new elevator, it mentions the stairs only as the alternative route, and no phone number is given."
+    },
+    {
+     "type": "reading",
+     "passage": 6,
+     "q": "Choose the statement that matches the text.",
+     "options": [
+      "목요일에는 하루 종일 엘리베이터를 타지 않습니다.",
+      "무거운 물건이 있으면 엘리베이터를 탑니다.",
+      "엘리베이터를 금요일에 고칩니다.",
+      "목요일 오전 11시에는 계단을 이용해야 합니다."
+     ],
+     "answer": 3,
+     "explain": "11 a.m. on Thursday falls within the repair time (10 a.m.–2 p.m.), so residents must take the stairs then. The elevator is stopped only for those four hours, not all day; residents with heavy things should call the office; and the repair is on Thursday, not Friday."
+    },
+    {
+     "type": "vocab",
+     "passage": 7,
+     "q": "Choose the best answer for (　) in the text.",
+     "options": [
+      "좋아합니다",
+      "싫어합니다",
+      "좋습니다",
+      "싫습니다"
+     ],
+     "answer": 0,
+     "explain": "Children receive money from the elders, so they like Seollal very much. With the object 설날을 you need the verb 좋아하다: 설날을 좋아합니다. 좋습니다 and 싫습니다 take 이/가, not 을/를 (설날이 좋습니다), and 싫어합니다 ('dislike') does not fit the reason given."
+    },
+    {
+     "type": "reading",
+     "passage": 7,
+     "q": "Choose the statement that matches the text.",
+     "options": [
+      "설날에는 가족들이 할아버지, 할머니 댁에 갑니다.",
+      "설날 아침에는 미역국을 먹습니다.",
+      "아이들이 어른들에게 돈을 줍니다.",
+      "설날에는 한복을 입으면 안 됩니다."
+     ],
+     "answer": 0,
+     "explain": "가족들이 모두 할아버지, 할머니 댁에 갑니다 matches. On Seollal morning people eat 떡국, not 미역국; the elders give money to the children, not the other way round; and many people wear hanbok."
+    },
+    {
+     "type": "vocab",
+     "passage": 8,
+     "q": "Choose the best answer for (　) in the text.",
+     "options": [
+      "비쌉니다",
+      "맵습니다",
+      "적습니다",
+      "쌉니다"
+     ],
+     "answer": 3,
+     "explain": "The next sentence begins with 그래서: many students and office workers eat there. The natural reason is that lunch boxes are cheaper than restaurant food: 식당 음식보다 쌉니다. 비쌉니다 would be a reason not to buy them, and being spicier (맵습니다) or smaller (적습니다) is not a reason to eat there."
+    },
+    {
+     "type": "reading",
+     "passage": 8,
+     "q": "What can you learn from this text?",
+     "options": [
+      "편의점은 밤에 문을 닫습니다.",
+      "편의점에서 소포를 보냅니다.",
+      "한국에는 편의점이 별로 없습니다.",
+      "회사원들은 편의점에 가지 않습니다."
+     ],
+     "answer": 1,
+     "explain": "The text says 편의점에서는 물건을 사고 소포도 보냅니다. Convenience stores are usually open 24 hours, so they do not close at night; there are very many of them; and many office workers eat lunch there."
+    },
+    {
+     "type": "grammar",
+     "passage": 9,
+     "q": "Choose the best answer for (　) in the text.",
+     "options": [
+      "받고 싶습니다",
+      "주셨습니다",
+      "받으셨습니다",
+      "드리고 싶습니다"
+     ],
+     "answer": 3,
+     "explain": "The writer wants to say thank you to the grandmother, an elder, so the humble verb 드리다 is used: 할머니께 감사 인사를 드리고 싶습니다. The writer does not want to receive thanks (받고 싶습니다), and 주셨습니다 and 받으셨습니다 use the honorific -시- for the writer, which is wrong."
+    },
+    {
+     "type": "reading",
+     "passage": 9,
+     "q": "What can you learn from this text?",
+     "options": [
+      "할머니께서 저에게 반찬을 주셨습니다.",
+      "저는 지금 고향에 살고 있습니다.",
+      "저는 처음부터 한국어를 잘했습니다.",
+      "저는 할머니께 편지를 보냈습니다."
+     ],
+     "answer": 0,
+     "explain": "The grandmother gave the writer delicious side dishes (맛있는 반찬도 주셨습니다). The writer is still in Korea and goes home next week; at first the writer could not speak Korean well; and the letter will be written next week, so it has not been sent yet."
+    }
+   ]
+  }
+ ]
+}

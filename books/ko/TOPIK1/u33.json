@@ -1,0 +1,363 @@
+{
+  "no": 33,
+  "title": "날씨가 어때요?",
+  "title_en": "How's the Weather?",
+  "goal": "Describe the weather and make guesses about it.",
+  "grammar": [
+    {
+      "pattern": "N은/는 어때요?",
+      "meaning": "How is N? / How about N? (asking what something is like, or making a suggestion)",
+      "explain": "어때요 is the polite present form of 어떻다 ('to be how'), an ㅎ-irregular word like 빨갛다 → 빨개요 (Unit 23). Put it after a noun to ask what something is like: 날씨가 어때요?, 한국 생활은 어때요? Use 은/는 when you move to a new topic or compare (서울은 추워요. 부산은 어때요?) and 이/가 for a plain question. After a time or place it makes a suggestion: 이번 토요일은 어때요? (How about this Saturday?), and the past is 어땠어요? Don't confuse it with 어떻게 (how, in what way), which comes before a verb: 어떻게 가요?, but never ×날씨가 어떻게요?",
+      "examples": [
+        {
+          "t": "오늘 부산 날씨는 어때요? — 맑고 따뜻해요.",
+          "p": "Oneul Busan nalssineun eottaeyo? — Malgo ttatteutaeyo.",
+          "k": "What's the weather like in Busan today? — It's clear and warm."
+        },
+        {
+          "t": "한국의 여름은 어때요? — 덥고 비가 많이 와요.",
+          "p": "Hangugui yeoreumeun eottaeyo? — Deopgo biga mani wayo.",
+          "k": "What are summers like in Korea? — They're hot, and it rains a lot."
+        },
+        {
+          "t": "이번 토요일은 어때요? 저는 시간이 있어요.",
+          "p": "Ibeon toyoireun eottaeyo? Jeoneun sigani isseoyo.",
+          "k": "How about this Saturday? I'm free."
+        },
+        {
+          "t": "어제 콘서트는 어땠어요? — 정말 재미있었어요.",
+          "p": "Eoje konseoteuneun eottaesseoyo? — Jeongmal jaemiisseosseoyo.",
+          "k": "How was the concert yesterday? — It was really fun."
+        }
+      ]
+    },
+    {
+      "pattern": "-겠어요",
+      "meaning": "guessing: it must be …, it looks like … (based on what you see or hear)",
+      "explain": "Add -겠어요 to a verb or adjective stem to make a guess from what you see, hear or are told: 춥다 → 춥겠어요, 맛있다 → 맛있겠어요, 비가 오다 → 비가 오겠어요. -겠- starts with a consonant, so the stem never changes: 춥겠어요, not ×추우겠어요. It is often a reaction to what the other person says: 어제 세 시간 잤어요. — 피곤하겠어요! Weather forecasts use the formal form -겠습니다 (내일은 비가 오겠습니다). Don't use it for your own plans; for those use -(으)ㄹ 거예요 (Unit 20).",
+      "examples": [
+        {
+          "t": "바람이 많이 불어요. 오늘 정말 춥겠어요.",
+          "p": "Barami mani bureoyo. Oneul jeongmal chupgesseoyo.",
+          "k": "The wind is really strong. It must be freezing today."
+        },
+        {
+          "t": "하늘이 흐려요. 오후에 비가 오겠어요.",
+          "p": "Haneuri heuryeoyo. Ohue biga ogesseoyo.",
+          "k": "The sky is cloudy. It looks like it'll rain this afternoon."
+        },
+        {
+          "t": "와, 이 케이크 정말 맛있겠어요!",
+          "p": "Wa, i keikeu jeongmal masitgesseoyo!",
+          "k": "Wow, this cake looks delicious!"
+        },
+        {
+          "t": "어젯밤에 열두 시까지 일했어요? 정말 피곤하겠어요.",
+          "p": "Eojetbame yeoldu sikkaji ilhaesseoyo? Jeongmal pigonhagesseoyo.",
+          "k": "You worked until midnight last night? You must be really tired."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "날씨",
+      "r": "nalssi",
+      "k": "weather"
+    },
+    {
+      "w": "맑다",
+      "r": "makda",
+      "k": "to be clear, sunny"
+    },
+    {
+      "w": "흐리다",
+      "r": "heurida",
+      "k": "to be cloudy, overcast"
+    },
+    {
+      "w": "비",
+      "r": "bi",
+      "k": "rain"
+    },
+    {
+      "w": "눈",
+      "r": "nun",
+      "k": "snow (also: eye)"
+    },
+    {
+      "w": "바람",
+      "r": "baram",
+      "k": "wind"
+    },
+    {
+      "w": "불다",
+      "r": "bulda",
+      "k": "to blow"
+    },
+    {
+      "w": "구름",
+      "r": "gureum",
+      "k": "cloud"
+    },
+    {
+      "w": "하늘",
+      "r": "haneul",
+      "k": "sky"
+    },
+    {
+      "w": "기온",
+      "r": "gion",
+      "k": "(air) temperature"
+    },
+    {
+      "w": "영하",
+      "r": "yeongha",
+      "k": "below zero"
+    },
+    {
+      "w": "춥다",
+      "r": "chupda",
+      "k": "to be cold (weather; ㅂ-irregular: 추워요)"
+    },
+    {
+      "w": "덥다",
+      "r": "deopda",
+      "k": "to be hot (weather; ㅂ-irregular: 더워요)"
+    },
+    {
+      "w": "쌀쌀하다",
+      "r": "ssalssalhada",
+      "k": "to be chilly"
+    },
+    {
+      "w": "봄",
+      "r": "bom",
+      "k": "spring"
+    },
+    {
+      "w": "여름",
+      "r": "yeoreum",
+      "k": "summer"
+    },
+    {
+      "w": "가을",
+      "r": "gaeul",
+      "k": "autumn, fall"
+    },
+    {
+      "w": "겨울",
+      "r": "gyeoul",
+      "k": "winter"
+    },
+    {
+      "w": "일기 예보",
+      "r": "ilgi yebo",
+      "k": "weather forecast"
+    },
+    {
+      "w": "장갑",
+      "r": "janggap",
+      "k": "gloves"
+    }
+  ],
+  "dialogue": {
+    "scene": "Two coworkers at a bus stop in Incheon on a cold, windy morning: Kim Eunji and Rashid, an engineer from Uzbekistan",
+    "lines": [
+      {
+        "s": "라시드",
+        "t": "은지 씨, 좋은 아침이에요. 오늘 바람이 정말 많이 부네요.",
+        "p": "Eunji ssi, joeun achimieyo. Oneul barami jeongmal mani buneyo.",
+        "k": "Good morning, Eunji. The wind is really strong today."
+      },
+      {
+        "s": "은지",
+        "t": "네, 너무 추워요. 아침 기온이 영하 7도예요.",
+        "p": "Ne, neomu chuwoyo. Achim gioni yeongha 7 doyeyo.",
+        "k": "Yes, it's so cold. The temperature this morning is minus seven."
+      },
+      {
+        "s": "라시드",
+        "t": "영하 7도요? 어제는 따뜻했어요.",
+        "p": "Yeongha 7 doyo? Eojeneun ttatteutaesseoyo.",
+        "k": "Minus seven? It was warm yesterday."
+      },
+      {
+        "s": "은지",
+        "t": "인천은 겨울에 날씨가 자주 바뀌어요. 라시드 씨 고향 날씨는 어때요?",
+        "p": "Incheoneun gyeoure nalssiga jaju bakkwieoyo. Rasideu ssi gohyang nalssineun eottaeyo?",
+        "k": "In Incheon the weather changes a lot in winter. What's the weather like in your hometown?"
+      },
+      {
+        "s": "라시드",
+        "t": "타슈켄트는 겨울에 춥지만 바람은 별로 안 불어요.",
+        "p": "Tasyukenteuneun gyeoure chupjiman barameun byeollo an bureoyo.",
+        "k": "Tashkent is cold in winter, but it isn't very windy."
+      },
+      {
+        "s": "은지",
+        "t": "그래요? 인천은 바다가 가까워요. 겨울에는 바닷바람이 정말 차가워요.",
+        "p": "Geuraeyo? Incheoneun badaga gakkawoyo. Gyeoureneun badatbarami jeongmal chagawoyo.",
+        "k": "Really? Incheon is close to the sea. In winter the wind from the sea is really cold."
+      },
+      {
+        "s": "라시드",
+        "t": "은지 씨, 손이 빨개요. 정말 춥겠어요.",
+        "p": "Eunji ssi, soni ppalgaeyo. Jeongmal chupgesseoyo.",
+        "k": "Eunji, your hands are red. You must be freezing."
+      },
+      {
+        "s": "은지",
+        "t": "네, 오늘 장갑을 안 가져왔어요.",
+        "p": "Ne, oneul janggabeul an gajyeowasseoyo.",
+        "k": "Yes, I didn't bring my gloves today."
+      },
+      {
+        "s": "라시드",
+        "t": "이 핫팩 써 보세요. 아주 따뜻해요.",
+        "p": "I hatpaek sseo boseyo. Aju ttatteutaeyo.",
+        "k": "Try this hand warmer. It's really warm."
+      },
+      {
+        "s": "은지",
+        "t": "고마워요. 와, 정말 따뜻하네요! 하늘을 보세요. 구름이 많아요. 오후에 눈이 오겠어요.",
+        "p": "Gomawoyo. Wa, jeongmal ttatteutaneyo! Haneureul boseyo. Gureumi manayo. Ohue nuni ogesseoyo.",
+        "k": "Thanks. Wow, it really is warm! Look at the sky. It's very cloudy. It looks like it'll snow this afternoon."
+      },
+      {
+        "s": "라시드",
+        "t": "정말요? 저는 우산이 없어요. 아, 버스가 오네요!",
+        "p": "Jeongmaryo? Jeoneun usani eopseoyo. A, beoseuga oneyo!",
+        "k": "Really? I don't have an umbrella. Oh, here comes the bus!"
+      }
+    ]
+  },
+  "reading": {
+    "title": "이번 주 날씨",
+    "text": "이번 주는 바람이 많이 불고 춥겠습니다.\n월요일은 하늘이 맑겠지만 아침 기온이 영하 8도까지 내려가겠습니다. 화요일 오후부터는 구름이 많고 흐리겠습니다. 수요일에는 서울과 인천에 눈이 오겠습니다. 길이 미끄럽겠습니다. 운전을 조심하세요.\n목요일과 금요일은 다시 맑고 조금 따뜻하겠습니다. 낮 기온은 5도쯤이겠습니다.\n토요일에는 비가 조금 오겠습니다. 주말에 외출하세요? 우산을 꼭 가져가세요.",
+    "p": "Ibeon juneun barami mani bulgo chupgetseumnida.\nWoryoireun haneuri malgetjiman achim gioni yeongha 8 dokkaji naeryeogagetseumnida. Hwayoil ohubuteoneun gureumi manko heurigetseumnida. Suyoireneun Seoulgwa Incheone nuni ogetseumnida. Giri mikkeureopgetseumnida. Unjeoneul josimhaseyo.\nMogyoilgwa geumyoireun dasi malgo jogeum ttatteutagetseumnida. Nat gioneun 5 dojjeumigetseumnida.\nToyoireneun biga jogeum ogetseumnida. Jumare oechulhaseyo? Usaneul kkok gajyeogaseyo.",
+    "k": "This week will be windy and cold.\nOn Monday the sky will be clear, but the morning temperature will drop to minus eight. From Tuesday afternoon it will be cloudy and overcast. On Wednesday it will snow in Seoul and Incheon. The roads will be slippery, so please drive carefully.\nThursday and Friday will be clear again and a little warmer. Daytime temperatures will be around five degrees.\nOn Saturday there will be a little rain. Going out this weekend? Be sure to take an umbrella."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n가: 하늘이 많이 흐려요.\n나: 네, 곧 비가 (　).",
+      "options": [
+        "오겠어요",
+        "왔어요",
+        "오세요",
+        "와 주세요"
+      ],
+      "answer": 0,
+      "explain": "B is guessing from the cloudy sky that rain is coming, so -겠어요 fits: 비가 오겠어요. 왔어요 is past and does not go with 곧 (soon), and 오세요 and 와 주세요 are requests."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n가: 한국 생활은 (　)?\n나: 재미있지만 겨울이 너무 추워요.",
+      "options": [
+        "뭐예요",
+        "누구예요",
+        "어떻게요",
+        "어때요"
+      ],
+      "answer": 3,
+      "explain": "B describes what life in Korea is like, so the question is 어때요? (How is it?). 어떻게 is an adverb that comes before a verb and cannot end the question like this, and 뭐예요 and 누구예요 ask 'what' and 'who'."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n어젯밤에 늦게까지 일했어요? 오늘 정말 (　).",
+      "options": [
+        "피곤했어요",
+        "피곤하겠어요",
+        "피곤할게요",
+        "피곤해 주세요"
+      ],
+      "answer": 1,
+      "explain": "The speaker is guessing how the other person feels now, so -겠어요 fits: 피곤하겠어요 (you must be tired). 피곤했어요 states a past fact about yourself, and -(으)ㄹ게요 and -아/어 주세요 cannot be used with an adjective like this."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n오늘은 구름이 하나도 없어요. 하늘이 (　).",
+      "options": [
+        "흐려요",
+        "맑아요",
+        "불어요",
+        "추워요"
+      ],
+      "answer": 1,
+      "explain": "With no clouds, the sky is 맑아요 (clear). 흐려요 means the opposite (cloudy), 불다 is for wind, and the sky itself cannot be 'cold'."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n바람이 많이 (　). 모자를 꼭 쓰세요.",
+      "options": [
+        "와요",
+        "내려요",
+        "불어요",
+        "맑아요"
+      ],
+      "answer": 2,
+      "explain": "Wind 'blows' in Korean: 바람이 불어요. rain and snow come (와요), and 맑아요 describes the sky, not the wind."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the expression closest in meaning to the part in 【 】.\n아침에는 【조금 추워요】. 재킷을 입으세요.",
+      "options": [
+        "쌀쌀해요",
+        "더워요",
+        "맑아요",
+        "흐려요"
+      ],
+      "answer": 0,
+      "explain": "쌀쌀하다 means 'a little cold, chilly'. 더워요 is the opposite, and 맑아요 and 흐려요 describe the sky, not the temperature."
+    },
+    {
+      "type": "vocab",
+      "q": "Which season is it?\n날씨가 아주 더워요. 바다에 사람이 많아요. 아이스크림을 자주 먹어요.",
+      "options": [
+        "봄",
+        "여름",
+        "가을",
+        "겨울"
+      ],
+      "answer": 1,
+      "explain": "Very hot weather, crowded beaches and lots of ice cream describe 여름 (summer). 봄 (spring) and 가을 (autumn) are mild, and 겨울 (winter) is cold."
+    },
+    {
+      "type": "reading",
+      "q": "According to the forecast, which is true?",
+      "options": [
+        "월요일에 비가 오겠습니다.",
+        "목요일은 아주 춥겠습니다.",
+        "수요일에 서울에 눈이 오겠습니다.",
+        "토요일은 하늘이 맑겠습니다."
+      ],
+      "answer": 2,
+      "explain": "수요일에는 서울과 인천에 눈이 오겠습니다. Monday will be clear, Thursday a little warmer, and Saturday rainy."
+    },
+    {
+      "type": "reading",
+      "q": "On which day does the forecast tell you to take an umbrella when you go out?",
+      "options": [
+        "월요일",
+        "화요일",
+        "목요일",
+        "토요일"
+      ],
+      "answer": 3,
+      "explain": "The forecast says 토요일에는 비가 조금 오겠습니다 and then 우산을 꼭 가져가세요. Monday and Thursday will be clear, and Tuesday only cloudy."
+    },
+    {
+      "type": "reading",
+      "q": "What is the main idea of the forecast?",
+      "options": [
+        "이번 주는 바람이 많이 불고 춥겠습니다.",
+        "이번 주는 매일 비가 오겠습니다.",
+        "이번 주는 아주 덥겠습니다.",
+        "이번 주는 매일 맑겠습니다."
+      ],
+      "answer": 0,
+      "explain": "The first sentence sums up the week: 바람이 많이 불고 춥겠습니다. Rain falls only on Saturday, it is never hot, and Tuesday and Wednesday are not clear."
+    }
+  ]
+}

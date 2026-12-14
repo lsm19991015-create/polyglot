@@ -1,0 +1,369 @@
+{
+ "no": 16,
+ "title": "여기에서 사진을 찍지 마세요",
+ "title_en": "Please Don't Take Photos Here",
+ "goal": "Make polite requests and say what people should not do.",
+ "grammar": [
+  {
+   "pattern": "-(으)세요",
+   "meaning": "please (do)",
+   "explain": "Use -(으)세요 to ask or tell someone politely to do something. After a vowel add -세요 (가다 → 가세요, 기다리다 → 기다리세요); after a consonant add -으세요 (앉다 → 앉으세요, 읽다 → 읽으세요). Some verbs have special polite forms: 먹다/마시다 → 드세요, 자다 → 주무세요, 있다 → 계세요 (more in Unit 17). Learners often write ×읽세요 or ×앉세요 without 으; also, adjectives cannot be requests, so say 조용히 하세요 (please be quiet), not ×조용하세요.",
+   "examples": [
+    {
+     "t": "여기에 이름을 쓰세요.",
+     "p": "Yeogie ireumeul sseuseyo.",
+     "k": "Please write your name here."
+    },
+    {
+     "t": "잠깐만 기다리세요.",
+     "p": "Jamkkanman gidariseyo.",
+     "k": "Please wait a moment."
+    },
+    {
+     "t": "이쪽에 앉으세요.",
+     "p": "Ijjoge anjeuseyo.",
+     "k": "Please sit over here."
+    },
+    {
+     "t": "박물관 안에서는 조용히 하세요.",
+     "p": "Bangmulgwan aneseoneun joyonghi haseyo.",
+     "k": "Please be quiet inside the museum."
+    }
+   ]
+  },
+  {
+   "pattern": "-지 마세요",
+   "meaning": "please don't",
+   "explain": "Add -지 마세요 to a verb stem to ask someone not to do something: 찍다 → 찍지 마세요, 만지다 → 만지지 마세요, 걱정하다 → 걱정하지 마세요. The stem never changes, so it works the same after vowels and consonants. Do not make a prohibition with 안 or -지 않다: ×안 찍으세요 and ×찍지 않으세요 sound wrong; -지 마세요 is the pattern for 'don't'. On signs and in announcements you will also see the formal -지 마십시오 or the noun 금지 (사진 촬영 금지).",
+   "examples": [
+    {
+     "t": "여기에서 사진을 찍지 마세요.",
+     "p": "Yeogieseo sajineul jjikji maseyo.",
+     "k": "Please don't take photos here."
+    },
+    {
+     "t": "작품을 만지지 마세요.",
+     "p": "Jakpumeul manjiji maseyo.",
+     "k": "Please don't touch the artworks."
+    },
+    {
+     "t": "박물관 안에서 뛰지 마세요.",
+     "p": "Bangmulgwan aneseo ttwiji maseyo.",
+     "k": "Please don't run inside the museum."
+    },
+    {
+     "t": "걱정하지 마세요. 괜찮아요.",
+     "p": "Geokjeonghaji maseyo. Gwaenchanayo.",
+     "k": "Don't worry. It's okay."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "박물관",
+   "r": "bangmulgwan",
+   "k": "museum"
+  },
+  {
+   "w": "전시실",
+   "r": "jeonsisil",
+   "k": "exhibition room, gallery"
+  },
+  {
+   "w": "작품",
+   "r": "jakpum",
+   "k": "work (of art), piece"
+  },
+  {
+   "w": "규칙",
+   "r": "gyuchik",
+   "k": "rule"
+  },
+  {
+   "w": "찍다",
+   "r": "jjikda",
+   "k": "to take (a photo)"
+  },
+  {
+   "w": "만지다",
+   "r": "manjida",
+   "k": "to touch"
+  },
+  {
+   "w": "뛰다",
+   "r": "ttwida",
+   "k": "to run"
+  },
+  {
+   "w": "떠들다",
+   "r": "tteodeulda",
+   "k": "to be noisy, to chatter loudly"
+  },
+  {
+   "w": "조용히",
+   "r": "joyonghi",
+   "k": "quietly"
+  },
+  {
+   "w": "소리",
+   "r": "sori",
+   "k": "sound, noise, voice"
+  },
+  {
+   "w": "줄",
+   "r": "jul",
+   "k": "line, queue (줄을 서다)"
+  },
+  {
+   "w": "서다",
+   "r": "seoda",
+   "k": "to stand"
+  },
+  {
+   "w": "입구",
+   "r": "ipgu",
+   "k": "entrance"
+  },
+  {
+   "w": "출구",
+   "r": "chulgu",
+   "k": "exit"
+  },
+  {
+   "w": "금지",
+   "r": "geumji",
+   "k": "prohibition, '… not allowed'"
+  },
+  {
+   "w": "안내",
+   "r": "annae",
+   "k": "information, guidance"
+  },
+  {
+   "w": "버리다",
+   "r": "beorida",
+   "k": "to throw away"
+  },
+  {
+   "w": "끄다",
+   "r": "kkeuda",
+   "k": "to turn off (꺼요)"
+  },
+  {
+   "w": "켜다",
+   "r": "kyeoda",
+   "k": "to turn on"
+  },
+  {
+   "w": "쓰레기통",
+   "r": "sseuregitong",
+   "k": "trash can"
+  }
+ ],
+ "dialogue": {
+  "scene": "A docent guides two foreign visitors, Fatima from Morocco and Léo from France, at the National Museum of Korea in Yongsan",
+  "lines": [
+   {
+    "s": "해설사",
+    "t": "여러분, 안녕하세요. 저는 오늘 해설사 정해진이에요. 이쪽에 모이세요.",
+    "p": "Yeoreobun, annyeonghaseyo. Jeoneun oneul haeseolsa Jeong Haejinieyo. Ijjoge moiseyo.",
+    "k": "Hello, everyone. I'm Jeong Haejin, your docent today. Please gather over here."
+   },
+   {
+    "s": "파티마",
+    "t": "안녕하세요. 선생님, 저는 사진을 찍고 싶어요. 괜찮아요?",
+    "p": "Annyeonghaseyo. Seonsaengnim, jeoneun sajineul jjikgo sipeoyo. Gwaenchanayo?",
+    "k": "Hello. Excuse me, I'd like to take photos. Is that all right?"
+   },
+   {
+    "s": "해설사",
+    "t": "이 전시실에서는 괜찮아요. 그렇지만 플래시는 켜지 마세요.",
+    "p": "I jeonsisireseoneun gwaenchanayo. Geureochiman peullaesineun kyeoji maseyo.",
+    "k": "It's fine in this room. But please don't use the flash."
+   },
+   {
+    "s": "레오",
+    "t": "네, 알겠습니다.",
+    "p": "Ne, algetseumnida.",
+    "k": "Okay, understood."
+   },
+   {
+    "s": "해설사",
+    "t": "이 금관을 보세요. 신라 시대 왕관이에요.",
+    "p": "I geumgwaneul boseyo. Silla sidae wanggwanieyo.",
+    "k": "Look at this gold crown. It's a royal crown from the Silla period."
+   },
+   {
+    "s": "레오",
+    "t": "와, 정말 멋있어요!",
+    "p": "Wa, jeongmal meosisseoyo!",
+    "k": "Wow, it's amazing!"
+   },
+   {
+    "s": "해설사",
+    "t": "아, 유리를 만지지 마세요!",
+    "p": "A, yurireul manjiji maseyo!",
+    "k": "Oh, please don't touch the glass!"
+   },
+   {
+    "s": "레오",
+    "t": "아, 죄송합니다.",
+    "p": "A, joesonghamnida.",
+    "k": "Oh, I'm sorry."
+   },
+   {
+    "s": "파티마",
+    "t": "선생님, 2층에도 가고 싶어요.",
+    "p": "Seonsaengnim, 2cheungedo gago sipeoyo.",
+    "k": "I'd like to go to the second floor too."
+   },
+   {
+    "s": "해설사",
+    "t": "좋아요. 그럼 저를 따라오세요. 계단에서는 뛰지 마세요. 그리고 전시실 안에서는 조용히 하세요.",
+    "p": "Joayo. Geureom jeoreul ttaraoseyo. Gyedaneseoneun ttwiji maseyo. Geurigo jeonsisil aneseoneun joyonghi haseyo.",
+    "k": "Sure. Then please follow me. Don't run on the stairs. And please be quiet inside the galleries."
+   },
+   {
+    "s": "파티마",
+    "t": "네. 그런데 물을 좀 마시고 싶어요.",
+    "p": "Ne. Geureonde mureul jom masigo sipeoyo.",
+    "k": "Okay. But I'd like to drink some water."
+   },
+   {
+    "s": "해설사",
+    "t": "물은 전시실 밖에서 드세요. 저기 휴게실이 있어요.",
+    "p": "Mureun jeonsisil bakkeseo deuseyo. Jeogi hyugesiri isseoyo.",
+    "k": "Please drink it outside the galleries. There's a lounge over there."
+   }
+  ]
+ },
+ "reading": {
+  "title": "박물관 관람 규칙",
+  "text": "1. 가방은 입구 보관함에 넣으세요.\n2. 전시실 안에서 음식을 먹지 마세요. 물도 마시지 마세요.\n3. 작품을 만지지 마세요.\n4. 사진은 괜찮습니다. 그렇지만 플래시는 켜지 마세요.\n5. 전시실에서 뛰지 마세요. 떠들지 마세요.\n6. 휴대폰 소리는 끄세요. 전화는 밖에서 하세요.\n7. 쓰레기는 쓰레기통에 버리세요.\n질문은 1층 안내 데스크에서 하세요. 감사합니다.",
+  "p": "1. Gabangeun ipgu bogwanhame neoeuseyo.\n2. Jeonsisil aneseo eumsigeul meokji maseyo. Muldo masiji maseyo.\n3. Jakpumeul manjiji maseyo.\n4. Sajineun gwaenchansseumnida. Geureochiman peullaesineun kyeoji maseyo.\n5. Jeonsisireseo ttwiji maseyo. Tteodeulji maseyo.\n6. Hyudaepon sorineun kkeuseyo. Jeonhwaneun bakkeseo haseyo.\n7. Sseuregineun sseuregitonge beoriseyo.\nJilmuneun 1cheung annae deseukeueseo haseyo. Gamsahamnida.",
+  "k": "1. Please put your bags in the lockers at the entrance.\n2. Do not eat inside the galleries. Do not drink water either.\n3. Do not touch the artworks.\n4. Photos are allowed. But do not use the flash.\n5. Do not run in the galleries. Do not make noise.\n6. Please turn off the sound on your phone. Make phone calls outside.\n7. Please throw trash in the trash cans.\nIf you have questions, please ask at the information desk on the first floor. Thank you."
+ },
+ "exercises": [
+  {
+   "type": "grammar",
+   "q": "Choose the correct -(으)세요 form of 앉다 (to sit).",
+   "options": [
+    "앉세요",
+    "앉으세요",
+    "앉아세요",
+    "앉이세요"
+   ],
+   "answer": 1,
+   "explain": "앉다 ends in a consonant, so it takes -으세요: 앉으세요. ×앉세요 leaves out 으, and the other two are not Korean forms."
+  },
+  {
+   "type": "grammar",
+   "q": "Choose the best answer for the blank.\n여기는 도서관이에요. 전화를 (　).",
+   "options": [
+    "하세요",
+    "했어요",
+    "하지 마세요",
+    "안 하세요"
+   ],
+   "answer": 2,
+   "explain": "In a library you ask people not to make phone calls: 하지 마세요. ×안 하세요 is not used for a prohibition, and 하세요 says the opposite."
+  },
+  {
+   "type": "grammar",
+   "q": "Choose the correct sentence.",
+   "options": [
+    "사진을 찍지 마세요.",
+    "사진을 안 찍으세요.",
+    "사진을 찍지 않으세요.",
+    "사진을 찍마세요."
+   ],
+   "answer": 0,
+   "explain": "'Don't take photos' is 찍지 마세요. Prohibitions are not made with 안 or -지 않다, and ×찍마세요 leaves out -지."
+  },
+  {
+   "type": "grammar",
+   "q": "Choose the best answer for the blank.\nA: 감기에 걸렸어요.\nB: 그럼 오늘은 집에서 푹 (　).",
+   "options": [
+    "쉬지 마세요",
+    "일하세요",
+    "뛰세요",
+    "쉬세요"
+   ],
+   "answer": 3,
+   "explain": "Someone with a cold should rest well: 푹 쉬세요. 쉬지 마세요 (don't rest), 일하세요 (work) and 뛰세요 (run) are bad advice."
+  },
+  {
+   "type": "vocab",
+   "q": "Choose the best word for the blank.\n박물관에 들어가고 싶어요. (　)이/가 어디에 있어요?",
+   "options": [
+    "입구",
+    "출구",
+    "금지",
+    "소리"
+   ],
+   "answer": 0,
+   "explain": "To go in you need the entrance: 입구. 출구 is the exit, and 금지 (prohibition) and 소리 (sound) are not places."
+  },
+  {
+   "type": "vocab",
+   "q": "Choose the best answer for the blank.\n이 작품은 아주 오래됐어요. 그래서 작품을 (　).",
+   "options": [
+    "먹지 마세요",
+    "만지지 마세요",
+    "켜지 마세요",
+    "마시지 마세요"
+   ],
+   "answer": 1,
+   "explain": "An old artwork can easily be damaged, so visitors are asked not to touch it: 만지지 마세요. You cannot eat, turn on or drink an artwork."
+  },
+  {
+   "type": "vocab",
+   "q": "Choose the best word for the blank.\n표를 사고 싶어요. 그런데 사람이 많아요. (　)을/를 서세요.",
+   "options": [
+    "소리",
+    "금지",
+    "안내",
+    "줄"
+   ],
+   "answer": 3,
+   "explain": "When many people are waiting, you stand in line: 줄을 서세요. 소리, 금지 and 안내 do not go with 서다."
+  },
+  {
+   "type": "vocab",
+   "q": "Choose the expression closest in meaning to the part in brackets.\n도서관에서 [떠들지 마세요].",
+   "options": [
+    "뛰지 마세요",
+    "오세요",
+    "조용히 하세요",
+    "줄을 서세요"
+   ],
+   "answer": 2,
+   "explain": "떠들지 마세요 (don't make noise) means the same as 조용히 하세요 (please be quiet). 뛰지 마세요 is about running, not noise."
+  },
+  {
+   "type": "reading",
+   "q": "According to the rules, what can visitors do?",
+   "options": [
+    "사진을 찍어요.",
+    "전시실 안에서 물을 마셔요.",
+    "작품을 손으로 만져요.",
+    "전시실 안에서 전화를 해요."
+   ],
+   "answer": 0,
+   "explain": "Rule 4 says 사진은 괜찮습니다 (photos are fine), only without flash. Drinking water, touching the artworks and phoning inside are not allowed."
+  },
+  {
+   "type": "reading",
+   "q": "Where should visitors go with a question?",
+   "options": [
+    "입구 보관함",
+    "1층 안내 데스크",
+    "전시실 안",
+    "쓰레기통 옆"
+   ],
+   "answer": 1,
+   "explain": "The last line says 질문은 1층 안내 데스크에서 하세요 (ask your questions at the information desk on the first floor)."
+  }
+ ]
+}

@@ -1,0 +1,369 @@
+{
+  "no": 42,
+  "title": "세 번째 정류장에서 내리십시오",
+  "title_en": "Get Off at the Third Stop",
+  "goal": "Understand bus announcements and follow directions given in order.",
+  "grammar": [
+    {
+      "pattern": "N번째",
+      "meaning": "the Nth (ordinals: first, second, third …)",
+      "explain": "To make an ordinal, put 번째 after a native Korean number in its short form: 두 번째, 세 번째, 네 번째, 다섯 번째, 열한 번째, 스무 번째. 'First' is special: it is 첫 번째, never ×한 번째, ×하나 번째 or ×일 번째. 번째 is written with a space after the number (세 번째). Do not confuse it with 번 alone: 세 번 means 'three times', and 번 after a Sino-Korean number is a number or name, as in 3번 버스 (삼 번 버스, bus No. 3) or 3번 출구 (Exit 3).",
+      "examples": [
+        {
+          "t": "세 번째 정류장에서 내리세요.",
+          "p": "Se beonjjae jeongnyujangeseo naeriseyo.",
+          "k": "Get off at the third stop."
+        },
+        {
+          "t": "이번이 두 번째 제주도 여행이에요.",
+          "p": "Ibeoni du beonjjae Jejudo yeohaengieyo.",
+          "k": "This is my second trip to Jeju."
+        },
+        {
+          "t": "오른쪽에서 첫 번째 사람이 우리 형이에요.",
+          "p": "Oreunjjogeseo cheot beonjjae sarami uri hyeongieyo.",
+          "k": "The first person from the right is my older brother."
+        },
+        {
+          "t": "앞에서 네 번째 자리에 앉으세요.",
+          "p": "Apeseo ne beonjjae jarie anjeuseyo.",
+          "k": "Please sit in the fourth seat from the front."
+        }
+      ]
+    },
+    {
+      "pattern": "-(으)십시오",
+      "meaning": "please do (formal requests, instructions and announcements)",
+      "explain": "-(으)십시오 is the formal (합쇼체) form of -(으)세요. Add -십시오 to a stem that ends in a vowel or ㄹ (내리다 → 내리십시오; 열다 → 여십시오, with ㄹ dropped) and -으십시오 to a stem that ends in any other consonant (앉다 → 앉으십시오, 잡다 → 잡으십시오). Special honorific verbs keep their own forms (드십시오, 주무십시오, 안녕히 계십시오), and the negative is -지 마십시오. You hear it in announcements, signs and from staff speaking to customers; between friends it sounds stiff, so use -(으)세요 there. Typical mistakes are ×내리으십시오 and ×열으십시오: 으 goes only after consonants other than ㄹ.",
+      "examples": [
+        {
+          "t": "버스가 멈춘 후에 일어나십시오.",
+          "p": "Beoseuga meomchun hue ireonasipsio.",
+          "k": "Please stand up after the bus has stopped."
+        },
+        {
+          "t": "손잡이를 꼭 잡으십시오.",
+          "p": "Sonjabireul kkok jabeusipsio.",
+          "k": "Please hold on tight to the handles."
+        },
+        {
+          "t": "더우시면 창문을 여십시오.",
+          "p": "Deousimyeon changmuneul yeosipsio.",
+          "k": "If you are hot, please open the window."
+        },
+        {
+          "t": "버스 안에서 음식을 드시지 마십시오.",
+          "p": "Beoseu aneseo eumsigeul deusiji masipsio.",
+          "k": "Please do not eat on the bus."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "기사님",
+      "r": "gisanim",
+      "k": "driver (polite)"
+    },
+    {
+      "w": "노선",
+      "r": "noseon",
+      "k": "(bus) route"
+    },
+    {
+      "w": "정류장",
+      "r": "jeongnyujang",
+      "k": "(bus) stop"
+    },
+    {
+      "w": "대다",
+      "r": "daeda",
+      "k": "to touch, to tap (a card)"
+    },
+    {
+      "w": "앞문",
+      "r": "ammun",
+      "k": "front door"
+    },
+    {
+      "w": "뒷문",
+      "r": "dwinmun",
+      "k": "back door"
+    },
+    {
+      "w": "벨",
+      "r": "bel",
+      "k": "bell, buzzer"
+    },
+    {
+      "w": "누르다",
+      "r": "nureuda",
+      "k": "to press, to push (a button)"
+    },
+    {
+      "w": "안내 방송",
+      "r": "annae bangsong",
+      "k": "announcement (over a speaker)"
+    },
+    {
+      "w": "종점",
+      "r": "jongjeom",
+      "k": "last stop, terminal"
+    },
+    {
+      "w": "첫차",
+      "r": "cheotcha",
+      "k": "first bus or train of the day"
+    },
+    {
+      "w": "막차",
+      "r": "makcha",
+      "k": "last bus or train of the day"
+    },
+    {
+      "w": "손잡이",
+      "r": "sonjabi",
+      "k": "handle, strap"
+    },
+    {
+      "w": "잡다",
+      "r": "japda",
+      "k": "to hold, to grab"
+    },
+    {
+      "w": "빈자리",
+      "r": "binjari",
+      "k": "empty seat"
+    },
+    {
+      "w": "노약자석",
+      "r": "noyakjaseok",
+      "k": "priority seat (for elderly and disabled people)"
+    },
+    {
+      "w": "시내",
+      "r": "sinae",
+      "k": "downtown, city center"
+    },
+    {
+      "w": "시청",
+      "r": "sicheong",
+      "k": "city hall"
+    },
+    {
+      "w": "해수욕장",
+      "r": "haesuyokjang",
+      "k": "swimming beach"
+    },
+    {
+      "w": "멈추다",
+      "r": "meomchuda",
+      "k": "to stop"
+    }
+  ],
+  "dialogue": {
+    "scene": "A city bus in Jeju City: Aigerim, a tourist from Kazakhstan, asks the driver where to get off for Dongmun Market",
+    "lines": [
+      {
+        "s": "아이게림",
+        "t": "기사님, 이 버스 동문시장에 가요?",
+        "p": "Gisanim, i beoseu Dongmunsijange gayo?",
+        "k": "Excuse me, does this bus go to Dongmun Market?"
+      },
+      {
+        "s": "기사님",
+        "t": "네, 가요. 교통카드를 여기에 대세요.",
+        "p": "Ne, gayo. Gyotongkadeureul yeogie daeseyo.",
+        "k": "Yes, it does. Tap your transit card here."
+      },
+      {
+        "s": "아이게림",
+        "t": "교통카드가 없어요. 현금도 돼요?",
+        "p": "Gyotongkadeuga eopseoyo. Hyeongeumdo dwaeyo?",
+        "k": "I don't have a transit card. Is cash okay?"
+      },
+      {
+        "s": "기사님",
+        "t": "네, 돼요. 현금 요금은 천삼백 원이에요.",
+        "p": "Ne, dwaeyo. Hyeongeum yogeumeun cheonsambaek wonieyo.",
+        "k": "Yes, it is. The cash fare is 1,300 won."
+      },
+      {
+        "s": "아이게림",
+        "t": "동문시장은 몇 번째 정류장이에요?",
+        "p": "Dongmunsijangeun myeot beonjjae jeongnyujangieyo?",
+        "k": "How many stops is it to Dongmun Market?"
+      },
+      {
+        "s": "기사님",
+        "t": "여기에서 세 번째 정류장이에요. 안내 방송을 잘 들으세요.",
+        "p": "Yeogieseo se beonjjae jeongnyujangieyo. Annae bangsongeul jal deureuseyo.",
+        "k": "It's the third stop from here. Listen carefully to the announcements."
+      },
+      {
+        "s": "안내 방송",
+        "t": "이번 정류장은 제주시청입니다. 다음 정류장은 동문시장입니다.",
+        "p": "Ibeon jeongnyujangeun Jejusicheongimnida. Daeum jeongnyujangeun Dongmunsijangimnida.",
+        "k": "This stop is Jeju City Hall. The next stop is Dongmun Market."
+      },
+      {
+        "s": "아이게림",
+        "t": "기사님, 다음이 동문시장이지요? 어떻게 내려요?",
+        "p": "Gisanim, daeumi Dongmunsijangijiyo? Eotteoke naeryeoyo?",
+        "k": "Excuse me, the next stop is Dongmun Market, right? How do I get off?"
+      },
+      {
+        "s": "기사님",
+        "t": "네, 맞아요. 벨을 누르고 뒷문으로 내리세요.",
+        "p": "Ne, majayo. Bereul nureugo dwinmuneuro naeriseyo.",
+        "k": "Yes, that's right. Press the bell and get off through the back door."
+      },
+      {
+        "s": "안내 방송",
+        "t": "버스가 멈춘 후에 일어나십시오. 손잡이를 꼭 잡으십시오.",
+        "p": "Beoseuga meomchun hue ireonasipsio. Sonjabireul kkok jabeusipsio.",
+        "k": "Please stand up after the bus has stopped. Hold on tight to the handles."
+      },
+      {
+        "s": "아이게림",
+        "t": "감사합니다, 기사님. 안녕히 계세요!",
+        "p": "Gamsahamnida, gisanim. Annyeonghi gyeseyo!",
+        "k": "Thank you very much. Goodbye!"
+      },
+      {
+        "s": "기사님",
+        "t": "네, 조심히 내리세요.",
+        "p": "Ne, josimhi naeriseyo.",
+        "k": "You're welcome. Watch your step."
+      }
+    ]
+  },
+  "reading": {
+    "title": "500번 버스 노선 안내",
+    "text": "제주공항 → 신제주 → 제주시청 → 동문시장 → 제주항(종점)\n첫차는 오전 6시, 막차는 오후 10시 30분입니다.\n요금: 교통카드 1,200원, 현금 1,300원\n[버스 안내 방송]\n\"이번 정류장은 제주시청입니다. 다음 정류장은 동문시장입니다.\"\n\"내리시는 손님은 미리 벨을 누르십시오.\"\n\"버스가 멈춘 후에 뒷문으로 내리십시오.\"\n\"버스 안에서 음식을 드시지 마십시오.\"",
+    "p": "Jejugonghang → Sinjeju → Jejusicheong → Dongmunsijang → Jejuhang(jongjeom)\nCheotchaneun ojeon 6si, makchaneun ohu 10si 30bunimnida.\nYogeum: gyotongkadeu 1,200won, hyeongeum 1,300won\n[Beoseu annae bangsong]\n\"Ibeon jeongnyujangeun Jejusicheongimnida. Daeum jeongnyujangeun Dongmunsijangimnida.\"\n\"Naerisineun sonnimeun miri bereul nureusipsio.\"\n\"Beoseuga meomchun hue dwinmuneuro naerisipsio.\"\n\"Beoseu aneseo eumsigeul deusiji masipsio.\"",
+    "k": "Jeju Airport → Sinjeju → Jeju City Hall → Dongmun Market → Jeju Port (last stop)\nThe first bus is at 6:00 a.m. and the last bus is at 10:30 p.m.\nFare: 1,200 won with a transit card, 1,300 won in cash\n[Bus announcements]\n\"This stop is Jeju City Hall. The next stop is Dongmun Market.\"\n\"Passengers getting off, please press the bell in advance.\"\n\"Please get off through the back door after the bus has stopped.\"\n\"Please do not eat on the bus.\""
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n작년에 처음 제주도에 왔어요. 이번이 (　) 여행이에요.",
+      "options": [
+        "첫 번째",
+        "두 번",
+        "두 번째",
+        "하나 번째"
+      ],
+      "answer": 2,
+      "explain": "The speaker came last year for the first time, so this is the second trip: 두 번째. 첫 번째 is 'first', 두 번 means 'twice', and ×하나 번째 is not a word."
+    },
+    {
+      "type": "grammar",
+      "q": "Which expression means 'the first stop'?",
+      "options": [
+        "한 번째 정류장",
+        "첫 번째 정류장",
+        "일 번째 정류장",
+        "하나 번째 정류장"
+      ],
+      "answer": 1,
+      "explain": "'First' is always 첫 번째. 한, 일 and 하나 are never used before 번째."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct formal request form of 앉다 (to sit).",
+      "options": [
+        "앉으십시오",
+        "앉십시오",
+        "앉으시십시오",
+        "안즈십시오"
+      ],
+      "answer": 0,
+      "explain": "앉다 ends in a consonant (ㄵ), so it takes -으십시오: 앉으십시오. ×앉십시오 drops the 으, ×앉으시십시오 adds -시- twice, and ×안즈십시오 is a misspelling."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct formal request form of 열다 (to open).",
+      "options": [
+        "열으십시오",
+        "열십시오",
+        "여십시오",
+        "여으십시오"
+      ],
+      "answer": 2,
+      "explain": "When a stem ends in ㄹ, the ㄹ drops before ㅅ and no 으 is added: 열다 → 여십시오. The other three forms do not exist."
+    },
+    {
+      "type": "grammar",
+      "q": "Which sentence is right for a bus announcement?",
+      "options": [
+        "버스 안에서 음식을 안 드십시오.",
+        "버스 안에서 음식을 먹지 마.",
+        "버스 안에서 음식을 드시지 마십시다.",
+        "버스 안에서 음식을 드시지 마십시오."
+      ],
+      "answer": 3,
+      "explain": "The formal negative request is -지 마십시오: 드시지 마십시오. 안 cannot be used with a request, 먹지 마 is casual speech, which an announcement never uses, and ×마십시다 is not a correct form."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n다음 정류장에서 내리고 싶으면 (　)을 누르세요.",
+      "options": [
+        "벨",
+        "요금",
+        "종점",
+        "앞문"
+      ],
+      "answer": 0,
+      "explain": "To get off at the next stop, you press the bell (벨을 누르다). You pay a fare (요금), you don't press it, and you cannot press a last stop or a door."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n이 버스는 여기까지만 가요. 여기가 (　)입니다. 모두 내리십시오.",
+      "options": [
+        "첫차",
+        "요금",
+        "손잡이",
+        "종점"
+      ],
+      "answer": 3,
+      "explain": "The bus goes no farther and everybody must get off, so this is the last stop (종점). 첫차 is the first bus of the day, 요금 is the fare and 손잡이 is a handle."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the word closest in meaning to the part in brackets.\n[밤 열두 시 버스가 오늘의 마지막 버스예요]. 빨리 가요.",
+      "options": [
+        "열두 시 버스가 첫차예요",
+        "열두 시 버스가 막차예요",
+        "열두 시 버스가 시내버스예요",
+        "열두 시 버스에 빈자리가 있어요"
+      ],
+      "answer": 1,
+      "explain": "막차 is the last bus or train of the day. 첫차 is the first one, and the other two options say nothing about it being the last bus."
+    },
+    {
+      "type": "reading",
+      "q": "Read the route guide. Which statement matches it?",
+      "options": [
+        "이 버스의 종점은 제주공항입니다.",
+        "막차는 오후 6시에 있습니다.",
+        "현금 요금이 교통카드 요금보다 100원 더 비쌉니다.",
+        "버스 안에서 음식을 먹어도 됩니다."
+      ],
+      "answer": 2,
+      "explain": "Cash is 1,300 won and the transit card is 1,200 won, a difference of 100 won. The last stop is Jeju Port, the last bus is at 10:30 p.m., and eating on the bus is not allowed."
+    },
+    {
+      "type": "reading",
+      "q": "Read the route guide. Which stop comes right after Jeju City Hall (제주시청)?",
+      "options": [
+        "동문시장",
+        "신제주",
+        "제주항",
+        "제주공항"
+      ],
+      "answer": 0,
+      "explain": "The route is 제주공항 → 신제주 → 제주시청 → 동문시장 → 제주항, and the announcement says 다음 정류장은 동문시장입니다."
+    }
+  ]
+}

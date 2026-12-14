@@ -1,0 +1,396 @@
+{
+  "no": 8,
+  "title": "몇 시에 문을 열어요?",
+  "title_en": "What Time Do You Open?",
+  "goal": "Tell the time and ask about opening hours.",
+  "grammar": [
+    {
+      "pattern": "N시 N분",
+      "meaning": "telling the time: N o'clock, N minutes",
+      "explain": "Hours use native Korean numbers in their short form (한 시, 두 시, 세 시, 네 시, 열두 시), but minutes use Sino-Korean numbers (십 분, 이십오 분). 'Half past' is 반: 두 시 반. Put 오전 (a.m.) or 오후 (p.m.), or a word like 아침 or 밤, in front: 오후 세 시. Ask 몇 시예요? (What time is it?). The classic mistakes are ×삼 시, ×하나 시 and ×스무 분: hours are native, minutes are Sino-Korean.",
+      "examples": [
+        {
+          "t": "A: 지금 몇 시예요? B: 3시 10분이에요.",
+          "p": "A: Jigeum myeot siyeyo? B: Se si sip bunieyo.",
+          "k": "A: What time is it now? B: It's 3:10."
+        },
+        {
+          "t": "수업은 9시 반이에요.",
+          "p": "Sueobeun ahop si banieyo.",
+          "k": "Class is at half past nine."
+        },
+        {
+          "t": "지금 오후 4시 45분이에요.",
+          "p": "Jigeum ohu ne si sasibo bunieyo.",
+          "k": "It's 4:45 p.m. now."
+        },
+        {
+          "t": "12시예요. 점심 먹어요!",
+          "p": "Yeoldu siyeyo. Jeomsim meogeoyo!",
+          "k": "It's twelve o'clock. Let's have lunch!"
+        }
+      ]
+    },
+    {
+      "pattern": "N에 (시간)",
+      "meaning": "at, on, in (a point in time)",
+      "explain": "에 after a time word tells when something happens: 세 시에 (at three), 아침에 (in the morning), 토요일에 (on Saturday). It is the same particle as in 학교에 있어요, and it is attached the same way after a consonant or a vowel. Do not use 에 with 지금 (now), 오늘 (today), 내일 (tomorrow) or 매일 (every day): ×오늘에 and ×내일에 are wrong. Also do not confuse it with 에서, which marks the place of an action.",
+      "examples": [
+        {
+          "t": "저는 아침 일곱 시에 일어나요.",
+          "p": "Jeoneun achim ilgop sie ireonayo.",
+          "k": "I get up at seven in the morning."
+        },
+        {
+          "t": "수영장은 여섯 시에 문을 열어요.",
+          "p": "Suyeongjangeun yeoseot sie muneul yeoreoyo.",
+          "k": "The swimming pool opens at six."
+        },
+        {
+          "t": "오후에 친구를 만나요.",
+          "p": "Ohue chingureul mannayo.",
+          "k": "I'm meeting a friend in the afternoon."
+        },
+        {
+          "t": "내일 뭐 해요?",
+          "p": "Naeil mwo haeyo?",
+          "k": "What are you doing tomorrow?"
+        }
+      ]
+    },
+    {
+      "pattern": "N부터 N까지",
+      "meaning": "from N until N (time)",
+      "explain": "부터 marks the starting time and 까지 the end: 아홉 시부터 다섯 시까지 (from nine to five). They are attached directly to the time word, after a consonant or a vowel alike, and either can be used alone: 세 시까지 (until three). The phrase can end a sentence with 이에요/예요: 수업은 한 시까지예요. For a starting place, Korean normally uses 에서 instead (Unit 24), so keep 부터 for time for now. Learners often add 에 (×아홉 시에부터); 부터 and 까지 already include the meaning of 에.",
+      "examples": [
+        {
+          "t": "수업은 아홉 시부터 한 시까지예요.",
+          "p": "Sueobeun ahop sibuteo han sikkajiyeyo.",
+          "k": "Class is from nine to one."
+        },
+        {
+          "t": "은행은 오전 아홉 시부터 오후 네 시까지 문을 열어요.",
+          "p": "Eunhaengeun ojeon ahop sibuteo ohu ne sikkaji muneul yeoreoyo.",
+          "k": "The bank is open from 9 a.m. to 4 p.m."
+        },
+        {
+          "t": "월요일부터 금요일까지 일해요.",
+          "p": "Woryoilbuteo geumyoilkkaji ilhaeyo.",
+          "k": "I work from Monday to Friday."
+        },
+        {
+          "t": "저는 밤 열한 시부터 아침 여섯 시까지 자요.",
+          "p": "Jeoneun bam yeolhan sibuteo achim yeoseot sikkaji jayo.",
+          "k": "I sleep from eleven at night until six in the morning."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "시간",
+      "r": "sigan",
+      "k": "time; hour"
+    },
+    {
+      "w": "오전",
+      "r": "ojeon",
+      "k": "morning, a.m."
+    },
+    {
+      "w": "오후",
+      "r": "ohu",
+      "k": "afternoon, p.m."
+    },
+    {
+      "w": "아침",
+      "r": "achim",
+      "k": "morning; breakfast"
+    },
+    {
+      "w": "점심",
+      "r": "jeomsim",
+      "k": "noon; lunch"
+    },
+    {
+      "w": "저녁",
+      "r": "jeonyeok",
+      "k": "evening; dinner"
+    },
+    {
+      "w": "밤",
+      "r": "bam",
+      "k": "night"
+    },
+    {
+      "w": "반",
+      "r": "ban",
+      "k": "half (past)"
+    },
+    {
+      "w": "지금",
+      "r": "jigeum",
+      "k": "now"
+    },
+    {
+      "w": "오늘",
+      "r": "oneul",
+      "k": "today"
+    },
+    {
+      "w": "내일",
+      "r": "naeil",
+      "k": "tomorrow"
+    },
+    {
+      "w": "매일",
+      "r": "maeil",
+      "k": "every day"
+    },
+    {
+      "w": "문",
+      "r": "mun",
+      "k": "door"
+    },
+    {
+      "w": "열다",
+      "r": "yeolda",
+      "k": "to open"
+    },
+    {
+      "w": "닫다",
+      "r": "datda",
+      "k": "to close"
+    },
+    {
+      "w": "끝나다",
+      "r": "kkeunnada",
+      "k": "to end, to finish"
+    },
+    {
+      "w": "수영장",
+      "r": "suyeongjang",
+      "k": "swimming pool"
+    },
+    {
+      "w": "수업",
+      "r": "sueop",
+      "k": "class, lesson"
+    },
+    {
+      "w": "수영",
+      "r": "suyeong",
+      "k": "swimming"
+    },
+    {
+      "w": "회원",
+      "r": "hoewon",
+      "k": "member"
+    }
+  ],
+  "dialogue": {
+    "scene": "The front desk of a public swimming pool in Jamsil, Seoul: Dariya, an office worker from Kazakhstan, has just joined and asks a staff member about the hours",
+    "lines": [
+      {
+        "s": "다리야",
+        "t": "안녕하세요? 저는 새 회원이에요. 이름은 다리야예요.",
+        "p": "Annyeonghaseyo? Jeoneun sae hoewonieyo. Ireumeun Dariyayeyo.",
+        "k": "Hello. I'm a new member. My name is Dariya."
+      },
+      {
+        "s": "직원",
+        "t": "아, 다리야 씨, 반가워요. 여기 회원 카드예요.",
+        "p": "A, Dariya ssi, bangawoyo. Yeogi hoewon kadeuyeyo.",
+        "k": "Ah, Dariya, nice to meet you. Here's your membership card."
+      },
+      {
+        "s": "다리야",
+        "t": "고마워요. 수영장은 몇 시에 문을 열어요?",
+        "p": "Gomawoyo. Suyeongjangeun myeot sie muneul yeoreoyo?",
+        "k": "Thanks. What time does the pool open?"
+      },
+      {
+        "s": "직원",
+        "t": "평일에는 아침 여섯 시에 열어요.",
+        "p": "Pyeongireneun achim yeoseot sie yeoreoyo.",
+        "k": "On weekdays we open at six in the morning."
+      },
+      {
+        "s": "다리야",
+        "t": "와, 일찍 열어요! 몇 시에 문을 닫아요?",
+        "p": "Wa, iljjik yeoreoyo! Myeot sie muneul dadayo?",
+        "k": "Wow, that's early! And what time do you close?"
+      },
+      {
+        "s": "직원",
+        "t": "밤 열 시에 닫아요. 토요일에는 아침 일곱 시부터 저녁 여섯 시까지 열어요.",
+        "p": "Bam yeol sie dadayo. Toyoireneun achim ilgop sibuteo jeonyeok yeoseot sikkaji yeoreoyo.",
+        "k": "We close at ten at night. On Saturdays we're open from seven in the morning to six in the evening."
+      },
+      {
+        "s": "다리야",
+        "t": "일요일은요?",
+        "p": "Iryoireunyo?",
+        "k": "What about Sundays?"
+      },
+      {
+        "s": "직원",
+        "t": "일요일에는 쉬어요.",
+        "p": "Iryoireneun swieoyo.",
+        "k": "We're closed on Sundays."
+      },
+      {
+        "s": "다리야",
+        "t": "저는 평일에 아홉 시부터 여섯 시까지 일해요. 수영 수업은 몇 시에 있어요?",
+        "p": "Jeoneun pyeongire ahop sibuteo yeoseot sikkaji ilhaeyo. Suyeong sueobeun myeot sie isseoyo?",
+        "k": "On weekdays I work from nine to six. What time are the swimming classes?"
+      },
+      {
+        "s": "직원",
+        "t": "아침 수업은 여섯 시 반부터 일곱 시 반까지예요. 저녁 수업은 일곱 시에 시작해요.",
+        "p": "Achim sueobeun yeoseot si banbuteo ilgop si bankkajiyeyo. Jeonyeok sueobeun ilgop sie sijakhaeyo.",
+        "k": "The morning class is from 6:30 to 7:30. The evening class starts at seven."
+      },
+      {
+        "s": "다리야",
+        "t": "아침 수업이 좋아요. 내일 아침 여섯 시 반에 와요!",
+        "p": "Achim sueobi joayo. Naeil achim yeoseot si bane wayo!",
+        "k": "The morning class sounds good. I'll come at 6:30 tomorrow morning!"
+      },
+      {
+        "s": "직원",
+        "t": "네, 내일 아침에 봐요!",
+        "p": "Ne, naeil achime bwayo!",
+        "k": "Great, see you tomorrow morning!"
+      }
+    ]
+  },
+  "reading": {
+    "title": "행복동 주민센터 이용 시간 안내",
+    "text": "행복동 주민센터는 월요일부터 금요일까지 문을 열어요. 시간은 오전 9시부터 오후 6시까지예요. 점심시간은 12시부터 1시까지예요. 이 시간에는 직원이 한 명 일해요.\n토요일과 일요일에는 문을 닫아요.\n2층에 문화 교실이 있어요. 요가 수업은 화요일 저녁 7시부터 8시까지예요. 한국어 수업은 목요일 오전 10시에 시작해요. 수업은 12시에 끝나요.",
+    "p": "Haengbokdong juminsenteoneun woryoilbuteo geumyoilkkaji muneul yeoreoyo. Siganeun ojeon ahop sibuteo ohu yeoseot sikkajiyeyo. Jeomsimsiganeun yeoldu sibuteo han sikkajiyeyo. I siganeneun jigwoni han myeong ilhaeyo.\nToyoilgwa iryoireneun muneul dadayo.\nIcheunge munhwa gyosiri isseoyo. Yoga sueobeun hwayoil jeonyeok ilgop sibuteo yeodeol sikkajiyeyo. Hangugeo sueobeun mogyoil ojeon yeol sie sijakhaeyo. Sueobeun yeoldu sie kkeunnayo.",
+    "k": "The Haengbok-dong Community Service Center is open Monday to Friday, from 9 a.m. to 6 p.m. Lunchtime is from 12 to 1; during that hour one staff member is on duty.\nThe center is closed on Saturdays and Sundays.\nThere are culture classes on the 2nd floor. Yoga is on Tuesday evenings from 7 to 8. The Korean class starts at 10 a.m. on Thursdays and finishes at 12."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "How do you read the time?\n3:20",
+      "options": [
+        "삼 시 이십 분",
+        "세 시 스무 분",
+        "삼 시 스무 분",
+        "세 시 이십 분"
+      ],
+      "answer": 3,
+      "explain": "Hours use native numbers (세 시) and minutes use Sino-Korean numbers (이십 분). ×삼 시 uses the wrong number for the hour, and ×스무 분 the wrong number for the minutes."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n저는 아침 일곱 시(　) 일어나요.",
+      "options": [
+        "에",
+        "에서",
+        "를",
+        "가"
+      ],
+      "answer": 0,
+      "explain": "A point in time takes 에: 일곱 시에 일어나요 (I get up at seven). 에서 marks the place of an action, and 를/가 would make the time an object or subject."
+    },
+    {
+      "type": "grammar",
+      "q": "Which sentence is correct?",
+      "options": [
+        "오늘에 친구를 만나요.",
+        "내일에 수업이 있어요.",
+        "오늘 친구를 만나요.",
+        "매일에 운동해요."
+      ],
+      "answer": 2,
+      "explain": "오늘, 내일 and 매일 never take 에, so only 오늘 친구를 만나요 is correct."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n은행은 아홉 시(　) 네 시까지 문을 열어요.",
+      "options": [
+        "까지",
+        "부터",
+        "를",
+        "도"
+      ],
+      "answer": 1,
+      "explain": "The starting time takes 부터 and the end takes 까지: 아홉 시부터 네 시까지 (from nine to four). 까지 twice makes no sense, and 를/도 cannot mark a starting point."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the expression with the same meaning.\n두 시 삼십 분",
+      "options": [
+        "두 시 반 분",
+        "두 시 반",
+        "세 시 반",
+        "두 시 삼 분"
+      ],
+      "answer": 1,
+      "explain": "Thirty minutes past the hour is 반 (half): 두 시 반. 반 is not followed by 분, 세 시 반 is an hour later, and 두 시 삼 분 is 2:03."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n수영장은 아침 여섯 시에 문을 열어요. 밤 열 시에 문을 (　).",
+      "options": [
+        "열어요",
+        "일어나요",
+        "먹어요",
+        "닫아요"
+      ],
+      "answer": 3,
+      "explain": "The pool opens in the morning and closes (닫다) at night: 문을 닫아요. 열어요 repeats the opening, and you cannot 'get up' or 'eat' a door."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n낮 열두 시 반에 회사 식당에서 (　)을 먹어요.",
+      "options": [
+        "점심",
+        "아침",
+        "저녁",
+        "밤"
+      ],
+      "answer": 0,
+      "explain": "The meal you eat at 12:30 in the daytime is lunch (점심). 아침 and 저녁 are breakfast and dinner, and 밤 (night) is not a meal."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the word with the opposite meaning.\n오전",
+      "options": [
+        "아침",
+        "저녁",
+        "오후",
+        "지금"
+      ],
+      "answer": 2,
+      "explain": "오전 (a.m.) is the opposite of 오후 (p.m.). 아침 and 저녁 are times of day, and 지금 means 'now'."
+    },
+    {
+      "type": "reading",
+      "q": "According to the notice, which is true?",
+      "options": [
+        "점심시간은 1시부터 2시까지예요.",
+        "요가 수업은 목요일에 있어요.",
+        "한국어 수업은 저녁에 시작해요.",
+        "주민센터는 토요일에 문을 닫아요."
+      ],
+      "answer": 3,
+      "explain": "The notice says 토요일과 일요일에는 문을 닫아요. Lunch is from 12 to 1, yoga is on Tuesday, and the Korean class starts at 10 a.m."
+    },
+    {
+      "type": "reading",
+      "q": "When does the Korean class finish?",
+      "options": [
+        "12시",
+        "10시",
+        "1시",
+        "8시"
+      ],
+      "answer": 0,
+      "explain": "The last sentence says 수업은 12시에 끝나요. The class starts at 10, and 8 o'clock is when yoga ends."
+    }
+  ]
+}

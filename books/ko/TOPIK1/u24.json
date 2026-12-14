@@ -1,0 +1,396 @@
+{
+  "no": 24,
+  "title": "지하철로 얼마나 걸려요?",
+  "title_en": "How Long Does It Take by Subway?",
+  "goal": "Explain how to get somewhere and how long it takes.",
+  "grammar": [
+    {
+      "pattern": "N(으)로",
+      "meaning": "by (means of transport); toward (direction)",
+      "explain": "Add -로 to a noun ending in a vowel or in ㄹ (버스로, 지하철로, 서울로) and -으로 to a noun ending in any other consonant (오른쪽으로, 앞으로). With transport it means 'by' (택시로 가요), and with a place or side it means 'toward, through' (오른쪽으로 가세요, 6번 출구로 나가세요). A very common mistake is ×지하철으로: a final ㄹ takes -로, not -으로. N에 가다 names the destination, while N(으)로 가다 stresses the direction you go in; for 'on foot' say 걸어서, not ×발로.",
+      "examples": [
+        {
+          "t": "저는 회사에 지하철로 가요.",
+          "p": "Jeoneun hoesae jihacheollo gayo.",
+          "k": "I go to work by subway."
+        },
+        {
+          "t": "저기에서 오른쪽으로 가세요.",
+          "p": "Jeogieseo oreunjjogeuro gaseyo.",
+          "k": "Go to the right over there."
+        },
+        {
+          "t": "다음 주에 부산에 KTX로 갈 거예요.",
+          "p": "Daeum jue Busane KTXro gal geoyeyo.",
+          "k": "I'll go to Busan by KTX next week."
+        },
+        {
+          "t": "3번 출구로 나가세요.",
+          "p": "3beon chulguro nagaseyo.",
+          "k": "Please go out through Exit 3."
+        }
+      ]
+    },
+    {
+      "pattern": "N에서 N까지",
+      "meaning": "from (a place) to (a place)",
+      "explain": "Here 에서 marks the starting point and 까지 the end point of a trip: 서울역에서 인사동까지. Both are added without change for 받침. For time you learned N부터 N까지 in Unit 8 (9시부터 6시까지); for places, 에서 is the natural choice, so ×서울역부터 is a typical learner mistake. 에서 can also appear without 까지 (집에서 출발해요), and 까지 without 에서 (공항까지 가 주세요).",
+      "examples": [
+        {
+          "t": "서울역에서 인사동까지 멀어요?",
+          "p": "Seoullyeogeseo Insadongkkaji meoreoyo?",
+          "k": "Is it far from Seoul Station to Insadong?"
+        },
+        {
+          "t": "집에서 회사까지 버스로 가요.",
+          "p": "Jibeseo hoesakkaji beoseuro gayo.",
+          "k": "I go from home to the office by bus."
+        },
+        {
+          "t": "여기에서 공항까지 택시비가 얼마예요?",
+          "p": "Yeogieseo gonghangkkaji taeksibiga eolmayeyo?",
+          "k": "How much is a taxi from here to the airport?"
+        },
+        {
+          "t": "어제 부산에서 서울까지 KTX를 탔어요.",
+          "p": "Eoje Busaneseo Seoulkkaji KTXreul tasseoyo.",
+          "k": "Yesterday I took the KTX from Busan to Seoul."
+        }
+      ]
+    },
+    {
+      "pattern": "얼마나·N 동안",
+      "meaning": "how long (how much) · for (a period of time)",
+      "explain": "얼마나 asks about an amount or length; with 걸리다 (to take time) it asks how long a trip takes: 얼마나 걸려요? — 20분 걸려요. N 동안 means 'for (a period)' and is written with a space after the noun: 세 시간 동안, 방학 동안. Learners often mix up 한 시 (one o'clock) and 한 시간 (one hour): only 시간, 분, 일, 주일, 달, 년 express length. Use 동안 to say how long an action continued, and 걸리다 to say how much time a trip or task needs.",
+      "examples": [
+        {
+          "t": "A: 서울역에서 명동까지 얼마나 걸려요? B: 지하철로 5분 걸려요.",
+          "p": "A: Seoullyeogeseo Myeongdongkkaji eolmana geollyeoyo? B: Jihacheollo 5bun geollyeoyo.",
+          "k": "A: How long does it take from Seoul Station to Myeongdong? B: Five minutes by subway."
+        },
+        {
+          "t": "어제 도서관에서 세 시간 동안 공부했어요.",
+          "p": "Eoje doseogwaneseo se sigan dongan gongbuhaesseoyo.",
+          "k": "Yesterday I studied in the library for three hours."
+        },
+        {
+          "t": "A: 얼마나 기다렸어요? B: 30분 동안 기다렸어요.",
+          "p": "A: Eolmana gidaryeosseoyo? B: 30bun dongan gidaryeosseoyo.",
+          "k": "A: How long did you wait? B: I waited for thirty minutes."
+        },
+        {
+          "t": "방학 동안 고향에 있었어요.",
+          "p": "Banghak dongan gohyange isseosseoyo.",
+          "k": "I was in my hometown during the vacation."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "지하철",
+      "r": "Jihacheol",
+      "k": "subway, metro"
+    },
+    {
+      "w": "택시",
+      "r": "Taeksi",
+      "k": "taxi"
+    },
+    {
+      "w": "기차",
+      "r": "Gicha",
+      "k": "train"
+    },
+    {
+      "w": "호선",
+      "r": "Hoseon",
+      "k": "subway line (1호선 = Line 1)"
+    },
+    {
+      "w": "정거장",
+      "r": "Jeonggeojang",
+      "k": "stop, station (one stop = 한 정거장)"
+    },
+    {
+      "w": "갈아타다",
+      "r": "Garatada",
+      "k": "to transfer, to change (trains, buses)"
+    },
+    {
+      "w": "내리다",
+      "r": "Naerida",
+      "k": "to get off"
+    },
+    {
+      "w": "걸리다",
+      "r": "Geollida",
+      "k": "to take (time)"
+    },
+    {
+      "w": "교통카드",
+      "r": "Gyotongkadeu",
+      "k": "transportation card"
+    },
+    {
+      "w": "표",
+      "r": "Pyo",
+      "k": "ticket"
+    },
+    {
+      "w": "오른쪽",
+      "r": "Oreunjjok",
+      "k": "right side"
+    },
+    {
+      "w": "왼쪽",
+      "r": "Oenjjok",
+      "k": "left side"
+    },
+    {
+      "w": "똑바로",
+      "r": "Ttokbaro",
+      "k": "straight (ahead)"
+    },
+    {
+      "w": "건너다",
+      "r": "Geonneoda",
+      "k": "to cross"
+    },
+    {
+      "w": "횡단보도",
+      "r": "Hoengdanbodo",
+      "k": "crosswalk, pedestrian crossing"
+    },
+    {
+      "w": "역무원",
+      "r": "Yeongmuwon",
+      "k": "station attendant"
+    },
+    {
+      "w": "방향",
+      "r": "Banghyang",
+      "k": "direction"
+    },
+    {
+      "w": "노선도",
+      "r": "Noseondo",
+      "k": "route map"
+    },
+    {
+      "w": "걸어서",
+      "r": "Georeoseo",
+      "k": "on foot"
+    },
+    {
+      "w": "공항",
+      "r": "Gonghang",
+      "k": "airport"
+    }
+  ],
+  "dialogue": {
+    "scene": "At the information desk of Seoul Station subway: Sophie, a tourist from France, asks a station attendant how to get to Insadong.",
+    "lines": [
+      {
+        "s": "소피",
+        "t": "실례합니다. 인사동에 가고 싶어요. 어떻게 가요?",
+        "p": "Sillyehamnida. Insadonge gago sipeoyo. Eotteoke gayo?",
+        "k": "Excuse me. I want to go to Insadong. How do I get there?"
+      },
+      {
+        "s": "역무원",
+        "t": "지하철로 가세요. 여기에서 1호선을 타세요.",
+        "p": "Jihacheollo gaseyo. Yeogieseo 1hoseoneul taseyo.",
+        "k": "Go by subway. Take Line 1 from here."
+      },
+      {
+        "s": "소피",
+        "t": "서울역에서 인사동까지 얼마나 걸려요?",
+        "p": "Seoullyeogeseo Insadongkkaji eolmana geollyeoyo?",
+        "k": "How long does it take from Seoul Station to Insadong?"
+      },
+      {
+        "s": "역무원",
+        "t": "지하철로 20분 걸려요.",
+        "p": "Jihacheollo 20bun geollyeoyo.",
+        "k": "Twenty minutes by subway."
+      },
+      {
+        "s": "소피",
+        "t": "갈아타요?",
+        "p": "Garatayo?",
+        "k": "Do I need to change trains?"
+      },
+      {
+        "s": "역무원",
+        "t": "네, 종로3가역에서 3호선으로 갈아타세요. 안국역은 거기에서 한 정거장이에요.",
+        "p": "Ne, Jongno3gayeogeseo 3hoseoneuro garataseyo. Angungnyeogeun geogieseo han jeonggeojangieyo.",
+        "k": "Yes, change to Line 3 at Jongno 3-ga. Anguk is one stop from there."
+      },
+      {
+        "s": "소피",
+        "t": "어느 역에서 내려요?",
+        "p": "Eoneu yeogeseo naeryeoyo?",
+        "k": "Which station do I get off at?"
+      },
+      {
+        "s": "역무원",
+        "t": "안국역에서 내리세요. 6번 출구로 나가세요. 거기에서 걸어서 5분 걸려요.",
+        "p": "Angungnyeogeseo naeriseyo. 6beon chulguro nagaseyo. Geogieseo georeoseo 5bun geollyeoyo.",
+        "k": "Get off at Anguk. Go out through Exit 6. From there it's a five-minute walk."
+      },
+      {
+        "s": "소피",
+        "t": "택시가 지하철보다 더 편해요?",
+        "p": "Taeksiga jihacheolboda deo pyeonhaeyo?",
+        "k": "Is a taxi more convenient than the subway?"
+      },
+      {
+        "s": "역무원",
+        "t": "지금은 길이 많이 막혀요. 지하철이 더 좋아요.",
+        "p": "Jigeumeun giri mani makyeoyo. Jihacheori deo joayo.",
+        "k": "The roads are very busy right now. The subway is better."
+      },
+      {
+        "s": "소피",
+        "t": "교통카드는 어디에서 사요?",
+        "p": "Gyotongkadeuneun eodieseo sayo?",
+        "k": "Where can I buy a transportation card?"
+      },
+      {
+        "s": "역무원",
+        "t": "저기 편의점에서 사세요.",
+        "p": "Jeogi pyeonuijeomeseo saseyo.",
+        "k": "You can buy one at the convenience store over there."
+      }
+    ]
+  },
+  "reading": {
+    "title": "서울 지하철 이용 안내",
+    "text": "서울에는 1호선부터 9호선까지 있어요. 호선은 색깔이 모두 달라요. 2호선은 초록색이고 3호선은 주황색이에요.\n표는 역에서 사요. 교통카드는 표보다 더 편해요. 교통카드는 편의점에서 팔아요. 교통카드로 버스도 타요.\n인천공항에서 서울역까지 공항철도로 한 시간 걸려요. 서울역에서 명동역까지는 4호선으로 5분 걸려요.\n지하철은 아침 5시 30분부터 밤 12시까지 다녀요. 아침 7시에서 9시 사이에는 사람이 아주 많아요.",
+    "p": "Seoureneun 1hoseonbuteo 9hoseonkkaji isseoyo. Hoseoneun saekkari modu dallayo. 2hoseoneun choroksaegigo 3hoseoneun juhwangsaegieyo.\nPyoneun yeogeseo sayo. Gyotongkadeuneun pyoboda deo pyeonhaeyo. Gyotongkadeuneun pyeonuijeomeseo parayo. Gyotongkadeuro beoseudo tayo.\nIncheongonghangeseo Seoullyeokkaji gonghangcheoldoro han sigan geollyeoyo. Seoullyeogeseo Myeongdongnyeokkajineun 4hoseoneuro 5bun geollyeoyo.\nJihacheoreun achim 5si 30bunbuteo bam 12sikkaji danyeoyo. Achim 7sieseo 9si saieneun sarami aju manayo.",
+    "k": "Seoul has Lines 1 to 9. Each line has a different color: Line 2 is green and Line 3 is orange.\nYou can buy tickets at the station. A transportation card is more convenient than a ticket. Transportation cards are sold at convenience stores, and you can take the bus with them too.\nIt takes an hour from Incheon Airport to Seoul Station on the airport railroad. From Seoul Station to Myeongdong Station it takes five minutes on Line 4.\nThe subway runs from 5:30 in the morning until midnight. Between 7 and 9 in the morning it is very crowded."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n저는 회사에 지하철(　) 가요.",
+      "options": [
+        "으로",
+        "로",
+        "에서",
+        "까지"
+      ],
+      "answer": 1,
+      "explain": "지하철 ends in ㄹ, so 'by' is -로: 지하철로. ×지하철으로 is a common mistake. 에서 and 까지 do not express means of transport."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n저기에서 오른쪽(　) 가세요.",
+      "options": [
+        "로",
+        "을",
+        "으로",
+        "에서"
+      ],
+      "answer": 2,
+      "explain": "오른쪽 ends in the consonant ㄱ, so direction is -으로: 오른쪽으로 가세요. -로 follows vowels and ㄹ only."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best pair for the blanks.\n서울역(　) 인사동(　) 지하철로 20분 걸려요.",
+      "options": [
+        "까지 / 에서",
+        "부터 / 에",
+        "에 / 까지",
+        "에서 / 까지"
+      ],
+      "answer": 3,
+      "explain": "For places, 'from … to …' is N에서 N까지: 서울역에서 인사동까지. 부터 is used mainly for time, and 에 marks a destination, not a starting point."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\nA: 집에서 학교까지 (　) 걸려요?\nB: 버스로 30분 걸려요.",
+      "options": [
+        "얼마나",
+        "어디",
+        "누구",
+        "무슨"
+      ],
+      "answer": 0,
+      "explain": "B answers with a length of time, so A asks 얼마나 걸려요? (How long does it take?). 어디 is 'where', 누구 'who', and 무슨 must come before a noun."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n어제 도서관에서 세 시간 (　) 공부했어요.",
+      "options": [
+        "에서",
+        "으로",
+        "보다",
+        "동안"
+      ],
+      "answer": 3,
+      "explain": "세 시간 동안 means 'for three hours', the length of the studying. 에서, 으로 and 보다 do not express a period of time."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n종로3가역에서 3호선으로 (　).",
+      "options": [
+        "건너세요",
+        "갈아타세요",
+        "걸리세요",
+        "막히세요"
+      ],
+      "answer": 1,
+      "explain": "Changing from one subway line to another is 갈아타다: 3호선으로 갈아타세요. 건너다 is to cross, 걸리다 to take time, and 막히다 to be jammed."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n횡단보도에서 길을 (　).",
+      "options": [
+        "내려요",
+        "갈아타요",
+        "건너요",
+        "걸려요"
+      ],
+      "answer": 2,
+      "explain": "You cross (건너다) the road at a crosswalk. 내리다 is to get off, 갈아타다 to transfer, and 걸리다 to take time."
+    },
+    {
+      "type": "usage",
+      "q": "Choose the sentence with the most similar meaning.\n집에서 회사까지 걸어서 10분 걸려요.",
+      "options": [
+        "회사가 집에서 아주 멀어요.",
+        "회사에 택시로 10분 동안 가요.",
+        "집에서 회사까지 10분 동안 걸어요.",
+        "회사에서 10분 동안 일해요."
+      ],
+      "answer": 2,
+      "explain": "'It takes 10 minutes on foot from home to the office' means the same as 'I walk for 10 minutes from home to the office'. Ten minutes is not far, the original is not about a taxi, and option 4 is about working."
+    },
+    {
+      "type": "reading",
+      "q": "Which statement matches the reading?",
+      "options": [
+        "교통카드는 역에서만 팔아요.",
+        "인천공항에서 서울역까지 한 시간 걸려요.",
+        "2호선은 주황색이에요.",
+        "지하철은 새벽 1시에도 다녀요."
+      ],
+      "answer": 1,
+      "explain": "The text says 인천공항에서 서울역까지 공항철도로 한 시간 걸려요. Cards are sold at convenience stores, Line 2 is green, and the subway runs only until midnight."
+    },
+    {
+      "type": "reading",
+      "q": "What is the main purpose of this text?",
+      "options": [
+        "To explain how to use the Seoul subway",
+        "To advertise a convenience store",
+        "To recommend taxis over the subway",
+        "To introduce Myeongdong's shops"
+      ],
+      "answer": 0,
+      "explain": "The text tells foreign visitors about the lines, tickets and cards, travel times and operating hours: it is a guide to using the subway."
+    }
+  ]
+}

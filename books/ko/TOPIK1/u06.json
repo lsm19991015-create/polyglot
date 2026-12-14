@@ -1,0 +1,390 @@
+{
+  "no": 6,
+  "title": "사과 세 개 주세요",
+  "title_en": "Three Apples, Please",
+  "goal": "Buy things and say quantities with native Korean numbers and counters.",
+  "grammar": [
+    {
+      "pattern": "하나·둘·셋 …",
+      "meaning": "native Korean numbers: 1, 2, 3 …",
+      "explain": "The native Korean numbers are 하나 1, 둘 2, 셋 3, 넷 4, 다섯 5, 여섯 6, 일곱 7, 여덟 8, 아홉 9, 열 10, 열하나 11, 스물 20. They are used for counting things and people (and later for hours and age). Before a counter, five of them change their shape: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네, 스물 → 스무, so you say 한 개, 두 명, 스무 개, and 11 becomes 열한 개. The most common mistakes are ×하나 개 and ×셋 명; another is using Sino-Korean numbers (Unit 5) for counting: ×삼 개.",
+      "examples": [
+        {
+          "t": "하나, 둘, 셋! 김치!",
+          "p": "Hana, dul, set! Gimchi!",
+          "k": "One, two, three! Say cheese!"
+        },
+        {
+          "t": "A: 가족이 몇 명이에요? B: 네 명이에요.",
+          "p": "A: Gajogi myeot myeongieyo? B: Ne myeongieyo.",
+          "k": "A: How many people are in your family? B: Four."
+        },
+        {
+          "t": "귤이 열 개 있어요.",
+          "p": "Gyuri yeol gae isseoyo.",
+          "k": "There are ten tangerines."
+        },
+        {
+          "t": "우리 반 학생은 열두 명이에요.",
+          "p": "Uri ban haksaengeun yeoldu myeongieyo.",
+          "k": "There are twelve students in our class."
+        }
+      ]
+    },
+    {
+      "pattern": "개·명·병·잔·마리·권",
+      "meaning": "counters: things, people, bottles, cups, animals, books",
+      "explain": "To count, say the noun first, then the number and the counter: 사과 세 개 (three apples), 학생 다섯 명 (five students). 개 is for most objects, 명 for people, 병 for bottles, 잔 for cups and glasses, 마리 for animals and fish, and 권 for books. Ask with 몇: 몇 개, 몇 명. Learners often put the number in front of the noun as in English (×세 사과) or leave out the counter (×사과 세): keep the order noun + number + counter. Write a space between a number word and its counter (세 개), but none after digits (3개).",
+      "examples": [
+        {
+          "t": "교실에 학생이 다섯 명 있어요.",
+          "p": "Gyosire haksaengi daseot myeong isseoyo.",
+          "k": "There are five students in the classroom."
+        },
+        {
+          "t": "물 두 병하고 커피 한 잔 주세요.",
+          "p": "Mul du byeonghago keopi han jan juseyo.",
+          "k": "Two bottles of water and a cup of coffee, please."
+        },
+        {
+          "t": "우리 집에 고양이가 한 마리 있어요.",
+          "p": "Uri jibe goyangiga han mari isseoyo.",
+          "k": "We have a cat at home."
+        },
+        {
+          "t": "가방 안에 책이 세 권 있어요.",
+          "p": "Gabang ane chaegi se gwon isseoyo.",
+          "k": "There are three books in the bag."
+        }
+      ]
+    },
+    {
+      "pattern": "N 주세요",
+      "meaning": "please give me N; N, please",
+      "explain": "주세요 is a polite way to ask for something in a shop, market or restaurant: 사과 주세요 (Apples, please). Add the quantity after the noun: 사과 세 개 주세요. You can point and say 이거 주세요 (This one, please). In everyday speech the object particle 을/를 (Unit 7) is usually left out here. Note that N 주세요 asks for a thing; to ask someone to do something for you, Korean uses a verb form you will learn in Unit 18. To ask the price, say 얼마예요?",
+      "examples": [
+        {
+          "t": "이거 주세요.",
+          "p": "Igeo juseyo.",
+          "k": "This one, please."
+        },
+        {
+          "t": "토마토 다섯 개 주세요.",
+          "p": "Tomato daseot gae juseyo.",
+          "k": "Five tomatoes, please."
+        },
+        {
+          "t": "아저씨, 봉투 하나 주세요.",
+          "p": "Ajeossi, bongtu hana juseyo.",
+          "k": "Excuse me, could I have a bag, please?"
+        },
+        {
+          "t": "커피 두 잔 주세요.",
+          "p": "Keopi du jan juseyo.",
+          "k": "Two coffees, please."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "사과",
+      "r": "sagwa",
+      "k": "apple"
+    },
+    {
+      "w": "배",
+      "r": "bae",
+      "k": "pear (Korean pear)"
+    },
+    {
+      "w": "바나나",
+      "r": "banana",
+      "k": "banana"
+    },
+    {
+      "w": "딸기",
+      "r": "ttalgi",
+      "k": "strawberry"
+    },
+    {
+      "w": "포도",
+      "r": "podo",
+      "k": "grapes"
+    },
+    {
+      "w": "귤",
+      "r": "gyul",
+      "k": "tangerine"
+    },
+    {
+      "w": "수박",
+      "r": "subak",
+      "k": "watermelon"
+    },
+    {
+      "w": "토마토",
+      "r": "tomato",
+      "k": "tomato"
+    },
+    {
+      "w": "감자",
+      "r": "gamja",
+      "k": "potato"
+    },
+    {
+      "w": "양파",
+      "r": "yangpa",
+      "k": "onion"
+    },
+    {
+      "w": "오이",
+      "r": "oi",
+      "k": "cucumber"
+    },
+    {
+      "w": "당근",
+      "r": "danggeun",
+      "k": "carrot"
+    },
+    {
+      "w": "과일",
+      "r": "gwail",
+      "k": "fruit"
+    },
+    {
+      "w": "채소",
+      "r": "chaeso",
+      "k": "vegetable"
+    },
+    {
+      "w": "시장",
+      "r": "sijang",
+      "k": "market"
+    },
+    {
+      "w": "가게",
+      "r": "gage",
+      "k": "store, shop"
+    },
+    {
+      "w": "얼마",
+      "r": "eolma",
+      "k": "how much"
+    },
+    {
+      "w": "원",
+      "r": "won",
+      "k": "won (Korean currency)"
+    },
+    {
+      "w": "아저씨",
+      "r": "ajeossi",
+      "k": "sir, mister (a middle-aged man)"
+    },
+    {
+      "w": "봉투",
+      "r": "bongtu",
+      "k": "(plastic) bag, envelope"
+    }
+  ],
+  "dialogue": {
+    "scene": "A fruit stall at Gwangjang Market, Seoul: Andrei, an engineer from Russia who lives in Seoul, buys fruit from the stall owner",
+    "lines": [
+      {
+        "s": "아주머니",
+        "t": "어서 오세요! 사과가 아주 맛있어요.",
+        "p": "Eoseo oseyo! Sagwaga aju masisseoyo.",
+        "k": "Welcome! The apples are really good."
+      },
+      {
+        "s": "안드레이",
+        "t": "안녕하세요? 사과 한 개에 얼마예요?",
+        "p": "Annyeonghaseyo? Sagwa han gaee eolmayeyo?",
+        "k": "Hello. How much is one apple?"
+      },
+      {
+        "s": "아주머니",
+        "t": "한 개에 1,500원이에요.",
+        "p": "Han gaee cheonobaek wonieyo.",
+        "k": "1,500 won each."
+      },
+      {
+        "s": "안드레이",
+        "t": "사과 세 개 주세요.",
+        "p": "Sagwa se gae juseyo.",
+        "k": "Three apples, please."
+      },
+      {
+        "s": "아주머니",
+        "t": "네, 세 개요. 귤도 있어요. 귤은 열 개에 3,000원이에요.",
+        "p": "Ne, se gaeyo. Gyuldo isseoyo. Gyureun yeol gaee samcheon wonieyo.",
+        "k": "Sure, three. We've got tangerines too: ten for 3,000 won."
+      },
+      {
+        "s": "안드레이",
+        "t": "와, 귤도 열 개 주세요.",
+        "p": "Wa, gyuldo yeol gae juseyo.",
+        "k": "Oh, then ten tangerines too, please."
+      },
+      {
+        "s": "아주머니",
+        "t": "여기 있어요. 전부 7,500원이에요.",
+        "p": "Yeogi isseoyo. Jeonbu chilcheonobaek wonieyo.",
+        "k": "Here you are. That's 7,500 won altogether."
+      },
+      {
+        "s": "안드레이",
+        "t": "저, 봉투도 하나 주세요.",
+        "p": "Jeo, bongtudo hana juseyo.",
+        "k": "Um, could I have a bag too, please?"
+      },
+      {
+        "s": "아주머니",
+        "t": "네, 여기요. 귤 하나는 서비스예요!",
+        "p": "Ne, yeogiyo. Gyul hananeun seobiseuyeyo!",
+        "k": "Sure, here. And one tangerine is on the house!"
+      },
+      {
+        "s": "안드레이",
+        "t": "와, 감사합니다!",
+        "p": "Wa, gamsahamnida!",
+        "k": "Oh, thank you!"
+      },
+      {
+        "s": "아주머니",
+        "t": "또 오세요!",
+        "p": "Tto oseyo!",
+        "k": "Come again!"
+      }
+    ]
+  },
+  "reading": {
+    "title": "행복 과일 채소 가게 가격표",
+    "text": "사과 한 개 1,500원 / 배 한 개 3,000원 / 귤 열 개 3,000원\n감자 다섯 개 2,000원 / 양파 세 개 2,000원 / 오이 두 개 1,000원\n오늘의 특가는 딸기예요! 딸기는 한 상자에 6,000원, 두 상자에 10,000원이에요.\n수박은 오늘 없어요. 토마토는 한 바구니에 4,000원이에요.\n봉투는 한 장에 100원이에요.",
+    "p": "Sagwa han gae cheonobaek won / bae han gae samcheon won / gyul yeol gae samcheon won\nGamja daseot gae icheon won / yangpa se gae icheon won / oi du gae cheon won\nOneurui teukganeun ttalgiyeyo! Ttalgineun han sangjae yukcheon won, du sangjae man wonieyo.\nSubageun oneul eopseoyo. Tomatoneun han bagunie sacheon wonieyo.\nBongtuneun han jange baek wonieyo.",
+    "k": "Apples 1,500 won each / Pears 3,000 won each / Tangerines 3,000 won for ten\nPotatoes 2,000 won for five / Onions 2,000 won for three / Cucumbers 1,000 won for two\nToday's special is strawberries! 6,000 won a box, or 10,000 won for two boxes.\nNo watermelons today. Tomatoes are 4,000 won a basket.\nBags are 100 won each."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank. (3)\n사과 (　) 개 주세요.",
+      "options": [
+        "셋",
+        "세",
+        "삼",
+        "석"
+      ],
+      "answer": 1,
+      "explain": "Before a counter, 셋 changes to 세: 사과 세 개. 셋 is used only without a counter, 삼 is the Sino-Korean number, and 석 is not used with 개."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n교실에 학생이 다섯 (　) 있어요.",
+      "options": [
+        "개",
+        "마리",
+        "권",
+        "명"
+      ],
+      "answer": 3,
+      "explain": "People are counted with 명. 개 is for things, 마리 for animals, and 권 for books."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n물 두 (　) 주세요.",
+      "options": [
+        "병",
+        "명",
+        "권",
+        "마리"
+      ],
+      "answer": 0,
+      "explain": "Water in bottles is counted with 병: 물 두 병. 명 counts people, 권 books, and 마리 animals."
+    },
+    {
+      "type": "grammar",
+      "q": "You see two cats. Choose the correct expression.",
+      "options": [
+        "두 고양이 마리",
+        "고양이 둘 마리",
+        "고양이 두 마리",
+        "고양이 이 마리"
+      ],
+      "answer": 2,
+      "explain": "The order is noun + number + counter, and 둘 becomes 두 before a counter: 고양이 두 마리. The Sino-Korean 이 is not used for counting animals."
+    },
+    {
+      "type": "grammar",
+      "q": "You want twenty eggs. Choose the correct expression.",
+      "options": [
+        "계란 스무 개",
+        "계란 스물 개",
+        "계란 두십 개",
+        "계란 열둘 개"
+      ],
+      "answer": 0,
+      "explain": "20 is 스물, and before a counter it becomes 스무: 스무 개. ×두십 does not exist, and 열둘 is 12 (열두 개)."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\nA: 이 수박 (　)예요?\nB: 15,000원이에요.",
+      "options": [
+        "몇 개",
+        "뭐",
+        "얼마",
+        "어디"
+      ],
+      "answer": 2,
+      "explain": "B answers with a price in won, so A asked 얼마예요? (How much is it?). 몇 개 asks how many, 뭐 asks what, and 어디 asks where."
+    },
+    {
+      "type": "vocab",
+      "q": "What is this about?\n사과, 배, 딸기, 포도가 있어요.",
+      "options": [
+        "채소",
+        "가게",
+        "시장",
+        "과일"
+      ],
+      "answer": 3,
+      "explain": "Apples, pears, strawberries and grapes are all fruit (과일), not vegetables (채소). The sentence does not describe a shop or a market."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n감자하고 양파하고 당근은 (　)예요.",
+      "options": [
+        "과일",
+        "채소",
+        "시장",
+        "봉투"
+      ],
+      "answer": 1,
+      "explain": "Potatoes, onions and carrots are vegetables (채소). They are not fruit, and they are not a market or a bag."
+    },
+    {
+      "type": "reading",
+      "q": "According to the price board, which is true?",
+      "options": [
+        "딸기 두 상자는 10,000원이에요.",
+        "오늘은 수박이 있어요.",
+        "오이 한 개는 1,000원이에요.",
+        "봉투는 한 장에 1,000원이에요."
+      ],
+      "answer": 0,
+      "explain": "The board says 두 상자에 10,000원. There are no watermelons today, 1,000 won buys two cucumbers, and a bag costs 100 won."
+    },
+    {
+      "type": "reading",
+      "q": "You buy two apples. How much do you pay?",
+      "options": [
+        "1,500원",
+        "4,000원",
+        "6,000원",
+        "3,000원"
+      ],
+      "answer": 3,
+      "explain": "One apple is 1,500 won, so two apples are 3,000 won (삼천 원)."
+    }
+  ]
+}

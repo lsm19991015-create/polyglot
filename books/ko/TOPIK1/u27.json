@@ -1,0 +1,369 @@
+{
+  "no": 27,
+  "title": "맵지만 맛있어요",
+  "title_en": "Spicy but Delicious",
+  "goal": "Describe tastes and feelings with irregular adjectives.",
+  "grammar": [
+    {
+      "pattern": "ㅂ 불규칙",
+      "meaning": "ㅂ-irregular words (맵다 → 매워요, 매운)",
+      "explain": "Most adjectives whose stem ends in ㅂ, such as 맵다, 뜨겁다, 차갑다, 즐겁다, 덥다 and 어렵다, change ㅂ to 우 before an ending that starts with a vowel: 맵 + 어요 → 매워요, 맵 + 었어요 → 매웠어요, 맵 + 은 → 매운. Before an ending that starts with a consonant nothing changes: 맵고, 맵지만, 맵네요. Learners often write ×맵어요 or ×맵은, but the opposite mistake is common too: 입다, 좁다 and 잡다 are regular (입어요, 좁아요), so ×이워요 is wrong. 돕다 is special and becomes 도와요.",
+      "examples": [
+        {
+          "t": "이 떡볶이는 정말 매워요.",
+          "p": "I tteokbokkineun jeongmal maewoyo.",
+          "k": "This tteokbokki is really spicy."
+        },
+        {
+          "t": "국이 뜨거워요. 조심하세요.",
+          "p": "Gugi tteugeowoyo. Josimhaseyo.",
+          "k": "The soup is hot. Be careful."
+        },
+        {
+          "t": "지난 주말 여행은 정말 즐거웠어요.",
+          "p": "Jinan jumal yeohaengeun jeongmal jeulgeowosseoyo.",
+          "k": "The trip last weekend was really fun."
+        },
+        {
+          "t": "차가운 물 좀 주세요.",
+          "p": "Chagaun mul jom juseyo.",
+          "k": "Some cold water, please."
+        }
+      ]
+    },
+    {
+      "pattern": "ㅡ 탈락",
+      "meaning": "ㅡ dropping (바쁘다 → 바빠요, 예쁘다 → 예뻐요)",
+      "explain": "When a stem ends in the vowel ㅡ (바쁘다, 아프다, 예쁘다, 크다, 쓰다, 기쁘다), the ㅡ drops before -아/어. To choose 아 or 어, look at the syllable before ㅡ: if it has ㅏ or ㅗ, use -아요 (바쁘다 → 바빠요, 배고프다 → 배고파요); otherwise use -어요 (예쁘다 → 예뻐요, 슬프다 → 슬퍼요). One-syllable stems always take -어요: 크다 → 커요, 쓰다 → 써요. Before consonant endings the ㅡ stays (바쁘고, 바쁜). Typical mistakes are ×바뻐요 and ×예빠요; also don't confuse this with the 르 irregular (빠르다 → 빨라요) in Unit 39.",
+      "examples": [
+        {
+          "t": "요즘 회사 일이 정말 바빠요.",
+          "p": "Yojeum hoesa iri jeongmal bappayo.",
+          "k": "I'm really busy with work these days."
+        },
+        {
+          "t": "배고파요. 빨리 먹읍시다.",
+          "p": "Baegopayo. Ppalli meogeupsida.",
+          "k": "I'm hungry. Let's eat right away."
+        },
+        {
+          "t": "친구가 고향에 갔어요. 조금 슬퍼요.",
+          "p": "Chinguga gohyange gasseoyo. Jogeum seulpeoyo.",
+          "k": "My friend went back home. I'm a little sad."
+        },
+        {
+          "t": "커피가 너무 써요. 설탕 좀 주세요.",
+          "p": "Keopiga neomu sseoyo. Seoltang jom juseyo.",
+          "k": "The coffee is too bitter. Can I have some sugar?"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "맛",
+      "r": "Mat",
+      "k": "taste, flavor"
+    },
+    {
+      "w": "시다",
+      "r": "Sida",
+      "k": "to be sour"
+    },
+    {
+      "w": "쓰다",
+      "r": "Sseuda",
+      "k": "to be bitter"
+    },
+    {
+      "w": "고소하다",
+      "r": "Gosohada",
+      "k": "to be nutty, savory"
+    },
+    {
+      "w": "느끼하다",
+      "r": "Neukkihada",
+      "k": "to be greasy, too rich"
+    },
+    {
+      "w": "신선하다",
+      "r": "Sinseonhada",
+      "k": "to be fresh"
+    },
+    {
+      "w": "뜨겁다",
+      "r": "Tteugeopda",
+      "k": "to be hot (to the touch)"
+    },
+    {
+      "w": "차갑다",
+      "r": "Chagapda",
+      "k": "to be cold (to the touch)"
+    },
+    {
+      "w": "기쁘다",
+      "r": "Gippeuda",
+      "k": "to be glad, happy"
+    },
+    {
+      "w": "슬프다",
+      "r": "Seulpeuda",
+      "k": "to be sad"
+    },
+    {
+      "w": "배고프다",
+      "r": "Baegopeuda",
+      "k": "to be hungry"
+    },
+    {
+      "w": "즐겁다",
+      "r": "Jeulgeopda",
+      "k": "to be fun, enjoyable"
+    },
+    {
+      "w": "무섭다",
+      "r": "Museopda",
+      "k": "to be scary; to be scared"
+    },
+    {
+      "w": "행복하다",
+      "r": "Haengbokada",
+      "k": "to be happy"
+    },
+    {
+      "w": "해산물",
+      "r": "Haesanmul",
+      "k": "seafood"
+    },
+    {
+      "w": "회",
+      "r": "Hoe",
+      "k": "raw fish, sashimi"
+    },
+    {
+      "w": "조개",
+      "r": "Jogae",
+      "k": "clam, shellfish"
+    },
+    {
+      "w": "오징어",
+      "r": "Ojingeo",
+      "k": "squid"
+    },
+    {
+      "w": "새우",
+      "r": "Saeu",
+      "k": "shrimp, prawn"
+    },
+    {
+      "w": "매운탕",
+      "r": "Maeuntang",
+      "k": "spicy fish stew"
+    }
+  ],
+  "dialogue": {
+    "scene": "A seafood restaurant at Jagalchi Market in Busan, in the evening: Ji-hun, a Busan local, takes his friend Emma, an exchange student from Germany, to dinner.",
+    "lines": [
+      {
+        "s": "지훈",
+        "t": "엠마 씨, 여기가 자갈치시장이에요. 해산물이 정말 신선해요.",
+        "p": "Emma ssi, yeogiga Jagalchisijangieyo. Haesanmuri jeongmal sinseonhaeyo.",
+        "k": "Emma, this is Jagalchi Market. The seafood here is really fresh."
+      },
+      {
+        "s": "엠마",
+        "t": "와, 사람이 정말 많네요. 저는 너무 배고파요.",
+        "p": "Wa, sarami jeongmal manneyo. Jeoneun neomu baegopayo.",
+        "k": "Wow, there are so many people. I'm starving."
+      },
+      {
+        "s": "지훈",
+        "t": "오늘은 회하고 매운탕을 먹을까요?",
+        "p": "Oneureun hoehago maeuntangeul meogeulkkayo?",
+        "k": "Shall we have raw fish and spicy fish stew tonight?"
+      },
+      {
+        "s": "엠마",
+        "t": "좋아요. 매운탕은 많이 매워요?",
+        "p": "Joayo. Maeuntangeun mani maewoyo?",
+        "k": "Great. Is the fish stew very spicy?"
+      },
+      {
+        "s": "지훈",
+        "t": "조금 맵지만 맛있어요.",
+        "p": "Jogeum maepjiman masisseoyo.",
+        "k": "It's a bit spicy, but it's delicious."
+      },
+      {
+        "s": "사장님",
+        "t": "회 나왔어요. 매운탕은 뜨거워요. 조심하세요.",
+        "p": "Hoe nawasseoyo. Maeuntangeun tteugeowoyo. Josimhaseyo.",
+        "k": "Here's the raw fish. The stew is hot, so be careful."
+      },
+      {
+        "s": "엠마",
+        "t": "음, 회가 고소하고 맛있어요.",
+        "p": "Eum, hoega gosohago masisseoyo.",
+        "k": "Mm, the fish is savory and delicious."
+      },
+      {
+        "s": "지훈",
+        "t": "오징어도 먹을래요? 이것도 아주 신선해요.",
+        "p": "Ojingeodo meogeullaeyo? Igeotdo aju sinseonhaeyo.",
+        "k": "Do you want some squid too? It's very fresh as well."
+      },
+      {
+        "s": "엠마",
+        "t": "네. 아, 매운탕이 정말 맵네요! 그래도 맛있어요.",
+        "p": "Ne. A, maeuntangi jeongmal maemneyo! Geuraedo masisseoyo.",
+        "k": "Yes. Oh, the stew really is spicy! Still, it's tasty."
+      },
+      {
+        "s": "지훈",
+        "t": "여기 차가운 물 있어요.",
+        "p": "Yeogi chagaun mul isseoyo.",
+        "k": "Here's some cold water."
+      },
+      {
+        "s": "엠마",
+        "t": "고마워요. 부산 여행이 정말 즐거워요. 지금 아주 행복해요.",
+        "p": "Gomawoyo. Busan yeohaengi jeongmal jeulgeowoyo. Jigeum aju haengbokaeyo.",
+        "k": "Thanks. I'm really enjoying my trip to Busan. I'm so happy right now."
+      },
+      {
+        "s": "지훈",
+        "t": "저도 기뻐요. 다음에 또 같이 와요.",
+        "p": "Jeodo gippeoyo. Daeume tto gachi wayo.",
+        "k": "I'm glad too. Let's come again together."
+      }
+    ]
+  },
+  "reading": {
+    "title": "자갈치시장 맛집 후기",
+    "text": "지난 토요일에 친구와 부산 자갈치시장에 갔어요. 시장 2층의 '바다식당'에서 회와 매운탕을 먹었어요.\n회는 아주 신선하고 고소했어요. 매운탕은 조금 매웠지만 정말 맛있었어요. 국물이 뜨거웠어요. 새우와 조개도 많이 있었어요. 사장님도 아주 친절했어요.\n주말에는 손님이 많아요. 우리는 30분 동안 기다렸어요. 그래도 또 가고 싶어요. 매운 음식을 못 먹어요? 지리(맑은 탕)를 주문하세요.\n별점: ★★★★☆",
+    "p": "Jinan toyoire chinguwa Busan Jagalchisijange gasseoyo. Sijang 2cheungui 'Badasikdang'eseo hoewa maeuntangeul meogeosseoyo.\nHoeneun aju sinseonhago gosohaesseoyo. Maeuntangeun jogeum maewotjiman jeongmal masisseosseoyo. Gungmuri tteugeowosseoyo. Saeuwa jogaedo mani isseosseoyo. Sajangnimdo aju chinjeolhaesseoyo.\nJumareneun sonnimi manayo. Urineun 30bun dongan gidaryeosseoyo. Geuraedo tto gago sipeoyo. Maeun eumsigeul mot meogeoyo? Jiri(malgeun tang)reul jumunhaseyo.\nByeoljeom: ★★★★☆",
+    "k": "Last Saturday I went to Jagalchi Market in Busan with a friend. We had raw fish and spicy fish stew at 'Bada Restaurant' on the market's second floor.\nThe raw fish was very fresh and savory. The stew was a little spicy, but really delicious. The broth was hot. There were plenty of shrimp and clams in it too. The owner was very friendly as well.\nAt weekends there are a lot of customers. We waited for thirty minutes. Still, I want to go again. Can't eat spicy food? Order jiri (clear fish soup).\nRating: ★★★★☆"
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the correct form for the blank.\n이 김치찌개는 너무 (　).",
+      "options": [
+        "맵어요",
+        "매와요",
+        "매워요",
+        "맵아요"
+      ],
+      "answer": 2,
+      "explain": "맵다 is ㅂ-irregular: before -어요 the ㅂ becomes 우, so 맵 + 어요 → 매워요. ×맵어요 keeps the ㅂ, and ×매와요 uses the wrong vowel."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct form for the blank.\n(　) 물 좀 주세요.",
+      "options": [
+        "차가운",
+        "차갑은",
+        "차가워",
+        "차갑는"
+      ],
+      "answer": 0,
+      "explain": "Before a noun, 차갑다 becomes 차갑 → 차가우 + ㄴ = 차가운. ×차갑은 and ×차갑는 keep the ㅂ, and 차가워 cannot come before a noun."
+    },
+    {
+      "type": "grammar",
+      "q": "Which sentence is correct?",
+      "options": [
+        "어제 여행이 즐겁었어요.",
+        "제 방은 좁아요.",
+        "이 가방은 무겁어요.",
+        "날씨가 더와요."
+      ],
+      "answer": 1,
+      "explain": "좁다 is a regular ㅂ word, so 좁아요 is correct. The others should be 즐거웠어요, 무거워요 and 더워요."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct form for the blank.\n요즘 일이 많아요. 정말 (　).",
+      "options": [
+        "바뻐요",
+        "바쁘어요",
+        "바쁘요",
+        "바빠요"
+      ],
+      "answer": 3,
+      "explain": "바쁘다 drops ㅡ, and the syllable before it (바) has ㅏ, so it takes -아요: 바빠요. ×바뻐요 is the most common mistake."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct form for the blank.\n어제 머리가 많이 (　).",
+      "options": [
+        "아펐어요",
+        "아팠어요",
+        "아프었어요",
+        "아팟어요"
+      ],
+      "answer": 1,
+      "explain": "아프다 drops ㅡ, and 아 has ㅏ, so the past form is 아팠어요. ×아펐어요 chooses the wrong vowel, and ×아프었어요 keeps the ㅡ."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n아침하고 점심을 안 먹었어요. 너무 (　).",
+      "options": [
+        "배고파요",
+        "슬퍼요",
+        "무서워요",
+        "차가워요"
+      ],
+      "answer": 0,
+      "explain": "Someone who skipped breakfast and lunch is hungry: 배고파요. 슬퍼요 (sad), 무서워요 (scary) and 차가워요 (cold) have no connection to missing meals."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n레몬은 맛이 (　).",
+      "options": [
+        "짜요",
+        "고소해요",
+        "느끼해요",
+        "셔요"
+      ],
+      "answer": 3,
+      "explain": "Lemons are sour: 시다 → 셔요. 짜다 is salty, 고소하다 nutty and 느끼하다 greasy."
+    },
+    {
+      "type": "usage",
+      "q": "Choose the word with the opposite meaning.\n국이 뜨거워요.",
+      "options": [
+        "싱거워요",
+        "차가워요",
+        "매워요",
+        "신선해요"
+      ],
+      "answer": 1,
+      "explain": "뜨겁다 (hot to the touch) is the opposite of 차갑다 (cold). 싱겁다 means bland, 맵다 spicy and 신선하다 fresh."
+    },
+    {
+      "type": "reading",
+      "q": "Which statement matches the review?",
+      "options": [
+        "회는 신선하지 않았어요.",
+        "평일에 손님이 아주 많아요.",
+        "매운탕에 새우와 조개가 있었어요.",
+        "사장님이 친절하지 않았어요."
+      ],
+      "answer": 2,
+      "explain": "The writer says 새우와 조개도 많이 있었어요 about the stew. The raw fish was fresh, the crowds are at weekends, and the owner was very friendly."
+    },
+    {
+      "type": "reading",
+      "q": "What does the writer suggest for people who cannot eat spicy food?",
+      "options": [
+        "Ordering jiri, a clear fish soup",
+        "Eating only raw fish",
+        "Going on a weekday",
+        "Asking for cold water"
+      ],
+      "answer": 0,
+      "explain": "The review says 매운 음식을 못 먹어요? 지리(맑은 탕)를 주문하세요 (Can't eat spicy food? Order jiri, a clear soup)."
+    }
+  ]
+}

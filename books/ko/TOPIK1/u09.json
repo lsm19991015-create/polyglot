@@ -1,0 +1,396 @@
+{
+  "no": 9,
+  "title": "생일이 언제예요?",
+  "title_en": "When's Your Birthday?",
+  "goal": "Talk about dates and days of the week and ask basic questions.",
+  "grammar": [
+    {
+      "pattern": "N월 N일·N요일",
+      "meaning": "dates (month, day) and days of the week",
+      "explain": "Months and days use Sino-Korean numbers: 일월, 이월 … 십이월, and 일 일, 이 일 … 삼십일 일. Two months change their sound and spelling: 6월 is 유월 and 10월 is 시월 (not ×육월, ×십월). The days of the week are 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일. Ask the date with 몇 월 며칠이에요? (note the spelling 며칠, never ×몇 일) and the day of the week with 무슨 요일이에요? Korean puts the bigger unit first: {10월 9일 금요일|시월 구 일 금요일}.",
+      "examples": [
+        {
+          "t": "제 생일은 6월 15일이에요.",
+          "p": "Je saengireun yuwol sibo irieyo.",
+          "k": "My birthday is June 15th."
+        },
+        {
+          "t": "A: 오늘이 몇 월 며칠이에요? B: 10월 9일이에요. 한글날이에요.",
+          "p": "A: Oneuri myeot wol myeochirieyo? B: Siwol gu irieyo. Hangeullarieyo.",
+          "k": "A: What's the date today? B: It's October 9th. It's Hangeul Day."
+        },
+        {
+          "t": "A: 오늘이 무슨 요일이에요? B: 수요일이에요.",
+          "p": "A: Oneuri museun yoirieyo? B: Suyoirieyo.",
+          "k": "A: What day is it today? B: It's Wednesday."
+        },
+        {
+          "t": "시험은 12월 3일 목요일이에요.",
+          "p": "Siheomeun sibiwol sam il mogyoirieyo.",
+          "k": "The exam is on Thursday, December 3rd."
+        }
+      ]
+    },
+    {
+      "pattern": "누구·언제·어디·뭐",
+      "meaning": "who, when, where, what",
+      "explain": "Korean question words stay in the place where the answer would go, so the word order does not change: 생일이 언제예요? (When is your birthday?) → 생일이 3월 2일이에요. 누구 (who) becomes 누가 with the subject particle (×누구가). 언제 (when) does not take 에 (×언제에). 어디 (where) takes 에 or 에서 like any place (어디에 가요? 어디에서 일해요?). 뭐 (what) is the spoken form of 무엇; 무엇이 shortens to 뭐가 and 무엇을 to 뭘.",
+      "examples": [
+        {
+          "t": "A: 생일이 언제예요? B: 3월 2일이에요.",
+          "p": "A: Saengiri eonjeyeyo? B: Samwol i irieyo.",
+          "k": "A: When is your birthday? B: It's March 2nd."
+        },
+        {
+          "t": "A: 이 사람은 누구예요? B: 제 친구예요.",
+          "p": "A: I sarameun nuguyeyo? B: Je chinguyeyo.",
+          "k": "A: Who is this? B: It's my friend."
+        },
+        {
+          "t": "A: 누가 파티에 와요? B: 반 친구들이 와요.",
+          "p": "A: Nuga patie wayo? B: Ban chingudeuri wayo.",
+          "k": "A: Who's coming to the party? B: My classmates are."
+        },
+        {
+          "t": "A: 일요일에 뭐 해요? B: 집에서 쉬어요.",
+          "p": "A: Iryoire mwo haeyo? B: Jibeseo swieoyo.",
+          "k": "A: What are you doing on Sunday? B: I'm resting at home."
+        }
+      ]
+    },
+    {
+      "pattern": "N에 가다/오다",
+      "meaning": "to go/come to N",
+      "explain": "With verbs of movement such as 가다 (go) and 오다 (come), 에 marks the destination: 학교에 가요, 우리 집에 와요. In the polite present 가다 becomes 가요 and 오다 becomes 와요. Do not use 에서 here: 에서 marks where an action happens (Unit 7), so 도서관에 가요 means 'I go to the library', but 도서관에서 공부해요 means 'I study at the library'. To ask where someone is going, say 어디에 가요? (often shortened to 어디 가요?).",
+      "examples": [
+        {
+          "t": "저는 매일 학교에 가요.",
+          "p": "Jeoneun maeil hakgyoe gayo.",
+          "k": "I go to school every day."
+        },
+        {
+          "t": "A: 어디에 가요? B: 도서관에 가요.",
+          "p": "A: Eodie gayo? B: Doseogwane gayo.",
+          "k": "A: Where are you going? B: To the library."
+        },
+        {
+          "t": "내일 친구가 우리 집에 와요.",
+          "p": "Naeil chinguga uri jibe wayo.",
+          "k": "A friend is coming to my place tomorrow."
+        },
+        {
+          "t": "크리스마스에 고향에 가요.",
+          "p": "Keuriseumaseue gohyange gayo.",
+          "k": "I'm going home for Christmas."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "월요일",
+      "r": "woryoil",
+      "k": "Monday"
+    },
+    {
+      "w": "화요일",
+      "r": "hwayoil",
+      "k": "Tuesday"
+    },
+    {
+      "w": "수요일",
+      "r": "suyoil",
+      "k": "Wednesday"
+    },
+    {
+      "w": "목요일",
+      "r": "mogyoil",
+      "k": "Thursday"
+    },
+    {
+      "w": "금요일",
+      "r": "geumyoil",
+      "k": "Friday"
+    },
+    {
+      "w": "토요일",
+      "r": "toyoil",
+      "k": "Saturday"
+    },
+    {
+      "w": "일요일",
+      "r": "iryoil",
+      "k": "Sunday"
+    },
+    {
+      "w": "요일",
+      "r": "yoil",
+      "k": "day of the week"
+    },
+    {
+      "w": "날짜",
+      "r": "naljja",
+      "k": "date"
+    },
+    {
+      "w": "생일",
+      "r": "saengil",
+      "k": "birthday"
+    },
+    {
+      "w": "달력",
+      "r": "dallyeok",
+      "k": "calendar"
+    },
+    {
+      "w": "파티",
+      "r": "pati",
+      "k": "party"
+    },
+    {
+      "w": "시험",
+      "r": "siheom",
+      "k": "exam, test"
+    },
+    {
+      "w": "방학",
+      "r": "banghak",
+      "k": "school vacation"
+    },
+    {
+      "w": "크리스마스",
+      "r": "keuriseumaseu",
+      "k": "Christmas"
+    },
+    {
+      "w": "어린이날",
+      "r": "eorininal",
+      "k": "Children's Day (May 5)"
+    },
+    {
+      "w": "한글날",
+      "r": "hangeullal",
+      "k": "Hangeul Day (October 9)"
+    },
+    {
+      "w": "가다",
+      "r": "gada",
+      "k": "to go"
+    },
+    {
+      "w": "오다",
+      "r": "oda",
+      "k": "to come"
+    },
+    {
+      "w": "축하하다",
+      "r": "chukhahada",
+      "k": "to congratulate"
+    }
+  ],
+  "dialogue": {
+    "scene": "A classroom at a Korean language school in Busan: classmates Nitcha from Thailand, Marco from Italy and Suzy, a Korean American, fill in the class birthday calendar",
+    "lines": [
+      {
+        "s": "닛차",
+        "t": "마르코 씨, 생일이 언제예요? 우리 반 생일 달력이에요.",
+        "p": "Mareuko ssi, saengiri eonjeyeyo? Uri ban saengil dallyeogieyo.",
+        "k": "Marco, when's your birthday? It's for our class birthday calendar."
+      },
+      {
+        "s": "마르코",
+        "t": "제 생일은 오월 이십 일이에요.",
+        "p": "Je saengireun owol isip irieyo.",
+        "k": "My birthday is May 20th."
+      },
+      {
+        "s": "닛차",
+        "t": "오월 이십 일이요? 올해는 무슨 요일이에요?",
+        "p": "Owol isip iriyo? Olhaeneun museun yoirieyo?",
+        "k": "May 20th? What day of the week is it this year?"
+      },
+      {
+        "s": "수지",
+        "t": "수요일이에요. 수요일에는 수업이 있어요.",
+        "p": "Suyoirieyo. Suyoireneun sueobi isseoyo.",
+        "k": "It's a Wednesday. We have class on Wednesdays."
+      },
+      {
+        "s": "마르코",
+        "t": "그래요? 수지 씨 생일은 언제예요?",
+        "p": "Geuraeyo? Suji ssi saengireun eonjeyeyo?",
+        "k": "Oh yeah? When's your birthday, Suzy?"
+      },
+      {
+        "s": "수지",
+        "t": "저는 시월 구 일이에요. 한글날이에요!",
+        "p": "Jeoneun siwol gu irieyo. Hangeullarieyo!",
+        "k": "Mine's October 9th. It's Hangeul Day!"
+      },
+      {
+        "s": "마르코",
+        "t": "와, 생일이 한글날이에요? 닛차 씨는요?",
+        "p": "Wa, saengiri hangeullarieyo? Nitcha ssineunyo?",
+        "k": "Wow, your birthday is on Hangeul Day? What about you, Nitcha?"
+      },
+      {
+        "s": "닛차",
+        "t": "제 생일은 사월 십삼 일이에요. 그날 태국에 가요. 가족이 방콕에 있어요.",
+        "p": "Je saengireun sawol sipsam irieyo. Geunal Taeguge gayo. Gajogi Bangkoge isseoyo.",
+        "k": "Mine is April 13th. I'm going to Thailand that day. My family is in Bangkok."
+      },
+      {
+        "s": "수지",
+        "t": "와, 생일에 가족을 만나요?",
+        "p": "Wa, saengire gajogeul mannayo?",
+        "k": "Oh, you'll see your family on your birthday?"
+      },
+      {
+        "s": "닛차",
+        "t": "네, 그 주는 방학이에요.",
+        "p": "Ne, geu juneun banghagieyo.",
+        "k": "Yes, that week is a school break."
+      },
+      {
+        "s": "마르코",
+        "t": "우리 반 생일 파티는 언제예요?",
+        "p": "Uri ban saengil patineun eonjeyeyo?",
+        "k": "When is our class birthday party?"
+      },
+      {
+        "s": "수지",
+        "t": "매달 마지막 금요일이에요. 교실에서 파티를 해요.",
+        "p": "Maedal majimak geumyoirieyo. Gyosireseo patireul haeyo.",
+        "k": "On the last Friday of every month. We have the party in the classroom."
+      }
+    ]
+  },
+  "reading": {
+    "title": "한국어 2반 일주일 일정",
+    "text": "월요일(10월 5일): 수업은 오전 9시부터 오후 1시까지예요.\n화요일(10월 6일): 오후 2시에 박물관에 가요.\n수요일(10월 7일): 오전에 단어 시험이 있어요.\n목요일(10월 8일): 오후 3시에 교실에서 생일 파티를 해요. 시월 생일은 수지 씨와 오마르 씨예요.\n금요일(10월 9일): 한글날이에요. 학교도 쉬어요.\n토요일과 일요일에는 수업이 없어요.",
+    "p": "Woryoil(siwol o il): sueobeun ojeon ahop sibuteo ohu han sikkajiyeyo.\nHwayoil(siwol yuk il): ohu du sie bangmulgwane gayo.\nSuyoil(siwol chil il): ojeone daneo siheomi isseoyo.\nMogyoil(siwol pal il): ohu se sie gyosireseo saengil patireul haeyo. Siwol saengireun Suji ssiwa Omareu ssiyeyo.\nGeumyoil(siwol gu il): hangeullarieyo. Hakgyodo swieoyo.\nToyoilgwa iryoireneun sueobi eopseoyo.",
+    "k": "Monday (Oct. 5): Class is from 9 a.m. to 1 p.m.\nTuesday (Oct. 6): We go to a museum at 2 p.m.\nWednesday (Oct. 7): There's a vocabulary test in the morning.\nThursday (Oct. 8): We have a birthday party in the classroom at 3 p.m. This month's birthdays are Suzy and Omar.\nFriday (Oct. 9): It's Hangeul Day. The school is closed too.\nThere are no classes on Saturday and Sunday."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "How do you read 6월?",
+      "options": [
+        "육월",
+        "유월",
+        "여섯월",
+        "륙월"
+      ],
+      "answer": 1,
+      "explain": "6월 is pronounced and written 유월, without the final ㄱ of 육. Native numbers like 여섯 are never used for months."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best answer for the blank.\nA: 오늘이 몇 월 (　)이에요?\nB: 시월 구 일이에요.",
+      "options": [
+        "몇 일",
+        "무슨 일",
+        "언제",
+        "며칠"
+      ],
+      "answer": 3,
+      "explain": "'What day of the month' is spelled 며칠: 몇 월 며칠이에요? ×몇 일 is a common spelling mistake, 무슨 일 means 'what matter', and 언제 cannot follow 몇 월."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\nA: 이 사람은 (　)예요?\nB: 제 동생이에요.",
+      "options": [
+        "누구",
+        "언제",
+        "어디",
+        "뭐"
+      ],
+      "answer": 0,
+      "explain": "B answers with a person, so A asked 누구예요? (Who is this?). 언제 asks about time, 어디 about place, and 뭐 about things."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\nA: 생일 파티가 (　)예요?\nB: 금요일 저녁이에요.",
+      "options": [
+        "누구",
+        "어디",
+        "언제",
+        "몇"
+      ],
+      "answer": 2,
+      "explain": "The answer is a time, so the question word is 언제 (when). 몇 must be followed by a counter, and 누구/어디 ask about people and places."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\nA: 내일 어디에 가요?\nB: 도서관(　) 가요.",
+      "options": [
+        "에",
+        "에서",
+        "이",
+        "의"
+      ],
+      "answer": 0,
+      "explain": "With 가다, the destination takes 에: 도서관에 가요. 에서 marks the place of an action, and 이/의 make no sense before 가요 here."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best answer for the blank.\n12월 25일은 (　)",
+      "options": [
+        "한글날이에요.",
+        "어린이날이에요.",
+        "설날이에요.",
+        "크리스마스예요."
+      ],
+      "answer": 3,
+      "explain": "December 25th is Christmas. Hangeul Day is October 9th, Children's Day is May 5th, and 설날 (Lunar New Year) is in January or February."
+    },
+    {
+      "type": "vocab",
+      "q": "What is this about?\n월요일이에요. 화요일이에요. 수요일이에요.",
+      "options": [
+        "날짜",
+        "생일",
+        "요일",
+        "시험"
+      ],
+      "answer": 2,
+      "explain": "Monday, Tuesday and Wednesday are days of the week (요일). A 날짜 would be something like 3월 2일."
+    },
+    {
+      "type": "usage",
+      "q": "Choose the best reply.\nA: 생일 축하해요!\nB: (　)",
+      "options": [
+        "반가워요.",
+        "고마워요.",
+        "괜찮아요.",
+        "축하해요."
+      ],
+      "answer": 1,
+      "explain": "When someone says 'Happy birthday!', you thank them: 고마워요. 반가워요 is for meeting someone, 괜찮아요 means 'It's okay', and 축하해요 just repeats the greeting."
+    },
+    {
+      "type": "reading",
+      "q": "According to the schedule, which is true?",
+      "options": [
+        "목요일에 생일 파티가 있어요.",
+        "월요일에 박물관에 가요.",
+        "수요일은 한글날이에요.",
+        "토요일에 수업이 있어요."
+      ],
+      "answer": 0,
+      "explain": "The Thursday line says 교실에서 생일 파티를 해요. The museum trip is on Tuesday, Hangeul Day is Friday, and there are no classes on weekends."
+    },
+    {
+      "type": "reading",
+      "q": "When is the vocabulary test?",
+      "options": [
+        "10월 5일 오전",
+        "10월 8일 오후",
+        "10월 7일 오전",
+        "10월 9일 오전"
+      ],
+      "answer": 2,
+      "explain": "The Wednesday (October 7th) line says 오전에 단어 시험이 있어요."
+    }
+  ]
+}

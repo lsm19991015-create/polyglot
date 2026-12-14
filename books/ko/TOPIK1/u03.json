@@ -1,0 +1,390 @@
+{
+  "no": 3,
+  "title": "우리 가족 사진이에요",
+  "title_en": "This Is My Family",
+  "goal": "Introduce your family and say whose things are whose.",
+  "grammar": [
+    {
+      "pattern": "N의 (제·내)",
+      "meaning": "possessive: N's, of N",
+      "explain": "의 after a noun shows who owns something or who someone belongs to: 마리아 씨의 가방 (Maria's bag). It is attached the same way after a consonant or a vowel and, as a possessive, is usually pronounced [에]. 저의 (my, polite) is almost always shortened to 제, and 나의 (my, casual) to 내; use 제 with people you speak politely to, so ×저 가방 or ×저의 가방 sound wrong in speech. In conversation 의 is often dropped (마리아 씨 가방), and Koreans say 우리 (our) for their own family, home and country: 우리 엄마, 우리 가족.",
+      "examples": [
+        {
+          "t": "이건 제 가방이에요.",
+          "p": "Igeon je gabangieyo.",
+          "k": "This is my bag."
+        },
+        {
+          "t": "마리아 씨의 어머니는 간호사예요.",
+          "p": "Maria ssiui eomeonineun ganhosayeyo.",
+          "k": "Maria's mother is a nurse."
+        },
+        {
+          "t": "이 사람은 제 남동생이에요.",
+          "p": "I sarameun je namdongsaengieyo.",
+          "k": "This is my younger brother."
+        },
+        {
+          "t": "우리 가족 사진이에요.",
+          "p": "Uri gajok sajinieyo.",
+          "k": "It's a photo of my family."
+        }
+      ]
+    },
+    {
+      "pattern": "N도",
+      "meaning": "also, too (and in negatives: either)",
+      "explain": "도 means 'also, too' and is attached directly to the noun, after a consonant or a vowel alike: 저도, 동생도. It replaces the particles 은/는 and 이/가, so ×저는도 and ×저도는 are wrong. In a negative sentence it means 'either': 저도 학생이 아니에요 (I'm not a student either). A common mistake is to put 도 on the wrong word: 저도 회사원이에요 means 'I'm also an office worker (like you)', not 'I'm an office worker as well as something else'.",
+      "examples": [
+        {
+          "t": "저는 학생이에요. 제 동생도 학생이에요.",
+          "p": "Jeoneun haksaengieyo. Je dongsaengdo haksaengieyo.",
+          "k": "I'm a student. My younger sibling is a student, too."
+        },
+        {
+          "t": "아버지는 회사원이에요. 어머니도 회사원이에요.",
+          "p": "Abeojineun hoesawonieyo. Eomeonido hoesawonieyo.",
+          "k": "My father is an office worker. My mother is too."
+        },
+        {
+          "t": "A: 반가워요. B: 저도 반가워요.",
+          "p": "A: Bangawoyo. B: Jeodo bangawoyo.",
+          "k": "A: Nice to meet you. B: Nice to meet you, too."
+        },
+        {
+          "t": "이건 제 책이 아니에요. 그것도 제 책이 아니에요.",
+          "p": "Igeon je chaegi anieyo. Geugeotdo je chaegi anieyo.",
+          "k": "This isn't my book. That one isn't my book either."
+        }
+      ]
+    },
+    {
+      "pattern": "N하고·N와/과",
+      "meaning": "and (joining nouns)",
+      "explain": "These particles join two nouns: A하고 B, A와/과 B. 하고 is the same after any noun and is the most common in conversation. 와 comes after a vowel and 과 after a consonant (언니와, 남편과); they sound a little more formal and are typical of writing. The particle of the whole phrase goes on the last noun: 형하고 누나는 회사원이에요. These words join nouns only; to join sentences you need other forms (Unit 15), so do not write ×학생이에요하고 회사원이에요.",
+      "examples": [
+        {
+          "t": "아버지하고 어머니는 한국 사람이에요.",
+          "p": "Abeojihago eomeonineun Hanguk saramieyo.",
+          "k": "My father and mother are Korean."
+        },
+        {
+          "t": "이건 제 남편과 아들 사진이에요.",
+          "p": "Igeon je nampyeongwa adeul sajinieyo.",
+          "k": "This is a photo of my husband and my son."
+        },
+        {
+          "t": "언니와 저는 간호사예요.",
+          "p": "Eonniwa jeoneun ganhosayeyo.",
+          "k": "My older sister and I are nurses."
+        },
+        {
+          "t": "가방 속 물건은 지갑하고 열쇠예요.",
+          "p": "Gabang sok mulgeoneun jigaphago yeolsoeyeyo.",
+          "k": "The things in the bag are a wallet and a key."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "가족",
+      "r": "gajok",
+      "k": "family"
+    },
+    {
+      "w": "아버지",
+      "r": "abeoji",
+      "k": "father"
+    },
+    {
+      "w": "어머니",
+      "r": "eomeoni",
+      "k": "mother"
+    },
+    {
+      "w": "아빠",
+      "r": "appa",
+      "k": "dad"
+    },
+    {
+      "w": "엄마",
+      "r": "eomma",
+      "k": "mom"
+    },
+    {
+      "w": "부모님",
+      "r": "bumonim",
+      "k": "parents"
+    },
+    {
+      "w": "형",
+      "r": "hyeong",
+      "k": "older brother (said by a man)"
+    },
+    {
+      "w": "오빠",
+      "r": "oppa",
+      "k": "older brother (said by a woman)"
+    },
+    {
+      "w": "누나",
+      "r": "nuna",
+      "k": "older sister (said by a man)"
+    },
+    {
+      "w": "언니",
+      "r": "eonni",
+      "k": "older sister (said by a woman)"
+    },
+    {
+      "w": "동생",
+      "r": "dongsaeng",
+      "k": "younger brother or sister"
+    },
+    {
+      "w": "남동생",
+      "r": "namdongsaeng",
+      "k": "younger brother"
+    },
+    {
+      "w": "여동생",
+      "r": "yeodongsaeng",
+      "k": "younger sister"
+    },
+    {
+      "w": "남편",
+      "r": "nampyeon",
+      "k": "husband"
+    },
+    {
+      "w": "아내",
+      "r": "anae",
+      "k": "wife"
+    },
+    {
+      "w": "아들",
+      "r": "adeul",
+      "k": "son"
+    },
+    {
+      "w": "딸",
+      "r": "ttal",
+      "k": "daughter"
+    },
+    {
+      "w": "사진",
+      "r": "sajin",
+      "k": "photo"
+    },
+    {
+      "w": "친구",
+      "r": "chingu",
+      "k": "friend"
+    },
+    {
+      "w": "우리",
+      "r": "uri",
+      "k": "we; our, my (with family, home)"
+    }
+  ],
+  "dialogue": {
+    "scene": "A university dormitory in Daejeon: Huong, a student from Vietnam, shows family photos to her Korean roommate, Seo Jimin",
+    "lines": [
+      {
+        "s": "지민",
+        "t": "흐엉 씨, 그게 뭐예요?",
+        "p": "Heueong ssi, geuge mwoyeyo?",
+        "k": "Huong, what's that?"
+      },
+      {
+        "s": "흐엉",
+        "t": "우리 가족 사진이에요. 부모님하고 여동생이에요.",
+        "p": "Uri gajok sajinieyo. Bumonimhago yeodongsaengieyo.",
+        "k": "It's a photo of my family. These are my parents and my younger sister."
+      },
+      {
+        "s": "지민",
+        "t": "와! 이분은 흐엉 씨의 어머니예요?",
+        "p": "Wa! Ibuneun Heueong ssiui eomeoniyeyo?",
+        "k": "Wow! Is this your mother?"
+      },
+      {
+        "s": "흐엉",
+        "t": "네, 제 어머니예요. 어머니는 선생님이에요.",
+        "p": "Ne, je eomeoniyeyo. Eomeonineun seonsaengnimieyo.",
+        "k": "Yes, that's my mother. She's a teacher."
+      },
+      {
+        "s": "지민",
+        "t": "아버지도 선생님이에요?",
+        "p": "Abeojido seonsaengnimieyo?",
+        "k": "Is your father a teacher too?"
+      },
+      {
+        "s": "흐엉",
+        "t": "아니요, 아버지는 선생님이 아니에요. 요리사예요.",
+        "p": "Aniyo, abeojineun seonsaengnimi anieyo. Yorisayeyo.",
+        "k": "No, my father isn't a teacher. He's a cook."
+      },
+      {
+        "s": "지민",
+        "t": "이 사람은 흐엉 씨 언니예요?",
+        "p": "I sarameun Heueong ssi eonniyeyo?",
+        "k": "Is this your older sister?"
+      },
+      {
+        "s": "흐엉",
+        "t": "아니요, 언니가 아니에요. 제 여동생이에요. 여동생은 대학생이에요.",
+        "p": "Aniyo, eonniga anieyo. Je yeodongsaengieyo. Yeodongsaengeun daehaksaengieyo.",
+        "k": "No, she isn't my older sister. She's my younger sister. She's a university student."
+      },
+      {
+        "s": "지민",
+        "t": "그래요? 제 동생도 대학생이에요.",
+        "p": "Geuraeyo? Je dongsaengdo daehaksaengieyo.",
+        "k": "Really? My younger sibling is a university student too."
+      },
+      {
+        "s": "흐엉",
+        "t": "아, 지민 씨 동생 이름은 뭐예요?",
+        "p": "A, Jimin ssi dongsaeng ireumeun mwoyeyo?",
+        "k": "Oh, what's your sibling's name?"
+      },
+      {
+        "s": "지민",
+        "t": "서지우예요. 지우하고 저는 쌍둥이예요!",
+        "p": "Seojiuyeyo. Jiuhago jeoneun ssangdungiyeyo!",
+        "k": "Seo Jiwoo. Jiwoo and I are twins!"
+      }
+    ]
+  },
+  "reading": {
+    "title": "우리 가족",
+    "text": "안녕하세요? 저는 카를로스예요. 멕시코 사람이에요. 이건 우리 가족 사진이에요.\n제 아버지는 경찰이에요. 어머니는 은행원이에요. 아버지와 어머니는 멕시코 사람이에요.\n이 사람은 제 형이에요. 형은 회사원이에요. 형의 아내도 회사원이에요. 이 아이는 형의 딸이에요. 이름은 소피아예요.\n저는 한국어 학생이에요. 제 누나도 이 반 학생이에요. 누나 이름은 루시아예요.",
+    "p": "Annyeonghaseyo? Jeoneun Kareulloseuyeyo. Meksiko saramieyo. Igeon uri gajok sajinieyo.\nJe abeojineun gyeongcharieyo. Eomeonineun eunhaengwonieyo. Abeojiwa eomeonineun Meksiko saramieyo.\nI sarameun je hyeongieyo. Hyeongeun hoesawonieyo. Hyeongui anaedo hoesawonieyo. I aineun hyeongui ttarieyo. Ireumeun Sopiayeyo.\nJeoneun hangugeo haksaengieyo. Je nunado i ban haksaengieyo. Nuna ireumeun Rusiayeyo.",
+    "k": "Hello! I'm Carlos. I'm from Mexico. This is a photo of my family.\nMy father is a police officer. My mother is a bank clerk. My father and mother are Mexican.\nThis is my older brother. He's an office worker. His wife is an office worker too. This child is my brother's daughter. Her name is Sofía.\nI'm a Korean-language student. My older sister is also a student in this class. Her name is Lucía."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n이건 (　) 가방이에요.",
+      "options": [
+        "저",
+        "저는",
+        "저도",
+        "제"
+      ],
+      "answer": 3,
+      "explain": "'My' in polite speech is 제 (short for 저의): 제 가방 (my bag). 저 alone cannot show possession, and 저는/저도 are 'I (topic)' and 'I too'."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n아버지는 회사원이에요. 어머니(　) 회사원이에요.",
+      "options": [
+        "의",
+        "도",
+        "와",
+        "하고"
+      ],
+      "answer": 1,
+      "explain": "The mother has the same job as the father, so 도 (also) fits: 어머니도 회사원이에요. 의, 와 and 하고 must be followed by another noun."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n언니(　) 저는 간호사예요.",
+      "options": [
+        "와",
+        "과",
+        "의",
+        "도"
+      ],
+      "answer": 0,
+      "explain": "'My older sister and I' joins two nouns. 언니 ends in a vowel, so it takes 와. 과 follows a consonant, and 의 or 도 cannot be followed by 저는 here."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n이건 제 남편(　) 아들 사진이에요.",
+      "options": [
+        "와",
+        "도",
+        "과",
+        "는"
+      ],
+      "answer": 2,
+      "explain": "'My husband and my son' joins two nouns, and 남편 ends in the consonant ㄴ, so the particle is 과. 와 is for nouns ending in a vowel, and 도/는 cannot join nouns."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n저는 여자예요. 제 (　)는 의사예요. (my older brother)",
+      "options": [
+        "형",
+        "누나",
+        "오빠",
+        "언니"
+      ],
+      "answer": 2,
+      "explain": "A woman calls her older brother 오빠. 형 is what a man calls his older brother, and 누나/언니 are older sisters."
+    },
+    {
+      "type": "vocab",
+      "q": "What is this about?\n아버지하고 어머니예요. 형하고 저예요.",
+      "options": [
+        "가족",
+        "친구",
+        "직업",
+        "나라"
+      ],
+      "answer": 0,
+      "explain": "Father, mother, older brother and me are a family (가족). Nothing is said about friends, jobs or countries."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the expression with the same meaning as the word in brackets.\n제 [부모님]은 미국 사람이에요.",
+      "options": [
+        "형과 누나",
+        "남편과 아내",
+        "아들과 딸",
+        "아버지와 어머니"
+      ],
+      "answer": 3,
+      "explain": "부모님 means 'parents', that is, 아버지와 어머니. The other options are siblings, a married couple, and children."
+    },
+    {
+      "type": "grammar",
+      "q": "Which sentence is correct?",
+      "options": [
+        "저는도 학생이에요.",
+        "저도 학생이에요.",
+        "저의도 학생이에요.",
+        "저 도는 학생이에요."
+      ],
+      "answer": 1,
+      "explain": "도 replaces 은/는, so 'I'm a student too' is 저도 학생이에요. You never stack 는 and 도, and 저의도 makes no sense."
+    },
+    {
+      "type": "reading",
+      "q": "According to the reading, which is true?",
+      "options": [
+        "카를로스 씨의 아버지는 경찰이에요.",
+        "카를로스 씨의 어머니는 회사원이에요.",
+        "소피아는 카를로스 씨의 딸이에요.",
+        "카를로스 씨의 형은 한국어 학생이에요."
+      ],
+      "answer": 0,
+      "explain": "The reading says 제 아버지는 경찰이에요. The mother is a bank clerk, Sofía is his brother's daughter, and his brother is an office worker."
+    },
+    {
+      "type": "reading",
+      "q": "What is the reading about?",
+      "options": [
+        "카를로스 씨의 반 친구",
+        "멕시코의 회사",
+        "카를로스 씨의 가족",
+        "한국어 수업"
+      ],
+      "answer": 2,
+      "explain": "Carlos introduces his parents, his brother's family and his sister with a family photo, so the text is about his family."
+    }
+  ]
+}

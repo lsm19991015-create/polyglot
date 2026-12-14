@@ -1,0 +1,369 @@
+{
+  "no": 36,
+  "title": "여기에 앉아도 돼요?",
+  "title_en": "May I Sit Here?",
+  "goal": "Ask for and give permission, and say what is not allowed.",
+  "grammar": [
+    {
+      "pattern": "-아/어도 되다",
+      "meaning": "may, it's okay to (permission)",
+      "explain": "Take the -아/어요 form of a verb, drop 요 and add 도 되다: 앉다 → 앉아도 돼요, 먹다 → 먹어도 돼요, 하다 → 해도 돼요. Irregular verbs change exactly as in -아/어요: 듣다 → 들어도, 쓰다 → 써도, 돕다 → 도와도. Ask with -아/어도 돼요? and answer 네, -아/어도 돼요, or, to refuse, 아니요, -(으)면 안 돼요. 괜찮다 can replace 되다 with the same meaning (앉아도 괜찮아요). Learners often write ×되요, but the polite form of 되다 is always 돼요 (from 되어요); also don't mix it up with -아/어야 되다 (must, Unit 30).",
+      "examples": [
+        {
+          "t": "여기에 앉아도 돼요? — 네, 앉으세요.",
+          "p": "Yeogie anjado dwaeyo? — Ne, anjeuseyo.",
+          "k": "May I sit here? — Yes, please do."
+        },
+        {
+          "t": "열람실에서 물은 마셔도 돼요.",
+          "p": "Yeollamsireseo mureun masyeodo dwaeyo.",
+          "k": "You may drink water in the reading room."
+        },
+        {
+          "t": "이 컴퓨터를 사용해도 돼요?",
+          "p": "I keompyuteoreul sayonghaedo dwaeyo?",
+          "k": "May I use this computer?"
+        },
+        {
+          "t": "창문을 열어도 괜찮아요?",
+          "p": "Changmuneul yeoreodo gwaenchanayo?",
+          "k": "Is it all right if I open the window?"
+        }
+      ]
+    },
+    {
+      "pattern": "-(으)면 안 되다",
+      "meaning": "must not, it's not allowed to (prohibition)",
+      "explain": "Add -면 안 되다 to a stem ending in a vowel or ㄹ (자다 → 자면 안 돼요, 떠들다 → 떠들면 안 돼요) and -으면 안 되다 to a stem ending in another consonant (먹다 → 먹으면 안 돼요). Irregular verbs change before 으: 듣다 → 들으면, 눕다 → 누우면. Literally it means 'if you do it, it is not okay', so it states a rule, and it is the natural 'no' answer to -아/어도 돼요? It sounds more like a rule than -지 마세요 (Unit 16), which is a direct request to the listener. Typical mistakes are ×먹으면 안 해요 and ×먹지 안 돼요; you will study -(으)면 (if) on its own in Unit 37.",
+      "examples": [
+        {
+          "t": "열람실에서 음식을 먹으면 안 돼요.",
+          "p": "Yeollamsireseo eumsigeul meogeumyeon an dwaeyo.",
+          "k": "You must not eat in the reading room."
+        },
+        {
+          "t": "도서관 안에서 통화하면 안 돼요.",
+          "p": "Doseogwan aneseo tonghwahamyeon an dwaeyo.",
+          "k": "You're not allowed to talk on the phone in the library."
+        },
+        {
+          "t": "이 책은 빌려 가면 안 돼요. 여기에서만 읽으세요.",
+          "p": "I chaegeun billyeo gamyeon an dwaeyo. Yeogieseoman ilgeuseyo.",
+          "k": "This book can't be checked out. Please read it here only."
+        },
+        {
+          "t": "박물관에서 그림을 만지면 안 돼요.",
+          "p": "Bangmulgwaneseo geurimeul manjimyeon an dwaeyo.",
+          "k": "You must not touch the paintings in the museum."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "앉다",
+      "r": "anda",
+      "k": "to sit"
+    },
+    {
+      "w": "열람실",
+      "r": "yeollamsil",
+      "k": "reading room"
+    },
+    {
+      "w": "사서",
+      "r": "saseo",
+      "k": "librarian"
+    },
+    {
+      "w": "빌리다",
+      "r": "billida",
+      "k": "to borrow"
+    },
+    {
+      "w": "반납하다",
+      "r": "bannapada",
+      "k": "to return (a borrowed item)"
+    },
+    {
+      "w": "대출",
+      "r": "daechul",
+      "k": "checking out (books), loan"
+    },
+    {
+      "w": "회원증",
+      "r": "hoewonjeung",
+      "k": "membership card"
+    },
+    {
+      "w": "신분증",
+      "r": "sinbunjeung",
+      "k": "ID card"
+    },
+    {
+      "w": "이용하다",
+      "r": "iyonghada",
+      "k": "to use (a facility or service)"
+    },
+    {
+      "w": "책장",
+      "r": "chaekjang",
+      "k": "bookshelf"
+    },
+    {
+      "w": "잡지",
+      "r": "japji",
+      "k": "magazine"
+    },
+    {
+      "w": "자료",
+      "r": "jaryo",
+      "k": "materials, data"
+    },
+    {
+      "w": "복사하다",
+      "r": "boksahada",
+      "k": "to photocopy"
+    },
+    {
+      "w": "충전하다",
+      "r": "chungjeonhada",
+      "k": "to charge (a battery)"
+    },
+    {
+      "w": "와이파이",
+      "r": "waipai",
+      "k": "Wi-Fi"
+    },
+    {
+      "w": "비밀번호",
+      "r": "bimilbeonho",
+      "k": "password"
+    },
+    {
+      "w": "통화하다",
+      "r": "tonghwahada",
+      "k": "to talk on the phone"
+    },
+    {
+      "w": "음식물",
+      "r": "eumsingmul",
+      "k": "food and drink"
+    },
+    {
+      "w": "사물함",
+      "r": "samulham",
+      "k": "locker"
+    },
+    {
+      "w": "무료",
+      "r": "muryo",
+      "k": "free (of charge)"
+    }
+  ],
+  "dialogue": {
+    "scene": "The Seoul Library at City Hall: Elena, a Russian resident who is there for the first time, asks the librarian, Han Sujin, about the rules",
+    "lines": [
+      {
+        "s": "엘레나",
+        "t": "실례합니다. 여기 처음 왔어요. 책을 빌리고 싶어요.",
+        "p": "Sillyehamnida. Yeogi cheoeum wasseoyo. Chaegeul billigo sipeoyo.",
+        "k": "Excuse me. It's my first time here. I'd like to borrow some books."
+      },
+      {
+        "s": "수진",
+        "t": "네, 회원증이 있으세요?",
+        "p": "Ne, hoewonjeungi isseuseyo?",
+        "k": "Sure. Do you have a membership card?"
+      },
+      {
+        "s": "엘레나",
+        "t": "아니요, 없어요. 외국인도 회원증을 만들어도 돼요?",
+        "p": "Aniyo, eopseoyo. Oegugindo hoewonjeungeul mandeureodo dwaeyo?",
+        "k": "No, I don't. Can foreigners get a membership card too?"
+      },
+      {
+        "s": "수진",
+        "t": "네, 물론이에요. 신분증을 보여 주세요. 회원증은 무료예요.",
+        "p": "Ne, mullonieyo. Sinbunjeungeul boyeo juseyo. Hoewonjeungeun muryoyeyo.",
+        "k": "Yes, of course. Please show me your ID. The card is free."
+      },
+      {
+        "s": "엘레나",
+        "t": "여기 있어요. 책은 몇 권까지 빌려도 돼요?",
+        "p": "Yeogi isseoyo. Chaegeun myeot gwonkkaji billyeodo dwaeyo?",
+        "k": "Here you are. How many books may I borrow?"
+      },
+      {
+        "s": "수진",
+        "t": "다섯 권까지 빌려도 돼요. 2주 후에 반납하세요.",
+        "p": "Daseot gwonkkaji billyeodo dwaeyo. 2 ju hue bannapaseyo.",
+        "k": "Up to five. Please return them in two weeks."
+      },
+      {
+        "s": "엘레나",
+        "t": "알겠어요. 열람실에서 노트북을 써도 돼요?",
+        "p": "Algesseoyo. Yeollamsireseo noteubugeul sseodo dwaeyo?",
+        "k": "I see. May I use my laptop in the reading room?"
+      },
+      {
+        "s": "수진",
+        "t": "네, 써도 돼요. 노트북 자리에서는 충전해도 돼요.",
+        "p": "Ne, sseodo dwaeyo. Noteubuk jarieseoneun chungjeonhaedo dwaeyo.",
+        "k": "Yes, you may. You can charge it at the laptop seats."
+      },
+      {
+        "s": "엘레나",
+        "t": "커피는요? 마셔도 돼요?",
+        "p": "Keopineunyo? Masyeodo dwaeyo?",
+        "k": "What about coffee? May I drink it there?"
+      },
+      {
+        "s": "수진",
+        "t": "물은 괜찮지만 커피나 음식은 가지고 들어가면 안 돼요.",
+        "p": "Mureun gwaenchanchiman keopina eumsigeun gajigo deureogamyeon an dwaeyo.",
+        "k": "Water is fine, but you mustn't take coffee or food inside."
+      },
+      {
+        "s": "엘레나",
+        "t": "아, 네. 가방은 어디에 둬요?",
+        "p": "A, ne. Gabangeun eodie dwoyo?",
+        "k": "Oh, okay. Where should I leave my bag?"
+      },
+      {
+        "s": "수진",
+        "t": "저기 사물함을 이용하세요. 열람실 안에서는 조용히 해 주세요.",
+        "p": "Jeogi samulhameul iyonghaseyo. Yeollamsil aneseoneun joyonghi hae juseyo.",
+        "k": "Please use the lockers over there. And please keep quiet inside the reading room."
+      }
+    ]
+  },
+  "reading": {
+    "title": "도서관 이용 규칙",
+    "text": "1. 책은 한 사람이 다섯 권까지 빌려도 됩니다. 2주 후에 반납해야 합니다.\n2. 잡지와 신문은 빌려 가면 안 됩니다. 열람실에서만 읽으세요.\n3. 열람실에서는 조용히 해야 합니다. 떠들거나 통화하면 안 됩니다.\n4. 물은 마셔도 됩니다. 음식물은 가지고 들어오면 안 됩니다.\n5. 노트북 자리에서는 충전해도 됩니다.\n6. 책을 복사해도 됩니다. 복사기는 2층에 있습니다.",
+    "p": "1. Chaegeun han sarami daseot gwonkkaji billyeodo doemnida. 2 ju hue bannapaeya hamnida.\n2. Japjiwa sinmuneun billyeo gamyeon an doemnida. Yeollamsireseoman ilgeuseyo.\n3. Yeollamsireseoneun joyonghi haeya hamnida. Tteodeulgeona tonghwahamyeon an doemnida.\n4. Mureun masyeodo doemnida. Eumsingmureun gajigo deureoomyeon an doemnida.\n5. Noteubuk jarieseoneun chungjeonhaedo doemnida.\n6. Chaegeul boksahaedo doemnida. Boksagineun 2 cheunge itseumnida.",
+    "k": "1. Each person may borrow up to five books. They must be returned after two weeks.\n2. Magazines and newspapers may not be checked out. Please read them in the reading room only.\n3. You must be quiet in the reading room. Chatting loudly or talking on the phone is not allowed.\n4. You may drink water. You must not bring in food.\n5. You may charge devices at the laptop seats.\n6. You may photocopy books. The photocopier is on the second floor."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n가: 이 펜을 좀 (　)?\n나: 네, 쓰세요.",
+      "options": [
+        "쓰면 안 돼요",
+        "쓸게요",
+        "써도 돼요",
+        "쓰어도 돼요"
+      ],
+      "answer": 2,
+      "explain": "A asks for permission and B says yes, so -아/어도 돼요? fits. 쓰다 drops ㅡ before -어 (Unit 27), so it is 써도 돼요, not ×쓰어도. 쓰면 안 돼요 is a prohibition, and -(으)ㄹ게요 cannot be a question."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n가: 여기에서 사진을 찍어도 돼요?\n나: 아니요, 여기에서 사진을 (　).",
+      "options": [
+        "찍어도 돼요",
+        "찍으면 안 돼요",
+        "찍으세요",
+        "찍을게요"
+      ],
+      "answer": 1,
+      "explain": "After 아니요, B must say it is not allowed: 찍으면 안 돼요. 찍어도 돼요 and 찍으세요 say yes, and 찍을게요 is B's own promise."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct sentence.",
+      "options": [
+        "도서관에서 떠들으면 안 돼요.",
+        "여기에 앉아도 되요?",
+        "음악을 들어도 돼요?",
+        "음식을 먹으면 안 해요."
+      ],
+      "answer": 2,
+      "explain": "듣다 is ㄷ-irregular, so 들어도 돼요 is right. 떠들다 is a ㄹ-stem and takes -면 directly (떠들면), the polite form of 되다 is 돼요, not 되요, and the pattern ends in 안 돼요, not 안 해요."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n열람실에서는 큰 소리로 (　). 조용히 하세요.",
+      "options": [
+        "통화해도 돼요",
+        "통화하세요",
+        "통화하고 싶어요",
+        "통화하면 안 돼요"
+      ],
+      "answer": 3,
+      "explain": "The next sentence asks you to be quiet, so phoning loudly is not allowed: 통화하면 안 돼요. The other options allow or encourage it."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n책을 다 읽었어요. 오늘 도서관에 책을 (　).",
+      "options": [
+        "빌려요",
+        "반납해요",
+        "복사해요",
+        "충전해요"
+      ],
+      "answer": 1,
+      "explain": "When you finish a library book you take it back: 반납하다 (return). 빌리다 is the opposite (borrow), and 복사하다 (copy) and 충전하다 (charge) do not match 도서관에."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n휴대폰 배터리가 없어요. 여기에서 (　)해도 돼요?",
+      "options": [
+        "충전",
+        "복사",
+        "통화",
+        "반납"
+      ],
+      "answer": 0,
+      "explain": "When your battery is empty you need to charge the phone: 충전해도 돼요? You cannot make a call with a dead phone, and 복사 and 반납 are not about batteries."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n가방이 너무 무거워요. (　)에 가방을 넣어도 돼요?",
+      "options": [
+        "열람실",
+        "잡지",
+        "책장",
+        "사물함"
+      ],
+      "answer": 3,
+      "explain": "You put a bag in a 사물함 (locker). 열람실 is the reading room itself, 잡지 is a magazine, and a 책장 (bookshelf) is for books."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the expression closest in meaning to the part in 【 】.\n회원증은 【무료예요】.",
+      "options": [
+        "돈을 안 내요",
+        "돈이 많아요",
+        "비싸요",
+        "돈을 내야 해요"
+      ],
+      "answer": 0,
+      "explain": "무료 means free of charge, so 돈을 안 내요 (you don't pay) is closest. 돈을 내야 해요 and 비싸요 are the opposite, and 돈이 많아요 means 'have a lot of money'."
+    },
+    {
+      "type": "reading",
+      "q": "According to the rules, which is true?",
+      "options": [
+        "책은 열 권까지 빌려도 돼요.",
+        "잡지는 집에 빌려 가도 돼요.",
+        "열람실에서 물을 마셔도 돼요.",
+        "복사기는 1층에 있어요."
+      ],
+      "answer": 2,
+      "explain": "Rule 4 says 물은 마셔도 됩니다. The limit is five books, magazines may not be taken out, and the photocopier is on the second floor."
+    },
+    {
+      "type": "reading",
+      "q": "Which is NOT allowed in the reading room?",
+      "options": [
+        "물 마시기",
+        "책 읽기",
+        "노트북 충전하기",
+        "통화하기"
+      ],
+      "answer": 3,
+      "explain": "Rule 3 says 떠들거나 통화하면 안 됩니다. Drinking water, reading and charging a laptop at the laptop seats are all allowed."
+    }
+  ]
+}

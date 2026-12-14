@@ -1,0 +1,369 @@
+{
+  "no": 30,
+  "title": "머리가 아프고 열이 나요",
+  "title_en": "I Have a Headache and a Fever",
+  "goal": "Describe your symptoms and understand a doctor's advice.",
+  "grammar": [
+    {
+      "pattern": "N은/는 N이/가 A",
+      "meaning": "double subject: (as for) N, (its) N is … (저는 머리가 아파요)",
+      "explain": "Korean often describes a person or thing with two nouns: the first, with 은/는, is the topic (who or what you are talking about), and the second, with 이/가, is the part or feature that the adjective describes. 저는 머리가 아파요 means 'I have a headache' (literally 'as for me, the head hurts'), and 동생은 키가 커요 means 'my brother is tall'. Because 아프다 is an adjective, the body part takes 이/가, never 을/를: ×저는 머리를 아파요 is a very common mistake. In questions about the topic, the first noun is often left out: (당신은) 어디가 아프세요?",
+      "examples": [
+        {
+          "t": "저는 어제부터 머리가 아파요.",
+          "p": "Jeoneun eojebuteo meoriga apayo.",
+          "k": "I've had a headache since yesterday."
+        },
+        {
+          "t": "제 동생은 키가 커요.",
+          "p": "Je dongsaengeun kiga keoyo.",
+          "k": "My younger brother is tall."
+        },
+        {
+          "t": "이 식당은 김치찌개가 맛있어요.",
+          "p": "I sikdangeun gimchijjigaega masisseoyo.",
+          "k": "This restaurant has good kimchi stew."
+        },
+        {
+          "t": "할아버지는 다리가 아프세요.",
+          "p": "Harabeojineun dariga apeuseyo.",
+          "k": "My grandfather's legs hurt."
+        }
+      ]
+    },
+    {
+      "pattern": "-아/어야 하다/되다",
+      "meaning": "must, have to",
+      "explain": "Add -아야/어야 to a verb stem, choosing 아/어 as in -아요/어요, and then 하다 or 되다: 가야 해요, 먹어야 돼요, 공부해야 해요. Both mean the same; -아/어야 돼요 is a little more conversational and -아/어야 합니다 is used in notices. The past is -아/어야 했어요 (I had to). Watch the spelling: 되다 + -어요 is 돼요, so ×되요 is wrong. For 'don't have to' you cannot simply add 안 (×안 가야 해요); you will learn -지 않아도 되다 later.",
+      "examples": [
+        {
+          "t": "감기에 걸렸어요. 집에서 쉬어야 해요.",
+          "p": "Gamgie geollyeosseoyo. Jibeseo swieoya haeyo.",
+          "k": "I've caught a cold. I need to rest at home."
+        },
+        {
+          "t": "이 약은 하루에 세 번 먹어야 돼요.",
+          "p": "I yageun harue se beon meogeoya dwaeyo.",
+          "k": "You have to take this medicine three times a day."
+        },
+        {
+          "t": "내일 아침 일찍 병원에 가야 해요.",
+          "p": "Naeil achim iljjik byeongwone gaya haeyo.",
+          "k": "I have to go to the hospital early tomorrow morning."
+        },
+        {
+          "t": "어제는 늦게까지 일해야 했어요.",
+          "p": "Eojeneun neutgekkaji ilhaeya haesseoyo.",
+          "k": "Yesterday I had to work until late."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "머리",
+      "r": "Meori",
+      "k": "head; hair"
+    },
+    {
+      "w": "목",
+      "r": "Mok",
+      "k": "throat; neck"
+    },
+    {
+      "w": "허리",
+      "r": "Heori",
+      "k": "waist, lower back"
+    },
+    {
+      "w": "다리",
+      "r": "Dari",
+      "k": "leg"
+    },
+    {
+      "w": "이",
+      "r": "I",
+      "k": "tooth"
+    },
+    {
+      "w": "아프다",
+      "r": "Apeuda",
+      "k": "to hurt, to be sick"
+    },
+    {
+      "w": "열",
+      "r": "Yeol",
+      "k": "fever (열이 나다: to have a fever)"
+    },
+    {
+      "w": "기침",
+      "r": "Gichim",
+      "k": "cough (기침을 하다: to cough)"
+    },
+    {
+      "w": "콧물",
+      "r": "Konmul",
+      "k": "runny nose (콧물이 나다)"
+    },
+    {
+      "w": "감기",
+      "r": "Gamgi",
+      "k": "cold (감기에 걸리다: to catch a cold)"
+    },
+    {
+      "w": "몸살",
+      "r": "Momsal",
+      "k": "body aches and fatigue (from a cold or overwork)"
+    },
+    {
+      "w": "병원",
+      "r": "Byeongwon",
+      "k": "hospital, clinic"
+    },
+    {
+      "w": "내과",
+      "r": "Naegwa",
+      "k": "internal medicine (clinic)"
+    },
+    {
+      "w": "의사",
+      "r": "Uisa",
+      "k": "doctor"
+    },
+    {
+      "w": "약",
+      "r": "Yak",
+      "k": "medicine (약을 먹다: to take medicine)"
+    },
+    {
+      "w": "약국",
+      "r": "Yakguk",
+      "k": "pharmacy"
+    },
+    {
+      "w": "처방전",
+      "r": "Cheobangjeon",
+      "k": "prescription"
+    },
+    {
+      "w": "식후",
+      "r": "Siku",
+      "k": "after a meal"
+    },
+    {
+      "w": "주사",
+      "r": "Jusa",
+      "k": "injection, shot (주사를 맞다: to get a shot)"
+    },
+    {
+      "w": "푹",
+      "r": "Puk",
+      "k": "(rest/sleep) well, deeply"
+    }
+  ],
+  "dialogue": {
+    "scene": "A neighborhood internal-medicine clinic in Mapo, Seoul: Teresa, an English teacher from the Philippines, sees the doctor about a cold.",
+    "lines": [
+      {
+        "s": "의사",
+        "t": "어서 오세요. 어디가 아프세요?",
+        "p": "Eoseo oseyo. Eodiga apeuseyo?",
+        "k": "Come in. What seems to be the problem?"
+      },
+      {
+        "s": "테레사",
+        "t": "어제부터 머리가 아프고 열이 나요.",
+        "p": "Eojebuteo meoriga apeugo yeori nayo.",
+        "k": "I've had a headache and a fever since yesterday."
+      },
+      {
+        "s": "의사",
+        "t": "기침도 하세요?",
+        "p": "Gichimdo haseyo?",
+        "k": "Do you have a cough too?"
+      },
+      {
+        "s": "테레사",
+        "t": "네, 기침을 많이 해요. 콧물도 나요.",
+        "p": "Ne, gichimeul mani haeyo. Konmuldo nayo.",
+        "k": "Yes, I'm coughing a lot. I have a runny nose too."
+      },
+      {
+        "s": "의사",
+        "t": "목도 한번 볼까요? '아' 해 보세요.",
+        "p": "Mokdo hanbeon bolkkayo? 'A' hae boseyo.",
+        "k": "Let me take a look at your throat. Say 'ah'."
+      },
+      {
+        "s": "테레사",
+        "t": "아… 목이 많이 아파요.",
+        "p": "A… mogi mani apayo.",
+        "k": "Ah… my throat really hurts."
+      },
+      {
+        "s": "의사",
+        "t": "감기예요. 목이 좀 빨개요.",
+        "p": "Gamgiyeyo. Mogi jom ppalgaeyo.",
+        "k": "It's a cold. Your throat is a bit red."
+      },
+      {
+        "s": "테레사",
+        "t": "주사를 맞아야 해요?",
+        "p": "Jusareul majaya haeyo?",
+        "k": "Do I need to get a shot?"
+      },
+      {
+        "s": "의사",
+        "t": "아니요, 약을 드시고 푹 쉬세요.",
+        "p": "Aniyo, yageul deusigo puk swiseyo.",
+        "k": "No. Take your medicine and get plenty of rest."
+      },
+      {
+        "s": "테레사",
+        "t": "내일 학교에 가야 돼요. 괜찮아요?",
+        "p": "Naeil hakgyoe gaya dwaeyo. Gwaenchanayo?",
+        "k": "I have to go to school tomorrow. Is that okay?"
+      },
+      {
+        "s": "의사",
+        "t": "열이 많이 나요. 내일은 집에서 쉬어야 해요. 물도 많이 마셔야 돼요.",
+        "p": "Yeori mani nayo. Naeireun jibeseo swieoya haeyo. Muldo mani masyeoya dwaeyo.",
+        "k": "Your fever is high. You should stay home and rest tomorrow. You also need to drink plenty of water."
+      },
+      {
+        "s": "테레사",
+        "t": "네, 알겠습니다. 감사합니다.",
+        "p": "Ne, algetseumnida. Gamsahamnida.",
+        "k": "All right. Thank you."
+      }
+    ]
+  },
+  "reading": {
+    "title": "약 봉투 안내",
+    "text": "마포 행복약국\n이름: 테레사 산토스 / 감기약 (3일)\n· 하루에 세 번, 식후 30분에 드세요.\n· 물과 같이 드세요. 커피나 술과 같이 드시지 마세요.\n· 이 약을 드신 후에는 운전을 하지 마세요.\n· 물을 많이 마시고 푹 쉬어야 합니다.\n· 약을 다 먹은 후에도 열이 나요? 꼭 다시 병원에 가세요.\n· 약은 냉장고에 넣지 마세요.",
+    "p": "Mapo Haengbongnyakguk\nIreum: Teresa Santoseu / gamgiyak (3il)\n· Harue se beon, siku 30bune deuseyo.\n· Mulgwa gachi deuseyo. Keopina sulgwa gachi deusiji maseyo.\n· I yageul deusin hueneun unjeoneul haji maseyo.\n· Mureul mani masigo puk swieoya hamnida.\n· Yageul da meogeun huedo yeori nayo? Kkok dasi byeongwone gaseyo.\n· Yageun naengjanggoe neochi maseyo.",
+    "k": "Mapo Haengbok Pharmacy\nName: Teresa Santos / Cold medicine (3 days)\n· Take three times a day, 30 minutes after meals.\n· Take with water. Do not take with coffee or alcohol.\n· Do not drive after taking this medicine.\n· You must drink plenty of water and get lots of rest.\n· Still have a fever after finishing the medicine? Be sure to go back to the clinic.\n· Do not keep the medicine in the refrigerator."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n저는 어제부터 (　) 아파요.",
+      "options": [
+        "머리를",
+        "머리가",
+        "머리에",
+        "머리의"
+      ],
+      "answer": 1,
+      "explain": "아프다 is an adjective, so the body part that hurts takes the subject particle: 저는 머리가 아파요. ×머리를 아파요 is a very common mistake."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best word for the blank.\n제 동생은 키(　) 커요.",
+      "options": [
+        "를",
+        "에",
+        "가",
+        "의"
+      ],
+      "answer": 2,
+      "explain": "In the double-subject pattern, the topic takes 은/는 (동생은) and the feature takes 이/가 (키가). 를, 에 and 의 cannot go before the adjective 커요 here."
+    },
+    {
+      "type": "grammar",
+      "q": "Which sentence is correct?",
+      "options": [
+        "저는 허리를 아파요.",
+        "저가 허리는 아파요.",
+        "저는 허리가 아픈다.",
+        "저는 허리가 아파요."
+      ],
+      "answer": 3,
+      "explain": "저는 (topic) + 허리가 (what hurts) + 아파요 is correct. 아프다 takes no object, 저 becomes 제 before 가 (제가), and ×아픈다 is not a form of an adjective."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct form for the blank.\n감기에 걸렸어요. 집에서 (　).",
+      "options": [
+        "쉬어야 해요",
+        "쉬야 해요",
+        "쉬어야 아요",
+        "쉬고 해요"
+      ],
+      "answer": 0,
+      "explain": "쉬다 + -어야 해요 → 쉬어야 해요 (I have to rest). ×쉬야 drops the 어, ×쉬어야 아요 has no 하다/되다, and 쉬고 해요 is not a pattern."
+    },
+    {
+      "type": "grammar",
+      "q": "Which spelling is correct?\n내일 시험이 있어요. 오늘 공부(　).",
+      "options": [
+        "해야 되요",
+        "하야 돼요",
+        "해야 돼요",
+        "하어야 돼요"
+      ],
+      "answer": 2,
+      "explain": "하다 + -여야 → 해야, and 되다 + -어요 → 돼요, so 해야 돼요 is correct. ×되요 is a very common spelling mistake."
+    },
+    {
+      "type": "usage",
+      "q": "Choose the sentence with the most similar meaning.\n이 약을 꼭 먹어야 돼요.",
+      "options": [
+        "이 약을 꼭 먹어야 해요.",
+        "이 약을 먹고 싶어요.",
+        "이 약을 먹지 마세요.",
+        "이 약을 먹어 봤어요."
+      ],
+      "answer": 0,
+      "explain": "-아/어야 되다 and -아/어야 하다 mean the same thing (must). The others express a wish, a prohibition and an experience."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n열이 나고 (　)을 많이 해요.",
+      "options": [
+        "콧물",
+        "기침",
+        "약국",
+        "주사"
+      ],
+      "answer": 1,
+      "explain": "기침을 하다 means to cough. 콧물 goes with 나다 (콧물이 나요), 주사 with 맞다, and 약국 is a place."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n병원에서 (　)을 받았어요. 이제 약국에 가요.",
+      "options": [
+        "몸살",
+        "식후",
+        "내과",
+        "처방전"
+      ],
+      "answer": 3,
+      "explain": "You receive a prescription (처방전) at the clinic and take it to the pharmacy. 몸살 is a symptom, 식후 means 'after a meal', and 내과 is a kind of clinic."
+    },
+    {
+      "type": "reading",
+      "q": "When should Teresa take the medicine?",
+      "options": [
+        "Three times a day, 30 minutes after meals",
+        "Once a day, before bed",
+        "Three times a day, before meals",
+        "Whenever she has a fever"
+      ],
+      "answer": 0,
+      "explain": "The bag says 하루에 세 번, 식후 30분에 드세요."
+    },
+    {
+      "type": "reading",
+      "q": "Which statement matches the instructions?",
+      "options": [
+        "약은 커피와 같이 드세요.",
+        "약을 먹은 후에 운전을 해야 해요.",
+        "약은 냉장고에 넣어야 해요.",
+        "약을 다 먹었어요. 열이 계속 나요. 다시 병원에 가야 해요."
+      ],
+      "answer": 3,
+      "explain": "The bag says that if you still have a fever after finishing the medicine, you should go back to the clinic. You should not take it with coffee, drive after taking it, or keep it in the refrigerator."
+    }
+  ]
+}
