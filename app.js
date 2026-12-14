@@ -9,7 +9,7 @@ function sidebar(section,route=""){
 }
 function render(scroll=true){
  if(!viewer)return;
- const route=(location.hash.slice(1)||"home").replace(/^\//,""),[page,a,b]=route.split("/");
+ const route=(location.hash.slice(1)||"home").replace(/^\//,""),[page,a,b,c]=route.split("/");
  if(currentRoute!==route){if(!route.startsWith("lesson/"))currentKey="";if(page!=="review")reviewRun=null;courseFilter="all";stopSpeech();}
  currentRoute=route;
  let content,section=page;
@@ -22,6 +22,7 @@ function render(scroll=true){
  else if((page==="en"||page==="zh")&&!a)content=langHub(page);
  else if((page==="en"||page==="zh")&&a==="courses"&&!b)content=levelCourses(page);
  else if((page==="en"||page==="zh")&&globalThis.KotobaLang)content=KotobaLang.page(page,a,b);
+ else if(page==="book"&&globalThis.PolyglotBook)content=PolyglotBook.page(a,b,c);
  else if(page==="courses")content=courses(a);
  else if(page==="daily"||page==="business")content=coursePage(page);
  else if(page==="review")content=review();
