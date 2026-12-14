@@ -122,7 +122,7 @@ function buildLevel(lang,level){
   if(e.length){bad++;e.forEach(m=>say("E",rel(f),m));}else tests.push(u);
  }
  const book={lang,level,title:syllabus?.title||"",intro:syllabus?.intro||"",
-  outline:(syllabus?.units||[]).map(s=>({no:s.no,title:s.title,part:s.part||""})),
+  outline:(syllabus?.units||[]).map(s=>({no:s.no,title:s.title,part:s.part||"",scene:s.scene||""})),
   units,reviews,tests};
  const out=path.join(SITE,"book-"+lang+"-"+level+".js");
  if(!CHECK&&(units.length||reviews.length||tests.length)){
