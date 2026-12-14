@@ -16,6 +16,7 @@ const DICT=globalThis.POLYGLOT_I18N||{};
 const DAYS={en:["M","T","W","T","F","S","S"],ja:["月","火","水","木","金","土","日"],zh:["一","二","三","四","五","六","日"]};
 const KO_DAYS="월화수목금토일";
 const NUM=/\d+(?:\.\d+)?/g;
+let withName=false;
 /* Text the dictionary does not know is left as it is. */
 function tr(text){
  if(lang==="ko"||!text||!/[가-힣]/.test(text))return null;
@@ -24,7 +25,7 @@ function tr(text){
  const fill=s=>s.replace(/\{(\d+)\}/g,(m,n)=>nums[n]??m);
  if(nums.length&&DICT[key]?.[lang])return fill(DICT[key][lang]);
  const named=/^(.+?)님, (.+)$/.exec(key);
- if(named){const t=DICT["{name}님, "+named[2]]?.[lang];if(t)return fill(t.replace("{name}",named[1]));}
+ if(named){const t=DICT["{name}님, "+named[2]]?.[lang];if(t){withName=true;return fill(t.replace("{name}",named[1]));}}
  const date=/^(\d{4})년 (\d{1,2})월 (\d{1,2})일 ([월화수목금토일])요일$/.exec(text);
  if(date)return new Intl.DateTimeFormat({en:"en-US",ja:"ja-JP",zh:"zh-CN"}[lang],{dateStyle:"full"}).format(new Date(+date[1],date[2]-1,+date[3]));
  return null;
@@ -36,8 +37,10 @@ function textNode(n){
  if(!core)return;
  let out=null;
  if(core.length===1&&KO_DAYS.includes(core)&&p.closest(".week-days"))out=DAYS[lang]?.[KO_DAYS.indexOf(core)];
- else out=tr(core);
- if(out!=null&&out!==core){n.data=m[1]+out+m[3];p.setAttribute("data-i18n","");}
+ else{withName=false;out=tr(core);}
+ if(out!=null&&out!==core){n.data=m[1]+out+m[3];p.setAttribute("data-i18n","");
+  /* Fully translated here: no page translator needs to see it (and the learner's name stays private). */
+  if(withName||!/[가-힣]/.test(p.textContent))p.setAttribute("translate","no");}
  else if(out==null)globalThis.PolyglotAuto?.want(n);
 }
 const ATTRS=["placeholder","aria-label","title"];

@@ -93,3 +93,9 @@
 .tr-status{font-size:12px;color:#3f708d;margin-top:6px;line-height:1.45;min-height:1em}
 @media(max-width:760px){.tr-remote{right:12px;bottom:12px}.tr-fab span{display:none}.tr-fab{width:44px;height:44px;padding:0;justify-content:center;position:relative}.tr-fab .tr-dot{position:absolute;right:7px;top:7px}.tr-panel{width:min(296px,calc(100vw - 24px))}}
 @media print{.tr-remote{display:none}}
+/* Google's website translator (autotr.js, browsers without an on-device translator): keep its own bar, menu and pop-ups out of sight. */
+#google_translate_element{position:absolute!important;left:-9999px!important;top:0;width:1px;height:1px;overflow:hidden}
+body>.skiptranslate,iframe.skiptranslate,.goog-te-banner-frame,#goog-gt-tt,[id^="goog-gt-"],.goog-te-balloon-frame,.goog-tooltip,.VIpgJd-ZVi9od-ORHb-OEVmcd,.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,.VIpgJd-yAWNEb-L7lbkb{display:none!important}
+html.translated-ltr body,html.translated-rtl body,body{top:0!important}
+.goog-text-highlight,.VIpgJd-yAWNEb-VIpgJd-fmcmS-sn54Q{background:none!important;box-shadow:none!important}
+font{font:inherit;color:inherit;vertical-align:inherit}

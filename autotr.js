@@ -2,8 +2,11 @@
 /* Translation remote: a floating button that turns automatic translation of the whole page on and off.
    The interface dictionary (i18n.js) handles menus and buttons; this translates whatever Korean is left,
    such as explanations, lesson notes and word meanings, with the browser's on-device translator
-   (the Translator API in current desktop Chrome). Text in the language being studied carries a lang
-   attribute and is never translated. Turning it off reloads the page, which brings the Korean back. */
+   (the Translator API in current desktop Chrome). Browsers without it, such as Safari, Firefox and
+   phones, use Google's website translator instead (translate.google.com/translate_a/element.js).
+   Text in the language being studied carries a lang attribute and translate="no" and is never
+   translated; nor are the learner's name and e-mail. Turning it off reloads the page, which brings
+   the Korean back. */
 (()=>{
 const KEY="polyglot-auto-tr",UIKEY="polyglot-ui-lang";
 const TARGETS=["en","ja","zh"],NAMES={ko:"한국어",en:"English",ja:"日本語",zh:"中文"};
@@ -12,22 +15,22 @@ const NO_AUTO='[lang]:not(html),[translate="no"],script,style,textarea,ruby,.tr-
 const T={
  ko:{btn:"번역",title:"자동 번역",lang:"번역할 언어",on:"해설·단어 뜻까지 자동 번역",note:"학습 중인 언어의 문장은 그대로 둡니다.",
    unsupported:"이 브라우저는 자동 번역을 지원하지 않습니다. PC용 Chrome 최신 버전에서 쓸 수 있습니다. 다른 브라우저에서는 브라우저 메뉴의 ‘번역’을 이용해 주세요. 학습 문장은 번역되지 않도록 표시해 두었습니다.",
-   unavailable:"이 언어로는 기기 내 번역을 쓸 수 없습니다.",download:"번역 모델을 내려받는 중… ",start:"눌러서 번역 시작",busy:"번역 중… 남은 문장 ",done:"번역 완료",fail:"번역하지 못했습니다. 다시 시도해 주세요.",off:"꺼짐"},
+   unavailable:"이 언어로는 기기 내 번역을 쓸 수 없습니다.",web:"Google 번역으로 번역합니다. 해설 문장이 Google로 전송되며, 이름과 이메일은 보내지 않습니다.",webFail:"번역 서비스를 불러오지 못했습니다. 인터넷 연결을 확인한 뒤 다시 시도해 주세요.",download:"번역 모델을 내려받는 중… ",start:"눌러서 번역 시작",busy:"번역 중… 남은 문장 ",done:"번역 완료",fail:"번역하지 못했습니다. 다시 시도해 주세요.",off:"꺼짐"},
  en:{btn:"Translate",title:"Auto translation",lang:"Translate into",on:"Also translate explanations and word meanings",note:"Sentences in the language you are studying stay as they are.",
    unsupported:"This browser has no built-in translator. It works in the latest desktop Chrome. In other browsers, use the browser's own Translate menu; study sentences are marked so they are not translated.",
-   unavailable:"On-device translation is not available for this language.",download:"Downloading the translation model… ",start:"Tap to start translating",busy:"Translating… sentences left ",done:"Translated",fail:"Could not translate. Please try again.",off:"Off"},
+   unavailable:"On-device translation is not available for this language.",web:"Translated with Google Translate. Explanations are sent to Google; your name and e-mail are not.",webFail:"Could not load the translation service. Check your connection and try again.",download:"Downloading the translation model… ",start:"Tap to start translating",busy:"Translating… sentences left ",done:"Translated",fail:"Could not translate. Please try again.",off:"Off"},
  ja:{btn:"翻訳",title:"自動翻訳",lang:"翻訳する言語",on:"解説や単語の意味も自動翻訳",note:"学習中の言語の文はそのまま残します。",
    unsupported:"このブラウザは自動翻訳に対応していません。PC版の最新Chromeで使えます。ほかのブラウザでは、ブラウザのメニューの「翻訳」をお使いください。学習用の文は翻訳されないよう指定してあります。",
-   unavailable:"この言語では端末内の翻訳を使えません。",download:"翻訳モデルをダウンロード中… ",start:"タップして翻訳を開始",busy:"翻訳中… 残り ",done:"翻訳しました",fail:"翻訳できませんでした。もう一度お試しください。",off:"オフ"},
+   unavailable:"この言語では端末内の翻訳を使えません。",web:"Google翻訳で翻訳します。解説の文はGoogleに送信されますが、名前とメールアドレスは送信しません。",webFail:"翻訳サービスを読み込めませんでした。インターネット接続を確認して、もう一度お試しください。",download:"翻訳モデルをダウンロード中… ",start:"タップして翻訳を開始",busy:"翻訳中… 残り ",done:"翻訳しました",fail:"翻訳できませんでした。もう一度お試しください。",off:"オフ"},
  zh:{btn:"翻译",title:"自动翻译",lang:"翻译成",on:"讲解和词义也自动翻译",note:"正在学习的语言的句子保持原样。",
    unsupported:"此浏览器不支持内置翻译。请使用最新版电脑端 Chrome。其他浏览器可使用浏览器菜单中的“翻译”，学习用的句子已标记为不翻译。",
-   unavailable:"此语言无法使用设备端翻译。",download:"正在下载翻译模型… ",start:"点击开始翻译",busy:"正在翻译… 剩余 ",done:"翻译完成",fail:"无法翻译，请重试。",off:"关闭"}
+   unavailable:"此语言无法使用设备端翻译。",web:"使用 Google 翻译。讲解文字会发送给 Google，姓名和邮箱不会发送。",webFail:"无法加载翻译服务，请检查网络连接后重试。",download:"正在下载翻译模型… ",start:"点击开始翻译",busy:"正在翻译… 剩余 ",done:"翻译完成",fail:"无法翻译，请重试。",off:"关闭"}
 };
 const ui=()=>globalThis.PolyglotI18n?.lang||"ko";
 const words=()=>T[ui()]||T.ko;
 const api=()=>globalThis.Translator;
 let on=false;try{on=localStorage.getItem(KEY)==="1";}catch{}
-let pending="en",translator=null,status="",queue=[],queued=new WeakSet(),running=false,total=0;
+let pending="en",engine="",translator=null,status="",queue=[],queued=new WeakSet(),running=false,total=0;
 const cache=new Map(),originals=new WeakMap();
 const target=()=>TARGETS.includes(ui())?ui():"en";
 
@@ -74,7 +77,7 @@ function rebuild(el,text,keep){
 }
 /* Text the dictionary did not translate comes here (see i18n.js). */
 function want(node){
- if(!on||queued.has(node))return;
+ if(!on||engine==="web"||queued.has(node))return;
  const p=node.parentElement;if(!p||p.closest(NO_AUTO))return;
  if(!HANGUL.test(node.data))return;
  const u=unitFor(node);
@@ -83,7 +86,7 @@ function want(node){
  total++;if(translator)pump();
 }
 function wantAttr(el,name){
- if(!on||el.closest(NO_AUTO))return;
+ if(!on||engine==="web"||el.closest(NO_AUTO))return;
  const v=el.getAttribute(name);if(!v||!HANGUL.test(v))return;
  queue.push({el,name});total++;if(translator)pump();
 }
@@ -145,15 +148,59 @@ async function availability(t){
 }
 /* Starting may need a click: the first time, the browser downloads the language model. */
 async function start(fromClick){
- if(!api()){paint(words().unsupported);return false;}
- const t=target(),a=await availability(t);
- if(a==="unavailable"){paint(words().unavailable);return false;}
- if(a!=="available"&&!fromClick){paint(words().start,true);return false;}
- try{
-  translator=await api().create({sourceLanguage:"ko",targetLanguage:t,monitor(m){m.addEventListener("downloadprogress",e=>paint(words().download+Math.round((e.loaded||0)*100)+"%"));}});
- }catch{paint(words().fail);return false;}
- scan();pump();return true;
+ const t=target(),a=api()?await availability(t):"unavailable";
+ if(a!=="unavailable"){
+  if(a!=="available"&&!fromClick){paint(words().start,true);return false;}
+  try{
+   translator=await api().create({sourceLanguage:"ko",targetLanguage:t,monitor(m){m.addEventListener("downloadprogress",e=>paint(words().download+Math.round((e.loaded||0)*100)+"%"));}});
+   engine="device";scan();pump();return true;
+  }catch{/* fall back to the web translator */}
+ }
+ return startWeb(t);
 }
+/* Google's website translator, for browsers without an on-device one. It translates the whole page,
+   skipping everything marked translate="no", and keeps translating what the app draws later. */
+const GT={en:"en",ja:"ja",zh:"zh-CN"},GT_BOX="google_translate_element";
+function googleCookie(value){
+ if(value){document.cookie="googtrans="+value+";path=/";return;}
+ const host=location.hostname,gone="=;path=/;expires=Thu, 01 Jan 1970 00:00:00 GMT";
+ for(const d of [""," ;domain="+host,";domain=."+host].map(x=>x.trim()))document.cookie="googtrans"+gone+d;
+}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function loadGoogle(){
+ if(globalThis.google?.translate?.TranslateElement)return Promise.resolve();
+ return new Promise((resolve,reject)=>{
+  globalThis.polyglotGoogleReady=()=>resolve();
+  const s=document.createElement("script");
+  s.src="https://translate.google.com/translate_a/element.js?cb=polyglotGoogleReady";s.async=true;
+  s.onerror=()=>reject(new Error("load"));document.head.appendChild(s);
+  setTimeout(()=>reject(new Error("timeout")),20000);
+ });
+}
+async function startWeb(t){
+ engine="web";queue=[];total=0;
+ paint(words().web);
+ googleCookie("/ko/"+GT[t]);
+ try{
+  await loadGoogle();
+  let holder=document.getElementById(GT_BOX);
+  if(!holder){holder=document.createElement("div");holder.id=GT_BOX;holder.setAttribute("aria-hidden","true");holder.setAttribute("translate","no");document.body.appendChild(holder);}
+  if(!holder.querySelector("select"))new google.translate.TranslateElement({pageLanguage:"ko",includedLanguages:"en,ja,zh-CN",autoDisplay:false},GT_BOX);
+  let sel=null;
+  for(let i=0;i<100&&!(sel=holder.querySelector("select.goog-te-combo"))?.options.length;i++)await sleep(100);
+  if(!sel)throw new Error("no menu");
+  if(sel.value!==GT[t]){sel.value=GT[t];sel.dispatchEvent(new Event("change"));}
+ }catch{engine="";paint(words().webFail);return false;}
+ paint(words().web);return true;
+}
+/* Learners' names and e-mail addresses are never sent to a translator. */
+const PRIVATE=".user-row b,.avatar,.member-row .grow>b,.member-row small,.acc-sub,[data-private]";
+function shield(root){
+ if(root.nodeType!==1)return;
+ if(root.matches(PRIVATE))root.setAttribute("translate","no");
+ root.querySelectorAll(PRIVATE).forEach(el=>el.setAttribute("translate","no"));
+}
+new MutationObserver(list=>{for(const m of list)m.addedNodes.forEach(shield);}).observe(document.documentElement,{childList:true,subtree:true});
 /* The remote itself. */
 let box=null;
 function paint(msg,attention){
@@ -171,7 +218,7 @@ function render(){
   '<div class="tr-head"><b>'+w.title+'</b><button type="button" class="tr-close" data-tr="close" aria-label="×">×</button></div>'+
   '<label class="tr-row"><span>'+w.lang+'</span><select data-tr="lang">'+TARGETS.map(c=>'<option value="'+c+'"'+(c===(cur==="ko"?pending:cur)?" selected":"")+'>'+NAMES[c]+'</option>').join("")+(cur==="ko"?'':'<option value="ko">'+NAMES.ko+'</option>')+'</select></label>'+
   '<label class="tr-row tr-switch"><span>'+w.on+'</span><input type="checkbox" data-tr="on"'+(on?" checked":"")+'><i aria-hidden="true"></i></label>'+
-  '<p class="tr-note">'+w.note+'</p><p class="tr-status" role="status">'+(status||(on?"":w.off))+'</p>'+
+  '<p class="tr-note">'+w.note+'</p><p class="tr-status" role="status">'+(status||(on?(engine==="web"?w.web:""):w.off))+'</p>'+
  '</div>';
 }
 function mount(){
@@ -189,18 +236,18 @@ function mount(){
    /* The language here is the same setting as the display language. */
    const v=el.value;
    if(ui()==="ko"){pending=v;return;}
-   if(v==="ko"){try{localStorage.setItem(KEY,"0");}catch{}}
-   else if(on&&api()){try{await api().create({sourceLanguage:"ko",targetLanguage:v});}catch{}}
+   if(v==="ko"){try{localStorage.setItem(KEY,"0");}catch{}googleCookie("");}
+   else if(on&&api()&&engine!=="web"){try{await api().create({sourceLanguage:"ko",targetLanguage:v});}catch{}}
    globalThis.PolyglotI18n?.set(v);
   }else if(el.dataset.tr==="on"){
-   if(!el.checked){try{localStorage.setItem(KEY,"0");}catch{}location.reload();return;}
-   if(!api()){el.checked=false;paint(words().unsupported);return;}
+   if(!el.checked){try{localStorage.setItem(KEY,"0");}catch{}googleCookie("");location.reload();return;}
    if(ui()==="ko"){
-    /* Korean screen: switch the display language to the chosen one, then translate after the reload. */
-    if(await availability(pending)==="unavailable"){el.checked=false;paint(words().unavailable);return;}
-    paint(words().download+"0%");
-    try{await api().create({sourceLanguage:"ko",targetLanguage:pending,monitor(m){m.addEventListener("downloadprogress",ev=>paint(words().download+Math.round((ev.loaded||0)*100)+"%"));}});}
-    catch{el.checked=false;paint(words().unavailable);return;}
+    /* Korean screen: switch the display language to the chosen one, then translate after the reload.
+       Without an on-device model for it, the web translator takes over after the reload. */
+    if(api()&&await availability(pending)!=="unavailable"){
+     paint(words().download+"0%");
+     try{await api().create({sourceLanguage:"ko",targetLanguage:pending,monitor(m){m.addEventListener("downloadprogress",ev=>paint(words().download+Math.round((ev.loaded||0)*100)+"%"));}});}catch{}
+    }
     try{localStorage.setItem(KEY,"1");}catch{}
     globalThis.PolyglotI18n?.set(pending);return;
    }
@@ -212,8 +259,9 @@ function mount(){
  document.addEventListener("click",e=>{if(box.classList.contains("open")&&!box.contains(e.target))box.classList.remove("open");});
 }
 function boot(){
- mount();
+ mount();shield(document.body);
  if(ui()==="ko")on=false;
+ if(!on)googleCookie("");
  if(on)start(false);
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot,{once:true});else boot();
