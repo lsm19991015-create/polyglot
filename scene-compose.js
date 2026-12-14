@@ -446,6 +446,8 @@ SYM.up=()=>W('M0 12V-10m-9 9 9-9 9 9',4,'#4fa883');
 SYM.down=()=>W('M0-12V10m-9-9 9 9 9-9',4,red);
 SYM.wifi=()=>path('M-12-2q12-11 24 0m-18 6q6-6 12 0','none',blue)+circ(0,9,2,blue,'none');
 
+PROPS['shirt'].hang='hanger';PROPS['dress'].hang='hanger';PROPS['map'].hang='pin';PROPS['poster'].hang='pin';PROPS['envelope'].hang='pin';PROPS['price-tag'].hang='pin';PROPS['floor-plan'].hang='pin';PROPS['exam-sheet'].hang='pin';
+
 /* items worn instead of held (any pose except hold/carry, which keep them in the hand) */
 const WEAR={headset:'head',headphones:'head',mask:'face',hat:'head',glasses:'face','id-badge':'chest',backpack:'back','school-bag':'back'};
 function wearOn(id){
@@ -469,7 +471,7 @@ function heldItem(id,x,y,mode,fit){
   else if(g==='up'){k=1.3*(P.hs||1);ty=y+4+P.h*k*.0;return layer(x,y+4,k,P.draw());}
   else if(g==='top'){k=Math.min(1.3,46/P.h,40/P.w);ty=y-5+P.h*k;}
   else if(g==='carry'){k=Math.min(1.4,(fit||58)/P.w,50/P.h);ty=y+P.h*k/2;}
-  else{k=Math.min(1.3,(fit||42)/M);ty=y+P.h*k/2;}
+  else{k=Math.min(1.3,(fit||42)/M*1.1,(fit||42)*1.1/P.w,(fit||42)/P.h);ty=y+P.h*k/2;}
   return layer(x,ty,k,P.draw());
 }
 const chairBack=(c,kind)=>kind==='stool'?path('M-30 69l-5 24m65-24 5 24')+rect(-36,60,72,10,c,5):
@@ -594,7 +596,7 @@ function tablePlace(id,o){
     spots:[SE(174,119,.75,1,{z:0,c:'chair',g:'L'}),SE(383,119,.75,-1,{z:0,c:'chair',g:'R'}),
       ST(476,122,.74,-1,{r:o.serve?'staff':'stand'}),ST(84,122,.74,1),ST(174,121,.75,1,{z:0,g:'L'}),ST(383,121,.75,-1,{z:0,g:'R'})],
     wall:o.wall||[{x:110,y:96,w:110,h:62},{x:282,y:94,w:100,h:58}],wall1:o.wall1,
-    floorS:[{x:428,y:202,w:34,h:50},{x:30,y:202,w:40,h:80}]},o.extra||{}));
+    floorS:[{x:430,y:204,w:40,h:64},{x:30,y:202,w:40,h:80}]},o.extra||{}));
 }
 
 /* ---------- HOME ---------- */
@@ -606,7 +608,7 @@ place('home-living',{sky:'#fff2e8',floor:'#f3dfd6',cf:lilac,
   zones:[{x0:112,x1:228,y:166,h:40}],rest:166,
   spots:[SE(316,98,.72,1,{g:'a'}),SE(404,98,.72,-1,{g:'b'}),ST(170,118,.74,1,{z:0}),ST(518,122,.74,-1),ST(316,112,.72,1,{z:0,g:'a'})],
   wall:[{x:360,y:78,w:130,h:66},{x:214,y:96,w:54,h:76}],
-  floorS:[{x:30,y:202,w:44,h:94},{x:236,y:206,w:30,h:40}]});
+  floorS:[{x:30,y:202,w:44,h:94},{x:246,y:208,w:40,h:60}]});
 place('kitchen',{sky:'#ecf6f5',floor:'#d9e7e5',cf:mint,
   bg:t=>ground(290,198,215)+win(58,30,92,66,t)+rect(176,24,108,44,white,6)+path('M230 24v44')+circ(222,46,2.5,grey,'none')+circ(238,46,2.5,grey,'none')+
     path('M318 22h70v14h16l12 26H290l12-26h16Z',ivory)+
@@ -615,7 +617,7 @@ place('kitchen',{sky:'#ecf6f5',floor:'#d9e7e5',cf:mint,
   zones:[{x0:140,x1:440,y:120,h:46}],rest:120,
   spots:[ST(236,84,.7,1,{z:0}),ST(352,84,.7,-1,{z:0}),ST(84,122,.74,1),SE(84,124,.74,1,{c:'stool',cf:tan,g:'a'})],
   wall:[{x:456,y:74,w:76,h:58}],
-  floorS:[{x:28,y:204,w:40,h:60},{x:146,y:206,w:34,h:44}]});
+  floorS:[{x:28,y:204,w:40,h:66},{x:160,y:208,w:50,h:60}]});
 place('bedroom',{sky:'#f1ecfa',floor:'#e4dcef',
   bg:t=>ground(300,198,215)+win(86,30,100,78,t)+path('M80 26h112','none')+path('M80 26q-2 46 10 84M192 26q2 46-10 84','none',lilac)+
     rect(296,92,20,98,wood,6)+rect(306,146,210,26,white,8)+rect(306,168,210,16,wood,5)+path('M314 184v14m192-14v14')+ell(334,140,24,9,white)+
@@ -624,7 +626,7 @@ place('bedroom',{sky:'#f1ecfa',floor:'#e4dcef',
   zones:[{x0:230,x1:282,y:148,h:40}],
   spots:[SE(336,128,.7,1,{c:'bed',cf:blue,bl:170}),ST(168,122,.74,1),ST(92,124,.74,1),SE(400,100,.7,-1,{c:'none'})],
   wall:[{x:412,y:84,w:120,h:56},{x:256,y:98,w:58,h:46}],
-  floorS:[{x:440,y:212,w:46,h:22},{x:30,y:202,w:44,h:76}]});
+  floorS:[{x:30,y:202,w:44,h:76},{x:540,y:206,w:36,h:70}]});
 place('entrance-genkan',{sky:'#f6efe2',floor:'#e9dcc4',fl:'M0 196H560V230H0Z',
   bg:t=>rect(0,150,560,46,'#efe3cd',0,'none')+path('M232 172H560V196H232Z','#f3e6cc')+path('M232 172H560M232 172v24')+rect(0,186,232,44,'#d7c8ae',0,'none')+
     rect(56,28,100,158,wood,4)+rect(66,38,80,148,gIn(t),3)+path('M66 112h80')+circ(138,118,3,butter)+ground(150,198,120,7)+
@@ -632,7 +634,7 @@ place('entrance-genkan',{sky:'#f6efe2',floor:'#e9dcc4',fl:'M0 196H560V230H0Z',
   tb:()=>rect(424,98,108,8,wood,3),zones:[{x0:436,x1:522,y:98,h:40}],
   spots:[ST(210,124,.74,1),ST(338,100,.74,-1),ST(106,122,.72,1),SE(300,124,.72,-1,{c:'none'})],
   wall:[{x:286,y:70,w:100,h:50}],
-  floorS:[{x:250,y:208,w:50,h:24},{x:186,y:208,w:40,h:24}]});
+  floorS:[{x:272,y:214,w:46,h:66},{x:390,y:192,w:40,h:66}]});
 /* ---------- FOOD ---------- */
 counterPlace('cafe',{sky:'#fdf0e3',floor:'#f2dfcc',ctr:butter,zones:[{x0:246,x1:330,y:124,h:42}],
   back:t=>pendant(300,22,t)+pendant(432,22,t)+rect(330,70,132,6,wood,2)+[344,368,392,416,440].map((x,i)=>path(`M${x-7} 70l-1-14h16l-1 14Z`,[white,rose,mint,butter,white][i])).join('')+
@@ -674,14 +676,14 @@ place('clothes-shop',{sky:'#fbeef1',floor:'#efdde2',
   tb:()=>counterArt(330,136,130,56,rose),zones:[{x0:340,x1:452,y:136,h:40}],
   spots:[SF(396,100,.7,-1),ST(178,122,.76,1),ST(262,122,.74,1),ST(500,122,.74,-1)],
   wall:[{x:290,y:90,w:70,h:56}],
-  floorS:[{x:100,y:204,w:84,h:84},{x:516,y:204,w:30,h:30}]});
+  floorS:[{x:100,y:204,w:84,h:84},{x:540,y:206,w:34,h:60}]});
 place('electronics-shop',{sky:'#eaf0fa',floor:'#d9e2ef',
   bg:t=>ground(286,197,220)+rect(20,24,520,64,white,6)+[44,140,236,332,428].map((x,i)=>rect(x,32,84,48,dark,4)+rect(x+5,37,74,38,[blue,mint,butter,rose,lilac][i],2)+path(`M${x+12} 66l14-14 10 10 10-12 20 16`,'none',white)).join('')+
     shelf(470,104,76,86,2,ivory,2),
   tb:()=>tableArt(170,150,220,lilac,40),zones:[{x0:180,x1:380,y:150,h:44}],rest:150,
   spots:[SF(280,112,.72,1),ST(104,122,.76,1),ST(440,122,.74,-1),ST(36,124,.72,1)],
   wall:[{x:280,y:22,w:120,h:20}],
-  floorS:[{x:174,y:206,w:30,h:40},{x:392,y:206,w:30,h:40}]});
+  floorS:[{x:150,y:208,w:40,h:56},{x:400,y:208,w:30,h:56}]});
 place('market-street',{out:1,sky:'#e7f2fb',floor:'#eadfc6',
   bg:(t,sky)=>celestial(t,500,40)+bld(0,30,110,140,'#f3e3d3',t,2,4)+bld(452,46,108,124,'#e3e8f3',t,2,3)+ground(286,198,215)+
     path('M140 60V190M420 60V190')+[rose,ivory,rose,ivory,rose,ivory,rose].map((c,i)=>path(`M${126+i*42} 36h42v24q-21 14-42 0Z`,tone(c,t))).join('')+path('M126 36h294','none')+cLights(t),
@@ -690,15 +692,15 @@ place('market-street',{out:1,sky:'#e7f2fb',floor:'#eadfc6',
   zones:[{x0:236,x1:322,y:128,h:40}],
   spots:[SF(280,82,.66,1),ST(72,124,.74,1),ST(478,124,.74,-1),ST(536,126,.7,-1)],
   wall:[{x:280,y:30,w:90,h:24}],
-  floorS:[{x:440,y:204,w:30,h:44},{x:120,y:204,w:30,h:44}]});
+  floorS:[{x:120,y:206,w:40,h:60},{x:440,y:206,w:36,h:60}]});
 /* ---------- STREET & TRANSPORT ---------- */
 place('city-street',{out:1,sky:'#e7f1fb',floor:'#dfe3dd',fl:'M0 166H560V230H0Z',
   bg:(t,sky)=>celestial(t,470,40)+bld(16,54,84,112,'#dbe6f3',t,2,4)+bld(108,30,70,136,'#f4e4d8',t,2,5)+bld(380,42,80,124,'#e8e0f2',t,2,4)+bld(468,70,82,96,'#e2efe6',t,2,3)+
-    rect(196,110,170,56,tone('#f6eee0',t),4)+rect(206,122,60,44,gOut(t),3)+rect(296,122,60,44,gOut(t),3)+path('M196 110h170',null)+path('M192 110l8-14h162l8 14Z',tone(rose,t))+
+    rect(196,110,170,56,tone('#f6eee0',t),4)+rect(206,122,60,44,gOut(t),3)+rect(296,122,60,44,gOut(t),3)+path('M196 110h170','none')+path('M192 110l8-14h162l8 14Z',tone(rose,t))+
     path('M0 196H560V230H0Z',tone('#c9ced8',t),'none')+path('M0 196h560')+lampPost(372,196,t)+ground(280,194,230,6),
   spots:[ST(150,120,.76,1),ST(272,120,.76,-1),ST(470,122,.74,-1),ST(60,122,.74,1)],
   wall:[{x:282,y:104,w:120,h:40}],
-  floorS:[{x:212,y:196,w:44,h:90},{x:530,y:200,w:44,h:60}]});
+  floorS:[{x:212,y:196,w:44,h:90},{x:530,y:200,w:44,h:70}]});
 place('crosswalk',{out:1,sky:'#e8f2fb',floor:'#d9dde3',fl:'M0 150H560V230H0Z',
   bg:(t,sky)=>celestial(t,480,36)+bld(0,40,120,110,'#e6eaf3',t,3,3)+bld(424,52,136,98,'#f3e6da',t,3,3)+treeArt(196,88,.75,t)+
     path('M0 150h560')+rect(0,150,560,22,tone('#eceff2',t),0,'none')+path('M0 172h560')+
@@ -713,7 +715,7 @@ place('park',{out:1,sky:'#e5f3fb',floor:'#cfe6c4',
     path('M20 186q14-22 40 0Z',tone(leaf,t)),
   spots:[SE(310,114,.7,1,{g:'a'}),SE(388,114,.7,-1,{g:'b'}),ST(196,122,.76,1),ST(318,124,.74,1,{g:'a'}),ST(500,124,.74,-1)],
   wall:[{x:250,y:70,w:90,h:50}],
-  floorS:[{x:136,y:204,w:52,h:44},{x:430,y:210,w:34,h:30}]});
+  floorS:[{x:136,y:206,w:56,h:70},{x:250,y:206,w:44,h:70}]});
 place('station-platform',{out:1,sky:'#e7f0fc',floor:'#d6e4ee',fl:'M0 172H560V230H0Z',
   bg:(t,sky)=>celestial(t,70,30)+rect(40,64,440,82,tone(blue,t),20)+rect(40,122,440,12,tone(mint,t),0,'none')+path('M40 122h440m-440 12h440')+
     [64,112,160,226,274,322,388,436].map(x=>rect(x,80,32,26,gOut(t),5)).join('')+path('M190 64v82m140-82v82')+
@@ -728,7 +730,7 @@ place('train-inside',{sky:'#eef2f6',floor:'#c9d3de',fl:'M0 186H560V230H0Z',
     rect(70,140,420,40,'#7f93b6',10)+rect(64,112,432,30,'#93a6c7',10)+path('M58 112v76m444-76v76','none'),
   spots:[SE(150,98,.7,1),SE(280,98,.7,-1),SE(410,98,.7,-1),ST(36,120,.74,1),ST(530,120,.74,-1)],
   wall:[{x:280,y:40,w:80,h:22}],
-  floorS:[{x:210,y:206,w:36,h:44},{x:476,y:206,w:30,h:30}]});
+  floorS:[{x:215,y:212,w:44,h:50},{x:345,y:212,w:44,h:50}]});
 place('ticket-gate',{sky:'#eef1f8',floor:'#dbe1ec',
   bg:t=>ground(270,198,215)+rect(36,24,330,24,slate,5)+layer(64,46,.5,PROPS['train-sign'].draw())+path('M120 36h40m-6-6 6 6-6 6','none',white)+rect(220,30,70,12,mint,3,'none')+
     [70,170,270].map(x=>rect(x,118,26,62,grey,5)+rect(x+4,124,18,10,mint,2)+path(`M${x+26} 150h40`,'none',butter)).join('')+
@@ -736,7 +738,7 @@ place('ticket-gate',{sky:'#eef1f8',floor:'#dbe1ec',
   tb:()=>rect(404,122,140,10,ivory,4),zones:[{x0:414,x1:536,y:122,h:30}],
   spots:[SF(472,96,.66,-1),ST(126,122,.74,1),ST(232,122,.74,1),ST(332,124,.74,-1)],
   wall:[{x:200,y:100,w:60,h:40}],
-  floorS:[{x:30,y:204,w:40,h:60},{x:372,y:206,w:30,h:40}]});
+  floorS:[{x:30,y:204,w:40,h:64},{x:372,y:208,w:34,h:56}]});
 place('bus-stop',{out:1,sky:'#e5f3f0',floor:'#d5e5de',fl:'M0 170H560V230H0Z',
   bg:(t,sky)=>celestial(t,500,40)+bld(380,48,90,122,'#e9e2f3',t,2,3)+bld(472,74,88,96,'#f3e7d8',t,2,2)+
     rect(100,60,190,10,slate,3)+path('M110 70v110m170-110v110')+rect(116,72,158,70,glass,0,'none')+fade(.6,rect(116,72,158,70,'none',0))+benchArt(130,178,130,tone(tan,t))+
@@ -744,7 +746,7 @@ place('bus-stop',{out:1,sky:'#e5f3f0',floor:'#d5e5de',fl:'M0 170H560V230H0Z',
     path('M0 196h560'),
   spots:[SE(158,120,.68,1),SE(236,120,.68,-1),ST(380,124,.74,-1),ST(60,124,.74,1),ST(440,126,.74,-1)],
   wall:[{x:196,y:104,w:120,h:30}],
-  floorS:[{x:298,y:204,w:36,h:50},{x:24,y:202,w:36,h:50}]});
+  floorS:[{x:300,y:204,w:40,h:66},{x:24,y:204,w:40,h:66}]});
 place('taxi-street',{out:1,sky:'#fff6df',floor:'#e6e3d6',fl:'M0 178H560V230H0Z',
   bg:(t,sky)=>celestial(t,500,36)+bld(0,36,100,142,'#eae2d6',t,2,4)+bld(380,56,96,122,'#e2e9f3',t,2,3)+path('M0 178h560')+ground(244,198,180)+
     layer(20,0,.92,path('M76 168v-30q0-12 13-14l48-8 34-36q6-6 15-6h102q9 0 15 7l30 34 24 3q14 2 14 16v34Z',butter)+
@@ -753,9 +755,9 @@ place('taxi-street',{out:1,sky:'#fff6df',floor:'#e6e3d6',fl:'M0 178H560V230H0Z',
     rect(200,54,58,18,ivory,5)+rect(206,59,46,8,'#f1c870',2,'none')+circ(84,130,5,white)+rect(384,126,9,13,rose,3)+
     circ(136,170,19,ink)+circ(136,170,8,white)+circ(320,170,19,ink)+circ(320,170,8,white)+
     circ(196,96,11,skinOf(LOOKS[10]))+path('M185 92q0-12 11-12t11 12Z',navy)),
-  spots:[ST(450,124,.74,-1),ST(520,126,.72,-1),ST(400,128,.7,-1)],
+  spots:[ST(450,124,.74,-1),ST(520,126,.72,-1),ST(170,126,.72,1)],
   wall:[{x:420,y:44,w:80,h:40}],
-  floorS:[{x:400,y:204,w:36,h:60},{x:540,y:206,w:30,h:40}]});
+  floorS:[{x:400,y:204,w:36,h:60},{x:100,y:208,w:40,h:60}]});
 counterPlace('airport-counter',{sky:'#e6f5fa',floor:'#cfe5ec',ctr:blue,
   back:t=>rect(250,20,220,62,dark,6)+rep(4,i=>rect(262,30+i*12,24,7,[butter,mint,rose,butter][i],2,'none')+rect(294,30+i*12,90,7,'#6b7b8c',2,'none')+rect(392,30+i*12,30,7,mint,2,'none'))+
     layer(450,44,.3,path('M-30 4-6 4 8 26h8L8 4h14l6 7h6l-4-11 4-11h-6l-6 7H8L16-26H8L-6-4h-24Z',white))+win(484,26,64,90,t,false),
@@ -767,7 +769,7 @@ place('airport-gate',{sky:'#e6f5fa',floor:'#cfe5ec',
     path('M500 196V60')+rect(470,52,70,26,slate,5)+layer(488,65,.26,path('M-30 4-6 4 8 26h8L8 4h14l6 7h6l-4-11 4-11h-6l-6 7H8L16-26H8L-6-4h-24Z',white))+rect(504,60,26,10,butter,2,'none'),
   spots:[SE(110,114,.7,1),SE(206,114,.7,-1),ST(330,124,.76,1),ST(420,124,.74,-1)],
   wall:[{x:200,y:60,w:100,h:44}],
-  floorS:[{x:270,y:206,w:40,h:60},{x:30,y:206,w:36,h:44}]});
+  floorS:[{x:270,y:206,w:40,h:64},{x:30,y:208,w:40,h:66}]});
 /* ---------- HOTEL ---------- */
 counterPlace('hotel-front',{sky:'#f3eafa',floor:'#eadcf4',ctr:lilac,
   back:t=>rect(256,30,140,74,'#e8d6b8',6)+rep(12,i=>rect(264+(i%6)*21,38+Math.floor(i/6)*32,15,24,ivory,2)+(i%4!==2?path(`M${271.5+(i%6)*21} ${44+Math.floor(i/6)*32}v8`,'none',butter):'')).toString()+
@@ -780,7 +782,7 @@ place('hotel-room',{sky:'#f3efe8',floor:'#e5dccd',cf:blue,
   tb:()=>rect(176,128,80,8,wood,3)+path('M184 136v60m64-60v60'),zones:[{x0:180,x1:252,y:128,h:40}],
   spots:[SE(358,124,.7,1,{c:'bed',cf:rose,bl:150}),ST(110,122,.76,1),ST(200,122,.74,1,{z:0}),SE(430,98,.7,-1,{c:'none'})],
   wall:[{x:430,y:80,w:110,h:56},{x:215,y:84,w:70,h:50}],
-  floorS:[{x:284,y:206,w:36,h:50},{x:30,y:206,w:36,h:50}]});
+  floorS:[{x:284,y:206,w:36,h:66},{x:30,y:206,w:40,h:66}]});
 /* ---------- HEALTH ---------- */
 counterPlace('hospital-reception',{sky:'#ecf5f8',floor:'#dae7ec',ctr:mint,
   back:t=>rect(262,26,116,48,slate,8)+rect(274,38,40,24,'#4b5b6c',3,'none')+path('M282 44h24m-24 12h16','none',mint)+rect(324,38,42,24,butter,3,'none')+
@@ -792,7 +794,7 @@ place('clinic-room',{sky:'#e8f5f6',floor:'#d9e9e9',cf:white,
   zones:[{x0:310,x1:388,y:150,h:36}],rest:150,
   spots:[SS(424,112,.72,-1,{cf:mint}),SE(226,124,.74,1,{c:'stool',cf:mint}),ST(120,122,.74,1),ST(226,122,.74,1,{g:'p'})],
   wall:[{x:150,y:96,w:70,h:62},{x:396,y:96,w:72,h:60}],wall1:{x:150,y:96,w:76,h:64},
-  floorS:[{x:300,y:206,w:36,h:50},{x:530,y:206,w:40,h:56}]});
+  floorS:[{x:300,y:208,w:40,h:64},{x:536,y:208,w:36,h:60}]});
 counterPlace('pharmacy',{sky:'#eaf6ef',floor:'#d7e9df',ctr:mint,
   back:t=>rect(250,22,216,96,ivory,6)+path('M250 54h216M250 86h216')+rep(9,i=>bottleP(260+i*23,30,[mint,rose,butter,blue][i%4]))+rep(9,i=>bottleP(262+i*23,62,[lilac,mint,blue,rose][i%4]))+rep(7,i=>rect(260+i*29,96,22,18,[blue,rose,butter,mint][i%4],3))+
     rect(484,32,52,52,white,12)+path('M502 42h16v14h14v16h-14v14h-16V72h-14V56h14Z',leaf),
@@ -817,41 +819,41 @@ place('classroom',{sky:'#eef6ec',floor:'#dbe8d3',cf:butter,
   zones:[{x0:164,x1:250,y:162,h:30},{x0:278,x1:364,y:162,h:30}],rest:162,
   spots:[ST(450,112,.74,-1),SE(206,128,.62,1,{z:0,c:'chair'}),SE(320,128,.62,-1,{z:0,c:'chair'}),ST(80,122,.72,1),ST(206,130,.62,1,{z:0,g:'x'})],
   wall:[{x:262,y:116,w:200,h:88}],
-  floorS:[{x:520,y:206,w:40,h:46},{x:30,y:206,w:36,h:50}]});
+  floorS:[{x:520,y:206,w:40,h:60},{x:30,y:206,w:40,h:62}]});
 place('library',{sky:'#f3efe6',floor:'#e5dccd',cf:rose,
   bg:t=>ground(282,197,200)+bookcase(30,24,130,148,3,0)+bookcase(400,24,130,148,3,2)+win(222,50,116,56,t),
   tb:()=>tableArt(166,152,228,butter,40),zones:[{x0:196,x1:362,y:152,h:36}],rest:152,
   spots:[SE(212,112,.7,1,{z:0,c:'chair'}),SE(352,112,.7,-1,{z:0,c:'chair'}),ST(468,124,.74,-1),ST(94,124,.74,1)],
   wall:[{x:280,y:44,w:90,h:38}],
-  floorS:[{x:160,y:204,w:30,h:44},{x:540,y:206,w:30,h:46}]});
+  floorS:[{x:150,y:206,w:36,h:56},{x:540,y:206,w:34,h:56}]});
 place('exam-hall',{sky:'#f1f2f6',floor:'#dfe2ea',cf:'#c9d1db',
   bg:t=>ground(286,197,220)+rect(176,24,208,70,white,6)+rect(172,92,216,6,grey,2)+circ(470,52,22,white)+path('M470 38v14l10 6')+path('M470 32v3m20 17h-3M470 72v-3m-20-17h3','none',dgrey)+win(30,30,96,70,t),
   tb:()=>tableArt(130,160,110,ivory,32)+tableArt(320,160,110,ivory,32),
   zones:[{x0:136,x1:234,y:160,h:30},{x0:326,x1:424,y:160,h:30}],rest:160,
   spots:[SE(185,124,.64,1,{z:0}),SE(375,124,.64,1,{z:0}),ST(500,124,.74,-1),ST(60,124,.72,1)],
   wall:[{x:280,y:90,w:190,h:62}],
-  floorS:[{x:280,y:206,w:36,h:44},{x:540,y:206,w:30,h:40}]});
+  floorS:[{x:280,y:208,w:40,h:56},{x:540,y:206,w:34,h:56}]});
 /* ---------- WORK ---------- */
 place('office-desk',{sky:'#edf1fc',floor:'#e0e7f7',cf:slate,
   bg:t=>ground(281,196,210)+win(70,30,122,84,t)+rect(470,104,74,92,'#efd9b6',5)+path('M470 150h74')+bookRow(476,148,64,34,1)+bookRow(476,194,64,34,3)+plantPot(507,104,.62),
   tb:()=>tableArt(170,152,230,butter,40),zones:[{x0:182,x1:390,y:152,h:46}],rest:152,
   spots:[SE(286,112,.72,1,{z:0,c:'chair'}),ST(450,122,.74,-1),ST(96,124,.74,1),ST(286,120,.72,1,{z:0,g:'x'})],
   wall:[{x:330,y:90,w:110,h:64},{x:450,y:66,w:60,h:46}],wall1:{x:350,y:92,w:120,h:66},
-  floorS:[{x:156,y:206,w:30,h:40},{x:30,y:206,w:40,h:86}]});
+  floorS:[{x:150,y:208,w:36,h:56},{x:30,y:206,w:40,h:86}]});
 place('meeting-room',{sky:'#e9f3fa',floor:'#dfeaf2',cf:lilac,
   bg:t=>ground(281,198,220)+win(28,30,90,70,t)+plantPot(526,190,.8),
   tb:()=>path('M163 148h234l58 36H105Z',butter)+rect(106,184,350,9,ivory,3)+path('M136 193v15m290-15v15'),
   zones:[{x0:186,x1:380,y:168,h:34}],rest:150,
   spots:[SE(150,112,.66,1,{z:0,c:'chair'}),SE(280,112,.62,1,{z:0,c:'chair'}),SE(410,112,.66,-1,{z:0,c:'chair'}),ST(500,124,.74,-1),ST(280,118,.62,1,{z:0,g:'m'})],
   wall:[{x:280,y:92,w:200,h:76}],
-  floorS:[{x:40,y:206,w:40,h:50},{x:476,y:208,w:30,h:30}]});
+  floorS:[{x:40,y:206,w:44,h:70},{x:88,y:210,w:30,h:50}]});
 place('presentation-stage',{sky:'#eef1fb',floor:'#dfe3f1',
   bg:t=>rect(248,16,268,10,slate,3)+rect(256,26,252,136,white,2)+path('M500 162v8')+path('M0 182h560','none')+rect(0,182,560,48,'#cfd5e6',0,'none'),
   tb:()=>path('M70 140h62l-6 52H76Z',wood)+rect(64,132,74,10,tan,3),zones:[{x0:76,x1:126,y:132,h:30}],
   spots:[ST(186,110,.74,1),ST(110,104,.72,1,{z:0}),ST(220,110,.72,1,{z:0,g:'q'})],
   wall:[{x:382,y:156,w:240,h:126}],
   idle:t=>rect(292,46,24,90,'#eef1fb',2,'none')+rect(330,76,30,60,mint,3)+rect(374,60,30,76,butter,3)+rect(418,92,30,44,rose,3)+rect(462,52,30,84,blue,3)+path('M282 136h214'),
-  floorS:[{x:40,y:194,w:44,h:90},{x:530,y:194,w:30,h:36}],
+  floorS:[{x:40,y:194,w:44,h:90},{x:530,y:194,w:34,h:60}],
   fg:t=>backHead(160,200,.6,butter,HC.brn)+backHead(300,204,.6,mint,HC.blk)+backHead(440,200,.6,rose,HC.chs)});
 place('video-call',{sky:'#eef2f9',floor:'#dde3ef',cf:slate,
   bg:t=>ground(290,197,215)+rect(110,24,270,126,dark,8)+rect(118,32,254,110,'#5a6b84',4)+
@@ -861,7 +863,7 @@ place('video-call',{sky:'#eef2f9',floor:'#dde3ef',cf:slate,
   tb:()=>tableArt(96,160,400,butter,36),zones:[{x0:110,x1:330,y:160,h:30}],rest:160,
   spots:[SE(430,118,.72,-1,{z:0,c:'chair'}),ST(530,124,.72,-1),ST(56,124,.72,1)],
   wall:[{x:460,y:96,w:80,h:60}],
-  floorS:[{x:40,y:206,w:30,h:30},{x:500,y:206,w:20,h:20}]});
+  floorS:[{x:40,y:206,w:44,h:70},{x:300,y:208,w:40,h:40}]});
 place('factory-floor',{sky:'#e9f2ef',floor:'#dce9e4',
   bg:t=>ground(280,195,225)+rect(0,0,560,12,slate,0,'none')+path('M60 12v20m440-20v20')+rect(40,30,480,8,butter,2)+rep(8,i=>path(`M${60+i*58} 38l12 0`,'none',dark))+
     path('M470 140V80l-30-30 6-6 34 30v66Z',mint)+circ(476,76,8,ivory)+path('M440 50l-12 6m12-6-4 12')+rect(456,140,40,18,blue,4),
@@ -869,7 +871,7 @@ place('factory-floor',{sky:'#e9f2ef',floor:'#dce9e4',
   zones:[{x0:80,x1:420,y:142,h:40}],rest:142,
   spots:[SF(170,106,.7,1),SF(330,106,.7,-1),ST(504,126,.74,-1),ST(250,108,.7,1,{z:0})],
   wall:[{x:250,y:100,w:90,h:56}],wall1:{x:250,y:100,w:96,h:56},
-  floorS:[{x:38,y:206,w:52,h:56},{x:540,y:208,w:30,h:30}]});
+  floorS:[{x:38,y:206,w:52,h:60},{x:540,y:208,w:34,h:50}]});
 place('warehouse',{sky:'#f1ede4',floor:'#e2dbcc',
   bg:t=>ground(286,197,225)+[20,150].map(x=>rect(x,22,120,150,'none',0)+path(`M${x} 22v150m120-150v150M${x} 70h120M${x} 120h120`,'none',orange)+
       [0,1,2].map(r=>[0,1,2].map(c=>(r+c+x)%4===3?'':layer(x+10+c*38,22+(r+1)*48+2,.62,PROPS.box.draw())).join('')).join('')).join('')+
@@ -886,7 +888,7 @@ place('phone-call',{sky:'#fff2e8',floor:'#f3dfd6',fl:'M0 173Q123 157 280 168V230
     path('M280 0l-12 40 24 30-24 40 24 40-24 40 12 40','none','#9ba8bb')+path('M282 0l-12 40 24 30-24 40 24 40-24 40 12 40',tone('#e9f1fb',t),'none'),
   spots:[ST(160,120,.78,1),ST(410,120,.78,-1),SE(160,122,.74,1,{c:'chair',cf:rose}),SE(410,122,.74,-1,{c:'chair',cf:blue})].map((s,i)=>Object.assign(s,{g:i%2?'R':'L'})),
   wall:[{x:220,y:90,w:60,h:50},{x:340,y:130,w:60,h:40}],
-  floorS:[{x:90,y:204,w:36,h:44},{x:500,y:204,w:36,h:44}]});
+  floorS:[{x:90,y:204,w:40,h:60},{x:500,y:204,w:40,h:60}]});
 /* ---------- LEISURE ---------- */
 place('beach',{out:1,sky:'#dff1fb',floor:'#f1dfb4',fl:'M0 150Q140 144 280 150T560 148V230H0Z',
   bg:(t,sky)=>celestial(t,460,42)+path('M0 112H560V152H0Z',tone(sea,t),'none')+path('M0 112h560','none',tone('#79aecd',t))+path('M30 126q10-4 20 0m120 8q10-4 20 0m180-12q10-4 20 0m60 14q10-4 20 0','none',white)+
@@ -906,7 +908,7 @@ place('festival-night',{out:1,time:2,sky:'#e6f0fb',floor:'#d9d3c4',fl:'M0 176H56
   tb:()=>rect(150,140,262,12,wood,4)+rect(158,152,246,40,tan,4)+path('M170 168h220','none',brown),zones:[{x0:172,x1:390,y:140,h:40}],
   spots:[SF(280,102,.68,1),ST(70,124,.74,1),ST(476,124,.74,-1),ST(530,126,.72,-1)],
   wall:[{x:280,y:60,w:130,h:40}],
-  floorS:[{x:130,y:206,w:34,h:50},{x:430,y:206,w:30,h:44}]});
+  floorS:[{x:120,y:206,w:36,h:60},{x:428,y:206,w:34,h:60}]});
 place('temple-garden',{out:1,sky:'#eef4e8',floor:'#e6dfcb',fl:'M0 172H560V230H0Z',
   bg:(t,sky)=>celestial(t,36,30)+path('M210 46h300l-30-26H240Z',tone(slate,t))+path('M220 46h280v6H220Z',tone(dark,t))+rect(238,52,244,100,tone(ivory,t),0)+path('M238 52v100m244-100v100')+
     rep(6,i=>rect(252+i*38,64,26,72,tone('#e3c9a2',t),2))+path('M220 152h280v20H220Z',tone(grey,t))+
@@ -929,34 +931,34 @@ place('hair-salon',{sky:'#fbeff3',floor:'#efdfe6',fl:'M0 180H560V230H0Z',
   zones:[{x0:416,x1:524,y:122,h:44}],
   spots:[SE(255,82,.68,1,{c:'none'}),SF(350,112,.74,-1,{z:1}),ST(110,124,.74,1),ST(255,112,.72,1,{g:'c'})],
   wall:[{x:110,y:86,w:80,h:56},{x:470,y:96,w:90,h:60}],wall1:{x:100,y:86,w:90,h:60},
-  floorS:[{x:380,y:206,w:30,h:30},{x:540,y:206,w:30,h:40}]});
+  floorS:[{x:392,y:208,w:34,h:50},{x:545,y:208,w:28,h:50}]});
 place('cinema',{dark:1,sky:'#3b4566',floor:'#2f374f',fl:'M0 180H560V230H0Z',
   bg:t=>rect(80,14,400,90,'#fdf3d4',4)+fade(.25,path('M80 104 0 180h560l-80-76Z','#fdf3d4','none'))+path('M60 14v94m440-94v94','none','#6b4a5e')+path('M40 10h40q-6 60 0 100H40Z',red)+path('M520 10h-40q6 60 0 100h40Z',red)+
     [120,230,340,450].map(x=>rect(x-36,118,72,64,'#b3545c',14)).join('')+path('M0 182h560','none'),
   fg:t=>[84,194,304,414,524].map(x=>rect(x-8,168,16,30,'#8c3f47',5)).join('')+rect(0,196,560,40,'#9b4a52',0,'none')+path('M0 196h560'),
   spots:[SE(120,116,.7,1),SE(230,116,.7,1),SE(340,116,.7,-1),ST(500,124,.72,-1)].map(s=>Object.assign(s,{z:1})),
   wall:[{x:280,y:96,w:180,h:74}],
-  floorS:[{x:40,y:200,w:20,h:20}]});
+  floorS:[{x:30,y:200,w:34,h:40}]});
 place('museum',{sky:'#f4f1ea',floor:'#e3dccd',
   bg:t=>ground(280,197,220)+path('M0 34h560','none','#d9cfbd')+rect(240,128,10,6,'none',0,'none')+path('M330 92h80V188h-80Z',ivory)+path('M326 88h88v8h-88Z',tan),
   tb:()=>fade(.55,rect(336,40,68,48,'#d6ecf7',4,'none'))+rect(336,40,68,48,'none',4),zones:[{x0:340,x1:400,y:88,h:44}],
   spots:[ST(150,122,.74,1),ST(250,124,.74,1),ST(476,124,.74,-1)],
   wall:[{x:160,y:96,w:110,h:70},{x:470,y:92,w:90,h:64}],wall1:{x:180,y:96,w:120,h:76},
   idle:t=>layer(180,96,1.3,PROPS.painting.draw())+layer(476,90,.9,PROPS.painting.draw().replace(mint,blue)),
-  floorS:[{x:44,y:206,w:56,h:96},{x:290,y:206,w:36,h:30}]});
+  floorS:[{x:44,y:206,w:56,h:96},{x:300,y:208,w:40,h:50}]});
 place('real-estate',{sky:'#f0f4ee',floor:'#dfe6d8',cf:mint,
   bg:t=>ground(286,196,205)+win(410,28,120,84,t)+rect(30,28,140,92,white,6)+[0,1,2,3].map(i=>layer(66+(i%2)*68,66+Math.floor(i/2)*46,.5,PROPS['house-model'].draw().replace(red,[red,blue,leaf,butter][i]))).join(''),
   tb:()=>tableArt(179,158,199,ivory),zones:[{x0:210,x1:348,y:158,h:40}],rest:158,
   spots:[SS(383,119,.75,-1,{c:'chair',cf:slate}),SE(174,119,.75,1,{z:0,c:'chair'}),ST(84,122,.74,1),ST(476,122,.74,-1)],
   wall:[{x:282,y:94,w:110,h:60}],
-  floorS:[{x:428,y:202,w:34,h:50},{x:30,y:202,w:40,h:80}]});
+  floorS:[{x:430,y:204,w:40,h:64},{x:30,y:202,w:40,h:80}]});
 place('party-room',{sky:'#fdeef3',floor:'#f0dae2',
   bg:t=>path('M40 26Q280 72 520 26')+rep(9,i=>{const tt=(i+.5)/9,x=40+480*tt,y=26+46*2*tt*(1-tt)*.98;return path(`M${n(x-11)} ${n(y-1)}h22l-11 18Z`,[rose,butter,mint,blue,lilac][i%5]);})+
     path('M80 104q-6 20 4 40')+ell(80,84,16,20,rose)+path('M112 94q-6 20 4 40')+ell(112,76,16,20,blue)+path('M480 100q6 20-4 40')+ell(480,80,16,20,butter)+ground(282,197,210),
   tb:()=>tableArt(190,150,184,ivory),zones:[{x0:200,x1:364,y:150,h:46}],rest:150,
   spots:[ST(150,122,.74,1),ST(414,122,.74,-1),ST(282,98,.68,1,{z:0}),ST(520,124,.72,-1)],
   wall:[{x:282,y:70,w:150,h:40}],
-  floorS:[{x:40,y:204,w:44,h:56},{x:470,y:206,w:30,h:36}]});
+  floorS:[{x:40,y:204,w:44,h:66},{x:468,y:208,w:40,h:56}]});
 place('wedding-hall',{sky:'#fbf3ee',floor:'#efe2d8',
   bg:t=>ground(290,198,220)+W('M200 190V80q0-60 80-60t80 60v110',15)+W('M200 190V80q0-60 80-60t80 60v110',10.4,'#f6ead9')+
     [[200,80],[214,46],[240,28],[280,20],[320,28],[346,46],[360,80],[200,120],[360,120]].map(([x,y],i)=>circ(x,y,8,[rose,white,pink,white,rose,white,pink,leaf,leaf][i])).join('')+
@@ -1016,16 +1018,22 @@ function placeProps(list,slots,one,slotType){
   list.slice(0,use.length).forEach((id,i)=>{
     const P=PROPS[id];if(!P)return;const sl=use[i];
     const stand=slotType==='f'&&P.stand?P.sh:0,th=P.h+stand;
-    const s=Math.min(1,sl.w/P.w,sl.h/th);
+    const s=Math.max(.62,Math.min(1,sl.w/P.w,sl.h/th));
     if(stand){const top=sl.y-stand*s;
       m+=P.stand==='easel'?path(`M${n(sl.x-P.w*s*.3)} ${n(top-4)}L${n(sl.x-P.w*s*.42)} ${n(sl.y)}M${n(sl.x+P.w*s*.3)} ${n(top-4)}L${n(sl.x+P.w*s*.42)} ${n(sl.y)}M${n(sl.x)} ${n(top-4)}v${n(stand*s*.8)}`):
         path(`M${n(sl.x)} ${n(sl.y)}V${n(top-4)}`)+ell(sl.x,sl.y-1,8*s+3,2.6,slate);
       m+=layer(sl.x,top,s,P.draw());
-    }else m+=layer(sl.x,sl.y,s,P.draw());
+    }else{
+      if(slotType==='w'&&P.hang){const top=sl.y-P.h*s;
+        m+=P.hang==='hanger'?path(`M${n(sl.x)} ${n(top-9)}v-4q0-4 4-4`)+path(`M${n(sl.x-13)} ${n(top+2)}L${n(sl.x)} ${n(top-9)}L${n(sl.x+13)} ${n(top+2)}`):'';
+        m+=layer(sl.x,sl.y,s,P.draw());
+        if(P.hang==='pin')m+=circ(sl.x,top+4,3.4,red);
+      }else m+=layer(sl.x,sl.y,s,P.draw());
+    }
   });
   return m;
 }
-function tableProps(list,zones){
+function tableProps(list,zones,faces){
   if(!list.length||!zones||!zones.length)return '';
   /* spread props over the zones (in order), evenly */
   const tot=zones.reduce((a,z)=>a+(z.x1-z.x0),0),k=list.length;let m='';
@@ -1034,7 +1042,16 @@ function tableProps(list,zones){
   for(let i=0;sum<k;i=(i+1)%zones.length){per[i]++;sum++;}
   let idx=0;
   zones.forEach((z,zi)=>{const c=per[zi];if(!c)return;const sw=(z.x1-z.x0)/c;
-    for(let j=0;j<c;j++,idx++){const P=PROPS[list[idx]];if(!P)continue;const s=Math.min(1,(sw-6)/P.w,z.h/P.h);m+=layer(z.x0+sw*(j+.5),z.y,s,P.draw());}
+    for(let j=0;j<c;j++,idx++){const P=PROPS[list[idx]];if(!P)continue;let s=Math.min(1,(sw-6)/P.w,z.h/P.h),cx=z.x0+sw*(j+.5);
+      /* keep faces of people sitting/standing behind the table visible */
+      (faces||[]).forEach(f=>{if(!f)return;const[hx,hy,hr]=f,chin=hy+hr*.75;if(z.y-P.h*s>=chin)return;
+        const hw=P.w*s/2,lo=z.x0+sw*j+hw,hi=z.x0+sw*(j+1)-hw;
+        if(Math.abs(cx-hx)>=hr+hw-2)return;
+        const want=cx<hx?hx-hr-hw+2:hx+hr+hw-2;
+        if(want>=lo-4&&want<=hi+4){cx=want;return;}
+        const s2=(z.y-chin)/P.h;if(s2>=s*.55){s=s2;return;}
+        const alt=cx<hx?hx+hr+hw-2:hx-hr-hw+2;if(alt>=z.x0+hw&&alt<=z.x1-hw)cx=alt;});
+      m+=layer(cx,z.y,s,P.draw());}
   });
   return m;
 }
@@ -1087,7 +1104,7 @@ function render(spec){
   d+=wl.length||!pl.idle?placeProps(wl,pl.wall,pl.wall1,'w'):pl.idle(t);
   d+=back.join('');
   if(pl.tb)d+=pl.tb(t);
-  d+=tableProps(asList(spec.table),pl.zones);
+  d+=tableProps(asList(spec.table),pl.zones,heads.filter((h,i)=>h&&where[i]>=0&&pl.spots[where[i]].z===0));
   d+=pl.mid?pl.mid(t):'';
   d+=placeProps(asList(spec.floor),pl.floorS,pl.floor1,'f');
   d+=front.join('');
@@ -1160,7 +1177,7 @@ function validate(spec){
     if(typeof b!=='object'||Array.isArray(b))e.push('bubble: must be an object like {from:0, icon:"question"}');
     else{
       Object.keys(b).forEach(x=>{if(!['from','icon','kind'].includes(x))e.push(`bubble: unknown key "${x}" (allowed: from, icon, kind)`);});
-      if(!(Number.isInteger(b.from)&&b.from>=0&&b.from<ppl.length))e.push(`bubble.from: must be the index of a person (0..${Math.max(0,ppl.length-1)})`);
+      if(!(Number.isInteger(b.from)&&b.from>=0&&b.from<ppl.length))e.push(ppl.length?`bubble.from: must be the index of a person (0..${ppl.length-1})`:'bubble: needs at least one person to speak');
       if(typeof b.icon!=='string'||!(SYM[b.icon]||PROPS[b.icon]))e.push(`bubble.icon: unknown "${b.icon}" (a symbol or a prop id)`+hint(b.icon,Object.keys(SYM).concat(Object.keys(PROPS))));
       if(b.kind!=null&&b.kind!=='say'&&b.kind!=='think')e.push('bubble.kind: "say" (default) or "think"');
     }
