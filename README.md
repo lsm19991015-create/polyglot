@@ -33,7 +33,8 @@
 | 영어 단어 | wordfreq (CC BY-SA 4.0), CMUdict (BSD). 한국어 뜻은 직접 작성 (CC BY-SA 4.0) |
 | 중국어 단어 | hanjadict (CC BY-SA 4.0, CC-CEDICT 기반), complete-hsk-vocabulary (MIT) |
 | Firebase JS SDK (`vendor/`) | Apache License 2.0 |
-| 한국어 로드맵·배너 그림 (`assets/ko-*.webp`, `assets/hero-ko.webp`) | Canva AI로 생성 |
+| 학습 로드맵 그림 (`assets/n*.webp`, `assets/ko-*.webp`) | Canva AI로 생성 |
+| 장면·상황 그림 (`studio-scenes.js`, `scenes-more.js`, `scenes-heroes.js`) | 직접 그린 SVG (코드와 같은 조건) |
 | 글꼴 | Pretendard, Pretendard JP, Noto Sans SC (SIL OFL 1.1, `assets/fonts/`, `licenses/`) |
 
 - 영어 단어의 A1~C1 등급은 빈도로 나눈 추정치이며 공식 CEFR 분류가 아닙니다.
