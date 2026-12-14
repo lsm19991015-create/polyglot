@@ -72,6 +72,8 @@ function langStats(code){
 function home(){
  const last=state.settings.lang,weeks=getWeek(),week=weeks.filter(d=>state.activity[todayKey(d)]).length;
  const due=Object.values(state.cards).filter(v=>v.due<=todayKey()).length;
+ /* Load a scene-lesson pack only for a language already started, so its card can point at the real next lesson. */
+ if(globalThis.KotobaStudio)LANG_CODES.forEach(c=>{if(c==="ja")return;const st=KotobaStudio.stats(c);if(!st.loaded&&st.done>0)KotobaStudio.ensure(c);});
  return pageHead("어떤 언어를 공부할까요?",state.settings.name+"님, 언어를 고르면 그 언어의 모든 과정이 한곳에 모여 있어요.",datePill())+
  '<div class="pick-grid">'+LANG_CODES.map(c=>{const m=LMETA[c],s=langStats(c);
   return '<article class="pick-card'+(c===last?" recent":"")+'" style="--lang-color:'+m.color+';--lang-tint:'+m.tint+'">'+
