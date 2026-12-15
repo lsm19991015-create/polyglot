@@ -1,0 +1,363 @@
+{
+  "no": 2,
+  "title": "늦어서 미안해요",
+  "title_en": "Sorry I'm Late",
+  "goal": "Give reasons, apologize, and connect actions in sequence.",
+  "grammar": [
+    {
+      "pattern": "-아서/어서",
+      "meaning": "because, so (reason); and then (sequence)",
+      "explain": "After a stem whose last vowel is ㅏ or ㅗ, add -아서 (가다 → 가서, 오다 → 와서, 앉다 → 앉아서); after any other vowel add -어서 (늦다 → 늦어서, 먹다 → 먹어서, 마시다 → 마셔서), and 하다 becomes 해서. Irregular stems follow the -아요/어요 form: 바쁘다 → 바빠서, 덥다 → 더워서, 듣다 → 들어서, 모르다 → 몰라서. It gives a reason (늦어서 미안해요) or links two actions where the first leads into the second (도서관에 가서 공부해요, 빵을 사서 먹었어요). Two classic mistakes: never put the past tense before it (×늦었어서; say 늦어서 and put the tense at the end), and do not use the reason -아서/어서 before a command or suggestion (×비가 와서 우산을 가져가세요); use -(으)니까 there. Set apologies and greetings always use -아서/어서: 늦어서 죄송합니다, 만나서 반가워요.",
+      "examples": [
+        {
+          "t": "버스가 늦게 와서 지각했어요.",
+          "p": "Beoseuga neutge waseo jigakaesseoyo.",
+          "k": "The bus came late, so I was late."
+        },
+        {
+          "t": "늦어서 정말 미안해요.",
+          "p": "Neujeoseo jeongmal mianhaeyo.",
+          "k": "I'm really sorry I'm late."
+        },
+        {
+          "t": "신촌역에서 내려서 3번 출구로 나오세요.",
+          "p": "Sinchonnyeogeseo naeryeoseo 3 beon chulguro naoseyo.",
+          "k": "Get off at Sinchon Station and come out of Exit 3."
+        },
+        {
+          "t": "어제 친구를 만나서 같이 점심을 먹었어요.",
+          "p": "Eoje chingureul mannaseo gachi jeomsimeul meogeosseoyo.",
+          "k": "Yesterday I met a friend and we had lunch together."
+        }
+      ]
+    },
+    {
+      "pattern": "-(으)니까",
+      "meaning": "because, so (especially before requests and suggestions)",
+      "explain": "Add -니까 after a vowel stem (가니까, 바쁘니까) and -으니까 after a 받침 (먹으니까, 많으니까); a ㄹ-stem drops the ㄹ (알다 → 아니까, 멀다 → 머니까), and irregulars change as usual (덥다 → 더우니까, 걷다 → 걸으니까). Unlike -아서/어서, it can follow the past tense (끝났으니까), and it is the natural choice before -(으)세요, -(으)ㄹ까요? and -(으)ㅂ시다: 비가 오니까 우산을 가져가세요. It sounds like the speaker's own reasoning, so do not use it in apologies or thanks: ×늦었으니까 미안해요 sounds like an excuse; say 늦어서 미안해요. For a neutral reason in a statement, both are possible, but -아서/어서 is more common.",
+      "examples": [
+        {
+          "t": "지금 길이 막히니까 지하철을 타세요.",
+          "p": "Jigeum giri makinikka jihacheoreul taseyo.",
+          "k": "The roads are jammed right now, so take the subway."
+        },
+        {
+          "t": "비가 오니까 카페 안에서 기다릴까요?",
+          "p": "Biga onikka kape aneseo gidarilkkayo?",
+          "k": "It's raining, so shall we wait inside the café?"
+        },
+        {
+          "t": "회의가 세 시에 끝나니까 네 시에 만납시다.",
+          "p": "Hoeuiga se sie kkeunnanikka ne sie mannapsida.",
+          "k": "The meeting finishes at three, so let's meet at four."
+        },
+        {
+          "t": "자료는 제가 벌써 보냈으니까 이메일을 확인해 보세요.",
+          "p": "Jaryoneun jega beolsseo bonaesseunikka imeireul hwaginhae boseyo.",
+          "k": "I've already sent the materials, so please check your email."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "사과하다",
+      "r": "sagwahada",
+      "k": "to apologize"
+    },
+    {
+      "w": "용서하다",
+      "r": "yongseohada",
+      "k": "to forgive"
+    },
+    {
+      "w": "교통",
+      "r": "gyotong",
+      "k": "traffic, transportation"
+    },
+    {
+      "w": "사고",
+      "r": "sago",
+      "k": "accident"
+    },
+    {
+      "w": "출퇴근",
+      "r": "chultoegeun",
+      "k": "commuting (to and from work)"
+    },
+    {
+      "w": "놓치다",
+      "r": "notchida",
+      "k": "to miss (a bus, a chance)"
+    },
+    {
+      "w": "갑자기",
+      "r": "gapjagi",
+      "k": "suddenly"
+    },
+    {
+      "w": "일찍",
+      "r": "iljjik",
+      "k": "early"
+    },
+    {
+      "w": "서두르다",
+      "r": "seodureuda",
+      "k": "to hurry"
+    },
+    {
+      "w": "도착하다",
+      "r": "dochakada",
+      "k": "to arrive"
+    },
+    {
+      "w": "신호등",
+      "r": "sinhodeung",
+      "k": "traffic light"
+    },
+    {
+      "w": "사거리",
+      "r": "sageori",
+      "k": "intersection, crossroads"
+    },
+    {
+      "w": "환승",
+      "r": "hwanseung",
+      "k": "transfer (between buses or trains)"
+    },
+    {
+      "w": "배터리",
+      "r": "baeteori",
+      "k": "battery"
+    },
+    {
+      "w": "꺼지다",
+      "r": "kkeojida",
+      "k": "to go off, to turn off (by itself)"
+    },
+    {
+      "w": "걱정하다",
+      "r": "geokjeonghada",
+      "k": "to worry"
+    },
+    {
+      "w": "죄송하다",
+      "r": "joesonghada",
+      "k": "to be sorry (polite)"
+    },
+    {
+      "w": "잘못",
+      "r": "jalmot",
+      "k": "fault, mistake; wrongly"
+    },
+    {
+      "w": "늦다",
+      "r": "neutda",
+      "k": "to be late"
+    },
+    {
+      "w": "밀리다",
+      "r": "millida",
+      "k": "to be backed up (traffic); to pile up"
+    }
+  ],
+  "dialogue": {
+    "scene": "A café in Sinchon where a study group meets: Hajun and Lin, a student from China, are waiting for Carlos, a student from Mexico, whose bus broke down",
+    "lines": [
+      {
+        "s": "하준",
+        "t": "린 씨, 카를로스 씨한테서 연락 왔어요? 벌써 두 시 이십 분이에요.",
+        "p": "Rin ssi, Kareulloseu ssihanteseo yeollak wasseoyo? Beolsseo du si isip bunieyo.",
+        "k": "Lin, have you heard from Carlos? It's already twenty past two."
+      },
+      {
+        "s": "린",
+        "t": "네, 아까 문자가 왔어요. 버스가 고장 나서 좀 늦을 거예요.",
+        "p": "Ne, akka munjaga wasseoyo. Beoseuga gojang naseo jom neujeul geoyeyo.",
+        "k": "Yes, he texted a while ago. His bus broke down, so he'll be late."
+      },
+      {
+        "s": "하준",
+        "t": "그럼 먼저 시작할까요? 시간이 별로 없으니까 발표 준비부터 해요.",
+        "p": "Geureom meonjeo sijakalkkayo? Sigani byeollo eopseunikka balpyo junbibuteo haeyo.",
+        "k": "Then shall we start first? We don't have much time, so let's begin with the presentation."
+      },
+      {
+        "s": "린",
+        "t": "좋아요. 제가 자료를 가지고 왔으니까 같이 봐요.",
+        "p": "Joayo. Jega jaryoreul gajigo wasseunikka gachi bwayo.",
+        "k": "Okay. I brought the materials, so let's look at them together."
+      },
+      {
+        "s": "카를로스",
+        "t": "늦어서 정말 미안해요. 많이 기다렸지요?",
+        "p": "Neujeoseo jeongmal mianhaeyo. Mani gidaryeotjiyo?",
+        "k": "I'm so sorry I'm late. You've been waiting a long time, haven't you?"
+      },
+      {
+        "s": "하준",
+        "t": "괜찮아요. 무슨 일이 있었어요?",
+        "p": "Gwaenchanayo. Museun iri isseosseoyo?",
+        "k": "It's fine. What happened?"
+      },
+      {
+        "s": "카를로스",
+        "t": "버스가 갑자기 고장 나서 다음 버스를 기다렸어요. 그런데 길도 많이 막혔어요.",
+        "p": "Beoseuga gapjagi gojang naseo daeum beoseureul gidaryeosseoyo. Geureonde gildo mani makyeosseoyo.",
+        "k": "My bus suddenly broke down, so I waited for the next one. And then the roads were really jammed too."
+      },
+      {
+        "s": "린",
+        "t": "고생했네요. 우선 음료수를 하나 시켜서 마셔요.",
+        "p": "Gosaenghaenneyo. Useon eumnyosureul hana sikyeoseo masyeoyo.",
+        "k": "That sounds rough. First, order a drink and have something."
+      },
+      {
+        "s": "카를로스",
+        "t": "고마워요. 다음부터는 집에서 더 일찍 출발할게요.",
+        "p": "Gomawoyo. Daeumbuteoneun jibeseo deo iljjik chulbalhalgeyo.",
+        "k": "Thanks. From now on I'll leave home earlier."
+      },
+      {
+        "s": "하준",
+        "t": "오늘은 시간이 없으니까 바로 발표 연습을 할까요?",
+        "p": "Oneureun sigani eopseunikka baro balpyo yeonseubeul halkkayo?",
+        "k": "We're short on time today, so shall we practice the presentation right away?"
+      },
+      {
+        "s": "카를로스",
+        "t": "네, 좋아요. 제가 먼저 해 볼게요.",
+        "p": "Ne, joayo. Jega meonjeo hae bolgeyo.",
+        "k": "Yes, sounds good. I'll go first."
+      }
+    ]
+  },
+  "reading": {
+    "title": "사과 문자와 답장",
+    "text": "[오후 6:40] 지아: 유나 씨, 정말 미안해요. 오늘 회의가 늦게 끝나서 지금 회사에서 나왔어요. 그런데 비가 와서 길이 많이 막혀요. 일곱 시까지 식당에 도착할 수 없을 거예요. 미안하지만 먼저 주문해서 드세요. 오늘 저녁은 제가 살게요.\n[오후 6:45] 유나: 괜찮아요, 지아 씨. 저는 지금 막 식당에 도착했어요. 비가 오니까 천천히 오세요. 서두르면 위험해요. 식당에 손님이 많으니까 제가 먼저 자리를 잡고 기다릴게요. 그리고 지하철역에서 식당까지 가는 골목이 좀 어두우니까 2번 출구로 나와서 큰길로 오세요.\n[오후 6:58] 지아: 고마워요! 버스에서 내려서 지하철로 갈아탔어요. 이십 분 후에 도착할 거예요.",
+    "p": "[Ohu 6:40] Jia: Yuna ssi, jeongmal mianhaeyo. Oneul hoeuiga neutge kkeunnaseo jigeum hoesaeseo nawasseoyo. Geureonde biga waseo giri mani makyeoyo. Ilgop sikkaji sikdange dochakal su eopseul geoyeyo. Mianhajiman meonjeo jumunhaeseo deuseyo. Oneul jeonyeogeun jega salgeyo.\n[Ohu 6:45] Yuna: Gwaenchanayo, Jia ssi. Jeoneun jigeum mak sikdange dochakaesseoyo. Biga onikka cheoncheonhi oseyo. Seodureumyeon wiheomhaeyo. Sikdange sonnimi maneunikka jega meonjeo jarireul japgo gidarilgeyo. Geurigo jihacheollyeogeseo sikdangkkaji ganeun golmogi jom eoduunikka 2 beon chulguro nawaseo keungillo oseyo.\n[Ohu 6:58] Jia: Gomawoyo! Beoseueseo naeryeoseo jihacheollo garatasseoyo. Isip bun hue dochakal geoyeyo.",
+    "k": "[6:40 p.m.] Jia: Yuna, I'm really sorry. Today's meeting finished late, so I've only just left the office. And it's raining, so the roads are really jammed. I won't be able to get to the restaurant by seven. Sorry, but please order first and start eating. Dinner is on me tonight.\n[6:45 p.m.] Yuna: It's okay, Jia. I've just arrived at the restaurant. It's raining, so take your time. Rushing is dangerous. The restaurant is busy, so I'll get us a table first and wait. Also, the alley from the subway station to the restaurant is a bit dark, so come out of Exit 2 and take the main road.\n[6:58 p.m.] Jia: Thank you! I got off the bus and changed to the subway. I'll be there in twenty minutes."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n아침에 늦게 (　) 버스를 놓쳤어요.",
+      "options": [
+        "일어나서",
+        "일어났어서",
+        "일어나지만",
+        "일어나러"
+      ],
+      "answer": 0,
+      "explain": "Getting up late is the reason for missing the bus, so use -아서/어서: 일어나서. The past tense cannot come before -아서 (×일어났어서), -지만 means 'but', and -(으)러 shows a purpose with 가다/오다."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n지금 비가 많이 (　) 우산을 가져가세요.",
+      "options": [
+        "와서",
+        "오지만",
+        "오니까",
+        "오러"
+      ],
+      "answer": 2,
+      "explain": "The sentence ends in a request (-(으)세요), so the reason must be -(으)니까: 오니까. The reason -아서/어서 cannot come before a request, -지만 means 'but', and -(으)러 shows purpose."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n버스를 (　) 다음 버스를 이십 분 동안 기다렸어요.",
+      "options": [
+        "도착해서",
+        "사과해서",
+        "용서해서",
+        "놓쳐서"
+      ],
+      "answer": 3,
+      "explain": "You wait twenty minutes for the next bus when you have missed one: 놓쳐서. Arriving (도착하다), apologizing (사과하다) and forgiving (용서하다) do not explain the wait."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the expression closest in meaning to the part in 【 】.\n오늘 아침에 도로에 차가 많이 【밀려서】 회사에 늦었어요.",
+      "options": [
+        "고장 나서",
+        "막혀서",
+        "출발해서",
+        "꺼져서"
+      ],
+      "answer": 1,
+      "explain": "차가 밀리다 and 길이 막히다 both describe a traffic jam. 고장 나다 means 'to break down', 출발하다 'to leave' and 꺼지다 'to go off'."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n휴대폰 (　)가 다 떨어져서 전화가 꺼졌어요.",
+      "options": [
+        "배터리",
+        "신호등",
+        "사거리",
+        "환승"
+      ],
+      "answer": 0,
+      "explain": "A phone switches off when its battery runs out: 배터리. 신호등 is a traffic light, 사거리 an intersection and 환승 a transfer."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct sentence.",
+      "options": [
+        "비가 와서 같이 택시를 탑시다.",
+        "시간이 없었어서 아침을 못 먹었어요.",
+        "늦어서 죄송합니다.",
+        "늦었으니까 미안해요."
+      ],
+      "answer": 2,
+      "explain": "늦어서 죄송합니다 is the set way to apologize for being late. A suggestion (-(으)ㅂ시다) needs -(으)니까 (비가 오니까), the past tense cannot come before -아서 (없어서), and -(으)니까 in an apology sounds like an excuse."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n가: 이 책 샀어요?\n나: 아니요, 도서관에서 (　) 읽었어요.",
+      "options": [
+        "빌리니까",
+        "빌렸어서",
+        "빌리지만",
+        "빌려서"
+      ],
+      "answer": 3,
+      "explain": "B borrowed the book and then read it, two linked actions, so use -아서/어서: 빌려서. -(으)니까 does not show this sequence, the past tense cannot come before -아서, and -지만 means 'but'."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n약속 시간에 늦었어요. 그래서 친구에게 (　).",
+      "options": [
+        "걱정했어요",
+        "사과했어요",
+        "도착했어요",
+        "서둘렀어요"
+      ],
+      "answer": 1,
+      "explain": "Telling a friend you are sorry is apologizing: 사과했어요. 걱정하다 is 'to worry', 도착하다 'to arrive' and 서두르다 'to hurry'; none of them fits after being late for an appointment."
+    },
+    {
+      "type": "reading",
+      "q": "According to the messages, which is true?",
+      "options": [
+        "지아 씨는 회사에서 일찍 나왔습니다.",
+        "유나 씨는 지아 씨보다 먼저 식당에 도착했습니다.",
+        "지아 씨는 식당까지 버스를 타고 갈 겁니다.",
+        "유나 씨는 지아 씨에게 화가 났습니다."
+      ],
+      "answer": 1,
+      "explain": "Yuna writes 저는 지금 막 식당에 도착했어요 while Jia is still on the way. Jia left work late, changed from the bus to the subway, and Yuna is not angry (괜찮아요)."
+    },
+    {
+      "type": "reading",
+      "q": "Why is Jia late?",
+      "options": [
+        "회의가 늦게 끝나고 길이 막혀서",
+        "버스를 놓쳐서",
+        "늦잠을 자서",
+        "식당 위치를 몰라서"
+      ],
+      "answer": 0,
+      "explain": "회의가 늦게 끝나서 … 비가 와서 길이 많이 막혀요: the meeting ran late and the roads are jammed. She does not mention missing a bus, oversleeping or not knowing the way."
+    }
+  ]
+}

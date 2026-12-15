@@ -1,0 +1,369 @@
+{
+  "no": 6,
+  "title": "내일 볼 영화",
+  "title_en": "The Movie We'll See Tomorrow",
+  "goal": "Describe things with future modifiers and talk about activities as nouns.",
+  "grammar": [
+    {
+      "pattern": "V-(으)ㄹ N",
+      "meaning": "verb + noun, future or not yet done: the N (someone) will do",
+      "explain": "Add -ㄹ to a verb stem ending in a vowel (보다 → 볼 영화) and -을 to a stem ending in a 받침 (먹다 → 먹을 음식); a ㄹ-stem just keeps its ㄹ (만들다 → 만들 음식), and irregulars change as usual (듣다 → 들을 노래, 돕다 → 도울 사람). It describes something planned, needed or not yet done: 할 일 (things to do), 살 물건 (things to buy), 마실 것 (something to drink). Compare the three modifiers of a verb: 본 영화 (a movie I saw), 보는 영화 (a movie I am watching or usually watch) and 볼 영화 (a movie I will see). Using it for a finished action is a typical mistake: ×어제 볼 영화 → 어제 본 영화. You already know this -(으)ㄹ form from -(으)ㄹ 수 있다 and -(으)ㄹ 때.",
+      "examples": [
+        {
+          "t": "내일 볼 영화를 미리 예매했어요.",
+          "p": "Naeil bol yeonghwareul miri yemaehaesseoyo.",
+          "k": "I booked the movie we're seeing tomorrow in advance."
+        },
+        {
+          "t": "오늘 저녁에 먹을 음식을 사러 마트에 가요.",
+          "p": "Oneul jeonyeoge meogeul eumsigeul sareo mateue gayo.",
+          "k": "I'm going to the supermarket to buy food for tonight's dinner."
+        },
+        {
+          "t": "이번 주말에는 할 일이 너무 많아요.",
+          "p": "Ibeon jumareneun hal iri neomu manayo.",
+          "k": "I have so much to do this weekend."
+        },
+        {
+          "t": "영화관에서 마실 음료수를 살까요?",
+          "p": "Yeonghwagwaneseo masil eumnyosureul salkkayo?",
+          "k": "Shall we buy something to drink in the theater?"
+        }
+      ]
+    },
+    {
+      "pattern": "-는 것",
+      "meaning": "nominalizer: doing …, to do … (turns a verb into a noun)",
+      "explain": "Add -는 것 to a verb stem with or without a 받침 (보는 것, 먹는 것); a ㄹ-stem drops the ㄹ (만들다 → 만드는 것). The result is a noun, so it takes particles: 영화 보는 것을 좋아해요, 혼자 보는 것은 심심해요. In speech 것 is usually shortened: 것이 → 게, 것을 → 걸, 것은 → 건, 것이에요 → 거예요 (제 취미는 영화 보는 거예요). -기 (Level 1) also makes nouns, but it is mostly used in set patterns such as -기 전에 and -기 때문에 and in short titles; with 좋아하다, 싫어하다 and similar verbs, -는 것 is the more natural everyday choice. Watch the particle: ×보는 것이 좋아해요 → 보는 것을 좋아해요, but 보는 것이 좋아요 (with the adjective 좋다).",
+      "examples": [
+        {
+          "t": "저는 혼자 영화 보는 것을 좋아해요.",
+          "p": "Jeoneun honja yeonghwa boneun geoseul joahaeyo.",
+          "k": "I like watching movies on my own."
+        },
+        {
+          "t": "한국어로 영화를 보는 것은 아직 좀 어려워요.",
+          "p": "Hangugeoro yeonghwareul boneun geoseun ajik jom eoryeowoyo.",
+          "k": "Watching movies in Korean is still a bit hard for me."
+        },
+        {
+          "t": "제 취미는 영화 후기를 쓰는 거예요.",
+          "p": "Je chwimineun yeonghwa hugireul sseuneun geoyeyo.",
+          "k": "My hobby is writing movie reviews."
+        },
+        {
+          "t": "밤에 무서운 영화를 보는 게 싫어요.",
+          "p": "Bame museoun yeonghwareul boneun ge sireoyo.",
+          "k": "I don't like watching scary movies at night."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "장르",
+      "r": "jangneu",
+      "k": "genre"
+    },
+    {
+      "w": "액션",
+      "r": "aeksyeon",
+      "k": "action (film genre)"
+    },
+    {
+      "w": "감독",
+      "r": "gamdok",
+      "k": "director (of a film)"
+    },
+    {
+      "w": "개봉하다",
+      "r": "gaebonghada",
+      "k": "to be released, to open (a film)"
+    },
+    {
+      "w": "상영관",
+      "r": "sangyeonggwan",
+      "k": "screening room, theater (in a cinema)"
+    },
+    {
+      "w": "관객",
+      "r": "gwangaek",
+      "k": "audience, moviegoer"
+    },
+    {
+      "w": "평점",
+      "r": "pyeongjeom",
+      "k": "rating, score"
+    },
+    {
+      "w": "후기",
+      "r": "hugi",
+      "k": "review (written by users)"
+    },
+    {
+      "w": "줄거리",
+      "r": "julgeori",
+      "k": "plot, storyline"
+    },
+    {
+      "w": "결말",
+      "r": "gyeolmal",
+      "k": "ending"
+    },
+    {
+      "w": "장면",
+      "r": "jangmyeon",
+      "k": "scene"
+    },
+    {
+      "w": "지루하다",
+      "r": "jiruhada",
+      "k": "to be boring"
+    },
+    {
+      "w": "눈물",
+      "r": "nunmul",
+      "k": "tears"
+    },
+    {
+      "w": "웃기다",
+      "r": "utgida",
+      "k": "to be funny; to make someone laugh"
+    },
+    {
+      "w": "추천하다",
+      "r": "chucheonhada",
+      "k": "to recommend"
+    },
+    {
+      "w": "조조",
+      "r": "jojo",
+      "k": "early-morning showing (discounted)"
+    },
+    {
+      "w": "연기",
+      "r": "yeongi",
+      "k": "acting, performance"
+    },
+    {
+      "w": "인기",
+      "r": "ingi",
+      "k": "popularity"
+    },
+    {
+      "w": "매진되다",
+      "r": "maejindoeda",
+      "k": "to be sold out"
+    },
+    {
+      "w": "시리즈",
+      "r": "sirijeu",
+      "k": "series"
+    }
+  ],
+  "dialogue": {
+    "scene": "The ticket screens of a multiplex cinema in Yongsan: Junseo and his friend Ayaka from Japan choose a movie for the evening",
+    "lines": [
+      {
+        "s": "준서",
+        "t": "아야카 씨, 오늘 볼 영화 정했어요?",
+        "p": "Ayaka ssi, oneul bol yeonghwa jeonghaesseoyo?",
+        "k": "Ayaka, have you decided which movie we're seeing today?"
+      },
+      {
+        "s": "아야카",
+        "t": "아직요. 지금 상영하는 영화가 너무 많아서 고르는 게 어려워요.",
+        "p": "Ajigyo. Jigeum sangyeonghaneun yeonghwaga neomu manaseo goreuneun ge eoryeowoyo.",
+        "k": "Not yet. There are so many movies showing right now that it's hard to choose."
+      },
+      {
+        "s": "준서",
+        "t": "저는 액션 영화 보는 걸 좋아해요. 이 영화 어때요? 어제 개봉했는데 평점이 아주 높아요.",
+        "p": "Jeoneun aeksyeon yeonghwa boneun geol joahaeyo. I yeonghwa eottaeyo? Eoje gaebonghaenneunde pyeongjeomi aju nopayo.",
+        "k": "I like watching action movies. How about this one? It came out yesterday and its rating is really high."
+      },
+      {
+        "s": "아야카",
+        "t": "저는 무서운 영화는 별로 안 좋아해요. 이 애니메이션은 어때요?",
+        "p": "Jeoneun museoun yeonghwaneun byeollo an joahaeyo. I aenimeisyeoneun eottaeyo?",
+        "k": "I don't really like scary movies. What about this animated film?"
+      },
+      {
+        "s": "준서",
+        "t": "그것도 좋아요. 몇 시 영화가 있어요?",
+        "p": "Geugeotdo joayo. Myeot si yeonghwaga isseoyo?",
+        "k": "That's fine too. What times is it showing?"
+      },
+      {
+        "s": "아야카",
+        "t": "다섯 시 사십 분 영화는 벌써 매진됐어요. 일곱 시 영화는 자리가 있어요.",
+        "p": "Daseot si sasip bun yeonghwaneun beolsseo maejindwaesseoyo. Ilgop si yeonghwaneun jariga isseoyo.",
+        "k": "The 5:40 showing is already sold out. There are seats for the 7:00 one."
+      },
+      {
+        "s": "준서",
+        "t": "그럼 일곱 시 영화로 해요. 영화 보기 전에 저녁 먹을 시간도 있네요.",
+        "p": "Geureom ilgop si yeonghwaro haeyo. Yeonghwa bogi jeone jeonyeok meogeul sigando inneyo.",
+        "k": "Then let's go for the seven o'clock. We'll even have time to eat dinner before the movie."
+      },
+      {
+        "s": "아야카",
+        "t": "좋아요. 그런데 슬픈 영화예요? 저는 영화관에서 우는 게 좀 부끄러워요.",
+        "p": "Joayo. Geureonde seulpeun yeonghwayeyo? Jeoneun yeonghwagwaneseo uneun ge jom bukkeureowoyo.",
+        "k": "Okay. But is it a sad movie? I'm a bit embarrassed about crying in the theater."
+      },
+      {
+        "s": "준서",
+        "t": "평점이 9점이에요. 웃긴 장면도 많고 감동적인 장면도 있어요.",
+        "p": "Pyeongjeomi 9 jeomieyo. Utgin jangmyeondo manko gamdongjeogin jangmyeondo isseoyo.",
+        "k": "Its rating is 9 out of 10. There are lots of funny scenes and some moving ones too."
+      },
+      {
+        "s": "아야카",
+        "t": "그럼 휴지를 준비할게요.",
+        "p": "Geureom hyujireul junbihalgeyo.",
+        "k": "Then I'll bring some tissues."
+      },
+      {
+        "s": "준서",
+        "t": "하하. 저는 팝콘하고 영화 볼 때 마실 콜라를 살게요.",
+        "p": "Haha. Jeoneun papkonhago yeonghwa bol ttae masil kollareul salgeyo.",
+        "k": "Haha. I'll buy popcorn and some cola to drink during the movie."
+      },
+      {
+        "s": "아야카",
+        "t": "좋아요. 표는 제가 예매할게요.",
+        "p": "Joayo. Pyoneun jega yemaehalgeyo.",
+        "k": "Great. I'll book the tickets."
+      }
+    ]
+  },
+  "reading": {
+    "title": "영화 '여름 정거장' 관람 후기",
+    "text": "★★★★★ 민트초코: 오랜만에 정말 좋은 영화를 봤어요. 주인공이 고향에 돌아가는 장면에서 눈물이 났어요. 배우들의 연기도 모두 자연스러웠어요. 가족과 같이 볼 영화를 찾는 분들에게 추천해요.\n★★★☆☆ 영화광88: 이야기는 따뜻하지만 줄거리가 조금 느려요. 중간에 졸리는 부분도 있었어요. 그래도 마지막 장면은 정말 아름다웠어요. 조조 할인을 받아서 칠천 원에 봤어요.\n★★★★☆ 소피아: 저는 외국인이라서 한국어 자막이 있는 상영관에서 봤어요. 자막이 있으니까 내용을 이해하는 것이 어렵지 않았어요. 웃긴 장면이 많아서 관객들이 많이 웃었어요. 이 감독의 다음 작품도 기대돼요!",
+    "p": "★★★★★ Minteuchoko: Oraenmane jeongmal joeun yeonghwareul bwasseoyo. Juingongi gohyange doraganeun jangmyeoneseo nunmuri nasseoyo. Baeudeurui yeongido modu jayeonseureowosseoyo. Gajokgwa gachi bol yeonghwareul channeun bundeurege chucheonhaeyo.\n★★★☆☆ Yeonghwagwang88: Iyagineun ttatteutajiman julgeoriga jogeum neuryeoyo. Junggane jollineun bubundo isseosseoyo. Geuraedo majimak jangmyeoneun jeongmal areumdawosseoyo. Jojo harineul badaseo chilcheon wone bwasseoyo.\n★★★★☆ Sopia: Jeoneun oeguginiraseo Hangugeo jamagi inneun sangyeonggwaneseo bwasseoyo. Jamagi isseunikka naeyongeul ihaehaneun geosi eoryeopji anasseoyo. Utgin jangmyeoni manaseo gwangaekdeuri mani useosseoyo. I gamdogui daeum jakpumdo gidaedwaeyo!",
+    "k": "★★★★★ Mintchoco: I saw a really good movie for the first time in ages. I cried in the scene where the main character goes back to his hometown. All the actors' performances were natural too. I recommend it to anyone looking for a movie to watch with their family.\n★★★☆☆ Moviefan88: The story is warm, but the plot is a little slow. There were parts in the middle where I felt sleepy. Still, the last scene was really beautiful. I got the early-morning discount and saw it for 7,000 won.\n★★★★☆ Sophia: I'm not Korean, so I watched it in a theater with Korean subtitles. With subtitles it wasn't hard to understand the story. There were lots of funny scenes, so the audience laughed a lot. I'm looking forward to this director's next film too!"
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n이번 주말에 (　) 책을 서점에서 샀어요.",
+      "options": [
+        "읽은",
+        "읽는",
+        "읽을",
+        "읽기"
+      ],
+      "answer": 2,
+      "explain": "The reading will happen this weekend, so use the future modifier: 읽을 책. 읽은 is for a book already read and 읽는 for one you are reading or usually read; 읽기 is a noun form and cannot describe 책."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n저는 주말에 집에서 영화를 (　) 좋아해요.",
+      "options": [
+        "보는 것을",
+        "본 것을",
+        "보는 것이",
+        "볼 것을"
+      ],
+      "answer": 0,
+      "explain": "좋아하다 takes an object, so the noun phrase needs 을: 보는 것을 좋아해요. 보는 것이 would need an adjective such as 좋아요, and 본 것 / 볼 것 talk about one past or future movie, not a general liking."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct sentence.",
+      "options": [
+        "어제 볼 영화가 재미있었어요.",
+        "오늘 할 일이 너무 많아요.",
+        "저는 요리하기 것을 좋아해요.",
+        "제 취미는 사진을 찍는 거이에요."
+      ],
+      "answer": 1,
+      "explain": "할 일 (things to do) correctly uses the future modifier. A movie seen yesterday is 본 영화, -기 and -는 것 cannot be combined (요리하는 것을), and 것이에요 shortens to 거예요, not ×거이에요."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n이 영화는 다음 주 수요일에 (　). 지금은 볼 수 없어요.",
+      "options": [
+        "매진돼요",
+        "추천해요",
+        "웃겨요",
+        "개봉해요"
+      ],
+      "answer": 3,
+      "explain": "You can't see the film yet because it opens next Wednesday: 개봉해요. Being sold out (매진되다) would not depend on next Wednesday, and 추천하다 (to recommend) and 웃기다 (to be funny) do not explain why you can't see it."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n영화가 너무 (　) 중간에 잠이 들었어요.",
+      "options": [
+        "지루해서",
+        "웃겨서",
+        "무서워서",
+        "슬퍼서"
+      ],
+      "answer": 0,
+      "explain": "People fall asleep during a movie when it is boring: 지루해서. A funny, scary or sad movie keeps you awake."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the expression closest in meaning to the part in 【 】.\n주말 영화는 벌써 【표가 다 팔렸어요】.",
+      "options": [
+        "개봉했어요",
+        "상영했어요",
+        "매진됐어요",
+        "추천했어요"
+      ],
+      "answer": 2,
+      "explain": "When all the tickets have been sold, the showing is 매진되다 (sold out). 개봉하다 means 'to be released', 상영하다 'to show (a film)' and 추천하다 'to recommend'."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n영화를 보고 나서 인터넷에 (　)를 썼어요.",
+      "options": [
+        "장르",
+        "후기",
+        "관객",
+        "감독"
+      ],
+      "answer": 1,
+      "explain": "What you write online after watching a movie is a review: 후기를 썼어요. You cannot 'write' a genre, an audience or a director."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n이 영화는 배우들의 (　)가 정말 좋아요. 모두 진짜 그 사람 같아요.",
+      "options": [
+        "결말",
+        "줄거리",
+        "평점",
+        "연기"
+      ],
+      "answer": 3,
+      "explain": "The actors seem like real people because their acting is good: 연기. 결말 (ending), 줄거리 (plot) and 평점 (rating) are not something the actors do."
+    },
+    {
+      "type": "reading",
+      "q": "According to the reviews, which is true?",
+      "options": [
+        "민트초코는 가족 영화를 싫어합니다.",
+        "영화광88은 영화가 조금 지루했습니다.",
+        "소피아는 자막 없이 영화를 봤습니다.",
+        "세 사람 모두 별 다섯 개를 줬습니다."
+      ],
+      "answer": 1,
+      "explain": "Moviefan88 writes 줄거리가 조금 느려요 and 중간에 졸리는 부분도 있었어요. Mintchoco recommends the film for families, Sophia watched it with subtitles, and only Mintchoco gave five stars."
+    },
+    {
+      "type": "reading",
+      "q": "Why was the movie easy for Sophia to understand?",
+      "options": [
+        "자막이 있는 상영관에서 봐서",
+        "한국어를 아주 잘해서",
+        "영화를 두 번 봐서",
+        "친구가 설명해 줘서"
+      ],
+      "answer": 0,
+      "explain": "자막이 있으니까 내용을 이해하는 것이 어렵지 않았어요: she watched it in a theater with subtitles. She says nothing about her Korean level, seeing it twice or a friend explaining it."
+    }
+  ]
+}

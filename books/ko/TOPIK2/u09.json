@@ -1,0 +1,369 @@
+{
+  "no": 9,
+  "title": "창문이 열려 있어요",
+  "title_en": "The Window Is Open",
+  "goal": "Describe states and the results of actions in a room.",
+  "grammar": [
+    {
+      "pattern": "-아/어 있다",
+      "meaning": "be in a state (the result of an action continues)",
+      "explain": "Attach -아 있다 or -어 있다 (the same vowel rule as -아요/어요) to a verb that takes no object: 앉다 → 앉아 있다, 서다 → 서 있다, 열리다 → 열려 있다, 켜지다 → 켜져 있다, 붙다 → 붙어 있다; for honored people use -아/어 계시다 (앉아 계세요). It says that something happened and its result is still there: 창문이 열려 있어요 means someone opened it and it is open now. Do not use it with verbs that take an object: ×문을 열어 있어요 → 문이 열려 있어요 (state) or 문을 열고 있어요 (action in progress). Compare it with -고 있다: 의자에 앉고 있어요 is the moment of sitting down, while 앉아 있어요 means already seated. Clothes are an exception: 'wearing' is 입고 있어요, never ×입어 있어요.",
+      "examples": [
+        {
+          "t": "창문이 열려 있어요. 좀 닫을까요?",
+          "p": "Changmuni yeollyeo isseoyo. Jom dadeulkkayo?",
+          "k": "The window is open. Shall I close it?"
+        },
+        {
+          "t": "할아버지께서 마루에 앉아 계세요.",
+          "p": "Harabeojikkeseo marue anja gyeseyo.",
+          "k": "Grandfather is sitting on the wooden floor."
+        },
+        {
+          "t": "책상 위에 열쇠가 놓여 있어요.",
+          "p": "Chaeksang wie yeolsoega noyeo isseoyo.",
+          "k": "There's a key lying on the desk."
+        },
+        {
+          "t": "방에 불이 켜져 있어요. 안에 누가 있어요?",
+          "p": "Bange buri kyeojyeo isseoyo. Ane nuga isseoyo?",
+          "k": "The light is on in the room. Is someone inside?"
+        }
+      ]
+    },
+    {
+      "pattern": "열리다·닫히다·보이다·들리다",
+      "meaning": "passive verbs: be opened, be closed, be seen (visible), be heard (audible)",
+      "explain": "Some verbs become passive by adding 이, 히, 리 or 기 to the stem: 열다 → 열리다, 닫다 → 닫히다, 보다 → 보이다, 듣다 → 들리다. In a passive sentence the thing affected is the subject with 이/가, and there is no object: 문이 열렸어요 (the door opened), 산이 보여요 (I can see the mountain), 음악 소리가 들려요 (I can hear music). They conjugate like other verbs: 열려요, 닫혀요, 보여요, 들려요, and the first two often go with -아/어 있다 (열려 있다, 닫혀 있다). The most common mistake is the object particle: ×창문을 열렸어요 → 창문이 열렸어요. For things you simply notice, Koreans say 보여요/들려요 rather than 볼 수 있어요/들을 수 있어요.",
+      "examples": [
+        {
+          "t": "바람 때문에 문이 갑자기 닫혔어요.",
+          "p": "Baram ttaemune muni gapjagi dachyeosseoyo.",
+          "k": "The door suddenly shut because of the wind."
+        },
+        {
+          "t": "이 방에서는 마당이 잘 보여요.",
+          "p": "I bangeseoneun madangi jal boyeoyo.",
+          "k": "You can see the yard well from this room."
+        },
+        {
+          "t": "밤에는 개구리 소리가 들려요.",
+          "p": "Bameneun gaeguri soriga deullyeoyo.",
+          "k": "You can hear frogs at night."
+        },
+        {
+          "t": "이 서랍이 안 열려요. 좀 도와주세요.",
+          "p": "I seorabi an yeollyeoyo. Jom dowajuseyo.",
+          "k": "This drawer won't open. Please help me."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "마루",
+      "r": "maru",
+      "k": "wooden-floored hall (in a hanok)"
+    },
+    {
+      "w": "방석",
+      "r": "bangseok",
+      "k": "floor cushion"
+    },
+    {
+      "w": "서랍",
+      "r": "seorap",
+      "k": "drawer"
+    },
+    {
+      "w": "거울",
+      "r": "geoul",
+      "k": "mirror"
+    },
+    {
+      "w": "전등",
+      "r": "jeondeung",
+      "k": "electric light, lamp"
+    },
+    {
+      "w": "커튼",
+      "r": "keoteun",
+      "k": "curtain"
+    },
+    {
+      "w": "수건",
+      "r": "sugeon",
+      "k": "towel"
+    },
+    {
+      "w": "휴지",
+      "r": "hyuji",
+      "k": "tissue, toilet paper"
+    },
+    {
+      "w": "마당",
+      "r": "madang",
+      "k": "yard, courtyard"
+    },
+    {
+      "w": "대문",
+      "r": "daemun",
+      "k": "front gate"
+    },
+    {
+      "w": "신발장",
+      "r": "sinbaljang",
+      "k": "shoe cabinet"
+    },
+    {
+      "w": "난방",
+      "r": "nanbang",
+      "k": "heating"
+    },
+    {
+      "w": "보일러",
+      "r": "boilleo",
+      "k": "boiler (for floor heating)"
+    },
+    {
+      "w": "바닥",
+      "r": "badak",
+      "k": "floor"
+    },
+    {
+      "w": "벽",
+      "r": "byeok",
+      "k": "wall"
+    },
+    {
+      "w": "지붕",
+      "r": "jibung",
+      "k": "roof"
+    },
+    {
+      "w": "콘센트",
+      "r": "konsenteu",
+      "k": "power outlet"
+    },
+    {
+      "w": "숙소",
+      "r": "sukso",
+      "k": "accommodation, place to stay"
+    },
+    {
+      "w": "체크인",
+      "r": "chekeuin",
+      "k": "check-in"
+    },
+    {
+      "w": "조식",
+      "r": "josik",
+      "k": "breakfast (at a hotel)"
+    }
+  ],
+  "dialogue": {
+    "scene": "A hanok guesthouse in Bukchon, Seoul: the owner shows Lucía, a traveler from Spain, around her room",
+    "lines": [
+      {
+        "s": "주인",
+        "t": "여기가 루시아 씨가 묵을 방이에요. 신발은 여기 신발장에 넣으세요.",
+        "p": "Yeogiga Rusia ssiga mugeul bangieyo. Sinbareun yeogi sinbaljange neoeuseyo.",
+        "k": "This is the room you'll be staying in, Lucía. Please put your shoes in the shoe cabinet here."
+      },
+      {
+        "s": "루시아",
+        "t": "와, 방이 정말 예뻐요. 문에 종이가 붙어 있네요?",
+        "p": "Wa, bangi jeongmal yeppeoyo. Mune jongiga buteo inneyo?",
+        "k": "Wow, the room is so pretty. There's paper on the door?"
+      },
+      {
+        "s": "주인",
+        "t": "네, 한국 전통 종이인 한지예요. 햇빛이 부드럽게 들어와요.",
+        "p": "Ne, Hanguk jeontong jongiin hanjiyeyo. Haetbichi budeureopge deureowayo.",
+        "k": "Yes, it's hanji, traditional Korean paper. The sunlight comes in softly."
+      },
+      {
+        "s": "루시아",
+        "t": "그런데 창문이 열려 있어요. 밤에 춥지 않을까요?",
+        "p": "Geureonde changmuni yeollyeo isseoyo. Bame chupji aneulkkayo?",
+        "k": "But the window is open. Won't it be cold at night?"
+      },
+      {
+        "s": "주인",
+        "t": "공기를 바꾸려고 제가 아까 열었어요. 저녁에는 꼭 닫으세요. 지금 보일러가 켜져 있으니까 밤에는 따뜻할 거예요.",
+        "p": "Gonggireul bakkuryeogo jega akka yeoreosseoyo. Jeonyeogeneun kkok dadeuseyo. Jigeum boilleoga kyeojyeo isseunikka bameneun ttatteutal geoyeyo.",
+        "k": "I opened it earlier to let in some fresh air. Be sure to close it in the evening. The boiler is on now, so it will be warm at night."
+      },
+      {
+        "s": "루시아",
+        "t": "아, 벌써 조금 따뜻하네요. 이불은 어디에 있어요?",
+        "p": "A, beolsseo jogeum ttatteutaneyo. Ibureun eodie isseoyo?",
+        "k": "Oh, it's already a little warm. Where are the quilts?"
+      },
+      {
+        "s": "주인",
+        "t": "저 벽장 안에 이불과 베개가 들어 있어요. 수건은 서랍에 있어요.",
+        "p": "Jeo byeokjang ane ibulgwa begaega deureo isseoyo. Sugeoneun seorabe isseoyo.",
+        "k": "The quilts and pillows are in that closet. The towels are in the drawer."
+      },
+      {
+        "s": "루시아",
+        "t": "창밖으로 뭐가 보여요?",
+        "p": "Changbakkeuro mwoga boyeoyo?",
+        "k": "What can you see out of the window?"
+      },
+      {
+        "s": "주인",
+        "t": "마당과 북촌 한옥 지붕들이 잘 보여요. 아침에는 새소리도 들려요.",
+        "p": "Madanggwa Bukchon hanok jibungdeuri jal boyeoyo. Achimeneun saesorido deullyeoyo.",
+        "k": "You can see the courtyard and the roofs of the Bukchon hanok clearly. In the morning you can hear birds, too."
+      },
+      {
+        "s": "루시아",
+        "t": "정말 좋네요. 와이파이 비밀번호는 어디에 있어요?",
+        "p": "Jeongmal jonneyo. Waipai bimilbeonhoneun eodie isseoyo?",
+        "k": "That's lovely. Where's the Wi-Fi password?"
+      },
+      {
+        "s": "주인",
+        "t": "대문 옆 벽에 붙어 있어요. 조식은 여덟 시부터 마루에서 드실 수 있어요.",
+        "p": "Daemun yeop byeoge buteo isseoyo. Josigeun yeodeol sibuteo marueseo deusil su isseoyo.",
+        "k": "It's posted on the wall next to the front gate. You can have breakfast in the wooden hall from eight o'clock."
+      },
+      {
+        "s": "루시아",
+        "t": "감사합니다. 편하게 잘 쉴게요.",
+        "p": "Gamsahamnida. Pyeonhage jal swilgeyo.",
+        "k": "Thank you. I'll have a nice, relaxing stay."
+      }
+    ]
+  },
+  "reading": {
+    "title": "북촌 한옥 게스트하우스 '달빛채' 이용 안내",
+    "text": "달빛채에 오신 것을 환영합니다!\n■ 체크인은 오후 3시, 체크아웃은 오전 11시입니다.\n■ 대문 비밀번호는 예약 문자에 적혀 있습니다. 밤 11시 후에는 대문이 닫혀 있으니까 비밀번호를 누르고 들어오십시오.\n■ 마루에 올라가기 전에 신발을 신발장에 넣어 주십시오.\n■ 방 안 서랍에 수건과 드라이어가 들어 있습니다. 이불과 베개는 벽장 안에 있습니다.\n■ 겨울에는 보일러가 켜져 있어서 바닥이 따뜻합니다. 방이 너무 더우면 벽에 있는 보일러 버튼으로 온도를 낮추십시오.\n■ 한옥은 벽이 얇아서 옆방 소리가 잘 들립니다. 밤 10시 후에는 조용히 해 주십시오.\n■ 조식은 오전 8시부터 9시 30분까지 마루에서 드립니다.",
+    "p": "Dalbitchaee osin geoseul hwanyeonghamnida!\n■ Chekeuineun ohu 3 si, chekeuauseun ojeon 11 siimnida.\n■ Daemun bimilbeonhoneun yeyak munjae jeokyeo itseumnida. Bam 11 si hueneun daemuni dachyeo isseunikka bimilbeonhoreul nureugo deureoosipsio.\n■ Marue ollagagi jeone sinbareul sinbaljange neoeo jusipsio.\n■ Bang an seorabe sugeongwa deuraieoga deureo itseumnida. Ibulgwa begaeneun byeokjang ane itseumnida.\n■ Gyeoureneun boilleoga kyeojyeo isseoseo badagi ttatteutamnida. Bangi neomu deoumyeon byeoge inneun boilleo beoteuneuro ondoreul natchusipsio.\n■ Hanogeun byeogi yalbaseo yeopbang soriga jal deullimnida. Bam 10 si hueneun joyonghi hae jusipsio.\n■ Josigeun ojeon 8 sibuteo 9 si 30 bunkkaji marueseo deurimnida.",
+    "k": "Welcome to Dalbitchae!\n■ Check-in is at 3 p.m., and check-out is at 11 a.m.\n■ The front gate code is written in your booking text message. The gate is closed after 11 p.m., so please enter the code to come in.\n■ Please put your shoes in the shoe cabinet before stepping up onto the wooden hall.\n■ There are towels and a hairdryer in the drawer in your room. The quilts and pillows are in the closet.\n■ In winter the boiler is on, so the floor is warm. If your room is too hot, lower the temperature with the boiler button on the wall.\n■ Hanok walls are thin, so you can easily hear sounds from the next room. Please keep quiet after 10 p.m.\n■ Breakfast is served in the wooden hall from 8:00 to 9:30 a.m."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n교실 문이 (　). 누가 열었어요?",
+      "options": [
+        "열어 있어요",
+        "열려 있어요",
+        "열고 있어요",
+        "열리고 싶어요"
+      ],
+      "answer": 1,
+      "explain": "The door is in an open state, and 문 is the subject, so use the passive verb with -아/어 있다: 열려 있어요. 열다 takes an object, so ×열어 있어요 is wrong, 문이 열고 있어요 would mean the door is opening something, and a door cannot 'want'."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n할머니께서 의자에 (　).",
+      "options": [
+        "앉아 계세요",
+        "앉혀 있어요",
+        "앉아 줘요",
+        "앉을 수 계세요"
+      ],
+      "answer": 0,
+      "explain": "Grandmother is seated, and she must be honored, so use -아 계시다: 앉아 계세요. 앉혀 있어요 is not a correct form, 앉아 줘요 means 'sit for someone', and 계시다 cannot follow -(으)ㄹ 수."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n밖에서 아이들 소리가 (　).",
+      "options": [
+        "들어요",
+        "들어 있어요",
+        "듣고 싶어요",
+        "들려요"
+      ],
+      "answer": 3,
+      "explain": "소리 is the subject and it reaches your ears, so use the passive 들리다: 들려요. 듣다 needs a listener and an object (제가 소리를 들어요), so ×소리가 들어요 is wrong; 들어 있어요 means 'is inside', and a sound cannot 'want to listen'."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct sentence.",
+      "options": [
+        "창문을 열렸어요.",
+        "이 방에서 산이 잘 보여요.",
+        "문이 닫아 있어요.",
+        "지금 옷을 입어 있어요."
+      ],
+      "answer": 1,
+      "explain": "A passive verb takes a subject with 이/가: 산이 보여요. It should be 창문이 열렸어요, 문이 닫혀 있어요 (닫다 takes an object), and 'wearing' is 옷을 입고 있어요."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n얼굴에 뭐가 묻었어요? (　)을 좀 보세요.",
+      "options": [
+        "커튼",
+        "휴지",
+        "거울",
+        "방석"
+      ],
+      "answer": 2,
+      "explain": "To check your face, you look in a mirror: 거울을 보세요. You can wipe your face with 휴지, but you don't 'look at' a tissue to see your face, and 커튼 (curtain) and 방석 (cushion) don't help either."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n한옥에서는 바닥에 (　)을 깔고 앉아요.",
+      "options": [
+        "서랍",
+        "전등",
+        "지붕",
+        "방석"
+      ],
+      "answer": 3,
+      "explain": "What you put on the floor to sit on is a floor cushion: 방석. A drawer (서랍), lamp (전등) and roof (지붕) are not things you sit on."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n방이 너무 추워요. (　)을 좀 켜 주세요.",
+      "options": [
+        "난방",
+        "콘센트",
+        "대문",
+        "수건"
+      ],
+      "answer": 0,
+      "explain": "When a room is cold, you turn on the heating: 난방을 켜다. You cannot 'turn on' a power outlet, a gate or a towel."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the expression closest in meaning to the part in 【 】.\n이 숙소는 【아침 식사】가 맛있어요.",
+      "options": [
+        "체크인",
+        "숙소",
+        "조식",
+        "마루"
+      ],
+      "answer": 2,
+      "explain": "조식 is the word for breakfast at a hotel or guesthouse. 체크인 is check-in, 숙소 is accommodation and 마루 is the wooden hall."
+    },
+    {
+      "type": "reading",
+      "q": "According to the guide, which is true?",
+      "options": [
+        "밤 11시 후에는 대문이 열려 있습니다.",
+        "수건은 벽장 안에 있습니다.",
+        "옆방 소리가 잘 들릴 수 있습니다.",
+        "조식은 방에서 먹습니다."
+      ],
+      "answer": 2,
+      "explain": "한옥은 벽이 얇아서 옆방 소리가 잘 들립니다. The gate is closed after 11 p.m., the towels are in the drawer, and breakfast is served in the wooden hall."
+    },
+    {
+      "type": "reading",
+      "q": "Where can guests find the front gate code?",
+      "options": [
+        "예약 문자에",
+        "대문 옆 벽에",
+        "방 안 서랍에",
+        "마루 위에"
+      ],
+      "answer": 0,
+      "explain": "대문 비밀번호는 예약 문자에 적혀 있습니다. The drawer holds towels and a hairdryer, and the guide does not mention the wall by the gate or the wooden hall for the code."
+    }
+  ]
+}
