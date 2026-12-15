@@ -8,16 +8,30 @@ const ink='#38475a',mint='#8bcfbe',rose='#f4a9aa',blue='#adc8ee',butter='#f9d78d
   red='#e27c7c',tan='#e8c391',wood='#b98d67',slate='#56687a',glass='#e4f1fa',leaf='#6fbf95',grey='#d6dce4',navy='#4c5c7c',
   peach='#f8c9a4',orange='#f0a35e',brown='#a3785e',cream='#f4e6c8',dgrey='#8e9aac',pink='#f7c9d8',sand='#f1dfb4',dark='#2f3b4b',sea='#8fc3e3';
 const n=v=>Math.round(v*10)/10;
-const rect=(x,y,w,h,f=ivory,r=7,s=ink)=>`<rect x="${n(x)}" y="${n(y)}" width="${n(w)}" height="${n(h)}"${r?` rx="${r}"`:''} fill="${f}" stroke="${s}"/>`;
-const circ=(x,y,r,f=ivory,s=ink)=>`<circle cx="${n(x)}" cy="${n(y)}" r="${n(r)}" fill="${f}" stroke="${s}"/>`;
-const ell=(x,y,rx,ry,f=ivory,s=ink)=>`<ellipse cx="${n(x)}" cy="${n(y)}" rx="${n(rx)}" ry="${n(ry)}" fill="${f}" stroke="${s}"/>`;
-const path=(d,f='none',s=ink)=>`<path d="${d}" fill="${f}" stroke="${s}"/>`;
+const hex=h=>{if(h.length===4)h='#'+h[1]+h[1]+h[2]+h[2]+h[3]+h[3];return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16));};
+const mix=(a,b,t)=>{const A=hex(a),B=hex(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('');};
+/* Line work: no single heavy ink.  A filled shape gets an outline tinted from its own fill (a deeper shade of it);
+   open strokes (details, creases, features) use a soft slate.  Width is set once on the frame. */
+const LINE='#4a5366',EDGE=new Map();
+const edge=(f,s)=>{if(s!==ink)return s;if(typeof f!=='string'||f[0]!=='#')return LINE;
+  let v=EDGE.get(f);if(!v){v=mix(f.slice(0,7),'#1e2534',.5);EDGE.set(f,v);}return v;};
+const rect=(x,y,w,h,f=ivory,r=7,s=ink)=>`<rect x="${n(x)}" y="${n(y)}" width="${n(w)}" height="${n(h)}"${r?` rx="${r}"`:''} fill="${f}" stroke="${edge(f,s)}"/>`;
+const circ=(x,y,r,f=ivory,s=ink)=>`<circle cx="${n(x)}" cy="${n(y)}" r="${n(r)}" fill="${f}" stroke="${edge(f,s)}"/>`;
+const ell=(x,y,rx,ry,f=ivory,s=ink)=>`<ellipse cx="${n(x)}" cy="${n(y)}" rx="${n(rx)}" ry="${n(ry)}" fill="${f}" stroke="${edge(f,s)}"/>`;
+const path=(d,f='none',s=ink)=>`<path d="${d}" fill="${f}" stroke="${edge(f,s)}"/>`;
 const W=(d,w,c=ink)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}"/>`;
-const dash=(d,c=ink,w=2.3,a='6 6')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-dasharray="${a}"/>`;
+const dash=(d,c=LINE,w=1.8,a='5 6')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-dasharray="${a}"/>`;
 const layer=(x,y,s,m)=>`<g transform="translate(${n(x)} ${n(y)})${s!==1?` scale(${+(+s).toFixed(3)})`:''}">${m}</g>`;
 const rot=(a,cx,cy,m)=>`<g transform="rotate(${n(a)} ${n(cx)} ${n(cy)})">${m}</g>`;
 const mirror=m=>`<g transform="scale(-1 1)">${m}</g>`;
-const ground=(x,y,w,h=9)=>`<ellipse cx="${n(x)}" cy="${n(y)}" rx="${n(w)}" ry="${h}" fill="#546277" opacity=".13"/>`;
+/* paint servers live in each picture's own <defs>; "@@" becomes that picture's id prefix (see frame()) */
+const U=k=>`url(#@@${k})`;
+/* soft contact / ambient-occlusion shadow (radial falloff) */
+const ground=(x,y,w,h=9)=>`<ellipse cx="${n(x)}" cy="${n(y)}" rx="${n(w*1.06)}" ry="${n(h*1.35)}" fill="${U('o')}" stroke="none"/>`;
+/* tonal shading and light, no outline */
+const shade=(d,o=.13,c='#1b2231')=>`<path d="${d}" fill="${c}" fill-opacity="${o}" stroke="none"/>`;
+const glint=(d,o=.4,w=2.2)=>`<path d="${d}" fill="none" stroke="#fff" stroke-opacity="${o}" stroke-width="${w}"/>`;
+const glow=(x,y,rx,ry,k='r')=>`<ellipse cx="${n(x)}" cy="${n(y)}" rx="${n(rx)}" ry="${n(ry)}" fill="${U(k)}" stroke="none"/>`;
 const fade=(a,m)=>`<g opacity="${a}">${m}</g>`;
 const lines=(x,y,ws,gap=9,c=ink)=>path(ws.map((w,i)=>`M${n(x)} ${n(y+i*gap)}h${w}`).join(''),'none',c);
 const rep=(k,f)=>Array.from({length:k},(_,i)=>f(i)).join('');
@@ -25,8 +39,6 @@ const star=(x,y,s=1,c=butter)=>layer(x,y,s,path('M0-8q1 7 8 8-7 1-8 8-1-7-8-8 7-
 
 /* ---- time of day ---- */
 const TIMES=['day','evening','night'];
-const hex=h=>{if(h.length===4)h='#'+h[1]+h[1]+h[2]+h[2]+h[3]+h[3];return [1,3,5].map(i=>parseInt(h.slice(i,i+2),16));};
-const mix=(a,b,t)=>{const A=hex(a),B=hex(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('');};
 /* tint a fill for the time of day (outdoor art, walls) */
 const tone=(c,t,k=1)=>t===2?mix(c,'#3b4868',.34*k):t===1?mix(c,'#f2ae86',.14*k):c;
 /* indoor walls: lamp-lit at night (soft lavender), warm in the evening */
@@ -34,21 +46,23 @@ const toneIn=(c,t)=>t===2?mix(c,'#9d9fd0',.3):t===1?mix(c,'#f7c39a',.18):c;
 const gIn=t=>[glass,'#f9cdaa','#46557c'][t];      // window glass seen from inside
 const gOut=t=>[glass,'#fde4bd','#fbe09a'][t];     // building windows seen from outside (lit at night)
 const skyOut=(t,day)=>[day,'#fbd6bd','#34425f'][t];
-const moon=(x,y,r,bg)=>circ(x,y,r,'#fbe7a6','none')+circ(x+r*.48,y-r*.3,r*.86,bg,'none');
-/* window from inside: panes plus a small sky motif that changes with time */
+const moon=(x,y,r)=>glow(x,y,r*3,r*3,'m')+circ(x,y,r,'#f5e9c4','none')+circ(x-r*.3,y-r*.2,r*.22,'#e3d4a6','none')+circ(x+r*.35,y+r*.3,r*.16,'#e3d4a6','none');
+/* window from inside: glass with a soft reflection, a small sky motif that changes with time, a sill,
+   and the light it throws into the room (day: cool white, evening: warm) */
 const win=(x,y,w,h,t,bars=true)=>{
-  const g=gIn(t);let m=rect(x,y,w,h,g,6);
+  const g=gIn(t);let m=(t<2?`<path d="M${n(x+4)} ${n(y+h)}L${n(x+w-4)} ${n(y+h)}L${n(x+w+64)} 206L${n(x+58)} 206Z" fill="${U('b')}" stroke="none"/>`:'')+rect(x,y,w,h,g,6);
   if(t===0)m+=path(`M${n(x+w*.62)} ${n(y+h*.3)}q0-7 7-7 3-5 9-2 7 0 6 7Z`,white,'none');
-  else if(t===1)m+=circ(x+w*.25,y+h*.8,Math.min(w,h)*.13,orange,'none');
-  else m+=moon(x+w*.72,y+h*.26,Math.min(w,h)*.1,g)+star(x+w*.3,y+h*.22,.5,'#fbe7a6')+star(x+w*.2,y+h*.7,.35,'#fbe7a6');
-  if(bars)m+=path(`M${n(x+w/2)} ${y}v${h}M${x} ${n(y+h/2)}h${w}`);
-  return m+rect(x,y,w,h,'none',6);
+  else if(t===1)m+=glow(x+w*.25,y+h*.8,Math.min(w,h)*.42,Math.min(w,h)*.3,'sun')+circ(x+w*.25,y+h*.8,Math.min(w,h)*.12,'#f6c48f','none');
+  else m+=moon(x+w*.72,y+h*.26,Math.min(w,h)*.09)+star(x+w*.3,y+h*.22,.4,'#fbe7a6')+star(x+w*.2,y+h*.7,.3,'#fbe7a6');
+  m+=shade(`M${n(x+w*.18)} ${n(y)}h${n(w*.16)}L${n(x+w*.02)} ${n(y+h*.55)}V${n(y+h*.3)}Z`,t===2?.06:.28,'#fff')+shade(`M${n(x+w*.44)} ${n(y)}h${n(w*.06)}L${n(x+w*.1)} ${n(y+h*.8)}V${n(y+h*.66)}Z`,t===2?.04:.2,'#fff');
+  if(bars)m+=path(`M${n(x+w/2)} ${y}v${h}M${x} ${n(y+h/2)}h${w}`,'none','#8b95a4');
+  return m+rect(x,y,w,h,'none',6,'#7e8798')+rect(x-4,y+h-1,w+8,5,'#f3eee6',2);
 };
 const sunAt=(x,y,r=17)=>path(rep(8,i=>{const a=i*Math.PI/4,c=Math.cos(a),s=Math.sin(a);return `M${n(x+c*(r+6))} ${n(y+s*(r+6))}L${n(x+c*(r+13))} ${n(y+s*(r+13))}`;}),'none','#e6b75a')+circ(x,y,r,butter);
-/* sky ornaments outdoors: sun / low sun / moon and stars */
-const celestial=(t,x,y)=>t===0?sunAt(x,y,15):t===1?circ(x,y+18,22,'#f7b27a','none')+circ(x,y+18,15,'#fbcf8f','none'):
-  moon(x,y,13,'#34425f')+star(x-90,y+10,.7,'#fbe7a6')+star(x+40,y+34,.5,'#fbe7a6')+star(x-200,y-4,.6,'#fbe7a6')+star(x-300,y+20,.45,'#fbe7a6');
-const cloud=(x,y,s=1)=>layer(x,y,s,path('M0 0q0-12 13-11 4-11 17-8 9-6 16 4 11 0 10 15Z',white,'none'));
+/* sky ornaments outdoors: a soft sun with a halo / a low glowing sun / a full moon and faint stars */
+const celestial=(t,x,y)=>t===0?glow(x,y,60,60,'sun')+circ(x,y,14,'#fbe7b4','none'):t===1?glow(x,y+18,90,70,'sun')+circ(x,y+18,17,'#fbd3a0','none'):
+  moon(x,y,12)+star(x-90,y+10,.55,'#fbe7a6')+star(x+40,y+34,.4,'#fbe7a6')+star(x-200,y-4,.5,'#fbe7a6')+star(x-300,y+20,.35,'#fbe7a6')+star(x-250,y+46,.3,'#fbe7a6');
+const cloud=(x,y,s=1)=>layer(x,y,s,'<path d="M0 0q0-12 13-11 4-11 17-8 9-6 16 4 11 0 10 15Z" fill="#fff" fill-opacity=".8" stroke="none"/>');
 
 /* ================= PEOPLE =================
    A person is drawn in local units (head centre 0,0, head radius 22, feet at y 93), facing right,
@@ -985,7 +999,65 @@ place('karaoke',{dark:1,sky:'#41395f',floor:'#352f4e',
 
 /* ================= ENGINE ================= */
 const FLOOR='M0 173Q123 157 272 168T560 159V230H0Z';
-const frameSvg=(sky,floor,fl,draw)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" width="560" height="230" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" style="display:block;width:100%;height:auto"><rect width="560" height="230" fill="${sky}"/>${fl===null?'':`<path d="${fl||FLOOR}" fill="${floor}"/>`}<g stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">${draw}</g></svg>`;
+/* ---- colour grade: one harmonious, muted palette per picture ----
+   Every colour in the drawing passes through grade(): candy pastels are desaturated, everything leans a
+   little toward the place's own key colour (so each place reads as one palette), whites become warm paper,
+   and the hour lights the whole scene (evening: warm; night: cool and dimmer) -- except light sources
+   (lit windows, lamps, moon, stars), which keep their glow. */
+const EMIT=new Set(['#fbe09a','#fde4bd','#fff3c4','#fdf1c8','#fbe7a6','#f5e9c4','#fbe7b4','#fbd3a0','#f6c48f','#e3d4a6','#ffe7a8']);
+const clamp=v=>v<0?0:v>255?255:v;
+function grader(key,t,out){
+  const K=hex(key),memo=new Map();
+  return c=>{
+    let h=c.toLowerCase();if(h.length===4)h='#'+h[1]+h[1]+h[2]+h[2]+h[3]+h[3];
+    const al=h.slice(7),base=h.slice(0,7);
+    if(memo.has(base))return memo.get(base)+al;
+    let [r,g,b]=hex(base);const Y=.3*r+.59*g+.11*b;
+    const ds=Y>215?.66:Y>150?.74:.84;
+    r=Y+(r-Y)*ds;g=Y+(g-Y)*ds;b=Y+(b-Y)*ds;
+    const kt=.07;r+=(K[0]-r)*kt;g+=(K[1]-g)*kt;b+=(K[2]-b)*kt;
+    if(Y>238){r+=(250-r)*.5;g+=(246-g)*.5;b+=(238-b)*.5;}
+    else if(Y>150){r*=.985;g*=.985;b*=.985;}
+    if(!EMIT.has(base)){
+      if(t===1){r=r*1.01;g*=.94;b*=.86;}
+      else if(t===2){const k=out?.88:.84;r*=k*.92;g*=k*.95;b*=k*1.04;}
+    }
+    const v='#'+[r,g,b].map(x=>Math.round(clamp(x)).toString(16).padStart(2,'0')).join('');
+    memo.set(base,v);return v+al;
+  };
+}
+const HEXRE=/#(?:[0-9a-fA-F]{8}|[0-9a-fA-F]{6}|[0-9a-fA-F]{3})(?![0-9a-zA-Z])/g;
+const fnv=s=>{let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return (h>>>0).toString(36);};
+const st=(o,c,a=1)=>`<stop offset="${o}" stop-color="${c}"${a!==1?` stop-opacity="${a}"`:''}/>`;
+const lin=(id,stops,v=1)=>`<linearGradient id="@@${id}"${v?' x2="0" y2="1"':''}>${stops}</linearGradient>`;
+const rad=(id,stops,x)=>`<radialGradient id="@@${id}"${x||''}>${stops}</radialGradient>`;
+/* the frame: graded wall/sky and floor gradients, a soft wall-floor crease, the drawing, then the hour's light,
+   a gentle vignette and a fine paper grain. All paint servers are local to the picture: their ids carry a
+   hash of the picture's own markup, so identical pictures share identical defs and different ones never clash. */
+function frameSvg(sky,floor,fl,draw,t,out){
+  const D='#1c2332';
+  let sTop,sBot;
+  if(out){sTop=[mix(sky,'#7f9cbd',.42),mix(sky,'#6f6c9c',.6),mix(sky,'#121a2c',.55)][t];sBot=[mix(sky,'#ffffff',.55),mix(sky,'#ffcf9f',.45),mix(sky,'#56638a',.35)][t];}
+  else{sTop=mix(sky,D,t===2?.2:.09);sBot=mix(sky,'#ffffff',t===2?.05:.22);}
+  const fTop=mix(floor,out?sBot:'#ffffff',out?.2:.14),fBot=mix(floor,D,t===2?.22:.14);
+  const shaft=t===1?'#ffc68e':'#ffffff',sun=t===1?'#ffb879':'#fff1c9';
+  const defs=lin('s',st(0,sTop)+st(1,sBot))+lin('f',st(0,fTop)+st(1,fBot))+
+    rad('o',st(0,D,.3)+st(.55,D,.13)+st(1,D,0))+rad('r',st(0,'#ffe2a6',.6)+st(.5,'#ffd690',.2)+st(1,'#ffd690',0))+
+    rad('m',st(0,'#f7ecc8',.45)+st(1,'#f7ecc8',0))+rad('sun',st(0,sun,.75)+st(.4,sun,.3)+st(1,sun,0))+
+    lin('b',st(0,shaft,t===1?.3:.32)+st(1,shaft,0))+
+    lin('h',st(0,sBot,0)+st(.62,sBot,.08)+st(.82,sBot,.34)+st(1,sBot,.12))+
+    rad('v',st(.58,D,0)+st(1,D,t===2?.34:.2),' cx=".5" cy=".42" r=".78"')+
+    (t===1?lin('l',st(0,'#ff9a5c',0)+st(1,'#ff9a5c',.2),0):t===2?rad('l',st(0,'#ffd796',out?.1:.16)+st(1,'#ffd796',0),' cx=".5" cy="0" r=".9"'):
+      rad('l',st(0,'#ffffff',out?.14:.26)+st(1,'#ffffff',0),' cx=".12" cy="0" r=".95"'))+
+    '<filter id="@@g" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .1 0 0 0 0 .1 0 0 0 0 .14 1.6 0 0 0 -.62"/></filter>';
+  const F=fl===null?null:fl||FLOOR,crease=F?F.split(/V230/)[0]:'';
+  const body=`<defs>${defs}</defs><rect width="560" height="230" fill="${U('s')}"/>`+
+    (F?`<path d="${F}" fill="${U('f')}"/><path d="${crease}" fill="none" stroke="${D}" stroke-opacity=".07" stroke-width="7"/><path d="${crease}" fill="none" stroke="${D}" stroke-opacity=".08" stroke-width="2"/>`:'')+
+    `<g stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${draw}</g>`+
+    `<rect width="560" height="230" fill="${U('l')}"/><rect width="560" height="230" fill="${U('v')}"/><rect width="560" height="230" filter="${U('g')}" opacity=".16"/>`;
+  const id='pc'+fnv(body);
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" width="560" height="230" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" style="display:block;width:100%;height:auto">${body.replace(/@@/g,id)}</svg>`;
+}
 const isSit=pid=>!!(POSES[pid]&&POSES[pid].sit);
 const timeOf=(spec,pl)=>{const i=TIMES.indexOf(spec&&spec.time);return i>=0?i:(pl.time||0);};
 /* choose a spot for every person (deterministic) */
@@ -1075,7 +1147,8 @@ function bubbleArt(b,head){
 function render(spec){
   spec=spec&&typeof spec==='object'?spec:{};
   const pl=PLACES[spec.place]||PLACES['city-street'],t=timeOf(spec,pl);
-  const sky=pl.out?skyOut(t,pl.sky):pl.dark?pl.sky:toneIn(pl.sky,t),floor=pl.out?tone(pl.floor,t):pl.dark?pl.floor:toneIn(pl.floor,t);
+  const sky0=pl.out?skyOut(t,pl.sky):pl.dark?pl.sky:toneIn(pl.sky,t),floor0=pl.out?tone(pl.floor,t):pl.dark?pl.floor:toneIn(pl.floor,t);
+  const G=grader(mix(pl.sky,pl.out?'#7d8a96':'#8f8577',.55),t,!!pl.out),sky=G(sky0),floor=G(floor0);
   const people=Array.isArray(spec.people)?spec.people.slice(0,3):[];
   const where=assign(pl,people);
   const back=[],front=[];const heads=[];
@@ -1097,9 +1170,10 @@ function render(spec){
       if(facing<0)fig=mirror(fig);
       m=layer(x,y,s,fig);heads[k]=[x,y,22*s];
     }
-    (sp.z===0?back:front).push(m);
+    const sh=sp.c==='bed'&&pid==='sleep'?'':ground(x+(facing<0?-3:3)*s,y+(seat?92:93.5)*s,(seat?36:27)*s,(seat?5:4.6)*s);
+    (sp.z===0?back:front).push(sh+m);
   });
-  let d=pl.bg(t,sky);
+  let d=pl.bg(t,sky0)+(pl.out?'<rect width="560" height="200" fill="'+U('h')+'"/>':'');
   const wl=asList(spec.wall);
   d+=wl.length||!pl.idle?placeProps(wl,pl.wall,pl.wall1,'w'):pl.idle(t);
   d+=back.join('');
@@ -1110,8 +1184,9 @@ function render(spec){
   d+=front.join('');
   if(pl.fg)d+=pl.fg(t);
   const b=spec.bubble;
-  if(b&&typeof b==='object'&&heads[b.from|0])d+=bubbleArt(b,heads[b.from|0].concat([280]));
-  return frameSvg(sky,floor,pl.fl,d);
+  d=d.replace(HEXRE,G);
+  if(b&&typeof b==='object'&&heads[b.from|0])d+=bubbleArt(b,heads[b.from|0].concat([280])).replace(HEXRE,grader(pl.sky,0,0));
+  return frameSvg(sky,floor,pl.fl,d,t,!!pl.out);
 }
 const asList=v=>Array.isArray(v)?v.filter(x=>typeof x==='string'&&PROPS[x]):[];
 
