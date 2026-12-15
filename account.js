@@ -84,14 +84,18 @@ async function enter(u){
   stateRef=db.collection("states").doc(u.uid);
   const saved=await loadState();
   watch(ref,"left");
-  const viewer={id:u.uid,role:admin?"owner":"member",name:m.name,email:u.email||""};
+  /* role: owner (the admin), teacher (a member the admin gave teacher rights: teacher prints and answer keys) or member. */
+  const viewer={id:u.uid,role:admin?"owner":m.teacher===true?"teacher":"member",name:m.name,email:u.email||""};current=viewer;
   if(!started){started=true;onReady({viewer,saved});}else location.reload();
  }catch(e){console.warn(e);show('<h2>학습실을 열지 못했습니다</h2><p>'+h(msg(e))+'</p><div class="acc-actions"><button type="button" class="acc-secondary" data-acc="recheck">다시 시도</button><button type="button" class="acc-link" data-acc="logout">로그아웃</button></div>');}
 }
 /* Pending members open the app as soon as they are approved; approved members leave it if access is revoked. */
+let current=null;
+/* Teacher rights given or taken by the admin apply at once, without reloading. */
 function watch(ref,kind){
  unwatch?.();
- unwatch=ref.onSnapshot(s=>{const st=s.data()?.status;if(kind==="approved"&&st==="approved")enter(user);if(kind==="left"&&st!=="approved")location.reload();},()=>{});
+ unwatch=ref.onSnapshot(s=>{const d=s.data(),st=d?.status;if(kind==="approved"&&st==="approved")enter(user);if(kind==="left"&&st!=="approved")location.reload();
+  if(kind==="left"&&st==="approved"&&current&&current.role!=="owner")current.role=d?.teacher===true?"teacher":"member";},()=>{});
 }
 async function loadState(){
  const cacheKey="polyglot-cache:"+user.uid;let server=null,cache=null;
@@ -176,8 +180,9 @@ globalThis.PolyglotAccount={
  async members(){
   const [ms,ss]=await Promise.all([db.collection("members").get(),db.collection("states").get()]);
   const sums=Object.fromEntries(ss.docs.map(d=>[d.id,d.data().summary||null]));
-  return ms.docs.map(d=>{const m=d.data();return {id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sums[d.id]};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
+  return ms.docs.map(d=>{const m=d.data();return {id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",teacher:m.teacher===true,provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sums[d.id]};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
  },
- async setStatus(id,to){await db.collection("members").doc(id).update({status:to});}
+ async setStatus(id,to){await db.collection("members").doc(id).update({status:to});},
+ async setTeacher(id,on){await db.collection("members").doc(id).update({teacher:!!on});}
 };
 })();

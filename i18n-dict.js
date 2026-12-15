@@ -3236,7 +3236,6 @@ globalThis.POLYGLOT_I18N={
 "정답": {"en": "Answers", "ja": "正解", "zh": "答案"},
 "{0}과부터 {1}과까지 복습": {"en": "Review of units {0}–{1}", "ja": "第{0}課〜第{1}課の復習", "zh": "第{0}课至第{1}课复习"},
 "인쇄할 내용": {"en": "What to print", "ja": "印刷する内容", "zh": "打印内容"},
-"학생 계정은 학생용(정답 없는 판)만 인쇄할 수 있습니다.": {"en": "Student accounts can print the student version (no answers) only.", "ja": "学生アカウントは学生用（正解なし）のみ印刷できます。", "zh": "学生账号只能打印学生版（不含答案）。"},
 "인쇄할 내용이 없습니다.": {"en": "Nothing to print.", "ja": "印刷する内容がありません。", "zh": "没有可打印的内容。"},
 "칸 크기": {"en": "Box size", "ja": "マスの大きさ", "zh": "格子大小"},
 "빈 줄 추가": {"en": "Extra blank rows", "ja": "空欄の行を追加", "zh": "增加空行"},
@@ -3287,5 +3286,13 @@ globalThis.POLYGLOT_I18N={
 "회색 글자를 따라 쓴 뒤 아래 빈칸에 같은 글자를 혼자 써 보세요.": {"en": "Trace the grey characters, then write the same ones in the empty row below.", "ja": "灰色の文字をなぞってから、下の空欄に同じ文字を書きましょう。", "zh": "描写灰色的字，然后在下面的空格里写同样的字。"},
 "단어를 소리 내어 읽으며 회색 글자를 따라 쓰고, 빈칸에 뜻을 떠올리며 혼자 써 보세요.": {"en": "Read each word aloud while tracing it, then write it on your own while recalling its meaning.", "ja": "単語を声に出して読みながらなぞり、意味を思い浮かべて空欄に書きましょう。", "zh": "一边读出单词一边描写，然后想着意思在空格里自己写。"},
 "{0}개 단어": {"en": "{0} words", "ja": "{0}語", "zh": "{0}个单词"},
-"{0}자": {"en": "{0} characters", "ja": "{0}字", "zh": "{0}个字"}
+"{0}자": {"en": "{0} characters", "ja": "{0}字", "zh": "{0}个字"},
+"교사용·정답지는 교사 권한이 있는 계정만 인쇄할 수 있습니다.": {"en": "Teacher versions and answer keys can be printed only by accounts with teacher rights.", "ja": "教師用・解答は教師権限のあるアカウントだけが印刷できます。", "zh": "只有拥有教师权限的账号才能打印教师版和答案。"},
+"교사": {"en": "Teacher", "ja": "教師", "zh": "教师"},
+"교사 권한 주기": {"en": "Give teacher rights", "ja": "教師権限を付与", "zh": "授予教师权限"},
+"교사 권한 해제": {"en": "Remove teacher rights", "ja": "教師権限を解除", "zh": "取消教师权限"},
+"교사 권한을 주었습니다.": {"en": "Teacher rights given.", "ja": "教師権限を付与しました。", "zh": "已授予教师权限。"},
+"교사 권한을 해제했습니다.": {"en": "Teacher rights removed.", "ja": "教師権限を解除しました。", "zh": "已取消教师权限。"},
+"권한을 변경하지 못했습니다. 다시 시도해 주세요.": {"en": "Couldn't change the rights. Please try again.", "ja": "権限を変更できませんでした。もう一度お試しください。", "zh": "无法更改权限，请重试。"},
+"가입 신청을 승인하고, 회원별 학습 진도를 확인하세요. 교사 권한을 받은 회원은 교사용·정답지를 인쇄할 수 있습니다.": {"en": "Approve sign-ups and check each member's progress. Members with teacher rights can print teacher versions and answer keys.", "ja": "登録申請を承認し、会員ごとの学習進度を確認します。教師権限のある会員は教師用・解答を印刷できます。", "zh": "批准注册申请并查看每位会员的学习进度。拥有教师权限的会员可以打印教师版和答案。"}
 };

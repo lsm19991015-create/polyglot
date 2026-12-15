@@ -2,13 +2,13 @@
    - Every content page gets a print button under its title; textbook pages keep their own button.
    - One dialog offers what fits the page: a lesson handout, writing practice sheets (characters or words:
      a model, copies to trace over, then empty boxes), a word dictation test, or the screen as it is.
-   - Teacher versions and answer keys are offered only to the site owner (the teacher); members
-     (students) can print student versions only.
+   - Teacher versions and answer keys are offered only to the site owner and to members the owner gave
+     teacher rights (member management); other members (students) can print student versions only.
    The sheets are built as plain HTML in #bk-print and printed with window.print(); print.css lays them out on A4. */
 "use strict";
 (()=>{
 const ATTR={ja:"ja",ko:"ko",en:"en",zh:"zh-CN"};
-const isTeacher=()=>typeof viewer!=="undefined"&&viewer?.role==="owner";
+const isTeacher=()=>typeof viewer!=="undefined"&&(viewer?.role==="owner"||viewer?.role==="teacher");
 const KINDS=[["student","학생용","정답 없이 빈 답란으로"],["teacher","교사용","정답과 풀이를 함께"],["key","학생용 + 정답지","마지막 쪽에 정답표를 따로"]];
 const CIRCLED="①②③④⑤⑥";
 const memo={kind:"student",trans:true,choice:{},fields:{}};
@@ -39,7 +39,7 @@ function open(cfg){
  const list=many?'<fieldset class="pp-choices"><legend>인쇄할 내용</legend>'+choices.map(c=>'<div class="pp-choice"><label class="pr-radio"><input type="radio" name="choice" value="'+c.id+'"'+(c===pick?" checked":"")+'><span><b>'+esc(c.label)+'</b><small>'+esc(c.desc||"")+'</small></span></label>'+(c.fields?'<div class="pp-fields">'+c.fields+'</div>':'')+'</div>').join("")+'</fieldset>'
   :'<input type="hidden" name="choice" value="'+pick.id+'">'+(pick.desc?'<p class="pp-desc"><b>'+esc(pick.label)+'</b> · <span>'+esc(pick.desc)+'</span></p>':'')+(pick.fields?'<div class="pp-fields pp-open">'+pick.fields+'</div>':'');
  const kinds=teach?'<fieldset class="pp-kinds"><legend>인쇄 종류</legend>'+KINDS.map(([v,t,d])=>'<label class="pr-radio"><input type="radio" name="kind" value="'+v+'"'+(memo.kind===v?" checked":"")+'><span><b>'+t+'</b><small>'+d+'</small></span></label>').join("")+'</fieldset>'
-  :'<p class="pp-note pp-kinds">'+ic("info",15)+'<span>학생 계정은 학생용(정답 없는 판)만 인쇄할 수 있습니다.</span></p>';
+  :'<p class="pp-note pp-kinds">'+ic("info",15)+'<span>교사용·정답지는 교사 권한이 있는 계정만 인쇄할 수 있습니다.</span></p>';
  dlg.innerHTML='<form method="dialog"><div class="modal-top"><h2>인쇄하기</h2><button class="round" value="cancel" aria-label="닫기">'+ic("close",16)+'</button></div>'+(cfg.common||"")+list+kinds+
   '<label class="pr-check pp-trans"><input type="checkbox" name="trans"'+(memo.trans?" checked":"")+'><span>해석·번역 포함</span></label>'+
   '<div class="group"><button class="btn" value="cancel">취소</button><button class="btn primary" value="print">'+ic("printer",16)+'인쇄하기</button></div></form>';
