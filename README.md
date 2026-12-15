@@ -33,7 +33,7 @@
 | 영어 단어 | wordfreq (CC BY-SA 4.0), CMUdict (BSD). 한국어 뜻은 직접 작성 (CC BY-SA 4.0) |
 | 중국어 단어 | hanjadict (CC BY-SA 4.0, CC-CEDICT 기반), complete-hsk-vocabulary (MIT) |
 | Firebase JS SDK (`vendor/`) | Apache License 2.0 |
-| 학습 로드맵 그림 (`assets/n*.webp`, `assets/ko-*.webp`) | Canva AI로 생성 |
+| 학습 로드맵·교재 표지 그림 (`scenes-levels.js`) | 코드로 직접 그린 SVG 일러스트 |
 | 장면·상황 그림 (`studio-scenes.js`, `scenes-more.js`, `scenes-heroes.js`) | 직접 그린 SVG (코드와 같은 조건) |
 | 글꼴 | Pretendard, Pretendard JP, Noto Sans SC (SIL OFL 1.1, `assets/fonts/`, `licenses/`) |
 

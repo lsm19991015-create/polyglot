@@ -12,8 +12,8 @@ const BOOKS={
  zh:{exam:"HSK",levels:["HSK1","HSK2","HSK3","HSK4","HSK5","HSK6"],attr:"zh-CN",trans:"한국어 해석"}
 };
 const label=(lang,level)=>lang==="ko"?level.replace("TOPIK","")+"급":lang==="zh"?level.replace("HSK","HSK "):level;
-const ARTS={ja:l=>"assets/"+l.toLowerCase()+".webp",ko:l=>"assets/ko-"+l.replace("TOPIK","")+".webp",en:l=>"assets/en-"+l.toLowerCase()+".webp",zh:l=>"assets/zh-"+l.replace("HSK","")+".webp"};
-const cover=(lang,l)=>{const p=ARTS[lang](l);return art(p)?'<img src="'+p+'" alt="" loading="lazy">':'';};
+/* The level's SVG picture (levelArt in hub.js, drawn in scenes-levels.js). */
+const cover=(lang,l)=>{const a=levelArt(lang,l);return a?'<span class="bk-art" aria-hidden="true">'+a+'</span>':'';};
 const index=()=>globalThis.PolyglotBookIndex||{};
 const data=(lang,level)=>(globalThis.PolyglotBooks||{})[lang+"/"+level];
 const store=()=>state.book||(state.book={});

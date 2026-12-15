@@ -98,14 +98,14 @@ function sceneSection(code){
 }
 /* Every language home has the same parts: today's lesson, a level roadmap, practice courses,
    a phrase of the day and the scene lessons. Only the content differs. */
-/* Illustrations that exist in assets/. A level or banner without one is drawn in its colour instead. */
-const ART=new Set(["hero.webp","hero-ko.webp","n5.webp","n4.webp","n3.webp","n2.webp","n1.webp","ko-1.webp","ko-2.webp","ko-3.webp","ko-4.webp","ko-5.webp"]);
-const art=p=>ART.has(p.replace("assets/",""))?p:"";
+/* Level pictures: SVG landmarks drawn in scenes-levels.js, ids level-ja-N5, level-ko-1, level-en-A1, level-zh-1 …
+   Takes a level as the roadmap or the textbook names it (N5, 1급, TOPIK1, A1, HSK1, HSK 1). Empty when there is no picture. */
+const levelArt=(code,lv)=>sceneById("level-"+code+"-"+String(lv).replace(/^(TOPIK|HSK)\s*|급$/g,""));
 const HUB={
- ja:{road:"JLPT 학습 로드맵",all:"courses",hero:"assets/hero.webp"},
- ko:{road:"TOPIK 학습 로드맵",all:"studio/ko/courses/topik",hero:"assets/hero-ko.webp"},
- en:{road:"CEFR 학습 로드맵",all:"en/courses",hero:"assets/hero-en.webp"},
- zh:{road:"HSK 학습 로드맵",all:"zh/courses",hero:"assets/hero-zh.webp"}
+ ja:{road:"JLPT 학습 로드맵",all:"courses"},
+ ko:{road:"TOPIK 학습 로드맵",all:"studio/ko/courses/topik"},
+ en:{road:"CEFR 학습 로드맵",all:"en/courses"},
+ zh:{road:"HSK 학습 로드맵",all:"zh/courses"}
 };
 const KO_LEVELS=[["1급","입문 한국어","자기소개와 일상 기초"],["2급","기초 한국어","생활 속 공공시설 이용"],["3급","초중급 한국어","안내문 읽고 신청하기"],["4급","중급 한국어","기사와 생활 상담"],["5급","중상급 한국어","칼럼과 사회 이슈"],["6급","고급 한국어","토론과 논리적인 글"]];
 /* Phrases of the day: [phrase, reading, meaning, situation]. Korean phrases carry English meanings for learners of Korean. */
@@ -118,10 +118,10 @@ const dayIndex=n=>Math.floor(Date.UTC(new Date().getFullYear(),new Date().getMon
 function hubPhrase(code){return code==="ja"?phraseToday():PHRASES[code][dayIndex(PHRASES[code].length)];}
 /* Level cards of the roadmap. */
 function roadItems(code){
- if(code==="ja")return LEVELS.map(c=>({badge:c,img:"assets/"+c.toLowerCase()+".webp",name:COURSES[c][0],desc:COURSES[c][1],total:DATABASE[c]?.length||0,done:courseDone(c),href:"#courses/"+c}));
+ if(code==="ja")return LEVELS.map(c=>({badge:c,art:levelArt("ja",c),name:COURSES[c][0],desc:COURSES[c][1],total:DATABASE[c]?.length||0,done:courseDone(c),href:"#courses/"+c}));
  if(code==="ko"){const info=globalThis.KotobaStudio?.levelsInfo("ko")||[];
-  return KO_LEVELS.map(([lv,name,desc],i)=>{const x=info.find(y=>y.level===lv)||{total:0,done:0,href:"#studio/ko/courses/topik"};return {badge:lv,img:"assets/ko-"+(i+1)+".webp",name,desc,total:x.total,done:x.done,href:x.href};});}
- return (globalThis.KotobaLang?.courses(code)||[]).filter(c=>c.level).map(c=>({badge:code==="en"?c.id:c.badge.replace("HSK ","HSK"),img:"assets/"+code+"-"+c.id.toLowerCase().replace("hsk","")+".webp",name:c.name,desc:c.desc,total:c.total,done:c.done,href:c.href}));
+  return KO_LEVELS.map(([lv,name,desc],i)=>{const x=info.find(y=>y.level===lv)||{total:0,done:0,href:"#studio/ko/courses/topik"};return {badge:lv,art:levelArt("ko",i+1),name,desc,total:x.total,done:x.done,href:x.href};});}
+ return (globalThis.KotobaLang?.courses(code)||[]).filter(c=>c.level).map(c=>({badge:code==="en"?c.id:c.badge.replace("HSK ","HSK"),art:levelArt(code,c.id),name:c.name,desc:c.desc,total:c.total,done:c.done,href:c.href}));
 }
 /* The Japanese level colours, with a sunset orange added for six-level languages. */
 /* "오늘의 추천 학습" banner: one of the country's hero pictures, chosen at random once per page load. */
@@ -134,7 +134,7 @@ const ROAD_COLORS=["#487963","#9c7537","#3f708d","#58774a","#a5603d","#78657e"];
 function hubRoadmap(code){
  const items=roadItems(code);
  return '<div class="road-grid" style="--road-n:'+items.length+'">'+items.map((r,i)=>{const pct=r.total?Math.round(100*r.done/r.total):0;
-  return '<a class="road-card" href="'+attr(r.href)+'" style="--course-color:'+ROAD_COLORS[items.length===6?i:i+(i>3?1:0)]+'">'+(art(r.img)?'<div class="road-image"><img src="'+attr(r.img)+'" alt="" loading="lazy">':'<div class="road-image no-art">')+'<span>'+esc(r.badge)+'</span></div><div class="road-body"><h3>'+esc(r.name)+'</h3><p>'+esc(r.desc)+'</p><div class="road-meta"><span>'+ic("book",13)+(r.total?r.total+'개 레슨':'불러오는 중')+'</span><b>'+pct+'%</b></div><div class="bar"><i style="width:'+pct+'%"></i></div></div></a>';}).join("")+'</div>';
+  return '<a class="road-card" href="'+attr(r.href)+'" style="--course-color:'+ROAD_COLORS[items.length===6?i:i+(i>3?1:0)]+'">'+(r.art?'<div class="road-image">'+r.art:'<div class="road-image no-art">')+'<span>'+esc(r.badge)+'</span></div><div class="road-body"><h3>'+esc(r.name)+'</h3><p>'+esc(r.desc)+'</p><div class="road-meta"><span>'+ic("book",13)+(r.total?r.total+'개 레슨':'불러오는 중')+'</span><b>'+pct+'%</b></div><div class="bar"><i style="width:'+pct+'%"></i></div></div></a>';}).join("")+'</div>';
 }
 /* Situational practice: the daily and business courses of each language. */
 function practiceItems(code){

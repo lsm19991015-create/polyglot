@@ -15,7 +15,7 @@ const def=(k,m)=>M[k]||(M[k]=(i=>(D.push(m(i)),`url(#${i})`))(id()));
 const lin=(a,h)=>def(a+h,i=>`<linearGradient id="${i}"${h?' x2="1"':' x2="0" y2="1"'}>${st(a)}</linearGradient>`);
 const rad=a=>def("r"+a,i=>`<radialGradient id="${i}">${st(a)}</radialGradient>`);
 const pic=draw=>{const keep=[D,P,N,M];D=[];M={};P="klv"+(++uid)+"-";N=0;const body=draw();
- const out=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" style="display:block;width:100%;height:100%"><defs>${D.join("")}</defs>${body}</svg>`;
+ const out=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" style="display:block;width:100%;height:100%"><defs>${D.join("")}<filter id="${P}n" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.4 -.55"/></filter></defs>${body}<rect width="400" height="300" filter="url(#${P}n)" opacity=".14"/></svg>`;
  [D,P,N,M]=keep;return out;};
 /* Shapes. */
 const pa=(d,c,a)=>`<path d="${d}" fill="${c}"${o(a)}/>`;
@@ -76,7 +76,7 @@ S.add("level-ja-N5",()=>pic(()=>sky([[0,"#a6cbe6"],[.5,"#efdfe6"],[1,"#fbecd9"]]
  cloud(150,52,.9,"#fff",.6)+cloud(290,38,.6,"#fff",.5)+
  ridge(150,40,11,30,"#b9c6de")+ridge(170,32,5,34,"#9fb5cc")+mist(140,50,"#f6eef0",.7)+
  hill([[-10,190],[80,176],[170,188],[260,174],[410,186]],"#a9c891")+hill([[-10,206],[120,196],[230,204],[410,194]],"#bcd79b")+
- minka(112,180,24)+minka(150,174,20)+minka(244,170,22)+minka(282,178,20)+foliage(3,206,182,12,5,5,6,SPRING)+foliage(4,322,176,12,5,5,7,SPRING)+foliage(5,96,182,10,5,4,6,SPRING)+
+ ln("M166 196v-17M178 196v-17","#d24a35",2.2)+ln("M162 180h20M164 184h16","#d24a35",2)+minka(112,180,24)+minka(150,174,20)+minka(244,170,22)+minka(282,178,20)+foliage(3,206,182,12,5,5,6,SPRING)+foliage(4,322,176,12,5,5,7,SPRING)+foliage(5,96,182,10,5,4,6,SPRING)+
  pa("M196 206Q176 226 204 244T178 300H262Q236 266 258 242T216 206Z",lin([[0,"#c6e3ee"],[1,"#8fc3da"]]))+streaks(4,12,190,250,214,296,"#fff",.6)+
  ln("M176 252Q220 230 264 252","#d55a42",4)+ln("M178 246Q220 224 262 246","#e8806a",1.4)+ln("M186 250v-6M198 244v-7M210 241v-8M222 241v-8M234 243v-7M246 246v-6","#d55a42",1.4)+
  pa("M-10 300V262Q60 246 150 262T180 300Z","#93bf7e")+pa("M250 300Q262 264 330 256T410 252V300Z","#93bf7e")+
@@ -248,7 +248,7 @@ const donan=()=>re(196,150,44,46,"#8c7f78")+re(226,150,14,46,"#6f6570")+crenel(1
 S.add("level-en-B1",()=>pic(()=>sky([[0,"#56689a"],[.5,"#b6a6c2"],[.8,"#f0c39c"],[1,"#f6dbb5"]])+glow(300,160,110,"#ffd9a8",.8)+cloud(40,70,1.1,"#f3d8d4",.45)+
  pa("M-10 200L40 120L90 150L150 96L220 170L260 140L320 80L410 160V200Z","#7a7aa2")+pa("M150 96L220 170L190 200H150Z","#69698f",.6)+pa("M150 96L172 120L160 118L150 130L140 114Z","#e9e4ef",.7)+pa("M320 80L344 104L330 100L318 112L306 98Z","#e9e4ef",.7)+
  mist(140,50,"#e6cfd2",.6)+ridge(196,26,9,30,"#555a80")+
- keep(P+"d",donan()+cone(70,196,22,"#2f3b45")+cone(80,198,16,"#2f3b45")+cone(330,196,20,"#2f3b45")+cone(342,198,14,"#2f3b45"))+
+ keep(P+"d",grp(donan(),null,"translate(-66 -60) scale(1.3)")+cone(70,196,22,"#2f3b45")+cone(80,198,16,"#2f3b45")+cone(330,196,20,"#2f3b45")+cone(342,198,14,"#2f3b45"))+
  re(0,200,400,100,lin([[0,"#c9a9b6"],[.4,"#7f7ba0"],[1,"#3b4268"]]))+mirror(P+"d",200,.45)+mist(194,20,"#f2dccc",.5)+streaks(33,22,10,390,206,294,"#ffe2bc",.45)+
  pa("M-10 300V262Q70 252 140 270T210 300Z","#343b4c")+pa("M280 300Q330 260 410 258V300Z","#343b4c")+birds([[120,90,1],[136,84,.7]],"#3d4062",1.2)));
 
@@ -324,7 +324,7 @@ S.add("level-zh-5",()=>pic(()=>{let t="";const r=rng(5),cols=["#f6b989","#e99b8f
  birds([[150,100,1],[166,92,.8]],"#5d4060",1.2);}));
 
 /* HSK6: the Forbidden City corner tower over its moat at twilight. */
-const jiaolou=()=>{const gold=lin([[0,"#f4c85a"],[1,"#c2852a"]]),red="#b3382e";return crenel(-10,410,170,170,"#6a5873")+re(-10,184,420,30,"#5a4b66")+ln("M-10 190H410","#ffcf7a",1,.5)+
+const jiaolou=()=>{const gold=lin([[0,"#f4c85a"],[1,"#c2852a"]]),red="#b3382e";return crenel(-10,410,170,170,"#8a4a4c")+re(-10,184,420,30,"#743d45")+re(-10,184,420,3,"#a8605a")+re(-10,206,420,8,"#5e3442")+
  re(150,150,100,22,red)+ln("M160 154v18M176 154v18M192 154v18M208 154v18M224 154v18M240 154v18","#7e2520",1.6)+re(158,156,84,6,"#ffcf7a",.55)+
  roof(200,154,156,18,gold,.45)+re(164,126,72,16,red)+re(170,130,60,4,"#ffcf7a",.5)+
  roof(200,130,124,16,gold,.45)+gable(200,122,40,18,red,"#e8b347")+gable(156,126,26,12,red,"#e8b347")+gable(244,126,26,12,red,"#e8b347")+
