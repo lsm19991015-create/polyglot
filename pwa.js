@@ -44,7 +44,8 @@ function androidSteps(d){
 function desktopSteps(d){
  if(d.browser==="safari"&&d.mac)return steps(['<span>Safari 메뉴 막대에서 "파일"을 엽니다. (macOS Sonoma 이상)</span>','<span>"Dock에 추가"를 누릅니다.</span>','<span>Dock과 응용 프로그램 폴더에 폴리글롯이 생깁니다.</span>']);
  if(d.browser==="firefox")return steps(['<span>Firefox는 앱 설치를 지원하지 않습니다. Chrome이나 Edge로 이 주소를 엽니다.</span>','<span>주소창 오른쪽의 설치 아이콘이나 위의 "앱 설치" 버튼을 누릅니다.</span> '+key("download","설치"),'<span>바탕화면·시작 메뉴(Mac은 Launchpad)에서 폴리글롯을 실행합니다.</span>']);
- return steps(['<span>위의 "앱 설치" 버튼을 누릅니다. 버튼이 없으면 주소창 오른쪽의 설치 아이콘을 누릅니다.</span> '+key("download","설치"),'<span>"설치"를 누릅니다. (Edge는 메뉴 → 앱 → "이 사이트를 앱으로 설치")</span>','<span>바탕화면·시작 메뉴(Mac은 Launchpad)에서 폴리글롯을 실행합니다.</span>']);
+ if(d.browser==="edge")return steps(['<span>위의 "앱 설치" 버튼이나 주소창 오른쪽의 앱 설치 아이콘을 누릅니다.</span> '+key("download","설치"),'<span>아이콘이 없으면 오른쪽 위 ⋯ 메뉴 → "앱" → "이 사이트를 앱으로 설치"를 누릅니다.</span> '+key("dots","메뉴"),'<span>바탕화면·시작 메뉴에서 폴리글롯을 실행합니다.</span>']);
+ return steps(['<span>위의 "앱 설치" 버튼이나 주소창 오른쪽 끝의 설치 아이콘을 누릅니다.</span> '+key("download","설치"),'<span>아이콘이 없으면 오른쪽 위 ⋮ 메뉴 → "전송, 저장, 공유" → "페이지를 앱으로 설치"(버전에 따라 "폴리글롯 설치")를 누릅니다.</span> '+key("dots","메뉴"),'<span>바탕화면·시작 메뉴(Mac은 Launchpad)에서 폴리글롯을 실행합니다.</span>']);
 }
 const CARDS=[["desktop","monitor","컴퓨터","Windows · Mac (Chrome, Edge, Safari)",desktopSteps],["android","phone","안드로이드","Chrome · 삼성 인터넷",androidSteps],["ios","phone","iPhone · iPad","Safari 홈 화면에 추가",iosSteps]];
 
@@ -59,7 +60,8 @@ function hero(d){
  const btn=deferred?'<button class="btn primary dl-install" data-dl="install">'+ic("download",17)+'<span>앱 설치</span></button>':"";
  const note=deferred?'<p>버튼을 누르고 "설치"를 선택하면 끝입니다.</p>'
   :d.ios?'<p>iPhone·iPad는 버튼으로 설치할 수 없어 Safari의 "홈 화면에 추가"를 씁니다. 아래 순서를 따라 해 주세요.</p>'
-  :'<p>이 브라우저는 설치 버튼을 제공하지 않거나 이미 설치되어 있습니다. 아래 순서를 따라 해 주세요.</p>';
+  :/chrome|edge|samsung/.test(d.browser)?'<p>설치 버튼은 화면을 한 번 누르고 잠시 기다리면 나타납니다. 버튼이 안 보이면 아래 순서대로 브라우저 메뉴에서 설치하세요. 이미 설치했다면 주소창의 "앱에서 열기" 아이콘으로 열 수 있습니다.</p>'
+  :'<p>이 브라우저는 설치 버튼을 제공하지 않습니다. 아래 순서를 따라 해 주세요.</p>';
  return '<section class="panel dl-hero"><span class="dl-hero-icon"><img src="assets/app/icon-192.png" alt="" width="52" height="52"></span><div><span class="micro">지금 이 기기 · <span>'+KIND_NAME[d.kind]+'</span> · <span>'+BROWSER_NAME[d.browser]+'</span></span><h2>폴리글롯을 앱으로 설치하세요</h2>'+note+(btn?'<div class="group">'+btn+'</div>':'')+'</div></section>';
 }
 function page(){
