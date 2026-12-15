@@ -5,7 +5,7 @@
    Each render gets its own gradient ids, so the same picture can appear twice on one page. */
 const S=globalThis.KotobaScene;if(!S?.add)return;
 let uid=0,D=[],P="",N=0;
-const f=v=>Math.round(v*10)/10;
+const f=v=>Math.round(v*10)/10,F=Math.round;
 const rng=s=>()=>(s=s*16807%2147483647)/2147483647;
 const id=()=>P+(N++);
 const o=v=>v==null?"":` opacity="${v}"`;
@@ -33,25 +33,36 @@ const cloud=(x,y,s,c,a)=>grp(`<rect x="0" y="9" width="70" height="12" rx="6"/><
 const birds=(a,c,w=1)=>ln(a.map(([x,y,s])=>`M${x-4*s} ${y-2*s}q${2*s} 0 ${4*s} ${2*s}q${2*s}-${2*s} ${4*s}-${2*s}`).join(""),c,w);
 /* Ground: a smooth line through points, closed to the bottom; a noisy ridge for mountains and hills. */
 const smooth=(p,b=300)=>{let d=`M${p[0][0]} ${b}L${p[0][0]} ${p[0][1]}`;for(let i=1;i<p.length-1;i++)d+=`Q${p[i][0]} ${p[i][1]} ${f((p[i][0]+p[i+1][0])/2)} ${f((p[i][1]+p[i+1][1])/2)}`;const L=p[p.length-1];return d+`L${L[0]} ${L[1]}V${b}Z`;};
-const ridge=(y,amp,seed,step=26,c,a,b=300)=>{const r=rng(seed),p=[];for(let x=-12;x<=420;x+=step)p.push([x,f(y-amp*r())]);return pa(smooth(p,b),c,a);};
+const ridge=(y,amp,seed,step=26,c,a,b=300)=>{const r=rng(seed),p=[];for(let x=-12;x<420+step;x+=step)p.push([x,F(y-amp*r())]);return pa(smooth(p,b),c,a);};
 const hill=(p,c,a,b)=>pa(smooth(p,b),c,a);
 /* Water: a body, broken light streaks, and a mirror image of a group drawn above the waterline. */
-const streaks=(seed,n,x0,x1,y0,y1,c,a=.5)=>{const r=rng(seed);let d="";for(let i=0;i<n;i++){const y=y0+(y1-y0)*r(),x=x0+(x1-x0)*r(),w=4+(y-y0)/(y1-y0||1)*16*r()+3;d+=`M${f(x)} ${f(y)}h${f(w)}`;}return ln(d,c,1.1,a);};
+const streaks=(seed,n,x0,x1,y0,y1,c,a=.5)=>{const r=rng(seed);let d="";for(let i=0;i<n;i++){const y=y0+(y1-y0)*r(),x=x0+(x1-x0)*r(),w=4+(y-y0)/(y1-y0||1)*16*r()+3;d+=`M${F(x)} ${F(y)}h${F(w)}`;}return ln(d,c,1.1,a);};
 const mirror=(ref,y,a=.35)=>`<use href="#${ref}" transform="matrix(1 0 0 -1 0 ${2*y})"${o(a)}/>`;
 const keep=(ref,m)=>`<g id="${ref}">${m}</g>`;
-/* Trees. */
-const crown=(x,y,r,c,hi)=>ci(x,y,r,c)+ci(x-r*.7,y+r*.35,r*.72,c)+ci(x+r*.72,y+r*.3,r*.7,c)+(hi?ci(x-r*.25,y-r*.25,r*.55,hi,.8):"");
-const tree=(x,y,r,c,hi,tr="#5b4a3e")=>re(x-r*.1,y,r*.2,r*.9,tr)+crown(x,y,r,c,hi);
+/* Trees: clusters of circles in three tones (shadow, body, light) so a crown reads as one volume. */
+const blobs=p=>p.map(([x,y,r])=>`M${F(x-r)} ${F(y)}a${F(r)} ${F(r)} 0 1 0 ${F(2*r)} 0a${F(r)} ${F(r)} 0 1 0 ${-F(2*r)} 0`).join("");
+const foliage=(seed,x,y,rx,ry,n,r0,c)=>{const r=rng(seed),p=[];for(let i=0;i<n;i++){const a=r()*6.283,d=Math.sqrt(r());p.push([x+Math.cos(a)*rx*d,y+Math.sin(a)*ry*d,r0*(.7+r()*.5)]);}
+ return pa(blobs(p),c[0])+pa(blobs(p.map(([a,b,q])=>[a-q*.2,b-q*.24,q*.8])),c[1])+(c[2]?pa(blobs(p.filter((_,i)=>i%3==0).map(([a,b,q])=>[a-q*.34,b-q*.4,q*.4])),c[2]):"");};
+const trunk=(x,y,h,w,c="#5a4538")=>pa(`M${F(x-w)} ${y}Q${F(x-w*.4)} ${F(y-h*.5)} ${F(x-w*.3)} ${F(y-h)}H${F(x+w*.3)}Q${F(x+w*.4)} ${F(y-h*.5)} ${F(x+w)} ${y}Z`,c);
+const tree=(x,y,r,c,seed=1)=>trunk(x,y+r*1.1,r*1.3,r*.14)+foliage(seed,x,y,r*.75,r*.55,7,r*.5,c);
 const cone=(x,y,h,c,w=.3)=>pa(`M${f(x)} ${f(y-h)}L${f(x+h*w)} ${f(y)}H${f(x-h*w)}Z`,c);
-const puffs=(seed,n,x,y,rx,ry,r0,cols)=>{const r=rng(seed);let s="";for(let i=0;i<n;i++){const a=r()*6.283,d=Math.sqrt(r());s+=ci(x+Math.cos(a)*rx*d,y+Math.sin(a)*ry*d,r0*(.6+r()*.6),cols[i%cols.length]);}return s;};
-const petals=(seed,n,x0,x1,y0,y1,c)=>{const r=rng(seed);let s="";for(let i=0;i<n;i++)s+=el(x0+(x1-x0)*r(),y0+(y1-y0)*r(),1.6,1,c,f(.5+r()*.5));return s;};
-const willow=(x,y,h,c,seed)=>{const r=rng(seed);let d="";for(let i=0;i<16;i++){const a=x-h*.45+h*.9*r(),t=y-h+h*.2*r();d+=`M${f(a)} ${f(t)}q${f(-4+8*r())} ${f(h*.4)} ${f(-2+4*r())} ${f(h*(.55+.4*r()))}`;}return ln(`M${x} ${y}q-3-${h*.5} 2-${h}`,"#4a3d33",3)+ln(d,c,2.2,.9);};
+const petals=(seed,n,x0,x1,y0,y1,c)=>{const r=rng(seed);let d="";for(let i=0;i<n;i++){const x=F(x0+(x1-x0)*r()),y=F(y0+(y1-y0)*r());d+=`M${x} ${y}q2-2 4 0q-2 2-4 0Z`;}return pa(d,c,.85);};
+/* Weeping willow: strands hang from an arched crown. */
+const willow=(x,y,h,c,seed,w=h*.8)=>{const r=rng(seed);let d1="",d2="";for(let i=0;i<22;i++){const t=-1+2*i/21+(r()-.5)*.08,sx=x+t*w/2,sy=y-h+t*t*h*.3,L=h*(.45+.3*(1-t*t)+.12*r()),b=t*6;
+  d1+=`M${F(sx)} ${F(sy)}q${F(b)} ${F(L*.5)} ${F(b*.6+t*3)} ${F(L)}`;if(i%2)d2+=`M${F(sx-1)} ${F(sy+2)}q${F(b)} ${F(L*.4)} ${F(b*.5)} ${F(L*.8)}`;}
+ return ln(`M${x} ${y}q-4-${F(h*.4)} 0-${F(h*.82)}M${x} ${F(y-h*.55)}q${F(w*.2)}-${F(h*.1)} ${F(w*.3)}-${F(h*.3)}M${x} ${F(y-h*.5)}q-${F(w*.2)}-${F(h*.1)}-${F(w*.32)}-${F(h*.26)}`,"#4a3d33",3)+
+  ln(d1,c[0],2.6)+ln(d2,c[1],1.6);};
+/* A bank of cloud tops: puffs over a flat base, shadowed underneath. */
+const cloudbank=(seed,x0,x1,y,h,r0,c)=>{const r=rng(seed),p=[];for(let x=x0;x<x1;x+=r0*(.9+r()*.5))p.push([x,y+(r()-.5)*h*.6,r0*(.7+r()*.7)]);
+ return pa(blobs(p)+`M${x0} ${y}H${x1}V${y+h}H${x0}Z`,c[0])+pa(blobs(p.map(([a,b,q])=>[a-q*.15,b-q*.3,q*.85])),c[1]);};
+/* Rectangles as path data, for batching many shapes of one colour. */
+const box=(x,y,w,h)=>`M${F(x)} ${F(y)}h${F(w)}v${F(h)}h${-F(w)}Z`;
 /* East-Asian roof: eaves at yb with upturned tips, ridge at yb-h. */
 const roof=(cx,yb,w,h,c,up=.32)=>{const L=cx-w/2,R=cx+w/2,t=h*up;return pa(`M${f(L)} ${f(yb-t)}Q${f(L+w*.1)} ${f(yb)} ${f(L+w*.26)} ${f(yb)}H${f(R-w*.26)}Q${f(R-w*.1)} ${f(yb)} ${f(R)} ${f(yb-t)}Q${f(R-w*.2)} ${f(yb-h*.5)} ${f(R-w*.31)} ${f(yb-h)}H${f(L+w*.31)}Q${f(L+w*.2)} ${f(yb-h*.5)} ${f(L)} ${f(yb-t)}Z`,c);};
 /* Lit windows scattered over a box, as one path. */
-const lights=(seed,x,y,w,h,k,c,s=1.6,a)=>{const r=rng(seed);let d="";for(let j=y+3;j<y+h-2;j+=s*2.4)for(let i=x+2;i<x+w-2;i+=s*2.2)if(r()<k)d+=`M${f(i)} ${f(j)}h${s}v${s}h-${s}Z`;return d?pa(d,c,a):"";};
+const lights=(seed,x,y,w,h,k,c,s=1.6,a)=>{const r=rng(seed);let d="";for(let j=y+3;j<y+h-2;j+=s*2.4)for(let i=x+2;i<x+w-2;i+=s*2.2)if(r()<k)d+=box(i,j,s,s);return d?pa(d,c,a):"";};
 /* A city skyline as one path of blocks. */
-const blocks=(seed,x0,x1,b,h0,h1,c,a)=>{const r=rng(seed);let d="",x=x0;while(x<x1){const w=8+r()*16,h=h0+(h1-h0)*r()*r();d+=`M${f(x)} ${b}V${f(b-h)}h${f(w)}V${b}Z`;x+=w-1;}return pa(d,c,a);};
+const blocks=(seed,x0,x1,b,h0,h1,c,a)=>{const r=rng(seed);let d="",x=x0;while(x<x1){const w=8+r()*16,h=h0+(h1-h0)*r()*r();d+=`M${F(x)} ${b}V${F(b-h)}h${F(w)}V${b}Z`;x+=w-1;}return pa(d,c,a);};
 
 /* ===================== Japan (JLPT) ===================== */
 /* N5: a spring village with cherry trees by a river. */

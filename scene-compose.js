@@ -1,7 +1,8 @@
 (function () {
 'use strict';
-/* PolyglotCompose: builds one situation picture from a small JSON spec, in the same flat style as
-   studio-scenes.js / scenes-more.js (ink outline, pastel fills, round joins, 560x230 frame).
+/* PolyglotCompose: builds one situation picture from a small JSON spec (560x230 frame) in a quiet editorial
+   style: a graded, muted palette per place, thin outlines tinted from each shape's own colour, soft ambient
+   shadows, gradient walls/skies and floors, and light that follows the hour (see frameSvg / grader).
    Only fixed artist-authored markup and numbers enter the SVG: spec strings are looked up in the
    catalogues below and never copied into the output.  Same spec -> identical SVG. */
 const ink='#38475a',mint='#8bcfbe',rose='#f4a9aa',blue='#adc8ee',butter='#f9d78d',ivory='#fffaf0',lilac='#c6b9e9',white='#fff',
@@ -46,7 +47,7 @@ const TIMES=['day','evening','night'];
 /* tint a fill for the time of day (outdoor art, walls) */
 const tone=(c,t,k=1)=>t===2?mix(c,'#3b4868',.34*k):t===1?mix(c,'#f2ae86',.14*k):c;
 /* indoor walls: lamp-lit at night (soft lavender), warm in the evening */
-const toneIn=(c,t)=>t===2?mix(c,'#5f6579',.4):t===1?mix(c,'#f4c4a0',.14):c;
+const toneIn=(c,t)=>t===2?mix(c,'#3d4766',.52):t===1?mix(c,'#f4c4a0',.14):c;
 const gIn=t=>[glass,'#f9cdaa','#46557c'][t];      // window glass seen from inside
 const gOut=t=>[glass,'#fde4bd','#fbe09a'][t];     // building windows seen from outside (lit at night)
 const skyOut=(t,day)=>[day,'#fbd6bd','#34425f'][t];
@@ -145,7 +146,7 @@ function hair(L){
   }
 }
 const SCARF='M-28 8q-3-35 28-35t28 35q0 20-11 30h-34q-11-10-11-30ZM-17 4a17 19 0 1 0 34 0a17 19 0 1 0-34 0Z';
-const TORSO='M-31 71V50c0-20 12-30 32-30s32 10 32 30v21Z';
+const TORSO='M-28.5 71-31 50c0-20 12-30 32-30s32 10 32 30l-2.5 21Z';
 function torso(L,lineL,lineR){
   let m=path(TORSO,L.top);
   switch(L.o){
@@ -161,16 +162,16 @@ function torso(L,lineL,lineR){
     case 'vest':m+=path('M-16 24 0 52 16 24 26 30 26 71H-26V30Z',L.vest)+path('M-9 21q9 10 18 0l3 6-12 6-12-6Z',L.scarf);break;
   }
   if(L.steth)m+=path('M-9 23q-6 22 6 26m12-26q6 22-6 26M-3 49q3 6 6 0','none',dgrey)+circ(0,52,3,dgrey);
-  m+=shade('M-31 71V50c0-13 6-23 16-28-7 10-9 25-8 49Z',.12)+shade('M-31 66h64v5h-64Z',.1)+glint('M8 25q14 3 19 16',.3,2);
+  m+=shade('M-28.5 71-31 50c0-13 6-23 16-28-7 10-9 25-8 49Z',.12)+shade('M-29 66h59.6l-.6 5h-58.4Z',.1)+glint('M8 25q14 3 19 16',.3,2);
   if(lineL)m+=path('M-20 48v20');
   if(lineR)m+=path('M19 48v19');
   return m;
 }
-const LEGS='M-21 64v23l-1 0-9 6h20l3-29h16l2 29h20l-9-6-1 0V64Z';
+const LEGS='M-20 64V87l-9 6h19l1.5-29ZM7.5 64l1.5 29h19l-9-6V64Z';
 const SHOE='#2a2f3b';
 const shoes=(a,b)=>path(`M${a} 87.5q-10 2-10 5.5h18v-5.5Z`,SHOE)+path(`M${b} 87.5v5.5h18q0-3.5-10-5.5Z`,SHOE);
 const legsStand=L=>(L.skirt?path('M-28 62h56l7 17h-70Z',L.skirt)+shade('M-28 62h56l2 5h-60Z',.14)+path('M-14 77v10l-9 6h16l2-16m10 0 1 16h16l-9-6V77',mix(SKIN[L.sk],'#3a3540',.25))+shoes(-15,13):
-  path(LEGS,L.pt)+shade('M-1 64h4l-.6 29h-2Z',.22)+shoes(-21,11));
+  path(LEGS,L.pt)+shoes(-20,9));
 const legsSit=L=>path('M-20 72v14l-9 5h17l2-19m20 0 1 19h17l-9-5V72',L.skirt?mix(SKIN[L.sk],'#3a3540',.25):L.pt)+path('M-29 60h58v10q0 7-7 7h-44q-7 0-7-7Z',L.skirt||L.pt)+shade('M-29 70h58q0 7-7 7h-44q-7 0-7-7Z',.16);
 const legsWalk=L=>W('M-7 62-18 86',11.5,L.pt)+W('M8 62 19 86',11.5,L.pt)+path('M-27 84h12q4 0 4 5v2h-17Z',SHOE)+path('M14 84h12q7 1 7 7H13Z',SHOE);
 const legsRun=L=>W('M-7 60-16 74-33 78',10.5,L.pt)+W('M8 60 27 70 21 88',10.5,L.pt)+path('M-38 72q-6 6-2 10l5-1Z',SHOE)+path('M16 86h13q6 1 6 6H15Z',SHOE);
@@ -1017,6 +1018,9 @@ const FLOOR='M0 173Q123 157 272 168T560 159V230H0Z';
    (lit windows, lamps, moon, stars), which keep their glow. */
 const EMIT=new Set(['#fbe09a','#fde4bd','#fff3c4','#fdf1c8','#fbe7a6','#f5e9c4','#fbe7b4','#fbd3a0','#f6c48f','#e3d4a6','#ffe7a8']);
 const clamp=v=>v<0?0:v>255?255:v;
+/* a place's key colour: the hue of its wall/sky at a fixed, gentle strength */
+const keyOf=c=>{const [r,g,b]=hex(c),Y=.3*r+.59*g+.11*b,k=Math.min(4,60/Math.max(8,Math.max(r,g,b)-Math.min(r,g,b)));
+  return '#'+[r,g,b].map(v=>Math.round(clamp(150+(v-Y)*k)).toString(16).padStart(2,'0')).join('');};
 function grader(key,t,out){
   const K=hex(key),memo=new Map();
   return c=>{
@@ -1032,7 +1036,7 @@ function grader(key,t,out){
     if(!EMIT.has(base)){
       if(t===0){r*=1.006;b*=.985;}
       else if(t===1){g*=.965;b*=.9;}
-      else if(t===2){if(out){r*=.84;g*=.87;b*=.97;}else{r*=.9;g*=.87;b*=.88;}}
+      else if(t===2){if(out){r*=.84;g*=.87;b*=.97;}else{r*=.87;g*=.88;b*=.94;}}
     }
     const v='#'+[r,g,b].map(x=>Math.round(clamp(x)).toString(16).padStart(2,'0')).join('');
     memo.set(base,v);return v+al;
@@ -1050,17 +1054,17 @@ function frameSvg(sky,floor,fl,draw,t,out){
   const D='#1c2332';
   let sTop,sBot;
   if(out){sTop=[mix(sky,'#7f9cbd',.42),mix(sky,'#6f6c9c',.6),mix(sky,'#121a2c',.55)][t];sBot=[mix(sky,'#ffffff',.55),mix(sky,'#ffcf9f',.45),mix(sky,'#56638a',.35)][t];}
-  else{sTop=mix(sky,D,t===2?.26:.15);sBot=mix(sky,t===2?D:'#ffffff',t===2?.04:.12);}
-  const fTop=mix(floor,out?sBot:'#ffffff',out?.2:.1),fBot=mix(floor,D,t===2?.28:.2);
+  else{sTop=mix(sky,D,t===2?.3:.11);sBot=mix(sky,'#ffffff',t===2?0:.14);}
+  const fTop=mix(floor,out?sBot:'#ffffff',out?.2:.1),fBot=mix(floor,D,t===2?.3:.14);
   const shaft=t===1?'#ffc68e':'#ffffff',sun=t===1?'#ffb879':'#fff1c9';
   const L={s:()=>lin('s',st(0,sTop)+st(1,sBot)),f:()=>lin('f',st(0,fTop)+st(1,fBot)),
     o:()=>rad('o',st(0,D,.3)+st(.55,D,.13)+st(1,D,0)),r:()=>rad('r',st(0,'#ffe2a6',.6)+st(.5,'#ffd690',.2)+st(1,'#ffd690',0)),
     m:()=>rad('m',st(0,'#f7ecc8',.45)+st(1,'#f7ecc8',0)),sun:()=>rad('sun',st(0,sun,.75)+st(.4,sun,.3)+st(1,sun,0)),
     b:()=>lin('b',st(0,shaft,t===1?.26:.2)+st(1,shaft,0)),d:()=>lin('d',st(.35,D,0)+st(1,D,.13)),
     h:()=>lin('h',st(0,sBot,0)+st(.62,sBot,.08)+st(.82,sBot,.34)+st(1,sBot,.12)),
-    v:()=>rad('v',st(.55,D,0)+st(1,D,t===2?.36:.18),' cx=".5" cy=".42" r=".78"'),
-    l:()=>t===1?lin('l',st(0,'#ff9a5c',0)+st(1,'#ff9a5c',.14),0):t===2?rad('l',st(0,'#ffc777',out?.12:.34)+st(.6,'#ffc777',out?.03:.1)+st(1,'#ffc777',0),' cx=".5" cy=".1" r=".75"'):
-      rad('l',st(0,'#fff8ea',out?.12:.2)+st(1,'#fff8ea',0),' cx=".12" cy="0" r=".95"'),
+    v:()=>rad('v',st(.55,D,0)+st(1,D,t===2?.34:.12),' cx=".5" cy=".42" r=".78"'),
+    l:()=>t===1?lin('l',st(0,'#ff9a5c',0)+st(1,'#ff9a5c',.14),0):t===2?rad('l',st(0,'#ffc777',out?.12:.32)+st(.5,'#ffc777',out?.03:.1)+st(1,'#ffc777',0),' cx=".5" cy=".18" r=".62"'):
+      rad('l',st(0,'#fff8ea',out?.1:.14)+st(1,'#fff8ea',0),' cx=".12" cy="0" r=".95"'),
     g:()=>'<filter id="@@g" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .1 0 0 0 0 .1 0 0 0 0 .14 1.6 0 0 0 -.62"/></filter>'};
   const F=fl===null?null:fl||FLOOR,crease=F?F.split(/V230/)[0]:'';
   let body=`<rect width="560" height="230" fill="${U('s')}"/>`+
@@ -1113,7 +1117,7 @@ function placeProps(list,slots,one,slotType){
         m+=P.hang==='hanger'?path(`M${n(sl.x)} ${n(top-9)}v-4q0-4 4-4`)+path(`M${n(sl.x-13)} ${n(top+2)}L${n(sl.x)} ${n(top-9)}L${n(sl.x+13)} ${n(top+2)}`):'';
         m+=layer(sl.x,sl.y,s,P.draw());
         if(P.hang==='pin')m+=circ(sl.x,top+4,3.4,red);
-      }else m+=layer(sl.x,sl.y,s,P.draw());
+      }else m+=(slotType==='f'?ground(sl.x,sl.y-1,P.w*s*.5,3.5):'')+layer(sl.x,sl.y,s,P.draw());
     }
   });
   return m;
@@ -1136,7 +1140,7 @@ function tableProps(list,zones,faces){
         if(want>=lo-4&&want<=hi+4){cx=want;return;}
         const s2=(z.y-chin)/P.h;if(s2>=s*.55){s=s2;return;}
         const alt=cx<hx?hx+hr+hw-2:hx-hr-hw+2;if(alt>=z.x0+hw&&alt<=z.x1-hw)cx=alt;});
-      m+=layer(cx,z.y,s,P.draw());}
+      m+=ground(cx,z.y-.5,P.w*s*.46,2.2)+layer(cx,z.y,s,P.draw());}
   });
   return m;
 }
@@ -1161,7 +1165,7 @@ function render(spec){
   spec=spec&&typeof spec==='object'?spec:{};
   const pl=PLACES[spec.place]||PLACES['city-street'],t=timeOf(spec,pl);
   const sky0=pl.out?skyOut(t,pl.sky):pl.dark?pl.sky:toneIn(pl.sky,t),floor0=pl.out?tone(pl.floor,t):pl.dark?pl.floor:toneIn(pl.floor,t);
-  const G=grader(mix(pl.sky,pl.out?'#7d8a96':'#8f8577',.55),t,!!pl.out),sky=G(sky0),floor=G(floor0);
+  const G=grader(keyOf(pl.sky),t,!!pl.out),sky=G(sky0),floor=G(floor0);
   const people=Array.isArray(spec.people)?spec.people.slice(0,3):[];
   const where=assign(pl,people);
   const back=[],front=[];const heads=[];
