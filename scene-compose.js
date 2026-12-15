@@ -13,9 +13,9 @@ const hex=h=>{if(h.length===4)h='#'+h[1]+h[1]+h[2]+h[2]+h[3]+h[3];return [1,3,5]
 const mix=(a,b,t)=>{const A=hex(a),B=hex(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('');};
 /* Line work: no single heavy ink.  A filled shape gets an outline tinted from its own fill (a deeper shade of it);
    open strokes (details, creases, features) use a soft slate.  Width is set once on the frame. */
-const LINE='#4a5366',EDGE=new Map();
+const LINE='#434c5e',EDGE=new Map();
 const edge=(f,s)=>{if(s!==ink)return s;if(typeof f!=='string'||f[0]!=='#')return LINE;
-  let v=EDGE.get(f);if(!v){v=mix(f.slice(0,7),'#1e2534',.5);EDGE.set(f,v);}return v;};
+  let v=EDGE.get(f);if(!v){v=mix(f.slice(0,7),'#1e2534',.56);EDGE.set(f,v);}return v;};
 const sa=(f,s)=>s==='none'?'':` stroke="${edge(f,s)}"`;
 /* large panels (counters, cabinets, boards, sofas) get a soft top-to-bottom falloff so they read as volumes */
 const rect=(x,y,w,h,f=ivory,r=7,s=ink)=>{const g=`x="${n(x)}" y="${n(y)}" width="${n(w)}" height="${n(h)}"${r?` rx="${r}"`:''}`;
@@ -47,7 +47,7 @@ const TIMES=['day','evening','night'];
 /* tint a fill for the time of day (outdoor art, walls) */
 const tone=(c,t,k=1)=>t===2?mix(c,'#3b4868',.34*k):t===1?mix(c,'#f2ae86',.14*k):c;
 /* indoor walls: lamp-lit at night (soft lavender), warm in the evening */
-const toneIn=(c,t)=>t===2?mix(c,'#3d4766',.52):t===1?mix(c,'#f4c4a0',.14):c;
+const toneIn=(c,t)=>t===2?mix(c,'#9597c8',.36):t===1?mix(c,'#f6d2b4',.08):c;
 const gIn=t=>[glass,'#f9cdaa','#46557c'][t];      // window glass seen from inside
 const gOut=t=>[glass,'#fde4bd','#fbe09a'][t];     // building windows seen from outside (lit at night)
 const skyOut=(t,day)=>[day,'#fbd6bd','#34425f'][t];
@@ -1028,15 +1028,14 @@ function grader(key,t,out){
     const al=h.slice(7),base=h.slice(0,7);
     if(memo.has(base))return memo.get(base)+al;
     let [r,g,b]=hex(base);const Y=.3*r+.59*g+.11*b;
-    const ds=Y>225?.95:Y>150?.8:.88;
+    const ds=Y>225?1:Y>150?.86:.9;
     r=Y+(r-Y)*ds;g=Y+(g-Y)*ds;b=Y+(b-Y)*ds;
-    const kt=.05;r+=(K[0]-r)*kt;g+=(K[1]-g)*kt;b+=(K[2]-b)*kt;
-    if(Y>238){r+=(250-r)*.5;g+=(246-g)*.5;b+=(238-b)*.5;}
-    else if(Y>150){r*=.985;g*=.985;b*=.985;}
+    const kt=.035;r+=(K[0]-r)*kt;g+=(K[1]-g)*kt;b+=(K[2]-b)*kt;
+    if(Y>238){r+=(255-r)*.5;g+=(251-g)*.5;b+=(244-b)*.5;}
     if(!EMIT.has(base)){
-      if(t===0){r*=1.006;b*=.985;}
-      else if(t===1){g*=.965;b*=.9;}
-      else if(t===2){if(out){r*=.84;g*=.87;b*=.97;}else{r*=.87;g*=.88;b*=.94;}}
+      if(t===0){r*=1.004;b*=.99;}
+      else if(t===1){g*=.985;b*=.95;}
+      else if(t===2){if(out){r*=.84;g*=.87;b*=.97;}else{r*=.93;g*=.93;b*=.99;}}
     }
     const v='#'+[r,g,b].map(x=>Math.round(clamp(x)).toString(16).padStart(2,'0')).join('');
     memo.set(base,v);return v+al;
@@ -1054,23 +1053,21 @@ function frameSvg(sky,floor,fl,draw,t,out){
   const D='#1c2332';
   let sTop,sBot;
   if(out){sTop=[mix(sky,'#7f9cbd',.42),mix(sky,'#6f6c9c',.6),mix(sky,'#121a2c',.55)][t];sBot=[mix(sky,'#ffffff',.55),mix(sky,'#ffcf9f',.45),mix(sky,'#56638a',.35)][t];}
-  else{sTop=mix(sky,D,t===2?.3:.11);sBot=mix(sky,'#ffffff',t===2?0:.14);}
-  const fTop=mix(floor,out?sBot:'#ffffff',out?.2:.1),fBot=mix(floor,D,t===2?.3:.14);
+  else{sTop=mix(sky,D,t===2?.1:.045);sBot=mix(sky,'#ffffff',t===2?.04:.24);}
+  const fTop=mix(floor,out?sBot:'#ffffff',out?.2:.18),fBot=mix(floor,D,t===2?.16:.08);
   const shaft=t===1?'#ffc68e':'#ffffff',sun=t===1?'#ffb879':'#fff1c9';
   const L={s:()=>lin('s',st(0,sTop)+st(1,sBot)),f:()=>lin('f',st(0,fTop)+st(1,fBot)),
     o:()=>rad('o',st(0,D,.3)+st(.55,D,.13)+st(1,D,0)),r:()=>rad('r',st(0,'#ffe2a6',.6)+st(.5,'#ffd690',.2)+st(1,'#ffd690',0)),
     m:()=>rad('m',st(0,'#f7ecc8',.45)+st(1,'#f7ecc8',0)),sun:()=>rad('sun',st(0,sun,.75)+st(.4,sun,.3)+st(1,sun,0)),
     b:()=>lin('b',st(0,shaft,t===1?.26:.2)+st(1,shaft,0)),d:()=>lin('d',st(.35,D,0)+st(1,D,.13)),
     h:()=>lin('h',st(0,sBot,0)+st(.62,sBot,.08)+st(.82,sBot,.34)+st(1,sBot,.12)),
-    v:()=>rad('v',st(.55,D,0)+st(1,D,t===2?.34:.12),' cx=".5" cy=".42" r=".78"'),
-    l:()=>t===1?lin('l',st(0,'#ff9a5c',0)+st(1,'#ff9a5c',.14),0):t===2?rad('l',st(0,'#ffc777',out?.12:.32)+st(.5,'#ffc777',out?.03:.1)+st(1,'#ffc777',0),' cx=".5" cy=".18" r=".62"'):
-      rad('l',st(0,'#fff8ea',out?.1:.14)+st(1,'#fff8ea',0),' cx=".12" cy="0" r=".95"'),
+    l:()=>t===1?lin('l',st(.55,'#ffa868',0)+st(1,'#ffa868',.08),0):rad('l',st(0,'#ffc777',out?.12:.3)+st(.5,'#ffc777',out?.03:.09)+st(1,'#ffc777',0),' cx=".5" cy=".18" r=".62"'),
     g:()=>'<filter id="@@g" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .1 0 0 0 0 .1 0 0 0 0 .14 1.6 0 0 0 -.62"/></filter>'};
   const F=fl===null?null:fl||FLOOR,crease=F?F.split(/V230/)[0]:'';
   let body=`<rect width="560" height="230" fill="${U('s')}"/>`+
     (F?`<path d="${F}" fill="${U('f')}"/><path d="${crease}" fill="none" stroke="${D}12" stroke-width="7"/><path d="${crease}" fill="none" stroke="${D}14" stroke-width="2"/>`:'')+
     `<g stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${draw}</g>`+
-    `<rect width="560" height="230" fill="${U('l')}"/><rect width="560" height="230" fill="${U('v')}"/>`;
+    (t?`<rect width="560" height="230" fill="${U('l')}"/>`:'');
   body='<defs>'+Object.keys(L).filter(k=>body.includes(`@@${k})`)).map(k=>L[k]()).join('')+'</defs>'+body;
   const id='p'+fnv(body);
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" width="560" height="230" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" style="display:block;width:100%;height:auto">${body.replace(/@@/g,id)}</svg>`;
@@ -1144,6 +1141,7 @@ function tableProps(list,zones,faces){
   });
   return m;
 }
+const BUB='#646b7a';
 function bubbleArt(b,head){
   const w=58,h=46,[hx,hy,hr,cx]=head;let right=hx<=cx;
   let bx=right?hx+hr*.2:hx-hr*.2-w,by=hy-hr-h-14;
@@ -1153,13 +1151,13 @@ function bubbleArt(b,head){
   let tb=Math.max(bx+r+9,Math.min(bx+w-r-9,(tipx*2+bx+w/2)/3));
   let m;
   if(b.kind==='think'){
-    m=path(`M${n(bx+12)} ${n(by+h)}q-14 0-12-13-9-14 4-21 3-12 18-11 8-8 20-2 14-3 18 10 12 8 4 22-2 13-14 15Z`,white)+
-      circ(tb+(tipx-tb)*.45,by+h+4+(tipy-by-h-4)*.4,3.6,white)+circ(tb+(tipx-tb)*.8,by+h+4+(tipy-by-h-4)*.85,2.4,white);
-  }else m=path(`M${n(bx+r)} ${n(by)}H${n(bx+w-r)}a${r} ${r} 0 0 1 ${r} ${r}V${n(by+h-r)}a${r} ${r} 0 0 1 ${-r} ${r}H${n(tb+7)}L${n(tipx)} ${n(tipy)}L${n(tb-7)} ${n(by+h)}H${n(bx+r)}a${r} ${r} 0 0 1 ${-r} ${-r}V${n(by+r)}a${r} ${r} 0 0 1 ${r} ${-r}Z`,white);
+    m=path(`M${n(bx+12)} ${n(by+h)}q-14 0-12-13-9-14 4-21 3-12 18-11 8-8 20-2 14-3 18 10 12 8 4 22-2 13-14 15Z`,white,BUB)+
+      circ(tb+(tipx-tb)*.45,by+h+4+(tipy-by-h-4)*.4,3.6,white,BUB)+circ(tb+(tipx-tb)*.8,by+h+4+(tipy-by-h-4)*.85,2.4,white,BUB);
+  }else m=path(`M${n(bx+r)} ${n(by)}H${n(bx+w-r)}a${r} ${r} 0 0 1 ${r} ${r}V${n(by+h-r)}a${r} ${r} 0 0 1 ${-r} ${r}H${n(tb+7)}L${n(tipx)} ${n(tipy)}L${n(tb-7)} ${n(by+h)}H${n(bx+r)}a${r} ${r} 0 0 1 ${-r} ${-r}V${n(by+r)}a${r} ${r} 0 0 1 ${r} ${-r}Z`,white,BUB);
   const ix=bx+w/2,iy=by+h/2;
   if(SYM[b.icon])m+=layer(ix,iy,1,SYM[b.icon]());
   else if(PROPS[b.icon]){const P=PROPS[b.icon],s=Math.min(1.2,40/P.w,32/P.h);m+=layer(ix,iy+P.h*s/2,s,P.draw());}
-  return m;
+  return '<g stroke-width="1.9">'+m+'</g>';
 }
 function render(spec){
   spec=spec&&typeof spec==='object'?spec:{};
@@ -1185,7 +1183,7 @@ function render(spec){
       const rest=pl.rest!=null&&sp.z===0?(pl.rest-y)/s:(sp.rest!=null?(sp.rest-y)/s:null);
       let fig=figure(L,pid,p.item,{rest,chair:seat?(sp.c==='bed'?'none':sp.c):null,cf:sp.cf||pl.cf});
       if(facing<0)fig=mirror(fig);
-      m=layer(x,y,s,fig);heads[k]=[x,y,22*s];
+      m=layer(x,y,s,'<g stroke-width="2.3">'+fig+'</g>');heads[k]=[x,y,22*s];
     }
     const sh=sp.c==='bed'&&pid==='sleep'?'':ground(x+(facing<0?-3:3)*s,y+(seat?92:93.5)*s,(seat?36:27)*s,(seat?5:4.6)*s);
     (sp.z===0?back:front).push(sh+m);
