@@ -4,18 +4,19 @@
    cropped to fill its box, so every subject sits in the middle band (y ≈ 70–230). No outlines, no text.
    Each render gets its own gradient ids, so the same picture can appear twice on one page. */
 const S=globalThis.KotobaScene;if(!S?.add)return;
-let uid=0,D=[],P="",N=0;
+let uid=0,D=[],P="",N=0,M={};
 const f=v=>Math.round(v*10)/10,F=Math.round;
 const rng=s=>()=>(s=s*16807%2147483647)/2147483647;
 const id=()=>P+(N++);
 const o=v=>v==null?"":` opacity="${v}"`;
 const st=a=>a.map(([k,c,x])=>`<stop offset="${k}" stop-color="${c}"${x==null?"":` stop-opacity="${x}"`}/>`).join("");
 /* Gradients: vertical (or horizontal) linear, and a soft radial glow. */
-const lin=(a,h)=>{const i=id();D.push(`<linearGradient id="${i}"${h?' x2="1"':' x2="0" y2="1"'}>${st(a)}</linearGradient>`);return`url(#${i})`;};
-const rad=a=>{const i=id();D.push(`<radialGradient id="${i}">${st(a)}</radialGradient>`);return`url(#${i})`;};
-const pic=draw=>{const keep=[D,P,N];D=[];P="klv"+(++uid)+"-";N=0;const body=draw();
+const def=(k,m)=>M[k]||(M[k]=(i=>(D.push(m(i)),`url(#${i})`))(id()));
+const lin=(a,h)=>def(a+h,i=>`<linearGradient id="${i}"${h?' x2="1"':' x2="0" y2="1"'}>${st(a)}</linearGradient>`);
+const rad=a=>def("r"+a,i=>`<radialGradient id="${i}">${st(a)}</radialGradient>`);
+const pic=draw=>{const keep=[D,P,N,M];D=[];M={};P="klv"+(++uid)+"-";N=0;const body=draw();
  const out=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" style="display:block;width:100%;height:100%"><defs>${D.join("")}</defs>${body}</svg>`;
- [D,P,N]=keep;return out;};
+ [D,P,N,M]=keep;return out;};
 /* Shapes. */
 const pa=(d,c,a)=>`<path d="${d}" fill="${c}"${o(a)}/>`;
 const re=(x,y,w,h,c,a)=>`<rect x="${f(x)}" y="${f(y)}" width="${f(w)}" height="${f(h)}" fill="${c}"${o(a)}/>`;
@@ -28,11 +29,11 @@ const sky=a=>re(0,0,400,300,lin(a));
 const glow=(x,y,r,c,a=.75)=>ci(x,y,r,rad([[0,c,a],[.35,c,a*.4],[1,c,0]]));
 const disc=(x,y,r,c,halo)=>glow(x,y,r*(halo||4),c)+ci(x,y,r,c);
 const mist=(y,h,c,a=.6)=>re(-5,y,410,h,lin([[0,c,0],[.5,c,a],[1,c,0]]));
-const stars=(seed,n,ymax,c="#fff")=>{const r=rng(seed);let s="";for(let i=0;i<n;i++)s+=ci(r()*400,r()*ymax,.5+r()*.8,c,f(.35+r()*.5));return s;};
+const stars=(seed,n,ymax,c="#fff")=>{const r=rng(seed),p=[[],[]];for(let i=0;i<n;i++)p[i%2].push([r()*400,r()*ymax,.5+r()*.7]);return pa(blobs(p[0]),c,.5)+pa(blobs(p[1]),c,.85);};
 const cloud=(x,y,s,c,a)=>grp(`<rect x="0" y="9" width="70" height="12" rx="6"/><circle cx="22" cy="10" r="9"/><circle cx="38" cy="7" r="11"/><circle cx="53" cy="12" r="7"/>`,a,`translate(${x} ${y}) scale(${s})`).replace("<g",`<g fill="${c}"`);
 const birds=(a,c,w=1)=>ln(a.map(([x,y,s])=>`M${x-4*s} ${y-2*s}q${2*s} 0 ${4*s} ${2*s}q${2*s}-${2*s} ${4*s}-${2*s}`).join(""),c,w);
 /* Ground: a smooth line through points, closed to the bottom; a noisy ridge for mountains and hills. */
-const smooth=(p,b=300)=>{let d=`M${p[0][0]} ${b}L${p[0][0]} ${p[0][1]}`;for(let i=1;i<p.length-1;i++)d+=`Q${p[i][0]} ${p[i][1]} ${f((p[i][0]+p[i+1][0])/2)} ${f((p[i][1]+p[i+1][1])/2)}`;const L=p[p.length-1];return d+`L${L[0]} ${L[1]}V${b}Z`;};
+const smooth=(p,b=300)=>{let d=`M${p[0][0]} ${b}L${p[0][0]} ${p[0][1]}`;for(let i=1;i<p.length-1;i++)d+=`Q${F(p[i][0])} ${F(p[i][1])} ${F((p[i][0]+p[i+1][0])/2)} ${F((p[i][1]+p[i+1][1])/2)}`;const L=p[p.length-1];return d+`L${L[0]} ${L[1]}V${b}Z`;};
 const ridge=(y,amp,seed,step=26,c,a,b=300)=>{const r=rng(seed),p=[];for(let x=-12;x<420+step;x+=step)p.push([x,F(y-amp*r())]);return pa(smooth(p,b),c,a);};
 const hill=(p,c,a,b)=>pa(smooth(p,b),c,a);
 /* Water: a body, broken light streaks, and a mirror image of a group drawn above the waterline. */
@@ -40,9 +41,9 @@ const streaks=(seed,n,x0,x1,y0,y1,c,a=.5)=>{const r=rng(seed);let d="";for(let i
 const mirror=(ref,y,a=.35)=>`<use href="#${ref}" transform="matrix(1 0 0 -1 0 ${2*y})"${o(a)}/>`;
 const keep=(ref,m)=>`<g id="${ref}">${m}</g>`;
 /* Trees: clusters of circles in three tones (shadow, body, light) so a crown reads as one volume. */
-const blobs=p=>p.map(([x,y,r])=>`M${f(x-r)} ${F(y)}a${f(r)} ${f(r)} 0 1 0 ${f(2*r)} 0a${f(r)} ${f(r)} 0 1 0 ${-f(2*r)} 0`).join("");
+const blobs=p=>p.map(([x,y,r])=>{const R=r<4?f(r):F(r);return`M${F(x-R)} ${F(y)}a${R} ${R} 0 1 0 ${f(2*R)} 0a${R} ${R} 0 1 0-${f(2*R)} 0`;}).join("");
 const foliage=(seed,x,y,rx,ry,n,r0,c)=>{const r=rng(seed),p=[];for(let i=0;i<n;i++){const a=r()*6.283,d=Math.sqrt(r());p.push([x+Math.cos(a)*rx*d,y+Math.sin(a)*ry*d,r0*(.7+r()*.5)]);}
- return pa(blobs(p),c[0])+pa(blobs(p.map(([a,b,q])=>[a-q*.2,b-q*.24,q*.8])),c[1])+(c[2]?pa(blobs(p.filter((_,i)=>i%3==0).map(([a,b,q])=>[a-q*.34,b-q*.4,q*.4])),c[2]):"");};
+ return pa(blobs(p),c[0])+pa(blobs(p.map(([a,b,q])=>[a-q*.16,b-q*.2,q*.84])),c[1])+(c[2]?pa(blobs(p.filter(([a,b])=>b<y-ry*.2).map(([a,b,q])=>[a-q*.28,b-q*.34,q*.56])),c[2],.8):"");};
 const trunk=(x,y,h,w,c="#5a4538")=>pa(`M${F(x-w)} ${y}Q${F(x-w*.4)} ${F(y-h*.5)} ${F(x-w*.3)} ${F(y-h)}H${F(x+w*.3)}Q${F(x+w*.4)} ${F(y-h*.5)} ${F(x+w)} ${y}Z`,c);
 const tree=(x,y,r,c,seed=1)=>trunk(x,y+r*1.1,r*1.3,r*.14)+foliage(seed,x,y,r*.75,r*.55,7,r*.5,c);
 const cone=(x,y,h,c,w=.3)=>pa(`M${f(x)} ${f(y-h)}L${f(x+h*w)} ${f(y)}H${f(x-h*w)}Z`,c);
@@ -53,8 +54,8 @@ const willow=(x,y,h,c,seed,w=h*.8)=>{const r=rng(seed);let d1="",d2="";for(let i
  return ln(`M${x} ${y}q-4-${F(h*.4)} 0-${F(h*.82)}M${x} ${F(y-h*.55)}q${F(w*.2)}-${F(h*.1)} ${F(w*.3)}-${F(h*.3)}M${x} ${F(y-h*.5)}q-${F(w*.2)}-${F(h*.1)}-${F(w*.32)}-${F(h*.26)}`,"#4a3d33",3)+
   ln(d1,c[0],2.6)+ln(d2,c[1],1.6);};
 /* A bank of cloud tops: puffs over a flat base, shadowed underneath. */
-const cloudbank=(seed,x0,x1,y,h,r0,c)=>{const r=rng(seed),p=[];for(let x=x0;x<x1;x+=r0*(.9+r()*.5))p.push([x,y+(r()-.5)*h*.6,r0*(.7+r()*.7)]);
- return pa(blobs(p)+`M${x0} ${y}H${x1}V${y+h}H${x0}Z`,c[0])+pa(blobs(p.map(([a,b,q])=>[a-q*.15,b-q*.3,q*.85])),c[1]);};
+const cloudbank=(seed,x0,x1,y,h,r0,c)=>{const r=rng(seed),p=[];for(let x=x0;x<x1;x+=r0*(.9+r()*.5))p.push([x,y+(r()-.5)*h*.5,r0*(.7+r()*.7)]);
+ return pa(blobs(p)+`M${x0} ${y}v${h}h${x1-x0}v${-h}Z`,lin([[0,c[1]],[.4,c[1]],[1,c[0]]]));};
 /* Rectangles as path data, for batching many shapes of one colour. */
 const box=(x,y,w,h)=>`M${F(x)} ${F(y)}h${f(w)}v${f(h)}h${-f(w)}Z`;
 /* Dots of several colours, one path per colour. */
@@ -70,7 +71,7 @@ const blocks=(seed,x0,x1,b,h0,h1,c,a)=>{const r=rng(seed);let d="",x=x0;while(x<
 const PINK=["#e49ab0","#f4c1ce","#fde5eb"],SPRING=["#6f9a68","#8fb67f","#b5d29c"],DEEP=["#2f5640","#40694d","#5e8a64"];
 /* N5: a spring village by the river, a red bridge, cherry trees in bloom. */
 const minka=(x,y,w)=>pa(box(x,y,w,w*.42),"#eee4d2")+pa(box(x+w*.62,y,w*.38,w*.42),"#d9ccb6")+pa(`M${F(x-w*.12)} ${y}L${F(x+w*.2)} ${F(y-w*.36)}H${F(x+w*.8)}L${F(x+w*1.12)} ${y}Z`,"#56607a")+pa(box(x+w*.3,y+w*.16,w*.16,w*.26),"#6b5546");
-const sakura=(x,y,r,seed)=>trunk(x,300,300-y,r*.13,"#6a4a46")+ln(`M${x} ${F(y+r*.6)}l${F(-r*.5)}-${F(r*.4)}M${x} ${F(y+r*.4)}l${F(r*.55)}-${F(r*.35)}`,"#6a4a46",r*.08)+foliage(seed,x,y,r,r*.62,16,r*.36,PINK);
+const sakura=(x,y,r,seed)=>trunk(x,300,300-y,r*.13,"#6a4a46")+ln(`M${x} ${F(y+r*.6)}l${F(-r*.5)}-${F(r*.4)}M${x} ${F(y+r*.4)}l${F(r*.55)}-${F(r*.35)}`,"#6a4a46",r*.08)+foliage(seed,x,y,r,r*.62,12,r*.4,PINK);
 S.add("level-ja-N5",()=>pic(()=>sky([[0,"#a6cbe6"],[.5,"#efdfe6"],[1,"#fbecd9"]])+glow(250,92,100,"#fff6dc",.9)+
  cloud(150,52,.9,"#fff",.6)+cloud(290,38,.6,"#fff",.5)+
  ridge(150,40,11,30,"#b9c6de")+ridge(170,32,5,34,"#9fb5cc")+mist(140,50,"#f6eef0",.7)+
@@ -89,8 +90,9 @@ const pagoda=(cx,b,n,w0,h,wood,tile,gold)=>{let s="";const step=h/(n+1.4);for(le
 const lane=(side,cuts)=>{const X=s=>206+side*s*(side<0?206:194),T=s=>196-100*s,B=s=>196+104*s;let o="";
  cuts.forEach((s0,i)=>{const s1=cuts[i+1];if(s1==null)return;const q=(a,b,ya,yb)=>`M${F(X(a))} ${F(ya(a))}L${F(X(b))} ${F(ya(b))}L${F(X(b))} ${F(yb(b))}L${F(X(a))} ${F(yb(a))}Z`,
   u=s=>T(s)+(B(s)-T(s))*.36,m=s=>T(s)+(B(s)-T(s))*.44;
-  o+=pa(q(s0,s1,T,B),i%2?"#734c35":"#80573c")+pa(q(s0,s1,T,u),i%2?"#e6dccb":"#d9cdb8")+pa(q(s0,s1,u,m),"#3b3d48")+pa(q(s0,s1,s=>T(s)-9*s,T),"#2f313c");
-  let d="";for(let k=1;k<9;k++){const t=s0+(s1-s0)*k/9;d+=`M${F(X(t))} ${F(m(t)+2*t)}V${F(B(t)-3*t)}`;}o+=ln(d,"#4e3323",1.1);
+  const a=s0+(s1-s0)*.22,b=s0+(s1-s0)*.78,h=k=>s=>T(s)+(B(s)-T(s))*k;
+  o+=pa(q(s0,s1,T,B),i%2?"#734c35":"#80573c")+pa(q(s0,s1,T,u),i%2?"#5b3b2b":"#c9b291")+pa(q(a,b,h(.09),h(.25)),i%2?"#d8c3a0":"#6a4a36")+pa(q(s0,s1,u,m),"#3b3d48")+pa(q(s0,s1,s=>T(s)-14*s,T),"#2f313c")+ln(`M${F(X(s1))} ${F(T(s1)-14*s1)}V${F(B(s1))}`,"#2a2622",1.4*s1+.4);
+  let d="";for(let k=1;k<7;k++){const t=s0+(s1-s0)*k/7;d+=`M${F(X(t))} ${F(m(t)+2*t)}V${F(B(t)-3*t)}`;}o+=ln(d,"#4e3323",1.1);
   const lt=s0+(s1-s0)*.18;o+=glow(X(lt),m(lt)+12*lt,20*lt,"#ffc76a",.9)+el(X(lt),m(lt)+12*lt,3.4*lt+.6,4.6*lt+.8,"#fff1c8");});return o;};
 S.add("level-ja-N4",()=>pic(()=>sky([[0,"#86a8cb"],[.5,"#f1cdb2"],[1,"#f5b07c"]])+glow(232,112,110,"#ffe1a6",.9)+
  ridge(168,30,3,34,"#a99ab1",.8)+ridge(186,20,8,30,"#827f9b")+mist(160,40,"#f7d6bf",.7)+
@@ -106,11 +108,11 @@ const goldPav=g=>re(160,172,80,26,"#efe3c8")+ln("M166 176v20M178 176v20M190 176v
  roof(200,130,66,24,"#3c3732",.3)+pa("M200 96l-3 8h6Z",g)+re(198.6,103,2.8,4,g);
 const MAPLE=["#a93a28","#dc5c33","#f39b48"],MAPLE2=["#b5482c","#e8823b","#f6c25a"];
 S.add("level-ja-N3",()=>pic(()=>sky([[0,"#94bddc"],[.62,"#ece3cd"],[1,"#f4d3a6"]])+glow(300,80,90,"#fff3d6",.8)+
- ridge(150,40,6,30,"#97a6b2")+ridge(176,26,12,28,"#5f7559")+foliage(15,200,178,230,8,30,9,MAPLE2)+
+ ridge(150,40,6,30,"#97a6b2")+ridge(176,26,12,28,"#5f7559")+foliage(15,200,178,230,8,22,10,MAPLE2)+
  keep(P+"k",goldPav(lin([[0,"#f6d784"],[1,"#c98d2b"]]))+foliage(16,124,190,18,6,6,8,DEEP)+foliage(17,284,190,20,6,7,8,DEEP))+
  re(0,198,400,102,lin([[0,"#a5c4cc"],[1,"#5f8592"]]))+mirror(P+"k",198,.45)+re(0,198,400,102,"#5f8592",.22)+streaks(8,22,40,360,204,290,"#eef5f0",.5)+
  ln("M110 199h40M262 200h44","#4c5d45",3)+ln("M146 199h108","#e9d9b4",1,.6)+
- trunk(28,300,150,9,"#4d3a34")+foliage(2,30,140,60,40,18,20,MAPLE)+trunk(380,300,140,8,"#4d3a34")+foliage(9,378,150,56,38,17,19,MAPLE2)+
+ trunk(28,300,150,9,"#4d3a34")+foliage(2,30,140,60,40,13,22,MAPLE.slice(0,2))+foliage(12,24,120,40,22,5,16,MAPLE.slice(1))+trunk(380,300,140,8,"#4d3a34")+foliage(9,378,150,56,38,12,21,MAPLE2.slice(0,2))+foliage(19,372,130,36,20,5,15,MAPLE2.slice(1))+
  petals(3,16,80,330,214,292,"#e0663a")));
 
 /* N2: Himeji castle, the white heron, under a clear sky. */
@@ -135,10 +137,10 @@ S.add("level-ja-N2",()=>pic(()=>{const wall="#f8f6f0",tile="#5c6672",edge="#c9cc
 const tokyoTower=g=>pa("M176 218Q192 150 197 96L198 44H202L203 96Q208 150 224 218H214Q206 170 200 132Q194 170 186 218Z",g)+
  ln("M186 196L214 172M214 196L186 172M190 172L210 150M210 172L190 150M193 150L207 128M207 150L193 128","#ffd2a8",.8,.7)+
  re(186,124,28,8,"#fff1dc")+re(188,126,24,3,"#ff9c5a")+re(193,88,14,5,"#fff1dc")+re(180,180,40,4,"#fff1dc",.9)+ln("M200 44V30","#fff",1.2);
-S.add("level-ja-N1",()=>pic(()=>sky([[0,"#0c1333"],[.5,"#27306a"],[.82,"#7a4f88"],[1,"#e2877a"]])+stars(4,34,150)+disc(330,60,13,"#fff4d8",4)+
- blocks(2,-10,410,216,20,70,"#2c3368")+lights(31,0,150,400,66,.035,"#ffd98a",1.5,.6)+
+S.add("level-ja-N1",()=>pic(()=>sky([[0,"#0c1333"],[.5,"#27306a"],[.82,"#7a4f88"],[1,"#e2877a"]])+stars(4,24,150)+disc(330,60,13,"#fff4d8",4)+
+ blocks(2,-10,410,216,20,70,"#2c3368")+lights(31,0,150,400,66,.025,"#ffd98a",1.6,.6)+
  glow(200,130,110,"#ff8a4a",.45)+keep(P+"t",tokyoTower(lin([[0,"#ff9a52"],[1,"#e85a2e"]])))+
- blocks(9,-10,150,222,24,90,"#181e45")+blocks(13,250,410,222,24,96,"#181e45")+lights(7,0,130,150,92,.07,"#ffe3a0",1.6)+lights(8,250,126,150,96,.07,"#ffe3a0",1.6)+
+ blocks(9,-10,150,222,24,90,"#181e45")+blocks(13,250,410,222,24,96,"#181e45")+lights(7,0,130,150,92,.04,"#ffe3a0",1.8)+lights(8,250,126,150,96,.04,"#ffe3a0",1.8)+
  ln("M0 214Q90 206 150 212","#9fb8ff",1.2,.5)+
  re(0,222,400,78,lin([[0,"#1d2456"],[1,"#0b1030"]]))+mirror(P+"t",222,.4)+
  streaks(3,30,10,390,226,296,"#ffc98a",.45)+streaks(5,14,180,220,226,296,"#ffb36a",.8)));
@@ -179,8 +181,8 @@ S.add("level-ko-3",()=>pic(()=>sky([[0,"#3c4f88"],[.42,"#c88aa3"],[.7,"#f7b67c"]
 
 /* 4급: Gamcheon village, colour boxes stacked on the hill above Busan harbour. */
 S.add("level-ko-4",()=>pic(()=>{const r=rng(29),cols=["#f2a7a0","#f6d27a","#8fc9c4","#a9c4ea","#f4c1d6","#c8e0a8","#fbf3e4","#f3b884"],body=cols.map(()=>""),sh=[""],rf=[""],bl=[""],wn=[""];
- for(let row=0;row<6;row++){const y=150+row*26;let x=-14+row%2*14;while(x<410){const w=26+r()*16,hh=18+r()*9,top=y-hh+Math.pow((x+w/2-200)/200,2)*30,k=F(r()*7.99);
-  body[k]+=box(x,top,w,hh+30);sh[0]+=box(x+w-5,top,5,hh+30);(r()<.35?bl:rf)[0]+=box(x-1,top-3,w+1,4);wn[0]+=box(x+w*.28,top+hh*.32,4,5)+(w>32?box(x+w*.6,top+hh*.32,4,5):"");x+=w-1;}}
+ for(let row=0;row<6;row++){const y=150+row*26;let x=-14+row%2*14;while(x<410){const w=26+r()*16,hh=18+r()*9,top=y-hh+Math.pow((x+w/2-200)/200,2)*30,k=Math.floor(r()*8);
+  body[k]+=box(x,top,w,hh+30);sh[0]+=box(x+w-5,top,5,hh+30);(r()<.35?bl:rf)[0]+=box(x-1,top-3,w+1,4);if(w>30)wn[0]+=box(x+w*.4,top+hh*.32,4,5);x+=w-1;}}
  return sky([[0,"#86c2e8"],[.62,"#e3eff0"],[1,"#f5eedf"]])+glow(80,60,80,"#fff",.7)+cloud(260,44,.9,"#fff",.75)+
  ridge(110,26,7,34,"#a8bccb")+re(0,116,400,30,lin([[0,"#6aa7cf"],[1,"#8fc0db"]]))+streaks(5,12,10,390,120,142,"#fff",.6)+
  ln("M300 112v-16M296 98h18M338 112v-12M334 102h14","#6d7f92",1.4)+re(290,109,70,4,"#7e8ea0")+el(96,128,14,2.4,"#fff",.9)+
@@ -225,7 +227,7 @@ S.add("level-en-A1",()=>pic(()=>sky([[0,"#a6cbe8"],[.6,"#e9f0ea"],[1,"#f6efd6"]]
  pa("M156 230Q190 206 224 230V238H156Z","#d8bd8c")+pa("M170 238Q190 222 210 238Z","#6fa3b4")+ln("M156 230Q190 206 224 230","#c3a676",1.2)+
  dots(71,18,64,212,60,6,4,["#f2b8c6","#f6e7a0","#fff"])+dots(72,18,330,214,60,6,4,["#c9a6e0","#f6e7a0","#fff"])+
  pa("M-10 300V276Q80 266 160 280T260 300Z","#7aa85e")+ln("M120 274v-12M126 274l3-12M300 280v-12M306 280l-2-13","#5b7f45",1.4)+
- trunk(26,300,70,6)+foliage(38,26,232,34,26,12,15,DEEP)+trunk(378,300,70,6)+foliage(39,378,228,34,26,12,15,DEEP)));
+ trunk(26,300,70,6)+foliage(38,26,232,34,26,9,17,DEEP)+trunk(378,300,70,6)+foliage(39,378,228,34,26,9,17,DEEP)));
 
 /* A2: King's College Chapel above the Cam, a punt on the river. */
 const chapel=()=>{let s=re(110,128,180,68,"#ead6ac")+re(110,128,180,8,"#d4bd92"),w="",b="";
@@ -298,9 +300,9 @@ const pine=(x,y,s)=>grp(ln("M0 0q10-30 4-58q-2-14 10-26","#3b302c",5)+ln("M6-40q
 S.add("level-zh-3",()=>pic(()=>sky([[0,"#6f86b7"],[.45,"#d7a6b0"],[.75,"#f8c88f"],[1,"#fde7b9"]])+disc(270,150,14,"#fff1cc",7)+
  peak(120,196,90,110,"#a49cb6",3)+peak(222,196,70,146,"#9e97b2",5)+peak(312,196,90,100,"#a49cb6",8)+mist(150,60,"#fbe1cc",.7)+
  peak(170,212,60,120,"#6a6688",11)+peak(262,212,80,96,"#6a6688",13)+ln("M164 120l-4 80M176 110l2 90M256 130l-3 70M270 124v80","#8c88a8",1.2,.6)+
- cloudbank(4,-20,420,196,30,16,["#e9d3dc","#fff6f0"])+
+ cloudbank(4,-20,420,196,30,16,["#e7cbd8","#fff7f0"])+
  pa("M-10 300V110Q30 120 50 160L70 170Q80 220 110 230L130 300Z","#43425a")+pa("M290 300L310 220Q330 190 350 200L370 150Q390 130 410 140V300Z","#4a4862")+ln("M10 150l20 60M40 180l14 50M350 210l-6 50M380 170l-4 60","#5d5b78",1.4,.8)+
- cloudbank(7,-20,420,252,60,20,["#ecd9e2","#fffaf6"])+pine(40,140,.9)+birds([[160,90,1],[176,96,.7]],"#6b6688",1.1)));
+ cloudbank(7,-20,420,250,60,22,["#e9d2de","#fffaf5"])+pine(40,140,.9)+birds([[160,90,1],[176,96,.7]],"#6b6688",1.1)));
 
 /* HSK4: a pavilion among tall bamboo in morning light. */
 const bamboo=(seed,n,x0,x1,w,c,nd,a)=>{const r=rng(seed);let s="",d="";for(let i=0;i<n;i++){const x=x0+(x1-x0)*r(),lean=(r()-.5)*14;s+=`M${F(x)} 310L${F(x+lean)} -10`;for(let y=F(20+r()*30);y<300;y+=44)d+=`M${F(x+lean*(1-y/300)-w/2)} ${y}h${w}`;}return ln(s,c,w,a)+ln(d,nd,1.4,a);};
@@ -314,7 +316,7 @@ S.add("level-zh-4",()=>pic(()=>sky([[0,"#eef3d8"],[.6,"#d6e8c2"],[1,"#b9d6a6"]])
 
 /* HSK5: rice terraces at sunset with mushroom-roofed houses on the ridge. */
 S.add("level-zh-5",()=>pic(()=>{let t="";const r=rng(5),cols=["#f6b989","#e99b8f","#f8cf9c","#d98a98"];for(let i=0;i<10;i++){const y=184+i*12+i*i*.6,a=8+i*1.6,p=[];for(let x=-20;x<=440;x+=40)p.push([x,F(y+a*Math.sin(x/60+i*.7)+r()*3)]);
-  t+=hill(p,"#5a6a45")+hill(p.map(([x,y])=>[x,y+1.6+i*.12]),cols[i%4])+hill(p.map(([x,y])=>[x,y+5+i*.4]),"#fff",.12);}
+  t+=hill(p,"#5a6a45")+hill(p.map(([x,y])=>[x,y+1.6+i*.12]),cols[i%4]);}
  return sky([[0,"#3d4a86"],[.4,"#b26f90"],[.7,"#f39a6c"],[1,"#fbd39a"]])+stars(9,10,60)+disc(200,140,18,"#ffe8b0",6)+
  ridge(160,36,71,34,"#8c5f86")+ridge(176,26,73,30,"#6c4c70")+mist(160,30,"#f7b08a",.6)+
  hill([[-10,186],[100,176],[200,182],[300,172],[410,180]],"#4f3d50")+foliage(48,80,178,60,5,10,6,["#3e3546","#54485a"])+foliage(49,330,174,60,5,10,6,["#3e3546","#54485a"])+t+
