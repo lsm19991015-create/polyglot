@@ -7,65 +7,235 @@
     {
       "pattern": "-(으)ㄴ 이후로·N 이후",
       "meaning": "since …, ever since …, after …",
-      "explain": "Attach -ㄴ 이후로 to verb stems ending in a vowel (연 이후로: ㄹ drops from 열다, 시작한 이후로) and -은 이후로 to stems with 받침 (먹은 이후로); after a noun use N 이후 or N 이후로 (2020년 이후, 졸업 이후로). Because the action has already happened, the modifier is always the past -(으)ㄴ, so ×여는 이후로 is wrong. 이후로 stresses that a new situation has continued from that point up to now, so the second clause usually describes a lasting change or state: 가게를 연 이후로 하루도 못 쉬었어요. -(으)ㄴ 후에 simply puts two events in order (밥을 먹은 후에 산책했어요), while -(으)ㄴ 이후로 looks at the whole period since then."
-      ,
+      "explain": "Attach -ㄴ 이후로 to verb stems ending in a vowel (연 이후로: ㄹ drops from 열다, 시작한 이후로) and -은 이후로 to stems with 받침 (먹은 이후로); after a noun use N 이후 or N 이후로 (2020년 이후, 졸업 이후로). Because the action has already happened, the modifier is always the past -(으)ㄴ, so ×여는 이후로 is wrong. 이후로 stresses that a new situation has continued from that point up to now, so the second clause usually describes a lasting change or state: 가게를 연 이후로 하루도 못 쉬었어요. -(으)ㄴ 후에 simply puts two events in order (밥을 먹은 후에 산책했어요), while -(으)ㄴ 이후로 looks at the whole period since then.",
       "examples": [
-        {"t": "가게를 연 이후로 하루도 제대로 쉬지 못했어요.", "p": "", "k": "Since I opened the shop, I haven't had a single proper day off."},
-        {"t": "텔레비전에 소개된 이후로 주문이 크게 늘었어요.", "p": "", "k": "Ever since we were featured on TV, orders have increased a lot."},
-        {"t": "2020년 이후 온라인으로 장을 보는 사람이 많아졌다.", "p": "", "k": "Since 2020, more and more people have been buying groceries online."},
-        {"t": "이사한 이후로 그 친구를 한 번도 못 만났어요.", "p": "", "k": "I haven't seen that friend even once since I moved."}
+        {
+          "t": "가게를 연 이후로 하루도 제대로 쉬지 못했어요.",
+          "p": "",
+          "k": "Since I opened the shop, I haven't had a single proper day off."
+        },
+        {
+          "t": "텔레비전에 소개된 이후로 주문이 크게 늘었어요.",
+          "p": "",
+          "k": "Ever since we were featured on TV, orders have increased a lot."
+        },
+        {
+          "t": "2020년 이후 온라인으로 장을 보는 사람이 많아졌다.",
+          "p": "",
+          "k": "Since 2020, more and more people have been buying groceries online."
+        },
+        {
+          "t": "이사한 이후로 그 친구를 한 번도 못 만났어요.",
+          "p": "",
+          "k": "I haven't seen that friend even once since I moved."
+        }
       ]
     },
     {
       "pattern": "-(으)ㄹ 때까지",
       "meaning": "until …, till …",
-      "explain": "Attach -ㄹ 때까지 to stems ending in a vowel or ㄹ (올 때까지, 알 때까지) and -을 때까지 to stems with 받침 (찾을 때까지). It marks the point at which an action or state stops: 손님이 올 때까지 기다렸어요. The modifier stays -(으)ㄹ even when the whole sentence is in the past, so do not write ×왔을 때까지 for a simple 'until he came'. N까지 works with nouns (5시까지), but before a verb you need -(으)ㄹ 때까지; and -기 전까지 means 'up to just before …', which looks at the time before the event rather than the event itself."
-      ,
+      "explain": "Attach -ㄹ 때까지 to stems ending in a vowel or ㄹ (올 때까지, 알 때까지) and -을 때까지 to stems with 받침 (찾을 때까지). It marks the point at which an action or state stops: 손님이 올 때까지 기다렸어요. The modifier stays -(으)ㄹ even when the whole sentence is in the past, so do not write ×왔을 때까지 for a simple 'until he came'. N까지 works with nouns (5시까지), but before a verb you need -(으)ㄹ 때까지; and -기 전까지 means 'up to just before …', which looks at the time before the event rather than the event itself.",
       "examples": [
-        {"t": "손님이 다 나갈 때까지 가게 문을 열어 둘게요.", "p": "", "k": "I'll keep the shop open until all the customers have left."},
-        {"t": "매출이 오를 때까지 계속 홍보할 생각이에요.", "p": "", "k": "I intend to keep promoting until sales go up."},
-        {"t": "제가 다시 연락드릴 때까지 조금만 기다려 주세요.", "p": "", "k": "Please wait a little until I get back to you."},
-        {"t": "어렸을 때는 해가 질 때까지 밖에서 놀았어요.", "p": "", "k": "When I was little, I played outside until the sun went down."}
+        {
+          "t": "손님이 다 나갈 때까지 가게 문을 열어 둘게요.",
+          "p": "",
+          "k": "I'll keep the shop open until all the customers have left."
+        },
+        {
+          "t": "매출이 오를 때까지 계속 홍보할 생각이에요.",
+          "p": "",
+          "k": "I intend to keep promoting until sales go up."
+        },
+        {
+          "t": "제가 다시 연락드릴 때까지 조금만 기다려 주세요.",
+          "p": "",
+          "k": "Please wait a little until I get back to you."
+        },
+        {
+          "t": "어렸을 때는 해가 질 때까지 밖에서 놀았어요.",
+          "p": "",
+          "k": "When I was little, I played outside until the sun went down."
+        }
       ]
     }
   ],
   "vocab": [
-    {"w": "창업하다", "r": "", "k": "to start a business"},
-    {"w": "매출", "r": "", "k": "sales, revenue"},
-    {"w": "수익", "r": "", "k": "profit, earnings"},
-    {"w": "홍보", "r": "", "k": "promotion, publicity"},
-    {"w": "반품", "r": "", "k": "return (of goods)"},
-    {"w": "특산물", "r": "", "k": "local specialty (product)"},
-    {"w": "수공예", "r": "", "k": "handicraft"},
-    {"w": "브랜드", "r": "", "k": "brand"},
-    {"w": "판매하다", "r": "", "k": "to sell (formal)"},
-    {"w": "운영하다", "r": "", "k": "to run, to operate (a business)"},
-    {"w": "소비자", "r": "", "k": "consumer"},
-    {"w": "사업가", "r": "", "k": "businessperson, entrepreneur"},
-    {"w": "입점하다", "r": "", "k": "to open a store in, to be listed on (a mall or platform)"},
-    {"w": "청년", "r": "", "k": "young person, youth (roughly 20s–30s)"},
-    {"w": "포장재", "r": "", "k": "packaging material"},
-    {"w": "판로", "r": "", "k": "market, sales outlet (a place to sell)"},
-    {"w": "출시하다", "r": "", "k": "to launch, to release (a product)"},
-    {"w": "문의", "r": "", "k": "inquiry"},
-    {"w": "주문량", "r": "", "k": "order volume, number of orders"},
-    {"w": "직거래", "r": "", "k": "direct trade (with no middleman)"}
+    {
+      "w": "창업하다",
+      "r": "",
+      "k": "to start a business"
+    },
+    {
+      "w": "매출",
+      "r": "",
+      "k": "sales, revenue"
+    },
+    {
+      "w": "수익",
+      "r": "",
+      "k": "profit, earnings"
+    },
+    {
+      "w": "농민",
+      "r": "",
+      "k": "farmer"
+    },
+    {
+      "w": "반품",
+      "r": "",
+      "k": "return (of goods)"
+    },
+    {
+      "w": "특산물",
+      "r": "",
+      "k": "local specialty (product)"
+    },
+    {
+      "w": "수공예",
+      "r": "",
+      "k": "handicraft"
+    },
+    {
+      "w": "브랜드",
+      "r": "",
+      "k": "brand"
+    },
+    {
+      "w": "판매하다",
+      "r": "",
+      "k": "to sell (formal)"
+    },
+    {
+      "w": "농가",
+      "r": "",
+      "k": "farm household, farm"
+    },
+    {
+      "w": "소비자",
+      "r": "",
+      "k": "consumer"
+    },
+    {
+      "w": "사업가",
+      "r": "",
+      "k": "businessperson, entrepreneur"
+    },
+    {
+      "w": "입점하다",
+      "r": "",
+      "k": "to open a store in, to be listed on (a mall or platform)"
+    },
+    {
+      "w": "청년",
+      "r": "",
+      "k": "young person, youth (roughly 20s–30s)"
+    },
+    {
+      "w": "포장재",
+      "r": "",
+      "k": "packaging material"
+    },
+    {
+      "w": "판로",
+      "r": "",
+      "k": "market, sales outlet (a place to sell)"
+    },
+    {
+      "w": "출시하다",
+      "r": "",
+      "k": "to launch, to release (a product)"
+    },
+    {
+      "w": "문의",
+      "r": "",
+      "k": "inquiry"
+    },
+    {
+      "w": "주문량",
+      "r": "",
+      "k": "order volume, number of orders"
+    },
+    {
+      "w": "직거래",
+      "r": "",
+      "k": "direct trade (with no middleman)"
+    }
   ],
   "dialogue": {
     "scene": "A shared office in Cheongju: Lee So-hee, the 28-year-old owner of an online shop selling local specialties, works with Raúl, a Peruvian exchange student who helps out part-time",
     "lines": [
-      {"s": "라울", "t": "대표님, 오늘 주문이 벌써 120건이에요!", "p": "", "k": "Boss, we already have 120 orders today!"},
-      {"s": "이소희", "t": "정말요? 지난주에 방송에 소개된 이후로 주문량이 계속 늘고 있네요.", "p": "", "k": "Really? Ever since we were on TV last week, orders have kept going up."},
-      {"s": "라울", "t": "처음 창업했을 때도 이렇게 바빴어요?", "p": "", "k": "Were you this busy when you first started the business?"},
-      {"s": "이소희", "t": "아니요. 쇼핑몰을 연 이후로 반년 동안은 하루에 주문이 다섯 건도 안 됐어요. 홍보할 돈도 없었고요.", "p": "", "k": "No. For the first six months after I opened the online shop, we didn't even get five orders a day. I had no money for promotion, either."},
-      {"s": "라울", "t": "그때 그만두고 싶지 않았어요?", "p": "", "k": "Didn't you want to quit back then?"},
-      {"s": "이소희", "t": "많이 힘들었지요. 그래도 손님들이 좋은 후기를 써 줄 때까지 포기하지 않고 버텼어요.", "p": "", "k": "It was really hard. But I didn't give up; I held on until customers started writing good reviews."},
-      {"s": "라울", "t": "여기는 농가하고 직거래를 해서 가격이 싸다고 들었어요.", "p": "", "k": "I heard prices here are low because you trade directly with farms."},
-      {"s": "이소희", "t": "맞아요. 보은 대추 농가하고 직거래를 하니까 농민들은 판로가 생기고 소비자는 싸게 살 수 있어요.", "p": "", "k": "That's right. Because we deal directly with jujube farms in Boeun, the farmers get a place to sell and consumers can buy cheaply."},
-      {"s": "라울", "t": "이 도자기 컵도 정말 예뻐요. 대표님이 직접 만드셨어요?", "p": "", "k": "These ceramic cups are really pretty, too. Did you make them yourself?"},
-      {"s": "이소희", "t": "아니요, 근처 공방 작가님들이 만든 수공예 제품이에요. 다음 달에 대추차하고 컵을 같이 넣은 선물 세트를 출시할 거예요.", "p": "", "k": "No, they're handicrafts made by artists at a nearby workshop. Next month we're launching a gift set with jujube tea and a cup."},
-      {"s": "라울", "t": "그럼 포장재를 더 주문해야겠네요.", "p": "", "k": "Then we'd better order more packaging material."},
-      {"s": "이소희", "t": "네, 부탁해요. 그리고 반품 문의가 오면 제가 확인할 때까지 조금만 기다려 달라고 말씀드려 주세요.", "p": "", "k": "Yes, please. And if someone asks about a return, please ask them to wait a little until I check it."}
+      {
+        "s": "라울",
+        "t": "대표님, 오늘 주문이 벌써 120건이에요!",
+        "p": "",
+        "k": "Boss, we already have 120 orders today!"
+      },
+      {
+        "s": "이소희",
+        "t": "정말요? 지난주에 방송에 소개된 이후로 주문량이 계속 늘고 있네요.",
+        "p": "",
+        "k": "Really? Ever since we were on TV last week, orders have kept going up."
+      },
+      {
+        "s": "라울",
+        "t": "처음 창업했을 때도 이렇게 바빴어요?",
+        "p": "",
+        "k": "Were you this busy when you first started the business?"
+      },
+      {
+        "s": "이소희",
+        "t": "아니요. 쇼핑몰을 연 이후로 반년 동안은 하루에 주문이 다섯 건도 안 됐어요. 홍보할 돈도 없었고요.",
+        "p": "",
+        "k": "No. For the first six months after I opened the online shop, we didn't even get five orders a day. I had no money for promotion, either."
+      },
+      {
+        "s": "라울",
+        "t": "그때 그만두고 싶지 않았어요?",
+        "p": "",
+        "k": "Didn't you want to quit back then?"
+      },
+      {
+        "s": "이소희",
+        "t": "많이 힘들었지요. 그래도 손님들이 좋은 후기를 써 줄 때까지 포기하지 않고 버텼어요.",
+        "p": "",
+        "k": "It was really hard. But I didn't give up; I held on until customers started writing good reviews."
+      },
+      {
+        "s": "라울",
+        "t": "여기는 농가하고 직거래를 해서 가격이 싸다고 들었어요.",
+        "p": "",
+        "k": "I heard prices here are low because you trade directly with farms."
+      },
+      {
+        "s": "이소희",
+        "t": "맞아요. 보은 대추 농가하고 직거래를 하니까 농민들은 판로가 생기고 소비자는 싸게 살 수 있어요.",
+        "p": "",
+        "k": "That's right. Because we deal directly with jujube farms in Boeun, the farmers get a place to sell and consumers can buy cheaply."
+      },
+      {
+        "s": "라울",
+        "t": "이 도자기 컵도 정말 예뻐요. 대표님이 직접 만드셨어요?",
+        "p": "",
+        "k": "These ceramic cups are really pretty, too. Did you make them yourself?"
+      },
+      {
+        "s": "이소희",
+        "t": "아니요, 근처 공방 작가님들이 만든 수공예 제품이에요. 다음 달에 대추차하고 컵을 같이 넣은 선물 세트를 출시할 거예요.",
+        "p": "",
+        "k": "No, they're handicrafts made by artists at a nearby workshop. Next month we're launching a gift set with jujube tea and a cup."
+      },
+      {
+        "s": "라울",
+        "t": "그럼 포장재를 더 주문해야겠네요.",
+        "p": "",
+        "k": "Then we'd better order more packaging material."
+      },
+      {
+        "s": "이소희",
+        "t": "네, 부탁해요. 그리고 반품 문의가 오면 제가 확인할 때까지 조금만 기다려 달라고 말씀드려 주세요.",
+        "p": "",
+        "k": "Yes, please. And if someone asks about a return, please ask them to wait a little until I check it."
+      }
     ]
   },
   "reading": {
@@ -78,70 +248,120 @@
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank.\n이 가게는 3년 전에 (　) 손님이 계속 늘고 있어요.",
-      "options": ["문을 열 때까지", "문을 연 이후로", "문을 여는 이후로", "문을 열 무렵이면"],
+      "options": [
+        "문을 열 때까지",
+        "문을 연 이후로",
+        "문을 여는 이후로",
+        "문을 열 무렵이면"
+      ],
       "answer": 1,
       "explain": "Customers have kept increasing from the opening three years ago up to now, so -(으)ㄴ 이후로 (ever since) fits. 열 때까지 (until it opens) contradicts 3년 전에, ×여는 이후로 uses the wrong modifier, and 열 무렵이면 (around when it opens) does not match a past event."
     },
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank.\n가: 언제까지 여기에서 기다리면 돼요?\n나: 제가 (　) 여기에서 기다려 주세요.",
-      "options": ["돌아온 이후로", "돌아오기만 해도", "돌아올 생각이라서", "돌아올 때까지"],
+      "options": [
+        "돌아온 이후로",
+        "돌아오기만 해도",
+        "돌아올 생각이라서",
+        "돌아올 때까지"
+      ],
       "answer": 3,
       "explain": "가 asks 'until when', so 나 answers with -(으)ㄹ 때까지 (until I come back). 돌아온 이후로 (since I came back), 돌아오기만 해도 (just by my coming back) and 돌아올 생각이라서 (because I intend to come back) do not give an end point."
     },
     {
       "type": "grammar",
       "q": "Choose the correct sentence.",
-      "options": ["창업하는 이후로 너무 바빠요.", "손님이 올 때가지 기다렸어요.", "회사를 그만둔 이후로 매일 운동해요.", "이사 이후로에 친구를 못 만났어요."],
+      "options": [
+        "창업하는 이후로 너무 바빠요.",
+        "손님이 올 때가지 기다렸어요.",
+        "회사를 그만둔 이후로 매일 운동해요.",
+        "이사 이후로에 친구를 못 만났어요."
+      ],
       "answer": 2,
       "explain": "그만둔 이후로 correctly uses the past modifier -(으)ㄴ. ×창업하는 이후로 should be 창업한 이후로, 때가지 is a misspelling of 때까지, and 이후로 cannot take another particle 에."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n이번 달 (　)이/가 지난달보다 500만 원 늘었어요.",
-      "options": ["매출", "포장재", "특산물", "소비자"],
+      "options": [
+        "매출",
+        "포장재",
+        "특산물",
+        "소비자"
+      ],
       "answer": 0,
       "explain": "An amount of money that goes up from month to month is sales, 매출. 포장재 (packaging), 특산물 (local specialties) and 소비자 (consumers) are not measured in won like this."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n영동의 (　)인 포도로 잼을 만들어 팔고 있어요.",
-      "options": ["특산물", "수공예", "판로", "브랜드"],
+      "options": [
+        "특산물",
+        "수공예",
+        "판로",
+        "브랜드"
+      ],
       "answer": 0,
       "explain": "A product a region is known for, such as Yeongdong grapes, is a local specialty, 특산물. 수공예 is handicraft, 판로 is a place to sell, and 브랜드 is a brand name, not a fruit."
     },
     {
       "type": "vocab",
       "q": "Choose the expression closest in meaning to the part in 【 】.\n새로운 제품을 다음 달에 【출시할】 예정입니다.",
-      "options": ["반품할", "주문할", "내놓을", "포장할"],
+      "options": [
+        "반품할",
+        "주문할",
+        "내놓을",
+        "포장할"
+      ],
       "answer": 2,
       "explain": "출시하다 means to put a new product on the market, which is close to 시장에 내놓다. 반품하다 (return), 주문하다 (order) and 포장하다 (wrap) are different actions."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n중간 상인 없이 농민에게서 바로 사는 것을 (　)(이)라고 해요.",
-      "options": ["입점", "홍보", "반품", "직거래"],
+      "options": [
+        "입점",
+        "홍보",
+        "반품",
+        "직거래"
+      ],
       "answer": 3,
       "explain": "Buying directly from the producer without a middleman is 직거래. 입점 (opening in a mall), 홍보 (promotion) and 반품 (returning goods) mean something else."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n산 옷이 너무 작아서 (　)을/를 신청했어요.",
-      "options": ["매출", "반품", "수익", "판로"],
+      "options": [
+        "매출",
+        "반품",
+        "수익",
+        "판로"
+      ],
       "answer": 1,
       "explain": "When clothes you bought don't fit, you apply to send them back: 반품을 신청하다. Sales (매출), profit (수익) and sales outlets (판로) are the seller's concerns, not something a buyer applies for."
     },
     {
       "type": "reading",
       "q": "According to the article, which is true?",
-      "options": ["이 대표는 환경을 생각해서 종이 포장재를 쓴다.", "쇼핑몰을 연 직후부터 주문이 많았다.", "이 대표는 지금 서울에서 회사에 다니고 있다.", "이 쇼핑몰은 아직 다른 쇼핑몰에 입점하지 못했다."],
+      "options": [
+        "이 대표는 환경을 생각해서 종이 포장재를 쓴다.",
+        "쇼핑몰을 연 직후부터 주문이 많았다.",
+        "이 대표는 지금 서울에서 회사에 다니고 있다.",
+        "이 쇼핑몰은 아직 다른 쇼핑몰에 입점하지 못했다."
+      ],
       "answer": 0,
       "explain": "The article says 환경을 생각해서 플라스틱 대신 종이 포장재를 사용했다. There were almost no sales for six months, she quit her Seoul job, and the shop was listed on a large online mall last year."
     },
     {
       "type": "reading",
       "q": "What is the article mainly about?",
-      "options": ["대추 농사를 짓는 방법", "온라인 쇼핑몰의 반품 규칙", "고향의 특산물을 온라인으로 팔아 성공한 청년 사업가", "서울에서 회사를 다니는 청년들의 어려움"],
+      "options": [
+        "대추 농사를 짓는 방법",
+        "온라인 쇼핑몰의 반품 규칙",
+        "고향의 특산물을 온라인으로 팔아 성공한 청년 사업가",
+        "서울에서 회사를 다니는 청년들의 어려움"
+      ],
       "answer": 2,
       "explain": "The article tells how a young woman returned home, began selling local jujubes online and grew her business through effort. Farming methods, return rules and the problems of Seoul office workers are not its subject."
     }

@@ -7,65 +7,235 @@
     {
       "pattern": "-고 해서",
       "meaning": "for reasons such as …, partly because …",
-      "explain": "Attach -고 해서 to a verb or adjective stem (바쁘고 해서, 피곤하고 해서), and after a noun use N(이)고 해서 (주말이고 해서). It gives a reason while hinting that there are other reasons too, so it is often used with 도 and with two reasons in a row: 월급도 적고 집도 멀고 해서. The verb before -고 해서 normally stays in the present form even when you are talking about the past: 어제는 피곤하고 해서 일찍 잤어요. Compare -아/어서 and -기 때문에, which present one clear cause; -고 해서 sounds softer and less direct, so it is handy for excuses and personal decisions."
-      ,
+      "explain": "Attach -고 해서 to a verb or adjective stem (바쁘고 해서, 피곤하고 해서), and after a noun use N(이)고 해서 (주말이고 해서). It gives a reason while hinting that there are other reasons too, so it is often used with 도 and with two reasons in a row: 월급도 적고 집도 멀고 해서. The verb before -고 해서 normally stays in the present form even when you are talking about the past: 어제는 피곤하고 해서 일찍 잤어요. Compare -아/어서 and -기 때문에, which present one clear cause; -고 해서 sounds softer and less direct, so it is handy for excuses and personal decisions.",
       "examples": [
-        {"t": "날씨도 좋고 해서 오랜만에 한강에 나갔어요.", "p": "", "k": "The weather was nice, among other things, so I went out to the Han River for the first time in a while."},
-        {"t": "요즘 좀 바쁘고 해서 연락을 못 했어요.", "p": "", "k": "I've been kind of busy lately, so I haven't been in touch."},
-        {"t": "업무량도 많고 상사하고 갈등도 있고 해서 이직을 결심했어요.", "p": "", "k": "With the heavy workload and the conflict with my boss, I decided to change jobs."},
-        {"t": "내일이 주말이고 해서 친구들을 집에 초대했어요.", "p": "", "k": "Tomorrow's the weekend, so I invited some friends over."}
+        {
+          "t": "날씨도 좋고 해서 오랜만에 한강에 나갔어요.",
+          "p": "",
+          "k": "The weather was nice, among other things, so I went out to the Han River for the first time in a while."
+        },
+        {
+          "t": "요즘 좀 바쁘고 해서 연락을 못 했어요.",
+          "p": "",
+          "k": "I've been kind of busy lately, so I haven't been in touch."
+        },
+        {
+          "t": "업무량도 많고 상사하고 갈등도 있고 해서 이직을 결심했어요.",
+          "p": "",
+          "k": "With the heavy workload and the conflict with my boss, I decided to change jobs."
+        },
+        {
+          "t": "내일이 주말이고 해서 친구들을 집에 초대했어요.",
+          "p": "",
+          "k": "Tomorrow's the weekend, so I invited some friends over."
+        }
       ]
     },
     {
       "pattern": "-았/었어야 했는데",
       "meaning": "I should have … (but I didn't)",
-      "explain": "Add -았/었어야 to the stem following the usual -았/었- rules (그만두다 → 그만뒀어야, 하다 → 했어야, 자다 → 잤어야) and then 했는데. It expresses regret that you did not do something that would have been right, and the sentence often ends at 했는데 or goes on to say what actually happened. For 'should not have', use -지 말았어야 했는데: 그 말은 하지 말았어야 했는데. Compare -(으)ㄹ 걸 그랬다, which is a lighter, more casual regret, and -아/어야 했다 without the past -았/었- inside, which simply says something was necessary: 일찍 가야 했어요 means 'I had to go early'."
-      ,
+      "explain": "Add -았/었어야 to the stem following the usual -았/었- rules (그만두다 → 그만뒀어야, 하다 → 했어야, 자다 → 잤어야) and then 했는데. It expresses regret that you did not do something that would have been right, and the sentence often ends at 했는데 or goes on to say what actually happened. For 'should not have', use -지 말았어야 했는데: 그 말은 하지 말았어야 했는데. Compare -(으)ㄹ 걸 그랬다, which is a lighter, more casual regret, and -아/어야 했다 without the past -았/었- inside, which simply says something was necessary: 일찍 가야 했어요 means 'I had to go early'.",
       "examples": [
-        {"t": "그때 그 회사를 그만뒀어야 했는데 용기가 없었어요.", "p": "", "k": "I should have quit that company back then, but I didn't have the courage."},
-        {"t": "시험 전에 더 열심히 공부했어야 했는데 후회가 돼요.", "p": "", "k": "I should have studied harder before the exam. I regret it."},
-        {"t": "그 말은 하지 말았어야 했는데 너무 화가 나서 해 버렸어요.", "p": "", "k": "I shouldn't have said that, but I was so angry that it just came out."},
-        {"t": "출발하기 전에 길을 미리 찾아봤어야 했어요.", "p": "", "k": "I should have looked up the way before we set off."}
+        {
+          "t": "그때 그 회사를 그만뒀어야 했는데 용기가 없었어요.",
+          "p": "",
+          "k": "I should have quit that company back then, but I didn't have the courage."
+        },
+        {
+          "t": "시험 전에 더 열심히 공부했어야 했는데 후회가 돼요.",
+          "p": "",
+          "k": "I should have studied harder before the exam. I regret it."
+        },
+        {
+          "t": "그 말은 하지 말았어야 했는데 너무 화가 나서 해 버렸어요.",
+          "p": "",
+          "k": "I shouldn't have said that, but I was so angry that it just came out."
+        },
+        {
+          "t": "출발하기 전에 길을 미리 찾아봤어야 했어요.",
+          "p": "",
+          "k": "I should have looked up the way before we set off."
+        }
       ]
     }
   ],
   "vocab": [
-    {"w": "사표", "r": "", "k": "letter of resignation (사표를 내다 to resign)"},
-    {"w": "이직", "r": "", "k": "changing jobs"},
-    {"w": "후회", "r": "", "k": "regret"},
-    {"w": "상사", "r": "", "k": "boss, superior"},
-    {"w": "연차", "r": "", "k": "annual leave, paid vacation days"},
-    {"w": "승진", "r": "", "k": "promotion"},
-    {"w": "갈등", "r": "", "k": "conflict"},
-    {"w": "업무량", "r": "", "k": "workload"},
-    {"w": "미련", "r": "", "k": "lingering attachment, second thoughts"},
-    {"w": "결심하다", "r": "", "k": "to make up one's mind, to decide firmly"},
-    {"w": "망설이다", "r": "", "k": "to hesitate"},
-    {"w": "붙잡다", "r": "", "k": "to hold on to; to ask someone to stay"},
-    {"w": "조언", "r": "", "k": "advice"},
-    {"w": "용기", "r": "", "k": "courage"},
-    {"w": "재취업", "r": "", "k": "getting a job again, re-employment"},
-    {"w": "프리랜서", "r": "", "k": "freelancer"},
-    {"w": "직장", "r": "", "k": "workplace, job"},
-    {"w": "그만두다", "r": "", "k": "to quit, to stop"},
-    {"w": "버티다", "r": "", "k": "to hold out, to endure"},
-    {"w": "퇴직금", "r": "", "k": "severance pay, retirement allowance"}
+    {
+      "w": "사표",
+      "r": "",
+      "k": "letter of resignation (사표를 내다 to resign)"
+    },
+    {
+      "w": "이직",
+      "r": "",
+      "k": "changing jobs"
+    },
+    {
+      "w": "후회",
+      "r": "",
+      "k": "regret"
+    },
+    {
+      "w": "상사",
+      "r": "",
+      "k": "boss, superior"
+    },
+    {
+      "w": "직급",
+      "r": "",
+      "k": "job rank, position level"
+    },
+    {
+      "w": "승진",
+      "r": "",
+      "k": "promotion"
+    },
+    {
+      "w": "고객",
+      "r": "",
+      "k": "customer, client"
+    },
+    {
+      "w": "아깝다",
+      "r": "",
+      "k": "to be a waste, to be a pity to lose"
+    },
+    {
+      "w": "미련",
+      "r": "",
+      "k": "lingering attachment, second thoughts"
+    },
+    {
+      "w": "결심하다",
+      "r": "",
+      "k": "to make up one's mind, to decide firmly"
+    },
+    {
+      "w": "솔직히",
+      "r": "",
+      "k": "honestly, frankly"
+    },
+    {
+      "w": "붙잡다",
+      "r": "",
+      "k": "to hold on to; to ask someone to stay"
+    },
+    {
+      "w": "조언",
+      "r": "",
+      "k": "advice"
+    },
+    {
+      "w": "제안",
+      "r": "",
+      "k": "proposal, offer"
+    },
+    {
+      "w": "재취업",
+      "r": "",
+      "k": "getting a job again, re-employment"
+    },
+    {
+      "w": "프리랜서",
+      "r": "",
+      "k": "freelancer"
+    },
+    {
+      "w": "직장",
+      "r": "",
+      "k": "workplace, job"
+    },
+    {
+      "w": "그만두다",
+      "r": "",
+      "k": "to quit, to stop"
+    },
+    {
+      "w": "버티다",
+      "r": "",
+      "k": "to hold out, to endure"
+    },
+    {
+      "w": "퇴직금",
+      "r": "",
+      "k": "severance pay, retirement allowance"
+    }
   ],
   "dialogue": {
     "scene": "A café in Songdo, Incheon: Ha Eun-bi, a marketer, meets her former coworker Daniel Souza, a Brazilian who left the company a year ago to work as a freelance designer",
     "lines": [
-      {"s": "하은비", "t": "다니엘 씨, 정말 오랜만이에요! 회사 그만두고 프리랜서로 일한다면서요?", "p": "", "k": "Daniel, it's been ages! I heard you quit and are working freelance now, is that right?"},
-      {"s": "다니엘", "t": "네, 벌써 1년이 됐어요. 은비 씨는 아직 그 회사에 다녀요?", "p": "", "k": "Yes, it's already been a year. Are you still at that company, Eun-bi?"},
-      {"s": "하은비", "t": "네, 아직 버티고 있어요. 그런데 요즘 업무량도 많고 팀장님하고 갈등도 있고 해서 사표를 쓸까 고민 중이에요.", "p": "", "k": "Yes, I'm still hanging on. But these days the workload is heavy and I'm having some conflict with my team leader, so I'm thinking about handing in my resignation."},
-      {"s": "다니엘", "t": "그 팀장님은 여전하시군요. 그런데 결심하기가 쉽지 않지요?", "p": "", "k": "So that team leader hasn't changed. But it's not easy to make up your mind, is it?"},
-      {"s": "하은비", "t": "맞아요. 다니엘 씨는 그만둘 때 망설이지 않았어요?", "p": "", "k": "Right. Didn't you hesitate when you quit?"},
-      {"s": "다니엘", "t": "많이 망설였지요. 승진도 얼마 안 남았고 퇴직금도 아까웠어요. 그래도 몸도 안 좋고 하고 싶은 일도 있고 해서 결심했어요.", "p": "", "k": "I hesitated a lot. My promotion wasn't far off, and I hated to give up my severance pay. Still, my health wasn't good and there was something I wanted to do, so I decided."},
-      {"s": "하은비", "t": "후회는 없어요?", "p": "", "k": "Any regrets?"},
-      {"s": "다니엘", "t": "솔직히 조금 있어요. 그만두기 전에 일을 미리 준비했어야 했는데 그냥 나와서 처음 몇 달은 수입이 거의 없었거든요.", "p": "", "k": "Honestly, a few. I should have lined up work before I quit, but I just left, so for the first few months I had almost no income."},
-      {"s": "하은비", "t": "그랬군요. 저도 3년 전에 다른 회사에서 같이 일하자는 제안이 왔을 때 옮겼어야 했는데 그때는 용기가 없었어요.", "p": "", "k": "I see. I should have moved three years ago, when another company offered me a job, but I didn't have the courage then."},
-      {"s": "다니엘", "t": "아직도 미련이 있어요?", "p": "", "k": "Do you still have second thoughts about it?"},
-      {"s": "하은비", "t": "조금요. 그래서 이번에는 서두르지 않고 제대로 준비해서 이직하려고요.", "p": "", "k": "A little. So this time I'm going to take my time, prepare properly and then change jobs."},
-      {"s": "다니엘", "t": "좋은 생각이에요. 제 조언은 연차를 내고 쉬면서 천천히 알아보라는 거예요. 그리고 상사가 붙잡아도 흔들리지 마세요.", "p": "", "k": "Good idea. My advice is to take some annual leave, rest and look around slowly. And don't waver even if your boss asks you to stay."}
+      {
+        "s": "하은비",
+        "t": "다니엘 씨, 정말 오랜만이에요! 회사 그만두고 프리랜서로 일한다면서요?",
+        "p": "",
+        "k": "Daniel, it's been ages! I heard you quit and are working freelance now, is that right?"
+      },
+      {
+        "s": "다니엘",
+        "t": "네, 벌써 1년이 됐어요. 은비 씨는 아직 그 회사에 다녀요?",
+        "p": "",
+        "k": "Yes, it's already been a year. Are you still at that company, Eun-bi?"
+      },
+      {
+        "s": "하은비",
+        "t": "네, 아직 버티고 있어요. 그런데 요즘 업무량도 많고 팀장님하고 갈등도 있고 해서 사표를 쓸까 고민 중이에요.",
+        "p": "",
+        "k": "Yes, I'm still hanging on. But these days the workload is heavy and I'm having some conflict with my team leader, so I'm thinking about handing in my resignation."
+      },
+      {
+        "s": "다니엘",
+        "t": "그 팀장님은 여전하시군요. 그런데 결심하기가 쉽지 않지요?",
+        "p": "",
+        "k": "So that team leader hasn't changed. But it's not easy to make up your mind, is it?"
+      },
+      {
+        "s": "하은비",
+        "t": "맞아요. 다니엘 씨는 그만둘 때 망설이지 않았어요?",
+        "p": "",
+        "k": "Right. Didn't you hesitate when you quit?"
+      },
+      {
+        "s": "다니엘",
+        "t": "많이 망설였지요. 곧 직급도 올라갈 예정이었고 퇴직금도 아까웠어요. 그래도 몸도 안 좋고 하고 싶은 일도 있고 해서 결심했어요.",
+        "p": "",
+        "k": "I hesitated a lot. I was about to move up a rank, and I hated to give up my severance pay. Still, my health wasn't good and there was something I wanted to do, so I decided."
+      },
+      {
+        "s": "하은비",
+        "t": "후회는 없어요?",
+        "p": "",
+        "k": "Any regrets?"
+      },
+      {
+        "s": "다니엘",
+        "t": "솔직히 조금 있어요. 그만두기 전에 일을 미리 준비했어야 했는데 그냥 나와서 처음 몇 달은 수입이 거의 없었거든요.",
+        "p": "",
+        "k": "Honestly, a few. I should have lined up work before I quit, but I just left, so for the first few months I had almost no income."
+      },
+      {
+        "s": "하은비",
+        "t": "그랬군요. 저도 3년 전에 다른 회사에서 같이 일하자는 제안이 왔을 때 옮겼어야 했는데 그때는 용기가 없었어요.",
+        "p": "",
+        "k": "I see. I should have moved three years ago, when another company offered me a job, but I didn't have the courage then."
+      },
+      {
+        "s": "다니엘",
+        "t": "아직도 미련이 있어요?",
+        "p": "",
+        "k": "Do you still have second thoughts about it?"
+      },
+      {
+        "s": "하은비",
+        "t": "조금요. 그래서 이번에는 서두르지 않고 제대로 준비해서 이직하려고요.",
+        "p": "",
+        "k": "A little. So this time I'm going to take my time, prepare properly and then change jobs."
+      },
+      {
+        "s": "다니엘",
+        "t": "좋은 생각이에요. 제 조언은 연차를 내고 쉬면서 천천히 알아보라는 거예요. 그리고 상사가 붙잡아도 흔들리지 마세요.",
+        "p": "",
+        "k": "Good idea. My advice is to take some annual leave, rest and look around slowly. And don't waver even if your boss asks you to stay."
+      }
     ]
   },
   "reading": {
@@ -78,70 +248,120 @@
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank.\n가: 왜 회사를 옮겼어요?\n나: 월급도 적고 집에서도 멀고 (　) 옮겼어요.",
-      "options": ["해서", "해도", "하면", "하려고"],
+      "options": [
+        "해서",
+        "해도",
+        "하면",
+        "하려고"
+      ],
       "answer": 0,
       "explain": "나 lists reasons for changing jobs, so -고 해서 (for reasons such as) fits. 해도 (even though), 하면 (if) and 하려고 (in order to) do not give a reason."
     },
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank.\n어제 미리 회의 자료를 (　) 안 해서 오늘 아침에 정말 바빴어요.",
-      "options": ["준비할 것 없는데", "준비하기보다는", "준비했어야 했는데", "준비하고 해서"],
+      "options": [
+        "준비할 것 없는데",
+        "준비하기보다는",
+        "준비했어야 했는데",
+        "준비하고 해서"
+      ],
       "answer": 2,
       "explain": "The speaker did not prepare and regrets it, so -았/었어야 했는데 (should have) fits. 준비할 것 없는데 (no need to prepare) and 준비하고 해서 (because I prepared) contradict 안 해서, and 준비하기보다는 (rather than preparing) makes no sense here."
     },
     {
       "type": "grammar",
       "q": "Choose the correct sentence.",
-      "options": ["어제 좀 더 일찍 자었어야 했는데.", "시간도 없고 해서도 택시를 탔어요.", "우산을 가져왔어야 했는데요 비를 맞았어요.", "내일이 주말이고 해서 친구들을 초대했어요."],
+      "options": [
+        "어제 좀 더 일찍 자었어야 했는데.",
+        "시간도 없고 해서도 택시를 탔어요.",
+        "우산을 가져왔어야 했는데요 비를 맞았어요.",
+        "내일이 주말이고 해서 친구들을 초대했어요."
+      ],
       "answer": 3,
       "explain": "주말이고 해서 correctly uses N이고 해서. 자다 contracts to 잤어야 (not ×자었어야), 도 cannot be added after 해서 here, and the polite ending -요 cannot appear in the middle of a sentence (가져왔어야 했는데 비를 맞았어요)."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n회사를 그만두려고 어제 팀장님께 (　)을/를 냈어요.",
-      "options": ["승진", "사표", "퇴직금", "조언"],
+      "options": [
+        "승진",
+        "사표",
+        "퇴직금",
+        "조언"
+      ],
       "answer": 1,
       "explain": "To quit a job you hand in your resignation: 사표를 내다. 승진 (promotion) and 퇴직금 (severance pay) are given to you, not handed in, and 조언 (advice) is not how you quit."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n일이 힘들었지만 1년만 더 (　) 보기로 했어요.",
-      "options": ["버텨", "붙잡아", "그만둬", "결심해"],
+      "options": [
+        "버텨",
+        "붙잡아",
+        "그만둬",
+        "결심해"
+      ],
       "answer": 0,
       "explain": "Holding out a little longer at a hard job is 버티다: 1년만 더 버텨 보기로 했어요. 붙잡다 needs an object, 그만둬 보다 contradicts '1년만 더', and 결심해 보다 is not natural."
     },
     {
       "type": "vocab",
-      "q": "Choose the expression closest in meaning to the part in 【 】.\n사표를 낼까 말까 오랫동안 【망설였어요】.",
-      "options": ["결정했어요", "후회했어요", "고민했어요", "포기했어요"],
+      "q": "Choose the expression closest in meaning to the part in 【 】.\n【솔직히】 말하면 그 회사를 그만둔 것을 조금 후회해요.",
+      "options": [
+        "다행히",
+        "갑자기",
+        "사실대로",
+        "아마"
+      ],
       "answer": 2,
-      "explain": "망설이다 means not being able to decide, which is closest to 고민하다 here. 결정했어요 (decided) is the opposite, and 후회했어요 (regretted) and 포기했어요 (gave up) describe different things."
+      "explain": "솔직히 말하면 means 'to be honest', which is closest to 사실대로 말하면 (telling the truth). 다행히 (luckily), 갑자기 (suddenly) and 아마 (probably) have different meanings."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n회사를 그만두면서 받은 (　)(으)로 한 달 동안 여행을 다녀왔어요.",
-      "options": ["업무량", "갈등", "직장", "퇴직금"],
+      "options": [
+        "업무량",
+        "갈등",
+        "직장",
+        "퇴직금"
+      ],
       "answer": 3,
       "explain": "Money you receive when you leave a company is severance pay, 퇴직금, which you can spend on a trip. 업무량 (workload), 갈등 (conflict) and 직장 (workplace) are not money."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n이직을 고민하다가 경험이 많은 선배에게 (　)을/를 구했어요.",
-      "options": ["미련", "조언", "용기", "상사"],
+      "options": [
+        "미련",
+        "조언",
+        "용기",
+        "상사"
+      ],
       "answer": 1,
       "explain": "You ask an experienced person for advice: 조언을 구하다. 미련 (lingering attachment) and 용기 (courage) do not go with 구하다 in this way, and 상사 is a person, not something you ask for."
     },
     {
       "type": "reading",
       "q": "According to the text, which is true?",
-      "options": ["팀장님은 글쓴이가 그만두는 것을 반겼다.", "글쓴이는 사표를 내자마자 회사에 다시 들어갔다.", "글쓴이는 지금 그 결정을 후회하고 있다.", "글쓴이는 퇴직금으로 몇 달 동안 생활할 계획이었다."],
+      "options": [
+        "팀장님은 글쓴이가 그만두는 것을 반겼다.",
+        "글쓴이는 사표를 내자마자 회사에 다시 들어갔다.",
+        "글쓴이는 지금 그 결정을 후회하고 있다.",
+        "글쓴이는 퇴직금으로 몇 달 동안 생활할 계획이었다."
+      ],
       "answer": 3,
       "explain": "The writer says 퇴직금으로 6개월은 생활할 수 있을 것 같았다. The team leader tried to make the writer stay, the writer became a freelancer instead of going back, and now has no second thoughts (미련이 없다)."
     },
     {
       "type": "reading",
       "q": "What is the main idea of the text?",
-      "options": ["회사를 그만두려면 용기보다 준비가 더 중요하다.", "프리랜서는 회사원보다 돈을 더 많이 번다.", "상사와 갈등이 있으면 바로 회사를 그만둬야 한다.", "한 직장에 오래 다니는 것이 가장 좋다."],
+      "options": [
+        "회사를 그만두려면 용기보다 준비가 더 중요하다.",
+        "프리랜서는 회사원보다 돈을 더 많이 번다.",
+        "상사와 갈등이 있으면 바로 회사를 그만둬야 한다.",
+        "한 직장에 오래 다니는 것이 가장 좋다."
+      ],
       "answer": 0,
       "explain": "The writer looks back on quitting and ends with the lesson that quitting takes courage but even more preparation. The text says income dropped, does not tell readers to quit right away, and does not praise staying at one job."
     }

@@ -60,26 +60,106 @@
     }
   ],
   "vocab": [
-    {"w": "신조어", "r": "", "k": "newly coined word, neologism"},
-    {"w": "줄임말", "r": "", "k": "abbreviation, shortened word"},
-    {"w": "유행어", "r": "", "k": "buzzword, catchphrase"},
-    {"w": "매체", "r": "", "k": "medium, media (대중 매체 = mass media)"},
-    {"w": "누리꾼", "r": "", "k": "netizen, internet user"},
-    {"w": "댓글", "r": "", "k": "comment (online)"},
-    {"w": "구독자", "r": "", "k": "subscriber"},
-    {"w": "영상", "r": "", "k": "video, footage"},
-    {"w": "어원", "r": "", "k": "origin of a word, etymology"},
-    {"w": "소통하다", "r": "", "k": "to communicate, to connect with"},
-    {"w": "세대", "r": "", "k": "generation (세대 차이 = generation gap)"},
-    {"w": "퍼지다", "r": "", "k": "to spread"},
-    {"w": "확산되다", "r": "", "k": "to spread widely, to be diffused"},
-    {"w": "우려", "r": "", "k": "concern, worry"},
-    {"w": "외래어", "r": "", "k": "loanword"},
-    {"w": "자기 계발", "r": "", "k": "self-improvement, self-development"},
-    {"w": "의미", "r": "", "k": "meaning"},
-    {"w": "언어", "r": "", "k": "language"},
-    {"w": "대중", "r": "", "k": "the public, the masses (대중적 = popular)"},
-    {"w": "검색하다", "r": "", "k": "to search, to look up (online)"}
+    {
+      "w": "신조어",
+      "r": "",
+      "k": "newly coined word, neologism"
+    },
+    {
+      "w": "줄임말",
+      "r": "",
+      "k": "abbreviation, shortened word"
+    },
+    {
+      "w": "유행어",
+      "r": "",
+      "k": "buzzword, catchphrase"
+    },
+    {
+      "w": "매체",
+      "r": "",
+      "k": "medium, media (대중 매체 = mass media)"
+    },
+    {
+      "w": "누리꾼",
+      "r": "",
+      "k": "netizen, internet user"
+    },
+    {
+      "w": "댓글",
+      "r": "",
+      "k": "comment (online)"
+    },
+    {
+      "w": "구독자",
+      "r": "",
+      "k": "subscriber"
+    },
+    {
+      "w": "영상",
+      "r": "",
+      "k": "video, footage"
+    },
+    {
+      "w": "어원",
+      "r": "",
+      "k": "origin of a word, etymology"
+    },
+    {
+      "w": "소외감",
+      "r": "",
+      "k": "feeling of being left out, alienation"
+    },
+    {
+      "w": "세대",
+      "r": "",
+      "k": "generation (세대 차이 = generation gap)"
+    },
+    {
+      "w": "퍼지다",
+      "r": "",
+      "k": "to spread"
+    },
+    {
+      "w": "확산되다",
+      "r": "",
+      "k": "to spread widely, to be diffused"
+    },
+    {
+      "w": "우려",
+      "r": "",
+      "k": "concern, worry"
+    },
+    {
+      "w": "외래어",
+      "r": "",
+      "k": "loanword"
+    },
+    {
+      "w": "자기 계발",
+      "r": "",
+      "k": "self-improvement, self-development"
+    },
+    {
+      "w": "의미",
+      "r": "",
+      "k": "meaning"
+    },
+    {
+      "w": "언어",
+      "r": "",
+      "k": "language"
+    },
+    {
+      "w": "대중",
+      "r": "",
+      "k": "the public, the masses (대중적 = popular)"
+    },
+    {
+      "w": "검색하다",
+      "r": "",
+      "k": "to search, to look up (online)"
+    }
   ],
   "dialogue": {
     "scene": "A café in Hongdae: Bolor, a Mongolian student at a Korean language school, asks her Korean friend Hajun, a university student, about slang she saw online",
@@ -168,21 +248,36 @@
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank.\n'갓생'(　) 말을 들어 봤어요?",
-      "options": ["이라는", "라는", "이라서", "처럼"],
+      "options": [
+        "이라는",
+        "라는",
+        "이라서",
+        "처럼"
+      ],
       "answer": 0,
       "explain": "To introduce a word, use N(이)라는 말, and 갓생 ends in a 받침 (ㅇ), so it takes 이라는. ×라는 is only for words ending in a vowel, and 이라서 (because it is) and 처럼 (like) do not connect a name to 말."
     },
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank.\n냉장고에 있는 재료(　) 간단하게 저녁을 만들어 먹었어요.",
-      "options": ["로 가지고", "에 가지고", "를 가지고", "가 가지고"],
+      "options": [
+        "로 가지고",
+        "에 가지고",
+        "를 가지고",
+        "가 가지고"
+      ],
       "answer": 2,
       "explain": "'With the ingredients' is N을/를 가지고, and 재료 ends in a vowel, so 재료를 가지고. 가지고 always takes the object particle, so 로, 에 and 가 are wrong (you could say 재료로 without 가지고)."
     },
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank.\n친구들이 제 발음(　) 자꾸 놀려서 속상해요.",
-      "options": ["에다가", "뿐", "에 따라", "을 가지고"],
+      "options": [
+        "에다가",
+        "뿐",
+        "에 따라",
+        "을 가지고"
+      ],
       "answer": 3,
       "explain": "Teasing someone about something is N을/를 가지고 놀리다: 발음을 가지고. 에다가 (on top of), 뿐 (only) and 에 따라 (depending on) cannot show what the teasing is about."
     },
@@ -201,28 +296,48 @@
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n'점심 메뉴 추천'을 '점메추'라고 하는 것처럼 긴 말을 짧게 줄인 말을 (　)이라고 해요.",
-      "options": ["외래어", "어원", "줄임말", "댓글"],
+      "options": [
+        "외래어",
+        "어원",
+        "줄임말",
+        "댓글"
+      ],
       "answer": 2,
       "explain": "A long expression cut down to a short one is a 줄임말 (abbreviation). 외래어 is a loanword, 어원 is a word's origin, and 댓글 is an online comment."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n그 사람은 (　)이/가 100만 명이 넘는 유명한 유튜버예요.",
-      "options": ["구독자", "매체", "세대", "어원"],
+      "options": [
+        "구독자",
+        "매체",
+        "세대",
+        "어원"
+      ],
       "answer": 0,
       "explain": "A YouTuber is measured by the number of subscribers (구독자) to the channel. 매체 (medium), 세대 (generation) and 어원 (word origin) are not people who follow a channel."
     },
     {
       "type": "vocab",
       "q": "Choose the expression closest in meaning to the part in 【 】.\n그 말은 SNS를 통해 순식간에 전국으로 【퍼졌다】.",
-      "options": ["사라졌다", "줄어들었다", "바뀌었다", "확산되었다"],
+      "options": [
+        "사라졌다",
+        "줄어들었다",
+        "바뀌었다",
+        "확산되었다"
+      ],
       "answer": 3,
       "explain": "퍼지다 means to spread, and 확산되다 is its more formal synonym. 사라지다 (disappear) and 줄어들다 (decrease) are the opposite, and 바뀌다 (change) is a different idea."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n신조어를 너무 많이 쓰면 세대 간의 소통이 어려워질 수 있다는 (　)의 목소리도 있다.",
-      "options": ["의미", "우려", "대중", "언어"],
+      "options": [
+        "의미",
+        "우려",
+        "대중",
+        "언어"
+      ],
       "answer": 1,
       "explain": "A voice saying that something may cause a problem is a voice of concern: 우려의 목소리. 의미 (meaning), 대중 (the public) and 언어 (language) do not describe a worried opinion."
     },

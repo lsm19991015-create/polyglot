@@ -60,26 +60,106 @@
     }
   ],
   "vocab": [
-    {"w": "도자기", "r": "", "k": "pottery, ceramics"},
-    {"w": "도예", "r": "", "k": "ceramic art, pottery (as a craft)"},
-    {"w": "물레", "r": "", "k": "potter's wheel; spinning wheel"},
-    {"w": "빚다", "r": "", "k": "to shape, to mold (clay, dumplings)"},
-    {"w": "가마", "r": "", "k": "kiln"},
-    {"w": "유약", "r": "", "k": "glaze"},
-    {"w": "공방", "r": "", "k": "workshop, studio (for crafts)"},
-    {"w": "손재주", "r": "", "k": "skill with one's hands, dexterity"},
-    {"w": "서툴다", "r": "", "k": "to be clumsy, to be unskilled (서투르다)"},
-    {"w": "섬세하다", "r": "", "k": "to be delicate, to be detailed and careful"},
-    {"w": "무늬", "r": "", "k": "pattern, design"},
-    {"w": "완성하다", "r": "", "k": "to complete, to finish (a work)"},
-    {"w": "반죽하다", "r": "", "k": "to knead"},
-    {"w": "말리다", "r": "", "k": "to dry (something)"},
-    {"w": "찻잔", "r": "", "k": "teacup"},
-    {"w": "갈라지다", "r": "", "k": "to crack, to split"},
-    {"w": "초보자", "r": "", "k": "beginner"},
-    {"w": "망치다", "r": "", "k": "to ruin, to spoil"},
-    {"w": "실패하다", "r": "", "k": "to fail"},
-    {"w": "금이 가다", "r": "", "k": "to crack, to get a crack (in)"}
+    {
+      "w": "도자기",
+      "r": "",
+      "k": "pottery, ceramics"
+    },
+    {
+      "w": "도예",
+      "r": "",
+      "k": "ceramic art, pottery (as a craft)"
+    },
+    {
+      "w": "물레",
+      "r": "",
+      "k": "potter's wheel; spinning wheel"
+    },
+    {
+      "w": "빚다",
+      "r": "",
+      "k": "to shape, to mold (clay, dumplings)"
+    },
+    {
+      "w": "가마",
+      "r": "",
+      "k": "kiln"
+    },
+    {
+      "w": "유약",
+      "r": "",
+      "k": "glaze"
+    },
+    {
+      "w": "두께",
+      "r": "",
+      "k": "thickness"
+    },
+    {
+      "w": "손재주",
+      "r": "",
+      "k": "skill with one's hands, dexterity"
+    },
+    {
+      "w": "서툴다",
+      "r": "",
+      "k": "to be clumsy, to be unskilled (서투르다)"
+    },
+    {
+      "w": "섬세하다",
+      "r": "",
+      "k": "to be delicate, to be detailed and careful"
+    },
+    {
+      "w": "무늬",
+      "r": "",
+      "k": "pattern, design"
+    },
+    {
+      "w": "완성하다",
+      "r": "",
+      "k": "to complete, to finish (a work)"
+    },
+    {
+      "w": "삐뚤어지다",
+      "r": "",
+      "k": "to be crooked, to be lopsided"
+    },
+    {
+      "w": "말리다",
+      "r": "",
+      "k": "to dry (something)"
+    },
+    {
+      "w": "찻잔",
+      "r": "",
+      "k": "teacup"
+    },
+    {
+      "w": "갈라지다",
+      "r": "",
+      "k": "to crack, to split"
+    },
+    {
+      "w": "초보자",
+      "r": "",
+      "k": "beginner"
+    },
+    {
+      "w": "망치다",
+      "r": "",
+      "k": "to ruin, to spoil"
+    },
+    {
+      "w": "실패하다",
+      "r": "",
+      "k": "to fail"
+    },
+    {
+      "w": "금이 가다",
+      "r": "",
+      "k": "to crack, to get a crack (in)"
+    }
   ],
   "dialogue": {
     "scene": "A one-day pottery class in Icheon: the instructor helps Lucas, a Canadian who works in Icheon, and Park Minseo, an office worker who came down from Seoul, at the potter's wheel",
@@ -168,14 +248,24 @@
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank.\n가: 이 옷이 저한테 어울릴까요?\n나: 글쎄요. 직접 (　) 알 것 같아요.",
-      "options": ["입느라고", "입어 봐야", "입어도", "입으면 몰라도"],
+      "options": [
+        "입느라고",
+        "입어 봐야",
+        "입어도",
+        "입으면 몰라도"
+      ],
       "answer": 1,
       "explain": "You will only know whether it suits you after trying it on, so -아/어 봐야 + 알다 fits: 입어 봐야 알 것 같아요. -느라고 gives a reason for a bad result, 입어도 means 'even if you wear it', and -(으)면 몰라도 needs a contrasting second clause."
     },
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank.\n주말(　) 평일에는 수업을 들을 시간이 없어요.",
-      "options": ["이면 몰라도", "에다가", "뿐이라서", "이라는"],
+      "options": [
+        "이면 몰라도",
+        "에다가",
+        "뿐이라서",
+        "이라는"
+      ],
       "answer": 0,
       "explain": "The speaker accepts the weekend as a possible exception and says weekdays are impossible, which is -(으)면 몰라도: 주말이면 몰라도. 에다가 (on top of), 뿐이라서 (because it is only) and 이라는 (called) do not set up this contrast."
     },
@@ -194,35 +284,60 @@
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank.\n가: 도자기 만들기가 많이 어려울까요?\n나: 손재주가 아주 (　) 몰라도 누구나 할 수 있어요.",
-      "options": ["없어서", "없지만", "없는데", "없으면"],
+      "options": [
+        "없어서",
+        "없지만",
+        "없는데",
+        "없으면"
+      ],
       "answer": 3,
       "explain": "The pattern is -(으)면 몰라도, and 없다 has a 받침, so 없으면 몰라도: 'unless you are really bad with your hands'. -아/어서, -지만 and -는데 cannot be followed by 몰라도 in this meaning."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n모양을 만든 그릇은 (　)에 넣고 높은 온도에서 구워요.",
-      "options": ["물레", "무늬", "찻잔", "가마"],
+      "options": [
+        "물레",
+        "무늬",
+        "찻잔",
+        "가마"
+      ],
       "answer": 3,
       "explain": "Pottery is fired at a high temperature in a kiln, 가마. A 물레 (wheel) is used to shape it, 무늬 is a pattern, and a 찻잔 (teacup) is something you make, not something you fire pots in."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n흙이 너무 빨리 마르면 (　) 깨지기 쉬우니까 천천히 말려야 해요.",
-      "options": ["갈라지고", "빚고", "완성하고", "섬세하고"],
+      "options": [
+        "갈라지고",
+        "빚고",
+        "완성하고",
+        "섬세하고"
+      ],
       "answer": 0,
       "explain": "Clay that dries too fast cracks and breaks, so 갈라지고 fits. 빚다 (to shape) and 완성하다 (to complete) are things a person does, and 섬세하다 (delicate) does not describe what happens when clay dries."
     },
     {
       "type": "vocab",
       "q": "Choose the expression closest in meaning to the part in 【 】.\n처음 해 보는 일이라서 아직 손이 【서툴러요】.",
-      "options": ["아파요", "깨끗해요", "익숙하지 않아요", "빨라요"],
+      "options": [
+        "아파요",
+        "깨끗해요",
+        "익숙하지 않아요",
+        "빨라요"
+      ],
       "answer": 2,
       "explain": "서툴다 means to be unskilled because you are not used to something yet, so 익숙하지 않아요 is closest. Pain, cleanliness and speed are different ideas."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n거의 다 만든 그릇을 실수로 떨어뜨려서 작품을 (　).",
-      "options": ["빚었어요", "망쳤어요", "말렸어요", "완성했어요"],
+      "options": [
+        "빚었어요",
+        "망쳤어요",
+        "말렸어요",
+        "완성했어요"
+      ],
       "answer": 1,
       "explain": "Dropping an almost finished bowl ruins it, so 망쳤어요 fits. 빚다 (shape), 말리다 (dry) and 완성하다 (complete) are normal steps of making pottery, not the result of dropping it."
     },

@@ -15,12 +15,49 @@ const label=(lang,level)=>lang==="ko"?level.replace("TOPIK","")+"급":lang==="zh
 /* The level's SVG picture (levelArt in hub.js, drawn in scenes-levels.js). */
 const cover=(lang,l)=>{const a=levelArt(lang,l);return a?'<span class="bk-art" aria-hidden="true">'+a+'</span>':'';};
 const index=()=>globalThis.PolyglotBookIndex||{};
-const data=(lang,level)=>(globalThis.PolyglotBooks||{})[lang+"/"+level];
+const raw=(lang,level)=>(globalThis.PolyglotBooks||{})[lang+"/"+level];
+/* A ko book with the chosen explanation language laid over its English fields. */
+const overlaid=new Map();
+function data(lang,level){
+ const bk=raw(lang,level);if(!bk||lang!=="ko")return bk;
+ const g=glossLang();if(g==="en")return bk;
+ const gl=(globalThis.PolyglotBookGloss||{})["ko/"+level+"/"+g];
+ if(!gl){if(glossReady(level,g))ensureGloss(level,g);return bk;}
+ const key=level+"/"+g;if(overlaid.has(key))return overlaid.get(key);
+ const out=structuredClone(bk);
+ const put=(obj,path,v)=>{const ks=path.split(".");let o=obj;for(let i=0;i<ks.length-1;i++){o=o?.[ks[i]];if(o==null)return;}if(o&&typeof o[ks.at(-1)]==="string")o[ks.at(-1)]=v;};
+ const apply=(obj,id)=>{const m=gl[id];if(m)for(const [p,v] of Object.entries(m))put(obj,p,v);};
+ out.units.forEach(u=>apply(u,"u"+String(u.no).padStart(2,"0")));
+ out.reviews.forEach(r=>apply(r,r.no));out.tests.forEach(t=>apply(t,t.no));
+ if(gl.book?.intro)out.intro=gl.book.intro;
+ overlaid.set(key,out);return out;
+}
+function ensureGloss(level,g){
+ const id="ko/"+level+"/"+g;if(loading.has(id))return;loading.add(id);
+ const s=document.createElement("script");s.src="book-ko-"+level+"-"+g+".js?v="+(index()["ko/"+level]?.units||0);
+ s.onload=()=>{loading.delete(id);render(false);};s.onerror=()=>{loading.delete(id);};document.head.appendChild(s);
+}
+/* The explanation-language picker: on the Korean home, on ko book pages and in the translation remote. */
+function glossPicker(level){
+ const g=glossLang(),soon=level&&!glossReady(level,g);
+ return '<div class="bk-gloss" role="group" aria-label="해설 언어"><span>해설 언어</span>'+Object.entries(GLOSS).map(([c,v])=>'<button type="button" data-bk-gloss="'+c+'" lang="'+v.attr+'" aria-pressed="'+(c===g)+'">'+v.name+'</button>').join("")+
+  (soon?'<small class="bk-gloss-note">'+esc(GLOSS[g].name)+' 해설은 준비 중이라 지금은 영어로 보여 드립니다.</small>':'')+'</div>';
+}
+function setGloss(g){if(!GLOSS[g])return;state.settings.koGloss=g;persist();overlaid.clear();render(false);document.dispatchEvent(new CustomEvent("polyglot-gloss",{detail:g}));}
 const store=()=>state.book||(state.book={});
 const unitKey=(lang,level,no)=>lang+"/"+level+"/"+no;
 let showTrans=true;
+const transName=lang=>lang==="ko"?GLOSS[glossFor(glossLevel)].name:BOOKS[lang].trans;
 /* The TOPIK book explains Korean in English: keep those parts out of the Korean-to-X translator. */
-const EX=lang=>lang==="ko"?' lang="en"':'';
+/* The ko books explain Korean in English, Japanese or Chinese (books/gloss.cjs): the learner picks one.
+   Unset, it follows the interface language. A language without its file yet shows English. */
+const GLOSS={en:{name:"English",attr:"en"},ja:{name:"日本語",attr:"ja"},zh:{name:"中文",attr:"zh-CN"}};
+function glossLang(){const g=state.settings.koGloss||globalThis.PolyglotI18n?.lang;return GLOSS[g]?g:"en";}
+const glossReady=(level,g)=>g==="en"||(index()["ko/"+level]?.gloss||[]).includes(g)||!!(globalThis.PolyglotBookGloss||{})["ko/"+level+"/"+g];
+/* The language actually shown for the ko book being rendered. */
+let glossLevel="";
+const glossFor=level=>glossReady(level,glossLang())&&(globalThis.PolyglotBookGloss||{})["ko/"+level+"/"+glossLang()]?glossLang():"en";
+const EX=lang=>lang==="ko"?' lang="'+GLOSS[glossFor(glossLevel)].attr+'"':'';
 const answers=new Map();
 
 /* Load a book file once; the page renders again when it arrives. */
@@ -46,7 +83,7 @@ function available(lang){return BOOKS[lang].levels.filter(l=>index()[lang+"/"+l]
 /* ---------- pieces ---------- */
 const T=(lang,text,cls="")=>'<span class="bk-t'+(cls?" "+cls:"")+'" lang="'+BOOKS[lang].attr+'">'+esc(text)+'</span>';
 const P=p=>p?'<span class="bk-p" lang="'+(p.match(/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/)?"zh-Latn":"ko-Latn")+'">'+esc(p)+'</span>':"";
-const K=(lang,k)=>k?'<span class="bk-k"'+(lang==="ko"?' lang="en"':'')+(showTrans?'':' hidden')+'>'+esc(k)+'</span>':"";
+const K=(lang,k)=>k?'<span class="bk-k"'+EX(lang)+(showTrans?'':' hidden')+'>'+esc(k)+'</span>':"";
 const sayBtn=(lang,text,lbl="듣기")=>'<button type="button" class="round bk-say" data-bk-say="'+attr(text)+'" data-bk-lang="'+lang+'" aria-label="'+attr(lbl)+'" title="'+attr(lbl)+'">'+ic("volume",15)+'</button>';
 function sayText(lang,text){
  if(lang==="ja"){speak(text);return;}
@@ -88,7 +125,7 @@ function contents(lang,level){
  if(part!==null)html+=review(partNo)+'</section>';
  const tests=bk.tests.length?'<section class="panel bk-part"><h2>모의고사</h2>'+bk.tests.map(t=>row("#book/"+lang+"/"+level+"/"+t.no,t.no.toUpperCase(),t.title,"제한 시간 "+t.minutes+"분 · "+t.sections.reduce((n,s)=>n+s.exercises.length,0)+"문제",unitKey(lang,level,t.no))).join("")+'</section>':"";
  const next=outline.find(o=>units.has(o.no)&&!store()[unitKey(lang,level,o.no)]);
- return head(lang,level,bk.title||BOOKS[lang].exam+" "+label(lang,level)+" 교재",bk.intro||"")+
+ return head(lang,level,bk.title||BOOKS[lang].exam+" "+label(lang,level)+" 교재",bk.intro||"")+(lang==="ko"?glossPicker(level):"")+
  '<section class="bk-summary">'+cover(lang,level)+'<div><span class="micro">교재 진도</span><h2>'+p.done+' <small>/ '+p.total+' 완료</small></h2><div class="bar"><i style="width:'+p.pct+'%"></i></div>'+
  (next?'<a class="btn primary" href="#book/'+lang+'/'+level+'/'+next.no+'">'+'<span>'+(p.done?'이어서 공부하기':'처음부터 시작하기')+'</span><span>'+next.no+'과</span>'+ic("arrow",15)+'</a>':'')+'</div></section>'+html+tests;
 }
@@ -117,18 +154,18 @@ function nav(lang,level,bk,no){
  return '<div class="bk-nav">'+link(list[i-1],ic("left",15)+'<span>'+name(list[i-1])+'</span>')+'<a class="btn" href="#book/'+lang+'/'+level+'">목차</a>'+link(list[i+1],'<span>'+name(list[i+1])+'</span>'+ic("arrow",15))+'</div>';
 }
 function toolbar(){
- return '<div class="bk-tools"><label class="bk-toggle"><input type="checkbox" data-bk-trans'+(showTrans?" checked":"")+'><span>해석 보기</span></label></div>';
+ return '<div class="bk-tools">'+(glossLevel?glossPicker(glossLevel):'')+'<label class="bk-toggle"><input type="checkbox" data-bk-trans'+(showTrans?" checked":"")+'><span>해석 보기</span></label></div>';
 }
 function unitPage(lang,level,bk,u){
  const key=unitKey(lang,level,u.no),study=lang==="ja"?" study":"";
  const grammar=u.grammar.map((g,i)=>'<article class="bk-gram"><div class="bk-gram-head"><span class="bk-gno">'+(i+1)+'</span><div><h3>'+T(lang,g.pattern)+'</h3><p class="bk-meaning"'+EX(lang)+'>'+esc(g.meaning)+'</p></div></div><p class="bk-explain-text"'+EX(lang)+'>'+esc(g.explain)+'</p>'+
   '<ul class="bk-examples">'+g.examples.map(x=>'<li><div class="grow">'+T(lang,x.t)+P(x.p)+K(lang,x.k)+'</div>'+sayBtn(lang,x.t)+'</li>').join("")+'</ul></article>').join("");
- const vocab='<div class="bk-vocab">'+u.vocab.map(v=>'<div class="bk-word"><div class="grow"><b lang="'+BOOKS[lang].attr+'" data-no-furi>'+esc(v.w)+'</b>'+(v.r?'<small lang="'+(lang==="zh"?"zh-Latn":BOOKS[lang].attr)+'">'+esc(v.r)+'</small>':'')+'<span'+(lang==="ko"?' lang="en"':'')+'>'+esc(v.k)+'</span></div>'+sayBtn(lang,v.w)+'</div>').join("")+'</div>';
+ const vocab='<div class="bk-vocab">'+u.vocab.map(v=>'<div class="bk-word"><div class="grow"><b lang="'+BOOKS[lang].attr+'" data-no-furi>'+esc(v.w)+'</b>'+(v.r?'<small lang="'+(lang==="zh"?"zh-Latn":BOOKS[lang].attr)+'">'+esc(v.r)+'</small>':'')+'<span'+EX(lang)+'>'+esc(v.k)+'</span></div>'+sayBtn(lang,v.w)+'</div>').join("")+'</div>';
  const d=u.dialogue,all=d.lines.map(l=>l.t).join("\n");
  const dialogue='<p class="bk-scene"'+EX(lang)+'>'+ic("info",14)+esc(d.scene)+'</p><ol class="bk-lines">'+d.lines.map(l=>'<li><span class="bk-speaker" lang="'+BOOKS[lang].attr+'">'+esc(l.s)+'</span><div class="grow">'+T(lang,l.t)+P(l.p)+K(lang,l.k)+'</div>'+sayBtn(lang,l.t)+'</li>').join("")+'</ol>';
  const r=u.reading;
  const reading='<h3 class="bk-rtitle">'+T(lang,r.title)+'</h3><div class="bk-passage">'+r.text.split(/\n+/).map(p=>'<p lang="'+BOOKS[lang].attr+'">'+esc(p)+'</p>').join("")+'</div>'+(r.p?'<p class="bk-p-block">'+P(r.p)+'</p>':'')+
-  '<details class="bk-trans"'+(showTrans?"":"")+'><summary>'+esc(BOOKS[lang].trans)+' 보기</summary>'+r.k.split(/\n+/).map(p=>'<p'+(lang==="ko"?' lang="en"':'')+'>'+esc(p)+'</p>').join("")+'</details>';
+  '<details class="bk-trans"'+(showTrans?"":"")+'><summary>'+esc(transName(lang))+' 보기</summary>'+r.k.split(/\n+/).map(p=>'<p'+EX(lang)+'>'+esc(p)+'</p>').join("")+'</details>';
  const sec=(id,icon,title,body,extra="")=>'<section class="panel bk-sec" id="bk-'+id+'"><div class="bk-sec-head"><h2>'+ic(icon,18)+esc(title)+'</h2>'+extra+'</div>'+body+'</section>';
  return head(lang,level,u.no+"과 · "+u.title+(u.title_en?" ("+u.title_en+")":""),u.goal,toolbar())+
  '<nav class="bk-jump" aria-label="단원 안 이동">'+[["grammar","문법"],["vocab","단어"],["dialogue","대화"],["reading","읽기"],["quiz","연습 문제"]].map(([id,t])=>'<a href="#book/'+lang+'/'+level+'/'+u.no+'" data-bk-jump="bk-'+id+'">'+t+'</a>').join("")+'</nav>'+
@@ -147,7 +184,7 @@ function testPage(lang,level,bk,t){
  const key=unitKey(lang,level,t.no);
  let offset=0;
  const sections=t.sections.map((s,si)=>{
-  const passages=(s.passages||[]).map((p,i)=>'<article class="bk-passage-box"><span class="micro">지문 '+(i+1)+'</span><div class="bk-passage">'+p.text.split(/\n+/).map(x=>'<p lang="'+BOOKS[lang].attr+'">'+esc(x)+'</p>').join("")+'</div>'+(p.p?'<p class="bk-p-block">'+P(p.p)+'</p>':'')+(p.k?'<details class="bk-trans"><summary>'+esc(BOOKS[lang].trans)+' 보기</summary><p'+(lang==="ko"?' lang="en"':'')+'>'+esc(p.k)+'</p></details>':'')+'</article>').join("");
+  const passages=(s.passages||[]).map((p,i)=>'<article class="bk-passage-box"><span class="micro">지문 '+(i+1)+'</span><div class="bk-passage">'+p.text.split(/\n+/).map(x=>'<p lang="'+BOOKS[lang].attr+'">'+esc(x)+'</p>').join("")+'</div>'+(p.p?'<p class="bk-p-block">'+P(p.p)+'</p>':'')+(p.k?'<details class="bk-trans"><summary>'+esc(transName(lang))+' 보기</summary><p'+EX(lang)+'>'+esc(p.k)+'</p></details>':'')+'</article>').join("");
   const sub=quiz(lang,key+"#"+si,s.exercises,(si+1)+". "+s.name,s.passages).replace('id="bk-quiz"','').replace('<ol class="bk-qs">','<ol class="bk-qs" start="'+(offset+1)+'">'+passages);
   offset+=s.exercises.length;return sub;
  }).join("");
@@ -164,6 +201,7 @@ function remember(lang,level,unit){
 }
 function page(lang,level,unit){
  if(!BOOKS[lang])return home();
+ glossLevel=lang==="ko"?level||"":"";
  if(!level)return shelf(lang);
  if(!BOOKS[lang].levels.includes(level))return shelf(lang);
  if(unit==null||unit==="")return contents(lang,level);
@@ -187,6 +225,8 @@ function record(key){
  store()[base]={s,n,d:todayKey()};activity();persist();
 }
 document.addEventListener("click",e=>{
+ const gl=e.target.closest("[data-bk-gloss]");
+ if(gl){const y=window.scrollY;setGloss(gl.dataset.bkGloss);window.scrollTo(0,y);return;}
  const pick=e.target.closest("[data-bk-pick]");
  if(pick){
   const key=pick.dataset.bkKey,i=Number(pick.dataset.bkPick),j=Number(pick.dataset.bkOpt);
@@ -259,7 +299,7 @@ function hubStrip(lang){
   const inner='<span class="bk-row-cover">'+cover(lang,l)+'<strong>'+esc(label(lang,l))+'</strong></span><span class="bk-row-info">'+(p?'<span class="bar"><i style="width:'+p.pct+'%"></i></span><small>'+p.pct+'%</small>':'<small>준비 중</small>')+'</span>';
   return p?'<a role="listitem" class="bk-row-item'+(on?' on':'')+'" href="#book/'+lang+'/'+l+'"'+(on?' aria-current="true"':'')+'>'+inner+'</a>':'<span role="listitem" class="bk-row-item soon">'+inner+'</span>';
  }).join("")+'</div>';
- return '<section class="bk-hub" style="--course-color:'+color+'">'+headHtml+feature+tiles+'</section>';
+ return '<section class="bk-hub" style="--course-color:'+color+'">'+headHtml+(lang==="ko"?glossPicker(cur):'')+feature+tiles+'</section>';
 }
 /* One line for a language card on #home. */
 function pickRow(lang){
@@ -269,5 +309,5 @@ function pickRow(lang){
  const nx=nextOf(lang,cur),p=progress(lang,cur),n=available(lang).length;
  return '<a class="pick-book" href="#book/'+lang+'/'+cur+(nx?'/'+nx.no:'')+'">'+ic("textbook",17)+'<span><small><span>'+esc(b.exam)+' 교재 '+n+'권</span> · <span>'+esc(label(lang,cur))+'</span> · '+p.pct+'%</small><span>'+(nx?'<span>'+esc(nx.head)+'</span>'+(nx.title?' · '+esc(nx.title):''):'교재를 모두 마쳤습니다')+'</span></span>'+ic("chev",15)+'</a>';
 }
-globalThis.PolyglotBook={hubStrip,pickRow,page,progress,available,label,levels:l=>BOOKS[l]?.levels||[]};
+globalThis.PolyglotBook={hubStrip,pickRow,glossPicker,setGloss,glossLang,GLOSS,page,progress,available,label,levels:l=>BOOKS[l]?.levels||[]};
 })();

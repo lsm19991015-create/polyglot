@@ -130,7 +130,9 @@ function buildLevel(lang,level){
  }
  console.log(lang+"/"+level+": "+units.length+" units, "+reviews.length+" reviews, "+tests.length+" tests built"+(bad?", "+bad+" files with errors":"")+(units.length&&!CHECK?" → "+path.basename(out)+" ("+Math.round(fs.statSync(out).size/1024)+" KB)":""));
  /* Book title and unit titles go into the index so home pages can show "next unit" without loading the book. */
- return {lang,level,units:units.length,reviews:reviews.length,tests:tests.length,title:book.title,titles:units.map(u=>u.title)};
+ /* Japanese and Chinese explanations of the ko books (books/gloss.cjs): the languages that cover the whole book. */
+ const gloss=lang==="ko"?require("./gloss.cjs").emit(lang,level,!CHECK):[];
+ return {lang,level,units:units.length,reviews:reviews.length,tests:tests.length,title:book.title,titles:units.map(u=>u.title),...(gloss.length?{gloss}:{})};
 }
 const [onlyLang,onlyLevel]=arg.split("/");
 const manifest={};

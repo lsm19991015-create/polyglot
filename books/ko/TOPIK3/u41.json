@@ -60,35 +60,115 @@
     }
   ],
   "vocab": [
-    {"w": "근로자", "r": "", "k": "worker, employee"},
-    {"w": "생산성", "r": "", "k": "productivity"},
-    {"w": "업무량", "r": "", "k": "workload"},
-    {"w": "효율적", "r": "", "k": "efficient (효율적으로 = efficiently)"},
-    {"w": "찬성하다", "r": "", "k": "to agree with, to be in favor of"},
-    {"w": "반대하다", "r": "", "k": "to oppose, to be against"},
-    {"w": "주장", "r": "", "k": "claim, argument, position"},
-    {"w": "근거", "r": "", "k": "grounds, basis, evidence"},
-    {"w": "응답자", "r": "", "k": "respondent (to a survey)"},
-    {"w": "비율", "r": "", "k": "ratio, proportion, rate"},
-    {"w": "도입하다", "r": "", "k": "to introduce, to adopt (a system)"},
-    {"w": "여가", "r": "", "k": "leisure, free time"},
-    {"w": "임금", "r": "", "k": "wages, pay"},
-    {"w": "실시하다", "r": "", "k": "to carry out, to conduct"},
-    {"w": "긍정적", "r": "", "k": "positive"},
-    {"w": "부정적", "r": "", "k": "negative"},
-    {"w": "단축하다", "r": "", "k": "to shorten, to reduce (time)"},
-    {"w": "동의하다", "r": "", "k": "to agree (with a person or an idea)"},
-    {"w": "제도", "r": "", "k": "system, institution (rules set up by a society or company)"},
-    {"w": "기업", "r": "", "k": "company, business, enterprise"}
+    {
+      "w": "근로자",
+      "r": "",
+      "k": "worker, employee"
+    },
+    {
+      "w": "생산성",
+      "r": "",
+      "k": "productivity"
+    },
+    {
+      "w": "성과",
+      "r": "",
+      "k": "results, performance, achievements"
+    },
+    {
+      "w": "찬반",
+      "r": "",
+      "k": "for and against, pros and cons (찬반 의견 = opinions for and against)"
+    },
+    {
+      "w": "반론",
+      "r": "",
+      "k": "counterargument, rebuttal"
+    },
+    {
+      "w": "설득력",
+      "r": "",
+      "k": "persuasiveness (설득력이 있다 = to be convincing)"
+    },
+    {
+      "w": "주장",
+      "r": "",
+      "k": "claim, argument, position"
+    },
+    {
+      "w": "근거",
+      "r": "",
+      "k": "grounds, basis, evidence"
+    },
+    {
+      "w": "응답자",
+      "r": "",
+      "k": "respondent (to a survey)"
+    },
+    {
+      "w": "비율",
+      "r": "",
+      "k": "ratio, proportion, rate"
+    },
+    {
+      "w": "도입하다",
+      "r": "",
+      "k": "to introduce, to adopt (a system)"
+    },
+    {
+      "w": "여가",
+      "r": "",
+      "k": "leisure, free time"
+    },
+    {
+      "w": "임금",
+      "r": "",
+      "k": "wages, pay"
+    },
+    {
+      "w": "시행하다",
+      "r": "",
+      "k": "to put into effect, to implement (a policy or system)"
+    },
+    {
+      "w": "긍정적",
+      "r": "",
+      "k": "positive"
+    },
+    {
+      "w": "부정적",
+      "r": "",
+      "k": "negative"
+    },
+    {
+      "w": "단축하다",
+      "r": "",
+      "k": "to shorten, to reduce (time)"
+    },
+    {
+      "w": "동의하다",
+      "r": "",
+      "k": "to agree (with a person or an idea)"
+    },
+    {
+      "w": "제도",
+      "r": "",
+      "k": "system, institution (rules set up by a society or company)"
+    },
+    {
+      "w": "기업",
+      "r": "",
+      "k": "company, business, enterprise"
+    }
   ],
   "dialogue": {
     "scene": "A weekly meeting of a university debate club in Seoul: Jiho, the club president, Ana, an exchange student from Brazil, and Taemin, a business major, discuss the four-day work week",
     "lines": [
       {
         "s": "지호",
-        "t": "오늘 토론 주제는 '주 4일제를 도입해야 하는가?'입니다. 먼저 찬성하는 쪽 의견부터 들어 볼까요?",
+        "t": "오늘 토론 주제는 요즘 찬반 의견이 많은 '주 4일제를 도입해야 하는가?'입니다. 먼저 찬성하는 쪽 의견을 듣고 그다음에 반론을 들어 보겠습니다.",
         "p": "",
-        "k": "Today's debate topic is 'Should we introduce a four-day work week?' Shall we hear from the side in favor first?"
+        "k": "Today's debate topic, which has many people for and against it these days, is 'Should we introduce a four-day work week?' We'll hear from the side in favor first and then the counterarguments."
       },
       {
         "s": "아나",
@@ -104,7 +184,7 @@
       },
       {
         "s": "아나",
-        "t": "실제로 주 4일제를 실시한 회사들을 보면 회의를 줄이고 일을 더 효율적으로 해서 성과가 오히려 좋아졌다고 해요.",
+        "t": "실제로 주 4일제를 시행한 회사들을 보면 회의를 줄이고 일을 더 효율적으로 해서 성과가 오히려 좋아졌다고 해요.",
         "p": "",
         "k": "Actually, companies that tried the four-day week cut down on meetings and worked more efficiently, and they say their results even improved."
       },
@@ -134,9 +214,9 @@
       },
       {
         "s": "지호",
-        "t": "두 분 다 좋은 근거를 들어 주셨네요. 여가가 늘어나는 건 긍정적이지만 회사의 부담도 함께 생각해야 한다는 말씀이군요.",
+        "t": "두 분 다 설득력 있는 근거를 들어 주셨네요. 여가가 늘어나는 건 긍정적이지만 회사의 부담도 함께 생각해야 한다는 말씀이군요.",
         "p": "",
-        "k": "You both gave good reasons. So more leisure time is positive, but we also need to think about the burden on companies."
+        "k": "You both gave convincing reasons. So more leisure time is positive, but we also need to think about the burden on companies."
       },
       {
         "s": "아나",
@@ -162,14 +242,24 @@
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank.\n저는 쉬는 날이 늘면 일의 효율도 (　) 생각합니다.",
-      "options": ["높아지냐고", "높아진다고", "높아지라고", "높아지자고"],
+      "options": [
+        "높아지냐고",
+        "높아진다고",
+        "높아지라고",
+        "높아지자고"
+      ],
       "answer": 1,
       "explain": "An opinion is expressed with -다고 생각하다, and 높아지다 is a verb, so it takes -ㄴ다고: 높아진다고. -냐고 reports a question, -(으)라고 an order and -자고 a suggestion, none of which fits 'I think that'."
     },
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank in this newspaper headline.\n주 4일제, 모든 회사에 (　)?",
-      "options": ["맞은가", "맞다고", "맞으라고", "맞는가"],
+      "options": [
+        "맞은가",
+        "맞다고",
+        "맞으라고",
+        "맞는가"
+      ],
       "answer": 3,
       "explain": "A headline asks its question in the written style, and 맞다 (to fit, to suit) is a verb, so it takes -는가: 맞는가. ×맞은가 uses the adjective form, and 맞다고 and 맞으라고 are reported statements or orders, not questions."
     },
@@ -188,35 +278,60 @@
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n설문 조사에 참여한 (　)의 절반 이상이 주 4일제에 찬성했다.",
-      "options": ["임금", "생산성", "응답자", "제도"],
+      "options": [
+        "임금",
+        "생산성",
+        "응답자",
+        "제도"
+      ],
       "answer": 2,
       "explain": "The people who took part in a survey are its 응답자 (respondents), and only people can be in favor of something. 임금 (pay), 생산성 (productivity) and 제도 (system) cannot agree or disagree."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n일하는 시간을 줄였지만 (　)이 떨어지지 않아서 회사도 만족하고 있다.",
-      "options": ["생산성", "여가", "근거", "응답자"],
+      "options": [
+        "생산성",
+        "여가",
+        "근거",
+        "응답자"
+      ],
       "answer": 0,
       "explain": "The company is satisfied because output did not fall although hours were cut, so 생산성 (productivity) fits. Less work time means more 여가, not less, and 근거 (grounds) and 응답자 (respondent) do not 'fall' here."
     },
     {
       "type": "vocab",
       "q": "Choose the expression closest in meaning to the part in 【 】.\n그 회사는 다음 달부터 근무 시간을 【단축하기로】 했다.",
-      "options": ["늘리기로", "바꾸지 않기로", "지키기로", "줄이기로"],
+      "options": [
+        "늘리기로",
+        "바꾸지 않기로",
+        "지키기로",
+        "줄이기로"
+      ],
       "answer": 3,
       "explain": "단축하다 means to shorten time, so it is closest to 줄이다: 줄이기로. 늘리다 is the opposite, and 바꾸지 않다 (not change) and 지키다 (keep to) do not mean shortening."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n가: 태민 씨 의견에 (　)?\n나: 네, 저도 같은 생각이에요.",
-      "options": ["실시하세요", "동의하세요", "도입하세요", "단축하세요"],
+      "options": [
+        "실시하세요",
+        "동의하세요",
+        "도입하세요",
+        "단축하세요"
+      ],
       "answer": 1,
       "explain": "The answer 'Yes, I think the same' shows that the question is whether you agree with someone's opinion: 의견에 동의하다. You 실시하다 (carry out) a survey, 도입하다 (introduce) a system and 단축하다 (shorten) time, not an opinion."
     },
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank.\n가: 임금이 줄어들면 어떻게 될까요?\n나: 저는 주 4일제에 찬성하는 사람이 많이 (　) 봅니다.",
-      "options": ["줄어들라고", "줄어들자고", "줄어들 거라고", "줄어드냐고"],
+      "options": [
+        "줄어들라고",
+        "줄어들자고",
+        "줄어들 거라고",
+        "줄어드냐고"
+      ],
       "answer": 2,
       "explain": "The speaker predicts a future result as an opinion, so the future form -(으)ㄹ 거라고 + 보다 is needed: 줄어들 거라고 봅니다. -(으)라고 (order), -자고 (suggestion) and -냐고 (question) cannot express an opinion."
     },

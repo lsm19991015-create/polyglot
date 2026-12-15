@@ -31,7 +31,7 @@
     {"w": "출입국", "r": "", "k": "immigration, entry and exit (of a country)"},
     {"w": "비자", "r": "", "k": "visa"},
     {"w": "체류", "r": "", "k": "stay, residence (in a foreign country)"},
-    {"w": "만료되다", "r": "", "k": "to expire"},
+    {"w": "기한", "r": "", "k": "time limit, deadline (of validity)"},
     {"w": "목적", "r": "", "k": "purpose"},
     {"w": "담당자", "r": "", "k": "person in charge"},
     {"w": "답변", "r": "", "k": "answer, reply"},
@@ -103,10 +103,10 @@
     },
     {
       "type": "vocab",
-      "q": "Choose the best word for the blank.\n체류 기간이 다음 주에 (　) 빨리 비자를 연장해야 해요.",
-      "options": ["발급돼서", "만료돼서", "해당돼서", "첨부돼서"],
+      "q": "Choose the best word for the blank.\n체류 (　)이 다음 주까지라서 빨리 비자를 연장해야 해요.",
+      "options": ["발급", "기한", "해당", "첨부"],
       "answer": 1,
-      "explain": "A period of stay that ends is 만료되다 (expire), which is why the visa must be extended. 발급되다 (be issued), 해당되다 (apply to) and 첨부되다 (be attached) do not describe a time limit ending."
+      "explain": "The permitted period of stay ends next week, so the word is 기한 (time limit): 체류 기한. 발급 (issuing), 해당 (applying to) and 첨부 (attaching) are not periods of time and cannot end on a date."
     },
     {
       "type": "vocab",

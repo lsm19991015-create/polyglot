@@ -208,6 +208,14 @@ function paint(msg,attention){
  const s=box.querySelector(".tr-status");if(s)s.textContent=msg||"";
  box.classList.toggle("attention",!!attention);
 }
+/* On Korean pages the remote also picks the explanation language of the Korean textbooks (book.js). */
+const GLOSS_LABEL={ko:"한국어 교재 해설",en:"Korean textbook notes",ja:"韓国語教材の解説",zh:"韩语教材讲解"};
+const koPage=()=>/^#(ko|book\/ko|script\/ko|studio\/ko)(\/|$)/.test(location.hash)||(!location.hash||location.hash==="#home")&&typeof state!=="undefined"&&state.settings?.lang==="ko";
+function glossRow(){
+ const B=globalThis.PolyglotBook;if(!B?.GLOSS||!koPage())return "";
+ const g=B.glossLang();
+ return '<label class="tr-row"><span>'+GLOSS_LABEL[ui()]+'</span><select data-tr="gloss">'+Object.entries(B.GLOSS).map(([c,v])=>'<option value="'+c+'"'+(c===g?" selected":"")+'>'+v.name+'</option>').join("")+'</select></label>';
+}
 function render(){
  const w=words(),cur=ui();
  box.innerHTML=
@@ -218,6 +226,7 @@ function render(){
   '<div class="tr-head"><b>'+w.title+'</b><button type="button" class="tr-close" data-tr="close" aria-label="×">×</button></div>'+
   '<label class="tr-row"><span>'+w.lang+'</span><select data-tr="lang">'+TARGETS.map(c=>'<option value="'+c+'"'+(c===(cur==="ko"?pending:cur)?" selected":"")+'>'+NAMES[c]+'</option>').join("")+(cur==="ko"?'':'<option value="ko">'+NAMES.ko+'</option>')+'</select></label>'+
   '<label class="tr-row tr-switch"><span>'+w.on+'</span><input type="checkbox" data-tr="on"'+(on?" checked":"")+'><i aria-hidden="true"></i></label>'+
+  glossRow()+
   '<p class="tr-note">'+w.note+'</p><p class="tr-status" role="status">'+(status||(on?(engine==="web"?w.web:""):w.off))+'</p>'+
  '</div>';
 }
@@ -232,6 +241,7 @@ function mount(){
  });
  box.addEventListener("change",async e=>{
   const el=e.target;
+  if(el.dataset.tr==="gloss"){globalThis.PolyglotBook?.setGloss(el.value);return;}
   if(el.dataset.tr==="lang"){
    /* The language here is the same setting as the display language. */
    const v=el.value;
@@ -259,7 +269,9 @@ function mount(){
  document.addEventListener("click",e=>{if(box.classList.contains("open")&&!box.contains(e.target))box.classList.remove("open");});
 }
 function boot(){
- mount();shield(document.body);
+ mount();
+ const again=()=>{if(box&&!box.contains(document.activeElement))render();};
+ addEventListener("hashchange",again);document.addEventListener("polyglot-gloss",again);shield(document.body);
  if(ui()==="ko")on=false;
  if(!on)googleCookie("");
  if(on)start(false);

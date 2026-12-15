@@ -3199,5 +3199,10 @@ globalThis.POLYGLOT_I18N={
 "CEFR A{0} 종합 교재": {"en": "CEFR A{0} Complete Textbook", "ja": "CEFR A{0} 総合教材", "zh": "CEFR A{0} 综合教材"},
 "CEFR B{0} 종합 교재": {"en": "CEFR B{0} Complete Textbook", "ja": "CEFR B{0} 総合教材", "zh": "CEFR B{0} 综合教材"},
 "CEFR C{0} 종합 교재": {"en": "CEFR C{0} Complete Textbook", "ja": "CEFR C{0} 総合教材", "zh": "CEFR C{0} 综合教材"},
-"HSK {0}급 종합 교재": {"en": "HSK {0} Complete Textbook", "ja": "HSK {0}級 総合教材", "zh": "HSK {0}级 综合教材"}
+"HSK {0}급 종합 교재": {"en": "HSK {0} Complete Textbook", "ja": "HSK {0}級 総合教材", "zh": "HSK {0}级 综合教材"},
+"해설 언어": {"en": "Notes in", "ja": "解説の言語", "zh": "讲解语言"},
+"日本語 보기": {"en": "Show Japanese", "ja": "日本語を表示", "zh": "显示日语"},
+"中文 보기": {"en": "Show Chinese", "ja": "中国語を表示", "zh": "显示中文"},
+"日本語 해설은 준비 중이라 지금은 영어로 보여 드립니다.": {"en": "Japanese notes are being prepared, so English is shown for now.", "ja": "日本語の解説は準備中のため、今は英語で表示しています。", "zh": "日语讲解正在准备中，目前以英语显示。"},
+"中文 해설은 준비 중이라 지금은 영어로 보여 드립니다.": {"en": "Chinese notes are being prepared, so English is shown for now.", "ja": "中国語の解説は準備中のため、今は英語で表示しています。", "zh": "中文讲解正在准备中，目前以英语显示。"}
 };
