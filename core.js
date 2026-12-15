@@ -48,7 +48,7 @@ const itemFor = key => {const [c,i] = (key||"").split("-");return DATABASE[c]?.[
 const todayKey=(date=new Date())=>date.getFullYear()+"-"+num(date.getMonth()+1)+"-"+num(date.getDate());
 function dayShift(n,origin=new Date()){const d=new Date(origin);d.setDate(d.getDate()+n);return d;}
 function getWeek(){const off=(new Date().getDay()+6)%7;return Array.from({length:7},(_,i)=>dayShift(i-off));}
-const EMPTY={lang:{},studio:{},book:{},done:{},sessions:{},cards:{},activity:{},last:"",settings:{name:"학습자",days:4,speed:0.85}};
+const EMPTY={lang:{},studio:{},book:{},bookLast:{},done:{},sessions:{},cards:{},activity:{},last:"",settings:{name:"학습자",days:4,speed:0.85}};
 let state=structuredClone(EMPTY);
 let viewer=null, baseline=new Map(), pending=new Map(), saveTimer, saving=false;
 function snapshot(){

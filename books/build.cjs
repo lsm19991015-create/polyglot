@@ -129,7 +129,8 @@ function buildLevel(lang,level){
   fs.writeFileSync(out,'"use strict";\n(globalThis.PolyglotBooks??={})['+JSON.stringify(lang+"/"+level)+']='+JSON.stringify(book)+';\n');
  }
  console.log(lang+"/"+level+": "+units.length+" units, "+reviews.length+" reviews, "+tests.length+" tests built"+(bad?", "+bad+" files with errors":"")+(units.length&&!CHECK?" → "+path.basename(out)+" ("+Math.round(fs.statSync(out).size/1024)+" KB)":""));
- return {lang,level,units:units.length,reviews:reviews.length,tests:tests.length};
+ /* Book title and unit titles go into the index so home pages can show "next unit" without loading the book. */
+ return {lang,level,units:units.length,reviews:reviews.length,tests:tests.length,title:book.title,titles:units.map(u=>u.title)};
 }
 const [onlyLang,onlyLevel]=arg.split("/");
 const manifest={};
