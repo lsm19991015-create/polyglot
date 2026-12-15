@@ -1,0 +1,149 @@
+{
+  "no": 32,
+  "title": "지금은 쉬는 게 나아요",
+  "title_en": "It's Better to Rest for Now",
+  "goal": "Compare two options and recommend the better one when talking about jobs and careers.",
+  "grammar": [
+    {
+      "pattern": "-는 게 낫다",
+      "meaning": "it's better to …, you'd better …",
+      "explain": "Attach -는 게 (short for -는 것이) to a verb stem and add 낫다 (to be better): 가는 게 낫다, 먹는 게 낫다; for ㄹ stems the ㄹ drops (만들다 → 만드는 게). 낫다 is ㅅ-irregular, so it becomes 나아요, 나을 거예요, 나았어요 and 낫겠어요, never ×낫아요. The expression compares two choices and picks one, often with N보다 or -는 것보다: 택시보다 지하철을 타는 게 나아요; with -았/었을 거예요 it looks back at a better choice that was not made. Compare -는 게 좋겠다, which is simply advice, while -는 게 낫다 says one option is better than another."
+      ,
+      "examples": [
+        {"t": "지금은 길이 막히니까 택시보다 지하철을 타는 게 나아요.", "p": "", "k": "The roads are jammed now, so it's better to take the subway than a taxi."},
+        {"t": "몸이 안 좋으면 무리하지 말고 집에서 쉬는 게 낫겠어요.", "p": "", "k": "If you're not feeling well, you'd better not push yourself and rest at home."},
+        {"t": "혼자 고민하는 것보다 상담사와 이야기하는 게 나아요.", "p": "", "k": "Talking with a counselor is better than worrying about it alone."},
+        {"t": "그때 그 회사에 들어가는 게 나았을까요?", "p": "", "k": "Would it have been better to join that company back then?"}
+      ]
+    },
+    {
+      "pattern": "-기보다(는)",
+      "meaning": "rather than …, more … than …",
+      "explain": "Attach -기보다(는) to a verb or adjective stem with no change for 받침: 지원하기보다는, 읽기보다, 어렵기보다는. It sets aside the first action or quality and puts the second one forward, so the second clause often ends in -(으)세요, -는 게 낫다 or a description: 여기저기 지원하기보다는 맞는 회사를 찾으세요. With an adjective it corrects a description: 어렵기보다는 시간이 많이 걸려요 (it's not so much hard as time-consuming). N보다 compares two nouns (지하철이 버스보다 빨라요), but to compare actions or qualities use -기보다; adding 는 makes the contrast stronger and sounds a little more formal."
+      ,
+      "examples": [
+        {"t": "무조건 많이 지원하기보다는 나에게 맞는 회사를 찾아보세요.", "p": "", "k": "Rather than just applying to lots of places, look for a company that suits you."},
+        {"t": "주말에는 집에서 쉬기보다 밖에서 운동하는 걸 좋아해요.", "p": "", "k": "On weekends I like exercising outside rather than resting at home."},
+        {"t": "이 일은 어렵기보다는 시간이 많이 걸려요.", "p": "", "k": "This job isn't so much difficult as time-consuming."},
+        {"t": "돈을 많이 벌기보다 일하면서 보람을 느끼고 싶어요.", "p": "", "k": "Rather than earning a lot of money, I want to feel my work is worthwhile."}
+      ]
+    }
+  ],
+  "vocab": [
+    {"w": "구직자", "r": "", "k": "job seeker"},
+    {"w": "적성", "r": "", "k": "aptitude, what suits you"},
+    {"w": "연봉", "r": "", "k": "annual salary"},
+    {"w": "정규직", "r": "", "k": "permanent (full-time) position"},
+    {"w": "계약직", "r": "", "k": "contract position, fixed-term job"},
+    {"w": "대기업", "r": "", "k": "large company, conglomerate"},
+    {"w": "중소기업", "r": "", "k": "small or medium-sized company"},
+    {"w": "안정적", "r": "", "k": "stable (안정적이다, 안정적인)"},
+    {"w": "업종", "r": "", "k": "industry, type of business"},
+    {"w": "복지", "r": "", "k": "welfare; employee benefits"},
+    {"w": "성장하다", "r": "", "k": "to grow, to develop"},
+    {"w": "조급하다", "r": "", "k": "to be impatient, in a hurry"},
+    {"w": "공백", "r": "", "k": "gap, blank (e.g. a gap in your career)"},
+    {"w": "재충전", "r": "", "k": "recharging (rest to regain energy)"},
+    {"w": "일자리", "r": "", "k": "job, job opening"},
+    {"w": "직무", "r": "", "k": "duties, job role"},
+    {"w": "경쟁률", "r": "", "k": "competition rate (applicants per opening)"},
+    {"w": "쌓다", "r": "", "k": "to pile up; to build up (experience, skills)"},
+    {"w": "희망하다", "r": "", "k": "to hope for, to wish for"},
+    {"w": "장단점", "r": "", "k": "pros and cons, strengths and weaknesses"}
+  ],
+  "dialogue": {
+    "scene": "A youth employment center in Daegu: career counselor Seo Ji-hye meets Nguyen Van Tuan, a Vietnamese graduate of a Daegu university who has been looking for a job for three months",
+    "lines": [
+      {"s": "투안", "t": "선생님, 요즘 너무 힘들어서 아무것도 못 하겠어요. 석 달 동안 서른 군데나 지원했는데 다 떨어졌어요.", "p": "", "k": "I'm so worn out these days that I can't do anything. In three months I applied to thirty places, and I was turned down by all of them."},
+      {"s": "서지혜", "t": "정말 많이 힘드셨겠어요. 주로 어떤 회사에 지원하셨어요?", "p": "", "k": "That must have been really hard. What kind of companies did you mostly apply to?"},
+      {"s": "투안", "t": "대부분 대기업이에요. 연봉도 높고 복지도 좋으니까요.", "p": "", "k": "Mostly big companies. The salaries are high and the benefits are good."},
+      {"s": "서지혜", "t": "대기업은 경쟁률이 아주 높아요. 여기저기 지원하기보다는 투안 씨 적성에 맞는 직무를 먼저 찾는 게 나아요.", "p": "", "k": "Competition for big companies is very high. Rather than applying everywhere, it's better to first find a role that suits you."},
+      {"s": "투안", "t": "그런데 공백이 길어지면 불리하지 않을까요? 자꾸 조급한 마음이 들어요.", "p": "", "k": "But won't a long gap count against me? I keep feeling impatient."},
+      {"s": "서지혜", "t": "그 마음은 이해해요. 하지만 지금처럼 지친 상태로 면접을 보기보다는 2주쯤 쉬면서 재충전하는 게 나을 거예요.", "p": "", "k": "I understand that feeling. But rather than going to interviews as exhausted as you are now, it would be better to rest for about two weeks and recharge."},
+      {"s": "투안", "t": "그럼 쉬고 나서는 중소기업에 지원해 볼까요?", "p": "", "k": "Then after resting, should I try applying to smaller companies?"},
+      {"s": "서지혜", "t": "좋은 중소기업도 많아요. 회사가 작으면 여러 가지 일을 직접 해 보면서 빨리 성장할 수 있어요.", "p": "", "k": "There are plenty of good small companies. At a small company you can try many kinds of work yourself and grow quickly."},
+      {"s": "투안", "t": "정규직이 아니라 계약직이어도 괜찮을까요?", "p": "", "k": "Would it be all right even if it's a contract job rather than a permanent one?"},
+      {"s": "서지혜", "t": "처음에는 원하는 업종에서 경험을 쌓는 게 더 중요할 수도 있어요. 장단점을 같이 정리해 봐요.", "p": "", "k": "At first, building experience in the industry you want might matter more. Let's sort out the pros and cons together."},
+      {"s": "투안", "t": "네. 혼자 고민하기보다 선생님하고 이야기하니까 마음이 훨씬 편해졌어요.", "p": "", "k": "Okay. Talking with you instead of worrying alone has made me feel much better."},
+      {"s": "서지혜", "t": "다음 주에는 적성 검사를 해 보고 희망하는 직무를 같이 정해 봐요.", "p": "", "k": "Next week let's do an aptitude test and decide together on the kind of role you want."}
+    ]
+  },
+  "reading": {
+    "title": "첫 직장, 이름보다 '나'를 보고 고르자",
+    "text": "취업을 준비하는 청년들은 대부분 연봉이 높고 이름이 잘 알려진 대기업에 들어가고 싶어 한다. 그러나 대기업의 경쟁률은 보통 수십 대 일이 넘는다. 그래서 몇 년 동안 같은 회사에만 지원하다가 공백 기간이 길어지는 구직자도 적지 않다.\n전문가들은 회사의 이름을 보고 지원하기보다는 자신의 적성과 원하는 직무를 먼저 생각하는 게 낫다고 말한다. 연봉이 높은 회사라도 적성에 맞지 않는 일을 하면 오래 다니기 어렵기 때문이다. 또한 중소기업에도 복지가 좋고 빠르게 성장하는 회사가 많다. 작은 회사에서는 여러 가지 업무를 직접 해 볼 수 있어서 짧은 시간에 경험을 쌓기에 좋다.\n구직 활동이 길어져서 몸과 마음이 지쳤다면 잠시 쉬는 것도 방법이다. 조급한 마음으로 아무 회사에나 지원하기보다 며칠이라도 쉬면서 재충전하는 게 낫다. 쉬는 동안 자신이 무엇을 할 때 즐거운지, 어떤 환경에서 일하고 싶은지 정리해 보자. 첫 직장은 끝이 아니라 시작이다. 남들의 기준보다 나에게 맞는 일자리를 찾는 것이 더 중요하다.",
+    "p": "",
+    "k": "Most young people preparing for jobs want to join a well-known large company with a high salary. However, competition for large companies is usually more than several dozen applicants per opening. So quite a few job seekers spend years applying only to the same companies and end up with a long gap.\nExperts say it is better to think first about your own aptitude and the role you want, rather than applying because of a company's name. Even at a company with a high salary, it is hard to stay long if the work does not suit you. Also, many small and medium-sized companies have good benefits and are growing fast. At a small company you can do many kinds of work yourself, so it is a good place to build experience in a short time.\nIf a long job search has worn you out physically and mentally, taking a short break is one option. Rather than applying to any company at all out of impatience, it is better to rest and recharge, even for a few days. While you rest, sort out what you enjoy doing and what kind of environment you want to work in. Your first job is not the end but the beginning. Finding a job that suits you matters more than other people's standards."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n가: 열이 많이 나는데 그래도 출근할까요?\n나: 무리하지 말고 오늘은 집에서 (　).",
+      "options": ["쉬기보다는요", "쉬는 게 나아요", "쉬었나 봐요", "쉬는 척해요"],
+      "answer": 1,
+      "explain": "나 is recommending the better choice, so -는 게 나아요 (you'd better) fits. 쉬기보다는요 would mean 'rather than resting', the opposite of the advice; 쉬었나 봐요 is a guess and 쉬는 척해요 means pretending to rest."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n회사 이름만 보고 (　) 내 적성에 맞는지 먼저 생각해 보세요.",
+      "options": ["지원하기보다는", "지원하도록", "지원할 뻔하고", "지원해 가지고"],
+      "answer": 0,
+      "explain": "The sentence sets aside one way of choosing and recommends another, so -기보다는 (rather than) fits. 지원하도록 (so that you apply), 지원할 뻔하고 (almost applied) and 지원해 가지고 (applied and so) do not lead to 'think first about your aptitude'."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct sentence.",
+      "options": ["버스보다 지하철을 타는 게 낫아요.", "저는 운동하기보다는 책을 읽어요 좋아해요.", "오늘은 집에서 쉬는 게 나을 거예요.", "방이 춥기보다 따뜻하는 게 나아요."],
+      "answer": 2,
+      "explain": "나을 거예요 correctly drops the ㅅ of 낫다 before a vowel. ×낫아요 keeps the ㅅ (it should be 나아요), the second option has two verb endings in a row, and 따뜻하다 is an adjective, so ×따뜻하는 게 is wrong."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n이 회사는 (　)이/가 높아서 1년에 받는 돈이 많아요.",
+      "options": ["공백", "적성", "직무", "연봉"],
+      "answer": 3,
+      "explain": "The money you receive in a year is your annual salary, 연봉. 공백 (gap), 적성 (aptitude) and 직무 (duties) are not amounts of money."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n1년 동안만 일하기로 하고 (　)(으)로 들어갔어요.",
+      "options": ["계약직", "정규직", "대기업", "구직자"],
+      "answer": 0,
+      "explain": "A job you agree to do for a set period, here one year, is a contract position, 계약직. 정규직 is permanent, 대기업 is a type of company, and 구직자 is a person looking for work."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the expression closest in meaning to the part in 【 】.\n빨리 취업해야 한다는 생각에 마음이 【조급해요】.",
+      "options": ["편해요", "기뻐요", "급해요", "고마워요"],
+      "answer": 2,
+      "explain": "조급하다 means feeling impatient and hurried, so 급해요 is closest. 편해요 (at ease) is the opposite, and 기뻐요 (glad) and 고마워요 (thankful) are unrelated."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n일주일 동안 푹 쉬면서 (　)을/를 하고 나니 다시 일할 힘이 생겼어요.",
+      "options": ["경쟁률", "재충전", "장단점", "업종"],
+      "answer": 1,
+      "explain": "Resting to get your energy back is 재충전 (recharging), which fits 힘이 생겼어요. 경쟁률 (competition rate), 장단점 (pros and cons) and 업종 (industry) are not things you do while resting."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n작은 회사에서 여러 가지 일을 하면서 좋은 경험을 많이 (　).",
+      "options": ["희망했어요", "성장했어요", "쉬었어요", "쌓았어요"],
+      "answer": 3,
+      "explain": "Experience goes with 쌓다 (build up): 경험을 쌓았어요. 성장했어요 (grew) cannot take 경험을 as its object, and 희망했어요 (hoped for) and 쉬었어요 (rested) do not fit 'while doing many kinds of work'."
+    },
+    {
+      "type": "reading",
+      "q": "According to the text, which is true?",
+      "options": ["중소기업 중에도 복지가 좋은 회사가 많다.", "대기업의 경쟁률은 보통 두세 대 일이다.", "연봉이 높으면 적성에 맞지 않아도 오래 다닐 수 있다.", "구직 활동이 길어지면 쉬지 말고 계속 지원해야 한다."],
+      "answer": 0,
+      "explain": "The text says 중소기업에도 복지가 좋고 빠르게 성장하는 회사가 많다. Competition for big companies is several dozen to one, a job that does not suit you is hard to keep even with a high salary, and the text recommends resting when you are worn out."
+    },
+    {
+      "type": "reading",
+      "q": "What is the main idea of the text?",
+      "options": ["대기업에 들어가려면 몇 년 동안 준비해야 한다.", "구직 활동 중에는 쉬는 시간을 줄여야 한다.", "회사 이름보다 자신에게 맞는 일을 기준으로 첫 직장을 골라야 한다.", "첫 직장은 연봉이 가장 중요하다."],
+      "answer": 2,
+      "explain": "The text keeps returning to one point: choose your first job by your aptitude and the role you want, not by a company's fame, and rest if you need to. It does not recommend years of preparation, less rest or choosing by salary."
+    }
+  ]
+}
