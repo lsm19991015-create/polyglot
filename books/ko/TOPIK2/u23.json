@@ -1,0 +1,363 @@
+{
+  "no": 23,
+  "title": "택배가 언제 오는지 알아요?",
+  "title_en": "Do You Know When the Parcel Will Come?",
+  "goal": "Ask indirect questions and make polite requests.",
+  "grammar": [
+    {
+      "pattern": "-(으)ㄴ지/-는지/-(으)ㄹ지",
+      "meaning": "whether, (who/what/when …) — questions inside a sentence",
+      "explain": "To put a question inside a longer sentence, before verbs like 알다, 모르다, 궁금하다, 물어보다 or 확인하다, change its ending to -지: 택배가 언제 와요? → 택배가 언제 오는지 알아요? Verbs and 있다/없다 take -는지 (오는지, 있는지), past forms take -았/었는지 (왔는지), and guesses about the future take -(으)ㄹ지 (올지). Adjectives take -(으)ㄴ지 (비싼지, 작은지, 먼지) and nouns take -인지 (얼마인지, 누구인지). A yes/no question works the same way: 왔는지 안 왔는지 몰라요 (I don't know whether it came or not). A common mistake is keeping the normal ending, as in ×언제 와요 알아요?; also note that -는지 is written together, while -(으)ㄴ 지 with a space means 'since' (한국에 온 지 1년).",
+      "examples": [
+        {
+          "t": "택배가 언제 오는지 알아요?",
+          "p": "Taekbaega eonje oneunji arayo?",
+          "k": "Do you know when the parcel is coming?"
+        },
+        {
+          "t": "어제 주문한 옷이 왔는지 확인해 보세요.",
+          "p": "Eoje jumunhan osi wanneunji hwaginhae boseyo.",
+          "k": "Check whether the clothes you ordered yesterday have arrived."
+        },
+        {
+          "t": "이 가방이 얼마인지 물어볼까요?",
+          "p": "I gabangi eolmainji mureobolkkayo?",
+          "k": "Shall I ask how much this bag is?"
+        },
+        {
+          "t": "내일 비가 올지 안 올지 모르겠어요.",
+          "p": "Naeil biga olji an olji moreugesseoyo.",
+          "k": "I don't know whether it will rain tomorrow or not."
+        }
+      ]
+    },
+    {
+      "pattern": "-아/어 주시겠어요?",
+      "meaning": "could you please …? (a very polite request)",
+      "explain": "-아/어 주시겠어요? asks someone to do something for you in a very polite, gentle way, and it is more polite than -아/어 주세요. Use the same stem as the 해요 form: 맡아요 → 맡아 주시겠어요?, 기다려요 → 기다려 주시겠어요?, 도와요 (돕다) → 도와주시겠어요?. The usual answers are 네, 그럴게요, 알겠습니다 or 네, 그렇게 할게요. Do not confuse it with -(으)시겠어요? from Unit 18, which offers something to the listener: 커피 드시겠어요? means 'Would you like some coffee?', while 커피 좀 사 주시겠어요? means 'Could you buy me a coffee?'.",
+      "examples": [
+        {
+          "t": "이 상자를 경비실에 맡아 주시겠어요?",
+          "p": "I sangjareul gyeongbisire mata jusigesseoyo?",
+          "k": "Could you please keep this box at the security office?"
+        },
+        {
+          "t": "잠깐만 기다려 주시겠어요?",
+          "p": "Jamkkanman gidaryeo jusigesseoyo?",
+          "k": "Could you wait just a moment, please?"
+        },
+        {
+          "t": "연락처를 여기에 써 주시겠어요?",
+          "p": "Yeollakcheoreul yeogie sseo jusigesseoyo?",
+          "k": "Could you write your contact number here, please?"
+        },
+        {
+          "t": "가: 문 좀 열어 주시겠어요? — 나: 네, 그럴게요.",
+          "p": "Ga: Mun jom yeoreo jusigesseoyo? — Na: Ne, geureolgeyo.",
+          "k": "A: Could you open the door for me, please? — B: Sure, I will."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "배송",
+      "r": "baesong",
+      "k": "delivery, shipping"
+    },
+    {
+      "w": "배송비",
+      "r": "baesongbi",
+      "k": "shipping fee, delivery charge"
+    },
+    {
+      "w": "반품하다",
+      "r": "banpumhada",
+      "k": "to return (goods you bought)"
+    },
+    {
+      "w": "결제하다",
+      "r": "gyeoljehada",
+      "k": "to pay (by card or online)"
+    },
+    {
+      "w": "쇼핑몰",
+      "r": "syopingmol",
+      "k": "online shopping site; shopping mall"
+    },
+    {
+      "w": "운송장 번호",
+      "r": "unsongjang beonho",
+      "k": "tracking number (of a parcel)"
+    },
+    {
+      "w": "조회하다",
+      "r": "johoehada",
+      "k": "to look up, to check (records online)"
+    },
+    {
+      "w": "부재중",
+      "r": "bujaejung",
+      "k": "while (someone is) out, not at home"
+    },
+    {
+      "w": "맡기다",
+      "r": "matgida",
+      "k": "to leave (something) with someone, to entrust"
+    },
+    {
+      "w": "찾아가다",
+      "r": "chajagada",
+      "k": "to go and pick up, to collect"
+    },
+    {
+      "w": "깨지다",
+      "r": "kkaejida",
+      "k": "to break, to get broken"
+    },
+    {
+      "w": "품절",
+      "r": "pumjeol",
+      "k": "sold out, out of stock"
+    },
+    {
+      "w": "쿠폰",
+      "r": "kupon",
+      "k": "coupon"
+    },
+    {
+      "w": "연락처",
+      "r": "yeollakcheo",
+      "k": "contact information, phone number"
+    },
+    {
+      "w": "경비원",
+      "r": "gyeongbiwon",
+      "k": "security guard (of an apartment complex)"
+    },
+    {
+      "w": "택배함",
+      "r": "taekbaeham",
+      "k": "parcel locker"
+    },
+    {
+      "w": "당일",
+      "r": "dangil",
+      "k": "the same day"
+    },
+    {
+      "w": "배송지",
+      "r": "baesongji",
+      "k": "delivery address"
+    },
+    {
+      "w": "궁금하다",
+      "r": "gunggeumhada",
+      "k": "to wonder, to be curious"
+    },
+    {
+      "w": "뜯다",
+      "r": "tteutda",
+      "k": "to tear open, to unwrap"
+    }
+  ],
+  "dialogue": {
+    "scene": "The security office of an apartment complex in Gwangmyeong: Aigerim, an office worker from Kazakhstan, asks the security guard Park Yeongsu about her parcels",
+    "lines": [
+      {
+        "s": "아이게림",
+        "t": "안녕하세요, 아저씨. 저 1203호에 사는데요, 혹시 제 택배가 여기 왔는지 아세요?",
+        "p": "Annyeonghaseyo, ajeossi. Jeo 1203 hoe saneundeyo, hoksi je taekbaega yeogi wanneunji aseyo?",
+        "k": "Hello. I live in unit 1203. Do you happen to know whether my parcel has arrived here?"
+      },
+      {
+        "s": "박영수",
+        "t": "1203호요? 오늘 온 상자가 많아서 좀 찾아봐야 해요. 받는 사람 이름이 어떻게 돼요?",
+        "p": "1203 hoyo? Oneul on sangjaga manaseo jom chajabwaya haeyo. Banneun saram ireumi eotteoke dwaeyo?",
+        "k": "Unit 1203? A lot of boxes came today, so I'll have to look. What's the name of the recipient?"
+      },
+      {
+        "s": "아이게림",
+        "t": "아이게림이에요. 오후에 제가 집에 없어서 기사님이 여기에 맡기셨을 거예요.",
+        "p": "Aigerimieyo. Ohue jega jibe eopseoseo gisanimi yeogie matgisyeosseul geoyeyo.",
+        "k": "Aigerim. I was out this afternoon, so the delivery driver probably left it here."
+      },
+      {
+        "s": "박영수",
+        "t": "아, 여기 있네요. 그런데 상자가 꽤 무거운데 혼자 들 수 있겠어요?",
+        "p": "A, yeogi inneyo. Geureonde sangjaga kkwae mugeounde honja deul su itgesseoyo?",
+        "k": "Ah, here it is. It's quite heavy, though. Will you be able to carry it on your own?"
+      },
+      {
+        "s": "아이게림",
+        "t": "네, 괜찮아요. 그리고 하나 더 궁금한 게 있는데요. 다른 택배는 언제 오는지 어떻게 알 수 있어요?",
+        "p": "Ne, gwaenchanayo. Geurigo hana deo gunggeumhan ge inneundeyo. Dareun taekbaeneun eonje oneunji eotteoke al su isseoyo?",
+        "k": "Yes, I'm fine. And there's one more thing I'm wondering about. How can I find out when my other parcel will come?"
+      },
+      {
+        "s": "박영수",
+        "t": "쇼핑몰 앱에서 운송장 번호로 조회해 보면 언제 도착하는지 알 수 있어요.",
+        "p": "Syopingmol aebeseo unsongjang beonhoro johoehae bomyeon eonje dochakaneunji al su isseoyo.",
+        "k": "If you look it up with the tracking number in the shopping app, you can see when it will arrive."
+      },
+      {
+        "s": "아이게림",
+        "t": "아, 그렇군요. 그런데 제가 이번 주말에 여행을 가거든요. 그때 오는 택배를 좀 맡아 주시겠어요?",
+        "p": "A, geureokunyo. Geureonde jega ibeon jumare yeohaengeul gageodeunyo. Geuttae oneun taekbaereul jom mata jusigesseoyo?",
+        "k": "Oh, I see. The thing is, I'm going on a trip this weekend. Could you keep any parcels that come then?"
+      },
+      {
+        "s": "박영수",
+        "t": "그럼요. 그런데 음식은 경비실에 오래 둘 수 없어요.",
+        "p": "Geureomyo. Geureonde eumsigeun gyeongbisire orae dul su eopseoyo.",
+        "k": "Of course. But food can't be kept in the security office for long."
+      },
+      {
+        "s": "아이게림",
+        "t": "음식은 아니에요. 그릇인데 깨질 수 있으니까 조심해서 보관해 주시겠어요?",
+        "p": "Eumsigeun anieyo. Geureusinde kkaejil su isseunikka josimhaeseo bogwanhae jusigesseoyo?",
+        "k": "It isn't food. It's dishes, and they might break, so could you please keep them carefully?"
+      },
+      {
+        "s": "박영수",
+        "t": "알겠어요. 제가 잘 보관할게요. 여행 잘 다녀와요.",
+        "p": "Algesseoyo. Jega jal bogwanhalgeyo. Yeohaeng jal danyeowayo.",
+        "k": "All right. I'll keep them safe. Have a good trip."
+      },
+      {
+        "s": "아이게림",
+        "t": "감사합니다, 아저씨. 다녀와서 바로 찾으러 올게요.",
+        "p": "Gamsahamnida, ajeossi. Danyeowaseo baro chajeureo olgeyo.",
+        "k": "Thank you so much. I'll come and pick them up as soon as I'm back."
+      }
+    ]
+  },
+  "reading": {
+    "title": "자주 묻는 질문",
+    "text": "Q. 택배가 언제 도착하는지 알 수 있나요?\nA. 네, 홈페이지나 앱에서 운송장 번호를 넣으면 배송 상황을 조회할 수 있습니다. 보통 주문 다음 날 도착하지만 주말과 공휴일에는 하루나 이틀 더 걸릴 수 있습니다.\nQ. 집에 아무도 없으면 택배는 어떻게 되나요?\nA. 부재중일 때는 문 앞에 두거나 경비실이나 택배함에 맡깁니다. 원하는 곳이 있으면 배송 메모에 적어 주십시오.\nQ. 상자를 뜯었는데 물건이 깨져 있어요.\nA. 먼저 사진을 찍어 주십시오. 그리고 일주일 안에 고객센터로 연락해 주시면 반품이나 교환을 도와 드립니다.\nQ. 배송지를 바꿀 수 있나요?\nA. 배송이 시작되기 전에만 바꿀 수 있습니다. 앱에서 주소를 바꾸시거나 고객센터에 전화해 주십시오.",
+    "p": "Q. Taekbaega eonje dochakaneunji al su innayo?\nA. Ne, hompeijina aebeseo unsongjang beonhoreul neoeumyeon baesong sanghwangeul johoehal su itseumnida. Botong jumun daeum nal dochakajiman jumalgwa gonghyuireneun haruna iteul deo geollil su itseumnida.\nQ. Jibe amudo eopseumyeon taekbaeneun eotteoke doenayo?\nA. Bujaejungil ttaeneun mun ape dugeona gyeongbisirina taekbaehame matgimnida. Wonhaneun gosi isseumyeon baesong memoe jeogeo jusipsio.\nQ. Sangjareul tteudeonneunde mulgeoni kkaejyeo isseoyo.\nA. Meonjeo sajineul jjigeo jusipsio. Geurigo iljuil ane gogaeksenteoro yeollakae jusimyeon banpumina gyohwaneul dowa deurimnida.\nQ. Baesongjireul bakkul su innayo?\nA. Baesongi sijakdoegi jeoneman bakkul su itseumnida. Aebeseo jusoreul bakkusigeona gogaeksenteoe jeonhwahae jusipsio.",
+    "k": "Q. Can I find out when my parcel will arrive?\nA. Yes. If you enter the tracking number on our website or app, you can check the delivery status. Parcels usually arrive the day after the order, but on weekends and public holidays it can take one or two days longer.\nQ. What happens to my parcel if nobody is at home?\nA. When you are out, we leave it in front of your door, or with the security office or in a parcel locker. If there is a place you prefer, please write it in the delivery note.\nQ. I opened the box, and the item inside is broken.\nA. First, please take a photo. Then contact our customer center within a week, and we will help you return or exchange the item.\nQ. Can I change the delivery address?\nA. You can change it only before delivery starts. Please change the address in the app or call our customer center."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n가: 민수 씨가 지금 어디에 (　) 알아요?\n나: 아마 도서관에 있을 거예요.",
+      "options": [
+        "있어서",
+        "있은지",
+        "있는지",
+        "있으면"
+      ],
+      "answer": 2,
+      "explain": "The question 어디에 있어요? goes inside 알아요?, so the ending changes to -는지: 어디에 있는지 알아요? 있다 takes -는지, not ×있은지, and 있어서 and 있으면 do not make a question."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n택배가 내일 (　) 모르겠어요. 아직 문자가 안 왔어요.",
+      "options": [
+        "올지",
+        "온지",
+        "오려면",
+        "오는데"
+      ],
+      "answer": 0,
+      "explain": "The speaker cannot tell whether the parcel will come tomorrow, a guess about the future, so -(으)ㄹ지 fits: 올지 모르겠어요. ×온지 is not a correct form, and 오려면 and 오는데 cannot stand before 모르겠어요 like this."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct sentence.",
+      "options": [
+        "이 가방이 누구 거예요 알아요?",
+        "이 옷이 얼마인지 알아요?",
+        "그 식당이 맛있은지 몰라요.",
+        "어제 택배가 온는지 확인했어요."
+      ],
+      "answer": 1,
+      "explain": "얼마예요? becomes 얼마인지 inside the sentence, which is correct. The first option keeps the normal ending (it should be 누구 건지), 맛있다 takes -는지 (맛있는지), and a past event takes -았/었는지 (왔는지)."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n가: 죄송하지만 이 상자 좀 (　)?\n나: 네, 그럴게요. 어디에 둘까요?",
+      "options": [
+        "드시겠어요",
+        "들고 싶어요",
+        "들어 드릴까요",
+        "들어 주시겠어요"
+      ],
+      "answer": 3,
+      "explain": "B agrees to carry the box and asks where to put it, so A has politely asked for help: 들어 주시겠어요? 드시겠어요? offers food (would you like to eat?), 들어 드릴까요? is an offer by the speaker, and 들고 싶어요 is not a request."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n산 물건이 마음에 안 들면 일주일 안에 (　) 수 있어요.",
+      "options": [
+        "결제할",
+        "반품할",
+        "조회할",
+        "뜯을"
+      ],
+      "answer": 1,
+      "explain": "When you don't like something you bought, you can 반품하다 (return it) within a week. 결제하다 is 'to pay', 조회하다 'to look up' and 뜯다 'to tear open', which do not solve the problem."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n집에 아무도 없어서 택배를 경비실에 (　).",
+      "options": [
+        "맡겼어요",
+        "뜯었어요",
+        "깨졌어요",
+        "결제했어요"
+      ],
+      "answer": 0,
+      "explain": "Nobody was at home, so the parcel was left with (맡기다) the security office. 뜯다 (tear open), 깨지다 (break) and 결제하다 (pay) do not fit with 경비실에."
+    },
+    {
+      "type": "usage",
+      "q": "Choose the expression closest in meaning to the part in 【 】.\n택배가 어디쯤 왔는지 앱에서 【조회해】 보세요.",
+      "options": [
+        "주문해",
+        "포장해",
+        "확인해",
+        "반품해"
+      ],
+      "answer": 2,
+      "explain": "조회하다 means to look something up in a system, which here is the same as 확인하다 (to check). 주문하다 is 'to order', 포장하다 'to wrap' and 반품하다 'to return goods'."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best expression for the blank.\n그 운동화는 인기가 많아서 벌써 (　). 다음 주에 다시 들어와요.",
+      "options": [
+        "결제됐어요",
+        "조회됐어요",
+        "반품됐어요",
+        "품절됐어요"
+      ],
+      "answer": 3,
+      "explain": "Popular shoes that will be back in stock next week have sold out: 품절됐어요. Being paid for, looked up or returned does not explain why you must wait until next week."
+    },
+    {
+      "type": "reading",
+      "q": "According to the FAQ, which is true?",
+      "options": [
+        "주말에는 택배가 더 늦게 올 수 있어요.",
+        "부재중이면 택배를 다시 가지고 가요.",
+        "물건이 깨지면 한 달 안에 연락해야 해요.",
+        "배송지는 배송이 시작된 후에도 바꿀 수 있어요."
+      ],
+      "answer": 0,
+      "explain": "The FAQ says 주말과 공휴일에는 하루나 이틀 더 걸릴 수 있습니다. Parcels are left at the door, the security office or a locker; you must call within a week, and the address can be changed only before delivery starts."
+    },
+    {
+      "type": "reading",
+      "q": "What kind of text is this?",
+      "options": [
+        "쇼핑몰의 할인 광고",
+        "택배 회사의 질문과 답변 안내",
+        "아파트 관리사무소의 공지",
+        "택배 기사 모집 공고"
+      ],
+      "answer": 1,
+      "explain": "The text is a list of customers' questions with the company's answers about tracking, delivery and returns, so it is a delivery company's FAQ. It advertises nothing and does not recruit anyone."
+    }
+  ]
+}

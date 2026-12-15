@@ -1,0 +1,363 @@
+{
+  "no": 26,
+  "title": "엘리베이터가 공사 중이에요",
+  "title_en": "The Elevator Is Under Repair",
+  "goal": "Describe situations that are in progress and say what is not necessary.",
+  "grammar": [
+    {
+      "pattern": "-는 중이다·N 중이다",
+      "meaning": "be in the middle of (doing), be under …",
+      "explain": "-는 중이다 says that an action is in progress right now and you are busy with it: 지금 점심을 먹는 중이에요. Attach -는 to any verb stem (ㄹ-stems drop their ㄹ: 만들다 → 만드는 중). With nouns of action, simply add 중이다: 공사 중, 회의 중, 통화 중, 수리 중, 수업 중. For the past, use -는 중이었다, and before another noun, -는 중인 or N 중인 (수리 중인 엘리베이터). It is close to -고 있다, but it stresses being in the middle of something that will end, so it is often used to explain why you cannot do something else. It does not go with adjectives (×바쁜 중이에요) or with nouns that are not activities (×학생 중이에요).",
+      "examples": [
+        {
+          "t": "엘리베이터가 공사 중이라서 계단으로 올라가야 해요.",
+          "p": "Ellibeiteoga gongsa jungiraseo gyedaneuro ollagaya haeyo.",
+          "k": "The elevator is under repair, so we have to take the stairs."
+        },
+        {
+          "t": "지금 회의하는 중이에요. 이따가 전화할게요.",
+          "p": "Jigeum hoeuihaneun jungieyo. Ittaga jeonhwahalgeyo.",
+          "k": "I'm in the middle of a meeting right now. I'll call you later."
+        },
+        {
+          "t": "기사님이 보일러를 수리하는 중이에요.",
+          "p": "Gisanimi boilleoreul surihaneun jungieyo.",
+          "k": "The technician is fixing the boiler right now."
+        },
+        {
+          "t": "전화했을 때 저는 저녁을 만드는 중이었어요.",
+          "p": "Jeonhwahaesseul ttae jeoneun jeonyeogeul mandeuneun jungieosseoyo.",
+          "k": "When you called, I was in the middle of making dinner."
+        }
+      ]
+    },
+    {
+      "pattern": "-지 않아도 되다",
+      "meaning": "don't have to, there's no need to",
+      "explain": "-지 않아도 되다 says that something is not necessary: 관리비를 따로 내지 않아도 돼요 (you don't have to pay separately). Attach -지 않아도 되다 to any verb or adjective stem, with or without a 받침 (가지 않아도, 먹지 않아도). In speech, the short form 안 -아/어도 되다 is also common: 안 내도 돼요, 안 와도 돼요. Be careful not to confuse it with -(으)면 안 되다 (must not): 오지 않아도 돼요 (you don't need to come) is very different from 오면 안 돼요 (you mustn't come). It is the opposite of -아/어야 하다 (must).",
+      "examples": [
+        {
+          "t": "오늘은 집에 계시지 않아도 돼요. 직원이 같이 들어갈 거예요.",
+          "p": "Oneureun jibe gyesiji anado dwaeyo. Jigwoni gachi deureogal geoyeyo.",
+          "k": "You don't have to be at home today. One of our staff will go in with the technician."
+        },
+        {
+          "t": "수리비는 따로 내지 않아도 돼요.",
+          "p": "Suribineun ttaro naeji anado dwaeyo.",
+          "k": "You don't have to pay separately for the repair."
+        },
+        {
+          "t": "가: 신분증도 가져가야 해요? — 나: 아니요, 안 가져가도 돼요.",
+          "p": "Ga: Sinbunjeungdo gajyeogaya haeyo? — Na: Aniyo, an gajyeogado dwaeyo.",
+          "k": "A: Do I have to bring my ID too? — B: No, you don't need to bring it."
+        },
+        {
+          "t": "주말에는 일찍 일어나지 않아도 돼서 좋아요.",
+          "p": "Jumareneun iljjik ireonaji anado dwaeseo joayo.",
+          "k": "It's nice that I don't have to get up early on weekends."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "공사",
+      "r": "gongsa",
+      "k": "construction work, repair work"
+    },
+    {
+      "w": "수리비",
+      "r": "suribi",
+      "k": "repair cost"
+    },
+    {
+      "w": "점검",
+      "r": "jeomgeom",
+      "k": "inspection, check"
+    },
+    {
+      "w": "승강기",
+      "r": "seungganggi",
+      "k": "elevator, lift (formal word used in notices)"
+    },
+    {
+      "w": "교체하다",
+      "r": "gyochehada",
+      "k": "to replace"
+    },
+    {
+      "w": "새다",
+      "r": "saeda",
+      "k": "to leak"
+    },
+    {
+      "w": "수도",
+      "r": "sudo",
+      "k": "water supply; tap"
+    },
+    {
+      "w": "안내문",
+      "r": "annaemun",
+      "k": "notice (posted information)"
+    },
+    {
+      "w": "배관",
+      "r": "baegwan",
+      "k": "pipes, plumbing"
+    },
+    {
+      "w": "온수",
+      "r": "onsu",
+      "k": "hot water"
+    },
+    {
+      "w": "전구",
+      "r": "jeongu",
+      "k": "light bulb"
+    },
+    {
+      "w": "작업",
+      "r": "jageop",
+      "k": "work, operation"
+    },
+    {
+      "w": "주민",
+      "r": "jumin",
+      "k": "resident"
+    },
+    {
+      "w": "게시판",
+      "r": "gesipan",
+      "k": "bulletin board, notice board"
+    },
+    {
+      "w": "정전",
+      "r": "jeongjeon",
+      "k": "power cut, blackout"
+    },
+    {
+      "w": "단수",
+      "r": "dansu",
+      "k": "water cut, water outage"
+    },
+    {
+      "w": "수도꼭지",
+      "r": "sudokkokji",
+      "k": "tap, faucet"
+    },
+    {
+      "w": "누수",
+      "r": "nusu",
+      "k": "water leak"
+    },
+    {
+      "w": "양해",
+      "r": "yanghae",
+      "k": "understanding (양해를 부탁드립니다: we ask for your understanding)"
+    },
+    {
+      "w": "천장",
+      "r": "cheonjang",
+      "k": "ceiling"
+    }
+  ],
+  "dialogue": {
+    "scene": "The management office of an apartment complex in Incheon: Leyla, who moved from Türkiye with her family, asks the office worker Choi Jeonghun about the elevator work and a leak",
+    "lines": [
+      {
+        "s": "레일라",
+        "t": "안녕하세요. 105동 1501호에 사는데요. 엘리베이터 앞에 안내문이 붙어 있어서 왔어요.",
+        "p": "Annyeonghaseyo. 105 dong 1501 hoe saneundeyo. Ellibeiteo ape annaemuni buteo isseoseo wasseoyo.",
+        "k": "Hello. I live in Building 105, unit 1501. I came because there's a notice posted in front of the elevator."
+      },
+      {
+        "s": "정훈",
+        "t": "네, 지금 승강기를 점검하는 중이에요. 오늘부터 금요일까지 공사 기간이에요.",
+        "p": "Ne, jigeum seungganggireul jeomgeomhaneun jungieyo. Oneulbuteo geumyoilkkaji gongsa giganieyo.",
+        "k": "Yes, we're inspecting the elevator at the moment. The work runs from today until Friday."
+      },
+      {
+        "s": "레일라",
+        "t": "금요일까지요? 저희 집은 15층이라서 계단으로 다니기가 너무 힘들어요.",
+        "p": "Geumyoilkkajiyo? Jeohui jibeun 15 cheungiraseo gyedaneuro danigiga neomu himdeureoyo.",
+        "k": "Until Friday? We live on the 15th floor, so it's really hard to use the stairs."
+      },
+      {
+        "s": "정훈",
+        "t": "죄송합니다. 105동은 엘리베이터가 두 대라서 다른 한 대는 이용하실 수 있어요.",
+        "p": "Joesonghamnida. 105 dongeun ellibeiteoga du daeraseo dareun han daeneun iyonghasil su isseoyo.",
+        "k": "I'm sorry. Building 105 has two elevators, so you can use the other one."
+      },
+      {
+        "s": "레일라",
+        "t": "다행이네요. 그리고 하나 더 여쭤볼게요. 요즘 욕실 천장에서 물이 새요. 누수 수리를 받으려면 어떻게 해야 해요?",
+        "p": "Dahaengineyo. Geurigo hana deo yeojjwobolgeyo. Yojeum yoksil cheonjangeseo muri saeyo. Nusu surireul badeuryeomyeon eotteoke haeya haeyo?",
+        "k": "That's a relief. And let me ask one more thing. Water has been leaking from the bathroom ceiling lately. What do I need to do to get the leak repaired?"
+      },
+      {
+        "s": "정훈",
+        "t": "지금 기사님이 다른 집 보일러를 수리하는 중이라서, 오후 3시쯤 댁으로 가실 수 있어요.",
+        "p": "Jigeum gisanimi dareun jip boilleoreul surihaneun jungiraseo, ohu 3 sijjeum daegeuro gasil su isseoyo.",
+        "k": "The technician is in the middle of repairing a boiler in another unit, so he can come around 3 p.m."
+      },
+      {
+        "s": "레일라",
+        "t": "수리비는 제가 내야 하나요?",
+        "p": "Suribineun jega naeya hanayo?",
+        "k": "Do I have to pay for the repair?"
+      },
+      {
+        "s": "정훈",
+        "t": "아니요, 윗집 배관 문제라서 그 집에서 내니까 따로 내지 않아도 돼요.",
+        "p": "Aniyo, witjip baegwan munjeraseo geu jibeseo naenikka ttaro naeji anado dwaeyo.",
+        "k": "No, it's a problem with the upstairs unit's pipes, so they'll pay. You don't have to pay anything."
+      },
+      {
+        "s": "레일라",
+        "t": "그럼 그때 제가 집에 있어야 하나요? 오후에 출근해야 하거든요.",
+        "p": "Geureom geuttae jega jibe isseoya hanayo? Ohue chulgeunhaeya hageodeunyo.",
+        "k": "Then do I have to be at home then? I have to go to work in the afternoon, you see."
+      },
+      {
+        "s": "정훈",
+        "t": "꼭 집에 계시지 않아도 돼요. 저희 직원이 기사님하고 같이 들어갈 거예요.",
+        "p": "Kkok jibe gyesiji anado dwaeyo. Jeohui jigwoni gisanimhago gachi deureogal geoyeyo.",
+        "k": "You don't have to be at home. One of our staff will go in with the technician."
+      },
+      {
+        "s": "레일라",
+        "t": "알겠습니다. 정말 감사합니다.",
+        "p": "Algetseumnida. Jeongmal gamsahamnida.",
+        "k": "I see. Thank you very much."
+      }
+    ]
+  },
+  "reading": {
+    "title": "승강기 교체 공사 안내",
+    "text": "주민 여러분께 알려 드립니다. 105동 1호 라인 승강기가 오래되어서 새 승강기로 교체합니다.\n공사 기간: 5월 12일(월)~5월 23일(금), 오전 9시~오후 6시\n공사 중에는 105동 1호 라인 승강기를 이용하실 수 없습니다. 2호 라인 승강기는 평소처럼 이용하실 수 있습니다.\n작업하는 동안 소음이 날 수 있습니다. 주민 여러분의 양해를 부탁드립니다. 주말에는 공사를 하지 않습니다.\n몸이 불편하신 분이나 무거운 짐을 옮기셔야 하는 분은 관리사무소로 연락해 주십시오. 직원이 도와 드리겠습니다.\n공사 비용은 그동안 모아 둔 아파트 수리비로 냅니다. 그래서 주민 여러분은 관리비를 더 내지 않아도 됩니다.\n자세한 내용은 1층 게시판을 확인해 주십시오.\n관리사무소 ☎ 032-555-0105",
+    "p": "Jumin yeoreobunkke allyeo deurimnida. 105 dong 1 ho rain seungganggiga oraedoeeoseo sae seungganggiro gyochehamnida.\nGongsa gigan: 5 wol 12 il(wol)~5 wol 23 il(geum), ojeon 9 si~ohu 6 si\nGongsa jungeneun 105 dong 1 ho rain seungganggireul iyonghasil su eopseumnida. 2 ho rain seungganggineun pyeongsocheoreom iyonghasil su itseumnida.\nJageopaneun dongan soeumi nal su itseumnida. Jumin yeoreobunui yanghaereul butakdeurimnida. Jumareneun gongsareul haji ansseumnida.\nMomi bulpyeonhasin bunina mugeoun jimeul omgisyeoya haneun buneun gwallisamusoro yeollakae jusipsio. Jigwoni dowa deurigetseumnida.\nGongsa biyongeun geudongan moa dun apateu suribiro naemnida. Geuraeseo jumin yeoreobuneun gwallibireul deo naeji anado doemnida.\nJasehan naeyongeun 1 cheung gesipaneul hwaginhae jusipsio.\nGwallisamuso ☎ 032-555-0105",
+    "k": "Notice to all residents. The elevator in Building 105, Line 1 is old, so it will be replaced with a new one.\nWork period: Monday, May 12 to Friday, May 23, 9 a.m. to 6 p.m.\nDuring the work, the Line 1 elevator in Building 105 cannot be used. The Line 2 elevator can be used as usual.\nThere may be noise while the work is going on. We ask for the residents' understanding. There will be no work on weekends.\nResidents who have difficulty moving around or who need to move heavy things, please contact the management office. A staff member will help you.\nThe cost of the work will be paid from the repair fund the apartment has saved up, so residents do not have to pay any extra maintenance fee.\nFor details, please check the bulletin board on the first floor.\nManagement office: 032-555-0105"
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n가: 지금 통화할 수 있어요?\n나: 미안해요. 지금 (　). 30분 후에 전화할게요.",
+      "options": [
+        "회의 중이에요",
+        "회의하지 않아도 돼요",
+        "회의하는 길이에요",
+        "회의 중이었어요"
+      ],
+      "answer": 0,
+      "explain": "B cannot talk because a meeting is in progress now: 회의 중이에요. 회의 중이었어요 is past, 회의하지 않아도 돼요 (I don't have to have a meeting) is not a reason, and -는 길이다 is only for going or coming."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n가: 내일 저도 꼭 가야 해요?\n나: 아니요, 바쁘면 (　). 제가 혼자 갈게요.",
+      "options": [
+        "오면 안 돼요",
+        "오지 않아도 돼요",
+        "와야 해요",
+        "오는 중이에요"
+      ],
+      "answer": 1,
+      "explain": "B says A does not need to come: 오지 않아도 돼요. 오면 안 돼요 means 'you must not come', 와야 해요 means 'you must come', and 오는 중이에요 (is on the way) does not answer the question."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct sentence.",
+      "options": [
+        "요즘 너무 바쁜 중이에요.",
+        "저는 대학교 학생 중이에요.",
+        "지금 보일러를 수리하는 중이에요.",
+        "어제 수리하는 중이에요."
+      ],
+      "answer": 2,
+      "explain": "수리하는 중이에요 correctly shows a repair in progress. -는 중이다 does not go with adjectives (바쁘다) or with nouns that are not activities (학생), and a past time like 어제 needs 중이었어요."
+    },
+    {
+      "type": "usage",
+      "q": "Choose the expression closest in meaning to the part in 【 】.\n관리비는 따로 【내지 않아도 돼요】.",
+      "options": [
+        "안 내도 돼요",
+        "내면 안 돼요",
+        "꼭 내야 해요",
+        "내고 있어요"
+      ],
+      "answer": 0,
+      "explain": "안 -아/어도 되다 is the short form of -지 않아도 되다, so 안 내도 돼요 means the same. 내면 안 돼요 (must not pay) and 꼭 내야 해요 (must pay) change the meaning, and 내고 있어요 just says someone is paying."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n욕실 천장에서 물이 (　). 빨리 고쳐야 해요.",
+      "options": [
+        "꺼져요",
+        "새요",
+        "교체해요",
+        "붐벼요"
+      ],
+      "answer": 1,
+      "explain": "Water coming through the ceiling is leaking: 물이 새요. 꺼지다 is for lights and machines going off, 교체하다 needs an object, and 붐비다 describes crowds."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n방이 너무 어두워요. 전구가 오래돼서 새 전구로 (　) 해요.",
+      "options": [
+        "점검해야",
+        "신고해야",
+        "교체해야",
+        "주차해야"
+      ],
+      "answer": 2,
+      "explain": "An old light bulb is replaced with a new one: 새 전구로 교체해야 해요. The pattern N(으)로 교체하다 (replace with N) does not work with 점검하다 (inspect), 신고하다 (report) or 주차하다 (park)."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n오늘 오후 2시부터 4시까지 (　)이라서 물을 쓸 수 없습니다.",
+      "options": [
+        "정전",
+        "난방",
+        "소음",
+        "단수"
+      ],
+      "answer": 3,
+      "explain": "If you cannot use water, the water has been cut off: 단수. 정전 is a power cut, 난방 is heating, and 소음 is noise, none of which stops the water."
+    },
+    {
+      "type": "reading",
+      "q": "According to the notice, which is true?",
+      "options": [
+        "공사 기간에는 105동의 모든 승강기를 이용할 수 없어요.",
+        "주말에도 공사를 해요.",
+        "주민들은 공사 때문에 관리비를 더 내야 해요.",
+        "짐이 무거우면 관리사무소에 도움을 부탁할 수 있어요."
+      ],
+      "answer": 3,
+      "explain": "The notice says people who need to move heavy things should contact the management office, and a staff member will help. The Line 2 elevator still works, there is no work on weekends, and residents do not pay extra."
+    },
+    {
+      "type": "reading",
+      "q": "Why is the elevator being replaced?",
+      "options": [
+        "승강기가 오래되어서",
+        "소음이 너무 많이 나서",
+        "주민들이 관리비를 안 내서",
+        "정전이 자주 돼서"
+      ],
+      "answer": 0,
+      "explain": "The notice says 승강기가 오래되어서 새 승강기로 교체합니다. Noise is a result of the work, not the reason, and fees and power cuts are not mentioned as causes."
+    },
+    {
+      "type": "reading",
+      "q": "What is the notice mainly about?",
+      "options": [
+        "새로 이사 온 주민 소개",
+        "승강기 공사 기간과 이용 방법",
+        "관리비를 내는 방법",
+        "주차장 청소 일정"
+      ],
+      "answer": 1,
+      "explain": "The notice explains when the elevator will be replaced, which elevator can still be used, and who to contact for help. It is not about new residents, paying fees or cleaning the parking lot."
+    }
+  ]
+}
