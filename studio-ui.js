@@ -418,12 +418,16 @@
       '<p class="ks-feedback" role="status">'+(picked<0?'':(picked===correct?'정답이에요. ':'정답은 '+safe(w.ko)+'입니다. ')+(w.exampleJa?safe(w.exampleJa)+(w.exampleKo?' · '+safe(w.exampleKo):''):''))+'</p>'+
       (picked>=0?'<button type="button" class="ks-button" data-ks-action="vocNext">'+(index+1<deck.length?'다음 단어 →':'퀴즈 다시 시작')+'</button>':'')+'</section>';
   }
-  function wordResults(){
-    if(wordMode==='quiz'||wordMode==='bank')return wordQuiz();
+  /* The words the word book shows now: today's ten, saved, due for review or all that match the filters. */
+  function wordSubset(){
     const filter=wordPool();
     const due=w=>{const k=saved.known[encodeURIComponent(wordKey(w))];return k&&k.due<=dateNo();};
     const studyPool=wordLevel==='all'?filter.filter(w=>w.level!=='ungraded'||wordTrack==='dictionary'):filter;
-    const subset=wordMode==='saved'?filter.filter(w=>saved.favorites[encodeURIComponent(wordKey(w))]):wordMode==='review'?filter.filter(due):wordMode==='today'?dayScroll(studyPool,10):filter;
+    return wordMode==='saved'?filter.filter(w=>saved.favorites[encodeURIComponent(wordKey(w))]):wordMode==='review'?filter.filter(due):(wordMode==='today'||wordMode==='quiz')?dayScroll(studyPool,10):filter;
+  }
+  function wordResults(){
+    if(wordMode==='quiz'||wordMode==='bank')return wordQuiz();
+    const subset=wordSubset();
     // word pictures claim theirs first, so an opened example sentence never takes a later card's picture
     for(const w of subset.slice(0,limit))claimArt(w.ja,w.ko,'word');
     return '<p class="ks-count">'+(wordMode==='today'?'한국시간 기준 매일 바뀌는 단어 · ':'')+subset.length.toLocaleString('ko-KR')+'개</p><div class="ks-grid ks-word-grid">'+
@@ -618,7 +622,20 @@
     return LANGS[code].levels.map(lv=>{const ls=list.filter(l=>l.track===main&&l.level===lv);
       return {level:lv,total:ls.length,done:ls.filter(l=>saved.done[l.id]).length,href:href('courses/'+main+'/'+encodeURIComponent(lv),code)};});
   }
-  globalThis.KotobaStudio={render,languages:langOrder,stats,tracksInfo,levelsInfo,ensure:code=>need(code,'lessons'),names:Object.fromEntries(langOrder.map(c=>[c,LANGS[c].name]))};
+  /* What the print dialog (print.js) can print on the current studio page: a lesson or the word book's list. */
+  function printable(){
+    const {isStudio,code,route}=parse();if(!isStudio||code!==lang)return null;
+    const [page,sub]=route.split('/');
+    const base={lang:code,name:L.name,attr:L.attr,ruby:t=>withRuby(t)};
+    if(page==='lesson'){let slug=sub||'';try{slug=decodeURIComponent(slug);}catch{}
+      const l=lessonsOf(code).find(x=>x.id===slug);return l?{...base,kind:'lesson',lesson:l,track:L.tracks[l.track]||l.track}:null;}
+    if(page==='words'&&words.length){
+      const modes={today:'오늘 10개',saved:'저장한 단어',review:'오늘 복습',quiz:'오늘의 퀴즈',bank:'단어 문제은행',all:'전체 단어'};
+      const title=[modes[wordMode]||'',wordTrack!=='all'?wordTracks()[wordTrack]:'',wordLevel!=='all'?levelName(wordLevel):'',term?'"'+term+'"':''].filter(Boolean).join(' · ');
+      return {...base,kind:'words',words:wordSubset(),title};}
+    return null;
+  }
+  globalThis.KotobaStudio={printable,render,languages:langOrder,stats,tracksInfo,levelsInfo,ensure:code=>need(code,'lessons'),names:Object.fromEntries(langOrder.map(c=>[c,LANGS[c].name]))};
   if(standalone){
     if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>render(),{once:true});else render();
   }

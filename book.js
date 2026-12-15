@@ -211,11 +211,9 @@ document.addEventListener("change",e=>{
 });
 /* ---------- printing (handouts for tutoring) ----------
    A print button on every unit, review and test page, and on the contents page for a range of units.
-   The dialog picks the version: for students (no answers), for teachers (answers and explanations)
-   or for students with the answer key on its own last page; and whether translations are printed.
-   The handout is built as plain HTML in #bk-print and printed with window.print(); print CSS in book.css hides the site. */
-const PRINT_KIND=[["student","학생용","정답과 풀이 없이 빈 답란으로"],["teacher","교사용","정답과 풀이를 함께"],["key","학생용 + 정답지","마지막 쪽에 정답표를 따로"]];
-let printOpts={kind:"student",trans:true};
+   The dialog (print.js) picks the version: for students (no answers), for teachers (answers and explanations)
+   or for students with the answer key on its own last page, the last two for the teacher's account only;
+   and whether translations are printed. print.js prints the HTML built here; print CSS in book.css lays it out. */
 const CIRCLED="①②③④⑤";
 function printQs(lang,list,opts,start,passages){
  return '<ol class="pr-qs" start="'+start+'">'+list.map(x=>{
@@ -273,34 +271,18 @@ function printDocs(lang,level,what,opts){
  return "";
 }
 function printButton(lang,level,no){return '<button type="button" class="btn bk-print-btn" data-bk-print="'+attr(lang+"|"+level+"|"+(no||""))+'">'+ic("printer",16)+'인쇄</button>';}
+/* The print dialog of a book page (shared dialog in print.js): the textbook itself, or the units' words
+   as a writing practice sheet or a dictation test. On the contents page a range of units is chosen first. */
 function printDialog(lang,level,no){
- const bk=data(lang,level);if(!bk)return;
- document.getElementById("bk-print-dlg")?.remove();
- const dlg=document.createElement("dialog");dlg.id="bk-print-dlg";dlg.className="bk-print-dlg";
- const units=bk.units.map(u=>u.no);
- const range=!no?'<fieldset><legend>인쇄할 단원</legend><div class="pr-range"><select name="from">'+units.map(n=>'<option value="'+n+'">'+n+'과</option>').join("")+'</select><span>부터</span><select name="to">'+units.map(n=>'<option value="'+n+'"'+(n===Math.min(units[0]+4,units.at(-1))?" selected":"")+'>'+n+'과</option>').join("")+'</select><span>까지</span></div><label class="pr-check"><input type="checkbox" name="reviews" checked>범위 안의 복습도 함께</label></fieldset>':"";
- dlg.innerHTML='<form method="dialog"><div class="modal-top"><h2>인쇄하기</h2><button class="round" value="cancel" aria-label="닫기">'+ic("close",16)+'</button></div>'+range+
-  '<fieldset><legend>인쇄 종류</legend>'+PRINT_KIND.map(([v,t,d])=>'<label class="pr-radio"><input type="radio" name="kind" value="'+v+'"'+(printOpts.kind===v?" checked":"")+'><span><b>'+t+'</b><small>'+d+'</small></span></label>').join("")+'</fieldset>'+
-  '<label class="pr-check"><input type="checkbox" name="trans"'+(printOpts.trans?" checked":"")+'>해석·번역 포함</label>'+
-  '<div class="group"><button class="btn" value="cancel">취소</button><button class="btn primary" value="print">'+ic("printer",16)+'인쇄하기</button></div></form>';
- document.body.appendChild(dlg);
- dlg.addEventListener("close",()=>{
-  if(dlg.returnValue!=="print"){dlg.remove();return;}
-  const f=dlg.querySelector("form");
-  printOpts={kind:f.kind.value,trans:f.trans.checked};
-  const what=no?{no}:{range:[Math.min(+f.from.value,+f.to.value),Math.max(+f.from.value,+f.to.value)],reviews:f.reviews.checked};
-  dlg.remove();runPrint(printDocs(lang,level,what,printOpts));
- });
- dlg.showModal();
-}
-function runPrint(html){
- if(!html)return;
- let root=document.getElementById("bk-print");
- if(!root){root=document.createElement("div");root.id="bk-print";root.setAttribute("translate","no");document.body.appendChild(root);}
- root.innerHTML=html;document.body.classList.add("bk-printing");
- const done=()=>{document.body.classList.remove("bk-printing");root.innerHTML="";removeEventListener("afterprint",done);};
- addEventListener("afterprint",done);
- setTimeout(()=>window.print(),60);
+ const bk=data(lang,level),P=globalThis.PolyglotPrint;if(!bk||!P)return;
+ const units=bk.units.map(u=>u.no),tag=BOOKS[lang].exam+" "+label(lang,level)+" 교재";
+ const common=!no?'<fieldset><legend>인쇄할 단원</legend><div class="pr-range"><select name="from">'+units.map(n=>'<option value="'+n+'">'+n+'과</option>').join("")+'</select><span>부터</span><select name="to">'+units.map(n=>'<option value="'+n+'"'+(n===Math.min(units[0]+4,units.at(-1))?" selected":"")+'>'+n+'과</option>').join("")+'</select><span>까지</span></div><label class="pr-check pp-reviews"><input type="checkbox" name="reviews" checked><span>범위 안의 복습도 함께</span></label></fieldset>':"";
+ const range=f=>{if(no){if(/^\d+$/.test(no))return [+no,+no];const r=bk.reviews.find(x=>x.no===no);return r?.covers||null;}const a=+f.from.value,b=+f.to.value;return [Math.min(a,b),Math.max(a,b)];};
+ const words=f=>{const r=range(f);return r?bk.units.filter(u=>u.no>=r[0]&&u.no<=r[1]).flatMap(u=>u.vocab||[]).map(v=>({w:v.w,r:v.r,k:v.k})):[];};
+ const name=f=>{const r=range(f);return r?(r[0]===r[1]?r[0]+"과":r[0]+"~"+r[1]+"과"):"";};
+ const choices=[{id:"book",label:"교재",desc:"문법·단어·대화·읽기·문제",kinds:true,trans:true,build:(opts,f)=>printDocs(lang,level,no?{no}:{range:range(f),reviews:f.reviews?.checked},opts)}];
+ if(!/^t\d$/.test(no||""))choices.push(...P.wordChoices(lang,tag,name,words,lang==="ko"?"en":""));
+ P.open({key:"book",common,choices});
 }
 document.addEventListener("click",e=>{
  const b=e.target.closest("[data-bk-print]");if(!b)return;
