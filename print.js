@@ -264,7 +264,7 @@ const langOfText=s=>/[가-힣]/.test(s)?"ko":/[ぁ-ゖァ-ヺ]/.test(s)?"ja":/[\
 /* ---------- what each page offers ---------- */
 function configFor(route){
  const [page,a,b,c]=route.split("/");
- if(!page||page==="home"||page==="admin"||page==="book")return null;
+ if(!page||page==="home"||page==="admin"||page==="book"||page==="download")return null;
  if(["ja","ko","en","zh"].includes(page)&&!a)return null;
  const out={key:page,choices:[]};
  if(page==="script"&&ATTR[a]){out.key="script";out.choices.push(scriptChoice(a),screenChoice);return out;}
@@ -302,7 +302,7 @@ function decorate(){
  const main=document.querySelector("#main");if(!main)return;
  const route=(location.hash.slice(1)||"home").replace(/^\//,"");
  const [page,a]=route.split("/");
- const skip=!page||page==="home"||page==="admin"||page==="book"||(["ja","ko","en","zh"].includes(page)&&!a);
+ const skip=!page||page==="home"||page==="admin"||page==="book"||page==="download"||(["ja","ko","en","zh"].includes(page)&&!a);
  const olds=[...main.querySelectorAll(".pg-print-btn")];
  olds.filter(x=>skip||x.closest("[hidden]")).forEach(x=>x.remove());
  if(skip||olds.some(x=>x.isConnected))return;

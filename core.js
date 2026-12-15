@@ -37,7 +37,13 @@ const PATHS = {
  layers:'<path d="m12 3 10 5-10 5L2 8Zm-10 9 10 5 10-5m-20 9 10 5 10-5" transform="translate(1 0) scale(.92 .87)"/>',
  headphones:'<path d="M3 14v-3a9 9 0 0 1 18 0v3"/><rect x="3" y="12" width="4" height="8" rx="2"/><rect x="17" y="12" width="4" height="8" rx="2"/>',
  flag:'<path d="M5 21V3c5-3 8 4 14 0v10c-6 4-9-3-14 0"/>',list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1"/>',
- info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10h.01"/>'
+ info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10h.01"/>',
+ download:'<path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/>',
+ share:'<path d="M12 15V3m-4 4 4-4 4 4"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2"/>',
+ phone:'<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/>',
+ monitor:'<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6m-3-4v4"/>',
+ plusbox:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8m-4-4h8"/>',
+ dots:'<path d="M12 5h.01M12 12h.01M12 19h.01" stroke-width="3"/>'
 };
 function ic(name,size=20){ return '<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(PATHS[name]||"")+'</svg>'; }
 const esc = v => String(v ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));

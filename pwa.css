@@ -1,0 +1,26 @@
+/* 앱 다운로드 page (#download): install the site as an app. */
+.dl-hero{display:flex;gap:18px;align-items:flex-start;padding:22px 24px;margin-bottom:18px;border-color:#e9d2c6;background:linear-gradient(135deg,#fffaf4,#fbefe6)}
+.dl-hero h2{font-size:21px;margin:4px 0 6px}
+.dl-hero p{color:var(--muted);font-size:14px;max-width:62ch}
+.dl-hero .group{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.dl-hero-icon{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:14px;background:#fff;border:1px solid var(--line);color:var(--red)}
+.dl-hero-icon img{border-radius:12px}
+.dl-done{background:#f1f6f1;border-color:#cfe0d2}.dl-done .dl-hero-icon{color:var(--green)}
+.dl-warn{background:#fdf6e9;border-color:#ecd9b4}.dl-warn .dl-hero-icon{color:#9c7537}
+.dl-install{min-height:46px;padding:12px 22px;font-size:15px}
+.dl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.dl-card{padding:20px}
+.dl-here{border-color:var(--red);box-shadow:0 0 0 1px var(--red) inset}
+.dl-card-head{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.dl-card-head h2{font-size:17px}.dl-card-head small{color:var(--muted);font-size:12px}
+.dl-card-head .tag{margin-left:auto;white-space:nowrap}
+.dl-icon{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:#f3f0e7;color:var(--ink)}
+.dl-steps{margin:0;padding-left:20px;display:grid;gap:10px;font-size:14px;line-height:1.55}
+.dl-steps li::marker{font-weight:700;color:var(--red)}
+.dl-key{display:inline-flex;align-items:center;gap:4px;padding:1px 8px;margin:2px 0;border:1px solid var(--line);border-radius:6px;background:#faf8f2;font-size:12px;white-space:nowrap;vertical-align:middle}
+.dl-share{display:flex;gap:16px;align-items:center;margin-top:16px}
+.dl-share h2{font-size:17px}.dl-share p{color:var(--muted);font-size:13px;margin:4px 0 8px}
+.dl-url{display:inline-block;padding:6px 10px;border-radius:7px;background:#f3f0e7;font-size:12.5px;word-break:break-all}
+.dl-foot{color:var(--muted);font-size:12.5px;margin-top:14px}
+@media(max-width:900px){.dl-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.dl-hero{flex-direction:column;padding:18px}.dl-share{flex-direction:column;align-items:stretch}}
