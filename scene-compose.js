@@ -15,10 +15,13 @@ const mix=(a,b,t)=>{const A=hex(a),B=hex(b);return '#'+A.map((v,i)=>Math.round(v
 const LINE='#4a5366',EDGE=new Map();
 const edge=(f,s)=>{if(s!==ink)return s;if(typeof f!=='string'||f[0]!=='#')return LINE;
   let v=EDGE.get(f);if(!v){v=mix(f.slice(0,7),'#1e2534',.5);EDGE.set(f,v);}return v;};
-const rect=(x,y,w,h,f=ivory,r=7,s=ink)=>`<rect x="${n(x)}" y="${n(y)}" width="${n(w)}" height="${n(h)}"${r?` rx="${r}"`:''} fill="${f}" stroke="${edge(f,s)}"/>`;
-const circ=(x,y,r,f=ivory,s=ink)=>`<circle cx="${n(x)}" cy="${n(y)}" r="${n(r)}" fill="${f}" stroke="${edge(f,s)}"/>`;
-const ell=(x,y,rx,ry,f=ivory,s=ink)=>`<ellipse cx="${n(x)}" cy="${n(y)}" rx="${n(rx)}" ry="${n(ry)}" fill="${f}" stroke="${edge(f,s)}"/>`;
-const path=(d,f='none',s=ink)=>`<path d="${d}" fill="${f}" stroke="${edge(f,s)}"/>`;
+const sa=(f,s)=>s==='none'?'':` stroke="${edge(f,s)}"`;
+/* large panels (counters, cabinets, boards, sofas) get a soft top-to-bottom falloff so they read as volumes */
+const rect=(x,y,w,h,f=ivory,r=7,s=ink)=>{const g=`x="${n(x)}" y="${n(y)}" width="${n(w)}" height="${n(h)}"${r?` rx="${r}"`:''}`;
+  return `<rect ${g} fill="${f}"${sa(f,s)}/>`+(w>=48&&h>=34&&f[0]==='#'?`<rect ${g} fill="${U('d')}"/>`:'');};
+const circ=(x,y,r,f=ivory,s=ink)=>`<circle cx="${n(x)}" cy="${n(y)}" r="${n(r)}" fill="${f}"${sa(f,s)}/>`;
+const ell=(x,y,rx,ry,f=ivory,s=ink)=>`<ellipse cx="${n(x)}" cy="${n(y)}" rx="${n(rx)}" ry="${n(ry)}" fill="${f}"${sa(f,s)}/>`;
+const path=(d,f='none',s=ink)=>`<path d="${d}" fill="${f}"${sa(f,s)}/>`;
 const W=(d,w,c=ink)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}"/>`;
 const dash=(d,c=LINE,w=1.8,a='5 6')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-dasharray="${a}"/>`;
 const layer=(x,y,s,m)=>`<g transform="translate(${n(x)} ${n(y)})${s!==1?` scale(${+(+s).toFixed(3)})`:''}">${m}</g>`;
@@ -27,11 +30,12 @@ const mirror=m=>`<g transform="scale(-1 1)">${m}</g>`;
 /* paint servers live in each picture's own <defs>; "@@" becomes that picture's id prefix (see frame()) */
 const U=k=>`url(#@@${k})`;
 /* soft contact / ambient-occlusion shadow (radial falloff) */
-const ground=(x,y,w,h=9)=>`<ellipse cx="${n(x)}" cy="${n(y)}" rx="${n(w*1.06)}" ry="${n(h*1.35)}" fill="${U('o')}" stroke="none"/>`;
+const ground=(x,y,w,h=9)=>`<ellipse cx="${n(x)}" cy="${n(y)}" rx="${n(w*1.06)}" ry="${n(h*1.35)}" fill="${U('o')}"/>`;
 /* tonal shading and light, no outline */
-const shade=(d,o=.13,c='#1b2231')=>`<path d="${d}" fill="${c}" fill-opacity="${o}" stroke="none"/>`;
-const glint=(d,o=.4,w=2.2)=>`<path d="${d}" fill="none" stroke="#fff" stroke-opacity="${o}" stroke-width="${w}"/>`;
-const glow=(x,y,rx,ry,k='r')=>`<ellipse cx="${n(x)}" cy="${n(y)}" rx="${n(rx)}" ry="${n(ry)}" fill="${U(k)}" stroke="none"/>`;
+const A8=o=>Math.round(o*255).toString(16).padStart(2,'0');
+const shade=(d,o=.13,c='#1b2231')=>`<path d="${d}" fill="${c.length<5?'#'+c[1]+c[1]+c[2]+c[2]+c[3]+c[3]:c}${A8(o)}"/>`;
+const glint=(d,o=.4,w=2.2)=>`<path d="${d}" fill="none" stroke="#ffffff${A8(o)}" stroke-width="${w}"/>`;
+const glow=(x,y,rx,ry,k='r')=>`<ellipse cx="${n(x)}" cy="${n(y)}" rx="${n(rx)}" ry="${n(ry)}" fill="${U(k)}"/>`;
 const fade=(a,m)=>`<g opacity="${a}">${m}</g>`;
 const lines=(x,y,ws,gap=9,c=ink)=>path(ws.map((w,i)=>`M${n(x)} ${n(y+i*gap)}h${w}`).join(''),'none',c);
 const rep=(k,f)=>Array.from({length:k},(_,i)=>f(i)).join('');
@@ -42,7 +46,7 @@ const TIMES=['day','evening','night'];
 /* tint a fill for the time of day (outdoor art, walls) */
 const tone=(c,t,k=1)=>t===2?mix(c,'#3b4868',.34*k):t===1?mix(c,'#f2ae86',.14*k):c;
 /* indoor walls: lamp-lit at night (soft lavender), warm in the evening */
-const toneIn=(c,t)=>t===2?mix(c,'#9d9fd0',.3):t===1?mix(c,'#f7c39a',.18):c;
+const toneIn=(c,t)=>t===2?mix(c,'#5f6579',.4):t===1?mix(c,'#f4c4a0',.14):c;
 const gIn=t=>[glass,'#f9cdaa','#46557c'][t];      // window glass seen from inside
 const gOut=t=>[glass,'#fde4bd','#fbe09a'][t];     // building windows seen from outside (lit at night)
 const skyOut=(t,day)=>[day,'#fbd6bd','#34425f'][t];
@@ -50,7 +54,7 @@ const moon=(x,y,r)=>glow(x,y,r*3,r*3,'m')+circ(x,y,r,'#f5e9c4','none')+circ(x-r*
 /* window from inside: glass with a soft reflection, a small sky motif that changes with time, a sill,
    and the light it throws into the room (day: cool white, evening: warm) */
 const win=(x,y,w,h,t,bars=true)=>{
-  const g=gIn(t);let m=(t<2?`<path d="M${n(x+4)} ${n(y+h)}L${n(x+w-4)} ${n(y+h)}L${n(x+w+64)} 206L${n(x+58)} 206Z" fill="${U('b')}" stroke="none"/>`:'')+rect(x,y,w,h,g,6);
+  const g=gIn(t);let m=(t<2?`<path d="M${n(x+4)} ${n(y+h)}L${n(x+w-4)} ${n(y+h)}L${n(x+w+64)} 206L${n(x+58)} 206Z" fill="${U('b')}"/>`:'')+rect(x,y,w,h,g,6);
   if(t===0)m+=path(`M${n(x+w*.62)} ${n(y+h*.3)}q0-7 7-7 3-5 9-2 7 0 6 7Z`,white,'none');
   else if(t===1)m+=glow(x+w*.25,y+h*.8,Math.min(w,h)*.42,Math.min(w,h)*.3,'sun')+circ(x+w*.25,y+h*.8,Math.min(w,h)*.12,'#f6c48f','none');
   else m+=moon(x+w*.72,y+h*.26,Math.min(w,h)*.09)+star(x+w*.3,y+h*.22,.4,'#fbe7a6')+star(x+w*.2,y+h*.7,.3,'#fbe7a6');
@@ -62,7 +66,7 @@ const sunAt=(x,y,r=17)=>path(rep(8,i=>{const a=i*Math.PI/4,c=Math.cos(a),s=Math.
 /* sky ornaments outdoors: a soft sun with a halo / a low glowing sun / a full moon and faint stars */
 const celestial=(t,x,y)=>t===0?glow(x,y,60,60,'sun')+circ(x,y,14,'#fbe7b4','none'):t===1?glow(x,y+18,90,70,'sun')+circ(x,y+18,17,'#fbd3a0','none'):
   moon(x,y,12)+star(x-90,y+10,.55,'#fbe7a6')+star(x+40,y+34,.4,'#fbe7a6')+star(x-200,y-4,.5,'#fbe7a6')+star(x-300,y+20,.35,'#fbe7a6')+star(x-250,y+46,.3,'#fbe7a6');
-const cloud=(x,y,s=1)=>layer(x,y,s,'<path d="M0 0q0-12 13-11 4-11 17-8 9-6 16 4 11 0 10 15Z" fill="#fff" fill-opacity=".8" stroke="none"/>');
+const cloud=(x,y,s=1)=>layer(x,y,s,'<path d="M0 0q0-12 13-11 4-11 17-8 9-6 16 4 11 0 10 15Z" fill="#ffffffcc"/>');
 
 /* ================= PEOPLE =================
    A person is drawn in local units (head centre 0,0, head radius 22, feet at y 93), facing right,
@@ -111,6 +115,9 @@ const LOOKS=[
  {d:'teen girl, long black hair, hoodie',h:'long',hc:HC.blk,sk:2,top:butter,o:'hoodie'}
 ];
 const skinOf=L=>SKIN[L.sk];
+/* trousers: a quiet, tailored range instead of one ink colour */
+['#3c4558','#2f3644','#4d5f7d','#3a3f4c','#5d5149','#4f5a48','#2e3340','#323b52','#4a4f5c','#5b6070','#2f3a55','#56677f','#4c3f44',
+ '#7d7466','#8a7d69','#2f3644','#5a5450','#3b4352','#3f4552','#7b97ad','#4d5f7d','#3a3f4c','#3a4257','#46536b'].forEach((c,i)=>{LOOKS[i].pt=c;});
 
 function curlyCap(){
   const R=25,pts=[];for(let i=0;i<=8;i++){const a=Math.PI*(1.06+.88*i/8);pts.push([n(Math.cos(a)*R),n(Math.sin(a)*R-1)]);}
@@ -138,7 +145,7 @@ function hair(L){
   }
 }
 const SCARF='M-28 8q-3-35 28-35t28 35q0 20-11 30h-34q-11-10-11-30ZM-17 4a17 19 0 1 0 34 0a17 19 0 1 0-34 0Z';
-const TORSO='M-33 71V50c0-21 12-30 34-30s34 9 34 30v21Z';
+const TORSO='M-31 71V50c0-20 12-30 32-30s32 10 32 30v21Z';
 function torso(L,lineL,lineR){
   let m=path(TORSO,L.top);
   switch(L.o){
@@ -154,17 +161,21 @@ function torso(L,lineL,lineR){
     case 'vest':m+=path('M-16 24 0 52 16 24 26 30 26 71H-26V30Z',L.vest)+path('M-9 21q9 10 18 0l3 6-12 6-12-6Z',L.scarf);break;
   }
   if(L.steth)m+=path('M-9 23q-6 22 6 26m12-26q6 22-6 26M-3 49q3 6 6 0','none',dgrey)+circ(0,52,3,dgrey);
+  m+=shade('M-31 71V50c0-13 6-23 16-28-7 10-9 25-8 49Z',.12)+shade('M-31 66h64v5h-64Z',.1)+glint('M8 25q14 3 19 16',.3,2);
   if(lineL)m+=path('M-20 48v20');
   if(lineR)m+=path('M19 48v19');
   return m;
 }
-const LEGS='M-22 64v23l-10 6h20l4-30m20 0 2 30h20l-10-6V64';
-const legsStand=L=>(L.skirt?path('M-28 62h56l7 17h-70Z',L.skirt)+path('M-14 77v10l-9 6h16l2-16m10 0 1 16h16l-9-6V77',ink):path(LEGS,ink));
-const legsSit=L=>path('M-20 72v14l-9 5h17l2-19m20 0 1 19h17l-9-5V72',ink)+path('M-29 60h58v10q0 7-7 7h-44q-7 0-7-7Z',L.skirt||ink);
-const legsWalk=()=>W('M-7 62-18 86',12)+W('M8 62 19 86',12)+path('M-27 84h12q4 0 4 5v2h-17Z',ink)+path('M14 84h12q7 1 7 7H13Z',ink);
-const legsRun=()=>W('M-7 60-16 74-33 78',11)+W('M8 60 27 70 21 88',11)+path('M-38 72q-6 6-2 10l5-1Z',ink)+path('M16 86h13q6 1 6 6H15Z',ink);
-const sleeve=(x1,y1,x2,y2,c,b=0)=>{const dx=x2-x1,dy=y2-y1,l=Math.hypot(dx,dy)||1,cx=n((x1+x2)/2-dy/l*b),cy=n((y1+y2)/2+dx/l*b),d=`M${x1} ${y1}Q${cx} ${cy} ${x2} ${y2}`;return W(d,13.5)+W(d,7.8,c);};
-const handAt=(x,y,sk)=>circ(x,y,5.8,sk);
+const LEGS='M-21 64v23l-1 0-9 6h20l3-29h16l2 29h20l-9-6-1 0V64Z';
+const SHOE='#2a2f3b';
+const shoes=(a,b)=>path(`M${a} 87.5q-10 2-10 5.5h18v-5.5Z`,SHOE)+path(`M${b} 87.5v5.5h18q0-3.5-10-5.5Z`,SHOE);
+const legsStand=L=>(L.skirt?path('M-28 62h56l7 17h-70Z',L.skirt)+shade('M-28 62h56l2 5h-60Z',.14)+path('M-14 77v10l-9 6h16l2-16m10 0 1 16h16l-9-6V77',mix(SKIN[L.sk],'#3a3540',.25))+shoes(-15,13):
+  path(LEGS,L.pt)+shade('M-1 64h4l-.6 29h-2Z',.22)+shoes(-21,11));
+const legsSit=L=>path('M-20 72v14l-9 5h17l2-19m20 0 1 19h17l-9-5V72',L.skirt?mix(SKIN[L.sk],'#3a3540',.25):L.pt)+path('M-29 60h58v10q0 7-7 7h-44q-7 0-7-7Z',L.skirt||L.pt)+shade('M-29 70h58q0 7-7 7h-44q-7 0-7-7Z',.16);
+const legsWalk=L=>W('M-7 62-18 86',11.5,L.pt)+W('M8 62 19 86',11.5,L.pt)+path('M-27 84h12q4 0 4 5v2h-17Z',SHOE)+path('M14 84h12q7 1 7 7H13Z',SHOE);
+const legsRun=L=>W('M-7 60-16 74-33 78',10.5,L.pt)+W('M8 60 27 70 21 88',10.5,L.pt)+path('M-38 72q-6 6-2 10l5-1Z',SHOE)+path('M16 86h13q6 1 6 6H15Z',SHOE);
+const sleeve=(x1,y1,x2,y2,c,b=0)=>{const dx=x2-x1,dy=y2-y1,l=Math.hypot(dx,dy)||1,cx=n((x1+x2)/2-dy/l*b),cy=n((y1+y2)/2+dx/l*b),d=`M${x1} ${y1}Q${cx} ${cy} ${x2} ${y2}`;return W(d,10.6,edge(c,ink))+W(d,7.6,c);};
+const handAt=(x,y,sk)=>circ(x,y,5.2,sk);
 function face(L,k){
   const sk=skinOf(L);let m='';
   if(k==='closed')m+=path('M-11 3q3.5 3 7 0m8 0q3.5 3 7 0');
@@ -174,14 +185,14 @@ function face(L,k){
   else if(k==='worry')m+=path('M-3 12q4-3 8 0');
   else m+=path('M-3 10q4 3 8-1');
   if(L.gl)m+=circ(-7,3,5.4,'none')+circ(8,3,5.4,'none')+path('M-1.6 2.4q2.1-1.4 4.2 0');
-  m+=circ(-12,8,2.3,rose,'none')+circ(13,8,2.3,rose,'none');
+  m+=`<path d="M-12 8h0M13 8h0" stroke="${rose}8c" stroke-width="5"/>`+(L.h==='bald'||L.old?'':path('M-10.5-4.5q3.5-2 7 0M4.5-4.5q3.5-2 7 0','none',mix(L.hc==blue?HC.blk:L.hc,'#202020',.35)));
   return m;
 }
 function headAll(L,k){
   const sk=skinOf(L),[hb,hf]=hair(L);
-  let m=path('M-8 18v8q8 8 16 0v-8',sk);
+  let m=path('M-8 18v8q8 8 16 0v-8',sk)+shade('M-8 17q8 9 16 0v6q-8 7-16 0Z',.2);
   if(L.h==='scarf')m+=path('M-27 8q-2 22 8 34h38q10-12 8-34Z',L.hc);
-  m+=hb+circ(0,0,22,sk)+hf;
+  m+=hb+circ(0,0,22,sk)+hf+(/^(long|bob|bun|pony|tails|curly|side)$/.test(L.h)?glint(L.h==='curly'?'M-14-18q8-5 17-4':'M-15-13q7-7 17-6',.32,2.6):'');
   if(L.h==='scarf')m+=`<path d="${SCARF}" fill="${L.hc}" stroke="${ink}" fill-rule="evenodd"/>`;
   return m+face(L,k);
 }
@@ -498,7 +509,7 @@ function figure(L,pid,item,o={}){
   let F=P.F,B=P.B,front='',fx='',legs,back='';
   const g=it?(PROPS[it].g||'c'):null;
   if(P.sit&&o.chair&&o.chair!=='none')back+=chairBack(o.cf||lilac,o.chair);
-  legs=P.sit?legsSit(L):P.legs==='walk'?legsWalk():P.legs==='run'?legsRun():legsStand(L);
+  legs=P.sit?legsSit(L):P.legs==='walk'?legsWalk(L):P.legs==='run'?legsRun(L):legsStand(L);
   const sl=[];/* sleeves */ const hands=[];
   const arm=(A,sh)=>{if(A){sl.push(sleeve(sh[0],sh[1],A[0],A[1],top,A[2]));hands.push(handAt(A[0],A[1],sk));}};
   const hold=P.hold;let itemM='';
@@ -544,7 +555,7 @@ function figure(L,pid,item,o={}){
     case 'zzz':fx+=W('M18-30h7l-7 8h7M31-44h8l-8 9h8',2.6,'#7563ac');break;
     case 'clap':fx+=path('M-14 30l-7-4m25-6 2-7m8 13 7-4','none',dgrey);break;
   }
-  let head=headAll(L,P.face)+(wear?wearOn(wear):'');
+  let head='<g transform="translate(0 3) scale(.86)">'+headAll(L,P.face)+(wear?wearOn(wear):'')+'</g>';
   if(wear&&WEAR[wear]==='back')back+=wearBack(wear);
   if(P.nod)head=rot(14,0,22,head);
   const fingerFirst=P.fx==='finger';
@@ -573,7 +584,7 @@ const SE=(x,y,s,f,o)=>Object.assign({x,y,s,f,r:'seat',z:1,c:'none'},o);
 const SS=(x,y,s,f,o)=>Object.assign({x,y,s,f,r:'sseat',z:0,c:'chair'},o);
 const counterArt=(x,y,w,h,f,top=ivory)=>rect(x+8,y+7,w-16,h,f,8)+rect(x,y,w,10,top,4);
 const tableArt=(x,y,w,f=butter,leg=34)=>rect(x,y,w,12,f,5)+path(`M${x+11} ${y+12}v${leg}m${w-22} ${-leg}v${leg}`);
-const pendant=(x,len,t,c=butter)=>path(`M${x} 0v${len}`)+(t?ell(x,len+16,26,8,'#fdf1c8','none'):'')+path(`M${x-13} ${len+12}q0-12 13-12t13 12Z`,c);
+const pendant=(x,len,t,c=butter)=>path(`M${x} 0v${len}`)+(t?glow(x,len+20,64,40):'')+path(`M${x-13} ${len+12}q0-12 13-12t13 12Z`,c)+(t?ell(x,len+12,9,2.2,'#ffe7a8','none'):'');
 const goodsRow=(x,y,w,k,seed=0)=>{let m='',xx=x;for(let i=0;xx<x+w-12;i++){const j=(i+seed)%5,c=[rose,mint,butter,blue,lilac][(i*2+seed)%5];
   if(j===0||j===3){m+=rect(xx,y-22,12,22,c,3)+rect(xx+3,y-27,6,6,white,2);xx+=16;}
   else if(j===1){m+=rect(xx,y-16,18,16,c,3);xx+=22;}else{m+=rect(xx,y-20,14,20,c,2)+path(`M${xx+3} ${y-13}h8`);xx+=18;}}return m;};
@@ -582,7 +593,7 @@ const bookRow=(x,y,w,h,seed=0)=>{let m='',xx=x,i=0;while(xx<x+w-9){const bw=[10,
 const bookcase=(x,y,w,h,rows=3,seed=0)=>{let m=rect(x,y,w,h,'#efd9b6',6);const rh=h/rows;for(let r=0;r<rows;r++){if(r)m+=path(`M${x} ${n(y+r*rh)}h${w}`);m+=bookRow(x+6,n(y+(r+1)*rh),w-10,rh-8,seed+r);}return m;};
 const bld=(x,y,w,h,f,t,cols=2,rows=3)=>{let m=rect(x,y,w,h,tone(f,t),4);const cw=(w-12)/cols,rh=Math.min(26,(h-14)/rows);
   for(let r=0;r<rows;r++)for(let c=0;c<cols;c++)m+=rect(x+8+c*cw,y+10+r*rh,Math.min(16,cw-8),Math.min(16,rh-8),gOut(t),2);return m;};
-const lampPost=(x,y,t)=>(t===2?fade(.55,circ(x+14,y-90,13,'#fff3c4','none')):'')+path(`M${x} ${y}V${y-92}q0-8 8-8h6`)+path(`M${x+6} ${y-100}h16l-4 8h-8Z`,t?butter:ivory)+ell(x,y-1,8,2.6,slate);
+const lampPost=(x,y,t)=>(t?glow(x+14,y-88,t===2?46:30,t===2?46:30)+(t===2?glow(x+14,y,56,9):''):'')+path(`M${x} ${y}V${y-92}q0-8 8-8h6`)+path(`M${x+6} ${y-100}h16l-4 8h-8Z`,t?butter:ivory)+ell(x,y-1,8,2.6,slate);
 const treeArt=(x,y,s,t,c=mint)=>layer(x,y,s,path('M-8 62-5 6h10l3 56Z',tone(tan,t))+path('M-38 10c-14-4-12-26 4-26-4-20 20-26 30-14 8-14 34-8 32 10 18 2 18 28 0 30-6 12-26 12-32 4-12 8-34 6-34-4Z',tone(c,t)));
 const pine=(x,y,s,t)=>layer(x,y,s,path('M0-70-18-38h9L-24-12H24L9-38h9Z',tone(leaf,t))+rect(-4,-12,8,12,tone(wood,t),1));
 const benchArt=(x,y,w,f=tan)=>rect(x,y-34,w,10,f,4)+rect(x,y-20,w,8,f,3)+rect(x-4,y-6,w+8,9,f,4)+path(`M${x+8} ${y+3}v22m${w-16} -22v22M${x+8} ${y-24}v4m${w-16} -4v4`);
@@ -663,7 +674,7 @@ tablePlace('restaurant',{sky:'#fff1df',floor:'#f4e1ca',cf:rose,serve:1,
   wall:[{x:110,y:96,w:110,h:62},{x:250,y:90,w:60,h:50}]});
 tablePlace('izakaya-bar',{sky:'#f6e2c9',floor:'#e7cfb1',tf:wood,cf:tan,serve:1,
   back:t=>rect(0,0,560,18,brown,0,'none')+rep(8,i=>path(`M${30+i*70} 18v-18`,'none','#8a6046'))+
-    [86,196,366,478].map(x=>path(`M${x} 18v10`)+ell(x,46,16,18,red)+path(`M${x-14} 38h28m-30 8h32m-30 8h28`,'none','#b9554f')+rect(x-7,26,14,5,dark,2)+rect(x-7,62,14,5,dark,2)).join('')+
+    [86,196,366,478].map(x=>path(`M${x} 18v10`)+(t?glow(x,48,40,34):'')+ell(x,46,16,18,red)+path(`M${x-14} 38h28m-30 8h32m-30 8h28`,'none','#b9554f')+rect(x-7,26,14,5,dark,2)+rect(x-7,62,14,5,dark,2)).join('')+
     rect(250,30,64,90,ivory,3)+rep(5,i=>path(`M${258+i*12} 38v74`,'none',dgrey))+path('M250 30h64','none',wood),
   wall:[{x:128,y:110,w:70,h:40},{x:432,y:112,w:70,h:40}],wall1:{x:136,y:112,w:90,h:40}});
 counterPlace('fastfood-counter',{sky:'#fff4e4',floor:'#f1e2cc',ctr:red,top:butter,
@@ -917,7 +928,7 @@ place('mountain-trail',{out:1,sky:'#e3f0fa',floor:'#d6e6c0',fl:'M0 168Q180 150 3
   wall:[{x:300,y:70,w:100,h:40}],
   floorS:[{x:96,y:204,w:60,h:100},{x:250,y:206,w:40,h:40}]});
 place('festival-night',{out:1,time:2,sky:'#e6f0fb',floor:'#d9d3c4',fl:'M0 176H560V230H0Z',
-  bg:(t,sky)=>celestial(t,512,78)+treeArt(40,90,.9,t)+path('M0 30Q140 60 280 34T560 40')+[40,110,180,250,320,390,460,530].map((x,i)=>{const y=n(30+Math.sin(i*1.3)*6+14);return path(`M${x} ${y-12}v4`)+ell(x,y,9,11,[red,butter][i%2])+(t?circ(x,y,4,'#fff3c4','none'):'');}).join('')+
+  bg:(t,sky)=>celestial(t,512,78)+treeArt(40,90,.9,t)+path('M0 30Q140 60 280 34T560 40')+[40,110,180,250,320,390,460,530].map((x,i)=>{const y=n(30+Math.sin(i*1.3)*6+14);return path(`M${x} ${y-12}v4`)+(t?glow(x,y,24,24):'')+ell(x,y,9,11,[red,butter][i%2])+(t?circ(x,y,4,'#fff3c4','none'):'');}).join('')+
     path('M150 66h262l-18 22H168Z',red)+path('M160 88V190M402 88V190')+rect(168,76,226,8,white,0,'none')+rep(5,i=>path(`M${186+i*44} 66v22`,'none','#b9554f'))+ground(280,200,220,6),
   tb:()=>rect(150,140,262,12,wood,4)+rect(158,152,246,40,tan,4)+path('M170 168h220','none',brown),zones:[{x0:172,x1:390,y:140,h:40}],
   spots:[SF(280,102,.68,1),ST(70,124,.74,1),ST(476,124,.74,-1),ST(530,126,.72,-1)],
@@ -1013,14 +1024,15 @@ function grader(key,t,out){
     const al=h.slice(7),base=h.slice(0,7);
     if(memo.has(base))return memo.get(base)+al;
     let [r,g,b]=hex(base);const Y=.3*r+.59*g+.11*b;
-    const ds=Y>215?.66:Y>150?.74:.84;
+    const ds=Y>225?.95:Y>150?.8:.88;
     r=Y+(r-Y)*ds;g=Y+(g-Y)*ds;b=Y+(b-Y)*ds;
-    const kt=.07;r+=(K[0]-r)*kt;g+=(K[1]-g)*kt;b+=(K[2]-b)*kt;
+    const kt=.05;r+=(K[0]-r)*kt;g+=(K[1]-g)*kt;b+=(K[2]-b)*kt;
     if(Y>238){r+=(250-r)*.5;g+=(246-g)*.5;b+=(238-b)*.5;}
     else if(Y>150){r*=.985;g*=.985;b*=.985;}
     if(!EMIT.has(base)){
-      if(t===1){r=r*1.01;g*=.94;b*=.86;}
-      else if(t===2){const k=out?.88:.84;r*=k*.92;g*=k*.95;b*=k*1.04;}
+      if(t===0){r*=1.006;b*=.985;}
+      else if(t===1){g*=.965;b*=.9;}
+      else if(t===2){if(out){r*=.84;g*=.87;b*=.97;}else{r*=.9;g*=.87;b*=.88;}}
     }
     const v='#'+[r,g,b].map(x=>Math.round(clamp(x)).toString(16).padStart(2,'0')).join('');
     memo.set(base,v);return v+al;
@@ -1028,7 +1040,7 @@ function grader(key,t,out){
 }
 const HEXRE=/#(?:[0-9a-fA-F]{8}|[0-9a-fA-F]{6}|[0-9a-fA-F]{3})(?![0-9a-zA-Z])/g;
 const fnv=s=>{let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return (h>>>0).toString(36);};
-const st=(o,c,a=1)=>`<stop offset="${o}" stop-color="${c}"${a!==1?` stop-opacity="${a}"`:''}/>`;
+const st=(o,c,a=1)=>`<stop offset="${o}" stop-color="${c}${a!==1?A8(a):''}"/>`;
 const lin=(id,stops,v=1)=>`<linearGradient id="@@${id}"${v?' x2="0" y2="1"':''}>${stops}</linearGradient>`;
 const rad=(id,stops,x)=>`<radialGradient id="@@${id}"${x||''}>${stops}</radialGradient>`;
 /* the frame: graded wall/sky and floor gradients, a soft wall-floor crease, the drawing, then the hour's light,
@@ -1038,24 +1050,25 @@ function frameSvg(sky,floor,fl,draw,t,out){
   const D='#1c2332';
   let sTop,sBot;
   if(out){sTop=[mix(sky,'#7f9cbd',.42),mix(sky,'#6f6c9c',.6),mix(sky,'#121a2c',.55)][t];sBot=[mix(sky,'#ffffff',.55),mix(sky,'#ffcf9f',.45),mix(sky,'#56638a',.35)][t];}
-  else{sTop=mix(sky,D,t===2?.2:.09);sBot=mix(sky,'#ffffff',t===2?.05:.22);}
-  const fTop=mix(floor,out?sBot:'#ffffff',out?.2:.14),fBot=mix(floor,D,t===2?.22:.14);
+  else{sTop=mix(sky,D,t===2?.26:.15);sBot=mix(sky,t===2?D:'#ffffff',t===2?.04:.12);}
+  const fTop=mix(floor,out?sBot:'#ffffff',out?.2:.1),fBot=mix(floor,D,t===2?.28:.2);
   const shaft=t===1?'#ffc68e':'#ffffff',sun=t===1?'#ffb879':'#fff1c9';
-  const defs=lin('s',st(0,sTop)+st(1,sBot))+lin('f',st(0,fTop)+st(1,fBot))+
-    rad('o',st(0,D,.3)+st(.55,D,.13)+st(1,D,0))+rad('r',st(0,'#ffe2a6',.6)+st(.5,'#ffd690',.2)+st(1,'#ffd690',0))+
-    rad('m',st(0,'#f7ecc8',.45)+st(1,'#f7ecc8',0))+rad('sun',st(0,sun,.75)+st(.4,sun,.3)+st(1,sun,0))+
-    lin('b',st(0,shaft,t===1?.3:.32)+st(1,shaft,0))+
-    lin('h',st(0,sBot,0)+st(.62,sBot,.08)+st(.82,sBot,.34)+st(1,sBot,.12))+
-    rad('v',st(.58,D,0)+st(1,D,t===2?.34:.2),' cx=".5" cy=".42" r=".78"')+
-    (t===1?lin('l',st(0,'#ff9a5c',0)+st(1,'#ff9a5c',.2),0):t===2?rad('l',st(0,'#ffd796',out?.1:.16)+st(1,'#ffd796',0),' cx=".5" cy="0" r=".9"'):
-      rad('l',st(0,'#ffffff',out?.14:.26)+st(1,'#ffffff',0),' cx=".12" cy="0" r=".95"'))+
-    '<filter id="@@g" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .1 0 0 0 0 .1 0 0 0 0 .14 1.6 0 0 0 -.62"/></filter>';
+  const L={s:()=>lin('s',st(0,sTop)+st(1,sBot)),f:()=>lin('f',st(0,fTop)+st(1,fBot)),
+    o:()=>rad('o',st(0,D,.3)+st(.55,D,.13)+st(1,D,0)),r:()=>rad('r',st(0,'#ffe2a6',.6)+st(.5,'#ffd690',.2)+st(1,'#ffd690',0)),
+    m:()=>rad('m',st(0,'#f7ecc8',.45)+st(1,'#f7ecc8',0)),sun:()=>rad('sun',st(0,sun,.75)+st(.4,sun,.3)+st(1,sun,0)),
+    b:()=>lin('b',st(0,shaft,t===1?.26:.2)+st(1,shaft,0)),d:()=>lin('d',st(.35,D,0)+st(1,D,.13)),
+    h:()=>lin('h',st(0,sBot,0)+st(.62,sBot,.08)+st(.82,sBot,.34)+st(1,sBot,.12)),
+    v:()=>rad('v',st(.55,D,0)+st(1,D,t===2?.36:.18),' cx=".5" cy=".42" r=".78"'),
+    l:()=>t===1?lin('l',st(0,'#ff9a5c',0)+st(1,'#ff9a5c',.14),0):t===2?rad('l',st(0,'#ffc777',out?.12:.34)+st(.6,'#ffc777',out?.03:.1)+st(1,'#ffc777',0),' cx=".5" cy=".1" r=".75"'):
+      rad('l',st(0,'#fff8ea',out?.12:.2)+st(1,'#fff8ea',0),' cx=".12" cy="0" r=".95"'),
+    g:()=>'<filter id="@@g" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .1 0 0 0 0 .1 0 0 0 0 .14 1.6 0 0 0 -.62"/></filter>'};
   const F=fl===null?null:fl||FLOOR,crease=F?F.split(/V230/)[0]:'';
-  const body=`<defs>${defs}</defs><rect width="560" height="230" fill="${U('s')}"/>`+
-    (F?`<path d="${F}" fill="${U('f')}"/><path d="${crease}" fill="none" stroke="${D}" stroke-opacity=".07" stroke-width="7"/><path d="${crease}" fill="none" stroke="${D}" stroke-opacity=".08" stroke-width="2"/>`:'')+
+  let body=`<rect width="560" height="230" fill="${U('s')}"/>`+
+    (F?`<path d="${F}" fill="${U('f')}"/><path d="${crease}" fill="none" stroke="${D}12" stroke-width="7"/><path d="${crease}" fill="none" stroke="${D}14" stroke-width="2"/>`:'')+
     `<g stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${draw}</g>`+
-    `<rect width="560" height="230" fill="${U('l')}"/><rect width="560" height="230" fill="${U('v')}"/><rect width="560" height="230" filter="${U('g')}" opacity=".16"/>`;
-  const id='pc'+fnv(body);
+    `<rect width="560" height="230" fill="${U('l')}"/><rect width="560" height="230" fill="${U('v')}"/>`;
+  body='<defs>'+Object.keys(L).filter(k=>body.includes(`@@${k})`)).map(k=>L[k]()).join('')+'</defs>'+body;
+  const id='p'+fnv(body);
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" width="560" height="230" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" style="display:block;width:100%;height:auto">${body.replace(/@@/g,id)}</svg>`;
 }
 const isSit=pid=>!!(POSES[pid]&&POSES[pid].sit);
