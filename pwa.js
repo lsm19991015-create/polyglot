@@ -60,7 +60,7 @@ function hero(d){
  const btn=deferred?'<button class="btn primary dl-install" data-dl="install">'+ic("download",17)+'<span>앱 설치</span></button>':"";
  const note=deferred?'<p>버튼을 누르고 "설치"를 선택하면 끝입니다.</p>'
   :d.ios?'<p>iPhone·iPad는 버튼으로 설치할 수 없어 Safari의 "홈 화면에 추가"를 씁니다. 아래 순서를 따라 해 주세요.</p>'
-  :/chrome|edge|samsung/.test(d.browser)?'<p>설치 버튼은 화면을 한 번 누르고 잠시 기다리면 나타납니다. 버튼이 안 보이면 아래 순서대로 브라우저 메뉴에서 설치하세요. 이미 설치했다면 주소창의 "앱에서 열기" 아이콘으로 열 수 있습니다.</p>'
+  :/chrome|edge|samsung/.test(d.browser)?'<p>설치 버튼은 화면을 한 번 누르고 잠시 기다리면 나타납니다. 버튼이 안 보이면 아래 순서대로 브라우저 메뉴에서 설치하세요. 시크릿 창에서는 설치할 수 없으니 일반 창(Ctrl+N)에서 열어 주세요.</p>'
   :'<p>이 브라우저는 설치 버튼을 제공하지 않습니다. 아래 순서를 따라 해 주세요.</p>';
  return '<section class="panel dl-hero"><span class="dl-hero-icon"><img src="assets/app/icon-192.png" alt="" width="52" height="52"></span><div><span class="micro">지금 이 기기 · <span>'+KIND_NAME[d.kind]+'</span> · <span>'+BROWSER_NAME[d.browser]+'</span></span><h2>폴리글롯을 앱으로 설치하세요</h2>'+note+(btn?'<div class="group">'+btn+'</div>':'')+'</div></section>';
 }
