@@ -88,7 +88,7 @@ function contents(lang,level){
  if(part!==null)html+=review(partNo)+'</section>';
  const tests=bk.tests.length?'<section class="panel bk-part"><h2>모의고사</h2>'+bk.tests.map(t=>row("#book/"+lang+"/"+level+"/"+t.no,t.no.toUpperCase(),t.title,"제한 시간 "+t.minutes+"분 · "+t.sections.reduce((n,s)=>n+s.exercises.length,0)+"문제",unitKey(lang,level,t.no))).join("")+'</section>':"";
  const next=outline.find(o=>units.has(o.no)&&!store()[unitKey(lang,level,o.no)]);
- return head(lang,level,bk.title||BOOKS[lang].exam+" "+label(lang,level)+" 교재",bk.intro||"",'<div class="bk-tools">'+printButton(lang,level,"").replace("인쇄</button>","여러 단원 인쇄</button>")+'</div>')+
+ return head(lang,level,bk.title||BOOKS[lang].exam+" "+label(lang,level)+" 교재",bk.intro||"",'<div class="bk-tools">'+printButton(lang,level,"")+'</div>')+
  '<section class="bk-summary">'+cover(lang,level)+'<div><span class="micro">교재 진도</span><h2>'+p.done+' <small>/ '+p.total+' 완료</small></h2><div class="bar"><i style="width:'+p.pct+'%"></i></div>'+
  (next?'<a class="btn primary" href="#book/'+lang+'/'+level+'/'+next.no+'">'+'<span>'+(p.done?'이어서 공부하기':'처음부터 시작하기')+'</span><span>'+next.no+'과</span>'+ic("arrow",15)+'</a>':'')+'</div></section>'+html+tests;
 }

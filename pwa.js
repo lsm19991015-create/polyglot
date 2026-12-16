@@ -60,14 +60,18 @@ function hero(d){
  const btn=deferred?'<button class="btn primary dl-install" data-dl="install">'+ic("download",17)+'<span>앱 설치</span></button>':"";
  const note=deferred?'<p>버튼을 누르고 "설치"를 선택하면 끝입니다.</p>'
   :d.ios?'<p>iPhone·iPad는 버튼으로 설치할 수 없어 Safari의 "홈 화면에 추가"를 씁니다. 아래 순서를 따라 해 주세요.</p>'
-  :/chrome|edge|samsung/.test(d.browser)?'<p>설치 버튼은 화면을 한 번 누르고 잠시 기다리면 나타납니다. 버튼이 안 보이면 아래 순서대로 브라우저 메뉴에서 설치하세요. 시크릿 창에서는 설치할 수 없으니 일반 창(Ctrl+N)에서 열어 주세요.</p>'
+  :/chrome|edge|samsung/.test(d.browser)?'<p>설치 버튼은 화면을 한 번 누르고 잠시 기다리면 나타납니다. 버튼이 안 보이면 아래 순서대로 브라우저 메뉴에서 설치하세요.</p>'
   :'<p>이 브라우저는 설치 버튼을 제공하지 않습니다. 아래 순서를 따라 해 주세요.</p>';
  return '<section class="panel dl-hero"><span class="dl-hero-icon"><img src="assets/app/icon-192.png" alt="" width="52" height="52"></span><div><span class="micro">지금 이 기기 · <span>'+KIND_NAME[d.kind]+'</span> · <span>'+BROWSER_NAME[d.browser]+'</span></span><h2>폴리글롯을 앱으로 설치하세요</h2>'+note+(btn?'<div class="group">'+btn+'</div>':'')+'</div></section>';
+}
+function incognito(d){
+ if(d.standalone||installed)return "";
+ return '<section class="panel dl-notice"><span class="dl-notice-icon">'+ic("info",20)+'</span><div><h2>시크릿 창에서는 설치할 수 없습니다</h2><p>Chrome 시크릿 창, Edge InPrivate 창, Safari·삼성 인터넷의 비공개 모드에서는 앱 설치 버튼과 메뉴가 나오지 않습니다. 일반 창(Windows는 Ctrl+N, Mac은 ⌘+N)에서 이 주소를 열어 설치해 주세요.</p></div></section>';
 }
 function page(){
  const d=device();
  const cards=[...CARDS].sort((a,b)=>(a[0]===d.kind?-1:0)-(b[0]===d.kind?-1:0));
- return pageHead("앱 다운로드","폴리글롯을 컴퓨터·휴대폰에 앱으로 설치하세요. 설치해도 로그인과 학습 기록은 그대로 이어집니다.")+hero(d)+
+ return pageHead("앱 다운로드","폴리글롯을 컴퓨터·휴대폰에 앱으로 설치하세요. 설치해도 로그인과 학습 기록은 그대로 이어집니다.")+hero(d)+incognito(d)+
   '<section class="dl-grid">'+cards.map(([k,i,t,sub,fn])=>'<article class="panel dl-card'+(k===d.kind?" dl-here":"")+'"><div class="dl-card-head"><span class="dl-icon">'+ic(i,22)+'</span><div><h2>'+t+'</h2><small>'+sub+'</small></div>'+(k===d.kind?'<span class="tag">지금 이 기기</span>':'')+'</div>'+fn(k===d.kind?d:{...d,browser:k==="ios"?"safari":k==="android"?"chrome":"chrome",mac:false})+'</article>').join("")+'</section>'+
   '<section class="panel dl-share"><div class="grow"><h2>학생에게 설치 안내 보내기</h2><p>아래 주소를 보내면 학생 기기에 맞는 설치 방법이 바로 열립니다. 카카오톡으로 받은 학생은 화면의 "브라우저로 열기"를 먼저 누르면 됩니다.</p><code class="dl-url">'+esc(appUrl()+"#download")+'</code></div><button class="btn" data-dl="copy">'+ic("bookmark",16)+'<span>주소 복사</span></button></section>'+
   '<p class="dl-foot">앱 스토어 없이 사이트를 그대로 설치하는 방식(PWA)이라 업데이트가 자동으로 반영되고, 따로 내려받을 파일이 없습니다.</p>';

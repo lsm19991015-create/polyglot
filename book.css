@@ -33,7 +33,7 @@ a.bk-row:hover b{color:var(--red)}
 .bk-no{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:9px;background:#f1efe7;font-size:13px;font-weight:650;color:#4c5754;font-variant-numeric:tabular-nums}
 .bk-row.done .bk-no{background:#e3eee7;color:var(--green)}
 .bk-row small .bk-t{font-size:12.5px;line-height:1.6}
-.bk-tools{display:flex;gap:10px;align-items:center}
+.bk-tools{display:flex;gap:8px;align-items:center;flex:none}
 .bk-toggle{display:inline-flex;align-items:center;gap:7px;font-size:13px;border:1px solid var(--line);border-radius:20px;padding:7px 13px;background:var(--paper);cursor:pointer;white-space:nowrap}
 .bk-toggle input{accent-color:var(--red);margin:0}
 .bk-jump{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px 0;margin:-6px 0 12px;background:var(--bg)}
@@ -174,7 +174,9 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#fff)}
 .lv-panel .bk-feature.soon.has-cover{grid-template-columns:170px 1fr}
 @media(max-width:760px){.bk-feature.soon.has-cover,.lv-panel .bk-feature.soon.has-cover{grid-template-columns:1fr}}
 /* ---------- printing (book.js: printDialog, runPrint) ---------- */
-.bk-print-btn{display:inline-flex;align-items:center;gap:6px}
+.bk-tools .bk-print-btn,.bk-tools .bk-toggle{height:34px;min-height:0;box-sizing:border-box;border-radius:20px;font-size:13px;white-space:nowrap}
+.bk-print-btn{display:inline-flex;align-items:center;gap:6px;padding:0 14px;font-weight:600}
+.bk-tools .bk-toggle{padding:0 13px}
 .bk-print-dlg fieldset{border:0;margin:16px 0 0;padding:0}
 .bk-print-dlg legend{font-size:13px;font-weight:700;margin-bottom:8px;padding:0}
 .pr-radio{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin-bottom:6px;cursor:pointer}
