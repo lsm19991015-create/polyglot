@@ -1,0 +1,1307 @@
+{
+ "n": 2,
+ "sections": [
+  {
+   "id": "listen",
+   "name": "듣기",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "다음을 듣고 알맞은 대답을 고르십시오.",
+     "options": [
+      "네, 방학이에요.",
+      "두 시간 걸려요.",
+      "저는 학생이 아니에요.",
+      "제주도에 갈 거예요."
+     ],
+     "answer": 3,
+     "explain": "The question 「방학에 어디에 가요?」 asks where he is going, so a place answer fits. 「두 시간 걸려요」 answers a how-long question.",
+     "explain_ja": "「어디에 가요?」は行き先を聞いているので、場所で答える「제주도에 갈 거예요」が正解です。「두 시간 걸려요」は所要時間の答えです。",
+     "explain_zh": "问的是「어디에 가요?」(去哪里),所以回答地点「제주도에 갈 거예요」。「두 시간 걸려요」回答的是所需时间。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "방학에 어디에 가요?"
+      }
+     ],
+     "k": "Where are you going during the vacation?"
+    },
+    {
+     "q": "다음을 듣고 알맞은 대답을 고르십시오.",
+     "options": [
+      "삼천 원이에요.",
+      "빨간색이에요.",
+      "집 앞 꽃집에서 샀어요.",
+      "친구한테 줄 거예요."
+     ],
+     "answer": 2,
+     "explain": "「어디에서」 asks about the place of purchase, so 「집 앞 꽃집에서 샀어요」 is right. 「삼천 원이에요」 would answer a price question.",
+     "explain_ja": "「어디에서」は買った場所を聞いているので、「집 앞 꽃집에서 샀어요」が正解です。「삼천 원이에요」は値段の答えです。",
+     "explain_zh": "「어디에서」问的是购买的地点,所以答「집 앞 꽃집에서 샀어요」。「삼천 원이에요」回答的是价格。",
+     "script": [
+      {
+       "s": "여자",
+       "t": "이 꽃은 어디에서 샀어요?"
+      }
+     ],
+     "k": "Where did you buy these flowers?"
+    },
+    {
+     "q": "다음을 듣고 알맞은 대답을 고르십시오.",
+     "options": [
+      "네, 한국 음식이에요.",
+      "저는 비빔밥을 제일 좋아해요.",
+      "식당에서 먹었어요.",
+      "혼자 먹었어요."
+     ],
+     "answer": 1,
+     "explain": "He asks which dish she likes best, so naming a favorite dish fits. The other options answer a yes/no, where or with-whom question.",
+     "explain_ja": "一番好きな料理を聞いているので、「저는 비빔밥을 제일 좋아해요」が自然です。他は「はい/いいえ」や場所・相手への答えです。",
+     "explain_zh": "问的是最喜欢哪种菜,所以回答「저는 비빔밥을 제일 좋아해요」。其他选项回答的是是非、地点或同伴的问题。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "한국 음식 중에서 뭘 제일 좋아해요?"
+      }
+     ],
+     "k": "Which Korean food do you like best?"
+    },
+    {
+     "q": "다음을 듣고 알맞은 대답을 고르십시오.",
+     "options": [
+      "네, 정말 재미있었어요.",
+      "네, 극장이 커요.",
+      "아니요, 영화를 좋아해요.",
+      "아니요, 두 시에 시작해요."
+     ],
+     "answer": 0,
+     "explain": "「재미있었어요?」 asks for an opinion of the movie, so 「네, 정말 재미있었어요」 answers it. 「극장이 커요」 talks about the theater, not the film.",
+     "explain_ja": "映画が面白かったかを聞いているので、「네, 정말 재미있었어요」が答えです。「극장이 커요」は映画館の話です。",
+     "explain_zh": "问的是电影好不好看,所以答「네, 정말 재미있었어요」。「극장이 커요」说的是电影院而不是电影。",
+     "script": [
+      {
+       "s": "여자",
+       "t": "그 영화 재미있었어요?"
+      }
+     ],
+     "k": "Was that movie fun?"
+    },
+    {
+     "q": "다음을 듣고 알맞은 대답을 고르십시오.",
+     "options": [
+      "네, 숙제가 많아요.",
+      "내일 학교에 가요.",
+      "아직 못 했어요.",
+      "선생님이세요."
+     ],
+     "answer": 2,
+     "explain": "「다 했어요?」 asks whether the homework is finished; 「아직 못 했어요」 (not yet) is a direct answer. 「네, 숙제가 많아요」 does not say whether it is done.",
+     "explain_ja": "宿題が終わったかを聞いているので、「아직 못 했어요」(まだできていません)が直接の答えです。「네, 숙제가 많아요」は終わったかどうかを答えていません。",
+     "explain_zh": "问的是作业是否做完,「아직 못 했어요」(还没做完)是直接回答。「네, 숙제가 많아요」没有说明是否完成。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "숙제 다 했어요?"
+      }
+     ],
+     "k": "Have you finished all your homework?"
+    },
+    {
+     "q": "다음을 듣고 알맞은 대답을 고르십시오.",
+     "options": [
+      "아파트에 살아요.",
+      "삼 년 됐어요.",
+      "네, 같이 살아요.",
+      "룸메이트하고 같이 살아요."
+     ],
+     "answer": 3,
+     "explain": "「누구하고」 asks with whom she lives, so a person answer is needed. 「아파트에 살아요」 tells where, and 「삼 년 됐어요」 tells how long.",
+     "explain_ja": "「누구하고」は同居の相手を聞いているので、人で答えます。「아파트에 살아요」は場所、「삼 년 됐어요」は期間の答えです。",
+     "explain_zh": "「누구하고」问的是和谁一起住,要回答人。「아파트에 살아요」说的是地点,「삼 년 됐어요」说的是时间。",
+     "script": [
+      {
+       "s": "여자",
+       "t": "누구하고 같이 살아요?"
+      }
+     ],
+     "k": "Who do you live with?"
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "여행을 가세요.",
+      "병원에 가 보세요.",
+      "배가 불러요.",
+      "잘 먹겠습니다."
+     ],
+     "answer": 1,
+     "explain": "She says her stomach has hurt since yesterday, so advising a hospital visit is the natural reply. 「배가 불러요」 means 'I'm full', which does not fit.",
+     "explain_ja": "昨日からお腹が痛いと言っているので、「병원에 가 보세요」(病院に行ってみてください)が自然です。「배가 불러요」は満腹という意味で合いません。",
+     "explain_zh": "她说从昨天起肚子疼,所以建议「병원에 가 보세요」(去医院看看)最自然。「배가 불러요」是吃饱了的意思,不合适。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "민아 씨, 어디가 아파요?"
+      },
+      {
+       "s": "여자",
+       "t": "어제부터 배가 너무 아파요."
+      }
+     ],
+     "k": "Mina, where does it hurt? / My stomach has hurt a lot since yesterday."
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "많이 드세요.",
+      "천천히 가세요.",
+      "처음 뵙겠습니다.",
+      "다녀오겠습니다."
+     ],
+     "answer": 0,
+     "explain": "「잘 먹겠습니다」 is said before eating, and the host answers 「많이 드세요」. 「천천히 가세요」 is said to someone leaving.",
+     "explain_ja": "「잘 먹겠습니다」は食べる前のあいさつで、返事は「많이 드세요」です。「천천히 가세요」は去る人に言います。",
+     "explain_zh": "「잘 먹겠습니다」是用餐前说的话,回答是「많이 드세요」。「천천히 가세요」是对要离开的人说的。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "잘 먹겠습니다!"
+      }
+     ],
+     "k": "I'll enjoy the meal!"
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "네, 시험이 없어요.",
+      "정말 미안해요.",
+      "고마워요. 열심히 할게요.",
+      "어서 오세요."
+     ],
+     "answer": 2,
+     "explain": "She wishes him luck on the exam, so thanking her and promising effort is natural. 「미안해요」 (sorry) and 「어서 오세요」 (welcome) do not fit.",
+     "explain_ja": "試験がんばってと励まされたので、お礼と決意を言う「고마워요. 열심히 할게요」が自然です。謝罪や歓迎のあいさつは合いません。",
+     "explain_zh": "对方祝他考试顺利,所以道谢并表示会努力「고마워요. 열심히 할게요」最自然。道歉和欢迎的话都不合适。",
+     "script": [
+      {
+       "s": "여자",
+       "t": "내일 시험 잘 보세요."
+      }
+     ],
+     "k": "Good luck on your exam tomorrow."
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "아니요, 서 있었어요.",
+      "네, 앉으세요.",
+      "저도 앉고 싶었어요.",
+      "의자가 세 개 있었어요."
+     ],
+     "answer": 1,
+     "explain": "「앉아도 돼요?」 asks permission, so granting it with 「네, 앉으세요」 is natural. The other options do not answer the request.",
+     "explain_ja": "「앉아도 돼요?」は許可を求める表現なので、「네, 앉으세요」(はい、どうぞ)が自然です。他は許可の返事になっていません。",
+     "explain_zh": "「앉아도 돼요?」是征求许可,所以答「네, 앉으세요」(好的,请坐)。其他选项没有回应这个请求。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "여기 앉아도 돼요?"
+      }
+     ],
+     "k": "May I sit here?"
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "은행",
+      "서점",
+      "약국",
+      "우체국"
+     ],
+     "answer": 3,
+     "explain": "「소포를 미국에 보내고 싶어요」 (I want to send a parcel to America) points to a post office. A bank handles money, not parcels.",
+     "explain_ja": "「소포를 미국에 보내고 싶어요」(小包をアメリカに送りたい)から郵便局だとわかります。銀行はお金を扱う所です。",
+     "explain_zh": "「소포를 미국에 보내고 싶어요」(想把包裹寄到美国)说明这里是邮局。银行是办理钱款业务的地方。",
+     "script": [
+      {
+       "s": "여자",
+       "t": "어서 오세요. 무엇을 도와 드릴까요?"
+      },
+      {
+       "s": "남자",
+       "t": "소포를 미국에 보내고 싶어요."
+      }
+     ],
+     "k": "Welcome. How can I help you? / I'd like to send a parcel to the US."
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "극장",
+      "식당",
+      "공항",
+      "학교"
+     ],
+     "answer": 0,
+     "explain": "Asking for 「두 시 영화 표」 (tickets for the two o'clock film) and being offered popcorn means a movie theater.",
+     "explain_ja": "「두 시 영화 표」を買い、ポップコーンをすすめられているので、映画館です。",
+     "explain_zh": "买「두 시 영화 표」(两点场的电影票)并被问要不要爆米花,所以是电影院。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "두 시 영화 표 두 장 주세요."
+      },
+      {
+       "s": "여자",
+       "t": "팝콘도 드릴까요?"
+      }
+     ],
+     "k": "Two tickets for the two o'clock movie, please. / Would you like popcorn too?"
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "은행",
+      "식당",
+      "사진관",
+      "학교"
+     ],
+     "answer": 2,
+     "explain": "Wanting a passport photo and being told to face forward shows a photo studio. A bank also needs documents, but nobody takes pictures there.",
+     "explain_ja": "「여권 사진」を撮りたいと言い、前を向くよう言われているので写真館です。",
+     "explain_zh": "想拍「여권 사진」(护照照片)并被要求看前方,所以是照相馆。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "여권 사진을 찍고 싶은데요."
+      },
+      {
+       "s": "여자",
+       "t": "이쪽에 앉으세요. 웃지 마시고 앞을 보세요."
+      }
+     ],
+     "k": "I'd like to take a passport photo. / Sit here, please. Don't smile, and look straight ahead."
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "병원",
+      "약국",
+      "학교",
+      "공원"
+     ],
+     "answer": 0,
+     "explain": "「목을 좀 볼게요」 (let me look at your throat) and having a fever and cough point to a clinic. A pharmacy sells medicine but does not examine patients.",
+     "explain_ja": "熱と咳があり、「목을 좀 볼게요」(のどを見ます)と言っているので病院です。薬局は診察をしません。",
+     "explain_zh": "有发烧咳嗽,医生说「목을 좀 볼게요」(我看看喉咙),所以是医院。药店不做诊疗。",
+     "script": [
+      {
+       "s": "여자",
+       "t": "열이 나고 기침이 나요."
+      },
+      {
+       "s": "남자",
+       "t": "목을 좀 볼게요. '아' 해 보세요."
+      }
+     ],
+     "k": "I have a fever and a cough. / Let me look at your throat. Say 'ah'."
+    },
+    {
+     "q": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "직업",
+      "나이",
+      "고향",
+      "외모"
+     ],
+     "answer": 3,
+     "explain": "Tall, short hair, glasses: the speaker describes how he looks, so the topic is appearance.",
+     "explain_ja": "背が高く、髪が短く、眼鏡をかけている、と見た目を説明しているので、話題は外見です。",
+     "explain_zh": "又高、短发、戴眼镜,说话人在描述自己的长相,话题是外貌。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "저는 키가 크고 머리가 짧아요. 안경을 써요. 제 친구는 저를 보면 바로 알아요."
+      }
+     ],
+     "k": "I'm tall, my hair is short, and I wear glasses. My friend recognizes me right away."
+    },
+    {
+     "q": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "가족",
+      "반려동물",
+      "음식",
+      "여행"
+     ],
+     "answer": 1,
+     "explain": "Walking the dog named 「콩이」 every Sunday is about a pet. It is not about family or travel.",
+     "explain_ja": "毎週日曜に犬の「콩이」と散歩する話なので、ペットについてです。",
+     "explain_zh": "每个星期天带名叫「콩이」的小狗散步,讲的是宠物。",
+     "script": [
+      {
+       "s": "여자",
+       "t": "저는 일요일마다 집 근처 공원에서 강아지와 같이 산책해요. 강아지 이름은 콩이예요."
+      }
+     ],
+     "k": "Every Sunday I walk my puppy in the park near home. The puppy's name is Kong-i."
+    },
+    {
+     "q": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "생일",
+      "방학",
+      "주말",
+      "휴가"
+     ],
+     "answer": 0,
+     "explain": "「내일은 제 생일이에요」 and buying a cake show the topic is a birthday.",
+     "explain_ja": "「내일은 제 생일이에요」とケーキの準備から、話題は誕生日です。",
+     "explain_zh": "「내일은 제 생일이에요」和要买蛋糕,说明话题是生日。",
+     "script": [
+      {
+       "s": "여자",
+       "t": "내일은 제 생일이에요. 친구들이 집에 와요. 케이크를 사야 해요."
+      }
+     ],
+     "k": "Tomorrow is my birthday. My friends are coming to my house. I have to buy a cake."
+    },
+    {
+     "q": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "친구",
+      "시험",
+      "여행",
+      "음식"
+     ],
+     "answer": 1,
+     "explain": "A test next week and studying until midnight make the topic an exam.",
+     "explain_ja": "来週の試験のため夜12時まで勉強する話なので、試験についてです。",
+     "explain_zh": "下周有考试,所以学习到十二点,话题是考试。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "저는 다음 주에 시험이 있어요. 그래서 요즘 밤 열두 시까지 공부해요. 잠이 많이 부족해요."
+      }
+     ],
+     "k": "I have an exam next week, so I study until midnight these days. I'm getting very little sleep."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 수영을 배웁니다.",
+      "두 사람은 오전에 만납니다.",
+      "지은 씨는 토요일 오전에 수영을 배웁니다.",
+      "지은 씨는 전시회에 갔습니다."
+     ],
+     "answer": 2,
+     "explain": "Jieun says 「토요일 오전에는 수영을 배우고」, so the correct option matches. The man only proposes an exhibition at three p.m.; nobody has gone yet.",
+     "explain_ja": "ジウンさんは「토요일 오전에는 수영을 배우고」と言っているので正解です。男性は午後3時の展示会を提案しただけで、まだ行っていません。",
+     "explain_zh": "智恩说「토요일 오전에는 수영을 배우고」,所以正确。男子只是提议下午三点去看展览,还没去。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "지은 씨, 이번 주 토요일에 시간 있어요?"
+      },
+      {
+       "s": "여자",
+       "t": "토요일 오전에는 수영을 배우고, 오후에는 시간이 있어요."
+      },
+      {
+       "s": "남자",
+       "t": "그럼 오후 세 시에 같이 전시회에 갈래요?"
+      }
+     ],
+     "k": "Jieun, are you free this Saturday? / I have a swimming lesson in the morning, but I'm free in the afternoon. / Then shall we go to an exhibition together at three p.m.?"
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 일곱 시에 갑니다.",
+      "남자는 창가 자리를 예약했습니다.",
+      "일요일 아침에 갑니다.",
+      "여자는 세 명이 갑니다."
+     ],
+     "answer": 3,
+     "explain": "The woman books for 「세 명」, so three people are going. The time is six, not seven; no window seat is confirmed; and it is Sunday evening.",
+     "explain_ja": "女性は「세 명」で予約するので、3人で行きます。時間は6時で7時ではなく、窓際の席は確定しておらず、日曜の夕方です。",
+     "explain_zh": "女子预订的是「세 명」(三位),所以三个人去。时间是六点不是七点,靠窗座位没有确定,是星期天晚上。",
+     "script": [
+      {
+       "s": "여자",
+       "t": "여보세요, 이번 주 일요일 저녁에 세 명 예약하고 싶은데요."
+      },
+      {
+       "s": "남자",
+       "t": "죄송하지만 일요일은 여섯 시 자리밖에 없습니다."
+      },
+      {
+       "s": "여자",
+       "t": "그럼 여섯 시로 해 주세요. 창가 자리면 좋겠어요."
+      },
+      {
+       "s": "남자",
+       "t": "네, 알겠습니다. 성함과 전화번호를 말씀해 주세요."
+      }
+     ],
+     "k": "Hello, I'd like to book for three on Sunday evening. / I'm sorry, we only have six o'clock on Sunday. / Then six, please. A window seat would be nice. / Certainly. Your name and phone number, please."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "오늘 오전에 눈이 옵니다.",
+      "내일 아침에는 눈이 그칩니다.",
+      "길이 미끄럽지 않습니다.",
+      "내일은 비가 옵니다."
+     ],
+     "answer": 1,
+     "explain": "The forecast says 「내일 아침에는 눈이 그치겠습니다」. The snow starts this afternoon (not morning), roads are slippery, and no rain is mentioned.",
+     "explain_ja": "「내일 아침에는 눈이 그치겠습니다」と言っています。雪は今日の午後からで、道は滑りやすく、雨の話はありません。",
+     "explain_zh": "预报说「내일 아침에는 눈이 그치겠습니다」。雪从今天下午开始,路面很滑,没有提到下雨。",
+     "script": [
+      {
+       "s": "여자",
+       "t": "오늘 오후부터 눈이 오겠습니다. 눈이 많이 와서 길이 미끄러우니까 운전하는 분들은 조심하시기 바랍니다. 내일 아침에는 눈이 그치겠습니다."
+      }
+     ],
+     "k": "Snow will begin this afternoon. Roads will be slippery, so drivers should be careful. The snow will stop tomorrow morning."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 평일마다 일합니다.",
+      "남자는 꽃을 키웁니다.",
+      "남자는 일이 힘들지 않습니다.",
+      "남자는 주말에 꽃집에서 일합니다."
+     ],
+     "answer": 3,
+     "explain": "He works at a flower shop 「주말마다」 (every weekend). He waters and wraps flowers, not grows them, and he says the job is tiring.",
+     "explain_ja": "「주말마다」花屋で働いています。花に水をやり包装をする仕事で、育ててはいません。仕事は大変だと言っています。",
+     "explain_zh": "他「주말마다」(每个周末)在花店工作,负责浇水和包装,不是种花,而且他说工作很累。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "저는 주말마다 동네 꽃집에서 일합니다. 꽃에 물을 주고 포장도 합니다. 힘들지만 꽃 냄새가 좋아서 즐겁습니다."
+      }
+     ],
+     "k": "I work at a neighborhood flower shop every weekend. I water the flowers and wrap them. It's tiring, but I enjoy it because the flowers smell nice."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "학생들은 한 시까지 강당에 가야 합니다.",
+      "졸업식은 아침에 합니다.",
+      "부모님은 올 수 없습니다.",
+      "졸업식은 운동장에서 합니다."
+     ],
+     "answer": 0,
+     "explain": "Students must gather at the auditorium by one: 「한 시까지 강당에 모여」. The ceremony is at two p.m., parents may come, and it is held in the auditorium.",
+     "explain_ja": "学生は「한 시까지 강당에 모여」と言われています。式は午後2時で、保護者も来られ、会場は講堂です。",
+     "explain_zh": "学生要「한 시까지 강당에 모여」(一点前到礼堂集合)。典礼在下午两点,家长可以来,地点是礼堂。",
+     "script": [
+      {
+       "s": "여자",
+       "t": "오늘 오후 두 시에 학교 강당에서 졸업식이 있습니다. 학생들은 한 시까지 강당에 모여 주십시오. 부모님도 오실 수 있습니다."
+      }
+     ],
+     "k": "The graduation ceremony is at two p.m. today in the school auditorium. Students, please gather there by one. Parents are welcome too."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 가게에서 샀습니다.",
+      "가방은 십오만 원입니다.",
+      "이 가방은 다음 달에 다시 나옵니다.",
+      "남자는 가방을 샀습니다."
+     ],
+     "answer": 2,
+     "explain": "The woman says it comes out again next month: 「다음 달에 다시 나온대요」. She bought it online, paid 120,000 won, and the man did not buy one because it is sold out.",
+     "explain_ja": "「다음 달에 다시 나온대요」と言っています。女性はインターネットで12万ウォンで買い、男性は売り切れで買っていません。",
+     "explain_zh": "女子说「다음 달에 다시 나온대요」(下个月会再上市)。她是在网上以十二万韩元买的,男子因售罄没有买。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "민지 씨, 그 가방 새로 샀어요?"
+      },
+      {
+       "s": "여자",
+       "t": "네, 어제 인터넷에서 샀어요. 십오만 원인데 세일해서 십이만 원에 샀어요."
+      },
+      {
+       "s": "남자",
+       "t": "색깔이 예쁘네요. 저도 사고 싶어요."
+      },
+      {
+       "s": "여자",
+       "t": "지금은 다 팔렸어요. 다음 달에 다시 나온대요."
+      }
+     ],
+     "k": "Minji, did you buy that bag recently? / Yes, I bought it online yesterday. It was 150,000 won, but with the sale I paid 120,000. / The color is nice. I want one too. / They're sold out now. They say it will be back next month."
+    },
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "전자책은 어디에서나 읽을 수 있습니다.",
+      "종이책으로 읽으면 내용이 더 잘 기억납니다.",
+      "책은 가방에 넣고 다녀야 합니다.",
+      "책을 많이 읽을 시간이 필요합니다."
+     ],
+     "answer": 1,
+     "explain": "The man says 「내용이 더 잘 기억나요」 with paper books. The e-book point is the woman's view.",
+     "explain_ja": "男性は紙の本だと「내용이 더 잘 기억나요」と言っています。電子書籍の話は女性の考えです。",
+     "explain_zh": "男子说读纸质书「내용이 더 잘 기억나요」(更容易记住内容)。电子书的说法是女子的观点。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "저는 종이책이 좋아요. 한 장씩 넘기면서 읽으면 내용이 더 잘 기억나요."
+      },
+      {
+       "s": "여자",
+       "t": "저는 전자책이 편해요. 가방에 책을 안 넣어도 되고 어디서든 읽을 수 있어요."
+      }
+     ],
+     "k": "I like paper books. When I turn the pages one by one, I remember the content better. / I find e-books more convenient. I don't need to put a book in my bag, and I can read anywhere."
+    },
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "종이책이 기억에 더 잘 남습니다.",
+      "책은 한 장씩 넘겨서 읽어야 합니다.",
+      "전자책은 가지고 다니기 편합니다.",
+      "가방이 크면 불편합니다."
+     ],
+     "answer": 2,
+     "explain": "The woman values that e-books need no bag space and can be read anywhere. Remembering better with paper is the man's opinion.",
+     "explain_ja": "女性は電子書籍はかばんに入れずどこでも読める点が便利だと言っています。紙の本の方が覚えやすいというのは男性の意見です。",
+     "explain_zh": "女子认为电子书不用放进包里,随处可读,很方便。纸质书更容易记住是男子的看法。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "저는 종이책이 좋아요. 한 장씩 넘기면서 읽으면 내용이 더 잘 기억나요."
+      },
+      {
+       "s": "여자",
+       "t": "저는 전자책이 편해요. 가방에 책을 안 넣어도 되고 어디서든 읽을 수 있어요."
+      }
+     ],
+     "k": "I like paper books. When I turn the pages one by one, I remember the content better. / I find e-books more convenient. I don't need to put a book in my bag, and I can read anywhere."
+    },
+    {
+     "q": "두 사람은 무엇에 대해 이야기하고 있습니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "캠핑 계획",
+      "친구 소개",
+      "집 구하기",
+      "쇼핑 장소"
+     ],
+     "answer": 0,
+     "explain": "They talk about where Minseo will go over the holidays, the tent and the sleeping bag: a camping plan.",
+     "explain_ja": "ミンソさんが連休にどこへ行くか、テントや寝袋の話をしているので、キャンプの計画です。",
+     "explain_zh": "他们谈的是民书假期去哪里、帐篷和睡袋,即露营计划。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "민서 씨, 이번 연휴에 뭐 할 거예요?"
+      },
+      {
+       "s": "여자",
+       "t": "친구들하고 캠핑을 가려고 해요."
+      },
+      {
+       "s": "남자",
+       "t": "캠핑이요? 좋겠네요. 어디로 가요?"
+      },
+      {
+       "s": "여자",
+       "t": "강원도에 있는 바닷가 캠핑장이에요."
+      },
+      {
+       "s": "남자",
+       "t": "텐트는 있어요?"
+      },
+      {
+       "s": "여자",
+       "t": "아니요, 거기서 빌릴 수 있대요. 그래서 침낭만 가져가면 돼요."
+      },
+      {
+       "s": "남자",
+       "t": "저도 한번 가 보고 싶네요."
+      }
+     ],
+     "k": "Minseo, what will you do over the holidays? / I'm going camping with friends. / Camping? Nice. Where? / A seaside campsite in Gangwon-do. / Do you have a tent? / No, they say you can rent one there, so I only need a sleeping bag. / I'd like to try it sometime."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 텐트를 사야 합니다.",
+      "남자도 같이 갑니다.",
+      "캠핑장은 산에 있습니다.",
+      "여자는 침낭을 가져갑니다."
+     ],
+     "answer": 3,
+     "explain": "She says she only needs to bring a sleeping bag: 「침낭만 가져가면 돼요」. The tent can be rented, the man only wants to try it someday, and the campsite is by the sea.",
+     "explain_ja": "「침낭만 가져가면 돼요」と言っているので、寝袋を持っていきます。テントは借りられ、男性は行きたいだけで、キャンプ場は海辺です。",
+     "explain_zh": "她说「침낭만 가져가면 돼요」(只带睡袋就行)。帐篷可以租,男子只是想去,露营地在海边。",
+     "script": [
+      {
+       "s": "남자",
+       "t": "민서 씨, 이번 연휴에 뭐 할 거예요?"
+      },
+      {
+       "s": "여자",
+       "t": "친구들하고 캠핑을 가려고 해요."
+      },
+      {
+       "s": "남자",
+       "t": "캠핑이요? 좋겠네요. 어디로 가요?"
+      },
+      {
+       "s": "여자",
+       "t": "강원도에 있는 바닷가 캠핑장이에요."
+      },
+      {
+       "s": "남자",
+       "t": "텐트는 있어요?"
+      },
+      {
+       "s": "여자",
+       "t": "아니요, 거기서 빌릴 수 있대요. 그래서 침낭만 가져가면 돼요."
+      },
+      {
+       "s": "남자",
+       "t": "저도 한번 가 보고 싶네요."
+      }
+     ],
+     "k": "Minseo, what will you do over the holidays? / I'm going camping with friends. / Camping? Nice. Where? / A seaside campsite in Gangwon-do. / Do you have a tent? / No, they say you can rent one there, so I only need a sleeping bag. / I'd like to try it sometime."
+    },
+    {
+     "q": "이 안내는 무엇에 대한 것입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "기차표 값이 바뀐다는 안내",
+      "기차가 늦게 도착한다는 안내",
+      "기차 타는 곳이 바뀐다는 안내",
+      "기차 안에서 지켜야 할 일"
+     ],
+     "answer": 1,
+     "explain": "The announcement says the Busan train is late (「늦게 도착하고 있습니다」). Nothing is said about ticket prices or the platform.",
+     "explain_ja": "釜山からの列車が遅れている(「늦게 도착하고 있습니다」)という案内です。料金やホームの変更には触れていません。",
+     "explain_zh": "广播说从釜山来的火车晚点(「늦게 도착하고 있습니다」),没有提到票价或站台变更。",
+     "script": [
+      {
+       "s": "여자",
+       "t": "승객 여러분께 안내 말씀 드립니다. 지금 부산에서 오는 기차가 비 때문에 늦게 도착하고 있습니다. 예정보다 한 시간쯤 늦은 오후 네 시에 도착할 예정입니다. 기다리시는 분들은 일 층 의자에서 잠시 쉬어 주시기 바랍니다."
+      }
+     ],
+     "k": "Attention, passengers. The train from Busan is arriving late because of the rain. It is expected to arrive at four p.m., about an hour behind schedule. Those waiting, please rest on the chairs on the first floor for a while."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "기차는 오전에 도착합니다.",
+      "비가 와서 기차가 출발하지 않았습니다.",
+      "기차는 한 시간쯤 늦게 도착합니다.",
+      "기다리는 사람은 이 층에서 쉽니다."
+     ],
+     "answer": 2,
+     "explain": "It is arriving about an hour late: 「한 시간쯤 늦은」. It arrives at four p.m., the train is already running, and people wait on the first floor.",
+     "explain_ja": "「한 시간쯤 늦은」と言っているので、約1時間遅れて到着します。到着は午後4時で、列車は走っており、待合は1階です。",
+     "explain_zh": "说的是「한 시간쯤 늦은」(晚点约一小时)。下午四点到达,火车已在运行,等候处在一楼。",
+     "script": [
+      {
+       "s": "여자",
+       "t": "승객 여러분께 안내 말씀 드립니다. 지금 부산에서 오는 기차가 비 때문에 늦게 도착하고 있습니다. 예정보다 한 시간쯤 늦은 오후 네 시에 도착할 예정입니다. 기다리시는 분들은 일 층 의자에서 잠시 쉬어 주시기 바랍니다."
+      }
+     ],
+     "k": "Attention, passengers. The train from Busan is arriving late because of the rain. It is expected to arrive at four p.m., about an hour behind schedule. Those waiting, please rest on the chairs on the first floor for a while."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "읽기",
+   "group": "read",
+   "passages": [
+    {
+     "text": "[꽃집 '봄날' 안내]\n· 영업시간: 오전 10시 ~ 오후 7시\n· 매주 화요일은 쉽니다.\n· 5만 원 이상 사면 집까지 배달해 드립니다.\n· 전화 주문도 할 수 있습니다.",
+     "k": "[Flower shop 'Bomnal' notice]\n· Hours: 10 a.m.-7 p.m.\n· Closed every Tuesday.\n· Free delivery to your home for purchases of 50,000 won or more.\n· Phone orders are also accepted."
+    },
+    {
+     "text": "[어린이 과학 캠프]\n· 대상: 초등학생\n· 기간: 10월 21일(토) ~ 22일(일), 1박 2일\n· 장소: 푸른산 수련원\n· 참가비: 8만 원 (식사 포함)\n· 신청: 10월 10일까지 이메일로",
+     "k": "[Children's Science Camp]\n· For: elementary school students\n· Dates: Sat Oct 21-Sun Oct 22, one night, two days\n· Place: Pureun Mountain Training Center\n· Fee: 80,000 won (meals included)\n· Apply: by e-mail by Oct 10"
+    },
+    {
+     "text": "[문자]\n수빈 씨, 안녕하세요. 영어 학원 김 선생님이에요. 오늘 수업이 선생님 사정으로 취소되었습니다. 다음 수업은 목요일 저녁 7시에 합니다. 숙제는 그대로 목요일까지 해 오세요.",
+     "k": "[Text message]\nHello, Subin. This is Ms. Kim from the English academy. Today's class has been canceled because of the teacher's circumstances. The next class is Thursday at 7 p.m. Please still bring your homework by Thursday."
+    },
+    {
+     "text": "[마음마트 개점 10주년 세일]\n· 기간: 12월 1일 ~ 12월 7일\n· 과일과 채소 30% 할인\n· 우유는 두 개를 사면 하나를 더 드립니다.\n· 영수증을 가져오면 다음에 쓸 수 있는 1,000원 쿠폰을 드립니다.",
+     "k": "[Maeum Mart 10th Anniversary Sale]\n· Period: Dec 1-Dec 7\n· 30% off fruit and vegetables\n· Buy two cartons of milk and get one more free.\n· Bring your receipt for a 1,000-won coupon for your next visit."
+    },
+    {
+     "text": "[주민 센터 김장 체험]\n· 날짜: 11월 25일(토) 오전 10시\n· 장소: 주민 센터 2층\n· 준비물: 앞치마, 고무장갑\n· 참가비는 없습니다.\n· 만든 김치는 집에 가져갈 수 있습니다.\n· 전화로 먼저 신청해 주세요.",
+     "k": "[Community Center Kimchi-Making Experience]\n· Date: Sat Nov 25, 10 a.m.\n· Place: 2nd floor of the community center\n· Bring: apron, rubber gloves\n· No participation fee.\n· You can take the kimchi you make home.\n· Please apply by phone first."
+    },
+    {
+     "text": "저는 지난 토요일에 수족관에 갔습니다. 수족관에는 상어, 돌고래, 거북이가 있었습니다. 그중에서 거북이가 제일 (　). 천천히 헤엄치는 모습이 정말 예뻤습니다. 다음에는 동생도 데려가고 싶습니다.",
+     "k": "Last Saturday I went to an aquarium. There were sharks, dolphins and turtles. Among them, the turtles were the most (　). The way they swim slowly was really pretty. Next time I want to take my younger sibling too."
+    },
+    {
+     "text": "하나 씨에게\n\n하나 씨, 안녕하세요? 저는 3층에 사는 이준호입니다. 어제 밤 열한 시쯤 하나 씨 집에서 음악 소리가 크게 들렸습니다. 저는 아이가 어려서 일찍 잠을 잡니다. 밤 열 시 이후에는 소리를 조금 줄여 주시면 고맙겠습니다.\n\n이준호 드림",
+     "k": "To Hana\n\nHello, Hana. I'm Lee Junho, who lives on the 3rd floor. Around eleven last night, loud music came from your home. My child is young and goes to bed early. I would appreciate it if you could turn the volume down after ten p.m.\n\nFrom Lee Junho"
+    },
+    {
+     "text": "제 취미는 사진 찍기입니다. 지난달에 새 카메라를 샀습니다. 그런데 사용법을 몰라서 사진이 모두 흐리게 나왔습니다. 저는 속상했습니다. 인터넷에서 사용법을 찾아보고 매일 (　). 지금은 친구들이 제 사진이 멋있다고 합니다. 앞으로 사진 전시회에도 가 보고 싶습니다.",
+     "k": "My hobby is taking photos. Last month I bought a new camera. But I didn't know how to use it, so all the pictures came out blurry. I was upset. I looked up how to use it on the internet and (　) every day. Now my friends say my photos look great. In the future I'd like to visit photo exhibitions too."
+    },
+    {
+     "text": "한국의 집에는 '온돌'이라는 난방 방법이 있습니다. 온돌은 바닥 아래로 뜨거운 물이나 공기를 지나가게 해서 방을 따뜻하게 합니다. 그래서 한국 사람들은 겨울에 바닥에 (　) 지냅니다. 요즘 아파트에서도 온돌 방식을 많이 씁니다. 온돌은 한국 사람들이 겨울을 따뜻하게 보내는 전통 방법입니다.",
+     "k": "Korean homes have a heating method called 'ondol'. Ondol warms a room by running hot water or air beneath the floor. So in winter Koreans spend time (　) on the floor. Nowadays many apartments also use the ondol method. Ondol is a traditional way for Koreans to stay warm in winter."
+    },
+    {
+     "text": "저는 올해부터 매달 월급의 일부를 저금하기 시작했습니다. 전에는 월급을 받으면 옷이나 신발을 사는 데 거의 다 썼습니다. 그런데 작년에 부모님께서 아프셔서 갑자기 큰돈이 필요했습니다. 그때 저금한 돈이 없어서 무척 힘들었습니다. 지금은 월급을 받으면 먼저 저금하고 나머지로 생활합니다. 많은 돈은 아니지만 마음이 편합니다.",
+     "k": "Since this year I have started saving part of my salary every month. Before, I spent almost all of it on clothes and shoes. But last year my parents became ill and I suddenly needed a lot of money. I had no savings then, and it was very hard. Now when I get paid I save first and live on the rest. It isn't a lot of money, but I feel at ease."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n저는 매주 토요일에 수영장에 갑니다. 수영을 하면 기분이 좋습니다.",
+     "options": [
+      "직업",
+      "운동",
+      "가족",
+      "학교"
+     ],
+     "answer": 1,
+     "explain": "Going to the pool every Saturday and feeling good after swimming is about exercise/a hobby.",
+     "explain_ja": "毎週土曜にプールに行き、泳ぐと気分がよいという内容なので、運動についてです。",
+     "explain_zh": "每周六去游泳池,游泳后心情好,说的是运动。"
+    },
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n이 약은 하루에 세 번 먹습니다. 밥을 먹은 후에 물과 같이 드십시오.",
+     "options": [
+      "약 값",
+      "약국 위치",
+      "약 먹는 방법",
+      "병원 시간"
+     ],
+     "answer": 2,
+     "explain": "「하루에 세 번」 and 「밥을 먹은 후에」 explain how to take the medicine. No price or location is given.",
+     "explain_ja": "「하루에 세 번」「밥을 먹은 후에」と、薬の飲み方を説明しています。値段や場所はありません。",
+     "explain_zh": "「하루에 세 번」「밥을 먹은 후에」说明的是服药方法,没有价格和位置。"
+    },
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n다음 주 월요일은 제 친구의 생일입니다. 그래서 선물로 지갑을 샀습니다.",
+     "options": [
+      "선물",
+      "날씨",
+      "요일",
+      "시장"
+     ],
+     "answer": 0,
+     "explain": "Buying a wallet for a friend's birthday is about a gift. Monday is only mentioned as the date.",
+     "explain_ja": "友達の誕生日に財布を買ったという内容なので、プレゼントについてです。月曜日は日付として出てくるだけです。",
+     "explain_zh": "为朋友的生日买了钱包,说的是礼物。星期一只是日期。"
+    },
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n서울에서 대전까지 기차로 한 시간 반쯤 걸립니다. 버스는 두 시간쯤 걸립니다.",
+     "options": [
+      "기차 표 값",
+      "여행 장소",
+      "출발 시간",
+      "걸리는 시간"
+     ],
+     "answer": 3,
+     "explain": "The text compares how long train and bus take (「한 시간 반」, 「두 시간」), so the topic is travel time.",
+     "explain_ja": "列車とバスの所要時間(「한 시간 반」「두 시간」)を比べているので、かかる時間についてです。",
+     "explain_zh": "比较了火车和公交所需的时间(「한 시간 반」「두 시간」),所以说的是所需时间。"
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n저는 아침마다 우유(　) 빵을 먹습니다.",
+     "options": [
+      "에서",
+      "와",
+      "까지",
+      "부터"
+     ],
+     "answer": 1,
+     "explain": "「우유와 빵」 joins two nouns ('milk and bread'). 「에서」, 「까지」 and 「부터」 do not link nouns this way.",
+     "explain_ja": "「우유와 빵」で二つの名詞をつなぎます。「에서」「까지」「부터」はこの意味になりません。",
+     "explain_zh": "「우유와 빵」连接两个名词(牛奶和面包)。「에서」「까지」「부터」没有这个作用。"
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n동생은 지금 방에서 잠을 (　).",
+     "options": [
+      "자고 있습니다",
+      "자러 있습니다",
+      "자서 있습니다",
+      "자면 있습니다"
+     ],
+     "answer": 0,
+     "explain": "「지금」 (now) calls for the progressive 「-고 있습니다」. The other forms are ungrammatical here.",
+     "explain_ja": "「지금」があるので進行形の「-고 있습니다」を使います。他は文法的に合いません。",
+     "explain_zh": "有「지금」(现在),要用进行时「-고 있습니다」。其他形式在这里语法不对。"
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n오늘은 일요일이어서 회사에 (　) 됩니다.",
+     "options": [
+      "가야",
+      "가고",
+      "안 가도",
+      "갈까요"
+     ],
+     "answer": 2,
+     "explain": "「-아/어도 되다」 means 'may'; 「안 가도 됩니다」 = 'you don't have to go'. 「가야 됩니다」 is its opposite and does not fit Sunday.",
+     "explain_ja": "「-아/어도 되다」は「してもよい」。「안 가도 됩니다」(行かなくてもいい)が日曜日に合います。「가야 됩니다」は逆の意味です。",
+     "explain_zh": "「-아/어도 되다」表示可以;「안 가도 됩니다」(不去也可以)符合星期日。「가야 됩니다」意思相反。"
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n길이 (　) 지하철을 탔습니다.",
+     "options": [
+      "막히고",
+      "막히면",
+      "막히지만",
+      "막혀서"
+     ],
+     "answer": 3,
+     "explain": "「-아/어서」 gives the reason: the road was jammed, so he took the subway. 「막히지만」 (but) breaks the logic.",
+     "explain_ja": "「-아/어서」は理由を表し、道が混んでいたので地下鉄に乗ったという意味になります。「막히지만」(でも)は論理が合いません。",
+     "explain_zh": "「-아/어서」表示原因:路堵了所以坐了地铁。「막히지만」(但是)不合逻辑。"
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n한국어를 배우는 것이 (　) 하지만 재미있습니다.",
+     "options": [
+      "어렵습니다",
+      "쉽습니다",
+      "짧습니다",
+      "많습니다"
+     ],
+     "answer": 0,
+     "explain": "「하지만」 (but) contrasts a negative with 「재미있습니다」, so 「어렵습니다」 (difficult) fits. 「쉽습니다」 would not need 「하지만」.",
+     "explain_ja": "「하지만」の後に「재미있습니다」が来るので、前は否定的な「어렵습니다」が合います。「쉽습니다」では対比になりません。",
+     "explain_zh": "「하지만」后接「재미있습니다」,前面应是消极的「어렵습니다」(难)。「쉽습니다」不构成转折。"
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n내일은 친구를 만나서 영화를 (　) 했습니다.",
+     "options": [
+      "보러",
+      "볼까",
+      "보고",
+      "보기로"
+     ],
+     "answer": 3,
+     "explain": "「-기로 하다」 means 'to decide to do'. 「보기로 했습니다」 = 'we decided to watch'. The other forms cannot be followed by 「했습니다」.",
+     "explain_ja": "「-기로 하다」は「することにする」。「보기로 했습니다」で「見ることにしました」。他の形は「했습니다」につながりません。",
+     "explain_zh": "「-기로 하다」表示决定做某事。「보기로 했습니다」=决定看。其他形式不能接「했습니다」。"
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "화요일에도 문을 엽니다.",
+      "5만 원 이상 사면 배달해 줍니다.",
+      "오후 9시까지 합니다.",
+      "전화로는 주문할 수 없습니다."
+     ],
+     "answer": 1,
+     "explain": "「5만 원 이상 사면 집까지 배달」 matches. It is closed on Tuesday, closes at 7 p.m., and takes phone orders.",
+     "explain_ja": "「5만 원 이상 사면 집까지 배달」と一致します。火曜は休み、閉店は午後7時、電話注文もできます。",
+     "explain_zh": "「5만 원 이상 사면 집까지 배달」与内容一致。周二休息,晚上七点关门,可以电话订购。",
+     "passage": 0
+    },
+    {
+     "q": "다음 글의 내용과 맞지 않는 것을 고르십시오.",
+     "options": [
+      "식사 비용이 참가비에 들어 있습니다.",
+      "이틀 동안 합니다.",
+      "중학생도 신청할 수 있습니다.",
+      "이메일로 신청합니다."
+     ],
+     "answer": 2,
+     "explain": "Only elementary school students (「대상: 초등학생」) can join, so the middle-school option is wrong. The other three statements match the notice.",
+     "explain_ja": "対象は「초등학생」だけなので、中学生も申し込めるというのは誤りです。他の三つは案内と一致します。",
+     "explain_zh": "对象只有「초등학생」(小学生),所以初中生也能报名是错的。其余三项与通知一致。",
+     "passage": 1
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "오늘 수업은 7시에 합니다.",
+      "다음 수업은 목요일에 있습니다.",
+      "숙제는 안 해도 됩니다.",
+      "수빈 씨가 선생님입니다."
+     ],
+     "answer": 1,
+     "explain": "「다음 수업은 목요일 저녁 7시」 matches. Today's class is canceled, homework is still due, and Ms. Kim is the teacher.",
+     "explain_ja": "「다음 수업은 목요일 저녁 7시」と一致します。今日の授業は中止、宿題は必要で、先生はキム先生です。",
+     "explain_zh": "「다음 수업은 목요일 저녁 7시」一致。今天的课取消了,作业仍要交,老师是金老师。",
+     "passage": 2
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "우유를 두 개 사면 하나를 더 줍니다.",
+      "한 달 동안 세일을 합니다.",
+      "모든 물건이 30% 할인됩니다.",
+      "쿠폰은 만 원짜리입니다."
+     ],
+     "answer": 0,
+     "explain": "Buy two cartons of milk and get one more: the first option. The sale runs one week, only fruit and vegetables are 30% off, and the coupon is 1,000 won.",
+     "explain_ja": "「우유는 두 개를 사면 하나를 더」と一致します。セールは1週間、30%引きは果物と野菜だけ、クーポンは1,000ウォンです。",
+     "explain_zh": "买两盒牛奶多送一盒,与第一项一致。促销为期一周,只有水果和蔬菜打七折,优惠券是一千韩元。",
+     "passage": 3
+    },
+    {
+     "q": "다음 글의 내용과 맞지 않는 것을 고르십시오.",
+     "options": [
+      "앞치마를 가져와야 합니다.",
+      "만든 김치를 가져갈 수 있습니다.",
+      "참가비를 내야 합니다.",
+      "전화로 신청합니다."
+     ],
+     "answer": 2,
+     "explain": "The notice says 「참가비는 없습니다」 (no fee), so 'you must pay' is wrong. The other three match.",
+     "explain_ja": "「참가비는 없습니다」とあるので、参加費を払うというのは誤りです。他の三つは一致します。",
+     "explain_zh": "通知写明「참가비는 없습니다」(无参加费),所以要交费是错的。其余三项一致。",
+     "passage": 4
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n저는 어제 처음으로 스케이트장에 갔습니다. 몇 번 넘어져서 엉덩이가 아팠지만 아주 재미있었습니다. 겨울에 한 번 더 가고 싶습니다.",
+     "options": [
+      "저는 스케이트를 잘 탑니다.",
+      "하나도 재미없었습니다.",
+      "다시 가고 싶지 않습니다.",
+      "저는 스케이트장에 처음 갔습니다."
+     ],
+     "answer": 3,
+     "explain": "「처음으로」 shows it was the first time. The writer fell several times, found it fun, and wants to go again.",
+     "explain_ja": "「처음으로」から初めて行ったとわかります。何度も転びましたが楽しく、また行きたいと言っています。",
+     "explain_zh": "「처음으로」说明是第一次去。作者摔了几次,但很有趣,还想再去。"
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n제 동생은 다음 주에 군대에 갑니다. 그래서 오늘 우리 가족은 같이 저녁을 먹었습니다. 어머니께서는 동생이 좋아하는 불고기를 만드셨습니다.",
+     "options": [
+      "동생은 지난주에 군대에 갔습니다.",
+      "어머니께서 불고기를 만드셨습니다.",
+      "가족이 식당에서 저녁을 먹었습니다.",
+      "저는 불고기를 만들었습니다."
+     ],
+     "answer": 1,
+     "explain": "「어머니께서는 … 불고기를 만드셨습니다」 matches. The brother goes next week, and the dinner was at home with the mother's cooking.",
+     "explain_ja": "「어머니께서는…불고기를 만드셨습니다」と一致します。弟は来週入隊し、夕食は母の手料理です。",
+     "explain_zh": "「어머니께서는…불고기를 만드셨습니다」一致。弟弟下周入伍,晚饭是妈妈做的。"
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n저는 이사한 집 근처의 작은 식당에 자주 갑니다. 식당 주인 아주머니께서 항상 친절하게 인사해 주십니다. 음식이 싸고 맛있어서 매일 가고 싶습니다.",
+     "options": [
+      "식당이 아주 큽니다.",
+      "음식 값이 비쌉니다.",
+      "식당 주인이 친절합니다.",
+      "식당에 한 번만 갔습니다."
+     ],
+     "answer": 2,
+     "explain": "「친절하게 인사해 주십니다」 shows the owner is kind. The restaurant is small, the food is cheap, and the writer goes often.",
+     "explain_ja": "「친절하게 인사해 주십니다」から、店主は親切です。食堂は小さく、値段は安く、よく通っています。",
+     "explain_zh": "「친절하게 인사해 주십니다」说明老板很亲切。餐馆很小,价格便宜,作者经常去。"
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n지난주에 친구에게서 고양이 한 마리를 받았습니다. 처음에는 고양이가 무서웠습니다. 하지만 지금은 매일 고양이와 같이 잡니다.",
+     "options": [
+      "지금은 고양이와 같이 잡니다.",
+      "고양이를 가게에서 샀습니다.",
+      "지금도 고양이가 무섭습니다.",
+      "고양이가 두 마리 있습니다."
+     ],
+     "answer": 0,
+     "explain": "「매일 고양이와 같이 잡니다」 matches. The cat came from a friend, the fear was only at first, and there is one cat.",
+     "explain_ja": "「매일 고양이와 같이 잡니다」と一致します。猫は友達からもらい、怖かったのは最初だけで、1匹です。",
+     "explain_zh": "「매일 고양이와 같이 잡니다」一致。猫是朋友给的,害怕只是起初,只有一只。"
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "시끄러웠습니다",
+      "추웠습니다",
+      "어두웠습니다",
+      "귀여웠습니다"
+     ],
+     "answer": 3,
+     "explain": "The writer says the turtle's slow swimming looked pretty, so 「귀여웠습니다」 (cute) fits. The other adjectives do not describe an animal being admired.",
+     "explain_ja": "ゆっくり泳ぐ姿が「예뻤습니다」と言っているので、「귀여웠습니다」(かわいかった)が合います。他の形容詞は合いません。",
+     "explain_zh": "作者说慢慢游的样子很漂亮,所以「귀여웠습니다」(可爱)合适。其他形容词不合语境。",
+     "passage": 5
+    },
+    {
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "동생과 같이 갔습니다.",
+      "수족관에서 거북이를 봤습니다.",
+      "상어가 제일 좋았습니다.",
+      "수족관에 다시 가지 않을 겁니다."
+     ],
+     "answer": 1,
+     "explain": "The writer saw turtles at the aquarium. The writer went alone (the sibling is for next time), liked turtles best, and wants to go again.",
+     "explain_ja": "水族館でカメを見ました。弟(妹)は次回に連れていきたいと言い、一番はカメで、また行きたいと思っています。",
+     "explain_zh": "作者在水族馆看到了海龟。弟弟/妹妹是下次才带去,最喜欢的是海龟,还想再去。",
+     "passage": 5
+    },
+    {
+     "q": "준호 씨가 이 글을 쓴 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "음악을 같이 듣자고 초대하려고",
+      "이사 인사를 하려고",
+      "아이를 소개하려고",
+      "소리를 줄여 달라고 부탁하려고"
+     ],
+     "answer": 3,
+     "explain": "He asks her to turn down the noise (「소리를 조금 줄여 주시면 고맙겠습니다」). He is not inviting her or introducing himself or his child.",
+     "explain_ja": "「소리를 조금 줄여 주시면 고맙겠습니다」と音を小さくしてほしいと頼むために書いています。",
+     "explain_zh": "他说「소리를 조금 줄여 주시면 고맙겠습니다」,是为了请对方把声音调小。",
+     "passage": 6
+    },
+    {
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "준호 씨는 아이가 있습니다.",
+      "하나 씨는 3층에 삽니다.",
+      "음악 소리는 낮에 들렸습니다.",
+      "준호 씨는 늦게 잠을 잡니다."
+     ],
+     "answer": 0,
+     "explain": "「저는 아이가 어려서」 shows Junho has a young child. Junho lives on the 3rd floor, the music was at night, and his family sleeps early.",
+     "explain_ja": "「저는 아이가 어려서」から、ジュノさんには子どもがいます。3階に住むのはジュノさん、音楽は夜で、早く寝ます。",
+     "explain_zh": "「저는 아이가 어려서」说明俊浩有孩子。住三楼的是俊浩,音乐声在夜里,他们睡得早。",
+     "passage": 6
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 그래서 겉옷을 입고 나갔습니다.\n(나) 오늘 아침에는 바람이 많이 불었습니다.\n(다) 밖에 나가니까 생각보다 춥지 않았습니다.",
+     "options": [
+      "(가)-(나)-(다)",
+      "(다)-(가)-(나)",
+      "(나)-(가)-(다)",
+      "(나)-(다)-(가)"
+     ],
+     "answer": 2,
+     "explain": "First the wind (나), so he wore a coat (가), and outside it was not as cold as expected (다).",
+     "explain_ja": "まず風が強かった(나)、だから上着を着た(가)、外に出ると思ったより寒くなかった(다)の順です。",
+     "explain_zh": "先是风大(나),所以穿了外套(가),出去后没有想象的冷(다)。"
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 그러자 직원이 새 것으로 바꿔 주었습니다.\n(나) 신발을 샀는데 집에 와서 보니 한쪽이 찢어져 있었습니다.\n(다) 저는 다음 날 가게에 가서 신발을 보여 주었습니다.",
+     "options": [
+      "(나)-(가)-(다)",
+      "(나)-(다)-(가)",
+      "(다)-(나)-(가)",
+      "(가)-(다)-(나)"
+     ],
+     "answer": 1,
+     "explain": "The torn shoe (나), taking it to the shop (다), then the staff replaced it (가). 「그러자」 follows the showing.",
+     "explain_ja": "靴が破れていた(나)、店に見せに行った(다)、店員が新品に交換した(가)の順です。「그러자」は見せた後に続きます。",
+     "explain_zh": "鞋子破了(나),去店里给店员看(다),店员换了新的(가)。「그러자」接在出示之后。"
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 그래서 오늘부터는 하루에 한 잔만 마시기로 했습니다.\n(나) 요즘 커피를 하루에 네 잔씩 마셨습니다.\n(다) 그런데 밤에 잠이 잘 오지 않았습니다.",
+     "options": [
+      "(나)-(가)-(다)",
+      "(다)-(나)-(가)",
+      "(가)-(나)-(다)",
+      "(나)-(다)-(가)"
+     ],
+     "answer": 3,
+     "explain": "Four cups a day (나), then trouble sleeping (다), so he decides to cut down (가). 「그래서」 gives the decision as the result.",
+     "explain_ja": "1日4杯飲んだ(나)、夜眠れなかった(다)、だから1日1杯にした(가)の順です。「그래서」で結果の決心を述べます。",
+     "explain_zh": "一天喝四杯(나),晚上睡不着(다),所以决定只喝一杯(가)。「그래서」引出结果。"
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 택시에서 내리고 나서야 가방이 없는 것을 알았습니다.\n(나) 저는 공항에 가려고 택시를 탔습니다.\n(다) 곧바로 택시 회사에 전화를 했습니다.\n(라) 다행히 기사님이 가방을 찾아서 공항까지 가져다주셨습니다.",
+     "options": [
+      "(나)-(가)-(다)-(라)",
+      "(나)-(다)-(가)-(라)",
+      "(가)-(나)-(다)-(라)",
+      "(나)-(가)-(라)-(다)"
+     ],
+     "answer": 0,
+     "explain": "Taking the taxi (나), noticing the missing bag (가), calling the taxi company (다), and the driver returning it (라).",
+     "explain_ja": "タクシーに乗る(나)、かばんがないと気づく(가)、会社に電話する(다)、運転手が届けてくれる(라)の順です。",
+     "explain_zh": "乘出租车(나),发现包没了(가),打电话给出租车公司(다),司机把包送来(라)。"
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n날씨가 더워서 에어컨을 (　) 잤습니다.",
+     "options": [
+      "끄고",
+      "닫고",
+      "켜고",
+      "입고"
+     ],
+     "answer": 2,
+     "explain": "Because it was hot, he turned the air conditioner on: 「켜고」. 「끄고」 (turn off) is the opposite.",
+     "explain_ja": "暑かったのでエアコンを「켜고」寝ました。「끄고」(消して)は反対です。",
+     "explain_zh": "天气热,所以开了空调「켜고」。「끄고」(关掉)意思相反。"
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n저는 어제 친구에게 편지를 (　) 우체국에 갔습니다.",
+     "options": [
+      "받아서",
+      "부치러",
+      "읽고",
+      "쓰면"
+     ],
+     "answer": 1,
+     "explain": "「-(으)러 가다」 means 'go in order to'; 「부치러」 (to mail) matches going to a post office. 「받아서」 (receive) does not fit sending to a friend.",
+     "explain_ja": "「-(으)러 가다」は目的を表し、郵便局に行く目的は「부치러」(出しに)です。「받아서」では友達への手紙に合いません。",
+     "explain_zh": "「-(으)러 가다」表示目的,去邮局是为了「부치러」(寄信)。「받아서」(收到)不符合给朋友寄信。"
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n한국어가 아직 서툴러서 다른 사람 앞에서 말하는 것이 (　).",
+     "options": [
+      "시끄럽습니다",
+      "가깝습니다",
+      "맛있습니다",
+      "부끄럽습니다"
+     ],
+     "answer": 3,
+     "explain": "Being poor at Korean makes speaking in front of others embarrassing: 「부끄럽습니다」. The other words do not describe a feeling about speaking.",
+     "explain_ja": "韓国語がまだ下手なので、人前で話すのは「부끄럽습니다」(恥ずかしい)です。他の語は合いません。",
+     "explain_zh": "韩语还不熟练,所以在别人面前说话觉得「부끄럽습니다」(难为情)。其他词不合。"
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n이 바지는 너무 작습니다. 그래서 더 큰 것으로 (　) 합니다.",
+     "options": [
+      "바꿔야",
+      "바꾸면",
+      "바꾸고",
+      "바꿔서"
+     ],
+     "answer": 0,
+     "explain": "「-아/어야 하다」 means 'must'; 「바꿔야 합니다」 = 'I must exchange it'. The other forms cannot be followed by 「합니다」 here.",
+     "explain_ja": "「-아/어야 하다」は「しなければならない」。「바꿔야 합니다」(交換しなければなりません)が正解です。",
+     "explain_zh": "「-아/어야 하다」表示必须。「바꿔야 합니다」=必须换。其他形式在这里不能接「합니다」。"
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "잊어버렸습니다",
+      "팔았습니다",
+      "연습했습니다",
+      "빌려줬습니다"
+     ],
+     "answer": 2,
+     "explain": "After finding out how to use the camera, the writer practiced every day: 「연습했습니다」. The result, friends praising the photos, supports it.",
+     "explain_ja": "使い方を調べた後、毎日「연습했습니다」(練習しました)。その結果、友達にほめられるようになったという流れです。",
+     "explain_zh": "查到用法后每天「연습했습니다」(练习),所以朋友们才夸照片好看。",
+     "passage": 7
+    },
+    {
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "카메라를 빌려서 사용했습니다.",
+      "처음부터 사진이 잘 나왔습니다.",
+      "사진 전시회에 이미 갔습니다.",
+      "지금은 친구들이 제 사진을 좋게 봅니다."
+     ],
+     "answer": 3,
+     "explain": "「멋있다고 합니다」 shows friends now praise the photos. The camera was bought, the first photos were blurry, and the exhibition is a future wish.",
+     "explain_ja": "「멋있다고 합니다」から、友達は今は写真をほめています。カメラは買ったもので、最初はぼやけ、展示会はこれからです。",
+     "explain_zh": "「멋있다고 합니다」说明朋友现在夸照片。相机是买的,起初照片模糊,展览是将来的愿望。",
+     "passage": 7
+    },
+    {
+     "q": "처음 사진이 흐리게 나왔을 때 필자의 기분으로 알맞은 것을 고르십시오.",
+     "options": [
+      "기뻤습니다",
+      "속상했습니다",
+      "부끄러웠습니다",
+      "심심했습니다"
+     ],
+     "answer": 1,
+     "explain": "The text says directly 「저는 속상했습니다」 (I was upset). Happy and bored do not match.",
+     "explain_ja": "本文に「저는 속상했습니다」(悔しかった)とあります。うれしい、退屈は合いません。",
+     "explain_zh": "文中直接写道「저는 속상했습니다」(我很难过)。高兴和无聊都不对。",
+     "passage": 7
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "앉거나 누워서",
+      "서서",
+      "뛰어서",
+      "걸어서"
+     ],
+     "answer": 0,
+     "explain": "With a warm floor, people sit or lie on it. 「서서」, 「뛰어서」 and 「걸어서」 do not describe settling on a warm floor.",
+     "explain_ja": "床が暖かいので、人々は床に座ったり寝転がったりして過ごします。他の語は合いません。",
+     "explain_zh": "地板是暖的,所以人们坐着或躺着度过冬天。其他选项不合语境。",
+     "passage": 8
+    },
+    {
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "온돌은 천장을 따뜻하게 합니다.",
+      "온돌은 여름에 많이 씁니다.",
+      "요즘 아파트에서도 온돌을 씁니다.",
+      "온돌은 요즘 쓰지 않습니다."
+     ],
+     "answer": 2,
+     "explain": "「요즘 아파트에서도 온돌 방식을 많이 씁니다」 matches. Ondol heats the floor, and it is for winter.",
+     "explain_ja": "「요즘 아파트에서도 온돌 방식을 많이 씁니다」と一致します。温めるのは床で、冬に使います。",
+     "explain_zh": "「요즘 아파트에서도 온돌 방식을 많이 씁니다」一致。温暖的是地板,用于冬天。",
+     "passage": 8
+    },
+    {
+     "q": "이 글의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "온돌은 한국의 전통 난방 방법입니다.",
+      "한국의 아파트는 매우 큽니다.",
+      "겨울에는 방이 춥습니다.",
+      "한국 사람들은 바닥에서 요리합니다."
+     ],
+     "answer": 0,
+     "explain": "The whole text explains ondol, a traditional heating method. The other options are details not discussed or not true.",
+     "explain_ja": "文章全体が、伝統的な暖房方法である「온돌」の説明です。他は本文にない内容です。",
+     "explain_zh": "全文都在介绍传统取暖方式「온돌」。其他选项文中没有提到。",
+     "passage": 8
+    },
+    {
+     "q": "이 사람이 저금을 시작한 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "옷을 사고 싶었기 때문에",
+      "월급이 많아졌기 때문에",
+      "부모님께서 돈을 주셨기 때문에",
+      "갑자기 큰돈이 필요했을 때 힘들었기 때문에"
+     ],
+     "answer": 3,
+     "explain": "When the parents were ill, the writer needed a large sum and had none saved. That experience led to saving.",
+     "explain_ja": "親が病気になり急に大金が必要で、貯金がなく困ったことがきっかけです。",
+     "explain_zh": "父母生病时突然需要一大笔钱,却没有存款,这段经历促使他开始存钱。",
+     "passage": 9
+    },
+    {
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "전에는 월급을 저금했습니다.",
+      "지금은 월급을 받으면 먼저 저금합니다.",
+      "올해 월급이 많아졌습니다.",
+      "요즘도 옷을 많이 삽니다."
+     ],
+     "answer": 1,
+     "explain": "「월급을 받으면 먼저 저금하고」 matches. Before, he spent almost everything, and nothing says his pay rose.",
+     "explain_ja": "「월급을 받으면 먼저 저금하고」と一致します。以前はほとんど使い切っており、給料が増えたとは書かれていません。",
+     "explain_zh": "「월급을 받으면 먼저 저금하고」一致。以前几乎全花光,文中没有说工资增加。",
+     "passage": 9
+    },
+    {
+     "q": "이 글의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "옷은 많이 사는 것이 좋습니다.",
+      "부모님께 돈을 드려야 합니다.",
+      "저금은 필요할 때를 위해 미리 해 두는 것이 좋습니다.",
+      "월급은 모두 써도 됩니다."
+     ],
+     "answer": 2,
+     "explain": "The writer learned from hardship that saving ahead brings peace of mind. The other options contradict or ignore this.",
+     "explain_ja": "困った経験から、前もって貯金しておくと安心だと言っています。他の選択肢はこれと合いません。",
+     "explain_zh": "作者从困难经历中体会到提前存钱让人安心。其他选项与此相反或无关。",
+     "passage": 9
+    }
+   ]
+  }
+ ]
+}
