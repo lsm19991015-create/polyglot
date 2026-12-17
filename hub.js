@@ -16,9 +16,9 @@ const LMETA={
 /* The language menu: study paths first, then practice (the second group starts at the item marked "p"). */
 const LANG_MENU={
  ja:[["ja","home","일본어 홈"],["book/ja","textbook","JLPT 교재"],["courses","map","JLPT 커리큘럼"],["script/ja","letters","히라가나·가타카나"],["daily","chat","일상 회화","p"],["business","brief","실무 일본어"],["studio/courses","layers","장면 레슨"],["studio/dialogues","headphones","대화 재생"],["studio/reading","book","긴 지문"],["studio/words","list","단어장"]],
- ko:[["ko","home","한국어 홈"],["book/ko","textbook","TOPIK 교재"],["studio/ko/courses/topik","map","TOPIK 코스"],["script/ko","letters","한글 기초"],["studio/ko/courses","layers","장면 레슨","p"],["studio/ko/dialogues","headphones","대화 재생"],["studio/ko/reading","book","긴 지문"],["studio/ko/words","list","단어장"]],
- en:[["en","home","영어 홈"],["book/en","textbook","CEFR 교재"],["en/courses","map","CEFR 코스"],["script/en","letters","알파벳·파닉스"],["studio/en/courses","layers","장면 레슨","p"],["studio/en/dialogues","headphones","대화 재생"],["studio/en/reading","book","긴 지문"],["studio/en/words","list","단어장"]],
- zh:[["zh","home","중국어 홈"],["book/zh","textbook","HSK 교재"],["zh/courses","map","HSK 코스"],["script/zh","letters","병음·성조·필획"],["studio/zh/courses","layers","장면 레슨","p"],["studio/zh/dialogues","headphones","대화 재생"],["studio/zh/reading","book","긴 지문"],["studio/zh/words","list","단어장"]]
+ ko:[["ko","home","한국어 홈"],["book/ko","textbook","TOPIK 교재"],["studio/ko/courses/topik","map","TOPIK 코스"],["script/ko","letters","한글 기초"],["ko/daily","chat","일상 회화","p"],["ko/business","brief","실무 한국어"],["studio/ko/courses","layers","장면 레슨"],["studio/ko/dialogues","headphones","대화 재생"],["studio/ko/reading","book","긴 지문"],["studio/ko/words","list","단어장"]],
+ en:[["en","home","영어 홈"],["book/en","textbook","CEFR 교재"],["en/courses","map","CEFR 코스"],["script/en","letters","알파벳·파닉스"],["en/daily","chat","일상 회화","p"],["en/business","brief","비즈니스 영어"],["studio/en/courses","layers","장면 레슨"],["studio/en/dialogues","headphones","대화 재생"],["studio/en/reading","book","긴 지문"],["studio/en/words","list","단어장"]],
+ zh:[["zh","home","중국어 홈"],["book/zh","textbook","HSK 교재"],["zh/courses","map","HSK 코스"],["script/zh","letters","병음·성조·필획"],["zh/daily","chat","일상 회화","p"],["zh/business","brief","비즈니스 중국어"],["studio/zh/courses","layers","장면 레슨"],["studio/zh/dialogues","headphones","대화 재생"],["studio/zh/reading","book","긴 지문"],["studio/zh/words","list","단어장"]]
 };
 /* Which language a route belongs to; null for shared pages (home, review, records, admin). */
 function langOfRoute(route){
@@ -141,8 +141,7 @@ function hubRoadmap(code){
 /* Situational practice: the daily and business courses of each language. */
 function practiceItems(code){
  if(code==="ja")return [["#daily","chat","일상 회화","인사, 식당, 여행 등 생활 속 대화"],["#business","brief","실무 일본어","메일, 견적, 납기 조율 등 업무 표현"]];
- if(code==="ko")return [["#studio/ko/courses/daily","chat","일상 한국어","약속, 쇼핑, 동네 생활 속 대화"],["#studio/ko/courses/business","brief","비즈니스 한국어","보고, 회의, 협상과 존댓말"]];
- return (globalThis.KotobaLang?.courses(code)||[]).filter(c=>!c.level).map(c=>[c.href,c.id==="daily"?"chat":"brief",c.name,c.desc]);
+  return (globalThis.KotobaLang?.courses(code)||[]).filter(c=>!c.level).map(c=>[c.href,c.id==="daily"?"chat":"brief",c.name,c.desc]);
 }
 function hubPhrasePanel(code){
  const p=hubPhrase(code),m=LMETA[code],ja=code==="ja";

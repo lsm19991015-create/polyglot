@@ -3433,4 +3433,10 @@ globalThis.POLYGLOT_I18N={
 "레벨을 지정하면 레벨 테스트 합격·교재(코스) 완료에 따른 자동 해제 대신 지정한 레벨까지만 열립니다. 자동을 고르면 다시 조건에 따라 열립니다.": {"en":"When you set a level, only levels up to it are open, instead of opening automatically by passing level tests or finishing the textbook (course). Choose Automatic to go back to opening by those conditions.","ja":"レベルを指定すると、レベルテスト合格や教材（コース）修了による自動解除の代わりに、指定したレベルまでだけが開きます。「自動」を選ぶと再び条件に従って開きます。","zh":"指定级别后，将不再因通过级别测试或完成教材（课程）而自动开放，只开放到指定级别。选择“自动”即恢复按条件开放。"},
 "{0} / {1} 응시": {"en":"{0} / {1} taken","ja":"{0} / {1} 受験","zh":"已考 {0} / {1}"},
 "표 보기": {"en":"Show table","ja":"表を見る","zh":"查看表格"},
+"뜻 보기": {"en":"Show meaning","ja":"意味を表示","zh":"显示释义"},
+"예문을 듣고 소리 내어 따라 읽으세요. 뜻을 가리고 한국어로 다시 말해 보세요.": {"en":"Listen to the examples and read them aloud. Then hide the meaning and say them again in Korean.","ja":"例文を聞いて声に出して読みましょう。意味を隠して韓国語でもう一度言ってみましょう。","zh":"听例句并跟着大声朗读。然后遮住释义，用韩语再说一遍。"},
+"실무 한국어": {"en":"Business Korean","ja":"ビジネス韓国語","zh":"商务韩语"},
+"인사, 카페, 교통, 쇼핑, 병원": {"en":"Greetings, cafés, transport, shopping, clinics","ja":"あいさつ、カフェ、交通、買い物、病院","zh":"问候、咖啡馆、交通、购物、医院"},
+"메일, 전화, 견적, 납기, 보고": {"en":"Email, calls, quotes, delivery dates, reports","ja":"メール、電話、見積もり、納期、報告","zh":"邮件、电话、报价、交期、汇报"},
+"일상 회화와 실무 한국어를 장면별로 연습합니다.": {"en":"Practise everyday and business Korean scene by scene.","ja":"日常会話とビジネス韓国語を場面別に練習します。","zh":"按场景练习日常会话和商务韩语。"},
 };

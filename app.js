@@ -19,6 +19,7 @@ function render(scroll=true){
  const lockPage=viewer.role==="member"&&globalThis.PolyglotLock?PolyglotLock.check(route):null;
  if(lockPage){content=lockPage;section=page==="lesson"?"courses":page;}
  else if(page==="home")content=home();
+ else if(page==="ko"&&(a==="daily"||a==="business")&&globalThis.KotobaLang)content=KotobaLang.page("ko",a,b);
  else if(page==="ja"||page==="ko")content=langHub(page);
  else if(page==="studio")content='';
  else if((page==="en"||page==="zh")&&!a)content=langHub(page);

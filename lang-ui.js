@@ -16,6 +16,12 @@ const META={
    ["C1","CEFR C1","고급 영어","담화 흐름과 설득하는 글","#866a3e"],
    ["daily","회화","일상 회화","카페, 호텔, 약속, 병원","#3f7d7a"],
    ["business","실무","비즈니스 영어","메일, 회의, 일정, 견적","#9f5d43"]]},
+ /* Korean for learners of Korean: the everyday and business courses (explained in English). Levels are the TOPIK books and courses. */
+ ko:{name:"한국어",eng:"KOREAN",voice:"ko-KR",lang:"ko",glyph:"한",gloss:"en",
+  sub:"일상 회화와 실무 한국어를 장면별로 연습합니다.",
+  tracks:[
+   ["daily","회화","일상 회화","인사, 카페, 교통, 쇼핑, 병원","#3f7d7a"],
+   ["business","실무","실무 한국어","메일, 전화, 견적, 납기, 보고","#9f5d43"]]},
  zh:{name:"중국어",eng:"CHINESE",voice:"zh-CN",lang:"zh-CN",glyph:"中",
   sub:"HSK 급수별 레슨으로 발음과 문형을 익히고, 일상 회화와 비즈니스 중국어까지 넓혀 보세요.",
   tracks:[
@@ -99,24 +105,25 @@ function lesson(lang,t,i){
  '<article class="panel lx-study lx-'+lang+'">'+[concept,examples,quiz,output][step](lang,l,s)+'</article>';
 }
 function footer(step,disabled=false){return '<div class="study-footer"><span>'+num(step+1)+' / 04</span><button type="button" class="btn primary" data-lx-act="advance" '+(disabled?"disabled":"")+'>'+NEXT[step]+' '+ic("arrow",16)+'</button></div>';}
+const EN=lang=>META[lang]?.gloss?' lang="'+META[lang].gloss+'"':'';
 function concept(lang,l){const m=META[lang];
- return '<h2>핵심 개념</h2><p class="explain">'+esc(l.teach)+'</p><h3>핵심 어휘</h3>'+
- l.words.map(([w,p,ko])=>'<div class="lx-word"><div class="grow"><b class="lx-t" lang="'+m.lang+'">'+esc(w)+'</b><small class="lx-pron">'+esc(p)+'</small></div><span class="lx-mean">'+esc(ko)+'</span>'+sound(lang,w)+'</div>').join("")+footer(0);}
+ return '<h2>핵심 개념</h2><p class="explain"'+EN(lang)+'>'+esc(l.teach)+'</p><h3>핵심 어휘</h3>'+
+ l.words.map(([w,p,ko])=>'<div class="lx-word"><div class="grow"><b class="lx-t" lang="'+m.lang+'">'+esc(w)+'</b><small class="lx-pron">'+esc(p)+'</small></div><span class="lx-mean"'+EN(lang)+'>'+esc(ko)+'</span>'+sound(lang,w)+'</div>').join("")+footer(0);}
 function examples(lang,l){const m=META[lang],zh=lang==="zh";
- return '<h2>예문 듣고 따라 하기</h2><p class="explain">예문을 듣고 소리 내어 따라 읽으세요. 한국어 뜻을 가리고 '+m.name+'로 다시 말해 보세요.</p>'+
+ return '<h2>예문 듣고 따라 하기</h2><p class="explain">'+(m.gloss?'예문을 듣고 소리 내어 따라 읽으세요. 뜻을 가리고 한국어로 다시 말해 보세요.':'예문을 듣고 소리 내어 따라 읽으세요. 한국어 뜻을 가리고 '+m.name+'로 다시 말해 보세요.')+'</p>'+
  '<div class="exercise-tools"><button type="button" class="btn" data-lx-say="'+attr(l.lines.map(x=>x[0]).join("\n"))+'" data-lx-lang="'+lang+'">'+ic("volume",16)+'전체 듣기</button>'+
  (zh?'<label class="switch-label"><input type="checkbox" id="lx-py" '+(showPy?"checked":"")+'>병음 보기</label>':'')+
- '<label class="switch-label"><input type="checkbox" id="lx-ko" '+(showKo?"checked":"")+'>한국어 뜻 보기</label></div>'+
- l.lines.map(([x,p,ko],n)=>'<div class="lx-line"><span class="row-num">'+num(n+1)+'</span><div class="grow"><div class="lx-t" lang="'+m.lang+'">'+esc(x)+'</div>'+(zh&&showPy&&p?'<p class="lx-py">'+esc(p)+'</p>':'')+(showKo?'<p class="lx-ko">'+esc(ko)+'</p>':'')+'</div>'+sound(lang,x)+'</div>').join("")+footer(1);}
+ '<label class="switch-label"><input type="checkbox" id="lx-ko" '+(showKo?"checked":"")+'>'+(m.gloss?'뜻 보기':'한국어 뜻 보기')+'</label></div>'+
+ l.lines.map(([x,p,ko],n)=>'<div class="lx-line"><span class="row-num">'+num(n+1)+'</span><div class="grow"><div class="lx-t" lang="'+m.lang+'">'+esc(x)+'</div>'+(zh&&showPy&&p?'<p class="lx-py">'+esc(p)+'</p>':'')+(showKo?'<p class="lx-ko"'+EN(lang)+'>'+esc(ko)+'</p>':'')+'</div>'+sound(lang,x)+'</div>').join("")+footer(1);}
 function quiz(lang,l,s){
  return '<h2>이해도 확인</h2><p class="explain">정답을 고르면 해설이 나옵니다. 모든 문제를 맞히면 다음 단계로 넘어갈 수 있습니다.</p>'+
  l.quiz.map(([q,choices,answer,why],idx)=>{const pick=s.answers[idx],right=pick===answer;
-  return '<section class="question"><span class="micro">문제 '+(idx+1)+'</span><h3>'+esc(q)+'</h3><div class="answers">'+choices.map((ch,j)=>'<button type="button" data-lx-quiz="'+idx+'" data-lx-choice="'+j+'" '+(right?"disabled":"")+' class="'+(pick===j?(right?"correct":"wrong"):"")+'"><span class="option-n">'+num(j+1)+'</span><span class="grow">'+esc(ch)+'</span>'+(right&&j===pick?ic("check",15):"")+'</button>').join("")+'</div>'+
-  (pick!==undefined?'<div class="feedback '+(right?"good":"bad")+'"><strong>'+(right?"정답입니다.":"다시 골라 보세요.")+'</strong> '+esc(why)+'</div>':'')+'</section>';}).join("")+footer(2,!allRight(l,s));}
+  return '<section class="question"><span class="micro">문제 '+(idx+1)+'</span><h3'+EN(lang)+'>'+esc(q)+'</h3><div class="answers">'+choices.map((ch,j)=>'<button type="button" data-lx-quiz="'+idx+'" data-lx-choice="'+j+'" '+(right?"disabled":"")+' class="'+(pick===j?(right?"correct":"wrong"):"")+'"><span class="option-n">'+num(j+1)+'</span><span class="grow"'+EN(lang)+'>'+esc(ch)+'</span>'+(right&&j===pick?ic("check",15):"")+'</button>').join("")+'</div>'+
+  (pick!==undefined?'<div class="feedback '+(right?"good":"bad")+'"><strong>'+(right?"정답입니다.":"다시 골라 보세요.")+'</strong> <span'+EN(lang)+'>'+esc(why)+'</span></div>':'')+'</section>';}).join("")+footer(2,!allRight(l,s));}
 function output(lang,l,s){const m=META[lang];
- return '<h2>나의 '+m.name+'로 표현하기</h2><div class="task-box"><p>'+esc(l.task)+'</p></div><label for="lx-draft" class="micro">내 답안</label><textarea id="lx-draft" maxlength="6000" lang="'+m.lang+'" placeholder="'+m.name+'로 답안을 작성하세요. 말하기 과제는 먼저 소리 내어 말한 뒤 적어 보세요.">'+esc(s.draft)+'</textarea>'+
+ return '<h2>나의 '+m.name+'로 표현하기</h2><div class="task-box"><p'+EN(lang)+'>'+esc(l.task)+'</p></div><label for="lx-draft" class="micro">내 답안</label><textarea id="lx-draft" maxlength="6000" lang="'+m.lang+'" placeholder="'+m.name+'로 답안을 작성하세요. 말하기 과제는 먼저 소리 내어 말한 뒤 적어 보세요.">'+esc(s.draft)+'</textarea>'+
  (!s.seen?'<button type="button" class="btn lx-compare" data-lx-act="sample" '+(!s.draft?.trim()?"disabled":"")+'>모범 답안과 비교하기 '+ic("chev",15)+'</button>':
- '<div class="lx-sample"><small>모범 답안</small><div class="lx-t" lang="'+m.lang+'">'+esc(l.sample)+'</div><div class="exercise-tools">'+sound(lang,l.sample,"모범 답안 듣기")+'</div></div><h3>스스로 점검하기</h3><div class="criteria">'+l.criteria.map((c,j)=>'<label><input type="checkbox" data-lx-criterion="'+j+'" '+(s.checks[j]?"checked":"")+'>'+esc(c)+'</label>').join("")+'</div>')+
+ '<div class="lx-sample"><small>모범 답안</small><div class="lx-t" lang="'+m.lang+'">'+esc(l.sample)+'</div><div class="exercise-tools">'+sound(lang,l.sample,"모범 답안 듣기")+'</div></div><h3>스스로 점검하기</h3><div class="criteria">'+l.criteria.map((c,j)=>'<label><input type="checkbox" data-lx-criterion="'+j+'" '+(s.checks[j]?"checked":"")+'><span'+EN(lang)+'>'+esc(c)+'</span></label>').join("")+'</div>')+
  '<div class="study-footer"><span>04 / 04</span><button type="button" class="btn primary" data-lx-act="finish" '+(!canFinish(l,s)?"disabled":"")+'>'+(s.done?"다시 완료 표시":"레슨 완료")+' '+ic("check",16)+'</button></div>';}
 
 function page(lang,a,b){
