@@ -23,6 +23,9 @@ const results=(lang,id,st)=>((st||state).lt||{})[lang+"/"+id]||[];
 const runs=()=>state.ltRun||(state.ltRun={});
 const has=lang=>(TESTS[lang]||[]).some(t=>rounds(lang,t[0]));
 let loading={},timer=null;
+/* TOPIK explanations follow the chosen explanation language (English, Japanese or Chinese) like the TOPIK books. */
+const gl=()=>globalThis.PolyglotBook?.glossLang?.()||"en";
+const explainOf=(lang,x)=>lang==="ko"?(x["explain_"+gl()]||x.explain||""):(x.explain||"");
 const S=x=>'<span>'+esc(x)+'</span>',T=x=>globalThis.PolyglotI18n?PolyglotI18n.tr(x):x;
 const H=(title,sub)=>'<header class="page-head"><div><h1>'+title+'</h1>'+(sub?'<p>'+sub+'</p>':'')+'</div></header>';
 
@@ -92,7 +95,7 @@ function question(lang,key,x,si,qi,no,run,review){
  const listen=x.script?'<div class="lt-listen"><button type="button" class="btn" data-lt-say="'+si+'-'+qi+'">'+ic("volume",15)+'듣기</button>'+(review?'<div class="lt-script" lang="'+ATTR[lang]+'">'+x.script.map(l=>'<p><b>'+esc(l.s||"")+'</b> '+esc(l.t)+'</p>').join("")+(x.k?'<p class="muted" lang="ko">'+esc(x.k)+'</p>':'')+'</div>':'')+'</div>':'';
  return '<li class="bk-q'+(review?(picked===x.answer?" good":" bad"):"")+'" value="'+no+'" data-no-furi>'+listen+'<p class="bk-qtext" lang="'+ATTR[lang]+'">'+esc(x.q)+'</p><div class="bk-options">'+
   x.options.map((o,j)=>'<button type="button" class="bk-opt'+(review?(j===x.answer?" right":j===picked?" wrong":""):j===picked?" chosen":"")+'"'+(review?" disabled":' data-lt-pick="'+k+'" data-lt-opt="'+j+'"')+' aria-pressed="'+(j===picked)+'"><span class="bk-n">'+(j+1)+'</span><span lang="'+ATTR[lang]+'">'+esc(o)+'</span></button>').join("")+'</div>'+
-  (review?'<p class="bk-explain"><b>'+(picked===x.answer?"정답입니다.":"정답은 "+(x.answer+1)+"번입니다.")+'</b> '+esc(x.explain||"")+'</p>':'')+'</li>';
+  (review?'<p class="bk-explain"><b>'+(picked===x.answer?"정답입니다.":"정답은 "+(x.answer+1)+"번입니다.")+'</b> <span'+(lang==="ko"?' lang="'+gl()+'"':'')+'>'+esc(explainOf(lang,x))+'</span></p>':'')+'</li>';
 }
 function sheet(lang,id,n,exam,run,review){
  let no=0;
