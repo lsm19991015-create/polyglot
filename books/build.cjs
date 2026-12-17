@@ -115,7 +115,7 @@ function buildLevel(lang,level){
   const e=checkReview(u,rel(f),lang,i);
   if(e.length){bad++;e.forEach(m=>say("E",rel(f),m));}else reviews.push(u);
  }
- for(let i=1;i<=2;i++){
+ for(let i=1;i<=5;i++){
   const f="t"+i+".json",p=path.join(dir,f);if(!fs.existsSync(p))continue;
   const u=read(p);if(!u){bad++;continue;}
   const e=checkTest(u,rel(f),lang,i);
