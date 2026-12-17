@@ -66,6 +66,7 @@ function memberProgress(m){
 }
 async function loadMembers(){
  const id=++adminLoad;const area=document.querySelector("#member-list");if(!area)return;
+ globalThis.KotobaStudio?.ensure?.("ko");/* TOPIK course lessons, for the open level of Korean learners */
  try{const all=await PolyglotAccount.members();if(id!==adminLoad||!area.isConnected)return;
   if(viewer.role==="teacher"){adminItems=all.filter(m=>m.status==="approved"&&!m.teacher&&m.id!==viewer.id);
    area.innerHTML=adminItems.length?adminItems.map((m,i)=>'<div class="member-row"><div class="grow"><b>'+esc(m.name)+'</b><small>'+esc(m.email)+'</small>'+memberLevels(m)+'</div><div class="group"><button class="btn" data-levels="'+i+'">레벨 보기</button></div></div>').join(""):'<div class="empty-small">학생이 없습니다.</div>';return;}
@@ -81,23 +82,24 @@ async function loadMembers(){
 }
 /* One line per language with level tests: the level the learner may study up to. */
 function memberLevels(m){
- const L=globalThis.PolyglotLock;if(!L||m.status!=="approved"||m.teacher)return "";
+ const L=globalThis.PolyglotLock;if(!L||m.status!=="approved"||m.teacher||m.id===viewer.id)return "";
  const parts=LANG_SHORT.filter(([c])=>L.on(c)).map(([c,n])=>{const o=L.open(c,m.study,m.levels,"member");return '<span>'+n+'</span> '+esc(L.name(c,o))+(Number.isInteger(m.levels?.[c])?' <span>(지정)</span>':'');});
  return parts.length?'<small class="member-levels"><span>열린 레벨</span>: '+parts.join(" · ")+'</small>':"";
 }
 /* The level dialog of one learner: level test table per language and, for the admin, the open level. */
 function levelDialog(index){
  const m=adminItems[index],L=globalThis.PolyglotLock,T=globalThis.PolyglotLT;if(!m||!L||!T)return;
- const langs=LANG_SHORT.filter(([c])=>T.has(c));
+ const langs=LANG_SHORT.filter(([c])=>L.on(c));
  openDialog('<div class="modal-top"><h2>'+esc(m.name)+' · <span>레벨</span></h2><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div>'+
   (langs.length?langs.map(([c,n])=>{
-   const auto=L.auto(c,m.study),man=Number.isInteger(m.levels?.[c])?m.levels[c]:null,o=man!=null?man:auto,b=L.book(c,o,m.study);
+   const auto=L.auto(c,m.study),man=Number.isInteger(m.levels?.[c])?m.levels[c]:null,o=man!=null?man:auto,b=L.book(c,o,m.study),cs=b?null:L.course(c,o,m.study);
    const ctl=m.teacher?'<p class="muted">교사는 레벨 잠금이 없습니다.</p>':
-    '<div class="ml-open"><span>열린 레벨</span>'+(viewer.role==="owner"?'<select data-level-set="'+index+'" data-lang="'+c+'" aria-label="'+attr(n+" 열린 레벨")+'"><option value=""'+(man==null?' selected':'')+'>자동 ('+esc(L.name(c,auto))+')</option>'+L.levels(c).map((x,i)=>'<option value="'+i+'"'+(man===i?' selected':'')+'>'+esc(L.name(c,i))+'까지</option>').join("")+'</select>':'<b>'+esc(L.name(c,o))+'</b>')+'</div>'+
-    (b?'<p class="muted"><span>'+esc(L.name(c,o))+' 교재</span>: <span>단원 '+b.units+'/'+b.unitsTotal+'</span> · <span>복습 '+b.reviews+'/'+b.reviewsTotal+'</span> · <span>모의고사 '+b.tests+'/'+b.testsTotal+'</span></p>':'');
-   return '<section class="ml-lang"><h3>'+n+'</h3>'+T.table(c,m.study,false)+ctl+'</section>';}).join("")+
-   (viewer.role==="owner"?'<p class="foot-note">레벨을 지정하면 레벨 테스트 합격·교재 완료에 따른 자동 해제 대신 지정한 레벨까지만 열립니다. 자동을 고르면 다시 조건에 따라 열립니다.</p>':'')
-  :'<p class="explain">아직 레벨 테스트가 있는 언어가 없습니다.</p>'));
+    '<div class="ml-open"><span>열린 레벨</span>'+(viewer.role==="owner"?'<select data-level-set="'+index+'" data-lang="'+c+'" aria-label="'+attr(n+" 열린 레벨")+'"><option value=""'+(man==null?' selected':'')+'>자동</option>'+L.levels(c).map((x,i)=>'<option value="'+i+'"'+(man===i?' selected':'')+'>'+esc(L.name(c,i))+'</option>').join("")+'</select><small class="muted"><span>자동으로 열리는 레벨</span>: '+esc(L.name(c,auto))+'</small>':'<b>'+esc(L.name(c,o))+'</b>')+'</div>'+
+    (b?'<p class="muted">'+esc(L.name(c,o))+' <span>교재</span>: <span>단원 '+b.units+'/'+b.unitsTotal+'</span> · <span>복습 '+b.reviews+'/'+b.reviewsTotal+'</span> · <span>모의고사 '+b.tests+'/'+b.testsTotal+'</span></p>'
+     :cs?'<p class="muted">'+esc(L.name(c,o))+' <span>코스</span>: <span>레슨 '+cs.done+'/'+cs.total+'</span></p>':'');
+   return '<section class="ml-lang"><h3>'+n+'</h3>'+(T.has(c)?T.table(c,m.study,false):'<p class="muted">레벨 테스트 준비 중</p>')+ctl+'</section>';}).join("")+
+   (viewer.role==="owner"?'<p class="foot-note">레벨을 지정하면 레벨 테스트 합격·교재(코스) 완료에 따른 자동 해제 대신 지정한 레벨까지만 열립니다. 자동을 고르면 다시 조건에 따라 열립니다.</p>':'')
+  :''));
 }
 async function setMemberLevel(sel){
  const m=adminItems[Number(sel.dataset.levelSet)],lang=sel.dataset.lang;if(!m)return;sel.disabled=true;

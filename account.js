@@ -183,8 +183,8 @@ globalThis.PolyglotAccount={
   const [ms,ss]=await Promise.all([db.collection("members").get(),db.collection("states").get()]);
   const sums=Object.fromEntries(ss.docs.map(d=>[d.id,d.data().summary||null]));
   /* The parts of each learner's state the level table and level lock need: level tests and textbook progress. */
-  const studies=Object.fromEntries(ss.docs.map(d=>{let x={};try{x=JSON.parse(d.data().data||"{}");}catch{}return [d.id,{lt:x.lt||{},book:x.book||{}}];}));
-  return ms.docs.map(d=>{const m=d.data();return {id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",teacher:m.teacher===true,provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sums[d.id],levels:m.levels||{},study:studies[d.id]||{lt:{},book:{}}};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
+  const studies=Object.fromEntries(ss.docs.map(d=>{let x={};try{x=JSON.parse(d.data().data||"{}");}catch{}return [d.id,{lt:x.lt||{},book:x.book||{},lang:x.lang||{},studio:x.studio||{}}];}));
+  return ms.docs.map(d=>{const m=d.data();return {id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",teacher:m.teacher===true,provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sums[d.id],levels:m.levels||{},study:studies[d.id]||{lt:{},book:{},lang:{},studio:{}}};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
  },
  async setStatus(id,to){await db.collection("members").doc(id).update({status:to});},
  async setTeacher(id,on){await db.collection("members").doc(id).update({teacher:!!on});},

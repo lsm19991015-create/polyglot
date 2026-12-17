@@ -1,10 +1,12 @@
 "use strict";
 /* Level lock: a learner (role "member") studies one level at a time in each language.
    The next level opens when the learner (a) passes the open level's level test at the real pass mark, or
-   (b) finishes all of the open level's textbook: every unit, review and mock test (each mock test answered in full).
+   (b) finishes all of the open level's learning: its textbook (every unit, review and mock test, each mock test
+   answered in full); for a level whose textbook is not published yet, its level course (en/zh: the CEFR/HSK course
+   lessons, ko: the TOPIK course lessons of that level).
    The admin can set a learner's open level by hand (members/{uid}.levels.<lang> = index into LEVELS[lang]);
    a level set by hand is used instead of (a) and (b) until the admin returns it to automatic.
-   The lock is on only in a language whose level tests are published. Teachers and the admin are never locked.
+   The lock is on in every language. Teachers and the admin are never locked.
    Locked: the textbook, JLPT course, scene-lesson level track and level test of every level above the open one.
    Tools (script basics, words, dialogues, long readings, review notes, travel/daily/business tracks) stay open. */
 (()=>{
@@ -25,8 +27,18 @@ function book(lang,i,st){
  return {units:cnt(/^\d+$/),unitsTotal:info.units,reviews:cnt(/^r\d+$/),reviewsTotal:info.reviews,tests:cnt(/^t\d+$/),testsTotal:info.tests};
 }
 const bookDone=b=>!!b&&b.units>=b.unitsTotal&&b.reviews>=b.reviewsTotal&&b.tests>=b.testsTotal;
-function auto(lang,st){let o=0;while(o<LEVELS[lang].length-1&&(passed(lang,o,st)||bookDone(book(lang,o,st))))o++;return o;}
-const on=lang=>!!LEVELS[lang]&&!!LT()?.has(lang);
+/* Level course progress of level i, used when the level has no published textbook. Null when there is none (yet). */
+function course(lang,i,st){
+ st=st||state;
+ if(lang==="en"||lang==="zh"){const id=LEVELS[lang][i],list=(globalThis.KOTOBA_LANG||{})[lang]?.[id];if(!list?.length)return null;
+  const d=st.lang||{};return {done:list.filter((x,n)=>d[lang+":"+id+":"+n]?.done).length,total:list.length};}
+ if(lang==="ko"){const S=globalThis.KotobaStudio,lv=S?.levelsInfo?.("ko")?.[i]?.level,ids=lv&&S.levelLessons?.("ko",lv);if(!ids?.length)return null;
+  const d=st.studio||{};return {done:ids.filter(id=>d["done:"+id]).length,total:ids.length};}
+ return null;
+}
+function learned(lang,i,st){const b=book(lang,i,st);if(b)return bookDone(b);const c=course(lang,i,st);return !!c&&c.done>=c.total;}
+function auto(lang,st){let o=0;while(o<LEVELS[lang].length-1&&(passed(lang,o,st)||learned(lang,o,st)))o++;return o;}
+const on=lang=>!!LEVELS[lang];
 const manual=(lang,levels)=>{const v=(levels||{})[lang];return Number.isInteger(v)?v:null;};
 /* The highest level index open to this learner (st and levels default to the signed-in learner). */
 function open(lang,st,levels,role){
@@ -53,6 +65,8 @@ function levelOf(route){
   if(lv==null)return null;
   return [code,info.findIndex(x=>x.level===lv)];
  }
+ /* CEFR and HSK course lessons: #en/A2, #zh/HSK3/4 */
+ if((p==="en"||p==="zh")&&a&&LEVELS[p].includes(a))return [p,LEVELS[p].indexOf(a)];
  return null;
 }
 function check(route){
@@ -62,16 +76,18 @@ function check(route){
 }
 const LOCK_ICON='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
 function page(lang,i){
- const o=open(lang),b=book(lang,o),S=x=>'<span>'+esc(x)+'</span>';
+ const o=open(lang),b=book(lang,o),c=b?null:course(lang,o),S=x=>'<span>'+esc(x)+'</span>';
+ const courseHref=lang==="ko"?globalThis.KotobaStudio?.levelsInfo?.("ko")?.[o]?.href:(lang==="en"||lang==="zh")?"#"+lang+"/"+LEVELS[lang][o]:"";
  const testId=testFor(lang,o),hasTest=(LT()?.tests(lang)||[]).find(t=>t.id===testId);
  const prog=b?'<ul class="lk-prog"><li>'+S("단원")+' <b>'+b.units+' / '+b.unitsTotal+'</b></li><li>'+S("복습")+' <b>'+b.reviews+' / '+b.reviewsTotal+'</b></li><li>'+S("교재 모의고사")+' <b>'+b.tests+' / '+b.testsTotal+'</b></li></ul>':'';
  return '<header class="page-head"><div><h1>'+S(name(lang,i))+' '+S("레벨은 아직 잠겨 있습니다")+'</h1><p>'+S("지금 열린 레벨")+': '+S(name(lang,o))+'</p></div></header>'+
-  '<section class="panel lk-panel"><h2>'+LOCK_ICON+S(name(lang,o+1)+" 레벨을 여는 방법")+'</h2><ol class="lk-ways">'+
-  '<li><b>'+S(name(lang,o)+" 레벨 테스트 합격")+'</b><p>'+S("실제 시험의 합격 기준으로 채점합니다.")+'</p>'+(hasTest?'<a class="btn primary" href="#lt/'+lang+'/'+testId+'">'+S("레벨 테스트 보기")+'</a>':'<p class="muted">'+S("이 레벨의 레벨 테스트는 준비 중입니다.")+'</p>')+'</li>'+
-  '<li><b>'+S(name(lang,o)+" 교재 학습 모두 마치기")+'</b><p>'+S("모든 단원과 복습을 풀고, 교재 모의고사를 모두 끝까지 응시하면 자동으로 열립니다.")+'</p>'+prog+(b?'<a class="btn" href="#book/'+lang+'/'+LEVELS[lang][o]+'">'+S("교재 이어서 공부하기")+'</a>':'')+'</li></ol>'+
+  '<section class="panel lk-panel"><h2>'+LOCK_ICON+S(name(lang,o+1))+' '+S("레벨을 여는 방법")+'</h2><ol class="lk-ways">'+
+  '<li><b>'+S(name(lang,o))+' '+S("레벨 테스트 합격")+'</b><p>'+S("실제 시험의 합격 기준으로 채점합니다.")+'</p>'+(hasTest?'<a class="btn primary" href="#lt/'+lang+'/'+testId+'">'+S("레벨 테스트 보기")+'</a>':'<p class="muted">'+S("이 레벨의 레벨 테스트는 준비 중입니다.")+'</p>')+'</li>'+
+  (b?'<li><b>'+S(name(lang,o))+' '+S("교재 학습 모두 마치기")+'</b><p>'+S("모든 단원과 복습을 풀고, 교재 모의고사를 모두 끝까지 응시하면 자동으로 열립니다.")+'</p>'+prog+'<a class="btn" href="#book/'+lang+'/'+LEVELS[lang][o]+'">'+S("교재 이어서 공부하기")+'</a></li>'
+  :'<li><b>'+S(name(lang,o))+' '+S("코스 학습 모두 마치기")+'</b><p>'+S("이 레벨 코스의 레슨을 모두 완료하면 자동으로 열립니다.")+'</p>'+(c?'<ul class="lk-prog"><li>'+S("레슨")+' <b>'+c.done+' / '+c.total+'</b></li></ul>':'')+(courseHref?'<a class="btn" href="'+attr(courseHref)+'">'+S("코스 이어서 학습하기")+'</a>':'')+'</li>')+'</ol>'+
   (manual(lang,viewer?.levels)!=null?'<p class="muted lk-note">'+S("관리자가 열린 레벨을 지정했습니다. 레벨 조정은 관리자에게 문의하세요.")+'</p>':'')+'</section>';
 }
 /* The lock mark on the language home's level tabs. */
 const mark=(lang,i)=>on(lang)&&LEVELS[lang]&&locked(lang,i)?LOCK_ICON:"";
-globalThis.PolyglotLock={check,open,auto,book,bookDone,on,mark,levels:l=>LEVELS[l]||[],name,icon:LOCK_ICON};
+globalThis.PolyglotLock={check,open,auto,book,course,bookDone,on,mark,levels:l=>LEVELS[l]||[],name,icon:LOCK_ICON};
 })();
