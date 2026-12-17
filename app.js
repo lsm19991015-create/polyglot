@@ -42,6 +42,7 @@ function render(scroll=true){
  if(page==="studio"&&!lockPage)globalThis.KotobaStudio?.render();
  if(page==="script")globalThis.PolyglotScript?.mount();
  if(page==="lt"&&!lockPage)globalThis.PolyglotLT?.mount();
+ if(page==="ko")globalThis.PolyglotScript?.koGloss?.(document.querySelector(".sc-strip"));
  document.title=(document.querySelector("main h1")?.textContent||"학습 홈")+" · 폴리글롯";
  if(page==="admin"&&(viewer.role==="owner"||viewer.role==="teacher"))loadMembers();
 }

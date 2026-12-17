@@ -232,7 +232,25 @@ function drawGuide(cv){
   const g=cv.dataset.glyph,size=g.length>1&&/[a-z]/i.test(g)?300:400;
   x.font="400 "+size+"px "+fam;x.fillText(g,w/2,w/2+size*0.04);}
 }
+/* The Hangul page explains Korean in English; with Japanese or Chinese chosen as the explanation language
+   (the TOPIK books' choice, else the interface language), its English text is shown in that language. */
+const koGl=()=>globalThis.PolyglotBook?.glossLang?.()||"en";
+const KO_ATTR={ja:"ja",zh:"zh-CN"};
+function koText(t,g){
+ const G=globalThis.PolyglotScriptKoGloss||{},hit=x=>G[x]?.[g];
+ const lead=t.match(/^\s*/)[0],tail=t.match(/\s*$/)[0],s=t.trim();if(!s)return null;
+ if(hit(s))return lead+hit(s)+tail;
+ const dot=s.match(/^(·\s*)(.+)$/);if(dot&&hit(dot[2]))return lead+dot[1]+hit(dot[2])+tail;
+ if(s.includes(" · ")){let any=false;const parts=s.split(" · ").map(p=>{const q=p.replace(/^·\s*/,"");if(hit(q)){any=true;return p.slice(0,p.length-q.length)+hit(q);}return p;});if(any)return lead+parts.join(" · ")+tail;}
+ return null;
+}
+function koGloss(root){
+ const g=koGl();if(g==="en"||!root||!globalThis.PolyglotScriptKoGloss)return;
+ const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const nodes=[];let n;while(n=w.nextNode())if(/[A-Za-z]{2,}/.test(n.textContent))nodes.push(n);
+ for(const t of nodes){const r=koText(t.textContent,g);if(r==null)continue;t.textContent=r;const el=t.parentElement?.closest('[lang="en"]');if(el)el.setAttribute("lang",KO_ATTR[g]);}
+}
 function mount(){
+ if(/^#script\/ko(\/|$)/.test(location.hash))koGloss(document.querySelector("main"));
  const cv=document.querySelector("#sc-pad");if(!cv)return;
  drawGuide(cv);
  if(document.fonts?.ready)document.fonts.ready.then(()=>drawGuide(cv));
@@ -250,7 +268,7 @@ function page(lang,sec){
  if(cur!=="quiz"&&quiz?.lang===lang)quiz=null;
  const tabs='<nav class="tabbar sc-nav" aria-label="문자 학습 메뉴">'+secs.map(([id,t])=>'<a href="#script/'+lang+'/'+id+'" class="'+(id===cur?"on":"")+'" '+(id===cur?'aria-current="page"':'')+'>'+esc(t)+'</a>').join("")+'</nav>';
  const body=cur==="quiz"?quizView(lang):cur==="write"?writeView(lang):({ja:jaSection,ko:koSection,en:enSection,zh:zhSection})[lang](cur);
- return '<header class="page-head sc-head"><div><span class="micro">'+esc(LMETA[lang].name)+' · 기초 문자</span><h1>'+esc(top.name)+'</h1><p'+(lang==="ko"?' lang="en"':'')+'>'+esc(top.sub)+'</p></div></header>'+tabs+'<div class="sc-body">'+body+'</div>';
+ return '<header class="page-head sc-head"><div><span class="micro">'+esc(LMETA[lang].name)+' · 기초 문자</span><h1>'+esc(top.name)+'</h1><p'+(lang==="ko"?' lang="en"':'')+'>'+esc(top.sub)+'</p></div></header>'+(lang==="ko"&&globalThis.PolyglotBook?.glossPicker?PolyglotBook.glossPicker(""):'')+tabs+'<div class="sc-body">'+body+'</div>';
 }
 /* A strip for each language home that leads into the script course. */
 const STRIP={
@@ -288,5 +306,5 @@ document.addEventListener("click",e=>{
  if(t.dataset.scGuide!==undefined){pad.guide=!pad.guide;render(false);}
 });
 
-globalThis.PolyglotScript={page,mount,hubStrip,say,items,sections:SECTIONS};
+globalThis.PolyglotScript={page,mount,hubStrip,koGloss,say,items,sections:SECTIONS};
 })();
