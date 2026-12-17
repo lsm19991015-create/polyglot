@@ -260,3 +260,13 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#fff)}
 .lt-review-head{margin:28px 0 4px}.lt-lang{font-size:15px;margin:16px 0 6px}
 .lv-row.soon{opacity:.6}
 @media (max-width:640px){.lt-table th,.lt-table td{padding:8px 6px;font-size:13px}.lt-bar .btn{padding:9px 12px}}
+/* ---------- level lock (lock.js) ---------- */
+.lk-panel h2{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.lk-ways{margin:0;padding-left:22px;display:grid;gap:18px}.lk-ways li{line-height:1.6}.lk-ways li>b{font-size:16px}.lk-ways p{font-size:14px;color:#4c5654;margin:4px 0 10px}
+.lk-prog{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;padding:0;margin:0 0 12px;font-size:14px;font-variant-numeric:tabular-nums}.lk-prog b{margin-left:4px}
+.lk-note{margin-top:16px;font-size:13px}
+.lv-tabs button svg{vertical-align:-2px;margin-right:4px;opacity:.75}
+/* member level dialog (admin) */
+.ml-lang{margin-top:18px}.ml-lang h3{font-size:16px;margin-bottom:6px}.ml-open{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0 4px;font-size:14px}.ml-open select{min-width:150px}
+.member-levels{margin-top:6px}
+.ml-lang .lt-table th,.ml-lang .lt-table td{padding:7px 6px;font-size:13px}.ml-lang p{font-size:13px;line-height:1.6}.ml-lang .lt-est{margin-top:6px}

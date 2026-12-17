@@ -635,7 +635,10 @@
       return {...base,kind:'words',words:wordSubset(),title};}
     return null;
   }
-  globalThis.KotobaStudio={printable,render,languages:langOrder,stats,tracksInfo,levelsInfo,ensure:code=>need(code,'lessons'),names:Object.fromEntries(langOrder.map(c=>[c,LANGS[c].name]))};
+  globalThis.KotobaStudio={printable,render,languages:langOrder,stats,tracksInfo,levelsInfo,
+    /* For the level lock (lock.js): the level track of a language and the track and level of one lesson. */
+    mainTrack:code=>Object.keys(LANGS[code]?.tracks||{})[0],
+    lessonInfo:(code,id)=>{bootstrapSync();const l=lessonsOf(code).find(x=>x.id===id);return l?{track:l.track,level:l.level}:null;},ensure:code=>need(code,'lessons'),names:Object.fromEntries(langOrder.map(c=>[c,LANGS[c].name]))};
   if(standalone){
     if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>render(),{once:true});else render();
   }

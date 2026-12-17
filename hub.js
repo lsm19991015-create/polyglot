@@ -194,7 +194,7 @@ function hubPhraseMini(code){
 function hubByLevel(code){
  const levels=hubLevels(code);if(!levels.length)return "";
  const cur=hubLevelIndex(code,levels),L=levels[cur],B=globalThis.PolyglotBook,m=LMETA[code];
- const tabs='<div class="lv-tabs" role="tablist" aria-label="레벨">'+levels.map(x=>'<button type="button" role="tab" data-hub-level="'+code+':'+x.i+'" aria-selected="'+(x.i===cur)+'"'+(x.i===cur?'':' tabindex="-1"')+'>'+esc(x.label)+'</button>').join("")+'</div>';
+ const tabs='<div class="lv-tabs" role="tablist" aria-label="레벨">'+levels.map(x=>'<button type="button" role="tab" data-hub-level="'+code+':'+x.i+'" aria-selected="'+(x.i===cur)+'"'+(x.i===cur?'':' tabindex="-1"')+'>'+(globalThis.PolyglotLock?PolyglotLock.mark(code,x.i):'')+esc(x.label)+'</button>').join("")+'</div>';
  const row=(href,icon,t,d,pct)=>'<a class="lv-row" href="'+attr(href)+'"><span class="lv-row-icon">'+ic(icon,18)+'</span><span class="grow"><b>'+t.split(" · ").map(x=>'<span>'+esc(x)+'</span>').join(" · ")+'</b><small>'+d.split(" · ").map(x=>'<span>'+esc(x)+'</span>').join(" · ")+'</small></span>'+(pct!=null?'<em>'+pct+'%</em>':'')+ic("chev",15)+'</a>';
  const pct=x=>x&&x.total?Math.round(100*x.done/x.total):0;
  const rows=[];

@@ -19,7 +19,7 @@ const ATTR={ja:"ja",ko:"ko",en:"en",zh:"zh-CN"},VOICE={ja:"ja-JP",ko:"ko-KR",en:
 const testOf=(lang,id)=>{const t=(TESTS[lang]||[]).find(x=>x[0]===id);return t?{id:t[0],name:t[1],...t[2]}:null;};
 const rounds=(lang,id)=>(globalThis.PolyglotLTIndex||{})[lang+"/"+id]||0;
 const data=(lang,id)=>(globalThis.PolyglotLTData||{})[lang+"/"+id];
-const results=(lang,id)=>(state.lt||{})[lang+"/"+id]||[];
+const results=(lang,id,st)=>((st||state).lt||{})[lang+"/"+id]||[];
 const runs=()=>state.ltRun||(state.ltRun={});
 const has=lang=>(TESTS[lang]||[]).some(t=>rounds(lang,t[0]));
 let loading={},timer=null;
@@ -46,18 +46,18 @@ function verdict(t,r){
  return r.pass?'<b class="lt-pass">합격</b>':'<b class="lt-fail">불합격</b>';
 }
 /* The learner's level table for one language. */
-function table(lang){
+function table(lang,st,link=true){
  if(!has(lang))return "";
  const rows=(TESTS[lang]||[]).map(([id])=>{
-  const t=testOf(lang,id),res=results(lang,id),last=res[res.length-1],best=res.slice().sort((a,b)=>b.total-a.total)[0],n=rounds(lang,id);
-  return '<tr><th scope="row"><a href="#lt/'+lang+'/'+id+'">'+esc(t.name)+'</a></th><td>'+(n?res.length+'회':'<span class="muted">준비 중</span>')+'</td><td>'+fmt(last)+'</td><td>'+fmt(best)+'</td><td>'+(t.grades?verdict(t,best):(res.some(r=>r.pass)?'<b class="lt-pass">합격</b>':res.length?'<b class="lt-fail">불합격</b>':'-'))+'</td></tr>';
+  const t=testOf(lang,id),res=results(lang,id,st),last=res[res.length-1],best=res.slice().sort((a,b)=>b.total-a.total)[0],n=rounds(lang,id);
+  return '<tr><th scope="row">'+(link?'<a href="#lt/'+lang+'/'+id+'">'+esc(t.name)+'</a>':esc(t.name))+'</th><td>'+(n?res.length+'회':'<span class="muted">준비 중</span>')+'</td><td>'+fmt(last)+'</td><td>'+fmt(best)+'</td><td>'+(t.grades?verdict(t,best):(res.some(r=>r.pass)?'<b class="lt-pass">합격</b>':res.length?'<b class="lt-fail">불합격</b>':'-'))+'</td></tr>';
  }).join("");
- return '<div class="lt-table-wrap"><table class="lt-table"><thead><tr><th>레벨</th><th>응시</th><th>최근 점수</th><th>최고 점수</th><th>판정</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="lt-est">'+estimate(lang)+'</p>';
+ return '<div class="lt-table-wrap"><table class="lt-table"><thead><tr><th>레벨</th><th>응시</th><th>최근 점수</th><th>최고 점수</th><th>판정</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="lt-est">'+estimate(lang,st)+'</p>';
 }
-function estimate(lang){
+function estimate(lang,st){
  const list=TESTS[lang]||[];
- if(lang==="ko"){let g=0;for(const [id] of list)for(const r of results(lang,id))g=Math.max(g,r.grade||0);return S(g?"추정 레벨: TOPIK "+g+"급":"추정 레벨: 아직 판정 전");}
- let lv="";for(const [id,name] of list)if(results(lang,id).some(r=>r.pass))lv=name;
+ if(lang==="ko"){let g=0;for(const [id] of list)for(const r of results(lang,id,st))g=Math.max(g,r.grade||0);return S(g?"추정 레벨: TOPIK "+g+"급":"추정 레벨: 아직 판정 전");}
+ let lv="";for(const [id,name] of list)if(results(lang,id,st).some(r=>r.pass))lv=name;
  return S(lv?"추정 레벨: "+lv+" 합격 수준":"추정 레벨: 아직 판정 전");
 }
 function section(lang){
@@ -177,5 +177,5 @@ document.addEventListener("click",e=>{
   const total=ex.sections.reduce((a,s)=>a+s.exercises.length,0),rest=total-Object.keys(run.a).length;
   if(!confirm(rest?T("풀지 않은 문제가 "+rest+"개 있습니다. 제출할까요?"):T("제출하고 채점할까요?")))return;submit(key);}
 });
-globalThis.PolyglotLT={page,mount,section,table,has,tests:l=>(TESTS[l]||[]).filter(t=>rounds(l,t[0])).map(t=>({id:t[0],name:t[1]}))};
+globalThis.PolyglotLT={page,mount,section,table,has,results,tests:l=>(TESTS[l]||[]).filter(t=>rounds(l,t[0])).map(t=>({id:t[0],name:t[1]}))};
 })();
