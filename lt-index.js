@@ -1,2 +1,2 @@
 "use strict";
-globalThis.PolyglotLTIndex={"ja/N4":3,"ja/N5":5};
+globalThis.PolyglotLTIndex={"ja/N4":4,"ja/N5":5};
