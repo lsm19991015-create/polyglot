@@ -1,0 +1,10 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch({proxy:process.env.HTTPS_PROXY?{server:process.env.HTTPS_PROXY}:undefined});const ctx=await b.newContext({ignoreHTTPSErrors:false});const p=await ctx.newPage();
+const fails=[];p.on('requestfailed',r=>fails.push(r.url().slice(0,90)+' '+r.failure()?.errorText));
+p.on('response',r=>{if(/manifest|sw\.js|icon-/.test(r.url()))console.log(r.status(),r.headers()['content-type'],r.url())});
+await p.goto('https://lsm19991015-create.github.io/polyglot/');await p.waitForTimeout(6000);
+const c=await ctx.newCDPSession(p);
+console.log(JSON.stringify(await c.send('Page.getInstallabilityErrors')));
+const m=await c.send('Page.getAppManifest');console.log(m.url,JSON.stringify(m.errors));
+console.log('sw',await p.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();return r?r.scope+' '+(r.active?.state):null}));
+console.log(fails.filter(f=>/github\.io/.test(f)));await b.close();})();

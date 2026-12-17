@@ -1,0 +1,14 @@
+const login=require('./login.js');
+(async()=>{const {b,p,errs,go}=await login();
+const chk=async(h,sel,key)=>{await go(h,1800);const r=await p.evaluate(([sel,key])=>{const d=document.createElement("div");d.innerHTML=PolyglotScene.byKey(key);const want=d.innerHTML;const els=[...document.querySelectorAll(sel)];return {n:els.length,hit:els.some(e=>e.innerHTML.includes(want)&&want.length>0)};},[sel,key]);console.log(h,key,JSON.stringify(r));};
+await chk('#courses/N5','.lesson-row .scene-thumb','ja:N5-0');
+await chk('#lesson/N5/0','.scene-head','ja:N5-0');
+await chk('#en/A1','.lx-row .scene-thumb','en:A1-0');
+await chk('#studio/courses','.ks-scene','studio:ja:travel-train');
+await chk('#book/ja/N5','.scene-thumb','book:ja/N5/1');
+await chk('#book/ja/N5/1','.scene-banner','book:ja/N5/1');
+await chk('#ja','.lx-card-top','ui:ja:track:jlpt');
+await chk('#ja','.quick-scene','ui:ja:practice:reading');
+await chk('#ja','.quick-scene','ui:ja:quick:daily');
+await chk('#daily','.course-scene','ui:ja:quick:daily');
+console.log('errors',JSON.stringify(errs));await b.close();})();

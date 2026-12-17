@@ -1,0 +1,20 @@
+const login=require('./login.js');
+(async()=>{
+ const {b,p,errs,go}=await login({width:1280,height:900});const out=[];
+ await p.evaluate(()=>{state.settings.lang="ko";});
+ await go('#ko',2500);
+ out.push(['hub',await p.evaluate(()=>document.querySelector('.bk-hub .bk-gloss')?.textContent)]);
+ await p.click('.bk-hub [data-bk-gloss="ja"]');await p.waitForTimeout(800);
+ out.push(['set',await p.evaluate(()=>state.settings.koGloss)]);
+ await go('#book/ko/TOPIK1/1',3500);
+ out.push(['u1',await p.evaluate(()=>[document.querySelector('.bk-explain-text')?.textContent.slice(0,40),document.querySelector('.bk-explain-text')?.getAttribute('lang'),document.querySelector('.bk-gloss')?.textContent])]);
+ await p.screenshot({path:'gl-u1.png'});
+ await p.click('.tr-fab');await p.waitForTimeout(400);
+ out.push(['remote',await p.evaluate(()=>document.querySelector('.tr-panel')?.textContent)]);
+ await p.screenshot({path:'gl-remote.png'});
+ await p.selectOption('[data-tr="gloss"]','en');await p.waitForTimeout(800);
+ out.push(['back',await p.evaluate(()=>[state.settings.koGloss,document.querySelector('.bk-explain-text')?.textContent.slice(0,30)])]);
+ await go('#ja',1500);await p.click('.tr-fab').catch(()=>{});await p.waitForTimeout(300);
+ out.push(['jaRemote',await p.evaluate(()=>!!document.querySelector('[data-tr="gloss"]'))]);
+ out.push(['errs',errs]);console.log(JSON.stringify(out,null,1));await b.close();
+})();

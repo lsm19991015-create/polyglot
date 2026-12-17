@@ -1,0 +1,13 @@
+const login=require('./login.js');
+(async()=>{const {b,ctx,p,errs,go}=await login({width:1280,height:900});
+await go('#book/ko/TOPIK1/1',3000);
+await p.evaluate(()=>{(globalThis.PolyglotBookGloss||(globalThis.PolyglotBookGloss={}))["ko/TOPIK1/ja"]={u01:{"grammar.0.explain":"은/는は文の主題を示します。テスト","grammar.0.meaning":"主題の助詞","vocab.0.k":"わたし(テスト)"}};});
+await p.click('[data-bk-gloss="ja"]');await p.waitForTimeout(1200);
+console.log(await p.evaluate(()=>({ex:document.querySelector('.bk-explain-text').textContent,lang:document.querySelector('.bk-explain-text').lang,m:document.querySelector('.bk-meaning').textContent,note:!!document.querySelector('.bk-gloss-note'),w:document.querySelector('.bk-word span').textContent})));
+await p.click('.bk-print-btn');await p.waitForTimeout(600);
+await p.evaluate(()=>{window.print=()=>{};});
+const choices=await p.$$eval('#pg-print-dlg input[type=radio]',x=>x.map(i=>i.value));console.log(choices);
+await p.click('#pg-print-dlg button[type=submit], #pg-print-dlg .btn.primary');await p.waitForTimeout(2500);
+console.log(await p.evaluate(()=>{const t=document.querySelector('#bk-print')?.innerHTML||'';return {hasJa:t.includes('テスト'),len:t.length}}));
+await p.click('[data-bk-gloss="en"]').catch(()=>{});
+console.log(errs);await b.close();})();
