@@ -12,6 +12,9 @@ const JLPT=(pass,three,minutes)=>({minutes,pass,groups:three
  :[{g:"lang",name:"언어지식(문자·어휘·문법)·독해",max:120,min:38},{g:"listen",name:"청해",max:60,min:19}]});
 const TESTS={
  ja:[["N5","JLPT N5",JLPT(80,false,90)],["N4","JLPT N4",JLPT(90,false,115)],["N3","JLPT N3",JLPT(95,true,140)],["N2","JLPT N2",JLPT(90,true,155)],["N1","JLPT N1",JLPT(100,true,165)]],
+ /* HSK 1·2: listening and reading, 100 points each, 120 of 200 to pass (no section minimum). */
+ zh:[["HSK1","HSK 1급",{minutes:40,pass:120,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0}]}],
+     ["HSK2","HSK 2급",{minutes:55,pass:120,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0}]}]],
  ko:[["I","TOPIK I",{minutes:100,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[1,80],[2,140]]}],
      ["II","TOPIK II",{minutes:130,scale:1.5,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[3,120],[4,150],[5,190],[6,230]]}]]
 };
@@ -80,6 +83,7 @@ function home(lang){
 }
 function rules(t){
  if(t.grades)return (t.scale?S("쓰기를 제외한 듣기·읽기 점수를 300점 만점으로 환산")+" · ":"")+t.grades.map(([g,s])=>S(g+"급 "+s+"점 이상")).join(" · ");
+ if(t.groups.every(g=>!g.min))return S("합격 기준")+": "+S("총점 "+t.groups.reduce((n,g)=>n+g.max,0)+"점 중 "+t.pass+"점 이상");
  return S("합격 기준")+": "+S("총점 "+t.groups.reduce((n,g)=>n+g.max,0)+"점 중 "+t.pass+"점 이상")+" · "+S("영역별 기준점 이상")+" ("+t.groups.map(g=>S(g.name)+" "+S(g.min+"점")).join(" · ")+")";
 }
 function start(lang,id){
@@ -118,8 +122,8 @@ function result(lang,id,n){
  const t=testOf(lang,id),res=results(lang,id).filter(r=>r.n===n),r=res[res.length-1];
  if(!r)return start(lang,id);
  const ex=data(lang,id)?.[n-1];
- const groups='<div class="lt-table-wrap"><table class="lt-table"><thead><tr><th>영역</th><th>점수</th><th>'+(t.grades?"만점":"기준점")+'</th></tr></thead><tbody>'+
-  r.groups.map(g=>'<tr><th scope="row">'+esc(g.name)+'</th><td>'+g.s+' / '+g.max+'</td><td>'+(t.grades?g.max:g.min+(g.s<g.min?' <b class="lt-fail">과락</b>':''))+'</td></tr>').join("")+
+ const groups='<div class="lt-table-wrap"><table class="lt-table"><thead><tr><th>영역</th><th>점수</th><th>'+(t.grades||t.groups.every(g=>!g.min)?"만점":"기준점")+'</th></tr></thead><tbody>'+
+  r.groups.map(g=>'<tr><th scope="row">'+esc(g.name)+'</th><td>'+g.s+' / '+g.max+'</td><td>'+(t.grades||t.groups.every(g=>!g.min)?g.max:g.min+(g.s<g.min?' <b class="lt-fail">과락</b>':''))+'</td></tr>').join("")+
   '<tr class="lt-sum"><th scope="row">총점</th><td>'+r.total+' / '+r.max+'</td><td>'+verdict(t,r)+'</td></tr></tbody></table></div>';
  return H(S(t.name)+" "+S("제"+n+"회 결과"),S(r.d)+" "+S("응시"))+
   '<section class="panel lt-panel lt-result">'+groups+'<p class="lt-est">'+rules(t)+'</p><p class="lt-est">'+estimate(lang)+'</p><div class="lt-actions"><a class="btn" href="#lt/'+lang+'">내 레벨 보기</a><a class="btn primary" href="#lt/'+lang+'/'+id+'">다시 응시하기</a></div></section>'+
