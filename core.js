@@ -29,7 +29,7 @@ const PATHS = {
  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>', book:'<path d="M3 4c4-1 6 0 9 2 3-2 5-3 9-2v15c-4-1-6 0-9 2-3-2-5-3-9-2ZM12 6v15"/>',
  play:'<path d="m8 5 11 7-11 7z"/>', volume:'<path d="m11 4-6 5H2v6h3l6 5zM15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>',
  bookmark:'<path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/>',
- check:'<path d="m4 12 5 5L20 6"/>', menu:'<path d="M3 6h18M3 12h18M3 18h18"/>', close:'<path d="m5 5 14 14M19 5 5 19"/>',
+ check:'<path d="m4 12 5 5L20 6"/>', printer:'<path d="M7 8V3h10v5M7 17H4v-7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v7h-3"/><path d="M7 14h10v7H7z"/>', menu:'<path d="M3 6h18M3 12h18M3 18h18"/>', close:'<path d="m5 5 14 14M19 5 5 19"/>',
  flame:'<path d="M11 2c2 6 10 8 8 15a7.4 7.4 0 0 1-14-1c-.7-4 1-7 4-10 0 4 1 5 2 6 2-3 2-6 0-10Z"/>',
  repeat:'<path d="m3 10 3-3 3 3M6 8v7a3 3 0 0 0 3 3h4m8-4-3 3-3-3m3 2V9a3 3 0 0 0-3-3h-4"/>',
  pen:'<path d="m14 6 4 4M3 21l5-1L21 7l-4-4L4 16Z"/>', search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',
@@ -37,7 +37,13 @@ const PATHS = {
  layers:'<path d="m12 3 10 5-10 5L2 8Zm-10 9 10 5 10-5m-20 9 10 5 10-5" transform="translate(1 0) scale(.92 .87)"/>',
  headphones:'<path d="M3 14v-3a9 9 0 0 1 18 0v3"/><rect x="3" y="12" width="4" height="8" rx="2"/><rect x="17" y="12" width="4" height="8" rx="2"/>',
  flag:'<path d="M5 21V3c5-3 8 4 14 0v10c-6 4-9-3-14 0"/>',list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1"/>',
- info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10h.01"/>'
+ info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10h.01"/>',
+ download:'<path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/>',
+ share:'<path d="M12 15V3m-4 4 4-4 4 4"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2"/>',
+ phone:'<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/>',
+ monitor:'<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6m-3-4v4"/>',
+ plusbox:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8m-4-4h8"/>',
+ dots:'<path d="M12 5h.01M12 12h.01M12 19h.01" stroke-width="3"/>'
 };
 function ic(name,size=20){ return '<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(PATHS[name]||"")+'</svg>'; }
 const esc = v => String(v ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));

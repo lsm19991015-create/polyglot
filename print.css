@@ -1,0 +1,74 @@
+/* Print button, print dialog and A4 sheets made by print.js (writing practice, dictation tests, lesson handouts, screen prints).
+   Textbook handouts share the .pr-* rules in book.css. */
+.pg-print-btn{display:inline-flex;align-items:center;gap:6px;margin-top:12px;min-height:36px;padding:7px 14px;font-size:13px}
+.page-head>div>.pg-print-btn,.sc-head>div>.pg-print-btn{align-self:flex-start}
+#kotoba-studio .ks-header .pg-print-btn{margin-top:14px}
+.pg-print-dlg{width:min(520px,calc(100vw - 24px));max-height:calc(100vh - 32px);overflow:auto}
+.pp-choice{margin-bottom:6px}
+.pp-choice>.pr-radio{margin-bottom:0}
+.pp-fields{margin:8px 0 4px 30px;padding:10px 12px;border-left:3px solid #ead8c9;background:#fbf7f1;border-radius:0 8px 8px 0}
+.pp-fields.pp-open{margin-left:0}
+.pp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px 12px}
+.pp-field{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)}
+.pp-field select{min-height:34px;border:1px solid var(--line);border-radius:8px;padding:0 8px;background:var(--paper);color:var(--ink);font-size:13px}
+.pp-fields .pr-check{margin-top:6px}
+.pp-range{margin-top:8px}
+.pp-hint{font-size:11.5px;color:var(--muted);margin:6px 0 8px}
+.pp-desc{font-size:13px;color:var(--muted);margin:12px 0 4px}
+.pp-desc b{color:var(--ink)}
+.pp-note{display:flex;gap:8px;align-items:flex-start;margin-top:14px;padding:9px 11px;border-radius:8px;background:#f3f1ea;font-size:12.5px;color:#4d5755}
+.pp-note svg{flex:none;margin-top:2px}
+.pg-print-dlg [hidden]{display:none!important}
+
+/* Laid out off screen for a moment so the fonts of the sheet load before printing. */
+#bk-print.pg-preparing{display:block;position:absolute;left:-10000px;top:0;width:184mm;visibility:hidden}
+
+@media print{
+ html:has(>body.bk-printing){background:#fff!important}
+ .pw-doc{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .pw-how{font-size:9pt;color:#444;margin:0 0 4mm}
+ .pw-item{break-inside:avoid;margin-bottom:3mm}
+ .pw-ih{display:flex;align-items:baseline;gap:3mm;font-size:10pt;margin-bottom:1mm;flex-wrap:wrap}
+ .pw-ih b{font-size:12pt}
+ .pw-ih span{color:#555;font-size:9pt}
+ .pw-ih em{font-style:normal;color:#333}
+ /* Writing boxes with dashed cross guides. */
+ .pw-cells{display:grid;grid-template-columns:repeat(var(--n),var(--cell));border-left:.3mm solid #8a8a8a;border-top:.3mm solid #8a8a8a;width:max-content}
+ .pw-cells+.pw-cells{border-top:0}
+ .pw-c{position:relative;width:var(--cell);height:var(--cell);border-right:.3mm solid #8a8a8a;border-bottom:.3mm solid #8a8a8a;box-sizing:border-box}
+ .pw-c::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:.2mm dashed #c9c9c9}
+ .pw-c::after{content:"";position:absolute;top:50%;left:0;right:0;border-top:.2mm dashed #c9c9c9}
+ .pw-c b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:calc(var(--cell) * .7);line-height:1;font-weight:400;z-index:1}
+ .pw-m b{color:#111}
+ .pw-t b{color:#c4c4c4}
+ .pw-a b{color:#b3261e}
+ .pw-s{position:absolute;right:.6mm;bottom:.2mm;font-size:6.5pt;font-style:normal;color:#666;z-index:2;line-height:1.1}
+ /* Four-line rows for the alphabet and pinyin. */
+ .pw-4l{display:block;overflow:visible;margin-bottom:1.2mm;font-family:var(--font-ko)}
+ .pw-4l line{stroke:#9a9a9a;stroke-width:.25}
+ .pw-4l .l-mid{stroke-dasharray:1.2 1;stroke:#b5b5b5}
+ .pw-4l .l-base{stroke:#666;stroke-width:.3}
+ .pw-4l .l-top,.pw-4l .l-bot{stroke:#c4c4c4}
+ .pw-4l .pw-m{fill:#111}
+ .pw-4l .pw-t{fill:#c4c4c4}
+ /* Dictation tests: two columns of questions. */
+ .pw-test{display:grid;grid-template-columns:1fr 1fr;gap:4mm 8mm;padding-left:7mm;margin:0}
+ .pw-ti{break-inside:avoid;font-size:10pt}
+ .pw-tq{margin-bottom:1.5mm}
+ .pw-small{--cell:11mm}
+ .pw-tl{border-bottom:.3mm solid #555;height:9mm;max-width:80mm;font-size:13pt;display:flex;align-items:flex-end;padding:0 1mm .5mm;color:#b3261e}
+ .pw-keyw{columns:4;font-size:10.5pt;padding-left:8mm;margin:0}
+ .pw-keyw li{break-inside:avoid;margin-bottom:1mm}
+ .pr-wlist .pp-no{width:8mm;text-align:right;color:#666}
+ .pr-wlist th{width:35%}
+ /* Writing space under a task. */
+ .pp-lines{min-height:42mm;background:repeating-linear-gradient(transparent 0 9.6mm,#bdbdbd 9.6mm 9.9mm);print-color-adjust:exact;-webkit-print-color-adjust:exact;white-space:pre-wrap;line-height:9.9mm;font-size:11pt}
+ .pp-write{min-height:60mm}
+ /* The screen as it is, without the site around it. */
+ .pr-screen .pp-screen{font-size:10pt}
+ .pr-screen .panel,.pr-screen .ks-panel,.pr-screen .sc-panel{border:1px solid #bbb!important;box-shadow:none!important;background:#fff!important;padding:4mm!important;margin-bottom:4mm;break-inside:auto}
+ .pr-screen .ks-paragraph,.pr-screen .ks-dialogue li,.pr-screen .question,.pr-screen .ks-quiz,.pr-screen .word-row,.pr-screen .example-row,.pr-screen .review-row,.pr-screen .ks-word,.pr-screen .sc-cell{break-inside:avoid}
+ .pr-screen .pp-opt{display:inline-block;border:1px solid #bbb;border-radius:4px;padding:1mm 2.5mm;margin:0 1.5mm 1.5mm 0}
+ .pr-screen #kotoba-studio{display:block!important}
+ .pr-screen .ks-hero{background:#fff!important;border:0!important;padding:0!important;display:block!important}
+}

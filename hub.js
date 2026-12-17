@@ -13,11 +13,12 @@ const LMETA={
  zh:{name:"중국어",eng:"CHINESE",glyph:"中",attr:"zh-CN",color:"#9a5a62",tint:"#f1e1e3",tag:"HSK 1–6급 · 회화 · 비즈니스",
   sub:"HSK 급수별 코스로 발음과 문형을 익히고, 병음과 함께 여행·일상·비즈니스·직무 장면 레슨을 학습하세요."}
 };
+/* The language menu: study paths first, then practice (the second group starts at the item marked "p"). */
 const LANG_MENU={
- ja:[["ja","home","일본어 홈"],["book/ja","textbook","JLPT 교재"],["script/ja","letters","히라가나·가타카나"],["courses","map","JLPT 커리큘럼"],["daily","chat","일상 회화"],["business","brief","실무 일본어"],["studio/courses","layers","장면 레슨"],["studio/dialogues","headphones","대화 재생"],["studio/reading","book","긴 지문"],["studio/words","list","단어장"]],
- ko:[["ko","home","한국어 홈"],["book/ko","textbook","TOPIK 교재"],["script/ko","letters","한글 기초"],["studio/ko/courses/topik","map","TOPIK 코스"],["studio/ko/courses","layers","장면 레슨"],["studio/ko/dialogues","headphones","대화 재생"],["studio/ko/reading","book","긴 지문"],["studio/ko/words","list","단어장"]],
- en:[["en","home","영어 홈"],["book/en","textbook","CEFR 교재"],["script/en","letters","알파벳·파닉스"],["en/courses","map","CEFR 코스"],["studio/en/courses","layers","장면 레슨"],["studio/en/dialogues","headphones","대화 재생"],["studio/en/reading","book","긴 지문"],["studio/en/words","list","단어장"]],
- zh:[["zh","home","중국어 홈"],["book/zh","textbook","HSK 교재"],["script/zh","letters","병음·성조·필획"],["zh/courses","map","HSK 코스"],["studio/zh/courses","layers","장면 레슨"],["studio/zh/dialogues","headphones","대화 재생"],["studio/zh/reading","book","긴 지문"],["studio/zh/words","list","단어장"]]
+ ja:[["ja","home","일본어 홈"],["book/ja","textbook","JLPT 교재"],["courses","map","JLPT 커리큘럼"],["script/ja","letters","히라가나·가타카나"],["daily","chat","일상 회화","p"],["business","brief","실무 일본어"],["studio/courses","layers","장면 레슨"],["studio/dialogues","headphones","대화 재생"],["studio/reading","book","긴 지문"],["studio/words","list","단어장"]],
+ ko:[["ko","home","한국어 홈"],["book/ko","textbook","TOPIK 교재"],["studio/ko/courses/topik","map","TOPIK 코스"],["script/ko","letters","한글 기초"],["studio/ko/courses","layers","장면 레슨","p"],["studio/ko/dialogues","headphones","대화 재생"],["studio/ko/reading","book","긴 지문"],["studio/ko/words","list","단어장"]],
+ en:[["en","home","영어 홈"],["book/en","textbook","CEFR 교재"],["en/courses","map","CEFR 코스"],["script/en","letters","알파벳·파닉스"],["studio/en/courses","layers","장면 레슨","p"],["studio/en/dialogues","headphones","대화 재생"],["studio/en/reading","book","긴 지문"],["studio/en/words","list","단어장"]],
+ zh:[["zh","home","중국어 홈"],["book/zh","textbook","HSK 교재"],["zh/courses","map","HSK 코스"],["script/zh","letters","병음·성조·필획"],["studio/zh/courses","layers","장면 레슨","p"],["studio/zh/dialogues","headphones","대화 재생"],["studio/zh/reading","book","긴 지문"],["studio/zh/words","list","단어장"]]
 };
 /* Which language a route belongs to; null for shared pages (home, review, records, admin). */
 function langOfRoute(route){
@@ -44,7 +45,7 @@ function menuKey(route){
 function langMenu(code,route){
  const key=menuKey(route),items=LANG_MENU[code];
  const best=items.reduce((m,it)=>(key===it[0]||key.startsWith(it[0]+"/"))&&it[0].length>(m?.[0].length||0)?it:m,null);
- return items.map(it=>'<a href="#'+it[0]+'" class="nav-item '+(best===it?"active":"")+'" '+(best===it?'aria-current="page"':'')+'>'+ic(it[1],18)+esc(it[2])+'</a>').join("");
+ return items.map(it=>(it[3]==="p"?'<span class="nav-sub">연습</span>':'')+'<a href="#'+it[0]+'" class="nav-item '+(best===it?"active":"")+'" '+(best===it?'aria-current="page"':'')+'>'+ic(it[1],18)+esc(it[2])+'</a>').join("");
 }
 function langSwitch(code){
  return '<div class="lang-switch" role="group" aria-label="학습 언어">'+LANG_CODES.map(c=>'<a href="#'+c+'" class="'+(c===code?"on":"")+'" '+(c===code?'aria-current="true"':'')+' style="--lang-color:'+LMETA[c].color+'"><span lang="'+LMETA[c].attr+'" aria-hidden="true">'+esc(LMETA[c].glyph)+'</span>'+esc(LMETA[c].name)+'</a>').join("")+'</div>';
@@ -149,24 +150,91 @@ function hubPhrasePanel(code){
  return '<section class="panel phrase-panel"><div class="phrase-head"><h2>오늘의 한마디</h2><div>'+sayBtn+(ja?bookmarkButton(p[0],p[1],p[2]):'')+'</div></div><div class="phrase-context"><i></i>'+esc(p[3])+'</div>'+
  '<div class="phrase-jp'+(ja?'':' no-furi phrase-'+code)+'" lang="'+m.attr+'">'+esc(p[0])+'</div>'+(p[1]?'<div class="reading" lang="'+(code==="ko"?"ko-Latn":code==="zh"?"zh-Latn":m.attr)+'">'+esc(p[1])+'</div>':'')+'<p class="phrase-kr"'+(code==="ko"?' lang="en"':'')+'>'+esc(p[2])+'</p></section>';
 }
-function langHub(code){
- const m=LMETA[code],h=HUB[code];
- if(code!=="ja"&&globalThis.KotobaStudio)KotobaStudio.ensure(code);
- const s=langStats(code),n=s.next;
+/* Every language home has three tiers, the same for all four languages:
+   1. Continue: one main action (the book or lesson to do next) and today's small things.
+   2. By level: one tab per level gathers that level's textbook, course, scene lessons and mock tests.
+   3. Study tools: one tile per kind of practice; new kinds of content become new tiles, not new sections. */
+function hubLevels(code){
+ const B=globalThis.PolyglotBook,books=B?B.levels(code):[],road=roadItems(code);
+ const scenes=code==="ko"?[]:(globalThis.KotobaStudio?.levelsInfo(code)||[]);
+ return Array.from({length:Math.max(books.length,road.length)},(_,i)=>({i,book:books[i],road:road[i],scene:scenes[i],label:books[i]&&B?B.label(code,books[i]):road[i]?.badge||""}));
+}
+/* The level tab shown: the one picked last, else the level of the book last opened, else the first. */
+function hubLevelIndex(code,levels){
+ const saved=state.settings.hubLevel?.[code];if(Number.isInteger(saved)&&saved<levels.length)return saved;
+ const j=levels.findIndex(x=>x.book&&x.book===state.bookLast?.[code]?.l);return j>=0?j:0;
+}
+function hubContinue(code){
+ const m=LMETA[code],s=langStats(code),n=s.next,B=globalThis.PolyglotBook,bk=B?.nextBook(code);
  let lead=n?.meta||"";
  if(code==="ja"){const key=recommended();if(n&&n.href==="#"+lessonRoute(key))lead=key==="N5-0"?"일본어의 다섯 모음을 읽고, 소리 내어 연습해 보세요.":itemFor(key)?.goal||lead;}
- return '<header class="lx-head" style="--course-color:'+m.color+'"><div><span class="lx-eyebrow">'+m.eng+'</span><h1>'+esc(m.name)+' 학습</h1><p>'+esc(m.sub)+'</p></div>'+datePill()+'</header>'+
- '<section class="hero hero-'+code+'" style="background-image:linear-gradient(120deg,#163246,#2c4b5e)">'+(heroArt(code)?'<div class="hero-art" aria-hidden="true" data-hero="'+heroArt(code)+'">'+sceneById(heroArt(code))+'</div>':'')+'<div class="hero-copy'+(code==="ja"?'':' no-furi')+'"><span class="hero-label">'+ic("sun",15)+' 오늘의 추천 학습</span>'+
- (n?'<div class="hero-meta"><span>'+esc(n.label)+'</span></div><h2>'+esc(n.title)+'</h2>'+(lead?'<p>'+esc(lead)+'</p>':'')+primary(n.started?"이어서 학습하기":"학습 시작하기",n.href.slice(1)):
-  !s.loaded?'<h2>레슨 정보를 불러오는 중이에요</h2><p>잠시만 기다려 주세요.</p>':'<h2>모든 레슨을 마쳤습니다</h2><p>복습 노트에서 저장한 표현을 다시 연습해 보세요.</p>'+primary("복습 노트","review"))+
- '<p class="hero-progress">'+esc(m.name)+' 전체 진도 '+s.done+' / '+s.total+' 레슨 · '+s.pct+'%</p></div></section>'+
- (globalThis.PolyglotBook?.hubStrip(code)||"")+
- '<section class="dashboard-section">'+titleBlock(h.road,"기초부터 고급까지, 내 수준에 맞는 단계를 선택하세요.",link("전체 코스 보기",h.all))+hubRoadmap(code)+'</section>'+(globalThis.PolyglotScript?.hubStrip(code)||"")+
- '<div class="lower-grid"><section class="panel quick-panel">'+titleBlock("상황별 실전 연습","")+
- practiceItems(code).map(([href,icon,t,d],i)=>'<a class="quick-row '+(i?"business":"daily")+'" href="'+attr(href)+'">'+(sceneById(i?"meeting":"cafe","ui:"+code+":quick:"+(i?"business":"daily"))?'<span class="quick-icon quick-scene" aria-hidden="true">'+sceneById(i?"meeting":"cafe","ui:"+code+":quick:"+(i?"business":"daily"))+'</span>':'<span class="quick-icon">'+ic(icon,23)+'</span>')+'<span><b>'+esc(t)+'</b><small>'+esc(d)+'</small></span>'+ic("chev",16)+'</a>').join("")+
- '</section>'+hubPhrasePanel(code)+'</div>'+
- sceneSection(code);
+ /* The book leads once the learner has opened it; until then the first lesson does. */
+ const bookFirst=bk&&bk.no!=null&&(bk.opened||!n);
+ const main=bookFirst?{label:bk.exam+" "+bk.label+" 교재",title:(bk.head?bk.head+" · ":"")+bk.title,lead:bk.label+" 교재 진도 "+bk.pct+"%",href:bk.href,btn:bk.started?"이어서 공부하기":"첫 단원 시작하기"}
+  :n?{label:n.label,title:n.title,lead,href:n.href,btn:n.started?"이어서 학습하기":"학습 시작하기"}:null;
+ const second=bookFirst?(n?{icon:"layers",k:n.started?"이어서 학습":"첫 레슨",t:n.title,href:n.href}:null)
+  :(bk&&bk.no!=null?{icon:"textbook",k:bk.exam+" "+bk.label+" 교재",t:(bk.head?bk.head+" · ":"")+bk.title,href:bk.href}:null);
+ const due=Object.values(state.cards).filter(v=>v.due<=todayKey()).length;
+ const hero='<section class="hero hero-'+code+'" style="background-image:linear-gradient(120deg,#163246,#2c4b5e)">'+(heroArt(code)?'<div class="hero-art" aria-hidden="true" data-hero="'+heroArt(code)+'">'+sceneById(heroArt(code))+'</div>':'')+'<div class="hero-copy'+(code==="ja"?'':' no-furi')+'"><span class="hero-label">'+ic("sun",15)+' 이어서 학습</span>'+
+  (main?'<div class="hero-meta"><span>'+esc(main.label)+'</span></div><h2>'+esc(main.title)+'</h2>'+(main.lead?'<p>'+esc(main.lead)+'</p>':'')+primary(main.btn,main.href.slice(1)):
+   !s.loaded?'<h2>레슨 정보를 불러오는 중이에요</h2><p>잠시만 기다려 주세요.</p>':'<h2>모든 레슨을 마쳤습니다</h2><p>복습 노트에서 저장한 표현을 다시 연습해 보세요.</p>'+primary("복습 노트","review"))+
+  '<p class="hero-progress">'+esc(m.name)+' 전체 진도 '+s.done+' / '+s.total+' 레슨 · '+s.pct+'%</p></div></section>';
+ const cell=(href,icon,k,t)=>'<a class="today-cell" href="'+attr(href)+'"><span class="today-icon">'+ic(icon,18)+'</span><span><small>'+esc(k)+'</small><b>'+t.split(" · ").map(x=>'<span>'+esc(x)+'</span>').join(" · ")+'</b></span>'+ic("chev",15)+'</a>';
+ return hero+'<div class="today-row">'+
+  (second?cell(second.href,second.icon,second.k,second.t):cell("#script/"+code,"letters","기초 문자",SCRIPT_NAME[code]))+
+  cell("#review","repeat","오늘 복습할 카드",due+"장")+
+  hubPhraseMini(code)+'</div>';
 }
+const SCRIPT_NAME={ja:"히라가나·가타카나",ko:"한글 기초",en:"알파벳·파닉스",zh:"병음·성조·필획"};
+function hubPhraseMini(code){
+ const p=hubPhrase(code),m=LMETA[code],ja=code==="ja";
+ const say=ja?audioButton(p[0]):'<button type="button" class="round" data-hub-say="'+attr(p[0])+'" data-hub-lang="'+code+'" aria-label="'+attr(m.name+" 듣기")+'" title="'+attr(m.name+" 듣기")+'">'+ic("volume",16)+'</button>';
+ return '<div class="today-cell today-phrase"><span class="today-body"><small><span>오늘의 한마디</span> · <span>'+esc(p[3])+'</span></small><b class="'+(ja?'':'no-furi')+'" lang="'+m.attr+'">'+esc(p[0])+'</b><em'+(code==="ko"?' lang="en"':'')+'>'+esc(p[2])+'</em></span>'+say+'</div>';
+}
+function hubByLevel(code){
+ const levels=hubLevels(code);if(!levels.length)return "";
+ const cur=hubLevelIndex(code,levels),L=levels[cur],B=globalThis.PolyglotBook,m=LMETA[code];
+ const tabs='<div class="lv-tabs" role="tablist" aria-label="레벨">'+levels.map(x=>'<button type="button" role="tab" data-hub-level="'+code+':'+x.i+'" aria-selected="'+(x.i===cur)+'"'+(x.i===cur?'':' tabindex="-1"')+'>'+esc(x.label)+'</button>').join("")+'</div>';
+ const row=(href,icon,t,d,pct)=>'<a class="lv-row" href="'+attr(href)+'"><span class="lv-row-icon">'+ic(icon,18)+'</span><span class="grow"><b>'+t.split(" · ").map(x=>'<span>'+esc(x)+'</span>').join(" · ")+'</b><small>'+d.split(" · ").map(x=>'<span>'+esc(x)+'</span>').join(" · ")+'</small></span>'+(pct!=null?'<em>'+pct+'%</em>':'')+ic("chev",15)+'</a>';
+ const pct=x=>x&&x.total?Math.round(100*x.done/x.total):0;
+ const rows=[];
+ if(L.road)rows.push(row(L.road.href,"map",(code==="ko"?"TOPIK 레슨 · ":code==="ja"?"JLPT 커리큘럼 · ":"코스 · ")+L.road.name,L.road.desc+" · "+(L.road.total?L.road.total+"개 레슨":"불러오는 중"),pct(L.road)));
+ if(L.scene&&L.scene.total)rows.push(row(L.scene.href,"layers","장면 레슨",L.scene.total+"개 레슨",pct(L.scene)));
+ const nt=L.book&&B?B.testsOf(code,L.book):0;
+ for(let t=1;t<=nt;t++)rows.push(row("#book/"+code+"/"+L.book+"/t"+t,"clock","모의고사 "+t,"실제 시험 형식 · 시간 재기",null));
+ if(cur===0)rows.push(row("#script/"+code,"letters","기초 문자 · "+SCRIPT_NAME[code],"처음 시작한다면 문자부터",null));
+ return '<section class="dashboard-section lv-section" style="--course-color:'+m.color+'">'+titleBlock("레벨별 학습","레벨을 고르면 그 레벨의 교재, 코스, 모의고사가 한곳에 모입니다.",link("전체 코스 보기",HUB[code].all))+tabs+
+  (B&&code==="ko"&&L.book&&B.glossPicker?B.glossPicker(L.book):'')+'<div class="lv-panel" role="tabpanel">'+(B?B.featureCard(code,L.book,L.book&&state.bookLast?.[code]?.l===L.book?"지금 공부 중인 교재":(L.label+" 교재")):'')+'<div class="lv-list">'+rows.join("")+'</div></div></section>';
+}
+function hubTools(code){
+ const pre="studio/"+(code==="ja"?"":code+"/");
+ const items=[["#script/"+code,"letters",SCRIPT_NAME[code],"문자와 발음 기초"],
+  ...practiceItems(code).map(([h,i,t,d])=>[h,i,t,d]),
+  ["#"+pre+"courses","layers","장면 레슨","여행·일상·비즈니스·직무 장면"],
+  ["#"+pre+"dialogues","headphones","대화 재생","역할을 맡아 듣고 따라 말하기"],
+  ["#"+pre+"reading","book","긴 지문","단계별 지문과 확인 문제"],
+  ["#"+pre+"words","list","단어장","하루 10개 단어와 퀴즈"],
+  ["#review","repeat","복습 노트","저장한 표현 다시 보기"]];
+ return '<section class="dashboard-section">'+titleBlock("학습 도구","목적에 맞는 연습을 골라 보세요.")+'<div class="tool-grid">'+items.map(([h,i,t,d])=>'<a class="tool-tile" href="'+attr(h)+'"><span class="tool-icon">'+ic(i,20)+'</span><b>'+esc(t)+'</b><small>'+esc(d)+'</small></a>').join("")+'</div></section>';
+}
+function langHub(code){
+ const m=LMETA[code];
+ if(code!=="ja"&&globalThis.KotobaStudio)KotobaStudio.ensure(code);
+ return '<header class="lx-head" style="--course-color:'+m.color+'"><div><span class="lx-eyebrow">'+m.eng+'</span><h1>'+esc(m.name)+' 학습</h1><p>'+esc(m.sub)+'</p></div>'+datePill()+'</header>'+
+ hubContinue(code)+hubByLevel(code)+hubTools(code);
+}
+document.addEventListener("click",e=>{
+ const t=e.target.closest("[data-hub-level]");if(!t)return;
+ const [code,i]=t.dataset.hubLevel.split(":");
+ state.settings.hubLevel={...(state.settings.hubLevel||{}),[code]:Number(i)};persist();
+ const y=window.scrollY;render(false);window.scrollTo(0,y);
+ document.querySelector('[data-hub-level="'+code+':'+i+'"]')?.focus();
+});
+/* Arrow keys move between level tabs. */
+document.addEventListener("keydown",e=>{
+ const t=e.target.closest?.("[data-hub-level]");if(!t||!["ArrowLeft","ArrowRight"].includes(e.key))return;
+ const all=[...t.parentElement.children],j=(all.indexOf(t)+(e.key==="ArrowRight"?1:-1)+all.length)%all.length;all[j].click();e.preventDefault();
+});
 const VOICE={ko:"ko-KR",en:"en-US",zh:"zh-CN"};
 document.addEventListener("click",e=>{
  const b=e.target.closest("[data-hub-say]");if(!b)return;const code=b.dataset.hubLang;
