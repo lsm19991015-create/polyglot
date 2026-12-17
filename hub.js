@@ -26,7 +26,7 @@ function langOfRoute(route){
  if(p==="ja"||p==="courses"||p==="daily"||p==="business"||p==="lesson")return "ja";
  if(p==="ko"||p==="en"||p==="zh")return p;
  if(p==="studio")return ["ko","en","zh"].includes(a)?a:"ja";
- if(p==="book"||p==="script")return LANG_CODES.includes(a)?a:null;
+ if(p==="book"||p==="script"||p==="lt")return LANG_CODES.includes(a)?a:null;
  return null;
 }
 function currentLang(route){return langOfRoute(route)||(LANG_CODES.includes(state.settings.lang)?state.settings.lang:"ja");}
@@ -202,6 +202,8 @@ function hubByLevel(code){
  if(L.scene&&L.scene.total)rows.push(row(L.scene.href,"layers","장면 레슨",L.scene.total+"개 레슨",pct(L.scene)));
  const nt=L.book&&B?B.testsOf(code,L.book):0;
  for(let t=1;t<=nt;t++)rows.push(row("#book/"+code+"/"+L.book+"/t"+t,"clock","모의고사 "+t,"실제 시험 형식 · 시간 재기",null));
+ const LT=globalThis.PolyglotLT,ltId=LT&&LT.has(code)?(code==="ko"?(L.book&&/TOPIK[12]$/.test(L.book)?"I":"II"):L.book):null;
+ if(ltId&&LT.tests(code).some(t=>t.id===ltId))rows.push(row("#lt/"+code+"/"+ltId,"target","레벨 테스트 · "+LT.tests(code).find(t=>t.id===ltId).name,"실제 시험 수준 · 내 레벨 확인",null));
  if(cur===0)rows.push(row("#script/"+code,"letters","기초 문자 · "+SCRIPT_NAME[code],"처음 시작한다면 문자부터",null));
  return '<section class="dashboard-section lv-section" style="--course-color:'+m.color+'">'+titleBlock("레벨별 학습","레벨을 고르면 그 레벨의 교재, 코스, 모의고사가 한곳에 모입니다.",link("전체 코스 보기",HUB[code].all))+tabs+
   (B&&code==="ko"&&L.book&&B.glossPicker?B.glossPicker(L.book):'')+'<div class="lv-panel" role="tabpanel">'+(B?B.featureCard(code,L.book,L.book&&state.bookLast?.[code]?.l===L.book?"지금 공부 중인 교재":(L.label+" 교재")):'')+'<div class="lv-list">'+rows.join("")+'</div></div></section>';
@@ -221,7 +223,7 @@ function langHub(code){
  const m=LMETA[code];
  if(code!=="ja"&&globalThis.KotobaStudio)KotobaStudio.ensure(code);
  return '<header class="lx-head" style="--course-color:'+m.color+'"><div><span class="lx-eyebrow">'+m.eng+'</span><h1>'+esc(m.name)+' 학습</h1><p>'+esc(m.sub)+'</p></div>'+datePill()+'</header>'+
- hubContinue(code)+hubByLevel(code)+hubTools(code);
+ hubContinue(code)+hubByLevel(code)+(globalThis.PolyglotLT?PolyglotLT.section(code):"")+hubTools(code);
 }
 document.addEventListener("click",e=>{
  const t=e.target.closest("[data-hub-level]");if(!t)return;

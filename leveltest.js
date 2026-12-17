@@ -1,0 +1,181 @@
+"use strict";
+/* Level tests: full mock exams at the real exam's level, sections, length and pass marks.
+   Built from lt/<lang>/<id>/e<n>.json by lt/build.cjs into lt-<lang>-<id>.js (loaded when needed)
+   and lt-index.js (rounds per test). Several rounds per level; a retake gets a round not yet taken.
+   Routes: #lt/<lang> (my levels), #lt/<lang>/<id> (start or resume), #lt/<lang>/<id>/<n> (the exam),
+   #lt/<lang>/<id>/r<n> (result with answers, only for a round already taken).
+   State: state.lt["<lang>/<id>"] = [{n, d, t, total, max, groups:[{name,s,max}], pass, grade}]
+          state.ltRun["<lang>/<id>/<n>"] = {start: ms, a: {"<section>-<question>": option}} */
+(()=>{
+const JLPT=(pass,three,minutes)=>({minutes,pass,groups:three
+ ?[{g:"lang",name:"언어지식(문자·어휘·문법)",max:60,min:19},{g:"read",name:"독해",max:60,min:19},{g:"listen",name:"청해",max:60,min:19}]
+ :[{g:"lang",name:"언어지식(문자·어휘·문법)·독해",max:120,min:38},{g:"listen",name:"청해",max:60,min:19}]});
+const TESTS={
+ ja:[["N5","JLPT N5",JLPT(80,false,90)],["N4","JLPT N4",JLPT(90,false,115)],["N3","JLPT N3",JLPT(95,true,140)],["N2","JLPT N2",JLPT(90,true,155)],["N1","JLPT N1",JLPT(100,true,165)]],
+ ko:[["I","TOPIK I",{minutes:100,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[1,80],[2,140]]}],
+     ["II","TOPIK II",{minutes:130,scale:1.5,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[3,120],[4,150],[5,190],[6,230]]}]]
+};
+const ATTR={ja:"ja",ko:"ko",en:"en",zh:"zh-CN"},VOICE={ja:"ja-JP",ko:"ko-KR",en:"en-US",zh:"zh-CN"};
+const testOf=(lang,id)=>{const t=(TESTS[lang]||[]).find(x=>x[0]===id);return t?{id:t[0],name:t[1],...t[2]}:null;};
+const rounds=(lang,id)=>(globalThis.PolyglotLTIndex||{})[lang+"/"+id]||0;
+const data=(lang,id)=>(globalThis.PolyglotLTData||{})[lang+"/"+id];
+const results=(lang,id)=>(state.lt||{})[lang+"/"+id]||[];
+const runs=()=>state.ltRun||(state.ltRun={});
+const has=lang=>(TESTS[lang]||[]).some(t=>rounds(lang,t[0]));
+let loading={},timer=null;
+const S=x=>'<span>'+esc(x)+'</span>',T=x=>globalThis.PolyglotI18n?PolyglotI18n.tr(x):x;
+const H=(title,sub)=>'<header class="page-head"><div><h1>'+title+'</h1>'+(sub?'<p>'+sub+'</p>':'')+'</div></header>';
+
+function ensure(lang,id){
+ const k=lang+"/"+id;if(data(lang,id)||loading[k])return;loading[k]=1;
+ const s=document.createElement("script");s.src="lt-"+lang+"-"+id+".js?v="+rounds(lang,id);
+ s.onload=()=>{if(location.hash.startsWith("#lt/"))render(false);};s.onerror=()=>{delete loading[k];};document.head.append(s);
+}
+/* The round to give next: one in progress, else one never taken, else the one taken longest ago. */
+function nextRound(lang,id){
+ const n=rounds(lang,id),res=results(lang,id);
+ for(let i=1;i<=n;i++)if(runs()[lang+"/"+id+"/"+i])return i;
+ for(let i=1;i<=n;i++)if(!res.some(r=>r.n===i))return i;
+ let best=1,when=Infinity;for(let i=1;i<=n;i++){const t=Math.max(...res.filter(r=>r.n===i).map(r=>r.t||0));if(t<when){when=t;best=i;}}
+ return best;
+}
+const fmt=r=>r?r.total+" / "+r.max:"-";
+function verdict(t,r){
+ if(!r)return "";
+ if(t.grades){const g=r.grade;return g?'<b class="lt-pass">'+g+'급</b>':'<b class="lt-fail">급 미달</b>';}
+ return r.pass?'<b class="lt-pass">합격</b>':'<b class="lt-fail">불합격</b>';
+}
+/* The learner's level table for one language. */
+function table(lang){
+ if(!has(lang))return "";
+ const rows=(TESTS[lang]||[]).map(([id])=>{
+  const t=testOf(lang,id),res=results(lang,id),last=res[res.length-1],best=res.slice().sort((a,b)=>b.total-a.total)[0],n=rounds(lang,id);
+  return '<tr><th scope="row"><a href="#lt/'+lang+'/'+id+'">'+esc(t.name)+'</a></th><td>'+(n?res.length+'회':'<span class="muted">준비 중</span>')+'</td><td>'+fmt(last)+'</td><td>'+fmt(best)+'</td><td>'+(t.grades?verdict(t,best):(res.some(r=>r.pass)?'<b class="lt-pass">합격</b>':res.length?'<b class="lt-fail">불합격</b>':'-'))+'</td></tr>';
+ }).join("");
+ return '<div class="lt-table-wrap"><table class="lt-table"><thead><tr><th>레벨</th><th>응시</th><th>최근 점수</th><th>최고 점수</th><th>판정</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="lt-est">'+estimate(lang)+'</p>';
+}
+function estimate(lang){
+ const list=TESTS[lang]||[];
+ if(lang==="ko"){let g=0;for(const [id] of list)for(const r of results(lang,id))g=Math.max(g,r.grade||0);return S(g?"추정 레벨: TOPIK "+g+"급":"추정 레벨: 아직 판정 전");}
+ let lv="";for(const [id,name] of list)if(results(lang,id).some(r=>r.pass))lv=name;
+ return S(lv?"추정 레벨: "+lv+" 합격 수준":"추정 레벨: 아직 판정 전");
+}
+function section(lang){
+ if(!has(lang))return "";
+ return '<section class="panel lt-panel"><div class="lt-head"><h2>'+ic("target",18)+'내 레벨</h2><a class="text-link" href="#lt/'+lang+'">레벨 테스트 보기'+ic("arrow",15)+'</a></div>'+table(lang)+'</section>';
+}
+
+/* ---------- pages ---------- */
+function home(lang){
+ const list=(TESTS[lang]||[]).map(([id])=>{const t=testOf(lang,id),n=rounds(lang,id),res=results(lang,id),inRun=n&&runs()[lang+"/"+id+"/"+nextRound(lang,id)];
+  return n?'<a class="lv-row" href="#lt/'+lang+'/'+id+'"><span class="lv-row-icon">'+ic("clock",18)+'</span><span class="grow"><b>'+esc(t.name)+'</b><small><span>'+t.minutes+'분</span> · <span>'+n+'회분</span>'+(res.length?' · <span>응시 '+res.length+'회</span>':'')+'</small></span>'+(inRun?'<em>이어 풀기</em>':'')+ic("chev",15)+'</a>'
+  :'<div class="lv-row soon" aria-disabled="true"><span class="lv-row-icon">'+ic("clock",18)+'</span><span class="grow"><b>'+esc(t.name)+'</b><small>준비 중입니다</small></span></div>';}).join("");
+ return H(S(LMETA[lang].name)+" "+S("레벨 테스트"),S("실제 시험과 같은 영역·문항 수·제한 시간으로 지금 내 레벨을 확인합니다."))+
+  '<section class="panel lt-panel"><h2>'+ic("target",18)+'내 레벨</h2>'+(table(lang)||'<p class="muted">아직 준비된 레벨 테스트가 없습니다.</p>')+'</section>'+
+  '<section class="panel lt-panel"><h2>레벨 테스트</h2><div class="lv-list">'+list+'</div><p class="muted lt-note">같은 레벨을 다시 보면 아직 풀지 않은 회차가 나옵니다. 정답과 해설은 제출한 뒤 결과 화면에서만 볼 수 있습니다.</p></section>';
+}
+function rules(t){
+ if(t.grades)return (t.scale?S("쓰기를 제외한 듣기·읽기 점수를 300점 만점으로 환산")+" · ":"")+t.grades.map(([g,s])=>S(g+"급 "+s+"점 이상")).join(" · ");
+ return S("합격 기준")+": "+S("총점 "+t.groups.reduce((n,g)=>n+g.max,0)+"점 중 "+t.pass+"점 이상")+" · "+S("영역별 기준점 이상")+" ("+t.groups.map(g=>S(g.name)+" "+S(g.min+"점")).join(" · ")+")";
+}
+function start(lang,id){
+ const t=testOf(lang,id),n=nextRound(lang,id),inRun=runs()[lang+"/"+id+"/"+n],res=results(lang,id);
+ return H(S(t.name)+" "+S("레벨 테스트"),S("제한 시간 "+t.minutes+"분"))+
+  '<section class="panel lt-panel"><p class="lt-est">'+rules(t)+'</p><p>'+S(inRun?"풀던 제"+n+"회를 이어서 풉니다. 남은 시간도 이어집니다.":"이번에 볼 회차는 제"+n+"회입니다.")+'</p>'+
+  '<ul class="lt-list"><li>시작하면 타이머가 돌아가고, 시간이 끝나면 자동으로 제출됩니다.</li><li>고른 답은 바로 저장되어 창을 닫아도 이어서 풀 수 있습니다.</li><li>듣기 문제는 재생 버튼을 눌러 들은 뒤 답을 고르세요.</li></ul>'+
+  '<a class="btn primary" href="#lt/'+lang+'/'+id+'/'+n+'" data-lt-begin="'+lang+'/'+id+'/'+n+'">'+S(inRun?"이어서 풀기":"시험 시작")+ic("arrow",15)+'</a></section>'+
+  (res.length?'<section class="panel lt-panel"><h2>응시 기록</h2><ul class="lt-hist">'+res.slice().reverse().map(r=>'<li><a href="#lt/'+lang+'/'+id+'/r'+r.n+'"><span>'+esc(r.d)+'</span><span>제'+r.n+'회</span><span>'+r.total+' / '+r.max+'</span>'+verdict(t,r)+'</a></li>').join("")+'</ul></section>':'');
+}
+const left=(t,run)=>Math.max(0,Math.round(t.minutes*60-(Date.now()-run.start)/1000));
+function question(lang,key,x,si,qi,no,run,review){
+ const k=si+"-"+qi,picked=run?.a?.[k];
+ const listen=x.script?'<div class="lt-listen"><button type="button" class="btn" data-lt-say="'+si+'-'+qi+'">'+ic("volume",15)+'듣기</button>'+(review?'<div class="lt-script" lang="'+ATTR[lang]+'">'+x.script.map(l=>'<p><b>'+esc(l.s||"")+'</b> '+esc(l.t)+'</p>').join("")+(x.k?'<p class="muted" lang="ko">'+esc(x.k)+'</p>':'')+'</div>':'')+'</div>':'';
+ return '<li class="bk-q'+(review?(picked===x.answer?" good":" bad"):"")+'" value="'+no+'" data-no-furi>'+listen+'<p class="bk-qtext" lang="'+ATTR[lang]+'">'+esc(x.q)+'</p><div class="bk-options">'+
+  x.options.map((o,j)=>'<button type="button" class="bk-opt'+(review?(j===x.answer?" right":j===picked?" wrong":""):j===picked?" chosen":"")+'"'+(review?" disabled":' data-lt-pick="'+k+'" data-lt-opt="'+j+'"')+' aria-pressed="'+(j===picked)+'"><span class="bk-n">'+(j+1)+'</span><span lang="'+ATTR[lang]+'">'+esc(o)+'</span></button>').join("")+'</div>'+
+  (review?'<p class="bk-explain"><b>'+(picked===x.answer?"정답입니다.":"정답은 "+(x.answer+1)+"번입니다.")+'</b> '+esc(x.explain||"")+'</p>':'')+'</li>';
+}
+function sheet(lang,id,n,exam,run,review){
+ let no=0;
+ return exam.sections.map((s,si)=>'<section class="panel bk-sec lt-sec"><div class="bk-sec-head"><h2>'+(si+1)+'. '+esc(s.name)+'</h2><span class="bk-score">'+s.exercises.length+'문제</span></div>'+
+  (s.passages||[]).map((p,pi)=>'<div class="bk-passage lt-passage"><p class="bk-ref">'+ic("book",13)+'지문 '+(pi+1)+'</p><p lang="'+ATTR[lang]+'" class="lt-text">'+esc(p.text)+'</p>'+(review&&p.k?'<p class="muted">'+esc(p.k)+'</p>':'')+'</div>').join("")+
+  '<ol class="bk-qs">'+s.exercises.map((x,qi)=>question(lang,id,x,si,qi,++no,run,review)).join("")+'</ol></section>').join("");
+}
+function exam(lang,id,n){
+ const t=testOf(lang,id),ex=data(lang,id)?.[n-1];if(!ex)return H(S(t.name),S("레벨 테스트를 불러오는 중입니다…"));
+ const key=lang+"/"+id+"/"+n;let run=runs()[key];
+ if(!run){run=runs()[key]={start:Date.now(),a:{}};persist();}
+ const total=ex.sections.reduce((a,s)=>a+s.exercises.length,0),done=Object.keys(run.a).length;
+ return H(S(t.name)+" "+S("레벨 테스트")+" · "+S("제"+n+"회"),S("제한 시간 "+t.minutes+"분")+" · "+S(total+"문제"))+
+  '<div class="lt-bar"><span class="lt-time"><span>남은 시간</span> <b data-lt-timer="'+key+'"></b></span><span class="lt-count"><b class="lt-done">'+done+'</b> / '+total+'</span><button type="button" class="btn primary" data-lt-submit="'+key+'">제출하기</button></div>'+
+  sheet(lang,id,n,ex,run,false)+
+  '<div class="lt-end"><button type="button" class="btn primary" data-lt-submit="'+key+'">제출하고 채점하기</button></div>';
+}
+function result(lang,id,n){
+ const t=testOf(lang,id),res=results(lang,id).filter(r=>r.n===n),r=res[res.length-1];
+ if(!r)return start(lang,id);
+ const ex=data(lang,id)?.[n-1];
+ const groups='<div class="lt-table-wrap"><table class="lt-table"><thead><tr><th>영역</th><th>점수</th><th>'+(t.grades?"만점":"기준점")+'</th></tr></thead><tbody>'+
+  r.groups.map(g=>'<tr><th scope="row">'+esc(g.name)+'</th><td>'+g.s+' / '+g.max+'</td><td>'+(t.grades?g.max:g.min+(g.s<g.min?' <b class="lt-fail">과락</b>':''))+'</td></tr>').join("")+
+  '<tr class="lt-sum"><th scope="row">총점</th><td>'+r.total+' / '+r.max+'</td><td>'+verdict(t,r)+'</td></tr></tbody></table></div>';
+ return H(S(t.name)+" "+S("제"+n+"회 결과"),S(r.d)+" "+S("응시"))+
+  '<section class="panel lt-panel lt-result">'+groups+'<p class="lt-est">'+rules(t)+'</p><p class="lt-est">'+estimate(lang)+'</p><div class="lt-actions"><a class="btn" href="#lt/'+lang+'">내 레벨 보기</a><a class="btn primary" href="#lt/'+lang+'/'+id+'">다시 응시하기</a></div></section>'+
+  (ex&&r.a?'<h2 class="lt-review-head">정답과 해설</h2>'+sheet(lang,id,n,ex,{a:r.a},true):ex?'':'<p class="muted">문제를 불러오는 중입니다…</p>');
+}
+function page(lang,id,n){
+ if(!TESTS[lang])return H(S("레벨 테스트"),S("이 언어의 레벨 테스트는 준비 중입니다."));
+ if(!id)return home(lang);
+ const t=testOf(lang,id);if(!t||!rounds(lang,id))return home(lang);
+ if(n==null||n==="")return start(lang,id);
+ const review=/^r\d+$/.test(n),num=Number(review?n.slice(1):n);
+ if(!(num>=1&&num<=rounds(lang,id)))return start(lang,id);
+ if(!data(lang,id))ensure(lang,id);
+ if(review)return result(lang,id,num);
+ /* A round already finished and not restarted shows its result instead of a blank sheet. */
+ if(!runs()[lang+"/"+id+"/"+num]&&nextRound(lang,id)!==num)return start(lang,id);
+ return exam(lang,id,num);
+}
+
+/* ---------- scoring ---------- */
+function submit(key){
+ const [lang,id,ns]=key.split("/"),n=Number(ns),t=testOf(lang,id),ex=data(lang,id)?.[n-1],run=runs()[key];if(!t||!ex||!run)return;
+ const tally={};
+ ex.sections.forEach((s,si)=>s.exercises.forEach((x,qi)=>{const g=tally[s.group]||(tally[s.group]={c:0,n:0});g.n++;if(run.a[si+"-"+qi]===x.answer)g.c++;}));
+ const groups=t.groups.map(g=>{const c=tally[g.g]||{c:0,n:0};return {name:g.name,s:c.n?Math.round(c.c/c.n*g.max):0,max:g.max,min:g.min};});
+ let total=groups.reduce((a,g)=>a+g.s,0),max=groups.reduce((a,g)=>a+g.max,0);
+ if(t.scale){total=Math.round(total*t.scale);max=Math.round(max*t.scale);}
+ const rec={n,d:todayKey(),t:Date.now(),total,max,groups,a:run.a};
+ if(t.grades){rec.grade=0;for(const [g,s] of t.grades)if(total>=s)rec.grade=g;rec.pass=rec.grade>0;}
+ else rec.pass=total>=t.pass&&groups.every(g=>g.s>=g.min);
+ const all=state.lt||(state.lt={});(all[lang+"/"+id]||(all[lang+"/"+id]=[])).push(rec);
+ delete runs()[key];activity();persist();stopSpeech();
+ location.hash="#lt/"+lang+"/"+id+"/r"+n;
+}
+function say(lang,lines){
+ if(!("speechSynthesis" in window)){toast(T("이 브라우저에서는 음성 재생을 지원하지 않습니다."));return;}
+ stopSpeech();const id=speechRun,voice=speechSynthesis.getVoices().find(v=>v.lang.replace("_","-").toLowerCase().startsWith(VOICE[lang].slice(0,2)));
+ const play=i=>{if(i>=lines.length||id!==speechRun)return;const u=new SpeechSynthesisUtterance(lines[i]);u.lang=VOICE[lang];if(voice)u.voice=voice;u.rate=state.settings.speed||.85;u.onend=()=>setTimeout(()=>play(i+1),350);speechSynthesis.speak(u);};
+ play(0);
+}
+function tick(){
+ const el=document.querySelector("[data-lt-timer]");if(!el){clearInterval(timer);timer=null;return;}
+ const key=el.dataset.ltTimer,[lang,id]=key.split("/"),run=runs()[key],t=testOf(lang,id);if(!run||!t)return;
+ const s=left(t,run);el.textContent=Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+ if(s<=0){clearInterval(timer);timer=null;toast(T("시간이 끝나 자동으로 제출했습니다."));submit(key);}
+}
+function mount(){if(document.querySelector("[data-lt-timer]")){tick();if(!timer)timer=setInterval(tick,1000);}}
+document.addEventListener("click",e=>{
+ const p=e.target.closest("[data-lt-pick]");
+ if(p){const el=document.querySelector("[data-lt-timer]");if(!el)return;const run=runs()[el.dataset.ltTimer];if(!run)return;
+  run.a[p.dataset.ltPick]=Number(p.dataset.ltOpt);persist();
+  p.closest(".bk-options").querySelectorAll(".bk-opt").forEach(b=>{const on=b===p;b.classList.toggle("chosen",on);b.setAttribute("aria-pressed",on);});
+  const c=document.querySelector(".lt-done");if(c)c.textContent=Object.keys(run.a).length;return;}
+ const s=e.target.closest("[data-lt-say]");
+ if(s){const [lang,id,n]=(location.hash.slice(4)).split("/"),num=Number(String(n).replace("r","")),ex=data(lang,id)?.[num-1];const [si,qi]=s.dataset.ltSay.split("-").map(Number);
+  const x=ex?.sections[si]?.exercises[qi];if(x?.script)say(lang,[x.q,...x.script.map(l=>l.t),x.q]);return;}
+ const sub=e.target.closest("[data-lt-submit]");
+ if(sub){const key=sub.dataset.ltSubmit,[lang,id,n]=key.split("/"),ex=data(lang,id)?.[Number(n)-1],run=runs()[key];if(!ex||!run)return;
+  const total=ex.sections.reduce((a,s)=>a+s.exercises.length,0),rest=total-Object.keys(run.a).length;
+  if(!confirm(rest?T("풀지 않은 문제가 "+rest+"개 있습니다. 제출할까요?"):T("제출하고 채점할까요?")))return;submit(key);}
+});
+globalThis.PolyglotLT={page,mount,section,table,has,tests:l=>(TESTS[l]||[]).filter(t=>rounds(l,t[0])).map(t=>({id:t[0],name:t[1]}))};
+})();
