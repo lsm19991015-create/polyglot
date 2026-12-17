@@ -169,10 +169,10 @@ function hubContinue(code){
  if(code==="ja"){const key=recommended();if(n&&n.href==="#"+lessonRoute(key))lead=key==="N5-0"?"일본어의 다섯 모음을 읽고, 소리 내어 연습해 보세요.":itemFor(key)?.goal||lead;}
  /* The book leads once the learner has opened it; until then the first lesson does. */
  const bookFirst=bk&&bk.no!=null&&(bk.opened||!n);
- const main=bookFirst?{label:bk.exam+" "+bk.label+" 교재",title:(bk.head?bk.head+" · ":"")+bk.title,lead:bk.label+" 교재 진도 "+bk.pct+"%",href:bk.href,btn:bk.started?"이어서 공부하기":"첫 단원 시작하기"}
+ const main=bookFirst?{label:(bk.exam==="HSK"?"":bk.exam+" ")+bk.label+" 교재",title:(bk.head?bk.head+" · ":"")+bk.title,lead:bk.label+" 교재 진도 "+bk.pct+"%",href:bk.href,btn:bk.started?"이어서 공부하기":"첫 단원 시작하기"}
   :n?{label:n.label,title:n.title,lead,href:n.href,btn:n.started?"이어서 학습하기":"학습 시작하기"}:null;
  const second=bookFirst?(n?{icon:"layers",k:n.started?"이어서 학습":"첫 레슨",t:n.title,href:n.href}:null)
-  :(bk&&bk.no!=null?{icon:"textbook",k:bk.exam+" "+bk.label+" 교재",t:(bk.head?bk.head+" · ":"")+bk.title,href:bk.href}:null);
+  :(bk&&bk.no!=null?{icon:"textbook",k:(bk.exam==="HSK"?"":bk.exam+" ")+bk.label+" 교재",t:(bk.head?bk.head+" · ":"")+bk.title,href:bk.href}:null);
  const due=Object.values(state.cards).filter(v=>v.due<=todayKey()).length;
  const hero='<section class="hero hero-'+code+'" style="background-image:linear-gradient(120deg,#163246,#2c4b5e)">'+(heroArt(code)?'<div class="hero-art" aria-hidden="true" data-hero="'+heroArt(code)+'">'+sceneById(heroArt(code))+'</div>':'')+'<div class="hero-copy'+(code==="ja"?'':' no-furi')+'"><span class="hero-label">'+ic("sun",15)+' 이어서 학습</span>'+
   (main?'<div class="hero-meta"><span>'+esc(main.label)+'</span></div><h2>'+esc(main.title)+'</h2>'+(main.lead?'<p>'+esc(main.lead)+'</p>':'')+primary(main.btn,main.href.slice(1)):

@@ -93,7 +93,7 @@ function sayText(lang,text){
  const v=speechSynthesis.getVoices().find(x=>/^ko[-_]/i.test(x.lang));if(v)u.voice=v;u.rate=state.settings.speed||.85;speechSynthesis.speak(u);
 }
 function head(lang,level,title,sub,side=""){
- return '<nav class="bk-crumbs" aria-label="교재 위치"><a href="#book/'+lang+'">'+esc(LMETA[lang].name)+' 교재</a>'+(level?'<span>›</span><a href="#book/'+lang+'/'+level+'">'+esc(BOOKS[lang].exam)+' '+esc(label(lang,level))+'</a>':'')+'</nav>'+pageHead(title,sub,side);
+ return '<nav class="bk-crumbs" aria-label="교재 위치"><a href="#book/'+lang+'">'+esc(LMETA[lang].name)+' 교재</a>'+(level?'<span>›</span><a href="#book/'+lang+'/'+level+'">'+(lang==="zh"?'':esc(BOOKS[lang].exam)+' ')+esc(label(lang,level))+'</a>':'')+'</nav>'+pageHead(title,sub,side);
 }
 
 /* ---------- shelf: every level of one language ---------- */
