@@ -3431,4 +3431,6 @@ globalThis.POLYGLOT_I18N={
 "레슨 {0}/{1}": {"en":"Lessons {0}/{1}","ja":"レッスン {0}/{1}","zh":"课时 {0}/{1}"},
 "레벨 테스트 준비 중": {"en":"Level tests in preparation","ja":"レベルテスト準備中","zh":"级别测试准备中"},
 "레벨을 지정하면 레벨 테스트 합격·교재(코스) 완료에 따른 자동 해제 대신 지정한 레벨까지만 열립니다. 자동을 고르면 다시 조건에 따라 열립니다.": {"en":"When you set a level, only levels up to it are open, instead of opening automatically by passing level tests or finishing the textbook (course). Choose Automatic to go back to opening by those conditions.","ja":"レベルを指定すると、レベルテスト合格や教材（コース）修了による自動解除の代わりに、指定したレベルまでだけが開きます。「自動」を選ぶと再び条件に従って開きます。","zh":"指定级别后，将不再因通过级别测试或完成教材（课程）而自动开放，只开放到指定级别。选择“自动”即恢复按条件开放。"},
+"{0} / {1} 응시": {"en":"{0} / {1} taken","ja":"{0} / {1} 受験","zh":"已考 {0} / {1}"},
+"표 보기": {"en":"Show table","ja":"表を見る","zh":"查看表格"},
 };

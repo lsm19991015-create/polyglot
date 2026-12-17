@@ -65,7 +65,8 @@ function estimate(lang,st){
 }
 function section(lang){
  if(!has(lang))return "";
- return '<section class="panel lt-panel"><div class="lt-head"><h2>'+ic("target",18)+'내 레벨</h2><a class="text-link" href="#lt/'+lang+'">레벨 테스트 보기'+ic("arrow",15)+'</a></div>'+table(lang)+'</section>';
+ /* Folded on the language home: one line with the estimated level; the table opens on demand. */
+ return '<details class="panel lt-panel lt-fold"><summary><span class="lt-sum-title">'+ic("target",18)+'<b>내 레벨</b></span><span class="lt-sum-est">'+estimate(lang)+'</span><span class="lt-sum-more">표 보기</span></summary>'+table(lang)+'<p><a class="text-link" href="#lt/'+lang+'">레벨 테스트 보기'+ic("arrow",15)+'</a></p></details>';
 }
 
 /* ---------- pages ---------- */

@@ -270,3 +270,7 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#fff)}
 .ml-lang{margin-top:18px}.ml-lang h3{font-size:16px;margin-bottom:6px}.ml-open{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0 4px;font-size:14px}.ml-open select{min-width:150px}
 .member-levels{margin-top:6px}
 .ml-lang .lt-table th,.ml-lang .lt-table td{padding:7px 6px;font-size:13px}.ml-lang p{font-size:13px;line-height:1.6}.ml-lang .lt-est{margin-top:6px}
+/* folded "my level" on the language home */
+.lt-fold{padding:0}.lt-fold>summary{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 20px;cursor:pointer;list-style:none}.lt-fold>summary::-webkit-details-marker{display:none}
+.lt-sum-title{display:flex;align-items:center;gap:8px;font-size:16px}.lt-sum-est{color:var(--muted);font-size:13px;flex:1}.lt-sum-more{font-size:12px;font-weight:600;color:#535e5b}
+.lt-fold[open]>summary .lt-sum-more{display:none}.lt-fold>.lt-table-wrap,.lt-fold>p{padding:0 20px}.lt-fold>p{padding-bottom:16px}.lt-fold .lt-est{display:none}

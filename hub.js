@@ -201,7 +201,9 @@ function hubByLevel(code){
  if(L.road)rows.push(row(L.road.href,"map",(code==="ko"?"TOPIK 레슨 · ":code==="ja"?"JLPT 커리큘럼 · ":"코스 · ")+L.road.name,L.road.desc+" · "+(L.road.total?L.road.total+"개 레슨":"불러오는 중"),pct(L.road)));
  if(L.scene&&L.scene.total)rows.push(row(L.scene.href,"layers","장면 레슨",L.scene.total+"개 레슨",pct(L.scene)));
  const nt=L.book&&B?B.testsOf(code,L.book):0;
- for(let t=1;t<=nt;t++)rows.push(row("#book/"+code+"/"+L.book+"/t"+t,"clock","모의고사 "+t,"실제 시험 형식 · 시간 재기",null));
+ if(nt){const done=Array.from({length:nt},(_,t)=>state.book?.[code+"/"+L.book+"/t"+(t+1)]).filter(Boolean).length;
+  const nx=Array.from({length:nt},(_,t)=>t+1).find(t=>!state.book?.[code+"/"+L.book+"/t"+t])||1;
+  rows.push(row("#book/"+code+"/"+L.book+"/t"+nx,"clock","교재 모의고사 · "+nt+"회","실제 시험 형식 · "+done+" / "+nt+" 응시",null));}
  const LT=globalThis.PolyglotLT,ltId=LT&&LT.has(code)?(code==="ko"?(L.book&&/TOPIK[12]$/.test(L.book)?"I":"II"):L.book):null;
  if(ltId&&LT.tests(code).some(t=>t.id===ltId))rows.push(row("#lt/"+code+"/"+ltId,"target","레벨 테스트 · "+LT.tests(code).find(t=>t.id===ltId).name,"실제 시험 수준 · 내 레벨 확인",null));
  if(cur===0)rows.push(row("#script/"+code,"letters","기초 문자 · "+SCRIPT_NAME[code],"처음 시작한다면 문자부터",null));
