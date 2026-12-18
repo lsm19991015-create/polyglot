@@ -3447,6 +3447,7 @@ globalThis.POLYGLOT_I18N={
 "교재 단어": {"en":"Words","ja":"単語","zh":"单词"},
 "교재 대화": {"en":"Dialogue","ja":"会話","zh":"对话"},
 "교재 연습 문제": {"en":"Exercises","ja":"練習問題","zh":"练习题"},
+"교재 읽기": {"en":"Reading","ja":"読解","zh":"阅读"},
 "강의 위치로 돌아가기": {"en":"Back to the lecture","ja":"講義の位置に戻る","zh":"回到视频位置"},
 "작은 창 닫기": {"en":"Close the small window","ja":"小さなウィンドウを閉じる","zh":"关闭小窗口"},
 };

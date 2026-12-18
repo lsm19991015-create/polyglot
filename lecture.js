@@ -10,11 +10,15 @@
 (()=>{
 const LECTURES={
  "zh/HSK1/1":{src:"lectures/zh/HSK1/01.mp4",poster:"lectures/zh/HSK1/01.jpg",title:"HSK 1급 1과 · 성조와 병음 첫걸음",length:"8분 19초",
-  chapters:[[0,"시작하며"],[15,"오늘의 목표"],[45,"한자 · 병음 · 성조, 세 겹"],[86.5,"네 가지 성조"],[151,"가볍게 읽는 경성"],[179,"니하오 뜯어보기"],
-   [215.5,"짝으로 외우는 인사 4쌍","grammar"],[271,"시간대별 인사","vocab"],[290,"자주 하는 실수 2가지"],[316.5,"不의 성조 변화","grammar"],
-   [356.5,"회화 · 어학원 첫 수업","dialogue"],[392.5,"확인 퀴즈","quiz"],[461,"오늘의 정리"]]}
+  chapters:[[0,"시작하며"],[15,"오늘의 목표"],[45.1,"한자 · 병음 · 성조, 세 겹"],[86.5,"네 가지 성조"],[151.1,"가볍게 읽는 경성"],[179.3,"니하오 뜯어보기"],
+   [215.7,"짝으로 외우는 인사 4쌍","grammar"],[271.4,"시간대별 인사","vocab"],[289.9,"자주 하는 실수 2가지"],[316.8,"不의 성조 변화","grammar"],
+   [356.6,"회화 · 어학원 첫 수업","dialogue"],[392.8,"확인 퀴즈","quiz"],[461.1,"오늘의 정리"]]},
+ "zh/HSK1/2":{src:"lectures/zh/HSK1/02.mp4",poster:"lectures/zh/HSK1/02.jpg",title:"HSK 1급 2과 · 이름 묻고 답하기",length:"7분 34초",
+  chapters:[[0,"시작하며"],[15.6,"오늘의 목표"],[36.8,"문법 1 · 我叫…","grammar"],[84.1,"문법 2 · 你叫什么名字？"],[126.3,"문법 3 · 你姓什么？"],
+   [159.2,"단어 1","vocab"],[180.3,"단어 2"],[198.6,"자주 하는 실수 3가지"],[232.8,"회화 · 어학원 접수처에서","dialogue"],[271.5,"회화 · 새 친구와 인사"],
+   [303.2,"읽기 · 我的名字","reading"],[338.1,"확인 퀴즈","quiz"],[411.9,"오늘의 정리"]]}
 };
-const JUMP={grammar:"문법",vocab:"단어",dialogue:"대화",quiz:"연습 문제"};
+const JUMP={grammar:"문법",vocab:"단어",dialogue:"대화",reading:"읽기",quiz:"연습 문제"};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const mmss=t=>Math.floor(t/60)+":"+String(Math.floor(t%60)).padStart(2,"0");
 const icon=(d,s=16)=>'<svg width="'+s+'" height="'+s+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';

@@ -13,7 +13,7 @@ const toneSvg = (pts) => {
   return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${grid}<path d="${d}" fill="none" stroke="var(--zh)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 };
 
-module.exports = [
+module.exports = { meta: { lang: 'zh', ui: 'ko', crumb: '중국어 · HSK 1급 1과 「성조와 병음 첫걸음」' }, slides: [
   {
     html: `<div class="title">
       <div class="kicker">중국어 · HSK 1급 · 1과</div>
@@ -273,4 +273,4 @@ module.exports = [
       zh('再见！', '再见！ zàijiàn — 또 만나요!', null, 1500),
     ],
   },
-];
+] };
