@@ -9,6 +9,8 @@ self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.
 self.addEventListener("fetch",e=>{
  const r=e.request;if(r.method!=="GET")return;
  const u=new URL(r.url);if(u.origin!==self.location.origin)return;
+ /* Lecture videos stream in pieces (range requests): leave them to the browser, uncached. */
+ if(r.headers.has("range")||u.pathname.endsWith(".mp4"))return;
  /* no-cache: always ask the server whether the file changed (a cheap 304 when it did not),
     so a new version shows right after publishing instead of after the 10-minute browser cache. */
  const fresh=r.mode==="navigate"?fetch(new Request(r.url,{cache:"no-cache",credentials:"same-origin"})):fetch(r,{cache:"no-cache"});

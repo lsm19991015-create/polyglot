@@ -3440,4 +3440,13 @@ globalThis.POLYGLOT_I18N={
 "인사, 카페, 교통, 쇼핑, 병원": {"en":"Greetings, cafés, transport, shopping, clinics","ja":"あいさつ、カフェ、交通、買い物、病院","zh":"问候、咖啡馆、交通、购物、医院"},
 "메일, 전화, 견적, 납기, 보고": {"en":"Email, calls, quotes, delivery dates, reports","ja":"メール、電話、見積もり、納期、報告","zh":"邮件、电话、报价、交期、汇报"},
 "일상 회화와 실무 한국어를 장면별로 연습합니다.": {"en":"Practise everyday and business Korean scene by scene.","ja":"日常会話とビジネス韓国語を場面別に練習します。","zh":"按场景练习日常会话和商务韩语。"},
+"강의 영상": {"en":"Video lecture","ja":"講義動画","zh":"讲解视频"},
+"{0}분 {1}초": {"en":"{0} min {1} s","ja":"{0}分{1}秒","zh":"{0}分{1}秒"},
+"재생한 채로 아래로 내리면 영상이 화면 구석의 작은 창으로 따라옵니다. 강의를 들으며 교재를 함께 보세요.": {"en":"Scroll down while it plays and the video follows you in a small window in the corner, so you can read the textbook as you listen.","ja":"再生したまま下にスクロールすると、動画が画面の隅の小さなウィンドウでついてきます。講義を聞きながら教材を一緒にご覧ください。","zh":"播放时向下滚动，视频会以小窗口跟随在屏幕角落，可以边听讲解边看教材。"},
+"교재 문법": {"en":"Grammar","ja":"文法","zh":"语法"},
+"교재 단어": {"en":"Words","ja":"単語","zh":"单词"},
+"교재 대화": {"en":"Dialogue","ja":"会話","zh":"对话"},
+"교재 연습 문제": {"en":"Exercises","ja":"練習問題","zh":"练习题"},
+"강의 위치로 돌아가기": {"en":"Back to the lecture","ja":"講義の位置に戻る","zh":"回到视频位置"},
+"작은 창 닫기": {"en":"Close the small window","ja":"小さなウィンドウを閉じる","zh":"关闭小窗口"},
 };

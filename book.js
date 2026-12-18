@@ -169,9 +169,11 @@ function unitPage(lang,level,bk,u){
  const reading='<h3 class="bk-rtitle">'+T(lang,r.title)+'</h3><div class="bk-passage">'+r.text.split(/\n+/).map(p=>'<p lang="'+BOOKS[lang].attr+'">'+esc(p)+'</p>').join("")+'</div>'+(r.p?'<p class="bk-p-block">'+P(r.p)+'</p>':'')+
   '<details class="bk-trans"'+(showTrans?"":"")+'><summary>'+esc(transName(lang))+' 보기</summary>'+r.k.split(/\n+/).map(p=>'<p'+EX(lang)+'>'+esc(p)+'</p>').join("")+'</details>';
  const sec=(id,icon,title,body,extra="")=>'<section class="panel bk-sec" id="bk-'+id+'"><div class="bk-sec-head"><h2>'+ic(icon,18)+esc(title)+'</h2>'+extra+'</div>'+body+'</section>';
+ /* A unit with a lecture video (lecture.js) shows it where the scene picture would be. */
+ const lecture=globalThis.PolyglotLecture?PolyglotLecture.panel(lang,level,u.no):"";
  return head(lang,level,u.no+"과 · "+u.title+(u.title_en?" ("+u.title_en+")":""),u.goal,toolbar(lang,level,String(u.no)))+glossRow(lang)+
- '<nav class="bk-jump" aria-label="단원 안 이동">'+[["grammar","문법"],["vocab","단어"],["dialogue","대화"],["reading","읽기"],["quiz","연습 문제"]].map(([id,t])=>'<a href="#book/'+lang+'/'+level+'/'+u.no+'" data-bk-jump="bk-'+id+'">'+t+'</a>').join("")+'</nav>'+
- (globalThis.PolyglotScene?PolyglotScene.banner(u.title+" "+(d.scene||"")+" "+(u.reading?.title||""),"","book:"+lang+"/"+level+"/"+u.no):"")+
+ '<nav class="bk-jump" aria-label="단원 안 이동">'+(lecture?[["lecture","강의 영상"]]:[]).concat([["grammar","문법"],["vocab","단어"],["dialogue","대화"],["reading","읽기"],["quiz","연습 문제"]]).map(([id,t])=>'<a href="#book/'+lang+'/'+level+'/'+u.no+'" data-bk-jump="bk-'+id+'">'+t+'</a>').join("")+'</nav>'+
+ (lecture||(globalThis.PolyglotScene?PolyglotScene.banner(u.title+" "+(d.scene||"")+" "+(u.reading?.title||""),"","book:"+lang+"/"+level+"/"+u.no):""))+
  '<div class="bk-unit'+study+'">'+sec("grammar","target","핵심 문법",grammar)+sec("vocab","list","단어 "+u.vocab.length+"개",vocab)+
  sec("dialogue","chat","대화",dialogue,sayBtn(lang,all,"대화 전체 듣기"))+sec("reading","book","읽기",reading,sayBtn(lang,r.text,"지문 듣기"))+'</div>'+
  quiz(lang,key,u.exercises,"연습 문제")+nav(lang,level,bk,u.no);
