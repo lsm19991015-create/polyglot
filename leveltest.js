@@ -14,7 +14,8 @@ const TESTS={
  ja:[["N5","JLPT N5",JLPT(80,false,90)],["N4","JLPT N4",JLPT(90,false,115)],["N3","JLPT N3",JLPT(95,true,140)],["N2","JLPT N2",JLPT(90,true,155)],["N1","JLPT N1",JLPT(100,true,165)]],
  /* HSK 1·2: listening and reading, 100 points each, 120 of 200 to pass (no section minimum). */
  zh:[["HSK1","HSK 1급",{minutes:40,pass:120,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0}]}],
-     ["HSK2","HSK 2급",{minutes:55,pass:120,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0}]}]],
+     ["HSK2","HSK 2급",{minutes:55,pass:120,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0}]}],
+     ["HSK3","HSK 3급",{minutes:90,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}]],
  ko:[["I","TOPIK I",{minutes:100,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[1,80],[2,140]]}],
      ["II","TOPIK II",{minutes:130,scale:1.5,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[3,120],[4,150],[5,190],[6,230]]}]]
 };

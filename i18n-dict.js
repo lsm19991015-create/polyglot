@@ -3377,6 +3377,7 @@ globalThis.POLYGLOT_I18N={
 "언어지식(문자·어휘·문법)·독해": {"en":"Language knowledge (vocabulary, grammar) & reading","ja":"言語知識（文字・語彙・文法）・読解","zh":"语言知识（文字·词汇·语法）·阅读"},
 "언어지식(문자·어휘·문법)": {"en":"Language knowledge (vocabulary, grammar)","ja":"言語知識（文字・語彙・文法）","zh":"语言知识（文字·词汇·语法）"},
 "독해": {"en":"Reading","ja":"読解","zh":"阅读"},
+"쓰기": {"en":"Writing","ja":"書写","zh":"书写"},
 "청해": {"en":"Listening","ja":"聴解","zh":"听力"},
 "제한 시간 {0}분": {"en":"Time limit {0} min","ja":"制限時間{0}分","zh":"限时{0}分钟"},
 "{0}점": {"en":"{0} pts","ja":"{0}点","zh":"{0}分"},
