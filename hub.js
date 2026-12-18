@@ -126,12 +126,19 @@ function roadItems(code){
  return (globalThis.KotobaLang?.courses(code)||[]).filter(c=>c.level).map(c=>({badge:code==="en"?c.id:c.badge.replace("HSK ","HSK"),art:levelArt(code,c.id),name:c.name,desc:c.desc,total:c.total,done:c.done,href:c.href}));
 }
 /* The Japanese level colours, with a sunset orange added for six-level languages. */
-/* "오늘의 추천 학습" banner: one of the country's hero pictures, chosen at random once per page load. */
+/* "오늘의 추천 학습" banner: one of the country's hero pictures, chosen once per page load.
+   A per-browser "shuffle bag" shows every picture once before any repeats, and never the same one twice in a row. */
 const HERO_PICK={};
 function heroArt(code){if(HERO_PICK[code])return HERO_PICK[code];
  const S=globalThis.KotobaScene,base="hero-"+code;if(!S?.ids)return "";
  const all=S.ids().filter(id=>id===base||id.startsWith(base+"-"));if(!all.length)return "";
- return HERO_PICK[code]=all[Math.floor(Math.random()*all.length)];}
+ const key="polyglot-hero:"+code;let seen=[];
+ try{seen=JSON.parse(localStorage.getItem(key)||"[]");if(!Array.isArray(seen))seen=[];}catch{seen=[];}
+ let pool=all.filter(id=>!seen.includes(id));
+ if(!pool.length){const last=seen[seen.length-1];seen=[];pool=all.filter(id=>id!==last);if(!pool.length)pool=all;}
+ const pick=pool[Math.floor(Math.random()*pool.length)];seen.push(pick);
+ try{localStorage.setItem(key,JSON.stringify(seen));}catch{}
+ return HERO_PICK[code]=pick;}
 const ROAD_COLORS=["#487963","#9c7537","#3f708d","#58774a","#a5603d","#78657e"];
 function hubRoadmap(code){
  const items=roadItems(code);
