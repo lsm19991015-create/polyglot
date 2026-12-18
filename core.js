@@ -96,7 +96,7 @@ let speechRun=0;
 const SPEED_MIN=.1,SPEED_MAX=2,SPEED_PRESETS=[[.7,"천천히"],[1,"보통"],[1.3,"빠르게"]];
 function speechRate(){let v=Number(state.settings.speed);if(!v||v===.85)v=1;return Math.min(SPEED_MAX,Math.max(SPEED_MIN,Math.round(v*10)/10));}
 function setSpeechRate(v){v=Math.min(SPEED_MAX,Math.max(SPEED_MIN,Math.round(Number(v)*10)/10));if(!v)v=1;state.settings.speed=v;persist();
- document.querySelectorAll("[data-speed-box]").forEach(b=>{b.querySelector(".spd-val").textContent=v.toFixed(1)+"×";
+ document.querySelectorAll(".spd-chip-val").forEach(x=>x.textContent=v.toFixed(1)+"×");document.querySelectorAll("[data-speed-box]").forEach(b=>{b.querySelector(".spd-val").textContent=v.toFixed(1)+"×";
   b.querySelectorAll("[data-speed-set]").forEach(x=>x.classList.toggle("on",Number(x.dataset.speedSet)===v));
   const dn=b.querySelector('[data-speed-step="-1"]'),up=b.querySelector('[data-speed-step="1"]');if(dn)dn.disabled=v<=SPEED_MIN;if(up)up.disabled=v>=SPEED_MAX;});}
 function speedControl(compact){const v=speechRate();

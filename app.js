@@ -37,7 +37,7 @@ function render(scroll=true){
  else if(page==="download"&&globalThis.PolyglotApp)content=PolyglotApp.page();
  else{section="home";content=home();}
  const chartOpen=document.querySelector("#kana-chart")?.open;const prev=window.scrollY;
- document.querySelector("#layout").innerHTML=sidebar(section,route)+'<button class="scrim" data-do="menu" aria-label="메뉴 닫기"></button><div class="main-shell"><div class="mobile-bar"><a href="#home"><img src="assets/mark.svg" alt="">폴리글롯</a>'+(code?'<a class="lang-chip" href="#'+code+'" style="--lang-color:'+LMETA[code].color+'">'+esc(LMETA[code].name)+'</a>':'')+'<button data-do="menu" aria-label="메뉴 열기" aria-controls="sidebar" aria-expanded="false">'+ic("menu",22)+'</button></div><main id="main" tabindex="-1">'+content+'</main></div>';
+ document.querySelector("#layout").innerHTML=sidebar(section,route)+'<button class="scrim" data-do="menu" aria-label="메뉴 닫기"></button><div class="main-shell"><div class="mobile-bar"><a href="#home"><img src="assets/mark.svg" alt="">폴리글롯</a>'+(code?'<a class="lang-chip" href="#'+code+'" style="--lang-color:'+LMETA[code].color+'">'+esc(LMETA[code].name)+'</a>':'')+'<button class="spd-chip" data-do="speed" aria-label="듣기 속도" aria-expanded="false" aria-controls="spd-pop">'+ic("volume",16)+'<span class="spd-chip-val">'+speechRate().toFixed(1)+'×</span></button><button data-do="menu" aria-label="메뉴 열기" aria-controls="sidebar" aria-expanded="false">'+ic("menu",22)+'</button></div><div class="spd-pop" id="spd-pop" hidden>'+speedControl()+'</div><main id="main" tabindex="-1">'+content+'</main></div>';
  if(!scroll&&chartOpen&&document.querySelector("#kana-chart"))document.querySelector("#kana-chart").open=true;
  if(scroll){window.scrollTo(0,0);}else{window.scrollTo(0,prev);}
  if(page==="studio"&&!lockPage)globalThis.KotobaStudio?.render();
@@ -123,7 +123,8 @@ async function applyMember(btn){
  catch{btn.disabled=false;toast("상태를 변경하지 못했습니다. 다시 시도해 주세요.");}
 }
 function handleAction(act){
- if(act==="menu"){const el=document.querySelector(".sidebar"),on=el.classList.toggle("open");document.querySelector(".scrim").classList.toggle("shown",on);document.querySelector(".mobile-bar button").setAttribute("aria-expanded",String(on));}
+ if(act==="speed"){const pop=document.querySelector("#spd-pop");if(pop){pop.hidden=!pop.hidden;document.querySelector('.mobile-bar [data-do="speed"]')?.setAttribute("aria-expanded",String(!pop.hidden));}return;}
+ if(act==="menu"){const el=document.querySelector(".sidebar"),on=el.classList.toggle("open");document.querySelector(".scrim").classList.toggle("shown",on);document.querySelector('.mobile-bar [data-do="menu"]').setAttribute("aria-expanded",String(on));}
  if(act==="settings")settings();if(act==="advance")advance();if(act==="finish")finishLesson();
  if(act==="sample"){const s=session(currentKey);if(s.draft.trim()){s.seen=true;persist();render(false);}}
  if(act==="review-start"){const keys=Object.keys(state.cards).filter(k=>state.cards[k].due<=todayKey());if(keys.length){reviewRun={keys,index:0,show:false};render();}}

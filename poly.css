@@ -184,3 +184,11 @@ a.today-cell:hover{border-color:#cfcbbd}
 .ks-controls .spd,.ks-player .spd{min-width:200px}
 .spd .spd-presets button{font-size:11px;padding:5px 6px;line-height:1.3;min-height:0;margin:0}
 .spd .spd-btn{min-height:0;margin:0;padding:0}
+/* Mobile: listening speed chip in the top bar opens the same control under it. */
+.mobile-bar .spd-chip{display:inline-flex;align-items:center;gap:4px;margin-right:8px;padding:4px 9px;border:1px solid #cfccbf;border-radius:99px;background:#fffdf7;font-size:12.5px;font-weight:650;color:#33403c;font-variant-numeric:tabular-nums}
+.mobile-bar .lang-chip+.spd-chip{margin-left:0}
+.mobile-bar>a:first-child+.spd-chip{margin-left:auto}
+.mobile-bar .spd-chip[aria-expanded="true"]{border-color:var(--red,#c75a3c);color:var(--red,#c75a3c)}
+.spd-pop{padding:10px 18px 12px;background:#f5f3ed;border-bottom:1px solid var(--line,#e4e2d8)}
+.spd-pop .spd{background:#fff;max-width:420px}
+@media(min-width:761px){.spd-pop{display:none!important}}
