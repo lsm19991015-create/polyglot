@@ -1,7 +1,9 @@
 // 강의 영상 만들기: 대본(<name>.js) → 프레임 PNG + 구간별 음성 → MP4
 // 사용법: node lectures/tools/build.js zh-HSK1-01 lectures/zh/HSK1/01.mp4 [--frames]
 //  - 작업 파일은 lectures/tools/work/<name>/ 에 생기며 저장소에 올리지 않습니다(.gitignore).
-//  - 음성은 Google 번역 음성(ko, zh-CN), 글꼴은 사이트의 Pretendard·Noto Sans SC, 영상 합성은 ffmpeg.
+//  - 대본은 { meta, slides } 를 내보냅니다. meta.lang = 배우는 언어(zh·ja·ko), meta.ui = 해설 언어(ko·en),
+//    meta.crumb = 머리말 문구. seg.l 이 meta.lang 과 같으면 목표 언어 낭독(색 자막), 아니면 해설입니다.
+//  - 음성은 Google 번역 음성(ko, en, zh-CN, ja), 글꼴은 사이트의 Pretendard·Pretendard JP·Noto Sans SC, 영상 합성은 ffmpeg.
 //  - 장 목록(lecture.js의 chapters)에 넣을 슬라이드별 시작 시각을 마지막에 출력합니다.
 const { chromium } = require('playwright');
 const { execFileSync } = require('child_process');
@@ -12,16 +14,24 @@ const NAME = process.argv[2], OUT = process.argv[3];
 if (!NAME || !OUT) { console.error('node lectures/tools/build.js <대본 이름> <출력 mp4>'); process.exit(1); }
 const PG = path.join(__dirname, '..', '..');     // 저장소 루트 (글꼴과 로고)
 const DIR = path.join(__dirname, 'work', NAME);
-const slides = require('./' + NAME + '.js');
+const script = require('./' + NAME + '.js');
+const slides = script.slides, meta = script.meta;
+// 언어별 색·글꼴·음성. zh 는 처음 만든 1과와 같은 값.
+const LANG = {
+  zh: { color: '#9a5a62', tint: '#f1e1e3', font: '"Poly Latin","Noto Sans SC Variable",sans-serif', tts: 'zh-CN', slow: '0.6', badge: '🔊 중국어' },
+  ja: { color: '#3d6684', tint: '#e1eaf2', font: '"Pretendard JP Variable","Pretendard Variable",sans-serif', tts: 'ja', slow: '0.24', badge: '🔊 일본어' },
+  ko: { color: '#2f6f73', tint: '#dcecec', font: '"Pretendard Variable",sans-serif', tts: 'ko', slow: '0.24', badge: '🔊 Korean' },
+}[meta.lang];
+const UI = { ko: { tts: 'ko', badge: '설명' }, en: { tts: 'en', badge: 'Guide' } }[meta.ui || 'ko'];
 const FR = path.join(DIR, 'frames'), AU = path.join(DIR, 'audio');
 fs.mkdirSync(FR, { recursive: true }); fs.mkdirSync(AU, { recursive: true });
 const ONLY_FRAMES = process.argv.includes('--frames');
 
 const css = `
-:root{--zh:#9a5a62;--tint:#f1e1e3;--ink:#22201e;--mute:#7a736c;--line:#e6e1dc;--bg:#fbfaf7;--ok:#4d6b52;--okt:#eaf1e6}
+:root{--zh:${LANG.color};--tint:${LANG.tint};--ink:#22201e;--mute:#7a736c;--line:#e6e1dc;--bg:#fbfaf7;--ok:#4d6b52;--okt:#eaf1e6}
 *{box-sizing:border-box;margin:0;padding:0}
 body{width:1920px;height:1080px;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",sans-serif;word-break:keep-all;overflow:hidden;position:relative}
-.zh,.zh *{font-family:"Poly Latin","Noto Sans SC Variable",sans-serif}
+.zh,.zh *{font-family:${LANG.font}}
 header{height:96px;display:flex;align-items:center;gap:18px;padding:0 72px;border-bottom:2px solid var(--line);background:#fff}
 header img{width:48px;height:48px}
 header .brand{font-weight:800;letter-spacing:.06em;font-size:26px}
@@ -133,20 +143,57 @@ body.reveal .opt.on b{background:var(--ok);border-color:var(--ok);color:#fff}
 .sum li{font-size:46px;padding:22px 36px;background:#fff;border:2px solid var(--line)}
 .sum b{color:var(--zh)}
 .next{margin-top:36px;font-size:44px;padding:26px 36px;border:2px dashed var(--zh);display:inline-block}
+/* lib.js 틀 (2과 이후): h2.L 이 있는 슬라이드 */
+main:has(h2.L){padding-top:34px}
+h2.L{font-size:52px;margin-bottom:26px}
+.pat{display:flex;align-items:baseline;gap:36px;padding:16px 40px;background:#fff;border:2px solid var(--line);margin-bottom:20px;flex-wrap:wrap}
+.pat .zh{font-size:58px;font-weight:750;color:var(--zh)}
+.pat em{font-style:normal;font-size:38px;color:var(--mute)}
+.exs{display:flex;flex-direction:column;gap:12px}
+.exr{display:grid;grid-template-columns:auto 1fr;column-gap:36px;align-items:baseline;padding:10px 36px;background:#fff;border:2px solid var(--line)}
+.exr .et{font-size:44px;font-weight:650;grid-column:1;line-height:1.25}
+.exr .ep{font-size:28px;color:var(--mute);grid-column:1;grid-row:2}
+.exr .em{font-size:34px;grid-column:2;grid-row:1/span 2;align-self:center;color:#4a4540}
+.pnote{margin-top:18px;font-size:34px;padding:14px 32px;border:2px dashed var(--line);display:inline-block;background:#fff}
+.wgrid{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(5,auto);gap:16px 32px}
+.wc{display:flex;align-items:baseline;gap:22px;padding:16px 32px;background:#fff;border:2px solid var(--line);min-width:0}
+.wc .ww{font-size:52px;font-weight:700;flex:none}
+.wc .wr{font-size:30px;color:var(--zh);font-weight:600;flex:none}
+.wc .wm{font-size:32px;color:#4a4540;margin-left:auto;text-align:right}
+main:has(h2.L) .mistakes{gap:22px}
+main:has(h2.L) .mk{padding:22px 40px;font-size:36px;gap:32px}
+main:has(h2.L) .mk b{font-size:46px;margin-bottom:6px}
+main:has(h2.L) .mk .x{width:80px;height:80px;font-size:44px}
+.dlg2{display:flex;flex-direction:column;gap:6px}
+.dl{display:grid;grid-template-columns:170px 1fr 600px;gap:24px;padding:8px 24px;align-items:center}
+.dl .who{font-size:30px;color:var(--zh);font-weight:700}
+.dl .dt{font-size:40px;font-weight:600;line-height:1.3}
+.dl .dp{font-size:27px;color:var(--mute)}
+.dl .dm{font-size:31px;color:#4a4540;line-height:1.35}
+.rd{background:#fff;border:2px solid var(--line);padding:28px 44px}
+.rd-t{font-size:44px;font-weight:750;color:var(--zh);margin-bottom:12px}
+.rd-x{font-size:40px;line-height:1.6}
+.rd-m{margin-top:18px;font-size:31px;color:#4a4540;line-height:1.5;padding:12px 24px}
+.opts.small .opt{font-size:44px;padding:24px 36px}
+main:has(h2.L) .q{line-height:1.3;font-size:56px;margin-bottom:40px}
+main:has(h2.L) .sum{gap:14px}
+main:has(h2.L) .sum li{font-size:42px;padding:16px 34px}
+main:has(h2.L) .next{margin-top:24px;font-size:40px;padding:18px 34px}
 `;
 
 function page(slide, si, seg) {
   const cap = seg.c || seg.s;
-  return `<!doctype html><html lang="ko"><head><meta charset="utf-8">
+  return `<!doctype html><html lang="${meta.ui || 'ko'}"><head><meta charset="utf-8">
 <link rel="stylesheet" href="assets/fonts/pretendard/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="assets/fonts/noto-sans-sc/noto-sans-sc.css">
+<link rel="stylesheet" href="assets/fonts/pretendard-jp/pretendardvariable-jp-dynamic-subset.css">
 <link rel="stylesheet" href="fonts.css">
 <style>${css}</style></head>
 <body class="${seg.reveal ? 'reveal' : ''}">
-<header><img src="assets/mark.svg"><span class="brand">POLYGLOT</span><span class="crumb">중국어 · HSK 1급 1과 「성조와 병음 첫걸음」</span><span class="pg">${si + 1} / ${slides.length}</span></header>
+<header><img src="assets/mark.svg"><span class="brand">POLYGLOT</span><span class="crumb">${meta.crumb}</span><span class="pg">${si + 1} / ${slides.length}</span></header>
 <div class="bar" style="width:${((si + 1) / slides.length * 100).toFixed(2)}%"></div>
 <main class="${slide.html.includes('class="dialog"') ? 'dlg' : ''}">${slide.html}</main>
-<div class="cap ${seg.l === 'zh' ? 'zhc' : ''}"><span class="badge">${seg.l === 'zh' ? '🔊 중국어' : '설명'}</span><span class="txt ${seg.l === 'zh' ? 'zh' : ''}">${cap}</span></div>
+<div class="cap ${seg.l === meta.lang ? 'zhc' : ''}"><span class="badge">${seg.l === meta.lang ? LANG.badge : UI.badge}</span><span class="txt ${seg.l === meta.lang ? 'zh' : ''}">${cap}</span></div>
 <script>
 const hs=${JSON.stringify([].concat(seg.h || []))};
 hs.forEach(k=>document.querySelectorAll('[data-k="'+k+'"]').forEach(e=>e.classList.add('on')));
@@ -155,8 +202,9 @@ hs.forEach(k=>document.querySelectorAll('[data-k="'+k+'"]').forEach(e=>e.classLi
 
 function tts(seg, out) {
   if (fs.existsSync(out)) return;
-  const tl = seg.l === 'zh' ? 'zh-CN' : 'ko';
-  const sp = seg.slow ? '&ttsspeed=0.6' : '';
+  const target = seg.l === meta.lang;
+  const tl = target ? LANG.tts : UI.tts;
+  const sp = seg.slow && target ? '&ttsspeed=' + LANG.slow : '';
   const url = `https://translate.googleapis.com/translate_tts?client=gtx&ie=UTF-8&tl=${tl}${sp}&q=${encodeURIComponent(seg.s)}`;
   for (let i = 0; i < 4; i++) {
     try { execFileSync('curl', ['-sf', '-o', out, url]); if (fs.statSync(out).size > 1000) return; } catch (e) {}
@@ -173,18 +221,34 @@ function tts(seg, out) {
   for (const [si, slide] of slides.entries()) {
     for (const seg of slide.segs) {
       const id = String(n++).padStart(3, '0');
-      const html = path.join(PG, '_lecture-frame.html');
+      const html = path.join(PG, '_lecture-frame-' + NAME + '.html');
       fs.writeFileSync(html, page(slide, si, seg));
       await pg.goto('file://' + html);
       await pg.evaluate(() => document.fonts.ready);
       await pg.waitForTimeout(120);
+      // 자막이 칸을 넘치면 글자를 줄이고, 본문이 화면을 넘치면 경고
+      const warn = await pg.evaluate(() => {
+        const t = document.querySelector('.cap .txt'), cap = document.querySelector('.cap');
+        let f = parseFloat(getComputedStyle(t).fontSize);
+        while (t.scrollHeight > cap.clientHeight - 8 && f > 26) { f -= 2; t.style.fontSize = f + 'px'; }
+        const out = [];
+        if (t.scrollHeight > cap.clientHeight - 8) out.push('자막 넘침');
+        const m = document.querySelector('main'), mb = m.getBoundingClientRect().bottom + 30;
+        for (const e of m.querySelectorAll('*')) {
+          const r = e.getBoundingClientRect();
+          if (r.bottom > mb || r.right > 1920 - 60) { out.push('본문 넘침: ' + (e.className || e.tagName) + ' ' + e.textContent.slice(0, 20)); break; }
+          if (e.children.length === 0 && e.scrollWidth > e.clientWidth + 2 && getComputedStyle(e).overflow !== 'visible') { out.push('잘림: ' + e.textContent.slice(0, 20)); break; }
+        }
+        return out;
+      });
+      if (warn.length) console.log('WARN slide', si + 1, 'seg', n - 1, warn.join(' / '));
       const png = path.join(FR, id + '.png');
       await pg.screenshot({ path: png });
       list.push({ id, seg, png });
     }
   }
   await browser.close();
-  fs.rmSync(path.join(PG, '_lecture-frame.html'), { force: true });
+  fs.rmSync(path.join(PG, '_lecture-frame-' + NAME + '.html'), { force: true });
   console.log('frames', list.length);
   if (ONLY_FRAMES) return;
 
@@ -206,10 +270,13 @@ function tts(seg, out) {
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(DIR, 'auds.txt'), path.join(DIR, 'narration.wav')]);
   const outMp4 = path.resolve(OUT);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(DIR, 'imgs.txt'), '-i', path.join(DIR, 'narration.wav'),
-    '-vf', 'fps=30,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-tune', 'stillimage',
-    '-c:a', 'aac', '-b:a', '160k', '-af', 'loudnorm=I=-16:TP=-1.5', '-shortest', '-movflags', '+faststart', outMp4]);
+    // 슬라이드 영상이라 720p·15fps·crf 23 으로 충분(1과 15MB → 약 7MB), 음성은 모노 64k.
+    '-vf', 'fps=15,scale=1280:720:flags=lanczos,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '23', '-tune', 'stillimage',
+    '-c:a', 'aac', '-b:a', '64k', '-ac', '1', '-af', 'loudnorm=I=-16:TP=-1.5', '-shortest', '-movflags', '+faststart', outMp4]);
+  // 포스터: 첫 슬라이드 첫 화면, 1280px JPEG
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', list[0].png, '-vf', 'scale=1280:720:flags=lanczos', '-q:v', '4', outMp4.replace(/\.mp4$/, '.jpg')]);
   console.log('total sec', total.toFixed(1));
   // 슬라이드별 시작 시각 (장 목록용)
   let t = 0, k = 0;
-  slides.forEach((sl, i) => { console.log(t.toFixed(1), (sl.html.match(/<h[12]>([^<]*)/) || [])[1] || ''); sl.segs.forEach(() => { t += durs[k++]; }); });
+  slides.forEach((sl, i) => { console.log(t.toFixed(1), (sl.html.match(/<h[12][^>]*>([^<]*)/) || [])[1] || ''); sl.segs.forEach(() => { t += durs[k++]; }); });
 })();
