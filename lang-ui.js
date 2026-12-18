@@ -152,7 +152,7 @@ function say(text,lang){
  const parts=String(text).split(/\n+/).map(x=>x.replace(/^\s*[A-Z]\s*[:：]\s*/,"").trim()).filter(Boolean);
  const voices=speechSynthesis.getVoices(),voice=pickVoice(voices,m.voice);
  if(voices.length&&!voice){toast("기기에서 "+m.name+" 음성을 추가하면 발음을 들을 수 있습니다.");return;}
- const play=n=>{if(n>=parts.length||run!==speechRun)return;const u=new SpeechSynthesisUtterance(parts[n]);u.lang=m.voice;if(voice)u.voice=voice;u.rate=state.settings.speed||.85;
+ const play=n=>{if(n>=parts.length||run!==speechRun)return;const u=new SpeechSynthesisUtterance(parts[n]);u.lang=m.voice;if(voice)u.voice=voice;u.rate=speechRate();
   u.onend=()=>play(n+1);u.onerror=e=>{if(!["interrupted","canceled"].includes(e.error))toast(m.name+" 음성을 재생하지 못했습니다. 기기의 음성 설정을 확인해 주세요.");};speechSynthesis.speak(u);};
  play(0);
 }

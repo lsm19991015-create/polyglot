@@ -162,7 +162,7 @@ function submit(key){
 function say(lang,lines){
  if(!("speechSynthesis" in window)){toast(T("이 브라우저에서는 음성 재생을 지원하지 않습니다."));return;}
  stopSpeech();const id=speechRun,voice=speechSynthesis.getVoices().find(v=>v.lang.replace("_","-").toLowerCase().startsWith(VOICE[lang].slice(0,2)));
- const play=i=>{if(i>=lines.length||id!==speechRun)return;const u=new SpeechSynthesisUtterance(lines[i]);u.lang=VOICE[lang];if(voice)u.voice=voice;u.rate=state.settings.speed||.85;u.onend=()=>setTimeout(()=>play(i+1),350);speechSynthesis.speak(u);};
+ const play=i=>{if(i>=lines.length||id!==speechRun)return;const u=new SpeechSynthesisUtterance(lines[i]);u.lang=VOICE[lang];if(voice)u.voice=voice;u.rate=speechRate();u.onend=()=>setTimeout(()=>play(i+1),350);speechSynthesis.speak(u);};
  play(0);
 }
 function tick(){

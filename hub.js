@@ -252,7 +252,7 @@ document.addEventListener("click",e=>{
  if(!("speechSynthesis" in window)){toast("이 브라우저에서는 음성 재생을 지원하지 않습니다.");return;}
  stopSpeech();const voices=speechSynthesis.getVoices(),voice=voices.find(v=>v.lang.replace("_","-").toLowerCase().startsWith(code));
  if(voices.length&&!voice){toast("기기에서 "+LMETA[code].name+" 음성을 추가하면 발음을 들을 수 있습니다.");return;}
- const u=new SpeechSynthesisUtterance(b.dataset.hubSay);u.lang=VOICE[code];if(voice)u.voice=voice;u.rate=state.settings.speed||.85;speechSynthesis.speak(u);
+ const u=new SpeechSynthesisUtterance(b.dataset.hubSay);u.lang=VOICE[code];if(voice)u.voice=voice;u.rate=speechRate();speechSynthesis.speak(u);
 });
 /* #en/courses, #zh/courses: the level course overview of the language rooms. */
 function levelCourses(code){

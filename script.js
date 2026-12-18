@@ -20,7 +20,7 @@ function say(text,lang){
  stopSpeech();
  const tag=VOICE[lang]||lang,voices=speechSynthesis.getVoices();
  const v=voices.find(x=>x.lang.replace("_","-").toLowerCase()===tag.toLowerCase())||voices.find(x=>x.lang.toLowerCase().startsWith(tag.slice(0,2)));
- const u=new SpeechSynthesisUtterance(text);u.lang=tag;if(v)u.voice=v;u.rate=Math.min(state.settings.speed||.85,.9);
+ const u=new SpeechSynthesisUtterance(text);u.lang=tag;if(v)u.voice=v;u.rate=speechRate();
  speechSynthesis.speak(u);
 }
 const sayBtn=(text,lang,label="듣기")=>'<button type="button" class="round sc-say" data-sc-say="'+attr(text)+'" data-sc-lang="'+lang+'" aria-label="'+attr(label)+'" title="'+attr(label)+'">'+ic("volume",15)+'</button>';

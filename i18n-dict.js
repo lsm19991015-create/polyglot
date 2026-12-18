@@ -1,5 +1,9 @@
 /* Interface translations for i18n.js: Korean text → English, Japanese, Chinese. Digits in the Korean text appear as {0}, {1}…; {name} is the learner's name. */
 globalThis.POLYGLOT_I18N={
+"듣기 속도": {"en":"Listening speed","ja":"聞く速さ","zh":"听力速度"},
+"빠르게": {"en":"Fast","ja":"速く","zh":"快"},
+"속도 낮추기": {"en":"Slower","ja":"遅くする","zh":"减慢"},
+"속도 높이기": {"en":"Faster","ja":"速くする","zh":"加快"},
 "이용 정지하기": {"en": "Suspend", "ja": "利用を停止", "zh": "停用"},
 "/ {0}개 레슨 완료": {
 "en": "/ {0} lessons completed",

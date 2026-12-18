@@ -54,7 +54,7 @@ const itemFor = key => {const [c,i] = (key||"").split("-");return DATABASE[c]?.[
 const todayKey=(date=new Date())=>date.getFullYear()+"-"+num(date.getMonth()+1)+"-"+num(date.getDate());
 function dayShift(n,origin=new Date()){const d=new Date(origin);d.setDate(d.getDate()+n);return d;}
 function getWeek(){const off=(new Date().getDay()+6)%7;return Array.from({length:7},(_,i)=>dayShift(i-off));}
-const EMPTY={lang:{},studio:{},book:{},bookLast:{},done:{},sessions:{},cards:{},activity:{},last:"",settings:{name:"학습자",days:4,speed:0.85}};
+const EMPTY={lang:{},studio:{},book:{},bookLast:{},done:{},sessions:{},cards:{},activity:{},last:"",settings:{name:"학습자",days:4,speed:1}};
 let state=structuredClone(EMPTY);
 let viewer=null, baseline=new Map(), pending=new Map(), saveTimer, saving=false;
 function snapshot(){
@@ -91,9 +91,23 @@ function audioButton(content,label="일본어 듣기"){return '<button type="but
 function bookmarkButton(jp,reading,ko){const on=!!state.cards["w:"+jp];return '<button class="round '+(on?"saved":"")+'" data-save="'+attr(jp)+'" data-reading="'+attr(reading)+'" data-meaning="'+attr(ko)+'" aria-label="'+(on?"복습 노트에서 빼기":"복습 노트에 저장")+'" aria-pressed="'+on+'" title="'+(on?"저장됨":"복습 노트에 저장")+'">'+ic("bookmark",16)+'</button>';}
 function toggleWord(jp,reading,ko){const key="w:"+jp;if(state.cards[key]){delete state.cards[key];toast("복습 노트에서 뺐습니다.");}else{state.cards[key]={type:"word",front:jp,reading,back:ko,stage:0,due:todayKey()};toast("복습 노트에 저장했습니다.");}persist();render(false);}
 let speechRun=0;
+/* Listening speed for every voice on the site: x1 is normal, 0.1 steps from 0.1 to 2.
+   Older saves kept 0.85 as "normal"; it reads as 1. speedControl() is the shared widget (sidebar, settings, studio). */
+const SPEED_MIN=.1,SPEED_MAX=2,SPEED_PRESETS=[[.7,"천천히"],[1,"보통"],[1.3,"빠르게"]];
+function speechRate(){let v=Number(state.settings.speed);if(!v||v===.85)v=1;return Math.min(SPEED_MAX,Math.max(SPEED_MIN,Math.round(v*10)/10));}
+function setSpeechRate(v){v=Math.min(SPEED_MAX,Math.max(SPEED_MIN,Math.round(Number(v)*10)/10));if(!v)v=1;state.settings.speed=v;persist();
+ document.querySelectorAll("[data-speed-box]").forEach(b=>{b.querySelector(".spd-val").textContent=v.toFixed(1)+"×";
+  b.querySelectorAll("[data-speed-set]").forEach(x=>x.classList.toggle("on",Number(x.dataset.speedSet)===v));
+  const dn=b.querySelector('[data-speed-step="-1"]'),up=b.querySelector('[data-speed-step="1"]');if(dn)dn.disabled=v<=SPEED_MIN;if(up)up.disabled=v>=SPEED_MAX;});}
+function speedControl(compact){const v=speechRate();
+ return '<div class="spd'+(compact?" spd-compact":"")+'" data-speed-box role="group" aria-label="듣기 속도"><span class="spd-label">'+ic("volume",14)+'<span>듣기 속도</span></span>'+
+  '<div class="spd-row"><button type="button" class="spd-btn" data-speed-step="-1" aria-label="속도 낮추기"'+(v<=SPEED_MIN?" disabled":"")+'>−</button><b class="spd-val" aria-live="polite">'+v.toFixed(1)+'×</b><button type="button" class="spd-btn" data-speed-step="1" aria-label="속도 높이기"'+(v>=SPEED_MAX?" disabled":"")+'>+</button></div>'+
+  '<div class="spd-presets">'+SPEED_PRESETS.map(([x,t])=>'<button type="button" data-speed-set="'+x+'" class="'+(x===v?"on":"")+'"><span>'+t+'</span></button>').join("")+'</div></div>';}
+document.addEventListener("click",e=>{const s=e.target.closest("[data-speed-step],[data-speed-set]");if(!s)return;e.preventDefault();
+ if(s.dataset.speedSet)setSpeechRate(s.dataset.speedSet);else setSpeechRate(speechRate()+Number(s.dataset.speedStep)*.1);});
 function stopSpeech(){speechRun++;if("speechSynthesis" in window)window.speechSynthesis.cancel();}
 if("speechSynthesis" in window)window.speechSynthesis.getVoices();
-function speak(value){if(!("speechSynthesis" in window)){toast("이 브라우저에서는 일본어 음성 재생을 지원하지 않습니다.");return;}stopSpeech();const id=speechRun;const parts=String(value).split(/\n+/).filter(Boolean);const voices=speechSynthesis.getVoices();const voice=voices.find(v=>v.lang.toLowerCase().startsWith("ja"));if(voices.length&&!voice){toast("기기에서 일본어 음성을 추가하면 발음을 들을 수 있습니다.");return;}function play(i){if(i>=parts.length||id!==speechRun)return;const u=new SpeechSynthesisUtterance(parts[i]);u.lang="ja-JP";if(voice)u.voice=voice;u.rate=state.settings.speed;u.onend=()=>play(i+1);u.onerror=e=>{if(!["interrupted","canceled"].includes(e.error))toast("일본어 음성을 재생하지 못했습니다. 기기의 음성 설정을 확인해 주세요.");};speechSynthesis.speak(u);}play(0);}
+function speak(value){if(!("speechSynthesis" in window)){toast("이 브라우저에서는 일본어 음성 재생을 지원하지 않습니다.");return;}stopSpeech();const id=speechRun;const parts=String(value).split(/\n+/).filter(Boolean);const voices=speechSynthesis.getVoices();const voice=voices.find(v=>v.lang.toLowerCase().startsWith("ja"));if(voices.length&&!voice){toast("기기에서 일본어 음성을 추가하면 발음을 들을 수 있습니다.");return;}function play(i){if(i>=parts.length||id!==speechRun)return;const u=new SpeechSynthesisUtterance(parts[i]);u.lang="ja-JP";if(voice)u.voice=voice;u.rate=speechRate();u.onend=()=>play(i+1);u.onerror=e=>{if(!["interrupted","canceled"].includes(e.error))toast("일본어 음성을 재생하지 못했습니다. 기기의 음성 설정을 확인해 주세요.");};speechSynthesis.speak(u);}play(0);}
 function courseDone(c){return (DATABASE[c]||[]).filter((l,i)=>state.done[keyFor(c,i)]).length;}
 function recommended(){if(itemFor(state.last)&&!state.done[state.last])return state.last;
   if(itemFor(state.last)){const c=state.last.split("-")[0];const next=DATABASE[c].findIndex((l,i)=>!state.done[keyFor(c,i)]);if(next>=0)return keyFor(c,next);}

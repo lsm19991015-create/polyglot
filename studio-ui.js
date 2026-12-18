@@ -289,7 +289,7 @@
     const box=document.getElementById(id); if(!box)return;
     box.querySelectorAll('[data-dialog-line]').forEach((el,i)=>{el.classList.toggle('ks-speaking',i===active);if(i===active)el.setAttribute('aria-current','true');else el.removeAttribute('aria-current');});
   }
-  function say(str,rate=.85){
+  function say(str,rate=speechRate()){
     return new Promise(ok=>{
       if(!speakCap||!str)return ok(false);
       const u=new SpeechSynthesisUtterance(str);
@@ -307,7 +307,7 @@
   async function play(l,start=0,one=false){
     stop();
     const token=sessionToken;
-    const rate=Number(document.querySelector('#ks-rate')?.value)||.85;
+    const rate=speechRate();
     const rows=l.dialogue||[];
     for(let i=start;i<Math.min(rows.length,one?start+1:rows.length);i++){
       if(token!==sessionToken)return;
@@ -337,7 +337,7 @@
     return '<section class="ks-panel" id="ks-dialogue"><h2>역할별 대화</h2><p class="ks-muted">역할을 맡으면 내 차례는 음성 대신 잠시 멈춰요. 각 줄만 들을 수도 있어요.</p>'+
       '<div class="ks-row ks-controls"><button class="ks-primary" type="button" data-ks-action="play">▶ 대화 재생</button><button class="ks-button" type="button" data-ks-action="stop">정지</button>'+
       '<label>내 역할 <select id="ks-role"><option value="">전체 듣기</option>'+roles.map(x=>'<option '+(role===x?'selected':'')+' value="'+safe(x)+'">'+safe(x)+'</option>').join('')+'</select></label>'+
-      '<label>속도 <select id="ks-rate"><option value=".7">천천히</option><option selected value=".85">보통</option><option value="1">자연스럽게</option></select></label>'+
+      ''+speedControl(true)+''+
       '<label><input id="ks-translate" type="checkbox" '+(showTranslations?'checked':'')+'> '+L.trans+' 보기</label></div>'+
       '<p id="ks-play-status" class="ks-muted" role="status">'+(!speakCap?'이 브라우저는 음성 재생을 지원하지 않아요.':'재생을 누르면 첫 대사부터 들을 수 있어요.')+'</p>'+
       '<ol class="ks-dialogue">'+l.dialogue.map((x,i)=>{
