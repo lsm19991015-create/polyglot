@@ -102,7 +102,7 @@ const NT=lang=>lang==="ko"?' translate="no"':"";
 function question(lang,key,x,si,qi,no,run,review){
  const k=si+"-"+qi,picked=run?.a?.[k];
  const listen=x.script?'<div class="lt-listen"><button type="button" class="btn" data-lt-say="'+si+'-'+qi+'">'+ic("volume",15)+'듣기</button>'+(review?'<div class="lt-script" lang="'+ATTR[lang]+'"'+NT(lang)+'>'+x.script.map(l=>'<p><b>'+esc(l.s||"")+'</b> '+esc(l.t)+'</p>').join("")+(x.k?'<p class="muted" lang="ko">'+esc(x.k)+'</p>':'')+'</div>':'')+'</div>':'';
- return '<li class="bk-q'+(review?(picked===x.answer?" good":" bad"):"")+'" value="'+no+'" data-no-furi>'+listen+'<p class="bk-qtext" lang="'+ATTR[lang]+'"'+NT(lang)+'>'+esc(x.q)+'</p><div class="bk-options"'+NT(lang)+'>'+
+ return '<li class="bk-q'+(review?(picked===x.answer?" good":" bad"):"")+'" value="'+no+'"'+(review?' id="lt-q-'+no+'"':'')+' data-no-furi>'+listen+'<p class="bk-qtext" lang="'+ATTR[lang]+'"'+NT(lang)+'>'+esc(x.q)+'</p><div class="bk-options"'+NT(lang)+'>'+
   x.options.map((o,j)=>'<button type="button" class="bk-opt'+(review?(j===x.answer?" right":j===picked?" wrong":""):j===picked?" chosen":"")+'"'+(review?" disabled":' data-lt-pick="'+k+'" data-lt-opt="'+j+'"')+' aria-pressed="'+(j===picked)+'"><span class="bk-n">'+(j+1)+'</span><span lang="'+ATTR[lang]+'">'+esc(o)+'</span></button>').join("")+'</div>'+
   (review?'<p class="bk-explain"><b>'+(picked===x.answer?"정답입니다.":"정답은 "+(x.answer+1)+"번입니다.")+'</b> <span'+(lang==="ko"?' lang="'+gl()+'"':'')+'>'+esc(explainOf(lang,x))+'</span></p>':'')+'</li>';
 }
@@ -128,6 +128,15 @@ function exam(lang,id,n){
   sheet(lang,id,n,ex,run,false)+
   '<div class="lt-end"><button type="button" class="btn primary" data-lt-submit="'+key+'">제출하고 채점하기</button></div>';
 }
+/* Wrong and skipped question numbers, each a link to its explanation below. */
+function wrongList(ex,a){
+ let no=0;const wrong=[],skipped=[];
+ ex.sections.forEach((s,si)=>s.exercises.forEach((x,qi)=>{no++;const p=a[si+"-"+qi];if(p==null)skipped.push(no);else if(p!==x.answer)wrong.push(no);}));
+ const links=l=>l.map(q=>'<a href="#lt-q-'+q+'" data-bk-jump="lt-q-'+q+'">'+q+'</a>').join("");
+ return '<section class="panel bk-sec bk-summary">'+(wrong.length?'<p class="bk-sum-row"><span class="bk-sum-label bad">틀린 문제 '+wrong.length+'</span><span class="bk-sum-links">'+links(wrong)+'</span></p>':'')+
+  (skipped.length?'<p class="bk-sum-row"><span class="bk-sum-label skp">풀지 않은 문제 '+skipped.length+'</span><span class="bk-sum-links">'+links(skipped)+'</span></p>':'')+
+  (!wrong.length&&!skipped.length?'<p class="bk-sum-row"><b>모두 맞혔습니다.</b></p>':'<p class="bk-note">번호를 누르면 그 문제의 해설로 이동합니다.</p>')+'</section>';
+}
 function result(lang,id,n){
  const t=testOf(lang,id),res=results(lang,id).filter(r=>r.n===n),r=res[res.length-1];
  if(!r)return start(lang,id);
@@ -137,7 +146,7 @@ function result(lang,id,n){
   '<tr class="lt-sum"><th scope="row">총점</th><td>'+r.total+' / '+r.max+'</td><td>'+verdict(t,r)+'</td></tr></tbody></table></div>';
  return H(S(t.name)+" "+S("제"+n+"회 결과"),S(r.d)+" "+S("응시"))+
   '<section class="panel lt-panel lt-result">'+groups+'<p class="lt-est">'+rules(t)+'</p><p class="lt-est">'+estimate(lang)+'</p><div class="lt-actions"><a class="btn" href="#lt/'+lang+'">내 레벨 보기</a><a class="btn primary" href="#lt/'+lang+'/'+id+'">다시 응시하기</a></div></section>'+
-  (ex&&r.a?'<h2 class="lt-review-head">정답과 해설</h2>'+sheet(lang,id,n,ex,{a:r.a},true):ex?'':'<p class="muted">문제를 불러오는 중입니다…</p>');
+  (ex&&r.a?wrongList(ex,r.a)+'<h2 class="lt-review-head">정답과 해설</h2>'+sheet(lang,id,n,ex,{a:r.a},true):ex?'':'<p class="muted">문제를 불러오는 중입니다…</p>');
 }
 function page(lang,id,n){
  if(!TESTS[lang])return H(S("레벨 테스트"),S("이 언어의 레벨 테스트는 준비 중입니다."));
