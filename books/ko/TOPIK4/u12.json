@@ -1,0 +1,363 @@
+{
+  "no": 12,
+  "title": "태풍으로 인해",
+  "title_en": "Due to the Typhoon",
+  "goal": "Describe causes and agents in news style.",
+  "grammar": [
+    {
+      "pattern": "N(으)로 인해(서)",
+      "meaning": "due to N, because of N",
+      "explain": "Attach 으로 인해 to a noun that ends in a consonant and 로 인해 to one ending in a vowel or ㄹ: 폭우로 인해, 사고로 인해, 강풍으로 인해. It gives the cause of a result and is typical of news, announcements and reports; 인해서 is a little softer, and as a modifier it becomes N(으)로 인한 N: 폭우로 인한 피해 (damage caused by heavy rain). It is usually used for a negative or neutral event and works best with event nouns (사고, 태풍, 화재, 공사), so ×당신으로 인해 행복해요 sounds stiff; use 덕분에 for a positive cause. The result clause can be a statement, but not a command or suggestion: ×태풍으로 인해 집에 있으세요 is wrong. Compare 때문에, which is more neutral and can follow any noun, and -기 때문에 for clauses.",
+      "examples": [
+        {
+          "t": "폭우로 인해 저지대 도로가 물에 잠겼습니다.",
+          "p": "",
+          "k": "Due to the heavy rain, low-lying roads were flooded."
+        },
+        {
+          "t": "강풍으로 인해서 오전 항공편이 모두 취소되었다.",
+          "p": "",
+          "k": "Because of the strong wind, all the morning flights were cancelled."
+        },
+        {
+          "t": "공사로 인해 이 길은 다음 달까지 통제됩니다.",
+          "p": "",
+          "k": "Because of construction, this road will be closed until next month."
+        },
+        {
+          "t": "태풍으로 인한 피해는 아직 정확하게 파악되지 않았다.",
+          "p": "",
+          "k": "The damage caused by the typhoon has not yet been accurately determined."
+        }
+      ]
+    },
+    {
+      "pattern": "N에 의해(서)",
+      "meaning": "by N (the agent of a passive); according to N, by means of N",
+      "explain": "Attach 에 의해 to the noun that does the action in a passive sentence: 이 다리는 한 건축가에 의해 설계되었다 (This bridge was designed by an architect). It is used with passive verbs such as 만들어지다, 발견되다, 결정되다, 알려지다, 사용되다, and is common in news, history and academic writing; in speech 한테/에게 or the active sentence is more natural: 건축가가 이 다리를 설계했다. The same pattern can also mean 'depending on' or 'by means of' a rule or situation: 법에 의해 처벌받다, 사람에 의해 다르다. Do not mix it up with 으로 인해, which gives a cause and not an agent (for a cause such as wind or rain, 강풍으로 인해 항공편이 취소되었다 is the natural choice). Remember to use a passive or -되다 verb: ×소방대원에 의해 불을 껐다 is wrong because the verb is active; say 소방대원에 의해 불이 꺼졌다 or 소방대원이 불을 껐다.",
+      "examples": [
+        {
+          "t": "이 소식은 지역 주민에 의해 처음 알려졌다.",
+          "p": "",
+          "k": "This news was first made known by a local resident."
+        },
+        {
+          "t": "실종자는 구조대원에 의해 안전하게 발견되었다.",
+          "p": "",
+          "k": "The missing person was safely found by a rescue worker."
+        },
+        {
+          "t": "이번 정책은 시민들의 의견에 의해 크게 바뀌었다.",
+          "p": "",
+          "k": "This policy was greatly changed by citizens' opinions."
+        },
+        {
+          "t": "이 법은 국회에 의해 어제 통과되었다.",
+          "p": "",
+          "k": "This law was passed by the National Assembly yesterday."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "태풍",
+      "r": "",
+      "k": "typhoon"
+    },
+    {
+      "w": "폭우",
+      "r": "",
+      "k": "heavy rain, downpour"
+    },
+    {
+      "w": "강풍",
+      "r": "",
+      "k": "strong wind, gale"
+    },
+    {
+      "w": "침수",
+      "r": "",
+      "k": "flooding, being submerged"
+    },
+    {
+      "w": "피해",
+      "r": "",
+      "k": "damage, harm"
+    },
+    {
+      "w": "대피하다",
+      "r": "",
+      "k": "to evacuate, to take shelter"
+    },
+    {
+      "w": "재난",
+      "r": "",
+      "k": "disaster, calamity"
+    },
+    {
+      "w": "경보",
+      "r": "",
+      "k": "warning, alert"
+    },
+    {
+      "w": "특보",
+      "r": "",
+      "k": "special advisory, special bulletin"
+    },
+    {
+      "w": "정전",
+      "r": "",
+      "k": "power outage"
+    },
+    {
+      "w": "복구",
+      "r": "",
+      "k": "restoration, recovery"
+    },
+    {
+      "w": "통제하다",
+      "r": "",
+      "k": "to control, to close off"
+    },
+    {
+      "w": "결항",
+      "r": "",
+      "k": "cancellation (of a flight or ferry)"
+    },
+    {
+      "w": "비상",
+      "r": "",
+      "k": "emergency"
+    },
+    {
+      "w": "예방하다",
+      "r": "",
+      "k": "to prevent"
+    },
+    {
+      "w": "안내하다",
+      "r": "",
+      "k": "to guide, to notify"
+    },
+    {
+      "w": "구조하다",
+      "r": "",
+      "k": "to rescue"
+    },
+    {
+      "w": "이재민",
+      "r": "",
+      "k": "disaster victim"
+    },
+    {
+      "w": "주의하다",
+      "r": "",
+      "k": "to be careful, to watch out"
+    },
+    {
+      "w": "안전",
+      "r": "",
+      "k": "safety"
+    }
+  ],
+  "dialogue": {
+    "scene": "Staff at the Jeju Disaster Safety Center on the morning a typhoon approaches: director Ko Minsu, officer Yang Hana and new staff member Oh Taeyang",
+    "lines": [
+      {
+        "s": "민수",
+        "t": "양 주무관, 태풍 특보가 몇 시에 내려졌죠? 현재 상황부터 보고해 주세요.",
+        "p": "",
+        "k": "Officer Yang, what time was the typhoon advisory issued? Please report the current situation first."
+      },
+      {
+        "s": "하나",
+        "t": "오전 여섯 시에 제주 전역에 태풍 경보가 내려졌습니다. 강풍으로 인해 오전 항공편은 모두 결항되었고요.",
+        "p": "",
+        "k": "A typhoon warning was issued for all of Jeju at six in the morning. Because of the strong wind, all morning flights have been cancelled."
+      },
+      {
+        "s": "민수",
+        "t": "해안 도로는 어떻습니까? 파도가 높아졌다는 연락을 받았는데요.",
+        "p": "",
+        "k": "What about the coastal roads? I got a call that the waves have gotten high."
+      },
+      {
+        "s": "하나",
+        "t": "폭우로 인해 일부 구간이 침수되어서 경찰에 의해 통제되고 있습니다. 주민들께 우회하라고 안내하고 있습니다.",
+        "p": "",
+        "k": "Some sections are flooded because of the heavy rain, and the police are closing them off. We are notifying residents to take a detour."
+      },
+      {
+        "s": "태양",
+        "t": "저기, 선배님. 저지대 주민들에게는 대피 문자를 이미 보냈나요?",
+        "p": "",
+        "k": "Excuse me, sir. Have we already sent evacuation texts to the residents in low-lying areas?"
+      },
+      {
+        "s": "하나",
+        "t": "네, 방금 보냈어요. 그런데 혼자 사시는 어르신들은 문자를 못 보실 수도 있으니까 직접 전화로 안내해 드려야 해요.",
+        "p": "",
+        "k": "Yes, just now. But elderly people who live alone may not see the text, so we need to notify them by phone directly."
+      },
+      {
+        "s": "태양",
+        "t": "알겠습니다. 제가 전화하겠습니다. 대피소에는 담요와 식수가 준비되어 있습니까?",
+        "p": "",
+        "k": "Understood. I'll make the calls. Are blankets and drinking water ready at the shelters?"
+      },
+      {
+        "s": "민수",
+        "t": "어제 오후에 점검을 마쳤어요. 이재민이 생기면 바로 지낼 수 있도록 비상 물품도 넉넉히 준비해 뒀고요.",
+        "p": "",
+        "k": "We finished checking yesterday afternoon. I've also stocked plenty of emergency supplies so people can stay right away if there are disaster victims."
+      },
+      {
+        "s": "하나",
+        "t": "센터장님, 방금 서귀포에서 정전 신고가 들어왔습니다. 태풍으로 인해 전선이 끊어졌다고 합니다.",
+        "p": "",
+        "k": "Director, a power outage report just came in from Seogwipo. They say a power line was cut by the typhoon."
+      },
+      {
+        "s": "민수",
+        "t": "전력 회사에 복구 인력을 빨리 보내 달라고 요청하세요. 사고를 예방하려면 주민들이 전선 근처에 가지 않도록 주의시켜야 합니다.",
+        "p": "",
+        "k": "Ask the power company to send repair crews quickly. To prevent accidents, we have to warn residents not to go near the wires."
+      },
+      {
+        "s": "태양",
+        "t": "네, 바로 안내 방송을 내보내겠습니다.",
+        "p": "",
+        "k": "Yes, I'll put out an announcement right away."
+      }
+    ]
+  },
+  "reading": {
+    "title": "태풍 '하늘', 제주 강타",
+    "text": "제15호 태풍 '하늘'이 어제 새벽 제주도 남쪽 해안에 상륙해 큰 피해를 남겼다. 기상청에 따르면 이번 태풍은 최대 순간 풍속이 초속 40미터에 이르는 강풍을 동반했으며, 제주 산간에는 이틀 동안 700밀리미터가 넘는 폭우가 내렸다. 이로 인해 저지대 도로와 주택 수백 채가 침수되었고, 일부 지역에서는 정전이 발생해 약 이만 가구가 한때 불편을 겪었다.\n항공사들은 강풍으로 인해 어제 오전부터 모든 항공편 운항을 중단했다. 이 때문에 관광객 삼천여 명의 발이 묶였으며, 여객선도 대부분 결항되었다. 공항에는 밤새 항공권을 다시 구하려는 사람들이 길게 줄을 섰다. 제주도는 위험 지역에 사는 주민 천오백 명에게 대피를 안내했고, 해안 도로는 경찰에 의해 통제되었다. 이재민 이백여 명은 인근 학교와 체육관에서 밤을 보냈다. 다행히 인명 피해는 크지 않았지만 나무가 쓰러지면서 다친 주민 세 명이 병원으로 옮겨졌고, 물에 갇힌 주민 열두 명은 소방대원에 의해 구조되었다.\n지금은 태풍이 북동쪽으로 빠져나가 바람과 비가 많이 약해졌다. 제주도는 소방대원과 공무원, 자원봉사자들에 의해 복구 작업이 시작되었다고 밝혔다. 도로에 쓰러진 나무를 치우고 물에 잠긴 집에서 물을 빼는 작업이 밤낮으로 이어지고 있다. 다만 산사태 위험이 아직 남아 있어 당국은 산이나 계곡 근처에는 가지 말 것을 당부했다. 또 피해를 입은 주민에게는 임시 숙소와 생활 용품을 지원하기로 했다. 제주도는 피해 규모가 확정되는 대로 보상 절차도 안내할 예정이다. 재난 전문가들은 \"태풍이 지나간 뒤에도 방심하지 말고 안전 안내에 따라 행동해야 한다\"고 강조했다.",
+    "p": "",
+    "k": "Typhoon No. 15, \"Haneul,\" made landfall on the southern coast of Jeju Island at dawn yesterday and left major damage. According to the Korea Meteorological Administration, the typhoon brought gales with a maximum instantaneous wind speed of 40 meters per second, and more than 700 millimeters of heavy rain fell over two days in Jeju's mountain areas. As a result, roads in low-lying areas and several hundred houses were flooded, and in some areas a power outage occurred, causing inconvenience to about 20,000 households for a time.\nBecause of the strong wind, airlines suspended all flights from yesterday morning. As a result, about 3,000 tourists were stranded, and most ferries were also cancelled. At the airport, people trying to rebook tickets lined up in a long queue all night. Jeju Province advised 1,500 residents living in dangerous areas to evacuate, and coastal roads were closed off by the police. About 200 disaster victims spent the night in nearby schools and gymnasiums. Fortunately, human casualties were not large, but three residents injured when trees fell were taken to the hospital, and twelve residents trapped by water were rescued by firefighters.\nNow the typhoon has moved out to the northeast, and the wind and rain have weakened considerably. Jeju Province said that restoration work has begun, carried out by firefighters, public officials and volunteers. Work to clear fallen trees from roads and pump water out of flooded houses continues day and night. However, since the risk of landslides remains, the authorities urged people not to go near mountains or valleys. They also decided to support affected residents with temporary housing and daily necessities. Jeju Province also plans to explain the compensation procedure as soon as the scale of the damage is confirmed. Disaster experts stressed, \"Even after the typhoon has passed, we must not let our guard down and must act according to safety instructions.\""
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n폭우(　) 지하철 운행이 한 시간 동안 중단되었습니다.",
+      "options": [
+        "때문에서",
+        "로 인해",
+        "에 의해",
+        "(으)려고"
+      ],
+      "answer": 1,
+      "explain": "A cause in news style is 으로/로 인해, and 폭우 ends in a vowel, so 폭우로 인해. 에 의해 marks the agent of a passive, which a rainstorm is not here, and ×때문에서 is not a pattern."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n이 그림은 유명한 화가(　) 약 삼백 년 전에 그려졌다.",
+      "options": [
+        "로 인해",
+        "에도",
+        "에 따라",
+        "에 의해"
+      ],
+      "answer": 3,
+      "explain": "그려졌다 is passive and 화가 is the person who painted it, so the agent marker 에 의해 is needed. 로 인해 gives a cause, and 에 따라 means 'depending on'."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n태풍이 오기 전에 위험한 지역의 주민들은 안전한 곳으로 (　)해야 한다.",
+      "options": [
+        "결항",
+        "대피",
+        "복구",
+        "통제"
+      ],
+      "answer": 1,
+      "explain": "Moving residents to a safe place is 대피하다. 결항 is a cancelled flight, 복구 is restoration and 통제 is closing off."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the correct sentence.",
+      "options": [
+        "경찰에 의해 사고를 조사했다.",
+        "태풍으로 인해 집에 있으십시오.",
+        "사고로 인한 피해는 아직 파악되지 않았다.",
+        "공사로 인해서 길을 막지 마세요."
+      ],
+      "answer": 2,
+      "explain": "사고로 인한 피해 uses the modifier form of 으로 인해 correctly. The first sentence puts 에 의해 with an active verb (it needs a passive: 조사되었다), and the other two end in a command, which 으로 인해 does not take."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the expression closest in meaning to the part in 【 】.\n경찰은 사고 현장의 도로를 【통제했다】.",
+      "options": [
+        "넓혔다",
+        "막았다",
+        "고쳤다",
+        "열었다"
+      ],
+      "answer": 1,
+      "explain": "통제하다 here means to restrict or close off access, so 막았다 is closest. 넓히다, 고치다 and 열다 mean widen, repair and open, which are the opposite or unrelated."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n그 실종자는 구조대(　) 이틀 만에 발견되었다.",
+      "options": [
+        "에 의해",
+        "로 인해",
+        "에 따르면",
+        "을 통해"
+      ],
+      "answer": 0,
+      "explain": "The person who found him, 구조대, is the agent of the passive 발견되었다, so 에 의해. 로 인해 would express a cause and 에 따르면 introduces a source of information."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n강한 바람 때문에 제주로 가는 비행기가 모두 (　)되어서 여행을 미뤘다.",
+      "options": [
+        "대피",
+        "침수",
+        "결항",
+        "안내"
+      ],
+      "answer": 2,
+      "explain": "A cancelled flight or ferry is 결항. 침수 means flooding, 대피 means taking shelter and 안내 means guidance."
+    },
+    {
+      "type": "reading",
+      "q": "Read the text on the typhoon. According to the text, which is true?",
+      "options": [
+        "태풍은 제주도 북쪽 해안에 상륙했다.",
+        "이번 폭우로 사망한 주민이 많았다.",
+        "태풍으로 인해 약 이만 가구가 정전을 겪었다.",
+        "항공편은 어제 오후부터 다시 운항했다."
+      ],
+      "answer": 2,
+      "explain": "The text says 일부 지역에서는 정전이 발생해 약 이만 가구가 한때 불편을 겪었다. The typhoon landed on the south coast, human casualties were not large, and flights were stopped from the morning."
+    },
+    {
+      "type": "reading",
+      "q": "According to the text, who rescued the residents trapped by water?",
+      "options": [
+        "자원봉사자",
+        "경찰",
+        "관광객",
+        "소방대원"
+      ],
+      "answer": 3,
+      "explain": "The text says 물에 갇힌 주민 열두 명은 소방대원에 의해 구조되었다. The police closed the coastal roads, and volunteers took part in the restoration work, not the rescue."
+    },
+    {
+      "type": "reading",
+      "q": "What is the main idea of the text?",
+      "options": [
+        "태풍이 지나간 뒤에도 피해 복구와 안전에 계속 신경 써야 한다.",
+        "제주도는 태풍이 자주 오는 지역이다.",
+        "관광객을 위한 새 항공편이 만들어졌다.",
+        "태풍은 이제 완전히 사라져서 걱정할 필요가 없다."
+      ],
+      "answer": 0,
+      "explain": "The report describes the damage and the recovery work and ends with experts telling people not to relax after the typhoon has passed. The frequency of typhoons and new flights are not mentioned, and the text warns that landslide risks remain."
+    }
+  ]
+}
