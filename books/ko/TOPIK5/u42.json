@@ -87,26 +87,106 @@
     }
   ],
   "vocab": [
-    { "w": "통계", "r": "", "k": "statistics" },
-    { "w": "상관관계", "r": "", "k": "correlation" },
-    { "w": "평균", "r": "", "k": "average" },
-    { "w": "비율", "r": "", "k": "ratio, rate" },
-    { "w": "표본", "r": "", "k": "sample" },
-    { "w": "변수", "r": "", "k": "variable" },
-    { "w": "증가하다", "r": "", "k": "to increase" },
-    { "w": "감소하다", "r": "", "k": "to decrease" },
-    { "w": "성적", "r": "", "k": "grades, results" },
-    { "w": "학습", "r": "", "k": "study, learning" },
-    { "w": "분석하다", "r": "", "k": "to analyze" },
-    { "w": "집단", "r": "", "k": "group" },
-    { "w": "응답자", "r": "", "k": "respondent" },
-    { "w": "설문", "r": "", "k": "survey, questionnaire" },
-    { "w": "추세", "r": "", "k": "trend" },
-    { "w": "오차", "r": "", "k": "margin of error, error" },
-    { "w": "유의미하다", "r": "", "k": "to be significant, meaningful" },
-    { "w": "수강생", "r": "", "k": "student taking a course" },
-    { "w": "그래프", "r": "", "k": "graph" },
-    { "w": "학업", "r": "", "k": "studies, schoolwork" }
+    {
+      "w": "통계",
+      "r": "",
+      "k": "statistics"
+    },
+    {
+      "w": "상관관계",
+      "r": "",
+      "k": "correlation"
+    },
+    {
+      "w": "평균",
+      "r": "",
+      "k": "average"
+    },
+    {
+      "w": "비율",
+      "r": "",
+      "k": "ratio, rate"
+    },
+    {
+      "w": "표본",
+      "r": "",
+      "k": "sample"
+    },
+    {
+      "w": "변수",
+      "r": "",
+      "k": "variable"
+    },
+    {
+      "w": "증가하다",
+      "r": "",
+      "k": "to increase"
+    },
+    {
+      "w": "감소하다",
+      "r": "",
+      "k": "to decrease"
+    },
+    {
+      "w": "성적",
+      "r": "",
+      "k": "grades, results"
+    },
+    {
+      "w": "학습",
+      "r": "",
+      "k": "study, learning"
+    },
+    {
+      "w": "분석하다",
+      "r": "",
+      "k": "to analyze"
+    },
+    {
+      "w": "집단",
+      "r": "",
+      "k": "group"
+    },
+    {
+      "w": "응답자",
+      "r": "",
+      "k": "respondent"
+    },
+    {
+      "w": "설문",
+      "r": "",
+      "k": "survey, questionnaire"
+    },
+    {
+      "w": "추세",
+      "r": "",
+      "k": "trend"
+    },
+    {
+      "w": "오차",
+      "r": "",
+      "k": "margin of error, error"
+    },
+    {
+      "w": "유의미하다",
+      "r": "",
+      "k": "to be significant, meaningful"
+    },
+    {
+      "w": "수강생",
+      "r": "",
+      "k": "student taking a course"
+    },
+    {
+      "w": "그래프",
+      "r": "",
+      "k": "graph"
+    },
+    {
+      "w": "학업",
+      "r": "",
+      "k": "studies, schoolwork"
+    }
   ],
   "dialogue": {
     "scene": "A statistics lecture recorded at an online university studio in Seoul",
@@ -149,9 +229,9 @@
       },
       {
         "s": "이 PD",
-        "t": "그럼 성적이 높은 학생이 원래 더 열심히 공부했을 수도 있다는 말씀이시죠?",
+        "t": "그럼 원래 성적이 좋은 학생이 공부도 더 열심히 하는 것일 수도 있다는 말씀이시죠?",
         "p": "",
-        "k": "So you mean that students with high grades may originally have studied harder?"
+        "k": "So you mean it could be that students who already had good grades simply study harder as well?"
       },
       {
         "s": "한 교수",
@@ -181,7 +261,7 @@
   },
   "reading": {
     "title": "공부 시간과 학업 성적의 관계: 연구 요약",
-    "text": "이 연구는 대학생의 하루 공부 시간과 학업 성적 사이에 어떤 관계가 있는지 분석하였다. 연구진은 전국 대학생 1,200명을 대상으로 설문을 실시하여 하루 평균 공부 시간과 지난 학기 평균 학점을 조사하였다. 응답자는 공부 시간에 따라 세 집단으로 나누었는데, 한 시간 미만이 300명, 한 시간 이상 세 시간 미만이 500명, 세 시간 이상이 400명이었다.\n\n분석 결과, 공부 시간에 비례해서 평균 학점도 높아지는 경향이 뚜렷하게 나타났다. 4.5점 만점에서 한 시간 미만 집단의 평균은 2.8점, 중간 집단은 3.3점, 세 시간 이상 집단은 3.7점이었다. 이를 통해 꾸준한 학습이 좋은 성적으로 이어짐을 알 수 있다. 그러나 같은 세 시간을 공부해도 학습 방법에 따라 성적에 차이가 있었으므로, 공부 시간이 길다고 해서 모든 학생의 성적이 같은 폭으로 오르는 것은 아니었다.\n\n또한 하루 수면 시간이 다섯 시간 미만인 학생들은 공부 시간이 길어도 평균 학점이 오르지 않았다. 이는 지나친 학습이 수면 부족과 집중력 저하로 이어져 오히려 학습 효과를 떨어뜨릴 수 있음을 보여 준다.\n\n다만 이 연구는 두 변수가 함께 변한다는 상관관계를 보여 줄 뿐, 공부 시간이 성적을 높인다는 인과관계까지 증명한 것은 아니다. 원래 성적이 높은 학생이 공부에도 더 열심일 가능성을 배제할 수 없기 때문이다. 따라서 후속 연구에서는 같은 학생들을 학기마다 추적하여 변화를 분석할 필요가 있다. 연구진은 학생마다 알맞은 학습 시간과 방법을 찾도록 돕는 지원이 필요하다고 제안하였다.",
+    "text": "이 연구는 대학생의 하루 공부 시간과 학업 성적 사이에 어떤 관계가 있는지 분석하였다. 연구진은 전국 대학생 1,200명을 대상으로 설문을 실시하여 하루 평균 공부 시간과 지난 학기 평균 학점을 조사하였다. 응답자는 공부 시간에 따라 세 집단으로 나뉘었는데, 한 시간 미만이 300명, 한 시간 이상 세 시간 미만이 500명, 세 시간 이상이 400명이었다.\n\n분석 결과, 공부 시간에 비례해서 평균 학점도 높아지는 경향이 뚜렷하게 나타났다. 4.5점 만점에서 한 시간 미만 집단의 평균은 2.8점, 중간 집단은 3.3점, 세 시간 이상 집단은 3.7점이었다. 이를 통해 꾸준한 학습이 좋은 성적으로 이어짐을 알 수 있다. 그러나 같은 세 시간을 공부해도 학습 방법에 따라 성적에 차이가 있었으므로, 공부 시간이 길다고 해서 모든 학생의 성적이 같은 폭으로 오르는 것은 아니었다.\n\n또한 하루 수면 시간이 다섯 시간 미만인 학생들은 공부 시간이 길어도 평균 학점이 오르지 않았다. 이는 지나친 학습이 수면 부족과 집중력 저하로 이어져 오히려 학습 효과를 떨어뜨릴 수 있음을 보여 준다.\n\n다만 이 연구는 두 변수가 함께 변한다는 상관관계를 보여 줄 뿐, 공부 시간이 성적을 높인다는 인과관계까지 증명한 것은 아니다. 원래 성적이 높은 학생이 공부에도 더 열심일 가능성을 배제할 수 없기 때문이다. 따라서 후속 연구에서는 같은 학생들을 학기마다 추적하여 변화를 분석할 필요가 있다. 연구진은 학생마다 알맞은 학습 시간과 방법을 찾도록 돕는 지원이 필요하다고 제안하였다.",
     "p": "",
     "k": "This study analyzed what kind of relationship exists between university students' daily study time and their academic grades. The researchers conducted a survey of 1,200 university students nationwide and asked about their average daily study time and their average grade for the previous semester. Respondents were divided into three groups by study time: 300 who studied less than one hour, 500 who studied one hour or more but less than three, and 400 who studied three hours or more.\n\nThe analysis showed a clear tendency for the average grade to rise in proportion to study time. On a 4.5-point scale, the average of the group under one hour was 2.8, the middle group was 3.3, and the group of three hours or more was 3.7. From this we can see that steady study leads to good grades. However, even when students studied the same three hours, their grades differed depending on their study methods, so a long study time did not mean that every student's grades rose by the same margin.\n\nIn addition, students who slept less than five hours a day did not see their average grade rise even when their study time was long. This shows that excessive study can lead to lack of sleep and loss of concentration and may actually reduce the effect of studying.\n\nHowever, this study only shows a correlation, that the two variables change together, and does not prove a causal relationship in which study time raises grades. This is because the possibility cannot be ruled out that students with high grades were originally more diligent in their studies too. Therefore, follow-up research needs to track the same students every semester and analyze the changes. The researchers proposed support that helps each student find the study time and method that suit them."
   },
@@ -244,7 +324,7 @@
         "평균"
       ],
       "answer": 2,
-      "explain": "A relationship between two variables is a 상관관계 (correlation). 학업, 성적 and 평균 do not describe a relationship, so they cannot follow 사이에 and precede 가 있는지 here."
+      "explain": "A relationship between two variables is a 상관관계 (correlation), and 두 변수 사이에 상관관계가 있다 is the standard collocation. 학업 (studies), 성적 (grades) and 평균 (average) are not relationships, so they cannot be what exists 사이에 (between) two variables; they would also take 이, not 가."
     },
     {
       "type": "usage",
@@ -296,7 +376,7 @@
     },
     {
       "type": "reading",
-      "q": "What do the researchers say we must be careful about?",
+      "q": "Read the text and answer. What limitation of the study does the text point out?",
       "options": [
         "설문 대상이 너무 적다는 점",
         "공부 시간이 길면 모든 학생의 성적이 같은 폭으로 오른다는 점",
@@ -304,7 +384,7 @@
         "수면 시간은 성적과 관계가 없다는 점"
       ],
       "answer": 2,
-      "explain": "The last paragraph says the study shows correlation but does not prove that study time raises grades. The text does not call the sample too small, says the rise is not uniform for all students, and links short sleep to unchanged grades."
+      "explain": "The last paragraph says the study only shows a correlation and does not prove that study time raises grades. The text does not call the sample too small, it says the rise is not the same for all students, and it links short sleep to grades that did not rise."
     }
   ]
 }

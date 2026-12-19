@@ -25,16 +25,16 @@
           "k": "The fact that most respondents feel anxious suggests that social support is insufficient."
         },
         {
-          "t": "이 사례는 작은 변화가 큰 효과를 낳을 수 있음을 시사하는 바가 크다.",
+          "t": "작은 변화가 큰 효과를 낳을 수 있다는 점에서 이 사례가 시사하는 바가 크다.",
           "p": "",
-          "k": "This case has great implications: it suggests that a small change can produce a large effect."
+          "k": "This case carries great implications in that it shows a small change can produce a large effect."
         }
       ]
     },
     {
       "pattern": "-다는 점을 들 수 있다",
       "meaning": "one can point out that",
-      "explain": "Attach -다는 점을 들 수 있다 to a clause in the quoted-modifier form: a verb takes -ㄴ/는다는 (줄었다는, 늘어난다는), an adjective takes -다는 (크다는), and a noun takes N(이)라는; the past is -았/었다는. It means 'one can cite the point that…', and it is used to list reasons, features, strengths or limits: 장점으로는 …다는 점을 들 수 있다, 원인으로는 …다는 점을 들 수 있다. In a list, 첫째, 둘째 or 또한 introduces each point, and the polite spoken form is 들 수 있습니다. It treats the content as one item on a list, so it is more concrete than -다고 볼 수 있다, which gives a single judgement. The verb is 들다 ('to raise as an example'), so the particle must be 을/를 (×점이 들 수 있다). Keep the quoted form: ×적게 들다는 점 is wrong, and the correct form is 적게 든다는 점.",
+      "explain": "Attach -다는 점을 들 수 있다 to a clause in the quoted-modifier form: a verb takes -ㄴ/는다는 (줄어든다는, 늘어난다는), an adjective takes -다는 (크다는), and a noun takes N(이)라는; the past is -았/었다는. It means 'one can cite the point that…', and it is used to list reasons, features, strengths or limits: 장점으로는 …다는 점을 들 수 있다, 원인으로는 …다는 점을 들 수 있다. In a list, 첫째, 둘째 or 또한 introduces each point, and the polite spoken form is 들 수 있습니다. It treats the content as one item on a list, so it is more concrete than -다고 볼 수 있다, which gives a single judgement. The verb is 들다 ('to raise as an example'), so the particle must be 을/를 (×점이 들 수 있다). Keep the quoted form: ×적게 들다는 점 is wrong, and the correct form is 적게 든다는 점.",
       "examples": [
         {
           "t": "이 연구의 장점으로는 표본의 크기가 크다는 점을 들 수 있다.",
@@ -87,26 +87,106 @@
     }
   ],
   "vocab": [
-    { "w": "가설", "r": "", "k": "hypothesis" },
-    { "w": "요인", "r": "", "k": "factor, cause" },
-    { "w": "사례", "r": "", "k": "case, example" },
-    { "w": "시사점", "r": "", "k": "implication" },
-    { "w": "한계", "r": "", "k": "limit, limitation" },
-    { "w": "의의", "r": "", "k": "significance" },
-    { "w": "도출하다", "r": "", "k": "to draw (a conclusion)" },
-    { "w": "입증하다", "r": "", "k": "to prove, to demonstrate" },
-    { "w": "관찰하다", "r": "", "k": "to observe" },
-    { "w": "선행 연구", "r": "", "k": "previous research" },
-    { "w": "외로움", "r": "", "k": "loneliness" },
-    { "w": "도시화", "r": "", "k": "urbanization" },
-    { "w": "심화되다", "r": "", "k": "to deepen, to intensify" },
-    { "w": "고립", "r": "", "k": "isolation" },
-    { "w": "대안", "r": "", "k": "alternative, remedy" },
-    { "w": "초록", "r": "", "k": "abstract (of a paper)" },
-    { "w": "방법론", "r": "", "k": "methodology" },
-    { "w": "일반화하다", "r": "", "k": "to generalize" },
-    { "w": "면담", "r": "", "k": "interview (in research)" },
-    { "w": "가능성", "r": "", "k": "possibility, potential" }
+    {
+      "w": "가설",
+      "r": "",
+      "k": "hypothesis"
+    },
+    {
+      "w": "요인",
+      "r": "",
+      "k": "factor, cause"
+    },
+    {
+      "w": "사례",
+      "r": "",
+      "k": "case, example"
+    },
+    {
+      "w": "시사점",
+      "r": "",
+      "k": "implication"
+    },
+    {
+      "w": "한계",
+      "r": "",
+      "k": "limit, limitation"
+    },
+    {
+      "w": "의의",
+      "r": "",
+      "k": "significance"
+    },
+    {
+      "w": "도출하다",
+      "r": "",
+      "k": "to draw (a conclusion)"
+    },
+    {
+      "w": "입증하다",
+      "r": "",
+      "k": "to prove, to demonstrate"
+    },
+    {
+      "w": "관찰하다",
+      "r": "",
+      "k": "to observe"
+    },
+    {
+      "w": "선행 연구",
+      "r": "",
+      "k": "previous research"
+    },
+    {
+      "w": "외로움",
+      "r": "",
+      "k": "loneliness"
+    },
+    {
+      "w": "도시화",
+      "r": "",
+      "k": "urbanization"
+    },
+    {
+      "w": "심화되다",
+      "r": "",
+      "k": "to deepen, to intensify"
+    },
+    {
+      "w": "고립",
+      "r": "",
+      "k": "isolation"
+    },
+    {
+      "w": "대안",
+      "r": "",
+      "k": "alternative, remedy"
+    },
+    {
+      "w": "초록",
+      "r": "",
+      "k": "abstract (of a paper)"
+    },
+    {
+      "w": "방법론",
+      "r": "",
+      "k": "methodology"
+    },
+    {
+      "w": "일반화하다",
+      "r": "",
+      "k": "to generalize"
+    },
+    {
+      "w": "면담",
+      "r": "",
+      "k": "interview (in research)"
+    },
+    {
+      "w": "가능성",
+      "r": "",
+      "k": "possibility, potential"
+    }
   ],
   "dialogue": {
     "scene": "A graduate student presents a paper at an academic conference in Daegu",
@@ -119,15 +199,9 @@
       },
       {
         "s": "오서연",
-        "t": "감사합니다. 서울과 대구에 사는 청년 육백 명을 조사한 결과를 발표하겠습니다. 이 연구의 의의는 선행 연구가 다루지 못한 청년층의 외로움을 살펴본 데 있습니다.",
+        "t": "감사합니다. 서울과 대구에 사는 청년 육백 명을 조사한 결과를 발표하겠습니다. 이 연구의 의의는 선행 연구가 다루지 못한 청년층의 외로움을 살펴본 데 있습니다. 응답자의 58퍼센트가 최근 한 달 동안 자주 외로웠다고 답했습니다. 이는 도시 청년의 외로움이 개인의 문제만은 아님을 시사합니다.",
         "p": "",
-        "k": "Thank you. I will present the results of a survey of six hundred young people living in Seoul and Daegu. The significance of this study lies in examining the loneliness of young people, which previous research did not cover."
-      },
-      {
-        "s": "오서연",
-        "t": "응답자의 58퍼센트가 최근 한 달 동안 자주 외로웠다고 답했습니다. 이는 도시 청년의 외로움이 개인의 문제만은 아님을 시사합니다.",
-        "p": "",
-        "k": "Fifty-eight percent of respondents said they often felt lonely during the past month. This suggests that urban youth's loneliness is not only a personal problem."
+        "k": "Thank you. I will present the results of a survey of six hundred young people living in Seoul and Daegu. The significance of this study lies in examining the loneliness of young people, which previous research did not cover. Fifty-eight percent of respondents said they often felt lonely during the past month. This suggests that urban youth's loneliness is not only a personal problem."
       },
       {
         "s": "하준영",
@@ -137,9 +211,9 @@
       },
       {
         "s": "오서연",
-        "t": "크게 두 가지입니다. 이웃과 인사조차 나누지 않는 주거 환경을 들 수 있고, 온라인 관계가 늘어난 대신 직접 만나는 시간이 줄었다는 점도 들 수 있습니다.",
+        "t": "크게 세 가지입니다. 먼저 이웃과 인사조차 나누지 않는 주거 환경을 들 수 있고, 온라인 관계가 늘어난 대신 직접 만나는 시간이 줄었다는 점도 들 수 있습니다. 긴 통근 시간과 불규칙한 근무도 요인으로 나타났습니다.",
         "p": "",
-        "k": "There are two main ones. One can point to a living environment where neighbors do not even exchange greetings, and also to the fact that time spent meeting in person has decreased as online relationships have grown."
+        "k": "There are three main ones. First, one can point to a living environment where neighbors do not even exchange greetings, and also to the fact that time spent meeting in person has decreased as online relationships have grown. Long commutes and irregular working hours also emerged as factors."
       },
       {
         "s": "하준영",
@@ -149,15 +223,9 @@
       },
       {
         "s": "오서연",
-        "t": "네, 서른 명과 면담했습니다. 사람은 많은데 아는 사람은 없다는 답이 반복되었습니다. 문제의 핵심은 사람이 없는 데 있지 않고 속마음을 나눌 상대가 없는 데 있습니다.",
+        "t": "네, 서른 명과 면담했습니다. 사람은 많은데 아는 사람은 없다는 답이 반복되었습니다. 문제의 핵심은 사람이 없는 데 있지 않고 속마음을 나눌 상대가 없는 데 있습니다. 또 이웃과 한 달에 한 번 이상 교류하는 응답자는 외로움이 낮았습니다. 작은 지역 모임이 대안이 될 수 있음을 시사하는 결과입니다.",
         "p": "",
-        "k": "Yes, I interviewed thirty people. The answer 'there are many people but I know no one' was repeated. The heart of the problem lies not in having no people but in having no one to share one's feelings with."
-      },
-      {
-        "s": "오서연",
-        "t": "또 이웃과 한 달에 한 번 이상 교류하는 응답자는 외로움이 낮았습니다. 작은 지역 모임이 대안이 될 수 있음을 시사하는 결과입니다.",
-        "p": "",
-        "k": "Also, respondents who interact with neighbors at least once a month had lower loneliness. It is a result suggesting that small local gatherings can be an alternative."
+        "k": "Yes, I interviewed thirty people. The answer 'there are many people but I know no one' was repeated. The heart of the problem lies not in having no people but in having no one to share one's feelings with. Also, respondents who interact with neighbors at least once a month had lower loneliness. It is a result suggesting that small local gatherings can be an alternative."
       },
       {
         "s": "하준영",
@@ -236,7 +304,7 @@
     },
     {
       "type": "vocab",
-      "q": "Which word matches the definition?\n연구에서 아직 증명되지 않은 임시의 주장",
+      "q": "Which word matches the definition?\n연구에서 검증하기 위해 임시로 세운, 아직 증명되지 않은 주장",
       "options": [
         "가설",
         "초록",

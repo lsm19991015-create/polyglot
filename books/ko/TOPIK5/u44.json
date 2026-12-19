@@ -34,7 +34,7 @@
     {
       "pattern": "-는 데 그치다·N에 그치다",
       "meaning": "stop at, be limited to",
-      "explain": "Attach -는 데 그치다 to a verb stem (소개하는 데 그치다) and N에 그치다 to a noun (이론 소개에 그치다). The past form is -(으)ㄴ 데 그쳤다 (소개한 데 그쳤다). It says that the result stayed at a low level and did not go further, usually with a hint of disappointment or insufficiency: 발표가 문제를 소개하는 데 그쳤다. The negative -는 데 그치지 않고 / N에 그치지 않고 means 'not only … but even…', and it normally leads to a bigger result: 설명하는 데 그치지 않고 직접 보여 주었다. The particle to learn is 에 (N에 그치다). It is related to -(으)ㄹ 뿐이다 ('only'), but 그치다 stresses that the level reached falls short of what could be expected. Do not confuse it with the verb 그치다 meaning 'to stop' (비가 그쳤다), which has no 에.",
+      "explain": "Attach -는 데 그치다 to a verb stem (소개하는 데 그치다) and N에 그치다 to a noun (이론 소개에 그치다). For a past event, the usual form is simply -는 데 그쳤다 (소개하는 데 그쳤다). It says that the result stayed at a low level and did not go further, usually with a hint of disappointment or insufficiency: 발표가 문제를 소개하는 데 그쳤다. The negative -는 데 그치지 않고 / N에 그치지 않고 means 'not only … but even…', and it normally leads to a bigger result: 설명하는 데 그치지 않고 직접 보여 주었다. The particle to learn is 에 (N에 그치다). It is related to -(으)ㄹ 뿐이다 ('only'), but 그치다 stresses that the level reached falls short of what could be expected. Do not confuse it with the verb 그치다 meaning 'to stop' (비가 그쳤다), which has no 에.",
       "examples": [
         {
           "t": "이 로봇은 아직 단순한 동작을 따라 하는 데 그치고 있다.",
@@ -47,7 +47,7 @@
           "k": "Interest in the new technology must not remain just a passing fad."
         },
         {
-          "t": "그 발표는 문제를 소개한 데 그쳤을 뿐 해결책은 제시하지 못했다.",
+          "t": "그 발표는 문제를 소개하는 데 그쳤을 뿐 해결책은 제시하지 못했다.",
           "p": "",
           "k": "That presentation stopped at introducing the problem and failed to offer a solution."
         },
@@ -87,26 +87,106 @@
     }
   ],
   "vocab": [
-    { "w": "기술", "r": "", "k": "technology, skill" },
-    { "w": "혁신", "r": "", "k": "innovation" },
-    { "w": "인공지능", "r": "", "k": "artificial intelligence" },
-    { "w": "알고리즘", "r": "", "k": "algorithm" },
-    { "w": "자동화", "r": "", "k": "automation" },
-    { "w": "효율", "r": "", "k": "efficiency" },
-    { "w": "전시", "r": "", "k": "exhibition" },
-    { "w": "체험", "r": "", "k": "hands-on experience" },
-    { "w": "개발하다", "r": "", "k": "to develop" },
-    { "w": "활용하다", "r": "", "k": "to utilize, to make use of" },
-    { "w": "의존하다", "r": "", "k": "to depend on, to rely on" },
-    { "w": "대체하다", "r": "", "k": "to replace, to substitute" },
-    { "w": "예측하다", "r": "", "k": "to predict" },
-    { "w": "정밀하다", "r": "", "k": "to be precise, to be accurate" },
-    { "w": "데이터", "r": "", "k": "data" },
-    { "w": "일자리", "r": "", "k": "job, employment" },
-    { "w": "창의성", "r": "", "k": "creativity" },
-    { "w": "진단하다", "r": "", "k": "to diagnose" },
-    { "w": "보급되다", "r": "", "k": "to spread, to become widely available" },
-    { "w": "오류", "r": "", "k": "error, fault" }
+    {
+      "w": "기술",
+      "r": "",
+      "k": "technology, skill"
+    },
+    {
+      "w": "혁신",
+      "r": "",
+      "k": "innovation"
+    },
+    {
+      "w": "인공지능",
+      "r": "",
+      "k": "artificial intelligence"
+    },
+    {
+      "w": "알고리즘",
+      "r": "",
+      "k": "algorithm"
+    },
+    {
+      "w": "자동화",
+      "r": "",
+      "k": "automation"
+    },
+    {
+      "w": "효율",
+      "r": "",
+      "k": "efficiency"
+    },
+    {
+      "w": "전시",
+      "r": "",
+      "k": "exhibition"
+    },
+    {
+      "w": "체험",
+      "r": "",
+      "k": "hands-on experience"
+    },
+    {
+      "w": "개발하다",
+      "r": "",
+      "k": "to develop"
+    },
+    {
+      "w": "활용하다",
+      "r": "",
+      "k": "to utilize, to make use of"
+    },
+    {
+      "w": "의존하다",
+      "r": "",
+      "k": "to depend on, to rely on"
+    },
+    {
+      "w": "대체하다",
+      "r": "",
+      "k": "to replace, to substitute"
+    },
+    {
+      "w": "예측하다",
+      "r": "",
+      "k": "to predict"
+    },
+    {
+      "w": "정밀하다",
+      "r": "",
+      "k": "to be precise, to be accurate"
+    },
+    {
+      "w": "데이터",
+      "r": "",
+      "k": "data"
+    },
+    {
+      "w": "일자리",
+      "r": "",
+      "k": "job, employment"
+    },
+    {
+      "w": "창의성",
+      "r": "",
+      "k": "creativity"
+    },
+    {
+      "w": "진단하다",
+      "r": "",
+      "k": "to diagnose"
+    },
+    {
+      "w": "보급되다",
+      "r": "",
+      "k": "to spread, to become widely available"
+    },
+    {
+      "w": "오류",
+      "r": "",
+      "k": "error, fault"
+    }
   ],
   "dialogue": {
     "scene": "A guide and students at the National Gwacheon Science Museum",
@@ -274,13 +354,13 @@
       "type": "grammar",
       "q": "Which sentence is grammatically correct?",
       "options": [
-        "그 발표는 문제를 소개한 데를 그쳤다.",
+        "그 발표는 문제를 소개하는 데를 그쳤다.",
         "그 발표는 문제를 소개하다 데 그쳤다.",
-        "그 발표는 문제를 소개한 데 그쳤다.",
+        "그 발표는 문제를 소개하는 데 그쳤다.",
         "그 발표는 문제 소개를 그쳤다는 데 그쳤다."
       ],
       "answer": 2,
-      "explain": "The pattern is -(으)ㄴ/는 데 그치다, and the past of 소개하다 is 소개한 데 그쳤다. The first adds an object particle to 그치다, the second uses the dictionary form 소개하다 before 데, and the fourth is a meaningless chain."
+      "explain": "The pattern is -는 데 그치다, and for a past event it becomes 소개하는 데 그쳤다. The first adds an object particle to 데 before 그치다, the second uses the dictionary form 소개하다 before 데, and the fourth is a meaningless chain."
     },
     {
       "type": "reading",

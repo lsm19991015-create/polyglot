@@ -34,7 +34,7 @@
     {
       "pattern": "-(으)ㄴ/는 것은 -기 때문이다",
       "meaning": "the reason … is that",
-      "explain": "Build the sentence in two parts: a result clause in the modifier form + 것은 (사람들이 자전거를 타지 않는 것은), and a reason clause + -기 때문이다 (길이 위험하기 때문이다). The first part picks out the thing to be explained, and the second gives its reason, so the pattern is typical in essays and explanations: 많은 사람이 반대하는 것은 비용 부담이 크기 때문이다. The reason clause must be a full clause with its own verb or adjective (-기 때문이다); the noun version is N 때문이다 (비용 때문이다). Compared with -아/어서 or -(으)니까, which link two actions inside one sentence, this pattern states the cause as a conclusion at the end and so sounds more formal and more emphatic. In spoken Korean, -기 때문이에요 or -거든요 is more natural. Typical mistakes are replacing 때문이다 with another connective (×위험해서이다, ×위험하니까이다) and using 때문에 at the end of the sentence in an essay.",
+      "explain": "Build the sentence in two parts: a result clause in the modifier form + 것은 (사람들이 자전거를 타지 않는 것은), and a reason clause + -기 때문이다 (길이 위험하기 때문이다). The first part picks out the thing to be explained, and the second gives its reason, so the pattern is typical in essays and explanations: 많은 사람이 반대하는 것은 비용 부담이 크기 때문이다. The reason clause must be a full clause with its own verb or adjective (-기 때문이다); the noun version is N 때문이다 (비용 때문이다). Compared with -아/어서 or -(으)니까, which link two actions inside one sentence, this pattern states the cause as a conclusion at the end and so sounds more formal and more emphatic. In spoken Korean, -기 때문이에요 or -거든요 is more natural. -아/어서이다 (위험해서이다) is also possible, but -(으)니까 cannot be used this way (×위험하니까이다). Another typical mistake is ending an essay sentence with 때문에 instead of 때문이다.",
       "examples": [
         {
           "t": "많은 사람이 이 제도를 반대하는 것은 비용 부담이 크기 때문이다.",
@@ -87,26 +87,106 @@
     }
   ],
   "vocab": [
-    { "w": "서론", "r": "", "k": "introduction" },
-    { "w": "본론", "r": "", "k": "main body (of an essay)" },
-    { "w": "결론", "r": "", "k": "conclusion" },
-    { "w": "주장", "r": "", "k": "claim, argument" },
-    { "w": "근거", "r": "", "k": "grounds, basis" },
-    { "w": "반론", "r": "", "k": "counterargument" },
-    { "w": "논리적", "r": "", "k": "logical" },
-    { "w": "구조", "r": "", "k": "structure" },
-    { "w": "문단", "r": "", "k": "paragraph" },
-    { "w": "요약하다", "r": "", "k": "to summarize" },
-    { "w": "서술하다", "r": "", "k": "to describe, to state in writing" },
-    { "w": "강조하다", "r": "", "k": "to emphasize" },
-    { "w": "제시하다", "r": "", "k": "to present, to put forward" },
-    { "w": "설득력", "r": "", "k": "persuasiveness" },
-    { "w": "일관성", "r": "", "k": "consistency, coherence" },
-    { "w": "주제", "r": "", "k": "topic, theme" },
-    { "w": "논점", "r": "", "k": "point at issue" },
-    { "w": "퇴고하다", "r": "", "k": "to revise and polish (writing)" },
-    { "w": "반박하다", "r": "", "k": "to rebut, to refute" },
-    { "w": "전개하다", "r": "", "k": "to develop (an argument)" }
+    {
+      "w": "서론",
+      "r": "",
+      "k": "introduction"
+    },
+    {
+      "w": "본론",
+      "r": "",
+      "k": "main body (of an essay)"
+    },
+    {
+      "w": "결론",
+      "r": "",
+      "k": "conclusion"
+    },
+    {
+      "w": "주장",
+      "r": "",
+      "k": "claim, argument"
+    },
+    {
+      "w": "근거",
+      "r": "",
+      "k": "grounds, basis"
+    },
+    {
+      "w": "반론",
+      "r": "",
+      "k": "counterargument"
+    },
+    {
+      "w": "논리적",
+      "r": "",
+      "k": "logical"
+    },
+    {
+      "w": "구조",
+      "r": "",
+      "k": "structure"
+    },
+    {
+      "w": "문단",
+      "r": "",
+      "k": "paragraph"
+    },
+    {
+      "w": "요약하다",
+      "r": "",
+      "k": "to summarize"
+    },
+    {
+      "w": "서술하다",
+      "r": "",
+      "k": "to describe, to state in writing"
+    },
+    {
+      "w": "강조하다",
+      "r": "",
+      "k": "to emphasize"
+    },
+    {
+      "w": "제시하다",
+      "r": "",
+      "k": "to present, to put forward"
+    },
+    {
+      "w": "설득력",
+      "r": "",
+      "k": "persuasiveness"
+    },
+    {
+      "w": "일관성",
+      "r": "",
+      "k": "consistency, coherence"
+    },
+    {
+      "w": "주제",
+      "r": "",
+      "k": "topic, theme"
+    },
+    {
+      "w": "논점",
+      "r": "",
+      "k": "point at issue"
+    },
+    {
+      "w": "퇴고하다",
+      "r": "",
+      "k": "to revise and polish (writing)"
+    },
+    {
+      "w": "반박하다",
+      "r": "",
+      "k": "to rebut, to refute"
+    },
+    {
+      "w": "전개하다",
+      "r": "",
+      "k": "to develop (an argument)"
+    }
   ],
   "dialogue": {
     "scene": "A TOPIK writing class at a language institute in Seoul analyzes a model essay",
@@ -203,12 +283,12 @@
       "q": "Choose the best expression for the blank.\n많은 사람이 자전거를 타지 않는 것은 길이 위험하(　　).",
       "options": [
         "기 때문이다",
-        "아서이다",
+        "기 마련이다",
         "니까이다",
         "기 위해서이다"
       ],
       "answer": 0,
-      "explain": "The pattern -(으)ㄴ/는 것은 -기 때문이다 gives a reason at the end of the sentence. 아서이다 and 니까이다 are not sentence-final reason forms, and 기 위해서이다 expresses purpose, not cause."
+      "explain": "The pattern -(으)ㄴ/는 것은 -기 때문이다 gives a reason at the end of the sentence. 기 마련이다 means 'is bound to' and does not give a reason for the 것은 clause, 니까이다 is not a possible sentence-final form, and 기 위해서이다 expresses purpose, not cause."
     },
     {
       "type": "grammar",
