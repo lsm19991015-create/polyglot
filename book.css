@@ -313,3 +313,20 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#fff)}
 .bk-timer .bk-time b{font-size:17px}
 .bk-timer .bk-time-up{color:var(--red,#c75a3c)}
 .bk-timer .btn{min-height:34px;padding:6px 12px;font-size:12px}
+/* Mock test: submit, then grade with a summary of wrong / skipped questions. */
+.bk-answered{font-size:12px;color:#6b736f;font-variant-numeric:tabular-nums}
+.bk-submit-end{display:flex;justify-content:center;margin:6px 0 22px}
+.bk-summary .bk-sum-secs{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.bk-summary .bk-sum-secs div{border:1px solid var(--line,#e4e2d8);border-radius:8px;padding:6px 12px;display:flex;gap:10px;font-size:13px;background:#fffdf7}
+.bk-sum-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0}
+.bk-sum-label{font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px}
+.bk-sum-label.bad{background:#f8e3df;color:#a2402b}.bk-sum-label.skp{background:#eeece4;color:#5d655f}
+.bk-sum-links{display:flex;flex-wrap:wrap;gap:5px}
+.bk-sum-links a{min-width:30px;text-align:center;border:1px solid #d9d6ca;border-radius:6px;padding:2px 7px;font-size:13px;font-weight:600;background:#fff}
+.bk-sum-links a:hover{border-color:var(--red,#c75a3c);color:var(--red,#c75a3c)}
+.bk-q.skipped{opacity:.92}.bk-mine{color:#a2402b;font-weight:600}
+.bk-q[id]{scroll-margin-top:80px}
+.bk-summary{display:block!important}
+.bk-summary .bk-sec-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.bk-summary .bk-sum-secs div{white-space:nowrap}
+.bk-summary .bk-sum-secs div span{color:#5d655f}
