@@ -96,18 +96,27 @@ function start(lang,id){
   (res.length?'<section class="panel lt-panel"><h2>응시 기록</h2><ul class="lt-hist">'+res.slice().reverse().map(r=>'<li><a href="#lt/'+lang+'/'+id+'/r'+r.n+'"><span>'+esc(r.d)+'</span><span>제'+r.n+'회</span><span>'+r.total+' / '+r.max+'</span>'+verdict(t,r)+'</a></li>').join("")+'</ul></section>':'');
 }
 const left=(t,run)=>Math.max(0,Math.round(t.minutes*60-(Date.now()-run.start)/1000));
+/* Korean tests cannot be translated (translate="no" on questions, options, scripts and passages);
+   only the explanations on the result page (the answer sheet) stay translatable. */
+const NT=lang=>lang==="ko"?' translate="no"':"";
 function question(lang,key,x,si,qi,no,run,review){
  const k=si+"-"+qi,picked=run?.a?.[k];
- const listen=x.script?'<div class="lt-listen"><button type="button" class="btn" data-lt-say="'+si+'-'+qi+'">'+ic("volume",15)+'듣기</button>'+(review?'<div class="lt-script" lang="'+ATTR[lang]+'">'+x.script.map(l=>'<p><b>'+esc(l.s||"")+'</b> '+esc(l.t)+'</p>').join("")+(x.k?'<p class="muted" lang="ko">'+esc(x.k)+'</p>':'')+'</div>':'')+'</div>':'';
- return '<li class="bk-q'+(review?(picked===x.answer?" good":" bad"):"")+'" value="'+no+'" data-no-furi>'+listen+'<p class="bk-qtext" lang="'+ATTR[lang]+'">'+esc(x.q)+'</p><div class="bk-options">'+
+ const listen=x.script?'<div class="lt-listen"><button type="button" class="btn" data-lt-say="'+si+'-'+qi+'">'+ic("volume",15)+'듣기</button>'+(review?'<div class="lt-script" lang="'+ATTR[lang]+'"'+NT(lang)+'>'+x.script.map(l=>'<p><b>'+esc(l.s||"")+'</b> '+esc(l.t)+'</p>').join("")+(x.k?'<p class="muted" lang="ko">'+esc(x.k)+'</p>':'')+'</div>':'')+'</div>':'';
+ return '<li class="bk-q'+(review?(picked===x.answer?" good":" bad"):"")+'" value="'+no+'" data-no-furi>'+listen+'<p class="bk-qtext" lang="'+ATTR[lang]+'"'+NT(lang)+'>'+esc(x.q)+'</p><div class="bk-options"'+NT(lang)+'>'+
   x.options.map((o,j)=>'<button type="button" class="bk-opt'+(review?(j===x.answer?" right":j===picked?" wrong":""):j===picked?" chosen":"")+'"'+(review?" disabled":' data-lt-pick="'+k+'" data-lt-opt="'+j+'"')+' aria-pressed="'+(j===picked)+'"><span class="bk-n">'+(j+1)+'</span><span lang="'+ATTR[lang]+'">'+esc(o)+'</span></button>').join("")+'</div>'+
   (review?'<p class="bk-explain"><b>'+(picked===x.answer?"정답입니다.":"정답은 "+(x.answer+1)+"번입니다.")+'</b> <span'+(lang==="ko"?' lang="'+gl()+'"':'')+'>'+esc(explainOf(lang,x))+'</span></p>':'')+'</li>';
 }
 function sheet(lang,id,n,exam,run,review){
  let no=0;
  return exam.sections.map((s,si)=>'<section class="panel bk-sec lt-sec"><div class="bk-sec-head"><h2>'+(si+1)+'. '+esc(s.name)+'</h2><span class="bk-score">'+s.exercises.length+'문제</span></div>'+
-  (s.passages||[]).map((p,pi)=>'<div class="bk-passage lt-passage"><p class="bk-ref">'+ic("book",13)+'지문 '+(pi+1)+'</p><p lang="'+ATTR[lang]+'" class="lt-text">'+esc(p.text)+'</p>'+(review&&p.k?'<p class="muted">'+esc(p.k)+'</p>':'')+'</div>').join("")+
-  '<ol class="bk-qs">'+s.exercises.map((x,qi)=>question(lang,id,x,si,qi,++no,run,review)).join("")+'</ol></section>').join("");
+  '<ol class="bk-qs">'+withPassages(s,(s.passages||[]).map((p,pi)=>'<div class="bk-passage lt-passage"><p class="bk-ref">'+ic("book",13)+'지문 '+(pi+1)+'</p><p lang="'+ATTR[lang]+'" class="lt-text"'+NT(lang)+'>'+esc(p.text)+'</p>'+(review&&p.k?'<p class="muted">'+esc(p.k)+'</p>':'')+'</div>'),(x,qi)=>question(lang,id,x,si,qi,++no,run,review))+'</ol></section>').join("");
+}
+/* A reading passage sits right above the first question that refers to it (unused passages go first). */
+function withPassages(s,boxes,row){
+ const used=new Set(s.exercises.map(x=>x.passage).filter(v=>v!=null)),shown=new Set();
+ let out=boxes.filter((_,i)=>!used.has(i)).join("");
+ s.exercises.forEach((x,i)=>{if(x.passage!=null&&boxes[x.passage]&&!shown.has(x.passage)){shown.add(x.passage);out+=boxes[x.passage];}out+=row(x,i);});
+ return out;
 }
 function exam(lang,id,n){
  const t=testOf(lang,id),ex=data(lang,id)?.[n-1];if(!ex)return H(S(t.name),S("레벨 테스트를 불러오는 중입니다…"));

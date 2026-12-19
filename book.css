@@ -307,3 +307,9 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#fff)}
 .lt-fold{padding:0}.lt-fold>summary{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 20px;cursor:pointer;list-style:none}.lt-fold>summary::-webkit-details-marker{display:none}
 .lt-sum-title{display:flex;align-items:center;gap:8px;font-size:16px}.lt-sum-est{color:var(--muted);font-size:13px;flex:1}.lt-sum-more{font-size:12px;font-weight:600;color:#535e5b}
 .lt-fold[open]>summary .lt-sum-more{display:none}.lt-fold>.lt-table-wrap,.lt-fold>p{padding:0 20px}.lt-fold>p{padding-bottom:16px}.lt-fold .lt-est{display:none}
+/* Mock-test timer: starts on entry and stays in view while scrolling. */
+.bk-timer{position:sticky;top:8px;z-index:6;background:#fffdf7;border:1px solid var(--line,#e4e2d8);border-radius:10px;padding:8px 12px;box-shadow:0 2px 6px #24302b12;font-size:14px}
+.bk-timer .bk-time{flex:1;font-variant-numeric:tabular-nums}
+.bk-timer .bk-time b{font-size:17px}
+.bk-timer .bk-time-up{color:var(--red,#c75a3c)}
+.bk-timer .btn{min-height:34px;padding:6px 12px;font-size:12px}

@@ -131,19 +131,30 @@ function contents(lang,level){
 }
 
 /* ---------- one unit ---------- */
-function exercise(lang,key,x,i,passages){
+/* Korean tests: questions, options and passages carry translate="no" so neither the site's translator nor the
+   browser's can translate them; explanations become translatable only once every question of the set is answered. */
+const NT=lang=>lang==="ko"?' translate="no"':"";
+function exercise(lang,key,x,i,passages,allDone){
  const a=answers.get(key)||{},picked=a[i],done=picked!=null;
  const passage=x.passage!=null&&passages?.[x.passage]?'<p class="bk-ref">'+ic("book",13)+'지문 '+(x.passage+1)+'</p>':"";
- return '<li class="bk-q'+(done?(picked===x.answer?" good":" bad"):"")+'" data-no-furi>'+passage+'<p class="bk-qtext" lang="'+BOOKS[lang].attr+'">'+esc(x.q)+'</p><div class="bk-options">'+
+ return '<li class="bk-q'+(done?(picked===x.answer?" good":" bad"):"")+'" data-no-furi>'+passage+'<p class="bk-qtext" lang="'+BOOKS[lang].attr+'"'+NT(lang)+'>'+esc(x.q)+'</p><div class="bk-options"'+NT(lang)+'>'+
   x.options.map((o,j)=>'<button type="button" class="bk-opt'+(done&&j===x.answer?" right":"")+(done&&j===picked&&j!==x.answer?" wrong":"")+'" data-bk-pick="'+i+'" data-bk-opt="'+j+'" data-bk-key="'+attr(key)+'"'+(done?" disabled":"")+'><span class="bk-n">'+(j+1)+'</span><span lang="'+BOOKS[lang].attr+'">'+esc(o)+'</span></button>').join("")+
-  '</div>'+(done?'<p class="bk-explain">'+(picked===x.answer?'<b>정답입니다.</b> ':'<b>정답은 '+(x.answer+1)+'번입니다.</b> ')+'<span'+EX(lang)+'>'+esc(x.explain)+'</span></p>':'')+'</li>';
+  '</div>'+(done?'<p class="bk-explain"'+(allDone?'':NT(lang))+'>'+(picked===x.answer?'<b>정답입니다.</b> ':'<b>정답은 '+(x.answer+1)+'번입니다.</b> ')+'<span'+EX(lang)+'>'+esc(x.explain)+'</span></p>':'')+'</li>';
 }
-function quiz(lang,key,list,title,passages){
+function quiz(lang,key,list,title,passages,boxes){
  const a=answers.get(key)||{},count=Object.keys(a).length,score=list.filter((x,i)=>a[i]===x.answer).length,rec=store()[key];
  return '<section class="panel bk-sec bk-quiz" id="bk-quiz"><div class="bk-sec-head"><h2>'+ic("pen",18)+esc(title)+'</h2><span class="bk-score">'+(count===list.length?score+' / '+list.length+'점':count+' / '+list.length+' 풀이')+'</span></div>'+
  (rec&&!count?'<p class="bk-note">지난 기록: '+rec.n+'문제 중 '+rec.s+'개 정답 ('+esc(rec.d)+')</p>':'')+
- '<ol class="bk-qs">'+list.map((x,i)=>exercise(lang,key,x,i,passages)).join("")+'</ol>'+
+ '<ol class="bk-qs">'+withPassages(list,boxes,(x,i)=>exercise(lang,key,x,i,passages,count===list.length))+'</ol>'+
  (count===list.length?'<div class="bk-result"><b>'+list.length+'문제 중 '+score+'개를 맞혔습니다.</b><button type="button" class="btn" data-bk-reset="'+attr(key)+'">'+ic("repeat",15)+'다시 풀기</button></div>':'')+'</section>';
+}
+/* Reading passages sit right above the first question that refers to them (a passage no question uses goes first). */
+function withPassages(list,boxes,row){
+ if(!boxes||!boxes.length)return list.map(row).join("");
+ const shown=new Set(),used=new Set(list.map(x=>x.passage).filter(v=>v!=null));
+ let out=boxes.map((b,i)=>used.has(i)?"":(shown.add(i),b)).join("");
+ list.forEach((x,i)=>{if(x.passage!=null&&boxes[x.passage]&&!shown.has(x.passage)){shown.add(x.passage);out+=boxes[x.passage];}out+=row(x,i);});
+ return out;
 }
 function nav(lang,level,bk,no){
  const order=[];bk.outline.forEach((o,i)=>{order.push(String(o.no));if((i+1)%10===0)order.push("r"+((i+1)/10));});bk.tests.forEach(t=>order.push(t.no));
@@ -184,16 +195,38 @@ function reviewPage(lang,level,bk,r){
  '<section class="panel bk-sec"><div class="bk-sec-head"><h2>'+ic("list",18)+'문법 정리</h2></div><table class="bk-table"><tbody>'+r.summary.map(s=>'<tr><th>'+T(lang,s.pattern)+'</th><td'+EX(lang)+'>'+esc(s.meaning)+'</td></tr>').join("")+'</tbody></table></section>'+
  quiz(lang,key,r.exercises,"복습 문제")+nav(lang,level,bk,r.no);
 }
+/* Mock-test timer: starts by itself when the test opens, like the level test, and keeps running while the
+   learner moves around the site. It lives with the answers (in memory), so a reload or "처음부터 다시" starts both over.
+   When every question is answered it stops and shows the time taken. */
+const timers=new Map();
+const clock=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+function timerText(key,el){
+ const T=timers.get(key);if(!T)return "";
+ const min=Number(el.dataset.bkMin),counts=el.dataset.bkCounts.split(",").map(Number);
+ const done=counts.every((n,i)=>Object.keys(answers.get(key+"#"+i)||{}).length===n);
+ if(done&&!T.end)T.end=Date.now();if(!done)T.end=0;
+ const used=Math.round(((T.end||Date.now())-T.start)/1000),left=Math.max(0,min*60-used);
+ if(T.end)return '<b>응시 완료</b> · 걸린 시간 '+clock(used);
+ if(!left){if(!T.warned){T.warned=true;toast("모의고사 시간이 끝났습니다.");}return '<b class="bk-time-up">시간이 끝났습니다</b> · 계속 풀 수는 있습니다';}
+ return '남은 시간 <b>'+clock(left)+'</b>';
+}
+function timerBox(key,t){
+ if(!timers.has(key))timers.set(key,{start:Date.now()});
+ const counts=t.sections.map(s=>s.exercises.length).join(",");
+ return '<div class="bk-timer" data-bk-tkey="'+attr(key)+'" data-bk-min="'+t.minutes+'" data-bk-counts="'+counts+'">'+ic("clock",15)+'<span class="bk-time" aria-live="off">'+timerText(key,{dataset:{bkMin:t.minutes,bkCounts:counts}})+'</span><button type="button" class="btn" data-bk-restart="'+attr(key)+'" data-bk-nsec="'+t.sections.length+'">'+ic("repeat",15)+'처음부터 다시</button></div>';
+}
+setInterval(()=>{document.querySelectorAll("[data-bk-tkey]").forEach(el=>{const out=el.querySelector(".bk-time"),h=timerText(el.dataset.bkTkey,el);if(out.innerHTML!==h)out.innerHTML=h;});},1000);
 function testPage(lang,level,bk,t){
  const key=unitKey(lang,level,t.no);
  let offset=0;
  const sections=t.sections.map((s,si)=>{
-  const passages=(s.passages||[]).map((p,i)=>'<article class="bk-passage-box"><span class="micro">지문 '+(i+1)+'</span><div class="bk-passage">'+p.text.split(/\n+/).map(x=>'<p lang="'+BOOKS[lang].attr+'">'+esc(x)+'</p>').join("")+'</div>'+(p.p?'<p class="bk-p-block">'+P(p.p)+'</p>':'')+(p.k?'<details class="bk-trans"><summary>'+esc(transName(lang))+' 보기</summary><p'+EX(lang)+'>'+esc(p.k)+'</p></details>':'')+'</article>').join("");
-  const sub=quiz(lang,key+"#"+si,s.exercises,(si+1)+". "+s.name,s.passages).replace('id="bk-quiz"','').replace('<ol class="bk-qs">','<ol class="bk-qs" start="'+(offset+1)+'">'+passages);
+  const secKey=key+"#"+si,secDone=Object.keys(answers.get(secKey)||{}).length===s.exercises.length;
+  const boxes=(s.passages||[]).map((p,i)=>'<article class="bk-passage-box"'+NT(lang)+'><span class="micro">지문 '+(i+1)+'</span><div class="bk-passage">'+p.text.split(/\n+/).map(x=>'<p lang="'+BOOKS[lang].attr+'">'+esc(x)+'</p>').join("")+'</div>'+(p.p?'<p class="bk-p-block">'+P(p.p)+'</p>':'')+(p.k&&(lang!=="ko"||secDone)?'<details class="bk-trans"'+(lang==="ko"?' translate="yes"':'')+'><summary>'+esc(transName(lang))+' 보기</summary><p'+EX(lang)+'>'+esc(p.k)+'</p></details>':'')+'</article>');
+  const sub=quiz(lang,secKey,s.exercises,(si+1)+". "+s.name,s.passages,boxes).replace('id="bk-quiz"','').replace('<ol class="bk-qs">','<ol class="bk-qs" start="'+(offset+1)+'">');
   offset+=s.exercises.length;return sub;
  }).join("");
- return head(lang,level,t.title,"실제 시험처럼 "+t.minutes+"분 안에 풀어 보세요. 모든 영역을 풀면 점수가 기록됩니다.",'<div class="bk-tools">'+printButton(lang,level,t.no)+'</div>')+glossRow(lang)+
- '<div class="bk-timer" data-bk-timer="'+t.minutes+'"><button type="button" class="btn" data-bk-timer-start>'+ic("clock",15)+t.minutes+'분 타이머 시작</button><span class="bk-time" aria-live="polite"></span></div>'+sections+nav(lang,level,bk,t.no);
+ return head(lang,level,t.title,"들어오면 "+t.minutes+"분 타이머가 바로 시작됩니다. 실제 시험처럼 풀어 보세요. 모든 영역을 풀면 점수가 기록됩니다.",'<div class="bk-tools">'+printButton(lang,level,t.no)+'</div>')+glossRow(lang)+
+ timerBox(key,t)+sections+nav(lang,level,bk,t.no);
 }
 
 /* ---------- entry ---------- */
@@ -243,12 +276,8 @@ document.addEventListener("click",e=>{
  if(say){sayText(say.dataset.bkLang,say.dataset.bkSay);return;}
  const jump=e.target.closest("[data-bk-jump]");
  if(jump){e.preventDefault();document.getElementById(jump.dataset.bkJump)?.scrollIntoView({behavior:"smooth",block:"start"});return;}
- const start=e.target.closest("[data-bk-timer-start]");
- if(start){
-  const box=start.closest("[data-bk-timer]"),out=box.querySelector(".bk-time");let left=Number(box.dataset.bkTimer)*60;start.remove();
-  const tick=()=>{if(!out.isConnected){clearInterval(timer);return;}out.textContent="남은 시간 "+Math.floor(left/60)+":"+String(left%60).padStart(2,"0");if(left--<=0){clearInterval(timer);out.textContent="시간이 끝났습니다.";toast("모의고사 시간이 끝났습니다.");}};
-  const timer=setInterval(tick,1000);tick();
- }
+ const restart=e.target.closest("[data-bk-restart]");
+ if(restart){const k=restart.dataset.bkRestart;for(let i=0;i<Number(restart.dataset.bkNsec);i++)answers.delete(k+"#"+i);timers.set(k,{start:Date.now()});render(false);window.scrollTo(0,0);return;}
 });
 document.addEventListener("change",e=>{
  if(e.target.matches("[data-bk-trans]")){showTrans=e.target.checked;document.querySelectorAll(".bk-k").forEach(k=>k.hidden=!showTrans);}
@@ -297,8 +326,12 @@ function printReview(lang,level,r,opts){
 function printTest(lang,level,t,opts){
  const A=BOOKS[lang].attr;let n=1;const groups=[];
  const secs=t.sections.map((s,si)=>{const start=n;n+=s.exercises.length;groups.push([(si+1)+". "+s.name,s.exercises,start]);
-  const ps=(s.passages||[]).map((p,i)=>'<div class="pr-passage pr-box"><span class="pr-ref">지문 '+(i+1)+'</span>'+p.text.split(/\n+/).map(x=>'<p lang="'+A+'">'+esc(x)+'</p>').join("")+prP(p.p)+prTrans(lang,p.k,opts,"pr-k pr-ktext")+'</div>').join("");
-  return '<section class="pr-sec"><h2>'+(si+1)+'. '+esc(s.name)+'</h2>'+ps+printQs(lang,s.exercises,opts,start,s.passages)+'</section>';}).join("");
+  const ps=(s.passages||[]).map((p,i)=>'<div class="pr-passage pr-box"><span class="pr-ref">지문 '+(i+1)+'</span>'+p.text.split(/\n+/).map(x=>'<p lang="'+A+'">'+esc(x)+'</p>').join("")+prP(p.p)+prTrans(lang,p.k,opts,"pr-k pr-ktext")+'</div>');
+  /* Each passage is printed right above the first question that uses it; the questions in between keep their numbers. */
+  const used=new Set(s.exercises.map(x=>x.passage).filter(v=>v!=null)),shown=new Set();let html=ps.filter((_,i)=>!used.has(i)).join(""),run=[],runStart=start;
+  const flush=()=>{if(run.length)html+=printQs(lang,run,opts,runStart,s.passages);run=[];};
+  s.exercises.forEach((x,i)=>{if(x.passage!=null&&ps[x.passage]&&!shown.has(x.passage)){flush();shown.add(x.passage);html+=ps[x.passage];runStart=start+i;}run.push(x);});flush();
+  return '<section class="pr-sec"><h2>'+(si+1)+'. '+esc(s.name)+'</h2>'+html+'</section>';}).join("");
  return '<article class="pr-doc">'+printHeader(lang,level,t.title,"제한 시간 "+t.minutes+"분 · "+(n-1)+"문제",opts)+secs+(opts.kind==="key"?printKey(groups):"")+'</article>';
 }
 /* What to print: one unit, review or test, or units from..to of a book (with the reviews inside the range). */
