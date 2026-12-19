@@ -1,0 +1,384 @@
+{
+  "no": 24,
+  "title": "커피 나오셨습니다?",
+  "title_en": "\"Your Coffee Has Arrived (Honorific)\"?",
+  "goal": "Use honorifics correctly in professional settings.",
+  "grammar": [
+    {
+      "pattern": "압존법",
+      "meaning": "lowering honorifics before a higher listener",
+      "explain": "압존법 is the traditional rule that when you speak to a person of higher rank, you do not use the full honorific for someone who is below that listener, even if the person is above you. The classic example is speaking to a grandfather about one's father: 할아버지, 아버지가 왔습니다 (not 아버지께서 오셨습니다). In the family this rule is still sometimes heard, but in the workplace and in school current usage and the National Institute of Korean Language advise against it: to the president, say 부장님께서 오셨습니다 and not ×부장님이 왔습니다. The reason is that in a company the speaker is lower than both people, so lowering the middle person sounds disrespectful. Never apply 압존법 to a person who is higher than both you and the listener, and never drop 님 from a title in formal speech. Learners should know the rule in order to understand older speakers, but should default to full honorifics at work.",
+      "examples": [
+        {
+          "t": "할아버지, 아버지가 왔어요.",
+          "p": "",
+          "k": "Grandfather, Father has come. (traditional 압존법)"
+        },
+        {
+          "t": "사장님, 김 부장님께서 오셨습니다.",
+          "p": "",
+          "k": "President, Manager Kim has arrived. (workplace usage)"
+        },
+        {
+          "t": "교수님, 선배가 지금 연구실에 있습니다.",
+          "p": "",
+          "k": "Professor, my senior is in the lab now. (traditional 압존법)"
+        },
+        {
+          "t": "회장님께 팀장님께서 직접 보고하실 예정입니다.",
+          "p": "",
+          "k": "The team leader plans to report to the chairman in person. (full honorifics)"
+        }
+      ]
+    },
+    {
+      "pattern": "간접 높임",
+      "meaning": "indirect honorific (말씀이 있으시다, 시간 있으세요?)",
+      "explain": "간접 높임 raises the honored person by attaching -(으)시- to a predicate whose subject is something belonging to or closely related to that person: body parts, possessions, ideas, time, words. Examples are 말씀이 있으시다, 시간 있으세요?, 귀가 밝으시다, 걱정이 많으시다. The -(으)시- does not honor the thing itself; it honors its owner. The key condition is that the owner is a real person who deserves honor, and that the thing is part of that person's sphere. Accordingly ×고객님, 주문하신 커피 나오셨습니다 is wrong because coffee is not the customer's attribute in that sense; the correct form is 나왔습니다. Also notice the special verbs: 있다 → 계시다 for people, but 있으시다 for the related thing (시간이 있으시다, ×시간이 계시다). Another trap is 계시다 with a thing: ×말씀이 계시겠습니다 should be 말씀이 있으시겠습니다.",
+      "examples": [
+        {
+          "t": "선생님, 내일 시간 있으세요?",
+          "p": "",
+          "k": "Teacher, do you have time tomorrow?"
+        },
+        {
+          "t": "사장님께서는 걱정이 많으십니다.",
+          "p": "",
+          "k": "The president has many worries."
+        },
+        {
+          "t": "할머니는 귀가 밝으셔서 작은 소리도 들으세요.",
+          "p": "",
+          "k": "My grandmother has sharp ears, so she hears even small sounds."
+        },
+        {
+          "t": "손님, 하실 말씀이 있으시면 말씀해 주십시오.",
+          "p": "",
+          "k": "Customer, if you have something to say, please tell us."
+        }
+      ]
+    },
+    {
+      "pattern": "사물 존대 오류",
+      "meaning": "error of honoring things (커피 나오셨습니다 ✗)",
+      "explain": "사물 존대 means attaching -(으)시- or an honorific word to a thing that is not an honored person's attribute, as in ×커피 나오셨습니다, ×사이즈가 없으세요, ×이 제품은 3만 원이세요, ×문자 오셨어요. Service workers often use it out of a wish to be extra polite, but it is regarded as an error in standard Korean. To fix it, remove -시- and keep the politeness in the sentence ending: 커피 나왔습니다, 사이즈가 없습니다, 3만 원입니다. Politeness toward the customer is shown by 습니다/요, by addressing them as 고객님, and by honorific verbs that the customer actually performs: 고객님, 이쪽으로 오세요 is correct because 오다 is the customer's act. Remember that the test is the subject: if the subject is the person (or a related item), -(으)시- is possible; if it is an object such as a price, drink or order, it is not. A phrase like 주문하신 커피 is fine, because 주문하다 is the customer's act, while the coffee itself takes no -시-.",
+      "examples": [
+        {
+          "t": "고객님, 주문하신 커피 나왔습니다.",
+          "p": "",
+          "k": "Sir/Madam, the coffee you ordered is ready."
+        },
+        {
+          "t": "이 상품은 오만 원입니다.",
+          "p": "",
+          "k": "This product is fifty thousand won."
+        },
+        {
+          "t": "죄송하지만 그 사이즈는 지금 없습니다.",
+          "p": "",
+          "k": "I'm sorry, but we don't have that size now."
+        },
+        {
+          "t": "고객님, 이쪽으로 오세요.",
+          "p": "",
+          "k": "Please come this way, sir/madam."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "높임말",
+      "r": "",
+      "k": "honorific speech"
+    },
+    {
+      "w": "존대",
+      "r": "",
+      "k": "showing honorific respect"
+    },
+    {
+      "w": "호칭",
+      "r": "",
+      "k": "form of address, title"
+    },
+    {
+      "w": "응대하다",
+      "r": "",
+      "k": "to attend to, to serve (a customer)"
+    },
+    {
+      "w": "고객",
+      "r": "",
+      "k": "customer, client"
+    },
+    {
+      "w": "어색하다",
+      "r": "",
+      "k": "to be awkward, unnatural"
+    },
+    {
+      "w": "올바르다",
+      "r": "",
+      "k": "to be correct, proper"
+    },
+    {
+      "w": "오류",
+      "r": "",
+      "k": "error, mistake"
+    },
+    {
+      "w": "습관",
+      "r": "",
+      "k": "habit"
+    },
+    {
+      "w": "공손하다",
+      "r": "",
+      "k": "to be polite, respectful"
+    },
+    {
+      "w": "예의",
+      "r": "",
+      "k": "manners, etiquette"
+    },
+    {
+      "w": "표현",
+      "r": "",
+      "k": "expression"
+    },
+    {
+      "w": "바로잡다",
+      "r": "",
+      "k": "to correct, to put right"
+    },
+    {
+      "w": "과잉",
+      "r": "",
+      "k": "excess, overdoing"
+    },
+    {
+      "w": "어법",
+      "r": "",
+      "k": "grammar, correct usage"
+    },
+    {
+      "w": "직급",
+      "r": "",
+      "k": "rank, grade (at work)"
+    },
+    {
+      "w": "상사",
+      "r": "",
+      "k": "superior, boss"
+    },
+    {
+      "w": "안내하다",
+      "r": "",
+      "k": "to guide, to inform"
+    },
+    {
+      "w": "접수하다",
+      "r": "",
+      "k": "to receive, to register"
+    },
+    {
+      "w": "배려",
+      "r": "",
+      "k": "consideration, care"
+    }
+  ],
+  "dialogue": {
+    "scene": "A trainer leads a customer-service workshop for new hotel staff in Busan",
+    "lines": [
+      {
+        "s": "오 강사",
+        "t": "여러분, 오늘은 고객 응대에서 가장 흔한 높임말 오류를 살펴보겠습니다. 먼저 이 문장을 보세요. '고객님, 주문하신 커피 나오셨습니다.' 무엇이 어색할까요?",
+        "p": "",
+        "k": "Everyone, today we'll look at the most common honorific errors in customer service. First, look at this sentence: 'Sir/Madam, the coffee you ordered has come (honorific).' What is awkward?"
+      },
+      {
+        "s": "김하준",
+        "t": "나오셨습니다에서 '-시-'가 커피를 높이고 있어요. 커피는 높일 대상이 아니니까 '나왔습니다'라고 해야 합니다.",
+        "p": "",
+        "k": "The '-시-' in 나오셨습니다 is honoring the coffee. Coffee isn't something to honor, so it should be 나왔습니다."
+      },
+      {
+        "s": "오 강사",
+        "t": "맞습니다. 손님에 대한 예의는 '-습니다' 같은 어미와 '고객님' 같은 호칭으로 충분히 드러낼 수 있어요.",
+        "p": "",
+        "k": "Right. Respect for the customer can be shown well enough with endings like '-습니다' and a title like '고객님'."
+      },
+      {
+        "s": "송지아",
+        "t": "그럼 '시간 있으세요?'는 괜찮은 건가요? 시간도 사물이잖아요.",
+        "p": "",
+        "k": "Then is '시간 있으세요?' all right? Time is also a thing."
+      },
+      {
+        "s": "오 강사",
+        "t": "좋은 질문이에요. 그건 손님의 시간이라서 간접 높임으로 쓸 수 있어요. '시간 있으세요?'는 결국 손님을 높이는 표현입니다.",
+        "p": "",
+        "k": "Good question. That is the customer's time, so it can be used as an indirect honorific. '시간 있으세요?' is, in the end, an expression honoring the customer."
+      },
+      {
+        "s": "김하준",
+        "t": "그럼 가격은요? '이 상품은 삼만 원이세요'라고 말하는 직원이 많던데요.",
+        "p": "",
+        "k": "What about prices? Many staff say '이 상품은 삼만 원이세요.'"
+      },
+      {
+        "s": "오 강사",
+        "t": "그 표현이 사물 존대의 대표적인 오류예요. '삼만 원입니다'가 올바른 표현이고, 습관이 되기 전에 바로잡아야 해요.",
+        "p": "",
+        "k": "That expression is a typical error of honoring things. '삼만 원입니다' is the correct expression, and you should fix it before it becomes a habit."
+      },
+      {
+        "s": "송지아",
+        "t": "저는 상사에게 보고할 때가 더 헷갈려요. 사장님께 부장님 얘기를 할 때도 높여야 하나요? 압존법이라는 걸 배웠는데요.",
+        "p": "",
+        "k": "I get more confused when reporting to a superior. When I talk about the manager to the president, do I still honor the manager? I learned something called 압존법."
+      },
+      {
+        "s": "오 강사",
+        "t": "직장에서는 압존법을 쓰지 않는 것이 원칙입니다. 사장님께 '부장님께서 오셨습니다'라고 말하는 것이 자연스러워요.",
+        "p": "",
+        "k": "In the workplace, the principle is not to use 압존법. It is natural to tell the president '부장님께서 오셨습니다.'"
+      },
+      {
+        "s": "김하준",
+        "t": "이해했습니다. 오늘부터 손님께는 '나왔습니다', 상사께는 '오셨습니다'로 구분해서 쓰겠습니다.",
+        "p": "",
+        "k": "Understood. From today I'll distinguish between '나왔습니다' for customers' items and '오셨습니다' for superiors."
+      }
+    ]
+  },
+  "reading": {
+    "title": "높임말, 어디까지 높여야 할까",
+    "text": "요즘 식당이나 상점에서 '주문하신 커피 나오셨습니다', '그 사이즈는 없으세요', '이 제품은 오만 원이세요' 같은 말을 자주 듣게 된다. 손님을 높이려는 마음에서 나온 표현이지만, 문법적으로는 어색한 사물 존대의 대표적인 사례이다.\n\n한국어의 높임은 원칙적으로 높여야 할 사람을 대상으로 한다. 따라서 문장의 주어가 높여야 할 사람일 때 '-(으)시-'를 붙이는 것이 기본이다. 커피나 가격은 높임의 대상이 아니므로 '커피가 나왔습니다', '오만 원입니다'라고 말하는 것이 옳다. 한편 '선생님은 시간이 있으세요?', '할머니께서는 귀가 밝으세요'처럼 높여야 할 사람의 신체나 소유물, 생각 등이 주어일 때에는 간접 높임이 가능하다. 이때 '-(으)시-'는 사물을 직접 높이는 것이 아니라 그 사물의 주인을 높이는 것이다.\n\n이러한 오류가 퍼진 데에는 공손함을 지나치게 강조하는 서비스 현장의 분위기도 한몫했다. 직원은 손님에게 실례가 될까 봐 말끝마다 '-시-'를 붙이고, 손님은 그 말에 익숙해져 오히려 올바른 표현을 낯설게 느끼기도 한다. 그러나 지나친 높임은 상대를 존중하는 것이 아니라 말의 초점을 흐리게 만들 뿐이다.\n\n또 하나 헷갈리기 쉬운 것이 압존법이다. 전통적으로는 할아버지 앞에서 아버지를 가리켜 '아버지가 왔습니다'처럼 낮추어 말하였다. 그러나 오늘날 직장에서는 압존법을 쓰지 않는 것이 일반적이다. 사장님께 보고하는 자리에서도 부장님은 '부장님께서 오셨습니다'와 같이 높이는 것이 자연스럽다.\n\n높임말은 정확한 어법을 아는 것에서 시작된다. 그러나 규칙보다 중요한 것은 상대를 배려하는 마음이다. 그 마음이 올바른 표현과 만날 때 비로소 우리의 말은 품격을 갖게 된다.",
+    "p": "",
+    "k": "These days in restaurants and shops we often hear phrases like 'The coffee you ordered has come (honorific)', 'That size isn't there (honorific)' and 'This product is fifty thousand won (honorific)'. They come from a wish to honor the customer, but grammatically they are typical examples of awkward honoring of things.\n\nIn principle, Korean honorifics target the person who should be honored. So when the subject of the sentence is a person to be honored, attaching the honorific suffix is the basic rule. Coffee and prices are not objects of honor, so it is correct to say 'The coffee came' and 'It is fifty thousand won' in plain polite form. On the other hand, when the subject is the body, possession or thought of a person who should be honored, as in 'Teacher, do you have time?' and 'Grandmother has sharp ears', an indirect honorific is possible. Here the suffix does not honor the thing directly but honors the thing's owner.\n\nThe atmosphere at service sites, which overemphasizes politeness, also played a part in the spread of such errors. Staff attach the honorific suffix to the end of every phrase for fear of being rude to a customer, and customers, having become used to it, sometimes even find the correct expression unfamiliar. But excessive honorifics do not show respect for the other person; they only blur the focus of the speech.\n\nAnother thing that is easy to confuse is the rule of lowering honorifics before a higher listener (apjonbeop). Traditionally, one lowered one's speech about one's father in front of one's grandfather, as in 'Father has come (without honorific)'. Today, however, it is generally not used in the workplace. Even when reporting to the president, it is natural to honor the manager, as in 'The manager (honorific) has arrived'.\n\nHonorific speech begins with knowing correct grammar. But more important than the rules is a heart that cares for the other person. Only when that heart meets the correct expression does our speech acquire dignity."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Which sentence is correct?",
+      "options": [
+        "고객님, 주문하신 커피 나오셨습니다.",
+        "고객님, 주문하신 커피 나왔습니다.",
+        "고객님, 주문하신 커피 나오셨어요?",
+        "고객님, 주문하신 커피께서 나왔습니다."
+      ],
+      "answer": 1,
+      "explain": "Coffee is not an honored person, so the verb takes no -시-; only the ordering act (주문하신) honors the customer. The other options honor the coffee itself or add 께서 to a thing."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n선생님, 내일 오후에 (　　)?",
+      "options": [
+        "시간 계세요",
+        "시간 있어요",
+        "시간 있으세요",
+        "시간 계십니다"
+      ],
+      "answer": 2,
+      "explain": "Time belongs to the honored teacher, so the indirect honorific 있으세요 is right. 계시다 is only for people, and 있어요 has no honorific at all."
+    },
+    {
+      "type": "grammar",
+      "q": "Choose the best expression for the blank.\n(사장님께 보고하는 자리에서) 사장님, 김 부장님(　　).",
+      "options": [
+        "이 왔습니다",
+        "께서 오셨습니다",
+        "이 오셨어",
+        "한테 갔습니다"
+      ],
+      "answer": 1,
+      "explain": "In the workplace 압존법 is not applied, so the manager is fully honored: 부장님께서 오셨습니다. 이 왔습니다 lowers him, and the other options are not honorific or have the wrong meaning."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n호텔 직원은 손님을 (　　)할 때 항상 공손한 태도를 유지해야 한다.",
+      "options": [
+        "주최",
+        "수상",
+        "후원",
+        "응대"
+      ],
+      "answer": 3,
+      "explain": "응대하다 means to attend to or serve a customer. 수상, 후원 and 주최 relate to awards, sponsorship and hosting, and do not fit a staff–customer situation."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the expression closest in meaning to the part in 【 】.\n지나친 높임은 오히려 【어색하게】 들릴 수 있다.",
+      "options": [
+        "자연스럽게",
+        "부자연스럽게",
+        "고급스럽게",
+        "분명하게"
+      ],
+      "answer": 1,
+      "explain": "어색하다 means awkward or unnatural, so 부자연스럽다 is closest. 자연스럽다 is its opposite, and 고급스럽다 and 분명하다 mean different things."
+    },
+    {
+      "type": "usage",
+      "q": "Which sentence uses the word 바로잡다 naturally?",
+      "options": [
+        "그는 잘못된 습관을 바로잡기 위해 노력했다.",
+        "그는 아침마다 커피를 바로잡았다.",
+        "그는 호텔 직원에게 가방을 바로잡았다.",
+        "그는 고객에게 인사를 바로잡았다."
+      ],
+      "answer": 0,
+      "explain": "바로잡다 means to correct something wrong, so correcting a bad habit is natural. The other objects (coffee, a bag, a greeting) cannot be 'put right' in this way."
+    },
+    {
+      "type": "grammar",
+      "q": "Which sentence contains a 사물 존대 error?",
+      "options": [
+        "이 가방은 십만 원이세요.",
+        "고객님, 이쪽으로 오세요.",
+        "손님, 시간이 있으시면 잠시 기다려 주세요.",
+        "할머니께서는 눈이 밝으세요."
+      ],
+      "answer": 0,
+      "explain": "A price is not an honored person's attribute, so 이세요 is an error; it should be 십만 원입니다. The other three honor a person's own act or a thing that belongs to an honored person."
+    },
+    {
+      "type": "vocab",
+      "q": "Choose the best word for the blank.\n손님에게 존경을 나타내는 호칭으로 '고객님'을 쓰는 것은 (　　)에 맞는 일이다.",
+      "options": [
+        "오류",
+        "과잉",
+        "예의",
+        "습관"
+      ],
+      "answer": 2,
+      "explain": "Using 고객님 shows manners, 예의. 오류 and 과잉 are negative words, and 습관 does not express suitability to etiquette."
+    },
+    {
+      "type": "reading",
+      "q": "Read the text and answer. According to the text, which expression is correct?",
+      "options": [
+        "그 사이즈는 없으세요.",
+        "주문하신 커피 나오셨습니다.",
+        "이 제품은 오만 원이세요.",
+        "커피가 나왔습니다."
+      ],
+      "answer": 3,
+      "explain": "The second paragraph gives '커피가 나왔습니다' as the correct form. The other three are the honoring-of-things examples that the column calls awkward."
+    },
+    {
+      "type": "reading",
+      "q": "What is the main idea of the text?",
+      "options": [
+        "서비스업 직원은 손님에게 높임말을 쓰지 않아야 한다.",
+        "높임말은 사람과 그에 관련된 것에 쓰고, 지나친 높임은 피해야 한다.",
+        "압존법은 직장에서도 꼭 지켜야 하는 규칙이다.",
+        "커피나 가격에는 항상 '-시-'를 붙여야 한다."
+      ],
+      "answer": 1,
+      "explain": "The column says honorifics target honored people and their related things, and that excessive honorifics and 압존법 at work should be avoided. The other options contradict this."
+    }
+  ]
+}
