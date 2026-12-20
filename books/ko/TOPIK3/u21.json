@@ -60,42 +60,182 @@
     }
   ],
   "vocab": [
-    {"w": "정체", "r": "", "k": "traffic congestion, standstill"},
-    {"w": "교통사고", "r": "", "k": "traffic accident, car accident"},
-    {"w": "차선", "r": "", "k": "(traffic) lane"},
-    {"w": "접촉 사고", "r": "", "k": "minor collision, fender bender"},
-    {"w": "견인차", "r": "", "k": "tow truck"},
-    {"w": "고속도로", "r": "", "k": "expressway, highway"},
-    {"w": "우회하다", "r": "", "k": "to take a detour, to go around"},
-    {"w": "갓길", "r": "", "k": "road shoulder, hard shoulder"},
-    {"w": "과속", "r": "", "k": "speeding"},
-    {"w": "단속", "r": "", "k": "crackdown, enforcement (단속에 걸리다: get caught)"},
-    {"w": "벌금", "r": "", "k": "fine, penalty"},
-    {"w": "차량", "r": "", "k": "vehicle, vehicles"},
-    {"w": "끼어들다", "r": "", "k": "to cut in (to a lane or line); to butt in"},
-    {"w": "운전자", "r": "", "k": "driver"},
-    {"w": "휴게소", "r": "", "k": "(highway) rest area, service area"},
-    {"w": "빠져나가다", "r": "", "k": "to get out of, to escape (a place or jam)"},
-    {"w": "꼼짝 못 하다", "r": "", "k": "to be stuck, unable to move an inch"},
-    {"w": "예상되다", "r": "", "k": "to be expected, to be forecast"},
-    {"w": "설마", "r": "", "k": "surely not, no way (expressing disbelief)"},
-    {"w": "귀경길", "r": "", "k": "the trip back to Seoul after a holiday"}
+    {
+      "w": "정체",
+      "r": "",
+      "k": "traffic congestion, standstill"
+    },
+    {
+      "w": "교통사고",
+      "r": "",
+      "k": "traffic accident, car accident"
+    },
+    {
+      "w": "차선",
+      "r": "",
+      "k": "(traffic) lane"
+    },
+    {
+      "w": "접촉 사고",
+      "r": "",
+      "k": "minor collision, fender bender"
+    },
+    {
+      "w": "견인차",
+      "r": "",
+      "k": "tow truck"
+    },
+    {
+      "w": "고속도로",
+      "r": "",
+      "k": "expressway, highway"
+    },
+    {
+      "w": "우회하다",
+      "r": "",
+      "k": "to take a detour, to go around"
+    },
+    {
+      "w": "갓길",
+      "r": "",
+      "k": "road shoulder, hard shoulder"
+    },
+    {
+      "w": "과속",
+      "r": "",
+      "k": "speeding"
+    },
+    {
+      "w": "단속",
+      "r": "",
+      "k": "crackdown, enforcement (단속에 걸리다: get caught)"
+    },
+    {
+      "w": "벌금",
+      "r": "",
+      "k": "fine, penalty"
+    },
+    {
+      "w": "차량",
+      "r": "",
+      "k": "vehicle, vehicles"
+    },
+    {
+      "w": "끼어들다",
+      "r": "",
+      "k": "to cut in (to a lane or line); to butt in"
+    },
+    {
+      "w": "운전자",
+      "r": "",
+      "k": "driver"
+    },
+    {
+      "w": "휴게소",
+      "r": "",
+      "k": "(highway) rest area, service area"
+    },
+    {
+      "w": "빠져나가다",
+      "r": "",
+      "k": "to get out of, to escape (a place or jam)"
+    },
+    {
+      "w": "꼼짝 못 하다",
+      "r": "",
+      "k": "to be stuck, unable to move an inch"
+    },
+    {
+      "w": "예상되다",
+      "r": "",
+      "k": "to be expected, to be forecast"
+    },
+    {
+      "w": "설마",
+      "r": "",
+      "k": "surely not, no way (expressing disbelief)"
+    },
+    {
+      "w": "귀경길",
+      "r": "",
+      "k": "the trip back to Seoul after a holiday"
+    }
   ],
   "dialogue": {
-    "scene": "A taxi stuck on Olympic-daero, Seoul: Hassan, an Egyptian engineer at a design company, phones his colleague Park Ji-eun just before a 10 o'clock meeting",
+    "scene": "A taxi stuck on Olympic-daero, Seoul: Hassan, an Egyptian engineer at a design company, phones his colleague Park Ji-eun just before a 10 o'clock meeting and talks with the taxi driver",
     "lines": [
-      {"s": "박지은", "t": "여보세요? 하산 씨, 어디예요? 10시 회의가 곧 시작돼요.", "p": "", "k": "Hello? Hassan, where are you? The ten o'clock meeting is about to start."},
-      {"s": "하산", "t": "지은 씨, 정말 미안해요. 지금 택시 안인데 올림픽대로에서 20분째 꼼짝 못 하고 있어요.", "p": "", "k": "Ji-eun, I'm really sorry. I'm in a taxi, and I've been stuck on Olympic-daero for twenty minutes."},
-      {"s": "박지은", "t": "올림픽대로요? 이 시간에는 그렇게 막힐 리가 없는데요. 무슨 일 있어요?", "p": "", "k": "Olympic-daero? There's no way it should be that jammed at this hour. What happened?"},
-      {"s": "하산", "t": "앞에서 교통사고가 났대요. 차 두 대가 부딪쳐서 차선 두 개가 막혔나 봐요.", "p": "", "k": "They say there's been an accident up ahead. Two cars hit each other, so it looks like two lanes are blocked."},
-      {"s": "택시 기사", "t": "손님, 저기 견인차가 왔으니까 조금만 기다리시면 빠져나갈 수 있을 거예요.", "p": "", "k": "Sir, the tow truck has just arrived over there, so if you wait a little we should be able to get out."},
-      {"s": "하산", "t": "기사님, 저쪽 갓길로 가면 안 될까요? 너무 급해서요.", "p": "", "k": "Driver, couldn't we go along the shoulder over there? I'm in a real hurry."},
-      {"s": "택시 기사", "t": "갓길로 달리면 단속에 걸려서 벌금을 내야 해요. 다음 출구까지 2킬로미터나 남아서 우회할 수도 없고요. 지금은 기다릴 수밖에 없어요.", "p": "", "k": "If we drive on the shoulder we'll get caught and have to pay a fine. And the next exit is still two kilometers away, so we can't take a detour either. Right now we just have to wait."},
-      {"s": "하산", "t": "지은 씨, 들었죠? 아무래도 30분쯤 늦을 수밖에 없을 것 같아요.", "p": "", "k": "Ji-eun, did you hear that? It looks like I'll have no choice but to be about thirty minutes late."},
-      {"s": "박지은", "t": "알겠어요. 그럼 순서를 바꿔서 하산 씨 발표를 마지막에 할게요. 발표 자료는요?", "p": "", "k": "All right. Then I'll change the order and put your presentation last. What about your slides?"},
-      {"s": "하산", "t": "어젯밤에 메일로 보냈어요. 먼저 화면에 띄워 주시겠어요?", "p": "", "k": "I emailed them last night. Could you put them up on the screen first?"},
-      {"s": "박지은", "t": "메일이요? 아직 안 왔는데요.", "p": "", "k": "Email? Nothing has come yet."},
-      {"s": "하산", "t": "그럴 리가 없어요. 분명히 보냈는데…. 아, 임시 보관함에 그대로 있네요! 지금 바로 보낼게요.", "p": "", "k": "That can't be. I definitely sent it…. Oh, it's still sitting in my drafts folder! I'll send it right now."}
+      {
+        "s": "박지은",
+        "t": "여보세요? 하산 씨, 어디예요? 10시 회의가 곧 시작돼요.",
+        "p": "",
+        "k": "Hello? Hassan, where are you? The ten o'clock meeting is about to start."
+      },
+      {
+        "s": "하산",
+        "t": "지은 씨, 정말 미안해요. 지금 택시 안인데 올림픽대로에서 20분째 꼼짝 못 하고 있어요.",
+        "p": "",
+        "k": "Ji-eun, I'm really sorry. I'm in a taxi, and I've been stuck on Olympic-daero for twenty minutes."
+      },
+      {
+        "s": "박지은",
+        "t": "올림픽대로요? 이 시간에는 그렇게 막힐 리가 없는데요. 무슨 일 있어요?",
+        "p": "",
+        "k": "Olympic-daero? There's no way it should be that jammed at this hour. What happened?"
+      },
+      {
+        "s": "하산",
+        "t": "앞에서 교통사고가 났대요. 차 두 대가 부딪쳐서 차선 두 개가 막혔나 봐요.",
+        "p": "",
+        "k": "They say there's been an accident up ahead. Two cars hit each other, so it looks like two lanes are blocked."
+      },
+      {
+        "s": "택시 기사",
+        "t": "손님, 저기 견인차가 왔으니까 조금만 기다리시면 빠져나갈 수 있을 거예요.",
+        "p": "",
+        "k": "Sir, the tow truck has just arrived over there, so if you wait a little we should be able to get out."
+      },
+      {
+        "s": "하산",
+        "t": "기사님, 저쪽 갓길로 가면 안 될까요? 너무 급해서요.",
+        "p": "",
+        "k": "Driver, couldn't we go along the shoulder over there? I'm in a real hurry."
+      },
+      {
+        "s": "택시 기사",
+        "t": "갓길로 달리면 단속에 걸려서 벌금을 내야 해요. 다음 출구까지 2킬로미터나 남아서 우회할 수도 없고요. 지금은 기다릴 수밖에 없어요.",
+        "p": "",
+        "k": "If we drive on the shoulder we'll get caught and have to pay a fine. And the next exit is still two kilometers away, so we can't take a detour either. Right now we just have to wait."
+      },
+      {
+        "s": "하산",
+        "t": "지은 씨, 들었죠? 아무래도 30분쯤 늦을 수밖에 없을 것 같아요.",
+        "p": "",
+        "k": "Ji-eun, did you hear that? It looks like I'll have no choice but to be about thirty minutes late."
+      },
+      {
+        "s": "박지은",
+        "t": "알겠어요. 그럼 순서를 바꿔서 하산 씨 발표를 마지막에 할게요. 발표 자료는요?",
+        "p": "",
+        "k": "All right. Then I'll change the order and put your presentation last. What about your slides?"
+      },
+      {
+        "s": "하산",
+        "t": "어젯밤에 메일로 보냈어요. 먼저 화면에 띄워 주시겠어요?",
+        "p": "",
+        "k": "I emailed them last night. Could you put them up on the screen first?"
+      },
+      {
+        "s": "박지은",
+        "t": "메일이요? 아직 안 왔는데요.",
+        "p": "",
+        "k": "Email? Nothing has come yet."
+      },
+      {
+        "s": "하산",
+        "t": "그럴 리가 없어요. 분명히 보냈는데…. 아, 임시 보관함에 그대로 있네요! 지금 바로 보낼게요.",
+        "p": "",
+        "k": "That can't be. I definitely sent it…. Oh, it's still sitting in my drafts folder! I'll send it right now."
+      }
     ]
   },
   "reading": {
@@ -108,70 +248,120 @@
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank.\n마지막 버스가 끊겨서 집까지 (　).",
-      "options": ["걸어갈 리가 없었어요", "걸어갈 수밖에 없었어요", "걸어간 수밖에 없었어요", "걸어갈 수밖에 있었어요"],
+      "options": [
+        "걸어갈 리가 없었어요",
+        "걸어갈 수밖에 없었어요",
+        "걸어간 수밖에 없었어요",
+        "걸어갈 수밖에 있었어요"
+      ],
       "answer": 1,
       "explain": "With no bus left, walking was the only option, so -(으)ㄹ 수밖에 없었어요 fits. 걸어갈 리가 없었어요 means 'there was no way I'd walk', which contradicts the situation; ×걸어간 수밖에 uses the wrong modifier, and ×수밖에 있다 does not exist."
     },
     {
       "type": "grammar",
       "q": "Choose the best expression for the blank.\n가: 민호 씨가 오늘 회사에 지각했대요.\n나: 그럴 (　). 민호 씨는 매일 제일 먼저 출근하잖아요.",
-      "options": ["줄 알았어요", "수밖에 없어요", "리가 있어요", "리가 없어요"],
+      "options": [
+        "줄 알았어요",
+        "수밖에 없어요",
+        "리가 있어요",
+        "리가 없어요"
+      ],
       "answer": 3,
       "explain": "B can't believe it, because Minho is always the first to arrive: 그럴 리가 없어요 (that can't be). 그럴 줄 알았어요 (I knew it) and 그럴 수밖에 없어요 (it was unavoidable) contradict B's reason, and 리가 있어요 works only as a rhetorical question, not as a statement."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n앞에서 사고가 나서 (　)가 사고 차를 끌고 가고 있어요.",
-      "options": ["견인차", "휴게소", "운전자", "고속도로"],
+      "options": [
+        "견인차",
+        "휴게소",
+        "운전자",
+        "고속도로"
+      ],
       "answer": 0,
       "explain": "The vehicle that pulls a damaged car away is a tow truck, 견인차. A rest area (휴게소) and an expressway (고속도로) cannot pull anything, and a driver (운전자) does not drag a car away himself."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n길이 막힌다고 (　)(으)로 달리면 단속에 걸려요.",
-      "options": ["휴게소", "견인차", "갓길", "벌금"],
+      "options": [
+        "휴게소",
+        "견인차",
+        "갓길",
+        "벌금"
+      ],
       "answer": 2,
       "explain": "Driving on the shoulder (갓길로 달리다) to skip a jam is illegal, so you get caught (단속에 걸리다). Driving to a rest area is not illegal, and you cannot drive 'on' a tow truck or a fine."
     },
     {
       "type": "vocab",
       "q": "Choose the expression closest in meaning to the part in 【 】.\n사고 때문에 30분 동안 차가 【꼼짝 못 했어요】.",
-      "options": ["빨리 달렸어요", "조금도 움직이지 못했어요", "다른 길로 갔어요", "갓길에 세웠어요"],
+      "options": [
+        "빨리 달렸어요",
+        "조금도 움직이지 못했어요",
+        "다른 길로 갔어요",
+        "갓길에 세웠어요"
+      ],
       "answer": 1,
       "explain": "꼼짝 못 하다 means not being able to move at all: 조금도 움직이지 못했어요. Driving fast, taking another road and parking on the shoulder are different situations."
     },
     {
       "type": "grammar",
       "q": "Choose the correct sentence.",
-      "options": ["그 사람이 벌써 도착했을 리가 없어요.", "버스가 끊겨서 택시를 탈 리가 없었어요.", "길이 막혀서 늦은 수밖에 없었어요.", "시험이 어려워서 떨어질 리가 있었어요."],
+      "options": [
+        "그 사람이 벌써 도착했을 리가 없어요.",
+        "버스가 끊겨서 택시를 탈 리가 없었어요.",
+        "길이 막혀서 늦은 수밖에 없었어요.",
+        "시험이 어려워서 떨어질 리가 있었어요."
+      ],
       "answer": 0,
       "explain": "도착했을 리가 없어요 correctly uses -았/었을 리가 없다 for a past event. With no bus, taking a taxi was unavoidable (탈 수밖에), not impossible; the pattern needs -(으)ㄹ, so ×늦은 수밖에 is wrong; and ×리가 있었어요 is not used as a statement."
     },
     {
       "type": "grammar",
       "q": "Choose the expression closest in meaning to the part in 【 】.\n연휴에는 차가 많으니까 고속도로가 【막힐 수밖에 없어요】.",
-      "options": ["막힐지도 몰라요", "막히면 안 돼요", "막힌 적이 없어요", "당연히 막혀요"],
+      "options": [
+        "막힐지도 몰라요",
+        "막히면 안 돼요",
+        "막힌 적이 없어요",
+        "당연히 막혀요"
+      ],
       "answer": 3,
       "explain": "With adjectives and verbs like 막히다, -(으)ㄹ 수밖에 없다 says the result is only natural: 당연히 막혀요. 막힐지도 몰라요 is only a guess, 막히면 안 돼요 is a prohibition, and 막힌 적이 없어요 says it has never happened."
     },
     {
       "type": "vocab",
       "q": "Choose the best word for the blank.\n옆 차가 갑자기 제 차 앞으로 (　) 사고가 날 뻔했어요.",
-      "options": ["빠져나가서", "우회해서", "끼어들어서", "예상돼서"],
+      "options": [
+        "빠져나가서",
+        "우회해서",
+        "끼어들어서",
+        "예상돼서"
+      ],
       "answer": 2,
       "explain": "A car suddenly cutting in front of you (끼어들다) nearly causes an accident. 빠져나가다 (get out of), 우회하다 (take a detour) and 예상되다 (be expected) do not describe moving in front of another car."
     },
     {
       "type": "reading",
       "q": "According to the news report, which is true?",
-      "options": ["천안 부근에서 난 사고로 다친 사람은 없었어요.", "연휴 첫날에는 고속도로가 평소보다 덜 막혀요.", "경찰은 과속하는 차량만 단속할 거예요.", "귀성길 정체는 내일 오전부터 풀릴 거예요."],
+      "options": [
+        "천안 부근에서 난 사고로 다친 사람은 없었어요.",
+        "연휴 첫날에는 고속도로가 평소보다 덜 막혀요.",
+        "경찰은 과속하는 차량만 단속할 거예요.",
+        "귀성길 정체는 내일 오전부터 풀릴 거예요."
+      ],
       "answer": 0,
       "explain": "The report says 다친 사람은 없었지만. Traffic is heavier than usual, the police will target cars on the shoulder and cars cutting in, and the jam is expected to ease from tomorrow afternoon, not morning."
     },
     {
       "type": "reading",
       "q": "What is the news report mainly about?",
-      "options": ["고속도로 휴게소를 이용하는 방법", "교통사고를 예방하는 방법", "경찰의 새로운 단속 장비", "추석 연휴 첫날의 고속도로 교통 상황"],
+      "options": [
+        "고속도로 휴게소를 이용하는 방법",
+        "교통사고를 예방하는 방법",
+        "경찰의 새로운 단속 장비",
+        "추석 연휴 첫날의 고속도로 교통 상황"
+      ],
       "answer": 3,
       "explain": "The report describes holiday traffic on the expressways: the number of cars, travel times, an accident, police enforcement and the forecast. Rest areas and accidents appear only as details, and no new equipment is mentioned."
     }

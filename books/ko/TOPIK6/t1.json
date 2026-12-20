@@ -1,0 +1,577 @@
+{
+  "no": "t1",
+  "title": "모의고사 1",
+  "title_en": "Mock Test 1",
+  "minutes": 70,
+  "sections": [
+    {
+      "name": "어휘·문법 (Vocabulary and Grammar)",
+      "exercises": [
+        {
+          "type": "grammar",
+          "q": "Choose the best expression for the blank.\n그는 굶을(　) 남에게 손을 벌리지는 않겠다고 다짐했다.",
+          "options": [
+            "뿐더러",
+            "바람에",
+            "망정",
+            "수록"
+          ],
+          "answer": 2,
+          "explain": "-(으)ㄹ망정 means 'even if / rather than', which fits 'even if I starve, I will not beg'. 뿐더러 adds a similar fact (not a contrast), 바람에 would need the form 굶는 and gives a cause, and 수록 ('the more … the more') produces nonsense."
+        },
+        {
+          "type": "grammar",
+          "q": "Choose the best expression for the blank.\n아무리 후회(　) 이미 엎질러진 물을 되돌릴 수는 없다.",
+          "options": [
+            "하다시피",
+            "하느라",
+            "하자마자",
+            "한들"
+          ],
+          "answer": 3,
+          "explain": "-(으)ㄴ들 means 'however much one may …, it is no use', so 후회한들 fits the idea that spilled water cannot be recovered. 하다시피 ('almost as if'), 하느라 ('because of being busy doing') and 하자마자 ('as soon as') do not create a concessive link."
+        },
+        {
+          "type": "grammar",
+          "q": "Choose the best expression for the blank.\n그토록 오래 기다렸(　) 그는 끝내 나타나지 않았다.",
+          "options": [
+            "으므로",
+            "느라",
+            "자면",
+            "건만"
+          ],
+          "answer": 3,
+          "explain": "-건만 expresses a result contrary to expectation: 'although I waited so long, they never showed up'. 으므로 gives a reason that contradicts the second clause, 느라 cannot follow the past marker -았/었-, and 자면 ('if one wants to') makes no sense."
+        },
+        {
+          "type": "grammar",
+          "q": "Choose the best expression for the blank.\n자료를 분석한(　) 지난 3년간 이용객은 해마다 늘어난 것으로 나타났다.",
+          "options": [
+            "바",
+            "들",
+            "망정",
+            "거늘"
+          ],
+          "answer": 0,
+          "explain": "-(으)ㄴ바 is a formal connective used in reports: 'when we analyzed the data, it turned out that …'. 분석한들 means 'even if analyzed', 망정 and 거늘 cannot attach to 분석한 and would not introduce a finding."
+        },
+        {
+          "type": "grammar",
+          "q": "Choose the expression closest in meaning to the part in 【 】.\n청중의 기립 박수가 이어질 만큼 그날 그의 연주는 【더할 나위가 없었다】.",
+          "options": [
+            "더 바랄 것이 없을 만큼 훌륭했다",
+            "더 연습해야 할 만큼 부족했다",
+            "더 이상 들어 줄 수 없을 만큼 시끄러웠다",
+            "다른 연주와 비교할 수 없을 만큼 짧았다"
+          ],
+          "answer": 0,
+          "explain": "더할 나위가 없다 means 'nothing could be added; perfect', so 더 바랄 것이 없을 만큼 훌륭했다 is the match, and the standing ovation confirms the praise. 더 연습해야 할 만큼 부족했다 is the opposite, and the other two options invent complaints (noise, shortness) that the sentence does not support."
+        },
+        {
+          "type": "grammar",
+          "q": "Choose the expression closest in meaning to the part in 【 】.\n공연장까지 걸어서 【가자면】 한 시간은 족히 걸린다.",
+          "options": [
+            "가자마자",
+            "가려고 하면",
+            "가기 때문에",
+            "가는 동안"
+          ],
+          "answer": 1,
+          "explain": "-자면 means 'if one intends to do something', i.e. 가려고 하면. 가자마자 means 'as soon as one goes', 가기 때문에 states a reason, and 가는 동안 only gives a time span, so none keeps the conditional 'if you want to get there on foot'."
+        },
+        {
+          "type": "grammar",
+          "q": "Choose the expression closest in meaning to the part in 【 】.\n금리가 곧 내릴 【공산이 크다】.",
+          "options": [
+            "가능성이 거의 없다",
+            "이유가 없다",
+            "가능성이 높다",
+            "필요가 있다"
+          ],
+          "answer": 2,
+          "explain": "-(으)ㄹ 공산이 크다 means 'it is highly likely that', which is 가능성이 높다. 가능성이 거의 없다 is the opposite, and 이유가 없다 and 필요가 있다 talk about reasons or need rather than probability."
+        },
+        {
+          "type": "grammar",
+          "q": "Choose the expression closest in meaning to the part in 【 】.\n그의 침묵은 곧 반대의 뜻을 밝힌 【것에 다름 아니다】.",
+          "options": [
+            "것이나 마찬가지이다",
+            "것과 아무 상관이 없다",
+            "것보다 훨씬 약하다",
+            "것과는 거리가 멀다"
+          ],
+          "answer": 0,
+          "explain": "N에 다름 아니다 means 'is nothing other than', so 것이나 마찬가지이다 ('is the same as having stated opposition') matches. 것과 아무 상관이 없다 and 것과는 거리가 멀다 deny the equivalence and 것보다 훨씬 약하다 weakens it, which reverses the meaning."
+        },
+        {
+          "type": "vocab",
+          "q": "Choose the best expression for the blank.\n신약 개발은 막대한 비용과 시간이 드는 데다 변수가 많아 성공 여부를 (　) 어렵다.",
+          "options": [
+            "가늠하기",
+            "억제하기",
+            "도맡기",
+            "뒤엎기"
+          ],
+          "answer": 0,
+          "explain": "가늠하다 means 'to gauge or estimate', so 가늠하기 collocates with 성공 여부를 and is the answer: 'it is hard to gauge whether it will succeed'. 억제하다 (suppress), 도맡다 (take full charge of) and 뒤엎다 (overturn) cannot take 성공 여부 as an object in this sense."
+        },
+        {
+          "type": "vocab",
+          "q": "Choose the best expression for the blank.\n그는 증거가 남아 있지 않다는 점을 이용해 자신의 잘못을 끝까지 (　).",
+          "options": [
+            "시인했다",
+            "만끽했다",
+            "자초했다",
+            "부인했다"
+          ],
+          "answer": 3,
+          "explain": "Using the lack of evidence to deny to the end is 부인하다, so 부인했다 is the answer. 시인하다 means 'admit', the opposite, and would not need the 'lack of evidence' trick. 만끽하다 (fully enjoy) and 자초하다 (bring upon oneself) do not take 잘못을 in this sense."
+        },
+        {
+          "type": "vocab",
+          "q": "Choose the expression closest in meaning to the part in 【 】.\n큰비로 도로가 끊긴 데다 【설상가상으로】 통신까지 두절되었다.",
+          "options": [
+            "엎친 데 덮친 격으로",
+            "울며 겨자 먹기로",
+            "누워서 떡 먹기로",
+            "우물 안 개구리로"
+          ],
+          "answer": 0,
+          "explain": "설상가상 ('frost on top of snow') means one misfortune after another, matching the proverb 엎친 데 덮친 격으로. 울며 겨자 먹기 is doing something unwillingly, 누워서 떡 먹기 means 'very easy', and 우물 안 개구리 means a narrow outlook."
+        },
+        {
+          "type": "vocab",
+          "q": "Choose the expression closest in meaning to the part in 【 】.\n그 사건 이후 두 사람의 사이는 【소원해졌다】.",
+          "options": [
+            "가까워졌다",
+            "멀어졌다",
+            "복잡해졌다",
+            "평범해졌다"
+          ],
+          "answer": 1,
+          "explain": "소원해지다 means 'to become distant or estranged', i.e. 멀어졌다. 가까워졌다 is the opposite; 복잡해졌다 (became complicated) and 평범해졌다 (became ordinary) do not describe a relationship growing cold."
+        }
+      ]
+    },
+    {
+      "name": "짧은 글 읽기 (Short Texts)",
+      "passages": [
+        {
+          "text": "최근 한 지방 도시가 시내버스 노선을 전면 개편한 뒤 이용객이 두 배 가까이 늘었다. 비결은 새로운 차량이나 요금 인하가 아니라 배차 간격에 있었다. 노선을 단순하게 정리하는 한편 주요 노선을 10분 간격으로 운행하자, 시민들이 시간표를 확인하지 않고도 정류장에 나갈 수 있게 된 것이다. 사람들은 요금보다 '기다리는 시간의 불확실성'을 더 부담스러워했던 셈이다.",
+          "p": "",
+          "k": "Recently a provincial city completely reorganized its city bus routes, and ridership almost doubled. The secret was neither new vehicles nor lower fares, but the interval between buses. By simplifying the routes and running the main lines every ten minutes, it became possible for citizens to go to the stop without checking a timetable. People, it seems, had found 'the uncertainty of waiting' more burdensome than the fare."
+        },
+        {
+          "text": "지난가을 저희 박물관의 전시를 찾아 주신 모든 분께 깊이 감사드립니다. 덕분에 석 달 동안 2만 명이 넘는 관람객이 다녀가셨습니다. 그러나 오래된 전시관의 지붕 보수가 시급하여 내년 3월부터 여섯 달간 전시관을 닫게 되었습니다. 그동안 소장품 가운데 일부는 인근 문화센터에서 공개할 예정이오니 너그러운 양해 부탁드립니다.",
+          "p": "",
+          "k": "We are deeply grateful to everyone who visited our museum's exhibition last autumn. Thanks to you, more than 20,000 visitors came over three months. However, because the roof of the old exhibition hall urgently needs repair, the hall will be closed for six months starting next March. During that time, part of the collection will be shown at a nearby cultural center, and we ask for your generous understanding."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "order",
+          "q": "Put the sentences in the correct order.\n㉮ 최근 종이 영수증 대신 전자 영수증을 발급하는 가게가 늘고 있다.\n㉯ 특히 영수증에 쓰이는 감열지는 재활용이 어려워 대부분 그대로 버려진다.\n㉰ 이처럼 작은 종이 한 장을 줄이는 일도 모이면 상당한 환경 보호 효과를 낼 수 있다.\n㉱ 전자 영수증은 소비자의 편의를 높일 뿐 아니라 쓰레기를 줄이는 데에도 도움이 된다.",
+          "options": [
+            "㉮-㉯-㉱-㉰",
+            "㉮-㉰-㉯-㉱",
+            "㉱-㉮-㉰-㉯",
+            "㉮-㉱-㉯-㉰"
+          ],
+          "answer": 3,
+          "explain": "㉮ introduces electronic receipts, ㉱ states their benefits including less waste, ㉯ 특히 gives the detail about waste (thermal paper is hard to recycle), and ㉰ 이처럼 concludes, so the order is ㉮-㉱-㉯-㉰. ㉮-㉯-㉱-㉰ fails because 특히 in ㉯ needs the general mention of waste in ㉱ first; ㉮-㉰-㉯-㉱ puts the 이처럼 conclusion in the middle, and ㉱-㉮-㉰-㉯ praises electronic receipts before they are introduced."
+        },
+        {
+          "type": "order",
+          "q": "Put the sentences in the correct order.\n㉮ 번역은 한 언어의 문장을 다른 언어의 문장으로 단순히 바꾸는 일이 아니다.\n㉯ 특히 '정'처럼 그런 정서가 짙게 밴 말은 어느 언어로 옮겨도 그 느낌을 온전히 담아내기 어렵다.\n㉰ 단어마다 그 말을 쓰는 사람들의 오랜 삶과 정서가 배어 있기 때문이다.\n㉱ 그래서 훌륭한 번역가는 이런 말을 옮길 때 낱말이 아니라 그 낱말에 담긴 마음을 옮기려고 애쓴다.",
+          "options": [
+            "㉮-㉯-㉰-㉱",
+            "㉮-㉰-㉯-㉱",
+            "㉰-㉮-㉯-㉱",
+            "㉮-㉱-㉰-㉯"
+          ],
+          "answer": 1,
+          "explain": "㉮ gives the claim, ㉰ explains why with 때문이다, ㉯ narrows to the example introduced by 특히 and refers back to 그런 정서 (the sentiment in ㉰), and ㉱ 그래서 concludes about 이런 말 (words like '정' in ㉯), so the order is ㉮-㉰-㉯-㉱. In ㉮-㉯-㉰-㉱, 그런 정서 in ㉯ would have no antecedent; ㉰ ends in 때문이다 so it cannot open the passage; and in ㉮-㉱-㉰-㉯, 이런 말 in ㉱ would refer to nothing."
+        },
+        {
+          "type": "order",
+          "q": "Put the sentences in the correct order.\n㉮ 꿀벌은 꽃가루를 옮기며 식물의 번식을 돕는다.\n㉯ 그런데 최근 몇 해 사이 꿀벌의 수가 급격히 줄고 있어 우려가 커지고 있다.\n㉰ 따라서 이러한 원인을 줄일 대책을 서둘러 마련하지 않으면 과일과 채소의 수확량이 크게 줄어 우리 식탁도 위협받게 될 것이다.\n㉱ 연구자들은 농약과 기후 변화를 그 주요 원인으로 꼽는다.",
+          "options": [
+            "㉮-㉯-㉰-㉱",
+            "㉯-㉮-㉱-㉰",
+            "㉮-㉯-㉱-㉰",
+            "㉮-㉱-㉯-㉰"
+          ],
+          "answer": 2,
+          "explain": "㉮ states the bees' role, ㉯ 그런데 turns to the decline, ㉱ names the causes (그 주요 원인 refers to the decline), and ㉰ 따라서 calls for measures against 이러한 원인, so the order is ㉮-㉯-㉱-㉰. ㉯ cannot open the passage because 그런데 needs a preceding statement, ㉰ refers back to the causes so it must come after ㉱, and ㉱ cannot follow ㉮ directly because 그 주요 원인 needs the decline in ㉯."
+        },
+        {
+          "type": "reading",
+          "q": "Choose the best expression for the blank.\n많은 사람이 시간 관리의 비결을 더 많은 일을 해내는 데서 찾는다. 그러나 정작 시간을 잘 쓰는 사람들은 하지 않아도 될 일을 (　) 데 더 많은 공을 들인다. 해야 할 일의 목록을 늘리기보다 줄이는 쪽이 오히려 집중력을 높여 주기 때문이다.",
+          "options": [
+            "미루어 두는",
+            "남에게 자랑하는",
+            "걸러 내는",
+            "끝까지 붙들고 있는"
+          ],
+          "answer": 2,
+          "explain": "The last sentence says that shortening the to-do list raises concentration, so people who manage time well put effort into 걸러 내는 ('filtering out') unnecessary tasks. 미루어 두는 only postpones the tasks without shortening the list, and the other two options contradict the idea of reducing."
+        },
+        {
+          "type": "reading",
+          "q": "Choose the best expression for the blank.\n'좋은 글은 쉽게 읽힌다'고 한다. 그러나 쉽게 읽히는 글이 쉽게 쓰인 것은 아니다. 독자가 한 번에 이해하도록 만들려면 쓰는 사람이 (　). 문장을 고치고 또 고치는 수고가 독자의 수고를 덜어 주는 것이다.",
+          "options": [
+            "어려운 낱말을 많이 써야 한다",
+            "독자의 반응을 신경 쓰지 말아야 한다",
+            "처음부터 한 번에 완성해야 한다",
+            "그만큼 더 많은 수고를 들여야 한다"
+          ],
+          "answer": 3,
+          "explain": "The next sentence speaks of revising again and again, so the blank is 그만큼 더 많은 수고를 들여야 한다 ('must put in correspondingly more effort'). Difficult words would make the text harder, ignoring readers contradicts the aim of being understood, and writing it perfectly in one go contradicts the repeated revision."
+        },
+        {
+          "type": "reading",
+          "q": "Choose the best expression for the blank.\n어떤 도시가 얼마나 살기 좋은가는 높은 건물의 수가 아니라 (　) 알 수 있다는 말이 있다. 걷기 편한 보도, 아이들이 마음 놓고 노는 공원, 노인이 쉬어 갈 수 있는 의자 같은 작은 시설이 도시의 품격을 결정한다는 것이다.",
+          "options": [
+            "얼마나 많은 관광객이 찾아오는가로",
+            "도로가 얼마나 넓고 곧게 뚫려 있는가로",
+            "새 건물이 얼마나 빨리 지어지는가로",
+            "작고 사소한 곳에 얼마나 세심한 배려가 있는가로"
+          ],
+          "answer": 3,
+          "explain": "The examples are sidewalks, parks and benches, i.e. small facilities that show care, so the answer is 작고 사소한 곳에 얼마나 세심한 배려가 있는가로. Tourists, wide roads and fast construction are all large-scale measures that the text implicitly rejects."
+        },
+        {
+          "type": "reading",
+          "q": "Choose the sentence that best explains the newspaper headline.\n인구 줄어든 농촌 학교, 문 닫는 대신 '마을 도서관'으로 변신",
+          "options": [
+            "학생이 줄자 농촌 학교들이 도서관을 새로 지어 학생 수를 늘리고 있다.",
+            "학생 수가 줄어 폐교 위기에 놓인 학교 건물이 주민을 위한 도서관으로 바뀌어 활용되고 있다.",
+            "도서관이 문을 닫으면서 농촌 학교의 학생들이 도시로 떠나고 있다.",
+            "농촌 마을의 도서관에서 학교 수업을 대신하는 제도가 폐지되었다."
+          ],
+          "answer": 1,
+          "explain": "문 닫는 대신 ('instead of closing') and 변신 ('transformation') mean that school buildings facing closure are being turned into village libraries for residents: 학생 수가 줄어 폐교 위기에 놓인 학교 건물이 주민을 위한 도서관으로 바뀌어 활용되고 있다. The option about building new libraries to attract pupils misreads the headline, the one about a library closing reverses the situation, and the last invents an abolished system."
+        },
+        {
+          "type": "reading",
+          "q": "Choose the sentence that best explains the newspaper headline.\n작년보다 빨라진 벚꽃 개화, 봄 축제 일정 줄줄이 앞당겨",
+          "options": [
+            "벚꽃이 늦게 피어 봄 축제 일정이 잇따라 연기되고 있다.",
+            "축제가 앞당겨져서 벚꽃이 일찍 피게 되었다.",
+            "벚꽃이 예년보다 일찍 피면서 봄 축제의 날짜가 잇따라 앞당겨지고 있다.",
+            "벚꽃 축제 때문에 꽃이 피는 시기를 조절하고 있다."
+          ],
+          "answer": 2,
+          "explain": "빨라진 개화 means the blossoms bloom earlier and 앞당겨 means 'moved earlier', so festival dates are brought forward one after another: 벚꽃이 예년보다 일찍 피면서 봄 축제의 날짜가 잇따라 앞당겨지고 있다. The other options say the blossoms are late, reverse cause and effect, or claim the blooming time is controlled, none of which the headline says."
+        },
+        {
+          "type": "reading",
+          "passage": 0,
+          "q": "Choose the best answer that matches the text.",
+          "options": [
+            "주요 노선을 짧고 일정한 간격으로 운행한 것이 이용객 증가로 이어졌다.",
+            "요금을 크게 내린 것이 이용객 증가의 가장 큰 이유였다.",
+            "새 차량을 많이 들여온 뒤 이용객이 두 배로 늘었다.",
+            "노선을 더 많이 만들어 복잡하게 한 것이 효과를 보았다."
+          ],
+          "answer": 0,
+          "explain": "The text says the key was running main lines every ten minutes, so 주요 노선을 짧고 일정한 간격으로 운행한 것이 이용객 증가로 이어졌다 is correct. The text explicitly rules out new vehicles and lower fares, and the routes were simplified, not multiplied."
+        },
+        {
+          "type": "reading",
+          "passage": 0,
+          "q": "What is the main idea of the text?",
+          "options": [
+            "대중교통 요금을 낮추는 것이 이용객을 늘리는 가장 확실한 방법이다.",
+            "노선을 단순하게 하려면 새로운 차량을 도입해야 한다.",
+            "시민들은 요금보다 기다림의 불확실성을 더 부담스러워하므로 배차 간격을 개선하는 것이 효과적이다.",
+            "시민들은 시간표를 꼼꼼히 확인하는 습관을 길러야 한다."
+          ],
+          "answer": 2,
+          "explain": "The last sentence sums up the point: people mind the uncertainty of waiting more than the fare, so shorter and regular intervals work: 시민들은 요금보다 기다림의 불확실성을 더 부담스러워하므로 배차 간격을 개선하는 것이 효과적이다. The text denies that fares or vehicles were the reason, and it is about not needing to check the timetable, not about building the habit of checking."
+        },
+        {
+          "type": "reading",
+          "passage": 1,
+          "q": "What is the purpose of the text?",
+          "options": [
+            "전시관 휴관 사실을 알리고 양해를 구하려고",
+            "지난 전시의 관람객 수를 자랑하려고",
+            "박물관 건물의 보수 비용을 모금하려고",
+            "새로운 문화센터의 개관을 홍보하려고"
+          ],
+          "answer": 0,
+          "explain": "After thanking visitors, the text announces a six-month closure and asks for understanding (양해 부탁드립니다), so its purpose is 전시관 휴관 사실을 알리고 양해를 구하려고. The visitor number is mentioned only in thanks, no donation is requested, and the cultural center is only a temporary venue."
+        },
+        {
+          "type": "reading",
+          "passage": 1,
+          "q": "Choose the statement that matches the text.",
+          "options": [
+            "전시관은 내년 3월에 다시 문을 연다.",
+            "지붕 보수가 끝나서 전시관을 닫는다.",
+            "석 달 동안 관람객이 2만 명에 못 미쳤다.",
+            "휴관 중에도 소장품 일부는 다른 곳에서 볼 수 있다."
+          ],
+          "answer": 3,
+          "explain": "The text says part of the collection will be shown at a nearby cultural center during the closure, so 휴관 중에도 소장품 일부는 다른 곳에서 볼 수 있다 is true. The hall closes (not reopens) next March, the repair is still needed, and visitors numbered over 20,000."
+        }
+      ]
+    },
+    {
+      "name": "긴 글 읽기 (Longer Texts)",
+      "passages": [
+        {
+          "text": "기차가 서지 않게 된다는 소식을 들었을 때, 삼십 년 가까이 이 간이역을 지켜 온 역장은 말없이 대합실의 낡은 의자를 닦기 시작했다. 하루에 승객이 열 명도 안 되는 역이니 (㉠) 일이라고 마을 사람들조차 고개를 끄덕였다. 그러나 그에게 이 역은 단순한 일터가 아니었다. 새벽마다 첫 열차를 맞으며 학교 가는 아이들에게 손을 흔들어 주던 곳이었고, 도시로 떠나는 청년들의 눈물을 묵묵히 지켜본 곳이었다. 마지막 열차가 들어오던 날, 그는 평소처럼 깃발을 들고 승강장에 섰다. 열차가 멀어지고 선로 위로 적막이 내려앉은 뒤에도 그는 한동안 깃발을 내리지 못했다. 【깃발을 쥔 손이 가늘게 떨렸고, 그는 아무도 보지 않는 승강장에서 끝내 소리 죽여 울었다.】",
+          "p": "",
+          "k": "When the news came that trains would no longer stop there, the stationmaster, who had kept this small halt for almost thirty years, silently began to wipe the old chairs in the waiting room. With fewer than ten passengers a day, even the villagers nodded that it was a matter to be (㉠). But to the stationmaster, the station was not just a workplace. It was where they had greeted the first train every dawn and waved to children on their way to school, and where they had quietly watched young people leave for the city in tears. On the day of the last train, the stationmaster stood on the platform with the flag as usual. Even after the train had pulled away and silence settled over the tracks, they could not lower the flag for a while. 【The hand holding the flag trembled slightly, and on the platform where no one was watching, they finally wept without a sound.】"
+        },
+        {
+          "text": "한 연구진은 낯선 도시에서 길을 찾는 두 집단을 비교했다. 한 집단은 내비게이션의 음성 안내만 따라 이동했고, 다른 집단은 종이 지도를 보며 스스로 경로를 정했다. 이틀 뒤 출발점에서 목적지까지 가는 길을 지도에 그려 보게 하자 지도를 사용한 집단이 훨씬 정확하게 경로를 재현했다. (㉠) 연구진은 이 차이가 길을 '따라가는' 것과 길을 '이해하는' 것의 차이에서 비롯된다고 설명한다. 안내만 따라가는 사람은 다음 갈림길에서 무엇을 할지만 생각하기 때문에 주변 풍경이나 전체 구조를 머릿속에 담지 않는다. (㉡) 반면 지도를 보는 사람은 자신의 위치를 전체 속에서 끊임없이 가늠해야 하므로 공간에 대한 기억이 더 깊이 남는다. (㉢) 물론 내비게이션이 주는 편리함을 부정할 수는 없다. (㉣) 다만 편리함을 얻는 대신 우리가 잃는 능력이 무엇인지는 한 번쯤 생각해 볼 필요가 있다.",
+          "p": "",
+          "k": "A research team compared two groups finding their way in an unfamiliar city. One group moved by following only the voice guidance of a navigation system, while the other looked at a paper map and chose its own route. Two days later, when asked to draw the route from the starting point to the destination on a map, the group that had used the map reproduced the route far more accurately. (㉠) The researchers explain that this difference stems from the difference between 'following' a road and 'understanding' it. A person who only follows guidance thinks only about what to do at the next fork, and so does not take the surroundings or the overall structure into their head. (㉡) By contrast, a person who reads a map must constantly gauge their position within the whole, so the memory of the space remains more deeply. (㉢) Of course, the convenience that navigation offers cannot be denied. (㉣) Still, it is worth thinking once about what ability we lose in exchange for gaining convenience."
+        },
+        {
+          "text": "배달 음식 시장이 커지면서 가정마다 쌓이는 일회용 용기도 눈에 띄게 늘었다. 한 번 쓰고 버리는 용기가 하루에도 수십만 개씩 쏟아져 나오지만, 정작 우리는 그 양을 실감하지 못한다. 그렇다면 소비자가 마음만 먹으면 해결될 문제일까? 사정은 그리 간단하지 않다. 다회용기를 쓰고 싶어도 주문 단계에서 선택할 수 있는 가게가 드물고, 쓴 용기를 어디에 내놓아야 할지 알려 주는 곳도 마땅치 않기 때문이다. 불편을 감수하라는 호소만으로는 한계가 있을 수밖에 없다. 물론 개인의 실천은 소중하다. 그러나 선의에 기댄 실천은 오래가지 못한다. 다회용기를 선택하는 것이 일회용기를 선택하는 것만큼 쉽고 값싸게 느껴지도록 수거와 세척 체계를 갖추는 일이 시급하다. 이용자가 편해야 습관이 바뀌고, 습관이 바뀌어야 쓰레기가 줄어든다.",
+          "p": "",
+          "k": "As the delivery food market has grown, the disposable containers piling up in each household have noticeably increased. Hundreds of thousands of containers that are used once and thrown away pour out every day, yet we hardly feel how many there are. Then, is it a problem that will be solved if consumers simply make up their minds? Things are not that simple. Even if one wants to use a reusable container, few shops let you choose it at the ordering stage, and there is hardly anywhere that tells you where to put the used containers. Appeals asking people to put up with inconvenience are bound to have limits. Of course, individual effort is precious. But effort that relies on goodwill does not last. What is urgent is to set up a collection and washing system so that choosing a reusable container feels as easy and cheap as choosing a disposable one. Habits change only when it is convenient for users, and waste decreases only when habits change."
+        },
+        {
+          "text": "주방장은 내가 만든 육수를 한 숟갈 떠서 입에 대더니 말없이 싱크대에 쏟아 버렸다. 세 번째였다. 나는 새벽 네 시에 나와 뼈를 고았고, 불 조절을 위해 한시도 자리를 뜨지 않았다. 대체 무엇이 부족하다는 것인지 묻고 싶었지만 목구멍까지 올라온 말을 삼켰다. 주방장은 앞치마를 벗으며 \"내일 다시 해 봐.\" 한마디를 던지고 나갔다. 나는 텅 빈 솥을 한참 들여다보았다. 그때 설거지를 하던 선배가 곁으로 와 나직이 말했다. \"주방장님은 사실 맛이 아니라 네 손을 보고 계셔. 불 앞에서 조급해지는 버릇을 고치라는 거야.\" 【나는 그제야 육수가 아니라 내 마음이 끓어 넘치고 있었다는 것을 깨달았고, 얼굴이 화끈거렸다.】",
+          "p": "",
+          "k": "The head chef scooped up a spoonful of the broth I had made, tasted it, and poured it into the sink without a word. It was the third time. I had come in at four in the morning to simmer the bones, and I had not left my spot for a moment to control the heat. I wanted to ask what on earth was lacking, but I swallowed the words that had risen to my throat. Taking off the apron, the head chef said just one thing, \"Do it again tomorrow,\" and walked out. I stared into the empty pot for a long while. Then a senior colleague who was washing dishes came to my side and said quietly, \"The chef is actually not looking at the taste but at your hands. The chef wants you to fix the habit of getting impatient in front of the fire.\" 【Only then did I realize that it was not the broth but my own heart that was boiling over, and my face burned.】"
+        },
+        {
+          "text": "요즘 우리는 기다리는 일에 점점 서툴러지고 있다. 메시지의 답이 몇 분만 늦어도 초조해지고, 영상이 몇 초만 멈춰도 화면을 닫아 버린다. 기다림이 불필요한 낭비로 여겨지는 시대인 것이다. 그러나 곰곰이 따져 보면 우리가 소중히 여기는 것들 대부분은 기다림을 거쳐 우리에게 왔다. 씨앗은 기다려야 싹이 트고, 장독 속의 장은 (㉠) 맛이 깊어진다. 사람 사이의 믿음 또한 하루아침에 생기지 않는다. 기다림은 아무것도 하지 않는 시간이 아니라 무언가가 익어 가도록 내버려 두는 시간이다. 속도를 앞세운 세상에서 기다림을 되찾는다는 것은 어쩌면 삶의 깊이를 되찾는 일인지도 모른다.",
+          "p": "",
+          "k": "These days we are growing ever clumsier at waiting. We grow anxious if the reply to a message is a few minutes late, and close the screen if a video stops for a few seconds. It is an age in which waiting is regarded as pointless waste. Yet, if you think carefully, most of the things we cherish came to us through waiting. A seed sprouts only if you wait, and the sauce in a crock deepens in flavor (㉠). Trust between people, too, does not arise overnight. Waiting is not time of doing nothing, but time of leaving something to ripen. In a world that puts speed first, recovering the habit of waiting may perhaps be recovering the depth of life."
+        },
+        {
+          "text": "도시의 밤은 더 이상 어둡지 않다. 가로등과 간판, 건물의 조명이 밤새 켜져 있기 때문이다. (㉠) 그런데 이러한 불빛은 사람의 눈에는 편리할지 몰라도 다른 생물에게는 심각한 위협이 되고 있다. 반딧불이는 짝을 찾기 위해 몸에서 빛을 내는데, 인공조명이 환한 곳에서는 상대의 신호를 알아보지 못한다. (㉡) 한 조사에 따르면 가로등이 설치된 하천 주변의 반딧불이는 그렇지 않은 곳보다 개체 수가 크게 적었다. (㉢) 철새도 마찬가지다. 밤하늘의 별빛을 보고 길을 찾는 새들이 도시의 불빛에 이끌려 건물에 부딪히는 사고가 해마다 반복된다. (㉣) 이에 일부 지자체는 조명의 방향을 아래로 향하게 하고 밝기를 낮추는 등 빛 공해를 줄이는 방안을 마련하고 있다.",
+          "p": "",
+          "k": "The city night is no longer dark. This is because streetlights, signboards and building lights stay on all night. (㉠) Yet these lights, though convenient to human eyes, have become a serious threat to other living things. Fireflies give off light from their bodies to find mates, but where artificial lighting is bright they cannot recognize their partner's signal. (㉡) According to one survey, fireflies near streams with streetlights were far fewer in number than in places without them. (㉢) The same goes for migratory birds. Birds that find their way by starlight in the night sky are drawn to city lights and collide with buildings, an accident repeated every year. (㉣) In response, some local governments are devising measures to reduce light pollution, such as pointing lights downward and lowering their brightness."
+        },
+        {
+          "text": "도예가 윤서하 씨의 작업실에는 깨진 그릇 조각이 가득 쌓인 항아리가 있다. 가마에서 꺼낸 그릇 가운데 마음에 차지 않는 것은 가차 없이 깨뜨려 모아 둔 것이다. 윤 씨는 이십 년째 같은 모양의 찻잔만 빚어 왔다. 새로운 형태를 시도해 보라는 권유도 많았으나 번번이 고개를 저었다. 똑같은 잔을 빚는 일은 지루한 반복이 아니라, 손끝의 아주 작은 흔들림까지 알아차리는 훈련이라는 것이다. 어느 해에는 천 개를 구워 겨우 서른 개만 세상에 내놓았다. 사람들은 윤 씨를 고집이 센 장인이라 하지만, 정작 본인은 자신을 '같은 길을 오래 걷는 사람'이라고 소개한다. 올가을 열리는 첫 개인전에는 지난 이십 년의 잔 백 점이 나란히 놓인다. 모양은 같으나 어느 하나도 같지 않은 잔들 앞에서 관람객은 시간이 만든 미세한 차이를 읽게 될 것이다.",
+          "p": "",
+          "k": "In the studio of the potter Yun Seoha, there is a jar piled full of broken pieces of pots. Whenever a piece taken out of the kiln falls short of Yun's standards, Yun smashes it without hesitation and keeps the shards there. For twenty years Yun has shaped only teacups of the same form. Many have urged Yun to try new forms, but each time Yun shook their head. Making the same cup is not dull repetition, they say, but training to notice even the tiniest tremor of the fingertips. One year, Yun fired a thousand and offered only thirty to the world. People call Yun a stubborn craftsperson, but Yun describes themself as 'someone who walks the same road for a long time'. At the first solo exhibition opening this autumn, a hundred cups from the past twenty years will be placed side by side. Before cups that are alike in shape yet no two the same, visitors will read the minute differences that time has made."
+        },
+        {
+          "text": "경제학에서 가치는 흔히 희소성과 함께 설명된다. 물처럼 흔한 것은 값이 싸고, 다이아몬드처럼 구하기 어려운 것은 값이 비싸다는 것이다. 그런데 이 단순한 설명으로는 해명되지 않는 현상이 있다. 사람들은 같은 물건이라도 '한정판'이라는 이름이 붙으면 더 높은 값을 기꺼이 치른다. 실제로 물건의 품질이 달라진 것이 아닌데도 말이다. 이는 사람들이 물건 자체의 쓸모뿐 아니라 (㉠)을 함께 소비하기 때문이다. 남들이 갖기 어려운 것을 가졌다는 만족감이 가격에 얹히는 셈이다. 기업이 일부러 수량을 제한하는 마케팅을 펼치는 것도 이 때문이다. 결국 가치란 물건 속에 고정되어 있는 것이 아니라, 그것을 바라보는 사람들의 마음속에서 만들어지는 것이라고 할 수 있다.",
+          "p": "",
+          "k": "In economics, value is often explained together with scarcity. Common things like water are cheap, and things that are hard to obtain like diamonds are expensive. Yet there is a phenomenon that this simple explanation cannot account for. People gladly pay a higher price for the same item once it bears the name 'limited edition', even though the quality of the item has not actually changed. This is because people consume not only the usefulness of the item itself but also (㉠). The satisfaction of having something that others find hard to get is added on top of the price. This is also why companies deliberately run marketing that limits quantities. In the end, value is not something fixed within an object but something created in the minds of those who look at it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "reading",
+          "passage": 0,
+          "q": "Choose the best expression for (㉠) in the text.",
+          "options": [
+            "어쩔 수 없이 받아들여야 하는",
+            "마을의 자랑으로 삼을 만한",
+            "서둘러 새로 시작해야 하는",
+            "누구에게나 반가운"
+          ],
+          "answer": 0,
+          "explain": "With fewer than ten passengers a day, even villagers nodded that closing the stop was 어쩔 수 없이 받아들여야 하는 ('something one has to accept'). 마을의 자랑 and 누구에게나 반가운 do not fit a closure, and nothing suggests anyone wants to start something anew in a hurry."
+        },
+        {
+          "type": "reading",
+          "passage": 0,
+          "q": "Choose the feeling shown in the part in 【 】.",
+          "options": [
+            "마을 사람들이 무관심한 것에 대한 분노",
+            "새로운 일자리를 얻게 된 기쁨",
+            "자신의 실수에 대한 후회",
+            "오랜 세월 지켜 온 역과 작별하는 아쉬움과 슬픔"
+          ],
+          "answer": 3,
+          "explain": "The stationmaster, trembling and weeping alone on the last day after thirty years at the station, shows 오랜 세월 지켜 온 역과 작별하는 아쉬움과 슬픔. The text never mentions anger at the villagers, a new job or a mistake of the stationmaster's own."
+        },
+        {
+          "type": "reading",
+          "passage": 1,
+          "q": "Choose the statement that matches the text.",
+          "options": [
+            "내비게이션을 사용한 집단이 길을 더 정확하게 기억했다.",
+            "지도를 사용한 집단이 이틀 뒤 경로를 더 정확하게 그렸다.",
+            "두 집단 모두 지도를 보며 경로를 정했다.",
+            "연구진은 내비게이션 사용을 금지해야 한다고 주장한다."
+          ],
+          "answer": 1,
+          "explain": "The experiment says the group that used the paper map reproduced the route far more accurately, which is 지도를 사용한 집단이 이틀 뒤 경로를 더 정확하게 그렸다. Only one group used a map, the navigation group remembered less, and the researchers merely suggest thinking about what is lost, not banning navigation."
+        },
+        {
+          "type": "reading",
+          "passage": 1,
+          "q": "Choose where the following sentence fits best.\n이처럼 자신의 위치를 끊임없이 확인하며 길을 판단하는 과정이 공간에 대한 기억을 단단하게 만든다.",
+          "options": [
+            "㉠",
+            "㉡",
+            "㉢",
+            "㉣"
+          ],
+          "answer": 2,
+          "explain": "이처럼 sums up the sentence about the map reader constantly gauging their position within the whole (자신의 위치), so it fits right after that sentence, at ㉢. At ㉠ and ㉡ the map reader's position-checking has not yet been described (㉡ even follows the sentence about the person who only follows guidance), and at ㉣ the topic has already turned to convenience."
+        },
+        {
+          "type": "reading",
+          "passage": 2,
+          "q": "What is the writer's attitude in the text?",
+          "options": [
+            "소비자의 소비 습관을 전적으로 비난하고 있다.",
+            "편리한 배달 문화에서 생기는 문제를 개인의 선의에만 맡기지 말고 제도로 해결해야 한다고 보고 있다.",
+            "일회용품 사용은 불가피하므로 그대로 두어야 한다고 보고 있다.",
+            "업체들의 자발적인 노력이 곧 문제를 해결할 것이라고 낙관하고 있다."
+          ],
+          "answer": 1,
+          "explain": "The writer says individual practice is precious but cannot last on goodwill alone and calls for a collection and washing system, so the attitude is 개인의 선의에만 맡기지 말고 제도로 해결해야 한다. The writer does not blame consumers wholly, does not accept disposables as unavoidable, and never expects businesses to fix it voluntarily."
+        },
+        {
+          "type": "reading",
+          "passage": 2,
+          "q": "What is the main idea of the text?",
+          "options": [
+            "배달 용기 쓰레기를 줄이려면 다회용기를 쉽게 쓸 수 있는 체계를 마련해야 한다.",
+            "배달 음식의 소비를 줄이는 것이 환경 보호의 첫걸음이다.",
+            "일회용 용기의 사용량은 정확히 파악하기 어렵다.",
+            "소비자가 불편을 감수하면 쓰레기 문제는 곧 해결된다."
+          ],
+          "answer": 0,
+          "explain": "The conclusion is that convenience must be built into the system (collection and washing) so habits change, which is 다회용기를 쉽게 쓸 수 있는 체계를 마련해야 한다. Reducing deliveries is never proposed, the amount is only a side remark, and the text says appeals for putting up with inconvenience have limits."
+        },
+        {
+          "type": "reading",
+          "passage": 3,
+          "q": "Choose the feeling shown in the part in 【 】.",
+          "options": [
+            "선배의 참견에 화가 나 있다",
+            "주방장이 자신을 믿어 주지 않아 서운하다",
+            "자신의 조급함을 알아차리고 부끄러워하고 있다",
+            "자신의 노력이 인정받아 뿌듯하다"
+          ],
+          "answer": 2,
+          "explain": "Realizing that it was the narrator's own heart boiling over, and feeling their face burn, shows 자신의 조급함을 알아차리고 부끄러워하고 있다. The narrator does not resent the colleague, there is no hint of feeling distrusted, and being sent back three times is the opposite of being recognized."
+        },
+        {
+          "type": "reading",
+          "passage": 3,
+          "q": "Choose the statement that matches the text.",
+          "options": [
+            "주방장은 육수가 부족한 이유를 자세히 설명해 주었다.",
+            "나는 불 조절을 하는 동안 자주 자리를 비웠다.",
+            "선배는 조급해지는 버릇을 고치라는 것이 주방장의 뜻이라고 말했다.",
+            "나는 주방장에게 무엇이 부족한지 직접 물어보았다."
+          ],
+          "answer": 2,
+          "explain": "The senior colleague says the chef wants the narrator to fix the habit of getting impatient, so 선배는 조급해지는 버릇을 고치라는 것이 주방장의 뜻이라고 말했다 is correct. The chef gave no explanation, the narrator never left the stove and swallowed the question instead of asking it."
+        },
+        {
+          "type": "reading",
+          "passage": 4,
+          "q": "Choose the best expression for (㉠) in the text.",
+          "options": [
+            "서둘러 뚜껑을 열어 볼수록",
+            "시간이 쌓여 갈수록",
+            "햇볕에 오래 두지 않을수록",
+            "자주 옮겨 놓을수록"
+          ],
+          "answer": 1,
+          "explain": "The surrounding sentences stress that valuable things come through waiting, so the sauce in the crock deepens in flavor 시간이 쌓여 갈수록 ('as time accumulates'). Opening the lid in a hurry, avoiding sun or moving the crock often has nothing to do with waiting and the text does not support them."
+        },
+        {
+          "type": "reading",
+          "passage": 4,
+          "q": "What is the writer's attitude in the text?",
+          "options": [
+            "기다림은 낭비이므로 속도를 더 높여야 한다고 주장하고 있다.",
+            "빠름만 앞세우는 풍조를 아쉬워하며 기다림의 가치를 되새기고 있다.",
+            "기술 발달 덕분에 기다릴 필요가 없어진 것을 반기고 있다.",
+            "사람 사이의 믿음은 기다린다고 해서 생기지 않는다고 단정하고 있다."
+          ],
+          "answer": 1,
+          "explain": "The writer laments that waiting is seen as waste and ends by saying recovering it may restore depth to life, so the attitude is 빠름만 앞세우는 풍조를 아쉬워하며 기다림의 가치를 되새기고 있다. The other options say the opposite of what the text argues."
+        },
+        {
+          "type": "reading",
+          "passage": 5,
+          "q": "Choose where the following sentence fits best.\n이처럼 인공조명은 곤충과 새를 가리지 않고 생물의 생존을 위협한다.",
+          "options": [
+            "㉠",
+            "㉡",
+            "㉢",
+            "㉣"
+          ],
+          "answer": 3,
+          "explain": "이처럼 with 곤충과 새 sums up both examples, the fireflies (insects) and the migratory birds, so it fits only after the bird example, at ㉣, before the text moves on to local governments' measures. At ㉠–㉢ only the fireflies, or not even they, have been mentioned, so 곤충과 새 would have no basis."
+        },
+        {
+          "type": "reading",
+          "passage": 5,
+          "q": "Choose the statement that matches the text.",
+          "options": [
+            "철새는 도시의 불빛 덕분에 길을 더 잘 찾는다.",
+            "가로등이 있는 하천에 반딧불이가 더 많았다.",
+            "모든 지자체가 조명을 더 밝게 하는 방안을 마련했다.",
+            "반딧불이는 몸에서 내는 빛으로 짝을 찾는다."
+          ],
+          "answer": 3,
+          "explain": "The text says fireflies give off light to find mates, so 반딧불이는 몸에서 내는 빛으로 짝을 찾는다 is true. Migratory birds collide with buildings because of city lights, fireflies were fewer near streetlights, and some local governments dim the lights."
+        },
+        {
+          "type": "reading",
+          "passage": 6,
+          "q": "Choose the statement that matches the text.",
+          "options": [
+            "윤서하 씨는 새로운 형태의 그릇을 꾸준히 시도해 왔다.",
+            "올가을의 개인전은 윤서하 씨의 두 번째 개인전이다.",
+            "윤서하 씨는 마음에 차지 않는 그릇을 깨뜨려 모아 둔다.",
+            "윤서하 씨는 구운 그릇을 모두 세상에 내놓았다."
+          ],
+          "answer": 2,
+          "explain": "The first lines say that unsatisfactory pieces are smashed and kept in a jar, matching 마음에 차지 않는 그릇을 깨뜨려 모아 둔다. Yun makes only one cup shape, this autumn is the first solo exhibition, and out of a thousand only thirty were offered."
+        },
+        {
+          "type": "reading",
+          "passage": 6,
+          "q": "Choose the best title for the text.",
+          "options": [
+            "새로운 형태에 도전하는 젊은 도예가",
+            "같은 잔을 빚는 이십 년, 반복이 만든 깊이",
+            "깨진 그릇을 버리지 못하는 사람들",
+            "고집 때문에 외면받는 전통 공예"
+          ],
+          "answer": 1,
+          "explain": "The text follows a potter who has made the same cup for twenty years and sees repetition as training, so 같은 잔을 빚는 이십 년, 반복이 만든 깊이 fits. Yun avoids new forms, the broken pieces are a side detail, and the craft is not shunned."
+        },
+        {
+          "type": "reading",
+          "passage": 7,
+          "q": "Choose the best expression for (㉠) in the text.",
+          "options": [
+            "그 물건을 소유함으로써 얻는 심리적 만족",
+            "그 물건을 만드는 데 들어간 노동의 양",
+            "그 물건을 보관하는 데 드는 비용",
+            "그 물건의 포장과 배송 방식"
+          ],
+          "answer": 0,
+          "explain": "The next sentence refers to 'the satisfaction of having something others find hard to get', so (㉠) is 그 물건을 소유함으로써 얻는 심리적 만족. Labor, storage cost and packaging are never mentioned, and quality is said not to have changed."
+        },
+        {
+          "type": "reading",
+          "passage": 7,
+          "q": "What is the main idea of the text?",
+          "options": [
+            "희소한 물건은 반드시 품질이 우수하다.",
+            "가치는 물건에 고정되어 있는 것이 아니라 사람들의 심리에 따라 만들어지기도 한다.",
+            "기업은 수량을 제한하는 마케팅을 중단해야 한다.",
+            "물처럼 흔한 것은 가치가 전혀 없다."
+          ],
+          "answer": 1,
+          "explain": "The last sentence states the point: value is created in people's minds, not fixed in objects, which is 가치는 … 사람들의 심리에 따라 만들어지기도 한다. The text says quality does not change with 'limited edition', it only explains the marketing practice without criticizing it, and water is just an illustration of low price."
+        }
+      ]
+    }
+  ]
+}
