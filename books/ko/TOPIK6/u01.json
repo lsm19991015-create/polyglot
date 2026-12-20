@@ -87,26 +87,106 @@
     }
   ],
   "vocab": [
-    { "w": "절개", "r": "", "k": "fidelity, steadfast integrity" },
-    { "w": "지조", "r": "", "k": "principle, constancy of conviction" },
-    { "w": "청렴", "r": "", "k": "integrity, incorruptibility" },
-    { "w": "청빈", "r": "", "k": "honest poverty" },
-    { "w": "궁핍", "r": "", "k": "destitution, hardship" },
-    { "w": "비굴하다", "r": "", "k": "to be servile, abject" },
-    { "w": "체면", "r": "", "k": "face, dignity" },
-    { "w": "자존심", "r": "", "k": "pride, self-respect" },
-    { "w": "유혹", "r": "", "k": "temptation" },
-    { "w": "양심", "r": "", "k": "conscience" },
-    { "w": "신념", "r": "", "k": "conviction, belief" },
-    { "w": "구차하다", "r": "", "k": "to be wretched, to be abject (in begging)" },
-    { "w": "의연하다", "r": "", "k": "to be composed, resolute" },
-    { "w": "고결하다", "r": "", "k": "to be noble, lofty" },
-    { "w": "굶주리다", "r": "", "k": "to starve, to go hungry" },
-    { "w": "멸시", "r": "", "k": "contempt, scorn" },
-    { "w": "굴복하다", "r": "", "k": "to yield, to submit" },
-    { "w": "결백", "r": "", "k": "innocence, purity" },
-    { "w": "떳떳하다", "r": "", "k": "to be upright, with nothing to be ashamed of" },
-    { "w": "타협하다", "r": "", "k": "to compromise" }
+    {
+      "w": "절개",
+      "r": "",
+      "k": "fidelity, steadfast integrity"
+    },
+    {
+      "w": "지조",
+      "r": "",
+      "k": "principle, constancy of conviction"
+    },
+    {
+      "w": "청렴",
+      "r": "",
+      "k": "integrity, incorruptibility"
+    },
+    {
+      "w": "청빈",
+      "r": "",
+      "k": "honest poverty"
+    },
+    {
+      "w": "궁핍",
+      "r": "",
+      "k": "destitution, hardship"
+    },
+    {
+      "w": "비굴하다",
+      "r": "",
+      "k": "to be servile, abject"
+    },
+    {
+      "w": "체면",
+      "r": "",
+      "k": "face, dignity"
+    },
+    {
+      "w": "자존심",
+      "r": "",
+      "k": "pride, self-respect"
+    },
+    {
+      "w": "유혹",
+      "r": "",
+      "k": "temptation"
+    },
+    {
+      "w": "양심",
+      "r": "",
+      "k": "conscience"
+    },
+    {
+      "w": "신념",
+      "r": "",
+      "k": "conviction, belief"
+    },
+    {
+      "w": "구차하다",
+      "r": "",
+      "k": "to be wretched, to be abject (in begging)"
+    },
+    {
+      "w": "의연하다",
+      "r": "",
+      "k": "to be composed, resolute"
+    },
+    {
+      "w": "고결하다",
+      "r": "",
+      "k": "to be noble, lofty"
+    },
+    {
+      "w": "굶주리다",
+      "r": "",
+      "k": "to starve, to go hungry"
+    },
+    {
+      "w": "멸시",
+      "r": "",
+      "k": "contempt, scorn"
+    },
+    {
+      "w": "굴복하다",
+      "r": "",
+      "k": "to yield, to submit"
+    },
+    {
+      "w": "결백",
+      "r": "",
+      "k": "innocence, purity"
+    },
+    {
+      "w": "떳떳하다",
+      "r": "",
+      "k": "to be upright, with nothing to be ashamed of"
+    },
+    {
+      "w": "타협하다",
+      "r": "",
+      "k": "to compromise"
+    }
   ],
   "dialogue": {
     "scene": "A literature professor discusses a classic novel with students at a university in Hyehwa, Seoul",
@@ -266,7 +346,7 @@
     },
     {
       "type": "grammar",
-      "q": "Choose the best expression for the blank.\nA: 월급이 적다고 부정한 돈을 받으실 건가요?\nB: 아니요, 월급이 (　　) 부정한 돈은 받지 않겠습니다.",
+      "q": "Choose the best expression for the blank.\n가: 월급이 적다고 부정한 돈을 받으실 건가요?\n나: 아니요, 월급이 (　　) 부정한 돈은 받지 않겠습니다.",
       "options": [
         "적기에",
         "적은 데다",
