@@ -255,7 +255,9 @@ function tts(seg, out) {
   // 음성: 구간마다 앞 쉼 150ms + 낭독 + 뒤 쉼 p(기본 400ms), 24kHz 모노 wav
   let concatImgs = '', concatAud = '', total = 0; const durs = [];
   for (const it of list) {
-    const mp3 = path.join(AU, it.id + '.mp3'), wav = path.join(AU, it.id + '.wav');
+    // 음성 파일 이름에 낭독 내용의 해시를 넣어, 대본을 고치면 그 구간만 새로 받음(예전 음성이 섞이지 않게)
+    const h = require('crypto').createHash('sha1').update([it.seg.l, it.seg.s, it.seg.slow ? 1 : 0].join('|')).digest('hex').slice(0, 10);
+    const mp3 = path.join(AU, it.id + '-' + h + '.mp3'), wav = path.join(AU, it.id + '.wav');
     tts(it.seg, mp3);
     const post = (it.seg.p ?? 400) / 1000;
     execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', mp3, '-af', `adelay=150:all=1,apad=pad_dur=${post}`, '-ar', '24000', '-ac', '1', wav]);
@@ -270,9 +272,10 @@ function tts(seg, out) {
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(DIR, 'auds.txt'), path.join(DIR, 'narration.wav')]);
   const outMp4 = path.resolve(OUT);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(DIR, 'imgs.txt'), '-i', path.join(DIR, 'narration.wav'),
-    // 슬라이드 영상이라 720p·15fps·crf 23 으로 충분(1과 15MB → 약 7MB), 음성은 모노 64k.
-    '-vf', 'fps=15,scale=1280:720:flags=lanczos,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '23', '-tune', 'stillimage',
-    '-c:a', 'aac', '-b:a', '64k', '-ac', '1', '-af', 'loudnorm=I=-16:TP=-1.5', '-shortest', '-movflags', '+faststart', outMp4]);
+    // YouTube 업로드용(6과부터): 1080p·30fps·crf 18, 음성 48kHz AAC 192k.
+    // YouTube가 다시 압축하므로 원본은 넉넉하게. (1~5과는 720p·15fps·crf 23·모노 64k 로 만들었음)
+    '-vf', 'fps=30,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-tune', 'stillimage',
+    '-c:a', 'aac', '-b:a', '192k', '-ac', '1', '-af', 'aresample=48000:resampler=soxr,loudnorm=I=-16:TP=-1.5', '-ar', '48000', '-shortest', '-movflags', '+faststart', outMp4]);
   // 포스터: 첫 슬라이드 첫 화면, 1280px JPEG
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', list[0].png, '-vf', 'scale=1280:720:flags=lanczos', '-q:v', '4', outMp4.replace(/\.mp4$/, '.jpg')]);
   console.log('total sec', total.toFixed(1));
