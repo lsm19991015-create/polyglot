@@ -85,14 +85,17 @@ function make(u, next, { lang, level, hangul, collect }) {
   // 목표 언어 낭독문
   const tgt = s => String(s).replace(/[（(]([^（）()]*)[）)]/g, lang === 'ko' ? '$1' : lang === 'en' ? (m, x) => /^[A-D]$/.test(x) ? x + '. ' : HAN.test(x) ? '' : ', ' + x + ', ' : (m, x) => /[a-zA-Z가-힣+＋]/.test(x) ? '' : x).replace(/[〜～~×✕*]/g, '').replace(/^\s*-|(?<=[\s/])-/g, '')
     .replace(/\s*[/／・]\s*/g, lang === 'ko' || lang === 'en' ? ', ' : '、').replace(/——|—/g, lang === 'zh' ? '。' : ', ').replace(/([。！？!?.])[。]/g, '$1').replace(/^[\s,]+/, '').replace(/\s+,/g, ',').trim();
+  // 낱자는 이름으로 읽는다 (ㅅ → 시옷, ㅏ → 아)
+  const JAMO = Object.fromEntries('ㄱ기역 ㄲ쌍기역 ㄴ니은 ㄷ디귿 ㄸ쌍디귿 ㄹ리을 ㅁ미음 ㅂ비읍 ㅃ쌍비읍 ㅅ시옷 ㅆ쌍시옷 ㅇ이응 ㅈ지읒 ㅉ쌍지읒 ㅊ치읓 ㅋ키읔 ㅌ티읕 ㅍ피읖 ㅎ히읗 ㄳ기역시옷 ㄵ니은지읒 ㄶ니은히읗 ㄺ리을기역 ㄻ리을미음 ㄼ리을비읍 ㄾ리을티읕 ㄿ리을피읖 ㅀ리을히읗 ㅄ비읍시옷 ㅏ아 ㅐ애 ㅑ야 ㅒ얘 ㅓ어 ㅔ에 ㅕ여 ㅖ예 ㅗ오 ㅘ와 ㅙ왜 ㅚ외 ㅛ요 ㅜ우 ㅝ워 ㅞ웨 ㅟ위 ㅠ유 ㅡ으 ㅢ의 ㅣ이'.split(' ').map(x => [x[0], x.slice(1)]));
+  const jamo = s => s.replace(/[ㄱ-ㅣ]/g, (c, i) => (/[가-힣ㄱ-ㅣ]/.test(s[i - 1] || '') ? ' ' : '') + JAMO[c] + (/[가-힣]/.test(s[i + 1] || '') ? ' ' : ''));
   // 영어 해설 속 한국어는 한국어 음성으로 이어 읽는다
   const enParts = s => {
     const parts = []; let i = 0; s = String(s);
     const push = (l, t) => { if (!/[a-zA-Z0-9가-힣]/.test(t)) return; const q = parts[parts.length - 1]; if (q && q.l === l) q.s += (l === 'ko' && !/[,.?!]$/.test(q.s) ? ', ' : ' ') + t; else parts.push({ l, s: t, slow: l === 'ko' && easy || undefined }); };
-    for (const m of s.matchAll(/([×✕*])?[-~]?[(（]?[가-힣][가-힣0-9\s,.?!~/()（）·…-]*[가-힣)）](?:[?!])?|([×✕*])?[-~]?[가-힣]/g)) {
+    for (const m of s.matchAll(/([×✕*])?[-~]?[(（]?[가-힣ㄱ-ㅣ][가-힣ㄱ-ㅣ0-9\s,.?!~/()（）·…-]*[가-힣ㄱ-ㅣ)）](?:[?!])?|([×✕*])?[-~]?[가-힣ㄱ-ㅣ]/g)) {
       push('en', clean(s.slice(i, m.index).replace(/[()（）]/g, ', ')) + (m[1] || m[2] ? (/wrong|incorrect/i.test(s) ? '' : ', incorrect:') : ''));
       let t = m[0]; const o = (t.match(/[(（]/g) || []).length, c = (t.match(/[)）]/g) || []).length; if (c > o) t = t.replace(/[)）]$/, '');
-      push('ko', clean(tgt(t))); i = m.index + m[0].length;
+      push('ko', clean(jamo(tgt(t)))); i = m.index + m[0].length;
     }
     push('en', clean(s.slice(i).replace(/[()（）]/g, ', ')));
     return parts;
@@ -224,6 +227,18 @@ function make(u, next, { lang, level, hangul, collect }) {
     ex(T('수고하셨습니다.', 'Well done.')),
     say(fin[0], fin[1], null, 1500),
   ]);
+  // 마지막 손질: 음성이 소리 내어 읽거나 못 읽는 기호를 정리한다 (자막은 그대로)
+  const COM = { ko: ', ', en: ', ', ja: '、', zh: '，' }, MIN = { ko: ' 빼기 ', en: ' minus ' };
+  const norm = (l, t) => {
+    const c = COM[l];
+    t = t.replace(/\s*[→⇒↔≒＝]\s*/g, c).replace(/[■□●○◆※★☆▶▷☎✕×•₁₂₃🎧]/g, ' ').replace(/[〇]{2,}/g, l === 'ko' ? '땡땡 ' : '').replace(/ı/g, 'i').replace(/±/g, l === 'ko' ? '플러스 마이너스 ' : ' plus or minus ').replace(/÷/g, l === 'ko' ? ' 나누기 ' : ' divided by ').replace(/…+/g, l === 'en' || l === 'ko' ? ', ' : '…');
+    if (l === 'ko' || l === 'en') t = t.replace(/？/g, '?').replace(/！/g, '!').replace(/：/g, ': ').replace(/[「」『』“”]/g, ' ').replace(/[‘’](?![a-z])/g, ' ').replace(/’/g, "'").replace(/\s*[·―–]\s*/g, ', ').replace(/\s*−\s*/g, MIN[l])
+      .replace(/[①-⑨]/g, x => ' ' + (x.charCodeAt(0) - 0x245f) + (l === 'ko' ? '번, ' : ', ')).replace(l === 'en' ? /[\u3400-\u9fff]+/g : /[\u3040-\u30ff\u3400-\u9fff]+/g, ' ');
+    if (l === 'en') t = t.replace(/(^|\s)-(?=[a-zA-Z])/g, '$1');
+    return t.replace(/\s+([,.?!:;、。，])/g, '$1').replace(/([?!])[.,]/g, '$1').replace(/([,、，:])(?:\s*[,、，:])+/g, '$1').replace(/([.。])\s*[,、，]/g, '$1').replace(/^[\s,、，.:]+/, '').replace(/\s{2,}/g, ' ').trim();
+  };
+  for (const s of slides) for (const g of s.segs) { if (g.parts) { for (const x of g.parts) x.s = norm(x.l, x.s); g.parts = g.parts.filter(x => /[\p{L}\p{N}]/u.test(x.s)); g.s = g.parts.map(x => x.s).join(' '); } else g.s = norm(g.l, g.s); }
+  for (const s of slides) s.segs = s.segs.filter(g => /[\p{L}\p{N}]/u.test(g.s));
   return { meta: { lang, ui, crumb: esc(crumb), title, title_en: u.title_en, lvName, langName, goal: u.goal, no: u.no }, slides };
 }
 const load = (lang, level) => fs.readdirSync(path.join(ROOT, 'books', lang, level)).filter(f => /^u\d+\.json$/.test(f)).sort().map(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'books', lang, level, f), 'utf8')));
