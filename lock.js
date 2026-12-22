@@ -14,10 +14,12 @@ const LEVELS={ja:["N5","N4","N3","N2","N1"],ko:["TOPIK1","TOPIK2","TOPIK3","TOPI
 const LT=()=>globalThis.PolyglotLT,B=()=>globalThis.PolyglotBook;
 const name=(lang,i)=>B()?B().label(lang,LEVELS[lang][i]):LEVELS[lang][i];
 /* The level test that judges level i, and whether that test was passed at level i. */
-const testFor=(lang,i)=>lang==="ko"?(i<2?"I":"II"):LEVELS[lang][i];
+/* Korean: the one-grade test L1–L6 once it is published, else TOPIK I or II. Either one opens the next level. */
+const topik=i=>i<2?"I":"II",gradeTest=i=>"L"+(i+1);
+const testFor=(lang,i)=>lang!=="ko"?LEVELS[lang][i]:(LT()?.tests("ko")||[]).some(t=>t.id===gradeTest(i))?gradeTest(i):topik(i);
 function passed(lang,i,st){
- const res=LT()?.results(lang,testFor(lang,i),st)||[];
- return lang==="ko"?res.some(r=>(r.grade||0)>=i+1):res.some(r=>r.pass);
+ const res=id=>LT()?.results(lang,id,st)||[];
+ return lang==="ko"?res(topik(i)).some(r=>(r.grade||0)>=i+1)||res(gradeTest(i)).some(r=>r.pass):res(LEVELS[lang][i]).some(r=>r.pass);
 }
 /* Textbook progress of level i: units, reviews and mock tests finished. Null when the book is not published. */
 function book(lang,i,st){
@@ -54,7 +56,7 @@ function levelOf(route){
  if(p==="book"&&LEVELS[a]&&b)return [a,LEVELS[a].indexOf(b)];
  if(p==="courses"&&a)return ["ja",LEVELS.ja.indexOf(a)];
  if(p==="lesson"&&a)return ["ja",LEVELS.ja.indexOf(a)];
- if(p==="lt"&&LEVELS[a]&&b)return [a,a==="ko"?(b==="I"?0:b==="II"?2:-1):LEVELS[a].indexOf(b)];
+ if(p==="lt"&&LEVELS[a]&&b)return [a,a==="ko"?(b==="I"?0:b==="II"?2:/^L[1-6]$/.test(b)?Number(b[1])-1:-1):LEVELS[a].indexOf(b)];
  if(p==="studio"){
   const code=["ko","en","zh"].includes(a)?a:"ja",rest=code==="ja"?[a,b,c,d]:[b,c,d];
   const S=globalThis.KotobaStudio;if(!S)return null;

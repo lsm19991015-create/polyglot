@@ -105,7 +105,7 @@
       "Yes, I applied it evenly.",
       "We're still waiting for the final logo file.",
       "The trade show was very crowded.",
-      "Yes, the market opens at nine."
+      "It left a mark on the table."
      ],
      "answer": 1,
      "explain": "출원서를 냈느냐는 질문에 아직 최종 로고 파일을 기다린다고 답한 'We're still waiting for the final logo file.'이 정답입니다. 'Yes, I applied it evenly.'는 application과 비슷한 apply를 이용한 함정입니다."
@@ -236,11 +236,11 @@
      "options": [
       "Wait until Tuesday for the whole order",
       "Switch to a different heating product",
-      "Receive part of his order today",
+      "Have part of his order shipped today",
       "Pay extra for delivery on Friday"
      ],
      "answer": 2,
-     "explain": "18장을 오늘 먼저 보내겠다는 제안을 받아들였으므로 'Receive part of his order today'가 정답입니다. 'Wait until Tuesday for the whole order'는 화요일에 들어오는 것이 나머지 수량뿐이라 틀립니다."
+     "explain": "18장을 오늘 먼저 보내겠다는 제안을 받아들였으므로 'Have part of his order shipped today'가 정답입니다. 'Wait until Tuesday for the whole order'는 화요일에 들어오는 것이 나머지 수량뿐이라 틀립니다."
     },
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the woman do this afternoon?",
@@ -307,38 +307,38 @@
      "explain": "파는 품목이 다르니 소비자가 두 상표를 혼동할 가능성이 낮다는 뜻이므로 'The two brands are unlikely to be confused.'가 정답입니다. 'The letter was sent to the wrong business.'는 서한이 우리 이름에 대한 것이 분명해 틀립니다."
     },
     {
-     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nAccording to the man, why do few people take the evening shuttle?",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nAccording to the man, why do few people use the refill station?",
      "script": [
       {
        "s": "W",
-       "t": "Dario, the shuttle trial is two weeks old. How's it going?"
+       "t": "Dario, how's the new detergent refill station doing?"
       },
       {
        "s": "M",
-       "t": "The morning van is nearly full, but the evening one leaves almost empty."
+       "t": "Shoppers stop and look at it, but hardly anyone fills a bottle."
       },
       {
        "s": "W",
-       "t": "Any idea why?"
+       "t": "Is the price putting them off?"
       },
       {
        "s": "M",
-       "t": "It departs at five fifteen, and most people are still at their desks then."
+       "t": "No, it's cheaper than the packaged kind. They just don't have an empty bottle with them."
       },
       {
        "s": "W",
-       "t": "Let's try six o'clock for the rest of the trial."
+       "t": "Then let's lend them one for a small deposit."
       }
      ],
-     "k": "여자: 다리오, 셔틀 시범 운행을 시작한 지 2주 됐네요. 어때요?\n남자: 아침 밴은 거의 만석인데 저녁 밴은 거의 빈 채로 출발해요.\n여자: 이유를 알아요?\n남자: 5시 15분에 출발하는데 그때는 대부분 아직 자리에 있어요.\n여자: 남은 시범 기간에는 6시로 해 봅시다.",
+     "k": "여자: 다리오, 새 세제 리필 코너는 어때요?\n남자: 손님들이 멈춰서 구경은 하는데, 병에 담아 가는 사람은 거의 없어요.\n여자: 가격 때문에 망설이는 걸까요?\n남자: 아니요, 포장 제품보다 싸요. 그냥 빈 병을 안 가지고 있는 거예요.\n여자: 그럼 보증금을 조금 받고 병을 빌려줍시다.",
      "options": [
-      "It does not stop near their homes.",
-      "It is often completely full.",
-      "It costs more than the morning service.",
-      "It leaves before most of them finish work."
+      "They think the price is too high.",
+      "They cannot find it in the store.",
+      "They prefer a different brand.",
+      "They do not have a container with them."
      ],
      "answer": 3,
-     "explain": "5시 15분에는 대부분 아직 일하고 있다고 했으므로 'It leaves before most of them finish work.'가 정답입니다. 'It is often completely full.'은 거의 만석인 아침 밴과 헷갈린 것입니다."
+     "explain": "손님들이 빈 병을 가지고 있지 않다고 했으므로 'They do not have a container with them.'이 정답입니다. 'They think the price is too high.'는 여자가 짐작한 이유일 뿐이고, 남자는 포장 제품보다 싸다고 답했습니다."
     },
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man ask about?",
@@ -443,30 +443,30 @@
      "script": [
       {
        "s": "W",
-       "t": "You've reached the information line for the Bramwell Park commuter shuttle."
+       "t": "You've reached Fennimore Piano Care."
       },
       {
        "s": "W",
-       "t": "The shuttle remains free during the three-month trial."
+       "t": "Our tuners visit homes and schools Tuesday through Saturday."
       },
       {
        "s": "W",
-       "t": "Beginning next week, however, riders must reserve a seat on our app by nine p.m. the night before."
+       "t": "Beginning next week, we'll ask you to email us a photo of your piano before we confirm an appointment."
       },
       {
        "s": "W",
-       "t": "Anyone without a reservation may board only if seats are left."
+       "t": "That way, our tuner can bring the right parts on the first visit. To book, please press one."
       }
      ],
-     "k": "브램웰 파크 통근 셔틀 안내 전화입니다.\n셔틀은 3개월 시범 기간 동안 계속 무료입니다.\n다만 다음 주부터 이용객은 전날 밤 9시까지 앱에서 좌석을 예약해야 합니다.\n예약하지 않은 분은 자리가 남을 때만 탑승할 수 있습니다.",
+     "k": "페니모어 피아노 케어입니다.\n저희 조율사는 화요일부터 토요일까지 가정과 학교를 방문합니다.\n다음 주부터는 예약을 확정하기 전에 피아노 사진을 이메일로 보내 주시도록 요청드릴 예정입니다.\n그러면 조율사가 첫 방문 때 알맞은 부품을 가져갈 수 있습니다. 예약하시려면 1번을 눌러 주세요.",
      "options": [
-      "Riders will need to book seats in advance.",
-      "A fare will be charged for each trip.",
-      "The trial period will come to an end.",
-      "The shuttle will leave at nine p.m."
+      "Customers will be asked to send a photo.",
+      "Tuners will stop visiting schools.",
+      "The business will open on Mondays.",
+      "Appointments will be confirmed by phone."
      ],
      "answer": 0,
-     "explain": "전날 밤까지 좌석을 예약해야 하므로 'Riders will need to book seats in advance.'가 정답입니다. 'The shuttle will leave at nine p.m.'은 예약 마감 시각인 9시를 출발 시각으로 착각한 것입니다."
+     "explain": "다음 주부터 예약을 확정하기 전에 피아노 사진을 보내 달라고 하므로 'Customers will be asked to send a photo.'가 정답입니다. 'Tuners will stop visiting schools.'는 가정과 학교를 방문한다고 했을 뿐 그만둔다는 말이 없어 틀립니다."
     },
     {
      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are the listeners asked to do?",
@@ -511,14 +511,14 @@
       },
       {
        "s": "M",
-       "t": "Order before March thirty-first, and one of our technicians will plan your greenhouse layout at no charge."
+       "t": "Order by March thirty-first, and one of our technicians will plan your greenhouse layout at no charge."
       },
       {
        "s": "M",
        "t": "Installation and timers are sold separately."
       }
      ],
-     "k": "재배 농가 여러분, 여름마다 수도 요금이 오르나요?\n릴스톤 점적 관수 키트는 작업대마다 뿌리에 바로 물을 공급합니다.\n3월 31일 전에 주문하시면 저희 기술자가 온실 배치를 무료로 설계해 드립니다.\n설치와 타이머는 별도 판매입니다.",
+     "k": "재배 농가 여러분, 여름마다 수도 요금이 오르나요?\n릴스톤 점적 관수 키트는 작업대마다 뿌리에 바로 물을 공급합니다.\n3월 31일까지 주문하시면 저희 기술자가 온실 배치를 무료로 설계해 드립니다.\n설치와 타이머는 별도 판매입니다.",
      "options": [
       "Installation at no extra cost",
       "A free design of the layout",
@@ -540,8 +540,8 @@
      "k": "수신: 마케팅 전 직원\n발신: 법무팀\n제목: 신제품명 사용 안내\n\n\"Solvane\" 상표 등록 출원이 5월 6일에 접수되었음을 알려 드립니다. 심사는 보통 8~12개월 걸립니다. 그때까지 모두 몇 가지 규칙을 지켜 주시기 바랍니다.\n\n첫째, 이름에는 ®이 아니라 TM을 붙이세요. ® 기호는 등록이 공식적으로 승인된 뒤에만 쓸 수 있습니다. 둘째, \"Solvane 유리 세정제\"처럼 이름 뒤에는 항상 명사를 붙이세요. 그렇게 하면 이름이 그 제품을 가리키는 일반 명사가 되는 것을 막는 데 도움이 됩니다. 마지막으로, 비슷한 이름을 쓰는 다른 업체를 보더라도 직접 연락하지 마세요. 상세 내용을 저희 팀에 보내 주시면 대응 방법을 결정하겠습니다."
     },
     {
-     "text": "NOTICE: Commuter Shuttle Trial at Harwell Business Park\n\nFrom August 4 to October 31, Harwell Business Park will test a free shuttle between Oswick Station and the park. Vans leave the station at 7:40, 8:10, and 8:40 A.M. and depart from the park's main gate at 5:20 and 6:00 P.M. Each van holds fourteen passengers.\n\nRiders must show a park ID badge. Visitors may ride if their host company requests a day pass at least one day ahead. The shuttle will not run on public holidays.\n\nAt the end of the trial, management will decide whether to continue the service based on two measures: average ridership and the number of cars in the parking lots. Riders are therefore asked to scan their badges every time they board, even if the driver already knows them. Comments may be sent to the transport office until October 15.",
-     "k": "안내: 하웰 비즈니스 파크 통근 셔틀 시범 운행\n\n8월 4일부터 10월 31일까지 하웰 비즈니스 파크는 오스윅역과 단지를 오가는 무료 셔틀을 시범 운행합니다. 밴은 오전 7:40, 8:10, 8:40에 역에서 출발하고, 오후 5:20과 6:00에 단지 정문에서 출발합니다. 밴 한 대에는 14명이 탑니다.\n\n이용객은 단지 출입증을 제시해야 합니다. 방문객은 방문받는 회사가 최소 하루 전에 일일 패스를 신청하면 탈 수 있습니다. 공휴일에는 운행하지 않습니다.\n\n시범 기간이 끝나면 경영진은 평균 이용객 수와 주차장의 차량 수라는 두 가지 기준으로 서비스를 계속할지 결정합니다. 따라서 기사가 이미 얼굴을 알더라도 탈 때마다 출입증을 스캔해 주시기 바랍니다. 의견은 10월 15일까지 교통 담당 부서로 보낼 수 있습니다."
+     "text": "NOTICE: Commuter Shuttle Trial at Harnwick Business Park\n\nFrom August 4 to October 31, Harnwick Business Park will test a free shuttle between Oswick Station and the park. Vans leave the station at 7:40, 8:10, and 8:40 A.M. and depart from the park's main gate at 5:20 and 6:00 P.M. Each van holds fourteen passengers.\n\nRiders must show a park ID badge. Visitors may ride if their host company requests a day pass at least one day ahead. The shuttle will not run on public holidays.\n\nAt the end of the trial, management will decide whether to continue the service based on two measures: average ridership and the number of cars in the parking lots. Riders are therefore asked to scan their badges every time they board, even if the driver already knows them. Comments may be sent to the transport office until October 15.",
+     "k": "안내: 하닉 비즈니스 파크 통근 셔틀 시범 운행\n\n8월 4일부터 10월 31일까지 하닉 비즈니스 파크는 오스윅역과 단지를 오가는 무료 셔틀을 시범 운행합니다. 밴은 오전 7:40, 8:10, 8:40에 역에서 출발하고, 오후 5:20과 6:00에 단지 정문에서 출발합니다. 밴 한 대에는 14명이 탑니다.\n\n이용객은 단지 출입증을 제시해야 합니다. 방문객은 방문받는 회사가 최소 하루 전에 일일 패스를 신청하면 탈 수 있습니다. 공휴일에는 운행하지 않습니다.\n\n시범 기간이 끝나면 경영진은 평균 이용객 수와 주차장의 차량 수라는 두 가지 기준으로 서비스를 계속할지 결정합니다. 따라서 기사가 이미 얼굴을 알더라도 탈 때마다 출입증을 스캔해 주시기 바랍니다. 의견은 10월 15일까지 교통 담당 부서로 보낼 수 있습니다."
     },
     {
      "text": "To: Delphine Marchand, Buyer, Corbett Museum Shop\nFrom: Ignacio Benítez, Kilnfield Ceramics\nDate: September 9\n\nThank you for your order of 120 tile coasters showing the museum's mosaic floor. I need to tell you about one problem. Our supplier has stopped making the blue glaze we used for your samples. We have found a replacement that is slightly darker, and I have sent you two test coasters. If you approve it by September 15, we can still deliver the full order on October 20 as agreed. If you would rather we look for a closer match, delivery would move to late November. The price of $4.50 per coaster will not change either way. Because the problem is on our side, we will also add 12 extra coasters at no charge.\n\n---\n\nTo: Ignacio Benítez\nFrom: Delphine Marchand\nDate: September 12\n\nThe test coasters arrived this morning. The darker blue looks fine to me, and our curator says it is actually closer to the original floor. Please go ahead. One request: could you pack them in fours? We have decided to sell them as sets rather than singly.",
@@ -605,15 +605,15 @@
      "explain": "동사가 원형 continue이므로 if를 생략하고 도치한 'Should'가 정답입니다. 'If'를 쓰려면 demand continues가 되어야 합니다."
     },
     {
-     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll prices in our wholesale catalog are subject to change without ------- notice.",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe wholesale discount applies only to orders ------- 500 dollars.",
      "options": [
-      "former",
-      "early",
-      "prior",
-      "ahead"
+      "exceed",
+      "exceeded",
+      "exceeding",
+      "excessive"
      ],
      "answer": 2,
-     "explain": "'사전 통지 없이'는 without prior notice이므로 'prior'가 정답입니다. 'former'는 '이전의, 전직의'라는 뜻이라 notice와 어울리지 않습니다."
+     "explain": "orders를 뒤에서 꾸미면서 목적어 500 dollars를 취하는 현재분사가 필요하므로 'exceeding'이 정답입니다. 'exceed'는 동사원형이라 전치사 to의 목적어인 orders를 꾸밀 수 없습니다."
     },
     {
      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Oyelaran insisted on reviewing every licensing contract ------- before it was signed.",
@@ -649,15 +649,15 @@
      "explain": "'그 수익금 중 일부'라는 뜻의 a portion of which가 되어야 하므로 'of which'가 정답입니다. 'whose'는 whose portion의 순서로만 쓸 수 있습니다."
     },
     {
-     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe museum shop had ordered ------- more calendars than it could sell, so the rest were given away.",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- unsold calendars will be donated to local schools at the end of January.",
      "options": [
-      "far",
-      "very",
-      "so",
-      "too"
+      "Any",
+      "Every",
+      "Each",
+      "Much"
      ],
      "answer": 0,
-     "explain": "비교급 more를 강조하는 부사는 'far'입니다. 'very'는 비교급을 직접 꾸미지 못합니다."
+     "explain": "복수 명사 calendars 앞에서 '남는 것은 무엇이든'을 뜻하는 'Any'가 정답입니다. 'Every'는 단수 명사 앞에만 쓰므로 calendars와 맞지 않습니다."
     },
     {
      "q": "Part 6 · 지문의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.",
@@ -768,7 +768,7 @@
      "passage": 2
     },
     {
-     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow many coasters will Kilnfield Ceramics most likely send in total?",
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow many coasters will the October delivery most likely contain?",
      "options": [
       "120",
       "132",
