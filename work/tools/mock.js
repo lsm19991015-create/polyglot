@@ -1,0 +1,5 @@
+const login=require('/tmp/claude-0/s/058808953152/scratchpad/dt/devtools/tests/login.js');(async()=>{const {b,p,errs,go}=await login();p.on('dialog',d=>d.accept());
+for(const r of (process.env.R||'ja/N1/t3,ja/N2/t4,ja/N3/t5,ja/N4/t5,en/B2/t5').split(',')){await go('#book/'+r,1600);const x=await p.evaluate(()=>[document.querySelector('h1')?.innerText,document.querySelectorAll('.bk-q').length,document.querySelectorAll('.bk-passage-box').length,document.querySelectorAll('.bk-listen').length]);
+ await p.click('.bk-timer [data-bk-submit]');await p.waitForTimeout(400);const y=await p.evaluate(()=>[document.querySelector('.bk-summary .bk-score')?.innerText,document.querySelectorAll('.bk-explain').length,document.querySelectorAll('.bk-opt.right').length]);
+ const L=r.split('/').slice(0,2).join('/');await go('#book/'+L,500);console.log(r,x.join(' | '),'=>',y.join(' | '),'| list',await p.evaluate(()=>[...document.querySelectorAll('.bk-row b')].slice(-5).map(e=>e.innerText).join('/')));}
+console.log('errs',JSON.stringify(errs));await b.close();})().catch(e=>{console.log('FAIL',e.message.slice(0,300));process.exit(1)});
