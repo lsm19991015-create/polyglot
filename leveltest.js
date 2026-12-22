@@ -12,10 +12,13 @@ const JLPT=(pass,three,minutes)=>({minutes,pass,groups:three
  :[{g:"lang",name:"언어지식(문자·어휘·문법)·독해",max:120,min:38},{g:"listen",name:"청해",max:60,min:19}]});
 const TESTS={
  ja:[["N5","JLPT N5",JLPT(80,false,90)],["N4","JLPT N4",JLPT(90,false,115)],["N3","JLPT N3",JLPT(95,true,140)],["N2","JLPT N2",JLPT(90,true,155)],["N1","JLPT N1",JLPT(100,true,165)]],
- /* HSK 1·2: listening and reading, 100 points each, 120 of 200 to pass (no section minimum). */
+ /* HSK 1·2: listening and reading, 100 points each, 120 of 200 to pass (no section minimum).
+    HSK 3–5: with writing (word order and word use as multiple choice), 180 of 300. */
  zh:[["HSK1","HSK 1급",{minutes:40,pass:120,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0}]}],
      ["HSK2","HSK 2급",{minutes:55,pass:120,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0}]}],
-     ["HSK3","HSK 3급",{minutes:90,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}]],
+     ["HSK3","HSK 3급",{minutes:90,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}],
+     ["HSK4","HSK 4급",{minutes:105,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}],
+     ["HSK5","HSK 5급",{minutes:125,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}]],
 /* TOEIC (English): one test per target score; LC and RC 100 points each, 120 of 200 (60%) to reach the level.
    The ids are the CEFR codes the English books and the level lock use (A1 = TOEIC 300 … C1 = TOEIC 900). */
  en:[["A1","TOEIC 300",{minutes:40,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
