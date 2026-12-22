@@ -19,9 +19,11 @@ function card(lang,route,no,x,text,due,pick){
  const old=state.cards[key];if(!old)room();
  const explain=lang==="ko"?(x["explain_"+(globalThis.PolyglotBook?.glossLang?.()||"en")]||x.explain):x.explain;
  const mine=globalThis.PolyglotWhy?.keep(route,x,explain,pick);
- if(old){Object.assign(old,{stage:0,due},mine);return;}
  state.cards[key]={type:"quiz",front:(text?cut(text,400)+"\n\n":"")+cut(x.q,360)+"\n"+x.options.map((o,i)=>(i+1)+". "+cut(o,90)).join("\n"),back:(x.answer+1)+". "+cut(x.options[x.answer],120),
   reason:cut(explain,320),stage:0,due,src:route,...(Array.isArray(x.script)?{say:cut(x.script.map(l=>l.t).join("\n"),500)}:{}),...(lang==="ja"?{}:{lang}),...mine};
+ /* The number may belong to another question by now (questions added to a test), so the card is written anew;
+    without a chosen answer, the one kept for the same question stays. */
+ if(old&&!mine&&old.mine!=null&&old.front===state.cards[key].front)for(const f of ["mine","mt","why","wk","wg","reason"])if(old[f]!=null)state.cards[key][f]=old[f];
 }
 function add(lang,route,no,x,text,pick){card(lang,route,no,x,text,todayKey(),pick);persist();}
 /* A test can bring many cards at once: ten a day. */
