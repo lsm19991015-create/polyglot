@@ -194,7 +194,7 @@ function make(u, next, { lang, level, hangul, collect }) {
   });
   // 8. 퀴즈 3문제: 지문 없이 풀 수 있는 것, 유형을 섞어서
   const okQ = u.exercises.filter(e => e.type !== 'reading' && !e.script && !/지문|본문|대화문|윗글|위 글|passage|the text|the dialogue|reading/i.test(e.q));
-  const pick = []; const lis = lang === 'en' && u.exercises.find(e => e.script && e.script.length <= 4 && /Part [12]/.test(e.q)); if (lis) pick.push(lis);
+  const pick = []; const lis = u.exercises.find(e => e.script && e.script.length <= 4 && (lang !== 'en' || /Part [12]/.test(e.q))); if (lis) pick.push(lis);
   for (const ty of ['grammar', 'vocab', 'order', 'usage', 'grammar', 'kanji', 'vocab', 'grammar', 'usage']) { if (pick.length === 3) break; const e = okQ.find(x => x.type === ty && !pick.includes(x)); if (e) pick.push(e); }
   for (const e of [...okQ, ...u.exercises]) { if (pick.length >= 3) break; if (!pick.includes(e)) pick.push(e); }
   const NUM = T(['첫 번째', '두 번째', '마지막'], ['Question one', 'Question two', 'The last question']);
@@ -210,7 +210,7 @@ function make(u, next, { lang, level, hangul, collect }) {
       head: `${T('확인 퀴즈', 'Quiz')} ${i + 1} / 3`, q: esc(e.q).replace(/\n/g, '<br>'), opts: e.options.map(esc), a: e.answer, small: e.options.some(o => wid(o) > 11),
       ask: [ex(T(`${i ? '' : '퀴즈 시간입니다. '}${NUM[i]} 문제. 화면의 문제를 읽고 알맞은 답을 고르세요.`.replace('화면의 문제를 읽고', e.script ? '잘 듣고' : '화면의 문제를 읽고'), `${i ? '' : "It's quiz time. "}${NUM[i]}. Read the question and choose the best answer.`)), ...(e.script || []).map(x => say(x.t, '🎧 듣기', null, 600))],
       pause: ex(T('잠시 멈추고 생각해 보세요.', 'Pause and think.'), null, 3500),
-      ans: [ex(T(`정답은 ${e.answer + 1}번입니다.`, `The answer is number ${e.answer + 1}.`), null, 300, T('정답은 ', 'Answer: ') + '①②③④⑤'[e.answer] + ' ' + opt), ...expl.flatMap(s => chop(s, en ? 74 : 72).map(x => ex(x))), ...(e.script ? e.script.filter((x, j) => e.script.length === 1 || j === e.answer).map(x => say(x.t, x.t, null, 500)) : []), ...(e.script && e.script.length === 1 ? [say(opt, opt, null, 700)] : []), ...(full ? [say(full, full, null, 700)] : [])],
+      ans: [ex(T(`정답은 ${e.answer + 1}번입니다.`, `The answer is number ${e.answer + 1}.`), null, 300, T('정답은 ', 'Answer: ') + '①②③④⑤'[e.answer] + ' ' + opt), ...expl.flatMap(s => chop(s, en ? 74 : 72).map(x => ex(x))), ...(e.script ? e.script.filter((x, j) => !/^\(?A\)?$/.test(e.options[0]) || j === e.answer).map(x => say(x.t, x.t, null, 500)) : []), ...(e.script && e.script.length === 1 && !HAN.test(opt) ? [say(opt, opt, null, 700)] : []), ...(full ? [say(full, full, null, 700)] : [])],
     });
     add(['확인 퀴즈' + (i ? ' ' + (i + 1) : ''), i ? null : 'quiz', i ? `Quiz ${i + 1}` : 'Quiz', i > 0], q.html, q.segs);
   });
