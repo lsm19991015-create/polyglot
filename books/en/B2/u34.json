@@ -1,0 +1,422 @@
+{
+ "no": 34,
+ "title": "동의어 문제",
+ "title_en": "Words With Several Meanings",
+ "goal": "다의어의 문맥 의미를 파악해 Part 7 동의어 문제를 풀 수 있다.",
+ "grammar": [
+  {
+   "pattern": "다의어 address/cover/observe/figure (문맥 의미)",
+   "meaning": "문맥에 따라 뜻이 달라지는 단어",
+   "explain": "Part 7의 동의어 문제는 The word \"address\" in paragraph 1 is closest in meaning to ~처럼 지문 속 단어가 그 문맥에서 어떤 뜻인지를 묻습니다. address는 '주소', '(문제를) 해결하다·다루다', '연설하다'를, cover는 '덮다', '(범위·비용을) 포함하다·충당하다', '(주제를) 다루다'를 뜻합니다. observe는 '관찰하다'뿐 아니라 '(규칙을) 준수하다'로, figure는 '수치', '인물', '~라고 생각하다'로 쓰입니다. 한국 학습자는 가장 먼저 외운 뜻으로 보기를 고르다가 틀리기 쉬우므로, 문장에서 앞뒤 단어와의 호응을 보고 뜻을 정해야 합니다. 예를 들어 address a bottleneck에서 address는 '해결하다'이지 '주소'가 아닙니다. 사전의 첫 번째 뜻과 같은 보기는 함정인 경우가 많습니다.",
+   "examples": [
+    {
+     "t": "The new system will address the bottleneck at the conveyor belt.",
+     "p": "",
+     "k": "새 시스템이 컨베이어 벨트의 병목 현상을 해결할 것이다."
+    },
+    {
+     "t": "The service contract covers all software updates.",
+     "p": "",
+     "k": "서비스 계약은 모든 소프트웨어 업데이트를 포함한다."
+    },
+    {
+     "t": "Staff must observe the safety rules near the machines.",
+     "p": "",
+     "k": "직원은 기계 근처에서 안전 수칙을 준수해야 한다."
+    },
+    {
+     "t": "The sales figure for March was higher than expected.",
+     "p": "",
+     "k": "3월 매출 수치는 예상보다 높았다."
+    }
+   ]
+  },
+  {
+   "pattern": "동의어 패러프레이즈 (Part 7 동의어 문제)",
+   "meaning": "같은 뜻의 다른 표현으로 바꾸기",
+   "explain": "동의어 문제를 푸는 가장 확실한 방법은 보기를 하나씩 원래 단어 자리에 넣어 보고 문장의 뜻이 그대로인지 확인하는 것입니다. 예를 들어 address the complaint의 address는 deal with나 tackle로 바꿔도 뜻이 같습니다. cover the cost는 pay for로, the report covers three topics는 includes로, observe the rules는 follow나 comply with로 바꿀 수 있습니다. figure가 수치로 쓰일 때는 number나 amount와 통하고, '~라고 생각하다'일 때는 assume이나 guess와 통합니다. 보기 중에는 단어의 다른 뜻에만 맞는 선택지(write to, watch, shape)가 섞여 있으므로 문맥 대입으로 하나씩 지우세요. 정답은 지문의 문장 안에 넣었을 때 어색함이 전혀 없는 것입니다.",
+   "examples": [
+    {
+     "t": "The manager will address the complaint. = The manager will deal with the complaint.",
+     "p": "",
+     "k": "관리자가 그 불만을 처리할 것이다."
+    },
+    {
+     "t": "The budget covers travel costs. = The budget includes travel costs.",
+     "p": "",
+     "k": "예산에는 출장 비용이 포함된다."
+    },
+    {
+     "t": "All visitors must observe the rules. = All visitors must follow the rules.",
+     "p": "",
+     "k": "모든 방문객은 규칙을 준수해야 한다."
+    },
+    {
+     "t": "The latest figure is surprising. = The latest number is surprising.",
+     "p": "",
+     "k": "최근 수치는 놀랍다."
+    }
+   ]
+  },
+  {
+   "pattern": "품사 유지 확인 (동사↔동사, 명사↔명사)",
+   "meaning": "동의어는 같은 품사와 형태로 바꿔 쓴다",
+   "explain": "동의어 문제의 정답은 원래 단어와 품사와 형태가 같습니다. 동사는 동사로, 명사는 명사로 바꿔야 하고, 시제나 단수·복수도 문장에 그대로 들어맞아야 합니다. 같은 address라도 send it to this address에서는 명사이므로 location이나 contact details와 통하고, address the staff에서는 동사이므로 speak to와 통합니다. 그러므로 보기를 보기 전에 먼저 지문 속 단어의 품사부터 정하세요. 품사가 다른 보기는 뜻이 비슷해 보여도 문장에 대입하면 어색해지므로 쉽게 소거할 수 있습니다. 한국 학습자는 뜻만 보고 고르는 경우가 많은데, 품사 확인만으로도 오답 두세 개를 지울 수 있습니다.",
+   "examples": [
+    {
+     "t": "Please send the invoice to this address. (명사: 주소)",
+     "p": "",
+     "k": "청구서를 이 주소로 보내 주십시오."
+    },
+    {
+     "t": "The director will address the staff on Monday. (동사: 연설하다)",
+     "p": "",
+     "k": "이사는 월요일에 직원들에게 연설할 것이다."
+    },
+    {
+     "t": "Sales rose sharply, and the figure surprised everyone. (명사: 수치)",
+     "p": "",
+     "k": "매출이 급증했고, 그 수치는 모두를 놀라게 했다."
+    },
+    {
+     "t": "We figure the repair will take two days. (동사: 생각하다)",
+     "p": "",
+     "k": "우리는 수리에 이틀이 걸릴 것으로 생각한다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "automation",
+   "r": "",
+   "k": "(명) 자동화"
+  },
+  {
+   "w": "conveyor belt",
+   "r": "",
+   "k": "(명) 컨베이어 벨트"
+  },
+  {
+   "w": "inventory",
+   "r": "",
+   "k": "(명) 재고"
+  },
+  {
+   "w": "pallet",
+   "r": "",
+   "k": "(명) 팰릿(적재판)"
+  },
+  {
+   "w": "forklift",
+   "r": "",
+   "k": "(명) 지게차"
+  },
+  {
+   "w": "fulfillment",
+   "r": "",
+   "k": "(명) 주문 처리, 이행"
+  },
+  {
+   "w": "throughput",
+   "r": "",
+   "k": "(명) 처리량"
+  },
+  {
+   "w": "bottleneck",
+   "r": "",
+   "k": "(명) 병목 현상"
+  },
+  {
+   "w": "barcode",
+   "r": "",
+   "k": "(명) 바코드"
+  },
+  {
+   "w": "scanner",
+   "r": "",
+   "k": "(명) 스캐너"
+  },
+  {
+   "w": "workforce",
+   "r": "",
+   "k": "(명) 전체 직원, 노동력"
+  },
+  {
+   "w": "retrain",
+   "r": "",
+   "k": "(동) 재교육하다"
+  },
+  {
+   "w": "install",
+   "r": "",
+   "k": "(동) 설치하다"
+  },
+  {
+   "w": "sensor",
+   "r": "",
+   "k": "(명) 센서"
+  },
+  {
+   "w": "sorting",
+   "r": "",
+   "k": "(명) 분류 작업"
+  },
+  {
+   "w": "shipment",
+   "r": "",
+   "k": "(명) 배송품, 출하"
+  },
+  {
+   "w": "accuracy",
+   "r": "",
+   "k": "(명) 정확도"
+  },
+  {
+   "w": "downtime",
+   "r": "",
+   "k": "(명) 가동 중단 시간"
+  },
+  {
+   "w": "efficiency",
+   "r": "",
+   "k": "(명) 효율"
+  },
+  {
+   "w": "pilot",
+   "r": "",
+   "k": "(명) 시범 사업"
+  }
+ ],
+ "dialogue": {
+  "scene": "Meridian Fulfillment Center에서 물류 이사 Olamide Johnson과 엔지니어 Katrin Vogel이 9월에 3월 도입한 분류 로봇의 성과를 논의하고 있다",
+  "lines": [
+   {
+    "s": "Olamide",
+    "t": "Katrin, the new throughput figure is in: 1,620 orders per hour, up from 1,200.",
+    "p": "",
+    "k": "카트린, 새 처리량 수치가 나왔어요. 시간당 1,200건에서 1,620건으로 올랐어요."
+   },
+   {
+    "s": "Katrin",
+    "t": "That's a 35 percent increase. Did the robots address the bottleneck at the conveyor belts?",
+    "p": "",
+    "k": "35퍼센트 증가네요. 로봇이 컨베이어 벨트의 병목 현상을 해결했나요?"
+   },
+   {
+    "s": "Olamide",
+    "t": "They did. And picking accuracy reached 99.7 percent, compared with 98.1 percent before.",
+    "p": "",
+    "k": "네. 그리고 피킹 정확도가 이전의 98.1퍼센트에서 99.7퍼센트에 이르렀어요."
+   },
+   {
+    "s": "Katrin",
+    "t": "Impressive. What about downtime?",
+    "p": "",
+    "k": "인상적이네요. 가동 중단 시간은 어때요?"
+   },
+   {
+    "s": "Olamide",
+    "t": "Only two hours a month on average. The service contract covers software updates and regular maintenance.",
+    "p": "",
+    "k": "평균 한 달에 두 시간뿐이에요. 서비스 계약이 소프트웨어 업데이트와 정기 정비를 포함하거든요."
+   },
+   {
+    "s": "Katrin",
+    "t": "Good. Staff must observe the safety rules near the machines, so I'm adding signs next to the sensors.",
+    "p": "",
+    "k": "좋아요. 직원들은 기계 근처에서 안전 수칙을 지켜야 해서 센서 옆에 표지판을 추가하고 있어요."
+   },
+   {
+    "s": "Olamide",
+    "t": "Please do. We kept all 120 members of the workforce, and thirty of them finished retraining as robot technicians.",
+    "p": "",
+    "k": "그렇게 해 주세요. 우리는 직원 120명 전원을 유지했고, 그중 30명이 로봇 기술자로 재교육을 마쳤어요."
+   },
+   {
+    "s": "Katrin",
+    "t": "Forklifts still move the full pallets to the trucks, but the distance is shorter now.",
+    "p": "",
+    "k": "지게차는 아직 가득 찬 팰릿을 트럭까지 옮기지만 이제 거리가 더 짧아요."
+   },
+   {
+    "s": "Olamide",
+    "t": "Right. Each robot reads the barcode on every shipment, and the scanners guide it to the correct pallet. The inventory count is much cleaner.",
+    "p": "",
+    "k": "맞아요. 각 로봇이 모든 배송품의 바코드를 읽고 스캐너가 올바른 팰릿으로 안내해요. 재고 집계가 훨씬 깔끔해졌어요."
+   },
+   {
+    "s": "Katrin",
+    "t": "Then let's talk about the pilot at our Reno site this fall. It would cover about half of the sorting area.",
+    "p": "",
+    "k": "그러면 올가을 리노 지점 시범 사업 이야기를 해 봐요. 분류 구역의 절반 정도를 대상으로 할 거예요."
+   },
+   {
+    "s": "Olamide",
+    "t": "Agreed. Automation works best where volume is high, and the pilot should show whether the efficiency gains hold up.",
+    "p": "",
+    "k": "동의해요. 자동화는 물량이 많은 곳에서 가장 효과적인데, 시범 사업으로 효율 향상이 유지되는지 알 수 있을 거예요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "기사: 창고 현장을 장악한 로봇",
+  "text": "Logistics Weekly | Technology\nRobots Take Over the Warehouse Floor\nBy Tomás Ibarra\n\nCOLUMBUS, OH — When Meridian Fulfillment Center installed 40 sorting robots in March, managers hoped to address a long-standing bottleneck at its conveyor belts. Six months later, the results are clear. Throughput rose 35 percent, from 1,200 to 1,620 orders per hour, and picking accuracy improved from 98.1 percent to 99.7 percent. \"That figure surprised even us,\" said logistics director Olamide Johnson.\n\nThe project cost $2.4 million, and managers expect it to pay for itself in three years. The service contract covers all software updates and regular maintenance, so unplanned downtime has averaged only two hours per month. Each robot reads a barcode on every shipment, and scanners guide it to the correct pallet. Forklifts are still needed to move full pallets to waiting trucks, but they now travel shorter distances.\n\nMany observers worried about jobs. Meridian says it kept all 120 members of its workforce. Thirty employees completed a retraining program and now work as robot technicians, while others manage inventory and monitor sensors. Engineer Katrin Vogel said staff must observe strict safety rules near the machines, including wearing a high-visibility vest and staying out of marked zones.\n\nAnalysts note that smaller warehouses may not see the same gains. \"Automation works best where volume is high and shipments are predictable,\" said industry analyst Priya Raman. Meridian plans a pilot at its second site in Reno this fall, covering about half of the sorting area, to test whether the efficiency gains hold up.",
+  "p": "",
+  "k": "Logistics Weekly | 기술\n창고 현장을 장악한 로봇\n글: Tomás Ibarra\n\n오하이오주 콜럼버스 — Meridian Fulfillment Center는 3월에 분류 로봇 40대를 설치하면서 컨베이어 벨트의 오랜 병목 현상을 해결하기를 기대했습니다. 6개월이 지난 지금 결과는 분명합니다. 처리량은 시간당 1,200건에서 1,620건으로 35퍼센트 늘었고, 피킹 정확도는 98.1퍼센트에서 99.7퍼센트로 향상되었습니다. 물류 이사 Olamide Johnson은 \"그 수치에는 저희도 놀랐습니다\"라고 말했습니다.\n\n이 프로젝트에는 240만 달러가 들었으며 관리자들은 3년 안에 비용을 회수할 것으로 예상합니다. 서비스 계약이 모든 소프트웨어 업데이트와 정기 정비를 포함하므로 계획에 없던 가동 중단은 월평균 두 시간에 그쳤습니다. 각 로봇은 모든 배송품의 바코드를 읽고 스캐너가 올바른 팰릿으로 안내합니다. 가득 찬 팰릿을 대기 중인 트럭까지 옮기는 데는 여전히 지게차가 필요하지만 이제 이동 거리가 더 짧아졌습니다.\n\n많은 관찰자가 일자리를 걱정했습니다. Meridian은 직원 120명 전원을 유지했다고 밝혔습니다. 직원 30명이 재교육 과정을 마치고 지금은 로봇 기술자로 일하며, 나머지는 재고를 관리하고 센서를 감시합니다. 엔지니어 Katrin Vogel은 직원이 기계 근처에서 형광 조끼 착용과 표시 구역 출입 금지를 포함한 엄격한 안전 수칙을 지켜야 한다고 말했습니다.\n\n분석가들은 더 작은 창고는 같은 효과를 보지 못할 수 있다고 지적합니다. 업계 분석가 Priya Raman은 \"자동화는 물량이 많고 배송이 예측 가능한 곳에서 가장 효과적입니다\"라고 말했습니다. Meridian은 올가을 리노의 두 번째 시설에서 분류 구역의 절반 정도를 대상으로 시범 사업을 진행해 효율 향상이 유지되는지 확인할 계획입니다."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "How many sorting robots did Meridian install in March?"
+    }
+   ],
+   "options": [
+    "Forty, I believe.",
+    "In the main warehouse.",
+    "Yes, I installed the software.",
+    "About two hours a month."
+   ],
+   "answer": 0,
+   "explain": "몇 대인지 수를 묻는 How many 질문에 'Forty, I believe.'가 수량으로 답합니다. 'In the main warehouse.'는 장소라 어긋나고, 'Yes, I installed the software.'는 의문사 의문문에 Yes로 답한 오답입니다. 'About two hours a month.'는 숫자가 들어가 있지만 가동 중단 시간에 대한 답이라 질문과 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat still requires forklifts?",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Did the new robots solve the bottleneck at the conveyor belts?"
+    },
+    {
+     "s": "Woman",
+     "t": "They addressed most of it. Sorting is much faster, but forklifts are still needed to move full pallets to the trucks."
+    },
+    {
+     "s": "Man",
+     "t": "Is the distance shorter, at least?"
+    },
+    {
+     "s": "Woman",
+     "t": "Yes, the forklifts now travel much shorter distances."
+    }
+   ],
+   "k": "남자: 새 로봇이 컨베이어 벨트의 병목 현상을 해결했나요?\n여자: 대부분은 해결했어요. 분류는 훨씬 빨라졌지만 가득 찬 팰릿을 트럭까지 옮기는 데는 아직 지게차가 필요해요.\n남자: 적어도 거리는 더 짧아졌나요?\n여자: 네, 지게차 이동 거리가 훨씬 짧아졌어요.",
+   "options": [
+    "Sorting small parcels",
+    "Scanning barcodes",
+    "Moving full pallets to trucks",
+    "Training new staff"
+   ],
+   "answer": 2,
+   "explain": "여자가 'forklifts are still needed to move full pallets to the trucks'라고 했으므로 'Moving full pallets to trucks'가 정답입니다. 'Sorting small parcels'는 로봇이 하는 일이고, 'Scanning barcodes'도 대화에서 지게차와 연결되지 않았습니다. 'Training new staff'는 언급되지 않았습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat should employees do if a robot stops?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good morning, everyone. This is Katrin Vogel, the engineer in charge of the sorting robots. Starting Monday, all staff must observe the new safety rules near the machines. First, wear a high-visibility vest at all times. Second, stay out of the marked zones while the robots are running. If a sensor stops a robot, do not restart it yourself. Call a technician. The thirty employees who finished retraining will wear orange badges, so you can find them easily."
+    }
+   ],
+   "k": "안녕하세요, 여러분. 분류 로봇을 담당하는 엔지니어 카트린 포겔입니다. 월요일부터 모든 직원은 기계 근처에서 새 안전 수칙을 지켜야 합니다. 첫째, 항상 형광 조끼를 착용하세요. 둘째, 로봇이 가동되는 동안에는 표시된 구역에 들어가지 마세요. 센서가 로봇을 멈추면 직접 다시 작동시키지 말고 기술자를 부르세요. 재교육을 마친 30명의 직원은 주황색 명찰을 달고 있으니 쉽게 찾으실 수 있습니다.",
+   "options": [
+    "Restart it themselves",
+    "Call a technician",
+    "Leave the building",
+    "Move the pallet by hand"
+   ],
+   "answer": 1,
+   "explain": "화자가 'If a sensor stops a robot, do not restart it yourself. Call a technician.'이라고 했으므로 'Call a technician'이 정답입니다. 'Restart it themselves'는 직접 다시 켜지 말라는 지시와 반대이고, 'Leave the building'과 'Move the pallet by hand'는 언급되지 않았습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThroughput increased ------- 35 percent after the robots were installed.",
+   "options": [
+    "at",
+    "on",
+    "of",
+    "by"
+   ],
+   "answer": 3,
+   "explain": "증가한 폭을 나타내는 전치사는 'by'이므로 'increased by 35 percent'가 정답입니다. 'at'은 수준이나 지점, 'on'은 접촉이나 날짜, 'of'는 소유나 소속을 나타내므로 증가폭을 표현하지 못합니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWarehouse ------- has reduced the need for manual sorting.",
+   "options": [
+    "automatic",
+    "automation",
+    "automate",
+    "automatically"
+   ],
+   "answer": 1,
+   "explain": "주어 자리에 명사가 필요하므로 'automation'이 정답입니다. 'automatic'은 형용사, 'automate'는 동사, 'automatically'는 부사라 Warehouse 뒤에서 has reduced의 주어 역할을 할 수 없습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nStaff must ------- the safety rules near the machines.",
+   "options": [
+    "observe",
+    "observation",
+    "observant",
+    "observing"
+   ],
+   "answer": 0,
+   "explain": "must 뒤에는 동사 원형이 필요하고 규칙을 '준수하다'는 뜻이 맞으므로 'observe'가 정답입니다. 'observation'은 명사, 'observant'는 형용사, 'observing'은 동명사나 현재분사라 must 뒤에 올 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 이메일의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.\nDear Mr. Raman,\nThank you for your question about costs. Software updates and regular maintenance (1) ------- by the service contract, so Meridian expects only two hours of downtime per month.\nOlamide Johnson",
+   "options": [
+    "cover",
+    "covers",
+    "are covered",
+    "covering"
+   ],
+   "answer": 2,
+   "explain": "주어 'Software updates and regular maintenance'는 복수이고 계약에 의해 포함되는 대상이므로 수동태 복수형 'are covered'가 정답입니다. 'cover'와 'covers'는 능동태라 by the service contract와 어울리지 않고, 'covering'은 본동사가 될 수 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nThe word \"address\" in paragraph 1 is closest in meaning to",
+   "options": [
+    "write to",
+    "speak to",
+    "locate",
+    "solve"
+   ],
+   "answer": 3,
+   "explain": "'address a long-standing bottleneck'에서 address는 문제를 '해결하다'라는 뜻이므로 'solve'가 정답입니다. 'write to'와 'speak to'는 사람에게 편지를 쓰거나 말을 거는 뜻이라 병목 현상이라는 목적어와 맞지 않습니다. 'locate'는 위치를 찾는 것이라 문맥과 다릅니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nThe word \"figure\" in paragraph 1 is closest in meaning to",
+   "options": [
+    "shape",
+    "person",
+    "number",
+    "price"
+   ],
+   "answer": 2,
+   "explain": "'That figure surprised even us'에서 figure는 앞에 나온 처리량과 정확도 같은 '수치'를 가리키므로 'number'가 정답입니다. 'shape'와 'person'은 figure의 다른 뜻이라 문맥에 맞지 않습니다. 'price'는 비용을 뜻해 앞에서 말한 증가율이나 정확도 수치와 다릅니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nThe word \"observe\" in paragraph 3, in \"must observe strict safety rules,\" is closest in meaning to",
+   "options": [
+    "watch",
+    "follow",
+    "notice",
+    "study"
+   ],
+   "answer": 1,
+   "explain": "'must observe strict safety rules'에서 observe는 규칙을 '준수하다'라는 뜻이므로 'follow'가 정답입니다. 'watch'와 'notice'는 눈으로 본다는 뜻이라 규칙을 목적어로 하면 어색하고, 'study'는 공부한다는 뜻이라 맞지 않습니다."
+  }
+ ]
+}

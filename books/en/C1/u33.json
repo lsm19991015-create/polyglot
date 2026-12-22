@@ -1,0 +1,440 @@
+{
+  "no": 33,
+  "title": "시각 자료 문제",
+  "title_en": "Look at the Graphic",
+  "goal": "대화와 표·지도·평면도를 연결해 정보를 찾고 계산할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "표·지도·평면도 연계 (Look at the graphic.)",
+      "meaning": "문제에 'Look at the graphic.'이 있으면 대화에서 들은 정보를 표·지도·평면도의 항목과 연결해 정답을 찾는다",
+      "explain": "시각 자료 문제는 대화에서 답이 직접 나오지 않고, 대화의 단서와 도표의 정보를 합쳐야 풀립니다. 예를 들어 대화에서 '14명이 일하는 개방형 구역'이라고 하면 도표에서 그 조건에 맞는 구역의 번호를 찾아 답으로 고릅니다. 보기에는 도표에 적힌 값(구역 번호, 방 이름, 가격)이 그대로 나오므로 듣기 전에 도표의 항목과 열 제목을 미리 훑어 두는 것이 중요합니다. 대화에서는 도표의 이름을 직접 말하지 않고 'the open-plan wing', 'the larger room'처럼 특징으로 돌려 말하는 경우가 많습니다. 오답은 대화에 언급되었지만 다른 사람이나 다른 구역에 해당하는 값이므로, 누구에 대한 정보인지 끝까지 확인해야 합니다. 한국어 학습자는 먼저 들린 숫자나 이름을 바로 고르는 실수를 하므로 대화가 끝날 때까지 정보를 연결해 가며 들으세요.",
+      "examples": [
+        {
+          "t": "Look at the graphic. Which workstations will the man's team use?",
+          "p": "",
+          "k": "시각 자료를 보세요. 남자의 팀은 어느 업무 공간을 사용하게 될까요?"
+        },
+        {
+          "t": "Look at the graphic. Which conference room will the speakers reserve?",
+          "p": "",
+          "k": "시각 자료를 보세요. 화자들은 어느 회의실을 예약하겠습니까?"
+        },
+        {
+          "t": "The open-plan wing is on the east side. → East Wing, workstations E1–E20",
+          "p": "",
+          "k": "개방형 구역은 동쪽에 있습니다. → 동관, 업무 공간 E1–E20"
+        },
+        {
+          "t": "Look at the graphic. What is the total square footage of the floor?",
+          "p": "",
+          "k": "시각 자료를 보세요. 이 층의 총 면적은 얼마입니까?"
+        }
+      ]
+    },
+    {
+      "pattern": "가격표·할인 조건 계산",
+      "meaning": "가격표의 단가와 대화의 수량·할인 조건(10% off 등)을 곱하고 빼서 총액을 구한다",
+      "explain": "Part 3에서는 대화의 수량과 도표의 단가, 할인 조건을 조합해 총액을 계산하게 합니다. 순서는 (1) 단가 × 수량, (2) 할인 조건 충족 여부 확인, (3) 할인 적용입니다. 예를 들어 단가 $45짜리 14개는 $630이고 '10개 이상 10% 할인'을 받으면 $630 − $63 = $567입니다. 오답에는 할인을 적용하기 전 금액, 단가 하나의 금액, 수량을 잘못 곱한 금액이 들어 있습니다. 'orders of ten or more'는 10개 이상이므로 10개도 포함되고, 'more than ten'은 11개부터라는 차이도 알아 두세요. 할인이 '합계'에 적용되는지 '개당 가격'에 적용되는지 대화를 끝까지 들어야 하며, 'after the discount'가 들리면 이미 할인이 반영된 금액입니다. 한국어 학습자는 숫자를 놓치기 쉬우므로 수량과 단가를 메모하고 계산하는 습관을 들이세요.",
+      "examples": [
+        {
+          "t": "Monitor arms are $45 each, so 14 arms cost $630 before the discount.",
+          "p": "",
+          "k": "모니터 암은 개당 45달러라서 14개는 할인 전 630달러입니다."
+        },
+        {
+          "t": "Orders of ten or more of the same item receive a 10 percent discount.",
+          "p": "",
+          "k": "같은 품목을 10개 이상 주문하면 10% 할인이 적용됩니다."
+        },
+        {
+          "t": "With the discount, the total comes to $567.",
+          "p": "",
+          "k": "할인을 적용하면 총액은 567달러입니다."
+        },
+        {
+          "t": "Ten standing desk converters at $120 each cost $1,080 after the discount.",
+          "p": "",
+          "k": "스탠딩 데스크 컨버터 10개는 개당 120달러로, 할인 후 1,080달러입니다."
+        }
+      ]
+    },
+    {
+      "pattern": "위치 표현 패러프레이즈 (next to the elevators → by the lifts)",
+      "meaning": "같은 위치를 다른 표현으로 바꿔 말하는 패러프레이즈로, 대화와 보기의 표현이 다르다",
+      "explain": "위치 문제의 정답은 대화의 표현을 그대로 쓰지 않고 다른 말로 바꿔 쓴 보기입니다. next to, beside, adjacent to, by, near는 모두 '옆에'로 바꿔 쓸 수 있고, in the middle of the floor는 in the center, at the end of the corridor는 at the far end of the hallway와 같습니다. 영국식 lifts와 미국식 elevators, stairwell과 staircase, break room과 kitchenette처럼 어휘 차이로 바꿔 쓰기도 합니다. 반대로 across from(맞은편)과 next to(옆), opposite(맞은편)와 adjacent(인접한)는 위치 관계가 다르므로 혼동하면 안 됩니다. 한국어로는 '옆'과 '근처'를 같이 옮기기 쉬운데, adjacent는 바로 붙어 있다는 뜻이고 near는 가깝다는 뜻이라 정도가 다릅니다. 듣기 전에 보기 4개의 위치 표현을 읽고 어떤 말로 바꿔 나올지 예상하세요.",
+      "examples": [
+        {
+          "t": "The break room is next to the elevators. → It's beside the lifts.",
+          "p": "",
+          "k": "휴게실은 엘리베이터 옆에 있습니다. → 승강기 바로 옆에 있어요."
+        },
+        {
+          "t": "The lobby is adjacent to Conference Room Birch.",
+          "p": "",
+          "k": "로비는 버치 회의실에 인접해 있습니다."
+        },
+        {
+          "t": "The stairwell is in the middle of the floor. → It's in the center of the floor.",
+          "p": "",
+          "k": "계단은 층의 한가운데에 있습니다. → 층의 중앙에 있어요."
+        },
+        {
+          "t": "An emergency exit is at the end of the west corridor.",
+          "p": "",
+          "k": "비상구는 서쪽 복도 끝에 있습니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "floor plan",
+      "r": "",
+      "k": "(명) 평면도"
+    },
+    {
+      "w": "layout",
+      "r": "",
+      "k": "(명) 배치, 구조"
+    },
+    {
+      "w": "workstation",
+      "r": "",
+      "k": "(명) 업무 공간, 업무용 자리"
+    },
+    {
+      "w": "open-plan",
+      "r": "",
+      "k": "(형) 칸막이 없는 개방형의"
+    },
+    {
+      "w": "partition",
+      "r": "",
+      "k": "(명) 칸막이"
+    },
+    {
+      "w": "hot desk",
+      "r": "",
+      "k": "(명) 지정석이 없는 공용 좌석"
+    },
+    {
+      "w": "assignment",
+      "r": "",
+      "k": "(명) 배정"
+    },
+    {
+      "w": "square footage",
+      "r": "",
+      "k": "(명) 면적(제곱피트)"
+    },
+    {
+      "w": "capacity",
+      "r": "",
+      "k": "(명) 수용 인원, 용량"
+    },
+    {
+      "w": "corridor",
+      "r": "",
+      "k": "(명) 복도"
+    },
+    {
+      "w": "break room",
+      "r": "",
+      "k": "(명) 휴게실"
+    },
+    {
+      "w": "lobby",
+      "r": "",
+      "k": "(명) 로비"
+    },
+    {
+      "w": "stairwell",
+      "r": "",
+      "k": "(명) 계단실"
+    },
+    {
+      "w": "emergency exit",
+      "r": "",
+      "k": "(명) 비상구"
+    },
+    {
+      "w": "reception",
+      "r": "",
+      "k": "(명) 접수처"
+    },
+    {
+      "w": "adjacent",
+      "r": "",
+      "k": "(형) 인접한"
+    },
+    {
+      "w": "wing",
+      "r": "",
+      "k": "(명) 부속 건물, 구역"
+    },
+    {
+      "w": "storage room",
+      "r": "",
+      "k": "(명) 창고, 수납실"
+    },
+    {
+      "w": "signage",
+      "r": "",
+      "k": "(명) 표지판, 안내 표시"
+    },
+    {
+      "w": "occupancy",
+      "r": "",
+      "k": "(명) 수용 인원, 입주"
+    }
+  ],
+  "dialogue": {
+    "scene": "폴라리스 데이터의 사무실 기획 담당자 마틸드 루(Mathilde Roux)가 팀 매니저 치네두 오케케(Chinedu Okeke), 한나 베르그(Hanna Berg)와 새 층의 자리를 배정한다",
+    "lines": [
+      {
+        "s": "Mathilde",
+        "t": "Thanks for coming. This is the floor plan for the fifth floor. We move on Monday, April 7.",
+        "p": "",
+        "k": "와 줘서 고마워요. 이게 5층 평면도예요. 우리는 4월 7일 월요일에 이사해요."
+      },
+      {
+        "s": "Chinedu",
+        "t": "Where does my team go? Data Science has 18 people.",
+        "p": "",
+        "k": "우리 팀은 어디로 가나요? 데이터 사이언스는 18명이에요."
+      },
+      {
+        "s": "Mathilde",
+        "t": "West Wing, workstations W1 through W18. Each one has a low partition, and the emergency exit is at the end of the west corridor.",
+        "p": "",
+        "k": "서관의 업무 공간 W1부터 W18까지예요. 모두 낮은 칸막이가 있고, 비상구는 서쪽 복도 끝에 있어요."
+      },
+      {
+        "s": "Hanna",
+        "t": "And Customer Insights? We have 14 people.",
+        "p": "",
+        "k": "그럼 고객 인사이트팀은요? 우리는 14명이에요."
+      },
+      {
+        "s": "Mathilde",
+        "t": "East Wing, E1 to E14. It's open-plan, so it's quieter and brighter. The break room is next to the elevators, which is close to both wings.",
+        "p": "",
+        "k": "동관의 E1부터 E14예요. 개방형이라 더 조용하고 밝아요. 휴게실은 엘리베이터 옆이라 두 구역 모두에서 가까워요."
+      },
+      {
+        "s": "Chinedu",
+        "t": "What happens to the six desks left in the West Wing?",
+        "p": "",
+        "k": "서관에 남는 여섯 자리는 어떻게 되나요?"
+      },
+      {
+        "s": "Mathilde",
+        "t": "W19 to W24 are for new hires, and E15 to E20 are for visiting staff. The ten hot desks in the South Wing are for people who work from home.",
+        "p": "",
+        "k": "W19부터 W24는 신입 사원용이고, E15부터 E20은 방문 직원용이에요. 남관의 공용 좌석 열 개는 재택근무하는 사람들이 쓰고요."
+      },
+      {
+        "s": "Hanna",
+        "t": "We'd like a monitor arm for everyone in the team, so 14 of them.",
+        "p": "",
+        "k": "우리 팀 모두에게 모니터 암을 하나씩 주고 싶어요, 그러니까 14개요."
+      },
+      {
+        "s": "Mathilde",
+        "t": "They're $45 each, but orders of ten or more get 10 percent off, so you'll pay $567. Please order by Friday, March 21.",
+        "p": "",
+        "k": "개당 45달러인데 10개 이상 주문하면 10% 할인이라 567달러예요. 3월 21일 금요일까지 주문해 주세요."
+      },
+      {
+        "s": "Chinedu",
+        "t": "Then I'll take ten standing desk converters. That's $1,080 after the discount, right?",
+        "p": "",
+        "k": "그럼 저는 스탠딩 데스크 컨버터 10개로 할게요. 할인 후 1,080달러 맞죠?"
+      },
+      {
+        "s": "Mathilde",
+        "t": "Exactly. And the new signage will go up on Friday, April 4.",
+        "p": "",
+        "k": "맞아요. 그리고 새 안내 표지판은 4월 4일 금요일에 설치될 거예요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "공지: 5층 이전 및 자리 배정",
+    "text": "POLARIS DATA | Facilities Notice\nFifth-Floor Move: Desk Assignments\nPosted by Mathilde Roux, Office Planner\n\nOur move to the fifth floor will take place on Monday, April 7. The new space is larger than our current one, with a square footage of 9,600, and the layout is described below. Please read this notice carefully before you start packing, and speak to your manager if you have questions about your assignment.\n\nFloor Plan\n- North side: The lobby and reception desk are by the main entrance, adjacent to Conference Room Birch (capacity 12) and Conference Room Alder (capacity 6).\n- Center: The elevators and the stairwell are in the middle of the floor. The break room is next to the elevators.\n- West Wing: Workstations W1-W24, each with a low partition. An emergency exit is at the end of the west corridor.\n- East Wing: Workstations E1-E20 in an open-plan layout with no partitions. A second emergency exit is at the end of the east corridor.\n- South Wing: Ten hot desks, a storage room and the shared printers.\n\nDesk Assignments\n- Data Science (18 people): W1-W18\n- Customer Insights (14 people): E1-E14\n- New hires: W19-W24\n- Visiting staff: E15-E20\n- Hot desks: employees who work from home at least two days a week\n\nOptional Furniture (order by Friday, March 21)\n- Monitor arm: $45\n- Standing desk converter: $120\n- Ergonomic chair: $210\nOrders of ten or more of the same item receive a 10 percent discount. Orders placed after March 21 cannot be delivered before the move.\n\nReminders\nFire regulations limit occupancy to 60 people at any one time, so all guests must sign in at reception. New signage will be installed on Friday, April 4. On the morning of the move, managers are asked to walk their teams through the layout and show them the nearest emergency exit. Please label each box with your workstation number so that the movers can deliver it to the correct desk. Anyone who cannot find a seat on the plan should contact the Office Planner before the end of March.",
+    "p": "",
+    "k": "POLARIS DATA | 시설 공지\n5층 이전: 자리 배정\n작성: 마틸드 루, 사무실 기획 담당\n\n우리의 5층 이전은 4월 7일 월요일에 진행됩니다. 새 공간은 현재 사무실보다 넓어 면적이 9,600제곱피트이며 배치는 아래와 같습니다. 짐을 싸기 전에 이 공지를 주의 깊게 읽고, 자리 배정에 관해 궁금한 점이 있으면 관리자에게 문의하세요.\n\n평면도\n- 북쪽: 로비와 접수처는 정문 옆에 있으며 버치 회의실(수용 인원 12명), 앨더 회의실(수용 인원 6명)에 인접해 있습니다.\n- 중앙: 엘리베이터와 계단실이 층의 가운데에 있습니다. 휴게실은 엘리베이터 옆에 있습니다.\n- 서관: 업무 공간 W1-W24이며 각각 낮은 칸막이가 있습니다. 비상구는 서쪽 복도 끝에 있습니다.\n- 동관: 업무 공간 E1-E20이며 칸막이 없는 개방형 배치입니다. 두 번째 비상구는 동쪽 복도 끝에 있습니다.\n- 남관: 공용 좌석 10개, 창고, 공용 프린터가 있습니다.\n\n자리 배정\n- 데이터 사이언스(18명): W1-W18\n- 고객 인사이트(14명): E1-E14\n- 신입 사원: W19-W24\n- 방문 직원: E15-E20\n- 공용 좌석: 일주일에 이틀 이상 재택근무하는 직원\n\n선택 가구(3월 21일 금요일까지 주문)\n- 모니터 암: 45달러\n- 스탠딩 데스크 컨버터: 120달러\n- 인체공학 의자: 210달러\n같은 품목을 10개 이상 주문하면 10% 할인이 적용됩니다. 3월 21일 이후의 주문은 이사 전에 배송할 수 없습니다.\n\n안내 사항\n소방 규정상 한 번에 60명까지만 수용할 수 있으므로 모든 방문객은 접수처에서 등록해야 합니다. 새 안내 표지판은 4월 4일 금요일에 설치됩니다. 이사 당일 아침에 관리자는 팀원들에게 배치를 안내하고 가장 가까운 비상구를 알려 주시기 바랍니다. 이삿짐 업체가 올바른 자리로 상자를 가져다줄 수 있도록 각 상자에 업무 공간 번호를 적어 주세요. 평면도에서 자신의 자리를 찾지 못한 분은 3월 말 전에 사무실 기획 담당에게 연락하세요."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 문장을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "It's in the center, next to the elevators.",
+        "The stairs are made of steel.",
+        "I'll carry it down.",
+        "At nine o'clock."
+      ],
+      "answer": 0,
+      "explain": "계단실을 찾지 못하겠다는 말에 위치를 알려 주는 'It's in the center, next to the elevators.'가 알맞습니다. 'The stairs are made of steel.'은 단어만 이어질 뿐 도움이 되지 않고, 'At nine o'clock.'은 시간을 묻는 질문의 응답입니다.",
+      "script": [
+        {
+          "t": "I can't find the stairwell on this floor plan."
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고, 시각 자료를 보고 질문에 답하세요.\nLook at the graphic. How much will the man pay for the order?\n[가격표 / 선택 가구]\nMonitor arm — $45\nStanding desk converter — $120\nErgonomic chair — $210\n※ 같은 품목 10개 이상 주문 시 10% 할인",
+      "options": [
+        "$2,100",
+        "$1,890",
+        "$210",
+        "$1,680"
+      ],
+      "answer": 1,
+      "explain": "의자는 개당 $210이므로 10개는 $2,100이고, 10개 이상 주문에 10% 할인이 적용되어 $2,100 − $210 = $1,890입니다. $2,100은 할인 전 금액이고 $210은 의자 한 개의 가격입니다.",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "Hello, Facilities. How can I help?"
+        },
+        {
+          "s": "Man",
+          "t": "Hi, I'm calling about the optional furniture. Ten people on my team want ergonomic chairs."
+        },
+        {
+          "s": "Woman",
+          "t": "Then you qualify for the discount. Ten chairs would normally cost $2,100, but with 10 percent off, the total will be less."
+        },
+        {
+          "s": "Man",
+          "t": "Great. Please put me down for ten, and I'll send the order form before Friday."
+        }
+      ],
+      "k": "여자: 시설팀입니다. 무엇을 도와드릴까요?\n남자: 안녕하세요, 선택 가구 건으로 전화드렸어요. 저희 팀원 열 명이 인체공학 의자를 원해요.\n여자: 그러면 할인 대상이에요. 의자 열 개는 보통 2,100달러지만 10% 할인이 적용되면 총액이 더 낮아져요.\n남자: 좋네요. 열 개로 해 주시고, 금요일 전에 주문서를 보낼게요."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고, 시각 자료를 보고 질문에 답하세요.\nLook at the graphic. Which workstations will the man's team use?\n[평면도 요약]\n서관(West Wing) W1-W24 — 낮은 칸막이\n동관(East Wing) E1-E20 — 칸막이 없는 개방형\n※ 팀 인원이 한 구역의 앞번호부터 순서대로 배정됨",
+      "options": [
+        "W1-W14",
+        "W1-W18",
+        "E1-E14",
+        "E15-E20"
+      ],
+      "answer": 2,
+      "explain": "칸막이 없는 개방형은 동관이고 처음 열네 개를 배정받으므로 E1-E14가 정답입니다. 서관은 칸막이가 있어 개방형이 아니며, E15-E20은 방문 직원용으로 남은 여섯 자리입니다.",
+      "script": [
+        {
+          "s": "Man",
+          "t": "Hi Mathilde. My team has fourteen people, and we'd like the open-plan wing."
+        },
+        {
+          "s": "Woman",
+          "t": "That would be the east side, which has no partitions. You'll get the first fourteen workstations there."
+        },
+        {
+          "s": "Man",
+          "t": "Good. What about the others in that wing?"
+        },
+        {
+          "s": "Woman",
+          "t": "The last six are for visiting staff."
+        }
+      ],
+      "k": "남자: 안녕하세요, 마틸드. 우리 팀은 열네 명인데 개방형 구역을 원해요.\n여자: 그러면 동쪽이에요, 칸막이가 없는 곳이죠. 그곳의 처음 열네 개 업무 공간을 쓰시게 될 거예요.\n남자: 좋아요. 그 구역의 나머지 자리는요?\n여자: 마지막 여섯 개는 방문 직원용이에요."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhere is the break room located?",
+      "options": [
+        "Next to the lobby",
+        "In the South Wing",
+        "At the end of the west corridor",
+        "Beside the elevators"
+      ],
+      "answer": 3,
+      "explain": "화자는 'the break room is right beside the lifts'라고 하며 lifts는 elevators와 같은 말이므로 Beside the elevators가 정답입니다. 복도 끝에 있는 것은 비상구이고, Next to the lobby는 언급되지 않았습니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Welcome to the fifth floor, everyone. Let me give you a quick tour. Reception and the lobby are at the main entrance. The stairwell is in the middle of the floor, and the break room is right beside the lifts, so it is easy to reach from both wings. For your safety, there is an emergency exit at the end of each corridor. Please take a moment to find the one nearest to your desk."
+        }
+      ],
+      "k": "5층에 오신 것을 환영합니다, 여러분. 간단히 안내해 드리겠습니다. 접수처와 로비는 정문에 있습니다. 계단실은 층의 가운데에 있고 휴게실은 승강기 바로 옆에 있어서 양쪽 구역 어디에서나 가기 쉽습니다. 안전을 위해 각 복도 끝에 비상구가 있습니다. 잠시 시간을 내어 본인 자리에서 가장 가까운 비상구를 확인해 주세요."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll visitors must sign in at ------- before entering the office.",
+      "options": [
+        "signage",
+        "reception",
+        "partition",
+        "stairwell"
+      ],
+      "answer": 1,
+      "explain": "방문객은 접수처에서 등록해야 하므로 reception이 정답입니다. signage는 표지판, partition은 칸막이, stairwell은 계단실이라 sign in at의 장소로 맞지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nConference Room Birch has a ------- of 12 people.",
+      "options": [
+        "capacity",
+        "layout",
+        "corridor",
+        "wing"
+      ],
+      "answer": 0,
+      "explain": "'12명의 수용 인원'이라는 뜻이므로 capacity가 정답입니다. layout은 배치, corridor는 복도, wing은 구역이라서 'of 12 people'과 이어지지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe break room is ------- to the elevators, so it is easy to reach.",
+      "options": [
+        "adjacently",
+        "adjacency",
+        "adjacent",
+        "adjoining"
+      ],
+      "answer": 2,
+      "explain": "be동사 뒤에서 'to the elevators'를 취하는 형용사 adjacent(~에 인접한)가 알맞습니다. adjacently는 부사이고 adjacency는 명사이며, adjoining은 전치사 to 없이 목적어를 직접 받으므로 'adjoining to'로 쓰지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEmployees who work remotely can reserve a ------- instead of a permanent desk.",
+      "options": [
+        "partition",
+        "corridor",
+        "signage",
+        "hot desk"
+      ],
+      "answer": 3,
+      "explain": "고정 책상 대신 예약해서 쓰는 자리이므로 hot desk가 정답입니다. partition은 칸막이, corridor는 복도, signage는 표지판이라 reserve의 대상이 될 수 없습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 공지를 읽고 질문에 답하세요.\nWhat is stated about the East Wing?",
+      "options": [
+        "Each workstation has a low partition.",
+        "It has an open-plan layout.",
+        "It contains the storage room.",
+        "It is reserved for new hires."
+      ],
+      "answer": 1,
+      "explain": "공지는 East Wing을 'Workstations E1-E20 in an open-plan layout with no partitions'라고 설명합니다. 낮은 칸막이가 있는 곳은 서관이고, 창고는 남관에 있으며, 신입 사원은 W19-W24를 쓰므로 나머지 보기는 사실이 아닙니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 공지를 읽고 질문에 답하세요.\nBy what date must optional furniture be ordered to be delivered before the move?",
+      "options": [
+        "Friday, March 14",
+        "Monday, April 7",
+        "Friday, April 4",
+        "Friday, March 21"
+      ],
+      "answer": 3,
+      "explain": "공지에서 'order by Friday, March 21'이고 이후 주문은 이사 전에 배송할 수 없다고 합니다. April 4는 표지판 설치일이고 April 7은 이사 날짜입니다."
+    }
+  ]
+}

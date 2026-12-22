@@ -98,15 +98,15 @@
      "options": [
       "Because it's late.",
       "Yes, I did.",
-      "They're in my bag.",
+      "It's behind the building.",
       "At three o'clock."
      ],
      "answer": 2,
-     "explain": "Where는 장소를 묻는 질문이므로 'They're in my bag.'이 정답입니다. 'Yes, I did.'는 did가 들려 어울릴 것 같지만 Where 의문문에 Yes로 답할 수 없습니다.",
+     "explain": "Where는 장소를 묻는 질문이므로 'It's behind the building.'이 정답입니다. 'Yes, I did.'는 did가 들려 어울릴 것 같지만 Where 의문문에 Yes로 답할 수 없습니다.",
      "script": [
       {
        "s": "W",
-       "t": "Where did you put the keys?"
+       "t": "Where did you park your car?"
       }
      ]
     },
@@ -164,7 +164,7 @@
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
      "options": [
-      "The break room is full.",
+      "I'll take the bus.",
       "Yes, it broke yesterday.",
       "At ten past two.",
       "Good idea. I need some water."
@@ -221,15 +221,15 @@
       "Tuesday at eleven"
      ],
      "answer": 2,
-     "explain": "남자가 화요일이 안 된다고 했고 여자가 'Wednesday at eleven'을 제안했으므로 이것이 정답입니다. 'Tuesday at ten'은 남자가 거절한 시간입니다.",
+     "explain": "남자가 화요일에는 일한다고 했고 여자가 'Wednesday at eleven is open.'이라고 했으므로 'Wednesday at eleven'이 정답입니다. 'Tuesday at ten'은 남자가 거절한 시간입니다.",
      "script": [
       {
        "s": "W",
-       "t": "Dr. Silva's office. How can I help you?"
+       "t": "Bella Hair Salon. How can I help you?"
       },
       {
        "s": "M",
-       "t": "I need an appointment for next week."
+       "t": "I would like to book a haircut for next week."
       },
       {
        "s": "W",
@@ -237,14 +237,14 @@
       },
       {
        "s": "M",
-       "t": "I work on Tuesday. Do you have Wednesday?"
+       "t": "I work on Tuesday. Do you have any time on Wednesday?"
       },
       {
        "s": "W",
-       "t": "Yes. Wednesday at eleven."
+       "t": "Yes. Wednesday at eleven is open."
       }
      ],
-     "k": "여자: 실바 박사 진료실입니다. 무엇을 도와드릴까요?\n남자: 다음 주에 예약하고 싶어요.\n여자: 화요일 10시 괜찮으세요?\n남자: 화요일에는 일해요. 수요일 있나요?\n여자: 네. 수요일 11시요."
+     "k": "여자: 벨라 미용실입니다. 무엇을 도와드릴까요?\n남자: 다음 주에 머리를 자르려고 예약하고 싶어요.\n여자: 화요일 10시 괜찮으세요?\n남자: 화요일에는 일해요. 수요일에 시간 있나요?\n여자: 네. 수요일 11시가 비어 있어요."
     },
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhere is the rice?",
@@ -364,7 +364,7 @@
        "t": "I was a receptionist. I helped guests every day."
       }
      ],
-     "k": "여자: 일한 경험이 있으세요?\n남자: 네. 호텔에서 2년 일했어요.\n여자: 거기서 무슨 일을 하셨나요?\n남자: 접수 담당이었어요. 매일 손님을 도왔어요."
+     "k": "여자: 일한 경험이 있으세요?\n남자: 네. 호텔에서 2년 일했어요.\n여자: 거기서 무슨 일을 하셨나요?\n남자: 프런트 직원이었어요. 매일 손님을 도왔어요."
     },
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman ask the man to do?",
@@ -394,25 +394,25 @@
        "t": "Good idea. Please make ten copies."
       }
      ],
-     "k": "남자: 9시 회의 아직 그대로인가요?\n여자: 10시로 옮겨졌어요. 헤일 씨가 길이 막혀 있어서요.\n남자: 그럼 이걸 출력할 시간이 있겠네요.\n여자: 좋아요. 열 부 만들어 주세요."
+     "k": "남자: 9시 회의 아직 그대로인가요?\n여자: 10시로 옮겨졌어요. 헤일 씨가 길이 막혀 있어서요.\n남자: 그럼 이걸 출력할 시간이 있겠네요.\n여자: 좋아요. 열 부 복사해 주세요."
     },
     {
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhere should staff print today?",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhere will the staff meet?",
      "options": [
-      "On the second floor",
-      "In the technician's office",
-      "At home",
-      "On the third floor"
+      "In the parking lot",
+      "In the lobby",
+      "In the cafeteria",
+      "In the meeting room"
      ],
      "answer": 0,
-     "explain": "'Please use the printer on the second floor today.'라고 했으므로 'On the second floor'가 정답입니다. 'On the third floor'는 고장 난 프린터가 있는 곳입니다.",
+     "explain": "'We will all meet in the parking lot.'이라고 했으므로 'In the parking lot'이 정답입니다. 'In the lobby'는 담화에 나오지 않으며, 직원들은 건물 밖으로 나가야 합니다.",
      "script": [
       {
        "s": "Speaker",
-       "t": "Good morning. This is a message for all staff. The printer on the third floor is broken. Please use the printer on the second floor today. A technician will fix it tomorrow morning. Thank you."
+       "t": "Good morning. This is a message for all staff. We will have a fire drill today at ten thirty. When you hear the alarm, please stop your work and leave the building. We will all meet in the parking lot. The drill will take about fifteen minutes. Thank you."
       }
      ],
-     "k": "좋은 아침입니다. 전 직원에게 알립니다. 3층 프린터가 고장 났습니다. 오늘은 2층 프린터를 사용해 주세요. 기술자가 내일 오전에 고칠 것입니다. 감사합니다."
+     "k": "좋은 아침입니다. 전 직원에게 알립니다. 오늘 10시 30분에 소방 훈련이 있습니다. 경보가 울리면 하던 일을 멈추고 건물 밖으로 나가 주세요. 모두 주차장에 모이겠습니다. 훈련은 15분쯤 걸립니다. 감사합니다."
     },
     {
      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat do customers get for free?",
@@ -477,19 +477,19 @@
    "passages": [
     {
      "text": "To: Hana Berg\nFrom: Joe Fox, Sunrise Hotel\nSubject: Job interview\n\nDear Ms. Berg,\n\nThank you (1) ------- your application. We would like to meet you. The interview is (2) ------- Thursday at 9:30 a.m. It (3) ------- about thirty minutes. Please come to the front desk. If you cannot come, please (4) ------- me by Tuesday.\n\nJoe Fox",
-     "k": "받는 사람: 하나 베르크\n보내는 사람: 조 폭스, 선라이즈 호텔\n제목: 면접\n\n베르크 님께,\n\n지원해 주셔서 감사합니다. 저희는 당신을 만나고 싶습니다. 면접은 목요일 오전 9시 30분입니다. 약 30분 걸릴 것입니다. 안내 데스크로 오세요. 오실 수 없으면 화요일까지 저에게 연락해 주세요.\n\n조 폭스"
+     "k": "받는 사람: 하나 베르크\n보내는 사람: 조 폭스, 선라이즈 호텔\n제목: 면접\n\n베르크 님께,\n\n지원해 주셔서 감사합니다. 한번 뵙고 싶습니다. 면접은 목요일 오전 9시 30분입니다. 약 30분 걸릴 것입니다. 안내 데스크로 오세요. 오실 수 없으면 화요일까지 저에게 연락해 주세요.\n\n조 폭스"
     },
     {
-     "text": "To: All drivers\nFrom: Wendy Stone\nSubject: New delivery times\n\nHello team,\n\nStarting next Monday, the first truck will leave at 7:00 a.m., not 8:00 a.m. The second truck will leave at 1:00 p.m. Please check your route on the new map. It is on the wall in the warehouse. Each driver must wash the truck on Friday.\n\nIf you have a question, come to my office.\nWendy",
-     "k": "받는 사람: 전체 운전기사\n보내는 사람: 웬디 스톤\n제목: 새 배송 시간\n\n팀 여러분,\n\n다음 주 월요일부터 첫 번째 트럭은 오전 8시가 아니라 오전 7시에 출발합니다. 두 번째 트럭은 오후 1시에 출발합니다. 새 지도에서 각자의 경로를 확인하세요. 지도는 창고 벽에 있습니다. 기사는 금요일에 각자 트럭을 세차해야 합니다.\n\n질문이 있으면 제 사무실로 오세요.\n웬디"
+     "text": "To: All drivers\nFrom: Wendy Stone\nSubject: New delivery times\n\nHello team,\n\nStarting next Monday, the first truck will leave at 7:00 a.m., not 8:00 a.m. The second truck will leave at 1:00 p.m. Please check your route on the new map. It is on the wall in the warehouse. All drivers must wash their trucks on Friday.\n\nIf you have a question, come to my office.\nWendy",
+     "k": "받는 사람: 운전기사 전원\n보내는 사람: 웬디 스톤\n제목: 새 배송 시간\n\n팀 여러분,\n\n다음 주 월요일부터 첫 번째 트럭은 오전 8시가 아니라 오전 7시에 출발합니다. 두 번째 트럭은 오후 1시에 출발합니다. 새 지도에서 각자의 경로를 확인하세요. 지도는 창고 벽에 있습니다. 모든 기사는 금요일에 각자 트럭을 세차해야 합니다.\n\n질문이 있으면 제 사무실로 오세요.\n웬디"
     },
     {
-     "text": "CAFE HELPER WANTED\n\nMaple Cafe needs a helper. You will make coffee, clean tables and talk to customers.\n\nHours: 20 hours a week, mostly weekends\nPay: $12 an hour\nYou do not need experience. We will teach you.\n\nTo apply, come to Maple Cafe, 15 Lake Street, and ask for Ms. Doyle. Please bring a short letter about yourself.",
+     "text": "CAFE HELPER WANTED\n\nMaple Cafe needs a helper. You will make coffee, clean tables and talk to customers.\n\nHours: 20 hours a week, mostly on weekends\nPay: $12 an hour\nYou do not need experience. We will teach you.\n\nTo apply, come to Maple Cafe, 15 Lake Street, and ask for Ms. Doyle. Please bring a short letter about yourself.",
      "k": "카페 도우미 구함\n\n메이플 카페에서 도우미를 구합니다. 커피를 만들고, 테이블을 치우고, 손님과 이야기하게 됩니다.\n\n근무: 주 20시간, 주로 주말\n급여: 시간당 12달러\n경력은 필요 없습니다. 가르쳐 드립니다.\n\n지원하려면 레이크 거리 15번지 메이플 카페에 와서 도일 씨를 찾으세요. 본인에 대한 짧은 글을 가져오세요."
     },
     {
-     "text": "Ivan: Hi Sue. I am at the station, but the 5:30 train is canceled.\nSue: Oh no. Is there another train?\nIvan: Yes, the next one is at 6:10. It will arrive at 7:00.\nSue: OK. I will pick you up at the station at seven.\nIvan: Thanks. Can we eat dinner after that?\nSue: Sure. I will make pasta.",
-     "k": "이반: 안녕 수. 역에 있는데 5시 30분 기차가 취소됐어.\n수: 어머, 어떡해. 다른 기차 있어?\n이반: 응, 다음 기차는 6시 10분이야. 7시에 도착해.\n수: 알았어. 7시에 역으로 데리러 갈게.\n이반: 고마워. 그 후에 저녁 먹을 수 있을까?\n수: 물론이지. 파스타 만들게."
+     "text": "Ivan: Hi Sue. I am at the station, but the 5:30 train is canceled.\nSue: Oh no. Is there another train?\nIvan: Yes, the next one is at 6:10. It arrives at 7:00, so I will be late for dinner.\nSue: That's OK. Dinner is at 7:30. I am making pasta.\nIvan: Great. Can I bring anything?\nSue: Yes, please bring some bread.",
+     "k": "이반: 안녕 수. 역에 있는데 5시 30분 기차가 취소됐어.\n수: 어머, 어떡해. 다른 기차 있어?\n이반: 응, 다음 기차는 6시 10분이야. 7시에 도착하니까 저녁에 늦을 거야.\n수: 괜찮아. 저녁은 7시 30분이야. 파스타 만들고 있어.\n이반: 좋다. 뭐 좀 가져갈까?\n수: 응, 빵 좀 가져와 줘."
     }
    ],
    "exercises": [
@@ -509,7 +509,7 @@
      "options": [
       "in",
       "to",
-      "for",
+      "on",
       "of"
      ],
      "answer": 0,
@@ -538,7 +538,7 @@
      "explain": "정중하게 권하는 표현은 'Would you like ~?'입니다. 'Does'는 you와 같이 쓰면 문법에 맞지 않습니다."
     },
     {
-     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe clerk gave ------- a receipt.",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe waiter brought ------- a menu.",
      "options": [
       "my",
       "me",
@@ -546,7 +546,7 @@
       "I"
      ],
      "answer": 1,
-     "explain": "동사 gave 뒤의 목적어 자리에는 목적격 'me'를 씁니다. 'I'는 주격이라 목적어 자리에 올 수 없습니다."
+     "explain": "동사 brought 뒤에서 '~에게'에 해당하는 목적어 자리에는 목적격 'me'를 씁니다. 'I'는 주격이라 목적어 자리에 올 수 없습니다."
     },
     {
      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOur new manager is very -------.",
@@ -579,7 +579,7 @@
       "much"
      ],
      "answer": 1,
-     "explain": "긍정문에서 복수 명사 questions 앞에는 'some'을 씁니다. 'any'는 보통 부정문이나 의문문에 쓰므로 이 문장에서는 어색합니다."
+     "explain": "긍정문에서 복수 명사 questions 앞에는 'some'을 씁니다. 'any'는 보통 부정문이나 의문문에 쓰므로 이 긍정문에는 맞지 않고, 'much'는 셀 수 없는 명사에 씁니다."
     },
     {
      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe train was late, ------- we missed the meeting.",
@@ -672,7 +672,7 @@
       "Wash their trucks"
      ],
      "answer": 3,
-     "explain": "'Each driver must wash the truck on Friday.'라고 했으므로 'Wash their trucks'가 정답입니다. 'Check the new map'은 금요일이 아니라 새 일정에 맞춰 확인하라는 일입니다.",
+     "explain": "'All drivers must wash their trucks on Friday.'라고 했으므로 'Wash their trucks'가 정답입니다. 'Check the new map'은 경로를 확인하라는 안내일 뿐 금요일에 하라는 일이 아닙니다.",
      "passage": 1
     },
     {
@@ -696,31 +696,31 @@
       "A short letter"
      ],
      "answer": 3,
-     "explain": "'Please bring a short letter about yourself.'라고 했으므로 'A short letter'가 정답입니다. 'A work permit'은 경력이 필요 없다고 했을 뿐 요구 사항에 없습니다.",
+     "explain": "'Please bring a short letter about yourself.'라고 했으므로 'A short letter'가 정답입니다. 'A work permit'은 광고에 나오지 않습니다.",
      "passage": 2
     },
     {
-     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhy is Ivan waiting at the station?",
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhy will Ivan be late for dinner?",
      "options": [
       "The station is closed.",
-      "The train was canceled.",
-      "Sue is late.",
-      "The bag is lost."
+      "His train was canceled.",
+      "Sue is cooking.",
+      "He lost his bag."
      ],
      "answer": 1,
-     "explain": "이반이 'the 5:30 train is canceled'라고 했으므로 'The train was canceled.'가 정답입니다. 'Sue is late.'는 수가 늦는다는 말이 없습니다.",
+     "explain": "이반이 'the 5:30 train is canceled'라고 했으므로 'His train was canceled.'가 정답입니다. 'The station is closed.'는 이반이 지금 역에 있으므로 틀립니다.",
      "passage": 3
     },
     {
-     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat will Sue do at seven o'clock?",
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat will Ivan bring?",
      "options": [
-      "Take a train",
-      "Pick Ivan up",
-      "Cook pasta",
-      "Buy a ticket"
+      "Some pasta",
+      "Some bread",
+      "A cake",
+      "Some drinks"
      ],
      "answer": 1,
-     "explain": "수가 'I will pick you up at the station at seven.'이라고 했으므로 'Pick Ivan up'이 정답입니다. 'Cook pasta'는 데리러 간 뒤 저녁에 할 일입니다.",
+     "explain": "수가 'please bring some bread'라고 했으므로 'Some bread'가 정답입니다. 'Some pasta'는 수가 만들고 있는 음식입니다.",
      "passage": 3
     }
    ]

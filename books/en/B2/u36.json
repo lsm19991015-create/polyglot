@@ -1,0 +1,432 @@
+{
+ "no": 36,
+ "title": "문장 위치 문제",
+ "title_en": "Where Does This Sentence Belong?",
+ "goal": "Part 7 문장 삽입 문제에서 지시어와 연결어로 위치를 찾을 수 있다.",
+ "grammar": [
+  {
+   "pattern": "Part 7 [1]~[4] 문장 삽입 단서 (지시어·연결어)",
+   "meaning": "삽입 문장의 위치를 알려 주는 지시어·연결어",
+   "explain": "문장 삽입 문제는 [1]~[4] 중 주어진 문장이 들어갈 자리를 고르는 유형으로, 지시어와 연결어가 가장 확실한 단서입니다. this, that, these, such, the same 같은 지시어는 바로 앞 문장에 이미 나온 내용을 가리키므로, 삽입 문장에 This delay가 있으면 앞에 delay가 언급된 자리를 찾아야 합니다. However, For example, In addition, As a result 같은 연결어는 앞뒤 문장과의 관계(대조·예시·추가·결과)를 알려 줍니다. 대명사 he, she, they와 정관사 the + 명사도 앞에 소개된 대상이 있어야 쓸 수 있으므로 같은 방식으로 확인하세요. 시간 표현이 이어지는지도 점검하세요. 학습자들은 빈 곳의 앞뒤 한 문장만 보고 고르는 실수를 자주 하는데, 삽입한 뒤 앞 문장과 뒤 문장을 모두 이어 읽어 자연스러운지 확인해야 합니다.",
+   "examples": [
+    {
+     "t": "The clinic opens on March 2. This date was chosen to match the start of the new schedule.",
+     "p": "",
+     "k": "클리닉은 3월 2일에 문을 연다. 이 날짜는 새 일정의 시작에 맞춰 선택되었다."
+    },
+    {
+     "t": "Some patients waited 90 minutes. However, most were seen within an hour.",
+     "p": "",
+     "k": "일부 환자는 90분을 기다렸다. 그러나 대부분은 한 시간 안에 진료를 받았다."
+    },
+    {
+     "t": "The hospital hired three physicians. In addition, it added seven nurses.",
+     "p": "",
+     "k": "병원은 의사 세 명을 채용했다. 게다가 간호사 일곱 명도 늘렸다."
+    },
+    {
+     "t": "Dr. Mensah leads the outpatient team. The doctor has worked here for ten years.",
+     "p": "",
+     "k": "멘사 박사가 외래 진료팀을 이끈다. 그 의사는 이곳에서 10년간 일해 왔다."
+    }
+   ]
+  },
+  {
+   "pattern": "this/such + 요약 명사 (this change, such efforts)",
+   "meaning": "앞 내용을 한 단어로 요약하는 this/such + 명사",
+   "explain": "this + 명사는 앞 문장 전체의 내용을 한 단어로 요약해 다시 가리킬 때 씁니다. 예를 들어 The hospital added a Saturday clinic. This change helps working patients에서 This change는 앞 문장 전체를 받습니다. such + 복수 명사 또는 such a/an + 단수 명사도 '그런 종류의'라는 뜻으로 앞 내용을 요약하며, such efforts, such a decision처럼 씁니다. 요약 명사로는 change, delay, decision, increase, effort, move, step 등이 자주 나옵니다. 삽입 문제에서는 this 뒤 명사가 앞에서 설명한 사건을 정확히 요약하는 자리가 정답입니다. Part 5에서는 단수 명사 앞의 these, 복수 명사 앞의 this처럼 수가 어긋난 보기와 ×Such visit처럼 관사를 빠뜨린 보기가 함정입니다.",
+   "examples": [
+    {
+     "t": "The hospital extended its opening hours. This change helps patients who work during the day.",
+     "p": "",
+     "k": "병원은 운영 시간을 연장했다. 이 변화는 낮에 일하는 환자들에게 도움이 된다."
+    },
+    {
+     "t": "Many patients missed their checkups last year. Such absences cost the hospital money.",
+     "p": "",
+     "k": "작년에 많은 환자가 검진을 놓쳤다. 그런 불참은 병원에 비용을 초래했다."
+    },
+    {
+     "t": "The ward will close for repairs in June. This decision was announced on Monday.",
+     "p": "",
+     "k": "병동은 6월에 수리를 위해 문을 닫는다. 이 결정은 월요일에 발표되었다."
+    },
+    {
+     "t": "The nurses trained for three weekends. Such efforts deserve our thanks.",
+     "p": "",
+     "k": "간호사들은 세 번의 주말 동안 교육을 받았다. 그런 노력은 우리의 감사를 받을 만하다."
+    }
+   ]
+  },
+  {
+   "pattern": "논리 흐름 (일반 → 구체)",
+   "meaning": "일반적인 진술 뒤에 구체적인 설명이 이어지는 글의 흐름",
+   "explain": "영어 글은 보통 일반적인 주제 문장을 먼저 말하고, 그 뒤에 구체적인 사실·숫자·예시를 덧붙입니다. 삽입 문장이 일반적인 내용(새 서비스가 시작된다, 환자들이 불편을 겪었다)이면 단락의 앞부분이나 구체적 수치 바로 뒤에 놓이는 경우가 많습니다. 반대로 시간, 장소, 숫자 같은 세부 정보가 담긴 문장은 일반 진술 뒤에 오는 것이 자연스럽습니다. For example, For instance, Specifically 같은 표현은 구체적 설명이 시작된다는 신호입니다. Part 6의 문장 고르기와 Part 7의 삽입 문제 모두 이 흐름을 이용하면 오답을 빨리 걸러 낼 수 있습니다. 실수로 구체적 문장을 단락의 맨 앞에 두면 어떤 것을 설명하는지 알 수 없게 되므로 주의하세요.",
+   "examples": [
+    {
+     "t": "The clinic offers several services. For example, patients can renew a prescription in one visit.",
+     "p": "",
+     "k": "클리닉은 여러 서비스를 제공한다. 예를 들어 환자는 한 번의 방문으로 처방전을 갱신할 수 있다."
+    },
+    {
+     "t": "Waiting times fell sharply. Last month, the average wait was only 20 minutes.",
+     "p": "",
+     "k": "대기 시간이 크게 줄었다. 지난달 평균 대기 시간은 20분에 불과했다."
+    },
+    {
+     "t": "Our team has expanded. Specifically, we added seven nurses and three physicians.",
+     "p": "",
+     "k": "우리 팀이 커졌다. 구체적으로 간호사 일곱 명과 의사 세 명을 늘렸다."
+    },
+    {
+     "t": "The hospital is improving patient care. For instance, it will open a new outpatient suite.",
+     "p": "",
+     "k": "병원은 환자 진료를 개선하고 있다. 예를 들어 새 외래 진료실을 연다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "outpatient",
+   "r": "",
+   "k": "(명) 외래 환자 (형) 외래의"
+  },
+  {
+   "w": "referral",
+   "r": "",
+   "k": "(명) 진료 의뢰(서), 소개"
+  },
+  {
+   "w": "prescription",
+   "r": "",
+   "k": "(명) 처방(전)"
+  },
+  {
+   "w": "physician",
+   "r": "",
+   "k": "(명) 의사, 내과 의사"
+  },
+  {
+   "w": "ward",
+   "r": "",
+   "k": "(명) 병동"
+  },
+  {
+   "w": "surgery",
+   "r": "",
+   "k": "(명) 수술"
+  },
+  {
+   "w": "diagnosis",
+   "r": "",
+   "k": "(명) 진단"
+  },
+  {
+   "w": "discharge",
+   "r": "",
+   "k": "(명) 퇴원 (동) 퇴원시키다"
+  },
+  {
+   "w": "admission",
+   "r": "",
+   "k": "(명) 입원, 입장"
+  },
+  {
+   "w": "symptom",
+   "r": "",
+   "k": "(명) 증상"
+  },
+  {
+   "w": "specialist",
+   "r": "",
+   "k": "(명) 전문의, 전문가"
+  },
+  {
+   "w": "treatment",
+   "r": "",
+   "k": "(명) 치료"
+  },
+  {
+   "w": "recovery",
+   "r": "",
+   "k": "(명) 회복"
+  },
+  {
+   "w": "pharmacy",
+   "r": "",
+   "k": "(명) 약국"
+  },
+  {
+   "w": "medication",
+   "r": "",
+   "k": "(명) 약물, 약"
+  },
+  {
+   "w": "follow-up",
+   "r": "",
+   "k": "(명) 후속 조치, 재진 (형) 후속의"
+  },
+  {
+   "w": "registration",
+   "r": "",
+   "k": "(명) 접수, 등록"
+  },
+  {
+   "w": "appointment",
+   "r": "",
+   "k": "(명) 예약, 약속"
+  },
+  {
+   "w": "emergency department",
+   "r": "",
+   "k": "(명) 응급실"
+  },
+  {
+   "w": "clinic",
+   "r": "",
+   "k": "(명) 진료소, 클리닉"
+  }
+ ],
+ "dialogue": {
+  "scene": "병원 홍보 담당자 Sinead Byrne과 Dr. Kofi Mensah가 St. Clarence Hospital 소식지에 실을 기사를 함께 쓰고 있다",
+  "lines": [
+   {
+    "s": "Sinead",
+    "t": "Dr. Mensah, thanks for your time. I'm drafting the newsletter article about the Express Follow-Up Clinic.",
+    "p": "",
+    "k": "멘사 박사님, 시간 내 주셔서 감사합니다. 익스프레스 후속 진료 클리닉에 관한 소식지 기사를 쓰고 있어요."
+   },
+   {
+    "s": "Kofi",
+    "t": "Of course. Start with the date: the clinic opens on Monday, March 2, on the second floor of the Hartley Building.",
+    "p": "",
+    "k": "물론이죠. 날짜부터 시작하세요. 클리닉은 3월 2일 월요일에 하틀리 빌딩 2층에서 문을 엽니다."
+   },
+   {
+    "s": "Sinead",
+    "t": "Got it. Then I'll explain the problem. Until now, patients waited about 90 minutes for a follow-up visit. Should I add a sentence such as \"This long delay frustrated many patients\"?",
+    "p": "",
+    "k": "알겠습니다. 그다음 문제를 설명할게요. 지금까지 환자들은 후속 진료를 위해 90분가량 기다렸어요. \"이 긴 지연은 많은 환자를 힘들게 했다\" 같은 문장을 넣을까요?"
+   },
+   {
+    "s": "Kofi",
+    "t": "Yes, but put it right after the number, so that \"This long delay\" clearly refers back to the 90 minutes.",
+    "p": "",
+    "k": "네, 하지만 숫자 바로 뒤에 넣으세요. 그러면 \"이 긴 지연\"이 90분을 분명히 가리키게 되니까요."
+   },
+   {
+    "s": "Sinead",
+    "t": "Good point. Who will actually see the patients?",
+    "p": "",
+    "k": "좋은 지적이에요. 실제로 누가 환자를 보나요?"
+   },
+   {
+    "s": "Kofi",
+    "t": "Seven nurses and three physicians. Most visits only involve a wound check, some medication advice and a new prescription. Such visits don't need a full ward.",
+    "p": "",
+    "k": "간호사 일곱 명과 의사 세 명입니다. 대부분의 방문은 상처 확인, 약 복용 안내, 새 처방전 정도예요. 그런 방문에는 병동 전체가 필요하지 않습니다."
+   },
+   {
+    "s": "Sinead",
+    "t": "And patients who show new symptoms or a changed diagnosis?",
+    "p": "",
+    "k": "그럼 새로운 증상이 나타나거나 진단이 바뀐 환자는요?"
+   },
+   {
+    "s": "Kofi",
+    "t": "They will still see a specialist. Also, patients need a referral from their surgeon, and we won't accept walk-ins during the first month.",
+    "p": "",
+    "k": "그분들은 계속 전문의를 만납니다. 또 환자는 수술한 의사의 진료 의뢰서가 필요하고, 첫 한 달은 예약 없는 방문을 받지 않아요."
+   },
+   {
+    "s": "Sinead",
+    "t": "I'll mention the pharmacy counter next to the clinic too. Do you think this change will help the emergency department?",
+    "p": "",
+    "k": "클리닉 옆 약국 창구도 언급할게요. 이 변화가 응급실에도 도움이 될 것 같으세요?"
+   },
+   {
+    "s": "Kofi",
+    "t": "I hope so. Some patients went there because they could not get a quick appointment, so this should ease the pressure.",
+    "p": "",
+    "k": "그러길 바랍니다. 일부 환자는 빠른 예약을 잡지 못해서 그곳에 갔으니, 이 변화가 부담을 덜어 줄 거예요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "기사: 신규 외래 진료 서비스 안내",
+  "text": "St. Clarence Hospital Newsletter | Patient Services\nNew Clinic Brings Faster Follow-Up Care\nBy Sinead Byrne, Communications Officer\n\nStarting Monday, March 2, St. Clarence Hospital will open the Express Follow-Up Clinic on the second floor of the Hartley Building. [1] Patients who have had minor surgery will no longer have to return to the busy main ward for check-ups after discharge. Instead, they will see a nurse or a physician in a quiet outpatient suite designed for short visits.\n\nUntil now, the average wait for a follow-up visit was 90 minutes. [2] Dr. Kofi Mensah, head of outpatient care, says the new clinic aims to cut that time to 20 minutes. \"Most patients only need a wound check, a short talk about their medication and a new prescription,\" Dr. Mensah explained. \"Such visits do not require a full ward, so we have moved them to a dedicated space. Patients who show new symptoms will still be sent to a specialist, and their treatment plan will not change.\"\n\nThe clinic will employ seven nurses and three physicians. It will be open from 7:30 a.m. to 6:00 p.m. on weekdays and from 8:00 a.m. to noon on Saturdays. [3] Patients must have a referral from their surgeon, and appointments can be booked by phone or online. Walk-in visits will not be accepted during the first month.\n\nThe hospital also hopes the clinic will ease pressure on the emergency department, where some patients used to go when they could not find a quick appointment. [4] Registration will be done at a self-service kiosk, and the pharmacy counter next to the clinic will fill prescriptions on the spot. Parking is free for the first 30 minutes in the Hartley Building garage. Doctors expect most patients to enjoy a smooth recovery with fewer delays.\n\nTo book a visit, call 555-0142 or use the hospital's patient portal. Bookings must be made no later than 24 hours before the appointment.",
+  "p": "",
+  "k": "St. Clarence Hospital 소식지 | 환자 서비스\n새 클리닉, 더 빠른 후속 진료를 제공합니다\n글: Sinead Byrne, 홍보 담당자\n\n3월 2일 월요일부터 St. Clarence Hospital은 하틀리 빌딩 2층에 익스프레스 후속 진료 클리닉을 엽니다. [1] 가벼운 수술을 받은 환자는 퇴원 후 검진을 위해 더 이상 붐비는 본관 병동으로 돌아올 필요가 없습니다. 대신 짧은 방문을 위해 설계된 조용한 외래 진료실에서 간호사나 의사를 만나게 됩니다.\n\n지금까지 후속 진료의 평균 대기 시간은 90분이었습니다. [2] 외래 진료 책임자인 Kofi Mensah 박사는 새 클리닉이 그 시간을 20분으로 줄이는 것을 목표로 한다고 말합니다. \"대부분의 환자는 상처 확인, 약에 관한 짧은 상담, 새 처방전만 필요합니다\"라고 Mensah 박사는 설명했습니다. \"그런 방문에는 병동 전체가 필요하지 않아서 전용 공간으로 옮겼습니다. 새로운 증상을 보이는 환자는 계속 전문의에게 안내되며, 치료 계획은 바뀌지 않습니다.\"\n\n클리닉에는 간호사 일곱 명과 의사 세 명이 근무합니다. 평일에는 오전 7시 30분부터 오후 6시까지, 토요일에는 오전 8시부터 정오까지 문을 엽니다. [3] 환자는 수술한 의사의 진료 의뢰서가 있어야 하며, 예약은 전화나 온라인으로 할 수 있습니다. 예약 없는 방문은 첫 한 달 동안 받지 않습니다.\n\n병원은 이 클리닉이 응급실의 부담도 덜어 주기를 기대합니다. 일부 환자는 빠른 예약을 잡지 못하면 응급실을 찾곤 했습니다. [4] 접수는 무인 단말기에서 이루어지고, 클리닉 옆 약국 창구에서 그 자리에서 처방전을 조제합니다. 하틀리 빌딩 주차장은 처음 30분간 무료입니다. 의료진은 대부분의 환자가 지연이 줄어 순조롭게 회복하기를 기대합니다.\n\n예약하려면 555-0142로 전화하거나 병원 환자 포털을 이용하세요. 예약은 늦어도 진료 24시간 전까지 하셔야 합니다."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "When does the new follow-up clinic open?"
+    }
+   ],
+   "options": [
+    "On the second floor, I think.",
+    "On Monday, March 2.",
+    "Yes, he is a good physician.",
+    "For about twenty minutes."
+   ],
+   "answer": 1,
+   "explain": "When으로 개원 시점을 묻는 질문에 'On Monday, March 2.'가 날짜로 답합니다. 'On the second floor, I think.'는 Where 질문에 어울리는 장소 답변이라 어긋나고, 'For about twenty minutes.'는 기간(How long)에 대한 답입니다. 'Yes, he is a good physician.'은 의문사 의문문에 Yes로 답해 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat time will the man's appointment be?",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Express Follow-Up Clinic, this is Mina speaking. How can I help you?"
+    },
+    {
+     "s": "Man",
+     "t": "Hello, I had knee surgery last week, and I'd like to book a check-up."
+    },
+    {
+     "s": "Woman",
+     "t": "Certainly. Do you have a referral from your surgeon? We can't accept patients without one."
+    },
+    {
+     "s": "Man",
+     "t": "Yes, I have a letter from my surgeon."
+    },
+    {
+     "s": "Woman",
+     "t": "Great. We have an opening on Tuesday, March 3, at 9:15 a.m."
+    },
+    {
+     "s": "Man",
+     "t": "I work until noon. Is there anything later in the day?"
+    },
+    {
+     "s": "Woman",
+     "t": "Then how about 1:30 p.m. on the same day?"
+    },
+    {
+     "s": "Man",
+     "t": "That works. Thank you."
+    }
+   ],
+   "k": "여자: 익스프레스 후속 진료 클리닉의 미나입니다. 무엇을 도와드릴까요?\n남자: 안녕하세요, 지난주에 무릎 수술을 받았는데 검진을 예약하고 싶습니다.\n여자: 네. 수술하신 의사의 진료 의뢰서가 있으신가요? 의뢰서가 없으면 환자를 받을 수 없습니다.\n남자: 네, 수술한 의사에게 받은 서류가 있습니다.\n여자: 좋습니다. 3월 3일 화요일 오전 9시 15분에 자리가 있습니다.\n남자: 저는 정오까지 일합니다. 그날 더 늦은 시간은 없나요?\n여자: 그럼 같은 날 오후 1시 30분은 어떠세요?\n남자: 좋습니다. 감사합니다.",
+   "options": [
+    "9:15 a.m.",
+    "12:00 noon",
+    "1:30 p.m.",
+    "6:00 p.m."
+   ],
+   "answer": 2,
+   "explain": "여자가 처음 9:15 a.m.을 제안했지만 남자가 정오까지 일한다고 하자 'How about 1:30 p.m. on the same day?'라고 다시 제안했고 남자가 동의했으므로 '1:30 p.m.'이 정답입니다. '9:15 a.m.'은 거절된 첫 제안이고, '12:00 noon'은 남자가 일을 마치는 시각입니다. '6:00 p.m.'은 평일 클리닉의 마감 시각입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat must staff do by Friday, February 27?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good morning, everyone. This is a reminder about the Express Follow-Up Clinic, which opens on Monday, March 2. All staff from the admission desk and the wards must complete a short training session no later than Friday, February 27. You will learn how to register patients and how to explain their treatment schedule. Such training takes only forty minutes, so please book a time with the human resources office today."
+    }
+   ],
+   "k": "안녕하세요, 여러분. 3월 2일 월요일에 문을 여는 익스프레스 후속 진료 클리닉에 관해 알려 드립니다. 입원 접수처와 병동의 모든 직원은 늦어도 2월 27일 금요일까지 짧은 교육을 이수해야 합니다. 환자를 접수하는 방법과 치료 일정을 설명하는 방법을 배우게 됩니다. 이런 교육은 40분밖에 걸리지 않으니 오늘 인사팀에 시간을 예약해 주세요.",
+   "options": [
+    "Complete a training session",
+    "Visit the new pharmacy",
+    "Submit patient referrals",
+    "Move to the Hartley Building"
+   ],
+   "answer": 0,
+   "explain": "화자가 'must complete a short training session no later than Friday, February 27'이라고 했으므로 'Complete a training session'이 정답입니다. 'Submit patient referrals'는 환자가 가져와야 하는 서류와 혼동한 오답이고, 약국 방문이나 건물 이동은 언급되지 않았습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMany patients return to the ward for check-ups. ------- visits can now take place in the new clinic.",
+   "options": [
+    "Much",
+    "So",
+    "Every",
+    "Such"
+   ],
+   "answer": 3,
+   "explain": "앞 문장의 내용을 '그런 종류의'로 요약해 가리키는 복수 명사 앞에는 'Such'가 알맞습니다. 'Much'는 셀 수 없는 명사 앞에 쓰고, 'So'와 'Every'는 복수 명사 visits 앞에 올 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe hospital cut the waiting time to twenty minutes. ------- improvement has pleased both patients and staff.",
+   "options": [
+    "This",
+    "These",
+    "Those",
+    "Them"
+   ],
+   "answer": 0,
+   "explain": "단수 명사 improvement 앞에서 앞 문장 내용을 요약하는 지시어는 'This'입니다. 'These'와 'Those'는 복수 명사와 쓰므로 단수형 improvement와 수가 맞지 않고, 'Them'은 목적격 대명사라 명사를 꾸밀 수 없습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nA ------- from the surgeon is required before a patient can book a follow-up visit.",
+   "options": [
+    "refusal",
+    "removal",
+    "referral",
+    "reversal"
+   ],
+   "answer": 2,
+   "explain": "수술한 의사가 환자를 클리닉으로 보내는 서류이므로 'referral(진료 의뢰서)'이 정답입니다. 'refusal'은 거절, 'removal'은 제거, 'reversal'은 번복이라는 뜻으로 예약의 조건이 될 수 없습니다. 'referral'과 철자가 비슷한 'refusal'이 함정입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe clinic is open on weekdays. -------, it is open on Saturday mornings.",
+   "options": [
+    "However",
+    "In addition",
+    "Therefore",
+    "For instance"
+   ],
+   "answer": 1,
+   "explain": "평일 운영에 토요일 오전 운영이라는 정보를 더하는 흐름이므로 추가를 나타내는 'In addition'이 알맞습니다. 'However'는 대조, 'Therefore'는 결과일 때 쓰며 여기서는 맞지 않습니다. 'For instance'는 예시를 드는 표현인데 토요일 운영은 평일 운영의 예가 아닙니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 안내문의 빈칸 (1)에 들어갈 가장 알맞은 문장을 고르세요.\nDear patients,\nSt. Clarence Hospital is improving its outpatient care. (1) -------. For example, a nurse will check your wound and a physician will review your medication in one short visit.\nSincerely,\nSinead Byrne",
+   "options": [
+    "The pharmacy is next to the cafeteria.",
+    "Parking was free last year for all visitors.",
+    "Our new Express Follow-Up Clinic will make check-ups faster and simpler.",
+    "Many hospitals have a small gift shop."
+   ],
+   "answer": 2,
+   "explain": "빈칸 뒤가 'For example'로 시작하므로 앞에는 일반적인 진술이 와야 하고, 'Our new Express Follow-Up Clinic will make check-ups faster and simpler.'가 외래 진료 개선이라는 주제를 말한 뒤 예시로 이어집니다. 'The pharmacy is next to the cafeteria.'와 'Parking was free last year for all visitors.'는 뒤의 예시와 연결되지 않고, 'Many hospitals have a small gift shop.'은 주제와 관계가 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nIn which of the positions marked [1], [2], [3] and [4] does the following sentence best belong?\n\"This long delay frustrated many patients and their families.\"",
+   "options": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+   ],
+   "answer": 1,
+   "explain": "'This long delay'는 앞에서 언급된 오래 기다린 시간을 가리키므로 'the average wait for a follow-up visit was 90 minutes' 바로 뒤인 [2]가 알맞습니다. [1]은 클리닉 개원을 소개한 문장 뒤라 지연이 아직 언급되지 않았고, [3]과 [4]도 앞 문장이 운영 시간과 응급실 이야기라서 이어지지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is Dr. Mensah's goal for the new clinic?",
+   "options": [
+    "To hire ten more nurses",
+    "To open the clinic on Sundays",
+    "To close the main ward",
+    "To cut the average wait to 20 minutes"
+   ],
+   "answer": 3,
+   "explain": "둘째 단락에서 'the new clinic aims to cut that time to 20 minutes'라고 했으므로 'To cut the average wait to 20 minutes'가 정답입니다. 'To hire ten more nurses'는 간호사 일곱 명과 의사 세 명을 합친 인원수 10을 이용한 함정이고, 일요일 운영과 병동 폐쇄는 언급되지 않았습니다."
+  }
+ ]
+}

@@ -1,0 +1,416 @@
+{
+ "no": 39,
+ "title": "배송 문제 해결",
+ "title_en": "Solving a Shipping Problem",
+ "goal": "원인·결과와 수치를 바꿔 말한 표현을 알아보고 물류 문제를 설명할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "due to → because of a ~ (원인 패러프레이즈)",
+   "meaning": "원인을 나타내는 전치사구의 바꿔 쓰기",
+   "explain": "due to, because of, owing to, as a result of는 모두 뒤에 명사(구)가 와서 원인을 나타내며 서로 바꿔 쓸 수 있습니다. 그래서 본문의 due to a documentation error는 질문이나 보기에서 because of a mistake in the paperwork처럼 단어를 바꿔 나옵니다. 반면 because, since, as는 접속사라서 뒤에 주어와 동사가 있는 절이 와야 합니다. Part 5의 대표 함정은 ×because a delay처럼 접속사 뒤에 명사만 놓거나, ×because of the shipment was late처럼 전치사 뒤에 절을 놓는 보기입니다. due to는 The delay was due to a strike처럼 be동사 뒤 보어로도 쓰이지만 because of는 그렇게 쓰지 않는 경우가 많다는 점도 알아 두세요. 원인 문장이 나오면 보기에서 같은 원인을 다른 단어로 표현한 것을 찾는 습관을 들이세요.",
+   "examples": [
+    {
+     "t": "The container was delayed due to a documentation error.",
+     "p": "",
+     "k": "서류 오류 때문에 컨테이너가 지연되었다."
+    },
+    {
+     "t": "The shipment arrived late because of a mistake in the paperwork.",
+     "p": "",
+     "k": "서류 실수 때문에 화물이 늦게 도착했다."
+    },
+    {
+     "t": "Deliveries were postponed because the port was closed.",
+     "p": "",
+     "k": "항구가 폐쇄되어 배송이 연기되었다."
+    },
+    {
+     "t": "Owing to heavy fog, no ships left the terminal on Monday.",
+     "p": "",
+     "k": "짙은 안개 때문에 월요일에는 어떤 배도 터미널을 떠나지 못했다."
+    }
+   ]
+  },
+  {
+   "pattern": "능동 ↔ 수동 패러프레이즈 (The shipment was held → Customs held)",
+   "meaning": "능동태와 수동태로 바꿔 쓰기",
+   "explain": "같은 사건을 능동태와 수동태로 나타내면 Customs held the container와 The container was held by customs처럼 의미가 같습니다. 능동에서 목적어였던 말이 수동에서는 주어가 되고, 능동의 주어는 by + 행위자로 뒤에 가거나 생략됩니다. Part 7에서는 본문이 수동태로 쓰이고 보기가 능동태로 바뀌어 나오는 경우가 많아서 누가 행위자인지 파악하는 것이 중요합니다. 수동태는 be + 과거분사로 만들며, 목적어를 취하는 타동사만 수동태로 쓸 수 있으므로 ×The container was arrived처럼 arrive 같은 자동사는 수동태가 불가능합니다. Part 5에서는 능동·수동 선택 문제가 자주 나오는데, 뒤에 목적어가 있으면 능동, 없고 by 행위자가 오면 수동으로 판단하세요. 행위자가 중요하지 않을 때 수동태를 쓴다는 점도 기억해 두세요.",
+   "examples": [
+    {
+     "t": "Customs held the container for two days.",
+     "p": "",
+     "k": "세관은 컨테이너를 이틀간 보류했다."
+    },
+    {
+     "t": "The container was held by customs for two days.",
+     "p": "",
+     "k": "컨테이너는 이틀 동안 세관에 의해 보류되었다."
+    },
+    {
+     "t": "The broker submitted the corrected invoice on Wednesday.",
+     "p": "",
+     "k": "중개인이 수요일에 수정된 송장을 제출했다."
+    },
+    {
+     "t": "The goods will be delivered to the warehouse on Friday.",
+     "p": "",
+     "k": "상품은 금요일에 창고로 배달될 것이다."
+    }
+   ]
+  },
+  {
+   "pattern": "숫자·수량 바꿔 말하기 (a dozen, half, double)",
+   "meaning": "수량을 다른 말로 표현하기",
+   "explain": "Part 7 질문은 본문의 숫자를 다른 표현으로 바꿔 묻는 경우가 많습니다. a dozen은 12, a couple of는 2, half of 240은 120, double 120은 240, twice as many as는 두 배, a quarter는 4분의 1을 뜻합니다. 따라서 보기에 숫자가 그대로 있지 않고 'half of the chairs'처럼 계산이 필요한 경우가 있으니 본문의 수를 직접 계산해 확인하세요. double the number, half the amount처럼 배수·분수 표현은 the + 명사 앞에 직접 오며, ×two times of the number처럼 of를 넣는 것은 틀립니다. half of 뒤에 복수 명사가 오면 복수 동사를 씁니다. 한국어의 '반의 반'이나 '두 배'를 영어로 옮길 때 of와 as의 쓰임을 틀리기 쉬우니 주의하세요.",
+   "examples": [
+    {
+     "t": "The shipment included a dozen tables and 240 chairs.",
+     "p": "",
+     "k": "화물에는 탁자 12개와 의자 240개가 포함되어 있었다."
+    },
+    {
+     "t": "The packing list shows double the quantity on the invoice.",
+     "p": "",
+     "k": "포장 명세서에는 송장 수량의 두 배가 표시되어 있다."
+    },
+    {
+     "t": "Half of the chairs will go to the showroom on Friday.",
+     "p": "",
+     "k": "의자의 절반은 금요일에 전시장으로 간다."
+    },
+    {
+     "t": "This month we shipped twice as many containers as last month.",
+     "p": "",
+     "k": "이번 달에는 지난달보다 두 배 많은 컨테이너를 배송했다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "customs",
+   "r": "",
+   "k": "(명) 세관, 관세 당국"
+  },
+  {
+   "w": "shipment",
+   "r": "",
+   "k": "(명) 선적(화물), 발송"
+  },
+  {
+   "w": "freight",
+   "r": "",
+   "k": "(명) 화물, 운송"
+  },
+  {
+   "w": "container",
+   "r": "",
+   "k": "(명) 컨테이너"
+  },
+  {
+   "w": "tariff",
+   "r": "",
+   "k": "(명) 관세(율)"
+  },
+  {
+   "w": "duty",
+   "r": "",
+   "k": "(명) 관세, 세금, 의무"
+  },
+  {
+   "w": "bill of lading",
+   "r": "",
+   "k": "(명) 선하증권"
+  },
+  {
+   "w": "clearance",
+   "r": "",
+   "k": "(명) 통관, 승인"
+  },
+  {
+   "w": "broker",
+   "r": "",
+   "k": "(명) 중개인, 통관 대행업자"
+  },
+  {
+   "w": "inspection",
+   "r": "",
+   "k": "(명) 검사, 점검"
+  },
+  {
+   "w": "packing list",
+   "r": "",
+   "k": "(명) 포장 명세서"
+  },
+  {
+   "w": "certificate of origin",
+   "r": "",
+   "k": "(명) 원산지 증명서"
+  },
+  {
+   "w": "consignee",
+   "r": "",
+   "k": "(명) 수하인"
+  },
+  {
+   "w": "carrier",
+   "r": "",
+   "k": "(명) 운송업체, 운송 회사"
+  },
+  {
+   "w": "terminal",
+   "r": "",
+   "k": "(명) 터미널"
+  },
+  {
+   "w": "import",
+   "r": "",
+   "k": "(동) 수입하다 (명) 수입(품)"
+  },
+  {
+   "w": "export",
+   "r": "",
+   "k": "(동) 수출하다 (명) 수출(품)"
+  },
+  {
+   "w": "transit",
+   "r": "",
+   "k": "(명) 운송 중, 통과"
+  },
+  {
+   "w": "warehouse",
+   "r": "",
+   "k": "(명) 창고"
+  },
+  {
+   "w": "release",
+   "r": "",
+   "k": "(동) 풀어 주다, 반출하다"
+  }
+ ],
+ "dialogue": {
+  "scene": "수입 담당자 Hoang Thi Lan과 화물 운송 주선인 Daniel Mercer가 Bellavita Furniture의 통관 지연 문제를 해결하고 있다",
+  "lines": [
+   {
+    "s": "Daniel",
+    "t": "Harbor Link Freight, Daniel Mercer speaking.",
+    "p": "",
+    "k": "Harbor Link Freight의 Daniel Mercer입니다."
+   },
+   {
+    "s": "Lan",
+    "t": "Hi Daniel, it's Lan Hoang from Bellavita Furniture. I got your email. What exactly caused the hold?",
+    "p": "",
+    "k": "안녕하세요 Daniel, Bellavita Furniture의 Lan Hoang입니다. 이메일 받았어요. 정확히 무엇 때문에 보류된 건가요?"
+   },
+   {
+    "s": "Daniel",
+    "t": "Due to a documentation error, customs held the container on Monday. The invoice lists 120 chairs, but the packing list shows 240, which is double that number.",
+    "p": "",
+    "k": "서류 오류 때문에 세관이 월요일에 컨테이너를 보류했어요. 송장에는 의자가 120개로 되어 있는데 포장 명세서에는 240개로, 두 배예요."
+   },
+   {
+    "s": "Lan",
+    "t": "Our supplier in Da Nang made the mistake. I have asked them to send a corrected invoice by tomorrow morning.",
+    "p": "",
+    "k": "다낭의 공급업체가 실수했어요. 내일 아침까지 수정된 송장을 보내 달라고 요청했어요."
+   },
+   {
+    "s": "Daniel",
+    "t": "Good. Once I receive it, I'll forward it to the customs broker. They expect to release the container on Thursday, March 12.",
+    "p": "",
+    "k": "좋아요. 받으면 통관 대행업자에게 전달할게요. 3월 12일 목요일에 컨테이너를 반출할 것으로 예상하더군요."
+   },
+   {
+    "s": "Lan",
+    "t": "Our showroom opens on Saturday, March 14, so half of the chairs, 120, must arrive first.",
+    "p": "",
+    "k": "저희 전시장이 3월 14일 토요일에 문을 여니까 의자의 절반인 120개가 먼저 도착해야 해요."
+   },
+   {
+    "s": "Daniel",
+    "t": "Understood. A truck is booked for Friday, March 13 at 8:00 a.m. It will take the whole load to your warehouse in Sacramento, and the 120 chairs go to the showroom that afternoon.",
+    "p": "",
+    "k": "알겠어요. 3월 13일 금요일 오전 8시에 트럭이 예약되어 있어요. 전체 화물을 새크라멘토 창고로 옮기고, 의자 120개는 그날 오후 전시장으로 갑니다."
+   },
+   {
+    "s": "Lan",
+    "t": "What about storage charges?",
+    "p": "",
+    "k": "보관료는 어떻게 되나요?"
+   },
+   {
+    "s": "Daniel",
+    "t": "They would be $150 a day if the container stayed at the terminal after Friday, but the truck will pick it up in the morning, so there should be no charge.",
+    "p": "",
+    "k": "금요일 이후에도 컨테이너가 터미널에 있으면 하루 150달러지만, 트럭이 아침에 싣고 가니 비용은 없을 거예요."
+   },
+   {
+    "s": "Lan",
+    "t": "Great. Please send me the delivery confirmation and the bill of lading, and let me know if the shipment is held again.",
+    "p": "",
+    "k": "좋아요. 배송 확인서와 선하증권을 보내 주시고, 화물이 다시 보류되면 알려 주세요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "이메일: 배송 지연 문제 협의",
+  "text": "From: Daniel Mercer, Harbor Link Freight\nTo: Hoang Thi Lan, Import Coordinator, Bellavita Furniture\nDate: Tuesday, March 10\nSubject: Container held at Long Beach\n\nDear Ms. Hoang,\n\nI am sorry to report that customs held your container on Monday, March 9, due to a documentation error. The commercial invoice lists 120 chairs, but the packing list shows 240, which is double the invoiced quantity. The invoice does list the correct number of tables, a dozen. Customs will not release the goods until it receives a corrected invoice. The certificate of origin is correct. After release, the consignee, Bellavita, will pay the import duty and any tariff due. If the container remains at the terminal after Friday, March 13, storage charges of $150 per day will apply.\n\nBest regards,\nDaniel Mercer\n\nFrom: Hoang Thi Lan\nTo: Daniel Mercer\nDate: Tuesday, March 10\nSubject: Re: Container held at Long Beach\n\nDear Daniel,\n\nThank you for the quick update. The mistake was made by the export department of our supplier in Da Nang, and I have asked them to send a corrected invoice by tomorrow morning. Our showroom opens on Saturday, March 14, so half of the chairs must reach the store first. The goods were in transit for three weeks, so we cannot afford more delays. Could you arrange delivery as soon as the container is released?\n\nRegards,\nLan\n\nFrom: Daniel Mercer\nTo: Hoang Thi Lan\nDate: Wednesday, March 11\nSubject: Re: Container held at Long Beach\n\nDear Ms. Hoang,\n\nI received the corrected invoice at 10:30 a.m. and forwarded it to the customs broker. The container is expected to be released on Thursday. A truck is booked for Friday, March 13 at 8:00 a.m., and the entire load of 240 chairs and a dozen tables will go to your warehouse in Sacramento. The 120 chairs for the showroom will be delivered that afternoon. Because the truck will take the container before the deadline, no storage fees should be charged.\n\nBest regards,\nDaniel Mercer",
+  "p": "",
+  "k": "보낸 사람: Daniel Mercer, Harbor Link Freight\n받는 사람: Hoang Thi Lan, 수입 담당자, Bellavita Furniture\n날짜: 3월 10일 화요일\n제목: 롱비치에서 보류된 컨테이너\n\nHoang 님께,\n\n세관이 3월 9일 월요일에 귀사의 컨테이너를 서류 오류 때문에 보류했음을 알리게 되어 유감입니다. 상업 송장에는 의자가 120개로 되어 있으나 포장 명세서에는 240개로, 송장 수량의 두 배입니다. 송장에 기재된 탁자 수량 12개(한 다스)는 맞습니다. 세관은 수정된 송장을 받기 전까지 물품을 반출해 주지 않을 것입니다. 원산지 증명서는 정확합니다. 반출 후에는 수하인인 Bellavita가 수입 관세와 해당되는 관세를 납부하게 됩니다. 컨테이너가 3월 13일 금요일 이후에도 터미널에 남아 있으면 하루 150달러의 보관료가 부과됩니다.\n\n안녕히 계십시오.\nDaniel Mercer\n\n보낸 사람: Hoang Thi Lan\n받는 사람: Daniel Mercer\n날짜: 3월 10일 화요일\n제목: 회신: 롱비치에서 보류된 컨테이너\n\nDaniel 님께,\n\n빠르게 알려 주셔서 감사합니다. 실수는 다낭에 있는 저희 공급업체의 수출 부서가 했으며, 내일 아침까지 수정된 송장을 보내 달라고 요청했습니다. 저희 전시장이 3월 14일 토요일에 문을 열기 때문에 의자의 절반이 먼저 매장에 도착해야 합니다. 화물이 운송 중이던 기간만 3주였으니 더는 지연되면 안 됩니다. 컨테이너가 반출되는 대로 배송을 준비해 주시겠어요?\n\nLan 드림\n\n보낸 사람: Daniel Mercer\n받는 사람: Hoang Thi Lan\n날짜: 3월 11일 수요일\n제목: 회신: 롱비치에서 보류된 컨테이너\n\nHoang 님께,\n\n오전 10시 30분에 수정된 송장을 받아 통관 대행업자에게 전달했습니다. 컨테이너는 목요일에 반출될 예정입니다. 3월 13일 금요일 오전 8시에 트럭이 예약되어 있으며, 의자 240개와 탁자 12개 전량이 새크라멘토에 있는 귀사 창고로 갈 것입니다. 전시장용 의자 120개는 그날 오후에 배송됩니다. 트럭이 기한 전에 컨테이너를 가져가므로 보관료는 부과되지 않을 것입니다.\n\n안녕히 계십시오.\nDaniel Mercer"
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Why was the container held at the port?"
+    }
+   ],
+   "options": [
+    "Because of a mistake in the paperwork.",
+    "It's a forty-foot container.",
+    "Yes, at the main terminal.",
+    "By truck on Friday."
+   ],
+   "answer": 0,
+   "explain": "Why로 이유를 묻는 질문에 'Because of a mistake in the paperwork.'가 원인을 말합니다. 'It's a forty-foot container.'는 컨테이너라는 단어만 이용한 연상 오답이고, 'Yes, at the main terminal.'은 의문사 의문문에 Yes로 답해 맞지 않습니다. 'By truck on Friday.'는 방법과 시점을 말해 이유가 아닙니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 가장 알맞은 답을 고르세요.\nHow many boxes arrived this morning?",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Is the whole shipment from the Busan factory here yet?"
+    },
+    {
+     "s": "Woman",
+     "t": "Not yet. It was delayed because of heavy fog at the port. Half of the four hundred boxes arrived this morning."
+    },
+    {
+     "s": "Man",
+     "t": "And the rest?"
+    },
+    {
+     "s": "Woman",
+     "t": "They are expected tomorrow afternoon."
+    }
+   ],
+   "k": "남자: 부산 공장에서 온 화물이 전부 도착했나요?\n여자: 아직이요. 항구의 짙은 안개 때문에 지연됐어요. 상자 400개 중 절반이 오늘 아침에 도착했어요.\n남자: 나머지는요?\n여자: 내일 오후에 도착할 예정이에요.",
+   "options": [
+    "400",
+    "200",
+    "100",
+    "50"
+   ],
+   "answer": 1,
+   "explain": "여자가 'Half of the four hundred boxes arrived this morning'이라고 했으므로 400의 절반인 '200'이 정답입니다. '400'은 전체 상자 수이고, '100'과 '50'은 언급되지 않은 수입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhy is customs clearance delayed?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Attention, all carriers. Customs clearance at Terminal 3 is delayed due to a computer system failure. Trucks will be processed in the order of their arrival. Drivers are asked to wait in the parking area and keep their paperwork ready. We expect the delay to last about two hours. We apologize for the inconvenience."
+    }
+   ],
+   "k": "모든 운송업체에 알립니다. 3번 터미널의 통관이 컴퓨터 시스템 고장으로 지연되고 있습니다. 트럭은 도착한 순서대로 처리됩니다. 운전기사는 주차 구역에서 대기하며 서류를 준비해 주시기 바랍니다. 지연은 약 두 시간 정도 이어질 것으로 예상합니다. 불편을 드려 죄송합니다.",
+   "options": [
+    "A shortage of drivers",
+    "A holiday closing",
+    "A technical problem",
+    "An inspection by the carrier"
+   ],
+   "answer": 2,
+   "explain": "화자가 'due to a computer system failure'라고 했으며 이는 'A technical problem'과 같은 뜻입니다. 'A shortage of drivers'는 trucks와 연상되는 오답이고, 휴일 휴무나 운송업체의 검사는 언급되지 않았습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe shipment arrived late ------- a mistake in the paperwork.",
+   "options": [
+    "because",
+    "although",
+    "so that",
+    "because of"
+   ],
+   "answer": 3,
+   "explain": "빈칸 뒤에 명사구 'a mistake in the paperwork'가 오므로 전치사구 'because of'가 정답입니다. 'because', 'although', 'so that'은 접속사라서 뒤에 주어와 동사가 있는 절이 와야 합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe packing list shows 240 chairs, ------- the number on the invoice.",
+   "options": [
+    "double",
+    "doubles",
+    "doubly",
+    "dual"
+   ],
+   "answer": 0,
+   "explain": "'double the number'처럼 배수 표현 'double'은 the + 명사 앞에 직접 옵니다. 'doubles'는 동사형이라 문장에 이미 동사가 있어 쓸 수 없고, 'doubly'는 부사, 'dual'은 '이중의'라는 형용사로 the number 앞에서 두 배라는 뜻을 만들지 못합니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nCustoms will not ------- the goods until it receives the corrected invoice.",
+   "options": [
+    "relieve",
+    "release",
+    "relate",
+    "relax"
+   ],
+   "answer": 1,
+   "explain": "세관이 서류를 받기 전까지 물품을 내주지 않는다는 뜻이므로 'release(반출하다)'가 정답입니다. 'relieve'는 덜어 주다, 'relate'는 관련시키다, 'relax'는 쉬다는 뜻으로 철자는 비슷하지만 goods를 목적어로 하는 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 이메일의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.\nDear Ms. Hoang,\nI am sorry to inform you that the container (1) ------- by customs on Monday. We are working with the broker to solve the problem and will update you tomorrow.\nBest regards,\nDaniel Mercer",
+   "options": [
+    "was holding",
+    "has hold",
+    "was held",
+    "held"
+   ],
+   "answer": 2,
+   "explain": "컨테이너는 세관에 의해 보류된 대상이므로 by customs와 함께 수동태 'was held'가 정답입니다. 'was holding'은 진행형 능동이라 의미가 반대이고, 'has hold'는 형태가 틀립니다. 'held'는 능동이라 뒤에 목적어가 있어야 하는데 없어 맞지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhy did customs hold the container?",
+   "options": [
+    "The terminal was closed.",
+    "Some chairs were damaged.",
+    "The storage fee was unpaid.",
+    "The paperwork listed an incorrect quantity."
+   ],
+   "answer": 3,
+   "explain": "첫 이메일에서 송장에는 의자가 120개, 포장 명세서에는 240개로 'documentation error'라고 했으므로 'The paperwork listed an incorrect quantity.'가 정답입니다. 'The storage fee was unpaid.'는 보관료가 아직 발생하지 않았으므로 틀렸고, 터미널 폐쇄와 의자 손상은 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow many chairs will be delivered to the showroom on Friday afternoon?",
+   "options": [
+    "12",
+    "120",
+    "240",
+    "60"
+   ],
+   "answer": 1,
+   "explain": "마지막 이메일에서 'The 120 chairs for the showroom will be delivered that afternoon'이라고 했고, 이는 240개의 절반입니다. 따라서 '120'이 정답입니다. '240'은 창고로 가는 전체 수량이고, '12'는 탁자 수(a dozen)이며 '60'은 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat can be inferred about the storage charges?",
+   "options": [
+    "Bellavita will probably not have to pay them.",
+    "They were already paid on Monday.",
+    "Harbor Link will pay double the amount.",
+    "They apply from the day the container arrived."
+   ],
+   "answer": 0,
+   "explain": "마지막 이메일에서 트럭이 기한 전에 컨테이너를 가져가므로 'no storage fees should be charged'라고 했으므로 'Bellavita will probably not have to pay them.'가 추론됩니다. 'They were already paid on Monday.'는 근거가 없고, 'They apply from the day the container arrived.'는 첫 이메일에서 3월 13일 이후에만 적용된다고 한 내용과 어긋납니다. 'double'은 수량 표현을 이용한 함정입니다."
+  }
+ ]
+}

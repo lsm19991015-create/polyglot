@@ -1,0 +1,262 @@
+{
+ "no": 49,
+ "title": "간접의문문",
+ "title_en": "Do You Know Where the Bank Is?",
+ "goal": "간접의문문으로 정중하게 묻고 Part 2의 다양한 질문에 답할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "Do you know + 의문사 + 주어 + 동사? (간접의문문)",
+   "meaning": "Do you know / Could you tell me 뒤에 의문사절을 이어 정중하게 묻는다. 이때 어순은 '의문사 + 주어 + 동사'이다",
+   "explain": "직접 묻는 Where is the bank?를 Do you know나 Could you tell me로 시작하면 의문사 뒤의 어순이 평서문 어순인 '주어 + 동사'로 바뀐다: Do you know where the bank is? 의문사 where, when, what, how 뒤에 does나 do를 넣지 않고, 현재형 동사는 주어에 맞게 쓴다: Do you know when the branch opens? 의문사가 없는 yes/no 질문은 if나 whether로 연결한다: Do you know if the bank is open? Part 5와 Part 6에서는 의문사 뒤의 어순을 고르는 문제가 자주 나오고, 한국인 학습자는 직접 의문문의 어순을 그대로 써서 ×Do you know where is the bank?, ×Do you know when does the branch open?처럼 틀리기 쉽다. 또 문장 전체는 의문문이어도 의문사 뒤의 절은 평서문 어순이라는 점을 기억하자. 이 구조는 Part 2에서 정중한 질문을 듣고 답을 찾을 때도 도움이 된다.",
+   "examples": [
+    {
+     "t": "Do you know when the new app will be available?",
+     "p": "",
+     "k": "새 앱을 언제부터 쓸 수 있는지 아세요?"
+    },
+    {
+     "t": "Could you tell me how I can open an account?",
+     "p": "",
+     "k": "계좌를 어떻게 개설할 수 있는지 알려 주시겠어요?"
+    },
+    {
+     "t": "Do you know where the nearest branch is?",
+     "p": "",
+     "k": "가장 가까운 지점이 어디인지 아세요?"
+    },
+    {
+     "t": "Can you tell me if the bank is open on Saturday?",
+     "p": "",
+     "k": "은행이 토요일에 여는지 알려 주시겠어요?"
+    }
+   ]
+  },
+  {
+   "pattern": "So do I / Neither do I (동의 응답)",
+   "meaning": "상대의 말에 '저도 그래요'라고 동의할 때 긍정문에는 So do I, 부정문에는 Neither do I로 답한다",
+   "explain": "상대가 긍정문으로 말하면 'So + 조동사 + 주어', 부정문으로 말하면 'Neither + 조동사 + 주어'로 동의를 표현한다: I like mobile banking. — So do I. / I don't like long lines. — Neither do I. 이때 조동사는 앞 문장의 동사에 맞춰야 하므로, 일반동사 현재형이면 do/does, be동사면 am/is/are, 과거형이면 did를 쓴다. 주어가 3인칭 단수일 때는 So does Mr. Lee.처럼 does를 쓴다. 한국인 학습자는 부정문에 동의하면서 ×So do I나 ×Neither don't I처럼 부정을 중복해서 쓰는 실수를 자주 한다. Part 2에서는 이런 동의 표현이 정답 선택지로 나오므로 앞 문장의 긍정과 부정을 먼저 구별해야 한다. 빈칸 문제에서는 앞 문장의 동사 형태를 보고 do, does, did, am 중에서 알맞은 것을 고르면 된다.",
+   "examples": [
+    {
+     "t": "I like checking my balance on my phone. — So do I.",
+     "p": "",
+     "k": "저는 휴대폰으로 잔액 확인하는 게 좋아요. — 저도요."
+    },
+    {
+     "t": "I don't like paying bank fees. — Neither do I.",
+     "p": "",
+     "k": "저는 은행 수수료 내는 게 싫어요. — 저도 그래요."
+    },
+    {
+     "t": "Ms. Park works at the branch downtown. — So does Mr. Lee.",
+     "p": "",
+     "k": "박 씨는 시내 지점에서 일해요. — 이 씨도 그래요."
+    },
+    {
+     "t": "I am not ready to register yet. — Neither am I.",
+     "p": "",
+     "k": "저는 아직 등록할 준비가 안 됐어요. — 저도 그래요."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  { "w": "account", "r": "", "k": "(명) 계좌" },
+  { "w": "balance", "r": "", "k": "(명) 잔액" },
+  { "w": "deposit", "r": "", "k": "(동) 입금하다 (명) 예금" },
+  { "w": "withdraw", "r": "", "k": "(동) 인출하다" },
+  { "w": "transfer", "r": "", "k": "(동) 이체하다 (명) 이체" },
+  { "w": "loan", "r": "", "k": "(명) 대출" },
+  { "w": "interest", "r": "", "k": "(명) 이자" },
+  { "w": "fee", "r": "", "k": "(명) 수수료" },
+  { "w": "branch", "r": "", "k": "(명) 지점" },
+  { "w": "mobile", "r": "", "k": "(형) 모바일의, 이동식의" },
+  { "w": "password", "r": "", "k": "(명) 비밀번호" },
+  { "w": "secure", "r": "", "k": "(형) 안전한" },
+  { "w": "transaction", "r": "", "k": "(명) 거래" },
+  { "w": "payment", "r": "", "k": "(명) 지불, 결제" },
+  { "w": "savings", "r": "", "k": "(명) 저축, 예금" },
+  { "w": "limit", "r": "", "k": "(명) 한도 (동) 제한하다" },
+  { "w": "download", "r": "", "k": "(동) 내려받다" },
+  { "w": "statement", "r": "", "k": "(명) 거래 내역서, 명세서" },
+  { "w": "register", "r": "", "k": "(동) 등록하다" },
+  { "w": "check", "r": "", "k": "(명) 수표 (동) 확인하다" }
+ ],
+ "dialogue": {
+  "scene": "크라운 커머스 은행의 은행원 스베틀라나 모로조바가 소규모 사업체를 운영하는 조엘 마르티네스에게 새 모바일 앱 사용법을 안내하고 있다.",
+  "lines": [
+   {
+    "s": "Joel",
+    "t": "Good morning. Do you know when the new mobile app will be available?",
+    "p": "",
+    "k": "안녕하세요. 새 모바일 앱을 언제부터 쓸 수 있는지 아세요?"
+   },
+   {
+    "s": "Svetlana",
+    "t": "Yes, customers can download Crown Go starting April 1. Do you know how you register for it?",
+    "p": "",
+    "k": "네, 4월 1일부터 크라운 고를 내려받을 수 있어요. 어떻게 등록하는지는 아세요?"
+   },
+   {
+    "s": "Joel",
+    "t": "No, I don't. I want to transfer money to my suppliers, but I don't like waiting at the branch.",
+    "p": "",
+    "k": "아니요, 몰라요. 거래처에 돈을 이체하고 싶은데 지점에서 기다리는 건 싫어요."
+   },
+   {
+    "s": "Svetlana",
+    "t": "Neither do I. You enter your account number and create a password. There is no fee for the app.",
+    "p": "",
+    "k": "저도 그래요. 계좌 번호를 입력하고 비밀번호를 만들면 돼요. 앱 이용 수수료는 없어요."
+   },
+   {
+    "s": "Joel",
+    "t": "Good. Can you tell me what the daily limit is?",
+    "p": "",
+    "k": "좋네요. 하루 한도가 얼마인지 알려 주시겠어요?"
+   },
+   {
+    "s": "Svetlana",
+    "t": "You can transfer up to $5,000 per day. You can also make a payment to a supplier and see every transaction on your monthly statement.",
+    "p": "",
+    "k": "하루에 5,000달러까지 이체할 수 있어요. 거래처에 결제도 할 수 있고 월간 거래 내역서에서 모든 거래를 볼 수 있어요."
+   },
+   {
+    "s": "Joel",
+    "t": "Is the app secure? I always worry about my money.",
+    "p": "",
+    "k": "앱은 안전한가요? 저는 늘 제 돈이 걱정돼요."
+   },
+   {
+    "s": "Svetlana",
+    "t": "So do I, but the app asks for your password each time. You can check your balance and deposit a check by taking a photo.",
+    "p": "",
+    "k": "저도 그래요, 하지만 앱은 매번 비밀번호를 요구해요. 잔액을 확인하고 사진을 찍어 수표를 입금할 수도 있어요."
+   },
+   {
+    "s": "Joel",
+    "t": "Do you know where I can withdraw cash?",
+    "p": "",
+    "k": "현금은 어디서 인출할 수 있는지 아세요?"
+   },
+   {
+    "s": "Svetlana",
+    "t": "At any branch. I can also tell you how much interest our savings account pays, if you like.",
+    "p": "",
+    "k": "아무 지점에서나 가능해요. 원하시면 저희 저축 계좌의 이자가 얼마인지도 알려 드릴 수 있어요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "은행 공지: 새 모바일 앱",
+  "p": "",
+  "text": "Crown Commerce Bank: Notice to Customers\n\nNew Mobile App: Crown Go\n\nStarting April 1, you can download our new mobile app, Crown Go, from the app store. With the app, you can check your account balance, transfer money, and pay bills at any time. You can also deposit a check by taking a photo of it.\n\nHow to register: Enter your account number and create a new password. The app is secure, and it asks for your password every time you open it. There is no fee for using the app. The daily limit is $5,000 per day. Every transaction appears on your monthly statement.\n\nThe old app will stop working on April 30, so please register before then. Do you have questions about savings accounts or loans? Visit any branch or call 555-0173, Monday to Friday, 8 a.m. to 6 p.m.\n\nSvetlana Morozova, Customer Service Officer",
+  "k": "크라운 커머스 은행: 고객 안내\n\n새 모바일 앱: 크라운 고\n\n4월 1일부터 앱 스토어에서 새 모바일 앱 크라운 고를 내려받을 수 있습니다. 이 앱으로 언제든지 계좌 잔액을 확인하고, 돈을 이체하고, 요금을 납부할 수 있습니다. 수표를 사진으로 찍어 입금할 수도 있습니다.\n\n등록 방법: 계좌 번호를 입력하고 새 비밀번호를 만드십시오. 이 앱은 안전하며, 열 때마다 비밀번호를 요구합니다. 앱 이용 수수료는 없습니다. 하루 한도는 5,000달러입니다. 모든 거래는 월간 거래 내역서에 나타납니다.\n\n기존 앱은 4월 30일에 작동을 멈추므로 그 전에 등록해 주십시오. 저축 계좌나 대출에 관해 궁금한 점이 있으신가요? 아무 지점이나 방문하시거나 월요일부터 금요일 오전 8시부터 오후 6시까지 555-0173으로 전화해 주십시오.\n\n스베틀라나 모로조바, 고객 서비스 담당"
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 은행 창구에서 직원이 고객에게 서류를 건네고 있다.",
+   "script": [
+    { "t": "(A) Some people are swimming in a pool." },
+    { "t": "(B) A man is carrying boxes up some stairs." },
+    { "t": "(C) A clerk is handing a document to a customer." },
+    { "t": "(D) A woman is planting flowers in a garden." }
+   ],
+   "options": ["(A)", "(B)", "(C)", "(D)"],
+   "answer": 2,
+   "explain": "창구에서 직원이 고객에게 서류를 건네는 장면이므로 (C) A clerk is handing a document to a customer.가 맞습니다. (B)는 사진 속 서류 상자 때문에 헷갈릴 수 있지만 계단을 오르는 사람은 없고, (A)와 (D)는 사진에 없는 내용입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    { "t": "Do you know where the nearest branch is?" }
+   ],
+   "options": [
+    "It's next to the post office.",
+    "Last Monday.",
+    "No, I paid by check.",
+    "Twenty dollars."
+   ],
+   "answer": 0,
+   "explain": "가장 가까운 지점이 어디인지 묻는 질문이므로 'It's next to the post office.'가 자연스러운 응답입니다. 'No, I paid by check.'는 은행 관련 말이라 헷갈리지만 위치와 관계없는 말이고, 'Last Monday.'는 시기를 묻는 질문에 어울립니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow can customers deposit a check with the app?",
+   "script": [
+    { "s": "Woman", "t": "I don't like long lines at the bank." },
+    { "s": "Man", "t": "Neither do I. Do you know that you can deposit a check with your phone?" },
+    { "s": "Woman", "t": "Really? Do you know how it works?" },
+    { "s": "Man", "t": "You take a photo of the check and send it through the app." }
+   ],
+   "k": "여: 저는 은행에서 줄 서는 게 싫어요.\n남: 저도 그래요. 휴대폰으로 수표를 입금할 수 있다는 거 아세요?\n여: 정말요? 어떻게 하는지 아세요?\n남: 수표를 사진으로 찍어서 앱으로 보내면 돼요.",
+   "options": [
+    "By mailing it",
+    "By calling the branch",
+    "By visiting an ATM",
+    "By taking a photo"
+   ],
+   "answer": 3,
+   "explain": "남자가 'You take a photo of the check and send it through the app.'이라고 했으므로 'By taking a photo'가 정답입니다. 'By visiting an ATM'은 은행 이야기라서 헷갈리지만 기계를 방문하라는 말은 없었습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhen can customers call for help?",
+   "script": [
+    { "s": "Speaker", "t": "Thank you for calling Crown Commerce Bank. Do you know that our new mobile app, Crown Go, starts on April 1? You can download it from the app store. If you need help, please visit any branch, or call us Monday to Friday, from 8 a.m. to 6 p.m." }
+   ],
+   "k": "크라운 커머스 은행에 전화 주셔서 감사합니다. 새 모바일 앱 크라운 고가 4월 1일에 시작한다는 것을 아시나요? 앱 스토어에서 내려받을 수 있습니다. 도움이 필요하시면 아무 지점이나 방문하시거나 월요일부터 금요일 오전 8시부터 오후 6시까지 전화해 주십시오.",
+   "options": [
+    "Every day until midnight",
+    "On weekdays from 8 a.m. to 6 p.m.",
+    "Only on Saturdays",
+    "On weekends from 8 a.m. to 6 p.m."
+   ],
+   "answer": 1,
+   "explain": "화자가 'call us Monday to Friday, from 8 a.m. to 6 p.m.'이라고 했으므로 'On weekdays from 8 a.m. to 6 p.m.'이 정답입니다. 'On weekends from 8 a.m. to 6 p.m.'은 시간은 같지만 요일이 주말이라서 틀립니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDo you know ------- the bank opens on Saturdays?",
+   "options": ["if", "what", "where", "who"],
+   "answer": 0,
+   "explain": "yes/no로 답하는 내용을 간접의문문으로 연결할 때는 'if'(또는 whether)를 쓰므로 'if'가 정답입니다. 'what', 'where', 'who'는 뒤에 빠진 정보를 묻는 의문사라서 '은행이 토요일에 문을 여는지'라는 내용과 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nA: I don't like paying bank fees.\nB: Neither ------- I.",
+   "options": ["am", "does", "do", "are"],
+   "answer": 2,
+   "explain": "앞 문장이 I don't like로 일반동사 현재 부정문이고 주어가 I이므로 'Neither do I'가 정답입니다. 'am'과 'are'는 be동사라서 앞 문장의 동사와 맞지 않고, 'does'는 3인칭 단수 주어에 쓰는 형태입니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe bank charges a small ------- for each transfer.",
+   "options": ["password", "fee", "branch", "limit"],
+   "answer": 1,
+   "explain": "이체할 때마다 은행이 받는 것이므로 '수수료'를 뜻하는 'fee'가 정답입니다. 'limit'(한도)는 이체와 관련이 있어 헷갈리지만 charge의 목적어로 쓰면 어색하고, 'password'(비밀번호)와 'branch'(지점)도 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDear customer, Do you know ------- you can check your balance with our app? Please download Crown Go and register today.",
+   "options": ["how can", "can how", "that how", "how"],
+   "answer": 3,
+   "explain": "간접의문문에서는 의문사 뒤에 '주어 + 동사' 어순이 오므로 빈칸에는 의문사 'how'만 들어가고 뒤에 you can이 이어집니다. 'how can'은 의문문 어순이 남아 있어 틀리고, 'can how'와 'that how'는 어순과 형태가 맞지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 안내문을 읽고 질문에 답하세요.\nWhen will the new app be available?",
+   "options": ["April 30", "April 1", "May 1", "March 1"],
+   "answer": 1,
+   "explain": "안내문에 'Starting April 1, you can download our new mobile app'이라고 되어 있으므로 'April 1'이 정답입니다. 'April 30'은 기존 앱이 작동을 멈추는 날짜라서 헷갈리지만 새 앱을 쓸 수 있는 날이 아닙니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 안내문을 읽고 질문에 답하세요.\nWhat is the daily transfer limit?",
+   "options": ["$5,000", "$500", "$50,000", "There is no limit"],
+   "answer": 0,
+   "explain": "안내문에 'The daily limit is $5,000 per day.'라고 되어 있으므로 '$5,000'이 정답입니다. 'There is no limit'는 앱 수수료가 없다는 말 때문에 헷갈리지만 이체에는 하루 한도가 있습니다."
+  }
+ ]
+}

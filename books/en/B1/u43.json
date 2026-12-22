@@ -1,0 +1,406 @@
+{
+  "no": 43,
+  "title": "문장 삽입",
+  "title_en": "Which Sentence Fits?",
+  "goal": "지시어와 대명사를 단서로 빈칸에 들어갈 문장을 고를 수 있다.",
+  "grammar": [
+    {
+      "pattern": "this/these/such + 명사 (앞 문장을 가리키는 단서)",
+      "meaning": "this·these·such + 명사는 앞 문장에서 말한 내용을 다시 가리켜 글을 이어 준다",
+      "explain": "Part 6의 문장 삽입 문제에서는 빈칸 앞뒤 문장에 있는 this/these/such + 명사가 가장 큰 단서입니다. this + 단수 명사, these + 복수 명사는 앞에서 말한 것을 가리킵니다: The clinic will open on Saturdays. This change will help working patients. 이때 명사는 앞 내용을 요약하는 말(change, request, reason, step 등)인 경우가 많습니다. such + 명사는 ‘그와 같은, 이런’이라는 뜻으로 앞에 나온 종류를 가리키며 단수 가산명사에는 such a/an을 씁니다: Such a change takes time. 따라서 ‘These new hours’ 앞에는 새 진료 시간을 설명한 문장이, ‘This change’ 앞에는 무엇이 바뀐다는 문장이 와야 합니다. 단수·복수가 맞아야 하므로 ×These change처럼 수가 맞지 않는 보기는 소거하고, 가리키는 대상이 앞 문장에 없는 보기도 정답에서 뺍니다. 한국 학습자는 ‘이런’을 모두 this로 옮기는 경향이 있으니 명사의 수를 꼭 확인하세요.",
+      "examples": [
+        {
+          "t": "The clinic will add Saturday hours. This change will help working patients.",
+          "p": "",
+          "k": "병원은 토요일 진료를 추가합니다. 이 변화는 일하는 환자들에게 도움이 될 것입니다."
+        },
+        {
+          "t": "Many patients missed their visits. These cancellations left empty time slots.",
+          "p": "",
+          "k": "많은 환자가 진료를 놓쳤습니다. 이런 취소로 빈 시간대가 생겼습니다."
+        },
+        {
+          "t": "Patients with a high fever should call first. Such a step protects everyone in the waiting room.",
+          "p": "",
+          "k": "고열이 있는 환자는 먼저 전화해야 합니다. 그런 조치는 대기실의 모든 사람을 보호합니다."
+        },
+        {
+          "t": "We sent a text reminder to every patient. This message includes the time and the doctor's name.",
+          "p": "",
+          "k": "저희는 모든 환자에게 문자 알림을 보냈습니다. 이 메시지에는 시간과 의사 이름이 들어 있습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "대명사 지칭 확인 it/they/its/their",
+      "meaning": "it·its는 단수 명사를, they·their는 복수 명사를 가리키므로 앞의 대상과 수가 일치해야 한다",
+      "explain": "대명사는 앞에서 나온 명사를 대신하므로 어느 명사를 가리키는지, 단수인지 복수인지부터 확인합니다. it은 단수 명사나 앞 내용 전체를, they는 복수 명사(또는 사람들)를 가리킵니다: The clinic has a new website, and it opens at 8:00. 소유격은 its(단수)와 their(복수)로 구별합니다: The clinic changed its hours. / Patients should bring their insurance cards. 헷갈리는 점은 clinic처럼 한 곳을 가리키는 단수 명사는 it/its를 쓰지만, 사람 여러 명을 가리킬 때는 they/their를 쓴다는 것입니다. Part 6에서는 대명사 하나가 가리키는 명사가 문장 안에 둘 이상 있는 경우가 있으니, 가장 가까운 명사가 아니라 의미상 맞는 명사를 고르세요. it’s는 it is의 줄임말이므로 소유의 ×it’s hours는 틀리고 its hours가 맞습니다. 한국어에서는 ‘그것’, ‘그들’을 자주 생략하기 때문에 영어 대명사를 놓치기 쉽습니다.",
+      "examples": [
+        {
+          "t": "Greenpark Family Clinic changed its opening hours last week.",
+          "p": "",
+          "k": "그린파크 가정의원은 지난주에 진료 시간을 바꿨습니다."
+        },
+        {
+          "t": "The patients said they could not visit during the day.",
+          "p": "",
+          "k": "환자들은 낮에는 방문할 수 없다고 말했습니다."
+        },
+        {
+          "t": "Please bring your insurance card, and show it at the front desk.",
+          "p": "",
+          "k": "보험 카드를 가져와서 프런트에 보여 주세요."
+        },
+        {
+          "t": "The doctors updated their medical records before noon.",
+          "p": "",
+          "k": "의사들은 정오 전에 진료 기록을 갱신했습니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "appointment",
+      "r": "",
+      "k": "(명) 진료 예약"
+    },
+    {
+      "w": "patient",
+      "r": "",
+      "k": "(명) 환자"
+    },
+    {
+      "w": "walk-in",
+      "r": "",
+      "k": "(명, 형) 예약 없이 오는 (사람)"
+    },
+    {
+      "w": "referral",
+      "r": "",
+      "k": "(명) 전문의 소견서, 의뢰"
+    },
+    {
+      "w": "prescription",
+      "r": "",
+      "k": "(명) 처방전"
+    },
+    {
+      "w": "insurance",
+      "r": "",
+      "k": "(명) 보험"
+    },
+    {
+      "w": "check-up",
+      "r": "",
+      "k": "(명) 건강 검진"
+    },
+    {
+      "w": "vaccination",
+      "r": "",
+      "k": "(명) 예방 접종"
+    },
+    {
+      "w": "receptionist",
+      "r": "",
+      "k": "(명) 접수 담당자"
+    },
+    {
+      "w": "waiting room",
+      "r": "",
+      "k": "(명) 대기실"
+    },
+    {
+      "w": "medical record",
+      "r": "",
+      "k": "(명) 진료 기록"
+    },
+    {
+      "w": "specialist",
+      "r": "",
+      "k": "(명) 전문의"
+    },
+    {
+      "w": "reminder",
+      "r": "",
+      "k": "(명) 알림"
+    },
+    {
+      "w": "consultation",
+      "r": "",
+      "k": "(명) 진료 상담"
+    },
+    {
+      "w": "symptom",
+      "r": "",
+      "k": "(명) 증상"
+    },
+    {
+      "w": "pharmacy",
+      "r": "",
+      "k": "(명) 약국"
+    },
+    {
+      "w": "follow-up",
+      "r": "",
+      "k": "(명, 형) 후속 (진료)"
+    },
+    {
+      "w": "cancellation",
+      "r": "",
+      "k": "(명) 취소"
+    },
+    {
+      "w": "co-payment",
+      "r": "",
+      "k": "(명) 본인 부담금"
+    },
+    {
+      "w": "refill",
+      "r": "",
+      "k": "(명, 동) 재발급(하다), 리필"
+    }
+  ],
+  "dialogue": {
+    "scene": "그린파크 가정의원(Greenpark Family Clinic)의 원무 관리자 마거릿 오세이(Margaret Osei)와 의사 하루토 이시카와(Haruto Ishikawa)가 환자들에게 붙일 새 진료 시간 안내문을 함께 점검하는 자리",
+    "lines": [
+      {
+        "s": "Margaret",
+        "t": "Dr. Ishikawa, I have finished the draft of the patient notice about our new hours.",
+        "p": "",
+        "k": "이시카와 선생님, 새 진료 시간에 관한 환자 안내문 초안을 다 썼어요."
+      },
+      {
+        "s": "Haruto",
+        "t": "Thank you, Margaret. Remind me, what are the new hours?",
+        "p": "",
+        "k": "고마워요, 마거릿. 새 진료 시간이 어떻게 되는지 다시 알려 주세요."
+      },
+      {
+        "s": "Margaret",
+        "t": "Starting Monday, April 7, we will be open from 8:00 A.M. to 6:00 P.M. on weekdays, and on Saturdays from 9:00 A.M. to 1:00 P.M. Before, we closed at 5:00 P.M.",
+        "p": "",
+        "k": "4월 7일 월요일부터 평일에는 오전 8시부터 오후 6시까지, 토요일에는 오전 9시부터 오후 1시까지 엽니다. 전에는 오후 5시에 닫았죠."
+      },
+      {
+        "s": "Haruto",
+        "t": "Why did we decide on these changes?",
+        "p": "",
+        "k": "우리가 왜 이렇게 바꾸기로 했죠?"
+      },
+      {
+        "s": "Margaret",
+        "t": "In our survey, many patients said it was hard to see a doctor before or after work. These new hours respond to those comments.",
+        "p": "",
+        "k": "설문 조사에서 많은 환자가 출근 전이나 퇴근 후에는 진료받기 어렵다고 했어요. 이번 새 진료 시간은 그 의견에 답하는 거예요."
+      },
+      {
+        "s": "Haruto",
+        "t": "Good. Do we accept walk-in patients?",
+        "p": "",
+        "k": "좋네요. 예약 없이 오는 환자도 받나요?"
+      },
+      {
+        "s": "Margaret",
+        "t": "Only on Saturdays from 9:00 to 11:00 A.M. On weekdays, patients should make an appointment online or call the receptionist. A text reminder will go out 24 hours before the visit, and such reminders help us reduce cancellations.",
+        "p": "",
+        "k": "토요일 오전 9시부터 11시까지만요. 평일에는 온라인으로 예약하거나 접수 담당자에게 전화해야 해요. 방문 24시간 전에 문자 알림이 나가는데, 이런 알림은 취소를 줄이는 데 도움이 돼요."
+      },
+      {
+        "s": "Haruto",
+        "t": "Should we mention symptoms? Patients with a high fever should not sit in the waiting room.",
+        "p": "",
+        "k": "증상에 대해서도 알릴까요? 고열이 있는 환자는 대기실에 앉아 있으면 안 되니까요."
+      },
+      {
+        "s": "Margaret",
+        "t": "Yes. They should call first. I also added that the co-payment is paid at the front desk, and that prescription refills can be requested online. The pharmacy of their choice will receive them.",
+        "p": "",
+        "k": "네, 그런 분들은 먼저 전화하셔야 해요. 본인 부담금은 프런트에서 내고, 처방전 재발급은 온라인으로 요청할 수 있다는 내용도 넣었어요. 환자가 고른 약국으로 전송돼요."
+      },
+      {
+        "s": "Haruto",
+        "t": "What about the referral to a specialist?",
+        "p": "",
+        "k": "전문의 소견서는요?"
+      },
+      {
+        "s": "Margaret",
+        "t": "Patients can ask you or the receptionist during the consultation, and we will add it to their medical record. I will post the notice in the waiting room today.",
+        "p": "",
+        "k": "환자가 진료 상담 때 선생님이나 접수 담당자에게 요청하면 진료 기록에 추가할 거예요. 안내문은 오늘 대기실에 붙이겠습니다."
+      }
+    ]
+  },
+  "reading": {
+    "title": "안내문: 진료 시간 변경 안내",
+    "text": "Notice to All Patients: New Clinic Hours at Greenpark Family Clinic\nStarting Monday, April 7, Greenpark Family Clinic will open longer. In a survey, many patients told us that it was hard to see a doctor before or after work. These new hours respond to those comments.\n• Monday to Friday: 8:00 A.M. to 6:00 P.M. (previously 9:00 A.M. to 5:00 P.M.)\n• Saturday: 9:00 A.M. to 1:00 P.M. (new)\n• Sunday: closed\nPlease book every check-up, consultation and follow-up visit online or call our receptionist at 555-0193. A text reminder will be sent 24 hours before your appointment. If you must change your plans, please tell us a day in advance. Such cancellation notice lets us offer the time to another patient. Walk-in patients are welcome on Saturdays from 9:00 to 11:00 A.M. only.\nPlease bring your insurance card to every visit. The co-payment is paid at the front desk. If you have symptoms such as a high fever, please call before you enter the waiting room. Prescription refills can be requested online and will be sent to the pharmacy of your choice. If you need a referral to a specialist, please ask Dr. Haruto Ishikawa or the receptionist, and we will add the details to your medical record. Flu vaccination will be offered at all Saturday visits in October.\nThank you for your patience.\nMargaret Osei\nClinic Administrator, Greenpark Family Clinic",
+    "p": "",
+    "k": "전체 환자분들께 알립니다: 그린파크 가정의원 진료 시간 변경\n4월 7일 월요일부터 그린파크 가정의원은 더 오래 문을 엽니다. 설문 조사에서 많은 환자분이 출근 전이나 퇴근 후에는 진료받기 어렵다고 말씀해 주셨습니다. 이번 새 진료 시간은 그 의견에 답하는 것입니다.\n• 월요일~금요일: 오전 8시~오후 6시 (기존 오전 9시~오후 5시)\n• 토요일: 오전 9시~오후 1시 (신설)\n• 일요일: 휴진\n모든 건강 검진, 진료 상담, 재진 방문은 온라인으로 예약하시거나 접수 담당자(555-0193)에게 전화해 주세요. 진료 24시간 전에 문자 알림이 발송됩니다. 일정을 바꾸셔야 한다면 하루 전에 알려 주세요. 이런 취소 통보 덕분에 그 시간을 다른 환자분께 드릴 수 있습니다. 예약 없이 방문하시는 분은 토요일 오전 9시부터 11시까지만 받습니다.\n방문하실 때마다 보험 카드를 가져와 주세요. 본인 부담금은 프런트에서 내시면 됩니다. 고열 같은 증상이 있으시면 대기실에 들어오시기 전에 먼저 전화해 주세요. 처방전 재발급은 온라인으로 요청하시면 원하시는 약국으로 전송됩니다. 전문의 소견서가 필요하시면 이시카와 하루토 선생님이나 접수 담당자에게 말씀해 주세요. 세부 내용은 진료 기록에 추가해 두겠습니다. 독감 예방 접종은 10월 토요일 방문 때마다 받으실 수 있습니다.\n양해해 주셔서 감사합니다.\n마거릿 오세이\n원무 관리자, 그린파크 가정의원"
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 문장을 고르세요.\nMany patients asked for evening appointments. ------- As a result, the clinic will stay open until 6:00 P.M. on weekdays.",
+      "options": [
+        "These requests came from our recent patient survey.",
+        "The pharmacy sells many kinds of medicine.",
+        "The waiting room has new chairs.",
+        "Dr. Ishikawa will travel next month."
+      ],
+      "answer": 0,
+      "explain": "앞 문장의 ‘asked for evening appointments’를 These requests가 받아 설문 조사에서 나온 요청이라고 설명하고, 뒤의 As a result로 자연스럽게 이어집니다. 약국이나 대기실 의자, 의사의 출장 이야기는 앞뒤 문장과 연결되지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 문장을 고르세요.\nThe clinic asks patients with a high fever or a cough to call first. ------- Such precautions protect everyone in the waiting room.",
+      "options": [
+        "The clinic closes at 6:00 P.M. on Fridays.",
+        "Parking is free for all patients.",
+        "The receptionist will then tell them where to wait.",
+        "The pharmacy has a new owner."
+      ],
+      "answer": 2,
+      "explain": "뒤 문장의 Such precautions는 환자가 먼저 전화하고 대기 장소를 안내받는 조치를 가리키므로 ‘The receptionist will then tell them where to wait.’가 알맞습니다. 금요일 마감 시간, 무료 주차, 약국 주인은 precautions(예방 조치)로 볼 수 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe clinic now offers Saturday hours. ------- change will help working patients.",
+      "options": [
+        "These",
+        "Those",
+        "Them",
+        "This"
+      ],
+      "answer": 3,
+      "explain": "앞 문장 전체를 가리키는 단수 명사 change 앞이므로 단수 지시형용사 This가 맞습니다. These와 Those는 복수 명사 앞에 쓰고, Them은 목적격 대명사라서 명사 앞에 올 수 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPatients should bring ------- insurance cards to every visit.",
+      "options": [
+        "they",
+        "their",
+        "them",
+        "theirs"
+      ],
+      "answer": 1,
+      "explain": "명사 insurance cards 앞에는 소유격이 필요하고, 가리키는 대상이 복수 Patients이므로 their가 맞습니다. they는 주격, them은 목적격이며, theirs는 뒤에 명사를 둘 수 없는 소유대명사입니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDr. Ishikawa gave the patient a ------- to a heart specialist.",
+      "options": [
+        "referral",
+        "reminder",
+        "symptom",
+        "pharmacy"
+      ],
+      "answer": 0,
+      "explain": "전문의에게 보내는 서류이므로 ‘a referral to a heart specialist’의 referral이 맞습니다. reminder는 ‘알림’, symptom은 ‘증상’, pharmacy는 ‘약국’이라서 의사가 환자에게 주고 to 전문의로 이어지는 말로 어색합니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 접수 직원이 프런트에서 환자와 함께 서류를 확인하고 있고, 뒤쪽에는 대기실 의자가 놓여 있다.",
+      "script": [
+        {
+          "t": "(A) A receptionist is painting the wall."
+        },
+        {
+          "t": "(B) Some patients are exercising in a gym."
+        },
+        {
+          "t": "(C) A doctor is driving a patient home."
+        },
+        {
+          "t": "(D) A receptionist is checking a form with a patient."
+        }
+      ],
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 3,
+      "explain": "접수 직원이 환자와 함께 서류를 확인하고 있으므로 ‘A receptionist is checking a form with a patient.’가 맞습니다. 벽을 칠하거나 체육관에서 운동하는 모습, 의사가 환자를 차로 데려다 주는 모습은 사진에 없습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "script": [
+        {
+          "s": "Man",
+          "t": "Can I just walk in on Saturday morning?"
+        }
+      ],
+      "options": [
+        "The pharmacy is closed.",
+        "Yes, until eleven o'clock.",
+        "She works in the waiting room.",
+        "I'll bring my insurance card."
+      ],
+      "answer": 1,
+      "explain": "‘토요일 아침에 예약 없이 가도 되나요?’라는 질문에는 ‘Yes, until eleven o'clock.’이 자연스럽습니다. ‘The pharmacy is closed.’는 약국 이야기라 질문과 상관이 없고, ‘She works in the waiting room.’은 사람의 일터를 말하며, ‘I'll bring my insurance card.’는 가능 여부에 답하지 않습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat will the woman send to the man?",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "Greenpark Family Clinic. How can I help you?"
+        },
+        {
+          "s": "Man",
+          "t": "I'd like to make an appointment for a check-up. I work until 5:30 on weekdays."
+        },
+        {
+          "s": "Woman",
+          "t": "Starting April 7, we are open until 6:00 P.M. on weekdays and from 9:00 A.M. to 1:00 P.M. on Saturdays."
+        },
+        {
+          "s": "Man",
+          "t": "Then Saturday at ten o'clock is perfect."
+        },
+        {
+          "s": "Woman",
+          "t": "Great. I will send you a text reminder 24 hours before your visit."
+        }
+      ],
+      "options": [
+        "An insurance form",
+        "A referral letter",
+        "A text reminder",
+        "A prescription refill"
+      ],
+      "answer": 2,
+      "explain": "여자가 마지막에 ‘I will send you a text reminder 24 hours before your visit.’라고 했으므로 문자 알림이 정답입니다. 보험 서류와 소견서, 처방전 재발급은 대화에 나오지 않습니다.",
+      "k": "여자: 그린파크 가정의원입니다. 무엇을 도와 드릴까요?\n남자: 건강 검진 예약을 하고 싶어요. 평일에는 5시 30분까지 일해요.\n여자: 4월 7일부터는 평일에 오후 6시까지, 토요일에는 오전 9시부터 오후 1시까지 진료합니다.\n남자: 그럼 토요일 10시가 딱 좋아요.\n여자: 좋습니다. 방문 24시간 전에 문자 알림을 보내 드릴게요."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat time will the clinic close on weekdays after April 7?",
+      "options": [
+        "5:00 P.M.",
+        "6:00 P.M.",
+        "1:00 P.M.",
+        "8:00 P.M."
+      ],
+      "answer": 1,
+      "explain": "안내문에 ‘Monday to Friday: 8:00 A.M. to 6:00 P.M.’이라고 되어 있으므로 평일에는 6:00 P.M.에 닫습니다. 5:00 P.M.은 이전 마감 시간이고, 1:00 P.M.은 토요일 마감 시간입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhen can patients visit without an appointment?",
+      "options": [
+        "On Saturdays from 9:00 to 11:00 A.M. only",
+        "Every weekday morning",
+        "On Sunday afternoons",
+        "Any time after 6:00 P.M."
+      ],
+      "answer": 0,
+      "explain": "안내문에 ‘Walk-in patients are welcome on Saturdays from 9:00 to 11:00 A.M. only.’라고 되어 있으므로 토요일 오전 9시~11시만 가능합니다. 평일은 예약이 필요하고 일요일은 휴진입니다."
+    }
+  ]
+}

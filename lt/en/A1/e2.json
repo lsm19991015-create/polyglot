@@ -148,12 +148,12 @@
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
      "options": [
       "Every day.",
-      "Ten, please.",
+      "We need ten.",
       "By taxi.",
       "At the back."
      ],
      "answer": 1,
-     "explain": "How many는 수를 묻는 질문이므로 'Ten, please.'가 정답입니다. 'Every day.'는 빈도를 말하므로 How often에 맞는 답입니다.",
+     "explain": "How many는 수를 묻는 질문이므로 'We need ten.'가 정답입니다. 'Every day.'는 빈도를 말하므로 How often에 맞는 답입니다.",
      "script": [
       {
        "s": "M",
@@ -225,11 +225,11 @@
      "script": [
       {
        "s": "W",
-       "t": "Hi, Daniel. Where is your English class?"
+       "t": "Hi, Daniel. Are you OK?"
       },
       {
        "s": "M",
-       "t": "It is in Room 12, but I cannot find it."
+       "t": "My English class is in Room 12, but I cannot find it."
       },
       {
        "s": "W",
@@ -240,7 +240,7 @@
        "t": "Thanks. I am already late."
       }
      ],
-     "k": "여자: 안녕, 대니얼. 영어 수업이 어디야?\n남자: 12호실인데 못 찾겠어.\n여자: 계단으로 올라가. 2층에 있어.\n남자: 고마워. 벌써 늦었어."
+     "k": "여자: 안녕, 대니얼. 무슨 일 있어?\n남자: 영어 수업이 12호실인데 못 찾겠어.\n여자: 계단으로 올라가. 2층에 있어.\n남자: 고마워. 벌써 늦었어."
     },
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat kind of tickets does the man want?",
@@ -319,7 +319,7 @@
       },
       {
        "s": "W",
-       "t": "No. How much is a month?"
+       "t": "No. How much is it for a month?"
       },
       {
        "s": "M",
@@ -389,22 +389,22 @@
      "k": "남자: 힐 씨가 전화했어요. 내일 점심 회의를 저녁으로 바꾸고 싶어 해요.\n여자: 식당은 9시에 닫아요. 7시 괜찮을까요?\n남자: 그럴 것 같아요. 지금 전화해서 물어볼게요."
     },
     {
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy is the flight late?",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy is the bus late?",
      "options": [
-      "A full plane",
+      "A full bus",
       "A broken door",
-      "Because of snow",
-      "A sick pilot"
+      "Snow",
+      "A sick driver"
      ],
      "answer": 2,
-     "explain": "'late because of snow'라고 했으므로 'Because of snow'가 정답입니다. 'A sick pilot'은 담화에 언급되지 않았습니다.",
+     "explain": "'Because of heavy snow'라고 했으므로 'Snow'가 정답입니다. 'A sick driver'는 담화에 언급되지 않았습니다.",
      "script": [
       {
        "s": "Speaker",
-       "t": "Attention, passengers on Flight 82 to Denver. The flight is late because of snow. It will leave at 4:15 p.m., not 3:00 p.m. Please wait near Gate 6. Thank you."
+       "t": "Attention, passengers for the three o'clock bus to Denver. Because of heavy snow, the bus will leave one hour late, at four o'clock. You can wait in the waiting room on the first floor. Thank you."
       }
      ],
-     "k": "덴버행 82편 승객 여러분께 알립니다. 눈 때문에 비행기가 늦어지고 있습니다. 오후 3시가 아니라 4시 15분에 출발합니다. 6번 게이트 근처에서 기다려 주세요. 감사합니다."
+     "k": "덴버행 3시 버스 승객 여러분께 알립니다. 폭설 때문에 버스가 한 시간 늦은 4시에 출발합니다. 1층 대기실에서 기다리실 수 있습니다. 감사합니다."
     },
     {
      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nHow much is the special lunch?",
@@ -468,7 +468,7 @@
    "group": "read",
    "passages": [
     {
-     "text": "NOTICE – PARKING LOT REPAIR\n\nThe parking lot behind Sun Building (1) ------- closed from Monday to Wednesday. Workers will (2) ------- the road and paint new lines. Please park (3) ------- the street during these days. We are sorry. Thank you for your (4) -------.\n\nBuilding Office",
+     "text": "NOTICE – PARKING LOT REPAIR\n\nThe parking lot behind Sun Building (1) ------- closed from Monday to Wednesday. Workers will (2) ------- the road and paint new lines. Please park (3) ------- the street during these days. We are sorry for the trouble. Thank you for your (4) -------.\n\nBuilding Office",
      "k": "공지 – 주차장 보수\n\n선 빌딩 뒤 주차장은 월요일부터 수요일까지 폐쇄됩니다. 작업자들이 도로를 고치고 새 주차선을 칠할 것입니다. 이 기간에는 길가에 주차해 주세요. 불편을 드려 죄송합니다. 협조해 주셔서 감사합니다.\n\n건물 관리실"
     },
     {
@@ -476,12 +476,12 @@
      "k": "홈 플러스 대할인\n토요일과 일요일만!\n\n탁자 – 60달러 (평소 80달러)\n의자 – 개당 15달러 (평소 20달러)\n램프 – 30% 할인\n\n오전 8시~오후 9시 영업\n의자 두 개를 사면 배송이 무료입니다. 다른 물건의 배송비는 10달러입니다.\n직원에게 도움을 요청하세요.\n홈 플러스, 리버 로 22번지"
     },
     {
-     "text": "To: Lucy Ward\nFrom: Omar Shah\nSubject: Missing package\n\nDear Ms. Ward,\n\nI ordered a desk lamp on June 3. It should come in three days, but I have not received it. My order number is 4471. Can you check it? Please call me at 555-0123 or send an email. I am at home after six p.m.\n\nThank you,\nOmar Shah",
-     "k": "받는 사람: 루시 워드\n보내는 사람: 오마르 샤\n제목: 도착하지 않은 소포\n\n워드 님께,\n\n6월 3일에 책상 램프를 주문했습니다. 3일 안에 도착해야 하는데 아직 받지 못했습니다. 주문 번호는 4471입니다. 확인해 주시겠어요? 555-0123으로 전화하시거나 이메일을 보내 주세요. 저는 오후 6시 이후에 집에 있습니다.\n\n감사합니다.\n오마르 샤"
+     "text": "To: Lucy Ward\nFrom: Omar Shah\nSubject: Missing package\n\nDear Ms. Ward,\n\nI ordered a desk lamp on June 3. Delivery takes three days, but I have not received it. My order number is 4471. Can you check it? Please call me at 555-0123 or send an email. I am at home after six p.m.\n\nThank you,\nOmar Shah",
+     "k": "받는 사람: 루시 워드\n보내는 사람: 오마르 샤\n제목: 도착하지 않은 소포\n\n워드 님께,\n\n6월 3일에 책상 램프를 주문했습니다. 배송은 3일 걸리는데 아직 받지 못했습니다. 주문 번호는 4471입니다. 확인해 주시겠어요? 555-0123으로 전화하시거나 이메일을 보내 주세요. 저는 오후 6시 이후에 집에 있습니다.\n\n감사합니다.\n오마르 샤"
     },
     {
-     "text": "WORK ENGLISH CLASS\n\nTeacher: Ms. Nina Cole\nPlace: Room 7, Harbor Center\nTime: Monday and Wednesday, 6:30 p.m. to 8:00 p.m.\nThe class starts on April 8 and ends on June 5.\n\nFee: $90. Pay by card or cash at the front desk.\nPlease bring a notebook. Books are free.\nTo join, send an email to the center by April 1.",
-     "k": "직장인 영어 수업\n\n강사: 니나 콜\n장소: 하버 센터 7호실\n시간: 월요일과 수요일 오후 6시 30분~8시\n수업은 4월 8일에 시작해 6월 5일에 끝납니다.\n\n수강료: 90달러. 안내 데스크에서 카드나 현금으로 내세요.\n공책을 가져오세요. 교재는 무료입니다.\n참여하려면 4월 1일까지 센터에 이메일을 보내세요."
+     "text": "ENGLISH FOR WORK\n\nTeacher: Ms. Nina Cole\nPlace: Room 7, Harbor Center\nTime: Mondays and Wednesdays, 6:30 p.m. to 8:00 p.m.\nThe class starts on April 8 and ends on June 5.\n\nFee: $90. Pay by card or cash at the front desk.\nPlease bring a notebook. Books are free.\nTo join, send an email to the center by April 1.",
+     "k": "업무 영어 수업\n\n강사: 니나 콜\n장소: 하버 센터 7호실\n시간: 월요일과 수요일 오후 6시 30분~8시\n수업은 4월 8일에 시작해 6월 5일에 끝납니다.\n\n수강료: 90달러. 안내 데스크에서 카드나 현금으로 내세요.\n공책을 가져오세요. 교재는 무료입니다.\n참여하려면 4월 1일까지 센터에 이메일을 보내세요."
     }
    ],
    "exercises": [
@@ -700,7 +700,7 @@
       "By calling Ms. Cole"
      ],
      "answer": 2,
-     "explain": "'send an email to the center by April 1'이라고 했으므로 'By sending an email'이 정답입니다. 'By paying at the door'는 수강료를 내는 방법이지 신청 방법이 아닙니다.",
+     "explain": "'send an email to the center by April 1'이라고 했으므로 'By sending an email'이 정답입니다. 'By paying at the door'는 지문에 없습니다. 수강료는 안내 데스크에서 내는 것이고, 신청은 이메일로 합니다.",
      "passage": 3
     },
     {

@@ -1,0 +1,409 @@
+{
+ "no": 38,
+ "title": "강조 구문",
+ "title_en": "It Was the Invoice That Was Wrong",
+ "goal": "It is ~ that 강조 구문과 do 강조를 이해할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "It is/was ~ that (강조 구문)",
+   "meaning": "문장에서 주어, 목적어, 부사구 등 한 부분을 It is/was와 that 사이에 넣어 강조하는 구문",
+   "explain": "강조하고 싶은 말을 It is/was 뒤에 놓고 나머지 부분을 that절로 이어서 ‘~한 것은 바로 …이다’라는 뜻을 만듭니다. The quantity was wrong.은 It was the quantity that was wrong.으로 강조할 수 있고, We issued the invoice on May 3.은 It was on May 3 that we issued the invoice.가 됩니다. 강조하는 말이 사람이면 that 대신 who를 쓸 수도 있고, be동사의 시제는 이야기하는 시점에 맞춰 is 또는 was로 정합니다. 이 구문에서 that 뒤의 절은 강조한 부분만 빠져 있어서, 그 부분을 제자리에 돌려놓으면 원래의 완전한 문장이 됩니다. Part 5에서는 빈칸에 that을 고르게 하면서 what, which, when 같은 보기를 오답으로 넣는 문제가 나오며, ×It was the invoice what was wrong처럼 쓰면 틀립니다. 한국 학습자는 ‘~한 것은’을 what으로 옮기기 쉬운데, 강조 구문에서는 what이 아니라 that(사람이면 who)을 씁니다.",
+   "examples": [
+    {
+     "t": "It was the quantity that was wrong on the invoice.",
+     "p": "",
+     "k": "청구서에서 잘못된 것은 바로 수량이었습니다."
+    },
+    {
+     "t": "It is the shipping address that we need to confirm.",
+     "p": "",
+     "k": "우리가 확인해야 하는 것은 바로 배송 주소입니다."
+    },
+    {
+     "t": "It was on May 3 that we issued the invoice.",
+     "p": "",
+     "k": "우리가 청구서를 발행한 것은 5월 3일이었습니다."
+    },
+    {
+     "t": "It is Ms. Murray who handles billing questions.",
+     "p": "",
+     "k": "청구 문의를 처리하는 사람은 바로 머레이 씨입니다."
+    }
+   ]
+  },
+  {
+   "pattern": "do/does/did + 동사원형 (동사 강조)",
+   "meaning": "긍정문의 본동사 앞에 do/does/did를 넣어 ‘정말, 확실히’라는 뜻을 더하는 표현",
+   "explain": "긍정문에서 동사를 강조하고 싶을 때는 본동사 앞에 do, does, did를 넣고 동사는 원형으로 씁니다. We checked the records.는 We did check the records.로 바뀌어 ‘우리는 기록을 정말 확인했다’는 뜻이 되며, 현재형이면 She does want a refund.처럼 주어에 따라 do/does를 고릅니다. 시제와 인칭 변화는 do 쪽에 나타나므로 동사 자체는 항상 원형입니다. 명령문 앞에 Do를 붙이면 Please do call us if you have questions.처럼 정중하게 권하는 느낌이 됩니다. Part 5에서는 ×We did checked, ×She does wants처럼 do 뒤에 과거형이나 -s형을 쓴 보기가 오답으로 나옵니다. 한국 학습자는 do와 동사에 모두 시제를 표시해 ×did checked라고 쓰기 쉬우니, did 뒤에는 반드시 원형을 쓰는 점에 주의하세요.",
+   "examples": [
+    {
+     "t": "We did check our records before we sent the corrected invoice.",
+     "p": "",
+     "k": "우리는 정정된 청구서를 보내기 전에 기록을 정말 확인했습니다."
+    },
+    {
+     "t": "She does want a refund, not a credit.",
+     "p": "",
+     "k": "그분은 적립금이 아니라 환불을 정말 원하십니다."
+    },
+    {
+     "t": "Please do call us if you notice any other errors.",
+     "p": "",
+     "k": "다른 오류를 발견하시면 꼭 저희에게 전화해 주세요."
+    },
+    {
+     "t": "We do apologize for the inconvenience.",
+     "p": "",
+     "k": "불편을 드려 진심으로 사과드립니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "invoice",
+   "r": "",
+   "k": "(명) 청구서, 송장"
+  },
+  {
+   "w": "error",
+   "r": "",
+   "k": "(명) 오류"
+  },
+  {
+   "w": "correction",
+   "r": "",
+   "k": "(명) 정정, 수정"
+  },
+  {
+   "w": "overcharge",
+   "r": "",
+   "k": "(동·명) 과다 청구(하다)"
+  },
+  {
+   "w": "refund",
+   "r": "",
+   "k": "(명·동) 환불(하다)"
+  },
+  {
+   "w": "credit",
+   "r": "",
+   "k": "(명) 적립금, 대변 처리 금액"
+  },
+  {
+   "w": "discrepancy",
+   "r": "",
+   "k": "(명) 불일치, 차이"
+  },
+  {
+   "w": "adjustment",
+   "r": "",
+   "k": "(명) 조정, 정정"
+  },
+  {
+   "w": "balance",
+   "r": "",
+   "k": "(명) 잔액"
+  },
+  {
+   "w": "outstanding",
+   "r": "",
+   "k": "(형) 미지급된, 남아 있는"
+  },
+  {
+   "w": "quantity",
+   "r": "",
+   "k": "(명) 수량"
+  },
+  {
+   "w": "unit price",
+   "r": "",
+   "k": "(명) 단가"
+  },
+  {
+   "w": "total",
+   "r": "",
+   "k": "(명·형) 합계, 총"
+  },
+  {
+   "w": "due date",
+   "r": "",
+   "k": "(명) 지급 기한"
+  },
+  {
+   "w": "statement",
+   "r": "",
+   "k": "(명) 거래 명세서"
+  },
+  {
+   "w": "issue",
+   "r": "",
+   "k": "(동) 발행하다"
+  },
+  {
+   "w": "verify",
+   "r": "",
+   "k": "(동) 확인하다, 검증하다"
+  },
+  {
+   "w": "process",
+   "r": "",
+   "k": "(동) 처리하다"
+  },
+  {
+   "w": "apologize",
+   "r": "",
+   "k": "(동) 사과하다"
+  },
+  {
+   "w": "inconvenience",
+   "r": "",
+   "k": "(명) 불편"
+  }
+ ],
+ "dialogue": {
+  "scene": "프라임라인 인쇄(Primeline Printing)의 미수금 담당 직원 피오나 머레이(Fiona Murray)와 고객 아흐메드 유세프(Ahmed Yousef)가 5월 8일 전화로 청구서 오류를 해결하는 자리",
+  "lines": [
+   {
+    "s": "Fiona",
+    "t": "Good morning. Primeline Printing, accounts receivable. This is Fiona Murray speaking.",
+    "p": "",
+    "k": "안녕하세요. 프라임라인 인쇄 미수금 관리부의 피오나 머레이입니다."
+   },
+   {
+    "s": "Ahmed",
+    "t": "Hello, Ms. Murray. This is Ahmed Yousef from Crescent Travel. There's a problem with invoice 4817.",
+    "p": "",
+    "k": "안녕하세요, 머레이 씨. 크레센트 트래블의 아흐메드 유세프입니다. 청구서 4817번에 문제가 있어요."
+   },
+   {
+    "s": "Fiona",
+    "t": "I'm sorry to hear that, Mr. Yousef. What seems to be wrong?",
+    "p": "",
+    "k": "그러셨군요, 유세프 씨. 무엇이 잘못되었나요?"
+   },
+   {
+    "s": "Ahmed",
+    "t": "It's the quantity that looks wrong. We ordered 2,000 brochures, but the invoice says 2,500.",
+    "p": "",
+    "k": "잘못돼 보이는 건 수량이에요. 저희는 브로슈어 2,000부를 주문했는데 청구서에는 2,500부로 되어 있어요."
+   },
+   {
+    "s": "Fiona",
+    "t": "Let me verify that. Yes, you're right. The order form does say 2,000. It was our data entry that caused the error. I'm sorry.",
+    "p": "",
+    "k": "확인해 볼게요. 네, 맞으시네요. 주문서에는 분명히 2,000부라고 되어 있어요. 오류를 일으킨 건 저희 데이터 입력이었어요. 죄송합니다."
+   },
+   {
+    "s": "Ahmed",
+    "t": "Thank you. So what is the correct total?",
+    "p": "",
+    "k": "감사합니다. 그러면 올바른 합계는 얼마인가요?"
+   },
+   {
+    "s": "Fiona",
+    "t": "At $0.85 per brochure, the total is $1,700. The invoice shows $2,125, so the discrepancy is $425. You were overcharged.",
+    "p": "",
+    "k": "브로슈어 한 부에 0.85달러이니 합계는 1,700달러예요. 청구서에는 2,125달러로 되어 있으니 차이는 425달러입니다. 과다 청구가 된 거예요."
+   },
+   {
+    "s": "Ahmed",
+    "t": "I haven't paid yet. Do I need to do anything?",
+    "p": "",
+    "k": "아직 결제는 안 했어요. 제가 할 일이 있나요?"
+   },
+   {
+    "s": "Fiona",
+    "t": "No. It is the corrected invoice that you should pay. I'll issue invoice 4817-A tomorrow, May 9. The due date is still May 31.",
+    "p": "",
+    "k": "아니요. 결제하셔야 할 것은 정정된 청구서예요. 내일인 5월 9일에 청구서 4817-A를 발행할게요. 지급 기한은 그대로 5월 31일입니다."
+   },
+   {
+    "s": "Ahmed",
+    "t": "Great. Will my statement show the right balance?",
+    "p": "",
+    "k": "좋아요. 제 거래 명세서에는 올바른 잔액이 나오나요?"
+   },
+   {
+    "s": "Fiona",
+    "t": "Yes, your May statement will show an outstanding balance of $1,700. We do apologize for the inconvenience.",
+    "p": "",
+    "k": "네, 5월 명세서에는 미지급 잔액이 1,700달러로 표시될 거예요. 불편을 드려 정말 죄송합니다."
+   }
+  ]
+ },
+ "reading": {
+  "title": "공지: 청구서 오류 정정 안내",
+  "text": "Primeline Printing · Accounts Receivable Department\nNotice of Invoice Correction\n\nDate: May 9\nTo: Mr. Ahmed Yousef, Crescent Travel\nRe: Invoice No. 4817 (issued May 3)\n\nDear Mr. Yousef,\n\nWe are writing to inform you of an error on the invoice we issued on May 3. It was the quantity that was wrong. The invoice listed 2,500 brochures, but your order was for 2,000. As a result, you were overcharged $425.\n\nAfter your call on May 8, we checked our records carefully. We verified that your order was for 2,000 brochures at a unit price of $0.85. The correct total is therefore $1,700, not $2,125.\n\nA corrected invoice, No. 4817-A, is enclosed. The due date is still May 31. Your May statement will show the corrected outstanding balance of $1,700, so no further adjustment is needed. If you have already paid the original amount, we will process a refund of the $425 difference within ten business days. If you prefer, we can apply that amount as a credit to your next order instead.\n\nWe do apologize for any inconvenience this error may have caused. If you have any questions, please contact Fiona Murray at 555-0173.\n\nSincerely,\nFiona Murray\nAccounts Receivable Clerk, Primeline Printing",
+  "p": "",
+  "k": "프라임라인 인쇄 · 미수금 관리부\n청구서 정정 안내\n\n날짜: 5월 9일\n수신: 아흐메드 유세프 님, 크레센트 트래블\n제목: 청구서 4817번(5월 3일 발행)\n\n유세프 님께,\n\n5월 3일에 발행한 청구서에 오류가 있어 알려 드립니다. 잘못된 것은 바로 수량이었습니다. 청구서에는 브로슈어가 2,500부로 기재되었으나 주문은 2,000부였습니다. 그 결과 425달러가 과다 청구되었습니다.\n\n5월 8일 전화를 받은 뒤 저희는 기록을 꼼꼼히 확인했습니다. 주문이 단가 0.85달러로 브로슈어 2,000부였음을 확인했습니다. 따라서 올바른 합계는 2,125달러가 아니라 1,700달러입니다.\n\n정정된 청구서 4817-A를 동봉합니다. 지급 기한은 그대로 5월 31일입니다. 5월 거래 명세서에는 정정된 미지급 잔액 1,700달러가 표시되므로 추가 조정은 필요하지 않습니다. 이미 원래 금액을 결제하셨다면 차액 425달러를 영업일 10일 이내에 환불 처리해 드립니다. 원하시면 그 금액을 다음 주문의 적립금으로 적용해 드릴 수도 있습니다.\n\n이번 오류로 불편을 드렸다면 진심으로 사과드립니다. 질문이 있으시면 피오나 머레이(555-0173)에게 연락해 주십시오.\n\n감사합니다.\n피오나 머레이\n미수금 담당, 프라임라인 인쇄"
+ },
+ "exercises": [
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nIt was the quantity ------- was wrong on the invoice.",
+   "options": [
+    "what",
+    "who",
+    "when",
+    "that"
+   ],
+   "answer": 3,
+   "explain": "‘잘못된 것은 바로 수량이었다’는 강조 구문 It was ~ that의 that이 맞습니다. 강조되는 the quantity는 사람이 아니므로 who는 쓸 수 없고, what과 when은 강조 구문에 쓰이지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nYesterday, we ------- check the records and found the error.",
+   "options": [
+    "do",
+    "did",
+    "are",
+    "have"
+   ],
+   "answer": 1,
+   "explain": "‘정말 확인했다’는 동사 강조이고 Yesterday가 과거를 나타내므로 did + 동사원형인 did check가 맞습니다. do는 현재 시제라 맞지 않고, are check와 have check는 동사 강조 형태가 아닙니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDear Customer,\nWe apologize for the error on your invoice. It ------- the unit price that was wrong, not the quantity. A corrected invoice is enclosed.",
+   "options": [
+    "was",
+    "were",
+    "did",
+    "had"
+   ],
+   "answer": 0,
+   "explain": "‘It was ~ that’ 강조 구문이므로 단수 주어 It에 맞는 was가 정답입니다. were는 It과 수가 맞지 않고, did와 had는 강조 구문의 be동사 자리에 올 수 없습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nCustomers who have already paid the incorrect amount will receive a ------- of $425.",
+   "options": [
+    "discrepancy",
+    "statement",
+    "refund",
+    "quantity"
+   ],
+   "answer": 2,
+   "explain": "이미 낸 잘못된 금액의 차액을 돌려받으므로 refund(환불)가 맞습니다. statement(명세서)는 ‘받는다’는 말과는 어울려도 금액 $425를 뜻하지 않고, discrepancy(차이)와 quantity(수량)도 ‘받는 것’으로 어색합니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남성이 책상에 앉아 청구서를 살펴보고 있고 책상 위에는 계산기가 있다.",
+   "script": [
+    {
+     "t": "(A) A man is printing posters."
+    },
+    {
+     "t": "(B) A man is carrying boxes up a staircase."
+    },
+    {
+     "t": "(C) A man is examining a document at a desk."
+    },
+    {
+     "t": "(D) A man is paying at a cash register."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 2,
+   "explain": "남성이 책상에서 서류를 살펴보고 있으므로 ‘A man is examining a document at a desk.’가 맞습니다. 포스터 인쇄, 상자 운반, 계산대에서 결제하는 모습은 사진에 없습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "How much were we overcharged?"
+    }
+   ],
+   "options": [
+    "Four hundred twenty-five dollars.",
+    "On May 31.",
+    "Yes, I did.",
+    "In the printing room."
+   ],
+   "answer": 0,
+   "explain": "How much 질문에는 금액을 말하는 ‘Four hundred twenty-five dollars.’가 맞습니다. ‘On May 31.’은 날짜이고 ‘In the printing room.’은 장소이며, ‘Yes, I did.’도 금액을 묻는 질문에 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat does the man say he will do?",
+   "script": [
+    {
+     "s": "Man",
+     "t": "I just saw our invoice from Primeline. They charged us for 2,500 brochures."
+    },
+    {
+     "s": "Woman",
+     "t": "We only ordered 2,000. I think it was the quantity that was wrong."
+    },
+    {
+     "s": "Man",
+     "t": "I'll call their accounts receivable department. Can you find the order form?"
+    },
+    {
+     "s": "Woman",
+     "t": "Sure. It's on my desk."
+    }
+   ],
+   "k": "남자: 방금 프라임라인에서 온 청구서를 봤는데, 브로슈어 2,500부로 청구했어요.\n여자: 우리는 2,000부만 주문했어요. 잘못된 건 수량인 것 같아요.\n남자: 제가 그쪽 미수금 관리부에 전화할게요. 주문서를 찾아 주겠어요?\n여자: 그럼요. 제 책상 위에 있어요.",
+   "options": [
+    "Cancel the order",
+    "Call the accounts receivable department",
+    "Pay the invoice",
+    "Print more brochures"
+   ],
+   "answer": 1,
+   "explain": "남자가 ‘I'll call their accounts receivable department.’라고 했으므로 Call the accounts receivable department가 정답입니다. 주문 취소와 청구서 결제, 브로슈어 추가 인쇄는 언급되지 않았고, 주문서를 찾는 일은 여자가 맡았습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat is the due date of the corrected invoice?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Hello, Mr. Yousef. This is Fiona Murray at Primeline Printing. I'm calling to let you know that I sent the corrected invoice, number 4817-A, today, May 9. The total is $1,700, and the due date is May 31. If you have any questions, please call me at 555-0173."
+    }
+   ],
+   "k": "안녕하세요, 유세프 씨. 프라임라인 인쇄의 피오나 머레이입니다. 정정된 청구서 4817-A를 오늘 5월 9일에 보내 드렸다는 것을 알려 드리려고 전화드렸습니다. 합계는 1,700달러이고 지급 기한은 5월 31일입니다. 질문이 있으시면 555-0173으로 전화해 주세요.",
+   "options": [
+    "May 3",
+    "May 8",
+    "May 9",
+    "May 31"
+   ],
+   "answer": 3,
+   "explain": "‘the due date is May 31’이라고 했으므로 May 31이 정답입니다. May 3은 원래 청구서 발행일이고 May 8은 고객이 전화한 날이며, May 9는 정정된 청구서를 보낸 날입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat was wrong with the original invoice?",
+   "options": [
+    "The quantity",
+    "The due date",
+    "The unit price",
+    "The client's address"
+   ],
+   "answer": 0,
+   "explain": "‘It was the quantity that was wrong.’이라고 했으므로 The quantity가 정답입니다. 단가는 0.85달러로 맞았고, 지급 기한은 그대로 5월 31일이며, 고객 주소는 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow much will Crescent Travel receive back if it already paid the original invoice?",
+   "options": [
+    "$1,700",
+    "$425",
+    "$2,125",
+    "$500"
+   ],
+   "answer": 1,
+   "explain": "‘we will process a refund of the $425 difference’라고 했으므로 $425가 정답입니다. $1,700은 올바른 합계이고, $2,125는 잘못 청구된 총액이며, $500은 초과된 부수(500부)이지 금액이 아닙니다."
+  }
+ ]
+}

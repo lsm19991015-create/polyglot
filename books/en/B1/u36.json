@@ -1,0 +1,323 @@
+{
+ "no": 36,
+ "title": "가정법 과거완료",
+ "title_en": "If We Had Known Earlier",
+ "goal": "과거 사실과 다른 상황을 가정법 과거완료로 말하고 프로젝트를 돌아볼 수 있다.",
+ "grammar": [
+  {
+   "pattern": "If + had p.p., would have p.p. (가정법 과거완료)",
+   "meaning": "과거에 실제로 일어나지 않은 일을 가정하고, 그랬다면 어떤 결과였을지를 말하는 표현",
+   "explain": "과거 사실과 반대되는 상황을 가정할 때는 if절에 had + 과거분사, 주절에 would(could/might) + have + 과거분사를 씁니다. If we had started testing earlier, we would have found the bugs.는 실제로는 테스트를 일찍 시작하지 않아 버그를 늦게 찾았다는 뜻입니다. 결과가 ‘가능했을 것’이면 could have, ‘~했을지도 모른다’이면 might have를 쓰고, if절을 주절 뒤로 보내도 형태는 같습니다. Part 5에서는 if절의 had p.p.와 짝이 되는 would have p.p.를 고르는 문제가 자주 나오며, would find나 will find처럼 시제가 맞지 않는 보기가 오답입니다. 한국 학습자는 if절에도 would have를 쓰는 ×If we would have known 같은 실수를 자주 하므로, 조건절에는 would를 넣지 않는다는 점을 기억하세요.",
+   "examples": [
+    {
+     "t": "If we had started testing earlier, we would have found the bugs.",
+     "p": "",
+     "k": "테스트를 더 일찍 시작했더라면 버그를 찾아냈을 것입니다."
+    },
+    {
+     "t": "If the supplier had delivered on time, we could have met the deadline.",
+     "p": "",
+     "k": "공급업체가 제시간에 납품했더라면 우리는 마감을 맞출 수 있었을 것입니다."
+    },
+    {
+     "t": "If you had told me about the risk, I would have changed the plan.",
+     "p": "",
+     "k": "그 위험에 대해 말해 주셨더라면 저는 계획을 바꿨을 것입니다."
+    },
+    {
+     "t": "We might have finished on schedule if we had hired more engineers.",
+     "p": "",
+     "k": "엔지니어를 더 채용했더라면 일정에 맞춰 끝냈을지도 모릅니다."
+    }
+   ]
+  },
+  {
+   "pattern": "without/but for (~가 없다면·없었다면)",
+   "meaning": "if it had not been for(~이 없었다면)와 같은 뜻으로, 뒤에 명사를 써서 가정의 조건을 나타내는 전치사 표현",
+   "explain": "without과 but for는 전치사이므로 뒤에 명사(구)가 오며, ‘~이 없었다면’이라는 가정의 조건을 짧게 나타냅니다. Without your help, we would have missed the deadline.은 If we had not had your help, ...와 같은 뜻입니다. 과거 사실의 반대이면 주절에 would have p.p.를 쓰고, 현재 사실의 반대이면 would + 동사원형을 씁니다: Without this software, our work would be much slower. but for는 격식 있는 글에서 쓰이며 But for the extra effort, the release would have been late.처럼 같은 방식으로 사용합니다. Part 5에서는 If, Unless, Although 같은 접속사를 오답으로 넣어 두는데, 뒤에 명사만 이어지면 접속사가 아니라 전치사 Without을 골라야 합니다. 한국 학습자는 Without 뒤에 주어와 동사를 이어 쓰는 실수를 하기 쉬우니 주의하세요.",
+   "examples": [
+    {
+     "t": "Without the support team's help, we would have missed the deadline.",
+     "p": "",
+     "k": "지원팀의 도움이 없었다면 우리는 마감을 놓쳤을 것입니다."
+    },
+    {
+     "t": "But for the extra effort in the last week, the release would have been postponed.",
+     "p": "",
+     "k": "마지막 주의 추가 노력이 없었다면 출시는 연기되었을 것입니다."
+    },
+    {
+     "t": "Without a clear scope, the project could have gone over budget.",
+     "p": "",
+     "k": "명확한 범위가 없었다면 프로젝트는 예산을 초과했을 수도 있습니다."
+    },
+    {
+     "t": "Without this software, our work would be much slower.",
+     "p": "",
+     "k": "이 소프트웨어가 없다면 우리 업무는 훨씬 느릴 것입니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {"w": "deadline", "r": "", "k": "(명) 마감 기한"},
+  {"w": "delay", "r": "", "k": "(명·동) 지연(시키다)"},
+  {"w": "release", "r": "", "k": "(명·동) 출시(하다)"},
+  {"w": "root cause", "r": "", "k": "(명) 근본 원인"},
+  {"w": "lessons learned", "r": "", "k": "(명) 교훈, 배운 점"},
+  {"w": "stakeholder", "r": "", "k": "(명) 이해관계자"},
+  {"w": "scope", "r": "", "k": "(명) (업무·프로젝트의) 범위"},
+  {"w": "milestone", "r": "", "k": "(명) 중간 목표, 이정표"},
+  {"w": "bug", "r": "", "k": "(명) (소프트웨어의) 버그, 오류"},
+  {"w": "workload", "r": "", "k": "(명) 업무량"},
+  {"w": "resource", "r": "", "k": "(명) 자원, 인력"},
+  {"w": "over budget", "r": "", "k": "(구) 예산을 초과한"},
+  {"w": "outcome", "r": "", "k": "(명) 결과, 성과"},
+  {"w": "improvement", "r": "", "k": "(명) 개선(점)"},
+  {"w": "postpone", "r": "", "k": "(동) 연기하다"},
+  {"w": "risk", "r": "", "k": "(명) 위험, 리스크"},
+  {"w": "on schedule", "r": "", "k": "(구) 일정대로"},
+  {"w": "approval", "r": "", "k": "(명) 승인"},
+  {"w": "review", "r": "", "k": "(명·동) 검토(하다)"},
+  {"w": "propose", "r": "", "k": "(동) 제안하다"}
+ ],
+ "dialogue": {
+  "scene": "퀀텀 앱스(Quantum Apps)의 프로젝트 매니저 아디티 샤르마(Aditi Sharma)와 품질 관리자 요한 더 프리스(Johan de Vries)가 늦어진 소프트웨어 출시를 돌아보는 자리",
+  "lines": [
+   {
+    "s": "Aditi",
+    "t": "Johan, thanks for joining the review. Scheduler 4.2 went out on March 18, three weeks after the February 25 deadline.",
+    "p": "",
+    "k": "요한, 검토 회의에 와 주셔서 고마워요. 스케줄러 4.2는 2월 25일 마감보다 3주 늦은 3월 18일에 출시됐어요."
+   },
+   {
+    "s": "Johan",
+    "t": "Yes. If we had started testing in January, we would have found the bugs much earlier.",
+    "p": "",
+    "k": "네. 1월에 테스트를 시작했더라면 버그를 훨씬 일찍 찾았을 거예요."
+   },
+   {
+    "s": "Aditi",
+    "t": "Exactly. The team had only five days for testing before the release.",
+    "p": "",
+    "k": "맞아요. 팀에는 출시 전에 테스트할 시간이 닷새뿐이었어요."
+   },
+   {
+    "s": "Johan",
+    "t": "And the scope kept growing. The stakeholders asked for twelve new features after approval.",
+    "p": "",
+    "k": "게다가 범위가 계속 커졌죠. 이해관계자들이 승인 이후에 새 기능을 열두 개나 요청했어요."
+   },
+   {
+    "s": "Aditi",
+    "t": "If we had refused some of them, we could have stayed on schedule.",
+    "p": "",
+    "k": "그중 일부를 거절했더라면 일정을 지킬 수 있었을 거예요."
+   },
+   {
+    "s": "Johan",
+    "t": "Also, two engineers left in January. Without them, the workload was too heavy for the rest of the team.",
+    "p": "",
+    "k": "또 1월에 엔지니어 두 명이 떠났어요. 그들이 없어서 나머지 팀원들의 업무량이 너무 많았죠."
+   },
+   {
+    "s": "Aditi",
+    "t": "True. The project went 8 percent over budget. But for the extra effort in the last week, we would have had to postpone the release again.",
+    "p": "",
+    "k": "맞아요. 프로젝트는 예산을 8퍼센트 초과했어요. 마지막 주의 추가 노력이 없었다면 출시를 또 연기해야 했을 거예요."
+   },
+   {
+    "s": "Johan",
+    "t": "At least the outcome was good. Customers rated the new version 4.6 out of 5.",
+    "p": "",
+    "k": "그래도 결과는 좋았어요. 고객들이 새 버전에 5점 만점에 4.6점을 줬잖아요."
+   },
+   {
+    "s": "Aditi",
+    "t": "Right. Which improvements should we propose for the next project?",
+    "p": "",
+    "k": "맞아요. 다음 프로젝트에는 어떤 개선안을 제안해야 할까요?"
+   },
+   {
+    "s": "Johan",
+    "t": "A fixed scope, a testing milestone, and a weekly risk check. I'll add them to the lessons learned list.",
+    "p": "",
+    "k": "범위 고정, 테스트 중간 목표, 주간 위험 점검이요. 제가 교훈 목록에 추가할게요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "이메일: 스케줄러 4.2 출시 검토",
+  "text": "To: All Project Team Members\nFrom: Aditi Sharma, Project Manager\nCc: Johan de Vries, Quality Manager\nDate: March 25\nSubject: Review of the Scheduler 4.2 release\n\nDear team,\n\nThank you for your hard work on Scheduler 4.2. As you know, we released the app on March 18, three weeks after the original deadline of February 25. At yesterday's review meeting, we discussed the root causes of the delay. I would like to share the main lessons learned.\n\nFirst, testing started too late. If we had begun testing in January, we would have found the major bugs much earlier. Instead, the team had only five days to test before the release.\n\nSecond, the scope grew after approval. Stakeholders asked for twelve new features, and we accepted all of them. If we had said no to some of the requests, we would have kept the project on schedule.\n\nThird, our resources were limited. Two engineers left the company in January. Without their experience, the workload of the remaining team became too heavy, and the project went 8 percent over budget.\n\nDespite these problems, the outcome was positive. Customers have given the new version an average rating of 4.6 out of 5. But for your extra effort in the last week, we would have had to postpone the release again.\n\nFor the next project, I propose three improvements: a fixed scope, testing from the first milestone, and a weekly risk check. Please send me your comments by April 4.\n\nBest regards,\nAditi Sharma",
+  "p": "",
+  "k": "수신: 전 프로젝트 팀원\n발신: 아디티 샤르마, 프로젝트 매니저\n참조: 요한 더 프리스, 품질 관리자\n날짜: 3월 25일\n제목: 스케줄러 4.2 출시 검토\n\n팀원 여러분께,\n\n스케줄러 4.2를 위해 애써 주셔서 감사합니다. 아시다시피 우리는 원래 마감일인 2월 25일보다 3주 늦은 3월 18일에 앱을 출시했습니다. 어제 검토 회의에서 지연의 근본 원인을 논의했고, 주요 교훈을 공유하고자 합니다.\n\n첫째, 테스트가 너무 늦게 시작되었습니다. 1월에 테스트를 시작했더라면 주요 버그를 훨씬 일찍 찾았을 것입니다. 그 대신 팀에는 출시 전에 테스트할 시간이 닷새뿐이었습니다.\n\n둘째, 승인 이후에 범위가 커졌습니다. 이해관계자들이 새 기능 열두 개를 요청했고 우리는 모두 받아들였습니다. 요청 중 일부를 거절했더라면 프로젝트를 일정대로 유지했을 것입니다.\n\n셋째, 자원이 부족했습니다. 1월에 엔지니어 두 명이 회사를 떠났습니다. 그들의 경험이 없어서 남은 팀의 업무량이 너무 많아졌고, 프로젝트는 예산을 8퍼센트 초과했습니다.\n\n이런 문제에도 결과는 긍정적이었습니다. 고객들은 새 버전에 평균 5점 만점에 4.6점을 주었습니다. 마지막 주에 여러분이 기울인 추가 노력이 없었다면 출시를 또 연기해야 했을 것입니다.\n\n다음 프로젝트를 위해 세 가지 개선안을 제안합니다. 범위 고정, 첫 번째 중간 목표부터 테스트하기, 주간 위험 점검입니다. 의견은 4월 4일까지 보내 주십시오.\n\n감사합니다.\n아디티 샤르마"
+ },
+ "exercises": [
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nIf the team had started testing in January, it ------- most of the bugs before the release.",
+   "options": [
+    "had found",
+    "would have found",
+    "will find",
+    "finds"
+   ],
+   "answer": 1,
+   "explain": "if절이 had started(가정법 과거완료)이므로 주절은 would have + 과거분사인 would have found가 맞습니다. had found는 if절에 쓰는 형태로 주절에서는 의미가 이어지지 않고, will find와 finds는 과거 사실의 반대를 나타내지 못합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- the extra help from the support team, we would have missed the deadline.",
+   "options": [
+    "Without",
+    "Unless",
+    "Although",
+    "If"
+   ],
+   "answer": 0,
+   "explain": "뒤에 명사구(the extra help ...)만 이어지므로 ‘~이 없었다면’을 뜻하는 전치사 Without이 맞습니다. Unless, Although, If는 접속사라서 뒤에 주어와 동사가 있는 절이 와야 합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nProject Note\nThe update was released two weeks late. If the vendor ------- the servers on time, we would have launched it as planned. Next time, we will check the vendor's schedule earlier.",
+   "options": [
+    "delivers",
+    "would deliver",
+    "had delivered",
+    "would have delivered"
+   ],
+   "answer": 2,
+   "explain": "주절이 would have launched이므로 if절에는 had + 과거분사인 had delivered가 필요합니다. would have delivered는 if절에 would를 쓴 오류이고, delivers와 would deliver는 과거 사실의 반대를 나타내는 if절 형태가 아닙니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBecause two engineers left the company, the ------- of the remaining team became too heavy.",
+   "options": [
+    "outcome",
+    "release",
+    "deadline",
+    "workload"
+   ],
+   "answer": 3,
+   "explain": "엔지니어가 떠나 남은 팀의 ‘업무량’이 너무 많아졌다는 뜻이므로 workload가 맞습니다. deadline은 ‘마감’이라 heavy와 어울리지 않고, outcome(결과)과 release(출시)도 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 두 동료가 회의실 벽에 붙은 일정표를 함께 보고 있다.",
+   "script": [
+    {
+     "t": "(A) A man is typing on a laptop."
+    },
+    {
+     "t": "(B) Two colleagues are looking at a chart together."
+    },
+    {
+     "t": "(C) A woman is handing out coffee."
+    },
+    {
+     "t": "(D) Some people are boarding a bus."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 1,
+   "explain": "두 동료가 일정표를 함께 보고 있으므로 ‘Two colleagues are looking at a chart together.’가 맞습니다. ‘A man is typing on a laptop.’은 노트북을 치는 동작이라 사진과 다르고, 커피를 나눠 주거나 버스에 타는 모습은 없습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Why was the release delayed?"
+    }
+   ],
+   "options": [
+    "Because the testing wasn't finished.",
+    "At the end of March.",
+    "Yes, I received the email.",
+    "On the second floor."
+   ],
+   "answer": 0,
+   "explain": "Why 질문에는 이유를 말하는 ‘Because the testing wasn't finished.’가 맞습니다. ‘At the end of March.’는 시점을 말하는 when 질문의 답이라 어긋나고, Yes로 시작하는 응답과 장소를 말하는 응답도 이유를 묻는 질문과 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat does the man suggest for the next project?",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "The release was three weeks late. What went wrong?"
+    },
+    {
+     "s": "Man",
+     "t": "Testing started only five days before the release. If we had started in January, we would have found the bugs sooner."
+    },
+    {
+     "s": "Woman",
+     "t": "And two engineers left, so the workload was heavy for everyone."
+    },
+    {
+     "s": "Man",
+     "t": "Right. Next time, let's set a milestone for testing."
+    }
+   ],
+   "k": "여자: 출시가 3주 늦었어요. 뭐가 문제였죠?\n남자: 테스트가 출시 5일 전에야 시작됐어요. 1월에 시작했더라면 버그를 더 일찍 찾았을 거예요.\n여자: 그리고 엔지니어 두 명이 떠나서 모두의 업무량이 많았어요.\n남자: 맞아요. 다음에는 테스트용 중간 목표를 정합시다.",
+   "options": [
+    "Hire a new manager",
+    "Cancel the app",
+    "Set a milestone for testing",
+    "Add more features"
+   ],
+   "answer": 2,
+   "explain": "남자가 마지막에 ‘let's set a milestone for testing’이라고 제안했으므로 Set a milestone for testing이 정답입니다. 새 관리자 채용, 앱 취소, 기능 추가는 대화에서 언급되지 않았고, 기능 추가는 오히려 지연의 원인으로 지적된 방향과 반대입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat will Johan do first at the meeting?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good morning, everyone. Today we will review Scheduler 4.2, which came out on March 18, three weeks after the deadline. First, Johan will explain the root causes of the delay. Then we will vote on three improvements for the next project. Please hold your questions until the end."
+    }
+   ],
+   "k": "안녕하세요, 여러분. 오늘은 마감일보다 3주 늦은 3월 18일에 출시된 스케줄러 4.2를 검토하겠습니다. 먼저 요한이 지연의 근본 원인을 설명할 것입니다. 그다음 다음 프로젝트를 위한 세 가지 개선안을 투표하겠습니다. 질문은 마지막까지 보류해 주세요.",
+   "options": [
+    "Vote on improvements",
+    "Postpone the meeting",
+    "Answer questions",
+    "Explain the root causes"
+   ],
+   "answer": 3,
+   "explain": "‘First, Johan will explain the root causes of the delay.’라고 했으므로 Explain the root causes가 정답입니다. 개선안 투표는 그다음 순서이고, 질문은 마지막에 받으며, 회의를 연기한다는 말은 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow late was the release of Scheduler 4.2?",
+   "options": [
+    "Five days",
+    "Three weeks",
+    "Eight percent",
+    "Twelve weeks"
+   ],
+   "answer": 1,
+   "explain": "‘we released the app on March 18, three weeks after the original deadline of February 25’라고 했으므로 Three weeks가 정답입니다. Five days는 테스트 기간, Eight percent는 예산 초과율이며, Twelve는 요청된 새 기능의 수입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nAccording to the email, why did the workload of the remaining team become too heavy?",
+   "options": [
+    "Customers gave low ratings.",
+    "Stakeholders canceled some features.",
+    "Two engineers left the company.",
+    "Testing started in January."
+   ],
+   "answer": 2,
+   "explain": "‘Two engineers left the company in January. Without their experience, the workload of the remaining team became too heavy’라고 했으므로 Two engineers left the company.가 정답입니다. 고객 평점은 4.6점으로 높았고, 기능은 취소가 아니라 추가되었으며, 테스트는 1월이 아니라 출시 5일 전에 시작되었습니다."
+  }
+ ]
+}
