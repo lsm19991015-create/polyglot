@@ -1,0 +1,765 @@
+{
+ "n": 5,
+ "sections": [
+  {
+   "id": "lc",
+   "name": "Listening (LC)",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자가 냉장 창고 문 앞에서 방한 재킷의 지퍼를 올리고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 3,
+     "explain": "남자가 방한 재킷의 지퍼를 올리는 장면이므로 'A man is zipping up his jacket.'이 정답입니다. 'A man is locking a warehouse door.'는 문이 배경에 있을 뿐 잠그는 동작은 사진에 없습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) A man is hanging a coat on a hook."
+      },
+      {
+       "s": "W",
+       "t": "(B) A man is locking a warehouse door."
+      },
+      {
+       "s": "M",
+       "t": "(C) Some boxes are being loaded into a truck."
+      },
+      {
+       "s": "W",
+       "t": "(D) A man is zipping up his jacket."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 야외 묘목장에 어린 나무 화분들이 여러 줄로 놓여 있고, 사람은 보이지 않는다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 1,
+     "explain": "화분에 담긴 묘목이 줄지어 놓인 상태를 말한 'Potted young trees have been arranged in rows.'가 정답입니다. 'Some young trees are being planted in a field.'는 심는 사람이 없으므로 진행형 동작이 맞지 않습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) Some young trees are being planted in a field."
+      },
+      {
+       "s": "W",
+       "t": "(B) Potted young trees have been arranged in rows."
+      },
+      {
+       "s": "M",
+       "t": "(C) A gardener is watering some plants."
+      },
+      {
+       "s": "W",
+       "t": "(D) Some branches have been piled beside a path."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 작업대에서 도자기 그릇을 종이로 감싸고 있고, 옆에 빈 상자가 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 0,
+     "explain": "여자가 그릇을 종이로 감싸는 장면이므로 'A woman is wrapping a bowl in paper.'가 정답입니다. 'A woman is sealing a box with tape.'는 상자가 비어 있고 테이프를 붙이는 동작이 없어 틀립니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) A woman is wrapping a bowl in paper."
+      },
+      {
+       "s": "W",
+       "t": "(B) A woman is painting a design on a bowl."
+      },
+      {
+       "s": "M",
+       "t": "(C) A woman is sealing a box with tape."
+      },
+      {
+       "s": "W",
+       "t": "(D) Some dishes have been set out for a meal."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "They're sitting in the second row.",
+      "About forty pallets.",
+      "The refrigerated truck only just pulled in.",
+      "Yes, I've had my vaccination."
+     ],
+     "answer": 2,
+     "explain": "백신 화물이 왜 아직 하역장에 있느냐는 질문에 'The refrigerated truck only just pulled in.'으로 냉장 트럭이 방금 도착했다고 이유를 말했습니다. 'About forty pallets.'는 수량을 답해 Why에 맞지 않습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Why are the vaccine pallets still sitting on the loading dock?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "The courthouse has a blue cover.",
+      "I heard about it on Friday.",
+      "She's originally from Portugal.",
+      "My certification is only in Spanish, I'm afraid."
+     ],
+     "answer": 3,
+     "explain": "포르투갈어 심리를 맡아 달라는 부탁에 'My certification is only in Spanish, I'm afraid.'로 자격이 없다고 완곡히 거절했습니다. 'I heard about it on Friday.'는 hearing과 heard의 소리를 이용한 함정입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Could you cover the Portuguese hearing on Friday morning?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "The final count won't be ready until Monday.",
+      "It brings you closer to the stars.",
+      "I usually drive there.",
+      "The telescope was brought in by crane."
+     ],
+     "answer": 0,
+     "explain": "모금액이 얼마인지 묻는 말에 'The final count won't be ready until Monday.'로 아직 집계 전이라고 답했습니다. 'I usually drive there.'는 drive를 '운전하다'로 바꾼 오답입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "How much did the observatory's pledge drive bring in?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "It's been raining since Tuesday, hasn't it rained enough?",
+      "The manufacturing plant is closed.",
+      "That was the plan until the access road washed out.",
+      "No, I suppose he isn't."
+     ],
+     "answer": 2,
+     "explain": "우기 전에 심기로 하지 않았냐는 질문에 'That was the plan until the access road washed out.'으로 진입로 유실 때문에 계획이 어긋났음을 알렸습니다. 'The manufacturing plant is closed.'는 plant를 '공장'으로 바꾼 함정입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Aren't we supposed to plant the seedlings before the rains start?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Yes, please have a seat.",
+      "I'll board at gate seven.",
+      "The chairs were delivered Thursday.",
+      "So they finally reached an agreement."
+     ],
+     "answer": 3,
+     "explain": "이사회가 새 의장을 발표한다는 말에 'So they finally reached an agreement.'로 마침내 합의했다는 반응을 보였습니다. 'The chairs were delivered Thursday.'는 chair를 '의자'로 바꾼 오답입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "The board is announcing the new chair on Thursday."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Yes, the phone is on my desk.",
+      "A written record would protect us if this goes further.",
+      "It was imported from Peru.",
+      "He writes very interesting novels."
+     ],
+     "answer": 1,
+     "explain": "전화와 서면 중 무엇이 좋은지 묻는 말에 'A written record would protect us if this goes further.'로 서면을 이유와 함께 골랐습니다. 'Yes, the phone is on my desk.'는 선택 의문문에 Yes로 답한 오답입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Do you want me to phone the importer, or should we put it in writing?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Is there any way to recover the data?",
+      "It was a very warm welcome.",
+      "The port is famous for its seafood.",
+      "I failed my driving test twice."
+     ],
+     "answer": 0,
+     "explain": "온도 기록 장치가 고장 났다는 말에 'Is there any way to recover the data?'로 대응 방법을 물은 것이 자연스럽습니다. 'It was a very warm welcome.'은 temperature에서 연상한 오답입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "I hear the temperature logger failed somewhere between the port and the depot."
+      }
+     ]
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man imply when he says, \"Have you seen what the dome repairs will cost?\"",
+     "options": [
+      "The repairs have already been paid for.",
+      "The woman should read the construction report aloud.",
+      "The dome does not need to be repaired.",
+      "The money raised will probably be insufficient."
+     ],
+     "answer": 3,
+     "explain": "여자가 모금이 목표를 거의 채웠다고 기뻐하자 남자가 돔 수리비를 언급하며 아직 축하하기 이르다는 뜻을 전했으므로 'The money raised will probably be insufficient.'가 정답입니다. 'The repairs have already been paid for.'는 비용을 걱정하는 흐름과 반대입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "We've reached ninety percent of our goal for the new camera. Isn't that wonderful?"
+      },
+      {
+       "s": "M",
+       "t": "Have you seen what the dome repairs will cost?"
+      },
+      {
+       "s": "W",
+       "t": "I assumed those came out of the maintenance budget."
+      },
+      {
+       "s": "M",
+       "t": "They were supposed to, but that budget won't cover even half."
+      }
+     ],
+     "k": "여자: 새 카메라 모금 목표의 90퍼센트를 채웠어요. 멋지지 않아요?\n남자: 돔 수리비가 얼마인지 보셨어요?\n여자: 그건 유지보수 예산에서 나가는 줄 알았는데요.\n남자: 원래는 그랬는데, 그 예산으로는 절반도 안 돼요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the woman probably do next?",
+     "options": [
+      "Cancel the shipment to the clinics",
+      "Move the cargo to an unrefrigerated truck",
+      "Ask the client to approve a different route",
+      "Repair the bridge sensor herself"
+     ],
+     "answer": 2,
+     "explain": "남자가 경로를 바꾸려면 고객의 서면 동의가 필요하다고 했고 여자가 지금 전화하겠다고 했으므로 'Ask the client to approve a different route'가 정답입니다. 'Cancel the shipment to the clinics'는 배송 취소 이야기가 없어 틀립니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "The mountain pass is closed to heavy trucks until tomorrow, and our insulin load is due at the clinics tonight."
+      },
+      {
+       "s": "M",
+       "t": "The southern highway adds three hours, but the cooling unit can handle that."
+      },
+      {
+       "s": "W",
+       "t": "So we just reroute it?"
+      },
+      {
+       "s": "M",
+       "t": "Not on our own. The contract requires the client's written consent for any change of route."
+      },
+      {
+       "s": "W",
+       "t": "Then I'll call their logistics manager now."
+      }
+     ],
+     "k": "여자: 산길이 내일까지 대형 트럭 통행 금지인데, 인슐린 화물이 오늘 밤 병원에 도착해야 해요.\n남자: 남쪽 고속도로는 세 시간 더 걸리지만 냉각 장치는 견딜 수 있어요.\n여자: 그럼 그냥 우회하면 되나요?\n남자: 우리 맘대로는 안 돼요. 계약상 경로 변경에는 고객의 서면 동의가 필요해요.\n여자: 그럼 지금 고객사 물류 담당자에게 전화할게요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the woman decline the assignment?",
+     "options": [
+      "She has previously worked with one of the parties.",
+      "She is already booked on that day.",
+      "She does not speak the required language.",
+      "The fee offered is too low."
+     ],
+     "answer": 0,
+     "explain": "여자가 작년에 피고의 형을 위해 개인적으로 통역했다고 했으므로 'She has previously worked with one of the parties.'가 정답입니다. 'She is already booked on that day.'는 그날 일정이 비어 있다고 했으므로 틀립니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "We have a two-day trial starting on the tenth that needs a Vietnamese interpreter. Are you free?"
+      },
+      {
+       "s": "W",
+       "t": "I am, but I see the defendant's name is on the file."
+      },
+      {
+       "s": "M",
+       "t": "Do you know him?"
+      },
+      {
+       "s": "W",
+       "t": "I interpreted privately for his brother last year, so I'd better not take it."
+      }
+     ],
+     "k": "남자: 10일부터 이틀간 재판에 베트남어 통역이 필요해요. 시간 되세요?\n여자: 되긴 하는데, 서류에 피고 이름이 있네요.\n남자: 아는 사람인가요?\n여자: 작년에 그 사람 형의 개인 통역을 했어요. 그러니 맡지 않는 게 좋겠어요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat are the speakers mainly discussing?",
+     "options": [
+      "The selection of tree species for a park",
+      "The terms for paying a planting contractor",
+      "A delay in the delivery of seedlings",
+      "The purchase of land for a forest"
+     ],
+     "answer": 1,
+     "explain": "두 사람은 식재 업체에 대금을 언제, 어떤 조건으로 나눠 지급할지 논의하므로 'The terms for paying a planting contractor'가 정답입니다. 'A delay in the delivery of seedlings'는 배송 지연 이야기가 없습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "The contractor wants half the fee as soon as the seedlings are in the ground."
+      },
+      {
+       "s": "M",
+       "t": "That leaves us with little leverage if they die over the summer."
+      },
+      {
+       "s": "W",
+       "t": "We could tie the second half to how many are still alive after a year."
+      },
+      {
+       "s": "M",
+       "t": "Make it two installments after planting, one at six months and one at twelve."
+      }
+     ],
+     "k": "여자: 업체는 묘목을 심자마자 대금의 절반을 달라고 해요.\n남자: 그러면 여름에 묘목이 죽어도 우리가 요구할 수단이 거의 없어요.\n여자: 나머지 절반을 1년 뒤 생존 수에 연동하면 어때요?\n남자: 식재 후 지급을 6개월과 12개월, 두 번으로 나눕시다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat is suggested about Ms. Haile?",
+     "options": [
+      "She has already accepted the position.",
+      "She is leaving the company next year.",
+      "She was not considered by the board.",
+      "She is reluctant to take on the chief executive role yet."
+     ],
+     "answer": 3,
+     "explain": "하일레가 후임으로 거론되지만 본인이 2년 더 현장을 맡고 싶다고 했다는 말에서 'She is reluctant to take on the chief executive role yet.'이 정답입니다. 'She has already accepted the position.'은 아직 결정되지 않았으므로 틀립니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "With Mr. Lindahl retiring in June, everyone assumes Ms. Haile will succeed him."
+      },
+      {
+       "s": "W",
+       "t": "The board would like that. When I spoke with her, though, she said she wants two more years running operations first."
+      },
+      {
+       "s": "M",
+       "t": "Then we may need an interim chief."
+      },
+      {
+       "s": "W",
+       "t": "That's what I'll propose at Wednesday's meeting."
+      }
+     ],
+     "k": "남자: 린달 씨가 6월에 퇴임하니 모두 하일레 씨가 후임이 될 거라고 생각해요.\n여자: 이사회도 그걸 원해요. 그런데 얘기해 보니 먼저 운영 부문을 2년 더 맡고 싶다더군요.\n남자: 그럼 임시 대표가 필요할지도 모르겠네요.\n여자: 수요일 회의에서 그걸 제안할 거예요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow much will the buyer most likely pay now?",
+     "options": [
+      "$8,000",
+      "$800",
+      "$7,200",
+      "$6,400"
+     ],
+     "answer": 2,
+     "explain": "송장 총액 8,000달러 중 파손된 화병 값 800달러만 보류하고 나머지를 지급하자고 했으므로 '$7,200'이 정답입니다. 8,000에서 800을 빼야 하며 '$8,000'은 전액이라 틀립니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "The buyer in Rotterdam is withholding the whole eight thousand dollars because some vases arrived broken."
+      },
+      {
+       "s": "M",
+       "t": "How many is 'some'?"
+      },
+      {
+       "s": "W",
+       "t": "Eight out of eighty, all priced the same. So eight hundred dollars' worth."
+      },
+      {
+       "s": "M",
+       "t": "Then let's ask them to pay the rest now and hold back only that until the insurer responds."
+      },
+      {
+       "s": "W",
+       "t": "They've just written that they agree."
+      }
+     ],
+     "k": "여자: 로테르담의 바이어가 일부 화병이 깨져 왔다며 8,000달러 전액 지급을 보류하고 있어요.\n남자: '일부'가 몇 개죠?\n여자: 80개 중 8개이고 가격은 모두 같아요. 그러니 800달러어치죠.\n남자: 그럼 나머지는 지금 지급하고, 보험사 답변이 올 때까지 그 금액만 보류해 달라고 합시다.\n여자: 방금 동의한다는 답이 왔어요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is the purpose of the talk?",
+     "options": [
+      "To announce the closing of an observatory",
+      "To encourage donations toward a new instrument",
+      "To explain how to operate a telescope",
+      "To recruit volunteers for a night survey"
+     ],
+     "answer": 1,
+     "explain": "새 망원경 거울 기금에 기부를 부탁하고 기부액에 따른 혜택을 안내했으므로 'To encourage donations toward a new instrument'가 정답입니다. 'To explain how to operate a telescope'는 사용법 설명이 없습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Good evening, and welcome to open night at Vellmar Observatory."
+      },
+      {
+       "s": "M",
+       "t": "Our main telescope's mirror is nearly fifty years old, and a replacement is beyond what our annual grant can cover."
+      },
+      {
+       "s": "M",
+       "t": "Any gift helps, and donors of a hundred dollars or more may name a night of observation."
+      }
+     ],
+     "k": "안녕하세요, 벨마 천문대 공개의 밤에 오신 것을 환영합니다.\n주 망원경의 거울은 거의 50년이 되었고, 교체 비용은 연간 보조금으로 감당할 수 없습니다.\n어떤 기부든 도움이 되며, 100달러 이상 기부하신 분은 관측의 밤에 이름을 붙일 수 있습니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat should drivers do if the alarm sounds during a delivery?",
+     "options": [
+      "Open the doors to check the cargo",
+      "Continue to the destination without stopping",
+      "Call the dispatch desk before opening the doors",
+      "Switch off the alarm and record the time"
+     ],
+     "answer": 2,
+     "explain": "문을 열지 말고 먼저 배차실에 전화하라고 했으므로 'Call the dispatch desk before opening the doors'가 정답입니다. 'Open the doors to check the cargo'는 문을 열지 말라는 지시와 반대입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "One more item for our drivers."
+      },
+      {
+       "s": "W",
+       "t": "The new trailers sound an alarm when the inside temperature rises above eight degrees."
+      },
+      {
+       "s": "W",
+       "t": "If that happens on the road, pull over safely, keep the doors shut, and phone dispatch."
+      },
+      {
+       "s": "W",
+       "t": "Opening up to take a look only makes things worse."
+      }
+     ],
+     "k": "운전기사분들께 한 가지 더 말씀드립니다.\n새 트레일러는 내부 온도가 8도를 넘으면 경보가 울립니다.\n운행 중 그런 일이 생기면 안전하게 차를 세우고, 문은 닫은 채로 배차실에 전화하세요.\n확인하려고 문을 열면 상황만 나빠집니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy is the speaker calling?",
+     "options": [
+      "To inform an interpreter that a hearing time has changed",
+      "To offer the listener a permanent position",
+      "To request a translated document",
+      "To report that a payment has been sent"
+     ],
+     "answer": 0,
+     "explain": "심리가 오전 9시에서 오후 1시 30분으로 옮겨졌다며 가능한지 확인해 달라고 했으므로 'To inform an interpreter that a hearing time has changed'가 정답입니다. 'To request a translated document'는 문서 번역 요청이 없습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Hello, Ms. Szabo, it's Corinne at Lexbridge Interpreting."
+      },
+      {
+       "s": "W",
+       "t": "The clerk has just moved tomorrow's hearing from nine in the morning to one-thirty."
+      },
+      {
+       "s": "W",
+       "t": "If the new time doesn't work for you, please tell us by five today so we can find someone else."
+      }
+     ],
+     "k": "서보 씨, 렉스브리지 통역사의 코린입니다.\n법원 서기가 방금 내일 심리를 오전 9시에서 1시 30분으로 옮겼습니다.\n새 시간이 어려우시면 다른 분을 구할 수 있도록 오늘 5시까지 알려 주세요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker mean when he says, \"That's where you come in\"?",
+     "options": [
+      "The listeners should use a different entrance.",
+      "The listeners' help is needed to complete a task.",
+      "The listeners arrived earlier than expected.",
+      "The listeners will be asked to pay an entry fee."
+     ],
+     "answer": 1,
+     "explain": "업체가 산을 다 심지만 어린 나무 주변의 잡초 제거는 주민 도움이 필요하다는 흐름이므로 'The listeners' help is needed to complete a task.'가 정답입니다. 'The listeners should use a different entrance.'는 come in을 '들어오다'로 오해한 것입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Our contractor finished planting twelve thousand pines on Harrow Ridge last week."
+      },
+      {
+       "s": "M",
+       "t": "But young trees can be choked by weeds in their first spring, and the contract doesn't include clearing them."
+      },
+      {
+       "s": "M",
+       "t": "That's where you come in."
+      }
+     ],
+     "k": "업체가 지난주 해로 능선에 소나무 1만 2천 그루를 다 심었습니다.\n하지만 어린 나무는 첫 봄에 잡초에 치일 수 있는데, 계약에는 잡초 제거가 들어 있지 않습니다.\n바로 여기서 여러분이 필요합니다."
+    }
+   ]
+  },
+  {
+   "id": "rc",
+   "name": "Reading (RC)",
+   "group": "read",
+   "passages": [
+    {
+     "text": "HARROWDALE, September 9 — The Harrowdale Water District has awarded a five-year reforestation contract to Fernacre Land Services. The work will restore 300 hectares of hillside above the district's main reservoir, (1) ------- was stripped of trees by last summer's wildfire.\n\nThe district chose Fernacre over two lower bids. (2) -------. Its proposal included a mix of seven native species, rather than the single fast-growing pine that the others had suggested.\n\nPlanting will begin in November, once the autumn rains have softened the soil. The district (3) ------- progress through drone surveys every spring. Officials expect the new forest to reduce the amount of soil washing into the reservoir, (4) ------- lowering the cost of treating drinking water.",
+     "k": "해로데일, 9월 9일 — 해로데일 수도사업소는 퍼네이커 랜드 서비스와 5년짜리 재조림 계약을 체결했다. 이 사업은 지난여름 산불로 나무가 사라진 주 저수지 위쪽 산비탈 300헥타르를 복원한다.\n\n사업소는 더 낮은 금액을 써낸 두 곳 대신 퍼네이커를 선정했다. 사업소는 가격보다 장기 생존이 더 중요하다고 밝혔다. 퍼네이커의 제안에는 다른 업체들이 제시한 빨리 자라는 소나무 한 종류가 아니라 자생종 일곱 가지를 섞어 심는 방안이 담겼다.\n\n식재는 가을비로 땅이 부드러워진 11월에 시작한다. 사업소는 매년 봄 드론 조사를 통해 진행 상황을 점검할 예정이다. 관계자들은 새 숲이 저수지로 쓸려 드는 흙을 줄여 식수 처리 비용을 낮출 것으로 기대한다."
+    },
+    {
+     "text": "From: Femke de Wit, Lowland Home Imports\nTo: Joaquim Serrano, Barroverde Ceramics\nDate: May 6\nSubject: Order 2087\n\nDear Mr. Serrano,\n\nOur order of 600 glazed serving plates arrived on May 3. The quantity is correct and nothing is broken. However, the glaze on about a third of the plates is noticeably greener than on the sample we approved in January. We cannot sell them as part of the same set. We would prefer replacements, provided they reach us before June 20, when our summer catalogue goes out. Otherwise we will ask for a price reduction.\n\nRegards,\nFemke de Wit\n\n--------------------\n\nFrom: Joaquim Serrano\nTo: Femke de Wit\nDate: May 8\nSubject: Re: Order 2087\n\nDear Ms. de Wit,\n\nThank you for the photographs. We have traced the difference to a new batch of pigment from our supplier, so the fault is not yours. We can fire 200 new plates, using pigment from the earlier batch, and have them packed by May 30. Sea freight takes three weeks, but I propose sending them by rail, which takes nine days, at our own expense. Please keep the green plates; we will not ask for their return.\n\nSincerely,\nJoaquim Serrano",
+     "k": "보내는 사람: 펨커 더빗, 로랜드 홈 임포츠\n받는 사람: 조아킹 세하누, 바호베르드 세라믹스\n날짜: 5월 6일\n제목: 주문 2087\n\n세하누 씨께,\n\n유약 접시 600개 주문품이 5월 3일에 도착했습니다. 수량은 맞고 깨진 것은 없습니다. 그러나 약 3분의 1의 접시는 1월에 승인한 견본보다 유약이 눈에 띄게 초록빛입니다. 같은 세트로 팔 수 없습니다. 여름 카탈로그가 나가는 6월 20일 전에 도착한다면 교환품을 원합니다. 그렇지 않으면 가격 인하를 요청하겠습니다.\n\n펨커 더빗 드림\n\n--------------------\n\n보내는 사람: 조아킹 세하누\n받는 사람: 펨커 더빗\n날짜: 5월 8일\n제목: 회신: 주문 2087\n\n더빗 씨께,\n\n사진 감사합니다. 공급업체에서 새로 받은 안료 때문에 색이 달라진 것으로 확인했으니 귀사의 잘못은 없습니다. 이전 안료로 접시 200개를 새로 구워 5월 30일까지 포장할 수 있습니다. 해상 운송은 3주가 걸리지만, 저희 비용으로 9일 걸리는 철도 운송을 제안합니다. 초록색 접시는 그대로 가지세요. 반송을 요청하지 않겠습니다.\n\n조아킹 세하누 드림"
+    },
+    {
+     "text": "Rosalie Keating [9:12 A.M.]: The district court just added an urgent Somali hearing at 2 p.m. today.\nTobin Ashe [9:14 A.M.]: So much for a quiet Friday. Warsame is our only certified Somali interpreter.\nRosalie Keating [9:15 A.M.]: And she's on a hospital assignment until 1. The courthouse is at least ninety minutes from there by bus.\nTobin Ashe [9:17 A.M.]: Would the court let her appear by video?\nRosalie Keating [9:20 A.M.]: I just asked the clerk. Video is allowed for hearings booked for under thirty minutes, and this one is down for twenty.\nTobin Ashe [9:21 A.M.]: Then she can do it from the hospital. I'll ask them for a private room.\nRosalie Keating [9:22 A.M.]: Good. I'll send her the case file.",
+     "k": "로절리 키팅 [오전 9:12]: 지방법원이 방금 오늘 오후 2시에 긴급 소말리아어 심리를 추가했어요.\n토빈 애시 [오전 9:14]: 조용한 금요일은 물 건너갔네요. 인증받은 소말리아어 통역사는 와르사메뿐이에요.\n로절리 키팅 [오전 9:15]: 게다가 1시까지 병원 통역이 있어요. 거기서 법원까지는 버스로 최소 90분이에요.\n토빈 애시 [오전 9:17]: 법원이 화상 참석을 허용할까요?\n로절리 키팅 [오전 9:20]: 방금 서기에게 물어봤어요. 30분 미만으로 잡힌 심리는 화상이 가능한데, 이번 건은 20분이에요.\n토빈 애시 [오전 9:21]: 그럼 병원에서 하면 되겠네요. 제가 병원에 조용한 방을 부탁할게요.\n로절리 키팅 [오전 9:22]: 좋아요. 저는 사건 서류를 보낼게요."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe board has yet ------- a successor to the retiring chairperson.",
+     "options": [
+      "naming",
+      "named",
+      "to name",
+      "name"
+     ],
+     "answer": 2,
+     "explain": "'have yet to + 동사원형'은 '아직 ~하지 않았다'라는 뜻이므로 'to name'이 정답입니다. 'named'는 has yet named처럼 현재완료로 쓸 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe medicine must be kept within the specified temperature range ------- the journey.",
+     "options": [
+      "throughout",
+      "between",
+      "among",
+      "while"
+     ],
+     "answer": 0,
+     "explain": "'여정 내내'라는 뜻이므로 전치사 'throughout'이 정답입니다. 'while'은 접속사라 명사구 the journey만 올 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nInterpreters must disclose any earlier contact with a defendant, ------- slight it may seem.",
+     "options": [
+      "whatever",
+      "how",
+      "despite",
+      "however"
+     ],
+     "answer": 3,
+     "explain": "'however + 형용사 + 주어 + 동사'는 '아무리 ~할지라도'이므로 'however'가 정답입니다. 'whatever'는 형용사 slight를 앞에서 꾸밀 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe contractor will be paid in three installments, each ------- on the survival rate of the seedlings.",
+     "options": [
+      "depends",
+      "dependent",
+      "depend",
+      "dependence"
+     ],
+     "answer": 1,
+     "explain": "'each (being) dependent on ~' 형태의 분사구문 자리이므로 형용사 'dependent'가 정답입니다. 'depends'를 쓰면 접속사 없이 절이 두 개가 됩니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nHad the refrigeration alarm sounded on time, the cargo ------- usable now.",
+     "options": [
+      "will still be",
+      "would still be",
+      "had still been",
+      "is still"
+     ],
+     "answer": 1,
+     "explain": "if절에 해당하는 부분은 과거(Had ... sounded)이고 주절에는 now가 있는 혼합 가정법이므로 'would still be'가 정답입니다. 'will still be'는 가정법이 아닌 미래라 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe exporter rejects the claim on the ------- that the goods left the port undamaged.",
+     "options": [
+      "reasons",
+      "causes",
+      "accounts",
+      "grounds"
+     ],
+     "answer": 3,
+     "explain": "'on the grounds that'은 '~라는 이유로'라는 고정 표현이므로 'grounds'가 정답입니다. 'reasons'는 for the reason that처럼 다른 전치사와 관사 구성을 씁니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe appointment of the new chief executive was ------- by a unanimous vote of the shareholders.",
+     "options": [
+      "gratified",
+      "rectified",
+      "ratified",
+      "notified"
+     ],
+     "answer": 2,
+     "explain": "'ratify'는 '(임명·조약을) 승인·비준하다'이므로 'ratified'가 정답입니다. 'rectified'는 '바로잡았다'는 뜻이라 임명과 어울리지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new data loggers have proved far ------- than the ones they replaced.",
+     "options": [
+      "more reliable",
+      "reliably",
+      "reliability",
+      "most reliable"
+     ],
+     "answer": 0,
+     "explain": "뒤에 than이 있고 prove의 보어 자리이므로 형용사 비교급 'more reliable'이 정답입니다. 'most reliable'은 최상급이라 than과 함께 쓸 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- it not been for the volunteers, the replanting would have taken twice as long.",
+     "options": [
+      "Had",
+      "If",
+      "Were",
+      "Should"
+     ],
+     "answer": 0,
+     "explain": "'Had it not been for ~'는 '~이 없었더라면'이라는 가정법 과거완료 도치 표현이므로 'Had'가 정답입니다. 'If'는 도치되지 않은 'If it had not been for'의 어순이어야 합니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe observatory offers public viewing only on evenings ------- the sky is expected to be clear.",
+     "options": [
+      "which",
+      "whose",
+      "when",
+      "whichever"
+     ],
+     "answer": 2,
+     "explain": "선행사 evenings 뒤에 완전한 절이 오므로 관계부사 'when'이 정답입니다. 'which'는 뒤에 주어나 목적어가 빠진 절이 와야 합니다."
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "where",
+      "what",
+      "who",
+      "which"
+     ],
+     "answer": 3,
+     "explain": "앞의 hillside를 받아 주어 역할을 하는 계속적 용법의 관계대명사 'which'가 정답입니다. 'where'는 관계부사라 뒤에 주어 없이 동사 was가 올 수 없습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (2)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "It added that the reservoir is popular with anglers.",
+      "It said that long-term survival mattered more than price.",
+      "Fernacre's offices will therefore be closed in August.",
+      "The wildfire was finally put out after nine days."
+     ],
+     "answer": 1,
+     "explain": "앞 문장에서 더 싼 두 곳 대신 선정했다고 했으므로 이유를 설명하는 'It said that long-term survival mattered more than price.'가 정답이며, 뒤의 자생종 혼합 식재 설명과도 이어집니다. 'The wildfire was finally put out after nine days.'는 업체 선정과 관계가 없습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (3)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "has monitored",
+      "monitored",
+      "monitoring",
+      "will monitor"
+     ],
+     "answer": 3,
+     "explain": "11월부터 심을 숲을 매년 봄 점검할 계획이므로 미래시제 'will monitor'가 정답입니다. 'has monitored'는 지금까지의 일이라 아직 시작하지 않은 사업에 맞지 않습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (4)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "whereby",
+      "thereby",
+      "hence to",
+      "so as"
+     ],
+     "answer": 1,
+     "explain": "'-ing' 앞에서 '그렇게 함으로써'라는 결과를 잇는 부사 'thereby'가 정답입니다. 'whereby'는 '그것에 의해 ~하는'이라는 관계부사라 뒤에 절이 와야 합니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat problem does Ms. de Wit report?",
+     "options": [
+      "Some plates do not match the approved color.",
+      "Several plates were damaged in transit.",
+      "Fewer plates arrived than were ordered.",
+      "The shipment reached the company late."
+     ],
+     "answer": 0,
+     "explain": "약 3분의 1의 접시가 승인한 견본보다 초록빛이라고 했으므로 'Some plates do not match the approved color.'가 정답입니다. 'Several plates were damaged in transit.'는 깨진 것이 없다고 했으므로 틀립니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is most likely true about the replacement plates?",
+     "options": [
+      "They will be sent by sea.",
+      "They will be made with the new pigment.",
+      "They can arrive in time for Ms. de Wit's deadline.",
+      "They will cost Ms. de Wit an additional fee."
+     ],
+     "answer": 2,
+     "explain": "5월 30일에 포장해 철도로 9일이면 6월 8일쯤 도착해 6월 20일 전이므로 'They can arrive in time for Ms. de Wit's deadline.'이 정답입니다. 'They will cost Ms. de Wit an additional fee.'는 운송비를 업체가 부담한다고 했으므로 틀립니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat does Mr. Serrano NOT do in his e-mail?",
+     "options": [
+      "Offer a discount on a future order",
+      "Explain the cause of the color difference",
+      "Suggest a faster means of transport",
+      "Allow the buyer to keep the green plates"
+     ],
+     "answer": 0,
+     "explain": "다음 주문 할인은 언급하지 않았으므로 'Offer a discount on a future order'가 정답입니다. 'Allow the buyer to keep the green plates'는 마지막 문장에서 반송을 요청하지 않겠다고 했습니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nAt 9:14 A.M., what does Tobin Ashe mean when writing, \"So much for a quiet Friday\"?",
+     "options": [
+      "The court has canceled a number of hearings.",
+      "There is too much noise in the office.",
+      "The day is going to be less calm than expected.",
+      "Fridays are usually the busiest day of the week."
+     ],
+     "answer": 2,
+     "explain": "긴급 심리가 갑자기 추가된 직후에 한 말이므로, 조용할 것이라는 기대가 깨졌다는 'The day is going to be less calm than expected.'가 정답입니다. 'Fridays are usually the busiest day of the week.'는 평소 조용하리라 기대했던 말투와 반대입니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhy will the interpreter most likely be able to take the hearing?",
+     "options": [
+      "Her hospital assignment has been canceled.",
+      "It is short enough to be attended by video.",
+      "The court has moved it to a later time.",
+      "A colleague will drive her to the courthouse."
+     ],
+     "answer": 1,
+     "explain": "30분 미만 심리는 화상 참석이 가능하고 이번 심리는 20분이므로 'It is short enough to be attended by video.'가 정답입니다. 'The court has moved it to a later time.'은 시간 변경 이야기가 없습니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat will Tobin Ashe probably do next?",
+     "options": [
+      "Send the case file to the interpreter",
+      "Telephone the court clerk",
+      "Look for a second Somali interpreter",
+      "Request a room at the hospital"
+     ],
+     "answer": 3,
+     "explain": "'I'll ask them for a private room.'에서 them은 병원이므로 'Request a room at the hospital'이 정답입니다. 'Send the case file to the interpreter'는 로절리가 하겠다고 한 일입니다.",
+     "passage": 2
+    }
+   ]
+  }
+ ]
+}
