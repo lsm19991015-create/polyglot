@@ -7,7 +7,7 @@
   {
    "pattern": "when/while/before + -ing (접속사 + 분사)",
    "meaning": "접속사를 남긴 분사구문으로, 시점·동시 동작을 분명하게 나타내며 설명서와 안내문에 자주 쓰인다",
-   "explain": "분사구문에서 접속사를 지우지 않고 남기면 시간 관계가 더 분명해집니다. When using this product, read the instructions.는 When you use this product, ...를, Before starting the machine, check the water tank.는 Before you start the machine, ...를 줄인 형태입니다. 접속사로는 when, while, before, after, once가 자주 쓰이고, 분사의 의미상 주어는 주절의 주어(명령문에서는 you)와 같아야 합니다. 능동 관계이므로 -ing를 쓰고, 부정은 접속사 뒤에 not을 둡니다. After cleaning the filter, dry it with a soft cloth. Part 5에서는 접속사 + 동사원형(×Before start)이나 접속사 + 현재형 동사(×While brew)를 오답으로 넣고, before, after, by, in 같은 전치사 뒤에는 동명사가 오는 점과도 연결됩니다. 한국 학습자는 Before to start처럼 to를 붙이는 실수를 자주 하는데, 이 자리에는 to부정사가 아니라 -ing가 옵니다.",
+   "explain": "분사구문에서 접속사를 지우지 않고 남기면 시간 관계가 더 분명해집니다. When using this product, read the instructions.는 When you use this product, ...를, Before starting the machine, check the water tank.는 Before you start the machine, ...를 줄인 형태입니다. 접속사로는 when, while, before, after, once가 자주 쓰이고, 분사의 의미상 주어는 주절의 주어(명령문에서는 you)와 같아야 합니다. 능동 관계이므로 -ing를 씁니다: After cleaning the filter, dry it with a soft cloth. 부정은 접속사 뒤에 not을 둡니다: When not using the machine, unplug it. Part 5에서는 접속사 + 동사원형(×Before start)이나 주어 없는 현재형 동사(×While brews)를 오답으로 넣고, before, after, by, in 같은 전치사 뒤에는 동명사가 오는 점과도 연결됩니다. 한국 학습자는 ×Before to start처럼 to를 붙이는 실수를 자주 하는데, 이 자리에는 to부정사가 아니라 -ing가 옵니다.",
    "examples": [
     {
      "t": "When using this product, always read the safety instructions.",
@@ -34,7 +34,7 @@
   {
    "pattern": "if/unless/once + p.p. (if needed, once completed)",
    "meaning": "조건·시간의 부사절에서 ‘주어 + be’를 생략하고 접속사 뒤에 과거분사나 형용사만 남기는 축약 표현",
-   "explain": "if, unless, once, when, until 같은 접속사가 이끄는 부사절의 주어가 주절의 주어와 같거나 it(상황)이고 동사가 be동사이면 ‘주어 + be’를 생략하고 과거분사만 남길 수 있습니다. If needed, call us.는 If it is needed, call us.를, Once installed, the machine should not be moved.는 Once it is installed, ...를 줄인 것입니다. 설명서·계약서·공지문에는 unless otherwise stated(별도 언급이 없는 한), if necessary, if left unattended, when used properly, once completed 같은 고정 표현이 매우 많습니다. 이때 과거분사는 수동 관계이므로 ×If need, ×Once complete처럼 원형·형용사를 쓰면 틀립니다. Part 5에서는 ‘When ------- properly, this machine will last for years’처럼 machine이 사용되는 대상이라는 수동 관계를 보고 used를 골라야 하고, ×When using properly는 오답입니다. 한국 학습자는 ×If need처럼 쓰기 쉬우니 ‘필요하다면’ = if needed(= if it is needed)를 통째로 외워 두세요.",
+   "explain": "if, unless, once, when, until 같은 접속사가 이끄는 부사절의 주어가 주절의 주어와 같거나 it(상황)이고 동사가 be동사이면 ‘주어 + be’를 생략하고 과거분사만 남길 수 있습니다. If needed, call us.는 If it is needed, call us.를, Once installed, the machine should not be moved.는 Once it is installed, ...를 줄인 것입니다. 설명서·계약서·공지문에는 unless otherwise stated(별도 언급이 없는 한), if necessary, if left unattended, when used properly, once completed 같은 고정 표현이 매우 많습니다. 이때 과거분사는 수동 관계를 나타내므로 ×If need처럼 동사원형을 쓰면 틀립니다. Part 5에서는 ‘When ------- properly, this machine will last for years’처럼 machine이 사용되는 대상이라는 수동 관계를 보고 used를 골라야 하고, ×When using properly는 오답입니다. 한국 학습자는 ×If need처럼 쓰기 쉬우니 ‘필요하다면’ = if needed(= if it is needed)를 통째로 외워 두세요.",
    "examples": [
     {
      "t": "If needed, call the service center at 555-0188.",
@@ -184,7 +184,7 @@
    },
    {
     "s": "Sipho",
-    "t": "Right. The display shows a green light, and then they can choose a setting: regular or strong.",
+    "t": "Right. The display shows a green light, and then the user can choose a setting: regular or strong.",
     "p": "",
     "k": "맞아요. 화면에 초록색 불이 켜지면 보통이나 진하게 중에서 설정을 고를 수 있습니다."
    },
@@ -208,9 +208,9 @@
    },
    {
     "s": "Sipho",
-    "t": "Perfect. Unless otherwise stated, descale the machine once a month. Once completed, run one cycle with clean water.",
+    "t": "Perfect. Then add this: descale the machine once a month. Once completed, run one cycle with clean water.",
     "p": "",
-    "k": "완벽해요. 별도 언급이 없는 한 한 달에 한 번 물때를 제거하세요. 끝나면 깨끗한 물로 한 번 작동시키고요."
+    "k": "완벽해요. 그리고 이것도 넣어 주세요. 한 달에 한 번 물때를 제거할 것. 끝나면 깨끗한 물로 한 번 작동시킬 것."
    },
    {
     "s": "Agnieszka",
@@ -220,9 +220,9 @@
    },
    {
     "s": "Sipho",
-    "t": "Also insert a warning: if left unattended, the machine can overheat and cause damage.",
+    "t": "Also insert a warning: using a damaged power cord can cause a fire. And if left unattended for more than two hours, the machine turns off automatically.",
     "p": "",
-    "k": "경고도 하나 넣어 주세요. 방치하면 기계가 과열되어 손상이 생길 수 있다고요."
+    "k": "경고도 넣어 주세요. 손상된 전원 코드를 사용하면 화재가 날 수 있다고요. 그리고 2시간 넘게 방치하면 기계가 자동으로 꺼진다는 것도요."
    },
    {
     "s": "Agnieszka",
@@ -234,9 +234,9 @@
  },
  "reading": {
   "title": "사용 설명서: 커피 머신 사용 안내",
-  "text": "Brewmaster BM-300 Coffee Machine · User Manual\nPlease read all instructions carefully before use and keep this manual for future reference.\nSection 2: Getting Started\nBefore using the machine for the first time, remove all packaging and wash the water tank with warm water. Place the machine on a flat, dry surface near an outlet, and plug in the power cord.\nMaking coffee\n1. Fill the water tank. When filling the tank, do not go above the MAX line.\n2. Insert a coffee pod and close the lid.\n3. Press the power button. The display shows a green light when the machine is ready.\n4. Choose a setting: Regular or Strong. While brewing, never open the lid.\nCaution\nUnless otherwise stated, do not put anything other than water in the tank. If left unattended for more than two hours, the machine will turn off automatically. Always unplug the machine before cleaning it. When used properly, the BM-300 will provide years of reliable service.\nMaintenance\nDescale the machine every month. Once completed, run one cycle with clean water. Warning: Using a damaged power cord may cause a fire. If the power cord is damaged, stop using the machine immediately.\nTroubleshooting\nIf needed, refer to the troubleshooting guide on page 14, or call our service center at 555-0188. The center is open Monday to Friday, from 9 A.M. to 6 P.M.",
+  "text": "Brewmaster BM-300 Coffee Machine · User Manual\nPlease read all instructions carefully before use and keep this manual for future reference.\nSection 2: Getting Started\nBefore using the machine for the first time, remove all packaging and wash the water tank with warm water. Place the machine on a flat, dry surface near an outlet, and plug in the power cord.\nMaking coffee\n1. Fill the water tank. When filling the tank, do not go above the MAX line.\n2. Insert a coffee pod and close the lid.\n3. Press the power button. The display shows a green light when the machine is ready.\n4. Choose a setting: Regular or Strong. While brewing, never open the lid.\nCaution\nDo not put anything other than water in the tank. If left unattended for more than two hours, the machine will turn off automatically. Always unplug the machine before cleaning it. When used properly, the BM-300 will provide years of reliable service.\nMaintenance\nUnless otherwise stated, all removable parts can be washed in a dishwasher. Descale the machine every month. Once completed, run one cycle with clean water. Warning: Using a damaged power cord may cause a fire. If the power cord is damaged, stop using the machine immediately.\nTroubleshooting\nIf needed, refer to the troubleshooting guide on page 14, or call our service center at 555-0188. The center is open Monday to Friday, from 9 A.M. to 6 P.M.",
   "p": "",
-  "k": "브루마스터 BM-300 커피 머신 · 사용 설명서\n사용하기 전에 모든 지침을 주의 깊게 읽고, 이 설명서를 나중에 참고할 수 있도록 보관하십시오.\n2장: 시작하기\n처음 사용하기 전에 포장재를 모두 제거하고 물탱크를 따뜻한 물로 씻으십시오. 기계를 콘센트 가까이의 평평하고 마른 곳에 놓고 전원 코드를 꽂으십시오.\n커피 만들기\n1. 물탱크를 채웁니다. 채울 때는 MAX 표시선을 넘지 마십시오.\n2. 커피 캡슐을 넣고 뚜껑을 닫습니다.\n3. 전원 버튼을 누릅니다. 기계가 준비되면 화면에 초록색 불이 켜집니다.\n4. 설정을 고릅니다: 보통 또는 진하게. 커피를 내리는 중에는 절대 뚜껑을 열지 마십시오.\n주의\n별도 언급이 없는 한 물탱크에는 물 외의 어떤 것도 넣지 마십시오. 2시간 넘게 방치하면 기계는 자동으로 꺼집니다. 청소하기 전에는 항상 플러그를 뽑으십시오. 올바르게 사용하면 BM-300은 수년 동안 믿을 수 있는 성능을 제공합니다.\n유지 관리\n매달 기계의 물때를 제거하십시오. 끝나면 깨끗한 물로 한 번 작동시키십시오. 경고: 손상된 전원 코드를 사용하면 화재가 날 수 있습니다. 전원 코드가 손상되었다면 즉시 기계 사용을 중단하십시오.\n문제 해결\n필요하면 14쪽의 문제 해결 안내를 참조하거나 서비스 센터 555-0188로 전화하십시오. 센터는 월요일부터 금요일까지 오전 9시부터 오후 6시까지 운영합니다."
+  "k": "브루마스터 BM-300 커피 머신 · 사용 설명서\n사용하기 전에 모든 지침을 주의 깊게 읽고, 이 설명서를 나중에 참고할 수 있도록 보관하십시오.\n2장: 시작하기\n처음 사용하기 전에 포장재를 모두 제거하고 물탱크를 따뜻한 물로 씻으십시오. 기계를 콘센트 가까이의 평평하고 마른 곳에 놓고 전원 코드를 꽂으십시오.\n커피 만들기\n1. 물탱크를 채웁니다. 채울 때는 MAX 표시선을 넘지 마십시오.\n2. 커피 캡슐을 넣고 뚜껑을 닫습니다.\n3. 전원 버튼을 누릅니다. 기계가 준비되면 화면에 초록색 불이 켜집니다.\n4. 설정을 고릅니다: 보통 또는 진하게. 커피를 내리는 중에는 절대 뚜껑을 열지 마십시오.\n주의\n물탱크에는 물 외의 어떤 것도 넣지 마십시오. 2시간 넘게 방치하면 기계는 자동으로 꺼집니다. 청소하기 전에는 항상 플러그를 뽑으십시오. 올바르게 사용하면 BM-300은 수년 동안 믿을 수 있는 성능을 제공합니다.\n유지 관리\n별도 언급이 없는 한 분리 가능한 부품은 모두 식기세척기로 세척할 수 있습니다. 매달 기계의 물때를 제거하십시오. 끝나면 깨끗한 물로 한 번 작동시키십시오. 경고: 손상된 전원 코드를 사용하면 화재가 날 수 있습니다. 전원 코드가 손상되었다면 즉시 기계 사용을 중단하십시오.\n문제 해결\n필요하면 14쪽의 문제 해결 안내를 참조하거나 서비스 센터 555-0188로 전화하십시오. 센터는 월요일부터 금요일까지 오전 9시부터 오후 6시까지 운영합니다."
  },
  "exercises": [
   {
@@ -265,7 +265,7 @@
   },
   {
    "type": "grammar",
-   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nSafety Notice\nWhen ------- the machine, users should keep children away from the hot surfaces. Unless otherwise stated, do not move it while it is running.",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nSafety Notice\nWhen ------- the machine, users should keep children away from the hot surfaces. Do not move the machine while it is running.",
    "options": [
     "operate",
     "operated",

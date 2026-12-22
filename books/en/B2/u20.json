@@ -1,0 +1,394 @@
+{
+  "no": 20,
+  "title": "조직 개편",
+  "title_en": "Restructuring the Company",
+  "goal": "특수 구문을 종합하고 삽입절이 들어간 관계절을 분석할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "관계대명사 + 삽입절 (who I believe is)",
+      "meaning": "~라고 내가 믿는/생각하는 …인 사람",
+      "explain": "관계대명사 뒤에 I believe, we think, they say, I know 같은 삽입절이 들어가면 '내가 ~라고 믿는 …'이라는 뜻이 됩니다. Moses Kiprono, who I believe is the most experienced engineer, will lead the team에서 who는 삽입절 I believe 때문에 목적격처럼 보이지만 실제로는 뒤 동사 is의 주어이므로 주격 who를 씁니다. 삽입절을 지우면 who is the most experienced engineer가 남는다는 점을 확인하면 격을 쉽게 판단할 수 있습니다. 따라서 ×whom I believe is, ×whose I believe is는 틀린 형태이며, Part 5에서 whom을 고르게 만드는 가장 대표적인 함정입니다. 삽입절 뒤에 동사가 아닌 명사가 오면 목적격이 맞는데, 예를 들어 the person whom I believe the committee chose에서는 whom이 chose의 목적어입니다. 선행사가 사물이면 which I think will save money처럼 같은 방식으로 쓰고, 뒤 동사의 수는 선행사에 일치시킵니다.",
+      "examples": [
+        {
+          "t": "Moses Kiprono, who I believe is the most experienced engineer in the company, will lead Network Services.",
+          "p": "",
+          "k": "내가 회사에서 가장 경험이 많은 엔지니어라고 생각하는 모지스 키프로노가 네트워크 서비스팀을 이끈다."
+        },
+        {
+          "t": "The candidate who the committee thinks is best qualified will be interviewed on Friday.",
+          "p": "",
+          "k": "위원회가 가장 적합하다고 생각하는 지원자가 금요일에 면접을 본다."
+        },
+        {
+          "t": "Employees who we know are interested in cross-training should apply by Friday.",
+          "p": "",
+          "k": "교차 교육에 관심이 있다고 우리가 아는 직원들은 금요일까지 신청해야 한다."
+        },
+        {
+          "t": "The plan, which I think will save the most money, was approved by the board.",
+          "p": "",
+          "k": "내 생각에 가장 많은 비용을 절감할 그 계획은 이사회의 승인을 받았다."
+        }
+      ]
+    },
+    {
+      "pattern": "특수 구문 종합 (도치·생략·병렬)",
+      "meaning": "도치, 생략, 병렬 구조를 한꺼번에 판단하기",
+      "explain": "격식 있는 공지문에는 도치, 생략, 병렬이 한 문장에 함께 나옵니다. 도치는 Rarely has the company faced처럼 부정 부사나 Under no circumstances will anyone lose their job, Not only will employees keep their salaries, but they will also...처럼 '조동사 + 주어' 순서로 씁니다. 생략은 반복되는 말을 줄이는 것으로, Network Services will oversee infrastructure; Customer Experience, support처럼 중복되는 동사를 쉼표로 대신하기도 하고, when completed처럼 '주어 + be'를 생략하기도 합니다. 병렬은 and, but, or로 이어지는 요소의 형태를 맞추는 것으로, to reduce overlap, improve speed, and strengthen service에서 마지막 요소도 원형이어야 하므로 ×strengthening은 오답입니다. 상관접속사 not only A but also B, both A and B, either A or B도 A와 B의 품사와 형태가 같아야 합니다. Part 5·6에서는 도치 뒤 동사 형태, 병렬 항목의 형태, 생략된 부분을 복원했을 때 문장이 성립하는지를 차례로 점검하세요.",
+      "examples": [
+        {
+          "t": "Rarely has our company faced such rapid change in the market.",
+          "p": "",
+          "k": "우리 회사가 시장에서 이렇게 빠른 변화를 맞은 적은 거의 없었다."
+        },
+        {
+          "t": "Under no circumstances will employees lose their jobs because of this change.",
+          "p": "",
+          "k": "어떤 경우에도 이 변화 때문에 직원이 일자리를 잃는 일은 없을 것이다."
+        },
+        {
+          "t": "The new structure is designed to reduce overlap, improve speed, and strengthen customer service.",
+          "p": "",
+          "k": "새 구조는 중복을 줄이고 속도를 높이며 고객 서비스를 강화하도록 설계되었다."
+        },
+        {
+          "t": "Network Services will oversee infrastructure; Customer Experience, all support and billing.",
+          "p": "",
+          "k": "네트워크 서비스팀은 인프라를, 고객 경험팀은 모든 지원과 청구를 총괄한다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "reorganization",
+      "r": "",
+      "k": "(명) 개편, 재편"
+    },
+    {
+      "w": "division",
+      "r": "",
+      "k": "(명) 부문, 사업부"
+    },
+    {
+      "w": "reporting line",
+      "r": "",
+      "k": "(명) 보고 체계"
+    },
+    {
+      "w": "headcount",
+      "r": "",
+      "k": "(명) 인원수"
+    },
+    {
+      "w": "redeploy",
+      "r": "",
+      "k": "(동) 재배치하다"
+    },
+    {
+      "w": "cross-training",
+      "r": "",
+      "k": "(명) 교차 교육"
+    },
+    {
+      "w": "centralize",
+      "r": "",
+      "k": "(동) 중앙에 집중시키다"
+    },
+    {
+      "w": "decentralize",
+      "r": "",
+      "k": "(동) 분산시키다"
+    },
+    {
+      "w": "hierarchy",
+      "r": "",
+      "k": "(명) 직급 체계, 위계"
+    },
+    {
+      "w": "overlap",
+      "r": "",
+      "k": "(명) 중복 (동) 겹치다"
+    },
+    {
+      "w": "restructure",
+      "r": "",
+      "k": "(동) 구조를 개편하다"
+    },
+    {
+      "w": "spin off",
+      "r": "",
+      "k": "(동) 분사하다"
+    },
+    {
+      "w": "merge",
+      "r": "",
+      "k": "(동) 합치다"
+    },
+    {
+      "w": "effective date",
+      "r": "",
+      "k": "(명) 시행일"
+    },
+    {
+      "w": "job description",
+      "r": "",
+      "k": "(명) 직무 기술서"
+    },
+    {
+      "w": "succession",
+      "r": "",
+      "k": "(명) 승계, 후임 계획"
+    },
+    {
+      "w": "talent pool",
+      "r": "",
+      "k": "(명) 인재 풀"
+    },
+    {
+      "w": "attrition",
+      "r": "",
+      "k": "(명) 자연 감소, 자발적 퇴사"
+    },
+    {
+      "w": "realign",
+      "r": "",
+      "k": "(동) 재정렬하다, 재조정하다"
+    },
+    {
+      "w": "oversee",
+      "r": "",
+      "k": "(동) 감독하다, 총괄하다"
+    }
+  ],
+  "dialogue": {
+    "scene": "Velocity Telecom 본사에서 인사 부사장 Annika Larsen과 부서장 Moses Kiprono, Julia Weiss가 1월 5일 시행되는 새 팀 구성을 논의하고 있다",
+    "lines": [
+      {
+        "s": "Annika",
+        "t": "Thank you both for coming. The reorganization takes effect on January 5, so today we should finalize the three new teams and the announcement.",
+        "p": "",
+        "k": "두 분 와 주셔서 감사해요. 개편은 1월 5일에 시행되니 오늘 세 개의 새 팀과 공지를 확정해야 해요."
+      },
+      {
+        "s": "Moses",
+        "t": "Rarely have we moved this fast. Network Services will take over the field teams that were split among three divisions, so we'll centralize them under one manager.",
+        "p": "",
+        "k": "우리가 이렇게 빠르게 움직인 적은 거의 없었죠. 네트워크 서비스팀은 세 개 사업부로 나뉘어 있던 현장 팀을 넘겨받으니 한 관리자 아래로 집중시키겠습니다."
+      },
+      {
+        "s": "Julia",
+        "t": "And Customer Experience will merge the call centers with the billing group. Under no circumstances should customers feel the change.",
+        "p": "",
+        "k": "그리고 고객 경험팀은 콜센터와 청구 담당 그룹을 합칠 겁니다. 어떤 경우에도 고객이 변화를 느껴서는 안 돼요."
+      },
+      {
+        "s": "Annika",
+        "t": "Agreed. Moses, who I believe is the most experienced engineer here, will lead Network Services. Julia, who we are confident has transformed our call centers, will lead Customer Experience.",
+        "p": "",
+        "k": "동의해요. 제가 우리 회사에서 가장 경험이 많은 엔지니어라고 생각하는 모지스가 네트워크 서비스팀을 이끌고, 콜센터를 변화시켰다고 우리가 확신하는 줄리아가 고객 경험팀을 이끌 거예요."
+      },
+      {
+        "s": "Moses",
+        "t": "Will the hierarchy change? People keep asking about their reporting lines.",
+        "p": "",
+        "k": "직급 체계가 바뀌나요? 사람들이 보고 체계를 계속 물어봐요."
+      },
+      {
+        "s": "Annika",
+        "t": "It becomes flatter. You both report to the CEO, and the reporting lines in the directory will be updated by January 5. We also need to realign the job descriptions, which will be issued by December 1.",
+        "p": "",
+        "k": "더 평평해질 거예요. 두 분은 CEO에게 보고하고, 보고 체계는 1월 5일까지 인명록에 반영될 거예요. 직무 기술서도 다시 조정해야 하는데, 12월 1일까지 나올 거예요."
+      },
+      {
+        "s": "Julia",
+        "t": "What about headcount? Several staff members are afraid of redundancy.",
+        "p": "",
+        "k": "인원은요? 직원 몇 명이 인원 정리를 두려워해요."
+      },
+      {
+        "s": "Annika",
+        "t": "It stays at 2,400. Any reduction will come only through attrition, and we will redeploy people and offer cross-training.",
+        "p": "",
+        "k": "2,400명으로 유지돼요. 감축은 자연 감소로만 이루어지고, 우리는 사람들을 재배치하고 교차 교육을 제공할 겁니다."
+      },
+      {
+        "s": "Moses",
+        "t": "Not only will cross-training help the employees, but it will also strengthen our talent pool for future succession.",
+        "p": "",
+        "k": "교차 교육은 직원들에게 도움이 될 뿐만 아니라 앞으로의 승계를 위한 인재 풀도 강화해 줄 거예요."
+      },
+      {
+        "s": "Julia",
+        "t": "Some people think Digital Products might spin off as a separate company. Should we say something? Also, some decisions could be decentralized to avoid overlap.",
+        "p": "",
+        "k": "디지털 제품팀이 별도 회사로 분사할 거라고 생각하는 사람들도 있어요. 뭔가 언급해야 할까요? 또 중복을 피하려면 일부 결정은 분산시킬 수도 있고요."
+      },
+      {
+        "s": "Annika",
+        "t": "Yes, I'll state clearly that Digital Products stays inside Velocity and that its leader will be named in December. I'll also invite everyone to the town hall on November 25.",
+        "p": "",
+        "k": "네, 디지털 제품팀은 Velocity 안에 남고 팀장은 12월에 발표된다고 분명히 쓸게요. 11월 25일 타운홀에도 모두를 초대할 거예요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "이메일: 새로운 조직 구조 안내",
+    "text": "To: All Velocity Telecom Employees\nFrom: Annika Larsen, Vice President of Human Resources\nDate: November 18\nSubject: Our New Organization\n\nDear colleagues,\n\nToday I am pleased to announce a reorganization that will take effect on January 5. Rarely has our company faced such rapid change in the market, and the new structure is designed to reduce overlap, improve speed, and strengthen customer service.\n\nOur current five divisions will be restructured into three teams: Network Services, Customer Experience, and Digital Products. Network Services will oversee infrastructure and field operations; Customer Experience, all support and billing; and Digital Products, our apps and online services. Moses Kiprono, who I believe is the most experienced engineer in the company, will lead Network Services. Julia Weiss, who we are confident has transformed our call centers, will lead Customer Experience. Both leaders will report to the CEO. Digital Products will remain part of Velocity Telecom, and its leader will be named in December.\n\nUnder no circumstances will anyone lose a job because of this change. Total headcount will stay at 2,400, and any reduction will occur only through natural attrition. Employees whose roles change will be redeployed to the new teams and offered cross-training. Not only will every employee receive an updated job description by December 1, but reporting lines will also be corrected in the company directory by the effective date.\n\nPlease attend the town hall meeting on November 25 at 10:00 a.m. in the main auditorium, where Moses Kiprono, Julia Weiss, and I will answer your questions. Questions may also be sent to hr@velocitytelecom.example. Thank you for your patience and your continued commitment as we build a stronger Velocity together.",
+    "k": "수신: Velocity Telecom 전 직원\n발신: 인사 부사장 안니카 라르센\n날짜: 11월 18일\n제목: 우리의 새로운 조직\n\n동료 여러분께,\n\n오늘 1월 5일부터 시행될 조직 개편을 발표하게 되어 기쁩니다. 우리 회사가 시장에서 이렇게 빠른 변화를 맞은 적은 거의 없었으며, 새 구조는 중복을 줄이고 속도를 높이며 고객 서비스를 강화하도록 설계되었습니다.\n\n현재의 5개 사업부는 네트워크 서비스, 고객 경험, 디지털 제품의 세 팀으로 재편됩니다. 네트워크 서비스팀은 인프라와 현장 운영을, 고객 경험팀은 모든 지원과 청구를, 디지털 제품팀은 우리의 앱과 온라인 서비스를 총괄합니다. 제가 회사에서 가장 경험이 많은 엔지니어라고 생각하는 모지스 키프로노가 네트워크 서비스팀을 이끕니다. 콜센터를 변화시켰다고 우리가 확신하는 줄리아 와이스가 고객 경험팀을 이끕니다. 두 리더 모두 CEO에게 보고합니다. 디지털 제품팀은 Velocity Telecom에 남으며, 팀장은 12월에 발표됩니다.\n\n어떤 경우에도 이 변화 때문에 일자리를 잃는 사람은 없을 것입니다. 전체 인원은 2,400명으로 유지되며, 모든 감축은 자연 감소로만 이루어질 것입니다. 역할이 바뀌는 직원은 새 팀으로 재배치되고 교차 교육을 받게 됩니다. 모든 직원이 12월 1일까지 새 직무 기술서를 받을 뿐 아니라, 시행일까지 사내 인명록의 보고 체계도 정정될 것입니다.\n\n11월 25일 오전 10시 대강당에서 열리는 타운홀 미팅에 참석해 주세요. 키프로노 씨, 와이스 씨와 제가 여러분의 질문에 답변하겠습니다. 질문은 hr@velocitytelecom.example로도 보내실 수 있습니다. 더 강한 Velocity를 함께 만들어 가는 동안 보내 주신 인내와 헌신에 감사드립니다."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+      "script": [
+        {
+          "s": "Man",
+          "t": "Who will lead the Customer Experience team?"
+        }
+      ],
+      "options": [
+        "On the second floor.",
+        "Starting in January.",
+        "About two thousand four hundred.",
+        "Julia Weiss will."
+      ],
+      "answer": 3,
+      "explain": "Who 질문이므로 사람 이름으로 답한 'Julia Weiss will.'가 정답입니다. 'On the second floor.'는 Where, 'Starting in January.'는 When, 'About two thousand four hundred.'는 How many 질문에 어울리는 답입니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat is the man relieved about?",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "Have you read Annika's announcement about the new teams?"
+        },
+        {
+          "s": "Man",
+          "t": "Yes. I was worried about layoffs, but it says no one will lose a job because of the reorganization."
+        },
+        {
+          "s": "Woman",
+          "t": "Right. Headcount stays at 2,400, and any reduction will come only through attrition."
+        },
+        {
+          "s": "Man",
+          "t": "That's good news. I'll attend the town hall to ask about my reporting line."
+        }
+      ],
+      "k": "여자: 새 팀에 대한 안니카의 공지 읽으셨어요?\n남자: 네. 해고가 걱정이었는데, 이번 개편 때문에 일자리를 잃는 사람은 없다고 쓰여 있더군요.\n여자: 맞아요. 인원은 2,400명으로 유지되고, 감축은 자연 감소로만 이루어질 거예요.\n남자: 좋은 소식이에요. 제 보고 체계를 물어보러 타운홀에 참석할게요.",
+      "options": [
+        "No employees will lose their jobs.",
+        "His salary will increase.",
+        "His team will move to a new building.",
+        "The town hall meeting was canceled."
+      ],
+      "answer": 0,
+      "explain": "남자가 'it says no one will lose a job because of the reorganization'이라고 했으므로 'No employees will lose their jobs.'가 정답입니다. 'His salary will increase.'는 근거가 없고, 타운홀은 취소되지 않고 남자가 참석할 예정입니다. 건물 이전은 언급되지 않았습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat will employees whose roles change receive?",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Good morning, and thank you for coming to today's town hall. Not only will the new structure reduce overlap, but it will also give employees clearer career paths. Employees whose roles change will receive cross-training, and updated job descriptions will be issued by December 1. If you have further questions, please stop by the HR desk after the session."
+        }
+      ],
+      "k": "안녕하세요, 오늘 타운홀에 와 주셔서 감사합니다. 새 구조는 중복을 줄여 줄 뿐만 아니라 직원들에게 더 분명한 경력 경로도 제공할 것입니다. 역할이 바뀌는 직원은 교차 교육을 받게 되며, 새 직무 기술서는 12월 1일까지 발급됩니다. 추가 질문이 있으시면 행사 후 인사팀 데스크에 들러 주세요.",
+      "options": [
+        "A salary increase",
+        "Cross-training",
+        "A new office",
+        "An extra week of leave"
+      ],
+      "answer": 1,
+      "explain": "화자가 'Employees whose roles change will receive cross-training'이라고 했으므로 'Cross-training'이 정답입니다. 'A new office'는 재배치를 연상시켜 고르기 쉬운 오답이지만 사무실 이전은 언급되지 않았습니다. 급여 인상과 추가 휴가도 나오지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMoses Kiprono, ------- I believe is the most experienced engineer, will lead Network Services.",
+      "options": [
+        "whom",
+        "whose",
+        "who",
+        "which"
+      ],
+      "answer": 2,
+      "explain": "삽입절 I believe를 지우면 '------- is the most experienced engineer'가 되어 빈칸은 is의 주어이므로 주격 'who'가 정답입니다. 'whom'은 I believe의 목적어처럼 보여 고르게 되는 가장 흔한 함정입니다. 'whose'는 뒤에 명사가 와야 하고, 'which'는 사람 선행사에 쓰지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nRarely ------- our company faced such rapid change in the market.",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "does"
+      ],
+      "answer": 0,
+      "explain": "부정 부사 Rarely가 문장 앞에 오면 '조동사 + 주어 + p.p.'로 도치되므로, 단수 주어 company와 faced에 맞는 'has'가 정답입니다. 'have'는 단수 주어와 일치하지 않고, 'is'와 'does'는 과거분사 faced와 결합할 수 없습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe company will ------- some employees to the new Digital Products team.",
+      "options": [
+        "redeem",
+        "redeploy",
+        "regret",
+        "reduce"
+      ],
+      "answer": 1,
+      "explain": "직원을 새 팀으로 옮긴다는 뜻이므로 'redeploy'가 정답입니다. 'reduce'는 감축한다는 뜻이라 구조 개편 문맥에서 헷갈리기 쉽지만 'reduce employees to a team'은 성립하지 않습니다. 'redeem'은 상환하다, 'regret'은 후회하다라는 뜻입니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 다음 공지의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.\nAnnouncement\nVelocity Telecom will reorganize its five divisions into three teams on January 5.\nThe reorganization is designed to reduce overlap, improve speed, and (1) ------- customer service.",
+      "options": [
+        "strengthening",
+        "strengthens",
+        "strengthen",
+        "strengthened"
+      ],
+      "answer": 2,
+      "explain": "to reduce, (to) improve와 병렬을 이루려면 마지막 항목도 동사원형이어야 하므로 'strengthen'이 정답입니다. 'strengthening'은 동명사라 병렬 형태가 맞지 않는 것이 가장 흔한 함정입니다. 'strengthens'와 'strengthened'는 동사원형이 아니라서 to부정사의 병렬 항목이 될 수 없습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTotal ------- will remain at 2,400 employees after the restructuring.",
+      "options": [
+        "headline",
+        "headway",
+        "headcount",
+        "headset"
+      ],
+      "answer": 2,
+      "explain": "전체 직원 수를 뜻하는 'headcount'가 정답입니다. 'headway'는 진전, 'headline'은 표제, 'headset'은 헤드폰으로, head로 시작해 철자가 비슷하지만 직원 수를 나타내지 못합니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat will happen on January 5?",
+      "options": [
+        "Town hall meetings will begin.",
+        "Employees will lose their positions.",
+        "A Digital Products leader will be named.",
+        "The new structure will take effect."
+      ],
+      "answer": 3,
+      "explain": "첫 단락에서 'a reorganization that will take effect on January 5'라고 했으므로 'The new structure will take effect.'가 정답입니다. 'A Digital Products leader will be named.'는 12월의 일이라 함정입니다. 타운홀은 11월 25일이고, 일자리를 잃는 직원은 없다고 했습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow will any reduction in staff be handled?",
+      "options": [
+        "Through voluntary severance payments",
+        "Only through natural attrition",
+        "By moving staff to other cities",
+        "By freezing all salaries"
+      ],
+      "answer": 1,
+      "explain": "셋째 단락에서 'any reduction will occur only through natural attrition'이라고 했으므로 'Only through natural attrition'이 정답입니다. 'By moving staff to other cities'는 재배치 이야기와 섞기 쉽지만 감축 방법이 아니며 도시 이동은 언급되지 않았습니다. 퇴직 보상과 급여 동결도 지문에 나오지 않습니다."
+    }
+  ]
+}

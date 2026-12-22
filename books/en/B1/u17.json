@@ -25,9 +25,9 @@
      "k": "벨트를 구동하는 모터가 오늘 아침에 과열되었다."
     },
     {
-     "t": "Engineers who check the equipment weekly report any problems.",
+     "t": "Engineers who check the equipment every week report any problems to the manager.",
      "p": "",
-     "k": "장비를 매주 점검하는 기술자들은 문제가 있으면 보고한다."
+     "k": "장비를 매주 점검하는 기술자들은 문제가 있으면 관리자에게 보고한다."
     }
    ]
   },
@@ -214,15 +214,15 @@
    },
    {
     "s": "Rashid",
-    "t": "Good idea. Equipment cared for regularly has a much longer lifespan.",
+    "t": "Good idea. Equipment cared for regularly has a much longer lifespan. I'll prepare a maintenance schedule for March.",
     "p": "",
-    "k": "좋은 생각이에요. 정기적으로 관리받는 장비는 수명이 훨씬 길어요."
+    "k": "좋은 생각이에요. 정기적으로 관리받는 장비는 수명이 훨씬 길어요. 3월 정비 일정표는 제가 만들게요."
    },
    {
     "s": "Fiona",
-    "t": "I'll write the schedule and post it near the main door.",
+    "t": "Great. When it's ready, I'll post it near the main door.",
     "p": "",
-    "k": "제가 일정표를 작성해서 정문 근처에 붙일게요."
+    "k": "좋아요. 준비되면 제가 정문 근처에 붙일게요."
    }
   ]
  },
@@ -240,10 +240,10 @@
     "runs",
     "ran",
     "running",
-    "run"
+    "has run"
    ],
    "answer": 2,
-   "explain": "needs가 이미 본동사이므로 빈칸은 belt를 꾸미는 분사 자리이고, 벨트가 스스로 ‘움직이는’ 능동 관계라 running이 맞습니다. runs와 ran은 동사라 한 문장에 본동사가 둘이 되어 틀리고, run은 수동 의미를 갖는 형태가 되어 어색합니다."
+   "explain": "needs가 이미 본동사이므로 빈칸은 belt를 꾸미는 분사 자리이고, 벨트가 스스로 ‘움직이는’ 능동 관계라 running이 맞습니다. runs, ran, has run은 모두 시제가 있는 동사라 needs와 함께 본동사가 둘이 되어 틀립니다."
   },
   {
    "type": "grammar",
@@ -255,7 +255,7 @@
     "to be operated"
    ],
    "answer": 1,
-   "explain": "must complete가 본동사이므로 빈칸은 Operators를 꾸미는 분사이고, 작업자가 기계를 ‘조작하는’ 능동 관계이므로 operating이 맞습니다. operate는 동사라 본동사가 겹치고, operated는 수동 의미이며 뒤에 목적어가 올 수 없습니다."
+   "explain": "must complete가 본동사이므로 빈칸은 Operators를 꾸미는 분사이고, 작업자가 기계를 ‘조작하는’ 능동 관계이므로 operating이 맞습니다. operate는 동사라 본동사가 겹치고, operated와 to be operated는 수동 의미라 뒤에 목적어 the heavy machinery가 올 수 없습니다."
   },
   {
    "type": "grammar",

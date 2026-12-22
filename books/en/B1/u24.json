@@ -1,0 +1,409 @@
+{
+ "no": 24,
+ "title": "조건 접속사",
+ "title_en": "As Long As You Book Early",
+ "goal": "다양한 조건 접속사와 조건 전치사를 구별해 쓸 수 있다.",
+ "grammar": [
+  {
+   "pattern": "unless/provided that/as long as/in case (조건 접속사)",
+   "meaning": "조건을 나타내는 접속사들로 뒤에 절이 오며, 미래의 일도 현재시제로 쓴다",
+   "explain": "unless는 ‘if ... not’의 뜻으로 ‘~하지 않는 한’이므로 그 자체에 부정이 들어 있어 ×unless you don't pay처럼 not을 겹쳐 쓰면 오답입니다. provided (that)와 as long as는 ‘~하기만 하면’이라는 조건을 강조하고, in case는 ‘~할 경우에 대비해서’라는 뜻으로 if와 같지 않습니다: Keep your receipts in case we ask for more information. 이 접속사들은 모두 뒤에 절이 오고, 미래의 일이라도 현재시제를 씁니다: ×unless you will pay. Part 5에서는 빈칸 뒤가 절인지 명사인지를 먼저 보고, 절이면 문맥이 ‘부정 조건(unless)’, ‘충족 조건(provided that, as long as)’, ‘대비(in case)’ 중 무엇인지 판단하세요. 한국 학습자는 in case를 ‘만약 ~하면’으로 옮겨 if와 혼동하는 실수를 자주 합니다.",
+   "examples": [
+    {
+     "t": "The policy is valid unless you cancel it in writing.",
+     "p": "",
+     "k": "서면으로 해지하지 않는 한 이 보험은 유효합니다."
+    },
+    {
+     "t": "You will be reimbursed provided that you keep all your receipts.",
+     "p": "",
+     "k": "영수증을 모두 보관하기만 하면 비용을 환급받으실 수 있습니다."
+    },
+    {
+     "t": "As long as you buy the policy before departure, your luggage is covered.",
+     "p": "",
+     "k": "출발 전에 보험에 가입하기만 하면 수하물이 보장됩니다."
+    },
+    {
+     "t": "Keep a copy of your policy in case you need to call the hotline.",
+     "p": "",
+     "k": "상담 전화에 연락해야 할 경우에 대비해 보험 증서 사본을 보관하세요."
+    }
+   ]
+  },
+  {
+   "pattern": "in the event of/in case of (조건 전치사)",
+   "meaning": "‘~의 경우에는’이라는 뜻의 전치사구로 뒤에 명사(구)가 온다",
+   "explain": "in the event of와 in case of는 ‘~의 경우에는’이라는 뜻의 전치사구이므로 뒤에 명사(구)가 옵니다: In the event of an accident, call our hotline. 절을 쓰고 싶으면 in the event that + 절이나 if/in case + 절로 바꿉니다. ×In the event of an accident happens, ×In case of you lose your bag은 모두 오답입니다. 같은 형태인 in case(접속사)는 ‘~할 경우에 대비해서’이며 of 없이 절이 이어진다는 점이 다릅니다. Part 5 선택지에 In the event of, In case, Provided that, Unless가 함께 나오면 빈칸 뒤 형태(명사구 vs 절)가 결정적 단서입니다. 한국 학습자는 of를 빠뜨리고 ×In case an accident처럼 쓰거나 반대로 절 앞에 in case of를 쓰는 실수를 자주 합니다.",
+   "examples": [
+    {
+     "t": "In the event of an accident, call our 24-hour hotline.",
+     "p": "",
+     "k": "사고가 발생한 경우에는 24시간 상담 전화로 연락하세요."
+    },
+    {
+     "t": "In case of lost luggage, report it to the airline within 24 hours.",
+     "p": "",
+     "k": "수하물을 분실한 경우에는 24시간 안에 항공사에 신고하세요."
+    },
+    {
+     "t": "In the event of a trip cancellation, you may claim up to $3,000.",
+     "p": "",
+     "k": "여행이 취소된 경우에는 최대 3,000달러까지 청구하실 수 있습니다."
+    },
+    {
+     "t": "In case of theft, you must also file a police report.",
+     "p": "",
+     "k": "도난의 경우에는 경찰 신고서도 제출해야 합니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "insurance",
+   "r": "",
+   "k": "(명) 보험"
+  },
+  {
+   "w": "coverage",
+   "r": "",
+   "k": "(명) 보장 범위, 보상"
+  },
+  {
+   "w": "premium",
+   "r": "",
+   "k": "(명) 보험료"
+  },
+  {
+   "w": "claim",
+   "r": "",
+   "k": "(명) 청구, 보상 신청"
+  },
+  {
+   "w": "deductible",
+   "r": "",
+   "k": "(명) 공제액, 본인 부담금"
+  },
+  {
+   "w": "policyholder",
+   "r": "",
+   "k": "(명) 보험 계약자"
+  },
+  {
+   "w": "medical expenses",
+   "r": "",
+   "k": "(명) 의료비"
+  },
+  {
+   "w": "trip cancellation",
+   "r": "",
+   "k": "(명) 여행 취소"
+  },
+  {
+   "w": "pre-existing condition",
+   "r": "",
+   "k": "(명) 기존 질환"
+  },
+  {
+   "w": "exclusion",
+   "r": "",
+   "k": "(명) 보장 제외 항목"
+  },
+  {
+   "w": "theft",
+   "r": "",
+   "k": "(명) 도난"
+  },
+  {
+   "w": "accident",
+   "r": "",
+   "k": "(명) 사고"
+  },
+  {
+   "w": "cover",
+   "r": "",
+   "k": "(동) 보장하다, 보상하다"
+  },
+  {
+   "w": "valid",
+   "r": "",
+   "k": "(형) 유효한"
+  },
+  {
+   "w": "expire",
+   "r": "",
+   "k": "(동) 만료되다"
+  },
+  {
+   "w": "effective date",
+   "r": "",
+   "k": "(명) 효력 발생일"
+  },
+  {
+   "w": "receipt",
+   "r": "",
+   "k": "(명) 영수증"
+  },
+  {
+   "w": "coverage limit",
+   "r": "",
+   "k": "(명) 보상 한도"
+  },
+  {
+   "w": "insured",
+   "r": "",
+   "k": "(형) 보험에 가입된"
+  },
+  {
+   "w": "lost luggage",
+   "r": "",
+   "k": "(명) 분실된 수하물"
+  }
+ ],
+ "dialogue": {
+  "scene": "보험 설계사 레오니 브란트(Leonie Brandt)가 세이프하버 보험(Safeharbor Insurance)에서 컨설턴트 프라카시 레디(Prakash Reddy)에게 여행자 보험 상품을 설명하는 자리",
+  "lines": [
+   {
+    "s": "Leonie",
+    "t": "Good morning, Mr. Reddy. You are traveling to Singapore for eight days, right? Our Traveler Plus insurance has a premium of $64 for trips of up to ten days.",
+    "p": "",
+    "k": "안녕하세요, 레디 님. 싱가포르에 8일간 가신다고 하셨죠? 저희 트래블러 플러스 보험은 10일까지의 여행에 보험료가 64달러입니다."
+   },
+   {
+    "s": "Prakash",
+    "t": "That sounds reasonable. What does the coverage include?",
+    "p": "",
+    "k": "합리적인 것 같네요. 보장 범위에 무엇이 포함되나요?"
+   },
+   {
+    "s": "Leonie",
+    "t": "Trip cancellation up to $3,000, medical expenses up to $50,000, and lost luggage up to $800. Theft is covered, too, provided that you report it to the police within 24 hours.",
+    "p": "",
+    "k": "여행 취소는 3,000달러까지, 의료비는 5만 달러까지, 분실 수하물은 800달러까지 보장됩니다. 도난도 24시간 안에 경찰에 신고하시기만 하면 보장됩니다."
+   },
+   {
+    "s": "Prakash",
+    "t": "What if I have to cancel because I get sick?",
+    "p": "",
+    "k": "아파서 여행을 취소해야 하면 어떻게 되나요?"
+   },
+   {
+    "s": "Leonie",
+    "t": "As long as you have a doctor's note, you can submit a claim. A pre-existing condition is an exclusion unless you buy the policy within 14 days of your first trip payment.",
+    "p": "",
+    "k": "의사 소견서만 있으면 청구하실 수 있습니다. 기존 질환은 첫 여행 비용을 낸 후 14일 안에 가입하지 않으면 보장 제외 항목입니다."
+   },
+   {
+    "s": "Prakash",
+    "t": "I paid for my flight last week, so I'm within the 14 days. Is there a deductible?",
+    "p": "",
+    "k": "항공권은 지난주에 결제했으니 14일 안이네요. 본인 부담금이 있나요?"
+   },
+   {
+    "s": "Leonie",
+    "t": "Yes, $50 for each claim. In the event of an accident abroad, please call our 24-hour hotline at 555-0173.",
+    "p": "",
+    "k": "네, 청구 건당 50달러입니다. 해외에서 사고가 나면 24시간 상담 전화 555-0173으로 전화해 주세요."
+   },
+   {
+    "s": "Prakash",
+    "t": "Understood. Do I need to keep every receipt in case you ask for more information?",
+    "p": "",
+    "k": "알겠습니다. 추가 정보를 요청하실 경우에 대비해 영수증을 모두 보관해야 하나요?"
+   },
+   {
+    "s": "Leonie",
+    "t": "Yes, please. You can file a claim online within 60 days of your return. Coverage begins on the effective date printed on your policy and expires on your return date, and the policy is valid only outside your home country.",
+    "p": "",
+    "k": "네, 그렇게 해 주세요. 귀국 후 60일 안에 온라인으로 청구하시면 됩니다. 보장은 증서에 인쇄된 효력 발생일에 시작해 귀국일에 만료되며, 이 보험은 거주 국가 밖에서만 유효합니다."
+   },
+   {
+    "s": "Prakash",
+    "t": "Great, I'll take it. Is the insured traveler the only person covered?",
+    "p": "",
+    "k": "좋아요, 가입할게요. 보험에 가입한 여행자 본인만 보장되나요?"
+   },
+   {
+    "s": "Leonie",
+    "t": "Yes. As the policyholder, you will receive a digital copy by email, and each coverage limit applies per trip.",
+    "p": "",
+    "k": "네. 보험 계약자로서 이메일로 전자 사본을 받으시고, 각 보상 한도는 여행 한 번당 적용됩니다."
+   }
+  ]
+ },
+ "reading": {
+  "title": "약관: 여행자 보험 이용 약관",
+  "text": "SAFEHARBOR INSURANCE: Traveler Plus Terms and Conditions\nPlease read these terms carefully before you travel.\n1. Coverage period. Coverage begins on the effective date printed on your policy and expires on your return date. The policy is valid only for trips outside your home country. The insured traveler must be 18 or older. The premium is $64 for trips of up to ten days.\n2. What is covered. The policy covers trip cancellation up to $3,000 (illness or accident, with a doctor's note), medical expenses up to $50,000, and lost luggage up to $800. Each coverage limit applies per trip. Theft is covered provided that you report it to the police within 24 hours.\n3. Pre-existing conditions. These are an exclusion unless you buy the policy within 14 days of your first trip payment.\n4. Deductible. A $50 deductible applies to each claim.\n5. In an emergency. In the event of an accident, call our 24-hour hotline at 555-0173. In case of lost luggage, report it to the airline within 24 hours and keep the airline's receipt.\n6. Filing a claim. As long as you keep all your receipts, you may file a claim online within 60 days of your return. Keep copies in case we ask for more information. The policyholder will receive a digital copy of the policy by email.",
+  "p": "",
+  "k": "세이프하버 보험: 트래블러 플러스 약관\n여행 전에 다음 약관을 주의 깊게 읽어 주십시오.\n1. 보장 기간. 보장은 증서에 인쇄된 효력 발생일에 시작되어 귀국일에 만료됩니다. 이 보험은 거주 국가 밖으로의 여행에만 유효합니다. 보험 가입 여행자는 만 18세 이상이어야 합니다. 보험료는 10일까지의 여행에 64달러입니다.\n2. 보장 항목. 이 보험은 여행 취소(질병 또는 사고, 의사 소견서 필요) 최대 3,000달러, 의료비 최대 5만 달러, 분실 수하물 최대 800달러를 보장합니다. 각 보상 한도는 여행 한 번당 적용됩니다. 도난은 24시간 안에 경찰에 신고하는 경우 보장됩니다.\n3. 기존 질환. 첫 여행 비용을 낸 후 14일 안에 가입하지 않으면 기존 질환은 보장 제외 항목입니다.\n4. 본인 부담금. 청구 건당 50달러의 본인 부담금이 적용됩니다.\n5. 긴급 상황. 사고가 발생한 경우 24시간 상담 전화 555-0173으로 연락하십시오. 수하물을 분실한 경우 24시간 안에 항공사에 신고하고 항공사 영수증을 보관하십시오.\n6. 보상 청구. 영수증을 모두 보관하기만 하면 귀국 후 60일 안에 온라인으로 청구할 수 있습니다. 추가 정보를 요청할 경우에 대비해 사본을 보관하십시오. 보험 계약자는 이메일로 증서의 전자 사본을 받게 됩니다."
+ },
+ "exercises": [
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- you keep your receipts, the insurer will repay your medical expenses.",
+   "options": [
+    "Unless",
+    "As long as",
+    "In case of",
+    "Despite"
+   ],
+   "answer": 1,
+   "explain": "‘영수증을 보관하기만 하면 의료비를 돌려받는다’는 충족 조건이므로 As long as가 맞습니다. Unless는 ‘보관하지 않는 한’이라 뜻이 반대가 되고, In case of와 Despite는 전치사라 뒤에 절(you keep your receipts)이 올 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- an accident abroad, please call the Safeharbor 24-hour hotline.",
+   "options": [
+    "In the event of",
+    "Unless",
+    "Provided that",
+    "In case"
+   ],
+   "answer": 0,
+   "explain": "빈칸 뒤 ‘an accident abroad’는 명사구이므로 ‘~의 경우에는’이라는 전치사구 In the event of가 맞습니다. Unless, Provided that, In case는 모두 접속사라 뒤에 주어와 동사를 갖춘 절이 와야 합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 안내문의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nImportant Notice\nYour coverage will not begin ------- you pay the premium in full before departure. Please check the effective date on your policy.",
+   "options": [
+    "provided that",
+    "as long as",
+    "unless",
+    "in case"
+   ],
+   "answer": 2,
+   "explain": "‘보험료를 전액 내지 않는 한 보장은 시작되지 않는다’는 부정 조건이므로 unless가 맞습니다. provided that과 as long as는 충족 조건이라 will not begin과 함께 쓰면 뜻이 맞지 않고, in case는 ‘~에 대비해서’라 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe ------- is the amount you pay yourself before the insurance company starts to pay a claim.",
+   "options": [
+    "premium",
+    "exclusion",
+    "coverage",
+    "deductible"
+   ],
+   "answer": 3,
+   "explain": "보험사가 지급하기 전에 가입자가 직접 부담하는 금액이므로 deductible이 맞습니다. premium은 보험에 가입할 때 내는 ‘보험료’, exclusion은 ‘보장 제외 항목’, coverage는 ‘보장 범위’라서 정의와 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 사람이 책상 앞에서 서류에 서명하고 있고, 맞은편의 다른 사람이 서류를 가리키며 설명하고 있다.",
+   "script": [
+    {
+     "t": "(A) Two people are loading suitcases into a taxi."
+    },
+    {
+     "t": "(B) One person is signing a form while another explains it."
+    },
+    {
+     "t": "(C) A passenger is showing a boarding pass at a gate."
+    },
+    {
+     "t": "(D) Some customers are waiting in line outside a bank."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 1,
+   "explain": "한 사람이 서류에 서명하고 다른 사람이 설명하는 장면이므로 ‘One person is signing a form while another explains it.’가 맞습니다. 택시에 짐을 싣거나 탑승권을 보이는 모습, 은행 밖에 줄을 선 모습은 사진에 없습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Does the policy cover lost luggage?"
+    }
+   ],
+   "options": [
+    "The airline's counter is on the left.",
+    "The premium is paid monthly.",
+    "I packed two bags.",
+    "Yes, up to $800."
+   ],
+   "answer": 3,
+   "explain": "‘분실 수하물도 보장되나요?’라는 질문에 보상 한도로 답한 ‘Yes, up to $800.’가 자연스럽습니다. ‘The airline's counter is on the left.’는 위치를 말해 질문에 맞지 않고, ‘I packed two bags.’도 보장 여부에 답하지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat must the man have to claim for a trip cancellation caused by illness?",
+   "script": [
+    {
+     "s": "Man",
+     "t": "I'd like to buy trip insurance for my business trip to Singapore."
+    },
+    {
+     "s": "Woman",
+     "t": "Certainly. As long as you buy it before you leave, you are covered from the day you depart. The premium for an eight-day trip is $64."
+    },
+    {
+     "s": "Man",
+     "t": "Does it cover canceling the trip if I get sick?"
+    },
+    {
+     "s": "Woman",
+     "t": "Yes, provided that you have a doctor's note. Trip cancellation is covered up to $3,000."
+    }
+   ],
+   "k": "남자: 싱가포르 출장을 위한 여행자 보험에 가입하고 싶습니다.\n여자: 네. 출발 전에 가입하기만 하면 출발하는 날부터 보장됩니다. 8일 여행의 보험료는 64달러입니다.\n남자: 아파서 여행을 취소해도 보장되나요?\n여자: 네, 의사 소견서가 있으면요. 여행 취소는 3,000달러까지 보장됩니다.",
+   "options": [
+    "A boarding pass",
+    "A police report",
+    "A doctor's note",
+    "A hotel receipt"
+   ],
+   "answer": 2,
+   "explain": "여자가 ‘provided that you have a doctor's note’라고 했으므로 질병으로 인한 여행 취소를 청구하려면 의사 소견서가 필요합니다. 경찰 신고서는 도난 때 필요한 서류이고, 탑승권과 호텔 영수증은 대화에 나오지 않았습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat should a caller do in the event of an accident abroad?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Thank you for calling Safeharbor Insurance. Our office is closed. In the event of an accident abroad, press 1 to reach our 24-hour hotline. To file a claim, press 2, and please have your policy number and receipts ready. Claims must be filed within 60 days of your return. For other questions, please call back after 9 A.M."
+    }
+   ],
+   "k": "세이프하버 보험에 전화해 주셔서 감사합니다. 현재 사무실은 문을 닫았습니다. 해외에서 사고가 발생한 경우 1번을 눌러 24시간 상담 전화로 연결하세요. 보상을 청구하려면 2번을 누르시고 보험 증권 번호와 영수증을 준비해 주세요. 청구는 귀국 후 60일 안에 해야 합니다. 그 밖의 문의는 오전 9시 이후에 다시 전화해 주세요.",
+   "options": [
+    "Press 1",
+    "Press 2",
+    "Call back after 9 A.M.",
+    "Visit the office"
+   ],
+   "answer": 0,
+   "explain": "‘In the event of an accident abroad, press 1’이라고 했으므로 Press 1이 정답입니다. 2번은 보상 청구를 접수하는 번호이고, 오전 9시 이후 재전화는 일반 문의에 해당하며, 사무실은 닫혀 있어 방문할 수 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is the maximum payment for lost luggage?",
+   "options": [
+    "$50",
+    "$800",
+    "$3,000",
+    "$50,000"
+   ],
+   "answer": 1,
+   "explain": "‘lost luggage up to $800’이라고 했으므로 $800이 정답입니다. $50는 청구 건당 본인 부담금이고, $3,000은 여행 취소, $50,000은 의료비의 보상 한도입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhen must a claim be filed?",
+   "options": [
+    "Within 24 hours of the trip",
+    "Within 14 days of booking",
+    "Within 60 days of the return",
+    "Before the trip begins"
+   ],
+   "answer": 2,
+   "explain": "‘you may file a claim online within 60 days of your return’이므로 Within 60 days of the return이 정답입니다. 24시간은 도난이나 분실을 신고하는 기한이고, 14일은 기존 질환 보장을 받기 위해 가입해야 하는 기한이며, 청구는 여행이 끝난 뒤에 합니다."
+  }
+ ]
+}

@@ -15,9 +15,9 @@
      "k": "두아르테 씨는 안전 교육을 마쳤고, 청 씨도 마쳤다."
     },
     {
-     "t": "The first floor is closed to visitors, and neither is the basement.",
+     "t": "The first floor is not open to visitors, and neither is the basement.",
      "p": "",
-     "k": "1층은 방문객에게 닫혀 있고, 지하층도 마찬가지다."
+     "k": "1층은 방문객에게 개방되지 않고, 지하층도 마찬가지다."
     },
     {
      "t": "Our supplier delivers on weekends, and so do their competitors.",
@@ -34,7 +34,7 @@
   {
    "pattern": "장소 부사구 + 동사 + 주어 (장소 도치)",
    "meaning": "~에 …이 있다 (장소를 앞세운 도치)",
-   "explain": "장소나 방향을 나타내는 부사구(next to, behind, on, down 등)가 문장 앞에 오면 '동사 + 주어' 순서로 도치될 수 있으며, 시설 안내문이나 건물 설명에 자주 쓰입니다. 이때 주어는 뒤에 있으므로 동사는 앞이 아니라 뒤의 주어에 수를 일치시킵니다. 예를 들어 Next to the reception desk stand two display cases에서 동사는 stand입니다. 주어가 대명사이면 도치하지 않고 Here they are처럼 '주어 + 동사' 순서를 유지합니다. Part 5에서는 장소구 바로 뒤의 명사에 속아 ×Behind the building is two warehouses처럼 단수 동사를 고르는 실수가 가장 흔한 함정입니다. 동사가 there is/are가 아니라 stand, lie, sit, be 등 자리를 나타내는 동사라는 점도 기억하세요.",
+   "explain": "장소나 방향을 나타내는 부사구(next to, behind, on, down 등)가 문장 앞에 오면 '동사 + 주어' 순서로 도치될 수 있으며, 시설 안내문이나 건물 설명에 자주 쓰입니다. 이때 주어는 뒤에 있으므로 동사는 앞이 아니라 뒤의 주어에 수를 일치시킵니다. 예를 들어 Next to the reception desk stand two display cases에서 동사는 stand입니다. 주어가 대명사이면 도치하지 않고 Here they are처럼 '주어 + 동사' 순서를 유지합니다. Part 5에서는 장소구 안의 단수 명사(the building)에 속아 ×Behind the building is two warehouses처럼 단수 동사를 고르는 실수가 가장 흔한 함정입니다. 동사가 there is/are가 아니라 stand, lie, sit, be 등 자리를 나타내는 동사라는 점도 기억하세요.",
    "examples": [
     {
      "t": "Next to the reception desk stand two display cases of the lab's latest products.",
@@ -223,9 +223,9 @@
    },
    {
     "s": "Amara",
-    "t": "Behind that door is the storage room. It is a restricted area, so visitors need an escort, and the ventilation is checked every day.",
+    "t": "Beneath the building is the storage level. It is a restricted area, so visitors need an escort, and the ventilation is checked every day.",
     "p": "",
-    "k": "저 문 뒤에 보관실이 있어요. 출입이 제한된 구역이라 방문객은 안내인이 동행해야 하고, 환기 장치는 매일 점검합니다."
+    "k": "건물 아래층에 보관 층이 있어요. 출입이 제한된 구역이라 방문객은 안내인이 동행해야 하고, 환기 장치는 매일 점검합니다."
    },
    {
     "s": "Elise",
@@ -253,7 +253,7 @@
    },
    {
     "s": "Amara",
-    "t": "Please do before tomorrow. Over there are the workstations and the equipment room, where technicians calibrate the instruments each morning.",
+    "t": "Please read it before tomorrow. Over there are the workstations and the equipment room, where technicians calibrate the instruments each morning.",
     "p": "",
     "k": "내일까지 읽어 주세요. 저쪽에는 작업대와 장비실이 있는데, 기술자들이 매일 아침 기기를 보정합니다."
    }
@@ -325,10 +325,10 @@
    "script": [
     {
      "s": "Speaker",
-     "t": "Welcome to the tour, everyone. Located behind this door is our specimen storage, kept very cold at all times. Beside it is the equipment room, where technicians calibrate the instruments each morning. Please do not touch anything on the workstations, because even a small amount of contamination can ruin a result. When we finish, enclosed in your packet you will find a feedback form."
+     "t": "Welcome to the tour, everyone. Located behind this door is our specimen storage, kept very cold at all times. Beside it is the equipment room, where technicians calibrate the instruments each morning. Please do not touch anything on the workstations, because even a small amount of contamination can ruin a result. When we finish, please fill out the feedback form enclosed in your packet."
     }
    ],
-   "k": "여러분, 견학에 오신 것을 환영합니다. 이 문 뒤에는 항상 매우 차갑게 유지되는 시료 보관실이 있습니다. 그 옆은 기술자들이 매일 아침 기기를 보정하는 장비실입니다. 작은 오염도 결과를 망칠 수 있으니 작업대 위의 어떤 것도 만지지 말아 주세요. 견학이 끝나면 자료집에 동봉된 피드백 양식을 확인하시기 바랍니다.",
+   "k": "여러분, 견학에 오신 것을 환영합니다. 이 문 뒤에는 항상 매우 차갑게 유지되는 시료 보관실이 있습니다. 그 옆은 기술자들이 매일 아침 기기를 보정하는 장비실입니다. 작은 오염도 결과를 망칠 수 있으니 작업대 위의 어떤 것도 만지지 말아 주세요. 견학이 끝나면 자료집에 동봉된 피드백 양식을 작성해 주세요.",
    "options": [
     "Their badges",
     "The storage doors",
@@ -336,11 +336,11 @@
     "Anything on the workstations"
    ],
    "answer": 3,
-   "explain": "화자가 'Please do not touch anything on the workstations'라고 했으므로 'Anything on the workstations'가 정답입니다. 'The storage doors'는 보관실 문 이야기가 나오지만 만지지 말라는 말은 없고, 피드백 양식은 견학 후 확인하라고 했습니다. 출입증은 언급되지 않았습니다."
+   "explain": "화자가 'Please do not touch anything on the workstations'라고 했으므로 'Anything on the workstations'가 정답입니다. 'The storage doors'는 보관실 문 이야기가 나오지만 만지지 말라는 말은 없고, 피드백 양식은 견학 후 작성하라고 했습니다. 출입증은 언급되지 않았습니다."
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe first floor is closed to visitors, and neither ------- the basement.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe first floor is not open to visitors, and neither ------- the basement.",
    "options": [
     "is",
     "does",
@@ -348,7 +348,7 @@
     "are"
    ],
    "answer": 0,
-   "explain": "앞 문장의 동사가 be동사 'is closed'이므로 neither 뒤에도 be동사가 오고, 주어 the basement가 단수라 'is'가 맞습니다. 'does'는 일반동사 문장에 대응할 때 쓰며, 'has'는 완료 문장에 대응합니다. 'are'는 단수 주어와 수가 맞지 않습니다."
+   "explain": "앞 문장이 be동사의 부정문 'is not open'이므로 neither 뒤에도 be동사가 오고, 주어 the basement가 단수라 'is'가 맞습니다. 'does'는 일반동사 문장에 대응할 때 쓰며, 'has'는 완료 문장에 대응합니다. 'are'는 단수 주어와 수가 맞지 않습니다."
   },
   {
    "type": "grammar",
@@ -376,7 +376,7 @@
   },
   {
    "type": "grammar",
-   "q": "Part 6 · 다음 편지의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.\nDear Mr. Haddad,\nThank you for registering for Thursday's tour of our facility. (1) ------- with this letter is a map of the campus and a parking pass. Please arrive fifteen minutes early so that you can complete the sign-in procedure.\nSincerely,\nKeiko Mori",
+   "q": "Part 6 · 다음 편지의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.\nDear Mr. Haddad,\nThank you for registering for Thursday's tour of our facility. (1) ------- with this letter are a map of the campus and a parking pass. Please arrive fifteen minutes early so that you can complete the sign-in procedure.\nSincerely,\nKeiko Mori",
    "options": [
     "Enclosing",
     "Enclosed",
@@ -384,7 +384,7 @@
     "Encloses"
    ],
    "answer": 1,
-   "explain": "'동봉된 것은 ~입니다'라는 의미의 보어 도치 구문이므로 과거분사 'Enclosed'가 맞습니다. 'Enclosing'은 능동의 현재분사라서 뜻이 맞지 않고, 'Enclose'와 'Encloses'는 이 자리에 동사가 필요한 구조가 아닙니다. 뒤의 is와 연결되려면 분사여야 합니다."
+   "explain": "'동봉된 것은 ~입니다'라는 의미의 보어 도치 구문이므로 과거분사 'Enclosed'가 맞습니다. 'Enclosing'은 능동의 현재분사라서 뜻이 맞지 않고, 'Enclose'와 'Encloses'는 이 자리에 동사가 필요한 구조가 아닙니다. 뒤의 are와 연결되려면 분사여야 합니다."
   },
   {
    "type": "grammar",
