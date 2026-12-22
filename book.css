@@ -86,6 +86,8 @@ a.bk-row:hover b{color:var(--red)}
 .bk-n{display:grid;place-items:center;flex:none;width:22px;height:22px;border-radius:50%;background:#efede5;font-size:12px;font-weight:650}
 .bk-opt.right{border-color:#7aa58d;background:#eaf4ee}.bk-opt.right .bk-n{background:var(--green);color:#fff}
 .bk-opt.wrong{border-color:#d69a8b;background:#fbefeb}.bk-opt.wrong .bk-n{background:var(--wrong);color:#fff}
+/* Korean text does not break inside words (fonts.css), so a long Japanese or Chinese quote in an explanation must be allowed to. */
+.bk-qs{overflow-wrap:anywhere}
 .bk-explain{margin:8px 0 0;font-size:13.5px;line-height:1.7;color:#3f4a47;background:#f6f4ee;border-radius:8px;padding:9px 12px}
 .bk-q.good .bk-explain b{color:var(--green)}.bk-q.bad .bk-explain b{color:var(--wrong)}
 .bk-result{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:18px;padding:14px 16px;border-radius:10px;background:#eef4f0}
