@@ -52,7 +52,9 @@ function loginPanel(){
  '<p id="acc-note" class="acc-note" hidden></p>'+
  '<button class="acc-primary" type="submit">'+(join?"가입 신청하기":"로그인")+'</button></form>'+
  (join?'':'<button type="button" class="acc-link" data-acc="reset">비밀번호를 잊으셨나요?</button>')+
- '<div class="acc-or"><span>또는</span></div>'+googleBtn(join?"Google 계정으로 가입 신청":"Google 계정으로 로그인");
+ '<div class="acc-or"><span>또는</span></div>'+googleBtn(join?"Google 계정으로 가입 신청":"Google 계정으로 로그인")+
+ /* Google may refuse sign-in inside a program window; an email password works everywhere. */
+ (!join&&globalThis.PolyglotApp?.inProgram()?'<p class="acc-sub acc-tip">Google 로그인이 열리지 않으면 이메일을 적고 "비밀번호를 잊으셨나요?"를 눌러 비밀번호를 만든 뒤 로그인하세요.</p>':'');
 }
 function statusPanel(m){
  const info={pending:["가입 승인 대기 중","관리자가 신청을 확인하고 있습니다. 승인되면 이 화면이 자동으로 학습실로 바뀝니다."],declined:["가입 신청이 거절되었습니다","이용을 원하시면 학습실 관리자에게 문의해 주세요."],revoked:["현재 이용이 정지되었습니다","이용 재개는 학습실 관리자에게 문의해 주세요."]}[m.status]||["계정을 확인하는 중입니다",""];
@@ -61,7 +63,8 @@ function statusPanel(m){
 function applyPanel(){
  return '<h2>가입 신청</h2><p class="acc-sub">'+h(user.email)+' 계정으로 신청합니다. 관리자가 이름과 이메일을 확인한 뒤 승인합니다.</p><form id="acc-apply"><label class="acc-field">이름<input id="acc-name" type="text" required maxlength="50" autocomplete="name" value="'+h(user.displayName||"")+'"></label><p id="acc-note" class="acc-note" hidden></p><button class="acc-primary">가입 신청하기</button></form><div class="acc-actions"><button type="button" class="acc-link" data-acc="logout">다른 계정으로 로그인</button></div>';
 }
-const loading=t=>show('<div class="acc-loading"><span class="acc-spin" aria-hidden="true"></span><p>'+h(t)+'</p></div>');
+/* Opening the app shows only the mark, not the sign-in page: most visits are by learners already signed in. */
+const loading=t=>{const l=layout();if(l)l.innerHTML='<main id="main" class="splash"><img src="assets/mark.svg" alt=""><strong>폴리글롯</strong><span class="acc-spin" aria-hidden="true"></span><p role="status">'+h(t)+'</p></main>';};
 
 /* ---------- sign-in flow ---------- */
 const provider=u=>u?.providerData?.[0]?.providerId==="google.com"?"google":"password";

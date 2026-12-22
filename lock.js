@@ -95,5 +95,13 @@ function page(lang,i){
 }
 /* The lock mark on the language home's level tabs. */
 const mark=(lang,i)=>on(lang)&&LEVELS[lang]&&locked(lang,i)?LOCK_ICON:"";
-globalThis.PolyglotLock={check,open,auto,book,course,bookDone,on,mark,levels:l=>LEVELS[l]||[],name,icon:LOCK_ICON};
+/* The language home: how far the open level is from opening the next one. Learners only. */
+function progress(lang){
+ if(viewer?.role!=="member"||!on(lang)||manual(lang,viewer?.levels)!=null)return "";
+ const o=open(lang);if(o>=LEVELS[lang].length-1)return "";
+ const b=book(lang,o),c=b?null:course(lang,o),done=b?b.units+b.reviews+Math.min(b.tests,b.testsTotal):c?c.done:0,total=b?b.unitsTotal+b.reviewsTotal+b.testsTotal:c?c.total:0,pct=total?Math.min(100,Math.round(100*done/total)):0;
+ const id=testFor(lang,o),has=(LT()?.tests(lang)||[]).some(t=>t.id===id),S=x=>'<span>'+esc(x)+'</span>';
+ return '<div class="lk-next"><span class="lk-next-icon">'+LOCK_ICON+'</span><div class="grow"><b>'+S("다음 레벨")+' '+S(name(lang,o+1))+'</b><small>'+S("지금 레벨의 학습을 모두 마치거나 레벨 테스트에 합격하면 열립니다.")+'</small><span class="lk-next-bar"><span class="bar"><i style="width:'+pct+'%"></i></span><em>'+done+' / '+total+'</em></span></div>'+(has?'<a class="btn" href="#lt/'+lang+'/'+id+'">'+S("레벨 테스트 보기")+'</a>':'')+'</div>';
+}
+globalThis.PolyglotLock={progress,check,open,auto,book,course,bookDone,on,mark,levels:l=>LEVELS[l]||[],name,icon:LOCK_ICON};
 })();

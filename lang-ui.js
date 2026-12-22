@@ -108,7 +108,7 @@ function footer(step,disabled=false){return '<div class="study-footer"><span>'+n
 const EN=lang=>META[lang]?.gloss?' lang="'+META[lang].gloss+'"':'';
 function concept(lang,l){const m=META[lang];
  return '<h2>핵심 개념</h2><p class="explain"'+EN(lang)+'>'+esc(l.teach)+'</p><h3>핵심 어휘</h3>'+
- l.words.map(([w,p,ko])=>'<div class="lx-word"><div class="grow"><b class="lx-t" lang="'+m.lang+'">'+esc(w)+'</b><small class="lx-pron">'+esc(p)+'</small></div><span class="lx-mean"'+EN(lang)+'>'+esc(ko)+'</span>'+sound(lang,w)+'</div>').join("")+footer(0);}
+ l.words.map(([w,p,ko])=>'<div class="lx-word"><div class="grow"><b class="lx-t" lang="'+m.lang+'">'+esc(w)+'</b><small class="lx-pron">'+esc(p)+'</small></div><span class="lx-mean"'+EN(lang)+'>'+esc(ko)+'</span>'+sound(lang,w)+bookmarkButton(w,p,ko,lang)+'</div>').join("")+footer(0);}
 function examples(lang,l){const m=META[lang],zh=lang==="zh";
  return '<h2>예문 듣고 따라 하기</h2><p class="explain">'+(m.gloss?'예문을 듣고 소리 내어 따라 읽으세요. 뜻을 가리고 한국어로 다시 말해 보세요.':'예문을 듣고 소리 내어 따라 읽으세요. 한국어 뜻을 가리고 '+m.name+'로 다시 말해 보세요.')+'</p>'+
  '<div class="exercise-tools"><button type="button" class="btn" data-lx-say="'+attr(l.lines.map(x=>x[0]).join("\n"))+'" data-lx-lang="'+lang+'">'+ic("volume",16)+'전체 듣기</button>'+
@@ -167,7 +167,10 @@ document.addEventListener("click",e=>{
  if(x.lxSay!==undefined){say(x.lxSay,x.lxLang);return;}
  const c=here();if(!c)return;
  if(x.lxStep!==undefined){const n=Number(x.lxStep);if(n>=0&&n<=3&&n<=(c.s.max||0)){c.s.step=n;persist();render();}}
- else if(x.lxQuiz!==undefined){const q=c.l.quiz[Number(x.lxQuiz)],j=Number(x.lxChoice);if(!q||!(j>=0&&j<q[1].length))return;c.s.answers[Number(x.lxQuiz)]=j;activity();render(false);}
+ else if(x.lxQuiz!==undefined){const q=c.l.quiz[Number(x.lxQuiz)],j=Number(x.lxChoice);if(!q||!(j>=0&&j<q[1].length))return;c.s.answers[Number(x.lxQuiz)]=j;
+  /* As in the Japanese course, a wrong answer becomes a memory card. */
+  if(j!==q[2])state.cards["q:"+c.lang+":"+c.t+"-"+c.i+":"+x.lxQuiz]={type:"quiz",front:q[0],back:q[1][q[2]],reason:q[3]||"",stage:0,due:todayKey(),lang:c.lang};
+  activity();render(false);}
  else if(x.lxAct==="advance"){const st=c.s.step||0;if(st>=3||(st===2&&!allRight(c.l,c.s)))return;c.s.max=Math.max(c.s.max||0,st+1);c.s.step=st+1;activity();render();}
  else if(x.lxAct==="sample"){if(c.s.draft?.trim()){c.s.seen=true;persist();render(false);}}
  else if(x.lxAct==="finish")finish(c);

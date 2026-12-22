@@ -302,16 +302,16 @@ function decorate(){
  const main=document.querySelector("#main");if(!main)return;
  const route=(location.hash.slice(1)||"home").replace(/^\//,"");
  const [page,a]=route.split("/");
- const skip=!page||page==="home"||page==="admin"||page==="book"||page==="download"||(["ja","ko","en","zh"].includes(page)&&!a);
+ const skip=!page||page==="home"||page==="admin"||page==="book"||page==="download"||page==="practice"||page==="records"||page==="courses"||(page==="lt"&&location.hash.split("/").length<4)||location.hash==="#en/courses"||location.hash==="#zh/courses"||(["ja","ko","en","zh"].includes(page)&&!a);
  const olds=[...main.querySelectorAll(".pg-print-btn")];
  olds.filter(x=>skip||x.closest("[hidden]")).forEach(x=>x.remove());
  if(skip||olds.some(x=>x.isConnected))return;
- if(main.querySelector("[data-bk-print]"))return;
+ if(main.querySelector("[data-bk-print],.rv-run,.rv-end"))return;
  const vis=x=>!x.closest("[hidden]");
  let h=[...main.querySelectorAll(".page-head,.ks-header,.sc-head,.lx-head")].find(vis);
  if(!h){const t=[...main.querySelectorAll("h1")].find(vis);if(!t)return;const b=document.createElement("div");b.className="pg-print-row";t.after(b);h=b;}
  const b=document.createElement("button");b.type="button";b.className="btn pg-print-btn";b.dataset.pgPrint="";b.innerHTML=ic("printer",16)+"<span>인쇄</span>";
- (h.classList.contains("ks-header")||h.classList.contains("pg-print-row")?h:h.firstElementChild||h).append(b);
+ h.append(b);
 }
 let queued=false;
 const later=()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;decorate();});};

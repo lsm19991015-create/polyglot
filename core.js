@@ -83,13 +83,20 @@ async function flush(){
 }
 let toastTimer;
 function toast(message){const s=document.querySelector("#status");s.textContent=message;s.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>s.classList.remove("show"),3000);}
-function activity(){const day=todayKey();state.activity[day]=(state.activity[day]||0)+1;persist();}
+function activity(){const day=todayKey();state.activity[day]=(state.activity[day]||0)+1;persist();
+ /* After the answer itself is saved: a new badge may be due (learn.js). */
+ setTimeout(()=>checkBadges(),60);}
 function go(route){if(location.hash==="#"+route){render();}else{location.hash=route;}}
 function primary(label,route){return '<a class="btn primary" href="#'+attr(route)+'">'+esc(label)+ic("arrow",17)+'</a>';}
 function link(label,route){return '<a class="text-link" href="#'+attr(route)+'">'+esc(label)+ic("arrow",15)+'</a>';}
 function audioButton(content,label="일본어 듣기"){return '<button type="button" class="round" data-speak="'+attr(content)+'" aria-label="'+attr(label)+'" title="'+attr(label)+'">'+ic("volume",17)+'</button>';}
-function bookmarkButton(jp,reading,ko){const on=!!state.cards["w:"+jp];return '<button class="round '+(on?"saved":"")+'" data-save="'+attr(jp)+'" data-reading="'+attr(reading)+'" data-meaning="'+attr(ko)+'" aria-label="'+(on?"복습 노트에서 빼기":"복습 노트에 저장")+'" aria-pressed="'+on+'" title="'+(on?"저장됨":"복습 노트에 저장")+'">'+ic("bookmark",16)+'</button>';}
-function toggleWord(jp,reading,ko){const key="w:"+jp;if(state.cards[key]){delete state.cards[key];toast("복습 노트에서 뺐습니다.");}else{state.cards[key]={type:"word",front:jp,reading,back:ko,stage:0,due:todayKey()};toast("복습 노트에 저장했습니다.");}persist();render(false);}
+/* Word cards: "w:<word>" for Japanese (as always), "w:<lang>:<word>" with a lang field for the other languages. */
+const wordKeyOf=(w,lang)=>"w:"+(lang&&lang!=="ja"?lang+":":"")+w;
+function bookmarkButton(jp,reading,ko,lang=""){const on=!!state.cards[wordKeyOf(jp,lang)];return '<button class="round '+(on?"saved":"")+'" data-save="'+attr(jp)+'" data-reading="'+attr(reading)+'" data-meaning="'+attr(ko)+'"'+(lang&&lang!=="ja"?' data-lang="'+lang+'"':'')+' aria-label="'+(on?"복습 노트에서 빼기":"복습 노트에 저장")+'" aria-pressed="'+on+'" title="'+(on?"저장됨":"복습 노트에 저장")+'">'+ic("bookmark",16)+'</button>';}
+function toggleWord(jp,reading,ko,lang=""){const key=wordKeyOf(jp,lang);if(state.cards[key]){delete state.cards[key];toast("복습 노트에서 뺐습니다.");}else{state.cards[key]={type:"word",front:jp,reading,back:ko,stage:0,due:todayKey(),...(lang&&lang!=="ja"?{lang}:{})};toast("복습 노트에 저장했습니다.");}persist();
+ /* Only the bookmark changes: drawing the page again would stop a lecture video that is playing. */
+ const on=!!state.cards[key];document.querySelectorAll("[data-save]").forEach(b=>{if(wordKeyOf(b.dataset.save,b.dataset.lang)!==key)return;b.classList.toggle("saved",on);b.setAttribute("aria-pressed",String(on));b.setAttribute("aria-label",on?"복습 노트에서 빼기":"복습 노트에 저장");b.title=on?"저장됨":"복습 노트에 저장";});
+ document.querySelectorAll(".nav-badge").forEach(b=>{const n=dueCount();b.textContent=n>99?"99+":n;b.hidden=!n;});}
 let speechRun=0;
 /* Listening speed for every voice on the site: x1 is normal, 0.1 steps from 0.1 to 2.
    Older saves kept 0.85 as "normal"; it reads as 1. speedControl() is the shared widget (sidebar, settings, studio). */
@@ -102,7 +109,7 @@ function setSpeechRate(v){v=Math.min(SPEED_MAX,Math.max(SPEED_MIN,Math.round(Num
 function speedControl(compact){const v=speechRate();
  return '<div class="spd'+(compact?" spd-compact":"")+'" data-speed-box role="group" aria-label="듣기 속도"><span class="spd-label">'+ic("volume",14)+'<span>듣기 속도</span></span>'+
   '<div class="spd-row"><button type="button" class="spd-btn" data-speed-step="-1" aria-label="속도 낮추기"'+(v<=SPEED_MIN?" disabled":"")+'>−</button><b class="spd-val" aria-live="polite">'+v.toFixed(1)+'×</b><button type="button" class="spd-btn" data-speed-step="1" aria-label="속도 높이기"'+(v>=SPEED_MAX?" disabled":"")+'>+</button></div>'+
-  '<div class="spd-presets">'+SPEED_PRESETS.map(([x,t])=>'<button type="button" data-speed-set="'+x+'" class="'+(x===v?"on":"")+'"><span>'+t+'</span></button>').join("")+'</div></div>';}
+  (compact?'':'<div class="spd-presets">'+SPEED_PRESETS.map(([x,t])=>'<button type="button" data-speed-set="'+x+'" class="'+(x===v?"on":"")+'"><span>'+t+'</span></button>').join("")+'</div>')+'</div>';}
 document.addEventListener("click",e=>{const s=e.target.closest("[data-speed-step],[data-speed-set]");if(!s)return;e.preventDefault();
  if(s.dataset.speedSet)setSpeechRate(s.dataset.speedSet);else setSpeechRate(speechRate()+Number(s.dataset.speedStep)*.1);});
 function stopSpeech(){speechRun++;if("speechSynthesis" in window)window.speechSynthesis.cancel();}
