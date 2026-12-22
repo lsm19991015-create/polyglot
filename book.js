@@ -351,7 +351,7 @@ document.addEventListener("click",e=>{
  const jump=e.target.closest("[data-bk-jump]");
  if(jump){e.preventDefault();if(step(jump.dataset.bkJump.slice(3)))return;document.getElementById(jump.dataset.bkJump)?.scrollIntoView({behavior:"smooth",block:"start"});return;}
  const sub=e.target.closest("[data-bk-submit]");
- if(sub){const k=sub.dataset.bkSubmit,tk=document.querySelector("[data-bk-tkey]"),left=Number(tk?.querySelector("[data-bk-left]")?.dataset.bkLeft||0);if(left&&!confirm("아직 풀지 않은 문제가 "+left+"개 있습니다. 제출할까요? 풀지 않은 문제는 틀린 것으로 채점됩니다."))return;submitTest(k);return;}
+ if(sub){const k=sub.dataset.bkSubmit,tk=document.querySelector("[data-bk-tkey]"),left=Number(tk?.querySelector("[data-bk-left]")?.dataset.bkLeft||0);if(left&&!confirm((globalThis.PolyglotI18n?.tr||String)("아직 풀지 않은 문제가 "+left+"개 있습니다. 제출할까요? 풀지 않은 문제는 틀린 것으로 채점됩니다.")))return;submitTest(k);return;}
 const restart=e.target.closest("[data-bk-restart]");
  if(restart){const k=restart.dataset.bkRestart;submitted.delete(k);for(let i=0;i<Number(restart.dataset.bkNsec);i++)answers.delete(k+"#"+i);timers.set(k,{start:Date.now()});render(false);window.scrollTo(0,0);return;}
 });
