@@ -1,0 +1,409 @@
+{
+ "no": 22,
+ "title": "although vs despite",
+ "title_en": "Despite the Rain",
+ "goal": "양보를 나타내는 접속사와 전치사를 구별할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "although/though + 절 vs despite/in spite of + 명사",
+   "meaning": "양보를 나타내는 접속사(although/though)는 뒤에 절이, 전치사(despite/in spite of)는 뒤에 명사(구)나 동명사가 온다",
+   "explain": "‘~에도 불구하고’라는 뜻의 표현은 뒤에 오는 말의 형태로 구별합니다. although/though는 접속사이므로 ‘주어 + 동사’ 절이 이어지고(although it was raining), despite/in spite of는 전치사이므로 명사(구)나 동명사가 이어집니다(despite the rain, in spite of being late). despite 뒤에는 of를 붙이지 않으므로 ×despite of the rain은 오답이고, 절을 쓰려면 despite the fact that + 절로 바꿔야 합니다. Part 5에서 선택지에 Although, Despite, Because가 함께 나오면 빈칸 뒤가 절인지 명사구인지 확인하세요. ×Despite it was raining, ×Although the rain, ×Although it rained, but the fair opened(‘~했지만’ 때문에 but을 겹쳐 쓰는 실수)는 모두 오답입니다. though는 문장 끝에 쓰면 ‘그렇긴 하지만’이라는 부사가 됩니다.",
+   "examples": [
+    {
+     "t": "Although it was raining, the fair was crowded.",
+     "p": "",
+     "k": "비가 오고 있었는데도 축제장은 붐볐습니다."
+    },
+    {
+     "t": "Despite the rain, the fair was crowded.",
+     "p": "",
+     "k": "비에도 불구하고 축제장은 붐볐습니다."
+    },
+    {
+     "t": "In spite of the cold temperature, more than 3,000 people attended the opening.",
+     "p": "",
+     "k": "추운 기온에도 불구하고 3,000명이 넘는 사람이 개막식에 참석했습니다."
+    },
+    {
+     "t": "The tent kept us dry, though it was very small.",
+     "p": "",
+     "k": "그 천막은 아주 작았지만 우리를 비에 젖지 않게 해 주었습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "even if vs even though (가정 vs 사실)",
+   "meaning": "even if는 아직 일어나지 않았거나 불확실한 상황을, even though는 이미 사실인 상황을 인정하며 대조할 때 쓴다",
+   "explain": "even if와 even though는 모두 뒤에 절이 오지만 뜻이 다릅니다. even though는 ‘실제로 ~인데도’라는 뜻으로 이미 사실인 내용을 인정하며 쓰고(Even though it rained all day, the vendors sold out), even if는 ‘설령 ~일지라도’라는 뜻으로 일어날지 모르는 가정이나 불확실한 상황에 씁니다(Even if it rains tomorrow, the fair will open). 미래를 가리키는 even if 절에서도 현재시제를 씁니다: ×even if it will rain. 이미 일어난 일에 even if를 쓰거나 아직 모르는 일에 even though를 쓰면 문맥이 맞지 않습니다. Part 5에서는 빈칸 앞뒤의 시제와 ‘사실인지 가정인지’를 단서로 고르세요. 한국 학습자는 둘 다 ‘비록 ~일지라도’로 옮겨 구별하지 못하는 경우가 많으니 ‘사실이면 though, 가정이면 if’로 기억하세요.",
+   "examples": [
+    {
+     "t": "Even though it rained all day Friday, the vendors sold out of food.",
+     "p": "",
+     "k": "금요일에 하루 종일 비가 왔는데도 판매업자들은 음식이 모두 팔렸습니다."
+    },
+    {
+     "t": "Even if it rains on Saturday, the fair will go ahead.",
+     "p": "",
+     "k": "토요일에 비가 오더라도 축제는 예정대로 진행됩니다."
+    },
+    {
+     "t": "Even though attendance grew last year, we still need more volunteers.",
+     "p": "",
+     "k": "작년에 참석자가 늘었는데도 우리는 여전히 자원봉사자가 더 필요합니다."
+    },
+    {
+     "t": "We will keep the stage open even if the weather turns bad.",
+     "p": "",
+     "k": "날씨가 나빠지더라도 무대는 계속 운영할 것입니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "outdoor",
+   "r": "",
+   "k": "(형) 야외의"
+  },
+  {
+   "w": "festival",
+   "r": "",
+   "k": "(명) 축제"
+  },
+  {
+   "w": "vendor",
+   "r": "",
+   "k": "(명) 판매업자, 노점상"
+  },
+  {
+   "w": "stall",
+   "r": "",
+   "k": "(명) 가판대, 매대"
+  },
+  {
+   "w": "tent",
+   "r": "",
+   "k": "(명) 천막"
+  },
+  {
+   "w": "canopy",
+   "r": "",
+   "k": "(명) 차양, 덮개"
+  },
+  {
+   "w": "downpour",
+   "r": "",
+   "k": "(명) 폭우"
+  },
+  {
+   "w": "drizzle",
+   "r": "",
+   "k": "(명) 보슬비, 가랑비"
+  },
+  {
+   "w": "humid",
+   "r": "",
+   "k": "(형) 습한"
+  },
+  {
+   "w": "temperature",
+   "r": "",
+   "k": "(명) 기온, 온도"
+  },
+  {
+   "w": "shelter",
+   "r": "",
+   "k": "(명) 대피처, 피난처"
+  },
+  {
+   "w": "volunteer",
+   "r": "",
+   "k": "(명) 자원봉사자"
+  },
+  {
+   "w": "wristband",
+   "r": "",
+   "k": "(명) 손목 밴드(입장 확인용)"
+  },
+  {
+   "w": "admission",
+   "r": "",
+   "k": "(명) 입장(료)"
+  },
+  {
+   "w": "permit",
+   "r": "",
+   "k": "(명) 허가증"
+  },
+  {
+   "w": "backup plan",
+   "r": "",
+   "k": "(명) 대체 계획"
+  },
+  {
+   "w": "rain or shine",
+   "r": "",
+   "k": "(관) 비가 오든 날이 개든"
+  },
+  {
+   "w": "muddy",
+   "r": "",
+   "k": "(형) 진흙투성이의"
+  },
+  {
+   "w": "attendance",
+   "r": "",
+   "k": "(명) 참석자 수, 출석"
+  },
+  {
+   "w": "crowd",
+   "r": "",
+   "k": "(명) 군중, 인파"
+  }
+ ],
+ "dialogue": {
+  "scene": "축제 감독 마리솔 베가(Marisol Vega)와 자원봉사 코디네이터 아담 코발(Adam Kowal)이 리버사이드 푸드 페어(Riverside Food Fair) 준비 계획을 논의하는 자리",
+  "lines": [
+   {
+    "s": "Marisol",
+    "t": "Adam, have you seen the forecast for Saturday? Although it will be sunny later, they expect drizzle in the morning.",
+    "p": "",
+    "k": "아담, 토요일 일기예보 봤어요? 나중엔 맑아지지만 오전에는 보슬비가 올 거라고 해요."
+   },
+   {
+    "s": "Adam",
+    "t": "I saw it. Despite the drizzle, I think we should open at 11:00 A.M. as planned. The fair goes ahead rain or shine.",
+    "p": "",
+    "k": "봤어요. 보슬비가 오더라도 예정대로 오전 11시에 문을 열어야 한다고 생각해요. 축제는 비가 오든 날이 개든 진행되니까요."
+   },
+   {
+    "s": "Marisol",
+    "t": "I agree. Even though there was a downpour last June, more than five thousand people still came.",
+    "p": "",
+    "k": "동의해요. 작년 6월에는 폭우가 쏟아졌는데도 5천 명이 넘게 왔잖아요."
+   },
+   {
+    "s": "Adam",
+    "t": "True. How many vendors have confirmed their stalls this year?",
+    "p": "",
+    "k": "맞아요. 올해는 판매업자가 가판대를 몇 곳이나 확정했나요?"
+   },
+   {
+    "s": "Marisol",
+    "t": "Forty-two. Two large tents will give shelter, so even if a downpour starts, visitors can stay dry.",
+    "p": "",
+    "k": "마흔두 곳이에요. 큰 천막 두 개가 대피처 역할을 해서 폭우가 시작되더라도 방문객들이 젖지 않을 거예요."
+   },
+   {
+    "s": "Adam",
+    "t": "Good. The grass near the stage could get muddy, though.",
+    "p": "",
+    "k": "좋네요. 그래도 무대 근처 잔디는 진흙투성이가 될 수 있어요."
+   },
+   {
+    "s": "Marisol",
+    "t": "That's why we put gravel on the paths. The temperature will be about 24 degrees and humid, so volunteers need water too.",
+    "p": "",
+    "k": "그래서 길에 자갈을 깔았어요. 기온이 24도쯤에 습할 테니 자원봉사자들도 물이 필요해요."
+   },
+   {
+    "s": "Adam",
+    "t": "Of course. Our volunteers will wear green shirts at the entrance and hand out wristbands. We expect a crowd of about six thousand.",
+    "p": "",
+    "k": "물론이죠. 자원봉사자들이 초록색 셔츠를 입고 입구에서 손목 밴드를 나눠 줄 거예요. 약 6천 명의 인파를 예상합니다."
+   },
+   {
+    "s": "Marisol",
+    "t": "Admission is $8, and children under twelve are free, right? Our city permit allows music until 9:00 P.M., but the last show will end at 8:00 P.M.",
+    "p": "",
+    "k": "입장료는 8달러이고 열두 살 미만은 무료죠? 시 허가증으로는 밤 9시까지 음악이 가능하지만 마지막 공연은 8시에 끝날 거예요."
+   },
+   {
+    "s": "Adam",
+    "t": "Yes. And in spite of all this planning, we need a backup plan for lightning.",
+    "p": "",
+    "k": "네. 그리고 이렇게 계획을 세웠어도 번개에 대비한 대체 계획이 필요해요."
+   },
+   {
+    "s": "Marisol",
+    "t": "If the city closes the park, we move to Sunday, June 15, and the same wristbands will work. Attendance numbers will be our next check.",
+    "p": "",
+    "k": "시에서 공원을 닫으면 6월 15일 일요일로 옮기고 같은 손목 밴드를 쓸 수 있게 할 거예요. 다음에는 참석자 수를 점검하죠."
+   }
+  ]
+ },
+ "reading": {
+  "title": "공지: 야외 축제 방문객 안내",
+  "text": "RIVERSIDE FOOD FAIR: Visitor Notice\nSaturday, June 14 · 11:00 A.M. to 8:00 P.M. · Riverside Park\nAlthough the forecast shows light drizzle in the morning, the fair will go ahead rain or shine. Despite the weather, more than forty vendors will open their stalls, and attendance is expected to reach 6,000 people. The temperature will be about 24 degrees and humid, so please bring water.\nAdmission and wristbands\nAdmission is $8 per person, and children under twelve enter free. Every visitor must wear a wristband, which you can get at the main entrance.\nWeather plan\nAs this is an outdoor festival, we have prepared for rain. Even if a downpour begins, the fair will stay open. Two large tents will serve as shelter, and the paths are covered with gravel, so they will not become muddy. A canopy over the main stage will also protect performers and equipment.\nIf lightning is seen, an announcement will ask the crowd to move to the tents. Volunteers in green shirts will help guide visitors.\nEven though our city permit allows music until 9:00 P.M., the final stage show will end at 8:00 P.M.\nBackup plan\nIf the city closes the park for safety, the fair will move to Sunday, June 15, with the same hours. Your wristband will be valid on that day too. Check our website or the festival app for the latest news before you leave home.",
+  "p": "",
+  "k": "리버사이드 푸드 페어: 방문객 안내\n6월 14일 토요일 · 오전 11시~오후 8시 · 리버사이드 공원\n오전에 가벼운 보슬비가 예보되어 있지만 축제는 비가 오든 날이 개든 예정대로 진행됩니다. 날씨에도 불구하고 마흔 곳이 넘는 판매업자가 가판대를 열 예정이며, 참석자는 6,000명에 이를 것으로 예상됩니다. 기온은 24도쯤에 습할 예정이니 물을 챙겨 오세요.\n입장료와 손목 밴드\n입장료는 1인당 8달러이며 열두 살 미만 어린이는 무료입니다. 모든 방문객은 손목 밴드를 착용해야 하며, 정문 입구에서 받을 수 있습니다.\n날씨 대비 계획\n야외 축제이므로 비에 대비해 두었습니다. 폭우가 시작되더라도 축제는 계속됩니다. 큰 천막 두 개가 대피처 역할을 하고, 길에는 자갈이 깔려 있어 진흙투성이가 되지 않습니다. 메인 무대 위의 차양은 공연자와 장비도 보호해 줍니다.\n번개가 보이면 안내 방송으로 인파에게 천막으로 이동하도록 알립니다. 초록색 셔츠를 입은 자원봉사자들이 방문객 안내를 도와드립니다.\n시 허가증으로는 밤 9시까지 음악이 허용되지만, 마지막 무대 공연은 오후 8시에 끝납니다.\n대체 계획\n시가 안전을 이유로 공원을 폐쇄하면 축제는 같은 시간대로 6월 15일 일요일로 옮겨집니다. 손목 밴드는 그날에도 유효합니다. 집을 나서기 전에 웹사이트나 축제 앱에서 최신 소식을 확인하세요."
+ },
+ "exercises": [
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- the heavy rain, the Riverside Food Fair opened on time.",
+   "options": [
+    "Although",
+    "Despite",
+    "Even if",
+    "While"
+   ],
+   "answer": 1,
+   "explain": "빈칸 뒤 ‘the heavy rain’은 명사구이므로 전치사 Despite가 맞습니다. Although, Even if, While은 모두 접속사라 뒤에 주어와 동사가 있는 절이 와야 합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe fair will open on schedule ------- it rains all morning tomorrow.",
+   "options": [
+    "even though",
+    "even if",
+    "despite",
+    "in spite of"
+   ],
+   "answer": 1,
+   "explain": "비가 올지 아직 모르는 내일의 일이므로 가정을 나타내는 even if가 맞습니다. even though는 이미 사실인 일에 쓰고, despite와 in spite of는 전치사라 뒤에 절(it rains)을 둘 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 메시지의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMessage to Vendors\n------- some stalls were damaged by the wind last night, the fair will open as planned at 11:00 A.M. Please check your tent before the gates open.",
+   "options": [
+    "Despite",
+    "In spite of",
+    "Although",
+    "Because of"
+   ],
+   "answer": 2,
+   "explain": "빈칸 뒤에 ‘some stalls were damaged’라는 절이 있고 ‘피해가 있었지만’이라는 양보의 뜻이므로 접속사 Although가 맞습니다. Despite와 In spite of는 전치사라 명사구가 와야 하고, Because of는 이유를 나타내서 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nVisitors must wear a paper ------- on one arm to enter the festival grounds.",
+   "options": [
+    "canopy",
+    "vendor",
+    "permit",
+    "wristband"
+   ],
+   "answer": 3,
+   "explain": "팔에 차는 입장 확인용 띠이므로 wristband가 맞습니다. canopy는 ‘차양’, vendor는 ‘판매업자’, permit은 ‘허가증’이라서 on one arm에 찰 수 있는 물건이 아닙니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 천막 아래에서 판매자가 손님에게 음식을 건네고 있고, 천막 밖에서는 비가 내리고 있다.",
+   "script": [
+    {
+     "t": "(A) A vendor is handing food to a customer under a tent."
+    },
+    {
+     "t": "(B) Some people are putting up umbrellas on a stage."
+    },
+    {
+     "t": "(C) A crowd is walking through a muddy field."
+    },
+    {
+     "t": "(D) Volunteers are carrying chairs into a building."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 0,
+   "explain": "천막 아래에서 판매자가 손님에게 음식을 건네는 장면이므로 ‘A vendor is handing food to a customer under a tent.’가 맞습니다. 비가 오는 장면 때문에 ‘A crowd is walking through a muddy field.’를 고르기 쉽지만 사진에는 걸어가는 인파가 없고, 무대 위 우산이나 의자를 나르는 모습도 없습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Is the fair still going ahead despite the rain?"
+    }
+   ],
+   "options": [
+    "It's about a ten-minute walk.",
+    "I bought a ticket yesterday.",
+    "Yes, it will open rain or shine.",
+    "The vendors are from different towns."
+   ],
+   "answer": 2,
+   "explain": "‘비에도 축제가 예정대로 열리나요?’라는 질문에는 ‘Yes, it will open rain or shine.’이 자연스럽습니다. ‘I bought a ticket yesterday.’는 질문과 관련이 없고, ‘It's about a ten-minute walk.’는 거리를 묻는 질문에 맞는 답입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat will the woman ask the volunteers to do?",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "The forecast says heavy rain this afternoon. Should we move the stage?"
+    },
+    {
+     "s": "Man",
+     "t": "Not necessarily. Even if it pours, the stage has a roof. But we need to protect the sound equipment."
+    },
+    {
+     "s": "Woman",
+     "t": "Okay. I'll ask the volunteers to bring extra plastic covers."
+    },
+    {
+     "s": "Man",
+     "t": "Good idea. And please tell the vendors near the river to move their stalls closer to the main path."
+    }
+   ],
+   "k": "여자: 일기예보에서 오늘 오후에 큰 비가 온다고 해요. 무대를 옮겨야 할까요?\n남자: 꼭 그럴 필요는 없어요. 비가 쏟아져도 무대에는 지붕이 있으니까요. 하지만 음향 장비는 보호해야 해요.\n여자: 알겠어요. 자원봉사자들에게 여분의 비닐 덮개를 가져오라고 할게요.\n남자: 좋은 생각이에요. 그리고 강 근처 판매업자들에게는 가판대를 중앙 길 쪽으로 옮기라고 전해 주세요.",
+   "options": [
+    "Bring extra plastic covers",
+    "Move the stage",
+    "Sell more wristbands",
+    "Close the festival early"
+   ],
+   "answer": 0,
+   "explain": "여자가 ‘I'll ask the volunteers to bring extra plastic covers.’라고 했으므로 여분의 비닐 덮개를 가져오게 하는 것이 정답입니다. 무대는 지붕이 있어 옮길 필요가 없다고 했으므로 Move the stage는 틀리고, 손목 밴드 판매나 조기 폐장은 언급되지 않았습니다. 남자가 말한 판매업자 이동은 자원봉사자가 아닌 판매업자에게 전달할 일입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat are the volunteers asked to wear?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good morning, volunteers. Although the sky is gray, the fair will open at 11:00 as planned. Despite the forecast for light drizzle, we expect about six thousand visitors. Please wear your green shirts and rain jackets, and stay near the tents so you can guide the crowd. Lunch will be served at noon."
+    }
+   ],
+   "k": "안녕하세요, 자원봉사자 여러분. 하늘은 흐리지만 축제는 계획대로 11시에 문을 엽니다. 가벼운 보슬비 예보에도 불구하고 약 6천 명의 방문객이 올 것으로 예상합니다. 초록색 셔츠와 비옷을 입고, 인파를 안내할 수 있도록 천막 근처에 계세요. 점심은 정오에 제공됩니다.",
+   "options": [
+    "Sun hats and sunscreen",
+    "Name tags only",
+    "White aprons",
+    "Green shirts and rain jackets"
+   ],
+   "answer": 3,
+   "explain": "담화 후반에 ‘Please wear your green shirts and rain jackets’라고 했으므로 Green shirts and rain jackets가 정답입니다. 하늘이 흐리고 보슬비가 예보되어 있으므로 Sun hats and sunscreen은 맞지 않고, 이름표나 흰 앞치마는 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhere can visitors get a wristband?",
+   "options": [
+    "At the vendor stalls",
+    "From volunteers in the tents",
+    "At the main entrance",
+    "Online only"
+   ],
+   "answer": 2,
+   "explain": "‘Every visitor must wear a wristband, which you can get at the main entrance.’라고 했으므로 At the main entrance가 정답입니다. 천막 안의 자원봉사자는 안내를 돕는다고만 나와 있고, 판매업자 가판대나 온라인 구매는 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat will happen if a downpour begins?",
+   "options": [
+    "The fair will close",
+    "The fair will stay open",
+    "The fair will move to Sunday",
+    "Admission will be free"
+   ],
+   "answer": 1,
+   "explain": "‘Even if a downpour begins, the fair will stay open.’이라고 했으므로 The fair will stay open이 정답입니다. 일요일로 옮기는 것은 시가 안전을 이유로 공원을 폐쇄할 때뿐이므로 The fair will move to Sunday는 폭우만으로는 해당하지 않고, 입장 무료 조건은 열두 살 미만 어린이에게만 적용됩니다."
+  }
+ ]
+}

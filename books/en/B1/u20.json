@@ -1,0 +1,389 @@
+{
+ "no": 20,
+ "title": "리뷰 분석",
+ "title_en": "What the Reviews Tell Us",
+ "goal": "분사구문을 종합적으로 이해하고 부정 분사구문을 해석할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "Not + -ing (부정 분사구문)",
+   "meaning": "분사구문을 부정할 때 분사 바로 앞에 not(never)을 붙여 ‘~하지 않아서, ~하지 않은 채로’의 뜻을 나타낸다",
+   "explain": "부정 분사구문은 분사 앞에 not이나 never를 둡니다. Not wanting to guess, we analyzed the reviews.는 Because we did not want to guess, we analyzed the reviews.와 같은 뜻으로, ‘추측하고 싶지 않아서’라는 이유를 나타냅니다. 완료형은 Not having + p.p.입니다: Not having enough data, the analysts could not rank the models.(자료가 충분하지 않아서). 수동은 Not being + p.p.로 쓰며, being은 자주 생략되기도 합니다: Not (being) sure which model to choose, he read the reviews. 분사구문의 주어는 주절 주어와 같아야 하며, not은 항상 분사 앞에 옵니다. Part 5에서는 ×Knowing not, ×Do not knowing, ×Not to be처럼 어순이나 형태가 틀린 선택지가 오답으로 나옵니다. 또한 ×Not being sure, the reviews were read 같은 주어 불일치도 틀립니다. 한국어의 ‘~하지 않아서’를 그대로 옮겨 ×Not know처럼 동사원형을 쓰지 않도록 주의하세요.",
+   "examples": [
+    {
+     "t": "Not wanting to guess, we analyzed over five hundred customer reviews.",
+     "p": "",
+     "k": "추측하고 싶지 않아서 우리는 500건이 넘는 고객 후기를 분석했다."
+    },
+    {
+     "t": "Not having enough sales data, the analysts could not rank the two models.",
+     "p": "",
+     "k": "판매 자료가 충분하지 않아서 분석가들은 두 모델의 순위를 매길 수 없었다."
+    },
+    {
+     "t": "Not being sure which model to choose, Mr. Walsh read the reviews carefully.",
+     "p": "",
+     "k": "어느 모델을 고를지 확신이 없어서 월시 씨는 후기를 꼼꼼히 읽었다."
+    },
+    {
+     "t": "Never having used a coffee maker, she asked the clerk for advice.",
+     "p": "",
+     "k": "커피 머신을 써 본 적이 없어서 그녀는 점원에게 조언을 구했다."
+    }
+   ]
+  },
+  {
+   "pattern": "분사구문 종합 (의미·형태 판단)",
+   "meaning": "분사구문은 시간·이유·조건·양보·동시 동작을 나타내며, 주어와의 능동·수동 관계로 -ing와 p.p.를 가려 쓴다",
+   "explain": "분사구문은 접속사와 주어를 생략해 만든 구문이라 앞뒤 문맥으로 의미를 판단합니다. 같은 Using the machine daily, ...도 ‘매일 사용하면(조건)’, ‘매일 사용하면서(동시)’, ‘매일 사용하기 때문에(이유)’로 읽힐 수 있습니다. 형태는 주절 주어와의 관계로 정합니다. 주어가 동작을 하면 -ing입니다: Looking at the survey, we noticed a trend. 주어가 동작을 당하면 과거분사(Being 생략)입니다: Tested by an independent lab, the coffee maker received favorable scores. 의미를 분명히 하려고 접속사를 남기기도 합니다: Although praised by critics, the model sold poorly. When using the machine, ... 처럼요. judging from(~로 판단하면), compared with(~와 비교하면)는 관용적으로 주어가 달라도 씁니다. Part 5에서는 ×Testing by an independent lab, the coffee maker ..., ×Tested the coffee maker, the lab ...처럼 능동·수동을 뒤바꾸거나 주어를 맞추지 않은 선택지가 오답입니다. 주절 주어를 먼저 확인하고 능동인지 수동인지 판단하세요.",
+   "examples": [
+    {
+     "t": "Tested by an independent lab, the coffee maker received very favorable scores.",
+     "p": "",
+     "k": "독립 연구소의 시험을 거쳐 그 커피 머신은 매우 호의적인 점수를 받았다."
+    },
+    {
+     "t": "Looking at the survey, we noticed a clear trend.",
+     "p": "",
+     "k": "설문 조사를 살펴보니 뚜렷한 추세가 보였다."
+    },
+    {
+     "t": "Although praised by many respondents, the BeanPro has some drawbacks.",
+     "p": "",
+     "k": "많은 응답자에게 칭찬받았지만 빈프로에는 몇 가지 단점이 있다."
+    },
+    {
+     "t": "Judging from the feedback, customers prefer the simpler model.",
+     "p": "",
+     "k": "후기로 판단하면 고객들은 더 단순한 모델을 선호한다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "feedback",
+   "r": "",
+   "k": "(명) 의견, 피드백"
+  },
+  {
+   "w": "satisfaction",
+   "r": "",
+   "k": "(명) 만족(도)"
+  },
+  {
+   "w": "complaint",
+   "r": "",
+   "k": "(명) 불만, 항의"
+  },
+  {
+   "w": "praise",
+   "r": "",
+   "k": "(동) 칭찬하다"
+  },
+  {
+   "w": "favorable",
+   "r": "",
+   "k": "(형) 호의적인, 긍정적인"
+  },
+  {
+   "w": "mixed",
+   "r": "",
+   "k": "(형) 엇갈리는, 혼합된"
+  },
+  {
+   "w": "trend",
+   "r": "",
+   "k": "(명) 추세, 경향"
+  },
+  {
+   "w": "survey",
+   "r": "",
+   "k": "(명) 설문 조사"
+  },
+  {
+   "w": "respondent",
+   "r": "",
+   "k": "(명) 응답자"
+  },
+  {
+   "w": "analyze",
+   "r": "",
+   "k": "(동) 분석하다"
+  },
+  {
+   "w": "rank",
+   "r": "",
+   "k": "(동) 순위를 매기다"
+  },
+  {
+   "w": "preference",
+   "r": "",
+   "k": "(명) 선호(도)"
+  },
+  {
+   "w": "consistent",
+   "r": "",
+   "k": "(형) 일관된, 한결같은"
+  },
+  {
+   "w": "criticism",
+   "r": "",
+   "k": "(명) 비판"
+  },
+  {
+   "w": "outweigh",
+   "r": "",
+   "k": "(동) ~보다 더 크다, 능가하다"
+  },
+  {
+   "w": "pros and cons",
+   "r": "",
+   "k": "(명) 장단점"
+  },
+  {
+   "w": "dissatisfied",
+   "r": "",
+   "k": "(형) 불만족스러운"
+  },
+  {
+   "w": "noticeable",
+   "r": "",
+   "k": "(형) 눈에 띄는, 뚜렷한"
+  },
+  {
+   "w": "insight",
+   "r": "",
+   "k": "(명) 통찰, 깊은 이해"
+  },
+  {
+   "w": "appeal",
+   "r": "",
+   "k": "(명) 매력, 호소력"
+  }
+ ],
+ "dialogue": {
+  "scene": "헌 앤드 홈(Hearth & Home)의 마케팅 분석가 시린 모라디(Shirin Moradi)와 코너 월시(Connor Walsh)가 두 커피 머신의 고객 후기를 분석하는 자리",
+  "lines": [
+   {
+    "s": "Shirin",
+    "t": "Connor, I've finished analyzing the reviews of the AromaOne and the BeanPro. The feedback is very different.",
+    "p": "",
+    "k": "코너, 아로마원과 빈프로의 후기 분석을 마쳤어요. 의견이 아주 다르게 나와요."
+   },
+   {
+    "s": "Connor",
+    "t": "Not having seen the data yet, I'm curious. How do the survey respondents rank them?",
+    "p": "",
+    "k": "저는 아직 자료를 못 봐서 궁금하네요. 설문 응답자들은 순위를 어떻게 매겼나요?"
+   },
+   {
+    "s": "Shirin",
+    "t": "Praised for its rich flavor, the AromaOne is first. Satisfaction scores are high, and they are consistent every month.",
+    "p": "",
+    "k": "풍부한 맛으로 칭찬받은 아로마원이 1위예요. 만족도 점수가 높고 매달 한결같아요."
+   },
+   {
+    "s": "Connor",
+    "t": "Is there any criticism? Not many products get only favorable comments.",
+    "p": "",
+    "k": "비판은 없나요? 호의적인 의견만 받는 제품은 많지 않잖아요."
+   },
+   {
+    "s": "Shirin",
+    "t": "The main complaint is the price. For the BeanPro, the feedback is mixed. Not being able to adjust the strength, some users are dissatisfied.",
+    "p": "",
+    "k": "주된 불만은 가격이에요. 빈프로는 의견이 엇갈려요. 농도를 조절할 수 없어서 일부 사용자는 불만족스러워해요."
+   },
+   {
+    "s": "Connor",
+    "t": "What about the trend over six months?",
+    "p": "",
+    "k": "6개월간 추세는 어때요?"
+   },
+   {
+    "s": "Shirin",
+    "t": "The AromaOne has a noticeable rise, while the BeanPro stays flat.",
+    "p": "",
+    "k": "아로마원은 뚜렷하게 오르고 있고 빈프로는 그대로예요."
+   },
+   {
+    "s": "Connor",
+    "t": "Weighing the pros and cons, I think the quality outweighs the price for most customers.",
+    "p": "",
+    "k": "장단점을 따져 보면, 대부분의 고객에게는 품질이 가격보다 더 크다고 생각해요."
+   },
+   {
+    "s": "Shirin",
+    "t": "Agreed. But the BeanPro's simple design still has appeal for first-time buyers, so preference depends on the customer.",
+    "p": "",
+    "k": "동의해요. 하지만 빈프로의 단순한 디자인은 처음 사는 사람들에게 여전히 매력이 있어서 선호는 고객마다 달라요."
+   },
+   {
+    "s": "Connor",
+    "t": "Let's present this insight at Monday's meeting.",
+    "p": "",
+    "k": "이 통찰을 월요일 회의에서 발표해요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "블로그: 어떤 커피 머신을 살까? 후기로 보는 비교",
+  "text": "HEARTH & HOME BLOG\nWhich Coffee Maker Should You Buy? What the Reviews Tell Us\n\nNot wanting to guess, we analyzed more than 500 customer reviews of two popular coffee makers, the AromaOne and the BeanPro. Here is what the feedback shows.\n\nAromaOne: Praised by most respondents for its rich flavor, the AromaOne earned very favorable reviews. Customers like its consistent results, and satisfaction scores were high at 4.6 out of 5. The main criticism was the price. Costing $120, it is the more expensive model.\n\nBeanPro: Not offering as many settings, the BeanPro appeals to buyers who want something simple. Feedback was mixed. Many users liked the low price of $70, but some were dissatisfied with the noise and a carafe that drips when pouring.\n\nTrend: In our survey over six months, AromaOne scores showed a noticeable rise, while BeanPro scores stayed flat. The most common complaint about both models was the time needed for cleaning.\n\nOur ranking: Weighing the pros and cons, we rank the AromaOne first. For most buyers, its quality outweighs its higher price. However, shoppers on a tight budget may prefer the BeanPro, and its simple design has strong appeal for first-time buyers. Your own preference matters most, so we hope these insights make the choice easier. Share your own experience in the comments below!",
+  "p": "",
+  "k": "헌 앤드 홈 블로그\n어떤 커피 머신을 살까? 후기가 알려 주는 것\n\n추측하고 싶지 않아서 우리는 인기 커피 머신 두 가지, 아로마원(AromaOne)과 빈프로(BeanPro)에 대한 고객 후기 500건 이상을 분석했습니다. 의견이 보여 주는 내용은 다음과 같습니다.\n\n아로마원: 대부분의 응답자에게 풍부한 맛으로 칭찬받은 아로마원은 매우 호의적인 평가를 받았습니다. 고객들은 한결같은 결과를 좋아했고, 만족도 점수는 5점 만점에 4.6점으로 높았습니다. 주된 비판은 가격이었습니다. 120달러로 더 비싼 모델입니다.\n\n빈프로: 설정이 많지 않은 빈프로는 단순한 것을 원하는 구매자에게 호소력이 있습니다. 의견은 엇갈렸습니다. 많은 사용자가 70달러의 낮은 가격을 좋아했지만, 일부는 소음과 따를 때 물이 새는 주전자 때문에 불만스러워했습니다.\n\n추세: 6개월간의 설문에서 아로마원의 점수는 뚜렷하게 올랐고 빈프로의 점수는 그대로였습니다. 두 모델 모두에 대한 가장 흔한 불만은 청소에 걸리는 시간이었습니다.\n\n우리의 순위: 장단점을 따져 보면 아로마원을 1위로 꼽습니다. 대부분의 구매자에게는 품질이 더 높은 가격보다 더 큽니다. 그러나 예산이 빠듯한 쇼핑객은 빈프로를 선호할 수 있고, 단순한 디자인은 처음 구매하는 사람들에게 강한 매력이 있습니다. 본인의 선호가 가장 중요하니, 이 통찰이 선택을 쉽게 해 주기를 바랍니다. 아래 댓글에 여러분의 경험을 나눠 주세요!"
+ },
+ "exercises": [
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- sure which model to choose, Mr. Walsh read the reviews carefully.",
+   "options": [
+    "Not being",
+    "Being not",
+    "Not to be",
+    "Not been"
+   ],
+   "answer": 0,
+   "explain": "‘확신이 없어서’라는 이유의 부정 분사구문은 분사 앞에 not을 붙인 Not being입니다. Being not은 어순이 틀렸고, Not to be와 Not been은 분사구문을 이루지 못하는 형태입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- enough sales data, the analysts could not rank the two models.",
+   "options": [
+    "Not to have",
+    "Not have",
+    "Do not having",
+    "Not having"
+   ],
+   "answer": 3,
+   "explain": "‘자료가 충분하지 않아서’라는 이유를 나타내는 부정 분사구문 Not having이 맞습니다. Not to have는 목적을 나타내는 to부정사처럼 읽혀 맞지 않고, Not have와 Do not having은 분사 형태가 아니라 틀렸습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- by an independent lab, the coffee maker received very favorable scores.",
+   "options": [
+    "Testing",
+    "Tested",
+    "To test",
+    "Tests"
+   ],
+   "answer": 1,
+   "explain": "커피 머신은 ‘시험을 받는’ 대상이고 by an independent lab이 있으므로 수동의 과거분사구문 Tested가 맞습니다. Testing은 머신이 시험하는 능동 의미라 틀리고, To test와 Tests는 문장 구조와 의미에 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe AromaOne is easy to use and makes excellent coffee. ------- more than $100, however, it is too expensive for some buyers.",
+   "options": [
+    "Costs",
+    "Cost",
+    "Costing",
+    "Costed"
+   ],
+   "answer": 2,
+   "explain": "주절 주어 it이 ‘~의 가격이 나가기 때문에’라는 이유를 나타내는 능동의 분사구문이므로 Costing이 맞습니다. Costs와 Cost는 동사라 주절의 is와 함께 접속사 없이 동사가 둘이 되어 틀리고, Costed는 이 뜻으로 쓰이지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nCustomers who were ------- with the machine wrote long complaints on our website.",
+   "options": [
+    "favorable",
+    "dissatisfied",
+    "consistent",
+    "noticeable"
+   ],
+   "answer": 1,
+   "explain": "complaints를 쓴 고객은 ‘불만족한’ 사람이며 with와 함께 쓰이는 dissatisfied가 맞습니다. favorable, consistent, noticeable은 사람의 감정 상태를 나타내지 못하거나 with와 어울리지 않아 틀립니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Which coffee maker ranked first in the survey?"
+    }
+   ],
+   "options": [
+    "Last Friday afternoon.",
+    "About fifty respondents.",
+    "The BeanPro did.",
+    "No, I prefer tea."
+   ],
+   "answer": 2,
+   "explain": "‘어느 커피 머신이 1위였나요?’라는 질문에는 제품을 말하는 ‘The BeanPro did.’가 맞습니다. ‘About fifty respondents.’는 설문이라는 단어에 이끌린 오답이며 수를 묻지 않았고, 요일이나 차 선호는 질문과 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat does the man suggest?",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Not having enough reviews for the new model, we can't rank it yet."
+    },
+    {
+     "s": "Man",
+     "t": "How many do we have?"
+    },
+    {
+     "s": "Woman",
+     "t": "Only twenty. We need at least one hundred."
+    },
+    {
+     "s": "Man",
+     "t": "Let's send a short survey to the customers who bought it."
+    }
+   ],
+   "k": "여자: 신제품은 후기가 충분하지 않아서 아직 순위를 매길 수 없어요.\n남자: 지금 몇 건이죠?\n여자: 스무 건뿐이에요. 최소 100건은 필요해요.\n남자: 그 제품을 산 고객들에게 짧은 설문을 보내요.",
+   "options": [
+    "Lowering the price",
+    "Removing the model from the website",
+    "Waiting until next year",
+    "Sending a survey to customers"
+   ],
+   "answer": 3,
+   "explain": "남자가 ‘Let's send a short survey to the customers who bought it.’이라고 했으므로 Sending a survey to customers가 정답입니다. 가격 인하, 웹사이트에서 제품 삭제, 내년까지 기다리기는 대화에 나오지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat is the most common complaint?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good afternoon, everyone. Having analyzed last month's feedback, we found that the most common complaint is the noise level of the grinder. Not wanting to ignore it, the engineering team is working on a quieter motor. Praise for the new design was strong, and satisfaction scores rose again."
+    }
+   ],
+   "k": "안녕하세요, 여러분. 지난달 의견을 분석한 결과 가장 흔한 불만은 분쇄기의 소음 정도였습니다. 이를 무시하고 싶지 않아서 기술팀이 더 조용한 모터를 개발하고 있습니다. 새 디자인에 대한 칭찬은 강했고 만족도 점수는 다시 올랐습니다.",
+   "options": [
+    "The noise level",
+    "The price",
+    "The color",
+    "The delivery time"
+   ],
+   "answer": 0,
+   "explain": "‘the most common complaint is the noise level of the grinder’라고 했으므로 The noise level이 정답입니다. 가격, 색상, 배송 시간은 언급되지 않았고, 새 디자인에 대해서는 오히려 칭찬이 강했다고 했습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat was the main criticism of the AromaOne?",
+   "options": [
+    "Its price is high.",
+    "Its coffee tastes weak.",
+    "It is too noisy.",
+    "It has too few settings."
+   ],
+   "answer": 0,
+   "explain": "‘The main criticism was the price’라고 했으므로 Its price is high.가 정답입니다. 소음과 설정이 적다는 점은 빈프로에 대한 평가이고, 아로마원의 맛은 오히려 풍부하다고 칭찬받았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat did some users dislike about the BeanPro?",
+   "options": [
+    "Its low price",
+    "Its rich flavor",
+    "Its noise and a dripping carafe",
+    "Its many settings"
+   ],
+   "answer": 2,
+   "explain": "‘some were dissatisfied with the noise and a carafe that drips’라고 했으므로 Its noise and a dripping carafe가 정답입니다. 낮은 가격은 많은 사용자가 좋아한 점이고, 풍부한 맛은 아로마원의 장점이며, 빈프로는 설정이 많지 않은 모델입니다."
+  }
+ ]
+}

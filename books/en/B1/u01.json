@@ -7,7 +7,7 @@
   {
    "pattern": "주격 관계대명사 who/which/that + 동사 (관계절 동사 수 일치)",
    "meaning": "명사(선행사)를 뒤에서 꾸며 주며, 관계절 안에서 주어 역할을 하는 who/which/that",
-   "explain": "주격 관계대명사는 앞의 명사(선행사)에 정보를 덧붙이고, 관계절 안에서는 주어 자리를 대신합니다. 그래서 who/which/that 바로 뒤에는 곧바로 동사가 옵니다: the manager who leads the team. 관계절 동사의 수와 시제는 선행사에 맞춥니다. 선행사가 복수이면 employees who work, 단수이면 an employee who works처럼 씁니다. Part 5에서는 선행사와 관계절 동사 사이에 다른 명사가 끼어 있는 문장이 자주 나오므로, 가까운 명사가 아니라 선행사를 보고 수를 일치시켜야 합니다. 한국어에서는 꾸미는 말이 명사 앞에 오기 때문에 ×the manager who he leads the team처럼 주어를 한 번 더 넣는 실수를 많이 하는데, 주격 관계대명사 뒤에는 주어가 또 오지 않습니다. 또한 관계대명사 자체가 주어이므로 ×who is works처럼 동사를 겹쳐 쓰지 않도록 주의하세요.",
+   "explain": "주격 관계대명사는 앞의 명사(선행사)에 정보를 덧붙이고, 관계절 안에서는 주어 자리를 대신합니다. 그래서 who/which/that 바로 뒤에는 곧바로 동사가 옵니다: the manager who leads the team. 관계절 동사의 수는 선행사에 맞춥니다. 선행사가 복수이면 employees who work, 단수이면 an employee who works처럼 씁니다. Part 5에서는 선행사와 관계절 동사 사이에 다른 명사가 끼어 있는 문장이 자주 나오므로, 가까운 명사가 아니라 선행사를 보고 수를 일치시켜야 합니다. 한국어에서는 꾸미는 말이 명사 앞에 오기 때문에 ×the manager who he leads the team처럼 주어를 한 번 더 넣는 실수를 많이 하는데, 주격 관계대명사 뒤에는 주어가 또 오지 않습니다. 또한 관계대명사 자체가 주어이므로 ×who is works처럼 동사를 겹쳐 쓰지 않도록 주의하세요.",
    "examples": [
     {"t": "Ms. Ono is the team leader who manages the research group.", "p": "", "k": "오노 씨는 리서치 그룹을 관리하는 팀장입니다."},
     {"t": "Employees who work in the Madrid office will receive new badges.", "p": "", "k": "마드리드 사무실에서 근무하는 직원들은 새 출입증을 받게 됩니다."},
@@ -52,8 +52,7 @@
  "dialogue": {
   "scene": "밴터 애널리틱스(Vantor Analytics)의 인사 팀장 로런 미첼이 신임 팀장 하비에르 소토와 아야카 오노를 직원들에게 소개하는 아침 조회 자리",
   "lines": [
-   {"s": "Lauren", "t": "Good morning, everyone. I'd like to introduce two people who are joining our leadership team today.", "p": "", "k": "안녕하세요, 여러분. 오늘 우리 지도부에 합류하는 두 분을 소개하겠습니다."},
-   {"s": "Lauren", "t": "Javier Soto is the manager who will oversee the Data Engineering department.", "p": "", "k": "하비에르 소토 씨는 데이터 엔지니어링 부서를 총괄할 매니저입니다."},
+   {"s": "Lauren", "t": "Good morning, everyone. I'd like to introduce two people who are joining our leadership team today. Javier Soto is the manager who will oversee the Data Engineering department.", "p": "", "k": "안녕하세요, 여러분. 오늘 우리 지도부에 합류하는 두 분을 소개하겠습니다. 하비에르 소토 씨는 데이터 엔지니어링 부서를 총괄할 매니저입니다."},
    {"s": "Javier", "t": "Thank you, Lauren. I transferred here from the Madrid office last week, and I'm glad to be at headquarters.", "p": "", "k": "고마워요, 로런. 지난주에 마드리드 사무실에서 이곳으로 전근 왔는데, 본사에서 일하게 되어 기쁩니다."},
    {"s": "Lauren", "t": "Ayaka Ono is the team leader who has just been promoted from senior analyst. She is in charge of the customer research team.", "p": "", "k": "아야카 오노 씨는 선임 분석가에서 막 승진한 팀장입니다. 고객 리서치 팀을 담당합니다."},
    {"s": "Ayaka", "t": "Thanks. I'm looking forward to working with colleagues who share my interest in data.", "p": "", "k": "감사합니다. 데이터에 대한 관심을 함께 나누는 동료들과 일하게 되기를 기대합니다."},
@@ -103,23 +102,23 @@
    "type": "listening-script",
    "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
    "script": [{"s": "Man", "t": "Which of the new team leaders is in charge of customer research?"}],
-   "options": ["Yes, the research was very interesting.", "I'll send the survey tomorrow.", "Ayaka Ono, who was promoted last month.", "On the fourth floor, next to the lounge."],
+   "options": ["Yes, the research was very interesting.", "I'll send the survey tomorrow.", "Ayaka Ono, who was just promoted.", "On the fourth floor, next to the lounge."],
    "answer": 2,
-   "explain": "‘어느 팀장이 고객 리서치를 담당하나요?’라는 질문에는 사람 이름으로 답하는 ‘Ayaka Ono, who was promoted last month.’가 자연스럽습니다. ‘Yes, the research...’는 Which 의문문에 Yes로 답해 어긋나고, ‘On the fourth floor...’는 Where 질문에 어울리는 답이라 오답입니다."
+   "explain": "‘어느 팀장이 고객 리서치를 담당하나요?’라는 질문에는 사람 이름으로 답하는 ‘Ayaka Ono, who was just promoted.’가 자연스럽습니다. ‘Yes, the research...’는 Which 의문문에 Yes로 답해 어긋나고, ‘On the fourth floor...’는 Where 질문에 어울리는 답이라 오답입니다."
   },
   {
    "type": "listening-script",
    "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhy does the man want to see Ms. Dlamini?",
    "script": [
     {"s": "Man", "t": "Hi, I'm looking for the supervisor who handles equipment requests. Do you know where she sits?"},
-    {"s": "Woman", "t": "That's Ms. Dlamini. Her desk is by the window, but she's at a meeting that ends at noon."},
-    {"s": "Man", "t": "I need a new monitor, which my team has been waiting for since last week."},
-    {"s": "Woman", "t": "I can submit the request form for you. You can pick it up from the storage room tomorrow."}
+    {"s": "Woman", "t": "That's Ms. Dlamini. Her desk is by the window, but she's in a meeting that ends at noon."},
+    {"s": "Man", "t": "I'd like to request a new monitor for a designer who just joined my team."},
+    {"s": "Woman", "t": "I can submit the request form for you. You can pick up the monitor from the storage room tomorrow."}
    ],
-   "k": "남자: 안녕하세요, 장비 요청을 처리하는 관리자를 찾고 있는데요. 어디에 앉으시는지 아세요?\n여자: 들라미니 씨예요. 자리는 창가에 있는데, 지금은 정오에 끝나는 회의에 가 계세요.\n남자: 새 모니터가 필요한데, 저희 팀이 지난주부터 기다리고 있거든요.\n여자: 제가 요청서를 대신 제출해 드릴게요. 내일 보관실에서 가져가시면 됩니다.",
+   "k": "남자: 안녕하세요, 장비 요청을 처리하는 관리자를 찾고 있는데요. 어디에 앉으시는지 아세요?\n여자: 들라미니 씨예요. 자리는 창가에 있는데, 지금은 정오에 끝나는 회의에 가 계세요.\n남자: 저희 팀에 막 합류한 디자이너에게 줄 새 모니터를 요청하고 싶어서요.\n여자: 제가 요청서를 대신 제출해 드릴게요. 내일 보관실에서 모니터를 가져가시면 됩니다.",
    "options": ["To ask about a meeting room", "To request new equipment", "To apply for a transfer", "To introduce a new employee"],
    "answer": 1,
-   "explain": "남자는 ‘장비 요청을 처리하는 관리자’를 찾으며 ‘I need a new monitor’라고 했으므로 새 장비를 요청하려는 것입니다. 회의가 언급되지만 그것은 들라미니 씨가 자리에 없는 이유일 뿐이어서 ‘meeting room’ 질문은 오답입니다."
+   "explain": "남자는 ‘장비 요청을 처리하는 관리자’를 찾으며 ‘I'd like to request a new monitor’라고 했으므로 새 장비를 요청하려는 것입니다. 회의가 언급되지만 그것은 들라미니 씨가 자리에 없는 이유일 뿐이어서 ‘To ask about a meeting room’은 오답이고, 새 디자이너는 모니터가 필요한 사람일 뿐 소개하려는 것이 아니므로 ‘To introduce a new employee’도 오답입니다."
   },
   {
    "type": "listening-script",

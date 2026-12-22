@@ -1,0 +1,408 @@
+{
+ "no": 46,
+ "title": "컴퓨터가 이상해요",
+ "title_en": "Something's Wrong With My Computer",
+ "goal": "컴퓨터 문제를 설명하고 원인을 추측할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "something/anything/nothing (some-/any-/no- 대명사)",
+   "meaning": "무언가 / (부정·의문문에서) 아무것 / 아무것도 ~ 없음",
+   "explain": "something은 긍정문에서 '무언가'라는 뜻으로 쓰고, anything은 부정문과 의문문에서 '아무것'이라는 뜻으로 씁니다. nothing은 그 자체에 부정의 뜻이 있어 '아무것도 ~ 없다'는 의미이므로, 동사는 긍정형으로 씁니다. 예를 들어 Something is wrong. / Is anything wrong? / There is nothing on the screen.처럼 말합니다. 같은 뜻을 부정문으로 바꾸면 There isn't anything on the screen.이 됩니다. TOEIC Part 5에서는 부정문(not)과 함께 쓴 빈칸에 anything을 고르는지, 이미 부정된 문장에 nothing을 넣어 이중 부정을 만드는 함정이 자주 나옵니다. ×I don't have nothing은 흔한 오류입니다. 한국어는 '아무것도 없다'처럼 부정어와 함께 쓰기 때문에 not과 nothing을 같이 쓰는 실수를 하기 쉽습니다. 다만 Would you like something to drink?처럼 권유하는 의문문이나, Is something wrong?처럼 무언가 있다고 예상하고 묻는 의문문에는 something도 씁니다.",
+   "examples": [
+    {
+     "t": "Something is wrong with my laptop.",
+     "p": "",
+     "k": "제 노트북에 뭔가 문제가 있어요."
+    },
+    {
+     "t": "Is there anything on the screen?",
+     "p": "",
+     "k": "화면에 뭔가 나와 있나요?"
+    },
+    {
+     "t": "I don't see anything in the printer.",
+     "p": "",
+     "k": "프린터 안에는 아무것도 보이지 않아요."
+    },
+    {
+     "t": "Nothing happens when I press the key.",
+     "p": "",
+     "k": "키를 눌러도 아무 일도 일어나지 않아요."
+    }
+   ]
+  },
+  {
+   "pattern": "may/might + 동사원형 (추측)",
+   "meaning": "~일지도 모른다, ~할 수도 있다",
+   "explain": "may와 might는 확실하지 않은 일을 추측할 때 쓰는 조동사로, 뒤에는 항상 동사원형이 옵니다. may는 가능성이 어느 정도 있을 때, might는 가능성이 조금 더 낮을 때 쓰지만 시험에서는 거의 같은 뜻으로 다룹니다. 예를 들어 The server may be down. / The update might take an hour.처럼 말합니다. 부정은 may not, might not으로 만들고, 주어가 3인칭 단수여도 ×He mays, ×She mights처럼 -s를 붙이지 않습니다. TOEIC Part 5에서는 조동사 뒤에 to부정사나 -ing, 과거형이 온 오답 선택지를 걸러내는 문제가 나옵니다. ×The file may to be lost, ×It might crashes, ×She may is late는 모두 틀립니다. 한국어의 '~일지도 모른다'는 형태가 바뀌지 않지만 영어는 may/might + 동사원형이라는 공식을 기억하세요.",
+   "examples": [
+    {
+     "t": "The network may be slow today.",
+     "p": "",
+     "k": "오늘은 네트워크가 느릴지도 몰라요."
+    },
+    {
+     "t": "It might be a software problem.",
+     "p": "",
+     "k": "소프트웨어 문제일 수도 있어요."
+    },
+    {
+     "t": "You may not be able to log in.",
+     "p": "",
+     "k": "로그인하지 못할 수도 있습니다."
+    },
+    {
+     "t": "The update might take an hour.",
+     "p": "",
+     "k": "업데이트가 한 시간쯤 걸릴 수도 있어요."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "laptop",
+   "r": "",
+   "k": "(명) 노트북 컴퓨터"
+  },
+  {
+   "w": "screen",
+   "r": "",
+   "k": "(명) 화면"
+  },
+  {
+   "w": "keyboard",
+   "r": "",
+   "k": "(명) 키보드"
+  },
+  {
+   "w": "password",
+   "r": "",
+   "k": "(명) 비밀번호"
+  },
+  {
+   "w": "log in",
+   "r": "",
+   "k": "(동) 로그인하다"
+  },
+  {
+   "w": "network",
+   "r": "",
+   "k": "(명) 네트워크, 통신망"
+  },
+  {
+   "w": "connection",
+   "r": "",
+   "k": "(명) 연결"
+  },
+  {
+   "w": "software",
+   "r": "",
+   "k": "(명) 소프트웨어"
+  },
+  {
+   "w": "install",
+   "r": "",
+   "k": "(동) 설치하다"
+  },
+  {
+   "w": "update",
+   "r": "",
+   "k": "(동) 업데이트하다"
+  },
+  {
+   "w": "restart",
+   "r": "",
+   "k": "(동) 재시작하다"
+  },
+  {
+   "w": "error message",
+   "r": "",
+   "k": "(명) 오류 메시지"
+  },
+  {
+   "w": "file",
+   "r": "",
+   "k": "(명) 파일"
+  },
+  {
+   "w": "backup",
+   "r": "",
+   "k": "(명) 백업, 예비 복사본"
+  },
+  {
+   "w": "printer",
+   "r": "",
+   "k": "(명) 프린터"
+  },
+  {
+   "w": "server",
+   "r": "",
+   "k": "(명) 서버"
+  },
+  {
+   "w": "technician",
+   "r": "",
+   "k": "(명) 기술자"
+  },
+  {
+   "w": "crash",
+   "r": "",
+   "k": "(동) 갑자기 멈추다, 다운되다"
+  },
+  {
+   "w": "virus",
+   "r": "",
+   "k": "(명) 바이러스"
+  },
+  {
+   "w": "save",
+   "r": "",
+   "k": "(동) 저장하다"
+  }
+ ],
+ "dialogue": {
+  "scene": "펀힐 출판사(Fernhill Publishing)의 IT 헬프데스크 기술자 니킬 라오(Nikhil Rao)가 직원 샬럿 에반스(Charlotte Evans)의 노트북 문제를 도와주고 있습니다.",
+  "lines": [
+   {
+    "s": "Nikhil",
+    "t": "Fernhill IT help desk. This is Nikhil, a technician. How can I help you?",
+    "p": "",
+    "k": "펀힐 IT 헬프데스크의 기술자 니킬입니다. 무엇을 도와드릴까요?"
+   },
+   {
+    "s": "Charlotte",
+    "t": "Hi, Nikhil. Something is wrong with my laptop. It crashed twice this morning.",
+    "p": "",
+    "k": "안녕하세요, 니킬 씨. 제 노트북에 뭔가 문제가 있어요. 오늘 아침에 두 번 멈췄어요."
+   },
+   {
+    "s": "Nikhil",
+    "t": "I see. Is there anything on the screen when it crashes?",
+    "p": "",
+    "k": "그렇군요. 멈출 때 화면에 뭔가 나타나나요?"
+   },
+   {
+    "s": "Charlotte",
+    "t": "Yes. An error message appears, and then nothing works. Even the keyboard stops.",
+    "p": "",
+    "k": "네. 오류 메시지가 나타나고 그다음에는 아무것도 작동하지 않아요. 키보드까지 멈춰요."
+   },
+   {
+    "s": "Nikhil",
+    "t": "It might be the new software. Did you install anything yesterday?",
+    "p": "",
+    "k": "새 소프트웨어 때문일 수도 있어요. 어제 뭔가 설치하셨나요?"
+   },
+   {
+    "s": "Charlotte",
+    "t": "Yes, a design program. Maybe it has a virus?",
+    "p": "",
+    "k": "네, 디자인 프로그램을요. 혹시 바이러스가 있는 걸까요?"
+   },
+   {
+    "s": "Nikhil",
+    "t": "It may not be a virus, but I will check. The network connection may be slow, too. Did you save your files?",
+    "p": "",
+    "k": "바이러스가 아닐 수도 있지만 확인해 볼게요. 네트워크 연결이 느린 것일 수도 있고요. 파일은 저장하셨나요?"
+   },
+   {
+    "s": "Charlotte",
+    "t": "I saved them on the server, but I have no backup of my photos.",
+    "p": "",
+    "k": "서버에 저장했는데, 사진은 백업이 없어요."
+   },
+   {
+    "s": "Nikhil",
+    "t": "Don't worry. Please restart the laptop and log in with your password. I will update the software from my desk.",
+    "p": "",
+    "k": "걱정하지 마세요. 노트북을 재시작하고 비밀번호로 로그인해 주세요. 제 자리에서 소프트웨어를 업데이트할게요."
+   },
+   {
+    "s": "Charlotte",
+    "t": "Thanks. Also, I can't print. Nothing comes out of the printer.",
+    "p": "",
+    "k": "고마워요. 그리고 인쇄가 안 돼요. 프린터에서 아무것도 안 나와요."
+   },
+   {
+    "s": "Nikhil",
+    "t": "That may be a network problem, too. I will look at the printer after lunch.",
+    "p": "",
+    "k": "그것도 네트워크 문제일 수 있어요. 점심 후에 프린터를 살펴볼게요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "공지: 주말 시스템 점검 안내",
+  "text": "Notice: System Maintenance This Weekend\n\nTo all Fernhill Publishing staff:\n\nOur IT team will update the company network and servers this Saturday from 8 p.m. until 6 a.m. on Sunday. During this time, you may not be able to log in to your computer or use email. You might also see an error message when you open shared files. Nothing is wrong with your laptop.\n\nPlease do these things before you leave on Friday:\n1. Save your files and make a backup.\n2. Close all programs.\n\nOn Monday morning, restart your laptop. If something does not work, call the help desk at extension 55.\n\nThank you for your patience.",
+  "p": "",
+  "k": "공지: 주말 시스템 점검 안내\n\n펀힐 출판사 전 직원 여러분께:\n\nIT 팀이 이번 토요일 오후 8시부터 일요일 오전 6시까지 회사 네트워크와 서버를 업데이트합니다. 이 시간 동안에는 컴퓨터에 로그인하거나 이메일을 사용하지 못할 수도 있습니다. 공유 파일을 열 때 오류 메시지가 보일 수도 있습니다. 노트북에는 아무 문제가 없습니다.\n\n금요일에 퇴근하기 전에 다음을 해 주세요:\n1. 파일을 저장하고 백업을 만드세요.\n2. 모든 프로그램을 닫으세요.\n\n월요일 아침에는 노트북을 재시작하세요. 작동하지 않는 것이 있으면 내선 55번 헬프데스크로 전화하세요.\n\n양해해 주셔서 감사합니다."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 기술자가 책상 앞에서 노트북 화면을 가리키며 직원에게 무언가를 설명하고 있다. 책상에는 키보드와 마우스가 놓여 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 0,
+   "explain": "기술자가 노트북 화면을 가리키고 있으므로 'The technician is pointing at a laptop screen.'이 정답입니다. 'The keyboard is on the floor.'는 키보드가 책상 위에 있는 사진과 맞지 않습니다.",
+   "script": [
+    {
+     "t": "(A) The technician is pointing at a laptop screen."
+    },
+    {
+     "t": "(B) The employees are carrying a printer."
+    },
+    {
+     "t": "(C) The keyboard is on the floor."
+    },
+    {
+     "t": "(D) The technician is typing on a phone."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "Yes, the screen keeps freezing.",
+    "I work at the help desk.",
+    "At nine o'clock.",
+    "No, it was a gift from her."
+   ],
+   "answer": 0,
+   "explain": "노트북에 문제가 있는지 묻는 질문에 문제를 설명한 'Yes, the screen keeps freezing.'이 알맞은 응답입니다. 'I work at the help desk.'는 직장을 말한 것이라 질문과 관련이 없습니다.",
+   "script": [
+    {
+     "t": "Is anything wrong with your laptop?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy can't the woman log in?",
+   "options": [
+    "Her keyboard is broken",
+    "Her password may be old",
+    "The server is full",
+    "The printer is off"
+   ],
+   "answer": 1,
+   "explain": "남자가 'It might be too old. Passwords expire every ninety days.'라고 했으므로 'Her password may be old'가 정답입니다. 키보드 고장은 언급되지 않았고, 서버나 프린터도 대화에 나오지 않습니다.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Hi, I can't log in. The screen says my password is wrong."
+    },
+    {
+     "s": "Man",
+     "t": "It might be too old. Passwords expire every ninety days."
+    },
+    {
+     "s": "Woman",
+     "t": "Oh, I didn't know that."
+    },
+    {
+     "s": "Man",
+     "t": "No problem. I will reset it for you now."
+    }
+   ],
+   "k": "여자: 안녕하세요, 로그인이 안 돼요. 화면에 비밀번호가 틀렸다고 나와요.\n남자: 비밀번호가 너무 오래된 것일 수도 있어요. 비밀번호는 90일마다 만료돼요.\n여자: 아, 몰랐어요.\n남자: 괜찮아요. 지금 재설정해 드릴게요."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat should listeners do before they leave?",
+   "options": [
+    "Save their files and log out",
+    "Install new software",
+    "Call a technician",
+    "Restart the server"
+   ],
+   "answer": 0,
+   "explain": "화자가 'Please save your files and log out before you leave.'라고 했으므로 'Save their files and log out'이 정답입니다. 서버 중단은 안내일 뿐 직원이 서버를 재시작하라는 말은 없습니다.",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Attention, all staff. The email server will be down tonight from nine until midnight. You may not be able to send messages during that time. Please save your files and log out before you leave. Thank you."
+    }
+   ],
+   "k": "직원 여러분께 알려 드립니다. 오늘 밤 9시부터 자정까지 이메일 서버가 중단됩니다. 그 시간 동안에는 메시지를 보내지 못할 수도 있습니다. 퇴근하기 전에 파일을 저장하고 로그아웃해 주세요. 감사합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThere isn't ------- wrong with the network.",
+   "options": [
+    "something",
+    "anything",
+    "nothing",
+    "everyone"
+   ],
+   "answer": 1,
+   "explain": "부정문(isn't)에서는 anything을 쓰므로 anything이 정답입니다. nothing은 not과 함께 쓰면 이중 부정이 되어 틀리고, something은 긍정문에 쓰는 말이며, everyone은 사람을 가리켜 의미가 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe update ------- take about an hour.",
+   "options": [
+    "might to",
+    "mights",
+    "is might",
+    "might"
+   ],
+   "answer": 3,
+   "explain": "조동사 뒤에는 동사원형이 오므로 might가 정답입니다. 'might to'는 조동사 뒤에 to를 붙인 오류이고, 'mights'는 조동사에 -s를 붙인 오류이며, 'is might'는 be동사를 함께 쓴 오류입니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease ------- your laptop and try again.",
+   "options": [
+    "virus",
+    "keyboard",
+    "restart",
+    "backup"
+   ],
+   "answer": 2,
+   "explain": "노트북을 다시 켜서 시도해 보라는 문맥이므로 동사 restart가 정답입니다. virus, keyboard, backup은 명사라서 동사 자리에 들어갈 수 없습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nA ------- will come to fix the printer this afternoon.",
+   "options": [
+    "technician",
+    "password",
+    "software",
+    "connection"
+   ],
+   "answer": 0,
+   "explain": "프린터를 고치러 오는 사람이므로 technician이 정답입니다. password, software, connection은 사람이 아니라서 'come to fix'의 주어가 될 수 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhen may employees be unable to use email?",
+   "options": [
+    "Friday morning",
+    "Friday afternoon",
+    "Saturday morning",
+    "From Saturday night to Sunday morning"
+   ],
+   "answer": 3,
+   "explain": "공지에 'this Saturday from 8 p.m. until 6 a.m. on Sunday'에 이메일을 못 쓸 수도 있다고 했으므로 'From Saturday night to Sunday morning'이 정답입니다. 금요일은 점검 전에 준비하는 날입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat should staff do before they leave on Friday?",
+   "options": [
+    "Install new software",
+    "Call the help desk",
+    "Save their files and make a backup",
+    "Restart their laptops"
+   ],
+   "answer": 2,
+   "explain": "공지에 'Save your files and make a backup.'이라고 했으므로 'Save their files and make a backup'이 정답입니다. 노트북 재시작은 월요일 아침에 하라고 했으므로 금요일 할 일이 아닙니다."
+  }
+ ]
+}

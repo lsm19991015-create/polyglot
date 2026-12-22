@@ -1,0 +1,401 @@
+{
+ "no": 43,
+ "title": "고객 문의 응대",
+ "title_en": "Answering a Customer's Question",
+ "goal": "고객의 확인 질문에 알맞게 대답할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "부정의문문 Don't you ~? / Isn't it ~? (확인 질문)",
+   "meaning": "~하지 않나요? ~이지 않나요? (확인·놀람)",
+   "explain": "부정의문문은 be동사나 do/does를 not과 줄여 문장 앞에 놓고 '~하지 않나요?'라고 확인할 때 씁니다: Isn't it under warranty? / Don't you have the receipt? 대답은 질문의 형태가 아니라 사실에 따라 합니다. 사실이 그렇다면 Yes, it is. / Yes, I do.이고, 그렇지 않다면 No, it isn't. / No, I don't.입니다. 한국어에서는 '보증 기간 아니에요?'에 '네(= 아니에요)'라고 답할 수 있어서 영어에서 Yes와 No를 반대로 말하는 실수가 잦습니다. TOEIC Part 2에서는 Isn't the manual in the box?에 Yes, it is. / No, it's on the website.처럼 사실을 말하는 응답이 정답이 됩니다. be동사 질문에는 be동사로, 일반동사 질문에는 do/does로 답해야 하며 ×Yes, it does.처럼 짝이 맞지 않는 응답이 함정으로 나옵니다.",
+   "examples": [
+    {
+     "t": "Isn't it under warranty?",
+     "p": "",
+     "k": "그건 보증 기간 안이지 않나요?"
+    },
+    {
+     "t": "Don't you have the receipt?",
+     "p": "",
+     "k": "영수증이 없으세요?"
+    },
+    {
+     "t": "Aren't the batteries in the box?",
+     "p": "",
+     "k": "배터리는 상자 안에 있지 않나요?"
+    },
+    {
+     "t": "Doesn't the charger work?",
+     "p": "",
+     "k": "충전기가 작동하지 않나요?"
+    }
+   ]
+  },
+  {
+   "pattern": "부가의문문 ~, isn't it? / ~, don't you? (Part 2 대답)",
+   "meaning": "~죠, 그렇지 않나요? (사실 확인)",
+   "explain": "부가의문문은 평서문 끝에 짧은 의문문을 붙여 이미 아는 내용을 확인하거나 동의를 구하는 표현입니다. 규칙은 두 가지입니다. 앞 문장이 긍정이면 부정 꼬리(It is new, isn't it?), 부정이면 긍정 꼬리(It is not new, is it?)를 붙이고, 꼬리의 동사는 앞 문장의 동사에 맞춥니다. be동사는 be동사, 일반동사는 do/does(You need it, don't you? / She works here, doesn't she?)입니다. 꼬리의 주어는 항상 대명사(it, they, you, he, she)로 바꿉니다. TOEIC Part 2에서는 평서문 + 꼬리 질문에 Yes, it is. / Yes, I do. / No, it isn't.처럼 사실을 말하는 대답이 정답이고, 꼬리와 시제나 동사가 맞지 않는 응답이 오답입니다. ×It is new, is it?처럼 긍정 + 긍정은 틀린 짝이므로 주의하세요.",
+   "examples": [
+    {
+     "t": "The phone is new, isn't it?",
+     "p": "",
+     "k": "그 휴대전화는 새것이죠?"
+    },
+    {
+     "t": "You need a charger, don't you?",
+     "p": "",
+     "k": "충전기가 필요하시죠?"
+    },
+    {
+     "t": "The store opens at nine, doesn't it?",
+     "p": "",
+     "k": "매장은 9시에 문을 열죠?"
+    },
+    {
+     "t": "The screen is not broken, is it?",
+     "p": "",
+     "k": "화면은 깨지지 않았죠?"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "question",
+   "r": "",
+   "k": "(명) 질문, 문의"
+  },
+  {
+   "w": "problem",
+   "r": "",
+   "k": "(명) 문제"
+  },
+  {
+   "w": "warranty",
+   "r": "",
+   "k": "(명) 품질 보증(서)"
+  },
+  {
+   "w": "repair",
+   "r": "",
+   "k": "(동) 수리하다"
+  },
+  {
+   "w": "replace",
+   "r": "",
+   "k": "(동) 교체하다"
+  },
+  {
+   "w": "battery",
+   "r": "",
+   "k": "(명) 배터리"
+  },
+  {
+   "w": "screen",
+   "r": "",
+   "k": "(명) 화면"
+  },
+  {
+   "w": "charger",
+   "r": "",
+   "k": "(명) 충전기"
+  },
+  {
+   "w": "model",
+   "r": "",
+   "k": "(명) 모델, 기종"
+  },
+  {
+   "w": "manual",
+   "r": "",
+   "k": "(명) 사용 설명서"
+  },
+  {
+   "w": "technical support",
+   "r": "",
+   "k": "(명) 기술 지원"
+  },
+  {
+   "w": "broken",
+   "r": "",
+   "k": "(형) 고장 난, 깨진"
+  },
+  {
+   "w": "refund",
+   "r": "",
+   "k": "(명) 환불"
+  },
+  {
+   "w": "receipt",
+   "r": "",
+   "k": "(명) 영수증"
+  },
+  {
+   "w": "contact",
+   "r": "",
+   "k": "(동) 연락하다"
+  },
+  {
+   "w": "work",
+   "r": "",
+   "k": "(동) 작동하다"
+  },
+  {
+   "w": "free",
+   "r": "",
+   "k": "(형) 무료의"
+  },
+  {
+   "w": "update",
+   "r": "",
+   "k": "(동/명) 업데이트(하다)"
+  },
+  {
+   "w": "store hours",
+   "r": "",
+   "k": "(명) 영업시간"
+  },
+  {
+   "w": "help desk",
+   "r": "",
+   "k": "(명) 안내·지원 데스크"
+  }
+ ],
+ "dialogue": {
+  "scene": "갤럭시 폰즈(Galaxy Phones) 매장 카운터에서 고객지원 직원 잉그리드 올센(Ingrid Olsen)이 고객 툰데 바카레(Tunde Bakare)의 질문에 답하고 있습니다.",
+  "lines": [
+   {
+    "s": "Ingrid",
+    "t": "Welcome to the Galaxy Phones help desk. How can I help you?",
+    "p": "",
+    "k": "갤럭시 폰즈 고객지원 데스크에 오신 것을 환영합니다. 무엇을 도와 드릴까요?"
+   },
+   {
+    "s": "Tunde",
+    "t": "Hi. I have a problem with my phone. The screen is broken.",
+    "p": "",
+    "k": "안녕하세요. 휴대전화에 문제가 있어요. 화면이 깨졌어요."
+   },
+   {
+    "s": "Ingrid",
+    "t": "I am sorry to hear that. Isn't it still under warranty?",
+    "p": "",
+    "k": "안타깝네요. 아직 보증 기간 안이지 않나요?"
+   },
+   {
+    "s": "Tunde",
+    "t": "Yes, it is. I bought it two months ago. I have the receipt here.",
+    "p": "",
+    "k": "네, 맞아요. 두 달 전에 샀어요. 여기 영수증이 있습니다."
+   },
+   {
+    "s": "Ingrid",
+    "t": "Great. This is the Nova 5 model, isn't it?",
+    "p": "",
+    "k": "좋아요. 이건 노바 5 모델이죠?"
+   },
+   {
+    "s": "Tunde",
+    "t": "Yes, it is. Can you repair it? Don't you fix screens here?",
+    "p": "",
+    "k": "네, 맞아요. 수리해 주실 수 있나요? 여기서 화면 수리하지 않나요?"
+   },
+   {
+    "s": "Ingrid",
+    "t": "We do. Repairs are free under the warranty, but they take three days. You need your phone this week, don't you?",
+    "p": "",
+    "k": "합니다. 보증 기간에는 수리가 무료지만 사흘 걸려요. 이번 주에 휴대전화가 필요하시죠?"
+   },
+   {
+    "s": "Tunde",
+    "t": "Yes, I do. I need it for work. Can you replace it today?",
+    "p": "",
+    "k": "네, 필요해요. 일할 때 써야 해서요. 오늘 교체해 주실 수 있나요?"
+   },
+   {
+    "s": "Ingrid",
+    "t": "Yes, we can. The battery and the charger are fine, aren't they?",
+    "p": "",
+    "k": "네, 가능합니다. 배터리와 충전기는 괜찮죠?"
+   },
+   {
+    "s": "Tunde",
+    "t": "Yes, they are. Is there a manual for the new phone?",
+    "p": "",
+    "k": "네, 괜찮아요. 새 휴대전화 설명서도 있나요?"
+   },
+   {
+    "s": "Ingrid",
+    "t": "Yes, it is in the box. Please update the phone tonight. If you have any other questions, contact technical support. Our store hours are on the wall.",
+    "p": "",
+    "k": "네, 상자 안에 있어요. 오늘 밤에 휴대전화를 업데이트해 주세요. 다른 문의가 있으면 기술 지원에 연락하세요. 영업시간은 벽에 붙어 있습니다."
+   }
+  ]
+ },
+ "reading": {
+  "title": "웹페이지: 자주 묻는 질문(FAQ)",
+  "text": "Galaxy Phones – Frequently Asked Questions\n\nQ: Is my phone under warranty?\nA: Yes. All phones have a one-year warranty.\n\nQ: Is the repair free?\nA: Yes, repairs are free under the warranty. We can also replace a broken screen or a battery.\n\nQ: Can I get a refund?\nA: You can get a refund within 14 days if the phone does not work. Please bring the box and the charger.\n\nQ: Where can I find the manual?\nA: The manual is in the box. You can also read it on our website.\n\nQ: How can I contact technical support?\nA: Call 555-0178 from 9 a.m. to 8 p.m. These are also our store hours.",
+  "p": "",
+  "k": "갤럭시 폰즈 – 자주 묻는 질문\n\n질문: 제 휴대전화는 보증 기간 안인가요?\n답변: 네. 모든 휴대전화에는 1년 보증이 있습니다.\n\n질문: 수리는 무료인가요?\n답변: 네, 보증 기간에는 수리가 무료입니다. 깨진 화면이나 배터리도 교체해 드릴 수 있습니다.\n\n질문: 환불받을 수 있나요?\n답변: 휴대전화가 작동하지 않으면 14일 안에 환불받을 수 있습니다. 상자와 충전기를 가져오세요.\n\n질문: 설명서는 어디에 있나요?\n답변: 설명서는 상자 안에 있습니다. 저희 웹사이트에서도 읽으실 수 있습니다.\n\n질문: 기술 지원에 어떻게 연락하나요?\n답변: 오전 9시부터 오후 8시까지 555-0178로 전화하세요. 이 시간이 저희 영업시간이기도 합니다."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 직원이 매장 카운터에서 손님에게 휴대전화를 보여 주고 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 3,
+   "explain": "직원이 손님에게 휴대전화를 보여 주고 있으므로 (D) 'A clerk is showing a phone to a customer.'가 정답입니다. (C)는 키보드를 치는 동작이고, (A)와 (B)는 사진의 장면과 관련이 없습니다.",
+   "script": [
+    {
+     "t": "(A) A clerk is washing a window."
+    },
+    {
+     "t": "(B) Some people are waiting for a bus."
+    },
+    {
+     "t": "(C) A customer is typing on a keyboard."
+    },
+    {
+     "t": "(D) A clerk is showing a phone to a customer."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "I bought it on Monday.",
+    "Yes, here it is.",
+    "Yes, it does.",
+    "It is free."
+   ],
+   "answer": 1,
+   "explain": "부가의문문으로 영수증이 있는지 확인하는 질문이므로 'Yes, here it is.'가 알맞습니다. 'I bought it on Monday.'는 구입 시기를 말해 확인 질문에 답하지 않고, 'Yes, it does.'는 동사가 질문과 맞지 않습니다.",
+   "script": [
+    {
+     "t": "You have the receipt, don't you?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the store do?",
+   "options": [
+    "Give a refund",
+    "Charge a fee",
+    "Replace the battery",
+    "Update the laptop"
+   ],
+   "answer": 2,
+   "explain": "여자가 'We can replace it for free.'라고 했으므로 'Replace the battery'가 정답입니다. 환불, 요금 청구, 업데이트는 대화에 나오지 않습니다.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "My laptop battery does not work. Isn't it under warranty?"
+    },
+    {
+     "s": "Woman",
+     "t": "Yes, it is. We can replace it for free."
+    },
+    {
+     "s": "Man",
+     "t": "That is great. When can I get it?"
+    },
+    {
+     "s": "Woman",
+     "t": "Please come back on Friday."
+    }
+   ],
+   "k": "남자: 제 노트북 배터리가 작동하지 않아요. 보증 기간 안이지 않나요?\n여자: 네, 맞습니다. 무료로 교체해 드릴 수 있어요.\n남자: 잘됐네요. 언제 받을 수 있나요?\n여자: 금요일에 다시 와 주세요."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- the manual in the box? Yes, it is.",
+   "options": [
+    "Isn't",
+    "Don't",
+    "Doesn't",
+    "Aren't"
+   ],
+   "answer": 0,
+   "explain": "주어가 단수 the manual이고 be동사로 답하므로 Isn't가 알맞습니다. Aren't는 복수 주어에, Don't와 Doesn't는 일반동사 질문에 씁니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nYou need a new charger, ------- ?",
+   "options": [
+    "do you",
+    "don't you",
+    "aren't you",
+    "isn't it"
+   ],
+   "answer": 1,
+   "explain": "앞 문장이 긍정이고 일반동사 need이므로 부정 꼬리 don't you가 정답입니다. do you는 긍정 + 긍정이라 틀리고, aren't you와 isn't it은 동사나 주어가 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe phone is under warranty, ------- ?",
+   "options": [
+    "doesn't it",
+    "isn't it",
+    "don't you",
+    "is it"
+   ],
+   "answer": 1,
+   "explain": "be동사 긍정문의 꼬리는 isn't it입니다. doesn't it은 일반동사에 쓰고, is it은 긍정 + 긍정이라 틀리며, don't you는 주어가 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDon't you have the receipt? ------- , I have it here.",
+   "options": [
+    "Yes",
+    "No",
+    "Not",
+    "Never"
+   ],
+   "answer": 0,
+   "explain": "영수증이 있다는 사실이므로 Yes로 답합니다. 한국어의 '아니요'처럼 No를 쓰면 영수증이 없다는 뜻이 되어 뒤 문장과 모순됩니다. Not과 Never는 대답 형태가 아닙니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease ------- technical support if the phone does not work.",
+   "options": [
+    "repair",
+    "update",
+    "replace",
+    "contact"
+   ],
+   "answer": 3,
+   "explain": "'기술 지원에 연락하다'라는 뜻이므로 contact가 정답입니다. repair와 replace는 기기에 쓰는 동사이고 update는 소프트웨어에 쓰므로 technical support와 어울리지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat can customers do within 14 days if the phone does not work?",
+   "options": [
+    "Get a new warranty",
+    "Call technical support",
+    "Get a refund",
+    "Read the manual"
+   ],
+   "answer": 2,
+   "explain": "FAQ에 'You can get a refund within 14 days if the phone does not work.'라고 나와 있으므로 'Get a refund'가 정답입니다. 기술 지원 전화는 시간만 안내되어 있고 14일 조건과는 관계가 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhere can customers find the manual?",
+   "options": [
+    "In the box",
+    "On the receipt",
+    "At the help desk",
+    "On the phone screen"
+   ],
+   "answer": 0,
+   "explain": "'The manual is in the box.'라고 했으므로 'In the box'가 정답입니다. 웹사이트에서도 읽을 수 있다고 했지만 보기에는 없고, 영수증과 고객지원 데스크는 언급되지 않았습니다."
+  }
+ ]
+}

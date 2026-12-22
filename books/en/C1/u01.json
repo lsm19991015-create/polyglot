@@ -34,7 +34,7 @@
     {
       "pattern": "본동사 vs 준동사 (절의 동사 개수 세기)",
       "meaning": "한 문장(절)에는 본동사가 하나만 있어야 하며, 나머지 동사 형태는 분사·to부정사·동명사 같은 준동사이다",
-      "explain": "문장에 이미 본동사가 있으면 빈칸에는 또 다른 정동사(was prepared, has prepared)를 넣을 수 없고, 앞 명사를 꾸미는 분사(prepared, preparing)나 to부정사가 들어가야 합니다. 'The resolution ------- by the audit committee was approved'에서는 was approved가 본동사이므로 빈칸은 수식어 자리이고, 수동 의미의 과거분사 prepared가 정답입니다. 반대로 문장에 본동사가 하나도 없다면 빈칸이 정동사 자리이므로 -ing나 to부정사를 고르면 오답입니다. 분사의 능동/수동은 수식받는 명사와의 관계로 정하며(Shareholders attending the meeting = 참석하는 주주, the report prepared by = 작성된 보고서), 뒤에 목적어가 있으면 현재분사, by + 행위자나 부사가 오면 과거분사입니다. 한국어에는 이 구분이 없어서 ×The proposal was discussed was rejected처럼 동사를 두 개 쓰는 실수가 많습니다. 먼저 절 안의 동사를 세어 보세요.",
+      "explain": "문장에 이미 본동사가 있으면 빈칸에는 또 다른 정동사(was prepared, has prepared)를 넣을 수 없고, 앞 명사를 꾸미는 분사(prepared, preparing)나 to부정사가 들어가야 합니다. 'The resolution ------- by the audit committee was approved'에서는 was approved가 본동사이므로 빈칸은 수식어 자리이고, 수동 의미의 과거분사 prepared가 정답입니다. 반대로 문장에 본동사가 하나도 없다면 빈칸이 정동사 자리이므로 -ing나 to부정사를 고르면 오답입니다. 분사의 능동/수동은 수식받는 명사와의 관계로 정하며(Shareholders attending the meeting = 참석하는 주주, the report prepared by = 작성된 보고서), 타동사라면 뒤에 목적어가 있을 때 현재분사, 목적어 없이 by + 행위자가 오면 과거분사인 경우가 대부분입니다. 한국어에는 이 구분이 없어서 ×The proposal was discussed was rejected처럼 동사를 두 개 쓰는 실수가 많습니다. 먼저 절 안의 동사를 세어 보세요.",
       "examples": [
         {
           "t": "Shareholders attending the meeting must present photo identification at registration.",
@@ -270,7 +270,7 @@
         "I have already confirmed my flight to Boston."
       ],
       "answer": 0,
-      "explain": "'Has the quorum been confirmed?'는 정족수 충족 여부를 묻는 질문이므로 '발행 주식의 절반 이상이 참석했다'고 답한 Yes, more than half of the outstanding shares are represented.가 자연스럽습니다. The dividend was announced last quarter.는 financial 어휘가 겹치는 함정이지만 질문과 무관합니다.",
+      "explain": "'Has the quorum been confirmed?'는 정족수 충족 여부를 묻는 질문이므로 '발행 주식의 절반 이상이 참석했다'고 답한 Yes, more than half of the outstanding shares are represented.가 자연스럽습니다. The dividend was announced last quarter.는 주주총회 관련 어휘를 이용한 함정일 뿐 정족수와는 무관합니다.",
       "script": [
         {
           "t": "Has the quorum been confirmed for tomorrow's meeting?"
@@ -326,10 +326,10 @@
       "script": [
         {
           "s": "Speaker",
-          "t": "Good morning, shareholders, and welcome to our annual meeting. Before we begin voting, a few reminders. The ballots you received at the registration desk should be marked with one box for each of the four items. If you prefer not to vote on an item, simply write the word \"abstain\" beside it; your ballot will still count toward the quorum. Ushers will collect the ballots at eleven thirty, and the results will be announced after lunch."
+          "t": "Good morning, shareholders, and welcome to our annual meeting. Before we begin voting, a few reminders. On the ballot you received at the registration desk, please mark one box for each of the four items. If you prefer not to vote on an item, simply write the word \"abstain\" beside it; your ballot will still count toward the quorum. Ushers will collect the ballots at eleven thirty, and the results will be announced after lunch."
         }
       ],
-      "k": "안녕하세요, 주주 여러분. 정기 주주총회에 오신 것을 환영합니다. 투표를 시작하기 전에 몇 가지 안내를 드리겠습니다. 등록 데스크에서 받으신 투표용지에는 네 개의 안건마다 한 칸씩 표시해 주세요. 어떤 안건에 투표하고 싶지 않으시면 그 옆에 \"abstain(기권)\"이라고 적으시면 됩니다. 그래도 그 투표용지는 정족수에 포함됩니다. 안내원이 11시 30분에 투표용지를 걷을 것이며, 결과는 점심 식사 후에 발표됩니다."
+      "k": "안녕하세요, 주주 여러분. 정기 주주총회에 오신 것을 환영합니다. 투표를 시작하기 전에 몇 가지 안내를 드리겠습니다. 등록 데스크에서 받으신 투표용지에 네 개의 안건마다 한 칸씩 표시해 주세요. 어떤 안건에 투표하고 싶지 않으시면 그 옆에 \"abstain(기권)\"이라고 적으시면 됩니다. 그래도 그 투표용지는 정족수에 포함됩니다. 안내원이 11시 30분에 투표용지를 걷을 것이며, 결과는 점심 식사 후에 발표됩니다."
     },
     {
       "type": "grammar",
@@ -401,7 +401,7 @@
         "A person who first bought shares on 5 March"
       ],
       "answer": 3,
-      "explain": "공지에는 'Only shareholders who owned shares at the close of business on 1 March are entitled to vote'라고 되어 있으므로 3월 5일에 처음 주식을 산 사람은 의결권이 없습니다. 참석할 수 없는 주주는 대리인(proxy)을 지정할 수 있고, 기권도 투표 참여에 포함되며, 신탁 대표자는 위임 권한 확인서를 내면 되므로 나머지는 모두 해당되지 않습니다."
+      "explain": "공지에는 'Only shareholders who owned shares at the close of business on 1 March are entitled to vote'라고 되어 있으므로 3월 5일에 처음 주식을 산 사람은 의결권이 없습니다. 참석하지 못하는 주주는 대리인을 지정하면 되고, 기권할 사람도 의결권 자체는 있으며, 신탁 대표자는 위임 권한 확인서를 내면 됩니다."
     },
     {
       "type": "reading",
@@ -413,7 +413,7 @@
         "By registering before 9:00 a.m."
       ],
       "answer": 1,
-      "explain": "공지는 'may revoke it by delivering a written notice ... or by casting a ballot in person at the meeting'라고 밝힙니다. 따라서 직접 투표하는 것이 정답입니다. 전화 연락은 허용된 방법이 아니고(서면 통지여야 함), 오전 9시 등록은 신분 확인 절차일 뿐 위임 철회와 관계가 없습니다."
+      "explain": "공지는 'may revoke it by delivering a written notice ... or by casting a ballot in person at the meeting'라고 밝힙니다. 따라서 직접 투표하는 것이 정답입니다. By calling Meridian Transfer Services on 16 April은 서면 통지가 아니라 전화이므로 틀리고, By registering before 9:00 a.m.은 등록 절차일 뿐 위임 철회와 무관합니다."
     }
   ]
 }

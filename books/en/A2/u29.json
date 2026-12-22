@@ -1,0 +1,389 @@
+{
+ "no": 29,
+ "title": "재고 정리",
+ "title_en": "Taking Inventory",
+ "goal": "등위접속사와 상관접속사로 같은 형태의 말을 연결할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "and/but/or 병렬 구조 (같은 품사·형태 연결)",
+   "meaning": "and, but, or는 같은 품사와 같은 형태의 말을 연결한다",
+   "explain": "and(그리고), but(그러나), or(또는)는 문법적으로 같은 역할을 하는 말을 연결한다. 명사는 명사끼리, 동사원형은 동사원형끼리, 형용사는 형용사끼리 이어야 한다: Please count the boxes, update the record, and restock the shelves. 세 개 이상을 나열할 때는 마지막 항목 앞에 and를 쓰고 앞의 형태를 그대로 맞춘다. Part 5에서는 접속사 앞에 나온 말의 형태를 보고 빈칸의 형태를 정하는 문제가 자주 나온다. 예를 들어 앞이 count와 update라면 빈칸에는 restock이 알맞고, restocking이나 to restock은 형태가 맞지 않는다. 한국어에서는 '세고, 갱신하고, 채워 놓는다'처럼 어미가 달라도 자연스러워서 ×count the boxes, updating the record, and restocked처럼 형태를 섞는 실수를 하기 쉽다.",
+   "examples": [
+    {
+     "t": "Please count the boxes and update the record.",
+     "p": "",
+     "k": "상자를 세고 기록을 갱신해 주세요."
+    },
+    {
+     "t": "The storeroom is clean but crowded.",
+     "p": "",
+     "k": "보관실은 깨끗하지만 비좁습니다."
+    },
+    {
+     "t": "You can pay by credit card or by bank transfer.",
+     "p": "",
+     "k": "신용카드나 계좌 이체로 결제하실 수 있습니다."
+    },
+    {
+     "t": "We checked the shelves, counted the cartons, and verified the labels.",
+     "p": "",
+     "k": "우리는 선반을 살피고 상자를 세고 라벨을 확인했습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "both A and B / either A or B / neither A nor B",
+   "meaning": "상관접속사는 짝이 정해져 있고 A와 B의 형태가 같아야 한다",
+   "explain": "both A and B(A와 B 둘 다), either A or B(A 또는 B 중 하나), neither A nor B(A도 B도 아닌)는 짝이 정해진 상관접속사다. 짝을 바꾸면 틀리므로 ×both A or B, ×either A and B, ×neither A or B가 Part 5의 대표적인 함정이다. 또 A와 B는 같은 품사와 형태여야 한다: both the supplier and the manager, either by phone or by email. 주어에 쓰일 때 both A and B는 복수 동사를 받고, either A or B와 neither A nor B는 B에 맞춰 동사를 쓴다. Part 5에서는 빈칸 앞의 both, either, neither만 보고 and, or, nor 중 짝을 고르는 문제가 많다. 한국어로는 neither가 '둘 다 ~않다'라서 이미 부정의 뜻을 포함하는데 ×neither A nor B not처럼 not을 또 붙이는 실수도 흔하다.",
+   "examples": [
+    {
+     "t": "Both the supplier and our manager approved the order.",
+     "p": "",
+     "k": "공급업체와 우리 관리자 모두 주문을 승인했습니다."
+    },
+    {
+     "t": "You can contact us either by phone or by email.",
+     "p": "",
+     "k": "전화나 이메일 중 한 가지로 연락하실 수 있습니다."
+    },
+    {
+     "t": "Neither the red boxes nor the blue boxes match the record.",
+     "p": "",
+     "k": "빨간 상자도 파란 상자도 기록과 맞지 않습니다."
+    },
+    {
+     "t": "We need either a new shelf or a larger storeroom.",
+     "p": "",
+     "k": "우리에게는 새 선반이나 더 큰 보관실 중 하나가 필요합니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "inventory",
+   "r": "",
+   "k": "(명) 재고 (조사), 재고 목록"
+  },
+  {
+   "w": "stock",
+   "r": "",
+   "k": "(명) 재고(품)"
+  },
+  {
+   "w": "count",
+   "r": "",
+   "k": "(동) 세다"
+  },
+  {
+   "w": "shelf",
+   "r": "",
+   "k": "(명) 선반"
+  },
+  {
+   "w": "missing",
+   "r": "",
+   "k": "(형) 없어진, 누락된"
+  },
+  {
+   "w": "shortage",
+   "r": "",
+   "k": "(명) 부족"
+  },
+  {
+   "w": "surplus",
+   "r": "",
+   "k": "(명) 잉여, 초과분"
+  },
+  {
+   "w": "restock",
+   "r": "",
+   "k": "(동) 재고를 다시 채우다"
+  },
+  {
+   "w": "quantity",
+   "r": "",
+   "k": "(명) 수량"
+  },
+  {
+   "w": "item",
+   "r": "",
+   "k": "(명) 품목, 물품"
+  },
+  {
+   "w": "label",
+   "r": "",
+   "k": "(명) 라벨, 표시"
+  },
+  {
+   "w": "record",
+   "r": "",
+   "k": "(명) 기록"
+  },
+  {
+   "w": "discrepancy",
+   "r": "",
+   "k": "(명) 불일치"
+  },
+  {
+   "w": "storeroom",
+   "r": "",
+   "k": "(명) 보관실"
+  },
+  {
+   "w": "supplier",
+   "r": "",
+   "k": "(명) 공급업체"
+  },
+  {
+   "w": "order",
+   "r": "",
+   "k": "(동) 주문하다"
+  },
+  {
+   "w": "update",
+   "r": "",
+   "k": "(동) 갱신하다"
+  },
+  {
+   "w": "verify",
+   "r": "",
+   "k": "(동) 확인하다, 검증하다"
+  },
+  {
+   "w": "carton",
+   "r": "",
+   "k": "(명) 상자, 판지 상자"
+  },
+  {
+   "w": "misplace",
+   "r": "",
+   "k": "(동) 엉뚱한 곳에 두다"
+  }
+ ],
+ "dialogue": {
+  "scene": "리지웨이 도매의 재고 담당 직원 알리유 무사와 커스틴 홀름이 상자를 세는 동안 매니저 루시아 퀘일이 문자 메시지를 보내 상황을 묻고 있다.",
+  "lines": [
+   {
+    "s": "Aliyu",
+    "t": "Kirsten, I counted forty cartons on shelf B, but the inventory record says forty-five.",
+    "p": "",
+    "k": "커스틴, 제가 B 선반에서 상자를 40개 셌는데 재고 기록에는 45개라고 되어 있어요."
+   },
+   {
+    "s": "Kirsten",
+    "t": "Let's verify both the labels and the record. Maybe somebody misplaced five cartons.",
+    "p": "",
+    "k": "라벨과 기록을 둘 다 확인해 봐요. 누가 상자 다섯 개를 엉뚱한 곳에 뒀을지도 몰라요."
+   },
+   {
+    "s": "Lucia",
+    "t": "Text message: How is the count going? I need either the final number or a list of discrepancies by noon.",
+    "p": "",
+    "k": "문자: 재고 조사는 어떻게 되고 있나요? 정오까지 최종 수량이나 불일치 목록 중 하나가 필요해요."
+   },
+   {
+    "s": "Aliyu",
+    "t": "We are checking the storeroom now. Neither the blue boxes nor the red boxes match the record.",
+    "p": "",
+    "k": "지금 보관실을 확인하고 있어요. 파란 상자도 빨간 상자도 기록과 맞지 않아요."
+   },
+   {
+    "s": "Kirsten",
+    "t": "The notebooks are correct, but the staplers are missing. We have a shortage of five cartons.",
+    "p": "",
+    "k": "공책은 맞는데 스테이플러가 없어요. 상자 다섯 개가 부족해요."
+   },
+   {
+    "s": "Lucia",
+    "t": "Text message: Please update the record and order more staplers from the supplier.",
+    "p": "",
+    "k": "문자: 기록을 갱신하고 공급업체에 스테이플러를 더 주문해 주세요."
+   },
+   {
+    "s": "Aliyu",
+    "t": "Okay. We also have a surplus of paper clips, so we should order neither paper clips nor tape this month.",
+    "p": "",
+    "k": "알겠어요. 종이 클립은 남아돌아서 이번 달에는 클립도 테이프도 주문하지 않는 게 좋겠어요."
+   },
+   {
+    "s": "Kirsten",
+    "t": "Good point. Let's check the quantity of each item, record it, and restock the shelves.",
+    "p": "",
+    "k": "좋은 생각이에요. 각 품목의 수량을 확인하고 기록한 뒤 선반을 다시 채워요."
+   },
+   {
+    "s": "Lucia",
+    "t": "Text message: Great. Please send me both the stock list and the order form this afternoon.",
+    "p": "",
+    "k": "문자: 좋아요. 오늘 오후에 재고 목록과 주문서를 둘 다 보내 주세요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "문자 메시지: 사라진 재고 확인",
+  "p": "",
+  "text": "Lucia Quayle, 9:05 A.M.\nGood morning. Please count the stock in Storeroom 2 and send me the numbers by noon.\n\nAliyu Musa, 10:20 A.M.\nWe finished shelves A and B. The quantity of notebooks is correct, but five cartons of staplers are missing.\n\nKirsten Holm, 10:25 A.M.\nBoth the record and the labels show 45 cartons. We counted only 40.\n\nLucia Quayle, 10:40 A.M.\nPlease look in the shipping area too. Staplers are either there or in Storeroom 3. Sometimes new items are misplaced.\n\nAliyu Musa, 11:15 A.M.\nWe found three cartons in Storeroom 3. Two are still missing.\n\nKirsten Holm, 11:20 A.M.\nThere is also a surplus of paper clips. We have 60 extra boxes.\n\nLucia Quayle, 11:30 A.M.\nThanks. I will call the supplier about the shortage and verify the order. Please update the inventory record, and restock the shelves when the delivery arrives.",
+  "k": "루시아 퀘일, 오전 9:05\n좋은 아침이에요. 2번 보관실의 재고를 세어서 정오까지 수치를 보내 주세요.\n\n알리유 무사, 오전 10:20\nA, B 선반은 끝냈습니다. 공책 수량은 맞는데 스테이플러 상자 다섯 개가 없습니다.\n\n커스틴 홀름, 오전 10:25\n기록과 라벨 모두 45상자로 되어 있는데, 저희가 센 건 40상자뿐입니다.\n\n루시아 퀘일, 오전 10:40\n출하 구역도 살펴봐 주세요. 스테이플러는 거기 아니면 3번 보관실에 있을 거예요. 새 물품이 엉뚱한 곳에 놓일 때가 있거든요.\n\n알리유 무사, 오전 11:15\n3번 보관실에서 상자 세 개를 찾았습니다. 두 개는 아직 없습니다.\n\n커스틴 홀름, 오전 11:20\n종이 클립은 남아돕니다. 여분이 60상자 있습니다.\n\n루시아 퀘일, 오전 11:30\n고마워요. 제가 공급업체에 부족분을 문의하고 주문을 확인할게요. 재고 기록을 갱신하고, 배송이 오면 선반을 다시 채워 주세요."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 창고 선반 앞에서 직원이 상자를 하나씩 세며 손에 든 태블릿에 기록하고 있다.",
+   "script": [
+    {
+     "t": "(A) A worker is counting boxes on a shelf."
+    },
+    {
+     "t": "(B) Some customers are choosing clothes."
+    },
+    {
+     "t": "(C) A truck is being washed."
+    },
+    {
+     "t": "(D) Two people are shaking hands."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 0,
+   "explain": "직원이 선반의 상자를 세는 사진이므로 (A) A worker is counting boxes on a shelf.가 맞습니다. (D)는 사람이 등장하는 사진이라 헷갈릴 수 있지만 악수하는 장면이 아니고, (B)와 (C)는 사진에 없는 내용입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "t": "Are the staplers on the shelf or in the storeroom?"
+    }
+   ],
+   "options": [
+    "Yes, I counted them.",
+    "At about ten o'clock.",
+    "Some are on the shelf, and the rest are in the storeroom.",
+    "The label is red."
+   ],
+   "answer": 2,
+   "explain": "선반과 보관실 중 어디에 있는지 묻는 선택 의문문이므로 둘 다에 있다고 답한 'Some are on the shelf, and the rest are in the storeroom.'이 자연스럽습니다. 'Yes, I counted them.'은 or 질문에 Yes로 답해 어색하고, 'At about ten o'clock.'는 시간을 말합니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the speakers do next?",
+   "script": [
+    {
+     "s": "Man",
+     "t": "The inventory record says we have fifty cartons of paper, but I count only forty."
+    },
+    {
+     "s": "Woman",
+     "t": "Did you look in the shipping area too?"
+    },
+    {
+     "s": "Man",
+     "t": "Not yet."
+    },
+    {
+     "s": "Woman",
+     "t": "Then let's check there first, and call the supplier if the cartons are still missing."
+    }
+   ],
+   "k": "남: 재고 기록에는 종이가 50상자라고 되어 있는데 제가 세어 보니 40상자뿐이에요.\n여: 출하 구역도 살펴보셨나요?\n남: 아직이요.\n여: 그럼 거기부터 확인하고, 상자가 계속 없으면 공급업체에 전화합시다.",
+   "options": [
+    "Order new shelves",
+    "Update the labels",
+    "Call the supplier right away",
+    "Check the shipping area"
+   ],
+   "answer": 3,
+   "explain": "여자가 'let's check there first'라고 했고 there는 출하 구역이므로 'Check the shipping area'가 정답입니다. 'Call the supplier right away'는 공급업체 전화가 언급되어 헷갈리기 쉽지만 상자가 계속 없을 때에만 전화하겠다고 했습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe record shows both the quantity ------- the price of each item.",
+   "options": [
+    "or",
+    "and",
+    "but",
+    "nor"
+   ],
+   "answer": 1,
+   "explain": "both와 짝을 이루는 상관접속사는 and이므로 'both A and B'가 되어 and가 정답입니다. or, but, nor는 both와 함께 쓰지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nYou can pick up the order either at the front desk ------- at the loading dock.",
+   "options": [
+    "and",
+    "but",
+    "nor",
+    "or"
+   ],
+   "answer": 3,
+   "explain": "either와 짝을 이루는 접속사는 or이므로 'either A or B'가 되어 or가 정답입니다. and는 both와, nor는 neither와 짝을 이루고, but은 대조를 나타내므로 either와 함께 쓰지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNeither the clerks ------- the manager knew about the missing cartons.",
+   "options": [
+    "nor",
+    "or",
+    "and",
+    "but"
+   ],
+   "answer": 0,
+   "explain": "neither와 짝을 이루는 접속사는 nor이므로 'neither A nor B'가 되어 nor가 정답입니다. or는 either와, and는 both와 짝을 이루며 but도 neither와 함께 쓰지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease count the boxes, update the record, and ------- the shelves before the store opens.",
+   "options": [
+    "restocking",
+    "restocked",
+    "restock",
+    "to restock"
+   ],
+   "answer": 2,
+   "explain": "and 앞의 count, update가 동사원형이므로 같은 형태인 restock이 병렬 구조에 맞는 정답입니다. restocking, restocked, to restock은 앞의 동사원형과 형태가 달라 병렬이 깨집니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe found a ------- of fifty boxes, so we must order more from the supplier.",
+   "options": [
+    "surplus",
+    "shortage",
+    "quantity",
+    "record"
+   ],
+   "answer": 1,
+   "explain": "상자가 부족해서 더 주문해야 한다는 문맥이므로 shortage(부족)가 정답입니다. surplus는 남는 양이라서 반대 뜻이고, quantity와 record는 '부족'이라는 의미를 나타내지 못합니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 문자 메시지를 읽고 질문에 답하세요.\nHow many cartons of staplers were missing at first?",
+   "options": [
+    "Two",
+    "Three",
+    "Five",
+    "Forty-five"
+   ],
+   "answer": 2,
+   "explain": "기록은 45상자이고 실제로 센 것은 40상자이며 Aliyu가 'five cartons of staplers are missing'이라고 했으므로 Five가 정답입니다. Three는 나중에 3번 보관실에서 찾은 상자 수이고, Two는 아직 없는 상자 수입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 문자 메시지를 읽고 질문에 답하세요.\nWhere did the staff find three cartons?",
+   "options": [
+    "In Storeroom 2",
+    "In Storeroom 3",
+    "In the shipping area",
+    "At the supplier"
+   ],
+   "answer": 1,
+   "explain": "Aliyu가 11시 15분에 'We found three cartons in Storeroom 3.'이라고 했으므로 'In Storeroom 3'이 정답입니다. 'In Storeroom 2'는 처음 재고를 센 장소이고, 'In the shipping area'는 루시아가 찾아보라고 한 곳일 뿐입니다."
+  }
+ ]
+}

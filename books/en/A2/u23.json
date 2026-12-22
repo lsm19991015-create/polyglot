@@ -1,0 +1,415 @@
+{
+  "no": 23,
+  "title": "사진 속 수동태",
+  "title_en": "Passives in Photos",
+  "goal": "Part 1 사진에서 사물의 상태를 수동태로 묘사할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "is being + p.p. vs has been + p.p. (Part 1 진행 수동 vs 완료 수동)",
+      "meaning": "is being + p.p.는 지금 진행 중인 동작, has been + p.p.는 이미 끝난 상태를 나타낸다",
+      "explain": "Part 1 사진 묘사에서는 수동태의 두 가지 형태를 구별해야 한다. is/are being + p.p.는 지금 누군가가 하고 있는 동작을 말한다: A mirror is being hung on the wall.은 사진 속에 거울을 거는 사람이 보일 때 정답이 된다. has/have been + p.p.는 동작이 끝난 뒤의 상태를 말한다: The shelves have been filled.은 선반이 이미 채워진 모습일 때 쓴다. 사진에 사람이 없다면 being이 들어간 진행 수동은 대부분 오답이다. 한국인 학습자는 두 표현을 모두 '~되어 있다'로 이해해서 구별하지 못하고, ×is been hung처럼 being과 been을 섞어 쓰기도 한다. Part 5에서도 right now, at the moment는 being을, already, since는 been을 고르는 단서가 된다.",
+      "examples": [
+        {
+          "t": "A mirror is being hung on the wall.",
+          "p": "",
+          "k": "벽에 거울이 걸리고 있는 중입니다."
+        },
+        {
+          "t": "The shelves are being filled with boxes.",
+          "p": "",
+          "k": "선반이 상자로 채워지고 있는 중입니다."
+        },
+        {
+          "t": "The shelves have been filled with boxes.",
+          "p": "",
+          "k": "선반이 상자로 채워져 있습니다."
+        },
+        {
+          "t": "All of the lamps have been moved to the front.",
+          "p": "",
+          "k": "모든 조명이 앞쪽으로 옮겨져 있습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "be placed/stacked/displayed (사물 위치 묘사)",
+      "meaning": "사물의 위치와 상태는 be placed, be stacked, be displayed 등으로 묘사한다",
+      "explain": "사물이 어디에 어떤 상태로 놓여 있는지는 be + p.p.로 자주 묘사한다. 대표 동사는 place(놓다), stack(쌓다), display(진열하다), arrange(정리하다), hang(걸다), lean(기대다)이다. 뒤에는 위치를 나타내는 전치사구가 이어진다: Boxes are stacked on the shelf. / Some vases are displayed near the window. 사람이 보이지 않는 사진에서는 이런 상태 묘사의 현재형 수동이 정답인 경우가 많다. 한국인 학습자는 ×Boxes stack on the shelf.처럼 수동의 be를 빼거나 ×Boxes are stacking처럼 -ing를 쓰기 쉽다. hang(걸다)의 p.p.는 hung이라는 점과, 보통 lay(놓다)와 lie(놓여 있다)를 혼동하지 않는 것도 중요하다.",
+      "examples": [
+        {
+          "t": "Some boxes are stacked on the shelf.",
+          "p": "",
+          "k": "상자 몇 개가 선반 위에 쌓여 있습니다."
+        },
+        {
+          "t": "Several vases are displayed near the window.",
+          "p": "",
+          "k": "꽃병 몇 개가 창가 근처에 진열되어 있습니다."
+        },
+        {
+          "t": "The baskets are placed next to the counter.",
+          "p": "",
+          "k": "바구니들이 계산대 옆에 놓여 있습니다."
+        },
+        {
+          "t": "A ladder is leaning against the cabinet.",
+          "p": "",
+          "k": "사다리가 캐비닛에 기대어 있습니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "shelf",
+      "r": "",
+      "k": "(명) 선반"
+    },
+    {
+      "w": "display",
+      "r": "",
+      "k": "(동·명) 진열하다, 진열"
+    },
+    {
+      "w": "stack",
+      "r": "",
+      "k": "(동) 쌓다"
+    },
+    {
+      "w": "arrange",
+      "r": "",
+      "k": "(동) 정리하다, 배열하다"
+    },
+    {
+      "w": "place",
+      "r": "",
+      "k": "(동) 놓다, 두다"
+    },
+    {
+      "w": "hang",
+      "r": "",
+      "k": "(동) 걸다"
+    },
+    {
+      "w": "aisle",
+      "r": "",
+      "k": "(명) 통로"
+    },
+    {
+      "w": "merchandise",
+      "r": "",
+      "k": "(명) 상품"
+    },
+    {
+      "w": "rack",
+      "r": "",
+      "k": "(명) 걸이, 선반대"
+    },
+    {
+      "w": "mirror",
+      "r": "",
+      "k": "(명) 거울"
+    },
+    {
+      "w": "lamp",
+      "r": "",
+      "k": "(명) 조명, 램프"
+    },
+    {
+      "w": "cart",
+      "r": "",
+      "k": "(명) 손수레, 카트"
+    },
+    {
+      "w": "basket",
+      "r": "",
+      "k": "(명) 바구니"
+    },
+    {
+      "w": "label",
+      "r": "",
+      "k": "(명) 라벨, 표"
+    },
+    {
+      "w": "price tag",
+      "r": "",
+      "k": "(명) 가격표"
+    },
+    {
+      "w": "counter",
+      "r": "",
+      "k": "(명) 계산대, 카운터"
+    },
+    {
+      "w": "cabinet",
+      "r": "",
+      "k": "(명) 캐비닛, 진열장"
+    },
+    {
+      "w": "vase",
+      "r": "",
+      "k": "(명) 꽃병"
+    },
+    {
+      "w": "crate",
+      "r": "",
+      "k": "(명) 나무 상자, 짐 상자"
+    },
+    {
+      "w": "lean",
+      "r": "",
+      "k": "(동) 기대다, 기대어 놓다"
+    }
+  ],
+  "dialogue": {
+    "scene": "그린리프 홈 스토어의 매장 관리자 루시아 페란테와 직원 드미트리 볼코프가 가을 시즌에 맞춰 매장 진열을 새로 정리하고 있다.",
+    "lines": [
+      {
+        "s": "Lucia",
+        "t": "Dmitri, the new merchandise has arrived. Where have the crates been placed?",
+        "p": "",
+        "k": "드미트리, 새 상품이 도착했어요. 상자들은 어디에 놓였나요?"
+      },
+      {
+        "s": "Dmitri",
+        "t": "They have been stacked next to the counter. Should I open them now?",
+        "p": "",
+        "k": "계산대 옆에 쌓여 있어요. 지금 열까요?"
+      },
+      {
+        "s": "Lucia",
+        "t": "Yes, please. The lamps and mirrors will be moved to the front of the store.",
+        "p": "",
+        "k": "네, 열어 주세요. 조명과 거울은 매장 앞쪽으로 옮길 거예요."
+      },
+      {
+        "s": "Dmitri",
+        "t": "Okay. Right now, the vases are being arranged on the middle shelf.",
+        "p": "",
+        "k": "알겠어요. 지금 꽃병들은 가운데 선반에 정리되고 있어요."
+      },
+      {
+        "s": "Lucia",
+        "t": "Good. Please keep the glass items away from the top shelf. They are placed too high there.",
+        "p": "",
+        "k": "좋아요. 유리 제품은 맨 위 선반에서 멀리 두세요. 거기는 너무 높게 놓이게 돼요."
+      },
+      {
+        "s": "Dmitri",
+        "t": "Understood. What about the cushions? Where should I put them?",
+        "p": "",
+        "k": "알겠습니다. 쿠션은요? 어디에 둘까요?"
+      },
+      {
+        "s": "Lucia",
+        "t": "Let's display them in the baskets near the entrance. The baskets are already filled with towels, so use the cart in Aisle 2.",
+        "p": "",
+        "k": "입구 근처 바구니에 진열합시다. 바구니는 이미 수건으로 차 있으니 2번 통로의 카트를 쓰세요."
+      },
+      {
+        "s": "Dmitri",
+        "t": "Sure. Is a mirror going to be hung above the cabinet?",
+        "p": "",
+        "k": "그럼요. 캐비닛 위에 거울을 걸 건가요?"
+      },
+      {
+        "s": "Lucia",
+        "t": "Yes. A big mirror will be hung there tomorrow. The labels for the rack are ready, too.",
+        "p": "",
+        "k": "네. 내일 거기에 큰 거울을 걸 거예요. 걸이용 라벨도 준비됐어요."
+      },
+      {
+        "s": "Dmitri",
+        "t": "Great. I'll attach a price tag to every item before we close.",
+        "p": "",
+        "k": "좋아요. 문 닫기 전에 모든 상품에 가격표를 붙일게요."
+      },
+      {
+        "s": "Lucia",
+        "t": "Thanks. One more thing: please don't lean anything against the glass doors.",
+        "p": "",
+        "k": "고마워요. 한 가지 더요, 유리문에 아무것도 기대어 두지 마세요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "공지: 이번 주말 매장 진열 변경",
+    "p": "",
+    "text": "NOTICE TO STAFF: Display Changes This Weekend\nFrom: Lucia Ferrante, Store Manager\nDate: October 10\n\nThis weekend, the store layout will be changed for the autumn season.\n\nOn Friday after closing, the lamps and mirrors will be moved to the front of the store. The kitchen items will be arranged on the shelves in Aisle 3, and the cushions will be displayed in baskets near the entrance. New price tags will be attached to every item by Saturday morning.\n\nPlease remember:\n- Crates are being placed in the main aisle on Friday, so deliveries will use the back door on Saturday.\n- Glass items, such as vases, must be placed on the middle shelves, not the top shelves.\n- Nothing may be hung above the counter.\n\nStaff who are interested in helping on Friday evening should sign up at the front counter by Wednesday. Dinner will be provided for everyone.\n\nThank you for your hard work.",
+    "k": "직원 공지: 이번 주말 진열 변경\n발신: 루시아 페란테, 매장 관리자\n날짜: 10월 10일\n\n이번 주말에 가을 시즌에 맞춰 매장 배치가 바뀝니다.\n\n금요일 마감 후 조명과 거울이 매장 앞쪽으로 옮겨집니다. 주방용품은 3번 통로 선반에 정리되고, 쿠션은 입구 근처 바구니에 진열됩니다. 토요일 아침까지 모든 상품에 새 가격표가 붙습니다.\n\n유의 사항:\n- 금요일에는 중앙 통로에 상자들이 놓이므로 토요일 배송은 뒷문을 이용합니다.\n- 꽃병 같은 유리 제품은 맨 위 선반이 아니라 가운데 선반에 놓아야 합니다.\n- 계산대 위에는 아무것도 걸어서는 안 됩니다.\n\n금요일 저녁에 도와주실 직원은 수요일까지 앞쪽 계산대에서 신청해 주십시오. 모두에게 저녁 식사가 제공됩니다.\n\n수고해 주셔서 감사합니다."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 매장 통로의 선반에 상품 상자들이 높이 쌓여 있다. 사람은 보이지 않는다.",
+      "script": [
+        {
+          "t": "(A) Some customers are shopping in an aisle."
+        },
+        {
+          "t": "(B) A clerk is filling a shelf."
+        },
+        {
+          "t": "(C) Boxes are stacked on a shelf."
+        },
+        {
+          "t": "(D) Lamps are being hung from the ceiling."
+        }
+      ],
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 2,
+      "explain": "사람이 없고 상자가 선반에 쌓여 있는 상태이므로 (C) Boxes are stacked on a shelf.가 맞습니다. (A)와 (B)는 사람이 있어야 하는 내용이고, (D)의 being hung은 진행 중인 동작인데 사진에는 조명을 거는 사람이 없습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 직원 한 명이 사다리 위에서 벽에 둥근 거울을 걸고 있다. 바닥에는 빈 상자 하나가 놓여 있다.",
+      "script": [
+        {
+          "t": "(A) A mirror is being hung on the wall."
+        },
+        {
+          "t": "(B) A mirror has been placed on the floor."
+        },
+        {
+          "t": "(C) Some baskets are being carried."
+        },
+        {
+          "t": "(D) A shelf is being painted."
+        }
+      ],
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 0,
+      "explain": "직원이 지금 거울을 거는 동작을 하고 있으므로 진행 수동 (A) A mirror is being hung on the wall.이 맞습니다. (B)는 거울이 바닥에 놓였다는 말이라 사진과 다르고, (C)와 (D)는 바구니와 선반 도색에 관한 내용으로 사진에 없습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+      "script": [
+        {
+          "t": "Where should I put these vases?"
+        }
+      ],
+      "options": [
+        "Yes, they're very pretty.",
+        "On the top shelf by the window.",
+        "About twenty dollars each.",
+        "They were displayed last week."
+      ],
+      "answer": 1,
+      "explain": "꽃병을 어디에 둘지 묻는 Where 질문이므로 장소로 답한 'On the top shelf by the window.'가 정답입니다. 'About twenty dollars each.'는 가격을 말하므로 How much 질문에 어울리고, 'Yes, they're very pretty.'는 Where 질문에 Yes로 답해 어색합니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will be done after lunch?",
+      "script": [
+        {
+          "s": "Man",
+          "t": "The window display looks great."
+        },
+        {
+          "s": "Woman",
+          "t": "Thanks. The lamps were moved to the front, and the baskets are being filled now."
+        },
+        {
+          "s": "Man",
+          "t": "When will the new price tags be attached?"
+        },
+        {
+          "s": "Woman",
+          "t": "They'll be added after lunch."
+        }
+      ],
+      "k": "남: 쇼윈도 진열이 멋져 보이네요.\n여: 고마워요. 조명은 앞쪽으로 옮겼고, 바구니는 지금 채우는 중이에요.\n남: 새 가격표는 언제 붙이나요?\n여: 점심 후에 붙일 거예요.",
+      "options": [
+        "The lamps will be moved.",
+        "The baskets will be filled.",
+        "The window will be cleaned.",
+        "Price tags will be added."
+      ],
+      "answer": 3,
+      "explain": "여자가 'They'll be added after lunch.'라고 했고 they는 새 가격표이므로 'Price tags will be added.'가 정답입니다. 'The lamps will be moved.'는 이미 옮겨졌다고 했고, 'The baskets will be filled.'는 지금 채우는 중이라고 했습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease wait a moment. The display shelves ------- right now.",
+      "options": [
+        "have been cleaned",
+        "are being cleaned",
+        "were cleaned",
+        "cleaned"
+      ],
+      "answer": 1,
+      "explain": "right now는 지금 진행 중인 동작의 단서이고 선반은 청소되는 대상이므로 진행 수동 are being cleaned가 정답입니다. have been cleaned는 이미 끝났다는 뜻이라 '잠시 기다리라'는 말과 맞지 않고, cleaned는 능동이라 목적어가 필요합니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll of the price tags have already ------- to the products, so customers can see the prices.",
+      "options": [
+        "attached",
+        "been attached",
+        "being attached",
+        "attaching"
+      ],
+      "answer": 1,
+      "explain": "have already 뒤에는 완료 수동을 이루는 been + p.p.가 와야 하므로 been attached가 정답입니다. attached는 been이 없어 수동태가 되지 않고, being attached는 have와 함께 쓸 수 없으며, attaching은 능동 진행형이라 목적어가 필요합니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe vase was ------- on the middle shelf so that everyone could see it.",
+      "options": [
+        "leaned",
+        "hung",
+        "placed",
+        "stacked"
+      ],
+      "answer": 2,
+      "explain": "꽃병 하나를 가운데 선반에 두었다는 뜻이므로 placed(놓다)가 정답입니다. stacked는 여러 개를 쌓는다는 뜻이라 꽃병 하나에 어울리지 않고, hung은 벽에 거는 것이며 leaned는 어디에 기대어 놓는다는 뜻이라 선반 위에 두는 상황과 맞지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice: New items ------- in the front window now. Please do not touch the displays.",
+      "options": [
+        "display",
+        "displaying",
+        "displayed",
+        "are being displayed"
+      ],
+      "answer": 3,
+      "explain": "now는 지금 진행 중임을 나타내고 items는 진열되는 대상이므로 진행 수동 are being displayed가 정답입니다. display와 displayed는 문장의 동사로 쓰기 어렵고, displaying은 단독으로 문장의 동사가 되지 못합니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 공지를 읽고 질문에 답하세요.\nWhat will be moved to the front of the store?",
+      "options": [
+        "Kitchen items",
+        "Cushions",
+        "Lamps and mirrors",
+        "Crates"
+      ],
+      "answer": 2,
+      "explain": "공지에 'the lamps and mirrors will be moved to the front of the store'라고 되어 있으므로 'Lamps and mirrors'가 정답입니다. 'Kitchen items'는 3번 통로 선반에, 'Cushions'는 입구 근처 바구니에 진열되고, 'Crates'는 중앙 통로에 놓입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 공지를 읽고 질문에 답하세요.\nHow can staff sign up to help on Friday evening?",
+      "options": [
+        "By sending an email to Ms. Ferrante",
+        "At the front counter by Wednesday",
+        "By calling the delivery company",
+        "On the store website"
+      ],
+      "answer": 1,
+      "explain": "공지에 도와줄 직원은 'sign up at the front counter by Wednesday'라고 안내하므로 'At the front counter by Wednesday'가 정답입니다. 'By sending an email to Ms. Ferrante'는 신청 방법으로 언급된 적이 없고, 배송은 뒷문을 이용한다는 것만 나옵니다."
+    }
+  ]
+}

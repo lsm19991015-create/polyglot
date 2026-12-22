@@ -1,0 +1,403 @@
+{
+ "no": 21,
+ "title": "because vs because of",
+ "title_en": "Delayed Due to Weather",
+ "goal": "이유를 나타내는 접속사와 전치사를 구별할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "because/since/as + 절 vs because of/due to/owing to + 명사",
+   "meaning": "이유를 나타내는 접속사(because/since/as)는 뒤에 절이, 전치사구(because of/due to/owing to)는 뒤에 명사(구)가 온다",
+   "explain": "이유를 나타내는 표현은 뒤에 오는 말의 형태로 구별합니다. because/since/as는 접속사이므로 ‘주어 + 동사’ 절이 이어지고(because the runway was closed), because of/due to/owing to는 전치사 역할을 하므로 명사(구)가 이어집니다(because of the closed runway). Part 5 선택지에 because, because of, due to가 함께 나오면 빈칸 뒤가 절인지 명사구인지부터 확인하세요. ×The flight was canceled because the fog, ×The flight was canceled due to the fog was thick은 모두 오답입니다. since와 as는 ‘~ 이후로’, ‘~할 때’라는 시간의 뜻도 있으므로 문맥으로 구별해야 합니다. 한국 학습자는 ‘~ 때문에’를 모두 같은 말로 생각해 because of 뒤에 절을 쓰는 실수를 자주 합니다.",
+   "examples": [
+    {
+     "t": "Our flight was delayed because the runway was closed.",
+     "p": "",
+     "k": "우리 비행기는 활주로가 폐쇄되어서 지연되었습니다."
+    },
+    {
+     "t": "Our flight was delayed because of the closed runway.",
+     "p": "",
+     "k": "우리 비행기는 폐쇄된 활주로 때문에 지연되었습니다."
+    },
+    {
+     "t": "Owing to heavy fog, all morning departures were postponed.",
+     "p": "",
+     "k": "짙은 안개 때문에 오전 출발편이 모두 연기되었습니다."
+    },
+    {
+     "t": "As the gate was changed, passengers received a text message.",
+     "p": "",
+     "k": "탑승구가 바뀌어서 승객들은 문자 메시지를 받았습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "now that (~이므로, 이제 ~했으니)",
+   "meaning": "이미 일어났거나 막 확인된 사실을 이유로 들 때 쓰는 접속사로, 뒤에 절이 온다",
+   "explain": "now that은 ‘이제 ~했으니까, ~이므로’라는 뜻으로 이미 벌어진 일이나 방금 알게 된 사실을 이유로 말할 때 씁니다. 접속사이므로 뒤에는 ‘주어 + 동사’ 절이 오며, that은 생략할 수 있습니다: Now the storm has passed, we can leave. 절 안에는 현재시제나 현재완료를 주로 씁니다. Part 5 선택지에 Now that, Due to, Owing to, As soon as가 함께 나오면 빈칸 뒤가 절인지 명사구인지 확인하고, 절이면서 ‘이유’의 뜻이면 Now that을 고르세요. ×Now that the storm, ×Now that of the storm처럼 명사만 이어 쓰면 오답입니다. 한국 학습자는 ‘~이므로’를 모두 because로만 옮기는데, 상황이 막 바뀐 느낌을 줄 때는 now that이 더 자연스럽습니다.",
+   "examples": [
+    {
+     "t": "Now that the storm has passed, flights are leaving again.",
+     "p": "",
+     "k": "폭풍이 지나갔으니 비행기들이 다시 출발하고 있습니다."
+    },
+    {
+     "t": "Now that you have a new itinerary, please go to Gate C5.",
+     "p": "",
+     "k": "새 여행 일정표를 받으셨으니 C5 탑승구로 가 주세요."
+    },
+    {
+     "t": "Now that the fog is gone, we expect no further delays.",
+     "p": "",
+     "k": "안개가 걷혔으니 더 이상의 지연은 없을 것으로 예상합니다."
+    },
+    {
+     "t": "Now that we know the forecast, we can plan the trip.",
+     "p": "",
+     "k": "예보를 알았으니 이제 출장 계획을 세울 수 있습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "cancellation",
+   "r": "",
+   "k": "(명) 취소, 결항"
+  },
+  {
+   "w": "rebook",
+   "r": "",
+   "k": "(동) 다시 예약하다, 예약을 변경하다"
+  },
+  {
+   "w": "itinerary",
+   "r": "",
+   "k": "(명) 여행 일정표"
+  },
+  {
+   "w": "connecting flight",
+   "r": "",
+   "k": "(명) 연결(환승) 항공편"
+  },
+  {
+   "w": "layover",
+   "r": "",
+   "k": "(명) 중간 기착, 환승 대기 시간"
+  },
+  {
+   "w": "departure",
+   "r": "",
+   "k": "(명) 출발"
+  },
+  {
+   "w": "boarding pass",
+   "r": "",
+   "k": "(명) 탑승권"
+  },
+  {
+   "w": "gate",
+   "r": "",
+   "k": "(명) 탑승구"
+  },
+  {
+   "w": "voucher",
+   "r": "",
+   "k": "(명) 쿠폰, 교환권"
+  },
+  {
+   "w": "stranded",
+   "r": "",
+   "k": "(형) 발이 묶인"
+  },
+  {
+   "w": "runway",
+   "r": "",
+   "k": "(명) 활주로"
+  },
+  {
+   "w": "thunderstorm",
+   "r": "",
+   "k": "(명) 뇌우"
+  },
+  {
+   "w": "fog",
+   "r": "",
+   "k": "(명) 안개"
+  },
+  {
+   "w": "baggage claim",
+   "r": "",
+   "k": "(명) 수하물 찾는 곳"
+  },
+  {
+   "w": "standby",
+   "r": "",
+   "k": "(명) 대기자 명단, 대기"
+  },
+  {
+   "w": "postpone",
+   "r": "",
+   "k": "(동) 연기하다"
+  },
+  {
+   "w": "passenger",
+   "r": "",
+   "k": "(명) 승객"
+  },
+  {
+   "w": "disruption",
+   "r": "",
+   "k": "(명) 차질, 운항 혼란"
+  },
+  {
+   "w": "board",
+   "r": "",
+   "k": "(동) 탑승하다"
+  },
+  {
+   "w": "forecast",
+   "r": "",
+   "k": "(명) 예보"
+  }
+ ],
+ "dialogue": {
+  "scene": "항공사 직원 타보 은코시(Thabo Nkosi)가 스카이라인 항공(Skyline Airways)에서 출장 중인 승객 잉그리드 할보르센(Ingrid Halvorsen)의 항공편 예약 변경을 도와주는 자리",
+  "lines": [
+   {
+    "s": "Ingrid",
+    "t": "Excuse me. My flight to Boston still says “delayed” on the screen. What is going on?",
+    "p": "",
+    "k": "실례합니다. 보스턴행 비행기가 아직도 화면에 ‘지연’이라고 나와요. 무슨 일인가요?"
+   },
+   {
+    "s": "Thabo",
+    "t": "I'm sorry, Ms. Halvorsen. Because of the thunderstorms, the departure of Flight SK 482 has been postponed until 1:40 P.M.",
+    "p": "",
+    "k": "죄송합니다, 할보르센 님. 뇌우 때문에 SK 482편 출발이 오후 1시 40분으로 연기되었습니다."
+   },
+   {
+    "s": "Ingrid",
+    "t": "That is a problem. I have a connecting flight to Halifax, and my layover in Boston was only ninety minutes.",
+    "p": "",
+    "k": "그건 문제네요. 핼리팩스행 연결 항공편이 있는데 보스턴 환승 대기 시간이 90분뿐이었어요."
+   },
+   {
+    "s": "Thabo",
+    "t": "Since you would miss that connection, I can rebook you. Flight SK 490 leaves at 11:30 A.M. from the same gate, and I can put you on the standby list.",
+    "p": "",
+    "k": "그 연결편을 놓치시게 되니 제가 예약을 변경해 드릴 수 있습니다. SK 490편이 같은 탑승구에서 오전 11시 30분에 출발하는데, 대기자 명단에 올려 드릴 수 있어요."
+   },
+   {
+    "s": "Ingrid",
+    "t": "What if there is no seat? I don't want to be stranded here all day.",
+    "p": "",
+    "k": "자리가 없으면 어떡하죠? 하루 종일 여기서 발이 묶이고 싶지 않아요."
+   },
+   {
+    "s": "Thabo",
+    "t": "Now that the storm is moving east, the forecast shows clear skies by noon, so SK 482 will certainly leave today. We will email a new itinerary before 11:00 A.M.",
+    "p": "",
+    "k": "폭풍이 동쪽으로 이동하고 있으니 예보상 정오쯤엔 하늘이 맑아져서 SK 482편은 오늘 분명히 출발합니다. 오전 11시 전에 새 여행 일정표를 이메일로 보내 드리겠습니다."
+   },
+   {
+    "s": "Ingrid",
+    "t": "Then please do both. Keep my seat on SK 482 and put me on the standby list for SK 490.",
+    "p": "",
+    "k": "그럼 둘 다 해 주세요. SK 482편 좌석은 유지하고 SK 490편 대기자 명단에도 올려 주세요."
+   },
+   {
+    "s": "Thabo",
+    "t": "Of course. Here is your new boarding pass for Gate B14. Passengers board forty minutes before departure, so SK 490 starts at 10:50 A.M. Here is also a $15 meal voucher.",
+    "p": "",
+    "k": "물론이죠. B14 탑승구용 새 탑승권입니다. 승객은 출발 40분 전에 탑승하므로 SK 490편은 오전 10시 50분에 시작합니다. 15달러짜리 식사 쿠폰도 드릴게요."
+   },
+   {
+    "s": "Ingrid",
+    "t": "Thank you. Where can I collect my suitcase in Boston?",
+    "p": "",
+    "k": "감사합니다. 보스턴에서 짐은 어디서 찾나요?"
+   },
+   {
+    "s": "Thabo",
+    "t": "At Baggage Claim 6. Fog is expected in Boston tonight, so a late flight may face a cancellation, but yours should be fine. Sorry again for the disruption.",
+    "p": "",
+    "k": "수하물 찾는 곳 6번입니다. 오늘 밤 보스턴에 안개가 예상되어 늦은 비행기는 결항될 수도 있지만 손님 비행기는 괜찮을 겁니다. 이번 운항 차질에 대해 다시 한번 사과드립니다."
+   }
+  ]
+ },
+ "reading": {
+  "title": "공지: 날씨로 인한 항공편 지연 안내",
+  "text": "SKYLINE AIRWAYS TRAVEL ALERT: Tuesday, March 12\nFlight SK 482, Denver to Boston\nBecause thunderstorms are moving across the Denver area, the departure of Flight SK 482 has been postponed. The flight was scheduled to leave Gate B14 at 9:15 A.M. Owing to the weather, the new departure time is 1:40 P.M., and boarding will begin at 1:00 P.M. Please watch the airport screens, since the time may change again.\nNow that the storm is moving east, the forecast shows clear skies by noon. However, fog is expected in Boston this evening, so some late flights may face a cancellation.\nWhat we are doing for you:\n• Passengers with a connecting flight will be rebooked automatically. A new itinerary will be sent by email before 11:00 A.M.\n• Passengers who wish to leave earlier may join the standby list for Flight SK 490, which departs from the same gate at 11:30 A.M.\n• Meal vouchers worth $15 are available at the Gate B14 service desk.\n• If the departure is postponed until after 9:00 P.M., Skyline Airways will provide a hotel room for any stranded passenger.\n• Checked bags will be available at Baggage Claim 6 in Boston.\nWe apologize for this disruption. Due to the large number of affected passengers, our phone lines are very busy, so please use the Skyline app to change your booking or to request a refund because of the delay.",
+  "p": "",
+  "k": "스카이라인 항공 여행 안내: 3월 12일 화요일\n덴버발 보스턴행 SK 482편\n덴버 지역에 뇌우가 이동하고 있어서 SK 482편의 출발이 연기되었습니다. 이 항공편은 원래 오전 9시 15분에 B14 탑승구에서 출발할 예정이었습니다. 날씨 때문에 새 출발 시간은 오후 1시 40분이며, 탑승은 오후 1시에 시작됩니다. 시간이 다시 바뀔 수 있으니 공항 화면을 계속 확인해 주십시오.\n폭풍이 동쪽으로 이동하고 있어서 예보상 정오쯤에는 하늘이 맑아질 전망입니다. 다만 오늘 저녁 보스턴에 안개가 예상되어 늦은 시간대 일부 항공편은 결항될 수 있습니다.\n저희가 해 드리는 일:\n• 연결 항공편이 있는 승객은 자동으로 예약이 변경됩니다. 새 여행 일정표는 오전 11시 전에 이메일로 발송됩니다.\n• 더 일찍 출발하기를 원하는 승객은 같은 탑승구에서 오전 11시 30분에 출발하는 SK 490편 대기자 명단에 올릴 수 있습니다.\n• 15달러 상당의 식사 쿠폰을 B14 탑승구 안내 데스크에서 받을 수 있습니다.\n• 출발이 오후 9시 이후로 연기되면 스카이라인 항공이 발이 묶인 승객에게 호텔 객실을 제공합니다.\n• 위탁 수하물은 보스턴의 6번 수하물 찾는 곳에서 찾으실 수 있습니다.\n이번 운항 차질에 대해 사과드립니다. 영향을 받은 승객이 많아 전화가 매우 혼잡하니, 예약 변경이나 지연에 따른 환불 요청은 스카이라인 앱을 이용해 주십시오."
+ },
+ "exercises": [
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nSeveral departures were postponed ------- the heavy fog over the airport.",
+   "options": [
+    "because",
+    "since",
+    "due to",
+    "although"
+   ],
+   "answer": 2,
+   "explain": "빈칸 뒤 ‘the heavy fog over the airport’는 절이 아니라 명사구이므로 전치사 역할을 하는 due to가 맞습니다. because와 since는 접속사라 뒤에 주어와 동사가 필요하고, although는 양보의 뜻이라 문맥에도 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- the thunderstorm has passed, passengers can board Flight SK 482.",
+   "options": [
+    "Due to",
+    "Now that",
+    "Owing to",
+    "Even so"
+   ],
+   "answer": 1,
+   "explain": "뒤에 ‘the thunderstorm has passed’라는 절이 이어지고 ‘폭풍이 지나갔으니’라는 이유의 뜻이므로 Now that이 맞습니다. Due to와 Owing to는 전치사라 명사구만 받고, Even so는 부사라 절을 이끌 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 안내문의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice to Passengers\nFlight SK 120 to Seattle will now leave from Gate A3 instead of Gate A7 ------- repair work near the original gate. We apologize for the change.",
+   "options": [
+    "because",
+    "since",
+    "as",
+    "owing to"
+   ],
+   "answer": 3,
+   "explain": "빈칸 뒤 ‘repair work near the original gate’는 명사구이므로 전치사구 owing to가 맞습니다. because, since, as는 모두 접속사라 뒤에 주어와 동사를 갖춘 절이 와야 하므로 이 문장에는 쓸 수 없습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBecause the flight was delayed for four hours, each passenger received a meal ------- worth $15.",
+   "options": [
+    "voucher",
+    "itinerary",
+    "runway",
+    "forecast"
+   ],
+   "answer": 0,
+   "explain": "항공편이 네 시간 지연되어 나눠 주는 15달러 상당의 ‘식사 쿠폰’이므로 voucher가 맞습니다. itinerary는 ‘여행 일정표’, runway는 ‘활주로’, forecast는 ‘예보’라서 meal 뒤에 쓸 수 없습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 공항 탑승구 앞에서 승객 몇 명이 출발 안내 전광판을 올려다보고 있다.",
+   "script": [
+    {
+     "t": "(A) The passengers are boarding a plane."
+    },
+    {
+     "t": "(B) Some people are checking in their luggage at a counter."
+    },
+    {
+     "t": "(C) Several passengers are looking at a departure board."
+    },
+    {
+     "t": "(D) A pilot is walking across the runway."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 2,
+   "explain": "승객 여러 명이 전광판을 보고 있는 장면이므로 ‘Several passengers are looking at a departure board.’가 맞습니다. ‘The passengers are boarding a plane.’은 비행기에 타는 동작이 아니라서 사진과 맞지 않고, 짐을 부치거나 활주로를 걷는 모습도 없습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Why was your flight to Boston postponed?"
+    }
+   ],
+   "options": [
+    "Because of the thunderstorms.",
+    "At Gate B14.",
+    "I'll take the early train.",
+    "Yes, it left on time."
+   ],
+   "answer": 0,
+   "explain": "‘왜 연기되었나요?’라는 질문에는 이유를 말한 ‘Because of the thunderstorms.’가 자연스럽습니다. ‘At Gate B14.’는 장소를 답하는 말이라 Why 질문에 맞지 않고, ‘Yes, it left on time.’은 의문사 질문에 Yes로 답하고 내용도 모순됩니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat will the man do for the woman?",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Hi, I'm checking on my flight to Chicago. The board says it's canceled."
+    },
+    {
+     "s": "Man",
+     "t": "Yes, I'm sorry. Because of the heavy fog this morning, all flights before noon were canceled. But I can rebook you on the 2:20 P.M. flight."
+    },
+    {
+     "s": "Woman",
+     "t": "That works, but I have a meeting at 5. Will I arrive in time?"
+    },
+    {
+     "s": "Man",
+     "t": "The flight takes two hours, so you will land by 4:30 P.M. I'll print your new boarding pass now."
+    }
+   ],
+   "k": "여자: 안녕하세요, 시카고행 비행기를 확인하려고요. 전광판에 결항이라고 나와 있어요.\n남자: 네, 죄송합니다. 오늘 아침 짙은 안개 때문에 정오 이전 항공편이 모두 결항되었습니다. 대신 오후 2시 20분 비행기로 예약을 변경해 드릴 수 있어요.\n여자: 좋아요, 그런데 5시에 회의가 있어요. 제시간에 도착할까요?\n남자: 비행시간이 두 시간이라 오후 4시 30분까지는 도착하실 겁니다. 지금 새 탑승권을 출력해 드릴게요.",
+   "options": [
+    "Refund her ticket",
+    "Rebook her on a later flight",
+    "Arrange a hotel room",
+    "Move her meeting"
+   ],
+   "answer": 1,
+   "explain": "남자가 ‘I can rebook you on the 2:20 P.M. flight.’라고 했으므로 더 늦은 항공편으로 예약을 변경해 주는 것이 정답입니다. 환불은 언급되지 않았고, 호텔 객실도 이야기하지 않았으며, 회의 시간을 옮기는 것은 여자가 할 일이라 Move her meeting도 틀립니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhy has the departure been postponed?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Attention, passengers on Flight SK 210 to Miami. Owing to thick fog at the airport, the departure has been postponed until 6:30 P.M. Passengers who wish to change their flight should see an agent at Gate C5. Meal vouchers are available at the same desk. Thank you for your patience."
+    }
+   ],
+   "k": "마이애미행 SK 210편 승객 여러분께 안내해 드립니다. 공항에 짙은 안개가 껴서 출발이 오후 6시 30분으로 연기되었습니다. 항공편을 변경하시려는 승객은 C5 탑승구의 직원에게 문의해 주십시오. 식사 쿠폰은 같은 안내 데스크에서 받으실 수 있습니다. 기다려 주셔서 감사합니다.",
+   "options": [
+    "A crew member is absent.",
+    "The gate was changed.",
+    "A mechanical problem was found.",
+    "Fog is covering the airport."
+   ],
+   "answer": 3,
+   "explain": "‘Owing to thick fog at the airport’라고 했으므로 안개가 공항을 덮고 있다는 Fog is covering the airport.가 정답입니다. 탑승구 C5 안내가 나오지만 탑승구가 바뀌었다는 말은 없어서 The gate was changed.는 틀리고, 승무원 부재나 기계 결함은 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat time will boarding for Flight SK 482 begin?",
+   "options": [
+    "9:15 A.M.",
+    "11:30 A.M.",
+    "1:00 P.M.",
+    "1:40 P.M."
+   ],
+   "answer": 2,
+   "explain": "‘boarding will begin at 1:00 P.M.’이라고 했으므로 1:00 P.M.이 정답입니다. 1:40 P.M.은 새 출발 시간이고, 9:15 A.M.은 원래 출발 시간이며, 11:30 A.M.은 SK 490편의 출발 시간입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat can passengers who want to leave earlier do?",
+   "options": [
+    "Request a hotel room",
+    "Join the standby list for Flight SK 490",
+    "Collect their bags at Baggage Claim 6",
+    "Wait for an email at 11:00 A.M."
+   ],
+   "answer": 1,
+   "explain": "‘Passengers who wish to leave earlier may join the standby list for Flight SK 490’이므로 Join the standby list for Flight SK 490이 정답입니다. 호텔 객실은 출발이 오후 9시 이후로 미뤄질 때만 제공되고, 짐 찾는 곳과 오전 11시 이메일은 더 일찍 떠나는 방법이 아닙니다."
+  }
+ ]
+}

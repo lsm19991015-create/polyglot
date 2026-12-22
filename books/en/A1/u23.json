@@ -86,9 +86,9 @@
       "k": "(명) 라벨, 표지"
     },
     {
-      "w": "record",
+      "w": "shelf",
       "r": "",
-      "k": "(명) 기록"
+      "k": "(명) 선반"
     },
     {
       "w": "contract",
@@ -111,14 +111,14 @@
       "k": "(동) 찾다"
     },
     {
-      "w": "search",
+      "w": "printer",
       "r": "",
-      "k": "(동) 찾아보다, 검색하다"
+      "k": "(명) 프린터"
     },
     {
-      "w": "put away",
+      "w": "keep",
       "r": "",
-      "k": "(동) 치우다, 정리해 두다"
+      "k": "(동) 보관하다, 유지하다"
     },
     {
       "w": "alphabetical",
@@ -131,9 +131,9 @@
       "k": "(명) 체계, 시스템"
     },
     {
-      "w": "archive",
+      "w": "copy room",
       "r": "",
-      "k": "(명) 보관소, 기록 보관"
+      "k": "(명) 복사실"
     },
     {
       "w": "memo",
@@ -141,14 +141,14 @@
       "k": "(명) 메모, 사내 공지"
     },
     {
-      "w": "sort",
+      "w": "private",
       "r": "",
-      "k": "(동) 분류하다"
+      "k": "(형) 비공개의, 사적인"
     },
     {
-      "w": "original",
+      "w": "belong to",
       "r": "",
-      "k": "(명) 원본"
+      "k": "(동) ~의 것이다, ~에 속하다"
     },
     {
       "w": "drawer",
@@ -220,17 +220,17 @@
       },
       {
         "s": "Jin Woo",
-        "t": "No, it is hers. It is Ms. Ito's. I will put it away on her desk.",
+        "t": "No, it is not mine. Ms. Ito has a red binder, so it is probably hers. I will put it on her desk.",
         "p": "",
-        "k": "아니요, 그분 거예요. 이토 씨 거예요. 그분 책상 위에 갖다 놓을게요."
+        "k": "아니요, 제 게 아니에요. 이토 씨가 빨간 바인더를 갖고 있으니 아마 그분 거예요. 그분 책상 위에 갖다 놓을게요."
       }
     ]
   },
   "reading": {
     "title": "사내 메모: 새 문서 정리 체계",
-    "text": "MEMO\n\nTo: All staff\nFrom: Office Management, Redwood Tax Services\nSubject: New Filing System\n\nStarting Monday, we will use a new filing system. All client folders will be in the filing cabinets next to the copy room. Each folder will have a label with the client's name. Please keep the folders in alphabetical order. Do not leave files under your desk or behind your computer. Put your personal documents in your own drawer. The second drawer is yours. Private contracts are in the locked cabinet between the two windows. Please ask Ms. Santos if you cannot find a file.",
+    "text": "MEMO\n\nTo: All staff\nFrom: Office Management, Redwood Tax Services\nSubject: New Filing System\n\nStarting Monday, we will use a new filing system. All client folders will be in the filing cabinets next to the copy room. Each folder will have a label with the client's name. Please keep the folders in alphabetical order. Do not leave files under your desk or behind your computer. Put your personal documents in the second drawer of your desk. That drawer is yours. Private contracts are in the locked cabinet between the two windows. Please ask Ms. Santos if you cannot find a file.",
     "p": "",
-    "k": "메모\n\n수신: 전 직원\n발신: 총무팀, Redwood Tax Services\n제목: 새 문서 정리 체계\n\n월요일부터 새로운 문서 정리 체계를 사용합니다. 모든 고객 폴더는 복사실 옆 서류 캐비닛에 보관됩니다. 각 폴더에는 고객 이름이 적힌 라벨이 붙습니다. 폴더를 알파벳순으로 정리해 주세요. 책상 아래나 컴퓨터 뒤에 파일을 두지 마세요. 개인 문서는 본인 서랍에 넣으세요. 두 번째 서랍이 여러분 것입니다. 비공개 계약서는 두 창문 사이에 있는 잠긴 캐비닛에 있습니다. 파일을 찾을 수 없으면 산토스 씨에게 문의해 주세요."
+    "k": "메모\n\n수신: 전 직원\n발신: 총무팀, Redwood Tax Services\n제목: 새 문서 정리 체계\n\n월요일부터 새로운 문서 정리 체계를 사용합니다. 모든 고객 폴더는 복사실 옆 서류 캐비닛에 보관됩니다. 각 폴더에는 고객 이름이 적힌 라벨이 붙습니다. 폴더를 알파벳순으로 정리해 주세요. 책상 아래나 컴퓨터 뒤에 파일을 두지 마세요. 개인 문서는 책상의 두 번째 서랍에 넣으세요. 그 서랍은 여러분의 것입니다. 비공개 계약서는 두 창문 사이에 있는 잠긴 캐비닛에 있습니다. 파일을 찾을 수 없으면 산토스 씨에게 문의해 주세요."
   },
   "exercises": [
     {
@@ -293,12 +293,12 @@
       "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe printer is ------- the two desks, so both of us can use it.",
       "options": [
         "under",
-        "behind",
+        "to",
         "between",
         "in"
       ],
       "answer": 2,
-      "explain": "프린터가 두 책상 사이에 있어서 둘 다 쓸 수 있다는 문맥이므로 between이 알맞습니다. under와 behind는 두 사람이 함께 쓰기 편한 위치라는 의미와 맞지 않고, in은 책상 안이라는 뜻이 되어 어색합니다."
+      "explain": "프린터가 두 책상 사이에 있어서 둘 다 쓸 수 있다는 문맥이므로 between이 알맞습니다. under는 책상 아래라서 둘이 함께 쓰기 편한 위치라는 의미와 맞지 않고, to와 in은 이 문장에서 위치를 나타내지 못합니다."
     },
     {
       "type": "vocab",
@@ -322,7 +322,7 @@
         "Between two boxes"
       ],
       "answer": 1,
-      "explain": "남자가 'I see a red binder next to the printer.'라고 하자 여자가 'That is it!'이라고 했으므로 Next to the printer가 정답입니다. 책상 아래의 바인더는 벤의 것이라고 했으므로 Under her desk는 틀립니다.",
+      "explain": "남자가 'I see a blue binder with a red label next to the printer.'라고 하자 여자가 'That is it!'이라고 했으므로 Next to the printer가 정답입니다. 책상 아래의 바인더는 벤의 것이라고 했으므로 Under her desk는 틀립니다.",
       "script": [
         {
           "s": "Woman",
@@ -338,18 +338,18 @@
         },
         {
           "s": "Man",
-          "t": "I see a red binder next to the printer."
+          "t": "I see a blue binder with a red label next to the printer."
         },
         {
           "s": "Woman",
           "t": "That is it! Thanks."
         }
       ],
-      "k": "여자: 제 파란 바인더 보셨어요?\n남자: 책상 아래에 있는 그거요?\n여자: 아니요, 그건 벤의 거예요. 제 건 빨간 라벨이 붙어 있어요.\n남자: 프린터 옆에 빨간 바인더가 보이네요.\n여자: 그거예요! 고마워요."
+      "k": "여자: 제 파란 바인더 보셨어요?\n남자: 책상 아래에 있는 그거요?\n여자: 아니요, 그건 벤의 거예요. 제 건 빨간 라벨이 붙어 있어요.\n남자: 프린터 옆에 빨간 라벨이 붙은 파란 바인더가 보이네요.\n여자: 그거예요! 고마워요."
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Ito's coat is on the chair, and the umbrella is ------- , too.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThis coat is Ms. Ito's, and the umbrella is -------, too.",
       "options": [
         "hers",
         "her",
@@ -381,7 +381,7 @@
         "In the manager's office"
       ],
       "answer": 0,
-      "explain": "메모에 'All client folders will be in the filing cabinets next to the copy room.'이라고 했으므로 첫 번째 선택지가 정답입니다. 잠긴 캐비닛에는 비공개 계약서가 있습니다."
+      "explain": "메모에 'All client folders will be in the filing cabinets next to the copy room.'이라고 했으므로 In the filing cabinets next to the copy room이 정답입니다. 잠긴 캐비닛(In the locked cabinet)에는 비공개 계약서가 있습니다."
     },
     {
       "type": "reading",

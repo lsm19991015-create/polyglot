@@ -61,7 +61,7 @@
     {
       "pattern": "only/even/still/yet (부사 위치와 뜻)",
       "meaning": "only(오직), even(~조차), still(여전히), yet(아직)은 수식하는 말 바로 앞에 놓이며 위치에 따라 뜻이 달라진다",
-      "explain": "only와 even은 강조하려는 말 바로 앞에 놓입니다. Only the senior engineers may approve changes(선임 엔지니어만)와 The senior engineers may only approve changes(승인만 할 수 있음)는 뜻이 다르므로 문장 전체를 보고 위치를 판단해야 합니다. still은 '여전히'로 긍정문·진행에 쓰고(The results are still being analyzed), 부정문에서는 not still이 아니라 still has not처럼 부정어 앞에 옵니다. yet은 부정문·의문문에서 '아직'이며(has not yet been approved), 문장 끝에 오거나 not 뒤에 놓이고, has yet to + 동사원형(아직 ~하지 않았다)도 자주 출제됩니다. 또 even은 '~조차'로 극단적 사례를 강조하고(Even minor defects were reported), even if / even though는 접속사로 쓰입니다. 한국어의 '아직'은 still과 yet 모두에 해당해서 ×The prototype is yet in testing, ×has still not been approved를 구별하지 못하는 일이 많습니다. 긍정은 still, 부정의 '아직'은 yet이라고 정리해 두세요.",
+      "explain": "only와 even은 강조하려는 말 바로 앞에 놓입니다. Only the senior engineers may approve changes(선임 엔지니어만)와 The senior engineers may only approve changes(승인만 할 수 있음)는 뜻이 다르므로 문장 전체를 보고 위치를 판단해야 합니다. still은 '여전히'로 긍정문·진행에 쓰고(The results are still being analyzed), 부정문에서는 not still이 아니라 still has not처럼 부정어 앞에 옵니다. yet은 부정문·의문문에서 '아직'이며(has not yet been approved), 문장 끝에 오거나 not 뒤에 놓이고, has yet to + 동사원형(아직 ~하지 않았다)도 자주 출제됩니다. 또 even은 '~조차'로 극단적 사례를 강조하고(Even minor defects were reported), even if / even though는 접속사로 쓰입니다. 한국어의 '아직'은 still과 yet 모두에 해당해서 ×The prototype is yet in testing처럼 긍정문에 yet을 쓰는 실수가 많습니다. 긍정문의 '아직(여전히)'은 still, 부정문의 '아직'은 yet으로 정리하되, still은 부정어 앞에서 '여전히 ~않다'를 강조할 수 있다는 점(still has not been approved)도 기억하세요.",
       "examples": [
         {
           "t": "Only engineers with level-three clearance may enter the testing laboratory.",
@@ -87,26 +87,106 @@
     }
   ],
   "vocab": [
-    { "w": "prototype", "r": "", "k": "(명) 시제품" },
-    { "w": "specification", "r": "", "k": "(명) 사양, 명세" },
-    { "w": "feasibility", "r": "", "k": "(명) 실현 가능성" },
-    { "w": "iteration", "r": "", "k": "(명) 반복 개선본, 개정 버전" },
-    { "w": "patent", "r": "", "k": "(명) 특허" },
-    { "w": "benchmark", "r": "", "k": "(명) 기준, 비교 기준" },
-    { "w": "tolerance", "r": "", "k": "(명) 허용 오차" },
-    { "w": "durability", "r": "", "k": "(명) 내구성" },
-    { "w": "scalable", "r": "", "k": "(형) 확장 가능한" },
-    { "w": "pilot run", "r": "", "k": "(명) 시험 생산" },
-    { "w": "defect", "r": "", "k": "(명) 결함, 불량" },
-    { "w": "refine", "r": "", "k": "(동) 다듬다, 개선하다" },
-    { "w": "validate", "r": "", "k": "(동) 검증하다" },
-    { "w": "mass production", "r": "", "k": "(명) 대량 생산" },
-    { "w": "R&D", "r": "", "k": "(명) 연구 개발" },
-    { "w": "bottleneck", "r": "", "k": "(명) 병목 구간" },
-    { "w": "proprietary", "r": "", "k": "(형) 독점적인, 자사 고유의" },
-    { "w": "ergonomic", "r": "", "k": "(형) 인체공학적인" },
-    { "w": "cutting-edge", "r": "", "k": "(형) 최첨단의" },
-    { "w": "field test", "r": "", "k": "(명) 현장 시험" }
+    {
+      "w": "prototype",
+      "r": "",
+      "k": "(명) 시제품"
+    },
+    {
+      "w": "specification",
+      "r": "",
+      "k": "(명) 사양, 명세"
+    },
+    {
+      "w": "feasibility",
+      "r": "",
+      "k": "(명) 실현 가능성"
+    },
+    {
+      "w": "iteration",
+      "r": "",
+      "k": "(명) 반복 개선본, 개정 버전"
+    },
+    {
+      "w": "patent",
+      "r": "",
+      "k": "(명) 특허"
+    },
+    {
+      "w": "benchmark",
+      "r": "",
+      "k": "(명) 기준, 비교 기준"
+    },
+    {
+      "w": "tolerance",
+      "r": "",
+      "k": "(명) 허용 오차"
+    },
+    {
+      "w": "durability",
+      "r": "",
+      "k": "(명) 내구성"
+    },
+    {
+      "w": "scalable",
+      "r": "",
+      "k": "(형) 확장 가능한"
+    },
+    {
+      "w": "pilot run",
+      "r": "",
+      "k": "(명) 시험 생산"
+    },
+    {
+      "w": "defect",
+      "r": "",
+      "k": "(명) 결함, 불량"
+    },
+    {
+      "w": "refine",
+      "r": "",
+      "k": "(동) 다듬다, 개선하다"
+    },
+    {
+      "w": "validate",
+      "r": "",
+      "k": "(동) 검증하다"
+    },
+    {
+      "w": "mass production",
+      "r": "",
+      "k": "(명) 대량 생산"
+    },
+    {
+      "w": "R&D",
+      "r": "",
+      "k": "(명) 연구 개발"
+    },
+    {
+      "w": "bottleneck",
+      "r": "",
+      "k": "(명) 병목 구간"
+    },
+    {
+      "w": "proprietary",
+      "r": "",
+      "k": "(형) 독점적인, 자사 고유의"
+    },
+    {
+      "w": "ergonomic",
+      "r": "",
+      "k": "(형) 인체공학적인"
+    },
+    {
+      "w": "cutting-edge",
+      "r": "",
+      "k": "(형) 최첨단의"
+    },
+    {
+      "w": "field test",
+      "r": "",
+      "k": "(명) 현장 시험"
+    }
   ],
   "dialogue": {
     "scene": "광학 제품 회사 Lumenix Optics의 연구실에서, 연구개발 이사 메이 후쿠다(Mei Fukuda)와 제품 책임자 안데르스 홀름(Anders Holm)이 신제품 안경 렌즈 시제품의 시험 결과를 검토한다",
@@ -137,9 +217,9 @@
       },
       {
         "s": "Mei",
-        "t": "It was 1.4 percent, so the team is refining the hinge. Only the hinge caused trouble. The frame remained unchanged.",
+        "t": "It was 1.4 percent, so the team is refining the hinge. Only the hinge caused trouble. The lenses themselves remained unchanged.",
         "p": "",
-        "k": "1.4퍼센트였어요. 그래서 팀이 경첩을 다듬고 있어요. 경첩만 문제였고 프레임은 그대로 유지됐어요."
+        "k": "1.4퍼센트였어요. 그래서 팀이 경첩을 다듬고 있어요. 경첩만 문제였고 렌즈 자체는 바뀌지 않았어요."
       },
       {
         "s": "Anders",
@@ -175,9 +255,9 @@
   },
   "reading": {
     "title": "메모: 분기 연구개발 현황 보고",
-    "text": "MEMO\nTo: Executive Leadership Team\nFrom: Mei Fukuda, Director of Research and Development\nSubject: Quarterly R&D Update, Aurora Lens Series\n\nThis update summarizes our progress on the Aurora Lens Series, our cutting-edge line of lightweight lenses for outdoor sports eyewear.\n\nDesign and Patents. The third prototype was completed in August, and the team has since refined the hinge and frame to meet every specification set by the product group. Our patent attorneys filed two applications last month covering the coating process, which remains proprietary and will not be licensed to outside manufacturers. A feasibility study had initially deemed an ultralight carbon frame too costly, but a new supplier has proved able to deliver it at an acceptable price. We expect the final iteration of the frame to be approved shortly.\n\nTesting. Laboratory tests came first. The lenses were dropped, scratched and heated, and nearly all samples stayed within the tolerance of 0.02 millimeters. A field test with 120 volunteer cyclists and hikers followed. Only eight participants reported discomfort, and most of those problems were traced to the nose pads rather than the lenses, so an ergonomic redesign of the pads is under way. In durability benchmarks against two leading competitors, Aurora lenses lasted about thirty percent longer.\n\nProduction Readiness. A pilot run of 2,000 units will start on 14 October at our Kestrel Plant. The run is intended to validate that the process is scalable before mass production begins in January. The main risk is a bottleneck in the coating stage, where only one machine is currently qualified. We have ordered a second machine, but the manufacturer has yet to confirm its delivery date, and we will not approve mass production until it is installed. The defect rate in the last trial was 3.1 percent; our goal is to bring it under one percent before the pilot run begins.\n\nNext Steps. The team will continue to work closely with the Procurement and Quality departments. A full report on the field test results will be circulated by 30 September. Please contact me with any questions.\n\nMei Fukuda\nDirector, Research and Development",
+    "text": "MEMO\nTo: Executive Leadership Team\nFrom: Mei Fukuda, Director of Research and Development\nSubject: Quarterly R&D Update, Aurora Lens Series\n\nThis update summarizes our progress on the Aurora Lens Series, our cutting-edge line of lightweight lenses for outdoor sports eyewear.\n\nDesign and Patents. The third prototype was completed in August, and the team has since refined the hinge and frame to meet every specification set by the product group. Our patent attorneys filed two applications last month covering the coating process, which remains proprietary and will not be licensed to outside manufacturers. A feasibility study had initially deemed an ultralight carbon frame too costly, but a new supplier has proved able to deliver it at an acceptable price. We expect the final iteration of the frame to be approved shortly.\n\nTesting. Laboratory tests came first. The lenses were dropped, scratched and heated, and nearly all samples stayed within the tolerance of 0.02 millimeters. A field test with 120 volunteer cyclists and hikers followed. Only eight participants reported discomfort, and most of those problems were traced to the nose pads rather than the lenses, so an ergonomic redesign of the pads is under way. In durability benchmarks against two leading competitors, Aurora lenses lasted about thirty percent longer.\n\nProduction Readiness. A pilot run of 2,000 units will start on 14 October at our Kestrel Plant. The run is intended to validate that the process is scalable before mass production begins in January. The main risk is a bottleneck in the coating stage, where only one machine is currently qualified. We have ordered a second machine, but the manufacturer has yet to confirm its delivery date, and we will not approve mass production until it is installed. The defect rate in the last trial was 1.4 percent; our goal is to bring it under one percent before the pilot run begins.\n\nNext Steps. The team will continue to work closely with the Procurement and Quality departments. A full report on the field test results will be circulated by 30 September. Please contact me with any questions.\n\nMei Fukuda\nDirector, Research and Development",
     "p": "",
-    "k": "메모\n수신: 경영진\n발신: 메이 후쿠다, 연구개발 이사\n제목: 분기 연구개발 현황, 오로라 렌즈 시리즈\n\n이 보고서는 야외 스포츠용 안경을 위한 최첨단 경량 렌즈 제품군인 오로라 렌즈 시리즈의 진행 상황을 요약한 것입니다.\n\n설계와 특허. 세 번째 시제품은 8월에 완성되었으며, 팀은 그 이후 제품 그룹이 정한 모든 사양을 충족하도록 경첩과 프레임을 다듬었습니다. 당사 특허 변리사들은 지난달 코팅 공정에 관한 특허 출원 두 건을 제출했으며, 이 공정은 계속 자사 고유 기술로 남아 외부 제조업체에는 사용권을 주지 않을 것입니다. 타당성 조사는 처음에 초경량 탄소 프레임이 비용이 너무 많이 든다고 판단했지만, 새 공급업체가 적정한 가격에 공급할 수 있음이 입증되었습니다. 프레임의 최종 개선본은 곧 승인될 것으로 예상합니다.\n\n시험. 먼저 실험실 시험이 있었습니다. 렌즈를 떨어뜨리고 긁고 가열했으며, 거의 모든 시료가 0.02밀리미터의 허용 오차 안에 들어왔습니다. 이어서 자전거 이용자와 등산객 지원자 120명이 참여한 현장 시험이 진행되었습니다. 불편을 호소한 참가자는 여덟 명뿐이었고, 그 문제의 대부분은 렌즈가 아니라 코받침에서 비롯된 것으로 파악되어 코받침의 인체공학적 재설계가 진행 중입니다. 선도 경쟁사 두 곳과 비교한 내구성 기준 시험에서 오로라 렌즈는 약 30퍼센트 더 오래 견뎠습니다.\n\n생산 준비. 2,000개 규모의 시험 생산이 10월 14일 케스트럴 공장에서 시작됩니다. 이 시험 생산은 1월에 대량 생산이 시작되기 전에 이 공정이 확장 가능함을 검증하기 위한 것입니다. 가장 큰 위험은 코팅 단계의 병목 현상으로, 현재 자격을 갖춘 기계가 한 대뿐입니다. 두 번째 기계를 주문했지만 제조업체가 아직 납품 날짜를 확정하지 않았으며, 그 기계가 설치될 때까지는 대량 생산을 승인하지 않을 것입니다. 지난 시험 생산의 불량률은 3.1퍼센트였으며, 우리의 목표는 시험 생산이 시작되기 전에 이를 1퍼센트 아래로 낮추는 것입니다.\n\n다음 단계. 팀은 구매 부서와 품질 부서와 계속 긴밀하게 협력할 것입니다. 현장 시험 결과에 관한 전체 보고서는 9월 30일까지 배포될 예정입니다. 질문이 있으면 저에게 연락해 주십시오.\n\n메이 후쿠다\n연구개발 이사"
+    "k": "메모\n수신: 경영진\n발신: 메이 후쿠다, 연구개발 이사\n제목: 분기 연구개발 현황, 오로라 렌즈 시리즈\n\n이 보고서는 야외 스포츠용 안경을 위한 최첨단 경량 렌즈 제품군인 오로라 렌즈 시리즈의 진행 상황을 요약한 것입니다.\n\n설계와 특허. 세 번째 시제품은 8월에 완성되었으며, 팀은 그 이후 제품 그룹이 정한 모든 사양을 충족하도록 경첩과 프레임을 다듬었습니다. 당사 특허 변리사들은 지난달 코팅 공정에 관한 특허 출원 두 건을 제출했으며, 이 공정은 계속 자사 고유 기술로 남아 외부 제조업체에는 사용권을 주지 않을 것입니다. 타당성 조사는 처음에 초경량 탄소 프레임이 비용이 너무 많이 든다고 판단했지만, 새 공급업체가 적정한 가격에 공급할 수 있음이 입증되었습니다. 프레임의 최종 개선본은 곧 승인될 것으로 예상합니다.\n\n시험. 먼저 실험실 시험이 있었습니다. 렌즈를 떨어뜨리고 긁고 가열했으며, 거의 모든 시료가 0.02밀리미터의 허용 오차 안에 들어왔습니다. 이어서 자전거 이용자와 등산객 지원자 120명이 참여한 현장 시험이 진행되었습니다. 불편을 호소한 참가자는 여덟 명뿐이었고, 그 문제의 대부분은 렌즈가 아니라 코받침에서 비롯된 것으로 파악되어 코받침의 인체공학적 재설계가 진행 중입니다. 선도 경쟁사 두 곳과 비교한 내구성 기준 시험에서 오로라 렌즈는 약 30퍼센트 더 오래 견뎠습니다.\n\n생산 준비. 2,000개 규모의 시험 생산이 10월 14일 케스트럴 공장에서 시작됩니다. 이 시험 생산은 1월에 대량 생산이 시작되기 전에 이 공정이 확장 가능함을 검증하기 위한 것입니다. 가장 큰 위험은 코팅 단계의 병목 현상으로, 현재 자격을 갖춘 기계가 한 대뿐입니다. 두 번째 기계를 주문했지만 제조업체가 아직 납품 날짜를 확정하지 않았으며, 그 기계가 설치될 때까지는 대량 생산을 승인하지 않을 것입니다. 지난 시험 생산의 불량률은 1.4퍼센트였으며, 우리의 목표는 시험 생산이 시작되기 전에 이를 1퍼센트 아래로 낮추는 것입니다.\n\n다음 단계. 팀은 구매 부서와 품질 부서와 계속 긴밀하게 협력할 것입니다. 현장 시험 결과에 관한 전체 보고서는 9월 30일까지 배포될 예정입니다. 질문이 있으면 저에게 연락해 주십시오.\n\n메이 후쿠다\n연구개발 이사"
   },
   "exercises": [
     {
@@ -199,7 +279,7 @@
     },
     {
       "type": "listening-script",
-      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat is causing the delay in the pilot run?",
+      "q": "What could delay mass production?",
       "options": [
         "A shortage of volunteers for the field test",
         "A disagreement about the patent application",
@@ -207,26 +287,26 @@
         "A coating machine that has not been delivered"
       ],
       "answer": 3,
-      "explain": "남자는 'the second coating machine has yet to arrive'라고 말하므로 지연의 원인은 아직 도착하지 않은 도장 기계입니다. 특허 출원은 이미 마무리되었다고 했으므로 A disagreement about the patent application은 오답이고, 지원자 부족은 언급되지 않았습니다.",
+      "explain": "남자가 'The second coating machine has yet to arrive'라고 말하므로 대량 생산을 늦출 수 있는 요인은 아직 도착하지 않은 코팅 기계입니다. 특허 출원은 이미 끝났다고 했으므로 A disagreement about the patent application은 오답이고, 지원자 부족이나 프레임 색상은 언급되지 않았습니다.",
       "script": [
         {
           "s": "Woman",
-          "t": "Mr. Brandt, can we still start the pilot run on the fourteenth?"
+          "t": "Mr. Brandt, are we still on track to begin mass production in January?"
         },
         {
           "s": "Man",
-          "t": "I'm afraid not. The second coating machine has yet to arrive, and without it the line would create a bottleneck."
+          "t": "I'm not sure. The second coating machine has yet to arrive, and without it the coating stage would create a bottleneck."
         },
         {
           "s": "Woman",
-          "t": "The patent application is finished, so that isn't holding us up. How long will the machine take?"
+          "t": "The patent applications have been filed, so that isn't holding us up. When is the machine expected?"
         },
         {
           "s": "Man",
-          "t": "The manufacturer says shortly after the end of the month. I'll call them again tomorrow."
+          "t": "The manufacturer says shortly after the end of the month, but they still haven't confirmed a date. I'll call them again tomorrow."
         }
       ],
-      "k": "여자: 브란트 씨, 시험 생산을 14일에 시작할 수 있을까요?\n남자: 어렵겠어요. 두 번째 코팅 기계가 아직 도착하지 않았는데, 그게 없으면 라인에 병목이 생길 겁니다.\n여자: 특허 출원은 끝났으니 그 때문에 늦어지는 건 아니군요. 기계는 얼마나 걸린대요?\n남자: 제조업체는 이달 말 직후라고 합니다. 내일 다시 전화해 보겠습니다."
+      "k": "여자: 브란트 씨, 1월에 대량 생산을 시작하는 일정은 아직 문제없나요?\n남자: 잘 모르겠어요. 두 번째 코팅 기계가 아직 도착하지 않았는데, 그게 없으면 코팅 단계에서 병목이 생길 거예요.\n여자: 특허 출원은 끝났으니 그 때문에 늦어지지는 않겠네요. 기계는 언제 들어온대요?\n남자: 제조업체는 이달 말 직후라고 하는데, 아직 날짜를 확정하지는 않았어요. 내일 다시 전화해 보겠습니다."
     },
     {
       "type": "listening-script",
@@ -257,7 +337,7 @@
         "resistantly"
       ],
       "answer": 2,
-      "explain": "prove는 연결동사로 쓰여 주어의 상태를 설명하는 형용사를 보어로 취하므로 resistant(저항력이 있는)가 정답입니다. resistance는 명사라서 보어로 어색하고, resistantly는 부사라 보어 자리에 올 수 없습니다."
+      "explain": "prove는 연결동사로 쓰여 주어의 상태를 설명하는 형용사를 보어로 취하므로 resistant(저항력이 있는)가 정답입니다. resist는 동사, resistantly는 부사라 보어 자리에 올 수 없고, 명사 resistance는 '코팅 = 저항'이 되어 의미가 맞지 않습니다."
     },
     {
       "type": "grammar",
@@ -317,7 +397,7 @@
         "A second coating machine has not been installed."
       ],
       "answer": 3,
-      "explain": "메모는 'we will not approve mass production until it is installed'라고 밝히며, it은 주문한 두 번째 기계를 가리킵니다. 특허 출원은 이미 제출되었고(filed two applications), 불편을 호소한 참가자는 120명 중 8명뿐이며 거의 모든 시료가 허용 오차 안에 들었으므로 나머지는 모두 사실과 다릅니다."
+      "explain": "메모는 'we will not approve mass production until it is installed'라고 밝히며, it은 주문한 두 번째 기계를 가리킵니다. 특허 출원은 이미 제출되었고, 불편을 호소한 참가자는 120명 중 8명뿐이며, 거의 모든 시료가 허용 오차 안에 들었으므로 나머지 선택지는 사실과 다릅니다."
     },
     {
       "type": "reading",

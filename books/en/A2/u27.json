@@ -1,0 +1,401 @@
+{
+ "no": 27,
+ "title": "물류 센터에서",
+ "title_en": "At the Distribution Center",
+ "goal": "물류 센터의 일정과 규정을 수동 관용 표현으로 말할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "be located in/be scheduled for (수동 관용 표현)",
+   "meaning": "장소와 일정을 말할 때 be located in/at, be scheduled for 같은 수동 표현을 쓴다",
+   "explain": "be located in/at(~에 위치해 있다)과 be scheduled for(~로 예정되어 있다)는 형태는 수동태지만 하나의 관용 표현처럼 굳어져 쓰인다. 장소 앞에는 located in/at을, 날짜·시간 앞에는 scheduled for/on/to를 쓴다: The warehouse is located in Building C. The pickup is scheduled for 2:00 P.M. Part 5에서는 be 동사 뒤 빈칸에 locate, locating, location 같은 보기가 오답으로 나오고, 정답은 과거분사 located 또는 scheduled다. 한국어로는 '위치한다', '예정이다'처럼 능동으로 말하기 때문에 ×The office locates in Seoul처럼 능동으로 쓰는 실수를 하기 쉽다. 또 scheduled 뒤에는 for 외에도 to + 동사원형이 올 수 있어 The truck is scheduled to depart at noon.처럼 쓴다.",
+   "examples": [
+    {
+     "t": "The storage room is located on the second floor.",
+     "p": "",
+     "k": "보관실은 2층에 있습니다."
+    },
+    {
+     "t": "Our new warehouse is located in the northern part of the city.",
+     "p": "",
+     "k": "우리의 새 창고는 도시 북쪽에 있습니다."
+    },
+    {
+     "t": "The next shipment is scheduled for Friday morning.",
+     "p": "",
+     "k": "다음 배송은 금요일 아침으로 예정되어 있습니다."
+    },
+    {
+     "t": "The truck is scheduled to leave the dock at noon.",
+     "p": "",
+     "k": "트럭은 정오에 하역장을 떠날 예정입니다."
+    }
+   ]
+  },
+  {
+   "pattern": "조동사 + be + p.p. (must be returned, can be found)",
+   "meaning": "조동사가 있는 수동태는 '조동사 + be + 과거분사'의 형태를 쓴다",
+   "explain": "조동사(can, must, should, will, may) 뒤에 수동태가 오면 'be + 과거분사'를 쓴다: All items must be returned by Friday. 조동사 뒤에는 항상 동사원형이 오므로 be는 is나 being으로 바꾸지 않는다. Part 5에서는 'must be ------- to the storage area'처럼 be 뒤 빈칸에 과거분사를 고르는 문제가 나오고, 원형 take, 현재분사 taking, 과거형 took이 함정이다. 주어가 사물이고 뒤에 목적어가 없으면 수동태가 맞다. 한국인 학습자는 ×can be find, ×must returned처럼 be를 빠뜨리거나 과거분사를 쓰지 않는 실수를 한다. 부정은 should not be moved처럼 조동사 뒤에 not을 넣고, 의문문은 Can it be found?처럼 조동사를 앞으로 보낸다.",
+   "examples": [
+    {
+     "t": "All pallets must be checked before they are loaded.",
+     "p": "",
+     "k": "모든 팰릿은 적재되기 전에 점검되어야 합니다."
+    },
+    {
+     "t": "The tracking number can be found on the delivery form.",
+     "p": "",
+     "k": "추적 번호는 배송 양식에서 확인할 수 있습니다."
+    },
+    {
+     "t": "Damaged boxes should be returned to the supplier.",
+     "p": "",
+     "k": "파손된 상자는 공급업체에 반품되어야 합니다."
+    },
+    {
+     "t": "The order will be delivered to your office tomorrow.",
+     "p": "",
+     "k": "주문품은 내일 사무실로 배송될 것입니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "shipment",
+   "r": "",
+   "k": "(명) 수송품, 배송"
+  },
+  {
+   "w": "pickup",
+   "r": "",
+   "k": "(명) 수거, 픽업"
+  },
+  {
+   "w": "warehouse",
+   "r": "",
+   "k": "(명) 창고"
+  },
+  {
+   "w": "dock",
+   "r": "",
+   "k": "(명) 하역장, 부두"
+  },
+  {
+   "w": "carrier",
+   "r": "",
+   "k": "(명) 운송 업체"
+  },
+  {
+   "w": "freight",
+   "r": "",
+   "k": "(명) 화물"
+  },
+  {
+   "w": "load",
+   "r": "",
+   "k": "(동) (짐을) 싣다"
+  },
+  {
+   "w": "unload",
+   "r": "",
+   "k": "(동) (짐을) 내리다"
+  },
+  {
+   "w": "route",
+   "r": "",
+   "k": "(명) 경로, 노선"
+  },
+  {
+   "w": "depart",
+   "r": "",
+   "k": "(동) 출발하다"
+  },
+  {
+   "w": "pallet",
+   "r": "",
+   "k": "(명) 팰릿, 적재대"
+  },
+  {
+   "w": "forklift",
+   "r": "",
+   "k": "(명) 지게차"
+  },
+  {
+   "w": "tracking number",
+   "r": "",
+   "k": "(명) 추적 번호"
+  },
+  {
+   "w": "truck",
+   "r": "",
+   "k": "(명) 트럭"
+  },
+  {
+   "w": "deliver",
+   "r": "",
+   "k": "(동) 배달하다"
+  },
+  {
+   "w": "delay",
+   "r": "",
+   "k": "(명) 지연"
+  },
+  {
+   "w": "storage",
+   "r": "",
+   "k": "(명) 보관, 보관소"
+  },
+  {
+   "w": "return",
+   "r": "",
+   "k": "(동) 반품하다, 돌려주다"
+  },
+  {
+   "w": "confirm",
+   "r": "",
+   "k": "(동) 확인하다"
+  },
+  {
+   "w": "locate",
+   "r": "",
+   "k": "(동) 위치를 찾다, 위치시키다"
+  }
+ ],
+ "dialogue": {
+  "scene": "노스게이트 물류 센터에서 물류 조정 담당자 빌랄 시디키와 운전기사 카르멘 오르티스가 화물 픽업 시간과 규정을 확인하고 있다.",
+  "lines": [
+   {
+    "s": "Bilal",
+    "t": "Hi, Carmen. Your pickup is scheduled for 2:00 P.M. at Dock 3.",
+    "p": "",
+    "k": "안녕하세요, 카르멘. 픽업은 오후 2시에 3번 하역장에서 예정되어 있어요."
+   },
+   {
+    "s": "Carmen",
+    "t": "Thanks. Where is Dock 3 located?",
+    "p": "",
+    "k": "고마워요. 3번 하역장은 어디에 있나요?"
+   },
+   {
+    "s": "Bilal",
+    "t": "It's behind the main warehouse. Your truck can be parked on the east side.",
+    "p": "",
+    "k": "본관 창고 뒤에 있어요. 트럭은 동쪽에 주차할 수 있어요."
+   },
+   {
+    "s": "Carmen",
+    "t": "Okay. How many pallets will I carry?",
+    "p": "",
+    "k": "알겠어요. 팰릿은 몇 개를 싣나요?"
+   },
+   {
+    "s": "Bilal",
+    "t": "Twelve. The freight must be loaded by 2:30, so you can depart on time.",
+    "p": "",
+    "k": "열두 개예요. 제시간에 출발하려면 화물이 2시 30분까지 실려야 해요."
+   },
+   {
+    "s": "Carmen",
+    "t": "Will the pallets be loaded by a forklift?",
+    "p": "",
+    "k": "팰릿은 지게차로 싣나요?"
+   },
+   {
+    "s": "Bilal",
+    "t": "Yes. My team will unload the returns first and then load your truck. Please confirm the carrier name on this form.",
+    "p": "",
+    "k": "네. 저희 팀이 반품 물건을 먼저 내린 다음 트럭에 실을 거예요. 이 양식에서 운송 업체 이름을 확인해 주세요."
+   },
+   {
+    "s": "Carmen",
+    "t": "It's Fast Lane Freight. Which route should I take to the harbor?",
+    "p": "",
+    "k": "패스트레인 화물이에요. 항구까지는 어느 경로로 가야 하나요?"
+   },
+   {
+    "s": "Bilal",
+    "t": "Take Route 9. The shipment is scheduled for delivery tomorrow morning, and the tracking number can be found on the form.",
+    "p": "",
+    "k": "9번 도로로 가세요. 배송은 내일 아침으로 예정되어 있고, 추적 번호는 양식에서 확인할 수 있어요."
+   },
+   {
+    "s": "Carmen",
+    "t": "Great. If there is a delay, I'll call you.",
+    "p": "",
+    "k": "좋아요. 지연되면 전화드릴게요."
+   },
+   {
+    "s": "Bilal",
+    "t": "Please do. Also, any damaged items must be brought back to the storage room.",
+    "p": "",
+    "k": "그렇게 해 주세요. 또 파손된 물품은 보관실로 다시 가져와야 해요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "일정표: 주간 배송 일정",
+  "p": "",
+  "text": "Northgate Distribution Center\nWeekly Delivery Schedule: March 10–14\n\nMonday, 8:00 A.M. | Dock 1 | Fast Lane Freight | Harbor Mall | 24 pallets\nTuesday, 10:30 A.M. | Dock 2 | Blue River Transport | Riverside Market | 18 pallets\nWednesday, 1:00 P.M. | Dock 3 | Fast Lane Freight | City Office Supply | 12 pallets\nThursday, 9:00 A.M. | Dock 1 | Summit Carriers | Eastside Hospital | 8 pallets\nFriday, 6:00 A.M. | Dock 2 | Blue River Transport | Harbor Mall | 30 pallets\n\nNotes:\n- All trucks must be checked in at the front gate.\n- Trucks can be parked in the east lot only.\n- Friday's shipment is scheduled to depart at 6:00 A.M. because road work is planned on Route 9.\n- Tracking numbers can be found on each delivery form. Please report any delay to the dispatcher.\n- Returned goods must be taken to the storage area, which is located in Building C.",
+  "k": "노스게이트 물류 센터\n주간 배송 일정: 3월 10~14일\n\n월요일 오전 8시 | 1번 하역장 | 패스트레인 화물 | 하버 몰 | 팰릿 24개\n화요일 오전 10시 30분 | 2번 하역장 | 블루리버 운송 | 리버사이드 마켓 | 팰릿 18개\n수요일 오후 1시 | 3번 하역장 | 패스트레인 화물 | 시티 사무용품 | 팰릿 12개\n목요일 오전 9시 | 1번 하역장 | 서밋 운송 | 이스트사이드 병원 | 팰릿 8개\n금요일 오전 6시 | 2번 하역장 | 블루리버 운송 | 하버 몰 | 팰릿 30개\n\n참고 사항:\n- 모든 트럭은 정문에서 입차 확인을 받아야 합니다.\n- 트럭은 동쪽 주차장에만 주차할 수 있습니다.\n- 9번 도로에서 도로 공사가 예정되어 있어, 금요일 배송은 오전 6시에 출발하도록 예정되어 있습니다.\n- 추적 번호는 각 배송 양식에서 확인할 수 있습니다. 지연이 생기면 배차 담당자에게 알려 주십시오.\n- 반품 물품은 C동에 있는 보관 구역으로 가져가야 합니다."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 창고 안에서 지게차가 팰릿을 들어 올리고 있다. 선반에는 상자가 쌓여 있다.",
+   "script": [
+    {
+     "t": "(A) Some boxes are being carried up the stairs."
+    },
+    {
+     "t": "(B) A driver is parking a truck."
+    },
+    {
+     "t": "(C) Workers are waiting in line."
+    },
+    {
+     "t": "(D) A pallet is being lifted by a forklift."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 3,
+   "explain": "지게차가 팰릿을 들어 올리는 사진이므로 (D) A pallet is being lifted by a forklift.가 맞습니다. (A)는 상자가 있다는 점 때문에 헷갈릴 수 있지만 계단에서 나르는 장면이 아니고, (B)와 (C)는 사진에 없는 내용입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "t": "Where is the storage room located?"
+    }
+   ],
+   "options": [
+    "At nine o'clock tomorrow.",
+    "Yes, it was very heavy.",
+    "On the second floor of Building C.",
+    "The carrier is Fast Lane."
+   ],
+   "answer": 2,
+   "explain": "보관실이 어디에 있는지 묻는 Where 질문이므로 장소를 말하는 'On the second floor of Building C.'가 정답입니다. 'At nine o'clock tomorrow.'는 시간을 말하므로 When 질문에 어울리고, 'Yes, it was very heavy.'는 의문사 질문에 Yes로 답해 어색합니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy is there a delay?",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Is the shipment to Harbor Mall still scheduled for Tuesday?"
+    },
+    {
+     "s": "Man",
+     "t": "It was, but there's a delay at the dock. The forklift is being repaired."
+    },
+    {
+     "s": "Woman",
+     "t": "Then can it be sent on Wednesday morning?"
+    },
+    {
+     "s": "Man",
+     "t": "Yes. I'll confirm the new time with the carrier and email you the tracking number."
+    }
+   ],
+   "k": "여: 하버 몰로 가는 배송은 여전히 화요일로 예정되어 있나요?\n남: 그랬는데, 하역장에서 지연이 생겼어요. 지게차를 수리 중이거든요.\n여: 그럼 수요일 아침에 보낼 수 있을까요?\n남: 네. 운송 업체와 새 시간을 확인해서 추적 번호를 이메일로 보내 드릴게요.",
+   "options": [
+    "A forklift is being repaired.",
+    "The pallets are damaged.",
+    "The route has changed.",
+    "The dock is closed for cleaning."
+   ],
+   "answer": 0,
+   "explain": "남자가 'The forklift is being repaired.'라고 지연 이유를 말했으므로 'A forklift is being repaired.'가 정답입니다. 'The dock is closed for cleaning.'은 dock이 언급되어 헷갈리기 쉽지만 하역장이 청소 때문에 닫혔다는 말은 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe shipment is ------- for delivery on Thursday morning.",
+   "options": [
+    "schedule",
+    "scheduled",
+    "scheduling",
+    "schedules"
+   ],
+   "answer": 1,
+   "explain": "'be scheduled for'는 '~로 예정되어 있다'는 뜻의 수동 관용 표현이므로 scheduled가 정답입니다. schedule, scheduling, schedules는 be 동사 뒤에서 수동의 의미를 나타내지 못합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe storage room is ------- on the second floor of Building C.",
+   "options": [
+    "locate",
+    "locating",
+    "located",
+    "location"
+   ],
+   "answer": 2,
+   "explain": "'be located on'은 '~에 위치해 있다'는 뜻이므로 과거분사 located가 정답입니다. locating은 능동 진행 형태라서 사물이 주어일 때 맞지 않고, locate는 원형, location은 명사라서 be 동사 뒤에 쓸 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll returned items must be ------- to the storage area by noon.",
+   "options": [
+    "taken",
+    "take",
+    "taking",
+    "took"
+   ],
+   "answer": 0,
+   "explain": "조동사 must 뒤의 수동태는 'be + 과거분사'이므로 taken이 정답입니다. take는 원형, taking은 현재분사, took은 과거형이라서 must be 뒤에 올 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice: Tracking numbers can be ------- on every delivery form. Please keep the form until the order arrives.",
+   "options": [
+    "finds",
+    "finding",
+    "find",
+    "found"
+   ],
+   "answer": 3,
+   "explain": "조동사 can 뒤의 수동태는 'be + 과거분사'이므로 found가 정답입니다. find와 finds는 원형과 현재형이라서 be 뒤에 쓸 수 없고, finding은 진행·능동의 뜻이 되어 추적 번호가 '발견되는' 의미와 맞지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe truck will ------- from the dock at 2:30 P.M.",
+   "options": [
+    "unload",
+    "depart",
+    "handle",
+    "assign"
+   ],
+   "answer": 1,
+   "explain": "트럭이 하역장에서 2시 30분에 출발한다는 뜻이므로 depart(출발하다)가 정답입니다. unload(짐을 내리다)는 목적어가 필요하고 from the dock과 어색하며, handle(처리하다)과 assign(배정하다)도 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 일정표를 읽고 질문에 답하세요.\nWhy is Friday's shipment scheduled to depart at 6:00 A.M.?",
+   "options": [
+    "The carrier has changed.",
+    "The warehouse will close early.",
+    "Road work is planned on Route 9.",
+    "The truck is too small."
+   ],
+   "answer": 2,
+   "explain": "참고 사항에 'because road work is planned on Route 9'이라고 되어 있으므로 'Road work is planned on Route 9.'가 정답입니다. 'The warehouse will close early.'는 이른 시간 때문에 떠올리기 쉽지만 창고가 일찍 닫는다는 내용은 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 일정표를 읽고 질문에 답하세요.\nWhere must returned goods be taken?",
+   "options": [
+    "To the front gate",
+    "To the storage area in Building C",
+    "To the east lot",
+    "To the dispatcher"
+   ],
+   "answer": 1,
+   "explain": "마지막 항목에 'Returned goods must be taken to the storage area, which is located in Building C.'라고 되어 있으므로 'To the storage area in Building C'가 정답입니다. 'To the front gate'는 트럭 입차 확인 장소이고, 'To the east lot'은 트럭 주차 장소입니다."
+  }
+ ]
+}

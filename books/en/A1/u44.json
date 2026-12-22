@@ -1,0 +1,401 @@
+{
+ "no": 44,
+ "title": "집 구하기",
+ "title_en": "Looking for an Apartment",
+ "goal": "원하는 집의 조건을 설명하고 형용사와 부사를 구별해 쓸 수 있다.",
+ "grammar": [
+  {
+   "pattern": "형용사 vs 부사 (명사 수식 vs 동사 수식)",
+   "meaning": "형용사는 명사를 꾸미고, 부사는 동사를 꾸민다",
+   "explain": "형용사는 명사를 꾸미거나 be동사 뒤에서 상태를 설명하고(a quiet building, The building is quiet), 부사는 동사를 꾸며 방법·정도를 나타냅니다(The elevator runs quietly). 부사는 대개 형용사 + -ly(quiet → quietly, careful → carefully, quick → quickly)로 만듭니다. fast, hard, late, early는 형용사와 부사의 모양이 같아서 She works hard. / a fast train처럼 둘 다 쓰입니다. TOEIC Part 5에서는 빈칸 앞뒤를 보고 품사를 고르는 문제가 가장 많이 나옵니다. 명사 앞이나 be동사 뒤이면 형용사, 동사 뒤나 앞이면 부사입니다. 한국어는 '조용한 건물/조용히 걷다'처럼 어미만 바뀌어서 ×The neighbors speak quiet.처럼 형용사를 그대로 동사 뒤에 쓰기 쉬우니 주의하세요.",
+   "examples": [
+    {
+     "t": "We need a quiet apartment.",
+     "p": "",
+     "k": "저희는 조용한 아파트가 필요합니다."
+    },
+    {
+     "t": "The elevator works quietly.",
+     "p": "",
+     "k": "엘리베이터는 조용히 작동합니다."
+    },
+    {
+     "t": "She is a careful agent.",
+     "p": "",
+     "k": "그분은 꼼꼼한 중개인입니다."
+    },
+    {
+     "t": "She checks every contract carefully.",
+     "p": "",
+     "k": "그분은 모든 계약서를 꼼꼼하게 확인합니다."
+    }
+   ]
+  },
+  {
+   "pattern": "near/close to/far from (거리 표현)",
+   "meaning": "~ 가까이에, ~와 가까운, ~에서 먼",
+   "explain": "거리를 말할 때는 near, close to, far from을 씁니다. near 뒤에는 장소 명사가 바로 오고(near the station), close는 to와 함께 close to the station으로, far는 from과 함께 far from the station으로 씁니다. 세 표현은 흔히 be동사 뒤에서 위치를 설명합니다: The apartment is near the park. / The shop is close to the office. / The airport is far from here. 시간이나 거리를 더하면 five minutes from the station(역에서 5분), ten minutes by train(기차로 10분)처럼 말합니다. TOEIC Part 5에서는 close ------- the park처럼 전치사를 고르는 문제가 나오며 ×close from, ×far to, ×far the station은 틀립니다. 한국어 '~에서 멀다'를 보고 ×far at이나 ×far of로 옮기지 않도록 하세요.",
+   "examples": [
+    {
+     "t": "The apartment is near the park.",
+     "p": "",
+     "k": "그 아파트는 공원 근처에 있습니다."
+    },
+    {
+     "t": "The shop is close to the office.",
+     "p": "",
+     "k": "그 가게는 사무실에서 가깝습니다."
+    },
+    {
+     "t": "The airport is far from here.",
+     "p": "",
+     "k": "공항은 여기서 멉니다."
+    },
+    {
+     "t": "The school is five minutes from the building.",
+     "p": "",
+     "k": "학교는 건물에서 5분 거리입니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "apartment",
+   "r": "",
+   "k": "(명) 아파트"
+  },
+  {
+   "w": "rent",
+   "r": "",
+   "k": "(명/동) 월세, 임대하다"
+  },
+  {
+   "w": "landlord",
+   "r": "",
+   "k": "(명) 집주인"
+  },
+  {
+   "w": "lease",
+   "r": "",
+   "k": "(명) 임대 계약"
+  },
+  {
+   "w": "deposit",
+   "r": "",
+   "k": "(명) 보증금"
+  },
+  {
+   "w": "bedroom",
+   "r": "",
+   "k": "(명) 침실"
+  },
+  {
+   "w": "bathroom",
+   "r": "",
+   "k": "(명) 욕실"
+  },
+  {
+   "w": "kitchen",
+   "r": "",
+   "k": "(명) 주방"
+  },
+  {
+   "w": "furniture",
+   "r": "",
+   "k": "(명) 가구"
+  },
+  {
+   "w": "floor",
+   "r": "",
+   "k": "(명) 층, 바닥"
+  },
+  {
+   "w": "elevator",
+   "r": "",
+   "k": "(명) 엘리베이터"
+  },
+  {
+   "w": "utilities",
+   "r": "",
+   "k": "(명) 공과금, 공공요금"
+  },
+  {
+   "w": "neighborhood",
+   "r": "",
+   "k": "(명) 동네, 인근"
+  },
+  {
+   "w": "quiet",
+   "r": "",
+   "k": "(형) 조용한"
+  },
+  {
+   "w": "spacious",
+   "r": "",
+   "k": "(형) 넓은"
+  },
+  {
+   "w": "move in",
+   "r": "",
+   "k": "(표현) 입주하다"
+  },
+  {
+   "w": "monthly",
+   "r": "",
+   "k": "(형/부) 매달(의)"
+  },
+  {
+   "w": "parking",
+   "r": "",
+   "k": "(명) 주차(장)"
+  },
+  {
+   "w": "view",
+   "r": "",
+   "k": "(명) 전망"
+  },
+  {
+   "w": "subway station",
+   "r": "",
+   "k": "(명) 지하철역"
+  }
+ ],
+ "dialogue": {
+  "scene": "도심 건물에서 부동산 중개인 모니카 레예스(Monica Reyes)가 젊은 직장인 카이 나카무라(Kai Nakamura)에게 아파트를 보여 주고 있습니다.",
+  "lines": [
+   {
+    "s": "Monica",
+    "t": "Welcome, Kai. This is the apartment on the eighth floor. Please come in.",
+    "p": "",
+    "k": "어서 오세요, 카이 씨. 8층에 있는 아파트입니다. 들어오세요."
+   },
+   {
+    "s": "Kai",
+    "t": "Thank you. It looks spacious, and the view is beautiful.",
+    "p": "",
+    "k": "감사합니다. 넓어 보이고 전망도 아름답네요."
+   },
+   {
+    "s": "Monica",
+    "t": "Yes. There are two bedrooms and one bathroom. The kitchen is new, and the furniture is included.",
+    "p": "",
+    "k": "네. 침실이 두 개, 욕실이 하나 있어요. 주방은 새것이고 가구도 포함되어 있습니다."
+   },
+   {
+    "s": "Kai",
+    "t": "Nice. Is the neighborhood quiet? I work at home, so I need a quiet place.",
+    "p": "",
+    "k": "좋네요. 동네는 조용한가요? 저는 집에서 일해서 조용한 곳이 필요해요."
+   },
+   {
+    "s": "Monica",
+    "t": "Yes, it is. The street is quiet, and the elevator runs quietly.",
+    "p": "",
+    "k": "네, 조용해요. 길도 조용하고 엘리베이터도 조용하게 움직여요."
+   },
+   {
+    "s": "Kai",
+    "t": "Is it close to the subway station? I sometimes go to the office by train.",
+    "p": "",
+    "k": "지하철역과 가깝나요? 가끔 기차로 사무실에 가거든요."
+   },
+   {
+    "s": "Monica",
+    "t": "Yes, it is only five minutes from the station. A supermarket is near the building, too. The airport is far from here, but the train goes there quickly.",
+    "p": "",
+    "k": "네, 역에서 5분밖에 안 돼요. 슈퍼마켓도 건물 근처에 있고요. 공항은 여기서 멀지만 기차가 빨리 가요."
+   },
+   {
+    "s": "Kai",
+    "t": "What is the monthly rent? Are the utilities and parking included?",
+    "p": "",
+    "k": "월세는 얼마예요? 공과금과 주차는 포함되어 있나요?"
+   },
+   {
+    "s": "Monica",
+    "t": "The rent is $1,200 monthly. Parking is included, but the utilities are not. The deposit is one month's rent.",
+    "p": "",
+    "k": "월세는 매달 1,200달러입니다. 주차는 포함이지만 공과금은 아니에요. 보증금은 한 달 치 월세입니다."
+   },
+   {
+    "s": "Kai",
+    "t": "That is fine. How long is the lease? And when can I move in?",
+    "p": "",
+    "k": "괜찮네요. 계약 기간은 얼마인가요? 언제 입주할 수 있나요?"
+   },
+   {
+    "s": "Monica",
+    "t": "The lease is one year. You can move in next month. The landlord can sign the lease on Monday.",
+    "p": "",
+    "k": "계약은 1년입니다. 다음 달에 입주하실 수 있어요. 집주인이 월요일에 계약서에 서명할 수 있습니다."
+   }
+  ]
+ },
+ "reading": {
+  "title": "광고: 아파트 임대",
+  "text": "FOR RENT: Bright Two-Bedroom Apartment\n\nThis spacious apartment is on the eighth floor of a quiet building on Pine Street. It has two bedrooms, one bathroom, and a new kitchen. The big windows have a beautiful view of the park.\n\nThe apartment is near Pine Street subway station and close to shops and a school. It is far from the highway, so the street is very quiet. The building has an elevator and free parking.\n\nMonthly rent: $1,200 (utilities not included)\nDeposit: $1,200\nLease: 12 months\nMove in: June 1\n\nBasic furniture is included. Call Monica Reyes at 555-0166 to see the apartment.",
+  "p": "",
+  "k": "임대: 밝은 침실 2개 아파트\n\n파인가의 조용한 건물 8층에 있는 이 넓은 아파트에는 침실 두 개, 욕실 한 개, 새 주방이 있습니다. 큰 창문으로 공원이 아름답게 내려다보입니다.\n\n이 아파트는 파인가 지하철역 근처에 있고 상점과 학교도 가깝습니다. 고속도로에서는 멀어서 거리가 매우 조용합니다. 건물에는 엘리베이터와 무료 주차장이 있습니다.\n\n월세: 1,200달러 (공과금 별도)\n보증금: 1,200달러\n계약 기간: 12개월\n입주: 6월 1일\n\n기본 가구가 포함되어 있습니다. 아파트를 보시려면 모니카 레예스(555-0166)에게 전화하세요."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자가 아파트 거실의 창가에 서서 창밖을 내다보고 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 2,
+   "explain": "남자가 아파트 창가에서 밖을 내다보고 있으므로 (C) 'A man is looking out of a window in an apartment.'가 정답입니다. (A)는 요리, (B)는 주차, (D)는 엘리베이터 수리라서 사진과 맞지 않습니다.",
+   "script": [
+    {
+     "t": "(A) A man is cooking in the kitchen."
+    },
+    {
+     "t": "(B) A man is parking a car."
+    },
+    {
+     "t": "(C) A man is looking out of a window in an apartment."
+    },
+    {
+     "t": "(D) A man is repairing the elevator."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "It is five minutes on foot.",
+    "Yes, it is near.",
+    "Every Monday.",
+    "The monthly rent is $900."
+   ],
+   "answer": 0,
+   "explain": "How far는 거리를 묻는 질문이므로 'It is five minutes on foot.'이 알맞습니다. 'Yes, it is near.'는 의문사 의문문에 Yes로 답해 틀리고, 'Every Monday.'는 빈도를 말하는 답입니다.",
+   "script": [
+    {
+     "t": "How far is the subway station from here?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow long is the trip to the woman's office?",
+   "options": [
+    "Five minutes",
+    "Fifteen minutes",
+    "Twenty minutes",
+    "Ten minutes"
+   ],
+   "answer": 3,
+   "explain": "남자가 'It takes only ten minutes to your office.'라고 했으므로 'Ten minutes'가 정답입니다. 월세 900달러 등 다른 숫자가 나오지만 이동 시간과는 관계가 없습니다.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "I need an apartment near my office."
+    },
+    {
+     "s": "Man",
+     "t": "This one is close to the subway station. It takes only ten minutes to your office."
+    },
+    {
+     "s": "Woman",
+     "t": "Is the rent high?"
+    },
+    {
+     "s": "Man",
+     "t": "No, it is $900 monthly."
+    }
+   ],
+   "k": "여자: 저는 사무실 근처 아파트가 필요해요.\n남자: 이 집은 지하철역과 가깝습니다. 사무실까지 10분밖에 안 걸려요.\n여자: 월세가 비싼가요?\n남자: 아니요, 매달 900달러입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe elevator runs ------- .",
+   "options": [
+    "quiet",
+    "quietly",
+    "quietness",
+    "more quiet"
+   ],
+   "answer": 1,
+   "explain": "동사 runs를 꾸미는 자리이므로 부사 quietly가 정답입니다. quiet은 형용사이고 quietness는 명사이며, more quiet도 형용사 비교급이라서 동사를 꾸밀 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe need a ------- apartment near the station.",
+   "options": [
+    "spacious",
+    "spaciously",
+    "space",
+    "spaciousness"
+   ],
+   "answer": 0,
+   "explain": "명사 apartment 앞에서 꾸미는 자리이므로 형용사 spacious가 정답입니다. spaciously는 부사이고 space와 spaciousness는 명사입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe shop is close ------- the park.",
+   "options": [
+    "from",
+    "to",
+    "at",
+    "with"
+   ],
+   "answer": 1,
+   "explain": "'~에 가까운'은 close to이므로 to가 정답입니다. close from과 close at, close with는 쓰지 않는 표현입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe airport is far ------- the apartment.",
+   "options": [
+    "of",
+    "to",
+    "from",
+    "at"
+   ],
+   "answer": 2,
+   "explain": "'~에서 먼'은 far from이므로 from이 정답입니다. far of, far to, far at은 쓰이지 않는 짝입니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe ------- can sign the lease on Monday.",
+   "options": [
+    "elevator",
+    "neighborhood",
+    "furniture",
+    "landlord"
+   ],
+   "answer": 3,
+   "explain": "계약서에 서명할 수 있는 사람이므로 landlord(집주인)가 정답입니다. elevator, neighborhood, furniture는 사물이나 장소라서 서명의 주체가 될 수 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nHow long is the lease?",
+   "options": [
+    "12 months",
+    "6 months",
+    "1 month",
+    "24 months"
+   ],
+   "answer": 0,
+   "explain": "광고에 'Lease: 12 months'라고 나와 있으므로 12 months가 정답입니다. 1 month는 월세를 내는 단위이고 6 months와 24 months는 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhy is the street very quiet?",
+   "options": [
+    "It is close to a school.",
+    "It is far from the highway.",
+    "It has a new kitchen.",
+    "It is near the subway station."
+   ],
+   "answer": 1,
+   "explain": "광고에 'It is far from the highway, so the street is very quiet.'라고 했으므로 'It is far from the highway.'가 정답입니다. 학교와 지하철역은 가깝다는 정보일 뿐 조용한 이유가 아니고, 새 주방은 거리와 관계없습니다."
+  }
+ ]
+}

@@ -42,9 +42,9 @@
      "k": "비가 오면 우리는 실내에 있을 것입니다."
     },
     {
-     "t": "If the weather is good, the tour starts at ten.",
+     "t": "If the weather is good, the tour will start at ten.",
      "p": "",
-     "k": "날씨가 좋으면 투어는 10시에 시작합니다."
+     "k": "날씨가 좋으면 투어는 10시에 시작할 것입니다."
     },
     {
      "t": "I will bring an umbrella if it is cloudy.",
@@ -178,21 +178,21 @@
    },
    {
     "s": "Mateo",
-    "t": "It is sunny in the morning, but it is cloudy and windy in the afternoon. There is a chance of a storm at night.",
+    "t": "Tomorrow is Thursday. It will be cloudy and windy, and there is a chance of a storm in the afternoon.",
     "p": "",
-    "k": "오전에는 맑지만 오후에는 흐리고 바람이 불어요. 밤에는 폭풍이 올 가능성이 있어요."
+    "k": "내일은 목요일이에요. 흐리고 바람이 불 거예요. 그리고 오후에 폭풍이 올 가능성이 있어요."
    },
    {
     "s": "Hannah",
-    "t": "What is the temperature? Is it warm?",
+    "t": "What about the temperature? Will it be warm?",
     "p": "",
-    "k": "기온은 어때요? 따뜻한가요?"
+    "k": "기온은요? 따뜻할까요?"
    },
    {
     "s": "Mateo",
-    "t": "It is 22 degrees in the day, so it is warm. But it is cold at night, about 14 degrees.",
+    "t": "It will be about 20 degrees during the day, but it will be cold at night.",
     "p": "",
-    "k": "낮에는 22도라 따뜻해요. 하지만 밤에는 약 14도로 추워요."
+    "k": "낮에는 20도 정도지만 밤에는 추울 거예요."
    },
    {
     "s": "Hannah",
@@ -214,9 +214,9 @@
    },
    {
     "s": "Mateo",
-    "t": "If there is a storm, we will postpone the tour until Thursday. It is only two kilometers to the castle, so it is a thirty-minute walk.",
+    "t": "If there is a storm, we will postpone the tour to Friday. It is only two kilometers to the castle, so it is a thirty-minute walk.",
     "p": "",
-    "k": "폭풍이 오면 투어를 목요일로 연기할 거예요. 성까지는 2킬로미터밖에 안 돼서 걸어서 30분이에요."
+    "k": "폭풍이 오면 투어를 금요일로 연기할 거예요. 성까지는 2킬로미터밖에 안 돼서 걸어서 30분이에요."
    },
    {
     "s": "Hannah",
@@ -321,7 +321,7 @@
    "script": [
     {
      "s": "Speaker",
-     "t": "Good morning. This is the weather report for Lisbon. Today is sunny, and the temperature is 25 degrees. Tonight it will be windy, and there is a chance of a storm. If you have an outdoor event, please check the forecast again in the evening."
+     "t": "Good morning. This is the weather report for Lisbon. It is sunny today, and the temperature is 25 degrees. Tonight it will be windy, and there is a chance of a storm. If you have an outdoor event, please check the forecast again in the evening."
     }
    ],
    "k": "안녕하세요. 리스본의 일기 예보입니다. 오늘은 맑고 기온은 25도입니다. 오늘 밤에는 바람이 불고 폭풍이 올 가능성이 있습니다. 야외 행사가 있으시면 저녁에 예보를 다시 확인해 주세요."
@@ -360,7 +360,7 @@
     "warm"
    ],
    "answer": 1,
-   "explain": "폭풍 때문에 회의를 다음 주로 미룬다는 문맥이므로 postpone(연기하다)이 정답입니다. pack(짐을 싸다)과 warm(따뜻한)은 의미가 맞지 않고, forecast는 'until'과 호응하지 않습니다."
+   "explain": "폭풍 때문에 회의를 다음 주로 미룬다는 문맥이므로 postpone(연기하다)이 정답입니다. pack(짐을 싸다)과 warm(따뜻한)은 의미가 맞지 않고, forecast(예보하다)는 회의를 목적어로 쓸 수 없습니다."
   },
   {
    "type": "vocab",

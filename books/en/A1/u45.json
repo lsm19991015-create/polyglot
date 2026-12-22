@@ -1,0 +1,401 @@
+{
+ "no": 45,
+ "title": "공장 견학",
+ "title_en": "A Factory Tour",
+ "goal": "작업 순서를 차례대로 설명할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "순서 부사 first/then/next/finally (절차 설명)",
+   "meaning": "먼저, 그다음에, 다음으로, 마지막으로",
+   "explain": "작업 순서를 설명할 때는 First(먼저), Then(그다음에), Next(다음으로), Finally(마지막으로) 같은 순서 부사를 문장 앞에 놓고 쉼표를 붙입니다: First, workers add the raw materials. Then the machine mixes them. 순서가 많을 때는 After that(그 후에)도 쓸 수 있고, 마지막 단계에는 Finally나 Last를 씁니다. 순서 부사 뒤에는 보통 현재형 문장이 이어지며 절차나 습관을 말하는 데 알맞습니다. TOEIC Part 5에서는 앞뒤 문장의 흐름을 보고 알맞은 순서 부사를 고르는 문제가 나오는데, 'This is the last step.'이라는 단서가 있으면 Finally가 정답입니다. Part 7에서는 단계의 순서를 묻는 문제가 자주 나옵니다. 한국어 '먼저/다음에/마지막으로'를 그대로 옮기되 At first(처음에는 ~했지만)나 In the end(결국)는 뜻이 달라서 단계를 차례로 나열할 때는 쓰지 않으니 혼동하지 않도록 하세요.",
+   "examples": [
+    {
+     "t": "First, the machine mixes the ingredients.",
+     "p": "",
+     "k": "먼저 기계가 재료를 섞습니다."
+    },
+    {
+     "t": "Then workers fill the bottles.",
+     "p": "",
+     "k": "그다음에 작업자들이 병을 채웁니다."
+    },
+    {
+     "t": "Next, each bottle goes to the seal machine.",
+     "p": "",
+     "k": "다음으로 각 병은 밀봉 기계로 갑니다."
+    },
+    {
+     "t": "Finally, workers pack the boxes.",
+     "p": "",
+     "k": "마지막으로 작업자들이 상자를 포장합니다."
+    }
+   ]
+  },
+  {
+   "pattern": "every/each + 단수 명사 (수 일치 기초)",
+   "meaning": "모든 ~, 각각의 ~ (단수 취급)",
+   "explain": "every와 each는 '모든, 각각의'라는 뜻이지만 뒤에 반드시 단수 명사를 쓰고 동사도 단수로 받습니다: Every visitor wears a helmet. / Each bottle has a label. every는 구성원 전체를 하나로 묶어 말할 때, each는 하나하나를 따로 볼 때 쓰며 TOEIC에서는 둘 다 단수 취급이라는 점이 핵심입니다. every day, every week, each batch, each shift처럼 시간 표현에도 같은 규칙이 적용됩니다. Part 5에서는 Every ------- wears a helmet.에 workers를 넣어 속이는 문제가 가장 흔하고, ×Every workers wear, ×Each bottles have는 모두 틀린 문장입니다. 한국어 '모든 직원들'은 복수로 느껴져서 ×every employees라고 쓰기 쉬우니 'every + 단수 + 단수 동사'를 한 덩어리로 외우세요.",
+   "examples": [
+    {
+     "t": "Every visitor wears a safety helmet.",
+     "p": "",
+     "k": "모든 방문객은 안전모를 씁니다."
+    },
+    {
+     "t": "Each bottle has a label.",
+     "p": "",
+     "k": "각 병에는 라벨이 붙어 있습니다."
+    },
+    {
+     "t": "Every machine needs a check each week.",
+     "p": "",
+     "k": "모든 기계는 매주 점검이 필요합니다."
+    },
+    {
+     "t": "Each batch takes twenty minutes.",
+     "p": "",
+     "k": "한 배치마다 20분이 걸립니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "production line",
+   "r": "",
+   "k": "(명) 생산 라인"
+  },
+  {
+   "w": "machine",
+   "r": "",
+   "k": "(명) 기계"
+  },
+  {
+   "w": "raw materials",
+   "r": "",
+   "k": "(명) 원자재"
+  },
+  {
+   "w": "ingredient",
+   "r": "",
+   "k": "(명) 재료, 성분"
+  },
+  {
+   "w": "mix",
+   "r": "",
+   "k": "(동) 섞다"
+  },
+  {
+   "w": "fill",
+   "r": "",
+   "k": "(동) 채우다"
+  },
+  {
+   "w": "seal",
+   "r": "",
+   "k": "(동) 밀봉하다"
+  },
+  {
+   "w": "bottle",
+   "r": "",
+   "k": "(명) 병"
+  },
+  {
+   "w": "inspect",
+   "r": "",
+   "k": "(동) 검사하다"
+  },
+  {
+   "w": "safety",
+   "r": "",
+   "k": "(명) 안전"
+  },
+  {
+   "w": "helmet",
+   "r": "",
+   "k": "(명) 안전모"
+  },
+  {
+   "w": "worker",
+   "r": "",
+   "k": "(명) 작업자, 직원"
+  },
+  {
+   "w": "operator",
+   "r": "",
+   "k": "(명) 기계 조작자"
+  },
+  {
+   "w": "batch",
+   "r": "",
+   "k": "(명) 한 회분, 묶음"
+  },
+  {
+   "w": "process",
+   "r": "",
+   "k": "(명) 공정, 과정"
+  },
+  {
+   "w": "tour",
+   "r": "",
+   "k": "(명) 견학, 투어"
+  },
+  {
+   "w": "visitor",
+   "r": "",
+   "k": "(명) 방문객"
+  },
+  {
+   "w": "shift",
+   "r": "",
+   "k": "(명) 교대 근무"
+  },
+  {
+   "w": "output",
+   "r": "",
+   "k": "(명) 생산량"
+  },
+  {
+   "w": "step",
+   "r": "",
+   "k": "(명) 단계"
+  }
+ ],
+ "dialogue": {
+  "scene": "클리어스프링 음료(Clearspring Beverages)에서 공장 관리자 구스타부 시우바(Gustavo Silva)가 방문객 헬렌 박(Helen Park)과 아라시 테흐라니(Arash Tehrani)에게 병입 라인을 보여 주고 있습니다.",
+  "lines": [
+   {
+    "s": "Gustavo",
+    "t": "Welcome to Clearspring Beverages. Please put on your safety helmets. Every visitor needs a helmet.",
+    "p": "",
+    "k": "클리어스프링 음료에 오신 것을 환영합니다. 안전모를 써 주세요. 모든 방문객은 안전모가 필요합니다."
+   },
+   {
+    "s": "Helen",
+    "t": "OK, thank you. Is this the bottling line?",
+    "p": "",
+    "k": "네, 감사합니다. 여기가 병입 라인인가요?"
+   },
+   {
+    "s": "Gustavo",
+    "t": "Yes. Let me explain the process step by step. First, workers bring the raw materials to the machine. Then the machine mixes the ingredients in batches.",
+    "p": "",
+    "k": "네. 공정을 단계별로 설명해 드릴게요. 먼저 작업자들이 원자재를 기계로 가져옵니다. 그다음 기계가 재료를 배치 단위로 섞습니다."
+   },
+   {
+    "s": "Arash",
+    "t": "How long does each batch take?",
+    "p": "",
+    "k": "한 배치에 얼마나 걸리나요?"
+   },
+   {
+    "s": "Gustavo",
+    "t": "Each batch takes about twenty minutes. Next, the machine fills each bottle with juice and seals it.",
+    "p": "",
+    "k": "한 배치에 20분쯤 걸립니다. 다음으로 기계가 병마다 주스를 채우고 밀봉합니다."
+   },
+   {
+    "s": "Helen",
+    "t": "That looks fast. How many bottles come out?",
+    "p": "",
+    "k": "빠르네요. 병이 몇 개나 나오나요?"
+   },
+   {
+    "s": "Gustavo",
+    "t": "The output is about 5,000 bottles every hour. Every operator watches one machine on the production line.",
+    "p": "",
+    "k": "생산량은 시간당 약 5,000병입니다. 생산 라인에서 조작자마다 기계 한 대를 지켜봅니다."
+   },
+   {
+    "s": "Arash",
+    "t": "Who checks the bottles?",
+    "p": "",
+    "k": "병은 누가 검사하나요?"
+   },
+   {
+    "s": "Gustavo",
+    "t": "After that, a worker inspects every bottle. Finally, another team packs them into boxes.",
+    "p": "",
+    "k": "그 후에 작업자가 모든 병을 검사합니다. 마지막으로 다른 팀이 상자에 포장합니다."
+   },
+   {
+    "s": "Helen",
+    "t": "Do the workers stay here all day?",
+    "p": "",
+    "k": "작업자들은 하루 종일 여기 있나요?"
+   },
+   {
+    "s": "Gustavo",
+    "t": "No, they work in shifts. Every shift is eight hours. Now let's go to the tasting room. Safety is very important, so please stay with me.",
+    "p": "",
+    "k": "아니요, 교대로 일합니다. 한 교대는 8시간입니다. 이제 시음실로 가겠습니다. 안전이 매우 중요하니 저와 함께 다니세요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "일정표: 공장 견학 안내",
+  "text": "Clearspring Beverages – Visitor Tour Schedule\n\nEvery visitor must wear a safety helmet. Each tour takes about one hour.\n\n9:00 a.m. – Welcome: First, visitors meet their guide at the front gate and receive a helmet.\n9:10 a.m. – Raw materials: Then the guide shows the raw materials and the mixing machines.\n9:25 a.m. – Bottling line: Next, visitors watch the machines fill and seal each bottle.\n9:40 a.m. – Inspection: After that, visitors see how workers inspect every bottle.\n9:50 a.m. – Tasting room: Finally, each visitor receives a free drink.\n\nTours are on Tuesdays and Thursdays. The tour ends at 10:00 a.m. Call 555-0123 to book a tour.",
+  "p": "",
+  "k": "클리어스프링 음료 – 방문객 견학 일정\n\n모든 방문객은 안전모를 착용해야 합니다. 견학은 한 번에 약 1시간이 걸립니다.\n\n오전 9:00 – 환영: 먼저 방문객은 정문에서 안내원을 만나 안전모를 받습니다.\n오전 9:10 – 원자재: 그다음 안내원이 원자재와 혼합 기계를 보여 줍니다.\n오전 9:25 – 병입 라인: 다음으로 방문객은 기계가 병마다 내용물을 채우고 밀봉하는 모습을 봅니다.\n오전 9:40 – 검사: 그 후 방문객은 작업자들이 모든 병을 검사하는 방법을 봅니다.\n오전 9:50 – 시음실: 마지막으로 방문객 각자가 무료 음료를 받습니다.\n\n견학은 화요일과 목요일에 있습니다. 견학은 오전 10시에 끝납니다. 견학을 예약하려면 555-0123으로 전화하세요."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 컨베이어 벨트 위에서 병들이 줄지어 이동하고 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 0,
+   "explain": "병들이 벨트 위에서 이동하고 있으므로 (A) 'Bottles are moving on a belt.'가 정답입니다. (B)는 트럭에 상자를 싣는 장면이고 (C)와 (D)는 사진에 없는 동작입니다.",
+   "script": [
+    {
+     "t": "(A) Bottles are moving on a belt."
+    },
+    {
+     "t": "(B) Boxes are being put in a truck."
+    },
+    {
+     "t": "(C) Workers are eating lunch."
+    },
+    {
+     "t": "(D) A man is painting a wall."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "At nine o'clock.",
+    "Yes, it is full.",
+    "Every Friday.",
+    "The machine seals each bottle."
+   ],
+   "answer": 3,
+   "explain": "What happens next?는 다음 단계를 묻는 질문이므로 'The machine seals each bottle.'이 알맞습니다. 'At nine o'clock.'은 시각을 말하는 When 질문의 답이고, 'Yes, it is full.'은 의문사 질문에 Yes로 답해 틀립니다.",
+   "script": [
+    {
+     "t": "What happens next on the bottling line?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat happens after the fruit is washed?",
+   "options": [
+    "The bottles are filled.",
+    "The fruit is mixed with water.",
+    "The juice is sealed.",
+    "The boxes are packed."
+   ],
+   "answer": 1,
+   "explain": "남자가 'First, we wash the fruit. Then we mix it with water.'라고 했으므로 씻은 다음에는 'The fruit is mixed with water.'가 정답입니다. 병을 채우는 일은 마지막 단계이고 밀봉과 포장은 대화에 나오지 않습니다.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "How do you make the juice?"
+    },
+    {
+     "s": "Man",
+     "t": "First, we wash the fruit. Then we mix it with water."
+    },
+    {
+     "s": "Woman",
+     "t": "What is the last step?"
+    },
+    {
+     "s": "Man",
+     "t": "Finally, we fill the bottles."
+    }
+   ],
+   "k": "여자: 주스는 어떻게 만드나요?\n남자: 먼저 과일을 씻어요. 그다음 물과 섞습니다.\n여자: 마지막 단계는 무엇인가요?\n남자: 마지막으로 병을 채웁니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- , the workers pack the boxes. This is the last step.",
+   "options": [
+    "First",
+    "Next",
+    "Finally",
+    "Every"
+   ],
+   "answer": 2,
+   "explain": "마지막 단계라는 뒤 문장이 단서이므로 Finally가 정답입니다. First와 Next는 처음이나 중간 단계에 쓰고, Every는 순서 부사가 아닙니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEvery ------- wears a safety helmet.",
+   "options": [
+    "worker",
+    "workers",
+    "works",
+    "working"
+   ],
+   "answer": 0,
+   "explain": "every 뒤에는 단수 명사가 오므로 worker가 정답입니다. workers는 복수라서 틀리고, works와 working은 명사로 쓰면 뜻이 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEach bottle ------- a label.",
+   "options": [
+    "have",
+    "has",
+    "having",
+    "are having"
+   ],
+   "answer": 1,
+   "explain": "each 뒤의 단수 명사는 단수 동사를 받으므로 has가 정답입니다. have는 복수 주어에 쓰고, having과 are having은 상태를 나타내는 이 문장에 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe machine mixes the ingredients. ------- , it fills the bottles.",
+   "options": [
+    "Every",
+    "Then",
+    "Each",
+    "Both"
+   ],
+   "answer": 1,
+   "explain": "앞 단계 다음에 이어지는 동작이므로 순서 부사 Then이 정답입니다. Every, Each, Both는 순서를 나타내지 못합니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nA worker will ------- each bottle for damage.",
+   "options": [
+    "mix",
+    "fill",
+    "seal",
+    "inspect"
+   ],
+   "answer": 3,
+   "explain": "손상이 있는지 보는 일이므로 inspect(검사하다)가 정답입니다. mix, fill, seal은 병을 만드는 단계의 동작이고 '손상을 확인한다'는 뜻과 맞지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat do visitors do after they see the raw materials?",
+   "options": [
+    "Taste a free drink",
+    "See how workers inspect bottles",
+    "Watch the bottling line",
+    "Meet the guide at the gate"
+   ],
+   "answer": 2,
+   "explain": "일정표에 'Next, visitors watch the machines fill and seal each bottle.'이 원자재 다음 순서로 나와 있으므로 'Watch the bottling line'이 정답입니다. 시음과 검사는 이후 단계이고 안내원과의 만남은 첫 단계입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nOn which days are the tours held?",
+   "options": [
+    "Mondays and Fridays",
+    "Every day",
+    "Weekends",
+    "Tuesdays and Thursdays"
+   ],
+   "answer": 3,
+   "explain": "'Tours are on Tuesdays and Thursdays.'라고 했으므로 'Tuesdays and Thursdays'가 정답입니다. 다른 요일이나 매일 운영한다는 언급은 없습니다."
+  }
+ ]
+}

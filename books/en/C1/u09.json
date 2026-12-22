@@ -87,26 +87,106 @@
     }
   ],
   "vocab": [
-    { "w": "hypothesis", "r": "", "k": "(명) 가설" },
-    { "w": "correlation", "r": "", "k": "(명) 상관관계" },
-    { "w": "sample size", "r": "", "k": "(명) 표본 크기" },
-    { "w": "margin of error", "r": "", "k": "(명) 오차 범위" },
-    { "w": "statistically significant", "r": "", "k": "(형) 통계적으로 유의한" },
-    { "w": "variable", "r": "", "k": "(명) 변수" },
-    { "w": "methodology", "r": "", "k": "(명) 연구 방법론" },
-    { "w": "peer-reviewed", "r": "", "k": "(형) 동료 심사를 거친" },
-    { "w": "conclusive", "r": "", "k": "(형) 결정적인, 확정적인" },
-    { "w": "anomaly", "r": "", "k": "(명) 이상 현상, 예외" },
-    { "w": "replicate", "r": "", "k": "(동) 재현하다" },
-    { "w": "longitudinal", "r": "", "k": "(형) 종단적인, 장기 추적의" },
-    { "w": "respondent", "r": "", "k": "(명) 응답자" },
-    { "w": "bias", "r": "", "k": "(명) 편향" },
-    { "w": "data set", "r": "", "k": "(명) 데이터 세트" },
-    { "w": "empirical", "r": "", "k": "(형) 경험적인, 실증적인" },
-    { "w": "outlier", "r": "", "k": "(명) 이상치" },
-    { "w": "preliminary", "r": "", "k": "(형) 예비의, 잠정적인" },
-    { "w": "findings", "r": "", "k": "(명) 연구 결과, 조사 결과" },
-    { "w": "cohort", "r": "", "k": "(명) 집단, 코호트" }
+    {
+      "w": "hypothesis",
+      "r": "",
+      "k": "(명) 가설"
+    },
+    {
+      "w": "correlation",
+      "r": "",
+      "k": "(명) 상관관계"
+    },
+    {
+      "w": "sample size",
+      "r": "",
+      "k": "(명) 표본 크기"
+    },
+    {
+      "w": "margin of error",
+      "r": "",
+      "k": "(명) 오차 범위"
+    },
+    {
+      "w": "statistically significant",
+      "r": "",
+      "k": "(형) 통계적으로 유의한"
+    },
+    {
+      "w": "variable",
+      "r": "",
+      "k": "(명) 변수"
+    },
+    {
+      "w": "methodology",
+      "r": "",
+      "k": "(명) 연구 방법론"
+    },
+    {
+      "w": "peer-reviewed",
+      "r": "",
+      "k": "(형) 동료 심사를 거친"
+    },
+    {
+      "w": "conclusive",
+      "r": "",
+      "k": "(형) 결정적인, 확정적인"
+    },
+    {
+      "w": "anomaly",
+      "r": "",
+      "k": "(명) 이상 현상, 예외"
+    },
+    {
+      "w": "replicate",
+      "r": "",
+      "k": "(동) 재현하다"
+    },
+    {
+      "w": "longitudinal",
+      "r": "",
+      "k": "(형) 종단적인, 장기 추적의"
+    },
+    {
+      "w": "respondent",
+      "r": "",
+      "k": "(명) 응답자"
+    },
+    {
+      "w": "bias",
+      "r": "",
+      "k": "(명) 편향"
+    },
+    {
+      "w": "data set",
+      "r": "",
+      "k": "(명) 데이터 세트"
+    },
+    {
+      "w": "empirical",
+      "r": "",
+      "k": "(형) 경험적인, 실증적인"
+    },
+    {
+      "w": "outlier",
+      "r": "",
+      "k": "(명) 이상치"
+    },
+    {
+      "w": "preliminary",
+      "r": "",
+      "k": "(형) 예비의, 잠정적인"
+    },
+    {
+      "w": "findings",
+      "r": "",
+      "k": "(명) 연구 결과, 조사 결과"
+    },
+    {
+      "w": "cohort",
+      "r": "",
+      "k": "(명) 집단, 코호트"
+    }
   ],
   "dialogue": {
     "scene": "연구 기관 Cognita Research Institute 분석실에서, 연구 책임자 레오나 피셔 박사(Dr. Leona Fischer)와 데이터 과학자 오마르 벤젤룬(Omar Benjelloun)이 근무 방식과 생산성에 관한 연구 결과를 요약한다",
@@ -119,15 +199,15 @@
       },
       {
         "s": "Omar",
-        "t": "I think the correlation between flexible schedules and productivity is real. It is statistically significant, even with a small margin of error.",
+        "t": "I think the correlation between flexible schedules and productivity is real. It is statistically significant, and the margin of error is small.",
         "p": "",
-        "k": "유연 근무와 생산성 사이의 상관관계는 실재한다고 생각해요. 오차 범위가 작아도 통계적으로 유의합니다."
+        "k": "유연 근무와 생산성 사이의 상관관계는 실재한다고 생각해요. 통계적으로 유의하고 오차 범위도 작아요."
       },
       {
         "s": "Leona",
-        "t": "Good. But I wonder if the sample size is large enough. We only had eight hundred respondents in the cohort.",
+        "t": "Good. But I wonder if the sample size is large enough. We only had just over eight hundred respondents in the cohort.",
         "p": "",
-        "k": "좋아요. 하지만 표본 크기가 충분한지 궁금해요. 이 집단에는 응답자가 800명뿐이었잖아요."
+        "k": "좋아요. 하지만 표본 크기가 충분한지 궁금해요. 이 집단에는 응답자가 800명 남짓뿐이었잖아요."
       },
       {
         "s": "Omar",
@@ -161,9 +241,9 @@
       },
       {
         "s": "Leona",
-        "t": "Agreed. Let's decide whether to submit it for peer review after we add more empirical evidence from the second region.",
+        "t": "Agreed. Let's decide whether to submit it for peer review after we add more empirical evidence from the three new regions.",
         "p": "",
-        "k": "동의해요. 두 번째 지역의 실증 자료를 더 추가한 뒤에 동료 심사에 제출할지 정하도록 해요."
+        "k": "동의해요. 새로 추가되는 세 지역의 실증 자료를 더한 뒤에 동료 심사에 제출할지 정하도록 해요."
       },
       {
         "s": "Omar",
@@ -207,7 +287,7 @@
         "Hire a statistician"
       ],
       "answer": 0,
-      "explain": "여자는 하나의 값이 결과를 왜곡할 수 있다고 하고, 남자가 'I'll run it again without that figure'라고 하므로 다음에는 이상한 값을 빼고 분석을 다시 합니다. 논문 제출은 결과가 확정된 뒤의 일로, 대화에서는 그 전에 해야 할 일이라고만 언급됩니다.",
+      "explain": "여자는 하나의 값이 결과를 왜곡할 수 있다고 하고, 남자가 'I'll run it again without that figure'라고 하므로 다음에는 이상한 값을 빼고 분석을 다시 합니다. Send the report to a journal은 이상치의 영향을 확인한 뒤에야 할 일이라고 했으므로 오답입니다.",
       "script": [
         {
           "s": "Woman",
@@ -317,19 +397,19 @@
         "Small firms performed better than large firms."
       ],
       "answer": 0,
-      "explain": "요약문은 유연 근무 직원이 비교 집단보다 생산성이 11퍼센트 높았다고 밝히므로 정답은 Employees with flexible schedules were more productive.입니다. 만족도는 6개월 후 낮아진 것이 아니라 일정하게 유지되었고, 고정 근무가 성과를 높였다는 내용은 없습니다."
+      "explain": "요약문은 유연 근무 직원이 비교 집단보다 생산성이 11퍼센트 높았다고 밝히므로 정답은 Employees with flexible schedules were more productive.입니다. 만족도는 6개월 후 일정하게 유지되었으므로 Employees were less satisfied after six months.는 틀리고, Fixed hours improved performance in all roles.도 지문에 없는 내용입니다."
     },
     {
       "type": "reading",
       "q": "Part 7 · 요약문을 읽고 질문에 답하세요.\nWhy does the institute describe the findings as NOT yet conclusive?",
       "options": [
         "The study lasted only six months.",
-        "The report was not reviewed by an external panel.",
+        "The analysis plan was not reviewed in advance.",
         "Most respondents did not complete the survey.",
         "The participating companies were all in one region."
       ],
       "answer": 3,
-      "explain": "한계 항목에서 'all participating companies were located in one region may introduce bias'라고 하여 참여 기업이 한 지역에 몰려 있다는 점을 이유로 듭니다. 연구 기간은 18개월이었고 분석 계획은 외부 위원회의 검토를 받았다고 했으므로 나머지는 사실과 다릅니다."
+      "explain": "한계 항목에서 'The fact that all participating companies were located in one region may introduce bias'라고 이유를 듭니다. 연구 기간은 18개월이었으므로 The study lasted only six months.는 틀리고, 분석 계획은 외부 위원회가 미리 검토했으므로 The analysis plan was not reviewed in advance.도 틀립니다."
     }
   ]
 }

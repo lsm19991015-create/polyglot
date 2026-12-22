@@ -34,7 +34,7 @@
   {"w": "proposal", "r": "", "k": "(명) 제안서"},
   {"w": "approve", "r": "", "k": "(동) 승인하다"},
   {"w": "attach", "r": "", "k": "(동) 첨부하다"},
-  {"w": "enclosed", "r": "", "k": "(형) 동봉된"},
+  {"w": "milestone", "r": "", "k": "(명) (일정상의) 주요 단계"},
   {"w": "deadline", "r": "", "k": "(명) 마감 기한"},
   {"w": "submit", "r": "", "k": "(동) 제출하다"},
   {"w": "review", "r": "", "k": "(동) 검토하다"},
@@ -52,11 +52,11 @@
  "dialogue": {
   "scene": "스트래턴 파트너스(Stratton Partners)에서 프로젝트 책임자 에리카 룬드와 컨설턴트 올루미데 뱅콜이 고객사에 보낼 제안서를 함께 수정하는 장면",
   "lines": [
-   {"s": "Erika", "t": "Olumide, did you see the proposal that I sent to Halden Foods yesterday?", "p": "", "k": "올루미데, 제가 어제 할덴 푸즈에 보낸 제안서 봤어요?"},
+   {"s": "Erika", "t": "Olumide, did you get the proposal that I emailed you yesterday?", "p": "", "k": "올루미데, 제가 어제 이메일로 보낸 제안서 받았어요?"},
    {"s": "Olumide", "t": "Yes, I reviewed the draft you attached, and I have a few revisions.", "p": "", "k": "네, 첨부해 주신 초안을 검토했고 수정할 부분이 몇 군데 있습니다."},
    {"s": "Erika", "t": "Good. Which section needs the most editing?", "p": "", "k": "좋아요. 어느 부분을 가장 많이 고쳐야 하나요?"},
    {"s": "Olumide", "t": "The budget table. The numbers the client asked for last week aren't there yet.", "p": "", "k": "예산표요. 고객이 지난주에 요청한 수치가 아직 들어가 있지 않아요."},
-   {"s": "Erika", "t": "Right. The figures I received from finance were incomplete, so I'll clarify them today.", "p": "", "k": "맞아요. 재무팀에서 받은 수치가 불완전해서 오늘 확인해 정리할게요."},
+   {"s": "Erika", "t": "Right. The figures I received from finance were incomplete, so I'll ask them to clarify a few items today.", "p": "", "k": "맞아요. 재무팀에서 받은 수치가 불완전해서 오늘 몇 가지 항목을 명확히 해 달라고 요청할게요."},
    {"s": "Olumide", "t": "Also, the template we used has an old logo. The version the client prefers is the blue one.", "p": "", "k": "또 우리가 쓴 서식에 예전 로고가 들어 있어요. 고객이 선호하는 버전은 파란색이에요."},
    {"s": "Erika", "t": "Good catch. The consultant whom we hired last month can proofread it.", "p": "", "k": "잘 찾았네요. 지난달에 채용한 컨설턴트가 교정을 봐 줄 수 있어요."},
    {"s": "Olumide", "t": "Should I circulate the new version to the team?", "p": "", "k": "새 버전을 팀에 배포할까요?"},
@@ -151,7 +151,7 @@
    "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat does Mr. Bankole ask Ms. Lund to do by Wednesday?",
    "options": ["Call a client", "Upload a file to the portal", "Hire a proofreader", "Approve the final version"],
    "answer": 3,
-   "explain": "이메일에서 ‘Could you approve the final version by Wednesday?’라고 요청합니다. 포털에 올리는 것은 승인 후에 뱅콜 씨가 하겠다고 한 일이고, 교정 담당자는 이미 채용되었으며 전화는 고객과 관련해 내일 오전에 하라는 것이어서 오답입니다."
+   "explain": "이메일에서 ‘Could you approve the final version by Wednesday?’라고 요청합니다. 포털에 올리는 것은 승인 후에 뱅콜 씨가 하겠다고 한 일이고, 교정 담당자는 이미 채용되었으며, 전화는 확인할 점이 있을 때 내일 오전 10시 전에 뱅콜 씨에게 하라는 것이어서 ‘Call a client’도 오답입니다."
   }
  ]
 }

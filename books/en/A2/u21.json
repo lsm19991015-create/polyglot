@@ -1,0 +1,401 @@
+{
+  "no": 21,
+  "title": "수동태 기초",
+  "title_en": "How It's Made",
+  "goal": "제품 생산 과정을 수동태로 설명하고 능동·수동을 판단할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "be + p.p. (수동태의 형태)",
+      "meaning": "수동태는 be동사 + 과거분사(p.p.)로 만들고, 행위자는 by로 나타낸다",
+      "explain": "수동태는 주어가 어떤 행동을 '당하거나 받는' 관계일 때 쓰며 형태는 be동사 + 과거분사(p.p.)이다. 현재 시제에서는 주어에 맞춰 is/are를 쓴다: The parts are made in Building B. 행위자는 필요할 때만 by 뒤에 쓰고, 공장 안내문처럼 행위자가 뻔하거나 중요하지 않으면 생략하는 경우가 많다. Part 5에서는 빈칸 앞에 be동사가 있고 뒤에 목적어가 없으면 과거분사를 고르는 문제가 자주 나온다. 한국인 학습자는 ×The machine is operate by a technician.처럼 p.p. 대신 원형을 쓰거나, ×The machine operated by a technician.처럼 be동사를 빠뜨리기 쉽다. 불규칙 동사의 p.p.(make–made, build–built, send–sent)도 정확히 외워 두자.",
+      "examples": [
+        {
+          "t": "The plastic parts are made by this machine.",
+          "p": "",
+          "k": "이 플라스틱 부품은 이 기계로 만들어집니다."
+        },
+        {
+          "t": "Every batch is inspected before it is packaged.",
+          "p": "",
+          "k": "모든 생산 묶음은 포장되기 전에 검사됩니다."
+        },
+        {
+          "t": "The equipment is maintained every Friday.",
+          "p": "",
+          "k": "장비는 매주 금요일에 유지·보수됩니다."
+        },
+        {
+          "t": "These products are assembled by hand.",
+          "p": "",
+          "k": "이 제품들은 손으로 조립됩니다."
+        }
+      ]
+    },
+    {
+      "pattern": "능동태 vs 수동태 판단 (목적어 유무)",
+      "meaning": "빈칸 뒤에 목적어가 있으면 능동태, 없으면 수동태를 고른다",
+      "explain": "능동태와 수동태는 빈칸 뒤에 목적어(명사)가 있는지로 구별한다. 목적어가 있으면 능동태(The machine produces 500 units.), 목적어가 없고 주어가 행동을 받는 쪽이면 수동태(500 units are produced every hour.)이다. 또 하나의 단서는 주어의 의미로, 사람이나 기계가 직접 하는 일이면 능동, 제품이나 부품처럼 처리되는 대상이면 수동이 된다. Part 5에서는 ×The products inspect before shipping.처럼 수동이어야 할 곳에 능동을 넣거나, ×The workers are inspected the parts.처럼 목적어가 있는데 수동을 넣은 선택지가 함정으로 나온다. 타동사만 수동태가 될 수 있으므로 happen, arrive 같은 자동사는 수동태로 쓰지 않는다. 문제를 볼 때 해석부터 하지 말고 빈칸 뒤부터 확인하는 습관을 들이자.",
+      "examples": [
+        {
+          "t": "The inspectors check each batch at the end of the line.",
+          "p": "",
+          "k": "검사원들은 라인 끝에서 각 묶음을 점검합니다."
+        },
+        {
+          "t": "Each batch is checked at the end of the line.",
+          "p": "",
+          "k": "각 묶음은 라인 끝에서 점검됩니다."
+        },
+        {
+          "t": "Our new machine produces 500 units every hour.",
+          "p": "",
+          "k": "우리의 새 기계는 시간당 500개를 생산합니다."
+        },
+        {
+          "t": "Five hundred units are produced every hour.",
+          "p": "",
+          "k": "시간당 500개가 생산됩니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "assemble",
+      "r": "",
+      "k": "(동) 조립하다"
+    },
+    {
+      "w": "inspect",
+      "r": "",
+      "k": "(동) 검사하다"
+    },
+    {
+      "w": "mold",
+      "r": "",
+      "k": "(동) 틀로 찍어 만들다, 성형하다"
+    },
+    {
+      "w": "defect",
+      "r": "",
+      "k": "(명) 결함"
+    },
+    {
+      "w": "raw material",
+      "r": "",
+      "k": "(명) 원자재"
+    },
+    {
+      "w": "production line",
+      "r": "",
+      "k": "(명) 생산 라인"
+    },
+    {
+      "w": "machine",
+      "r": "",
+      "k": "(명) 기계"
+    },
+    {
+      "w": "operate",
+      "r": "",
+      "k": "(동) 작동하다, 가동하다"
+    },
+    {
+      "w": "package",
+      "r": "",
+      "k": "(동) 포장하다"
+    },
+    {
+      "w": "quality control",
+      "r": "",
+      "k": "(명) 품질 관리"
+    },
+    {
+      "w": "produce",
+      "r": "",
+      "k": "(동) 생산하다"
+    },
+    {
+      "w": "install",
+      "r": "",
+      "k": "(동) 설치하다"
+    },
+    {
+      "w": "maintain",
+      "r": "",
+      "k": "(동) 유지·보수하다"
+    },
+    {
+      "w": "batch",
+      "r": "",
+      "k": "(명) 한 번에 만드는 묶음, 1회 생산분"
+    },
+    {
+      "w": "output",
+      "r": "",
+      "k": "(명) 생산량"
+    },
+    {
+      "w": "equipment",
+      "r": "",
+      "k": "(명) 장비"
+    },
+    {
+      "w": "capacity",
+      "r": "",
+      "k": "(명) 생산 능력, 수용량"
+    },
+    {
+      "w": "finished product",
+      "r": "",
+      "k": "(명) 완제품"
+    },
+    {
+      "w": "safety",
+      "r": "",
+      "k": "(명) 안전"
+    },
+    {
+      "w": "shift",
+      "r": "",
+      "k": "(명) 교대 근무(조)"
+    }
+  ],
+  "dialogue": {
+    "scene": "테르바나 플라스틱스의 현장 관리자 오카다 겐지가 품질 검사원 새라 휘트필드에게 성형 라인을 안내하고 있다.",
+    "lines": [
+      {
+        "s": "Kenji",
+        "t": "Welcome to Tervana Plastics, Sarah. This is our production line for molded parts.",
+        "p": "",
+        "k": "테르바나 플라스틱스에 오신 것을 환영합니다, 새라. 여기가 성형 부품 생산 라인입니다."
+      },
+      {
+        "s": "Sarah",
+        "t": "Thank you, Kenji. How are the parts made?",
+        "p": "",
+        "k": "고마워요, 겐지. 부품은 어떻게 만들어지나요?"
+      },
+      {
+        "s": "Kenji",
+        "t": "First, raw materials are melted. Then the plastic is molded by this big machine.",
+        "p": "",
+        "k": "먼저 원자재를 녹입니다. 그다음 이 큰 기계로 플라스틱을 성형합니다."
+      },
+      {
+        "s": "Sarah",
+        "t": "Who operates the machine?",
+        "p": "",
+        "k": "누가 기계를 가동하나요?"
+      },
+      {
+        "s": "Kenji",
+        "t": "It is operated by two technicians on each shift, and it is maintained every Friday. Safety rules are posted on the wall.",
+        "p": "",
+        "k": "교대 조마다 기술자 두 명이 가동하고, 매주 금요일에 보수합니다. 안전 수칙은 벽에 붙어 있습니다."
+      },
+      {
+        "s": "Sarah",
+        "t": "And where are the parts inspected?",
+        "p": "",
+        "k": "그럼 부품은 어디서 검사하나요?"
+      },
+      {
+        "s": "Kenji",
+        "t": "Our quality control team checks each batch at the end of the line. Any defect is reported right away.",
+        "p": "",
+        "k": "품질 관리팀이 라인 끝에서 각 묶음을 점검합니다. 결함은 즉시 보고됩니다."
+      },
+      {
+        "s": "Sarah",
+        "t": "Are the finished products packaged here too?",
+        "p": "",
+        "k": "완제품도 여기서 포장하나요?"
+      },
+      {
+        "s": "Kenji",
+        "t": "Yes. They are assembled in Building B and packaged by hand. We produce about 5,000 units per shift.",
+        "p": "",
+        "k": "네. 완제품은 B동에서 조립되고 손으로 포장됩니다. 한 조에 약 5,000개를 생산합니다."
+      },
+      {
+        "s": "Sarah",
+        "t": "That's a lot. Can you make more?",
+        "p": "",
+        "k": "많네요. 더 만들 수 있나요?"
+      },
+      {
+        "s": "Kenji",
+        "t": "Yes. Our capacity will grow when the new equipment is installed next month, and the output will be higher.",
+        "p": "",
+        "k": "네. 다음 달 새 장비가 설치되면 생산 능력이 커지고 생산량도 늘어날 것입니다."
+      }
+    ]
+  },
+  "reading": {
+    "title": "공지: 3라인 새 안전 수칙",
+    "p": "",
+    "text": "NOTICE TO ALL LINE 3 WORKERS\nPosted by Plant Manager Kenji Okada, March 4\n\nNew Safety Rules for Production Line 3\n\nStarting Monday, March 11, the following rules will be used on Production Line 3.\n\n1. Safety glasses must be worn near the machines at all times.\n2. The machines are operated only by trained technicians.\n3. All equipment is maintained every Friday from 3:00 P.M. to 5:00 P.M. The line is stopped during this time.\n4. Each batch is inspected by the quality control team before it is packaged.\n5. Any defect must be reported to the shift supervisor at once.\n\nLast month, three workers were hurt because the rules were not followed. These new rules were written to keep everyone safe. A short training session will be held in the break room on Thursday, March 7, at 8:00 A.M. Workers on the night shift will be trained on Friday, March 8.\n\nIf you have any questions, please ask your supervisor.",
+    "k": "3라인 전 직원 공지\n공장장 오카다 겐지 게시, 3월 4일\n\n3번 생산 라인 새 안전 수칙\n\n3월 11일 월요일부터 3번 생산 라인에서 다음 수칙이 적용됩니다.\n\n1. 기계 근처에서는 항상 보안경을 착용해야 합니다.\n2. 기계는 교육을 받은 기술자만 가동합니다.\n3. 모든 장비는 매주 금요일 오후 3시부터 5시까지 보수합니다. 이 시간에는 라인이 멈춥니다.\n4. 각 생산 묶음은 포장되기 전에 품질 관리팀이 검사합니다.\n5. 결함은 즉시 교대 조 감독자에게 보고해야 합니다.\n\n지난달 규칙이 지켜지지 않아 작업자 세 명이 다쳤습니다. 이 새 수칙은 모두의 안전을 지키기 위해 만들어졌습니다. 3월 7일 목요일 오전 8시에 휴게실에서 짧은 교육이 열립니다. 야간 근무조는 3월 8일 금요일에 교육을 받습니다.\n\n궁금한 점이 있으면 감독자에게 문의해 주십시오."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 공장 작업대에서 장갑을 낀 작업자 한 명이 램프 아래에서 작은 부품을 자세히 살펴보고 있다.",
+      "script": [
+        {
+          "t": "(A) A worker is cleaning the floor."
+        },
+        {
+          "t": "(B) A worker is examining a part."
+        },
+        {
+          "t": "(C) Some parts are being loaded onto a truck."
+        },
+        {
+          "t": "(D) A machine has been turned off."
+        }
+      ],
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 1,
+      "explain": "작업자가 부품을 자세히 살펴보는 장면이므로 (B) A worker is examining a part.가 맞습니다. (A)는 바닥 청소, (C)는 트럭에 싣는 장면, (D)는 꺼진 기계를 말하는데 모두 사진에 없는 내용입니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+      "script": [
+        {
+          "t": "Who inspects the finished products?"
+        }
+      ],
+      "options": [
+        "On the second floor.",
+        "Yes, it was inspected.",
+        "At the end of the shift.",
+        "The quality control team does."
+      ],
+      "answer": 3,
+      "explain": "누가 완제품을 검사하는지 묻는 Who 질문이므로 사람(팀)으로 답한 'The quality control team does.'가 정답입니다. 'At the end of the shift.'는 시간을 말하므로 When 질문에, 'On the second floor.'는 장소를 말하므로 Where 질문에 어울립니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will happen this afternoon?",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "The packaging machine isn't running. What's wrong?"
+        },
+        {
+          "s": "Man",
+          "t": "A part was broken during the last shift. It will be replaced this afternoon."
+        },
+        {
+          "s": "Woman",
+          "t": "Then will the boxes be packed by hand until then?"
+        },
+        {
+          "s": "Man",
+          "t": "Yes. I'll ask two workers to help."
+        }
+      ],
+      "k": "여: 포장 기계가 작동하지 않네요. 무슨 문제인가요?\n남: 지난 교대 근무 중에 부품 하나가 부러졌어요. 오늘 오후에 교체될 겁니다.\n여: 그럼 그때까지는 상자를 손으로 포장하나요?\n남: 네. 제가 두 명에게 도와 달라고 요청할게요.",
+      "options": [
+        "A broken part will be replaced.",
+        "A new machine will be bought.",
+        "The line will be cleaned.",
+        "A safety class will be held."
+      ],
+      "answer": 0,
+      "explain": "남자가 'It will be replaced this afternoon.'이라고 했고 it은 깨진 부품이므로 'A broken part will be replaced.'가 정답입니다. 'A new machine will be bought.'는 기계 이야기라서 헷갈리기 쉽지만 새 기계를 사겠다는 말은 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe plastic parts ------- by a machine in Building B.",
+      "options": [
+        "make",
+        "making",
+        "are made",
+        "made"
+      ],
+      "answer": 2,
+      "explain": "빈칸 뒤에 목적어가 없고 부품(parts)은 만들어지는 대상이므로 수동태 are made가 정답입니다. make는 능동태이고 뒤에 목적어가 있어야 하며, made는 be동사가 없어 문장의 동사 역할을 하지 못합니다. making도 단독으로는 문장의 동사가 될 수 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEvery finished product ------- before it leaves the factory.",
+      "options": [
+        "inspects",
+        "is inspected",
+        "inspecting",
+        "inspect"
+      ],
+      "answer": 1,
+      "explain": "Every finished product는 검사를 받는 대상이고 빈칸 뒤에 목적어가 없으므로 수동태 is inspected가 정답입니다. inspects는 능동태라서 뒤에 목적어가 필요하고, inspect는 단수 주어와 수가 맞지 않으며, inspecting은 문장의 동사가 될 수 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOur new machine ------- 500 units every hour.",
+      "options": [
+        "produces",
+        "is produced",
+        "producing",
+        "produce"
+      ],
+      "answer": 0,
+      "explain": "빈칸 뒤에 목적어 500 units가 있으므로 능동태 produces가 정답입니다. is produced는 수동태라서 뒤에 목적어를 둘 수 없고, produce는 단수 주어 machine과 수가 맞지 않으며, producing은 문장의 동사가 될 수 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice: The equipment ------- every Friday afternoon. Please do not use it during that time.",
+      "options": [
+        "maintains",
+        "maintaining",
+        "maintain",
+        "is maintained"
+      ],
+      "answer": 3,
+      "explain": "장비(equipment)는 보수를 받는 대상이고 빈칸 뒤에 목적어가 없으므로 수동태 is maintained가 정답입니다. maintains는 능동태라서 목적어가 있어야 하고, maintain과 maintaining은 문장의 동사로 알맞지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe inspector found a small ------- in the plastic part, so it was removed from the batch.",
+      "options": [
+        "capacity",
+        "shift",
+        "defect",
+        "output"
+      ],
+      "answer": 2,
+      "explain": "검사원이 부품에서 발견해 그 부품을 묶음에서 뺐다는 내용이므로 defect(결함)가 정답입니다. shift(교대 근무)와 capacity(생산 능력), output(생산량)은 부품 안에서 발견되는 것이 아니라 문맥에 맞지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 공지를 읽고 질문에 답하세요.\nWhy was the notice written?",
+      "options": [
+        "To announce a new product",
+        "To explain new safety rules",
+        "To ask workers to work extra shifts",
+        "To report last month's output"
+      ],
+      "answer": 1,
+      "explain": "공지 제목이 'New Safety Rules for Production Line 3'이고 본문이 규칙 목록이므로 'To explain new safety rules'가 정답입니다. 지난달에 대해서는 작업자가 다친 일만 언급되어 있고 생산량 보고는 아니므로 'To report last month's output'은 틀립니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 공지를 읽고 질문에 답하세요.\nWhen will the night-shift workers be trained?",
+      "options": [
+        "On Friday, March 8",
+        "On Thursday, March 7",
+        "On Monday, March 11",
+        "Every Friday afternoon"
+      ],
+      "answer": 0,
+      "explain": "공지에 'Workers on the night shift will be trained on Friday, March 8.'이라고 되어 있으므로 'On Friday, March 8'이 정답입니다. 'On Thursday, March 7'은 일반 교육 날짜이고, 'Every Friday afternoon'은 장비 보수 시간입니다."
+    }
+  ]
+}

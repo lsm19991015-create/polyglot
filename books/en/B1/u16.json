@@ -1,0 +1,390 @@
+{
+ "no": 16,
+ "title": "완료 분사구문",
+ "title_en": "Having Completed the Tests",
+ "goal": "완료 분사구문과 with 부대상황 구문을 이해할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "Having + p.p. (먼저 일어난 일, 완료 분사구문)",
+   "meaning": "분사구문의 동작이 주절의 동작보다 먼저 일어났을 때 쓰며 ‘~하고 나서, ~했기 때문에’의 뜻이다",
+   "explain": "Having + 과거분사는 분사구문이 나타내는 일이 주절의 동사보다 앞서 일어났음을 보여 줍니다. Having completed the tests, the team approved the design.은 After the team had completed the tests, it approved the design.과 같은 뜻으로, ‘시험을 끝낸 뒤에’ 승인했다는 순서가 분명해집니다. 분사구문의 주어는 주절의 주어와 같아야 하므로, 주절 주어가 분사의 동작을 직접 하는 경우에만 쓸 수 있습니다. 주절 주어가 동작을 당하는 입장이라면 Having been tested, the prototype was approved.처럼 Having been + p.p.를 씁니다. Part 5에서는 ×Have finished, ×Having finish, ×Finished having처럼 형태가 어긋난 선택지가 오답으로 나옵니다. 한국 학습자는 ‘~하고 나서’를 영어로 옮길 때 Finishing처럼 현재분사만 쓰면 순서가 흐려지므로, 앞선 일을 분명히 하려면 Having + p.p.를 기억하세요.",
+   "examples": [
+    {
+     "t": "Having tested the prototype for six weeks, the engineers approved the design.",
+     "p": "",
+     "k": "시제품을 6주 동안 시험한 뒤에 기술자들은 설계를 승인했다."
+    },
+    {
+     "t": "Having signed a new contract, the supplier will deliver raw materials every Monday.",
+     "p": "",
+     "k": "새 계약을 체결했기 때문에 공급업체는 매주 월요일 원자재를 납품할 것이다."
+    },
+    {
+     "t": "Having been inspected twice, the machine was cleared for use.",
+     "p": "",
+     "k": "두 번 점검을 받고 나서 그 기계는 사용 승인을 받았다."
+    },
+    {
+     "t": "Having finished the training, the new employees joined the second shift.",
+     "p": "",
+     "k": "교육을 마친 뒤에 신입 직원들은 2교대조에 합류했다."
+    }
+   ]
+  },
+  {
+   "pattern": "with + 명사 + 분사 (부대상황)",
+   "meaning": "‘~가 …한 채로, …하면서, …하기 때문에’처럼 동시 상황이나 이유를 덧붙이는 구문이다",
+   "explain": "with + 명사 + 분사는 주절과 함께 일어나는 부수적인 상황이나 이유를 나타냅니다. 명사와 분사의 관계가 능동이면 현재분사, 수동이면 과거분사를 씁니다. With the deadline approaching(마감이 다가오고 있어서)은 마감이 스스로 다가오므로 -ing이고, With the machines shut for the night(기계들이 밤 동안 멈춰진 채로)는 기계가 멈춰지는 대상이므로 -ed입니다. 분사 대신 형용사, 전치사구도 올 수 있습니다: with the door open, with the line at full speed. 이 구문의 명사는 주절 주어와 달라도 되는 점이 일반 분사구문과 다릅니다. Part 5에서는 ×With the machines shutting, ×With the deadline approached처럼 능동·수동이 뒤바뀐 선택지, 또는 ×With the line to run처럼 원형·to부정사를 넣은 선택지가 오답으로 나옵니다. 명사를 보고 ‘스스로 하는가, 당하는가’를 먼저 판단하세요.",
+   "examples": [
+    {
+     "t": "With the deadline approaching, the workforce agreed to work an extra shift.",
+     "p": "",
+     "k": "마감이 다가오고 있어서 직원들은 추가 근무에 동의했다."
+    },
+    {
+     "t": "With all the machines shut for the night, the plant was quiet.",
+     "p": "",
+     "k": "모든 기계가 밤 동안 멈춰 있어서 공장은 조용했다."
+    },
+    {
+     "t": "With production running at full speed, we expect to ship the order early.",
+     "p": "",
+     "k": "생산이 최고 속도로 진행되고 있어서 주문을 일찍 보낼 수 있을 것으로 예상한다."
+    },
+    {
+     "t": "With raw materials delivered on time, the first batch is ready.",
+     "p": "",
+     "k": "원자재가 제때 납품되어 첫 생산 물량이 준비되었다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "prototype",
+   "r": "",
+   "k": "(명) 시제품, 원형"
+  },
+  {
+   "w": "pilot run",
+   "r": "",
+   "k": "(명) 시험 가동"
+  },
+  {
+   "w": "output",
+   "r": "",
+   "k": "(명) 생산량"
+  },
+  {
+   "w": "ahead of schedule",
+   "r": "",
+   "k": "(구) 예정보다 앞선"
+  },
+  {
+   "w": "behind schedule",
+   "r": "",
+   "k": "(구) 예정보다 늦은"
+  },
+  {
+   "w": "on track",
+   "r": "",
+   "k": "(구) 순조롭게 진행되는"
+  },
+  {
+   "w": "deadline",
+   "r": "",
+   "k": "(명) 마감 기한"
+  },
+  {
+   "w": "raw materials",
+   "r": "",
+   "k": "(명) 원자재"
+  },
+  {
+   "w": "supplier",
+   "r": "",
+   "k": "(명) 공급업체"
+  },
+  {
+   "w": "batch",
+   "r": "",
+   "k": "(명) 1회 생산분, 묶음"
+  },
+  {
+   "w": "shift",
+   "r": "",
+   "k": "(명) 교대 근무(조)"
+  },
+  {
+   "w": "workforce",
+   "r": "",
+   "k": "(명) 전체 직원, 노동력"
+  },
+  {
+   "w": "quality inspection",
+   "r": "",
+   "k": "(명) 품질 검사"
+  },
+  {
+   "w": "certification",
+   "r": "",
+   "k": "(명) 인증(서)"
+  },
+  {
+   "w": "approval",
+   "r": "",
+   "k": "(명) 승인"
+  },
+  {
+   "w": "bottleneck",
+   "r": "",
+   "k": "(명) 병목 현상"
+  },
+  {
+   "w": "ramp up",
+   "r": "",
+   "k": "(동) 단계적으로 늘리다"
+  },
+  {
+   "w": "commission",
+   "r": "",
+   "k": "(동) (설비를) 가동 개시하다"
+  },
+  {
+   "w": "timeline",
+   "r": "",
+   "k": "(명) 일정표, 진행 과정"
+  },
+  {
+   "w": "delay",
+   "r": "",
+   "k": "(명) 지연"
+  }
+ ],
+ "dialogue": {
+  "scene": "이스트포트 모터스(Eastport Motors)의 공장장 빅토르 호르바트(Viktor Horvat)가 운영 이사 날레디 모코에나(Naledi Mokoena)에게 새 생산 라인 진행 상황을 보고하는 자리",
+  "lines": [
+   {
+    "s": "Viktor",
+    "t": "Naledi, good news. Having finished the pilot run, we are now ahead of schedule on the new line.",
+    "p": "",
+    "k": "날레디, 좋은 소식이에요. 시험 가동을 마쳐서 새 라인이 예정보다 앞서 가고 있습니다."
+   },
+   {
+    "s": "Naledi",
+    "t": "That's great, Viktor. Is the prototype design final?",
+    "p": "",
+    "k": "잘됐네요, 빅토르. 시제품 설계는 확정됐나요?"
+   },
+   {
+    "s": "Viktor",
+    "t": "Yes. Having tested it for six weeks, the engineers signed off, and we got final approval from the safety office yesterday.",
+    "p": "",
+    "k": "네. 6주간 시험한 뒤에 기술자들이 서명했고, 어제 안전 부서의 최종 승인도 받았어요."
+   },
+   {
+    "s": "Naledi",
+    "t": "What about raw materials? Last month we had a delay with the supplier.",
+    "p": "",
+    "k": "원자재는 어떤가요? 지난달에는 공급업체 때문에 지연이 있었잖아요."
+   },
+   {
+    "s": "Viktor",
+    "t": "It's fixed. With deliveries arriving every Monday, the first batch is on track for Thursday.",
+    "p": "",
+    "k": "해결됐어요. 매주 월요일에 납품이 들어오기 때문에 첫 생산 물량은 목요일에 맞춰 순조롭게 진행 중입니다."
+   },
+   {
+    "s": "Naledi",
+    "t": "And the workforce? Do we have enough people for each shift?",
+    "p": "",
+    "k": "직원은요? 교대조마다 사람이 충분한가요?"
+   },
+   {
+    "s": "Viktor",
+    "t": "We hired forty workers. Having trained them for two weeks, we will ramp up output to full speed in March.",
+    "p": "",
+    "k": "마흔 명을 채용했어요. 2주간 교육을 마친 뒤에 3월에 생산량을 최고 속도까지 늘릴 겁니다."
+   },
+   {
+    "s": "Naledi",
+    "t": "Was there any bottleneck during the trial?",
+    "p": "",
+    "k": "시험 중에 병목 현상은 없었나요?"
+   },
+   {
+    "s": "Viktor",
+    "t": "The paint station slowed us down, but with a second robot installed, the problem is gone. The quality inspection is the last step.",
+    "p": "",
+    "k": "도장 구역이 속도를 늦췄지만 로봇을 한 대 더 설치해서 문제가 사라졌어요. 품질 검사가 마지막 단계입니다."
+   },
+   {
+    "s": "Naledi",
+    "t": "Good. We still need the certification before we commission the line. Please send me the updated timeline.",
+    "p": "",
+    "k": "좋아요. 라인을 가동하기 전에 인증이 아직 필요하죠. 수정된 일정표를 보내 주세요."
+   },
+   {
+    "s": "Viktor",
+    "t": "I will send it today. I don't want to fall behind schedule before the deadline.",
+    "p": "",
+    "k": "오늘 보내겠습니다. 마감 전에 예정보다 늦어지는 일은 없었으면 해요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "메모: 신규 라인 생산 현황",
+  "text": "MEMO\nTo: All Eastport Motors Plant Staff\nFrom: Viktor Horvat, Plant Manager\nSubject: Production update for the new compact line\n\nHaving completed the pilot run last week, we are happy to report that the new compact line is ahead of schedule. The prototype passed the final quality inspection on Tuesday, and the safety office gave its approval the next day. With the certification now in hand, we can commission the line on April 1.\n\nKey points\nOutput: With the line running at half speed, we now build 120 units per shift. We will ramp up to 240 units by the end of May.\nSuppliers: Having signed a new contract, our main supplier will deliver raw materials every Monday. The first batch of steel panels arrived this morning, and no delay is expected.\nWorkforce: Forty new employees have joined the plant. Having finished their training, they will start on the second shift next week.\nBottleneck: The paint station slowed us down during the trial, but a second robot has solved the problem.\n\nThe next deadline is the supplier review on April 20. If any department is behind schedule, please tell me before then. We are on track to deliver the first cars to dealers in June. Please send questions about the new timeline to my office. Thank you for your hard work.",
+  "p": "",
+  "k": "메모\n수신: 이스트포트 모터스 전 직원\n발신: 빅토르 호르바트, 공장장\n제목: 신규 소형차 라인 생산 현황\n\n지난주에 시험 가동을 마쳐서, 신규 소형차 라인이 예정보다 앞서 가고 있음을 기쁘게 알려 드립니다. 시제품은 화요일에 최종 품질 검사를 통과했고, 안전 부서가 다음 날 승인을 내주었습니다. 이제 인증도 받았으므로 4월 1일에 라인을 가동할 수 있습니다.\n\n주요 사항\n생산량: 라인이 절반 속도로 돌아가고 있어 현재 교대조당 120대를 만들고 있습니다. 5월 말까지 240대로 늘릴 예정입니다.\n공급업체: 새 계약을 체결했으므로 주 공급업체가 매주 월요일 원자재를 납품할 것입니다. 첫 강판 물량이 오늘 아침 도착했으며 지연은 예상되지 않습니다.\n직원: 신규 직원 40명이 공장에 합류했습니다. 교육을 마친 뒤 다음 주에 2교대조에서 근무를 시작합니다.\n병목 현상: 시험 가동 중 도장 구역이 속도를 늦췄지만, 두 번째 로봇이 문제를 해결했습니다.\n\n다음 마감은 4월 20일의 공급업체 점검입니다. 예정보다 늦어지고 있는 부서가 있다면 그 전에 알려 주십시오. 6월에 첫 자동차를 대리점에 인도하는 일정은 순조롭게 진행되고 있습니다. 새 일정표에 대한 질문은 제 사무실로 보내 주십시오. 수고해 주셔서 감사합니다."
+ },
+ "exercises": [
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- all the final tests, the engineers started mass production.",
+   "options": [
+    "Having finished",
+    "Having finish",
+    "Finished having",
+    "Have finished"
+   ],
+   "answer": 0,
+   "explain": "기술자들이 시험을 먼저 끝내고 나서 양산을 시작했으므로 완료 분사구문 Having finished가 맞습니다. Having finish는 과거분사가 아닌 원형이라 형태가 틀렸고, Finished having과 Have finished는 분사구문을 이루지 못합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWith the deadline -------, the workforce agreed to work an extra shift.",
+   "options": [
+    "approach",
+    "approaching",
+    "approached",
+    "approaches"
+   ],
+   "answer": 1,
+   "explain": "deadline은 스스로 ‘다가오는’ 주체이므로 with + 명사 + 현재분사 구문의 approaching이 맞습니다. approached는 수동 의미라 어색하고, approach와 approaches는 동사형이라 이 구문에서 쓸 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWith all the machines ------- for the night, the plant became quiet.",
+   "options": [
+    "shutting",
+    "shuts",
+    "to shut",
+    "shut"
+   ],
+   "answer": 3,
+   "explain": "machines는 ‘멈춰지는’ 대상이므로 수동 의미의 과거분사 shut이 맞습니다. shutting은 기계가 스스로 멈추는 능동 의미라 어색하고, shuts와 to shut은 with 구문에서 쓰이지 않는 형태입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nProduction Update\nThe Eastport plant has begun a pilot run of its new compact line. With raw materials ------- every morning, the line should reach full output by June.",
+   "options": [
+    "delivering",
+    "deliver",
+    "delivered",
+    "delivers"
+   ],
+   "answer": 2,
+   "explain": "raw materials는 ‘납품되는’ 대상이므로 수동 의미의 과거분사 delivered가 맞습니다. delivering은 원자재가 직접 납품하는 능동 의미라 틀리고, deliver와 delivers는 동사형이라 with 구문에 들어갈 수 없습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe paint station was a ------- that slowed down the entire production line.",
+   "options": [
+    "bottleneck",
+    "certification",
+    "supplier",
+    "prototype"
+   ],
+   "answer": 0,
+   "explain": "전체 라인의 속도를 늦추는 지점은 ‘병목’ bottleneck입니다. certification은 ‘인증’, supplier는 ‘공급업체’, prototype은 ‘시제품’이라서 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 안전모를 쓴 작업자들이 컨베이어 벨트 옆에 서서 부품을 살펴보고 있다.",
+   "script": [
+    {
+     "t": "(A) A woman is typing at a desk."
+    },
+    {
+     "t": "(B) Trucks are being loaded outdoors."
+    },
+    {
+     "t": "(C) Workers are inspecting parts on a conveyor belt."
+    },
+    {
+     "t": "(D) A man is painting a wall."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 2,
+   "explain": "작업자들이 컨베이어 벨트 위 부품을 살피고 있으므로 ‘Workers are inspecting parts on a conveyor belt.’가 맞습니다. ‘A woman is typing at a desk.’는 사무 장면이라 사진과 다르고, 트럭 적재나 벽 페인트 작업은 사진에 없습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Has the first batch been shipped yet?"
+    }
+   ],
+   "options": [
+    "On the second shift.",
+    "About two hundred units.",
+    "The supplier is in Detroit.",
+    "Yes, it left this morning."
+   ],
+   "answer": 3,
+   "explain": "‘첫 물량이 발송되었나요?’라는 질문에는 ‘Yes, it left this morning.’이 자연스럽습니다. ‘About two hundred units.’는 수량을 묻는 질문에 맞는 답이라 어울리지 않고, 교대조나 공급업체 위치는 질문과 관련이 없습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhy will the morning shift start late on Wednesday?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good morning, team. Having inspected the packaging line yesterday, the maintenance team found a worn belt. With the line stopped for repairs, the morning shift will begin work at nine instead of seven on Wednesday. Please check the board for new assignments."
+    }
+   ],
+   "k": "좋은 아침입니다, 여러분. 어제 포장 라인을 점검한 결과 정비팀이 닳은 벨트를 발견했습니다. 수리를 위해 라인이 멈추기 때문에 수요일 오전 근무조는 7시 대신 9시에 작업을 시작합니다. 새 업무 배정은 게시판에서 확인해 주십시오.",
+   "options": [
+    "A supplier is late.",
+    "The line is being repaired.",
+    "A safety inspection is scheduled.",
+    "A new worker is starting."
+   ],
+   "answer": 1,
+   "explain": "‘With the line stopped for repairs’라고 했으므로 The line is being repaired.가 정답입니다. A supplier is late.는 지연의 다른 이유일 뿐 언급되지 않았고, 안전 점검과 신입 직원 입사도 담화에 나오지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhen will the new line be commissioned?",
+   "options": [
+    "March 1",
+    "April 1",
+    "April 20",
+    "June 1"
+   ],
+   "answer": 1,
+   "explain": "‘we can commission the line on April 1’이라고 했으므로 April 1이 정답입니다. April 20은 공급업체 점검일이고, June은 첫 차량을 대리점에 인도하는 시기이며, March 1은 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat has solved the problem at the paint station?",
+   "options": [
+    "A new supplier",
+    "An extra shift",
+    "More workers",
+    "A second robot"
+   ],
+   "answer": 3,
+   "explain": "‘a second robot has solved the problem’이라고 했으므로 A second robot이 정답입니다. 새 공급업체와 추가 교대는 도장 구역 문제와 관련이 없고, 신규 직원은 2교대조에서 일할 예정이지 병목 해결 수단이 아닙니다."
+  }
+ ]
+}

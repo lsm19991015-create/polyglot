@@ -1,0 +1,407 @@
+{
+  "no": 22,
+  "title": "수동태의 시제",
+  "title_en": "Your Order Has Been Shipped",
+  "goal": "과거·미래·완료 시제의 수동태로 배송 상황을 말할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "was/were + p.p., will be + p.p. (과거·미래 수동)",
+      "meaning": "과거 수동은 was/were + p.p., 미래 수동은 will be + p.p.로 쓴다",
+      "explain": "수동태의 시제는 be동사의 형태로 나타내고 과거분사는 그대로 쓴다. 과거 수동은 was/were + p.p.(The parcel was dispatched on Monday.), 미래 수동은 will be + p.p.(The parcel will be delivered tomorrow.)이다. Part 5에서는 yesterday, last week 같은 과거 표현이나 tomorrow, by Friday 같은 미래 표현이 시제의 단서가 된다. 한국인 학습자는 ×The parcel will deliver tomorrow.처럼 will 뒤에 be를 빠뜨리거나, ×The order was sent yesterday by the clerk을 능동처럼 이해해서 will be sending, was sending 같은 진행형을 고르는 실수를 한다. will 뒤에는 항상 동사원형이 오므로 ×will been delivered, ×will is delivered도 틀린 형태다. 주어가 복수이면 were를 쓰는 것도 확인하자.",
+      "examples": [
+        {
+          "t": "Your order was dispatched from our warehouse on Monday.",
+          "p": "",
+          "k": "주문하신 상품은 월요일에 저희 창고에서 발송되었습니다."
+        },
+        {
+          "t": "The packages were held at customs for two days.",
+          "p": "",
+          "k": "소포들은 이틀 동안 세관에 보류되어 있었습니다."
+        },
+        {
+          "t": "Your parcel will be delivered tomorrow before noon.",
+          "p": "",
+          "k": "소포는 내일 정오 전에 배달될 것입니다."
+        },
+        {
+          "t": "A new delivery date will be sent to you by email.",
+          "p": "",
+          "k": "새 배송일은 이메일로 보내 드리겠습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "has/have been + p.p. (완료 수동)",
+      "meaning": "'이미 ~되었다'는 현재와 이어지는 결과는 has/have been + p.p.로 나타낸다",
+      "explain": "완료 수동은 has/have been + p.p. 형태로, 과거에 일어난 일의 결과가 지금도 이어지거나 방금 끝났음을 나타낸다: Your order has been shipped. 주어가 단수이면 has, 복수이면 have를 쓴다. already, yet, just, since, so far 같은 표현이 나오면 현재완료를 먼저 의심하자. 과거 수동은 yesterday처럼 구체적인 과거 시점과 함께 쓰고, 완료 수동은 그런 시점 없이 '지금까지의 결과'를 말한다는 점이 Part 5의 구별 포인트다. 한국인 학습자는 ×The order has shipped.처럼 been을 빼먹거나 ×The order has been ship.처럼 p.p. 대신 원형을 쓰는 실수를 자주 한다. been 뒤에는 목적어가 올 수 없다는 점도 기억하자.",
+      "examples": [
+        {
+          "t": "Your order has been shipped by express delivery.",
+          "p": "",
+          "k": "주문하신 상품은 특급 배송으로 발송되었습니다."
+        },
+        {
+          "t": "The shipment has been released by customs.",
+          "p": "",
+          "k": "배송품은 세관에서 통관되었습니다."
+        },
+        {
+          "t": "All of the parcels have been packed already.",
+          "p": "",
+          "k": "모든 소포가 이미 포장되었습니다."
+        },
+        {
+          "t": "Your address has been checked twice.",
+          "p": "",
+          "k": "귀하의 주소는 두 번 확인되었습니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "shipment",
+      "r": "",
+      "k": "(명) 배송품, 선적"
+    },
+    {
+      "w": "deliver",
+      "r": "",
+      "k": "(동) 배달하다"
+    },
+    {
+      "w": "tracking number",
+      "r": "",
+      "k": "(명) 운송장 번호, 추적 번호"
+    },
+    {
+      "w": "carrier",
+      "r": "",
+      "k": "(명) 운송 업체"
+    },
+    {
+      "w": "dispatch",
+      "r": "",
+      "k": "(동) 발송하다"
+    },
+    {
+      "w": "customs",
+      "r": "",
+      "k": "(명) 세관, 통관"
+    },
+    {
+      "w": "parcel",
+      "r": "",
+      "k": "(명) 소포"
+    },
+    {
+      "w": "address",
+      "r": "",
+      "k": "(명) 주소"
+    },
+    {
+      "w": "signature",
+      "r": "",
+      "k": "(명) 서명"
+    },
+    {
+      "w": "warehouse",
+      "r": "",
+      "k": "(명) 창고"
+    },
+    {
+      "w": "order",
+      "r": "",
+      "k": "(명) 주문(품)"
+    },
+    {
+      "w": "estimated",
+      "r": "",
+      "k": "(형) 예상되는"
+    },
+    {
+      "w": "delay",
+      "r": "",
+      "k": "(동·명) 지연시키다, 지연"
+    },
+    {
+      "w": "pick up",
+      "r": "",
+      "k": "(동) 찾아가다, 수령하다"
+    },
+    {
+      "w": "refund",
+      "r": "",
+      "k": "(명) 환불"
+    },
+    {
+      "w": "fragile",
+      "r": "",
+      "k": "(형) 깨지기 쉬운"
+    },
+    {
+      "w": "freight",
+      "r": "",
+      "k": "(명) 화물 운송"
+    },
+    {
+      "w": "express",
+      "r": "",
+      "k": "(형) 신속한, 속달의"
+    },
+    {
+      "w": "reschedule",
+      "r": "",
+      "k": "(동) 일정을 다시 잡다"
+    },
+    {
+      "w": "damage",
+      "r": "",
+      "k": "(동) 손상시키다"
+    }
+  ],
+  "dialogue": {
+    "scene": "스위프트라인 택배의 배송 담당 하야시 아유미가 고객 조지 파텔에게 전화로 주문 배송 상황을 알려 주고 있다.",
+    "lines": [
+      {
+        "s": "George",
+        "t": "Hello, this is George Patel. I placed an order last week, and it still hasn't arrived.",
+        "p": "",
+        "k": "안녕하세요, 조지 파텔입니다. 지난주에 주문했는데 아직 도착하지 않았어요."
+      },
+      {
+        "s": "Ayumi",
+        "t": "Good morning, Mr. Patel. This is Swiftline Parcel. May I have your tracking number?",
+        "p": "",
+        "k": "안녕하세요, 파텔 님. 스위프트라인 택배입니다. 운송장 번호를 알려 주시겠어요?"
+      },
+      {
+        "s": "George",
+        "t": "It's SP-4471.",
+        "p": "",
+        "k": "SP-4471입니다."
+      },
+      {
+        "s": "Ayumi",
+        "t": "Thank you. Your order was dispatched from our warehouse on Monday.",
+        "p": "",
+        "k": "감사합니다. 주문하신 상품은 월요일에 저희 창고에서 발송되었습니다."
+      },
+      {
+        "s": "George",
+        "t": "Monday? But today is Friday. What happened?",
+        "p": "",
+        "k": "월요일이요? 오늘은 금요일인데요. 무슨 일이 있었나요?"
+      },
+      {
+        "s": "Ayumi",
+        "t": "I'm sorry for the delay. The shipment was held at customs for two days, but it has been released now. It will be delivered tomorrow before noon.",
+        "p": "",
+        "k": "지연되어 죄송합니다. 배송품이 이틀 동안 세관에 보류되었지만 지금은 통관되었습니다. 내일 정오 전에 배달될 예정입니다."
+      },
+      {
+        "s": "George",
+        "t": "Will a signature be required? I'm not home on Saturday mornings.",
+        "p": "",
+        "k": "서명이 필요한가요? 저는 토요일 오전에는 집에 없어요."
+      },
+      {
+        "s": "Ayumi",
+        "t": "Yes, it will. The parcel is fragile, and the carrier has been told to hand it to you directly. The delivery can be rescheduled, or you can pick it up at our office.",
+        "p": "",
+        "k": "네, 필요합니다. 소포가 깨지기 쉬워서 운송 업체에 직접 전달하도록 안내해 두었습니다. 배송 일정을 다시 잡거나 저희 사무실에서 찾아가셔도 됩니다."
+      },
+      {
+        "s": "George",
+        "t": "I'll pick it up on Saturday. Is my address still correct?",
+        "p": "",
+        "k": "토요일에 찾으러 갈게요. 제 주소는 아직 맞나요?"
+      },
+      {
+        "s": "Ayumi",
+        "t": "Yes, your address has been checked. Our express service handles your freight, so the estimated time is accurate.",
+        "p": "",
+        "k": "네, 주소는 확인되었습니다. 저희 특급 서비스가 화물을 처리하므로 예상 시간은 정확합니다."
+      },
+      {
+        "s": "George",
+        "t": "Good. And if something is damaged, I'll get a refund?",
+        "p": "",
+        "k": "좋아요. 만약 손상된 것이 있으면 환불받을 수 있나요?"
+      },
+      {
+        "s": "Ayumi",
+        "t": "Of course. A full refund will be paid within five days.",
+        "p": "",
+        "k": "물론입니다. 전액 환불은 5일 이내에 지급됩니다."
+      }
+    ]
+  },
+  "reading": {
+    "title": "이메일: 주문 상품 발송 안내",
+    "p": "",
+    "text": "Subject: Your Order Has Been Shipped (Order #58213)\n\nDear Ms. Lopez,\n\nThank you for shopping with Brightline Kitchen. Your order was packed at our warehouse on April 3, and it has been shipped by express delivery.\n\nShipment details:\n- Tracking number: BK-90214\n- Carrier: Northway Delivery\n- Items: 1 glass coffee set (fragile), 2 kitchen towels\n- Estimated delivery: April 6, between 10:00 A.M. and 2:00 P.M.\n\nYour parcel will be delivered to the address on your order. A signature will be required, so please make sure someone is at home. If no one is available, the parcel will be held at the Northway office for five days and can be picked up with a photo ID.\n\nBecause of heavy snow, some shipments have been delayed this week. If your delivery is delayed, a new date will be sent to you by email.\n\nIf your order arrives damaged, please contact us within seven days. A full refund will be given.\n\nBrightline Kitchen Customer Service",
+    "k": "제목: 주문하신 상품이 발송되었습니다 (주문 번호 58213)\n\n로페스 님께,\n\n브라이트라인 키친에서 구매해 주셔서 감사합니다. 주문하신 상품은 4월 3일 저희 창고에서 포장되었고 특급 배송으로 발송되었습니다.\n\n배송 정보:\n- 운송장 번호: BK-90214\n- 운송 업체: 노스웨이 배송\n- 상품: 유리 커피 세트 1개(깨지기 쉬움), 주방 수건 2장\n- 예상 배송일: 4월 6일 오전 10시~오후 2시\n\n소포는 주문서에 적힌 주소로 배달됩니다. 서명이 필요하니 집에 누군가 있도록 해 주십시오. 받을 사람이 없으면 소포는 노스웨이 사무실에서 5일 동안 보관되며 사진이 있는 신분증을 가지고 가면 찾을 수 있습니다.\n\n폭설로 인해 이번 주 일부 배송이 지연되었습니다. 배송이 지연되면 새 날짜를 이메일로 보내 드립니다.\n\n주문하신 상품이 손상된 채 도착하면 7일 이내에 연락해 주십시오. 전액 환불해 드립니다.\n\n브라이트라인 키친 고객 서비스"
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 창고 안에서 직원 한 명이 상자가 쌓인 손수레를 밀고 있다. 다른 사람은 보이지 않는다.",
+      "script": [
+        {
+          "t": "(A) A worker is pushing a cart of boxes."
+        },
+        {
+          "t": "(B) A delivery truck is parked at the gate."
+        },
+        {
+          "t": "(C) Some boxes are being opened."
+        },
+        {
+          "t": "(D) A customer is signing a form."
+        }
+      ],
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 0,
+      "explain": "직원이 상자가 쌓인 손수레를 미는 장면이므로 (A) A worker is pushing a cart of boxes.가 맞습니다. (B)의 배달 트럭, (C)의 상자를 여는 모습, (D)의 서명하는 고객은 사진에 보이지 않습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+      "script": [
+        {
+          "t": "When will the shipment be delivered?"
+        }
+      ],
+      "options": [
+        "By express mail, please.",
+        "Yes, it was signed for.",
+        "Sometime before noon tomorrow.",
+        "To 22 Pine Street."
+      ],
+      "answer": 2,
+      "explain": "배송품이 언제 배달되는지 묻는 When 질문이므로 시간으로 답한 'Sometime before noon tomorrow.'가 정답입니다. 'To 22 Pine Street.'는 장소를 말하므로 Where 질문에 어울리고, 'Yes, it was signed for.'는 When 질문에 Yes로 답해 어색합니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman say is required?",
+      "script": [
+        {
+          "s": "Man",
+          "t": "I checked my order online. It says the parcel was delayed at customs."
+        },
+        {
+          "s": "Woman",
+          "t": "The customs check has been finished, so it will be delivered on Thursday."
+        },
+        {
+          "s": "Man",
+          "t": "Do I need to be home?"
+        },
+        {
+          "s": "Woman",
+          "t": "Yes, a signature is required when the parcel arrives."
+        }
+      ],
+      "k": "남: 온라인으로 주문을 확인했는데 소포가 세관에서 지연됐다고 나와요.\n여: 세관 확인은 끝났으니 목요일에 배달될 겁니다.\n남: 제가 집에 있어야 하나요?\n여: 네, 소포가 도착할 때 서명이 필요합니다.",
+      "options": [
+        "A photo ID",
+        "An extra fee",
+        "A new address",
+        "A signature"
+      ],
+      "answer": 3,
+      "explain": "여자가 'Yes, a signature is required.'라고 했으므로 'A signature'가 정답입니다. 'An extra fee'는 배송 지연 이야기 때문에 헷갈릴 수 있지만 추가 요금은 언급되지 않았습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nYour order ------- from our warehouse yesterday.",
+      "options": [
+        "dispatches",
+        "was dispatched",
+        "has dispatched",
+        "will be dispatched"
+      ],
+      "answer": 1,
+      "explain": "yesterday가 과거 시점을 나타내고 주문은 발송되는 대상이므로 과거 수동 was dispatched가 정답입니다. will be dispatched는 미래라서 yesterday와 맞지 않고, dispatches와 has dispatched는 능동이라 목적어가 필요합니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new shipment ------- to our store by Friday.",
+      "options": [
+        "will be delivered",
+        "delivered",
+        "has delivered",
+        "is delivering"
+      ],
+      "answer": 0,
+      "explain": "by Friday는 미래의 기한이고 shipment는 배달되는 대상이므로 will be delivered가 정답입니다. delivered와 has delivered, is delivering은 능동이어서 뒤에 목적어가 있어야 하는데 'to our store'만 나옵니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll of the damaged items ------- to the warehouse already.",
+      "options": [
+        "returned",
+        "will return",
+        "was returned",
+        "have been returned"
+      ],
+      "answer": 3,
+      "explain": "already는 현재완료의 단서이고 items는 반품되는 대상이므로 완료 수동 have been returned가 정답입니다. was returned는 주어 items(복수)와 수가 맞지 않고, returned와 will return은 능동이라 목적어가 필요합니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice: Because of heavy snow, several shipments ------- since Tuesday. New delivery dates will be sent by email.",
+      "options": [
+        "delay",
+        "delaying",
+        "have been delayed",
+        "has delayed"
+      ],
+      "answer": 2,
+      "explain": "since Tuesday는 현재완료의 단서이고 shipments는 지연되는 대상이므로 have been delayed가 정답입니다. has delayed는 주어가 복수라 수가 맞지 않고 목적어도 없으며, delay와 delaying은 문장의 동사로 알맞지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nA ------- is required when the parcel is delivered to your door.",
+      "options": [
+        "refund",
+        "signature",
+        "customs",
+        "freight"
+      ],
+      "answer": 1,
+      "explain": "소포를 받을 때 필요한 것이므로 signature(서명)가 정답입니다. refund(환불)와 customs(세관), freight(화물 운송)는 배달 때 요구되는 것이 아니라 문맥에 맞지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 이메일을 읽고 질문에 답하세요.\nWhen is the parcel expected to arrive?",
+      "options": [
+        "April 3, in the morning",
+        "April 5, at noon",
+        "April 6, between 10:00 A.M. and 2:00 P.M.",
+        "April 7, after 2:00 P.M."
+      ],
+      "answer": 2,
+      "explain": "이메일의 배송 정보에 'Estimated delivery: April 6, between 10:00 A.M. and 2:00 P.M.'이라고 되어 있으므로 'April 6, between 10:00 A.M. and 2:00 P.M.'가 정답입니다. 'April 3, in the morning'은 상품이 포장된 날짜일 뿐 도착 예정일이 아닙니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 이메일을 읽고 질문에 답하세요.\nWhat can Ms. Lopez do if no one is at home?",
+      "options": [
+        "Pick up the parcel at the carrier's office",
+        "Cancel the order",
+        "Ask for a free item",
+        "Change the address by phone"
+      ],
+      "answer": 0,
+      "explain": "이메일에 받을 사람이 없으면 소포가 Northway 사무실에 5일 동안 보관되고 신분증으로 찾을 수 있다고 하므로 'Pick up the parcel at the carrier's office'가 정답입니다. 'Cancel the order'는 이메일 어디에도 언급되지 않았고, 환불은 상품이 손상된 경우에만 해당합니다."
+    }
+  ]
+}

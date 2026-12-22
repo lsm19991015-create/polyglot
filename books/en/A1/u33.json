@@ -190,9 +190,9 @@
    },
    {
     "s": "Ana",
-    "t": "Yes, there is free Wi-Fi in every room, and breakfast is included in the price. It is in the lobby café.",
+    "t": "Yes, there is free Wi-Fi in every room, and breakfast is included in the price. It is in the Harbor Café on the first floor.",
     "p": "",
-    "k": "네, 모든 객실에 무료 와이파이가 있고 아침 식사는 요금에 포함되어 있습니다. 로비 카페에서 드시면 됩니다."
+    "k": "네, 모든 객실에 무료 와이파이가 있고 아침 식사는 요금에 포함되어 있습니다. 1층 하버 카페에서 드시면 됩니다."
    },
    {
     "s": "Patrick",
@@ -223,6 +223,12 @@
     "t": "Thank you. One more question: is there a charge for parking?",
     "p": "",
     "k": "감사합니다. 하나만 더요. 주차에 요금이 있나요?"
+   },
+   {
+    "s": "Ana",
+    "t": "Yes, there is. Parking is $10 per night.",
+    "p": "",
+    "k": "네, 있습니다. 주차는 1박에 10달러입니다."
    }
   ]
  },
@@ -317,14 +323,14 @@
     "Parking is full."
    ],
    "answer": 2,
-   "explain": "화자가 'The elevator on the first floor is closed for repairs today.'라고 했으므로 'An elevator is closed.'가 정답입니다. 'The pool is closed.'는 수영장이 언급되었지만 수영장 옆 엘리베이터의 위치로만 나옵니다.",
+   "explain": "화자가 'The elevator next to the lobby is closed for repairs today.'라고 했으므로 'An elevator is closed.'가 정답입니다. 'The pool is closed.'는 수영장이 평소대로 운영한다(open as usual)고 했으므로 틀립니다.",
    "script": [
     {
      "s": "Speaker",
-     "t": "Good evening, guests of the Harborview Hotel. The elevator on the first floor is closed for repairs today. Please use the elevator next to the pool. If you need help with your bags, please call the front desk. Thank you."
+     "t": "Good evening, guests of the Harborview Hotel. The elevator next to the lobby is closed for repairs today. Please use the elevator near the Harbor Café. The pool on the third floor is open as usual. If you need help with your bags, please call the front desk. Thank you."
     }
    ],
-   "k": "하버뷰 호텔 투숙객 여러분, 안녕하십니까. 오늘 1층 엘리베이터는 수리로 운행하지 않습니다. 수영장 옆 엘리베이터를 이용해 주십시오. 가방 운반에 도움이 필요하시면 프런트 데스크로 전화해 주십시오. 감사합니다."
+   "k": "하버뷰 호텔 투숙객 여러분, 안녕하십니까. 오늘 로비 옆 엘리베이터는 수리로 운행하지 않습니다. 하버 카페 근처 엘리베이터를 이용해 주십시오. 3층 수영장은 평소대로 운영합니다. 가방 운반에 도움이 필요하시면 프런트 데스크로 전화해 주십시오. 감사합니다."
   },
   {
    "type": "grammar",

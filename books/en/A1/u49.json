@@ -1,0 +1,408 @@
+{
+ "no": 49,
+ "title": "쇼핑몰 안내 방송",
+ "title_en": "An Announcement at the Mall",
+ "goal": "매장 안내 방송과 공지에서 시간·장소 정보를 알아들을 수 있다.",
+ "grammar": [
+  {
+   "pattern": "접속사 before/after + 주어 + 동사 (시간절)",
+   "meaning": "~하기 전에 / ~한 후에",
+   "explain": "before와 after는 뒤에 '주어 + 동사'가 오면 시간을 나타내는 접속사로 쓰여 두 일의 순서를 말합니다. before는 '~하기 전에', after는 '~한 후에'입니다. 예를 들어 Please check the price before you buy it. / We close the doors after the last customer leaves.처럼 씁니다. 시간절에서는 미래의 일이라도 현재 시제를 쓰므로 ×After the sale will start과 같이 will을 넣으면 틀립니다. 주절이 미래여도 After the mall opens, we will start.가 맞습니다. 절을 문장 앞에 놓으면 쉼표를 찍고, 뒤에 놓으면 쉼표가 필요 없습니다. TOEIC Part 5에서는 빈칸 뒤가 '명사'인지 '주어 + 동사'인지를 보고 before/after(접속사·전치사 겸용)와 during, while 같은 선택지를 구분하는 문제가 나옵니다. ×before you will leave, ×after he arrived tomorrow는 오답입니다.",
+   "examples": [
+    {
+     "t": "Please read the price tag before you buy the shoes.",
+     "p": "",
+     "k": "신발을 사기 전에 가격표를 읽어 보세요."
+    },
+    {
+     "t": "We open the doors after the manager arrives.",
+     "p": "",
+     "k": "관리자가 도착한 후에 문을 엽니다."
+    },
+    {
+     "t": "After you make a purchase, you get a coupon.",
+     "p": "",
+     "k": "구매하신 후에 쿠폰을 받습니다."
+    },
+    {
+     "t": "Before the mall closes, we will make an announcement.",
+     "p": "",
+     "k": "쇼핑몰이 문을 닫기 전에 안내 방송을 할 것입니다."
+    }
+   ]
+  },
+  {
+   "pattern": "숫자·시간·가격 읽기 (10:30, $25.99)",
+   "meaning": "10시 30분, 25달러 99센트 읽기",
+   "explain": "시간은 시와 분을 차례로 읽어 10:30은 ten thirty, 9:00은 nine o'clock, 6:15는 six fifteen이라고 합니다. 오전·오후는 a.m.과 p.m.으로 구분하며 읽을 때는 ten thirty a.m.이라고 말합니다. 가격은 달러를 먼저, 센트를 나중에 읽어 $25.99는 twenty-five dollars and ninety-nine cents 또는 간단히 twenty-five ninety-nine이라고 합니다. $5.00은 five dollars, 50%는 fifty percent입니다. 숫자는 13~19(-teen)와 30, 40…(-ty)를 헷갈리기 쉬우니 주의하세요. thirteen과 thirty, fifteen과 fifty는 듣기에서 자주 함정이 됩니다. TOEIC 듣기와 공지문에서는 시간, 가격, 할인율이 핵심 정보로 나오므로 숫자를 정확하게 듣고 읽는 연습이 필요합니다. 가격을 말할 때 ×It's twenty-five dollar.는 틀리고, 단위는 dollars로 씁니다.",
+   "examples": [
+    {
+     "t": "The mall opens at nine thirty a.m.",
+     "p": "",
+     "k": "쇼핑몰은 오전 9시 30분에 문을 엽니다."
+    },
+    {
+     "t": "The jacket is $25.99.",
+     "p": "",
+     "k": "재킷은 25달러 99센트입니다."
+    },
+    {
+     "t": "The sale runs from ten to six o'clock.",
+     "p": "",
+     "k": "세일은 10시부터 6시까지 진행됩니다."
+    },
+    {
+     "t": "You get fifty percent off after 6:15 p.m.",
+     "p": "",
+     "k": "오후 6시 15분 이후에는 50퍼센트 할인을 받습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "announcement",
+   "r": "",
+   "k": "(명) 안내 방송, 공지"
+  },
+  {
+   "w": "sale",
+   "r": "",
+   "k": "(명) 할인 판매, 세일"
+  },
+  {
+   "w": "holiday",
+   "r": "",
+   "k": "(명) 휴일, 연휴"
+  },
+  {
+   "w": "opening hours",
+   "r": "",
+   "k": "(명) 영업 시간"
+  },
+  {
+   "w": "closing time",
+   "r": "",
+   "k": "(명) 마감 시간"
+  },
+  {
+   "w": "entrance",
+   "r": "",
+   "k": "(명) 입구"
+  },
+  {
+   "w": "customer",
+   "r": "",
+   "k": "(명) 고객"
+  },
+  {
+   "w": "coupon",
+   "r": "",
+   "k": "(명) 쿠폰"
+  },
+  {
+   "w": "gift card",
+   "r": "",
+   "k": "(명) 상품권"
+  },
+  {
+   "w": "parking lot",
+   "r": "",
+   "k": "(명) 주차장"
+  },
+  {
+   "w": "department",
+   "r": "",
+   "k": "(명) 매장, 부서"
+  },
+  {
+   "w": "clearance",
+   "r": "",
+   "k": "(명) 재고 정리 세일"
+  },
+  {
+   "w": "staff",
+   "r": "",
+   "k": "(명) 직원들"
+  },
+  {
+   "w": "extend",
+   "r": "",
+   "k": "(동) 연장하다"
+  },
+  {
+   "w": "shopper",
+   "r": "",
+   "k": "(명) 쇼핑객"
+  },
+  {
+   "w": "price tag",
+   "r": "",
+   "k": "(명) 가격표"
+  },
+  {
+   "w": "purchase",
+   "r": "",
+   "k": "(명) 구매"
+  },
+  {
+   "w": "bargain",
+   "r": "",
+   "k": "(명) 싸게 산 물건, 특가품"
+  },
+  {
+   "w": "microphone",
+   "r": "",
+   "k": "(명) 마이크"
+  },
+  {
+   "w": "manager",
+   "r": "",
+   "k": "(명) 관리자, 매니저"
+  }
+ ],
+ "dialogue": {
+  "scene": "리버사이드 몰(Riverside Mall)의 매장 관리자 테오 로랑(Theo Laurent)과 직원 알리야 브라운(Aaliyah Brown)이 연휴 세일 안내 방송을 준비하고 있습니다.",
+  "lines": [
+   {
+    "s": "Theo",
+    "t": "Good morning, Aaliyah. Before the mall opens, we need to finish the holiday sale announcement.",
+    "p": "",
+    "k": "좋은 아침이에요, 알리야. 쇼핑몰이 문을 열기 전에 연휴 세일 안내 방송을 마무리해야 해요."
+   },
+   {
+    "s": "Aaliyah",
+    "t": "Sure. Which departments are in the sale?",
+    "p": "",
+    "k": "그래요. 어느 매장이 세일에 들어가나요?"
+   },
+   {
+    "s": "Theo",
+    "t": "The shoe department has a clearance sale. Every price tag shows the new price, and some boots are only $25.99.",
+    "p": "",
+    "k": "신발 매장이 재고 정리 세일을 해요. 가격표마다 새 가격이 적혀 있고, 일부 부츠는 25달러 99센트밖에 안 해요."
+   },
+   {
+    "s": "Aaliyah",
+    "t": "Those are real bargains. What about our opening hours?",
+    "p": "",
+    "k": "정말 싸게 사는 거네요. 영업 시간은 어떻게 되나요?"
+   },
+   {
+    "s": "Theo",
+    "t": "We open at nine thirty as usual, but we are extending the closing time to ten p.m.",
+    "p": "",
+    "k": "평소처럼 9시 30분에 열지만 마감 시간은 오후 10시로 연장해요."
+   },
+   {
+    "s": "Aaliyah",
+    "t": "Should we mention the coupon? Customers get a coupon after they make a purchase of seventy-five dollars or more.",
+    "p": "",
+    "k": "쿠폰도 언급해야 할까요? 고객은 75달러 이상 구매한 후에 쿠폰을 받잖아요."
+   },
+   {
+    "s": "Theo",
+    "t": "Yes, please. Also tell shoppers that they can buy gift cards at the information desk near the main entrance. Our staff are there all day.",
+    "p": "",
+    "k": "네, 그래 주세요. 그리고 정문 입구 근처 안내 데스크에서 상품권을 살 수 있다고 쇼핑객들에게 알려 주세요. 직원들이 하루 종일 거기 있어요."
+   },
+   {
+    "s": "Aaliyah",
+    "t": "Got it. Where should I stand with the microphone?",
+    "p": "",
+    "k": "알겠어요. 마이크를 들고 어디에 서면 될까요?"
+   },
+   {
+    "s": "Theo",
+    "t": "Please stand near the information desk before the mall gets busy. And tell people that the parking lot is free after six.",
+    "p": "",
+    "k": "쇼핑몰이 붐비기 전에 안내 데스크 근처에 서 주세요. 그리고 6시 이후에는 주차장이 무료라고 알려 주세요."
+   },
+   {
+    "s": "Aaliyah",
+    "t": "Okay. Will you read it, or can I do it?",
+    "p": "",
+    "k": "알겠어요. 직접 읽으실 건가요, 아니면 제가 할까요?"
+   },
+   {
+    "s": "Theo",
+    "t": "You can do it. I have a meeting with the mall manager. After you finish, please come to my office.",
+    "p": "",
+    "k": "알리야 씨가 해도 돼요. 저는 쇼핑몰 관리자와 회의가 있어요. 끝난 후에 제 사무실로 와 주세요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "공지: 연휴 영업 시간 안내",
+  "text": "Riverside Mall\nHoliday Opening Hours\n\nDear shoppers, the mall will have special hours this holiday season.\n\nDecember 20–23: 9:30 a.m. to 10:00 p.m.\nDecember 24: 9:30 a.m. to 6:00 p.m.\nDecember 25: Closed\nDecember 26–31: 10:00 a.m. to 8:00 p.m.\n\nOur holiday sale starts on December 20. Clearance boots in the shoe department start at $25.99. The parking lot is free after 6:00 p.m.\n\nYou can buy gift cards at the information desk. Please finish your shopping before the stores close.",
+  "p": "",
+  "k": "리버사이드 몰\n연휴 영업 시간\n\n쇼핑객 여러분, 이번 연휴 기간에는 특별 영업 시간이 적용됩니다.\n\n12월 20일~23일: 오전 9시 30분~오후 10시\n12월 24일: 오전 9시 30분~오후 6시\n12월 25일: 휴무\n12월 26일~31일: 오전 10시~오후 8시\n\n연휴 세일은 12월 20일에 시작합니다. 신발 매장의 재고 정리 부츠는 25달러 99센트부터 시작합니다. 주차장은 오후 6시 이후 무료입니다.\n\n상품권은 안내 데스크에서 판매합니다. 상점이 문을 닫기 전에 쇼핑을 마쳐 주세요."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 쇼핑몰 입구 앞에서 여러 사람이 큰 'SALE' 간판 앞에 서 있다. 몇몇은 쇼핑백을 들고 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 0,
+   "explain": "사람들이 세일 간판 앞에 서 있으므로 'People are standing near a sale sign.'이 정답입니다. 'The entrance is closed.'는 사람들이 쇼핑백을 들고 있는 사진과 맞지 않습니다.",
+   "script": [
+    {
+     "t": "(A) People are standing near a sale sign."
+    },
+    {
+     "t": "(B) A worker is repairing the roof."
+    },
+    {
+     "t": "(C) The entrance is closed."
+    },
+    {
+     "t": "(D) Some cars are being washed."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "Before the sale starts.",
+    "It's on the second floor.",
+    "Yes, it is open.",
+    "At ten o'clock."
+   ],
+   "answer": 3,
+   "explain": "몇 시에 닫는지 묻는 질문에 시각으로 답한 'At ten o'clock.'이 정답입니다. 'Yes, it is open.'은 의문사 질문에 Yes로 답했고 시간 정보가 없어 어색합니다.",
+   "script": [
+    {
+     "t": "What time does the mall close tonight?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow much is the jacket before the coupon?",
+   "options": [
+    "$15.99",
+    "$25.99",
+    "$20.99",
+    "$52.99"
+   ],
+   "answer": 1,
+   "explain": "남자가 'twenty-five dollars and ninety-nine cents'라고 했으므로 '$25.99'가 정답입니다. '$20.99'는 쿠폰 5달러를 뺀 가격이라서 쿠폰 사용 전 가격이 아닙니다.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Excuse me, how much is this jacket?"
+    },
+    {
+     "s": "Man",
+     "t": "It's twenty-five dollars and ninety-nine cents."
+    },
+    {
+     "s": "Woman",
+     "t": "Can I use this coupon?"
+    },
+    {
+     "s": "Man",
+     "t": "Yes. Show it at the register, and you get five dollars off."
+    }
+   ],
+   "k": "여자: 실례합니다, 이 재킷은 얼마예요?\n남자: 25달러 99센트입니다.\n여자: 이 쿠폰을 사용할 수 있나요?\n남자: 네. 계산대에서 보여 주시면 5달러가 할인됩니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat time will the mall close tonight?",
+   "options": [
+    "9:00 p.m.",
+    "10:00 p.m.",
+    "10:30 p.m.",
+    "11:00 p.m."
+   ],
+   "answer": 1,
+   "explain": "'The mall will close at ten o'clock tonight'라고 했으므로 '10:00 p.m.'이 정답입니다. '9:00 p.m.'은 'one hour later than usual'로 알 수 있는 평소 마감 시간이고, 오후 6시는 주차장이 무료가 되는 시간입니다.",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Attention, shoppers. The mall will close at ten o'clock tonight, one hour later than usual. Before you leave, please visit the information desk to buy a gift card. After six p.m., the parking lot is free. Thank you for shopping at Riverside Mall."
+    }
+   ],
+   "k": "쇼핑객 여러분께 알립니다. 쇼핑몰은 오늘 밤 평소보다 한 시간 늦은 10시에 문을 닫습니다. 나가시기 전에 안내 데스크에서 상품권을 구입해 주세요. 오후 6시 이후에는 주차장이 무료입니다. 리버사이드 몰을 이용해 주셔서 감사합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease check the price tag ------- you buy the shoes.",
+   "options": [
+    "before",
+    "during",
+    "at",
+    "by"
+   ],
+   "answer": 0,
+   "explain": "뒤에 '주어 + 동사(you buy)'가 이어지므로 시간을 나타내는 접속사 before가 정답입니다. during, at, by는 전치사라서 절을 바로 이끌 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAfter the manager -------, we will start the announcement.",
+   "options": [
+    "arrive",
+    "will arrive",
+    "arrived",
+    "arrives"
+   ],
+   "answer": 3,
+   "explain": "시간절에서는 미래의 일도 현재 시제를 쓰고 주어가 3인칭 단수이므로 arrives가 정답입니다. 'will arrive'는 시간절에 will을 쓴 오류이고, arrive는 수가 맞지 않으며, arrived는 미래의 일에 쓸 수 없는 과거형입니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe mall will ------- its hours until ten p.m. during the holidays.",
+   "options": [
+    "microphone",
+    "coupon",
+    "extend",
+    "bargain"
+   ],
+   "answer": 2,
+   "explain": "영업 시간을 늘린다는 뜻의 동사가 필요하므로 extend가 정답입니다. microphone, coupon, bargain은 명사라서 동사 자리에 들어갈 수 없습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nShow this ------- at the register to get ten percent off.",
+   "options": [
+    "coupon",
+    "entrance",
+    "parking lot",
+    "staff"
+   ],
+   "answer": 0,
+   "explain": "계산대에서 보여 주고 할인을 받는 것은 쿠폰이므로 coupon이 정답입니다. entrance(입구)와 parking lot(주차장)은 보여 줄 수 있는 물건이 아니고, staff는 직원들이라는 뜻입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhen does the mall close on December 24?",
+   "options": [
+    "10:00 p.m.",
+    "6:00 p.m.",
+    "9:30 p.m.",
+    "8:00 p.m."
+   ],
+   "answer": 1,
+   "explain": "공지에 'December 24: 9:30 a.m. to 6:00 p.m.'이라고 했으므로 '6:00 p.m.'이 정답입니다. '10:00 p.m.'은 12월 20~23일의 마감 시간입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat can shoppers buy at the information desk?",
+   "options": [
+    "Parking tickets",
+    "Gift cards",
+    "Winter boots",
+    "Holiday trees"
+   ],
+   "answer": 1,
+   "explain": "'You can buy gift cards at the information desk.'라고 했으므로 'Gift cards'가 정답입니다. 부츠는 신발 매장에서 파는 것으로 안내 데스크에서 판매한다는 말은 없습니다."
+  }
+ ]
+}

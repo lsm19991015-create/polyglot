@@ -93,9 +93,9 @@
       "k": "(명) 업무 연속성"
     },
     {
-      "w": "disaster recovery",
+      "w": "blackout",
       "r": "",
-      "k": "(명) 재해 복구"
+      "k": "(명) 정전"
     },
     {
       "w": "backup",
@@ -103,9 +103,9 @@
       "k": "(명) 백업, 예비 (복사본)"
     },
     {
-      "w": "redundancy",
+      "w": "standby",
       "r": "",
-      "k": "(명) 이중화, 중복"
+      "k": "(형) 대기 중인, 예비의"
     },
     {
       "w": "outage",
@@ -123,9 +123,9 @@
       "k": "(명) 가동 중단 시간"
     },
     {
-      "w": "restore",
+      "w": "halt",
       "r": "",
-      "k": "(동) 복원하다, 복구하다"
+      "k": "(동) 중단시키다, 멈추다"
     },
     {
       "w": "drill",
@@ -148,9 +148,9 @@
       "k": "(명) 사고 대응"
     },
     {
-      "w": "resilience",
+      "w": "faulty",
       "r": "",
-      "k": "(명) 회복 탄력성"
+      "k": "(형) 결함이 있는"
     },
     {
       "w": "generator",
@@ -168,9 +168,9 @@
       "k": "(명) 복구 거점"
     },
     {
-      "w": "protocol",
+      "w": "evacuation",
       "r": "",
-      "k": "(명) 절차, 규약"
+      "k": "(명) 대피"
     },
     {
       "w": "notification",
@@ -183,9 +183,9 @@
       "k": "(형) 업무 수행에 필수적인"
     },
     {
-      "w": "power surge",
+      "w": "workstation",
       "r": "",
-      "k": "(명) 전압 급증"
+      "k": "(명) 업무용 자리, 워크스테이션"
     }
   ],
   "dialogue": {
@@ -255,7 +255,7 @@
   },
   "reading": {
     "title": "사내 공문: 개정 비상 대응 절차",
-    "text": "MEMORANDUM\n\nTo: All Employees, Meridian Clearing Bank\nFrom: Harriet Osei, Business Continuity Manager\nDate: 18 January\nSubject: Revised Emergency Procedures, effective 1 February\n\nFollowing last October's drill, the Business Continuity Office has revised the bank's emergency procedures. Had the exercise not been conducted, several weaknesses in our failover process would have gone unnoticed. The revisions below apply to every department.\n\nSystem Outages. Should the primary data center fail, operations will switch automatically to the recovery site in Eastfield within fifteen minutes. During the switch, employees will be unable to access mission-critical applications; please do not attempt to restart your computer. Were an outage to exceed two hours, department heads will instruct staff to relocate to the Eastfield office, where 120 workstations have been reserved.\n\nPower Failures. If it were not for the generators installed in 2021, a blackout would halt our trading operations entirely. Each generator will now be tested monthly, and an engineer must be present each time. Facilities has also been asked to check the fuel supply weekly lest the generators fail when they are needed most.\n\nCommunication. During an incident, notifications will be sent by text message and email. Employees should confirm receipt by replying \"OK\" and follow the chain of command: report problems to your direct supervisor, who will escalate them to the incident response team if necessary. Please do not contact customers or the media; all statements will be issued by Corporate Communications.\n\nData Protection. All files must be saved to the network drive, not to local disks, and backed up nightly lest any data be lost. Backup copies are stored at an off-site facility.\n\nTraining. Every employee must attend a 45-minute briefing before 28 February; sessions can be booked on the intranet. Evacuation drills will take place twice a year, and the next one is scheduled for 14 March. Employees who miss a briefing without notice will be contacted by their department head.\n\nShould you have any questions about these changes, please contact the Business Continuity Office at extension 3300.",
+    "text": "MEMORANDUM\n\nTo: All Employees, Meridian Clearing Bank\nFrom: Harriet Osei, Business Continuity Manager\nDate: 18 January\nSubject: Revised Emergency Procedures, effective 1 February\n\nFollowing last October's drill, the Business Continuity Office has revised the bank's emergency procedures. Had the exercise not been conducted, several weaknesses in our failover process would have gone unnoticed. The revisions below apply to every department.\n\nSystem Outages. Should the primary data center fail, operations will switch automatically to the recovery site in Eastfield within fifteen minutes. During the switch, employees will be unable to access mission-critical applications; please do not attempt to restart your computer. Were an outage to exceed two hours, department heads would instruct staff to relocate to the Eastfield office, where 120 workstations have been reserved.\n\nPower Failures. If it were not for the generators installed in 2021, a blackout would halt our trading operations entirely. Each generator will now be tested monthly, and an engineer must be present each time. Facilities has also been asked to check the fuel supply weekly lest the generators fail when they are needed most.\n\nCommunication. During an incident, notifications will be sent by text message and email. Employees should confirm receipt by replying \"OK\" and follow the chain of command: report problems to your direct supervisor, who will escalate them to the incident response team if necessary. Please do not contact customers or the media; all statements will be issued by Corporate Communications.\n\nData Protection. All files must be saved to the network drive, not to local disks, and backed up nightly lest any data be lost. Backup copies are stored at an off-site facility.\n\nTraining. Every employee must attend a 45-minute briefing before 28 February; sessions can be booked on the intranet. Evacuation drills will take place twice a year, and the next one is scheduled for 14 March. Employees who miss a briefing without notice will be contacted by their department head.\n\nShould you have any questions about these changes, please contact the Business Continuity Office at extension 3300.",
     "p": "",
     "k": "사내 공문\n\n수신: Meridian Clearing Bank 전 직원\n발신: 해리엇 오세이, 업무 연속성 관리자\n날짜: 1월 18일\n제목: 2월 1일 시행 개정 비상 대응 절차\n\n지난해 10월 훈련에 이어 업무 연속성 사무소는 은행의 비상 대응 절차를 개정했습니다. 그 훈련을 하지 않았더라면 우리 장애 조치 과정의 여러 약점이 알려지지 않은 채 남아 있었을 것입니다. 아래 개정 사항은 모든 부서에 적용됩니다.\n\n시스템 가동 중단. 주 데이터 센터가 고장 나면 업무는 15분 안에 이스트필드의 복구 거점으로 자동 전환됩니다. 전환 중에는 업무에 필수적인 응용 프로그램에 접속할 수 없으니 컴퓨터를 다시 시작하지 마십시오. 가동 중단이 두 시간을 넘으면 부서장이 직원들에게 이스트필드 사무소로 이동하라고 지시할 것이며, 그곳에는 120개의 업무용 자리가 확보되어 있습니다.\n\n정전. 2021년에 설치한 발전기가 없다면 정전 시 거래 업무가 완전히 중단될 것입니다. 앞으로 각 발전기는 매달 시험하며, 시험 때마다 엔지니어가 입회해야 합니다. 시설 부서는 발전기가 가장 필요한 순간에 고장 나지 않도록 연료 공급을 매주 점검하도록 요청받았습니다.\n\n의사소통. 사고 발생 시 통지는 문자 메시지와 이메일로 발송됩니다. 직원은 \"OK\"라고 회신하여 수신을 확인하고 지휘 체계를 따라야 합니다. 문제는 직속 상급자에게 보고하고, 필요하면 상급자가 사고 대응팀에 상위 보고합니다. 고객이나 언론에 연락하지 마십시오. 모든 입장 발표는 홍보 부서가 합니다.\n\n데이터 보호. 모든 파일은 로컬 디스크가 아닌 네트워크 드라이브에 저장하고, 데이터가 유실되지 않도록 매일 밤 백업해야 합니다. 백업본은 외부 시설에 보관됩니다.\n\n교육. 모든 직원은 2월 28일까지 45분짜리 설명회에 참석해야 하며, 일정은 인트라넷에서 예약할 수 있습니다. 대피 훈련은 1년에 두 번 실시되며 다음 훈련은 3월 14일로 예정되어 있습니다. 사전 통보 없이 설명회에 불참한 직원은 부서장이 연락합니다.\n\n이러한 변경 사항에 관해 질문이 있으시면 내선 3300번 업무 연속성 사무소로 연락해 주십시오."
   },
@@ -296,7 +296,7 @@
         "The blackout lasted longer than expected."
       ],
       "answer": 2,
-      "explain": "'Had we not run the drill ..., we wouldn't have discovered the faulty switch'는 훈련 덕분에 결함 있는 스위치를 발견했다는 뜻이고, 남자가 전기 기사가 화요일에 교체했다고 이어 말하므로 이미 해결되었음을 알 수 있습니다. 훈련이 스위치를 고장 냈다는 해석은 가정법 도치의 의미를 거꾸로 이해한 것입니다.",
+      "explain": "'Had we not run the drill ..., we wouldn't have discovered the faulty switch'는 훈련 덕분에 결함 있는 스위치를 발견했다는 뜻이고, 남자가 전기 기사가 화요일에 교체했다고 이어 말하므로 이미 해결되었음을 알 수 있습니다. The drill caused the switch to fail.은 가정법 도치의 의미를 거꾸로 이해한 오답입니다.",
       "script": [
         {
           "s": "Man",
@@ -327,11 +327,11 @@
         "Save their work and log out by 8 p.m. on Friday"
       ],
       "answer": 3,
-      "explain": "방송은 'please save your work and log out by eight p.m. on Friday'라고 요청합니다. 도움말 센터 전화는 로그인에 문제가 생긴 경우에만 해당하고, USB 복사나 토요일 출근은 언급되지 않았습니다.",
+      "explain": "방송은 'please save your work and log out by eight p.m. on Friday'라고 요청합니다. Call the help desk on Friday는 업그레이드 후 로그인에 문제가 있을 때의 안내이고, USB 복사나 토요일 출근은 언급되지 않았습니다.",
       "script": [
         {
           "s": "Speaker",
-          "t": "This is a message from the IT department. Our systems will be upgraded this Saturday. Should you experience trouble logging in afterward, please call the help desk at extension 4400. Were the upgrade to run late, we will notify all branches by text message. Please save your work and log out by eight p.m. on Friday lest any unsaved files be lost."
+          "t": "This is a message from the IT department. Our systems will be upgraded this Saturday. Should you experience trouble logging in afterward, please call the help desk at extension 4400. Should the upgrade run late, we will notify all branches by text message. Please save your work and log out by eight p.m. on Friday lest any unsaved files be lost."
         }
       ],
       "k": "IT 부서에서 드리는 안내입니다. 이번 토요일에 시스템이 업그레이드됩니다. 이후 로그인에 문제가 생기면 내선 4400번 도움말 센터로 전화해 주세요. 업그레이드가 지연되면 문자 메시지로 모든 지점에 알려 드리겠습니다. 저장하지 않은 파일이 유실되지 않도록 금요일 오후 8시까지 작업을 저장하고 로그아웃해 주십시오."
@@ -358,7 +358,7 @@
         "Having"
       ],
       "answer": 2,
-      "explain": "주절이 would have been avoided이므로 과거 사실의 반대를 나타내는 가정법 과거완료이고, If the bank had tested의 도치형 'Had the bank tested'가 정답입니다. Has와 Have는 현재완료 시제라 가정법을 만들지 못하고, Having은 뒤에 주어가 따로 있어 독립분사구문 형태와 맞지 않습니다."
+      "explain": "주절이 would have been avoided이므로 과거 사실의 반대를 나타내는 가정법 과거완료이고, If the bank had tested의 도치형 'Had the bank tested'가 정답입니다. Has와 Have는 현재완료 시제라 가정법을 만들지 못하고, Having은 정동사가 아니어서 가정법 조건절을 만들 수 없습니다."
     },
     {
       "type": "grammar",
@@ -382,7 +382,7 @@
         "But for"
       ],
       "answer": 3,
-      "explain": "'But for + 명사'는 '~이 없다면'의 뜻이며 주절의 would shut down과 호응합니다. If it were는 not이 없어서 의미가 반대가 되고 뒤에 절이 와야 합니다. Unless for와 Otherwise of는 존재하지 않는 표현입니다."
+      "explain": "'But for + 명사'는 '~이 없다면'의 뜻이며 주절의 would shut down과 호응합니다. If it were는 not for가 빠져 '~이 없다면'의 뜻이 되지 않습니다. Unless for와 Otherwise of는 존재하지 않는 표현입니다."
     },
     {
       "type": "vocab",
@@ -406,7 +406,7 @@
         "The bank will contact its customers."
       ],
       "answer": 2,
-      "explain": "공문은 'Should the primary data center fail, operations will switch automatically to the recovery site in Eastfield within fifteen minutes'라고 밝힙니다. 전환 중에는 오히려 컴퓨터를 다시 시작하지 말라고 했고, 고객 연락은 금지되어 있습니다."
+      "explain": "공문은 'Should the primary data center fail, operations will switch automatically to the recovery site in Eastfield within fifteen minutes'라고 밝힙니다. Employees will restart their computers.는 오히려 하지 말라고 한 행동이고, 고객 연락은 직원에게 금지되어 있으므로 The bank will contact its customers.도 틀립니다."
     },
     {
       "type": "reading",
@@ -418,7 +418,7 @@
         "When an employee fails to reply to a text"
       ],
       "answer": 0,
-      "explain": "'Were an outage to exceed two hours, department heads will instruct staff to relocate'이므로 가동 중단이 2시간을 넘을 때입니다. 15분은 시스템이 자동 전환되는 시간이라 혼동하기 쉬운 함정이고, 발전기 가동이나 문자 회신 여부는 이동 기준이 아닙니다."
+      "explain": "'Were an outage to exceed two hours, department heads would instruct staff to relocate'이므로 가동 중단이 2시간을 넘을 때입니다. 15분은 시스템이 자동 전환되는 시간이라 혼동하기 쉬운 함정이고, 발전기 가동이나 문자 회신 여부는 이동 기준이 아닙니다."
     }
   ]
 }

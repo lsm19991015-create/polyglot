@@ -1,0 +1,389 @@
+{
+ "no": 17,
+ "title": "동사냐 분사냐",
+ "title_en": "On the Production Line",
+ "goal": "문장의 본동사와 분사를 구별해 알맞은 형태를 고를 수 있다.",
+ "grammar": [
+  {
+   "pattern": "본동사 vs 분사 구별 (문장에 동사가 이미 있는가)",
+   "meaning": "한 문장에는 접속사 없이 본동사가 하나만 올 수 있고, 나머지 동작은 분사로 명사를 꾸민다",
+   "explain": "Part 5의 가장 큰 함정은 빈칸이 동사 자리인지 분사 자리인지 구별하는 것입니다. 영어 문장에는 접속사나 관계사 없이 본동사를 두 개 쓸 수 없으므로, 문장에 이미 본동사가 있으면 빈칸은 명사를 꾸미는 분사(-ing/-ed)가 되어야 합니다. The conveyor belt running along the wall needs new rollers.에서 needs가 본동사이고 running은 belt를 꾸미는 분사입니다. 반대로 문장에 본동사가 없다면 빈칸에는 시제와 수가 맞는 동사가 들어가야 합니다: The conveyor belt ------- new rollers.는 needs입니다. 먼저 문장 전체에서 본동사를 찾고, 그다음 빈칸의 역할을 정하세요. ×Operators operate the machinery must wear gloves.처럼 동사를 겹쳐 쓰는 것이 오답 선택지의 전형이며, 한국 학습자는 ‘기계를 조작하는 작업자들’을 그대로 동사로 옮기기 쉽습니다. 이때는 Operators operating the machinery must wear gloves.가 맞습니다.",
+   "examples": [
+    {
+     "t": "The conveyor belt running along the east wall needs new rollers.",
+     "p": "",
+     "k": "동쪽 벽을 따라 움직이는 컨베이어 벨트는 새 롤러가 필요하다."
+    },
+    {
+     "t": "Operators using the machinery must complete a safety course.",
+     "p": "",
+     "k": "기계를 사용하는 작업자들은 안전 교육을 이수해야 한다."
+    },
+    {
+     "t": "The motor driving the belt overheated this morning.",
+     "p": "",
+     "k": "벨트를 구동하는 모터가 오늘 아침에 과열되었다."
+    },
+    {
+     "t": "Engineers who check the equipment weekly report any problems.",
+     "p": "",
+     "k": "장비를 매주 점검하는 기술자들은 문제가 있으면 보고한다."
+    }
+   ]
+  },
+  {
+   "pattern": "분사 수식 종합 (능동·수동 판단)",
+   "meaning": "꾸밈을 받는 명사가 동작을 하면 현재분사, 동작을 당하면 과거분사를 쓴다",
+   "explain": "분사를 고를 때는 수식하는 명사와 분사 사이의 관계를 확인합니다. 명사가 스스로 동작하면 현재분사입니다: the sensor monitoring the temperature(온도를 감시하는 센서). 명사가 동작을 당하면 과거분사입니다: parts affected by the vibration(진동의 영향을 받는 부품), a worn gear(닳은 기어), equipment used daily(매일 사용되는 장비). 분사 뒤에 목적어가 바로 이어지면 능동이므로 -ing, by나 전치사구가 이어지면 수동이므로 -ed인 경우가 많습니다. 분사 하나만 쓰이면 명사 앞(a lubricated chain)에, 목적어나 수식어가 붙어 길어지면 명사 뒤에 옵니다. Part 5에서는 ×parts affecting by the vibration처럼 by가 있는데 -ing를 고른 선택지나, ×the sensor monitored the temperature처럼 동사가 겹치는 선택지가 오답입니다. 해석이 ‘~하는’이면 -ing, ‘~된·~당한’이면 -ed로 먼저 정리해 보세요.",
+   "examples": [
+    {
+     "t": "The sensor monitoring the temperature sent a warning yesterday.",
+     "p": "",
+     "k": "온도를 감시하는 센서가 어제 경고를 보냈다."
+    },
+    {
+     "t": "Parts affected by the vibration should be checked first.",
+     "p": "",
+     "k": "진동의 영향을 받은 부품을 가장 먼저 점검해야 한다."
+    },
+    {
+     "t": "A worn gear can slow down the whole line.",
+     "p": "",
+     "k": "닳은 기어 하나가 라인 전체를 느리게 할 수 있다."
+    },
+    {
+     "t": "Equipment used every day needs regular care.",
+     "p": "",
+     "k": "매일 사용되는 장비는 정기적인 관리가 필요하다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "conveyor belt",
+   "r": "",
+   "k": "(명) 컨베이어 벨트"
+  },
+  {
+   "w": "machinery",
+   "r": "",
+   "k": "(명) 기계류"
+  },
+  {
+   "w": "lubricate",
+   "r": "",
+   "k": "(동) 윤활유를 바르다"
+  },
+  {
+   "w": "calibrate",
+   "r": "",
+   "k": "(동) 눈금을 맞추다, 보정하다"
+  },
+  {
+   "w": "worn",
+   "r": "",
+   "k": "(형) 닳은, 마모된"
+  },
+  {
+   "w": "gear",
+   "r": "",
+   "k": "(명) 기어, 톱니바퀴"
+  },
+  {
+   "w": "motor",
+   "r": "",
+   "k": "(명) 모터, 전동기"
+  },
+  {
+   "w": "sensor",
+   "r": "",
+   "k": "(명) 센서, 감지기"
+  },
+  {
+   "w": "overheat",
+   "r": "",
+   "k": "(동) 과열되다"
+  },
+  {
+   "w": "vibration",
+   "r": "",
+   "k": "(명) 진동"
+  },
+  {
+   "w": "safety guard",
+   "r": "",
+   "k": "(명) 안전 덮개, 보호 장치"
+  },
+  {
+   "w": "operator",
+   "r": "",
+   "k": "(명) 기계 조작 담당자"
+  },
+  {
+   "w": "routine",
+   "r": "",
+   "k": "(형) 정기적인, 일상적인"
+  },
+  {
+   "w": "downtime",
+   "r": "",
+   "k": "(명) 가동 중단 시간"
+  },
+  {
+   "w": "tighten",
+   "r": "",
+   "k": "(동) 조이다"
+  },
+  {
+   "w": "adjust",
+   "r": "",
+   "k": "(동) 조정하다"
+  },
+  {
+   "w": "wear and tear",
+   "r": "",
+   "k": "(명) 마모, 닳아 해짐"
+  },
+  {
+   "w": "shut down",
+   "r": "",
+   "k": "(동) 가동을 멈추다"
+  },
+  {
+   "w": "lifespan",
+   "r": "",
+   "k": "(명) 수명"
+  },
+  {
+   "w": "equipment",
+   "r": "",
+   "k": "(명) 장비"
+  }
+ ],
+ "dialogue": {
+  "scene": "코퍼필드 패키징(Copperfield Packaging)의 정비 기술자 라시드 알아민(Rashid Al-Amin)과 피오나 도일(Fiona Doyle)이 공장 기계를 점검하는 자리",
+  "lines": [
+   {
+    "s": "Rashid",
+    "t": "Fiona, I'm checking the machinery on Line 2. The conveyor belt running along the wall is making a strange noise.",
+    "p": "",
+    "k": "피오나, 2번 라인의 기계류를 점검하고 있어요. 벽을 따라 움직이는 컨베이어 벨트에서 이상한 소리가 나요."
+   },
+   {
+    "s": "Fiona",
+    "t": "It may be a worn gear. Did anyone lubricate it last month?",
+    "p": "",
+    "k": "닳은 기어일 수도 있어요. 지난달에 누가 윤활유를 발랐나요?"
+   },
+   {
+    "s": "Rashid",
+    "t": "Not yet. Also, the motor driving the belt is very hot. It might overheat.",
+    "p": "",
+    "k": "아직요. 그리고 벨트를 구동하는 모터가 아주 뜨거워요. 과열될 수도 있어요."
+   },
+   {
+    "s": "Fiona",
+    "t": "What does the sensor monitoring the temperature say?",
+    "p": "",
+    "k": "온도를 감시하는 센서는 뭐라고 나와요?"
+   },
+   {
+    "s": "Rashid",
+    "t": "It shows 85 degrees. I think we should shut down the line for a while.",
+    "p": "",
+    "k": "85도로 나와요. 한동안 라인을 멈춰야 할 것 같아요."
+   },
+   {
+    "s": "Fiona",
+    "t": "Then the operators working this shift need a warning. How long will the downtime be?",
+    "p": "",
+    "k": "그러면 이번 교대조의 작업자들에게 알려야겠네요. 가동 중단은 얼마나 걸려요?"
+   },
+   {
+    "s": "Rashid",
+    "t": "About two hours. We'll tighten the loose bolts, adjust the safety guards, and calibrate the sensor.",
+    "p": "",
+    "k": "두 시간 정도요. 느슨한 볼트를 조이고, 안전 덮개를 조정하고, 센서를 보정할 거예요."
+   },
+   {
+    "s": "Fiona",
+    "t": "Strong vibration usually means wear and tear. Let's add that machine to the routine check-up list.",
+    "p": "",
+    "k": "진동이 심하면 대개 마모 때문이에요. 그 기계를 정기 점검 목록에 추가해요."
+   },
+   {
+    "s": "Rashid",
+    "t": "Good idea. Equipment cared for regularly has a much longer lifespan.",
+    "p": "",
+    "k": "좋은 생각이에요. 정기적으로 관리받는 장비는 수명이 훨씬 길어요."
+   },
+   {
+    "s": "Fiona",
+    "t": "I'll write the schedule and post it near the main door.",
+    "p": "",
+    "k": "제가 일정표를 작성해서 정문 근처에 붙일게요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "공지: 3월 장비 정비 일정",
+  "text": "COPPERFIELD PACKAGING – Equipment Maintenance Schedule for March\nPrepared by: Rashid Al-Amin, Lead Maintenance Engineer\n\nTo keep our machinery running safely, all equipment used on the packaging floor will receive a routine check-up this month. Machines scheduled for service will shut down at 4:00 P.M. on the day shown, so operators should finish their work before that time.\n\nWeek 1 – Conveyor belts: Technicians checking the belts will tighten loose parts and replace any worn sections.\nWeek 2 – Gears and motors: Gears will be lubricated, and each motor will be tested for overheating. Motors showing unusual vibration will be reported to the plant manager.\nWeek 3 – Sensors: Sensors detecting boxes on Line 2 will be calibrated. Operators noticing errors should contact the maintenance office immediately.\nWeek 4 – Safety guards: All safety guards will be adjusted or repaired as needed.\n\nPlanned downtime for each service is about two hours. Equipment serviced on schedule has a longer lifespan, and regular care reduces the wear and tear that causes expensive breakdowns. Employees finding a problem between check-ups should not try to fix it themselves. Please fill out the form posted near the main door and send it to Rashid. The updated schedule will be posted every Monday morning.",
+  "p": "",
+  "k": "코퍼필드 패키징 – 3월 장비 정비 일정\n작성자: 라시드 알아민, 수석 정비 기술자\n\n기계류가 안전하게 작동하도록, 포장 작업장에서 사용하는 모든 장비가 이번 달에 정기 점검을 받습니다. 정비가 예정된 기계는 표시된 날 오후 4시에 가동을 멈추므로, 작업자들은 그 전에 작업을 마쳐야 합니다.\n\n1주차 – 컨베이어 벨트: 벨트를 점검하는 기술자들이 헐거운 부품을 조이고 닳은 부분을 교체합니다.\n2주차 – 기어와 모터: 기어에 윤활유를 바르고, 각 모터는 과열 여부를 시험합니다. 비정상적인 진동을 보이는 모터는 공장장에게 보고됩니다.\n3주차 – 센서: 2번 라인에서 상자를 감지하는 센서를 보정합니다. 오류를 발견한 작업자는 즉시 정비실에 연락해야 합니다.\n4주차 – 안전 덮개: 모든 안전 덮개를 필요에 따라 조정하거나 수리합니다.\n\n각 정비의 예정 가동 중단 시간은 약 두 시간입니다. 일정대로 정비한 장비는 수명이 더 길며, 정기적인 관리는 값비싼 고장을 일으키는 마모를 줄여 줍니다. 점검 사이에 문제를 발견한 직원은 직접 고치려 하지 마십시오. 정문 근처에 붙은 양식을 작성해 라시드에게 보내 주십시오. 갱신된 일정은 매주 월요일 아침에 게시됩니다."
+ },
+ "exercises": [
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe conveyor belt ------- along the east wall needs new rollers.",
+   "options": [
+    "runs",
+    "ran",
+    "running",
+    "run"
+   ],
+   "answer": 2,
+   "explain": "needs가 이미 본동사이므로 빈칸은 belt를 꾸미는 분사 자리이고, 벨트가 스스로 ‘움직이는’ 능동 관계라 running이 맞습니다. runs와 ran은 동사라 한 문장에 본동사가 둘이 되어 틀리고, run은 수동 의미를 갖는 형태가 되어 어색합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOperators ------- the heavy machinery must complete a safety course.",
+   "options": [
+    "operate",
+    "operating",
+    "operated",
+    "to be operated"
+   ],
+   "answer": 1,
+   "explain": "must complete가 본동사이므로 빈칸은 Operators를 꾸미는 분사이고, 작업자가 기계를 ‘조작하는’ 능동 관계이므로 operating이 맞습니다. operate는 동사라 본동사가 겹치고, operated는 수동 의미이며 뒤에 목적어가 올 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe sensor ------- the temperature of the motor sent a warning yesterday.",
+   "options": [
+    "monitoring",
+    "monitors",
+    "monitored",
+    "has monitored"
+   ],
+   "answer": 0,
+   "explain": "sent가 본동사이므로 빈칸은 sensor를 꾸미는 분사 자리이며, 센서가 온도를 ‘감시하는’ 능동 관계라 monitoring이 맞습니다. monitors와 has monitored는 동사라 본동사가 겹치고, monitored는 센서가 감시당한다는 수동 의미가 되어 틀립니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMachines on Line 3 are very old. Parts ------- by the constant vibration are likely to wear out first, so please check them every week.",
+   "options": [
+    "affecting",
+    "affected",
+    "affect",
+    "to affect"
+   ],
+   "answer": 1,
+   "explain": "Parts는 진동의 영향을 ‘받는’ 대상이고 뒤에 by가 있으므로 수동 의미의 과거분사 affected가 맞습니다. affecting은 부품이 진동에 영향을 주는 능동 의미라 틀리고, affect는 동사형, to affect는 문장 구조에 맞지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTechnicians use oil to ------- the gears so that they turn without noise.",
+   "options": [
+    "tighten",
+    "calibrate",
+    "adjust",
+    "lubricate"
+   ],
+   "answer": 3,
+   "explain": "기어가 소리 없이 돌도록 기름을 쓰는 것은 ‘윤활유를 바르다’ lubricate입니다. tighten은 ‘조이다’, calibrate는 ‘보정하다’, adjust는 ‘조정하다’로 기름을 사용하는 목적과 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "How often is the machinery checked?"
+    }
+   ],
+   "options": [
+    "It was made in Germany.",
+    "Two operators are working.",
+    "The motor is very loud.",
+    "Every Friday afternoon."
+   ],
+   "answer": 3,
+   "explain": "‘얼마나 자주 점검하나요?’라는 질문에는 빈도로 답하는 ‘Every Friday afternoon.’이 맞습니다. ‘Two operators are working.’은 인원에 대한 답이고, 제조국이나 소음에 관한 말은 질문과 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat is the problem with the machine?",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Hamid, the packing machine on Line 1 stopped again."
+    },
+    {
+     "s": "Man",
+     "t": "I know. The motor is overheating. I think a gear is worn, too."
+    },
+    {
+     "s": "Woman",
+     "t": "How long will the repair take?"
+    },
+    {
+     "s": "Man",
+     "t": "About two hours. I'll lubricate the gears and then restart it."
+    }
+   ],
+   "k": "여자: 하미드, 1번 라인의 포장 기계가 또 멈췄어요.\n남자: 알아요. 모터가 과열되고 있어요. 기어도 닳은 것 같고요.\n여자: 수리하는 데 얼마나 걸려요?\n남자: 두 시간쯤이요. 기어에 윤활유를 바른 다음 다시 가동할게요.",
+   "options": [
+    "The belt is missing.",
+    "The sensor is broken.",
+    "It is overheating.",
+    "It is too slow."
+   ],
+   "answer": 2,
+   "explain": "남자가 ‘The motor is overheating.’이라고 했으므로 It is overheating.이 정답입니다. 센서 고장이나 벨트 분실은 언급되지 않았고, 속도가 느리다는 내용도 없으며 기계는 멈춘 상태입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat are listeners asked to do?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Attention, operators. The machines used on Line 4 will shut down at three o'clock for a routine check-up. Please finish your work before then and store all unfinished boxes on the shelves near the door. The line will restart tomorrow morning."
+    }
+   ],
+   "k": "작업자 여러분께 알립니다. 4번 라인에서 사용하는 기계는 정기 점검을 위해 3시에 가동을 멈춥니다. 그 전에 작업을 마치고 끝내지 못한 상자는 모두 문 근처 선반에 보관해 주십시오. 라인은 내일 아침에 다시 가동됩니다.",
+   "options": [
+    "Finish their work before three o'clock",
+    "Clean the machines",
+    "Attend a safety course",
+    "Work an extra shift tomorrow"
+   ],
+   "answer": 0,
+   "explain": "‘Please finish your work before then’이라고 했고 then은 3시이므로 Finish their work before three o'clock이 정답입니다. 기계 청소와 안전 교육은 언급되지 않았고, 라인은 내일 아침에 다시 가동될 뿐 추가 근무 지시는 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat will happen to the motors in Week 2?",
+   "options": [
+    "They will be replaced.",
+    "They will be painted.",
+    "They will be tested for overheating.",
+    "They will be moved to Line 2."
+   ],
+   "answer": 2,
+   "explain": "‘each motor will be tested for overheating’이라고 했으므로 They will be tested for overheating.이 정답입니다. 교체되는 것은 닳은 벨트 부분이고, 도색이나 이동은 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat should employees do if they find a problem between check-ups?",
+   "options": [
+    "Fill out a form and send it to Rashid",
+    "Fix the problem themselves",
+    "Stop all work for the day",
+    "Call the plant manager at home"
+   ],
+   "answer": 0,
+   "explain": "‘Please fill out the form posted near the main door and send it to Rashid.’라고 했으므로 Fill out a form and send it to Rashid가 정답입니다. 지문은 ‘직접 고치려 하지 말라’고 했으므로 Fix the problem themselves는 반대이고, 작업 중단이나 집으로 전화하는 내용은 없습니다."
+  }
+ ]
+}

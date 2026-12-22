@@ -1,0 +1,383 @@
+{
+ "no": 30,
+ "title": "공장 안전",
+ "title_en": "Safety on the Factory Floor",
+ "goal": "안전 규칙을 이해하고 수동태를 종합적으로 판단할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "must not / be not allowed to (금지 표현)",
+   "meaning": "must not과 be not allowed to는 '~해서는 안 된다'는 금지를 나타낸다",
+   "explain": "must not은 규칙이나 안전 때문에 '~해서는 안 된다'는 강한 금지를 나타내고, be not allowed to는 같은 뜻을 허락 개념으로 표현한다: Visitors must not enter the area. = Visitors are not allowed to enter the area. must not 뒤에는 동사원형이, be not allowed 뒤에는 to + 동사원형이 온다. Part 5에서는 이 둘의 뒤에 오는 형태를 구별하는 문제가 자주 나오며, ×must not to enter, ×are not allowed enter처럼 to를 넣고 빼는 것이 함정이다. 한국어의 '~하면 안 된다'는 하나로 쓰이지만 영어에서는 형태가 다르다는 점을 기억하자. 비슷하게 생긴 don't have to는 '~할 필요가 없다'는 뜻이라 금지가 아니므로 혼동하지 않도록 한다. 안내문에서는 Smoking is prohibited.처럼 prohibit의 수동태로도 같은 뜻을 나타낸다.",
+   "examples": [
+    {
+     "t": "Employees must not operate the machine without training.",
+     "p": "",
+     "k": "직원은 교육을 받지 않고 기계를 작동해서는 안 됩니다."
+    },
+    {
+     "t": "Visitors are not allowed to enter the production area.",
+     "p": "",
+     "k": "방문객은 생산 구역에 들어갈 수 없습니다."
+    },
+    {
+     "t": "Emergency exits must not be blocked.",
+     "p": "",
+     "k": "비상구를 막아서는 안 됩니다."
+    },
+    {
+     "t": "Workers are not allowed to wear loose clothing near the machines.",
+     "p": "",
+     "k": "작업자는 기계 근처에서 헐렁한 옷을 입어서는 안 됩니다."
+    }
+   ]
+  },
+  {
+   "pattern": "능동 vs 수동 종합 판단 (Part 5)",
+   "meaning": "주어가 동작을 하는지 받는지, 뒤에 목적어가 있는지로 능동과 수동을 가린다",
+   "explain": "Part 5에서 능동태와 수동태를 가릴 때는 먼저 주어가 동작을 하는 쪽인지 받는 쪽인지 확인한다. 둘째, 동사 뒤에 목적어가 있으면 능동, 없으면 수동일 가능성이 높다. 셋째, by + 행위자가 있으면 수동을 의심한다. 수동태는 'be + 과거분사'이고 시제는 be 동사에 나타난다: The workers are trained by the safety officer. 능동태는 The safety officer trains the workers.다. 조동사가 있으면 'must be + p.p.', 진행이면 'is being + p.p.', 완료면 'has been + p.p.'가 된다. 한국인 학습자는 '직원이 교육된다'를 '교육한다'와 혼동해 ×The workers train by the officer처럼 쓰기 쉽다. 또 happen, occur, arrive 같은 자동사는 수동태를 만들 수 없다는 점도 출제 포인트다.",
+   "examples": [
+    {
+     "t": "The safety officer trains all new workers.",
+     "p": "",
+     "k": "안전 관리자가 모든 신입 직원을 교육합니다."
+    },
+    {
+     "t": "All new workers are trained by the safety officer.",
+     "p": "",
+     "k": "모든 신입 직원은 안전 관리자에게 교육을 받습니다."
+    },
+    {
+     "t": "The warning signs have been placed near the machines.",
+     "p": "",
+     "k": "경고 표지판이 기계 근처에 설치되었습니다."
+    },
+    {
+     "t": "The accident happened at the east gate on Monday.",
+     "p": "",
+     "k": "사고는 월요일에 동문에서 일어났습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "safety",
+   "r": "",
+   "k": "(명) 안전"
+  },
+  {
+   "w": "helmet",
+   "r": "",
+   "k": "(명) 안전모"
+  },
+  {
+   "w": "goggles",
+   "r": "",
+   "k": "(명) 보안경"
+  },
+  {
+   "w": "gloves",
+   "r": "",
+   "k": "(명) 장갑"
+  },
+  {
+   "w": "hazard",
+   "r": "",
+   "k": "(명) 위험 요소"
+  },
+  {
+   "w": "protective",
+   "r": "",
+   "k": "(형) 보호용의"
+  },
+  {
+   "w": "equipment",
+   "r": "",
+   "k": "(명) 장비"
+  },
+  {
+   "w": "emergency",
+   "r": "",
+   "k": "(명) 비상 (상황)"
+  },
+  {
+   "w": "exit",
+   "r": "",
+   "k": "(명) 출구"
+  },
+  {
+   "w": "accident",
+   "r": "",
+   "k": "(명) 사고"
+  },
+  {
+   "w": "injury",
+   "r": "",
+   "k": "(명) 부상"
+  },
+  {
+   "w": "regulation",
+   "r": "",
+   "k": "(명) 규정"
+  },
+  {
+   "w": "wear",
+   "r": "",
+   "k": "(동) 착용하다, 입다"
+  },
+  {
+   "w": "prohibit",
+   "r": "",
+   "k": "(동) 금지하다"
+  },
+  {
+   "w": "machinery",
+   "r": "",
+   "k": "(명) 기계류"
+  },
+  {
+   "w": "extinguisher",
+   "r": "",
+   "k": "(명) 소화기"
+  },
+  {
+   "w": "warning",
+   "r": "",
+   "k": "(명) 경고"
+  },
+  {
+   "w": "operate",
+   "r": "",
+   "k": "(동) 작동하다, 조작하다"
+  },
+  {
+   "w": "authorize",
+   "r": "",
+   "k": "(동) 권한을 주다, 승인하다"
+  },
+  {
+   "w": "briefing",
+   "r": "",
+   "k": "(명) 안내 설명, 간단한 보고"
+  }
+ ],
+ "dialogue": {
+  "scene": "아이언브리지 스틸의 안전 관리자 조애나 코발치크가 신입 작업자 에메카 은완크워에게 안전 교육을 하고 있다.",
+  "lines": [
+   {
+    "s": "Joanna",
+    "t": "Welcome to Ironbridge Steel, Emeka. This briefing covers our safety regulations.",
+    "p": "",
+    "k": "아이언브리지 스틸에 오신 것을 환영해요, 에메카. 이번 안내 설명은 우리 안전 규정에 관한 거예요."
+   },
+   {
+    "s": "Emeka",
+    "t": "Thank you. What equipment do I need in the production area?",
+    "p": "",
+    "k": "고맙습니다. 생산 구역에서는 어떤 장비가 필요한가요?"
+   },
+   {
+    "s": "Joanna",
+    "t": "You must wear a helmet, goggles, and protective gloves at all times.",
+    "p": "",
+    "k": "항상 안전모, 보안경, 보호 장갑을 착용해야 해요."
+   },
+   {
+    "s": "Emeka",
+    "t": "Can I operate the machinery on my first day?",
+    "p": "",
+    "k": "첫날부터 기계를 조작해도 되나요?"
+   },
+   {
+    "s": "Joanna",
+    "t": "No. New workers are not allowed to operate machinery until they are authorized. You must not touch the controls without permission.",
+    "p": "",
+    "k": "아니요. 신입 작업자는 권한을 받을 때까지 기계를 조작할 수 없어요. 허락 없이 조작 장치를 만져서도 안 돼요."
+   },
+   {
+    "s": "Emeka",
+    "t": "I see. Where is the emergency exit?",
+    "p": "",
+    "k": "알겠습니다. 비상구는 어디에 있나요?"
+   },
+   {
+    "s": "Joanna",
+    "t": "Exits are marked with green signs, and a fire extinguisher is placed near each one. Exits must not be blocked.",
+    "p": "",
+    "k": "출구는 초록색 표지로 표시되어 있고, 각 출구 옆에 소화기가 놓여 있어요. 출구를 막아서는 안 돼요."
+   },
+   {
+    "s": "Emeka",
+    "t": "What should I do if there is an accident?",
+    "p": "",
+    "k": "사고가 나면 어떻게 해야 하나요?"
+   },
+   {
+    "s": "Joanna",
+    "t": "Report any hazard or injury immediately. Warning signs must not be removed.",
+    "p": "",
+    "k": "위험 요소나 부상은 즉시 보고하세요. 경고 표지판은 떼어 내면 안 돼요."
+   },
+   {
+    "s": "Emeka",
+    "t": "Understood. I'll follow every rule, and the safety of the team always comes first.",
+    "p": "",
+    "k": "알겠습니다. 모든 규칙을 따르겠습니다. 팀의 안전이 언제나 최우선이죠."
+   }
+  ]
+ },
+ "reading": {
+  "title": "공지: 작업장 안전 수칙",
+  "p": "",
+  "text": "SAFETY REGULATIONS: Ironbridge Steel, Production Area\n\nAll employees and visitors must follow these regulations.\n\n1. Protective equipment must be worn at all times. This includes helmets, goggles, and gloves.\n2. Employees must not operate machinery unless they are authorized by a supervisor.\n3. Visitors are not allowed to enter the production area without an escort.\n4. Emergency exits must not be blocked. A fire extinguisher is located near every exit.\n5. Any hazard, accident, or injury must be reported immediately.\n6. Warning signs must not be removed or covered.\n7. Smoking is prohibited anywhere in the plant.\n\nEmployees who ignore these regulations will be given a written warning. Safety training is offered every Monday at 8:00 A.M. in Room 1. If you have a question, please contact Joanna Kowalczyk, Safety Officer.",
+  "k": "안전 수칙: 아이언브리지 스틸 생산 구역\n\n모든 직원과 방문객은 다음 수칙을 지켜야 합니다.\n\n1. 보호 장비는 항상 착용해야 합니다. 안전모, 보안경, 장갑이 포함됩니다.\n2. 직원은 감독관의 승인을 받지 않으면 기계를 조작해서는 안 됩니다.\n3. 방문객은 안내자 없이 생산 구역에 들어갈 수 없습니다.\n4. 비상구를 막아서는 안 됩니다. 모든 출구 근처에 소화기가 있습니다.\n5. 위험 요소, 사고, 부상은 즉시 보고해야 합니다.\n6. 경고 표지판을 떼어 내거나 가려서는 안 됩니다.\n7. 공장 내 모든 곳에서 흡연이 금지됩니다.\n\n이 수칙을 무시하는 직원에게는 서면 경고가 주어집니다. 안전 교육은 매주 월요일 오전 8시에 1호실에서 진행됩니다. 질문이 있으면 안전 관리자 조애나 코발치크에게 연락하십시오."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 작업자 두 명이 안전모와 보안경을 쓰고 기계 옆에 서 있다.",
+   "script": [
+    {
+     "t": "(A) Workers are eating lunch."
+    },
+    {
+     "t": "(B) Some equipment is being unloaded from a truck."
+    },
+    {
+     "t": "(C) Workers are wearing protective helmets."
+    },
+    {
+     "t": "(D) A visitor is signing a form."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 2,
+   "explain": "작업자들이 안전모를 쓰고 있는 사진이므로 (C) Workers are wearing protective helmets.가 맞습니다. (B)는 기계가 있다는 점 때문에 헷갈릴 수 있지만 트럭에서 내리는 장면이 아니고, (A)와 (D)는 사진에 없는 동작입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "t": "Are visitors allowed to enter the production area?"
+    }
+   ],
+   "options": [
+    "Last Friday morning.",
+    "Not without an escort.",
+    "It's in the second building.",
+    "Yes, I wrote it down."
+   ],
+   "answer": 1,
+   "explain": "방문객이 생산 구역에 들어갈 수 있는지 묻는 질문에 'Not without an escort.'는 안내자 없이는 안 된다는 알맞은 응답입니다. 'It's in the second building.'은 장소를 말하므로 Where 질문에 어울리고, 'Last Friday morning.'은 시간을 말합니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy is the floor in Hall B wet?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good morning, everyone. Before we begin today's shift, I have a safety reminder. The floor in Hall B is wet because a pipe is being repaired, so please walk slowly. Nobody is allowed to enter Hall B without a helmet. Warning signs have been placed near the pipe, and they must not be removed. If you see any hazard, report it to your supervisor immediately."
+    }
+   ],
+   "k": "안녕하세요, 여러분. 오늘 교대 근무를 시작하기 전에 안전 안내를 드립니다. 배관을 수리하고 있어서 B동 바닥이 젖어 있으니 천천히 걸으세요. 안전모 없이는 아무도 B동에 들어갈 수 없습니다. 배관 근처에 경고 표지판이 설치되어 있으며 떼어 내면 안 됩니다. 위험 요소를 발견하면 즉시 감독관에게 보고하세요.",
+   "options": [
+    "A pipe is being repaired.",
+    "A machine was washed.",
+    "Some boxes fell down.",
+    "A new floor was installed."
+   ],
+   "answer": 0,
+   "explain": "화자가 'the floor in Hall B is wet because a pipe is being repaired'라고 했으므로 'A pipe is being repaired.'가 정답입니다. 'A machine was washed.'는 바닥이 젖었다는 말 때문에 떠올리기 쉽지만 기계를 씻었다는 내용은 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nVisitors are not ------- to enter the production area without an escort.",
+   "options": [
+    "allow",
+    "allowing",
+    "allows",
+    "allowed"
+   ],
+   "answer": 3,
+   "explain": "'be not allowed to + 동사원형'은 '~해서는 안 된다'는 금지 표현이므로 과거분사 allowed가 정답입니다. allow, allowing, allows는 be 동사 뒤에서 수동의 뜻을 나타내지 못합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEmployees must not ------- the warning signs near the machines.",
+   "options": [
+    "removed",
+    "remove",
+    "removing",
+    "to remove"
+   ],
+   "answer": 1,
+   "explain": "조동사 must not 뒤에는 동사원형이 와야 하므로 remove가 정답입니다. to remove는 must not 뒤에 to를 붙인 틀린 형태이고, removed와 removing도 조동사 뒤에 쓸 수 없습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWorkers must wear protective ------- such as helmets and goggles.",
+   "options": [
+    "briefing",
+    "injury",
+    "equipment",
+    "exit"
+   ],
+   "answer": 2,
+   "explain": "안전모와 보안경 같은 보호 용품을 가리키므로 equipment(장비)가 정답입니다. briefing(안내 설명)과 exit(출구)는 helmet, goggles 같은 물건을 묶어 부르는 말이 아니고, injury(부상)도 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice: The emergency exits must not ------- blocked at any time. Please keep the area in front of them clear.",
+   "options": [
+    "be",
+    "is",
+    "being",
+    "been"
+   ],
+   "answer": 0,
+   "explain": "조동사 must not 뒤의 수동태는 'be + 과거분사'이므로 be가 정답입니다. is, being, been은 조동사 뒤에 올 수 없는 형태입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll new workers ------- by the safety officer before they enter the plant.",
+   "options": [
+    "train",
+    "are training",
+    "trained",
+    "are trained"
+   ],
+   "answer": 3,
+   "explain": "주어 new workers는 교육을 받는 대상이고 뒤에 by the safety officer가 있으므로 수동태 are trained가 정답입니다. train과 are training은 능동이라서 목적어가 필요하고, trained 단독은 be 동사가 없어 문장이 완성되지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 공지를 읽고 질문에 답하세요.\nWho may operate machinery?",
+   "options": [
+    "Any visitor with an escort",
+    "Employees authorized by a supervisor",
+    "Only new workers",
+    "Anyone wearing gloves"
+   ],
+   "answer": 1,
+   "explain": "공지 2항에 직원은 'unless they are authorized by a supervisor', 즉 감독관의 승인을 받지 않으면 기계를 조작할 수 없다고 되어 있으므로 'Employees authorized by a supervisor'가 정답입니다. 'Any visitor with an escort'는 안내자 이야기 때문에 헷갈리기 쉽지만 방문객은 구역 출입만 안내자와 가능합니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 공지를 읽고 질문에 답하세요.\nWhich action is NOT allowed according to the notice?",
+   "options": [
+    "Wearing gloves",
+    "Attending Monday training",
+    "Covering warning signs",
+    "Reporting an injury"
+   ],
+   "answer": 2,
+   "explain": "6항에 'Warning signs must not be removed or covered.'라고 되어 있으므로 'Covering warning signs'가 금지된 행동입니다. 'Wearing gloves'는 의무 사항이고, 'Reporting an injury'는 즉시 해야 하는 일입니다."
+  }
+ ]
+}

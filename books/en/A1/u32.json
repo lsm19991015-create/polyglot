@@ -184,15 +184,15 @@
    },
    {
     "s": "Megan",
-    "t": "No, you should keep it with you. But your luggage is overweight. You should take out one heavy box.",
+    "t": "No, you should keep it with you. But your luggage is overweight. You should take out some heavy things.",
     "p": "",
-    "k": "아니요, 그건 가지고 계시면 됩니다. 하지만 짐이 무게를 초과했어요. 무거운 상자 하나를 빼셔야 합니다."
+    "k": "아니요, 그건 가지고 계시면 됩니다. 하지만 짐이 무게를 초과했어요. 무거운 물건을 몇 개 빼셔야 합니다."
    },
    {
     "s": "Hassan",
-    "t": "OK, I will move it. Can I have a window seat?",
+    "t": "OK, I will put them in my carry-on bag. Can I have a window seat?",
     "p": "",
-    "k": "알겠습니다, 옮길게요. 창가 좌석을 받을 수 있을까요?"
+    "k": "알겠습니다, 기내 반입 가방에 넣을게요. 창가 좌석을 받을 수 있을까요?"
    },
    {
     "s": "Megan",
@@ -313,18 +313,18 @@
    "options": [
     "The gate is closed.",
     "A passport is lost.",
-    "The flight has a delay.",
+    "The flight is delayed.",
     "The luggage is overweight."
    ],
    "answer": 2,
-   "explain": "화자가 'The flight has a delay of thirty minutes.'라고 했으므로 'The flight has a delay.'가 정답입니다. 'The gate is closed.'는 탑승구가 5번으로 안내되었을 뿐 닫혔다는 말은 없어서 틀립니다.",
+   "explain": "화자가 'There is a thirty-minute delay.'라고 했으므로 'The flight is delayed.'가 정답입니다. 'The gate is closed.'는 탑승구가 5번으로 안내되었을 뿐 닫혔다는 말은 없어서 틀립니다.",
    "script": [
     {
      "s": "Speaker",
-     "t": "Attention, passengers on Flight 88 to Rome. The flight has a delay of thirty minutes. The new boarding time is 6:30 p.m. at Gate 5. You should keep your boarding pass ready. Thank you for waiting."
+     "t": "Attention, passengers on Flight 88 to Rome. There is a thirty-minute delay. The new boarding time is 6:30 p.m. at Gate 5. You should keep your boarding pass ready. Thank you for waiting."
     }
    ],
-   "k": "로마행 88편 승객 여러분께 알립니다. 비행기가 30분 지연되었습니다. 새 탑승 시각은 오후 6시 30분이며 5번 탑승구입니다. 탑승권을 준비해 두시기 바랍니다. 기다려 주셔서 감사합니다."
+   "k": "로마행 88편 승객 여러분께 알립니다. 비행기가 30분 지연됩니다. 새 탑승 시각은 오후 6시 30분이며 5번 탑승구입니다. 탑승권을 준비해 두시기 바랍니다. 기다려 주셔서 감사합니다."
   },
   {
    "type": "grammar",

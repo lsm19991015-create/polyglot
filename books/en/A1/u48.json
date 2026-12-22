@@ -1,0 +1,408 @@
+{
+ "no": 48,
+ "title": "건강 검진",
+ "title_en": "A Health Checkup",
+ "goal": "건강 검진 안내를 이해하고 하면 안 되는 일을 말할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "should not / must not (충고·금지)",
+   "meaning": "~하지 않는 게 좋다 (충고) / ~해서는 안 된다 (금지)",
+   "explain": "should not(= shouldn't)은 '~하지 않는 게 좋다'라는 약한 충고이고, must not(= mustn't)은 '~해서는 안 된다'라는 강한 금지입니다. 둘 다 조동사이므로 뒤에는 동사원형이 옵니다. 예를 들어 You should not skip breakfast. / Patients must not eat before the blood test.처럼 씁니다. 안내문과 공지에서는 규칙을 알릴 때 must not이 자주 나옵니다. 부정은 조동사 뒤에 not을 붙이며, don't나 doesn't를 따로 쓰지 않습니다. TOEIC Part 5에서는 ×must not to eat, ×not must eat, ×should not eats처럼 어순이나 동사 형태가 틀린 선택지를 걸러내는 문제가 나옵니다. 한국어의 '~하면 안 됩니다'는 should not과 must not 모두에 해당하므로, 강한 규칙인지 충고인지 문맥으로 구분하세요. must not은 '~할 필요가 없다'는 뜻이 아니라는 점도 기억해 두세요.",
+   "examples": [
+    {
+     "t": "You should not drink coffee in the morning.",
+     "p": "",
+     "k": "아침에 커피를 마시지 않는 편이 좋아요."
+    },
+    {
+     "t": "Patients must not eat before the blood test.",
+     "p": "",
+     "k": "환자는 혈액 검사 전에 먹어서는 안 됩니다."
+    },
+    {
+     "t": "You must not take new medicine without asking.",
+     "p": "",
+     "k": "물어보지 않고 새 약을 먹어서는 안 됩니다."
+    },
+    {
+     "t": "We should not be late for the appointment.",
+     "p": "",
+     "k": "진료 예약에 늦지 않는 게 좋아요."
+    }
+   ]
+  },
+  {
+   "pattern": "재귀대명사 myself/yourself (기초)",
+   "meaning": "나 자신 / 너 자신 (스스로)",
+   "explain": "재귀대명사는 주어와 목적어가 같은 사람일 때, 또는 '직접, 스스로'라고 강조할 때 씁니다. I → myself, you → yourself, he → himself, she → herself, we → ourselves, they → themselves로 바뀝니다. 예를 들어 I weighed myself at home. / Please fill out the form yourself.처럼 씁니다. 재귀대명사는 문장의 주어와 반드시 짝이 맞아야 하므로 ×I weighed me, ×She hurt himself, ×They introduced theirselves는 틀립니다. 일반 목적격(me, you)은 주어와 다른 사람일 때만 씁니다. TOEIC Part 5에서는 주어를 보고 이에 맞는 재귀대명사를 고르는 문제가 나오며, 소유격이나 목적격 선택지를 함정으로 둡니다. 한국어는 '나를', '스스로'처럼 한 단어로 말하지만 영어는 주어마다 형태가 달라진다는 점에 주의하세요.",
+   "examples": [
+    {
+     "t": "I checked my blood pressure myself.",
+     "p": "",
+     "k": "저는 혈압을 직접 쟀어요."
+    },
+    {
+     "t": "Please fill out the form yourself.",
+     "p": "",
+     "k": "양식은 직접 작성해 주세요."
+    },
+    {
+     "t": "She introduced herself to the doctor.",
+     "p": "",
+     "k": "그분은 의사에게 자신을 소개했습니다."
+    },
+    {
+     "t": "We can book the appointment ourselves.",
+     "p": "",
+     "k": "저희가 직접 예약할 수 있습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "checkup",
+   "r": "",
+   "k": "(명) 건강 검진"
+  },
+  {
+   "w": "appointment",
+   "r": "",
+   "k": "(명) 예약, 진료 약속"
+  },
+  {
+   "w": "nurse",
+   "r": "",
+   "k": "(명) 간호사"
+  },
+  {
+   "w": "doctor",
+   "r": "",
+   "k": "(명) 의사"
+  },
+  {
+   "w": "patient",
+   "r": "",
+   "k": "(명) 환자"
+  },
+  {
+   "w": "blood test",
+   "r": "",
+   "k": "(명) 혈액 검사"
+  },
+  {
+   "w": "blood pressure",
+   "r": "",
+   "k": "(명) 혈압"
+  },
+  {
+   "w": "fast",
+   "r": "",
+   "k": "(동) 금식하다"
+  },
+  {
+   "w": "height",
+   "r": "",
+   "k": "(명) 키"
+  },
+  {
+   "w": "weight",
+   "r": "",
+   "k": "(명) 몸무게"
+  },
+  {
+   "w": "form",
+   "r": "",
+   "k": "(명) 양식, 서식"
+  },
+  {
+   "w": "insurance",
+   "r": "",
+   "k": "(명) 보험"
+  },
+  {
+   "w": "result",
+   "r": "",
+   "k": "(명) 결과"
+  },
+  {
+   "w": "symptom",
+   "r": "",
+   "k": "(명) 증상"
+  },
+  {
+   "w": "medicine",
+   "r": "",
+   "k": "(명) 약"
+  },
+  {
+   "w": "allergy",
+   "r": "",
+   "k": "(명) 알레르기"
+  },
+  {
+   "w": "clinic",
+   "r": "",
+   "k": "(명) 병원, 진료소"
+  },
+  {
+   "w": "waiting room",
+   "r": "",
+   "k": "(명) 대기실"
+  },
+  {
+   "w": "X-ray",
+   "r": "",
+   "k": "(명) 엑스레이 촬영"
+  },
+  {
+   "w": "prescription",
+   "r": "",
+   "k": "(명) 처방전"
+  }
+ ],
+ "dialogue": {
+  "scene": "시티뷰 건강 클리닉(Cityview Health Clinic)의 간호사 아그네스 뮬러(Agnes Muller)가 회사원 타리크 후세인(Tariq Hussain)에게 건강 검진 전 주의 사항을 안내하고 있습니다.",
+  "lines": [
+   {
+    "s": "Agnes",
+    "t": "Good morning, Mr. Hussain. Welcome to Cityview Health Clinic. Do you have an appointment for your checkup?",
+    "p": "",
+    "k": "안녕하세요, 후세인 씨. 시티뷰 건강 클리닉에 오신 것을 환영합니다. 검진 예약을 하셨나요?"
+   },
+   {
+    "s": "Tariq",
+    "t": "Yes, at nine o'clock. I'm a new patient here.",
+    "p": "",
+    "k": "네, 9시에요. 저는 여기 처음 오는 환자예요."
+   },
+   {
+    "s": "Agnes",
+    "t": "Welcome. Please fill out this form yourself and show me your insurance card.",
+    "p": "",
+    "k": "환영합니다. 이 양식을 직접 작성하시고 보험 카드를 보여 주세요."
+   },
+   {
+    "s": "Tariq",
+    "t": "Here you are. Is there anything I must do before the blood test?",
+    "p": "",
+    "k": "여기 있어요. 혈액 검사 전에 제가 해야 할 일이 있나요?"
+   },
+   {
+    "s": "Agnes",
+    "t": "Yes. You must not eat or drink anything but water for eight hours. Did you fast?",
+    "p": "",
+    "k": "네. 8시간 동안 물 외에는 먹거나 마시면 안 됩니다. 금식하셨나요?"
+   },
+   {
+    "s": "Tariq",
+    "t": "Yes, I did. I stopped eating last night at ten.",
+    "p": "",
+    "k": "네, 했어요. 어젯밤 10시에 먹는 걸 멈췄어요."
+   },
+   {
+    "s": "Agnes",
+    "t": "Good. First, we will check your height, weight and blood pressure. You should not be nervous. Many patients feel that way.",
+    "p": "",
+    "k": "좋아요. 먼저 키, 몸무게, 혈압을 확인할게요. 긴장하지 않으셔도 돼요. 많은 환자분이 그렇게 느끼세요."
+   },
+   {
+    "s": "Tariq",
+    "t": "I weighed myself at home yesterday, and I feel fine. My only symptom is a cough. I also have an allergy to dust.",
+    "p": "",
+    "k": "어제 집에서 직접 몸무게를 쟀는데 괜찮아요. 증상은 기침뿐이에요. 먼지 알레르기도 있고요."
+   },
+   {
+    "s": "Agnes",
+    "t": "Please tell the doctor about that and about any medicine you take. You should not start a new medicine without asking.",
+    "p": "",
+    "k": "그것과 복용하시는 약에 대해 의사에게 말씀해 주세요. 물어보지 않고 새 약을 먹기 시작하시면 안 돼요."
+   },
+   {
+    "s": "Tariq",
+    "t": "Do I need an X-ray? And will the doctor write a prescription?",
+    "p": "",
+    "k": "엑스레이를 찍어야 하나요? 그리고 의사가 처방전을 써 주나요?"
+   },
+   {
+    "s": "Agnes",
+    "t": "Maybe. Please wait in the waiting room. You will get the results by email within five days.",
+    "p": "",
+    "k": "그럴 수도 있어요. 대기실에서 기다려 주세요. 결과는 5일 안에 이메일로 받으실 거예요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "공지: 연례 직원 건강 검진 안내",
+  "text": "Cityview Health Clinic\nAnnual Employee Health Checkups\n\nAll employees must have a checkup once a year. Appointments are open from March 3 to March 28, Monday to Friday, between 8:00 a.m. and 4:00 p.m.\n\nBefore your visit:\n- You must not eat or drink anything but water for eight hours before the blood test.\n- Bring your insurance card and the completed form.\n- You should not take new medicine without telling the nurse.\n\nThe checkup takes about 60 minutes. It includes blood pressure, height and weight, and a blood test. You may also need an X-ray if the doctor asks for one. Results come within five days.\n\nTo make an appointment, call 555-0142.",
+  "p": "",
+  "k": "시티뷰 건강 클리닉\n연례 직원 건강 검진\n\n모든 직원은 1년에 한 번 건강 검진을 받아야 합니다. 예약은 3월 3일부터 3월 28일까지, 월요일부터 금요일 오전 8시와 오후 4시 사이에 가능합니다.\n\n방문 전 안내:\n- 혈액 검사 전 8시간 동안 물 외에는 먹거나 마시면 안 됩니다.\n- 보험 카드와 작성한 양식을 가져오세요.\n- 간호사에게 알리지 않고 새 약을 먹지 않는 것이 좋습니다.\n\n검진은 약 60분이 걸립니다. 혈압, 키와 몸무게, 혈액 검사가 포함됩니다. 의사가 요청하면 엑스레이도 필요할 수 있습니다. 결과는 5일 안에 나옵니다.\n\n예약하려면 555-0142로 전화하세요."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 진료실에서 간호사가 환자의 팔에 혈압 측정 밴드를 감고 있다. 환자는 의자에 앉아 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 1,
+   "explain": "간호사가 환자의 팔에 혈압 측정 밴드를 감고 있으므로 'A nurse is checking a patient's blood pressure.'가 정답입니다. 'The patient is lying on the floor.'는 환자가 의자에 앉아 있는 사진과 맞지 않습니다.",
+   "script": [
+    {
+     "t": "(A) The patient is lying on the floor."
+    },
+    {
+     "t": "(B) A nurse is checking a patient's blood pressure."
+    },
+    {
+     "t": "(C) The doctor is writing on a board."
+    },
+    {
+     "t": "(D) Two people are cleaning the room."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "Yes, my appointment is today.",
+    "It costs forty dollars.",
+    "No, you should not.",
+    "The nurse is on the second floor."
+   ],
+   "answer": 2,
+   "explain": "혈액 검사 전에 먹어도 되는지 묻는 질문이므로 'No, you should not.'이 알맞은 응답입니다. 'It costs forty dollars.'는 비용을 말한 것이라 질문에 맞지 않습니다.",
+   "script": [
+    {
+     "t": "Should I eat before the blood test?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat must the man not do tomorrow morning?",
+   "options": [
+    "Drink coffee",
+    "Bring a card",
+    "Drink water",
+    "Come at eight"
+   ],
+   "answer": 0,
+   "explain": "여자가 커피를 마셔도 되는지 묻는 질문에 'No, you must not.'이라고 했으므로 'Drink coffee'가 정답입니다. 'Drink water'는 허용된 행동이고, 보험 카드를 가져오는 것과 8시에 오는 것은 해야 할 일입니다.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Please remember your appointment tomorrow at eight."
+    },
+    {
+     "s": "Man",
+     "t": "Can I drink coffee before I come?"
+    },
+    {
+     "s": "Woman",
+     "t": "No, you must not. You can only drink water."
+    },
+    {
+     "s": "Man",
+     "t": "OK. I will bring my insurance card, too."
+    }
+   ],
+   "k": "여자: 내일 8시 예약을 기억해 주세요.\n남자: 오기 전에 커피를 마셔도 되나요?\n여자: 아니요, 안 돼요. 물만 드실 수 있어요.\n남자: 알겠어요. 보험 카드도 가져갈게요."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy is the clinic calling?",
+   "options": [
+    "To cancel an appointment",
+    "To ask about insurance",
+    "To sell some medicine",
+    "To say her results are ready"
+   ],
+   "answer": 3,
+   "explain": "'Your blood test results are ready.'라고 했으므로 'To say her results are ready'가 정답입니다. 'To cancel an appointment'는 오히려 방문을 안내하는 내용이라 틀리고, 보험 카드는 지참하라는 안내일 뿐입니다.",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Hello, this is Cityview Health Clinic calling for Ms. Garcia. Your blood test results are ready. The doctor would like to see you on Thursday at two p.m. You should not worry. It is a regular visit. Please bring your insurance card. If you cannot come, please call us at 555-0178."
+    }
+   ],
+   "k": "안녕하세요, 시티뷰 건강 클리닉에서 가르시아 씨께 전화드립니다. 혈액 검사 결과가 나왔습니다. 의사 선생님이 목요일 오후 2시에 뵙고 싶어 합니다. 걱정하지 않으셔도 됩니다. 정기 방문입니다. 보험 카드를 가져오세요. 오실 수 없으면 555-0178로 전화해 주세요."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPatients ------- eat anything before the blood test.",
+   "options": [
+    "must not",
+    "must don't",
+    "not must",
+    "must to not"
+   ],
+   "answer": 0,
+   "explain": "조동사 must 뒤에 not을 붙인 'must not'이 금지를 나타내는 바른 형태입니다. 'must don't', 'not must', 'must to not'은 모두 어순이나 형태가 잘못되었습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease fill out the form -------.",
+   "options": [
+    "you",
+    "your",
+    "yours",
+    "yourself"
+   ],
+   "answer": 3,
+   "explain": "주어(생략된 you)와 같은 사람이 스스로 한다는 뜻이므로 재귀대명사 yourself가 정답입니다. you는 목적격으로 쓰면 주어와 다른 사람을 가리키고, your는 소유격이라 뒤에 명사가 필요하며, yours는 '당신의 것'이라는 뜻입니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease show your ------- card at the front desk.",
+   "options": [
+    "blood",
+    "height",
+    "insurance",
+    "weight"
+   ],
+   "answer": 2,
+   "explain": "접수처에서 보여 주는 카드이므로 'insurance card'(보험 카드)가 알맞아 insurance가 정답입니다. blood, height, weight는 card와 결합해 쓰는 말이 아닙니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe doctor wrote a ------- for the medicine.",
+   "options": [
+    "prescription",
+    "waiting room",
+    "patient",
+    "clinic"
+   ],
+   "answer": 0,
+   "explain": "의사가 약을 위해 쓰는 것은 처방전이므로 prescription이 정답입니다. waiting room(대기실)과 clinic(병원)은 쓸 수 있는 것이 아니고, patient는 사람입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nHow long does the checkup take?",
+   "options": [
+    "About 30 minutes",
+    "About 60 minutes",
+    "About 90 minutes",
+    "About two hours"
+   ],
+   "answer": 1,
+   "explain": "'The checkup takes about 60 minutes.'라고 했으므로 'About 60 minutes'가 정답입니다. 결과가 5일 안에 온다는 내용을 검진 시간과 혼동하지 마세요."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat must employees not do before the blood test?",
+   "options": [
+    "Bring the completed form",
+    "Show an insurance card",
+    "Eat or drink anything but water",
+    "Make an appointment"
+   ],
+   "answer": 2,
+   "explain": "'You must not eat or drink anything but water for eight hours'라고 했으므로 'Eat or drink anything but water'가 정답입니다. 양식과 보험 카드를 가져오고 예약하는 것은 오히려 해야 할 일입니다."
+  }
+ ]
+}

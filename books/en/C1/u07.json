@@ -34,7 +34,7 @@
     {
       "pattern": "on behalf of/in light of/in favor of (전치사구)",
       "meaning": "on behalf of(~을 대표하여), in light of(~을 고려하여), in favor of(~에 찬성하여, ~을 선호하여)",
-      "explain": "on behalf of는 '~을 대신하여, ~을 대표하여'라는 뜻으로 편지·성명서에서 I am writing on behalf of the board처럼 쓰입니다. 비슷하게 생긴 on the behalf of나 in behalf of는 시험에서 오답이고, 한국어 '~을 위하여'를 for the sake of로 옮기는 것도 흔한 착각입니다. in light of는 '~을 고려하여, ~에 비추어'라는 뜻으로 뒤에 새로 알게 된 사실이 오고, in favor of는 '~에 찬성하여, ~쪽을 택하여'로 The committee voted in favor of the amendment처럼 쓰입니다. 이 밖에 in accordance with(~에 따라), in lieu of(~을 대신하여), with regard to(~에 관하여)도 같은 유형의 전치사구입니다. TOEIC에서는 구의 마지막 전치사를 of로 바꾸거나 관사를 넣어 ×on the behalf of, ×in a light of 같은 틀린 형태를 보기에 섞어 놓습니다. 고정된 덩어리 그대로 암기하고, 뒤에는 반드시 명사(구)나 동명사가 온다는 점을 기억하세요.",
+      "explain": "on behalf of는 '~을 대신하여, ~을 대표하여'라는 뜻으로 편지·성명서에서 I am writing on behalf of the board처럼 쓰입니다. 비슷하게 생긴 ×on the behalf of는 틀린 형태이고, in behalf of도 현대 비즈니스 영어에서는 거의 쓰지 않으므로 on behalf of로 기억하세요. in light of는 '~을 고려하여, ~에 비추어'라는 뜻으로 뒤에 새로 알게 된 사실이 오고, in favor of는 '~에 찬성하여, ~쪽을 택하여'로 The committee voted in favor of the amendment처럼 쓰입니다. 이 밖에 in accordance with(~에 따라), in lieu of(~을 대신하여), with regard to(~에 관하여)도 같은 유형의 전치사구입니다. TOEIC에서는 구 안의 전치사를 바꾸거나 관사를 넣어 ×on the behalf of, ×in a light of 같은 틀린 형태를 보기에 섞어 놓습니다. 고정된 덩어리 그대로 암기하고, 뒤에는 반드시 명사(구)나 동명사가 온다는 점을 기억하세요.",
       "examples": [
         {
           "t": "I am writing on behalf of Tristar Pharma to inform you of a voluntary product recall.",
@@ -87,26 +87,106 @@
     }
   ],
   "vocab": [
-    { "w": "liability", "r": "", "k": "(명) 법적 책임, 부채" },
-    { "w": "indemnify", "r": "", "k": "(동) 손해를 배상하다, 보상하다" },
-    { "w": "jurisdiction", "r": "", "k": "(명) 관할권, 관할 구역" },
-    { "w": "statute", "r": "", "k": "(명) 법령, 제정법" },
-    { "w": "clause", "r": "", "k": "(명) 조항" },
-    { "w": "breach", "r": "", "k": "(명) 위반, 불이행" },
-    { "w": "disclaimer", "r": "", "k": "(명) 면책 조항, 부인 성명" },
-    { "w": "litigation", "r": "", "k": "(명) 소송" },
-    { "w": "arbitration", "r": "", "k": "(명) 중재" },
-    { "w": "regulatory", "r": "", "k": "(형) 규제의, 감독의" },
-    { "w": "enforce", "r": "", "k": "(동) 집행하다, 시행하다" },
-    { "w": "warranty", "r": "", "k": "(명) 품질 보증(서)" },
-    { "w": "recall", "r": "", "k": "(명) (결함 제품의) 회수, 리콜" },
-    { "w": "mandatory", "r": "", "k": "(형) 의무적인" },
-    { "w": "infringement", "r": "", "k": "(명) 침해" },
-    { "w": "void", "r": "", "k": "(형) 무효인" },
-    { "w": "binding", "r": "", "k": "(형) 구속력 있는" },
-    { "w": "counsel", "r": "", "k": "(명) 법률 고문, 변호인" },
-    { "w": "non-compliance", "r": "", "k": "(명) 법규 불이행, 미준수" },
-    { "w": "supersede", "r": "", "k": "(동) 대체하다, 우선하다" }
+    {
+      "w": "liability",
+      "r": "",
+      "k": "(명) 법적 책임, 부채"
+    },
+    {
+      "w": "indemnify",
+      "r": "",
+      "k": "(동) 손해를 배상하다, 보상하다"
+    },
+    {
+      "w": "jurisdiction",
+      "r": "",
+      "k": "(명) 관할권, 관할 구역"
+    },
+    {
+      "w": "statute",
+      "r": "",
+      "k": "(명) 법령, 제정법"
+    },
+    {
+      "w": "clause",
+      "r": "",
+      "k": "(명) 조항"
+    },
+    {
+      "w": "breach",
+      "r": "",
+      "k": "(명) 위반, 불이행"
+    },
+    {
+      "w": "disclaimer",
+      "r": "",
+      "k": "(명) 면책 조항, 부인 성명"
+    },
+    {
+      "w": "litigation",
+      "r": "",
+      "k": "(명) 소송"
+    },
+    {
+      "w": "arbitration",
+      "r": "",
+      "k": "(명) 중재"
+    },
+    {
+      "w": "regulatory",
+      "r": "",
+      "k": "(형) 규제의, 감독의"
+    },
+    {
+      "w": "enforce",
+      "r": "",
+      "k": "(동) 집행하다, 시행하다"
+    },
+    {
+      "w": "warranty",
+      "r": "",
+      "k": "(명) 품질 보증(서)"
+    },
+    {
+      "w": "recall",
+      "r": "",
+      "k": "(명) (결함 제품의) 회수, 리콜"
+    },
+    {
+      "w": "mandatory",
+      "r": "",
+      "k": "(형) 의무적인"
+    },
+    {
+      "w": "infringement",
+      "r": "",
+      "k": "(명) 침해"
+    },
+    {
+      "w": "void",
+      "r": "",
+      "k": "(형) 무효인"
+    },
+    {
+      "w": "binding",
+      "r": "",
+      "k": "(형) 구속력 있는"
+    },
+    {
+      "w": "counsel",
+      "r": "",
+      "k": "(명) 법률 고문, 변호인"
+    },
+    {
+      "w": "non-compliance",
+      "r": "",
+      "k": "(명) 법규 불이행, 미준수"
+    },
+    {
+      "w": "supersede",
+      "r": "",
+      "k": "(동) 대체하다, 우선하다"
+    }
   ],
   "dialogue": {
     "scene": "제약 회사 Tristar Pharma 법무실에서, 준법 담당 변호사 베네데타 리날디(Benedetta Rinaldi)와 운영 관리자 자말 오코예(Jamal Okoye)가 고객에게 보낼 제품 회수 법적 공지문을 최종 점검한다",
@@ -161,9 +241,9 @@
       },
       {
         "s": "Benedetta",
-        "t": "Disputes go to arbitration, and the courts here will enforce the result. Pending litigation is unlikely, but we are prepared.",
+        "t": "Disputes go to arbitration in the jurisdiction where the product was purchased, and the local courts will enforce the result. Litigation is unlikely, but we are prepared.",
         "p": "",
-        "k": "분쟁은 중재로 가고, 이곳 법원이 그 결과를 집행해 줄 겁니다. 소송이 걸릴 가능성은 낮지만 대비는 되어 있어요."
+        "k": "분쟁은 제품을 구매한 관할 지역에서 중재로 해결하고, 그 지역 법원이 결과를 집행합니다. 소송이 걸릴 가능성은 낮지만 대비는 되어 있어요."
       },
       {
         "s": "Jamal",
@@ -175,9 +255,9 @@
   },
   "reading": {
     "title": "공지: 고객 대상 제품 자발적 회수 안내",
-    "text": "IMPORTANT NOTICE TO CUSTOMERS\nVoluntary Recall of NutriCal Daily Vitamin Packets, Lots 4402-4410\n\nTristar Pharma, Inc. is issuing this notice on behalf of the company and its distributors to inform customers of a voluntary product recall. During a routine internal review, we discovered that a labeling error caused a mandatory storage warning to be omitted from the packaging of the lots listed above. No injuries have been reported, and the product itself meets all quality standards. However, in light of the omitted warning, we have decided to recall the affected lots in accordance with applicable regulatory statutes.\n\nWhat You Should Do. Please check the lot number printed on the bottom of the box. If it falls within the range shown above, stop using the product and contact us. Boxes that have been opened are also eligible for return. Customers may choose between a full refund and a replacement box from an unaffected lot. Pending the arrival of corrected labels, replacement boxes will be shipped from our Dayton facility, and barring unforeseen delays, they will reach you within fourteen days.\n\nHow to Return. Visit our website or call the number below to receive a prepaid shipping label. Boxes whose packaging is damaged beyond repair may still be returned. Claims must be submitted within sixty days of the date of this notice.\n\nYour Rights. This recall does not void or reduce any warranty. Notwithstanding the recall, the warranty on all Tristar products remains binding throughout its stated term. Nothing in this notice limits any right you may have under consumer protection laws. Our liability under this recall is limited to the replacement or refund of the product, and Tristar will indemnify distributors for costs directly caused by the labeling error. The terms set out here supersede the earlier disclaimer on our website.\n\nAny dispute arising from this recall will be resolved through arbitration in the jurisdiction where the product was purchased. Failure to follow the instructions above does not constitute a breach of any agreement on your part. We have retained outside counsel, and we will continue to cooperate fully with the regulatory agency. In our experience, the response to a recall of this kind is best managed when information is shared openly, which is why a full report will be posted on our website by the end of the month.\n\nWe apologize for the inconvenience.\n\nMarianne Osei\nChief Compliance Officer, Tristar Pharma, Inc.\nCustomer Line: 1-800-555-0142",
+    "text": "IMPORTANT NOTICE TO CUSTOMERS\nVoluntary Recall of NutriCal Daily Vitamin Packets, Lots 4402-4410\n\nTristar Pharma, Inc., acting on behalf of itself and its distributors, is issuing this notice to inform customers of a voluntary product recall. During a routine internal review, we discovered that a labeling error caused a mandatory storage warning to be omitted from the packaging of the lots listed above. No injuries have been reported, and the product itself meets all quality standards. However, in light of the omitted warning, we have decided to recall the affected lots in accordance with applicable regulatory statutes.\n\nWhat You Should Do. Please check the lot number printed on the bottom of the box. If it falls within the range shown above, stop using the product and contact us. Boxes that have been opened are also eligible for return. Customers may choose between a full refund and a replacement box from an unaffected lot. Pending the arrival of corrected labels, replacement boxes will be shipped from our Dayton facility, and barring unforeseen delays, they will reach you within fourteen days.\n\nHow to Return. Visit our website or call the number below to receive a prepaid shipping label. Boxes whose packaging is damaged beyond repair may still be returned. Claims must be submitted within sixty days of the date of this notice.\n\nYour Rights. This recall does not void or reduce any warranty. Notwithstanding the recall, the warranty on all Tristar products remains binding throughout its stated term. Nothing in this notice limits any right you may have under consumer protection laws. Our liability under this recall is limited to the replacement or refund of the product, and Tristar will indemnify distributors for costs directly caused by the labeling error. The terms set out here supersede the earlier disclaimer on our website.\n\nAny dispute arising from this recall will be resolved through arbitration in the jurisdiction where the product was purchased. Failure to follow the instructions above does not constitute a breach of any agreement on your part. We have retained outside counsel, and we will continue to cooperate fully with the regulatory agency. In our experience, the response to a recall of this kind is best managed when information is shared openly, which is why a full report will be posted on our website by the end of the month.\n\nWe apologize for the inconvenience.\n\nMarianne Osei\nChief Compliance Officer, Tristar Pharma, Inc.\nCustomer Line: 1-800-555-0142",
     "p": "",
-    "k": "고객 여러분께 드리는 중요 안내\n뉴트리칼 데일리 비타민 파우치 로트 4402~4410 자발적 회수\n\n트라이스타 제약은 회사와 유통업체를 대표하여 자발적 제품 회수를 고객 여러분께 알리기 위해 이 공지를 발송합니다. 정기 내부 점검 중 위에 기재된 로트의 포장에 라벨 표시 오류로 인해 의무 보관 경고 문구가 빠진 사실을 발견했습니다. 부상 사례는 보고되지 않았으며 제품 자체는 모든 품질 기준을 충족합니다. 그러나 경고 문구가 누락된 점을 고려하여 관련 규제 법령에 따라 해당 로트를 회수하기로 결정했습니다.\n\n고객께서 하실 일. 상자 밑면에 인쇄된 로트 번호를 확인해 주십시오. 위에 표시된 범위에 해당하면 사용을 중단하고 저희에게 연락해 주십시오. 개봉된 상자도 반품할 수 있습니다. 고객께서는 전액 환불과 영향을 받지 않은 로트의 교체 상자 중에서 선택하실 수 있습니다. 수정된 라벨이 도착할 때까지, 교체 상자는 데이턴 시설에서 발송되며 예상치 못한 지연이 없는 한 14일 이내에 도착할 것입니다.\n\n반품 방법. 웹사이트를 방문하시거나 아래 번호로 전화하시면 선불 배송 라벨을 받으실 수 있습니다. 포장이 수리할 수 없을 정도로 훼손된 상자도 반품하실 수 있습니다. 청구는 본 공지 날짜로부터 60일 이내에 제출해야 합니다.\n\n고객의 권리. 이번 회수는 어떤 품질 보증도 무효로 하거나 줄이지 않습니다. 회수에도 불구하고 트라이스타 전 제품의 보증은 명시된 기간 내내 구속력을 유지합니다. 이 공지의 어떤 내용도 소비자 보호법에 따라 고객께서 가질 수 있는 권리를 제한하지 않습니다. 이번 회수에 따른 당사의 책임은 제품의 교체 또는 환불로 한정되며, 트라이스타는 라벨 표시 오류가 직접 원인이 된 비용에 대해 유통업체에 손해를 배상할 것입니다. 여기에 명시된 조건은 당사 웹사이트의 이전 면책 조항을 대체합니다.\n\n이번 회수에서 비롯된 모든 분쟁은 제품을 구매한 관할 지역의 중재로 해결됩니다. 위 지침을 따르지 않으셨다고 해서 고객께서 어떤 계약을 위반하신 것은 아닙니다. 당사는 외부 법률 고문을 선임했으며 규제 기관에 계속 전적으로 협조할 것입니다. 저희 경험상 이런 종류의 회수에 대한 대응은 정보를 투명하게 공유할 때 가장 잘 관리되며, 그래서 전체 보고서를 이달 말까지 웹사이트에 게시할 예정입니다.\n\n불편을 드려 죄송합니다.\n\n마리앤 오세이\n트라이스타 제약 최고 준법 책임자\n고객 센터: 1-800-555-0142"
+    "k": "고객 여러분께 드리는 중요 안내\n뉴트리칼 데일리 비타민 파우치 로트 4402~4410 자발적 회수\n\n트라이스타 제약은 당사와 유통업체를 대표하여 자발적 제품 회수를 고객 여러분께 알리기 위해 이 공지를 발송합니다. 정기 내부 점검 중 위에 기재된 로트의 포장에 라벨 표시 오류로 인해 의무 보관 경고 문구가 빠진 사실을 발견했습니다. 부상 사례는 보고되지 않았으며 제품 자체는 모든 품질 기준을 충족합니다. 그러나 경고 문구가 누락된 점을 고려하여 관련 규제 법령에 따라 해당 로트를 회수하기로 결정했습니다.\n\n고객께서 하실 일. 상자 밑면에 인쇄된 로트 번호를 확인해 주십시오. 위에 표시된 범위에 해당하면 사용을 중단하고 저희에게 연락해 주십시오. 개봉된 상자도 반품할 수 있습니다. 고객께서는 전액 환불과 영향을 받지 않은 로트의 교체 상자 중에서 선택하실 수 있습니다. 수정된 라벨이 도착할 때까지, 교체 상자는 데이턴 시설에서 발송되며 예상치 못한 지연이 없는 한 14일 이내에 도착할 것입니다.\n\n반품 방법. 웹사이트를 방문하시거나 아래 번호로 전화하시면 선불 배송 라벨을 받으실 수 있습니다. 포장이 수리할 수 없을 정도로 훼손된 상자도 반품하실 수 있습니다. 청구는 본 공지 날짜로부터 60일 이내에 제출해야 합니다.\n\n고객의 권리. 이번 회수는 어떤 품질 보증도 무효로 하거나 줄이지 않습니다. 회수에도 불구하고 트라이스타 전 제품의 보증은 명시된 기간 내내 구속력을 유지합니다. 이 공지의 어떤 내용도 소비자 보호법에 따라 고객께서 가질 수 있는 권리를 제한하지 않습니다. 이번 회수에 따른 당사의 책임은 제품의 교체 또는 환불로 한정되며, 트라이스타는 라벨 표시 오류가 직접 원인이 된 비용에 대해 유통업체에 손해를 배상할 것입니다. 여기에 명시된 조건은 당사 웹사이트의 이전 면책 조항을 대체합니다.\n\n이번 회수에서 비롯된 모든 분쟁은 제품을 구매한 관할 지역의 중재로 해결됩니다. 위 지침을 따르지 않으셨다고 해서 고객께서 어떤 계약을 위반하신 것은 아닙니다. 당사는 외부 법률 고문을 선임했으며 규제 기관에 계속 전적으로 협조할 것입니다. 저희 경험상 이런 종류의 회수에 대한 대응은 정보를 투명하게 공유할 때 가장 잘 관리되며, 그래서 전체 보고서를 이달 말까지 웹사이트에 게시할 예정입니다.\n\n불편을 드려 죄송합니다.\n\n마리앤 오세이\n트라이스타 제약 최고 준법 책임자\n고객 센터: 1-800-555-0142"
   },
   "exercises": [
     {
@@ -190,12 +270,20 @@
         "(D)"
       ],
       "answer": 2,
-      "explain": "사진에서 두 사람이 서류에 서명하고 있으므로 'The two people are signing documents at a table.'에 해당하는 (C)가 정답입니다. (A)는 서류철이 선반에 있다는 내용이라 사진과 다르고, (B)는 사람들이 서 있다고 하여 앉아 있는 사진과 맞지 않습니다. (D)는 노트북을 쓰고 있다고 해서 사진에 없는 물건을 말합니다.",
+      "explain": "두 사람이 탁자에서 서류에 서명하는 모습이므로 (C) The two people are signing documents at a table.이 정답입니다. (A)는 서류철을 선반에 놓는 동작, (B)는 복도에 서 있는 모습, (D)는 사진에 없는 노트북을 말합니다.",
       "script": [
-        { "t": "(A) A man is putting a folder on a shelf." },
-        { "t": "(B) Some people are standing in a hallway." },
-        { "t": "(C) The two people are signing documents at a table." },
-        { "t": "(D) A woman is typing on a laptop." }
+        {
+          "t": "(A) A man is putting a folder on a shelf."
+        },
+        {
+          "t": "(B) Some people are standing in a hallway."
+        },
+        {
+          "t": "(C) The two people are signing documents at a table."
+        },
+        {
+          "t": "(D) A woman is typing on a laptop."
+        }
       ]
     },
     {
@@ -208,7 +296,7 @@
         "The warranty will be extended."
       ],
       "answer": 0,
-      "explain": "여자는 'the offer becomes void if we don't sign by Friday'라고 말하므로 제안이 무효가 된다는 The offer will become void.가 정답입니다. 대화에 lawsuit이 나오는 부분은 과거 사례를 설명한 것이어서 서명을 못 한 결과가 아니며, 가격 인하나 보증 연장은 언급되지 않았습니다.",
+      "explain": "여자는 'We need to sign by Friday ... The offer becomes void if we don't.'라고 말하므로 제안이 무효가 된다는 The offer will become void.가 정답입니다. A lawsuit will be filed.는 작년 소송 이야기를 이용한 함정으로 서명하지 않은 결과가 아니며, 가격 인하나 보증 연장은 언급되지 않았습니다.",
       "script": [
         {
           "s": "Man",
@@ -282,7 +370,7 @@
         "beyond"
       ],
       "answer": 3,
-      "explain": "'수리가 불가능한'은 beyond repair입니다. within repair는 '수리 가능한 범위 안'이라는 의미로 문맥과 반대이고, throughout과 during은 기간을 나타내는 전치사라서 repair와 어울리지 않습니다."
+      "explain": "'수리가 불가능한'은 beyond repair입니다. within repair라는 표현은 쓰지 않고, throughout과 during은 기간을 나타내는 전치사라서 repair와 어울리지 않습니다."
     },
     {
       "type": "grammar",

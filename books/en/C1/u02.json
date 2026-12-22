@@ -113,9 +113,9 @@
       "k": "(명) 초과 근무 (수당)"
     },
     {
-      "w": "harassment",
+      "w": "retaliation",
       "r": "",
-      "k": "(명) 괴롭힘, 희롱"
+      "k": "(명) 보복"
     },
     {
       "w": "payroll",
@@ -133,9 +133,9 @@
       "k": "(명) 이직률, 인력 교체"
     },
     {
-      "w": "retention",
+      "w": "provision",
       "r": "",
-      "k": "(명) 인재 유지"
+      "k": "(명) 조항, 규정"
     },
     {
       "w": "disciplinary action",
@@ -143,9 +143,9 @@
       "k": "(명) 징계 조치"
     },
     {
-      "w": "termination",
+      "w": "binding",
       "r": "",
-      "k": "(명) 해고, 계약 종료"
+      "k": "(형) 구속력 있는"
     },
     {
       "w": "parental leave",
@@ -316,10 +316,10 @@
         },
         {
           "s": "Woman 1",
-          "t": "Then let's apply the six-month period to new hires only, starting in July."
+          "t": "Then let's leave it at three months for everyone in this revision."
         }
       ],
-      "k": "여자 1: 콰베나, 다나와 저는 지상 근무 직원의 수습 기간을 3개월에서 6개월로 늘리고 싶어요.\n남자: 이유는 이해합니다만, 현재 근로 계약서에는 3개월로 되어 있어요. 바꾸려면 직원 각자의 서면 동의가 필요합니다.\n여자 2: 그럼 그냥 안내서에서 공지하면 안 되는 건가요?\n남자: 안 됩니다. 안내서 개정만으로는 기존 직원에게 구속력이 없어요. 신규 입사자에게는 괜찮지만요.\n여자 1: 그렇다면 7월부터 신규 입사자에게만 6개월 기간을 적용합시다."
+      "k": "여자 1: 콰베나, 다나와 저는 지상 근무 직원의 수습 기간을 3개월에서 6개월로 늘리고 싶어요.\n남자: 이유는 이해합니다만, 현재 근로 계약서에는 3개월로 되어 있어요. 바꾸려면 직원 각자의 서면 동의가 필요합니다.\n여자 2: 그럼 그냥 안내서에서 공지하면 안 되는 건가요?\n남자: 안 됩니다. 안내서 개정만으로는 기존 직원에게 구속력이 없어요. 신규 입사자에게는 괜찮지만요.\n여자 1: 그렇다면 이번 개정에서는 모두 3개월로 그대로 둡시다."
     },
     {
       "type": "listening-script",
@@ -335,10 +335,10 @@
       "script": [
         {
           "s": "Speaker",
-          "t": "Welcome to Halcyon Airlines, everyone. Over the next two weeks, you will complete the mandatory onboarding modules in the training center. Your supervisors will meet you on Wednesday, and your first performance appraisal will take place in six months. One important reminder: please hand in your payroll forms to Ms. Lindgren by Friday so that your first paycheck is not delayed."
+          "t": "Welcome to Halcyon Airlines, everyone. Over the next two weeks, you will complete the mandatory onboarding modules in the training center. Your supervisors will meet you at the end of your second week, and your first performance appraisal will take place in six months. One important reminder: please hand in your payroll forms to Ms. Lindgren by Friday so that your first paycheck is not delayed."
         }
       ],
-      "k": "여러분, Halcyon Airlines에 오신 것을 환영합니다. 앞으로 2주 동안 교육 센터에서 필수 입사 교육 과정을 이수하게 됩니다. 상급자들은 수요일에 여러분을 만날 것이며, 첫 인사 고과는 6개월 후에 실시됩니다. 중요한 안내 하나 드립니다. 첫 급여 지급이 늦어지지 않도록 금요일까지 급여 관련 서식을 린드그렌 씨에게 제출해 주세요."
+      "k": "여러분, Halcyon Airlines에 오신 것을 환영합니다. 앞으로 2주 동안 교육 센터에서 필수 입사 교육 과정을 이수하게 됩니다. 상급자들은 둘째 주 말에 여러분을 만날 것이며, 첫 인사 고과는 6개월 후에 실시됩니다. 중요한 안내 하나 드립니다. 첫 급여 지급이 늦어지지 않도록 금요일까지 급여 관련 서식을 린드그렌 씨에게 제출해 주세요."
     },
     {
       "type": "grammar",
@@ -398,7 +398,7 @@
         "turnover"
       ],
       "answer": 3,
-      "explain": "'이직률'은 employee turnover rate라고 합니다. payroll rate와 grievance rate는 쓰이지 않는 조합이며, severance는 퇴직 위로금을 뜻해 rate의 성격과 맞지 않습니다. 선택지 중 turnover만이 유연 근무 도입으로 줄어든 대상이 될 수 있는 수치입니다."
+      "explain": "'이직률'은 employee turnover rate입니다. payroll, grievance, severance는 rate와 결합해 유연 근무 도입으로 떨어질 '비율'을 나타내지 못합니다."
     },
     {
       "type": "reading",
@@ -410,7 +410,7 @@
         "They will be reviewed by outside counsel."
       ],
       "answer": 2,
-      "explain": "공문은 'Hours worked without approval will generally not be compensated'라고 하므로 They will not be paid.가 정답입니다. 승인 없는 근무가 징계로 이어진다는 언급은 없어서 disciplinary action은 지문에 없는 내용이며, 외부 변호사는 개정 안내서 검토에만 관여했습니다."
+      "explain": "공문은 'Hours worked without approval will generally not be compensated'라고 하므로 They will not be paid.가 정답입니다. They will lead to disciplinary action.은 지문에 없는 내용이고, They will be reviewed by outside counsel.은 예외를 검토하는 주체(HR)를 바꾼 함정입니다."
     },
     {
       "type": "reading",
@@ -422,7 +422,7 @@
         "Temporary cabin crew can apply immediately."
       ],
       "answer": 1,
-      "explain": "공문은 'Eligibility has been extended to employees who have completed six months of service, down from twelve'라고 밝힙니다. 16주 중 유급은 14주이므로 fully paid for sixteen weeks는 틀리고, 지상 근무 직원이 처음 포함되었다는 언급은 없으며, 임시 계약 승무원은 계약 갱신 후에 신청할 수 있습니다."
+      "explain": "공문은 'Eligibility has been extended to employees who have completed six months of service, down from twelve'라고 밝힙니다. 유급은 16주 중 14주뿐이므로 Leave is now fully paid for sixteen weeks.는 틀리고, 지상 근무 직원이 처음 포함되었다거나 임시 승무원이 바로 신청할 수 있다는 내용은 지문과 맞지 않습니다."
     }
   ]
 }

@@ -7,7 +7,7 @@
   {
    "pattern": "시제 일치 said that + had p.p. (과거보다 앞선 일)",
    "meaning": "~했었다고 말했다 (전달하는 시점보다 앞선 일)",
-   "explain": "간접화법에서 전달 동사(said, told, explained, reported 등)가 과거이면 전달되는 내용의 시제도 한 단계 과거로 옮깁니다(시제 일치). 현재는 과거로, 과거와 현재완료는 과거완료(had p.p.)로, will은 would로, can은 could로 바뀝니다. 그래서 \"The contract expired last month.\"는 He said that the contract had expired the month before.가 됩니다. 한국어는 '~했다고 말했다'처럼 시제가 바뀌지 않아 ×He said that the deal has closed로 쓰기 쉬운데, Part 5에서는 said/told 뒤의 that절 동사가 과거완료인지 would + 동사원형인지 묻는 문제가 자주 나옵니다. tell은 'tell + 사람 + that', say는 'say (to + 사람) that'으로 구조가 다르므로 ×He said me, ×He told that도 오답입니다. 전달 동사가 현재(says, reports)이면 시제를 바꾸지 않습니다.",
+   "explain": "간접화법에서 전달 동사(said, told, explained, reported 등)가 과거이면 전달되는 내용의 시제도 한 단계 과거로 옮깁니다(시제 일치). 현재는 과거로, 과거와 현재완료는 과거완료(had p.p.)로, will은 would로, can은 could로 바뀝니다. 그래서 \"The contract expired last month.\"는 He said that the contract had expired the month before.가 됩니다. 한국어는 '~했다고 말했다'처럼 전달 내용의 시제를 바꾸지 않아 시제 일치를 놓치기 쉬운데, Part 5에서는 said/told 뒤의 that절 동사가 과거완료인지 would + 동사원형인지 묻는 문제가 자주 나옵니다. tell은 'tell + 사람 + that', say는 'say (to + 사람) that'으로 구조가 다르므로 ×He said me, ×He told that도 오답입니다. 전달 동사가 현재(says, reports)이면 시제를 바꾸지 않습니다.",
    "examples": [
     {
      "t": "The supplier said that the contract had expired the previous month.",
@@ -61,7 +61,7 @@
   {
    "pattern": "reported speech 시간 부사 변화 (the next day, the previous week)",
    "meaning": "직접화법의 시간·장소 표현을 전달하는 시점에 맞게 바꾼다",
-   "explain": "간접화법에서는 시제뿐 아니라 시간과 장소 표현도 말한 시점 기준으로 바뀝니다. now는 then, today는 that day, yesterday는 the day before(the previous day), tomorrow는 the next day(the following day), last week는 the previous week(the week before), next month는 the following month, ago는 before, here는 there, this는 that으로 옮깁니다. 따라서 \"I will call you tomorrow.\"는 He said that he would call me the next day.가 됩니다. 다만 말한 날 같은 날에 전달할 때는 tomorrow, last week를 그대로 써도 되므로, Part 5에서는 과거 전달 동사와 the following, the previous 같은 보기가 함께 있을 때 이 규칙을 적용합니다. ×He said that he would call the next day yesterday처럼 서로 다른 기준의 표현을 섞는 것은 오답입니다.",
+   "explain": "간접화법에서는 시제뿐 아니라 시간과 장소 표현도 말한 시점 기준으로 바뀝니다. now는 then, today는 that day, yesterday는 the day before(the previous day), tomorrow는 the next day(the following day), last week는 the previous week(the week before), next month는 the following month, ago는 before, here는 there, this는 that으로 옮깁니다. 따라서 \"I will call you tomorrow.\"는 He said that he would call me the next day.가 됩니다. 다만 말한 날과 같은 날에 전달할 때는 tomorrow, last week를 그대로 써도 되므로, Part 5에서는 과거 전달 동사와 the following, the previous 같은 보기가 함께 있을 때 이 규칙을 적용합니다. ×He said that he would call the next day yesterday처럼 서로 다른 기준의 표현을 섞는 것은 오답입니다.",
    "examples": [
     {
      "t": "He said that he would call us the next day.",
@@ -95,7 +95,7 @@
   {
    "w": "concession",
    "r": "",
-   "k": "(명) 양보, 할인 등의 양보 조건"
+   "k": "(명) 양보, 양보 조건"
   },
   {
    "w": "compromise",
@@ -199,7 +199,7 @@
    },
    {
     "s": "Alessandra",
-    "t": "Well. They said that they had reviewed our proposal carefully.",
+    "t": "Very well. They said that they had reviewed our proposal carefully.",
     "p": "",
     "k": "좋았습니다. 그쪽은 우리 제안서를 꼼꼼히 검토했다고 말했어요."
    },
@@ -253,9 +253,9 @@
    },
    {
     "s": "Alessandra",
-    "t": "I will send it tomorrow morning.",
+    "t": "I will send it this afternoon.",
     "p": "",
-    "k": "내일 아침에 보내겠습니다."
+    "k": "오늘 오후에 보내겠습니다."
    }
   ]
  },
@@ -276,13 +276,13 @@
     }
    ],
    "options": [
-    "(A) By express mail.",
-    "(B) That the shipment would arrive on Monday.",
-    "(C) At the supplier's office.",
-    "(D) No, I didn't say anything."
+    "By express mail.",
+    "That the shipment would arrive on Monday.",
+    "At the supplier's office.",
+    "No, I didn't say anything."
    ],
    "answer": 1,
-   "explain": "공급업체가 배송일에 대해 무엇이라고 했는지 묻는 질문이므로 '화물이 월요일에 도착할 것이라고 했다'는 (B)가 자연스럽습니다. (A)는 배송 방법, (C)는 장소를 답한 것이라 질문과 맞지 않고, (D)는 what 의문문에 No로 답한 오답입니다."
+   "explain": "공급업체가 배송일에 대해 무엇이라고 했는지 묻는 질문이므로, 화물이 월요일에 도착할 것이라고 했다고 전한 'That the shipment would arrive on Monday.'가 자연스럽습니다. 'By express mail.'은 배송 방법, 'At the supplier's office.'는 장소를 답한 것이라 질문과 맞지 않고, 'No, I didn't say anything.'은 의문사 의문문에 No로 답한 오답입니다."
   },
   {
    "type": "listening-script",
@@ -313,7 +313,7 @@
     "A price match by Friday"
    ],
    "answer": 3,
-   "explain": "여자의 마지막 말 'they would stay with us if we matched the price by Friday'에서 고객이 원하는 것은 금요일까지의 가격 맞춤임을 알 수 있어 (D)가 정답입니다. 다른 공급업체가 더 낮은 견적을 냈다는 것은 가격 문제이지 결제 기간이나 담당자 변경이 아닙니다."
+   "explain": "여자의 마지막 말 'they would stay with us if we matched the price by Friday'에서 고객이 원하는 것은 금요일까지의 가격 맞춤임을 알 수 있어 'A price match by Friday'가 정답입니다. 다른 공급업체가 더 낮은 견적을 냈다는 것은 가격 문제이지 결제 기간이나 담당자 변경이 아닙니다."
   },
   {
    "type": "grammar",
@@ -325,7 +325,7 @@
     "is"
    ],
    "answer": 0,
-   "explain": "전달 동사 told가 과거이고 'the previous week'가 쓰였으므로 that절은 과거완료 'had been'이 맞습니다. (B) has been은 현재완료이며 직접화법에서만 가능한 시제이고, (C) will be와 (D) is는 과거에 일어난 일을 말하는 문맥과 맞지 않습니다."
+   "explain": "전달 동사 told가 과거이고 'the previous week'가 쓰였으므로 that절은 과거완료 'had been'이 맞습니다. 'has been'은 현재완료라 과거 전달 동사, 'the previous week'와 함께 쓸 수 없고, 'will be'와 'is'는 과거에 일어난 일을 말하는 문맥과 맞지 않습니다."
   },
   {
    "type": "grammar",
@@ -337,19 +337,19 @@
     "sends"
    ],
    "answer": 2,
-   "explain": "promised는 앞으로 할 일을 전달하는 동사이고 'the following day'도 미래를 가리키므로 will이 한 단계 과거로 바뀐 'would send'가 맞습니다. (A) sent는 이미 보낸 일을 뜻하므로 약속의 내용과 맞지 않고, (B)(D)는 시제 일치를 어긴 형태입니다."
+   "explain": "promised는 앞으로 할 일을 전달하는 동사이고 'the following day'도 미래를 가리키므로 will이 한 단계 과거로 바뀐 'would send'가 맞습니다. 'sent'는 이미 보낸 일을 뜻하므로 약속의 내용과 맞지 않고, 'has sent'와 'sends'는 시제 일치를 어긴 형태입니다."
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 다음 중 문법적으로 올바른 문장을 고르세요.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Okafor ------- that the talks would resume the following Monday.",
    "options": [
-    "She told that the talks would resume the following Monday.",
-    "She said that the talks would resume the following Monday.",
-    "She said us that the talks would resume the following Monday.",
-    "She said that the talks will resume the Monday before."
+    "told",
+    "said",
+    "spoke",
+    "talked"
    ],
    "answer": 1,
-   "explain": "say 뒤에 that절이 바로 오고, 시제는 would, 시간 표현은 the following Monday로 바뀐 (B)가 올바릅니다. (A)는 tell이 목적어(사람) 없이 쓰였고, (C)는 say 뒤에 사람 목적어를 직접 썼으며, (D)는 will과 the Monday before가 전달 시점에 맞지 않습니다."
+   "explain": "that절을 바로 목적어로 취하는 전달 동사는 'said'입니다. 'told'는 'told us that'처럼 사람 목적어가 반드시 필요하고, 'spoke'와 'talked'는 that절을 목적어로 취하지 않습니다."
   },
   {
    "type": "vocab",
@@ -373,7 +373,7 @@
     "have been shipping"
    ],
    "answer": 0,
-   "explain": "담당자가 말한 시점(오늘 아침)보다 앞선 화요일의 일이므로 과거완료 수동태 'had been shipped'가 맞습니다. (B) are shipped와 (C) will be shipped는 시제 일치에 맞지 않고, (D)는 샘플이 '발송하는 쪽'이 되는 능동 진행형이라 의미가 어색합니다."
+   "explain": "담당자가 말한 시점(오늘 아침)보다 앞선 화요일의 일이므로 과거완료 수동태 'had been shipped'가 맞습니다. 'are shipped'와 'will be shipped'는 시제 일치에 맞지 않고, 'have been shipping'은 샘플이 '발송하는 쪽'이 되는 능동 진행형이라 의미가 어색합니다."
   },
   {
    "type": "vocab",
@@ -397,7 +397,7 @@
     "The shipment date could not be met."
    ],
    "answer": 0,
-   "explain": "두 번째 단락에서 'because raw cotton prices had risen sharply the previous quarter, they could not accept our original quote'라고 했으므로 (A)가 정답입니다. 주문 규모, 지급 지연, 선적일은 거절 이유로 언급되지 않았습니다."
+   "explain": "두 번째 단락에서 'because raw cotton prices had risen sharply the previous quarter, they could not accept our original quote'라고 했으므로 'Raw cotton prices had risen sharply.'가 정답입니다. 주문 규모, 지급 지연, 선적일은 거절 이유로 언급되지 않았습니다."
   },
   {
    "type": "reading",
@@ -409,7 +409,7 @@
     "It applies only to orders under 20,000 meters."
    ],
    "answer": 1,
-   "explain": "네 번째 단락의 'It will become binding only after both sides sign the revised contract'가 근거이므로 (B)가 정답입니다. 아직 구두 약속뿐이라 서명은 되지 않았고, 계약금은 평소 10퍼센트가 아닌 15퍼센트이며, 할인은 20,000미터를 넘는 주문에 적용됩니다."
+   "explain": "네 번째 단락의 'It will become binding only after both sides sign the revised contract'가 근거이므로 정답은 'It will become binding after the revised contract is signed.'입니다. 아직 구두 약속뿐이라 서명은 되지 않았고, 계약금은 평소 10퍼센트가 아닌 15퍼센트이며, 할인은 20,000미터를 넘는 주문에 적용됩니다."
   }
  ]
 }

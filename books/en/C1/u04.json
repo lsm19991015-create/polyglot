@@ -123,24 +123,24 @@
       "k": "(명) 보험 보장 범위"
     },
     {
-      "w": "exposure",
+      "w": "rider",
       "r": "",
-      "k": "(명) 위험 노출, 노출"
+      "k": "(명) (보험) 특약"
     },
     {
-      "w": "safeguard",
+      "w": "premium",
       "r": "",
-      "k": "(명) 안전장치 (동) 보호하다"
+      "k": "(명) 보험료"
     },
     {
-      "w": "incident",
+      "w": "congestion",
       "r": "",
-      "k": "(명) 사건, 사고"
+      "k": "(명) 혼잡"
     },
     {
-      "w": "vulnerability",
+      "w": "feasible",
       "r": "",
-      "k": "(명) 취약성"
+      "k": "(형) 실현 가능한"
     },
     {
       "w": "forecast",
@@ -148,19 +148,19 @@
       "k": "(명) 예보, 예측"
     },
     {
-      "w": "precaution",
+      "w": "broker",
       "r": "",
-      "k": "(명) 예방 조치"
+      "k": "(명) (보험) 중개인"
     },
     {
-      "w": "evacuation",
+      "w": "enclosure",
       "r": "",
-      "k": "(명) 대피, 철수"
+      "k": "(명) 둘러싼 구역, 울타리"
     },
     {
-      "w": "indemnify",
+      "w": "adverse",
       "r": "",
-      "k": "(동) 손해를 보상하다"
+      "k": "(형) 불리한, 나쁜"
     },
     {
       "w": "deductible",
@@ -168,9 +168,9 @@
       "k": "(명) 보험 공제액, 자기 부담금"
     },
     {
-      "w": "force majeure",
+      "w": "gust",
       "r": "",
-      "k": "(명) 불가항력"
+      "k": "(명) 돌풍"
     },
     {
       "w": "waiver",
@@ -205,9 +205,9 @@
       },
       {
         "s": "Tatiana",
-        "t": "Exactly. Strong wind is the worst-case scenario. Given that drones can't safely fly above thirty kilometers per hour, we need a backup plan.",
+        "t": "Exactly. Strong wind is the worst-case scenario. Given that our drones can't fly safely in winds above thirty kilometers per hour, we need a backup plan.",
         "p": "",
-        "k": "정확해요. 강풍이 최악의 시나리오죠. 드론은 시속 30킬로미터 넘게는 안전하게 날 수 없으니 대체 계획이 필요해요."
+        "k": "정확해요. 강풍이 최악의 시나리오죠. 풍속이 시속 30킬로미터를 넘으면 우리 드론은 안전하게 날 수 없으니 대체 계획이 필요해요."
       },
       {
         "s": "Femi",
@@ -255,9 +255,9 @@
   },
   "reading": {
     "title": "보고서: 야외 출시 행사 위험 평가",
-    "text": "Aerowave Skyline Launch: Risk Assessment Report\nPrepared by: Tatiana Volkova, Risk Manager\nDate: 14 May\nDistribution: Operations, Marketing, Legal, Finance\n\n1. Purpose\nThis report evaluates the principal risks associated with the outdoor launch of the Aerowave Skyline drone, scheduled for 12 June at Harborview Park, and recommends measures to reduce them to an acceptable level.\n\n2. Summary of Findings\nAll things considered, the launch can proceed safely, provided that the mitigation measures below are adopted in full. Four risks were rated according to likelihood and potential impact.\n\nCrowd congestion (likelihood: high; impact: moderate). Registration data indicate roughly 1,800 attendees, about 40 percent more than the park's entrance can process comfortably. We recommend a staggered entry schedule and a clearly marked perimeter, with security personnel posted at each gate.\n\nAdverse weather (likelihood: moderate; impact: high). Historical records show strong winds on roughly one June afternoon in four. Given that the Skyline cannot be flown safely above thirty kilometers per hour, all demonstration flights will take place inside a netted enclosure. Weather permitting, the program will run on the main lawn; if gusts exceed the limit, it will move to the covered pavilion, which holds only 600 people, and guests will be admitted in groups.\n\nEquipment failure (likelihood: low; impact: high). Each drone will be inspected the evening before the event, and a certified safety officer will keep a manual override ready during every flight. Pilots will fly no closer than twenty meters to the audience.\n\nData protection (likelihood: low; impact: moderate). Visitors register online, and their personal data is stored in encrypted form. Access will be limited to three named employees.\n\n3. Insurance\nThe company's event liability policy carries a deductible of $5,000. It excludes cancellation due to weather, so we recommend purchasing a cancellation rider for about $800. Considering the estimated $150,000 in venue and staffing costs that would otherwise be lost, the additional premium is modest.\n\n4. Recommendation\nWe recommend approving the plan on the conditions described above. A final decision is requested by 21 May so that the rider and the additional security contracts can be signed in time.",
+    "text": "Aerowave Skyline Launch: Risk Assessment Report\nPrepared by: Tatiana Volkova, Risk Manager\nDate: 14 May\nDistribution: Operations, Marketing, Legal, Finance\n\n1. Purpose\nThis report evaluates the principal risks associated with the outdoor launch of the Aerowave Skyline drone, scheduled for 12 June at Harborview Park, and recommends measures to reduce them to an acceptable level.\n\n2. Summary of Findings\nAll things considered, the launch can proceed safely, provided that the mitigation measures below are adopted in full. Four risks were rated according to likelihood and potential impact.\n\nCrowd congestion (likelihood: high; impact: moderate). Registration data indicate roughly 1,800 attendees, about 40 percent more than the park's entrance can process comfortably. We recommend a staggered entry schedule and a clearly marked perimeter, with security personnel posted at each gate.\n\nAdverse weather (likelihood: moderate; impact: high). Historical records show strong winds on roughly one June afternoon in four. Given that the Skyline cannot be flown safely in winds above thirty kilometers per hour, all demonstration flights will take place inside a netted enclosure. Weather permitting, the program will run on the main lawn; if gusts exceed the limit, it will move to the covered pavilion, which holds only 600 people, and guests will be admitted in groups.\n\nEquipment failure (likelihood: low; impact: high). Each drone will be inspected the evening before the event, and a certified safety officer will keep a manual override ready during every flight. Pilots will fly no closer than twenty meters to the audience.\n\nData protection (likelihood: low; impact: moderate). Visitors register online, and their personal data is stored in encrypted form. Access will be limited to three named employees.\n\n3. Insurance\nThe company's event liability policy carries a deductible of $5,000. It excludes cancellation due to weather, so we recommend purchasing a cancellation rider for about $800. Considering the estimated $150,000 in venue and staffing costs that would otherwise be lost, the additional premium is modest.\n\n4. Recommendation\nWe recommend approving the plan on the conditions described above. A final decision is requested by 21 May so that the rider and the additional security contracts can be signed in time.",
     "p": "",
-    "k": "Aerowave Skyline 출시 행사: 위험 평가 보고서\n작성자: 타티아나 볼코바, 위험 관리 책임자\n날짜: 5월 14일\n배포처: 운영, 마케팅, 법무, 재무\n\n1. 목적\n이 보고서는 6월 12일 하버뷰 공원에서 열릴 예정인 Aerowave Skyline 드론의 야외 출시 행사와 관련한 주요 위험을 평가하고, 이를 허용 가능한 수준까지 줄이기 위한 조치를 제안합니다.\n\n2. 조사 결과 요약\n모든 점을 고려하면, 아래의 완화 조치를 모두 채택한다는 조건으로 출시 행사는 안전하게 진행될 수 있습니다. 네 가지 위험은 발생 가능성과 예상 영향에 따라 평가되었습니다.\n\n군중 혼잡 (가능성: 높음, 영향: 보통). 등록 자료에 따르면 참석자는 약 1,800명으로, 공원 입구가 무리 없이 처리할 수 있는 인원보다 약 40퍼센트 많습니다. 입장 시간을 나누는 방식과 명확히 표시한 경계선을 권고하며, 각 출입구에 보안 인력을 배치해야 합니다.\n\n악천후 (가능성: 보통, 영향: 높음). 과거 기록에 따르면 6월 오후 4번 중 약 한 번은 강풍이 붑니다. Skyline은 시속 30킬로미터를 넘으면 안전하게 비행할 수 없으므로 모든 시연 비행은 그물로 둘러싼 구역 안에서 진행됩니다. 날씨가 허락하면 프로그램은 중앙 잔디밭에서 진행하고, 돌풍이 한계를 넘으면 600명만 수용할 수 있는 지붕 있는 전시관으로 옮겨 방문객을 조별로 입장시킵니다.\n\n장비 고장 (가능성: 낮음, 영향: 높음). 각 드론은 행사 전날 저녁에 점검하며, 공인 안전 책임자가 모든 비행 중 수동 제어 장치를 대기시킵니다. 조종사는 관객에게서 20미터 이내로는 접근해 비행하지 않습니다.\n\n개인정보 보호 (가능성: 낮음, 영향: 보통). 방문객은 온라인으로 등록하며 개인정보는 암호화되어 저장됩니다. 접근 권한은 지정된 직원 세 명으로 제한됩니다.\n\n3. 보험\n회사의 행사 배상 책임 보험은 공제액이 5,000달러입니다. 이 보험은 날씨로 인한 취소를 보장하지 않으므로 약 800달러의 취소 특약 가입을 권고합니다. 그렇지 않으면 잃게 될 장소와 인력 비용이 약 15만 달러로 추정되는 점을 감안하면 추가 보험료는 크지 않습니다.\n\n4. 권고 사항\n위에서 설명한 조건으로 계획을 승인할 것을 권고합니다. 특약과 추가 보안 용역 계약을 제때 체결할 수 있도록 5월 21일까지 최종 결정을 요청드립니다."
+    "k": "Aerowave Skyline 출시 행사: 위험 평가 보고서\n작성자: 타티아나 볼코바, 위험 관리 책임자\n날짜: 5월 14일\n배포처: 운영, 마케팅, 법무, 재무\n\n1. 목적\n이 보고서는 6월 12일 하버뷰 공원에서 열릴 예정인 Aerowave Skyline 드론의 야외 출시 행사와 관련한 주요 위험을 평가하고, 이를 허용 가능한 수준까지 줄이기 위한 조치를 제안합니다.\n\n2. 조사 결과 요약\n모든 점을 고려하면, 아래의 완화 조치를 모두 채택한다는 조건으로 출시 행사는 안전하게 진행될 수 있습니다. 네 가지 위험은 발생 가능성과 예상 영향에 따라 평가되었습니다.\n\n군중 혼잡 (가능성: 높음, 영향: 보통). 등록 자료에 따르면 참석자는 약 1,800명으로, 공원 입구가 무리 없이 처리할 수 있는 인원보다 약 40퍼센트 많습니다. 입장 시간을 나누는 방식과 명확히 표시한 경계선을 권고하며, 각 출입구에 보안 인력을 배치해야 합니다.\n\n악천후 (가능성: 보통, 영향: 높음). 과거 기록에 따르면 6월 오후 4번 중 약 한 번은 강풍이 붑니다. Skyline은 풍속이 시속 30킬로미터를 넘으면 안전하게 비행할 수 없으므로 모든 시연 비행은 그물로 둘러싼 구역 안에서 진행됩니다. 날씨가 허락하면 프로그램은 중앙 잔디밭에서 진행하고, 돌풍이 한계를 넘으면 600명만 수용할 수 있는 지붕 있는 전시관으로 옮겨 방문객을 조별로 입장시킵니다.\n\n장비 고장 (가능성: 낮음, 영향: 높음). 각 드론은 행사 전날 저녁에 점검하며, 공인 안전 책임자가 모든 비행 중 수동 제어 장치를 대기시킵니다. 조종사는 관객에게서 20미터 이내로는 접근해 비행하지 않습니다.\n\n개인정보 보호 (가능성: 낮음, 영향: 보통). 방문객은 온라인으로 등록하며 개인정보는 암호화되어 저장됩니다. 접근 권한은 지정된 직원 세 명으로 제한됩니다.\n\n3. 보험\n회사의 행사 배상 책임 보험은 공제액이 5,000달러입니다. 이 보험은 날씨로 인한 취소를 보장하지 않으므로 약 800달러의 취소 특약 가입을 권고합니다. 그렇지 않으면 잃게 될 장소와 인력 비용이 약 15만 달러로 추정되는 점을 감안하면 추가 보험료는 크지 않습니다.\n\n4. 권고 사항\n위에서 설명한 조건으로 계획을 승인할 것을 권고합니다. 특약과 추가 보안 용역 계약을 제때 체결할 수 있도록 5월 21일까지 최종 결정을 요청드립니다."
   },
   "exercises": [
     {
@@ -413,7 +413,7 @@
         "The event will be postponed until the next day."
       ],
       "answer": 1,
-      "explain": "보고서는 'if gusts exceed the limit, it will move to the covered pavilion'이라고 합니다. 잔디밭에서 계속한다는 선택지가 그럴듯하지만, 풍속이 한계를 넘으면 잔디밭이 아닌 전시관으로 옮긴다고 했으므로 틀립니다. 취소나 연기는 언급되지 않았습니다."
+      "explain": "보고서는 'if gusts exceed the limit, it will move to the covered pavilion'이라고 합니다. The flights will continue on the main lawn.은 날씨가 좋을 때의 계획이므로 틀리고, 취소나 연기는 언급되지 않았습니다."
     }
   ]
 }
