@@ -36,23 +36,23 @@
      "explain": "남자가 버스 짐칸에 가방을 넣고 있으므로 (B) 'A man is putting a suitcase into a storage compartment.'가 정답입니다. (A) 'A man is boarding a bus.'는 버스에 올라타는 동작이라 다릅니다."
     },
     {
-     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 작업대에 천을 펼쳐 놓고 가위로 자르고 있다. 옆에는 실패 몇 개가 놓여 있다.",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 책상 앞에 앉아 돋보기를 눈앞에 대고 오래된 우표를 들여다보고 있다. 책상 위에는 봉투와 공책이 놓여 있다.",
      "script": [
       {
        "s": "W",
-       "t": "(A) A woman is cutting some fabric."
+       "t": "(A) A woman is looking through a magnifying glass."
       },
       {
        "s": "W",
-       "t": "(B) A woman is folding a shirt."
+       "t": "(B) A woman is putting a stamp on an envelope."
       },
       {
        "s": "W",
-       "t": "(C) A woman is putting thread into a drawer."
+       "t": "(C) A woman is turning on a desk lamp."
       },
       {
        "s": "W",
-       "t": "(D) A woman is picking up a pair of scissors."
+       "t": "(D) A woman is writing in a notebook."
       }
      ],
      "options": [
@@ -62,7 +62,7 @@
       "(D)"
      ],
      "answer": 0,
-     "explain": "여자가 가위로 천을 자르고 있으므로 (A) 'A woman is cutting some fabric.'이 정답입니다. (D) 'A woman is picking up a pair of scissors.'는 가위를 이용한 함정으로, 여자는 가위를 집어 드는 것이 아니라 이미 쓰고 있습니다."
+     "explain": "여자가 돋보기를 눈앞에 대고 우표를 보고 있으므로 (A) 'A woman is looking through a magnifying glass.'가 정답입니다. (B) 'A woman is putting a stamp on an envelope.'는 우표와 봉투를 이용한 함정으로, 우표를 붙이는 동작은 없습니다."
     },
     {
      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 호숫가 풀밭에 카누 여러 척이 바닥이 위로 가도록 엎어 놓여 있다. 사람은 없다.",
@@ -2008,11 +2008,11 @@
      "k": "여: 해스켓, 우리 매장 주말 근무에 지원한 사람들 명단을 만들었어요.\n남: 좋아요. 카펫은 토요일에 가장 많이 팔리니까, 누구를 뽑든 그날은 나와야 해요.\n여: 스페인어를 하는 사람이면 좋겠어요. 요즘 스페인어로 도와 달라는 손님이 여럿 있었거든요.\n남: 그럼 이 명단에서 맞는 사람은 사실상 한 명뿐이네요.\n여: 저도 그렇게 생각해요. 오늘 전화해서 만날 약속을 잡을게요.\n남: 이전 고용주의 추천서도 부탁해 줄래요?\n여: 물론이죠.",
      "options": [
       "Raise the hourly pay",
-      "Request a reference",
       "Update a price list",
-      "Change a meeting to Saturday"
+      "Change a meeting to Saturday",
+      "Request a reference"
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": "'Could you ask for a reference from a previous employer as well?'라고 했으므로 'Request a reference'가 정답입니다. 'Change a meeting to Saturday'는 토요일이 근무일로 언급되었을 뿐입니다."
     },
     {
@@ -3491,7 +3491,7 @@
      "k": "드미트리 소렐 [오전 9:05]\n새 웹사이트용 사진을 찍을 사진작가가 내일 9시에 오는데, 정문 위 간판에 아직 옛 회사명이 있다는 걸 방금 알았어요.\n\n하나 음베키 [오전 9:06]\n간판 업체는 월요일이나 되어야 올 수 있대요. 어제 물어봤어요.\n\n카를로스 이바녜스 [오전 9:08]\n무역 박람회 때 쓴 큰 현수막이 아직 있는데, 거기엔 새 회사명이 있어요. 옛 간판을 완전히 가릴 거예요.\n\n드미트리 소렐 [오전 9:09]\n건물 정면에 뭘 걸어도 돼요?\n\n하나 음베키 [오전 9:11]\n네, 벽에 구멍만 뚫지 않으면요. 그러려면 건물주의 서면 허가가 필요해요.\n\n드미트리 소렐 [오전 9:12]\n난간에 묶으면 돼요. 카를로스, 점심 후에 시간 있어요?\n\n카를로스 이바녜스 [오전 9:13]\n3시까지 예산 검토가 있어요. 그 뒤로는 도울 수 있어요.\n\n하나 음베키 [오전 9:14]\n그동안 저는 창고에서 현수막을 꺼내 놓을게요."
     },
     {
-     "text": "EASTLEIGH (November 14) — Supermarket chain Merriott Foods confirmed yesterday that it will open a \"slow lane\" in each of its twelve stores, a checkout where customers may take as much time as they like.\n\nThe idea was first tried in May at the company's Market Street store. — [1] — The cashier there scans items only as fast as the customer can pack them, and nobody is asked to hurry.\n\n\"We set it up for older shoppers, but half the people in line turned out to be parents with small children,\" said chief executive Adwoa Diallo. — [2] — \"What many of them told us is that they had been shopping elsewhere because our ordinary checkouts made them nervous.\"\n\nCashiers had their doubts at first. They expected long lines and complaints from people in a rush. — [3] —\n\nThe other eleven stores will get their slow lanes in January. — [4] — If these prove as popular as the first one, the company plans to add a second slow lane to its largest stores next September.",
+     "text": "EASTLEIGH (November 14) — Supermarket chain Merriott Foods confirmed yesterday that it will open a \"slow lane\" in each of its twelve stores, a checkout where customers may take as much time as they like.\n\nThe idea was first tried in May at the company's Market Street store. — [1] — The cashier there scans items only as fast as the customer can pack them, and nobody is asked to hurry.\n\n\"We set it up for older shoppers, but half the people in line turned out to be parents with small children,\" said chief executive Adwoa Diallo. — [2] — \"Many of them told us they had been shopping elsewhere because our ordinary checkouts made them nervous.\"\n\nCashiers had their doubts at first. They expected long lines and complaints from people in a rush. — [3] —\n\nThe other eleven stores will get their slow lanes in January. — [4] — If these prove as popular as the first one, the company plans to add a second slow lane to its largest stores next September.",
      "k": "이스틀리(11월 14일) — 슈퍼마켓 체인 메리엇 푸드가 12개 전 매장에 '느린 계산대'를 연다고 어제 확인했다. 손님이 원하는 만큼 시간을 들여도 되는 계산대다.\n\n이 아이디어는 5월에 마켓 스트리트점에서 처음 시도되었다. 그곳 계산원은 손님이 담을 수 있는 속도로만 물건을 찍으며, 누구에게도 서둘러 달라고 하지 않는다.\n\n아드워아 디알로 최고경영자는 \"나이 드신 손님을 위해 만들었는데 줄 선 사람의 절반은 어린아이를 데리고 온 부모였다\"며 \"많은 분이 저희 일반 계산대에서는 마음이 조급해져 다른 곳에서 장을 봤다고 말했다\"고 전했다.\n\n계산원들은 처음에 반신반의했다. 줄이 길어지고 바쁜 사람들이 불평할 것으로 예상했다. 6개월이 지난 지금은 분위기가 더 좋다는 이유로 그 계산대에서 일하고 싶다는 계산원이 많다.\n\n나머지 11개 매장에는 1월에 느린 계산대가 생긴다. 이들도 첫 계산대만큼 인기를 끌면 회사는 내년 9월에 가장 큰 매장들에 느린 계산대를 하나씩 더 추가할 계획이다."
     },
     {
