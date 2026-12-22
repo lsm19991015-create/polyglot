@@ -10,6 +10,7 @@ function apply(){
  document.documentElement.dataset.theme=isDark()?"dark":"light";
  document.querySelector('meta[name="theme-color"]')?.setAttribute("content",isDark()?"#15191d":"#fbfaf8");
  document.querySelectorAll("[data-theme-set]").forEach(b=>{const on=b.dataset.themeSet===mode;b.classList.toggle("on",on);b.setAttribute("aria-pressed",String(on));});
+ document.dispatchEvent(new CustomEvent("polyglot:theme"));
 }
 function set(v){mode=v==="light"||v==="dark"?v:"auto";try{if(mode==="auto")localStorage.removeItem(KEY);else localStorage.setItem(KEY,mode);}catch{}apply();}
 const picker=()=>'<div class="field theme-field"><span>화면 모드</span><div class="theme-pick" role="group" aria-label="화면 모드">'+[["auto","기기 설정"],["light","라이트"],["dark","다크"]].map(([v,t])=>'<button type="button" data-theme-set="'+v+'" class="'+(v===mode?"on":"")+'" aria-pressed="'+(v===mode)+'">'+t+'</button>').join("")+'</div></div>';

@@ -1,7 +1,7 @@
 @charset "utf-8";
-/* Built by theme/build.cjs from style.css, lang.css, studio.css, poly.css, account.css, book.css, script.css, print.css, pwa.css, tools.css, ux.css. Do not edit. */
+/* Built by theme/build.cjs from style.css, lang.css, studio.css, poly.css, account.css, book.css, script.css, print.css, pwa.css, tools.css, ux.css, look.css. Do not edit. */
 /* style.css */
-:root{--bg:#15191d;--paper:#1e2328;--ink:#e7e9e8;--muted:#a1aaa8;--line:#343b41;--red:#c4573f;--red-dark:#d2674e;--peach:#3b2b25;--navy:#33506a;--green:#4d7e68;--sidebar:220px;color:var(--ink);background:var(--bg)}
+:root{--bg:#15191d;--paper:#1e2328;--ink:#e7e9e8;--muted:#a1aaa8;--line:#343b41;--red:#c4573f;--wrong:#c4573f;--red-dark:#d2674e;--peach:#3b2b25;--navy:#33506a;--green:#4d7e68;--sidebar:220px;color:var(--ink);background:var(--bg)}
 button{color:inherit}
 a{color:inherit;text-decoration:none}
 button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #318ea2;outline-offset:3px}
@@ -420,10 +420,10 @@ a.bk-row:hover b{color:color-mix(in oklab,var(--red) 56%,#fff)}
 .bk-opt.right{border-color:#7aa58d;background:#262e2a}
 .bk-opt.right .bk-n{background:var(--green);color:#fff}
 .bk-opt.wrong{border-color:#d69a8b;background:#332926}
-.bk-opt.wrong .bk-n{background:var(--red);color:#fff}
+.bk-opt.wrong .bk-n{background:var(--wrong);color:#fff}
 .bk-explain{color:#b9c4c1;background:#252b30}
 .bk-q.good .bk-explain b{color:color-mix(in oklab,var(--green) 56%,#fff)}
-.bk-q.bad .bk-explain b{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.bk-q.bad .bk-explain b{color:color-mix(in oklab,var(--wrong) 56%,#fff)}
 .bk-result{background:#282d29}
 .bk-passage-box{border:1px solid #373d43;background:#1f242a}
 .bk-passage-box .micro{color:var(--muted)}
@@ -493,7 +493,7 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#1e2329)}
 .lt-table tbody th a:hover{color:color-mix(in oklab,var(--red) 56%,#fff)}
 .lt-sum th,.lt-sum td{border-bottom:0}
 .lt-pass{color:#8ec1a3}
-.lt-fail{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.lt-fail{color:color-mix(in oklab,var(--wrong) 56%,#fff)}
 .muted{color:var(--muted)}
 .lt-est{color:var(--muted)}
 .lt-list{color:#b2bcba}
@@ -623,7 +623,7 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#1e2329)}
 .tl-bar small{color:var(--muted)}
 .tl-field textarea,.tl-field input{border:1px solid var(--line);background:var(--paper);color:var(--ink)}
 .tl-ok{color:color-mix(in oklab,var(--green) 56%,#fff)}
-.tl-miss{color:color-mix(in oklab,var(--red) 56%,#fff);text-decoration:underline}
+.tl-miss{color:color-mix(in oklab,var(--wrong) 56%,#fff);text-decoration:underline}
 .tl-pron{color:var(--muted)}
 .tl-tr{color:var(--muted)}
 .tl-mic.on{background:var(--green);border-color:var(--green)}
@@ -631,11 +631,11 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#1e2329)}
 .tl-result.mid{background:#272c32}
 .tl-result.bad{background:#332926}
 .tl-good{color:color-mix(in oklab,var(--green) 56%,#fff)}
-.tl-bad{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.tl-bad{color:color-mix(in oklab,var(--wrong) 56%,#fff)}
 .tl-list li{border-top:1px solid var(--line)}
 .tl-list small{color:var(--muted)}
 .tl-list em.good{color:color-mix(in oklab,var(--green) 56%,#fff)}
-.tl-list em.bad{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.tl-list em.bad{color:color-mix(in oklab,var(--wrong) 56%,#fff)}
 .tl-glevels button{border:1px solid var(--line);background:var(--paper)}
 .tl-glevels .on{background:#50606a;border-color:var(--ink);color:#fff}
 .tl-glist{border:1px solid var(--line);background:var(--paper)}
@@ -822,6 +822,35 @@ details.bk-part summary em.full{color:color-mix(in oklab,var(--green) 56%,#fff)}
 .tabs-bottom>*{border:0;background:none;color:#9aa09c}
 .tabs-bottom .on{color:color-mix(in oklab,var(--red) 56%,#fff)}
 }
+/* look.css */
+.sidebar{background:var(--side,#191e22)}
+.study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}
+:root[data-themed] :is(.task-icon,.ap-icon){background:var(--soft)}
+:root[data-themed] .steps .on{background:var(--soft);border-color:color-mix(in srgb,var(--red) 40%,var(--line));color:color-mix(in oklab,var(--red) 56%,#fff)}
+:root[data-themed] .week-days .today{box-shadow:inset 0 0 0 1.5px var(--red);color:color-mix(in oklab,var(--red) 56%,#fff)}
+:root[data-themed] .week-days .yes{color:#fff}
+.look-tabs a{border:1px solid var(--line);background:var(--paper);color:var(--muted)}
+.look-tabs a[aria-current]{border-color:var(--red);color:var(--ink);box-shadow:0 0 0 1px var(--red)}
+.look-card{border:1px solid var(--line);background:var(--paper)}
+.look-card:hover{border-color:var(--a)}
+.look-card[aria-pressed="true"]{border-color:var(--a);box-shadow:0 0 0 2px var(--a)}
+.look-art{background:var(--sky)}
+.look-name i{background:var(--a)}
+.look-name svg{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.look-sample{border-bottom:1px solid var(--line)}
+.look-k{color:var(--muted)}
+.look-row{border-bottom:1px solid var(--line)}
+.look-seg{background:#282e34}
+.look-seg button{border:0;background:none;color:#abb2ac}
+.look-seg button[aria-pressed="true"]{background:#1e2329;color:color-mix(in oklab,var(--red) 56%,#fff);box-shadow:0 1px 3px #0000004a}
+.look-fonts button{border:1px solid var(--line);background:var(--paper);color:var(--muted)}
+.look-fonts span{color:var(--ink)}
+.look-fonts button[aria-pressed="true"]{border-color:var(--red);box-shadow:0 0 0 1px var(--red);color:color-mix(in oklab,var(--red) 56%,#fff)}
+.set-look{border:1px solid var(--line);background:var(--paper)}
+.set-look:hover{border-color:var(--red)}
+.set-look svg:first-child{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.set-look small{color:var(--muted)}
+.set-look svg:last-child{color:var(--muted)}
 /* theme/extra.css */
 :root{color-scheme:dark}
 
@@ -829,3 +858,4 @@ details.bk-part summary em.full{color:color-mix(in oklab,var(--green) 56%,#fff)}
 .medal{filter:brightness(.92)}.bw li:not(.got) .medal,.hm-badge .medal{opacity:.38}
 
 .theme-pick button.on,.acc-tabs button[aria-selected="true"],.sidebar .nav-item.active{background:#39434a}
+.look-seg button[aria-pressed="true"]{background:#39434a}.look-deco{opacity:.2}.look-art svg{filter:brightness(.9)}
