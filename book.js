@@ -154,12 +154,13 @@ function exercise(lang,key,x,i,passages,allDone,mode){
  const a=answers.get(key)||{},picked=a[i],exam=mode?.exam,graded=mode?.graded,done=graded||(!exam&&picked!=null),ok=picked===x.answer;
  const passage=x.passage!=null&&passages?.[x.passage]?'<p class="bk-ref">'+ic("book",13)+'지문 '+(x.passage+1)+'</p>':"";
  const id=mode?' id="bk-q-'+mode.no+'"':'';
- const verdict=picked==null?'<b>풀지 않은 문제입니다. 정답은 '+(x.answer+1)+'번입니다.</b> ':ok?'<b>정답입니다.</b> ':'<b>정답은 '+(x.answer+1)+'번입니다.</b> <span class="bk-mine">(고른 답 '+(picked+1)+'번)</span> ';
+ const why=done&&picked!=null&&!ok?globalThis.PolyglotWhy?.about(key.split("/").slice(0,2).join("/"),x,x.explain,picked):null;
+ const verdict=picked==null?'<b>풀지 않은 문제입니다. 정답은 '+(x.answer+1)+'번입니다.</b> ':ok?'<b>정답입니다.</b> ':'<b>정답은 '+(x.answer+1)+'번입니다.</b> '+(why?.why||why?.word?'':'<span class="bk-mine">(고른 답 '+(picked+1)+'번)</span> ');
  const listen=Array.isArray(x.script)&&x.script.length?'<div class="bk-listen">'+sayBtn(lang,x.script.map(l=>l.t).join(" "),"듣기")+'<span class="micro">듣기 문제 · 버튼을 눌러 들으세요</span></div>':'';
  const script=listen&&done?'<div class="bk-script" lang="'+BOOKS[lang].attr+'"'+NT(lang)+'>'+x.script.map(l=>'<p>'+(l.s?'<b>'+esc(l.s)+'</b> ':'')+esc(l.t)+'</p>').join("")+(x.k?'<p class="bk-k" lang="ko">'+esc(x.k)+'</p>':'')+'</div>':'';
  return '<li class="bk-q'+(done?(ok?" good":" bad"):"")+(graded&&picked==null?" skipped":"")+'"'+id+' data-no-furi>'+passage+listen+'<p class="bk-qtext" lang="'+BOOKS[lang].attr+'"'+NT(lang)+'>'+esc(x.q)+'</p><div class="bk-options"'+NT(lang)+'>'+
   x.options.map((o,j)=>'<button type="button" class="bk-opt'+(done&&j===x.answer?" right":"")+(done&&j===picked&&j!==x.answer?" wrong":"")+(exam&&j===picked?" chosen":"")+'" data-bk-pick="'+i+'" data-bk-opt="'+j+'" data-bk-key="'+attr(key)+'"'+(exam?' aria-pressed="'+(j===picked)+'"':'')+(done?" disabled":"")+'><span class="bk-n">'+(j+1)+'</span><span lang="'+BOOKS[lang].attr+'">'+esc(o)+'</span></button>').join("")+
-  '</div>'+script+(done?'<p class="bk-explain"'+(allDone?'':NT(lang))+'>'+verdict+'<span'+EX(lang)+'>'+esc(x.explain)+'</span></p>':'')+'</li>';
+  '</div>'+script+(done?'<p class="bk-explain"'+(allDone?'':NT(lang))+'>'+verdict+'<span'+EX(lang)+'>'+esc(why?why.main:x.explain)+'</span>'+(why?PolyglotWhy.box(x.options[picked],picked,why,EX(lang)):'')+'</p>':'')+'</li>';
 }
 function quiz(lang,key,list,title,passages,boxes,mode){
  const a=answers.get(key)||{},count=Object.keys(a).length,score=list.filter((x,i)=>a[i]===x.answer).length,rec=store()[key];
@@ -321,11 +322,11 @@ function page(lang,level,unit){
 /* Missed questions become review cards (wrong.js): one by one in units and reviews, all at once after a mock test. */
 function missed(base,i,j){
  const [lang,level,no]=base.split("/"),bk=data(lang,level),u=/^\d+$/.test(no)?bk?.units.find(x=>x.no===Number(no)):bk?.reviews.find(x=>x.no===no),x=u?.exercises[i];
- if(x&&j!==x.answer)globalThis.PolyglotWrong?.add(lang,"book/"+base,i+1,x,x.type==="reading"?u.reading?.text:"");
+ if(x&&j!==x.answer)globalThis.PolyglotWrong?.add(lang,"book/"+base,i+1,x,x.type==="reading"?u.reading?.text:"",j);
 }
 function missedTest(key){
  const [lang,level,no]=key.split("/"),t=data(lang,level)?.tests.find(x=>x.no===no);if(!t)return;let n=0;const list=[];
- t.sections.forEach((s,si)=>{const a=answers.get(key+"#"+si)||{};s.exercises.forEach((x,i)=>{n++;if(a[i]!=null&&a[i]!==x.answer)list.push([n,x,s.passages?.[x.passage]?.text]);});});
+ t.sections.forEach((s,si)=>{const a=answers.get(key+"#"+si)||{};s.exercises.forEach((x,i)=>{n++;if(a[i]!=null&&a[i]!==x.answer)list.push([n,x,s.passages?.[x.passage]?.text,a[i]]);});});
  globalThis.PolyglotWrong?.addTest(lang,"book/"+key,list);
 }
 function record(key,force){

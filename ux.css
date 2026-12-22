@@ -223,6 +223,9 @@ dialog.search-modal{width:min(620px,calc(100vw - 24px));padding:0;margin-top:9vh
 /* 공부 화면의 홈 버튼 */
 .study-side{display:flex;align-items:center;gap:8px;flex:none}.study-home{display:grid;place-items:center;flex:none;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:#4d5654}.study-home:hover{color:var(--red)}.study-back{min-width:0}.study-back span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:760px){.study-home,.study-bar .spd-chip{height:40px}.study-home{width:40px}.study-bar .spd-chip{border-radius:20px}}
+/* 내가 고른 답이 틀린 이유 (why.js) */
+.why{display:block;margin-top:9px;padding-top:9px;border-top:1px solid var(--line);font-size:13.5px;line-height:1.7;text-align:start}.why>b{display:block;color:var(--wrong)!important;font-weight:600}.why>b+span:empty{display:none}
+.why .round{display:inline-grid;vertical-align:middle;margin-left:6px}.tl-card>.why{align-self:stretch;margin-top:14px;padding:11px 14px;border:1px solid var(--line);border-radius:10px}.rv-answer .why{margin-top:14px;padding-top:12px;font-size:14px;text-align:center}.sc-feedback .why{flex-basis:100%;width:100%}.ks-vocab-quiz .why{margin:10px 0}
 /* 회원 관리: 틀린 문제 넣기 (given.js) */
 .gv{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:8px 14px}.gv[open]{padding-bottom:14px}.gv summary{font-weight:700;cursor:pointer;padding:6px 0}.gv p{font-size:13px;line-height:1.6;margin:4px 0 0}
 .gv label{display:grid;gap:5px;margin-top:12px;font-size:13px}.gv select,.gv input{width:100%;min-height:42px;font-size:16px}.gv input{border:1px solid var(--line);border-radius:8px;padding:0 14px;background:transparent;color:inherit}.gv input:disabled{opacity:.55}.gv-list ol{margin:10px 0 0;padding-left:34px;max-height:300px;overflow:auto;font-size:14px;line-height:1.7}.gv-list small{color:var(--muted);margin-left:4px}.gv p.gv-bad{color:var(--wrong)}

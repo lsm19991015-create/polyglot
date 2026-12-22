@@ -26,8 +26,13 @@ function examples(l){
  (!hide?'<label class="switch-label"><input type="checkbox" id="translations" '+(showTranslation?"checked":"")+'>한국어 뜻 보기</label>':'')+'</div>'+
  (hide?'<div class="sample-box">'+ic("headphones",20)+' &nbsp; 들으며 메모한 뒤 대본을 열어 확인하세요.</div>':
  l.lines.map(([jp,ko],idx)=>'<div class="example-row"><span class="row-num">'+num(idx+1)+'</span><div class="grow"><div class="jp" lang="ja">'+esc(jp)+'</div>'+(showTranslation?'<p class="ko">'+esc(ko)+'</p>':'')+'</div>'+audioButton(jp)+'</div>').join(""))+footer(1);}
+/* Explanation of a lesson question, with the part about a wrong choice in its own box (why.js). */
+function quizWhy(attrs,q,options,answer,why,pick){
+ const W=globalThis.PolyglotWhy,a=W&&pick!=null&&pick!==answer?W.about("",{q,options,answer},why||"",pick):null;
+ return '<span'+attrs+'>'+esc(a?a.main:why)+'</span>'+(a?W.box(options[pick],pick,a,attrs):'');
+}
 function quiz(l,s){return '<h2>이해도 확인</h2><p class="explain">정답을 고르고 해설을 확인하세요. 틀린 문제는 복습 노트에 저장됩니다.</p>'+
- l.quiz.map(([q,choices,answer,why],idx)=>{const pick=s.answers[idx],right=pick===answer;return '<section class="question"><span class="micro">문제 '+(idx+1)+'</span><h3>'+esc(q)+'</h3><div class="answers">'+choices.map((ch,j)=>'<button data-quiz="'+idx+'" data-choice="'+j+'" '+(right?'disabled':'')+' class="'+(pick===j?(right?"correct":"wrong"):"")+'"><span class="option-n">'+num(j+1)+'</span>'+esc(ch)+(right&&j===pick?ic("check",15):"")+'</button>').join("")+'</div>'+(pick!==undefined?'<div class="feedback '+(right?"good":"bad")+'"><strong>'+(right?"정답입니다.":"다시 골라 보세요.")+'</strong> '+esc(why)+'</div>':'')+'</section>';}).join("")+footer(2,!l.quiz.every((q,j)=>s.answers[j]===q[2]));}
+ l.quiz.map(([q,choices,answer,why],idx)=>{const pick=s.answers[idx],right=pick===answer;return '<section class="question"><span class="micro">문제 '+(idx+1)+'</span><h3>'+esc(q)+'</h3><div class="answers">'+choices.map((ch,j)=>'<button data-quiz="'+idx+'" data-choice="'+j+'" '+(right?'disabled':'')+' class="'+(pick===j?(right?"correct":"wrong"):"")+'"><span class="option-n">'+num(j+1)+'</span>'+esc(ch)+(right&&j===pick?ic("check",15):"")+'</button>').join("")+'</div>'+(pick!==undefined?'<div class="feedback '+(right?"good":"bad")+'"><strong>'+(right?"정답입니다.":"다시 골라 보세요.")+'</strong> '+quizWhy("",q,choices,answer,why,pick)+'</div>':'')+'</section>';}).join("")+footer(2,!l.quiz.every((q,j)=>s.answers[j]===q[2]));}
 function output(l,s){return '<h2>나의 일본어로 표현하기</h2><div class="task-box"><p>'+esc(l.task)+'</p></div><label for="draft" class="micro">내 답안</label><textarea id="draft" maxlength="6000" lang="ja" placeholder="일본어로 답안을 작성하세요. 말하기 과제는 먼저 말한 뒤 내용을 적어 보세요.">'+esc(s.draft)+'</textarea>'+
  (!s.seen?'<button class="btn" data-do="sample" '+(!s.draft?.trim()?"disabled":"")+'>모범 답안과 비교하기 '+ic("chev",15)+'</button>':
  '<div class="sample-box"><small>모범 답안</small><div class="sample" lang="ja">'+esc(l.sample)+'</div><div class="exercise-tools">'+audioButton(l.sample)+'</div></div><h3>스스로 점검하기</h3><div class="criteria">'+l.criteria.map((t,j)=>'<label><input data-criterion="'+j+'" type="checkbox" '+(s.checks[j]?"checked":"")+'>'+esc(t)+'</label>').join("")+'</div>')+
@@ -37,7 +42,7 @@ function setStep(step){const s=session(currentKey);if(!Number.isInteger(step)||s
 function advance(){const l=itemFor(currentKey),s=session(currentKey);if(s.step>=3||(s.step===2&&!l.quiz.every((q,j)=>s.answers[j]===q[2])))return;s.max=Math.max(s.max,s.step+1);s.step++;activity();render();}
 function pickAnswer(index,choice){
  const l=itemFor(currentKey),s=session(currentKey),q=l.quiz[index];if(!q||choice<0||choice>=q[1].length)return;s.answers[index]=choice;
- if(choice!==q[2]){const k="q:"+currentKey+":"+index;state.cards[k]={type:"quiz",front:q[0],back:q[1][q[2]],reason:q[3],stage:0,due:todayKey()};}
+ if(choice!==q[2]){const k="q:"+currentKey+":"+index;state.cards[k]={type:"quiz",front:q[0],back:q[1][q[2]],reason:q[3],stage:0,due:todayKey(),...globalThis.PolyglotWhy?.keep("",{q:q[0],options:q[1],answer:q[2]},q[3],choice)};}
  activity();render(false);
 }
 function finishLesson(){const l=itemFor(currentKey),s=session(currentKey);if(!canFinish(l,s))return;state.done[currentKey]=todayKey();activity();const c=currentKey.split("-")[0];const next=recommended();openDialog('<div class="empty-panel" style="border:0;padding:12px"><span>'+ic("check",32)+'</span><h2>레슨을 완료했습니다</h2><p>'+esc(l.title)+'</p><div class="group" style="justify-content:center"><a class="btn" data-dismiss href="#'+(LEVELS.includes(c)?"courses/"+c:c)+'">목록으로</a>'+(next!==currentKey&& !state.done[next]?'<a class="btn primary" data-dismiss href="#'+lessonRoute(next)+'">다음 레슨 '+ic("arrow",15)+'</a>':'')+'</div></div>');}

@@ -356,7 +356,7 @@
       const cue=q.source==='reading'?'[독해] ':q.source==='dialogue'?'[대화] ':'';
       return '<fieldset class="ks-quiz"><legend>'+String(i+1)+'. '+(readingTest?safe(cue+q.prompt):safe(cue)+withRuby(q.prompt))+'</legend><div class="ks-choices">'+
       q.choices.map((c,j)=>'<button type="button" aria-pressed="'+(chosen&&answer===j)+'" class="'+(chosen&&j===q.answer?'ks-right':chosen&&answer===j?'ks-wrong':'')+'" data-ks-action="answer" data-value="'+i+':'+j+'">'+(readingTest?safe(c):withRuby(c))+'</button>').join('')+
-      '</div><p class="ks-feedback" aria-live="polite">'+(chosen?(answer===q.answer?'정답이에요. ':'다시 도전해 보세요. ')+safe(q.explanation):'')+'</p></fieldset>';
+      '</div><p class="ks-feedback" aria-live="polite">'+(chosen?(answer===q.answer?'정답이에요. ':'다시 도전해 보세요. ')+(globalThis.PolyglotWhy&&answer!==q.answer?quizWhy('',q.prompt,q.choices,q.answer,q.explanation,answer):safe(q.explanation)):'')+'</p></fieldset>';
     }).join('')+'<p id="ks-quiz-finished" role="status">'+(saved.done[l.id]?'✓ 학습 완료':'')+'</p></section>';
   }
   function writingSection(l){
@@ -408,6 +408,11 @@
     choices.splice(correct,0,choices.shift());
     vocabQuiz={deck,w,index,choices,correct,picked:-1};
   }
+  /* A wrong choice is the meaning of another word: name it. */
+  function pickedWord(w,c,picked,correct){
+    if(picked<0||picked===correct||!globalThis.PolyglotWhy)return '';
+    const y=words.find(x=>x.ko===c);return y?PolyglotWhy.note(c,picked,'이 뜻의 단어',y.ja,' lang="'+L.attr+'" translate="no"'):'';
+  }
   function wordQuiz(){
     if(!vocabQuiz)pickQuiz();
     if(!vocabQuiz)return '<p>조건에 맞는 단어가 없어요.</p>';
@@ -416,7 +421,7 @@
     return '<section class="ks-panel ks-vocab-quiz"><h2>'+(wordMode==='bank'?'단어 문제은행':'오늘의 단어 퀴즈')+'</h2><p class="ks-muted">'+(index+1).toLocaleString('ko-KR')+' / '+deck.length.toLocaleString('ko-KR')+' · 단어장에 등록된 뜻을 고르세요.</p>'+
       '<div class="ks-quiz-visual">'+(picked>=0?studyArt(w.ja,w.ko,'word',{scene:w.scene,category:w.category,definition:w.definitionKo},w.scene):sceneMarkup('vocabulary',uiKey('quiz')))+'<div><h3 lang="'+L.attr+'">'+wordMarkup(w)+'</h3><p>'+safe(readingLine(w))+'</p></div></div>'+
       '<div class="ks-choices">'+choices.map((c,i)=>'<button type="button"'+meaningLang+' class="'+(picked>=0&&i===correct?'ks-right':picked===i?'ks-wrong':'')+'" data-ks-action="vocAnswer" data-value="'+i+'">'+safe(c)+'</button>').join('')+'</div>'+
-      '<p class="ks-feedback" role="status">'+(picked<0?'':(picked===correct?'정답이에요. ':'정답은 '+safe(w.ko)+'입니다. ')+(w.exampleJa?safe(w.exampleJa)+(w.exampleKo?' · '+safe(w.exampleKo):''):''))+'</p>'+
+      '<p class="ks-feedback" role="status">'+(picked<0?'':(picked===correct?'정답이에요. ':'정답은 '+safe(w.ko)+'입니다. ')+(w.exampleJa?safe(w.exampleJa)+(w.exampleKo?' · '+safe(w.exampleKo):''):''))+'</p>'+pickedWord(w,choices[picked],picked,correct)+
       (picked>=0?'<button type="button" class="ks-button" data-ks-action="vocNext">'+(index+1<deck.length?'다음 단어 →':'퀴즈 다시 시작')+'</button>':'')+'</section>';
   }
   /* The words the word book shows now: today's ten, saved, due for review or all that match the filters. */

@@ -195,6 +195,12 @@ function startQuiz(lang,pool){
   return {...q,opts:q.fixed&&q.fixed.length>=4?opts:shuffle(opts)};
  })};
 }
+/* A wrong choice: the letter or word it really belongs to, with its sound. */
+function pickedNote(lang,q){
+ const o=q.opts[quiz.picked],y=o!==q.ans&&items(lang,quiz.pool).find(y=>y.ans===o);if(!y)return "";
+ const t=[y.show,y.note].filter(Boolean).join(" · ");
+ return '<span class="why"><b>'+(lang==="ko"?"Your answer":"<span>고른 답</span>")+' <span translate="no">'+esc(o)+'</span></b><span translate="no">'+esc(t)+(y.say?sayBtn(y.say,lang):'')+'</span></span>';
+}
 function quizView(lang){
  const best=load()[lang]||{};
  if(!quiz||quiz.lang!==lang)return card(lang==="ko"?"Quiz 퀴즈":"퀴즈 고르기",'<div class="sc-pools">'+POOLS[lang].map(([id,t])=>'<button type="button" class="sc-pool" data-sc-quiz="'+id+'"><b'+(lang==="ko"?' lang="en"':'')+'>'+esc(t)+'</b><small>'+(best[id]!=null?(lang==="ko"?"Best ":"최고 ")+best[id]+" / 10":(lang==="ko"?"10 questions":"10문제"))+'</small>'+ic("chev",15)+'</button>').join("")+'</div>',lang==="ko"?"Each quiz has 10 random questions. Your best score is saved on this device.":"10문제씩 무작위로 나옵니다. 최고 점수는 이 기기에 저장됩니다.");
@@ -206,7 +212,7 @@ function quizView(lang){
  const answered=quiz.picked>=0;
  const prompt=q.hear?'<button type="button" class="sc-hear" data-sc-say="'+attr(q.say)+'" data-sc-lang="'+lang+'">'+ic("volume",28)+'<span>'+(lang==="ko"?"Play again":"다시 듣기")+'</span></button>':'<div class="sc-prompt" lang="'+(q.showLang||ATTR[lang])+'">'+esc(q.show)+'</div>';
  const opts=q.opts.map((o,n)=>{const right=o===q.ans,cls=answered?(right?" correct":n===quiz.picked?" wrong":""):"";return '<button type="button" class="sc-opt'+cls+'" data-sc-pick="'+n+'" '+(answered?"disabled":"")+(q.optLang?' lang="'+ATTR[q.optLang]+'"':'')+'>'+esc(o)+'</button>';}).join("");
- return card(title,'<div class="sc-quiz"><div class="sc-qtop"><span>'+(quiz.i+1)+' / '+quiz.qs.length+'</span><span>'+(lang==="ko"?"Score ":"점수 ")+quiz.score+'</span></div>'+prompt+'<div class="sc-opts">'+opts+'</div>'+(answered?'<div class="sc-feedback '+(q.opts[quiz.picked]===q.ans?"good":"bad")+'">'+(q.opts[quiz.picked]===q.ans?(lang==="ko"?"Correct!":"정답입니다!"):(lang==="ko"?"Answer: ":"정답: ")+'<b>'+esc(q.ans)+'</b>')+(q.note?' <span>· '+esc(q.note)+'</span>':'')+(q.show&&q.say?sayBtn(q.say,lang):'')+'<button type="button" class="btn primary" data-sc-next>'+(lang==="ko"?"Next":"다음")+'</button></div>':'')+'</div>');
+ return card(title,'<div class="sc-quiz"><div class="sc-qtop"><span>'+(quiz.i+1)+' / '+quiz.qs.length+'</span><span>'+(lang==="ko"?"Score ":"점수 ")+quiz.score+'</span></div>'+prompt+'<div class="sc-opts">'+opts+'</div>'+(answered?'<div class="sc-feedback '+(q.opts[quiz.picked]===q.ans?"good":"bad")+'">'+(q.opts[quiz.picked]===q.ans?(lang==="ko"?"Correct!":"정답입니다!"):(lang==="ko"?"Answer: ":"정답: ")+'<b>'+esc(q.ans)+'</b>')+(q.note?' <span>· '+esc(q.note)+'</span>':'')+(q.show&&q.say?sayBtn(q.say,lang):'')+pickedNote(lang,q)+'<button type="button" class="btn primary" data-sc-next>'+(lang==="ko"?"Next":"다음")+'</button></div>':'')+'</div>');
 }
 
 /* ---------- tracing pad ---------- */

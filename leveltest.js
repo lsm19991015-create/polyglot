@@ -125,11 +125,11 @@ const left=(t,run)=>Math.max(0,Math.round(t.minutes*60-(Date.now()-run.start)/10
    only the explanations on the result page (the answer sheet) stay translatable. */
 const NT=lang=>lang==="ko"?' translate="no"':"";
 function question(lang,key,x,si,qi,no,run,review){
- const k=si+"-"+qi,picked=run?.a?.[k];
+ const k=si+"-"+qi,picked=run?.a?.[k],why=review&&picked!=null&&picked!==x.answer?globalThis.PolyglotWhy?.about("lt/"+lang+"/"+key,x,explainOf(lang,x),picked):null;
  const listen=x.script?'<div class="lt-listen"><button type="button" class="btn" data-lt-say="'+si+'-'+qi+'">'+ic("volume",15)+'듣기</button>'+(review?'<div class="lt-script" lang="'+ATTR[lang]+'"'+NT(lang)+'>'+x.script.map(l=>'<p><b>'+esc(l.s||"")+'</b> '+esc(l.t)+'</p>').join("")+(x.k?'<p class="muted" lang="ko">'+esc(x.k)+'</p>':'')+'</div>':'')+'</div>':'';
  return '<li class="bk-q'+(review?(picked===x.answer?" good":" bad"):"")+'" value="'+no+'"'+(review?' id="lt-q-'+no+'"':'')+' data-no-furi>'+listen+'<p class="bk-qtext" lang="'+ATTR[lang]+'"'+NT(lang)+'>'+esc(x.q)+'</p><div class="bk-options"'+NT(lang)+'>'+
   x.options.map((o,j)=>'<button type="button" class="bk-opt'+(review?(j===x.answer?" right":j===picked?" wrong":""):j===picked?" chosen":"")+'"'+(review?" disabled":' data-lt-pick="'+k+'" data-lt-opt="'+j+'"')+' aria-pressed="'+(j===picked)+'"><span class="bk-n">'+(j+1)+'</span><span lang="'+ATTR[lang]+'">'+esc(o)+'</span></button>').join("")+'</div>'+
-  (review?'<p class="bk-explain"><b>'+(picked===x.answer?"정답입니다.":"정답은 "+(x.answer+1)+"번입니다.")+'</b> <span'+(lang==="ko"?' lang="'+gl()+'"':'')+'>'+esc(explainOf(lang,x))+'</span></p>':'')+'</li>';
+  (review?'<p class="bk-explain"><b>'+(picked===x.answer?"정답입니다.":"정답은 "+(x.answer+1)+"번입니다.")+'</b> <span'+(lang==="ko"?' lang="'+gl()+'"':'')+'>'+esc(why?why.main:explainOf(lang,x))+'</span>'+(why?PolyglotWhy.box(x.options[picked],picked,why,lang==="ko"?' lang="'+gl()+'"':''):'')+'</p>':'')+'</li>';
 }
 function sheet(lang,id,n,exam,run,review){
  let no=0;
@@ -188,7 +188,7 @@ function page(lang,id,n){
 }
 
 /* The questions answered wrong: [number, question, its passage]. */
-function missed(ex,a){let no=0;const list=[];ex.sections.forEach((s,si)=>s.exercises.forEach((x,qi)=>{no++;const p=a[si+"-"+qi];if(p!=null&&p!==x.answer)list.push([no,x,s.passages?.[x.passage]?.text]);}));return list;}
+function missed(ex,a){let no=0;const list=[];ex.sections.forEach((s,si)=>s.exercises.forEach((x,qi)=>{no++;const p=a[si+"-"+qi];if(p!=null&&p!==x.answer)list.push([no,x,s.passages?.[x.passage]?.text,p]);}));return list;}
 /* Tests taken before missed questions became review cards: turned into cards once per learner, after sign-in, newest test
    first and ten cards a day. Tests that already have cards are left alone. A file that does not load is tried at the next sign-in. */
 async function fillCards(){

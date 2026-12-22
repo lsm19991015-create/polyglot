@@ -200,7 +200,7 @@ const qs=new Map(),quizState=k=>{if(!qs.has(k))qs.set(k,{});return qs.get(k);};
 /* A multiple-choice question; graded as soon as an option is picked. */
 function choice(lang,q,options,answer,picked,data,explain,no,optLang=lang){
  const done=picked!=null;
- return '<div class="tl-q"><p class="bk-qtext" lang="'+LANG[lang].attr+'" translate="no" data-no-furi>'+(no?no+". ":"")+esc(q)+'</p><div class="bk-options">'+options.map((o,j)=>'<button type="button" class="bk-opt'+(done?(j===answer?" right":j===picked?" wrong":""):"")+'"'+(done?" disabled":" "+data)+' data-tl-o="'+j+'"><span class="bk-n">'+(j+1)+'</span><span'+(optLang?' lang="'+LANG[optLang].attr+'" translate="no" data-no-furi':'')+'>'+esc(o)+'</span></button>').join("")+'</div>'+(done&&explain?'<p class="bk-explain"><b>'+(picked===answer?"정답입니다.":"정답은 "+(answer+1)+"번입니다.")+'</b> <span>'+esc(explain)+'</span></p>':'')+'</div>';
+ return '<div class="tl-q"><p class="bk-qtext" lang="'+LANG[lang].attr+'" translate="no" data-no-furi>'+(no?no+". ":"")+esc(q)+'</p><div class="bk-options">'+options.map((o,j)=>'<button type="button" class="bk-opt'+(done?(j===answer?" right":j===picked?" wrong":""):"")+'"'+(done?" disabled":" "+data)+' data-tl-o="'+j+'"><span class="bk-n">'+(j+1)+'</span><span'+(optLang?' lang="'+LANG[optLang].attr+'" translate="no" data-no-furi':'')+'>'+esc(o)+'</span></button>').join("")+'</div>'+(done&&explain?'<p class="bk-explain"><b>'+(picked===answer?"정답입니다.":"정답은 "+(answer+1)+"번입니다.")+'</b> '+quizWhy("",q,options,answer,explain,picked)+'</p>':'')+'</div>';
 }
 function myCompare(lang){
  const g=gram(lang),list=gx.pick.filter(i=>g.list[i]);if(list.length<2)return '<section class="panel"><p class="empty-small">문법 찾기에서 비교할 문법을 두 개 이상 고르세요.</p></section>';
@@ -235,9 +235,9 @@ function startWords(lang,level,scope,mode,list,pool,only){
   list:shuffle(src).map((x,n)=>{const ask=mode==="test"?(n%2?"listen":"meaning"):mode,field=ask==="listen"?"w":"k";
    const others=shuffle(pool.filter(y=>y.w!==x.w&&y.k!==x.k&&y[field]!==x[field]));
    /* similar length first, so that the answer does not stand out */
-   const near=others.slice(0,60).sort((a,b)=>Math.abs(a[field].length-x[field].length)-Math.abs(b[field].length-x[field].length)),opts=[];
-   for(const y of near){if(opts.length===3)break;if(!opts.includes(y[field]))opts.push(y[field]);}
-   const at=Math.floor(Math.random()*4);opts.splice(at,0,x[field]);return {...x,ask,opts,at};})};
+   const near=others.slice(0,60).sort((a,b)=>Math.abs(a[field].length-x[field].length)-Math.abs(b[field].length-x[field].length)),opts=[],from=[];
+   for(const y of near){if(opts.length===3)break;if(!opts.includes(y[field])){opts.push(y[field]);from.push(y);}}
+   const at=Math.floor(Math.random()*4);opts.splice(at,0,x[field]);from.splice(at,0,x);return {...x,ask,opts,at,from};})};
 }
 function wordStep(){
  const r=wrun;if(r.i>=r.list.length)return wordDone();
@@ -247,6 +247,7 @@ function wordStep(){
  const listen=x.ask==="listen",done=r.pick!=null;
  return '<section class="panel tl-card">'+bar+(listen?'<div class="tl-listen">'+sayBtn(r.lang,x.w,"btn primary",ic("volume",18)+'<span>듣기</span>')+'</div>'+(done?word+info+'<p class="tl-mean">'+esc(x.k)+'</p>':''):word+(done?info:'')+(done?sayBtn(r.lang,x.w):''))+
   '<div class="tl-q"><div class="bk-options">'+x.opts.map((o,j)=>'<button type="button" class="bk-opt'+(done?(j===x.at?" right":j===r.pick?" wrong":""):"")+'"'+(done?" disabled":'')+' data-tl-w="'+j+'"><span class="bk-n">'+(j+1)+'</span><span'+(listen?' lang="'+LANG[r.lang].attr+'" translate="no" data-no-furi':'')+'>'+esc(o)+'</span></button>').join("")+'</div></div>'+
+  (done&&r.pick!==x.at&&globalThis.PolyglotWhy?PolyglotWhy.note(x.opts[r.pick],r.pick,listen?"뜻":"이 뜻의 단어",listen?x.from[r.pick].k:x.from[r.pick].w+(x.from[r.pick].r&&x.from[r.pick].r!==x.from[r.pick].w?" ("+x.from[r.pick].r+")":""),listen?'':' translate="no" data-no-furi',sayBtn(r.lang,x.from[r.pick].w)):'')+
   (done?'<div class="group tl-next"><b class="'+(r.pick===x.at?"tl-good":"tl-bad")+'">'+(r.pick===x.at?"정답입니다.":"틀렸습니다.")+'</b><button type="button" class="btn primary" data-tl="wnext">'+S(r.i+1<r.list.length?"다음":"결과 보기")+ic("arrow",15)+'</button></div>':'')+'</section>';
 }
 function wordDone(){

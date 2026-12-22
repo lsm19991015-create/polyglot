@@ -119,7 +119,7 @@ function quiz(lang,l,s){
  return '<h2>이해도 확인</h2><p class="explain">정답을 고르면 해설이 나옵니다. 모든 문제를 맞히면 다음 단계로 넘어갈 수 있습니다.</p>'+
  l.quiz.map(([q,choices,answer,why],idx)=>{const pick=s.answers[idx],right=pick===answer;
   return '<section class="question"><span class="micro">문제 '+(idx+1)+'</span><h3'+EN(lang)+'>'+esc(q)+'</h3><div class="answers">'+choices.map((ch,j)=>'<button type="button" data-lx-quiz="'+idx+'" data-lx-choice="'+j+'" '+(right?"disabled":"")+' class="'+(pick===j?(right?"correct":"wrong"):"")+'"><span class="option-n">'+num(j+1)+'</span><span class="grow"'+EN(lang)+'>'+esc(ch)+'</span>'+(right&&j===pick?ic("check",15):"")+'</button>').join("")+'</div>'+
-  (pick!==undefined?'<div class="feedback '+(right?"good":"bad")+'"><strong>'+(right?"정답입니다.":"다시 골라 보세요.")+'</strong> <span'+EN(lang)+'>'+esc(why)+'</span></div>':'')+'</section>';}).join("")+footer(2,!allRight(l,s));}
+  (pick!==undefined?'<div class="feedback '+(right?"good":"bad")+'"><strong>'+(right?"정답입니다.":"다시 골라 보세요.")+'</strong> '+quizWhy(EN(lang),q,choices,answer,why,pick)+'</div>':'')+'</section>';}).join("")+footer(2,!allRight(l,s));}
 function output(lang,l,s){const m=META[lang];
  return '<h2>나의 '+m.name+'로 표현하기</h2><div class="task-box"><p'+EN(lang)+'>'+esc(l.task)+'</p></div><label for="lx-draft" class="micro">내 답안</label><textarea id="lx-draft" maxlength="6000" lang="'+m.lang+'" placeholder="'+m.name+'로 답안을 작성하세요. 말하기 과제는 먼저 소리 내어 말한 뒤 적어 보세요.">'+esc(s.draft)+'</textarea>'+
  (!s.seen?'<button type="button" class="btn lx-compare" data-lx-act="sample" '+(!s.draft?.trim()?"disabled":"")+'>모범 답안과 비교하기 '+ic("chev",15)+'</button>':
@@ -169,7 +169,7 @@ document.addEventListener("click",e=>{
  if(x.lxStep!==undefined){const n=Number(x.lxStep);if(n>=0&&n<=3&&n<=(c.s.max||0)){c.s.step=n;persist();render();}}
  else if(x.lxQuiz!==undefined){const q=c.l.quiz[Number(x.lxQuiz)],j=Number(x.lxChoice);if(!q||!(j>=0&&j<q[1].length))return;c.s.answers[Number(x.lxQuiz)]=j;
   /* As in the Japanese course, a wrong answer becomes a memory card. */
-  if(j!==q[2])state.cards["q:"+c.lang+":"+c.t+"-"+c.i+":"+x.lxQuiz]={type:"quiz",front:q[0],back:q[1][q[2]],reason:q[3]||"",stage:0,due:todayKey(),lang:c.lang};
+  if(j!==q[2])state.cards["q:"+c.lang+":"+c.t+"-"+c.i+":"+x.lxQuiz]={type:"quiz",front:q[0],back:q[1][q[2]],reason:q[3]||"",stage:0,due:todayKey(),lang:c.lang,...globalThis.PolyglotWhy?.keep("",{q:q[0],options:q[1],answer:q[2]},q[3],j)};
   activity();render(false);}
  else if(x.lxAct==="advance"){const st=c.s.step||0;if(st>=3||(st===2&&!allRight(c.l,c.s)))return;c.s.max=Math.max(c.s.max||0,st+1);c.s.step=st+1;activity();render();}
  else if(x.lxAct==="sample"){if(c.s.draft?.trim()){c.s.seen=true;persist();render(false);}}

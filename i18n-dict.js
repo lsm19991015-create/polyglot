@@ -4154,4 +4154,7 @@ globalThis.POLYGLOT_I18N={
 "넣은 문제를 뺐습니다.": {"en": "The questions were removed.", "ja": "入れた問題を外しました。", "zh": "已移除添加的题目。"},
 "저장하지 못했습니다. 다시 시도해 주세요.": {"en": "Could not save. Please try again.", "ja": "保存できませんでした。もう一度お試しください。", "zh": "无法保存。请重试。"},
 "틀린 문제 {0}개를 복습에 넣었습니다.": {"en": "{0} missed questions were added to your reviews.", "ja": "間違えた問題{0}問を復習に入れました。", "zh": "已将{0}道错题加入复习。"},
+"고른 답": {"en": "Your answer", "ja": "選んだ答え", "zh": "你选的答案"},
+"뜻": {"en": "Meaning", "ja": "意味", "zh": "意思"},
+"이 뜻의 단어": {"en": "Word with this meaning", "ja": "この意味の単語", "zh": "这个意思的单词"},
 };
