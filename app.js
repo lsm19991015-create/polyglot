@@ -37,7 +37,7 @@ function render(scroll=true){
  else if(page==="script"&&globalThis.PolyglotScript)content=PolyglotScript.page(a,b);
  else if(page==="courses")content=courses(a);
  else if(page==="daily"||page==="business")content=coursePage(page);
- else if(page==="review")content=review();
+ else if(page==="review")content=review(a);
  else if(page==="records")content=records();
  else if(page==="lesson"&&COURSES[a]&&/^\d+$/.test(b||"")){content=openLesson(a,Number(b));}
  else if(page==="admin"&&(viewer.role==="owner"||viewer.role==="teacher"))content=adminPage();
@@ -200,7 +200,7 @@ document.addEventListener("visibilitychange",()=>{if(document.visibilityState===
 window.addEventListener("pagehide",flush);
 async function boot(){
  try{PolyglotAccount.start(({viewer:v,saved})=>{viewer=v;saved=saved&&typeof saved==="object"?saved:{};
- state={...structuredClone(EMPTY),...saved,settings:{...EMPTY.settings,name:v.name||EMPTY.settings.name,...saved.settings}};baseline=snapshot();render();checkBadges();});
+ state={...structuredClone(EMPTY),...saved,settings:{...EMPTY.settings,name:v.name||EMPTY.settings.name,...saved.settings}};baseline=snapshot();render();checkBadges();setTimeout(()=>globalThis.PolyglotLT?.fillCards(),3000);});
  }catch{document.querySelector("#layout").innerHTML='<main><section class="empty-panel"><h1>학습실을 열지 못했습니다</h1><p>연결을 확인한 뒤 다시 시도해 주세요.</p><a class="btn" href="./">다시 열기</a></section></main>';}
 }
 globalThis.KotobaStudioSync={get:()=>state.studio,write(key,value){if(!viewer)return;if(value===undefined)delete state.studio[key];else state.studio[key]=value;persist();},activity(){if(viewer)activity();}};

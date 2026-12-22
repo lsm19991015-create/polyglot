@@ -275,8 +275,14 @@ function testSummary(key,t){
   (skipped.length?'<p class="bk-sum-row"><span class="bk-sum-label skp">풀지 않은 문제 '+skipped.length+'</span><span class="bk-sum-links">'+links(skipped)+'</span></p>':'')+
   (!wrong.length&&!skipped.length?'<p class="bk-sum-row"><b>모두 맞혔습니다.</b></p>':'<p class="bk-note">번호를 누르면 그 문제의 해설로 이동합니다.</p>')+'</section>';
 }
+/* A test finished earlier opens with its result; "처음부터 다시" starts it anew. */
+function restore(key,t){
+ const r=store()[key];if(timers.has(key)||submitted.has(key)||!r?.a||r.a.length!==t.sections.length||t.sections.some((s,i)=>s.exercises.length!==r.a[i].length))return;
+ r.a.forEach((l,si)=>{const a={};l.forEach((v,i)=>{if(v>=0)a[i]=v;});answers.set(key+"#"+si,a);});
+ const now=Date.now();timers.set(key,{start:now-(r.u||0)*1000,end:now});submitted.add(key);
+}
 function testPage(lang,level,bk,t){
- const key=unitKey(lang,level,t.no),graded=submitted.has(key);
+ const key=unitKey(lang,level,t.no);restore(key,t);const graded=submitted.has(key);
  let offset=0;
  const sections=t.sections.map((s,si)=>{
   const secKey=key+"#"+si;
@@ -331,7 +337,11 @@ function record(key,force){
  let s=0,n=0;
  if(/^t\d$/.test(no)&&!force)return;
  for(const [k,list] of lists){const a=answers.get(k)||{};if(!force&&Object.keys(a).length<list.length)return;list.forEach((x,i)=>{n++;if(a[i]===x.answer)s++;});}
- store()[base]={s,n,d:todayKey()};activity();persist();
+ const rec={s,n,d:todayKey()};
+ /* A mock test keeps the chosen answers (-1: blank), the seconds it took and the scores before, so its result can be opened again. */
+ if(/^t\d$/.test(no)){const old=store()[base],T=timers.get(base);rec.a=lists.map(([k,list])=>{const a=answers.get(k)||{};return list.map((x,i)=>a[i]??-1);});rec.u=T?Math.round(((T.end||Date.now())-T.start)/1000):0;
+  if(old)rec.h=[...(old.h||[]),{s:old.s,n:old.n,d:old.d}].slice(-5);}
+ store()[base]=rec;activity();persist();
 }
 document.addEventListener("click",e=>{
  const gl=e.target.closest("[data-bk-gloss]");

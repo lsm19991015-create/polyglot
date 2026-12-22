@@ -24,6 +24,7 @@ function card(lang,route,no,x,text,due){
 }
 function add(lang,route,no,x,text){card(lang,route,no,x,text,todayKey());persist();}
 /* A test can bring many cards at once: ten a day. */
-function addTest(lang,route,list){list.forEach(([no,x,text],i)=>card(lang,route,no,x,text,todayKey(dayShift(Math.floor(i/PER_DAY)))));if(list.length)persist();return list.length;}
-globalThis.PolyglotWrong={add,addTest,count:()=>mine().length};
+/* from: how many cards were already spread over the coming days. */
+function addTest(lang,route,list,from=0){list.forEach(([no,x,text],i)=>card(lang,route,no,x,text,todayKey(dayShift(Math.floor((from+i)/PER_DAY)))));if(list.length)persist();return list.length;}
+globalThis.PolyglotWrong={add,addTest,room:()=>Math.max(0,LIMIT-mine().length),count:()=>mine().length};
 })();

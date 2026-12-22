@@ -63,13 +63,42 @@ function reviewList(){
   return '<div class="review-row"'+(c==="ja"?'':' data-no-furi')+'><i class="stage-dot" style="background:'+STAGES[st][1]+'" title="'+STAGES[st][0]+'"></i><div class="grow"><b'+(v.type==="word"?' lang="'+LMETA[c].attr+'"':'')+'>'+esc(v.front)+'</b><p>'+esc(v.back)+'</p><small><span>'+(v.type==="word"?"표현":"오답")+'</span> · '+(v.due<=today?'<span class="due-now">오늘 복습</span>':'<span>'+esc(v.due)+' 복습 예정</span>')+'</small></div>'+(v.type==="word"?cardAudio(v):"")+'<button class="round" data-remove="'+attr(k)+'" aria-label="카드 삭제">'+ic("close",15)+'</button></div>';}).join("")+'</section>'+
   (list.length>reviewLimit?'<button class="btn more-btn" data-do="review-more">더 보기</button>':'');
 }
-function review(){
+/* ---------- tests taken: mock tests of the textbooks and level tests, newest first ---------- */
+let testLang="all";
+function testsTaken(){
+ const out=[],B=globalThis.PolyglotBook,LT=globalThis.PolyglotLT,missed=p=>Object.keys(state.cards).filter(k=>k.startsWith("q:"+p+"#")).length;
+ for(const [k,r] of Object.entries(state.book||{})){const [l,lv,no]=k.split("/"),info=(globalThis.PolyglotBookIndex||{})[k.slice(0,k.lastIndexOf("/"))];if(!info||!/^t\d+$/.test(no)||!r?.n)continue;
+  const prev=(r.h||[]).slice(-1)[0];out.push({lang:l,d:r.d,at:r.d,kind:info.title,name:"모의고사 "+no.slice(1),s:r.s,n:r.n,times:(r.h||[]).length+1,prev:prev?Math.round(100*prev.s/prev.n):null,open:!!r.a,href:"book/"+k,cards:"book/"+k,m:missed("book/"+k)});}
+ for(const l of LANG_CODES)for(const t of LT?.tests(l)||[]){const by={};for(const r of LT.results(l,t.id))(by[r.n]??=[]).push(r);
+  for(const [n,list] of Object.entries(by)){const r=list[list.length-1],prev=list[list.length-2],p="lt/"+l+"/"+t.id+"/";
+   out.push({lang:l,d:r.d,at:r.d+"T"+String(r.t||0).padStart(15,"0"),kind:"레벨 테스트",name:t.name+" 제"+n+"회",s:r.total,n:r.max,times:list.length,prev:prev?Math.round(100*prev.total/prev.max):null,mark:r.pass?"합격":"불합격",pass:!!r.pass,open:!!r.a,href:p+"r"+n,cards:p+n,m:missed(p+n)});}}
+ return out.sort((a,b)=>String(b.at).localeCompare(String(a.at)));
+}
+function testRecords(){
+ const all=testsTaken(),langs=LANG_CODES.filter(c=>all.some(x=>x.lang===c));if(testLang!=="all"&&!langs.includes(testLang))testLang="all";
+ if(!all.length)return '<section class="empty-panel"><span>'+ic("target",34)+'</span><h2>아직 본 시험이 없습니다</h2><p>교재 모의고사나 레벨 테스트를 제출하면 점수와 틀린 문제가 여기에 정리됩니다.</p>'+link("레벨 테스트 보기","lt/"+currentLang("review"))+'</section>';
+ const list=all.filter(x=>testLang==="all"||x.lang===testLang),avg=Math.round(list.reduce((n,x)=>n+100*x.s/x.n,0)/list.length);
+ return '<div class="tr-sum"><span><span>본 시험</span> <b>'+list.length+'</b></span><span><span>평균</span> <b>'+avg+'%</b></span>'+(langs.length>1?'<div class="tabbar">'+["all",...langs].map(c=>'<button data-test-lang="'+c+'" class="'+(c===testLang?"on":"")+'" aria-pressed="'+(c===testLang)+'">'+(c==="all"?"모든 언어":LMETA[c].name)+'</button>').join("")+'</div>':'')+'</div>'+
+ '<section class="panel tr-list">'+list.map(x=>{const pct=Math.round(100*x.s/x.n),up=x.prev==null?null:pct-x.prev;
+  return '<article class="tr-item" style="--lang-color:'+LMETA[x.lang].color+'"><i class="lc-glyph" lang="'+LMETA[x.lang].attr+'" aria-hidden="true">'+esc(LMETA[x.lang].glyph)+'</i><div class="grow"><small>'+esc(x.kind)+'</small><b>'+esc(x.name)+(x.mark?' <span class="tag '+(x.pass?"pass":"fail")+'">'+x.mark+'</span>':'')+'</b><small><span>'+esc(x.d)+'</span>'+(x.times>1?' · <span>응시 '+x.times+'회</span>':'')+(up?' · <span class="'+(up>0?"up":"down")+'">'+(up>0?"지난번보다 "+up+"%p 올랐습니다":"지난번보다 "+(-up)+"%p 낮습니다")+'</span>':'')+'</small></div>'+
+  '<div class="tr-score"><b>'+x.s+' <small>/ '+x.n+'</small></b><span class="bar"><i style="width:'+pct+'%"></i></span></div>'+
+  '<div class="tr-act">'+(x.m?'<button type="button" class="btn primary" data-test-review="'+attr(x.cards)+'"><span>오답 복습</span> '+x.m+'</button>':'')+'<a class="btn" href="#'+attr(x.href)+'">'+(x.open?"정답과 해설":"다시 풀기")+'</a></div></article>';}).join("")+'</section>';
+}
+document.addEventListener("click",e=>{
+ const l=e.target.closest("[data-test-lang]"),r=e.target.closest("[data-test-review]");
+ if(l){testLang=l.dataset.testLang;render(false);}
+ /* Every card of this test, whether or not it is due today. */
+ if(r)reviewStart(Object.keys(state.cards).filter(k=>k.startsWith("q:"+r.dataset.testReview+"#")));
+});
+function review(tab){
  if(reviewRun)return reviewSession();
+ const tabs='<nav class="rv-tabs" aria-label="복습 노트">'+[["review","복습 카드",Object.keys(state.cards).length],["review/tests","시험 기록",testsTaken().length]].map(([h,t,n],i)=>'<a href="#'+h+'"'+((tab==="tests")===!!i?' aria-current="page"':'')+'>'+t+' <em>'+n+'</em></a>').join("")+'</nav>';
+ if(tab==="tests")return pageHead("복습 노트","내가 본 시험의 점수와 틀린 문제를 모아 봅니다.")+tabs+testRecords();
  const all=Object.values(state.cards),due=dueCount(),langs=LANG_CODES.filter(c=>all.some(v=>cardLang(v)===c));
  const counts=STAGES.map((s,i)=>all.filter(v=>Math.min(4,v.stage||0)===i).length),week=todayKey(dayShift(7)),soon=all.filter(v=>v.due>todayKey()&&v.due<=week).length;
  if(reviewLang!=="all"&&!langs.includes(reviewLang))reviewLang="all";
  const chip=(k,v,t)=>'<button data-'+k+'="'+v+'" class="'+((k==="review-lang"?reviewLang:reviewFilter)===v?"on":"")+'" aria-pressed="'+((k==="review-lang"?reviewLang:reviewFilter)===v)+'">'+t+'</button>';
- return pageHead("복습 노트","잊을 때쯤 다시 보여 드립니다. 저장한 표현과 틀린 문제를 카드로 복습하세요.")+
+ return pageHead("복습 노트","잊을 때쯤 다시 보여 드립니다. 저장한 표현과 틀린 문제를 카드로 복습하세요.")+tabs+
  '<section class="panel rv-top"><div class="rv-due"><span class="quick-icon">'+ic("repeat",25)+'</span><div class="grow"><span class="micro">오늘 복습할 카드</span><h2>'+due+'장</h2><small>'+(due?'<span>한 장에 10초면 충분합니다.</span>':all.length?'<span>오늘 복습을 마쳤습니다.</span>':'<span>저장한 카드가 없습니다</span>')+(soon?' <span>앞으로 7일 동안 '+soon+'장 예정</span>':'')+'</small></div>'+(due?'<button class="btn primary" data-do="review-start">복습 시작 '+ic("arrow",16)+'</button>':'')+'</div>'+
  (all.length?'<div class="rv-stages"><div class="rv-bar" aria-hidden="true">'+counts.map((n,i)=>n?'<i style="flex:'+n+';background:'+STAGES[i][1]+'"></i>':'').join("")+'</div><ul>'+STAGES.map(([t,c],i)=>'<li><i style="background:'+c+'"></i><span>'+t+'</span> <b>'+counts[i]+'</b></li>').join("")+'</ul></div>':'')+'</section>'+
  (all.length?'<div class="rv-tools"><div class="tabbar">'+[["all","전체"],["word","저장한 표현"],["quiz","오답"]].map(([v,t])=>chip("review-filter",v,t)).join("")+'</div>'+
@@ -77,8 +106,8 @@ function review(){
  '<label class="rv-search">'+ic("search",16)+'<input type="search" id="review-query" placeholder="카드 검색" aria-label="카드 검색" value="'+attr(reviewQuery)+'"></label></div>':'')+
  '<div id="review-list">'+reviewList()+'</div>';
 }
-function reviewStart(){
- const keys=Object.keys(state.cards).filter(k=>state.cards[k].due<=todayKey());if(!keys.length)return;
+function reviewStart(some){
+ const keys=some||Object.keys(state.cards).filter(k=>state.cards[k].due<=todayKey());if(!keys.length)return;
  for(let i=keys.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[keys[i],keys[j]]=[keys[j],keys[i]];}
  reviewRun={keys,total:keys.length,index:0,show:false,missed:new Set(),known:0};render();
 }

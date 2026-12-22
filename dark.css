@@ -761,6 +761,17 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#1e2329)}
 .rv-card{box-shadow:0 10px 28px #00000024}
 .rv-answer{border-top:1px solid var(--line)}
 .rv-keys{color:var(--muted)}
+.rv-tabs{border-bottom:1px solid var(--line)}
+.rv-tabs a{border-bottom:3px solid transparent;color:var(--muted)}
+.rv-tabs a[aria-current]{color:color-mix(in oklab,var(--red) 56%,#fff);border-color:var(--red)}
+.tr-sum{color:var(--muted)}
+.tr-sum b{color:var(--ink)}
+.tr-item+.tr-item{border-top:1px solid #333a40}
+.tr-item .grow>small{color:var(--muted)}
+.tr-item .up{color:color-mix(in oklab,var(--green) 56%,#fff)}
+.tr-item .tag.pass{background:#2a332d;color:color-mix(in oklab,var(--green) 56%,#fff)}
+.tr-item .tag.fail{background:#352c29;color:color-mix(in oklab,var(--wrong) 56%,#fff)}
+.tr-score b small{color:var(--muted)}
 .jr-top small{color:color-mix(in oklab,var(--course-color) 56%,#fff)}
 .jr-top p{color:var(--muted)}
 .jr-ring{background:radial-gradient(closest-side,#1e2329 79%,transparent 80%),conic-gradient(var(--course-color) calc(var(--p)*1%),#2c3238 0)}

@@ -187,6 +187,22 @@ function page(lang,id,n){
  return exam(lang,id,num);
 }
 
+/* The questions answered wrong: [number, question, its passage]. */
+function missed(ex,a){let no=0;const list=[];ex.sections.forEach((s,si)=>s.exercises.forEach((x,qi)=>{no++;const p=a[si+"-"+qi];if(p!=null&&p!==x.answer)list.push([no,x,s.passages?.[x.passage]?.text]);}));return list;}
+/* Tests taken before missed questions became review cards: turned into cards once per learner, after sign-in, newest test
+   first and ten cards a day. Tests that already have cards are left alone. A file that does not load is tried at the next sign-in. */
+async function fillCards(){
+ const W=globalThis.PolyglotWrong;if(!viewer||!W||state.settings.ltCards)return;
+ const todo=[];for(const [k,list] of Object.entries(state.lt||{})){const [lang,id]=k.split("/"),by={};list.forEach(r=>{if(r.a)by[r.n]=r;});
+  for(const r of Object.values(by))if(testOf(lang,id)&&!Object.keys(state.cards).some(c=>c.startsWith("q:lt/"+k+"/"+r.n+"#")))todo.push({lang,id,r});}
+ todo.sort((a,b)=>(b.r.t||0)-(a.r.t||0));let made=0;
+ for(const {lang,id,r} of todo){if(made>=W.room())break;
+  if(!data(lang,id))await new Promise(ok=>{ensure(lang,id);const end=Date.now()+20000,w=setInterval(()=>{if(data(lang,id)||Date.now()>end){clearInterval(w);ok();}},150);});
+  const ex=data(lang,id)?.[r.n-1];if(!ex){if(!data(lang,id))return;continue;}
+  made+=W.addTest(lang,"lt/"+lang+"/"+id+"/r"+r.n,missed(ex,r.a).slice(0,W.room()),made);}
+ state.settings.ltCards=1;persist();if(made&&/^#review/.test(location.hash))render(false);
+}
+
 /* ---------- scoring ---------- */
 function submit(key){
  const [lang,id,ns]=key.split("/"),n=Number(ns),t=testOf(lang,id),ex=data(lang,id)?.[n-1],run=runs()[key];if(!t||!ex||!run)return;
@@ -199,7 +215,7 @@ function submit(key){
  if(t.grades){rec.grade=0;for(const [g,s] of t.grades)if(total>=s)rec.grade=g;rec.pass=rec.grade>0;}
  else rec.pass=total>=t.pass&&groups.every(g=>g.s>=g.min);
  const all=state.lt||(state.lt={});(all[lang+"/"+id]||(all[lang+"/"+id]=[])).push(rec);
- {let no=0;const list=[];ex.sections.forEach((s,si)=>s.exercises.forEach((x,qi)=>{no++;const p=run.a[si+"-"+qi];if(p!=null&&p!==x.answer)list.push([no,x,s.passages?.[x.passage]?.text]);}));globalThis.PolyglotWrong?.addTest(lang,"lt/"+lang+"/"+id+"/r"+n,list);}
+ globalThis.PolyglotWrong?.addTest(lang,"lt/"+lang+"/"+id+"/r"+n,missed(ex,run.a));
  delete runs()[key];activity();persist();stopSpeech();
  location.hash="#lt/"+lang+"/"+id+"/r"+n;
 }
@@ -230,5 +246,5 @@ document.addEventListener("click",e=>{
   const total=ex.sections.reduce((a,s)=>a+s.exercises.length,0),rest=total-Object.keys(run.a).length;
   if(!confirm(rest?T("풀지 않은 문제가 "+rest+"개 있습니다. 제출할까요?"):T("제출하고 채점할까요?")))return;submit(key);}
 });
-globalThis.PolyglotLT={page,mount,section,table,has,results,tests:l=>(TESTS[l]||[]).filter(t=>rounds(l,t[0])).map(t=>({id:t[0],name:t[1],grade:t[2].grade}))};
+globalThis.PolyglotLT={fillCards,page,mount,section,table,has,results,tests:l=>(TESTS[l]||[]).filter(t=>rounds(l,t[0])).map(t=>({id:t[0],name:t[1],grade:t[2].grade}))};
 })();
