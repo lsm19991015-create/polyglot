@@ -37,12 +37,13 @@ function home(){
 function today(code){
  if(code!=="ja")globalThis.KotobaStudio?.ensure(code);
  const st=streak(),nb=nextBadge(),due=dueCount(),goal=state.settings.days,wk=weekCount(),cardsN=Object.keys(state.cards).length,d=new Date();
+ const hw=globalThis.PolyglotHomework?.open()||[];
  const task=(href,icon,k,t,done)=>'<a class="task'+(done?" done":"")+'" href="'+attr(href)+'"><span class="task-icon">'+ic(done?"check":icon,18)+'</span><span class="grow"><b>'+k+'</b><small>'+t+'</small></span>'+ic("chev",15)+'</a>';
  return '<header class="page-head"><div><h1>오늘의 학습</h1></div><span class="today-date">'+d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일 '+"일월화수목금토"[d.getDay()]+'요일</span></header>'+nextCard(code)+
  '<div class="today-grid"><section class="panel today-tasks">'+
   task("#review","repeat","복습하기",cardsN?(due?"카드 "+due+"장":"오늘 복습을 마쳤습니다"):"저장한 카드가 없습니다",cardsN>0&&!due)+
   task("#studio/"+(code==="ja"?"":code+"/")+"words","list","단어 익히기","오늘의 단어 10개",false)+
-  task("#practice/"+code,"headphones","연습하기","회화, 듣기, 읽기",false)+'</section>'+
+  task("#practice/"+code,"headphones","연습하기","회화, 듣기, 읽기",false)+(hw.length?task("#homework","pen","숙제","남은 숙제 "+hw.length+"개",false):"")+'</section>'+
  '<a class="panel hm-week" href="#records" aria-label="나의 성장 보기"><span class="hm-streak">'+FLAME+'<span><small>연속 학습</small><b>'+st.now+'일</b></span></span>'+weekDots()+
   '<span class="hm-goal"><span>이번 주 목표</span><b>'+wk+' / '+goal+'일</b></span>'+(nb?'<span class="hm-badge">'+medal(nb)+'<span><small>다음 배지</small><b>'+nb.name+'</b></span><em>'+nb.n+' / '+nb.need+'</em></span>':'')+'</a></div>'+(globalThis.PolyglotLock?.progress?.(code)||"");
 }
@@ -57,7 +58,7 @@ function reviewMatches(){
 }
 function reviewList(){
  const list=reviewMatches(),today=todayKey();
- if(!list.length)return '<section class="empty-panel"><span>'+ic(Object.keys(state.cards).length?"search":"bookmarked",34)+'</span>'+(Object.keys(state.cards).length?'<h2>조건에 맞는 카드가 없습니다</h2><p>다른 언어나 종류를 골라 보세요.</p>':'<h2>아직 복습 카드가 없습니다</h2><p>교재와 레슨의 단어 옆 책갈피를 누르면 여기에 저장됩니다. 레슨 확인 문제에서 틀린 항목도 자동으로 모입니다.</p>'+link("학습하러 가기",LANG_CODES.includes(state.settings.lang)?state.settings.lang:"home"))+'</section>';
+ if(!list.length)return '<section class="empty-panel"><span>'+ic(Object.keys(state.cards).length?"search":"bookmarked",34)+'</span>'+(Object.keys(state.cards).length?'<h2>조건에 맞는 카드가 없습니다</h2><p>다른 언어나 종류를 골라 보세요.</p>':'<h2>아직 복습 카드가 없습니다</h2><p>교재와 레슨의 단어 옆 책갈피를 누르면 여기에 저장됩니다. 교재, 시험, 레슨에서 틀린 문제도 자동으로 모입니다.</p>'+link("학습하러 가기",LANG_CODES.includes(state.settings.lang)?state.settings.lang:"home"))+'</section>';
  return '<section class="panel list-panel">'+list.slice(0,reviewLimit).map(([k,v])=>{const c=cardLang(v),st=Math.min(4,v.stage||0);
   return '<div class="review-row"'+(c==="ja"?'':' data-no-furi')+'><i class="stage-dot" style="background:'+STAGES[st][1]+'" title="'+STAGES[st][0]+'"></i><div class="grow"><b'+(v.type==="word"?' lang="'+LMETA[c].attr+'"':'')+'>'+esc(v.front)+'</b><p>'+esc(v.back)+'</p><small><span>'+(v.type==="word"?"표현":"오답")+'</span> · '+(v.due<=today?'<span class="due-now">오늘 복습</span>':'<span>'+esc(v.due)+' 복습 예정</span>')+'</small></div>'+(v.type==="word"?cardAudio(v):"")+'<button class="round" data-remove="'+attr(k)+'" aria-label="카드 삭제">'+ic("close",15)+'</button></div>';}).join("")+'</section>'+
   (list.length>reviewLimit?'<button class="btn more-btn" data-do="review-more">더 보기</button>':'');
@@ -98,8 +99,8 @@ function reviewSession(){
  if(r.index>=r.keys.length)return '<section class="empty-panel rv-end"><span>'+ic("check",34)+'</span><h1>오늘의 복습을 마쳤습니다</h1><p>카드 '+r.total+'장 가운데 '+r.known+'장을 바로 기억했습니다.</p>'+(r.missed.size?'<p><span>다시 연습한 카드 '+r.missed.size+'장은 내일 또 나옵니다.</span></p>':'')+'<div class="group"><button class="btn" data-do="review-end">복습 노트로</button><a class="btn primary" href="#home">오늘의 학습으로 '+ic("arrow",15)+'</a></div></section>';
  const key=r.keys[r.index],card=state.cards[key],c=cardLang(card),word=card.type==="word",next=[1,3,7,14,30][Math.min(4,(card.stage||0)+1)],good=r.missed.has(key)?1:next;
  return '<div class="rv-run"><div class="rv-run-top"><button class="round" data-do="review-end" aria-label="복습 그만하기" title="복습 그만하기">'+ic("close",16)+'</button><div class="bar" role="progressbar" aria-label="복습 진행" aria-valuemin="0" aria-valuemax="'+r.keys.length+'" aria-valuenow="'+r.index+'"><i style="width:'+Math.round(100*r.index/r.keys.length)+'%"></i></div><b>'+(r.index+1)+' / '+r.keys.length+'</b></div><h1 class="sr-only">카드 복습</h1>'+
- '<section class="panel flash rv-card"'+(c==="ja"?'':' data-no-furi')+'><span class="tag">'+esc(LMETA[c].name)+' · <span>'+(word?"표현":"오답")+'</span></span><h2'+(word?' lang="'+LMETA[c].attr+'"'+(r.show?'':' data-no-furi'):'')+'>'+esc(card.front)+'</h2>'+(word?cardAudio(card):'')+
- (r.show?'<div class="rv-answer">'+(card.reading&&card.reading!==card.front?'<p>'+esc(card.reading)+'</p>':'')+'<h3>'+esc(card.back)+'</h3>'+(card.reason?'<p>'+esc(card.reason)+'</p>':'')+'</div>':'<p class="rv-hint">뜻을 먼저 떠올려 보세요.</p>')+'</section>'+
+ '<section class="panel flash rv-card"'+(c==="ja"?'':' data-no-furi')+'><span class="tag">'+esc(LMETA[c].name)+' · <span>'+(word?"표현":"오답")+'</span></span><h2'+(word?'':' class="rv-q"'+(r.show?'':' data-no-furi'))+(word?' lang="'+LMETA[c].attr+'"'+(r.show?'':' data-no-furi'):'')+'>'+esc(card.front)+'</h2>'+(word?cardAudio(card):card.say?cardAudio({...card,front:card.say}):'')+
+ (r.show?'<div class="rv-answer">'+(card.reading&&card.reading!==card.front?'<p>'+esc(card.reading)+'</p>':'')+'<h3>'+esc(card.back)+'</h3>'+(card.reason?'<p>'+esc(card.reason)+'</p>':'')+(card.src?'<p><a class="text-link" href="#'+attr(card.src)+'">문제 있던 곳 보기'+ic("arrow",14)+'</a></p>':'')+'</div>':'<p class="rv-hint">뜻을 먼저 떠올려 보세요.</p>')+'</section>'+
  (r.show?'<div class="rv-rate"><button class="btn" data-rating="again"><b>다시</b><small>잠시 뒤 또 보기</small></button><button class="btn" data-rating="hard"><b>어려워요</b><small>1일 뒤</small></button><button class="btn primary" data-rating="good"><b>기억해요</b><small>'+good+'일 뒤</small></button></div>':'<div class="rv-rate one"><button class="btn primary" data-do="review-reveal">답 확인하기</button></div>')+
  '<p class="rv-keys">키보드: 스페이스로 답 보기, 1·2·3으로 평가</p></div>';
 }
@@ -204,6 +205,7 @@ function studyOf(route){
  if(p==="lesson"&&b)return LEVELS.includes(a)?["courses/"+a,"JLPT "+a]:[a,COURSES[a]?.[0]||""];
  if((p==="en"||p==="zh"||p==="ko")&&a&&b!=null&&/^\d+$/.test(b))return [p+"/"+a,LMETA[p].name+" 코스"];
  if(p==="lt"&&b&&c)return ["lt/"+a,"레벨 테스트"];
+ if(b&&c&&globalThis.PolyglotTools?.has(p)&&p!=="grammar")return [p==="words"&&d?p+"/"+a+"/"+b+"/"+c:p+"/"+a+"/"+b,PolyglotTools.tools[p][0]];
  if(p==="studio"){const x=["ko","en","zh"].includes(a)?[a+"/",b]:["",a];if(x[1]==="lesson")return ["studio/"+x[0]+"courses","장면 레슨"];}
  return null;
 }
@@ -217,7 +219,7 @@ let searchItems=[],searchShown=[],searchAt=0;
 function searchIndex(){
  const out=[],tr=t=>globalThis.PolyglotI18n?.tr?.(t)||t,add=(lang,k,t,route,icon,extra="")=>out.push({lang,k,t,route,icon,key:flat([lang?LMETA[lang].name+LMETA[lang].eng:"",k,t,tr(t),extra].join(" ")),head:flat(t)});
  for(const [r,i,t] of [["home","home","홈"],["review","bookmarked","복습 노트"],["records","chart","나의 성장"],["download","download","앱 설치"]])add("","메뉴",t,r,i);
- for(const c of LANG_CODES){for(const [r,i,t] of LANG_MENU[c])add(c,"메뉴",t,r,i);if(globalThis.PolyglotLT?.has(c))for(const t of PolyglotLT.tests(c))add(c,"레벨 테스트",t.name+" 레벨 테스트","lt/"+c+"/"+t.id,"target");}
+ for(const c of LANG_CODES){for(const [r,i,t] of LANG_MENU[c])add(c,"메뉴",t,r,i);if(globalThis.PolyglotLT?.has(c))for(const [k,v] of Object.entries(globalThis.PolyglotTools?.tools||{}))add(c,"연습",v[0],k+"/"+c,v[2]);if(globalThis.PolyglotLT?.has(c))for(const t of PolyglotLT.tests(c))add(c,"레벨 테스트",t.name+" 레벨 테스트","lt/"+c+"/"+t.id,"target");}
  for(const [k,b] of Object.entries(globalThis.PolyglotBookIndex||{})){
   add(b.lang,"교재",b.title,"book/"+k,"textbook");(b.titles||[]).forEach((t,i)=>add(b.lang,b.title,(i+1)+"과 · "+t,"book/"+k+"/"+(i+1),"textbook"));
   for(let i=1;i<=b.tests;i++)add(b.lang,b.title,"모의고사 "+i,"book/"+k+"/t"+i,"clock");}

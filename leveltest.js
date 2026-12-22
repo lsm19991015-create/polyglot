@@ -199,6 +199,7 @@ function submit(key){
  if(t.grades){rec.grade=0;for(const [g,s] of t.grades)if(total>=s)rec.grade=g;rec.pass=rec.grade>0;}
  else rec.pass=total>=t.pass&&groups.every(g=>g.s>=g.min);
  const all=state.lt||(state.lt={});(all[lang+"/"+id]||(all[lang+"/"+id]=[])).push(rec);
+ {let no=0;const list=[];ex.sections.forEach((s,si)=>s.exercises.forEach((x,qi)=>{no++;const p=run.a[si+"-"+qi];if(p!=null&&p!==x.answer)list.push([no,x,s.passages?.[x.passage]?.text]);}));globalThis.PolyglotWrong?.addTest(lang,"lt/"+lang+"/"+id+"/r"+n,list);}
  delete runs()[key];activity();persist();stopSpeech();
  location.hash="#lt/"+lang+"/"+id+"/r"+n;
 }

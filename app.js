@@ -6,7 +6,7 @@ function sidebar(route=""){
  const due=dueCount(),code=currentLang(route),place=menuPlace(route);
  const nav=([k,href,icon,t])=>'<a href="#'+href+'" class="nav-item '+(place===k?"active":"")+'" '+(place===k?'aria-current="page"':'')+'>'+ic(icon,19)+'<span>'+esc(t)+'</span>'+(k==="review"?'<em class="nav-badge"'+(due?'':' hidden')+'>'+(due>99?"99+":due)+'</em>':'')+'</a>';
  const admin=viewer?.role==="owner"?["admin","admin","list","회원 관리"]:viewer?.role==="teacher"?["admin","admin","list","학생 레벨"]:null;
- return '<aside id="sidebar" class="sidebar" aria-label="주 메뉴">'+langPick(code)+'<nav>'+mainMenu(code).map(nav).join("")+'</nav><div class="side-foot">'+(admin?nav(admin):'')+(globalThis.PolyglotApp?.inProgram()?'':nav(["download","download","download","앱 설치"]))+
+ return '<aside id="sidebar" class="sidebar" aria-label="주 메뉴">'+langPick(code)+'<nav>'+mainMenu(code).map(nav).join("")+'</nav><div class="side-foot">'+(admin?nav(admin)+(globalThis.PolyglotHomework?nav(["homework","homework","pen","숙제 관리"]):''):globalThis.PolyglotHomework?.any()?nav(["homework","homework","pen","숙제"]):'')+(globalThis.PolyglotApp?.inProgram()?'':nav(["download","download","download","앱 설치"]))+
  '<button type="button" class="nav-item" data-do="search">'+ic("search",19)+'<span>검색</span><kbd aria-hidden="true">Ctrl K</kbd></button><button type="button" class="nav-item" data-do="settings">'+ic("settings",19)+'<span>설정</span></button></div></aside>';
 }
 function render(scroll=true){
@@ -29,6 +29,8 @@ function render(scroll=true){
  else if((page==="en"||page==="zh")&&globalThis.KotobaLang)content=KotobaLang.page(page,a,b);
  else if(page==="book"&&globalThis.PolyglotBook)content=PolyglotBook.page(a,b,c);
  else if(page==="lt"&&globalThis.PolyglotLT)content=PolyglotLT.page(a,b,c);
+ else if(globalThis.PolyglotTools?.has(page))content=PolyglotTools.page(page,a,b,c,route.split("/")[4]);
+ else if(page==="homework"&&globalThis.PolyglotHomework)content=PolyglotHomework.page();
  else if(page==="script"&&globalThis.PolyglotScript)content=PolyglotScript.page(a,b);
  else if(page==="courses")content=courses(a);
  else if(page==="daily"||page==="business")content=coursePage(page);

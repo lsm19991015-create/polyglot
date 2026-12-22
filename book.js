@@ -92,12 +92,13 @@ const T=(lang,text,cls="")=>'<span class="bk-t'+(cls?" "+cls:"")+'" lang="'+BOOK
 const P=p=>p?'<span class="bk-p" lang="'+(p.match(/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/)?"zh-Latn":"ko-Latn")+'">'+esc(p)+'</span>':"";
 const K=(lang,k)=>k?'<span class="bk-k"'+EX(lang)+(showTrans?'':' hidden')+'>'+esc(k)+'</span>':"";
 const sayBtn=(lang,text,lbl="듣기")=>'<button type="button" class="round bk-say" data-bk-say="'+attr(text)+'" data-bk-lang="'+lang+'" aria-label="'+attr(lbl)+'" title="'+attr(lbl)+'">'+ic("volume",15)+'</button>';
-function sayText(lang,text){
- if(lang==="ja"){speak(text);return;}
- if(lang!=="ko"&&globalThis.KotobaLang){KotobaLang.say(text,lang);return;}
+/* rate: a slower or faster reading than the learner's own speed (tools.js). */
+function sayText(lang,text,rate){
+ if(lang==="ja"&&!rate){speak(text);return;}
+ if(lang!=="ko"&&!rate&&globalThis.KotobaLang){KotobaLang.say(text,lang);return;}
  if(!("speechSynthesis" in window)){toast("이 브라우저에서는 음성 재생을 지원하지 않습니다.");return;}
- stopSpeech();const u=new SpeechSynthesisUtterance(text);u.lang="ko-KR";
- const v=speechSynthesis.getVoices().find(x=>/^ko[-_]/i.test(x.lang));if(v)u.voice=v;u.rate=speechRate();speechSynthesis.speak(u);
+ const tag={ja:"ja-JP",ko:"ko-KR",en:"en-US",zh:"zh-CN"}[lang];stopSpeech();const u=new SpeechSynthesisUtterance(text);u.lang=tag;
+ const vs=speechSynthesis.getVoices(),v=vs.find(x=>x.lang.replace("_","-")===tag)||vs.find(x=>x.lang.toLowerCase().startsWith(lang));if(v)u.voice=v;u.rate=rate?Math.max(SPEED_MIN,rate*speechRate()):speechRate();speechSynthesis.speak(u);
 }
 function head(lang,level,title,sub,side=""){
  return '<nav class="bk-crumbs" aria-label="교재 위치"><a href="#book/'+lang+'">'+esc(LMETA[lang].name)+' 교재</a>'+(level?'<span>›</span><a href="#book/'+lang+'/'+level+'">'+(lang==="zh"?'':esc(BOOKS[lang].exam)+' ')+esc(label(lang,level))+'</a>':'')+'</nav>'+pageHead(title,sub,side);
@@ -245,7 +246,7 @@ const clock=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
 function submitTest(key,auto){
  if(submitted.has(key))return;submitted.add(key);
  const T=timers.get(key);if(T&&!T.end)T.end=Date.now();
- record(key+"#0",true);render(false);window.scrollTo(0,0);
+ record(key+"#0",true);missedTest(key);render(false);window.scrollTo(0,0);
  toast(auto?"시간이 끝나 자동으로 제출했습니다.":"제출했습니다. 틀린 문제와 해설을 확인하세요.");
 }
 function timerText(key,el,noAuto){
@@ -311,6 +312,16 @@ function page(lang,level,unit){
 }
 
 /* ---------- actions ---------- */
+/* Missed questions become review cards (wrong.js): one by one in units and reviews, all at once after a mock test. */
+function missed(base,i,j){
+ const [lang,level,no]=base.split("/"),bk=data(lang,level),u=/^\d+$/.test(no)?bk?.units.find(x=>x.no===Number(no)):bk?.reviews.find(x=>x.no===no),x=u?.exercises[i];
+ if(x&&j!==x.answer)globalThis.PolyglotWrong?.add(lang,"book/"+base,i+1,x,x.type==="reading"?u.reading?.text:"");
+}
+function missedTest(key){
+ const [lang,level,no]=key.split("/"),t=data(lang,level)?.tests.find(x=>x.no===no);if(!t)return;let n=0;const list=[];
+ t.sections.forEach((s,si)=>{const a=answers.get(key+"#"+si)||{};s.exercises.forEach((x,i)=>{n++;if(a[i]!=null&&a[i]!==x.answer)list.push([n,x,s.passages?.[x.passage]?.text]);});});
+ globalThis.PolyglotWrong?.addTest(lang,"book/"+key,list);
+}
 function record(key,force){
  /* A mock test is recorded when every section is answered. */
  const [base]=key.split("#");const parts=base.split("/");const [lang,level,no]=parts;const bk=data(lang,level);if(!bk)return;
@@ -330,6 +341,7 @@ document.addEventListener("click",e=>{
   const key=pick.dataset.bkKey,i=Number(pick.dataset.bkPick),j=Number(pick.dataset.bkOpt);
   const base=key.split("#")[0],exam=/\/t\d$/.test(base);if(exam&&submitted.has(base))return;
   const a=answers.get(key)||{};if(a[i]!=null&&!exam)return;a[i]=j;answers.set(key,a);record(key);
+  if(!exam)missed(base,i,j);
   const y=window.scrollY;render(false);window.scrollTo(0,y);return;
  }
  const reset=e.target.closest("[data-bk-reset]");
@@ -460,5 +472,5 @@ function nextBook(lang){
 }
 /* Mock tests of one book, from the index. */
 const testsOf=(lang,level)=>index()[lang+"/"+level]?.tests||0;
-globalThis.PolyglotBook={step,printDocs,nextBook,testsOf,glossPicker,setGloss,glossLang,GLOSS,page,progress,available,label,levels:l=>BOOKS[l]?.levels||[]};
+globalThis.PolyglotBook={data,ensure,say:sayText,step,printDocs,nextBook,testsOf,glossPicker,setGloss,glossLang,GLOSS,page,progress,available,label,levels:l=>BOOKS[l]?.levels||[]};
 })();
