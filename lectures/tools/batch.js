@@ -55,7 +55,7 @@ const seg = (pg, s) => pg.evaluate(async ([s, tl, B, U]) => {
   document.body.classList.toggle('reveal', !!s.reveal); document.querySelectorAll('.on').forEach(e => e.classList.remove('on'));
   for (const k of [].concat(s.h || [])) document.querySelectorAll(`[data-k="${k}"]`).forEach(e => e.classList.add('on'));
   const t = document.querySelector('.txt'), c = document.querySelector('.cap'), on = s.l === tl; c.classList.toggle('zhc', on); t.classList.toggle('zh', on); document.querySelector('.badge').textContent = on ? B : U;
-  t.style.fontSize = ''; t.innerHTML = s.c || s.s; let f = parseFloat(getComputedStyle(t).fontSize); while (t.scrollHeight > c.clientHeight - 8 && f > 24) { f -= 2; t.style.fontSize = f + 'px'; }
+  t.style.fontSize = ''; t.innerHTML = (s.c || s.s).replace(/[a-zü'’ -]*[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ][a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü'’ -]*/gi, x => tl === 'zh' ? `<span class="pn">${x}</span>` : x); let f = parseFloat(getComputedStyle(t).fontSize); while (t.scrollHeight > c.clientHeight - 8 && f > 24) { f -= 2; t.style.fontSize = f + 'px'; }
   await document.fonts.ready; await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r))); await document.fonts.ready;
   return t.scrollHeight > c.clientHeight - 8;
 }, [{ l: s.l, c: s.c, s: s.s, h: s.h, reveal: s.reveal }, lang, LANG.badge, UI.badge]);

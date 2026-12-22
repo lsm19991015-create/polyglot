@@ -27,6 +27,7 @@ h2:before{content:"";width:12px;height:52px;border-radius:6px;background:var(--z
 .cap .badge{flex:none;font-size:22px;font-weight:700;padding:8px 16px;border-radius:999px;background:#efece8;color:var(--mute)}
 .cap.zhc .badge{background:var(--zh);color:#fff}
 .cap.zhc .txt{font-size:44px;font-weight:600}
+.cap .txt .pn{font-family:"Pretendard Variable",sans-serif}
 .light{opacity:.45;font-weight:400}
 /* title */
 .title{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-left:40px}
