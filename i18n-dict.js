@@ -3851,4 +3851,8 @@ globalThis.POLYGLOT_I18N={
 "두 언어": {"en": "Two languages", "ja": "2つの言語", "zh": "两种语言"},
 "두 언어로 학습": {"en": "Study in two languages", "ja": "2つの言語で学習", "zh": "学习两种语言"},
 "프로그램 파일은 준비 중입니다. 지금은 아래 방법으로 브라우저에서 설치하면 똑같이 창으로 쓸 수 있습니다.": {"en": "The program file is being prepared. For now, install from the browser as shown below; it opens in its own window too.", "ja": "プログラムファイルは準備中です。今は下の方法でブラウザからインストールすると、同じように専用ウィンドウで使えます。", "zh": "程序文件准备中。目前可按下方方法从浏览器安装，同样会以独立窗口打开。"},
+"화면 모드": {"en": "Appearance", "ja": "表示モード", "zh": "外观"},
+"기기 설정": {"en": "Device", "ja": "端末に合わせる", "zh": "跟随设备"},
+"라이트": {"en": "Light", "ja": "ライト", "zh": "浅色"},
+"다크": {"en": "Dark", "ja": "ダーク", "zh": "深色"},
 };

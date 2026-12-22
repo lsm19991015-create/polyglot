@@ -32,6 +32,8 @@ main.enter{animation:enter .22s ease-out}
 .side-foot{flex:none;padding-top:10px;border-top:1px solid var(--line)}.side-foot .nav-item{min-height:36px;padding:6px 12px;font-size:13.5px;color:#6b726e}
 html[data-ui=ko] .tr-remote:not(.open) .tr-fab{display:none}.set-tr{display:inline-flex;align-items:center;gap:7px;padding:0;margin-top:14px;border:0;background:none;font-size:13.5px}
 
+.theme-field{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:4px}.theme-pick{display:flex;gap:3px;padding:3px;border-radius:10px;background:#f1efea}.theme-pick button{min-height:34px;padding:5px 13px;border:0;border-radius:8px;background:none;font-size:13.5px;font-weight:600;color:#5d655f}.theme-pick button.on{background:#fff;color:var(--red);box-shadow:0 1px 3px #24302b1f}
+
 /* ---------- today ---------- */
 .today-date{font-size:13px;color:var(--muted)}
 .next{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);overflow:hidden;border:1px solid var(--line);border-radius:18px;background:var(--paper)}

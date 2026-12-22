@@ -1,0 +1,7 @@
+/* Dark screen: what a colour change alone cannot do. Appended to dark.css by theme/build.cjs. */
+:root{color-scheme:dark}
+/* Pictures are drawn for a light page: a little dimmer on a dark one. */
+:is(.next-art,.lc-art,.road-image,.bk-art,.scene-thumb,.scene-banner,.scene-head,.ks-scene,.ks-art,.bk-cover) svg,.bk-lec-slot,.lec-start{filter:brightness(.86)}
+.medal{filter:brightness(.92)}.bw li:not(.got) .medal,.hm-badge .medal{opacity:.38}
+/* The chosen part of a switch is lighter than its track. */
+.theme-pick button.on,.acc-tabs button[aria-selected="true"],.sidebar .nav-item.active{background:#39434a}
