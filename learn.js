@@ -127,7 +127,7 @@ function reviewSession(){
  const r=reviewRun;while(r.index<r.keys.length&&!state.cards[r.keys[r.index]])r.index++;
  if(r.index>=r.keys.length)return '<section class="empty-panel rv-end"><span>'+ic("check",34)+'</span><h1>오늘의 복습을 마쳤습니다</h1><p>카드 '+r.total+'장 가운데 '+r.known+'장을 바로 기억했습니다.</p>'+(r.missed.size?'<p><span>다시 연습한 카드 '+r.missed.size+'장은 내일 또 나옵니다.</span></p>':'')+'<div class="group"><button class="btn" data-do="review-end">복습 노트로</button><a class="btn primary" href="#home">오늘의 학습으로 '+ic("arrow",15)+'</a></div></section>';
  const key=r.keys[r.index],card=state.cards[key],c=cardLang(card),word=card.type==="word",next=[1,3,7,14,30][Math.min(4,(card.stage||0)+1)],good=r.missed.has(key)?1:next;
- return '<div class="rv-run"><div class="rv-run-top"><button class="round" data-do="review-end" aria-label="복습 그만하기" title="복습 그만하기">'+ic("close",16)+'</button><div class="bar" role="progressbar" aria-label="복습 진행" aria-valuemin="0" aria-valuemax="'+r.keys.length+'" aria-valuenow="'+r.index+'"><i style="width:'+Math.round(100*r.index/r.keys.length)+'%"></i></div><b>'+(r.index+1)+' / '+r.keys.length+'</b></div><h1 class="sr-only">카드 복습</h1>'+
+ return '<div class="rv-run"><div class="rv-run-top"><button class="round" data-do="review-end" aria-label="복습 그만하기" title="복습 그만하기">'+ic("close",16)+'</button><div class="bar" role="progressbar" aria-label="복습 진행" aria-valuemin="0" aria-valuemax="'+r.keys.length+'" aria-valuenow="'+r.index+'"><i style="width:'+Math.round(100*r.index/r.keys.length)+'%"></i></div><b>'+(r.index+1)+' / '+r.keys.length+'</b>'+homeButton()+'</div><h1 class="sr-only">카드 복습</h1>'+
  '<section class="panel flash rv-card"'+(c==="ja"?'':' data-no-furi')+'><span class="tag">'+esc(LMETA[c].name)+' · <span>'+(word?"표현":"오답")+'</span></span><h2'+(word?'':' class="rv-q"'+(r.show?'':' data-no-furi'))+(word?' lang="'+LMETA[c].attr+'"'+(r.show?'':' data-no-furi'):'')+'>'+esc(card.front)+'</h2>'+(word?cardAudio(card):card.say?cardAudio({...card,front:card.say}):'')+
  (r.show?'<div class="rv-answer">'+(card.reading&&card.reading!==card.front?'<p>'+esc(card.reading)+'</p>':'')+'<h3>'+esc(card.back)+'</h3>'+(card.reason?'<p>'+esc(card.reason)+'</p>':'')+(card.src?'<p><a class="text-link" href="#'+attr(card.src)+'">문제 있던 곳 보기'+ic("arrow",14)+'</a></p>':'')+'</div>':'<p class="rv-hint">뜻을 먼저 떠올려 보세요.</p>')+'</section>'+
  (r.show?'<div class="rv-rate"><button class="btn" data-rating="again"><b>다시</b><small>잠시 뒤 또 보기</small></button><button class="btn" data-rating="hard"><b>어려워요</b><small>1일 뒤</small></button><button class="btn primary" data-rating="good"><b>기억해요</b><small>'+good+'일 뒤</small></button></div>':'<div class="rv-rate one"><button class="btn primary" data-do="review-reveal">답 확인하기</button></div>')+
@@ -222,7 +222,7 @@ document.addEventListener("toggle",e=>{const c=e.target.dataset?.rec;if(c)record
 function tabbar(route){
  const code=currentLang(route),due=dueCount(),place=menuPlace(route),on=["home","book","practice","review"].includes(place)?place:"menu";
  const a=(k,href,icon,t,extra="")=>'<a href="#'+href+'" class="'+(on===k?"on":"")+'"'+(on===k?' aria-current="page"':'')+'>'+ic(icon,22)+'<span>'+t+'</span>'+extra+'</a>';
- return '<nav class="tabs-bottom" aria-label="빠른 메뉴">'+a("home",code,"home","오늘")+a("book","book/"+code,"textbook","교재")+a("practice","practice/"+code,"headphones","연습")+a("review","review","repeat","복습",'<em class="nav-badge"'+(due?'':' hidden')+'>'+(due>99?"99+":due)+'</em>')+
+ return '<nav class="tabs-bottom" aria-label="빠른 메뉴">'+a("home",code,"home","홈")+a("book","book/"+code,"textbook","교재")+a("practice","practice/"+code,"headphones","연습")+a("review","review","repeat","복습",'<em class="nav-badge"'+(due?'':' hidden')+'>'+(due>99?"99+":due)+'</em>')+
  '<button type="button" data-do="menu" class="'+(on==="menu"?"on":"")+'" aria-controls="sidebar" aria-expanded="false">'+ic("menu",22)+'<span>전체</span></button></nav>';
 }
 /* Study mode: units, lessons and tests hide the menu; a slim bar leads back to the list they belong to.
@@ -238,7 +238,9 @@ function studyOf(route){
  if(p==="studio"){const x=["ko","en","zh"].includes(a)?[a+"/",b]:["",a];if(x[1]==="lesson")return ["studio/"+x[0]+"courses","장면 레슨"];}
  return null;
 }
-const studyBar=s=>'<header class="study-bar"><a href="#'+attr(s[0])+'" class="study-back">'+ic("left",18)+'<span>'+esc(s[1])+'</span></a><button class="spd-chip" data-do="speed" aria-label="듣기 속도" aria-expanded="false" aria-controls="spd-pop">'+ic("volume",16)+'<span class="spd-chip-val">'+speechRate().toFixed(1)+'×</span></button></header>';
+/* Study mode has no menu, so its bar and a running review carry a way home (the home of the language being studied). */
+const homeButton=()=>'<a href="#'+currentLang(currentRoute)+'" class="study-home" aria-label="홈으로" title="홈으로">'+ic("home",18)+'</a>';
+const studyBar=s=>'<header class="study-bar"><a href="#'+attr(s[0])+'" class="study-back">'+ic("left",18)+'<span>'+esc(s[1])+'</span></a><span class="study-side">'+homeButton()+'<button class="spd-chip" data-do="speed" aria-label="듣기 속도" aria-expanded="false" aria-controls="spd-pop">'+ic("volume",16)+'<span class="spd-chip-val">'+speechRate().toFixed(1)+'×</span></button></span></header>';
 /* Only one language menu or none is open; a click elsewhere closes it. */
 document.addEventListener("click",e=>{document.querySelectorAll(".lang-pick[open]").forEach(x=>{if(!x.contains(e.target)||e.target.closest("a"))x.open=false;});});
 

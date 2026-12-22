@@ -833,6 +833,8 @@ details.bk-part summary em.full{color:color-mix(in oklab,var(--green) 56%,#fff)}
 .tabs-bottom>*{border:0;background:none;color:#9aa09c}
 .tabs-bottom .on{color:color-mix(in oklab,var(--red) 56%,#fff)}
 }
+.study-home{border:1px solid var(--line);background:var(--paper);color:#b3bbb9}
+.study-home:hover{color:color-mix(in oklab,var(--red) 56%,#fff)}
 .gv{border:1px solid var(--line)}
 .gv input{border:1px solid var(--line);background:transparent;color:inherit}
 .gv-list small{color:var(--muted)}

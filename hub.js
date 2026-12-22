@@ -32,7 +32,7 @@ function langOfRoute(route){
 function currentLang(route){return langOfRoute(route)||(LANG_CODES.includes(state.settings.lang)?state.settings.lang:"ja");}
 /* The menu is the same seven places in every language; what they open depends on the language chosen above them. */
 const COURSE_HOME={ja:"courses",ko:"studio/ko/courses/topik",en:"en/courses",zh:"zh/courses"};
-const mainMenu=code=>[["home",code,"home","오늘"],["book","book/"+code,"textbook","교재"],["course",COURSE_HOME[code],"map","코스"],["practice","practice/"+code,"headphones","연습"],...(globalThis.PolyglotLT?.has(code)?[["lt","lt/"+code,"target","레벨 테스트"]]:[]),["review","review","repeat","복습"],["records","records","chart","성장"]];
+const mainMenu=code=>[["home",code,"home","홈"],["book","book/"+code,"textbook","교재"],["course",COURSE_HOME[code],"map","코스"],["practice","practice/"+code,"headphones","연습"],...(globalThis.PolyglotLT?.has(code)?[["lt","lt/"+code,"target","레벨 테스트"]]:[]),["review","review","repeat","복습"],["records","records","chart","성장"]];
 /* The menu place a route belongs to. */
 function menuPlace(route){
  const [p,a,b,c]=route.split("/");
