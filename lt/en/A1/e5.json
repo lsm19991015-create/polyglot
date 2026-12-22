@@ -1,0 +1,757 @@
+{
+ "n": 5,
+ "sections": [
+  {
+   "id": "lc",
+   "name": "Listening (LC)",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 아이들이 바닷가에서 모래성을 쌓고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 1,
+     "explain": "아이들이 모래성을 쌓는 모습이므로 (B) 'Some children are building a sand castle.'이 정답입니다. 'Some children are swimming in the sea.'는 바닷가에서 있을 법한 일이지만 아이들이 헤엄치고 있지는 않습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) Some children are swimming in the sea."
+      },
+      {
+       "s": "W",
+       "t": "(B) Some children are building a sand castle."
+      },
+      {
+       "s": "M",
+       "t": "(C) A man is painting a boat."
+      },
+      {
+       "s": "W",
+       "t": "(D) A girl is eating ice cream at a table."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 신발 끈을 묶고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 3,
+     "explain": "여자가 신발 끈을 묶는 모습이므로 (D) 'A woman is tying her shoes.'가 정답입니다. 'A man is cleaning his boots.'는 신발과 관련 있지만 사람과 동작이 모두 다릅니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) A woman is washing her hair."
+      },
+      {
+       "s": "W",
+       "t": "(B) A man is cleaning his boots."
+      },
+      {
+       "s": "M",
+       "t": "(C) A woman is trying on a hat."
+      },
+      {
+       "s": "W",
+       "t": "(D) A woman is tying her shoes."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 남자 두 명이 함께 소파를 옮기고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 0,
+     "explain": "두 남자가 소파를 옮기는 모습이므로 (A) 'Two men are carrying a sofa.'가 정답입니다. 'Two men are sitting on a sofa.'는 사람과 물건은 같지만 앉아 있는 것이 아닙니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) Two men are carrying a sofa."
+      },
+      {
+       "s": "W",
+       "t": "(B) Two men are sitting on a sofa."
+      },
+      {
+       "s": "M",
+       "t": "(C) A man is fixing a door."
+      },
+      {
+       "s": "W",
+       "t": "(D) Two women are cleaning the floor."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "I like it cold.",
+      "It's a new fridge.",
+      "Yes, there's a little.",
+      "At the supermarket."
+     ],
+     "answer": 2,
+     "explain": "우유가 있는지 묻고 있으므로 'Yes, there's a little.'(조금 있어요)이 정답입니다. 'At the supermarket.'은 우유를 사는 곳을 말할 뿐 있는지에 답하지 않습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Is there any milk in the fridge?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "My husband did.",
+      "Chicken and onions.",
+      "At lunchtime.",
+      "It's very hot."
+     ],
+     "answer": 0,
+     "explain": "누가(Who) 만들었는지 묻고 있으므로 'My husband did.'가 정답입니다. 'Chicken and onions.'는 수프에 든 재료를 말하므로 What에 맞는 답입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Who made this soup?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "On Monday night.",
+      "Yes, I washed my hands.",
+      "They're very soft.",
+      "There's a laundry shop on the corner."
+     ],
+     "answer": 3,
+     "explain": "어디에서(Where) 빨 수 있는지 묻고 있으므로 'There's a laundry shop on the corner.'가 정답입니다. 'Yes, I washed my hands.'는 wash를 반복했을 뿐입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Where can I wash these blankets?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Because it was sunny.",
+      "That sounds fun.",
+      "No, I didn't go.",
+      "The monkey is small."
+     ],
+     "answer": 1,
+     "explain": "Why don't we ~?는 '~하는 게 어때요?'라는 제안이므로 'That sounds fun.'(재미있겠네요)이 정답입니다. 'Because it was sunny.'는 Why를 이유 질문으로 착각한 답입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Why don't we go to the zoo on Sunday?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "No, I'm from Spain.",
+      "The city is very big.",
+      "Yes, they're near the door.",
+      "It was a long flight."
+     ],
+     "answer": 2,
+     "explain": "도시 엽서가 있는지 묻고 있으므로 있다며 위치를 알려 주는 'Yes, they're near the door.'가 정답입니다. 'The city is very big.'은 city를 반복했을 뿐 엽서가 있는지에 답하지 않습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Do you have any postcards of the city?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "At the end of this month.",
+      "It has three bedrooms.",
+      "Near the river.",
+      "With a big truck."
+     ],
+     "answer": 0,
+     "explain": "언제(When) 이사하는지 묻고 있으므로 'At the end of this month.'가 정답입니다. 'Near the river.'는 새 집의 위치라서 Where에 맞는 답입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "When are you moving to your new house?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "The dog food is over there.",
+      "It's a small pet shop.",
+      "I walked to work.",
+      "Thanks. He loves people."
+     ],
+     "answer": 3,
+     "explain": "개가 붙임성이 좋다는 칭찬에 고마워하는 'Thanks. He loves people.'가 정답입니다. 'The dog food is over there.'는 dog를 반복했지만 칭찬에 대한 응답이 아닙니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Your dog is very friendly."
+      }
+     ]
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow long should the man cook the pizza?",
+     "options": [
+      "For fifteen minutes",
+      "For fifty minutes",
+      "For two minutes",
+      "For five minutes"
+     ],
+     "answer": 0,
+     "explain": "여자가 'For fifteen minutes.'라고 하므로 'For fifteen minutes'가 정답입니다. 'For fifty minutes'는 발음이 비슷한 fifteen과 fifty를 헷갈리게 한 함정이고, 'For two minutes'는 다 구운 뒤 기다리는 시간입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "How do I cook this frozen pizza?"
+      },
+      {
+       "s": "W",
+       "t": "Take it out of the box and put it in the oven."
+      },
+      {
+       "s": "M",
+       "t": "For how long?"
+      },
+      {
+       "s": "W",
+       "t": "For fifteen minutes. Then wait two minutes and cut it."
+      }
+     ],
+     "k": "M: 이 냉동 피자는 어떻게 구워요? / W: 상자에서 꺼내서 오븐에 넣으세요. / M: 얼마 동안요? / W: 15분 동안요. 그다음 2분 기다렸다가 자르세요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat kind of book does the woman want?",
+     "options": [
+      "A book about trains",
+      "A book about cooking",
+      "A book about animals",
+      "A book about space"
+     ],
+     "answer": 2,
+     "explain": "여자가 'Do you have one about animals?'라고 묻고 있으므로 'A book about animals'가 정답입니다. 'A book about trains'는 점원이 권했지만 조카가 이미 가지고 있다고 했습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Hello. I am looking for a book for my nephew. He is six."
+      },
+      {
+       "s": "M",
+       "t": "How about this one? It is about a little train."
+      },
+      {
+       "s": "W",
+       "t": "He already has it. Do you have one about animals?"
+      },
+      {
+       "s": "M",
+       "t": "Yes, we do. Please come to the children's corner."
+      }
+     ],
+     "k": "W: 안녕하세요. 조카에게 줄 책을 찾고 있어요. 여섯 살이에요. / M: 이건 어떠세요? 작은 기차 이야기예요. / W: 그건 이미 있어요. 동물에 관한 책이 있나요? / M: 네, 있습니다. 어린이 코너로 오세요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhere will the man put the clock?",
+     "options": [
+      "In the kitchen",
+      "Next to the bed",
+      "On the desk",
+      "In the living room"
+     ],
+     "answer": 3,
+     "explain": "여자가 거실에 시계가 없으니 거기에 놓아 달라고 하므로 'In the living room'이 정답입니다. 'Next to the bed'는 시계가 아니라 램프를 놓을 곳입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Where should I put this new lamp?"
+      },
+      {
+       "s": "W",
+       "t": "Next to my bed, please."
+      },
+      {
+       "s": "M",
+       "t": "And this clock?"
+      },
+      {
+       "s": "W",
+       "t": "We don't have one in the living room. Please put it there."
+      }
+     ],
+     "k": "M: 이 새 램프는 어디에 둘까요? / W: 제 침대 옆에 놓아 주세요. / M: 이 시계는요? / W: 거실에 시계가 없어요. 거기에 놓아 주세요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the woman need the man's help?",
+     "options": [
+      "Her rabbit is sick.",
+      "She will visit her parents.",
+      "She is moving to a new home.",
+      "She has to work at night."
+     ],
+     "answer": 1,
+     "explain": "여자가 부모님 댁에 가서 토끼를 맡아 달라고 하므로 'She will visit her parents.'가 정답입니다. 'Her rabbit is sick.'은 토끼 이야기가 나오지만 아프다는 말은 없습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Can you take care of my rabbit next week? I will visit my parents."
+      },
+      {
+       "s": "M",
+       "t": "Sure. What does she eat?"
+      },
+      {
+       "s": "W",
+       "t": "Carrots and hay. I will leave a bag by the door."
+      },
+      {
+       "s": "M",
+       "t": "No problem. I will feed her every morning."
+      }
+     ],
+     "k": "W: 다음 주에 우리 토끼 좀 돌봐 줄 수 있어요? 부모님 댁에 가거든요. / M: 그럼요. 뭘 먹어요? / W: 당근과 건초요. 문 옆에 봉지를 둘게요. / M: 걱정 마세요. 매일 아침 먹이를 줄게요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat has the man already done?",
+     "options": [
+      "He asked for a repair.",
+      "He washed all the cups.",
+      "He bought a new dishwasher.",
+      "He cleaned the refrigerator."
+     ],
+     "answer": 0,
+     "explain": "전화했느냐는 말에 남자가 그렇다며 수리 기사가 내일 온다고 하므로 'He asked for a repair.'가 정답입니다. 'He washed all the cups.'는 싱크대에 컵이 가득하다고 했으므로 맞지 않습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "The sink in the office kitchen is full of cups."
+      },
+      {
+       "s": "M",
+       "t": "I know. The dishwasher is not working."
+      },
+      {
+       "s": "W",
+       "t": "Did you call anyone?"
+      },
+      {
+       "s": "M",
+       "t": "Yes. A repair person will come tomorrow morning."
+      }
+     ],
+     "k": "W: 사무실 탕비실 싱크대가 컵으로 가득해요. / M: 알아요. 식기세척기가 고장 났어요. / W: 누구한테 전화했어요? / M: 네. 수리 기사가 내일 아침에 올 거예요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the speakers buy on the way?",
+     "options": [
+      "Towels",
+      "Bottled water",
+      "Sunscreen",
+      "Sunglasses"
+     ],
+     "answer": 2,
+     "explain": "선크림이 없어서 가는 길에 사자고 하므로 'Sunscreen'이 정답입니다. 'Towels'는 여자가 이미 챙겼다고 했습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Are you ready for the beach?"
+      },
+      {
+       "s": "W",
+       "t": "Almost. I packed the towels and some water."
+      },
+      {
+       "s": "M",
+       "t": "What about sunscreen?"
+      },
+      {
+       "s": "W",
+       "t": "Oh, we do not have any. Let's buy some on the way."
+      }
+     ],
+     "k": "M: 바닷가 갈 준비 됐어요? / W: 거의요. 수건이랑 물은 챙겼어요. / M: 선크림은요? / W: 아, 없어요. 가는 길에 사요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat can people still do now?",
+     "options": [
+      "Swim in the sea",
+      "Ride in a boat",
+      "Go fishing",
+      "Play on the sand"
+     ],
+     "answer": 3,
+     "explain": "지금은 수영하지 말라고 하면서 모래 위에서는 놀 수 있다고 하므로 'Play on the sand'가 정답입니다. 'Swim in the sea'는 바람 때문에 하지 말라고 한 일입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Attention, please. The wind is getting very strong."
+      },
+      {
+       "s": "M",
+       "t": "Please do not swim now. You can still play on the sand."
+      },
+      {
+       "s": "M",
+       "t": "We will tell you when the water is safe again."
+      }
+     ],
+     "k": "안내 말씀드립니다. 바람이 아주 강해지고 있습니다. 지금은 수영하지 마세요. 모래 위에서는 계속 놀 수 있습니다. 물이 다시 안전해지면 알려 드리겠습니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will the writer do after the reading?",
+     "options": [
+      "Sell old books",
+      "Sign her books",
+      "Teach a writing class",
+      "Answer phone calls"
+     ],
+     "answer": 1,
+     "explain": "낭독 후에 책에 사인을 해 준다고 하므로 'Sign her books'가 정답입니다. 'Teach a writing class'는 작가라서 그럴듯하지만 수업 이야기는 없습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Hello, book lovers! This Saturday, writer Julia Fenn will visit Page Corner Books."
+      },
+      {
+       "s": "W",
+       "t": "She will read from her new book at two o'clock."
+      },
+      {
+       "s": "W",
+       "t": "After that, she will sign copies for her readers."
+      },
+      {
+       "s": "W",
+       "t": "The event is free."
+      }
+     ],
+     "k": "책을 사랑하는 여러분, 안녕하세요! 이번 토요일에 작가 Julia Fenn이 Page Corner 서점을 방문합니다. 2시에 새 책을 낭독합니다. 그 후 독자들에게 책에 사인해 드립니다. 행사는 무료입니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat should the listeners do with their food?",
+     "options": [
+      "Take it home every day",
+      "Put it on their desks",
+      "Write their names on it",
+      "Share it with others"
+     ],
+     "answer": 2,
+     "explain": "냉장고 음식에 이름을 적으라고 하므로 'Write their names on it'이 정답입니다. 'Take it home every day'는 매일 가져가라는 말이 없고, 이름 없는 음식만 버린다고 했습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Hi, everyone. Please put your name on your food in the office fridge."
+      },
+      {
+       "s": "W",
+       "t": "On Friday afternoon, I will clean the fridge."
+      },
+      {
+       "s": "W",
+       "t": "I will throw away any food with no name. Thank you."
+      }
+     ],
+     "k": "여러분, 안녕하세요. 사무실 냉장고에 넣는 음식에는 이름을 적어 주세요. 금요일 오후에 제가 냉장고를 청소합니다. 이름 없는 음식은 버리겠습니다. 감사합니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nHow much does it cost to wash a large dog?",
+     "options": [
+      "Five dollars",
+      "Twenty-five dollars",
+      "Fifteen dollars",
+      "Fifty dollars"
+     ],
+     "answer": 1,
+     "explain": "큰 개 목욕은 25달러라고 하므로 'Twenty-five dollars'가 정답입니다. 'Fifteen dollars'는 작은 개의 요금입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Does your dog need a bath? Visit Clean Tails on Willow Lane."
+      },
+      {
+       "s": "M",
+       "t": "We wash small dogs for fifteen dollars and large dogs for twenty-five dollars."
+      },
+      {
+       "s": "M",
+       "t": "This month, every dog gets a free toy."
+      }
+     ],
+     "k": "반려견에게 목욕이 필요한가요? Willow Lane의 Clean Tails를 찾아 주세요. 작은 개는 15달러, 큰 개는 25달러에 씻겨 드립니다. 이번 달에는 모든 개에게 장난감을 무료로 드립니다."
+    }
+   ]
+  },
+  {
+   "id": "rc",
+   "name": "Reading (RC)",
+   "group": "read",
+   "passages": [
+    {
+     "text": "To: Dylan Frost\nFrom: Nora Bell\nSubject: Moving day\n\nHi Dylan,\n\nThank you for offering to help me. I (1) ------- to my new apartment this Saturday. Please come at 9:00 a.m. The new place is not far, (2) ------- we can finish by noon. You do not need to carry the (3) ------- things, like my bed and desk. A moving company will take those. After we finish, I will buy lunch for (4) -------.\n\nNora",
+     "k": "받는 사람: Dylan Frost\n보낸 사람: Nora Bell\n제목: 이사하는 날\n\nDylan, 안녕하세요.\n\n도와주겠다고 해서 고마워요. 이번 토요일에 새 아파트로 이사해요. 오전 9시에 와 주세요. 새 집은 멀지 않아서 정오까지 끝낼 수 있어요. 침대와 책상 같은 무거운 것들은 옮기지 않아도 돼요. 그건 이삿짐 업체가 옮길 거예요. 다 끝나면 모두에게 점심을 살게요.\n\nNora"
+    },
+    {
+     "text": "BUBBLE HOUSE LAUNDRY\n\nWash it yourself: $4 for one machine\nDryer: $1 for 10 minutes\nWe wash for you: $2 per kilo (ready the next day)\n\nOpen 7:00 a.m. to 10:00 p.m. every day\nFree Wi-Fi\nPlease do not leave your clothes in the machines.",
+     "k": "Bubble House 빨래방\n\n직접 세탁: 세탁기 1대 4달러\n건조기: 10분에 1달러\n맡기는 세탁: 1킬로에 2달러 (다음 날 완료)\n\n매일 오전 7시~오후 10시 영업\n무료 와이파이\n세탁물을 기계 안에 두고 가지 마세요."
+    },
+    {
+     "text": "Kevin: Hi Rina. Are you still at the bookstore?\nRina: Yes, I'm paying now. Why?\nKevin: I'm in the office kitchen. We don't have any tea bags, and our visitors will come at three.\nRina: I can stop at the supermarket on my way back. Green tea?\nKevin: Yes, please. One box is enough.\nRina: OK. I'll be back before three.",
+     "k": "Kevin: Rina, 안녕하세요. 아직 서점에 있어요?\nRina: 네, 지금 계산 중이에요. 왜요?\nKevin: 저는 탕비실에 있는데 티백이 하나도 없어요. 3시에 손님들이 와요.\nRina: 돌아가는 길에 슈퍼마켓에 들를게요. 녹차요?\nKevin: 네, 부탁해요. 한 상자면 충분해요.\nRina: 알겠어요. 3시 전에 돌아갈게요."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMy brother ------- his own clothes on Sundays.",
+     "options": [
+      "washes",
+      "wash",
+      "washing",
+      "to wash"
+     ],
+     "answer": 0,
+     "explain": "주어가 3인칭 단수이고 on Sundays(일요일마다)의 반복되는 일이므로 'washes'가 정답입니다. 'washing'은 앞에 be동사가 있어야 합니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe puppy is sleeping ------- the sofa.",
+     "options": [
+      "of",
+      "to",
+      "on",
+      "from"
+     ],
+     "answer": 2,
+     "explain": "소파 '위에서' 자고 있으므로 'on'이 정답입니다. 'to'는 이동 방향을 나타내므로 sleeping과 어울리지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWould you like a ------- of coffee?",
+     "options": [
+      "sheet",
+      "slice",
+      "pair",
+      "cup"
+     ],
+     "answer": 3,
+     "explain": "커피를 세는 말은 'cup'(잔)입니다. 'slice'는 빵이나 케이크처럼 얇게 자른 것을 셀 때 씁니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe ------- to the lake last Saturday.",
+     "options": [
+      "drive",
+      "drove",
+      "driving",
+      "will drive"
+     ],
+     "answer": 1,
+     "explain": "last Saturday(지난 토요일)가 있으므로 drive의 과거형 'drove'가 정답입니다. 'will drive'는 앞으로의 일을 말합니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease don't ------- food on the kitchen table overnight.",
+     "options": [
+      "leaves",
+      "leaving",
+      "leave",
+      "left"
+     ],
+     "answer": 2,
+     "explain": "don't 뒤에는 동사원형을 쓰므로 'leave'가 정답입니다. 'left'는 leave의 과거형이라 don't 뒤에 올 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThis is the ------- house of the three.",
+     "options": [
+      "old",
+      "oldest",
+      "older",
+      "more old"
+     ],
+     "answer": 1,
+     "explain": "셋 중에서 '가장 오래된'이므로 최상급 'oldest'가 정답입니다. 'older'는 둘을 비교할 때 씁니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOur aunt made a big cake for -------.",
+     "options": [
+      "we",
+      "our",
+      "ours",
+      "us"
+     ],
+     "answer": 3,
+     "explain": "전치사 for 뒤에는 목적격이 오므로 'us'가 정답입니다. 'our'는 뒤에 명사가 있어야 합니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNancy ------- two cats since 2024.",
+     "options": [
+      "has had",
+      "has",
+      "is having",
+      "have"
+     ],
+     "answer": 0,
+     "explain": "since 2024(2024년부터 지금까지)는 현재완료와 함께 쓰므로 'has had'가 정답입니다. 'has'는 현재의 상태만 나타내어 since와 함께 쓰지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease clean the microwave ------- you use it.",
+     "options": [
+      "during",
+      "until",
+      "because of",
+      "after"
+     ],
+     "answer": 3,
+     "explain": "'사용한 뒤에' 닦아 달라는 뜻이므로 접속사 'after'가 정답입니다. 'during'은 전치사라서 뒤에 주어와 동사가 올 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nI washed the towels this morning, but they are not dry -------.",
+     "options": [
+      "already",
+      "yet",
+      "ago",
+      "soon"
+     ],
+     "answer": 1,
+     "explain": "부정문 끝에서 '아직'을 나타내는 말은 'yet'입니다. 'already'는 '이미, 벌써'라는 뜻이라 아직 마르지 않았다는 말과 맞지 않습니다."
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "am moving",
+      "moved",
+      "was moving",
+      "have moved"
+     ],
+     "answer": 0,
+     "explain": "this Saturday(이번 토요일)의 예정된 일이므로 현재진행형 'am moving'이 정답입니다. 'moved'는 이미 지난 일을 말합니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (2)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "but",
+      "because",
+      "or",
+      "so"
+     ],
+     "answer": 3,
+     "explain": "'멀지 않다'가 이유이고 '정오까지 끝낼 수 있다'가 결과이므로 'so'가 정답입니다. 'because'는 뒤에 이유가 올 때 씁니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (3)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "heavily",
+      "heaviness",
+      "heavy",
+      "weigh"
+     ],
+     "answer": 2,
+     "explain": "명사 things 앞에서 꾸며 주는 형용사 'heavy'가 정답입니다. 'heavily'는 부사라서 명사를 꾸밀 수 없습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (4)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "every",
+      "everyone",
+      "each of",
+      "other"
+     ],
+     "answer": 1,
+     "explain": "전치사 for 뒤에서 혼자 '모두'를 뜻하는 대명사 'everyone'이 정답입니다. 'every'는 뒤에 명사가 있어야 합니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow much is it to use a dryer for 20 minutes?",
+     "options": [
+      "$1",
+      "$4",
+      "$2",
+      "$10"
+     ],
+     "answer": 2,
+     "explain": "건조기는 10분에 1달러이므로 20분은 '$2'입니다. '$4'는 직접 세탁할 때 세탁기 1대의 요금입니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhen are the clothes ready if the shop washes them?",
+     "options": [
+      "In one hour",
+      "The next day",
+      "On the same evening",
+      "In one week"
+     ],
+     "answer": 1,
+     "explain": "'We wash for you' 옆에 'ready the next day'라고 적혀 있으므로 'The next day'가 정답입니다. 'On the same evening'은 당일 완료라는 말이 없습니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat are customers asked not to do?",
+     "options": [
+      "Use the free Wi-Fi",
+      "Come after 7:00 a.m.",
+      "Bring their own soap",
+      "Leave their clothes in the machines"
+     ],
+     "answer": 3,
+     "explain": "'Please do not leave your clothes in the machines.'라고 했으므로 'Leave their clothes in the machines'가 정답입니다. 'Use the free Wi-Fi'는 금지가 아니라 제공하는 서비스입니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhere is Rina when Kevin sends the first message?",
+     "options": [
+      "At a bookstore",
+      "In the office kitchen",
+      "At a supermarket",
+      "In a tea shop"
+     ],
+     "answer": 0,
+     "explain": "Kevin이 아직 서점에 있냐고 묻자 Rina가 그렇다고 하므로 'At a bookstore'가 정답입니다. 'In the office kitchen'은 Kevin이 있는 곳입니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat does Kevin need?",
+     "options": [
+      "New cups",
+      "A receipt",
+      "Tea bags",
+      "Some books"
+     ],
+     "answer": 2,
+     "explain": "'We don't have any tea bags'라고 하며 녹차 한 상자를 부탁하므로 'Tea bags'가 정답입니다. 'Some books'는 Rina가 서점에 있다는 점을 이용한 함정입니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat will happen at three o'clock?",
+     "options": [
+      "Visitors will arrive.",
+      "The bookstore will close.",
+      "Rina will leave the office.",
+      "Kevin will go to the supermarket."
+     ],
+     "answer": 0,
+     "explain": "Kevin이 'our visitors will come at three'라고 했으므로 'Visitors will arrive.'가 정답입니다. 'Kevin will go to the supermarket.'은 슈퍼마켓에 들르는 사람이 Rina이므로 틀립니다.",
+     "passage": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,908 @@
+{
+ "n": 5,
+ "sections": [
+  {
+   "id": "listen",
+   "name": "듣기",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "그러니까 너는 이번 달에 책을 한 권도 안 읽은 거구나.",
+      "소리로 듣는 책은 눈이 아파서 오랫동안 보기가 힘들어.",
+      "나는 출퇴근을 하지 않아서 그 책을 살 수가 없었어.",
+      "속도를 좀 늦추고 가벼운 책부터 들어 보면 괜찮을 거야."
+     ],
+     "answer": 3,
+     "explain": "He worries about losing the thread, so advice to slow down and start with light books answers him. 「눈이 아파서」 makes no sense for audiobooks.",
+     "explain_ja": "内容を聞き逃す心配への助言として、速度を落として軽い本から聞くのが合います。聞く本で「눈이 아파서」は不自然です。",
+     "explain_zh": "他担心听着走神漏掉内容，建议放慢速度、从轻松的书听起最合适。听书说「눈이 아파서」不合理。",
+     "explain_ko": "남자가 「내용을 놓칠 것 같아」라고 걱정했으므로 천천히, 가벼운 책부터 들어 보라는 조언이 알맞습니다. 듣는 책 때문에 눈이 아프다는 말은 맞지 않습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "요즘 바빠서 책 읽을 시간이 없다더니 한 달에 세 권이나 읽었다면서?"
+      },
+      {
+       "s": "여",
+       "t": "출퇴근길에 소리로 듣는 책을 이용해 봤더니 생각보다 금방 읽게 되더라고. 설거지할 때 틀어 놓기도 좋고."
+      },
+      {
+       "s": "남",
+       "t": "그래? 그럼 나도 한번 해 볼까? 그런데 듣다 보면 딴생각이 나서 내용을 놓칠 것 같아."
+      }
+     ],
+     "k": "M: You said you were too busy to read, yet I hear you read three books this month? W: I tried audiobooks on my commute and got through them faster than I expected. They're also good to play while doing the dishes. M: Really? Should I try? But I think my mind would wander and I'd miss things."
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "잘됐다. 그럼 오늘 당장 한 마리를 더 데려와야겠다.",
+      "그럼 내 생활에 맞는지 좀 더 따져 보고 결정해야겠다.",
+      "맞아, 그래서 내가 요즘 낮마다 산책을 시키고 있잖아.",
+      "아니야, 나는 원래 동물 털만 만져도 재채기가 나는걸."
+     ],
+     "answer": 1,
+     "explain": "His warning calls for reconsidering, so deciding after checking her lifestyle follows. She has no dog yet, so 「산책을 시키고 있잖아」 is impossible.",
+     "explain_ja": "心配を指摘されたので、生活に合うか考えてから決めるのが自然です。まだ飼っていないので「산책을 시키고 있잖아」はあり得ません。",
+     "explain_zh": "对方提醒了问题，所以回答再考虑是否适合自己的生活最自然。她还没养狗，「산책을 시키고 있잖아」不可能。",
+     "explain_ko": "혼자 오래 있으면 개가 힘들어한다는 말을 들었으므로 더 생각해 보겠다는 말이 알맞습니다. 여자는 아직 개를 키우지 않으므로 산책을 시키고 있다고 말할 수 없습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "나 강아지를 한 마리 키워 볼까 하는데 네 생각은 어때?"
+      },
+      {
+       "s": "남",
+       "t": "개를 키우면 좋은 점이야 많지. 그런데 너 일 때문에 하루에 열 시간 넘게 집을 비운다며?"
+      },
+      {
+       "s": "여",
+       "t": "응, 그렇기는 한데 그래도 퇴근하고 나서 많이 놀아 주면 되지 않을까?"
+      },
+      {
+       "s": "남",
+       "t": "글쎄, 개는 혼자 있는 시간이 길어지면 많이 힘들어한대."
+      }
+     ],
+     "k": "W: I'm thinking of getting a puppy. What do you think? M: There are certainly lots of good things about having a dog. But because of work, aren't you away from home more than ten hours a day? W: Yes, that's true, but still, wouldn't it be fine if I play with it a lot after work? M: Well, I hear dogs have a really hard time when left alone for long."
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "어떻게 불러 드리면 좋을지 본인에게 한번 여쭤보세요.",
+      "그러니까 앞으로는 이름만 편하게 부르시면 돼요.",
+      "나이가 많은 분은 직급이 저절로 올라갈 거예요.",
+      "아직 새로 온 분이 아무도 없어서 다행이네요."
+     ],
+     "answer": 0,
+     "explain": "Since he cannot decide alone, asking the person directly solves it. 「이름만 편하게」 would be rude to an older colleague.",
+     "explain_ja": "一人で決めにくいので、本人に聞くのが解決になります。年上を「이름만 편하게」呼ぶのは失礼です。",
+     "explain_zh": "他难以自己决定，直接问本人最能解决问题。对年长者「이름만 편하게」称呼很失礼。",
+     "explain_ko": "「제 마음대로 정하기가 좀 그렇네요」라고 했으므로 본인에게 물어보라는 말이 알맞습니다. 나이 많은 동료를 이름만 부르는 것은 예의에 어긋납니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "새로 들어온 분이 저보다 나이는 많은데 직급은 아래예요. 어떻게 불러야 할지 모르겠어요."
+      },
+      {
+       "s": "여",
+       "t": "보통 이름 뒤에 '씨'를 붙이거나 직급으로 부르는데, '씨'를 불편해하는 분도 있더라고요."
+      },
+      {
+       "s": "남",
+       "t": "그렇군요. 잘못 불렀다가는 처음부터 사이가 어색해질 수도 있으니까 제 마음대로 정하기가 좀 그렇네요."
+      }
+     ],
+     "k": "M: The new person is older than me but lower in rank. I don't know what to call them. W: Usually people add '-ssi' after the name or use the job title, but some are uncomfortable with '-ssi'. M: I see. If I get it wrong, things could be awkward from the start, so I'd rather not decide on my own."
+    },
+    {
+     "q": "다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "인쇄소에 메뉴판을 찾으러 간다.",
+      "재료를 냉장고에 넣어 정리한다.",
+      "결제기가 잘되는지 확인한다.",
+      "인쇄소에 전화해 시간을 묻는다."
+     ],
+     "answer": 2,
+     "explain": "The man says 「지금은 결제기부터 확인해 줘」. The menus are not ready until four, and he handles the ingredients himself.",
+     "explain_ja": "男性は「지금은 결제기부터 확인해 줘」と頼んでいます。メニューは4時以降で、材料は男性がしまいます。",
+     "explain_zh": "男子说「지금은 결제기부터 확인해 줘」。菜单要到四点，食材由男子自己放。",
+     "explain_ko": "남자가 「지금은 결제기부터 확인해 줘」라고 했습니다. 메뉴판은 네 시가 되어야 찾을 수 있고, 재료는 남자가 넣습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "사장님, 내일이 가게 문 여는 첫날인데 준비는 다 됐어요?"
+      },
+      {
+       "s": "남",
+       "t": "메뉴판은 인쇄소에 맡겼고 재료도 들어왔어. 그런데 카드 결제기를 아직 시험해 보지 못했네."
+      },
+      {
+       "s": "여",
+       "t": "제가 메뉴판을 찾으러 갔다 올까요?"
+      },
+      {
+       "s": "남",
+       "t": "그건 네 시나 돼야 된대. 지금은 결제기부터 확인해 줘. 그동안 내가 재료를 냉장고에 넣을게."
+      }
+     ],
+     "k": "W: Tomorrow is the shop's opening day. Is everything ready? M: The menus are at the printer and the ingredients have arrived. But I haven't tested the card reader yet. W: Shall I go pick up the menus? M: They won't be ready until four. For now check the card reader first. Meanwhile I'll put the ingredients in the fridge."
+    },
+    {
+     "q": "다음을 듣고 남자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "창고에서 색연필을 가져온다.",
+      "해설용 이어폰을 충전한다.",
+      "안내 데스크를 대신 지킨다.",
+      "아이들을 체험실로 데려간다."
+     ],
+     "answer": 0,
+     "explain": "He agrees with 「바로 다녀올게요」 to fetch pencils from the storeroom. The earphones are already checked, and the woman stays at the desk.",
+     "explain_ja": "男性は倉庫から色鉛筆を持ってくると「바로 다녀올게요」と答えています。イヤホンは確認済みです。",
+     "explain_zh": "男子回答「바로 다녀올게요」，去仓库拿彩色铅笔。耳机已经检查过，女子留在咨询台。",
+     "explain_ko": "여자가 창고의 색연필을 부탁하자 남자가 「바로 다녀올게요」라고 했습니다. 이어폰은 이미 확인했고 안내 데스크는 여자가 지킵니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "단체 관람을 오는 아이들이 삼십 분 뒤에 도착한대요."
+      },
+      {
+       "s": "여",
+       "t": "벌써요? 생각보다 일찍 오네요. 해설용 이어폰은 충전이 다 됐어요?"
+      },
+      {
+       "s": "남",
+       "t": "네, 아까 확인했어요. 그런데 체험실에 둘 색연필이 모자라요."
+      },
+      {
+       "s": "여",
+       "t": "창고에 남은 게 있을 거예요. 저는 안내 데스크를 비울 수 없으니까 좀 가져다줄래요?"
+      },
+      {
+       "s": "남",
+       "t": "네, 바로 다녀올게요."
+      }
+     ],
+     "k": "M: I hear the children's group will arrive in thirty minutes. W: Already? They're earlier than I expected. Are the guide earphones charged? M: Yes, I checked earlier. But we're short of colored pencils for the activity room. W: There should be spares in the storeroom. I can't leave the information desk, so could you bring them? M: Sure, I'll go right away."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "공사는 앞으로 한 달 동안 계속될 예정이다.",
+      "공사 중에도 놀이터의 일부는 이용할 수 있다.",
+      "잔디밭에서는 작은 개도 목줄을 해야 한다.",
+      "동쪽 잔디밭에는 울타리가 설치되어 있다."
+     ],
+     "answer": 2,
+     "explain": "「개의 크기에 관계없이 반드시 목줄을」 covers small dogs too. The work lasts two weeks, the whole playground is closed, and the lawn has no fence.",
+     "explain_ja": "「개의 크기에 관계없이 반드시 목줄을」とあるので小型犬も必要です。工事は二週間で、遊び場には入れず、芝生には柵がありません。",
+     "explain_zh": "「개의 크기에 관계없이 반드시 목줄을」说明小型犬也要拴绳。工程为期两周，期间不能进入游乐场，草坪没有围栏。",
+     "explain_ko": "「개의 크기에 관계없이 반드시 목줄을」 채워 달라고 했으므로 작은 개도 목줄을 해야 합니다. 공사는 이 주일 동안 하고, 그동안 놀이터에는 들어갈 수 없으며, 잔디밭에는 울타리가 없습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "해솔공원에서 안내 말씀드립니다. 내일부터 이 주일 동안 반려견 놀이터의 바닥을 바꾸는 공사를 합니다. 공사 기간에는 놀이터에 들어가실 수 없습니다. 대신에 공원 동쪽 잔디밭을 임시로 이용하실 수 있습니다. 다만 잔디밭에는 울타리가 없으므로 개의 크기에 관계없이 반드시 목줄을 채워 주시기 바랍니다."
+      }
+     ],
+     "k": "W: An announcement from Haesol Park. For two weeks from tomorrow, we will be replacing the ground surface of the dog playground. You cannot enter the playground during the work. Instead, you may temporarily use the lawn on the east side of the park. However, as the lawn has no fence, please be sure to keep your dog on a leash, whatever its size."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 아직 책장에 책을 갖다 놓은 적이 없다.",
+      "책을 가져갈 때 다른 책을 꼭 놓지 않아도 된다.",
+      "낙서가 조금 있는 책은 책장에 놓아도 괜찮다.",
+      "다 읽은 책은 관리 사무소에 가져다주어야 한다."
+     ],
+     "answer": 1,
+     "explain": "「그렇지는 않아」 answers whether leaving a book is required. She has already left two novels, and scribbled books are not allowed.",
+     "explain_ja": "本を置く必要があるかという問いに「그렇지는 않아」と答えています。女性はすでに2冊置き、落書き本は禁止です。",
+     "explain_zh": "对于是否必须放书，她回答「그렇지는 않아」。她已放了两本，有涂写的书不能放。",
+     "explain_ko": "꼭 놓고 와야 하느냐는 말에 「그렇지는 않아」라고 했습니다. 여자는 이미 소설 두 권을 놓았고, 낙서가 있는 책은 놓을 수 없습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "우리 아파트 일 층에 주민들이 책을 바꿔 보는 책장이 생겼더라."
+      },
+      {
+       "s": "여",
+       "t": "응, 지난달에 관리 사무소에서 빈 책장을 내놓으면서 생겼어. 나도 다 읽은 소설을 두 권 갖다 놓았어."
+      },
+      {
+       "s": "남",
+       "t": "책을 가져가려면 꼭 한 권을 놓고 와야 해?"
+      },
+      {
+       "s": "여",
+       "t": "그렇지는 않아. 그냥 읽고 제자리에 돌려놓아도 돼. 대신에 낙서가 있는 책은 놓으면 안 된대."
+      }
+     ],
+     "k": "M: I saw there's now a book-swap shelf on the first floor of our apartment building. W: Yes, it started last month when the management office put out an empty bookshelf. I put two novels I'd finished there. M: Do you have to leave a book to take one? W: No. You can just read it and put it back. But books with scribbles aren't allowed."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 지금 바로 병원에 데려가라고 말했다.",
+      "여자의 고양이는 요즘 물을 너무 많이 마신다.",
+      "여자는 물그릇을 이미 두 곳에 놓고 있었다.",
+      "여자는 물그릇을 밥그릇 옆에 두고 있었다."
+     ],
+     "answer": 3,
+     "explain": "She confirms 「나란히 놓았어요」. The man suggests another bowl first and a vet only if that fails.",
+     "explain_ja": "女性は「나란히 놓았어요」と答えています。病院はそれでも飲まない場合です。",
+     "explain_zh": "女子说「나란히 놓았어요」。男子建议先加一个水碗，还不喝才去医院。",
+     "explain_ko": "여자는 물그릇과 밥그릇을 「나란히 놓았어요」라고 했습니다. 병원은 그래도 안 마실 때 가 보라고 했습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "우리 고양이가 요즘 물을 거의 안 마셔서 걱정이에요. 날씨가 추워져서 그런 걸까요?"
+      },
+      {
+       "s": "남",
+       "t": "그럴 수도 있지만, 혹시 물그릇이 밥그릇 바로 옆에 있지 않아요? 그런 걸 싫어하는 고양이도 있대요."
+      },
+      {
+       "s": "여",
+       "t": "네, 나란히 놓았어요."
+      },
+      {
+       "s": "남",
+       "t": "그럼 좀 떨어진 곳에 하나 더 놓아 보세요. 그래도 안 마시면 병원에 가 보는 게 좋겠고요."
+      }
+     ],
+     "k": "W: I'm worried because our cat hardly drinks water these days. Is it because the weather has turned cold? M: It could be, but is the water bowl right next to the food bowl? Some cats don't like that. W: Yes, they're side by side. M: Then try putting another one a bit away. If it still doesn't drink, you'd better see a vet."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 회사를 그만둔 뒤에야 도마를 팔기 시작했다.",
+      "남자의 도마는 장터에 나간 첫날부터 아주 잘 팔렸다.",
+      "남자는 도마의 크기를 처음과 똑같이 만들고 있다.",
+      "남자는 가게를 열기 전에 주말 장터에서 도마를 팔았다."
+     ],
+     "answer": 3,
+     "explain": "He says 「일 년 동안 주말마다 장터에」 before quitting. Sales were poor at first, and he made the boards smaller.",
+     "explain_ja": "辞める前に「일 년 동안 주말마다 장터에」出ていました。最初は売れない日もあり、まな板を小さくしました。",
+     "explain_zh": "他辞职前「일 년 동안 주말마다 장터에」去卖。起初有时一个也卖不出去，后来把砧板做小了。",
+     "explain_ko": "남자는 바로 그만두지 않고 「일 년 동안 주말마다 장터에 나가서」 팔아 봤다고 했습니다. 처음에는 하나도 못 판 날도 있었고, 나중에 크기를 줄였습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "회사를 그만두고 나무 도마 가게를 여셨다면서요?"
+      },
+      {
+       "s": "남",
+       "t": "바로 그만둔 건 아니에요. 일 년 동안 주말마다 장터에 나가서 먼저 팔아 봤어요."
+      },
+      {
+       "s": "여",
+       "t": "그러다가 가게까지 여신 걸 보니 처음부터 반응이 좋았나 보네요."
+      },
+      {
+       "s": "남",
+       "t": "아니요, 처음에는 하나도 못 판 날도 있었어요. 손님들 의견을 듣고 크기를 줄였더니 단골이 생기더라고요."
+      }
+     ],
+     "k": "W: I hear you quit your job and opened a wooden cutting board shop? M: I didn't quit right away. For a year I first tried selling at weekend markets. W: Since you went on to open a shop, the response must have been good from the start. M: No, at first there were days I didn't sell a single one. After I listened to customers and made the boards smaller, I got regulars."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "안내를 시작한 뒤에 거친 말을 하는 전화가 늘었다.",
+      "앞으로 안내의 길이가 지금보다 짧아질 것이다.",
+      "보건소에 전화해도 이미 같은 안내를 들을 수 있다.",
+      "이 안내는 직원이 전화를 받은 다음에 나온다."
+     ],
+     "answer": 1,
+     "explain": "「길이는 줄이기로 했습니다」 means it will be shortened. Extending it to health centers is still a plan.",
+     "explain_ja": "「길이는 줄이기로 했습니다」とあります。保健所への拡大はまだ計画です。",
+     "explain_zh": "新闻说「길이는 줄이기로 했습니다」。扩展到保健所还只是计划。",
+     "explain_ko": "「길이는 줄이기로 했습니다」라고 했으므로 안내가 짧아집니다. 보건소로 확대하는 것은 아직 계획이고, 안내는 직원이 받기 전에 나옵니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "해솔시는 시청에 전화를 걸면 직원이 받기 전에 '상담원도 누군가의 가족입니다'라는 안내가 나오게 한 뒤 거친 말을 하는 전화가 줄었다고 밝혔습니다. 직원들도 일하기가 한결 편해졌다는 반응입니다. 시는 이 안내를 구청과 보건소로 확대할 계획입니다. 다만 안내가 길어 불편하다는 의견이 있어 길이는 줄이기로 했습니다."
+      }
+     ],
+     "k": "M: Haesol City says abusive calls have decreased since it began playing the message 'Our staff are someone's family too' before an employee answers calls to city hall. Employees also say their work has become much more comfortable. The city plans to extend it to district offices and health centers. However, because some said the message was too long, it will be shortened."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "이번 모임에서는 각자 다른 책을 소개했다.",
+      "이번에도 모두가 같은 책을 읽고 이야기했다.",
+      "책을 읽지 못한 사람은 참석할 수 없었다.",
+      "남자는 이번 모임에 처음으로 참석했다."
+     ],
+     "answer": 0,
+     "explain": "Instead of one shared book, 「각자 읽은 책을 오 분씩」 were introduced. Unprepared people could listen, and the man did not attend.",
+     "explain_ja": "同じ本の代わりに「각자 읽은 책을 오 분씩」紹介しました。準備できなくても聞くだけでよく、男性は参加していません。",
+     "explain_zh": "这次不是读同一本书，而是把「각자 읽은 책을 오 분씩」作介绍。没准备的人可以只听，男子没有参加。",
+     "explain_ko": "같은 책을 읽는 대신에 「각자 읽은 책을 오 분씩」 소개했다고 했습니다. 준비를 못 해도 들을 수 있었고, 남자는 참석하지 않았습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "이번 독서 모임은 어땠어?"
+      },
+      {
+       "s": "여",
+       "t": "재미있었어. 이번에는 다 같이 같은 책을 읽는 대신에 각자 읽은 책을 오 분씩 소개했거든."
+      },
+      {
+       "s": "남",
+       "t": "책을 못 읽고 가면 곤란했겠네."
+      },
+      {
+       "s": "여",
+       "t": "아니야, 준비를 못 한 사람은 듣기만 해도 됐어. 그래서 처음 온 사람도 두 명 있었어."
+      },
+      {
+       "s": "남",
+       "t": "그래? 그럼 부담이 없겠다. 다음에는 나도 데려가 줘."
+      }
+     ],
+     "k": "M: How was the book club this time? W: It was fun. Instead of all reading the same book, each person introduced a book for five minutes. M: It must have been awkward if you hadn't read one. W: No, those who weren't prepared could just listen. So there were even two newcomers. M: Really? Then there's no pressure. Take me next time."
+    },
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "박물관에 가면 전시물을 빠짐없이 모두 봐야 한다.",
+      "전시물의 사진을 찍어 두어야 오래 기억할 수 있다.",
+      "박물관에서는 몇 가지를 골라 깊이 보는 것이 좋다.",
+      "박물관은 사람이 적은 시간에 가는 것이 가장 좋다."
+     ],
+     "answer": 2,
+     "explain": "He chooses 「몇 가지만」 and stays long with them. Seeing everything is what he says causes forgetting.",
+     "explain_ja": "「몇 가지만」選んで長く見ると言っています。全部見ようとすることが忘れる原因です。",
+     "explain_zh": "他只挑「몇 가지만」长时间看。想全部看完正是记不住的原因。",
+     "explain_ko": "남자는 「몇 가지만 정해 놓고」 오래 봐야 제대로 남는다고 했습니다. 모두 보려는 것은 기억이 안 나는 까닭이라고 했습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "나는 박물관에 가면 전시물이 너무 많아서 다리만 아프고, 나올 때는 뭘 봤는지 기억이 안 나."
+      },
+      {
+       "s": "남",
+       "t": "처음부터 끝까지 다 보려고 하니까 그렇지. 나는 가기 전에 꼭 보고 싶은 것 몇 가지만 정해 놓고 그 앞에서 오래 머물러. 그래야 하나라도 제대로 남거든."
+      }
+     ],
+     "k": "W: When I go to a museum there's so much that my legs just hurt, and when I leave I can't remember what I saw. M: That's because you try to see everything from start to finish. Before I go, I pick just a few things I really want to see and stay in front of them a long time. That way at least something really stays with me."
+    },
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "친해지려면 처음 만난 날부터 말을 놓아야 한다.",
+      "후배에게는 아무리 친해도 높임말을 써야 한다.",
+      "어색해졌을 때는 당분간 말을 걸지 말아야 한다.",
+      "말을 놓기 전에 상대의 뜻을 먼저 물어야 한다."
+     ],
+     "answer": 3,
+     "explain": "She says he should have asked first: 「두 사람이 같이 정하는 거야」. She does not forbid casual speech altogether.",
+     "explain_ja": "先に相手に聞くべきで、「두 사람이 같이 정하는 거야」と言っています。タメ口を全面的に禁じてはいません。",
+     "explain_zh": "她认为应先问对方，「두 사람이 같이 정하는 거야」。并没有完全禁止用非敬语。",
+     "explain_ko": "여자는 「상대도 괜찮은지 먼저 물어봤어야지」라고 했습니다. 후배에게 늘 높임말을 써야 한다고 하지는 않았습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "동아리에 새로 들어온 후배하고 빨리 친해지려고 처음부터 말을 놓았는데 오히려 어색해진 것 같아. 그 뒤로 나를 피하는 눈치야."
+      },
+      {
+       "s": "여",
+       "t": "친해지고 싶은 마음은 알겠는데 상대도 괜찮은지 먼저 물어봤어야지. 후배는 싫어도 말하기 어려웠을 거야. 말을 놓는 건 한 사람이 아니라 두 사람이 같이 정하는 거야."
+      }
+     ],
+     "k": "M: I used casual speech from the start with a new junior member of our club to get close quickly, but it seems to have made things awkward. They seem to be avoiding me since. W: I understand wanting to get close, but you should have asked first whether they were comfortable. A junior would find it hard to say no. Dropping formal speech is decided by two people, not one."
+    },
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "가게를 열려면 지금 가장 인기 있는 것을 골라야 한다.",
+      "유행보다 자신이 오래 할 수 있는 일인지 따져야 한다.",
+      "창업을 하려면 회사를 먼저 그만두고 준비해야 한다.",
+      "디저트 가게는 손님이 줄을 설 때까지 기다려야 한다."
+     ],
+     "answer": 1,
+     "explain": "She warns that trends fade and says to check 「잘 알고 오래 할 수 있는 일인지」. Choosing what is hot now is what she advises against.",
+     "explain_ja": "流行はすぐ変わるので「잘 알고 오래 할 수 있는 일인지」考えるよう言っています。",
+     "explain_zh": "她说流行变得快，应先考虑是否「잘 알고 오래 할 수 있는 일」。追随热门正是她反对的。",
+     "explain_ko": "여자는 유행은 금방 바뀐다며 「잘 알고 오래 할 수 있는 일인지」부터 생각하라고 했습니다. 인기만 보고 따라 하는 것은 말리고 있습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "나 회사를 그만두면 요즘 사람들이 줄을 서서 먹는다는 디저트 가게를 해 보려고 해. 장사가 아주 잘된다더라."
+      },
+      {
+       "s": "여",
+       "t": "유행은 금방 바뀌잖아. 지금 인기가 있다고 무작정 따라 했다가 몇 달 만에 손님이 끊길 수도 있어. 네가 잘 알고 오래 할 수 있는 일인지부터 생각해 봐."
+      }
+     ],
+     "k": "M: When I quit my job I want to open one of those dessert shops people line up for these days. I hear business is great. W: Trends change quickly. If you blindly copy something just because it's popular now, customers could vanish in a few months. First think about whether it's something you know well and can do for a long time."
+    },
+    {
+     "q": "여자가 말하는 내용의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "낯선 개를 만나면 머리부터 부드럽게 쓰다듬어 줘야 한다.",
+      "개를 산책시킬 때는 사람이 없는 길을 골라서 다녀야 한다.",
+      "남의 개를 만지기 전에는 보호자의 허락을 구해야 한다.",
+      "어린아이가 있는 집에서는 개를 키우지 않는 것이 좋다."
+     ],
+     "answer": 2,
+     "explain": "Her key point is 「만지기 전에 반드시 보호자에게 물어봐야 해요」. She warns against reaching for the head first.",
+     "explain_ja": "「만지기 전에 반드시 보호자에게 물어봐야 해요」が中心です。頭から手を出すのは避けるべきです。",
+     "explain_zh": "核心是「만지기 전에 반드시 보호자에게 물어봐야 해요」。先摸头正是应避免的。",
+     "explain_ko": "여자는 「만지기 전에 반드시 보호자에게 물어봐야 해요」라고 강조했습니다. 머리를 먼저 만지면 개가 위협을 느낄 수 있습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "선생님, 개를 데리고 산책하다 보면 지나가던 사람이 갑자기 만지려고 해서 곤란하다는 분들이 많은데요."
+      },
+      {
+       "s": "여",
+       "t": "귀엽다고 손부터 내미는 거지만, 개는 낯선 손이 머리 위로 오면 위협을 느낄 수 있습니다. 만지기 전에 반드시 보호자에게 물어봐야 해요. 보호자도 안 된다고 말하는 것을 미안해하실 필요가 없습니다. 아이들에게도 이 순서를 미리 가르쳐 주시면 좋겠어요."
+      }
+     ],
+     "k": "M: Many owners say they're troubled when passersby suddenly try to touch their dog on walks. W: People reach out because it's cute, but a dog can feel threatened when a stranger's hand comes over its head. You must ask the owner before touching. Owners needn't feel sorry about saying no. I hope children are taught this order in advance too."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "낯선 손이 머리 위로 오면 개는 겁을 먹을 수 있다.",
+      "여자는 보호자가 거절하면 예의가 없는 것이라고 말한다.",
+      "남자는 개를 갑자기 만지는 사람은 거의 없다고 말한다.",
+      "여자는 아이들이 개를 절대 만져서는 안 된다고 말한다."
+     ],
+     "answer": 0,
+     "explain": "「위협을 느낄 수 있습니다」 matches being frightened. Owners may refuse, and children should learn to ask first.",
+     "explain_ja": "「위협을 느낄 수 있습니다」と一致します。飼い主は断ってもよく、子どもには聞く順序を教えます。",
+     "explain_zh": "与「위협을 느낄 수 있습니다」一致。主人可以拒绝，孩子应学会先询问。",
+     "explain_ko": "「낯선 손이 머리 위로 오면 위협을 느낄 수 있습니다」라고 했습니다. 보호자는 거절해도 되고, 아이들에게는 먼저 묻는 것을 가르치라고 했습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "선생님, 개를 데리고 산책하다 보면 지나가던 사람이 갑자기 만지려고 해서 곤란하다는 분들이 많은데요."
+      },
+      {
+       "s": "여",
+       "t": "귀엽다고 손부터 내미는 거지만, 개는 낯선 손이 머리 위로 오면 위협을 느낄 수 있습니다. 만지기 전에 반드시 보호자에게 물어봐야 해요. 보호자도 안 된다고 말하는 것을 미안해하실 필요가 없습니다. 아이들에게도 이 순서를 미리 가르쳐 주시면 좋겠어요."
+      }
+     ],
+     "k": "M: Many owners say they're troubled when passersby suddenly try to touch their dog on walks. W: People reach out because it's cute, but a dog can feel threatened when a stranger's hand comes over its head. You must ask the owner before touching. Owners needn't feel sorry about saying no. I hope children are taught this order in advance too."
+    },
+    {
+     "q": "여자가 만들려고 하는 것으로 알맞은 것을 고르십시오.",
+     "options": [
+      "똑같이 만든 옛 물건을 써 보는 체험 공간",
+      "유물의 설명을 소리로 들려주는 안내 기계",
+      "관람객이 진짜 유물을 직접 고쳐 보는 교실",
+      "옛날 물건과 비슷한 기념품을 파는 가게"
+     ],
+     "answer": 0,
+     "explain": "She wants a hands-on spot using 「똑같이 만든 물건」, so visitors can lift and try replicas.",
+     "explain_ja": "「똑같이 만든 물건」を実際に使ってみる体験の場を作ろうとしています。",
+     "explain_zh": "她想设一个用「똑같이 만든 물건」亲手体验的区域。",
+     "explain_ko": "여자는 진짜 유물 대신 「똑같이 만든 물건」을 직접 해 볼 수 있게 하자고 했습니다. 물건을 팔거나 고치는 곳은 아닙니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "팀장님, 이번 겨울 전시에 관람객이 직접 해 볼 수 있는 자리를 넣고 싶습니다."
+      },
+      {
+       "s": "남",
+       "t": "만지다가 유물이 상하면 어떡해요?"
+      },
+      {
+       "s": "여",
+       "t": "진짜 유물 대신에 똑같이 만든 물건을 쓸 거예요. 옛날 다리미를 들어 보면 설명을 읽지 않아도 얼마나 무거웠는지 알 수 있잖아요."
+      },
+      {
+       "s": "남",
+       "t": "좋기는 한데 사람이 몰리면 기다리는 시간이 길어질 텐데요."
+      },
+      {
+       "s": "여",
+       "t": "같은 물건을 서너 개씩 준비하겠습니다."
+      }
+     ],
+     "k": "W: I'd like to add a hands-on area to this winter's exhibition. M: What if artifacts get damaged by handling? W: We'll use exact replicas instead of real artifacts. If you lift an old iron, you know how heavy it was without reading the explanation. M: That's nice, but if people crowd in, waiting times will get long. W: We'll prepare three or four of each item."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 진짜 유물을 만질 수 있게 하려고 한다.",
+      "여자는 같은 물건을 하나씩만 준비하겠다고 한다.",
+      "남자는 기다리는 시간이 길어질까 걱정한다.",
+      "이번 전시는 여름 방학에 맞춰 열릴 예정이다."
+     ],
+     "answer": 2,
+     "explain": "He says 「기다리는 시간이 길어질 텐데요」. She will use replicas, several of each, for a winter exhibition.",
+     "explain_ja": "男性は「기다리는 시간이 길어질 텐데요」と心配しています。複製品を複数用意し、展示は冬です。",
+     "explain_zh": "男子担心「기다리는 시간이 길어질 텐데요」。用复制品、每样备几件，是冬季展。",
+     "explain_ko": "남자가 「기다리는 시간이 길어질 텐데요」라고 걱정했습니다. 여자는 복제한 물건을 서너 개씩 준비하겠다고 했고, 전시는 겨울에 열립니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "팀장님, 이번 겨울 전시에 관람객이 직접 해 볼 수 있는 자리를 넣고 싶습니다."
+      },
+      {
+       "s": "남",
+       "t": "만지다가 유물이 상하면 어떡해요?"
+      },
+      {
+       "s": "여",
+       "t": "진짜 유물 대신에 똑같이 만든 물건을 쓸 거예요. 옛날 다리미를 들어 보면 설명을 읽지 않아도 얼마나 무거웠는지 알 수 있잖아요."
+      },
+      {
+       "s": "남",
+       "t": "좋기는 한데 사람이 몰리면 기다리는 시간이 길어질 텐데요."
+      },
+      {
+       "s": "여",
+       "t": "같은 물건을 서너 개씩 준비하겠습니다."
+      }
+     ],
+     "k": "W: I'd like to add a hands-on area to this winter's exhibition. M: What if artifacts get damaged by handling? W: We'll use exact replicas instead of real artifacts. If you lift an old iron, you know how heavy it was without reading the explanation. M: That's nice, but if people crowd in, waiting times will get long. W: We'll prepare three or four of each item."
+    },
+    {
+     "q": "여자가 말하는 내용의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "사업을 시작할 때는 무엇보다 값을 싸게 정해야 한다.",
+      "값을 내리는 것보다 손님에게 믿음을 주는 것이 중요하다.",
+      "개를 산책시키는 일은 남에게 맡기지 말고 직접 해야 한다.",
+      "값을 자주 바꾸면 손님이 불안해하므로 조심해야 한다."
+     ],
+     "answer": 1,
+     "explain": "A low price brought few requests because owners were 「불안하다」. Once she eased that worry, requests grew even at a higher price, so trust mattered more.",
+     "explain_ja": "安くしても、飼い主が「불안하다」と感じて申し込みはほとんどありませんでした。その不安を減らすと、値上げしても申し込みが増えたので、信頼の方が大切だという話です。",
+     "explain_zh": "价格便宜却几乎没人申请，因为主人觉得「불안하다」。消除不安后，涨了价申请仍在增加，可见信任更重要。",
+     "explain_ko": "값이 싸도 보호자들이 「불안하다」고 느껴 신청이 거의 없었습니다. 불안을 덜어 주자 값을 올려도 신청이 늘었으므로 믿음이 더 중요하다는 이야기입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "오늘은 바쁜 사람들을 대신해 개를 산책시켜 주는 회사를 세운 청년 사업가를 만났습니다. 처음부터 잘되셨나요?"
+      },
+      {
+       "s": "여",
+       "t": "아니요. 처음에는 싼값만 내세웠는데 신청이 거의 없었어요. 이유를 물어봤더니 모르는 사람에게 개를 맡기기가 불안하다고 하시더라고요. 그래서 첫 산책은 보호자와 함께 나가고, 그다음부터는 산책하는 동안 사진과 위치를 계속 보내 드렸습니다. 그랬더니 값을 올렸는데도 신청이 꾸준히 늘고 있어요."
+      }
+     ],
+     "k": "M: Today we meet a young entrepreneur who founded a company that walks dogs for busy people. Did it go well from the start? W: No. At first I promoted only the low price, but there were hardly any requests. When I asked why, people said they felt uneasy about leaving their dog with a stranger. So we do the first walk together with the owner, and after that we keep sending photos and the location during each walk. Since then, even though I raised the price, requests have been growing steadily."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "이 회사는 처음부터 신청하는 사람이 아주 많았다.",
+      "여자는 산책이 모두 끝난 뒤에야 사진을 보내 준다.",
+      "여자는 손님을 모으려고 값을 전보다 더 내렸다.",
+      "첫 산책을 할 때는 보호자도 함께 나간다."
+     ],
+     "answer": 3,
+     "explain": "「첫 산책은 보호자와 함께 나가고」 matches. There were few requests at first, photos are sent during the walk, and the price was raised.",
+     "explain_ja": "「첫 산책은 보호자와 함께 나가고」と一致します。最初は申し込みがほとんどなく、写真は散歩中に送り、値段は上げました。",
+     "explain_zh": "与「첫 산책은 보호자와 함께 나가고」一致。起初几乎没人申请，照片是在遛狗途中发送的，价格是上调了。",
+     "explain_ko": "「첫 산책은 보호자와 함께 나가고」라고 했습니다. 처음에는 신청이 거의 없었고, 사진은 산책하는 동안 보내며, 값은 올렸습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "오늘은 바쁜 사람들을 대신해 개를 산책시켜 주는 회사를 세운 청년 사업가를 만났습니다. 처음부터 잘되셨나요?"
+      },
+      {
+       "s": "여",
+       "t": "아니요. 처음에는 싼값만 내세웠는데 신청이 거의 없었어요. 이유를 물어봤더니 모르는 사람에게 개를 맡기기가 불안하다고 하시더라고요. 그래서 첫 산책은 보호자와 함께 나가고, 그다음부터는 산책하는 동안 사진과 위치를 계속 보내 드렸습니다. 그랬더니 값을 올렸는데도 신청이 꾸준히 늘고 있어요."
+      }
+     ],
+     "k": "M: Today we meet a young entrepreneur who founded a company that walks dogs for busy people. Did it go well from the start? W: No. At first I promoted only the low price, but there were hardly any requests. When I asked why, people said they felt uneasy about leaving their dog with a stranger. So we do the first walk together with the owner, and after that we keep sending photos and the location during each walk. Since then, even though I raised the price, requests have been growing steadily."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "읽기",
+   "group": "read",
+   "passages": [
+    {
+     "text": "회사에서 후배에게 일을 부탁할 때 \"이거 해.\"라고 하면 명령처럼 들린다. 반대로 지나치게 돌려 말하면 무슨 일을 언제까지 해야 하는지 알기 어렵다. 그래서 나는 부탁할 때 이유와 기한을 함께 말하려고 한다. \"내일 회의에서 써야 해서 그러는데, 오늘 네 시까지 정리해 줄 수 있어요?\" 하는 식이다. 이렇게 하면 말이 부드러우면서도 내용은 (　　).",
+     "k": "At work, saying 'Do this' when asking a junior for help sounds like an order. On the other hand, if you are too roundabout, it's hard to know what must be done by when. So when I ask, I try to give the reason and the deadline together: 'I need it for tomorrow's meeting, so could you organize it by four today?' This way the words are gentle yet the content is clear."
+    },
+    {
+     "text": "초등학생 때 가 본 시립 박물관에 이십 년 만에 다시 갔다. 건물은 새로 고쳤지만 이 층 구석의 커다란 항아리는 그 자리에 그대로 있었다. 어린 나는 그 앞에서 항아리가 나보다 크다며 아버지의 손을 잡아끌었다. 이제는 내 가슴에도 닿지 않는 항아리를 보고 있으니 손을 꼭 잡아 주던 젊은 아버지가 떠올라 코끝이 찡해졌다. 나는 밖으로 나와 아버지께 전화를 걸었다.",
+     "k": "I went back after twenty years to the city museum I had visited as an elementary school pupil. The building had been renovated, but the huge jar in the corner of the second floor was still in its place. As a child I had tugged my father's hand in front of it, saying it was bigger than me. Looking now at a jar that doesn't even reach my chest, I remembered my young father holding my hand tight, and my nose tingled. I went outside and called him."
+    },
+    {
+     "text": "글을 소리 내어 읽으면 눈으로만 읽을 때보다 내용이 더 잘 기억된다는 연구들이 있다. 눈으로 보는 것에 더해 입을 움직이고 자기 목소리까지 듣게 되기 때문이다. 다만 소리 내어 읽으면 속도가 느려져서 긴 글 전체를 그렇게 읽기는 힘들다. 따라서 꼭 기억해야 하는 부분만 골라 소리 내어 읽는 것이 (　　).",
+     "k": "Some studies show that reading aloud helps you remember content better than reading with the eyes alone. This is because, in addition to seeing it, you move your mouth and even hear your own voice. However, reading aloud slows you down, so it is hard to read a whole long text that way. Therefore it is efficient to pick out only the parts you must remember and read them aloud."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n여럿이 함께 (　　) 도서관 책에는 밑줄을 긋지 말아야 한다.",
+     "options": [
+      "보는 바람에",
+      "보는 만큼",
+      "보았더니",
+      "보려거든"
+     ],
+     "answer": 1,
+     "explain": "「-는 만큼」 gives a ground: since many people share these books, one should not underline them.",
+     "explain_ja": "「-는 만큼」は根拠を表します。みんなで読む本だから線を引いてはいけません。",
+     "explain_zh": "「-는 만큼」表示理由：既然大家共用，就不该划线。",
+     "explain_ko": "앞의 내용이 뒤의 근거가 될 때 「-는 만큼」을 씁니다. 여럿이 함께 보는 책이므로 밑줄을 긋지 말아야 합니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n책을 많이 (　　) 모두 글을 잘 쓰게 되는 것은 아니다.",
+     "options": [
+      "읽느라고",
+      "읽다가도",
+      "읽는다고 해서",
+      "읽으려거든"
+     ],
+     "answer": 2,
+     "explain": "「-(으)ㄴ/는다고 해서」 with 「-는 것은 아니다」 says the expected result does not always follow: reading a lot does not make everyone a good writer.",
+     "explain_ja": "「-(으)ㄴ/는다고 해서」は「-는 것은 아니다」と一緒に使い、必ずそうなるとは限らないことを表します。たくさん読めば皆が文章上手になるわけではありません。",
+     "explain_zh": "「-(으)ㄴ/는다고 해서」与「-는 것은 아니다」搭配，表示不一定有预想的结果。并不是书读得多就都能写好文章。",
+     "explain_ko": "앞의 이유만으로 꼭 그렇게 되지는 않는다고 할 때 「-(으)ㄴ/는다고 해서」를 「-는 것은 아니다」와 함께 씁니다. 많이 읽어도 누구나 글을 잘 쓰게 되지는 않는다는 말입니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n박물관은 새 전시실을 (　　) 어린이들을 먼저 초대해 의견을 들었다.",
+     "options": [
+      "여는 탓에",
+      "열기는커녕",
+      "여는 통에",
+      "열기에 앞서"
+     ],
+     "answer": 3,
+     "explain": "「-기에 앞서」 means before doing something. The museum listened to children before opening the room.",
+     "explain_ja": "「-기에 앞서」は、ある事をする前にという意味です。展示室を開く前に子どもたちの意見を聞きました。",
+     "explain_zh": "「-기에 앞서」表示在做某事之前。博物馆在开放展厅之前先听取了孩子们的意见。",
+     "explain_ko": "어떤 일을 하기 전에 먼저 다른 일을 할 때 「-기에 앞서」를 씁니다. 전시실을 열기 전에 어린이들의 의견을 들은 것입니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n가게를 연 첫 달에는 손님이 너무 없어서 하루에 만 원(　　) 벌기 힘들었다.",
+     "options": [
+      "조차",
+      "이야말로",
+      "답게",
+      "치고"
+     ],
+     "answer": 0,
+     "explain": "「N조차」 takes the smallest, most basic case and means not even that. Earning even 10,000 won a day was hard.",
+     "explain_ja": "「N조차」は最も基本的なものを挙げて「〜さえも」という意味です。一日に一万ウォン稼ぐことさえ大変でした。",
+     "explain_zh": "「N조차」举出最基本的情况，表示“连……都”。一天连一万韩元都很难赚到。",
+     "explain_ko": "가장 기본이 되는 것까지도 안 된다고 할 때 「N조차」를 씁니다. 만 원이라는 적은 돈을 벌기도 힘들었다는 말입니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n책이 너무 두꺼워서 【읽을 엄두가 안 나요】.",
+     "options": [
+      "읽은 기억이 안 나요",
+      "읽을 필요를 못 느껴요",
+      "다 읽은 것이 믿기지 않아요",
+      "읽기 시작할 용기가 안 나요"
+     ],
+     "answer": 3,
+     "explain": "「너무 두꺼워서」 shows that the book looks too much to take on. 「-(으)ㄹ 엄두가 안 나다」 means not daring to start something. 「읽을 필요를 못 느껴요」 means feeling no need to read it, which is different.",
+     "explain_ja": "「너무 두꺼워서」から、本の厚さに気後れしていることが分かります。「-(으)ㄹ 엄두가 안 나다」は、始める勇気が出ないという意味です。「읽을 필요를 못 느껴요」は読む必要を感じないという意味なので違います。",
+     "explain_zh": "从「너무 두꺼워서」可知书太厚，让人不敢开始读。「-(으)ㄹ 엄두가 안 나다」表示没有勇气开始做某事。「읽을 필요를 못 느껴요」是觉得没有必要读，意思不同。",
+     "explain_ko": "「너무 두꺼워서」에서 책이 두꺼워 부담스러워함을 알 수 있습니다. 「-(으)ㄹ 엄두가 안 나다」는 어떤 일을 시작할 용기가 나지 않는다는 뜻입니다. 「읽을 필요를 못 느껴요」는 읽어야 할 이유가 없다는 말이어서 다릅니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n이 작은 박물관은 【큰 박물관 못지않게】 볼거리가 많다.",
+     "options": [
+      "큰 박물관만큼",
+      "큰 박물관과 달리",
+      "큰 박물관 대신에",
+      "큰 박물관을 빼고"
+     ],
+     "answer": 0,
+     "explain": "「N 못지않게」 means no less than N, so the small museum has as much to see. 「큰 박물관과 달리」 would mean the big one has little to see.",
+     "explain_ja": "「N 못지않게」はNに劣らずという意味で、小さい博物館も同じくらい見る物が多いということです。「큰 박물관과 달리」だと、大きい博物館は見る物が少ないことになります。",
+     "explain_zh": "「N 못지않게」表示不亚于N，即小博物馆的看点也一样多。「큰 박물관과 달리」则意味着大博物馆看点少。",
+     "explain_ko": "「N 못지않게」는 그것보다 부족하지 않다는 뜻이어서 「큰 박물관만큼」과 비슷합니다. 「큰 박물관과 달리」는 큰 박물관에는 볼거리가 적다는 말이 됩니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n그 사람은 말이 적지만 【차갑다기보다는】 조심스러운 편이에요.",
+     "options": [
+      "차가울 뿐만 아니라",
+      "차가운 것이 아니라",
+      "차갑기는 하지만",
+      "차가운 데다가"
+     ],
+     "answer": 1,
+     "explain": "「-다기보다는」 rejects one description in favor of another, like 「-(으)ㄴ 것이 아니라」. The others accept that the person is cold.",
+     "explain_ja": "「-다기보다는」は一方を否定して他方を言う表現です。他の選択肢は冷たいことを認めています。",
+     "explain_zh": "「-다기보다는」否定前者而肯定后者。其他选项都承认此人冷淡。",
+     "explain_ko": "「-다기보다는」은 앞의 말보다 뒤의 말이 더 맞다는 뜻입니다. 다른 보기들은 그 사람이 차갑다고 인정하는 말입니다."
+    },
+    {
+     "q": "다음은 무엇에 대한 글입니까? 알맞은 것을 고르십시오.\n읽고 싶은 책은 많은데 둘 곳이 없다면?\n얇고 가벼운 이 기계 한 대에 수천 권이 들어갑니다. 글자 크기도 내 마음대로!",
+     "options": [
+      "조립식 책꽂이",
+      "독서용 돋보기",
+      "전자책 단말기",
+      "휴대용 계산기"
+     ],
+     "answer": 2,
+     "explain": "A thin machine holding thousands of books with adjustable letters is an e-reader, not a bookshelf.",
+     "explain_ja": "数千冊が入り、文字の大きさを変えられる機械は電子書籍端末です。",
+     "explain_zh": "能装几千本书、可调字号的薄机器是电子书阅读器。",
+     "explain_ko": "「기계 한 대에 수천 권」이 들어가고 글자 크기를 바꿀 수 있는 것은 전자책 단말기입니다. 책꽂이는 기계가 아닙니다."
+    },
+    {
+     "q": "다음은 무엇에 대한 글입니까? 알맞은 것을 고르십시오.\n\"그거 하나 줘.\" 대신 \"이것 하나 주시겠어요?\"\n짧은 한마디가 일하는 사람의 하루를 바꿉니다.",
+     "options": [
+      "음식 남기지 않기",
+      "빠르게 결정하기",
+      "공손하게 주문하기",
+      "일자리 소개하기"
+     ],
+     "answer": 2,
+     "explain": "The notice asks customers to replace a blunt order with a polite one, out of respect for workers.",
+     "explain_ja": "ぶっきらぼうな注文を丁寧な言い方に変えようという内容です。",
+     "explain_zh": "呼吁顾客用客气的说法代替生硬的点单语气。",
+     "explain_ko": "반말 대신 「주시겠어요?」라고 말하자는 내용이므로 공손하게 주문하자는 글입니다. 음식이나 일자리에 대한 글은 아닙니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n[청년 창업 공간 '첫걸음' 입주자 모집]\n• 대상: 해솔시에 사는 만 39세 이하의 창업 준비생 (이미 가게를 하는 사람은 제외)\n• 지원: 사무 공간 1년 무료, 매달 한 번 전문가 상담\n• 전기·인터넷 요금은 본인 부담\n• 접수: 3월 2일~13일, 방문 접수만 가능",
+     "options": [
+      "지금 가게를 운영하는 사람도 지원할 수 있다.",
+      "사무 공간은 빌리는 값을 내지 않고 쓸 수 있다.",
+      "전기와 인터넷 요금은 시에서 대신 내 준다.",
+      "집에서 인터넷으로 신청서를 낼 수 있다."
+     ],
+     "answer": 1,
+     "explain": "「사무 공간 1년 무료」 matches. Electricity and internet bills are paid by the tenant, and applications must be made in person.",
+     "explain_ja": "「사무 공간 1년 무료」と一致します。電気・ネット代は自己負担で、申請は訪問のみです。",
+     "explain_zh": "与「사무 공간 1년 무료」一致。电费和网费自付，只接受现场申请。",
+     "explain_ko": "「사무 공간 1년 무료」라고 했습니다. 전기·인터넷 요금은 본인이 내고, 접수는 방문해서만 할 수 있습니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n해든 박물관이 근처 직장인을 위해 '점심 해설'을 시작했다. 매주 목요일 낮 열두 시 이십 분부터 이십 분 동안 유물을 하나만 골라 자세히 설명해 준다. 미리 신청하지 않아도 되고 입장료도 받지 않는다. 처음에는 열 명 정도가 모였으나 석 달이 지난 지금은 자리가 모자랄 정도이다. 이에 따라 박물관은 화요일에도 해설을 여는 방안을 검토하고 있다.",
+     "options": [
+      "점심 해설을 들으려면 미리 신청해야 한다.",
+      "화요일에도 점심 해설이 열리고 있다.",
+      "점심 해설을 듣는 사람이 점점 줄고 있다.",
+      "점심 해설에서는 한 번에 유물 하나만 다룬다."
+     ],
+     "answer": 3,
+     "explain": "「유물을 하나만 골라 자세히 설명해 준다」 matches. No sign-up is needed, attendance has grown, and Tuesday sessions are only under review.",
+     "explain_ja": "「유물을 하나만 골라 자세히 설명해 준다」と一致します。申し込みは不要で参加者は増えており、火曜の開催は検討中です。",
+     "explain_zh": "与「유물을 하나만 골라 자세히 설명해 준다」一致。无需提前报名，参加者越来越多，周二开讲还在研究中。",
+     "explain_ko": "「유물을 하나만 골라 자세히 설명해 준다」고 했습니다. 미리 신청할 필요가 없고 듣는 사람은 늘었으며, 화요일 해설은 아직 검토하는 중입니다."
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 그래서 작년에 독립하자마자 보호소에서 개 한 마리를 데려왔다.\n(나) 그래도 퇴근길에 꼬리를 흔들며 반기는 모습을 보면 피곤이 싹 가신다.\n(다) 나는 어릴 때부터 개를 키우는 것이 소원이었다.\n(라) 그러나 막상 키워 보니 산책시키고 병원에 데려가는 일이 만만치 않았다.",
+     "options": [
+      "(다)-(가)-(라)-(나)",
+      "(다)-(라)-(가)-(나)",
+      "(가)-(다)-(나)-(라)",
+      "(라)-(나)-(다)-(가)"
+     ],
+     "answer": 0,
+     "explain": "(다) is the wish, (가) 「그래서」 acts on it, (라) 「그러나」 shows the difficulty, and (나) 「그래도」 turns back to the joy.",
+     "explain_ja": "(다)の願い、(가)「그래서」、(라)「그러나」で苦労、(나)「그래도」で喜びの順です。",
+     "explain_zh": "(다)愿望，(가)用「그래서」付诸行动，(라)用「그러나」说困难，(나)用「그래도」说快乐。",
+     "explain_ko": "(다)의 소원 때문에 (가)처럼 개를 데려왔습니다. 「그러나」로 어려움을 말하고 「그래도」로 기쁨을 말하는 순서입니다."
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 그래서 올해는 욕심을 버리고 '하루에 열 쪽만 읽자'고 마음먹었다.\n(나) 나는 새해마다 책 오십 권 읽기를 계획했지만 늘 두세 권에서 끝났다.\n(다) 목표가 작아지니 부담 없이 책을 펴게 되었고 어느새 여러 권을 읽었다.\n(라) 실패한 까닭을 생각해 보니 계획이 너무 커서 시작하기조차 겁이 났던 것 같다.",
+     "options": [
+      "(나)-(라)-(가)-(다)",
+      "(나)-(다)-(라)-(가)",
+      "(라)-(다)-(나)-(가)",
+      "(가)-(나)-(라)-(다)"
+     ],
+     "answer": 0,
+     "explain": "(나) is the past failure, (라) reflects on its cause, (가) 「그래서 올해는」 sets a new goal, and (다) gives the result.",
+     "explain_ja": "(나)の失敗、(라)で原因、(가)「그래서 올해는」で新しい目標、(다)が結果です。",
+     "explain_zh": "(나)过去的失败，(라)反思原因，(가)「그래서 올해는」定新目标，(다)是结果。",
+     "explain_ko": "(나)의 실패를 (라)에서 돌아보고, 「그래서」의 (가)에서 새 목표를 세웁니다. (다)는 작은 목표의 결과입니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "복잡해진다",
+      "흐려진다",
+      "짧아진다",
+      "분명해진다"
+     ],
+     "answer": 3,
+     "explain": "Giving the reason and deadline makes the request gentle and also clear, curing the vagueness mentioned earlier.",
+     "explain_ja": "理由と期限を言うので、柔らかく、しかも内容がはっきりします。",
+     "explain_zh": "说明理由和期限，语气柔和，内容也清楚。",
+     "explain_ko": "이유와 기한을 함께 말하면 앞에서 말한 「알기 어렵다」는 문제가 없어지므로 내용이 분명해집니다.",
+     "passage": 0
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "'나'는 일을 부탁할 때 되도록 돌려서 말한다.",
+      "'나'는 부탁할 때 언제까지인지 알려 주려고 한다.",
+      "짧게 명령하듯 말하면 부드럽게 들린다.",
+      "'나'는 후배가 하는 부탁을 자주 거절한다."
+     ],
+     "answer": 1,
+     "explain": "「이유와 기한을 함께 말하려고 한다」 matches telling the deadline. Ordering and being roundabout are both presented as problems.",
+     "explain_ja": "「이유와 기한을 함께 말하려고 한다」と一致します。命令も回りくどさも問題とされています。",
+     "explain_zh": "与「이유와 기한을 함께 말하려고 한다」一致。命令式和绕弯子都被视为问题。",
+     "explain_ko": "「부탁할 때 이유와 기한을 함께 말하려고 한다」고 했습니다. 명령하는 말과 돌려 말하는 것은 둘 다 문제라고 했습니다.",
+     "passage": 0
+    },
+    {
+     "q": "항아리를 보고 있을 때 '나'의 심정으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "실망스럽고 화가 난다.",
+      "두렵고 마음이 불안하다.",
+      "그립고 마음이 뭉클하다.",
+      "지루하고 몹시 답답하다."
+     ],
+     "answer": 2,
+     "explain": "Remembering the father's hand made the writer's nose tingle, a mix of longing and emotion.",
+     "explain_ja": "父の手を思い出して鼻がつんとしたのは、懐かしく胸が熱くなる気持ちです。",
+     "explain_zh": "想起父亲的手而鼻子发酸，是怀念又感动。",
+     "explain_ko": "아버지를 떠올리며 「코끝이 찡해졌다」는 것은 그립고 뭉클한 마음입니다. 실망하거나 지루해하는 내용은 없습니다.",
+     "passage": 1
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "'나'는 이번에 그 박물관에 처음 가 보았다.",
+      "항아리는 예전과 같은 자리에 놓여 있었다.",
+      "박물관 건물은 옛날 모습 그대로였다.",
+      "'나'는 아버지와 함께 박물관을 다시 찾았다."
+     ],
+     "answer": 1,
+     "explain": "「그 자리에 그대로 있었다」 matches. The building had been renovated, and the writer phoned the father afterwards.",
+     "explain_ja": "「그 자리에 그대로 있었다」と一致します。建物は改修され、父には電話しました。",
+     "explain_zh": "与「그 자리에 그대로 있었다」一致。建筑翻新过，作者事后给父亲打了电话。",
+     "explain_ko": "항아리는 「그 자리에 그대로 있었다」고 했습니다. 건물은 새로 고쳤고, 아버지와는 전화만 했습니다.",
+     "passage": 1
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "효과가 없다",
+      "불가능하다",
+      "효율적이다",
+      "바람직하지 않다"
+     ],
+     "answer": 2,
+     "explain": "Reading aloud aids memory but is slow, so limiting it to key parts is efficient.",
+     "explain_ja": "記憶に良いが遅いので、大事な部分だけ音読するのが効率的です。",
+     "explain_zh": "朗读利于记忆但速度慢，所以只读重点部分最有效率。",
+     "explain_ko": "소리 내어 읽으면 잘 기억되지만 느리므로, 중요한 부분만 그렇게 읽는 것이 효율적입니다.",
+     "passage": 2
+    },
+    {
+     "q": "이 글의 주제로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "긴 글을 빨리 읽는 여러 가지 방법",
+      "좋은 목소리를 오래 지키는 방법",
+      "함께 책을 읽을 때 지켜야 할 예절",
+      "소리 내어 읽기의 효과와 활용 방법"
+     ],
+     "answer": 3,
+     "explain": "The passage explains why reading aloud helps memory and how to use it. Speed appears only as its drawback.",
+     "explain_ja": "音読が記憶に良い理由と使い方を述べています。速度は短所として出るだけです。",
+     "explain_zh": "文章讲朗读为何有助记忆以及如何运用。速度只是作为缺点提到。",
+     "explain_ko": "소리 내어 읽기가 기억에 좋은 까닭과 이용하는 방법을 말하는 글입니다. 빨리 읽는 방법은 나오지 않습니다.",
+     "passage": 2
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "소리 내어 읽으면 자기 목소리를 듣게 된다.",
+      "눈으로만 읽을 때 내용이 더 잘 기억된다.",
+      "소리 내어 읽으면 읽는 속도가 빨라진다.",
+      "긴 글은 처음부터 끝까지 소리 내어 읽어야 한다."
+     ],
+     "answer": 0,
+     "explain": "「자기 목소리까지 듣게 되기 때문이다」 matches. Reading aloud is slower, and only key parts are recommended.",
+     "explain_ja": "「자기 목소리까지 듣게 되기 때문이다」と一致します。音読は遅く、大事な部分だけが勧められています。",
+     "explain_zh": "与「자기 목소리까지 듣게 되기 때문이다」一致。朗读更慢，只建议读重点部分。",
+     "explain_ko": "「자기 목소리까지 듣게 되기 때문이다」라고 했습니다. 속도는 느려지고, 꼭 필요한 부분만 읽으라고 했습니다.",
+     "passage": 2
+    }
+   ]
+  }
+ ]
+}

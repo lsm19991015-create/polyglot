@@ -1,0 +1,259 @@
+"use strict";
+/* The learner's own pages and navigation, shared by every language:
+   #home (today's plan and the languages), #review (memory cards), #records (streak, calendar, progress by language),
+   the phone's bottom tab bar and the search box (Ctrl/⌘ K). Styles: ux.css. */
+
+/* ---------- small helpers ---------- */
+const dueCount=()=>Object.values(state.cards).filter(v=>v.due<=todayKey()).length;
+/* Days in a row up to today (or yesterday, while today is still open), and the longest run so far. */
+function streak(){
+ const has=d=>!!state.activity[todayKey(d)];let now=0,d=new Date();
+ if(!has(d))d=dayShift(-1,d);while(has(d)){now++;d=dayShift(-1,d);}
+ let best=0,run=0,prev="";for(const k of Object.keys(state.activity).filter(k=>state.activity[k]).sort()){
+  run=prev&&todayKey(dayShift(1,new Date(prev+"T12:00:00")))===k?run+1:1;best=Math.max(best,run);prev=k;}
+ return {now,best,today:has(new Date()),days:Object.values(state.activity).filter(Boolean).length};
+}
+const weekCount=()=>getWeek().filter(d=>state.activity[todayKey(d)]).length;
+const FLAME='<svg class="flame" viewBox="0 0 48 56" aria-hidden="true"><defs><linearGradient id="fl-a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0a45b"/><stop offset="1" stop-color="#b94e38"/></linearGradient><linearGradient id="fl-b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3a6"/><stop offset="1" stop-color="#f3a75c"/></linearGradient></defs><path fill="url(#fl-a)" d="M25 1c3 11 20 17 20 34 0 12-9 20-21 20S3 47 3 35c0-9 5-14 10-20 1 5 3 8 6 9 5-6 7-13 6-23Z"/><path fill="url(#fl-b)" d="M25 28c1 6 9 8 9 16 0 6-4 10-10 10s-10-4-10-10c0-5 3-7 5-10 1 2 2 3 3 3 2-3 3-5 3-9Z"/></svg>';
+const weekDots=()=>'<div class="week-days">'+getWeek().map((d,i)=>'<span class="'+(todayKey(d)===todayKey()?"today ":"")+(state.activity[todayKey(d)]?"yes":"")+'" title="'+todayKey(d)+'">'+"월화수목금토일"[i]+'</span>').join("")+'</div>';
+/* The language of a memory card. Cards saved before other languages had bookmarks are Japanese. */
+const cardLang=v=>LMETA[v.lang]?v.lang:"ja";
+function cardAudio(v){const c=cardLang(v);return c==="ja"?audioButton(v.front):'<button type="button" class="round" data-hub-say="'+attr(v.front)+'" data-hub-lang="'+c+'" aria-label="'+attr(LMETA[c].name+" 듣기")+'" title="'+attr(LMETA[c].name+" 듣기")+'">'+ic("volume",17)+'</button>';}
+
+/* ---------- home: today's plan, then the languages ---------- */
+function langCard(c,last){
+ const m=LMETA[c],s=langStats(c),bk=globalThis.PolyglotBook?.nextBook(c),pic=sceneById("card-"+c);
+ return '<a class="lc'+(c===last?" on":"")+'" href="#'+c+'" style="--lang-color:'+m.color+';--lang-tint:'+m.tint+'"><span class="lc-art" aria-hidden="true">'+pic+'</span>'+
+ '<span class="lc-body"><span class="lc-top"><i class="lc-glyph" lang="'+m.attr+'" aria-hidden="true">'+esc(m.glyph)+'</i><span class="lc-name"><b>'+esc(m.name)+'</b><small>'+esc(m.tag)+'</small></span>'+(c===last?'<em>학습 중</em>':'')+'</span>'+
+ '<span class="lc-prog">'+(bk?'<span><span>'+esc(bk.exam==="HSK"?bk.label:bk.exam+" "+bk.label)+'</span> <span>교재</span></span><b>'+bk.pct+'%</b>':'<span>전체 진도</span><b>'+s.pct+'%</b>')+'</span><span class="bar"><i style="width:'+(bk?bk.pct:s.pct)+'%"></i></span></span></a>';
+}
+function home(){
+ const last=LANG_CODES.includes(state.settings.lang)?state.settings.lang:"";
+ const cards='<div class="lc-grid">'+LANG_CODES.map(c=>langCard(c,"")).join("")+'</div>';
+ if(!last)return pageHead("어떤 언어를 공부할까요?",state.settings.name+"님, 배우고 싶은 언어를 골라 주세요. 나중에 언제든 바꿀 수 있습니다.").replace("<p>","<p data-private>")+cards;
+ return today(last);
+}
+/* One language's day on one screen: what to study next, the cards that are due, today's words and the week. */
+function today(code){
+ if(code!=="ja")globalThis.KotobaStudio?.ensure(code);
+ const st=streak(),nb=nextBadge(),due=dueCount(),goal=state.settings.days,wk=weekCount(),cardsN=Object.keys(state.cards).length,d=new Date();
+ const task=(href,icon,k,t,done)=>'<a class="task'+(done?" done":"")+'" href="'+attr(href)+'"><span class="task-icon">'+ic(done?"check":icon,18)+'</span><span class="grow"><b>'+k+'</b><small>'+t+'</small></span>'+ic("chev",15)+'</a>';
+ return '<header class="page-head"><div><h1>오늘의 학습</h1></div><span class="today-date">'+d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일 '+"일월화수목금토"[d.getDay()]+'요일</span></header>'+nextCard(code)+
+ '<div class="today-grid"><section class="panel today-tasks">'+
+  task("#review","repeat","복습하기",cardsN?(due?"카드 "+due+"장":"오늘 복습을 마쳤습니다"):"저장한 카드가 없습니다",cardsN>0&&!due)+
+  task("#studio/"+(code==="ja"?"":code+"/")+"words","list","단어 익히기","오늘의 단어 10개",false)+
+  task("#practice/"+code,"headphones","연습하기","회화, 듣기, 읽기",false)+'</section>'+
+ '<a class="panel hm-week" href="#records" aria-label="나의 성장 보기"><span class="hm-streak">'+FLAME+'<span><small>연속 학습</small><b>'+st.now+'일</b></span></span>'+weekDots()+
+  '<span class="hm-goal"><span>이번 주 목표</span><b>'+wk+' / '+goal+'일</b></span>'+(nb?'<span class="hm-badge">'+medal(nb)+'<span><small>다음 배지</small><b>'+nb.name+'</b></span><em>'+nb.n+' / '+nb.need+'</em></span>':'')+'</a></div>'+(globalThis.PolyglotLock?.progress?.(code)||"");
+}
+
+/* ---------- memory cards ---------- */
+let reviewFilter="all",reviewLang="all",reviewQuery="",reviewLimit=40,reviewRun=null;
+/* Memory stages: the card comes back after 1, 3, 7, 14 and 30 days. */
+const STAGES=[["새 카드","#c9a27a"],["익히는 중","#d98b5f"],["기억하는 중","#7fa08a"],["거의 외움","#4f8067"],["외운 카드","#2f5a49"]];
+function reviewMatches(){
+ const q=reviewQuery.trim().toLowerCase();
+ return Object.entries(state.cards).filter(([,v])=>(reviewFilter==="all"||v.type===reviewFilter)&&(reviewLang==="all"||cardLang(v)===reviewLang)&&(!q||[v.front,v.reading,v.back].some(x=>String(x||"").toLowerCase().includes(q)))).sort((a,b)=>String(a[1].due).localeCompare(String(b[1].due)));
+}
+function reviewList(){
+ const list=reviewMatches(),today=todayKey();
+ if(!list.length)return '<section class="empty-panel"><span>'+ic(Object.keys(state.cards).length?"search":"bookmarked",34)+'</span>'+(Object.keys(state.cards).length?'<h2>조건에 맞는 카드가 없습니다</h2><p>다른 언어나 종류를 골라 보세요.</p>':'<h2>아직 복습 카드가 없습니다</h2><p>교재와 레슨의 단어 옆 책갈피를 누르면 여기에 저장됩니다. 레슨 확인 문제에서 틀린 항목도 자동으로 모입니다.</p>'+link("학습하러 가기",LANG_CODES.includes(state.settings.lang)?state.settings.lang:"home"))+'</section>';
+ return '<section class="panel list-panel">'+list.slice(0,reviewLimit).map(([k,v])=>{const c=cardLang(v),st=Math.min(4,v.stage||0);
+  return '<div class="review-row"'+(c==="ja"?'':' data-no-furi')+'><i class="stage-dot" style="background:'+STAGES[st][1]+'" title="'+STAGES[st][0]+'"></i><div class="grow"><b'+(v.type==="word"?' lang="'+LMETA[c].attr+'"':'')+'>'+esc(v.front)+'</b><p>'+esc(v.back)+'</p><small><span>'+(v.type==="word"?"표현":"오답")+'</span> · '+(v.due<=today?'<span class="due-now">오늘 복습</span>':'<span>'+esc(v.due)+' 복습 예정</span>')+'</small></div>'+(v.type==="word"?cardAudio(v):"")+'<button class="round" data-remove="'+attr(k)+'" aria-label="카드 삭제">'+ic("close",15)+'</button></div>';}).join("")+'</section>'+
+  (list.length>reviewLimit?'<button class="btn more-btn" data-do="review-more">더 보기</button>':'');
+}
+function review(){
+ if(reviewRun)return reviewSession();
+ const all=Object.values(state.cards),due=dueCount(),langs=LANG_CODES.filter(c=>all.some(v=>cardLang(v)===c));
+ const counts=STAGES.map((s,i)=>all.filter(v=>Math.min(4,v.stage||0)===i).length),week=todayKey(dayShift(7)),soon=all.filter(v=>v.due>todayKey()&&v.due<=week).length;
+ if(reviewLang!=="all"&&!langs.includes(reviewLang))reviewLang="all";
+ const chip=(k,v,t)=>'<button data-'+k+'="'+v+'" class="'+((k==="review-lang"?reviewLang:reviewFilter)===v?"on":"")+'" aria-pressed="'+((k==="review-lang"?reviewLang:reviewFilter)===v)+'">'+t+'</button>';
+ return pageHead("복습 노트","잊을 때쯤 다시 보여 드립니다. 저장한 표현과 틀린 문제를 카드로 복습하세요.")+
+ '<section class="panel rv-top"><div class="rv-due"><span class="quick-icon">'+ic("repeat",25)+'</span><div class="grow"><span class="micro">오늘 복습할 카드</span><h2>'+due+'장</h2><small>'+(due?'<span>한 장에 10초면 충분합니다.</span>':all.length?'<span>오늘 복습을 마쳤습니다.</span>':'<span>저장한 카드가 없습니다</span>')+(soon?' <span>앞으로 7일 동안 '+soon+'장 예정</span>':'')+'</small></div>'+(due?'<button class="btn primary" data-do="review-start">복습 시작 '+ic("arrow",16)+'</button>':'')+'</div>'+
+ (all.length?'<div class="rv-stages"><div class="rv-bar" aria-hidden="true">'+counts.map((n,i)=>n?'<i style="flex:'+n+';background:'+STAGES[i][1]+'"></i>':'').join("")+'</div><ul>'+STAGES.map(([t,c],i)=>'<li><i style="background:'+c+'"></i><span>'+t+'</span> <b>'+counts[i]+'</b></li>').join("")+'</ul></div>':'')+'</section>'+
+ (all.length?'<div class="rv-tools"><div class="tabbar">'+[["all","전체"],["word","저장한 표현"],["quiz","오답"]].map(([v,t])=>chip("review-filter",v,t)).join("")+'</div>'+
+ (langs.length>1?'<div class="tabbar">'+chip("review-lang","all","모든 언어")+langs.map(c=>chip("review-lang",c,LMETA[c].name)).join("")+'</div>':'')+
+ '<label class="rv-search">'+ic("search",16)+'<input type="search" id="review-query" placeholder="카드 검색" aria-label="카드 검색" value="'+attr(reviewQuery)+'"></label></div>':'')+
+ '<div id="review-list">'+reviewList()+'</div>';
+}
+function reviewStart(){
+ const keys=Object.keys(state.cards).filter(k=>state.cards[k].due<=todayKey());if(!keys.length)return;
+ for(let i=keys.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[keys[i],keys[j]]=[keys[j],keys[i]];}
+ reviewRun={keys,total:keys.length,index:0,show:false,missed:new Set(),known:0};render();
+}
+/* again: back to the first stage, due tomorrow, and shown once more at the end of this session.
+   hard: same stage, due tomorrow. good: next stage, unless it was missed earlier in this session. */
+function reviewRate(r){
+ const run=reviewRun,key=run?.keys[run.index],v=state.cards[key];if(!run||!run.show)return;
+ if(v){
+  if(r==="again"){v.stage=0;v.due=todayKey(dayShift(1));run.missed.add(key);run.keys.push(key);}
+  else if(r==="hard"){v.due=todayKey(dayShift(1));if(!run.missed.has(key))run.known++;}
+  else if(run.missed.has(key))v.due=todayKey(dayShift(1));
+  else{v.stage=Math.min(4,(v.stage||0)+1);v.due=todayKey(dayShift([1,3,7,14,30][v.stage]));run.known++;}
+ }
+ run.index++;run.show=false;activity();render();
+}
+function reviewSession(){
+ const r=reviewRun;while(r.index<r.keys.length&&!state.cards[r.keys[r.index]])r.index++;
+ if(r.index>=r.keys.length)return '<section class="empty-panel rv-end"><span>'+ic("check",34)+'</span><h1>오늘의 복습을 마쳤습니다</h1><p>카드 '+r.total+'장 가운데 '+r.known+'장을 바로 기억했습니다.</p>'+(r.missed.size?'<p><span>다시 연습한 카드 '+r.missed.size+'장은 내일 또 나옵니다.</span></p>':'')+'<div class="group"><button class="btn" data-do="review-end">복습 노트로</button><a class="btn primary" href="#home">오늘의 학습으로 '+ic("arrow",15)+'</a></div></section>';
+ const key=r.keys[r.index],card=state.cards[key],c=cardLang(card),word=card.type==="word",next=[1,3,7,14,30][Math.min(4,(card.stage||0)+1)],good=r.missed.has(key)?1:next;
+ return '<div class="rv-run"><div class="rv-run-top"><button class="round" data-do="review-end" aria-label="복습 그만하기" title="복습 그만하기">'+ic("close",16)+'</button><div class="bar" role="progressbar" aria-label="복습 진행" aria-valuemin="0" aria-valuemax="'+r.keys.length+'" aria-valuenow="'+r.index+'"><i style="width:'+Math.round(100*r.index/r.keys.length)+'%"></i></div><b>'+(r.index+1)+' / '+r.keys.length+'</b></div><h1 class="sr-only">카드 복습</h1>'+
+ '<section class="panel flash rv-card"'+(c==="ja"?'':' data-no-furi')+'><span class="tag">'+esc(LMETA[c].name)+' · <span>'+(word?"표현":"오답")+'</span></span><h2'+(word?' lang="'+LMETA[c].attr+'"'+(r.show?'':' data-no-furi'):'')+'>'+esc(card.front)+'</h2>'+(word?cardAudio(card):'')+
+ (r.show?'<div class="rv-answer">'+(card.reading&&card.reading!==card.front?'<p>'+esc(card.reading)+'</p>':'')+'<h3>'+esc(card.back)+'</h3>'+(card.reason?'<p>'+esc(card.reason)+'</p>':'')+'</div>':'<p class="rv-hint">뜻을 먼저 떠올려 보세요.</p>')+'</section>'+
+ (r.show?'<div class="rv-rate"><button class="btn" data-rating="again"><b>다시</b><small>잠시 뒤 또 보기</small></button><button class="btn" data-rating="hard"><b>어려워요</b><small>1일 뒤</small></button><button class="btn primary" data-rating="good"><b>기억해요</b><small>'+good+'일 뒤</small></button></div>':'<div class="rv-rate one"><button class="btn primary" data-do="review-reveal">답 확인하기</button></div>')+
+ '<p class="rv-keys">키보드: 스페이스로 답 보기, 1·2·3으로 평가</p></div>';
+}
+document.addEventListener("input",e=>{if(e.target.id!=="review-query")return;reviewQuery=e.target.value;reviewLimit=40;const box=document.querySelector("#review-list");if(box)box.innerHTML=reviewList();});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-review-lang]");if(!b)return;reviewLang=b.dataset.reviewLang;reviewLimit=40;render(false);});
+document.addEventListener("keydown",e=>{
+ if(!reviewRun||!/^#\/?review/.test(location.hash)||e.ctrlKey||e.metaKey||e.altKey||e.target.closest?.("input,textarea,select,dialog"))return;
+ if((e.key===" "||e.key==="Enter")&&!reviewRun.show&&reviewRun.index<reviewRun.keys.length){if(e.target.closest?.("button,a")&&!e.target.closest('[data-do="review-reveal"]'))return;e.preventDefault();handleAction("review-reveal");}
+ else if(reviewRun.show&&["1","2","3"].includes(e.key)){e.preventDefault();reviewRate(["again","hard","good"][e.key-1]);}
+});
+
+/* ---------- badges ---------- */
+/* Each badge: id, name, what it takes, the number in the medal, its metal, and [so far, needed]. */
+const TONE={bronze:["#e8b48c","#a8643a"],silver:["#dfe5e8","#8695a0"],gold:["#f6d98a","#c08a2c"],green:["#a9cdb8","#3f7560"]};
+function badgeList(){
+ const st=streak(),book=Object.entries(state.book||{}),units=book.filter(([k])=>/\/\d+$/.test(k)).length,perfect=book.filter(([k,r])=>r?.n>=5&&r.s===r.n).length,known=Object.values(state.cards).filter(v=>(v.stage||0)>=4).length;
+ const items=finishedItems(),pass=Object.values(state.lt||{}).flat().filter(r=>r?.pass).length,B=globalThis.PolyglotBook,books=B?LANG_CODES.reduce((n,c)=>n+B.available(c).filter(l=>B.progress(c,l).pct>=100).length,0):0;
+ const langs=LANG_CODES.filter(c=>items.some(x=>x.lang===c)).length,best=Math.max(st.now,st.best);
+ return [["first","첫걸음","첫 학습 완료","1","bronze",items.length,1],["s3","3일 연속","3일 연속 학습","3","bronze",best,3],["s7","일주일 연속","7일 연속 학습","7","silver",best,7],["s30","한 달 연속","30일 연속 학습","30","gold",best,30],
+  ["u10","열 과 완주","교재 10개 단원 완료","10","bronze",units,10],["u50","쉰 과 완주","교재 50개 단원 완료","50","silver",units,50],["u100","백 과 완주","교재 100개 단원 완료","100","gold",units,100],
+  ["p1","만점","단원 문제 만점","★","green",perfect,1],["k20","단단한 기억","카드 20장 외우기","20","silver",known,20],["t1","레벨 합격","레벨 테스트 합격","✓","green",pass,1],["b1","책 한 권","교재 한 권 모두 완료","1","gold",books,1],["l2","두 언어","두 언어로 학습","2","green",langs,2]
+ ].map(([id,name,how,mark,tone,n,need])=>({id,name,how,mark,tone,n:Math.min(n,need),need,got:n>=need}));
+}
+function medal(b){const [a,z]=b.got?TONE[b.tone]:["#efede8","#cfccc4"],g="md-"+(b.got?b.tone:"off");
+ return '<svg class="medal" viewBox="0 0 80 92" aria-hidden="true"><defs><linearGradient id="'+g+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+a+'"/><stop offset="1" stop-color="'+z+'"/></linearGradient></defs><path d="m25 56-9 32 13-6 8 9 7-28zM55 56l9 32-13-6-8 9-7-28z" fill="'+(b.got?"#b94e38":"#dedbd3")+'"/><path d="m40 3 8 5 9-2 5 8 9 3v9l6 7-6 7v9l-9 3-5 8-9-2-8 5-8-5-9 2-5-8-9-3v-9l-6-7 6-7v-9l9-3 5-8 9 2z" fill="url(#'+g+')"/><circle cx="40" cy="33" r="21" fill="'+(b.got?"#fffdf8":"#f8f7f4")+'"/><circle cx="40" cy="33" r="17.5" fill="none" stroke="'+z+'" stroke-opacity=".45"/><text x="40" y="'+(b.mark.length>2?38.5:40)+'" text-anchor="middle" font-size="'+(b.mark.length>2?15:20)+'" font-weight="750" fill="'+(b.got?z:"#b9b6ad")+'">'+b.mark+'</text></svg>';}
+/* The unearned badge closest to done. */
+const nextBadge=()=>badgeList().filter(b=>!b.got).sort((a,b)=>b.n/b.need-a.n/a.need)[0];
+/* New badges are noted with their day and shown once. What was earned before badges existed is noted without a card. */
+function checkBadges(){
+ if(!viewer)return;const first=!state.badges,got=state.badges||(state.badges={}),fresh=badgeList().filter(b=>b.got&&!got[b.id]);
+ if(!fresh.length&&!first)return;fresh.forEach(b=>got[b.id]=todayKey());persist();if(first&&fresh.length>1)return;
+ const b=fresh[fresh.length-1];if(!b)return;document.querySelector(".cheer")?.remove();
+ const n=document.createElement("div");n.className="cheer";n.setAttribute("role","status");
+ n.innerHTML=medal(b)+'<div><small>새 배지를 받았습니다</small><b>'+b.name+'</b><span>'+b.how+'</span></div><a href="#records">보기</a>';document.body.append(n);n.addEventListener("click",()=>n.remove());setTimeout(()=>n.remove(),6500);
+}
+
+/* ---------- growth (#records) ---------- */
+/* The road through the levels of one language: finished levels, the open one with its progress, and those ahead. */
+function journey(c){
+ const L=globalThis.PolyglotLock,B=globalThis.PolyglotBook,lv=L?.levels(c)||[];if(!lv.length)return "";
+ const at=viewer.role==="member"?L.open(c):L.auto(c,state),b=L.book(c,at),cs=b?null:L.course(c,at),done=b?b.units+b.reviews+Math.min(b.tests,b.testsTotal):cs?.done||0,total=b?b.unitsTotal+b.reviewsTotal+b.testsTotal:cs?.total||0,pct=total?Math.min(100,Math.round(100*done/total)):0,last=at===lv.length-1,n=nextStudy(c);
+ return '<section class="panel jr" style="--course-color:'+LMETA[c].color+'"><div class="jr-top"><div><small>'+esc(LMETA[c].name)+'</small><h2><span>'+esc(L.name(c,at))+'</span> <span>도전 중</span></h2><p>'+(last?'<span>마지막 레벨입니다. '+(total-done)+'개를 더 마치면 완주합니다.</span>':'<span>'+(total-done)+'개를 더 마치면 다음 레벨이 열립니다.</span>')+'</p></div><div class="jr-ring" style="--p:'+pct+'"><b>'+pct+'%</b></div></div>'+
+ '<ol class="jr-road">'+lv.map((x,i)=>'<li class="'+(i<at?"done":i===at?"now":"")+'"><i>'+(i<at?ic("check",15):"")+'</i><span>'+esc(L.name(c,i))+'</span></li>').join("")+'</ol>'+(n?'<div class="jr-act">'+primary(n.btn,n.href.slice(1))+'</div>':'')+'</section>';
+}
+function weekCompare(items){
+ const mon=todayKey(getWeek()[0]),prev=todayKey(dayShift(-7,getWeek()[0])),now=items.filter(x=>x.d>=mon).length,before=items.filter(x=>x.d>=prev&&x.d<mon).length;
+ return [now,before,now>before?"지난주보다 "+(now-before)+"개 더 했습니다":now&&now===before?"지난주와 같습니다":before?"지난주 기록까지 "+(before-now)+"개":"이번 주 첫 학습을 시작해 보세요"];
+}
+function badgeWall(){
+ const all=badgeList(),got=all.filter(b=>b.got).length;
+ return '<section class="panel bw"><div class="bw-head"><h2>배지</h2><b>'+got+' / '+all.length+'</b></div><ul>'+all.sort((a,b)=>b.got-a.got||b.n/b.need-a.n/a.need).map(b=>'<li class="'+(b.got?"got":"")+'">'+medal(b)+'<b>'+b.name+'</b><small>'+b.how+'</small>'+(b.got?'<em>'+esc(state.badges?.[b.id]||"")+'</em>':'<span class="bar"><i style="width:'+Math.round(100*b.n/b.need)+'%"></i></span><em>'+b.n+' / '+b.need+'</em>')+'</li>').join("")+'</ul></section>';
+}
+
+const recordOpen=new Set();
+function heatmap(){
+ const weeks=18,off=(new Date().getDay()+6)%7,start=dayShift(-off-7*(weeks-1)),today=todayKey();let cells="",n=0;
+ for(let i=0;i<weeks*7;i++){const k=todayKey(dayShift(i,start)),v=state.activity[k]||0;if(v)n++;
+  cells+=k>today?'<i class="off"></i>':'<i class="h'+(v>=16?4:v>=8?3:v>=3?2:v?1:0)+(k===today?" now":"")+'" title="'+k+'"></i>';}
+ return '<section class="panel record-panel">'+titleBlock("학습 달력","최근 18주 동안 학습한 날입니다. 색이 진할수록 많이 공부한 날입니다.")+
+  '<div class="heat" role="img" aria-label="최근 18주 동안 '+n+'일 학습">'+cells+'</div><div class="heat-key" aria-hidden="true"><span>적게</span><i class="h0"></i><i class="h1"></i><i class="h2"></i><i class="h3"></i><i class="h4"></i><span>많이</span></div></section>';
+}
+/* Finished work of every kind, newest first. */
+function finishedItems(){
+ const out=[],day=x=>String(x||"").slice(0,10);
+ for(const [k,d] of Object.entries(state.done))if(itemFor(k))out.push({lang:"ja",d:day(d),t:itemFor(k).title,k:badge(k.split("-")[0]),href:"#"+lessonRoute(k)});
+ for(const [k,r] of Object.entries(state.book||{})){const [l,lv,no]=k.split("/"),info=(globalThis.PolyglotBookIndex||{})[l+"/"+lv];if(!info||!r?.d)continue;
+  const unit=/^\d+$/.test(no);out.push({lang:l,d:day(r.d),t:unit?no+"과 · "+(info.titles?.[no-1]||""):(no[0]==="r"?"복습 ":"모의고사 ")+no.slice(1),k:info.title,href:"#book/"+k,s:r.n?r.s+" / "+r.n:""});}
+ for(const [k,s] of Object.entries(state.lang||{})){const [l,t,i]=k.split(":"),x=(globalThis.KOTOBA_LANG||{})[l]?.[t]?.[i];if(x&&s?.done)out.push({lang:l,d:day(s.done),t:x.title,k:LMETA[l]?.name||"",href:"#"+l+"/"+t+"/"+i});}
+ for(const [k,d] of Object.entries(state.studio||{}))if(k.startsWith("done:")&&d){const id=k.slice(5),l=/^(ko|en|zh)-/.exec(id)?.[1]||"ja",x=globalThis.KotobaStudio?.lessonInfo?.(l,id);if(x?.title)out.push({lang:l,d:day(d),t:x.title,k:LMETA[l].name,href:"#studio/"+(l==="ja"?"":l+"/")+"lesson/"+encodeURIComponent(id)});}
+ return out.sort((a,b)=>b.d.localeCompare(a.d));
+}
+function recordLang(c){
+ const m=LMETA[c],s=langStats(c),B=globalThis.PolyglotBook,LT=globalThis.PolyglotLT,books=B?B.available(c):[],bk=B?.nextBook(c);
+ const row=(href,t,done,total)=>'<div class="progress-row"><a href="'+href+'">'+t+'</a><div class="bar"><i style="width:'+(total?100*done/total:0)+'%"></i></div><small>'+done+' / '+total+'</small></div>';
+ return '<details class="panel rec-lang" data-rec="'+c+'" style="--course-color:'+m.color+';--lang-color:'+m.color+'"'+(recordOpen.has(c)?" open":"")+'><summary><i class="lc-glyph" lang="'+m.attr+'" aria-hidden="true">'+esc(m.glyph)+'</i><span class="grow"><b>'+esc(m.name)+'</b><small>'+(bk?'<span>'+esc(bk.exam==="HSK"?bk.label:bk.exam+" "+bk.label)+'</span> <span>교재</span> '+bk.pct+'% · ':'')+'<span>'+s.done+' / '+s.total+' 레슨 완료</span></small></span><span class="bar"><i style="width:'+s.pct+'%"></i></span>'+ic("down",17)+'</summary><div class="rec-body">'+
+  (books.length?'<h3>교재 진도</h3>'+books.map(l=>{const p=B.progress(c,l);return row("#book/"+c+"/"+l,esc(B.label(c,l)),p.done,p.total);}).join(""):'')+
+  '<h3>레슨 진도</h3>'+(c==="ja"?Object.keys(COURSES).map(k=>row("#"+(LEVELS.includes(k)?"courses/"+k:k),badge(k),courseDone(k),DATABASE[k]?.length||0)).join(""):'')+s.parts.filter(p=>c!=="ja"||p.label==="장면 레슨").map(p=>row("#"+c,esc(p.label),p.done,p.total)).join("")+
+  (LT?.has(c)?'<h3>레벨 테스트</h3>'+LT.table(c):'')+'</div></details>';
+}
+function records(){
+ const st=streak(),list=finishedItems(),wk=weekCount(),[now,,versus]=weekCompare(list);
+ return pageHead("나의 성장","")+journey(currentLang(currentRoute))+
+ '<div class="stat-grid rec-stats">'+[[FLAME,"연속 학습",st.now+"일","최고 기록 "+st.best+"일"],[ic("target",22),"이번 주 완료",now+"개",versus],[ic("book",22),"지금까지 완료",list.length+"개","누적 학습일 "+st.days+"일"]].map(a=>'<div class="panel stat">'+a[0]+'<p>'+a[1]+'</p><h2>'+a[2]+'</h2><small>'+a[3]+'</small></div>').join("")+'</div>'+badgeWall()+heatmap()+
+ '<section class="rec-langs">'+titleBlock("언어별 진도","언어를 누르면 교재, 레슨, 레벨 테스트 결과를 자세히 볼 수 있습니다.")+LANG_CODES.map(recordLang).join("")+'</section>'+
+ '<section class="panel list-panel"><div class="table-head"><h2>최근 완료한 학습</h2></div>'+(list.length?list.slice(0,10).map(x=>'<a class="lesson-row" href="'+attr(x.href)+'"><span class="row-num finished">'+ic("check",16)+'</span><span class="grow"><small>'+esc(x.k)+'</small><b>'+esc(x.t)+'</b></span>'+(x.s?'<em class="rec-score">'+x.s+'</em>':'')+'<span class="duration">'+esc(x.d)+'</span>'+ic("chev",16)+'</a>').join(""):'<p class="empty-small">첫 학습을 완료하면 여기에 기록됩니다.</p>')+'</section>';
+}
+document.addEventListener("toggle",e=>{const c=e.target.dataset?.rec;if(c)recordOpen[e.target.open?"add":"delete"](c);},true);
+
+/* ---------- navigation on the phone and in study mode ---------- */
+function tabbar(route){
+ const code=currentLang(route),due=dueCount(),place=menuPlace(route),on=["home","book","practice","review"].includes(place)?place:"menu";
+ const a=(k,href,icon,t,extra="")=>'<a href="#'+href+'" class="'+(on===k?"on":"")+'"'+(on===k?' aria-current="page"':'')+'>'+ic(icon,22)+'<span>'+t+'</span>'+extra+'</a>';
+ return '<nav class="tabs-bottom" aria-label="빠른 메뉴">'+a("home",code,"home","오늘")+a("book","book/"+code,"textbook","교재")+a("practice","practice/"+code,"headphones","연습")+a("review","review","repeat","복습",'<em class="nav-badge"'+(due?'':' hidden')+'>'+(due>99?"99+":due)+'</em>')+
+ '<button type="button" data-do="menu" class="'+(on==="menu"?"on":"")+'" aria-controls="sidebar" aria-expanded="false">'+ic("menu",22)+'<span>전체</span></button></nav>';
+}
+/* Study mode: units, lessons and tests hide the menu; a slim bar leads back to the list they belong to.
+   Returns [where back goes, its name], or null for ordinary pages. */
+function studyOf(route){
+ const [p,a,b,c,d]=route.split("/"),B=globalThis.PolyglotBook;
+ if(p==="review")return reviewRun?["review","복습 노트"]:null;
+ if(p==="book"&&b&&c)return ["book/"+a+"/"+b,(a==="zh"?"":({ja:"JLPT",ko:"TOPIK",en:"TOEIC"}[a]||"")+" ")+(B?.label(a,b)||b)+" 교재"];
+ if(p==="lesson"&&b)return LEVELS.includes(a)?["courses/"+a,"JLPT "+a]:[a,COURSES[a]?.[0]||""];
+ if((p==="en"||p==="zh"||p==="ko")&&a&&b!=null&&/^\d+$/.test(b))return [p+"/"+a,LMETA[p].name+" 코스"];
+ if(p==="lt"&&b&&c)return ["lt/"+a,"레벨 테스트"];
+ if(p==="studio"){const x=["ko","en","zh"].includes(a)?[a+"/",b]:["",a];if(x[1]==="lesson")return ["studio/"+x[0]+"courses","장면 레슨"];}
+ return null;
+}
+const studyBar=s=>'<header class="study-bar"><a href="#'+attr(s[0])+'" class="study-back">'+ic("left",18)+'<span>'+esc(s[1])+'</span></a><button class="spd-chip" data-do="speed" aria-label="듣기 속도" aria-expanded="false" aria-controls="spd-pop">'+ic("volume",16)+'<span class="spd-chip-val">'+speechRate().toFixed(1)+'×</span></button></header>';
+/* Only one language menu or none is open; a click elsewhere closes it. */
+document.addEventListener("click",e=>{document.querySelectorAll(".lang-pick[open]").forEach(x=>{if(!x.contains(e.target)||e.target.closest("a"))x.open=false;});});
+
+/* ---------- search ---------- */
+const flat=s=>String(s||"").normalize("NFKC").toLowerCase().replace(/[\s·.,!?~()\-]/g,"");
+let searchItems=[],searchShown=[],searchAt=0;
+function searchIndex(){
+ const out=[],tr=t=>globalThis.PolyglotI18n?.tr?.(t)||t,add=(lang,k,t,route,icon,extra="")=>out.push({lang,k,t,route,icon,key:flat([lang?LMETA[lang].name+LMETA[lang].eng:"",k,t,tr(t),extra].join(" ")),head:flat(t)});
+ for(const [r,i,t] of [["home","home","홈"],["review","bookmarked","복습 노트"],["records","chart","나의 성장"],["download","download","앱 설치"]])add("","메뉴",t,r,i);
+ for(const c of LANG_CODES){for(const [r,i,t] of LANG_MENU[c])add(c,"메뉴",t,r,i);if(globalThis.PolyglotLT?.has(c))for(const t of PolyglotLT.tests(c))add(c,"레벨 테스트",t.name+" 레벨 테스트","lt/"+c+"/"+t.id,"target");}
+ for(const [k,b] of Object.entries(globalThis.PolyglotBookIndex||{})){
+  add(b.lang,"교재",b.title,"book/"+k,"textbook");(b.titles||[]).forEach((t,i)=>add(b.lang,b.title,(i+1)+"과 · "+t,"book/"+k+"/"+(i+1),"textbook"));
+  for(let i=1;i<=b.tests;i++)add(b.lang,b.title,"모의고사 "+i,"book/"+k+"/t"+i,"clock");}
+ for(const [c,list] of Object.entries(DATABASE))list.forEach((l,i)=>add("ja",badge(c),l.title,lessonRoute(keyFor(c,i)),"map",l.goal));
+ for(const [c,sets] of Object.entries(globalThis.KOTOBA_LANG||{}))for(const [t,list] of Object.entries(sets||{}))if(Array.isArray(list))list.forEach((l,i)=>add(c,(LMETA[c]?.name||"")+" 코스",l.title,c+"/"+t+"/"+i,"map",l.goal));
+ for(const c of LANG_CODES)for(const l of globalThis.KotobaStudio?.lessonList?.(c)||[])add(c,"장면 레슨",l.title,"studio/"+(c==="ja"?"":c+"/")+"lesson/"+encodeURIComponent(l.id),"layers",l.level+" "+l.track);
+ return out;
+}
+function searchRows(q){
+ const words=q.trim().split(/\s+/).map(flat).filter(Boolean),code=currentLang(currentRoute);
+ if(!words.length)return searchItems.filter(x=>x.k==="메뉴"&&(x.lang===code||!x.lang)).slice(0,14);
+ const all=flat(q);
+ return searchItems.filter(x=>words.every(w=>x.key.includes(w))).map(x=>({x,s:(x.head===all?0:x.head.startsWith(all)?1:x.head.includes(all)?2:3)+(x.lang===code?0:.5)+(x.k==="메뉴"?-.2:0)})).sort((a,b)=>a.s-b.s).slice(0,30).map(r=>r.x);
+}
+function searchPaint(){
+ const box=document.querySelector("#sr-list"),q=document.querySelector("#sr-input")?.value||"";if(!box)return;
+ searchShown=searchRows(q);searchAt=0;
+ const locked=x=>viewer?.role==="member"&&globalThis.PolyglotLock?.check(x.route);
+ box.innerHTML=searchShown.length?(q.trim()?'':'<p class="sr-title">바로 가기</p>')+searchShown.map((x,i)=>'<a class="sr-item'+(i?'':' at')+'" id="sr-'+i+'" role="option" aria-selected="'+!i+'" href="#'+attr(x.route)+'" data-dismiss'+(x.lang?' style="--lang-color:'+LMETA[x.lang].color+'"':'')+'><span class="sr-icon">'+ic(x.icon,17)+'</span><span class="grow"><b>'+x.t.split(" · ").map(t=>'<span>'+esc(t)+'</span>').join(" · ")+'</b><small>'+(x.lang?'<span>'+esc(LMETA[x.lang].name)+'</span> · ':'')+'<span>'+esc(x.k)+'</span></small></span>'+(locked(x)?PolyglotLock.icon:'')+'</a>').join(""):'<p class="empty-small">찾는 내용이 없습니다. 다른 낱말로 검색해 보세요.</p>';
+}
+function openSearch(){
+ if(!viewer||document.querySelector("#modal").open)return;
+ globalThis.KotobaStudio?.ensure?.(currentLang(currentRoute));searchItems=searchIndex();
+ openDialog('<div class="sr"><div class="sr-box">'+ic("search",19)+'<input id="sr-input" type="search" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="sr-list" placeholder="단원, 레슨, 메뉴 검색" aria-label="단원, 레슨, 메뉴 검색"><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div><div id="sr-list" role="listbox" aria-label="검색 결과"></div></div>');
+ const d=document.querySelector("#modal");d.classList.add("search-modal");d.addEventListener("close",()=>d.classList.remove("search-modal"),{once:true});
+ searchPaint();document.querySelector("#sr-input").focus();
+}
+document.addEventListener("input",e=>{if(e.target.id==="sr-input")searchPaint();});
+document.addEventListener("keydown",e=>{
+ if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){if(viewer){e.preventDefault();openSearch();}return;}
+ if(e.key==="/"&&!e.ctrlKey&&!e.metaKey&&!e.target.closest?.("input,textarea,select,[contenteditable]")){if(viewer&&!document.querySelector("#modal").open){e.preventDefault();openSearch();}return;}
+ if(e.target.id!=="sr-input"||e.isComposing)return;
+ if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();if(!searchShown.length)return;const all=document.querySelectorAll(".sr-item");
+  all[searchAt]?.classList.remove("at");all[searchAt]?.setAttribute("aria-selected","false");searchAt=(searchAt+(e.key==="ArrowDown"?1:-1)+all.length)%all.length;all[searchAt].classList.add("at");all[searchAt].setAttribute("aria-selected","true");all[searchAt].scrollIntoView({block:"nearest"});e.target.setAttribute("aria-activedescendant","sr-"+searchAt);}
+ else if(e.key==="Enter"){e.preventDefault();document.querySelectorAll(".sr-item")[searchAt]?.click();}
+});
+
+/* The small lecture window's "back" button returns to the lecture step of the unit (lecture.js, book.js). */
+document.addEventListener("click",e=>{if(e.target.closest(".lec-back"))globalThis.PolyglotBook?.step("lecture");});

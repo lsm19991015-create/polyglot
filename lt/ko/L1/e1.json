@@ -1,0 +1,782 @@
+{
+ "n": 1,
+ "sections": [
+  {
+   "id": "listen",
+   "name": "듣기",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "다음을 듣고 알맞은 대답을 고르십시오.",
+     "options": [
+      "은행에 가고 싶어요.",
+      "은행에서 일해요.",
+      "은행이 아니에요?",
+      "저는 캐나다 사람이에요."
+     ],
+     "answer": 1,
+     "explain": "The question 「무슨 일을 하세요?」 asks about the person's job, so the answer is 「은행에서 일해요」. 「은행에 가고 싶어요」 is about a place one wants to go to.",
+     "explain_ja": "「무슨 일을 하세요?」は仕事を聞いているので、「은행에서 일해요」と答えます。「은행에 가고 싶어요」は行きたい場所の話です。",
+     "explain_zh": "「무슨 일을 하세요?」是问做什么工作,所以回答「은행에서 일해요」。「은행에 가고 싶어요」说的是想去的地方。",
+     "explain_ko": "「무슨 일을 하세요?」는 직업을 묻는 말이므로 「은행에서 일해요」가 알맞습니다. 「은행에 가고 싶어요」는 가고 싶은 곳을 말하는 것입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "유진 씨는 무슨 일을 하세요?"
+      }
+     ],
+     "k": "Yujin, what do you do for a living?"
+    },
+    {
+     "q": "다음을 듣고 알맞은 대답을 고르십시오.",
+     "options": [
+      "아니요, 모자를 안 좋아해요.",
+      "네, 모자를 썼어요.",
+      "모자는 어제 왔어요.",
+      "네, 써 보세요."
+     ],
+     "answer": 3,
+     "explain": "She asks permission with 「써 봐도 돼요?」, so the reply that allows it, 「네, 써 보세요」, fits. 「네, 모자를 썼어요」 reports a past action and gives no permission.",
+     "explain_ja": "「써 봐도 돼요?」は許可を求める表現なので、「네, 써 보세요」が自然です。「네, 모자를 썼어요」は過去の行動で、許可になりません。",
+     "explain_zh": "「써 봐도 돼요?」是请求许可,所以用「네, 써 보세요」回答。「네, 모자를 썼어요」只是说过去的动作,没有表示许可。",
+     "explain_ko": "「써 봐도 돼요?」는 허락을 구하는 말이므로 허락하는 대답인 「네, 써 보세요」가 알맞습니다. 「네, 모자를 썼어요」는 지난 일을 말할 뿐 허락하는 말이 아닙니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "이 모자 한번 써 봐도 돼요?"
+      }
+     ],
+     "k": "May I try on this hat?"
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "네, 시원한 물 좀 마실까요?",
+      "네, 두꺼운 옷을 입으세요.",
+      "아니요, 눈이 많이 왔어요.",
+      "네, 따뜻한 옷이 필요해요."
+     ],
+     "answer": 0,
+     "explain": "He says it is very hot (「정말 덥네요」), so suggesting cold water with 「시원한 물 좀 마실까요?」 follows naturally. Thick or warm clothes are for cold weather.",
+     "explain_ja": "「정말 덥네요」と暑がっているので、「시원한 물 좀 마실까요?」が自然に続きます。厚い服や暖かい服は寒いときのものです。",
+     "explain_zh": "男子说「정말 덥네요」(真热),所以接着提议「시원한 물 좀 마실까요?」很自然。厚衣服、暖和的衣服是天冷时穿的。",
+     "explain_ko": "「정말 덥네요」라고 했으므로 「시원한 물 좀 마실까요?」라고 권하는 말이 자연스럽게 이어집니다. 두꺼운 옷이나 따뜻한 옷은 추울 때 필요합니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "오늘 날씨가 정말 덥네요."
+      }
+     ],
+     "k": "It's really hot today."
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "네, 어제 먹었어요.",
+      "이건 냉면이 아니에요.",
+      "좋아요. 몇 시에 만날까요?",
+      "저는 아직 안 갔어요."
+     ],
+     "answer": 2,
+     "explain": "She invites him with 「같이 냉면 먹을래요?」. Accepting and asking the time, 「좋아요. 몇 시에 만날까요?」, answers the invitation. 「어제 먹었어요」 does not say yes or no to tonight.",
+     "explain_ja": "「같이 냉면 먹을래요?」と誘っているので、「좋아요. 몇 시에 만날까요?」と承諾して時間を聞くのが自然です。「어제 먹었어요」は今夜の誘いへの返事になりません。",
+     "explain_zh": "她用「같이 냉면 먹을래요?」邀请,所以答应并问时间「좋아요. 몇 시에 만날까요?」最自然。「어제 먹었어요」没有回应今晚的邀请。",
+     "explain_ko": "「같이 냉면 먹을래요?」라고 함께 먹자고 했으므로 좋다고 하고 시간을 묻는 「좋아요. 몇 시에 만날까요?」가 알맞습니다. 「어제 먹었어요」는 오늘 저녁 약속에 대한 대답이 아닙니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "저녁에 같이 냉면 먹을래요?"
+      }
+     ],
+     "k": "Would you like to have naengmyeon together this evening?"
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "그럼 오늘은 일찍 주무세요.",
+      "그럼 늦게까지 노세요.",
+      "네, 아침을 잘 먹었어요.",
+      "그럼 안녕히 주무셨어요?"
+     ],
+     "answer": 0,
+     "explain": "He has to get up early tomorrow (「일찍 일어나야 해요」), so advising him to go to bed early, 「일찍 주무세요」, fits. 「안녕히 주무셨어요?」 is a morning greeting.",
+     "explain_ja": "明日「일찍 일어나야 해요」と言っているので、「일찍 주무세요」(早く寝てください)が合います。「안녕히 주무셨어요?」は朝のあいさつです。",
+     "explain_zh": "他说明天「일찍 일어나야 해요」(得早起),所以劝他「일찍 주무세요」(早点睡)。「안녕히 주무셨어요?」是早上的问候语。",
+     "explain_ko": "내일 「일찍 일어나야 해요」라고 했으므로 일찍 자라고 말하는 「오늘은 일찍 주무세요」가 알맞습니다. 「안녕히 주무셨어요?」는 아침에 하는 인사입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "내일 아침에 일찍 일어나야 해요."
+      }
+     ],
+     "k": "I have to get up early tomorrow morning."
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "은행",
+      "병원",
+      "극장",
+      "빵집"
+     ],
+     "answer": 3,
+     "explain": "「식빵」, 「구웠어요」 and 「케이크」 show that bread and cakes are baked and sold here: a bakery.",
+     "explain_ja": "「식빵」「구웠어요」「케이크」から、パンやケーキを焼いて売る店、つまりパン屋だとわかります。",
+     "explain_zh": "「식빵」「구웠어요」「케이크」说明这里烤制并出售面包和蛋糕,是面包店。",
+     "explain_ko": "「식빵」, 「구웠어요」, 「케이크」라는 말에서 빵과 케이크를 구워 파는 빵집임을 알 수 있습니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "이 식빵 오늘 만들었어요?"
+      },
+      {
+       "s": "남자",
+       "t": "네, 아침에 구웠어요. 케이크도 있어요."
+      }
+     ],
+     "k": "F: Was this loaf made today? M: Yes, I baked it this morning. We have cakes too."
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "꽃집",
+      "신발 가게",
+      "서점",
+      "미용실"
+     ],
+     "answer": 1,
+     "explain": "He says the sneakers are small (「운동화는 조금 작아요」) and she offers a bigger size to try on, so this is a shoe shop.",
+     "explain_ja": "「운동화는 조금 작아요」と言い、大きいサイズを履いてみるよう勧めているので靴屋です。",
+     "explain_zh": "他说「운동화는 조금 작아요」(运动鞋有点小),对方让他试大一号,所以是鞋店。",
+     "explain_ko": "「운동화는 조금 작아요」라고 하자 더 큰 것을 신어 보라고 하므로 신발 가게입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "이 운동화는 조금 작아요."
+      },
+      {
+       "s": "여자",
+       "t": "그럼 이백칠십을 신어 보세요."
+      }
+     ],
+     "k": "M: These sneakers are a bit small. F: Then try on a size 270."
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "시장",
+      "공항",
+      "교실",
+      "약국"
+     ],
+     "answer": 2,
+     "explain": "She addresses a group as 「여러분」, announces a new classmate and asks for a self-introduction (「자기소개」): this is a classroom.",
+     "explain_ja": "「여러분」と呼びかけ、新しい友達を紹介して「자기소개」を求めているので教室です。",
+     "explain_zh": "她称呼大家「여러분」,说来了新同学并请其「자기소개」(自我介绍),所以是教室。",
+     "explain_ko": "「여러분」에게 새 친구를 알리고 「자기소개」를 해 달라고 하므로 교실에서 하는 말입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "여러분, 새 친구가 왔어요. 자, 자기소개를 해 주세요."
+      }
+     ],
+     "k": "Everyone, we have a new classmate. Now, please introduce yourself."
+    },
+    {
+     "q": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "나라",
+      "날씨",
+      "음식",
+      "시간"
+     ],
+     "answer": 0,
+     "explain": "「멕시코 사람」 and 「태국 사람」 tell which countries the two people are from.",
+     "explain_ja": "「멕시코 사람」「태국 사람」は二人の出身国の話です。",
+     "explain_zh": "「멕시코 사람」「태국 사람」说的是两个人来自哪个国家。",
+     "explain_ko": "「멕시코 사람」, 「태국 사람」이라고 두 사람이 어느 나라에서 왔는지 말하고 있습니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "저는 멕시코 사람이에요. 제 친구는 태국 사람이에요."
+      }
+     ],
+     "k": "I'm Mexican. My friend is Thai."
+    },
+    {
+     "q": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "요일",
+      "장소",
+      "계절",
+      "직업"
+     ],
+     "answer": 2,
+     "explain": "She mentions spring and summer (「봄」, 「여름」) and what each is like, so the topic is the seasons.",
+     "explain_ja": "「봄」と「여름」の様子を話しているので、季節の話です。",
+     "explain_zh": "她谈到「봄」和「여름」各自的样子,话题是季节。",
+     "explain_ko": "「봄」과 「여름」이 어떤지 말하고 있으므로 계절에 대한 이야기입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "봄에는 꽃이 피어요. 여름에는 아주 더워요."
+      }
+     ],
+     "k": "Flowers bloom in spring. It is very hot in summer."
+    },
+    {
+     "q": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "운동",
+      "과일",
+      "옷",
+      "나라"
+     ],
+     "answer": 1,
+     "explain": "Strawberries and watermelon (「딸기」, 「수박」) are both fruit.",
+     "explain_ja": "「딸기」(いちご)と「수박」(すいか)はどちらも果物です。",
+     "explain_zh": "「딸기」(草莓)和「수박」(西瓜)都是水果。",
+     "explain_ko": "「딸기」와 「수박」은 모두 과일입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "저는 딸기를 좋아해요. 수박도 자주 먹어요."
+      }
+     ],
+     "k": "I like strawberries. I often eat watermelon too."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 아침을 안 먹습니다.",
+      "여자는 바나나를 좋아합니다.",
+      "남자는 아침에 밥하고 우유를 먹습니다.",
+      "남자는 아침에 보통 우유를 마십니다."
+     ],
+     "answer": 3,
+     "explain": "He says 「보통 우유하고 바나나를 먹어요」, so he usually has milk in the morning. He skips only the rice (「밥은 안 먹어요」), not breakfast itself.",
+     "explain_ja": "「보통 우유하고 바나나를 먹어요」と言っているので、朝はたいてい牛乳を飲みます。「밥은 안 먹어요」はご飯を食べないという意味で、朝食を抜くわけではありません。",
+     "explain_zh": "他说「보통 우유하고 바나나를 먹어요」,所以早上一般喝牛奶。「밥은 안 먹어요」是说不吃米饭,并不是不吃早饭。",
+     "explain_ko": "남자는 「보통 우유하고 바나나를 먹어요」라고 했으므로 아침에 보통 우유를 마십니다. 「밥은 안 먹어요」라고 했지만 우유와 바나나를 먹으므로 아침을 안 먹는 것은 아닙니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "민호 씨는 아침에 뭐 먹어요?"
+      },
+      {
+       "s": "남자",
+       "t": "보통 우유하고 바나나를 먹어요. 밥은 안 먹어요."
+      }
+     ],
+     "k": "F: Minho, what do you eat in the morning? M: Usually milk and a banana. I don't eat rice."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "사과 한 개에 오천 원입니다.",
+      "남자는 사과를 세 개 삽니다.",
+      "남자는 만 원을 내야 합니다.",
+      "여자는 사과를 삽니다."
+     ],
+     "answer": 2,
+     "explain": "Three apples cost 5,000 won (「세 개에 오천 원」) and he buys six (「여섯 개」), so he has to pay 10,000 won.",
+     "explain_ja": "「세 개에 오천 원」で、男性は「여섯 개」買うので、払うのは一万ウォンです。",
+     "explain_zh": "「세 개에 오천 원」(三个五千韩元),他买「여섯 개」(六个),所以要付一万韩元。",
+     "explain_ko": "사과는 「세 개에 오천 원」인데 남자는 「여섯 개」를 달라고 했으므로 만 원을 내야 합니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "이 사과 얼마예요?"
+      },
+      {
+       "s": "여자",
+       "t": "세 개에 오천 원이에요."
+      },
+      {
+       "s": "남자",
+       "t": "그럼 여섯 개 주세요."
+      }
+     ],
+     "k": "M: How much are these apples? F: Three for 5,000 won. M: Then six, please."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 점심을 먹은 후에 걷습니다.",
+      "여자는 점심을 먹기 전에 걷습니다.",
+      "점심시간은 두 시간입니다.",
+      "여자는 집 앞 공원에 갑니다."
+     ],
+     "answer": 0,
+     "explain": "「점심을 먹고 회사 앞 공원을 걸어요」: the walk comes after lunch. Lunch break is one hour, from twelve to one.",
+     "explain_ja": "「점심을 먹고 회사 앞 공원을 걸어요」なので、散歩は昼食の後です。昼休みは12時から1時までの1時間です。",
+     "explain_zh": "「점심을 먹고 회사 앞 공원을 걸어요」说明是饭后散步。午休从十二点到一点,只有一小时。",
+     "explain_ko": "「점심을 먹고 회사 앞 공원을 걸어요」라고 했으므로 점심을 먹은 다음에 걷습니다. 점심시간은 열두 시부터 한 시까지 한 시간입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "제 점심시간은 열두 시부터 한 시까지예요. 점심을 먹고 회사 앞 공원을 걸어요."
+      }
+     ],
+     "k": "My lunch break is from twelve to one. After lunch I walk in the park in front of the office."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "내일은 하루 종일 맑습니다.",
+      "내일 오후에는 비가 옵니다.",
+      "내일 오전에 비가 옵니다.",
+      "남자는 우산을 안 가져갈 겁니다."
+     ],
+     "answer": 1,
+     "explain": "She says 「오전에는 맑지만 오후에는 비가 올 거예요」, so rain comes in the afternoon, and he decides to take an umbrella.",
+     "explain_ja": "「오전에는 맑지만 오후에는 비가 올 거예요」なので雨は午後です。男性は傘を持って行くつもりです。",
+     "explain_zh": "「오전에는 맑지만 오후에는 비가 올 거예요」说明下午下雨,男子决定带伞。",
+     "explain_ko": "「오전에는 맑지만 오후에는 비가 올 거예요」라고 했으므로 비는 내일 오후에 옵니다. 남자는 우산을 가져가려고 합니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "내일은 날씨가 어때요?"
+      },
+      {
+       "s": "여자",
+       "t": "오전에는 맑지만 오후에는 비가 올 거예요."
+      },
+      {
+       "s": "남자",
+       "t": "그럼 우산을 가져갈게요."
+      }
+     ],
+     "k": "M: What's the weather like tomorrow? F: Clear in the morning, but it will rain in the afternoon. M: Then I'll take an umbrella."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 인도에 갈 겁니다.",
+      "여자는 지금 아픕니다.",
+      "여자는 학교에 다닙니다.",
+      "여자는 병원에서 일합니다."
+     ],
+     "answer": 3,
+     "explain": "She says 「지금 병원에서 일해요」. The hospital is her workplace, not a sign that she is ill.",
+     "explain_ja": "「지금 병원에서 일해요」と言っています。病院は職場で、病気だという意味ではありません。",
+     "explain_zh": "她说「지금 병원에서 일해요」。医院是她工作的地方,并不表示她生病。",
+     "explain_ko": "여자는 「지금 병원에서 일해요」라고 말합니다. 병원은 일하는 곳이지 아파서 가는 것이 아닙니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "안녕하세요? 저는 리나예요. 인도에서 왔어요. 지금 병원에서 일해요."
+      }
+     ],
+     "k": "Hello, I'm Rina. I'm from India. I work at a hospital now."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 매운 음식을 먹고 싶어 하지 않습니다.",
+      "여자는 된장찌개를 먹고 싶어 합니다.",
+      "여자는 매운 음식을 좋아하지 않습니다.",
+      "남자는 여자와 같은 음식을 먹을 겁니다."
+     ],
+     "answer": 0,
+     "explain": "He says 「저는 안 매운 것을 먹을래요」. She chooses bibimbap and likes spicy food.",
+     "explain_ja": "男性は「저는 안 매운 것을 먹을래요」と言っています。女性はビビンバを選び、辛いものが好きです。",
+     "explain_zh": "男子说「저는 안 매운 것을 먹을래요」(我要吃不辣的)。女子选了拌饭,而且喜欢辣的。",
+     "explain_ko": "남자가 「저는 안 매운 것을 먹을래요」라고 했으므로 매운 음식을 먹고 싶어 하지 않습니다. 비빔밥을 고르고 매운 것을 좋아하는 사람은 여자입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "비빔밥하고 된장찌개 중에서 뭐 먹을래요?"
+      },
+      {
+       "s": "여자",
+       "t": "저는 비빔밥을 먹을래요. 매운 것을 좋아해요."
+      },
+      {
+       "s": "남자",
+       "t": "저는 안 매운 것을 먹을래요."
+      }
+     ],
+     "k": "M: Which will you have, bibimbap or soybean paste stew? F: Bibimbap. I like spicy things. M: I'll have something that isn't spicy."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "하루 종일 모든 과일이 반값입니다.",
+      "포도는 아침에만 팝니다.",
+      "다섯 시부터 포도 값이 쌉니다.",
+      "일곱 시부터 사과가 쌉니다."
+     ],
+     "answer": 2,
+     "explain": "The announcement says 「오후 다섯 시부터 일곱 시까지 포도를 반값에 팝니다」, so grapes are cheaper from five o'clock.",
+     "explain_ja": "「오후 다섯 시부터 일곱 시까지 포도를 반값에 팝니다」なので、5時からぶどうが安くなります。",
+     "explain_zh": "广播说「오후 다섯 시부터 일곱 시까지 포도를 반값에 팝니다」,所以从五点起葡萄便宜。",
+     "explain_ko": "「오후 다섯 시부터 일곱 시까지 포도를 반값에 팝니다」라고 했으므로 다섯 시부터 포도 값이 쌉니다. 반값인 것은 포도뿐입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "손님 여러분, 오후 다섯 시부터 일곱 시까지 포도를 반값에 팝니다. 많이 사 가세요."
+      }
+     ],
+     "k": "Dear customers, grapes are half price from 5 to 7 p.m. Please buy plenty."
+    },
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "라면은 빠르고 맛있습니다.",
+      "라면은 맛이 없습니다.",
+      "채소는 값이 너무 비쌉니다.",
+      "밥하고 채소도 먹어야 합니다."
+     ],
+     "answer": 3,
+     "explain": "She says 「라면만 먹으면 안 돼요. 밥하고 채소도 드세요」, so she thinks he should eat rice and vegetables too. That ramyeon is quick and tasty is the man's opinion.",
+     "explain_ja": "女性は「라면만 먹으면 안 돼요. 밥하고 채소도 드세요」と言い、ご飯と野菜も食べるべきだと考えています。早くておいしいというのは男性の意見です。",
+     "explain_zh": "她说「라면만 먹으면 안 돼요. 밥하고 채소도 드세요」,认为也应该吃米饭和蔬菜。又快又好吃是男子的看法。",
+     "explain_ko": "여자는 「라면만 먹으면 안 돼요. 밥하고 채소도 드세요」라고 했으므로 밥과 채소도 먹어야 한다고 생각합니다. 라면이 빠르고 맛있다는 것은 남자의 생각입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "또 라면을 먹어요?"
+      },
+      {
+       "s": "남자",
+       "t": "네, 빠르고 맛있어요."
+      },
+      {
+       "s": "여자",
+       "t": "라면만 먹으면 안 돼요. 밥하고 채소도 드세요."
+      }
+     ],
+     "k": "F: Ramyeon again? M: Yes, it's quick and tasty. F: You shouldn't eat only ramyeon. Have rice and vegetables too."
+    },
+    {
+     "q": "남자가 일찍 일어나는 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "회사가 집에서 아주 멉니다.",
+      "조용한 아침에 공부가 잘됩니다.",
+      "아침마다 운동을 합니다.",
+      "밤에 잠이 오지 않습니다."
+     ],
+     "answer": 1,
+     "explain": "He explains 「아침에는 아주 조용해요. 그래서 공부가 잘돼요」. A distant office, exercise and poor sleep are never mentioned.",
+     "explain_ja": "「아침에는 아주 조용해요. 그래서 공부가 잘돼요」と理由を言っています。会社の遠さ、運動、不眠の話は出ません。",
+     "explain_zh": "他说「아침에는 아주 조용해요. 그래서 공부가 잘돼요」(早上很安静,所以学得进去)。没有提到公司远、运动或失眠。",
+     "explain_ko": "남자는 「아침에는 아주 조용해요. 그래서 공부가 잘돼요」라고 이유를 말합니다. 회사 거리나 운동, 잠에 대한 말은 없습니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "저는 매일 여섯 시에 일어나요. 아침에는 아주 조용해요. 그래서 공부가 잘돼요."
+      }
+     ],
+     "k": "I get up at six every day. It is very quiet in the morning, so I can study well."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "읽기",
+   "group": "read",
+   "passages": [
+    {
+     "text": "[초록 마트]\n· 여는 날: 5월 2일 토요일 오전 10시\n· 장소: 우체국 옆 건물 1층\n· 첫날에는 모든 손님께 우유를 하나씩 드립니다.\n· 주차장은 없습니다. 버스를 타고 오세요.",
+     "k": "[Chorok Mart]\n· Opening day: Saturday, May 2, 10 a.m.\n· Place: 1st floor of the building next to the post office\n· On the first day every customer gets one carton of milk.\n· There is no parking lot. Please come by bus."
+    },
+    {
+     "text": "유나 씨, 저는 감기에 걸렸어요. 그래서 오늘 아침 운동에 못 가요. 내일은 갈 거예요. 유나 씨 모자는 내일 드릴게요. - 파블로",
+     "k": "Yuna, I have a cold, so I can't come to this morning's exercise. I'll come tomorrow. I'll give you your hat tomorrow. - Pablo"
+    },
+    {
+     "text": "저는 평일에는 아주 바쁩니다. 그래서 식당 음식을 자주 먹습니다. (　) 주말에는 집에서 요리합니다. 지난주에는 떡볶이를 만들었습니다. 조금 짰지만 친구가 많이 먹었습니다.",
+     "k": "On weekdays I am very busy, so I often eat restaurant food. (　) at weekends I cook at home. Last week I made tteokbokki. It was a little salty, but my friend ate a lot."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n저는 스무 살입니다. 언니는 스물다섯 살입니다.",
+     "options": [
+      "이름",
+      "날짜",
+      "나이",
+      "값"
+     ],
+     "answer": 2,
+     "explain": "「스무 살」 and 「스물다섯 살」 tell how old the two are.",
+     "explain_ja": "「스무 살」「스물다섯 살」は年齢を表します。",
+     "explain_zh": "「스무 살」「스물다섯 살」说的是年龄。",
+     "explain_ko": "「스무 살」, 「스물다섯 살」은 두 사람의 나이를 말합니다."
+    },
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n바지는 삼만 원입니다. 양말은 천 원입니다.",
+     "options": [
+      "값",
+      "색",
+      "크기",
+      "시간"
+     ],
+     "answer": 0,
+     "explain": "「삼만 원」 and 「천 원」 are prices.",
+     "explain_ja": "「삼만 원」「천 원」は値段です。",
+     "explain_zh": "「삼만 원」「천 원」是价格。",
+     "explain_ko": "「삼만 원」, 「천 원」은 물건의 값을 말합니다."
+    },
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n하늘이 흐립니다. 바람도 셉니다.",
+     "options": [
+      "요일",
+      "기분",
+      "방학",
+      "날씨"
+     ],
+     "answer": 3,
+     "explain": "A cloudy sky (「흐립니다」) and wind (「바람」) describe the weather.",
+     "explain_ja": "「흐립니다」「바람」は天気の様子です。",
+     "explain_zh": "「흐립니다」(阴)和「바람」(风)描述的是天气。",
+     "explain_ko": "하늘이 「흐립니다」, 「바람」이 분다는 것은 날씨에 대한 말입니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n저는 필리핀(　) 왔습니다. 지금은 서울에 삽니다.",
+     "options": [
+      "에",
+      "에서",
+      "을",
+      "하고"
+     ],
+     "answer": 1,
+     "explain": "The starting point with 오다 takes 에서: 「필리핀에서 왔습니다」. 「필리핀에」 would mean coming to the Philippines, which clashes with 「지금은 서울에 삽니다」.",
+     "explain_ja": "出身や出発点には「에서」を使います。「필리핀에 왔습니다」だとフィリピンに来たという意味になり、「지금은 서울에 삽니다」と合いません。",
+     "explain_zh": "表示来自某地用「에서」。「필리핀에 왔습니다」则是来到了菲律宾,与「지금은 서울에 삽니다」矛盾。",
+     "explain_ko": "어디에서 출발했는지 말할 때는 「에서」를 씁니다. 「필리핀에 왔습니다」라고 하면 필리핀에 도착했다는 뜻이 되어 「지금은 서울에 삽니다」와 맞지 않습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n가게에서 주스 두 (　)을 샀습니다.",
+     "options": [
+      "권",
+      "장",
+      "마리",
+      "병"
+     ],
+     "answer": 3,
+     "explain": "Bottles of juice are counted with 「병」. 「권」 is for books, 「장」 for flat things, 「마리」 for animals.",
+     "explain_ja": "ジュースの瓶は「병」で数えます。「권」は本、「장」は薄い物、「마리」は動物です。",
+     "explain_zh": "瓶装果汁用「병」来数。「권」用于书,「장」用于扁平物,「마리」用于动物。",
+     "explain_ko": "병에 든 주스는 「병」으로 셉니다. 「권」은 책, 「장」은 종이처럼 얇은 것, 「마리」는 동물을 셀 때 씁니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n저녁을 먹은 (　) 이를 닦습니다.",
+     "options": [
+      "후에",
+      "동안",
+      "부터",
+      "까지"
+     ],
+     "answer": 0,
+     "explain": "「-은 후에」 means after doing something: 「먹은 후에」. The other words cannot follow 「먹은」 with this meaning.",
+     "explain_ja": "「-은 후에」は「〜した後で」です。ほかの語は「먹은」の後にこの意味で続きません。",
+     "explain_zh": "「-은 후에」表示做完某事之后。其他词不能这样接在「먹은」后面。",
+     "explain_ko": "어떤 일을 한 다음을 말할 때 「-은 후에」를 씁니다. 「먹은 후에」가 맞고 나머지는 「먹은」 뒤에 이런 뜻으로 올 수 없습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n밖이 아주 (　). 그래서 코트를 입었습니다.",
+     "options": [
+      "덥습니다",
+      "따뜻합니다",
+      "춥습니다",
+      "쉽습니다"
+     ],
+     "answer": 2,
+     "explain": "Wearing a coat (「코트를 입었습니다」) is the result of cold weather. 「쉽습니다」 (easy) does not describe weather.",
+     "explain_ja": "「코트를 입었습니다」とあるので寒い天気です。「쉽습니다」は天気には使いません。",
+     "explain_zh": "因为「코트를 입었습니다」(穿了大衣),所以天气冷。「쉽습니다」(容易)不能形容天气。",
+     "explain_ko": "「코트를 입었습니다」라고 했으므로 날씨가 추운 것입니다. 덥거나 따뜻하면 코트를 입을 이유가 없고 「쉽습니다」는 날씨에 쓰지 않습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n저는 녹차를 좋아합니다. 그래서 식사 후에 (　) 녹차를 마십니다.",
+     "options": [
+      "전혀",
+      "항상",
+      "아주",
+      "별로"
+     ],
+     "answer": 1,
+     "explain": "Liking green tea leads to drinking it every time: 「항상」. 「전혀」 and 「별로」 need a negative ending, and 「아주」 does not go with 「마십니다」.",
+     "explain_ja": "緑茶が好きなので「항상」(いつも)飲みます。「전혀」「별로」は否定文で使い、「아주」は「마십니다」を修飾しません。",
+     "explain_zh": "因为喜欢绿茶,所以「항상」(总是)喝。「전혀」「별로」要用在否定句中,「아주」不能修饰「마십니다」。",
+     "explain_ko": "녹차를 좋아하므로 식사 후에 「항상」 마신다는 말이 맞습니다. 「전혀」와 「별로」는 '안', '-지 않다'처럼 부정하는 말과 함께 쓰고, 「아주」는 「마십니다」와 어울리지 않습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n저는 김치를 좋아하(　) 동생은 안 좋아합니다.",
+     "options": [
+      "러",
+      "려고",
+      "거나",
+      "지만"
+     ],
+     "answer": 3,
+     "explain": "The two halves contrast (I like it, my sibling does not), so 「-지만」 is needed.",
+     "explain_ja": "「好きだ」と「好きではない」が対立しているので「-지만」を使います。",
+     "explain_zh": "前后是对比关系(我喜欢,弟弟(妹妹)不喜欢),要用「-지만」。",
+     "explain_ko": "나는 좋아하고 동생은 안 좋아하는 반대의 내용이므로 「-지만」으로 연결합니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n옷이 너무 커요. 더 작은 옷으로 바꿔 (　).",
+     "options": [
+      "주세요",
+      "싶어요",
+      "계세요",
+      "있어요"
+     ],
+     "answer": 0,
+     "explain": "A request is made with 「-아/어 주세요」: 「바꿔 주세요」. The other words cannot follow 「바꿔」 this way.",
+     "explain_ja": "依頼は「-아/어 주세요」で表します。ほかの語は「바꿔」にこの形で続きません。",
+     "explain_zh": "请求别人帮忙用「-아/어 주세요」。其他词不能这样接在「바꿔」后面。",
+     "explain_ko": "다른 사람에게 부탁할 때 「-아/어 주세요」를 써서 「바꿔 주세요」라고 합니다. 나머지는 「바꿔」 뒤에 이어 쓸 수 없습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n지금 점심을 (　) 식당에 갑니다.",
+     "options": [
+      "먹기",
+      "먹으러",
+      "먹지만",
+      "먹지"
+     ],
+     "answer": 1,
+     "explain": "The purpose of going is expressed with 「-(으)러 가다」: 「먹으러 갑니다」.",
+     "explain_ja": "移動の目的は「-(으)러 가다」で表します。「먹으러 갑니다」が正しい形です。",
+     "explain_zh": "表示去某处的目的用「-(으)러 가다」,即「먹으러 갑니다」。",
+     "explain_ko": "식당에 가는 목적을 말하므로 「-(으)러 가다」를 써서 「먹으러 갑니다」라고 합니다."
+    },
+    {
+     "q": "다음 글의 내용과 맞지 않는 것을 고르십시오.",
+     "options": [
+      "마트는 5월 2일에 문을 엽니다.",
+      "마트는 우체국 옆에 있습니다.",
+      "마트에 주차장이 있습니다.",
+      "첫날에 가면 우유를 받습니다."
+     ],
+     "answer": 2,
+     "explain": "The notice says 「주차장은 없습니다」 and asks people to come by bus, so the mart has no parking lot. Milk is given to every customer on the first day.",
+     "explain_ja": "「주차장은 없습니다」とあり、バスで来るよう案内しているので、駐車場はありません。初日に牛乳がもらえるのは正しい内容です。",
+     "explain_zh": "告示写着「주차장은 없습니다」,请大家坐公交车来,所以没有停车场。第一天能领到牛奶是对的。",
+     "explain_ko": "「주차장은 없습니다」라고 하고 버스를 타고 오라고 했으므로 마트에 주차장이 있다는 말은 맞지 않습니다. 첫날에 모든 손님께 우유를 드리므로 우유를 받는다는 말은 맞습니다.",
+     "passage": 0
+    },
+    {
+     "q": "다음 글의 내용과 맞지 않는 것을 고르십시오.",
+     "options": [
+      "파블로는 오늘 모자를 줄 겁니다.",
+      "파블로는 감기에 걸렸습니다.",
+      "파블로는 오늘 아침에 운동을 못 합니다.",
+      "파블로는 내일 운동에 갈 겁니다."
+     ],
+     "answer": 0,
+     "explain": "He writes 「모자는 내일 드릴게요」: the hat will be given tomorrow, not today.",
+     "explain_ja": "「모자는 내일 드릴게요」とあるので、帽子を渡すのは今日ではなく明日です。",
+     "explain_zh": "他写道「모자는 내일 드릴게요」,帽子明天给,不是今天。",
+     "explain_ko": "「모자는 내일 드릴게요」라고 했으므로 모자는 오늘이 아니라 내일 줍니다. 그래서 오늘 준다는 말은 맞지 않습니다.",
+     "passage": 1
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n저는 아침 여섯 시 반에 일어납니다. 세수를 하고 아침을 먹습니다. 그리고 버스를 타고 학원에 갑니다.",
+     "options": [
+      "저는 아침을 안 먹습니다.",
+      "아침을 먹은 후에 세수를 합니다.",
+      "저는 학원까지 걸어갑니다.",
+      "저는 버스로 학원에 갑니다."
+     ],
+     "answer": 3,
+     "explain": "「버스를 타고 학원에 갑니다」 means going by bus. Washing comes before breakfast (「세수를 하고 아침을 먹습니다」).",
+     "explain_ja": "「버스를 타고 학원에 갑니다」はバスで行くという意味です。洗顔は朝食の前です。",
+     "explain_zh": "「버스를 타고 학원에 갑니다」就是坐公交车去。洗脸在吃早饭之前。",
+     "explain_ko": "「버스를 타고 학원에 갑니다」는 버스를 이용해 간다는 뜻입니다. 세수는 아침을 먹기 전에 합니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n저는 조셉입니다. 케냐에서 왔습니다. 지금은 대전에 삽니다. 저는 요리사가 되고 싶습니다. 그래서 요리를 배웁니다.",
+     "options": [
+      "조셉 씨는 지금 요리사입니다.",
+      "조셉 씨는 요리를 배우고 있습니다.",
+      "조셉 씨는 케냐에 삽니다.",
+      "조셉 씨는 대전에서 왔습니다."
+     ],
+     "answer": 1,
+     "explain": "「요리를 배웁니다」 is the key. He only wants to become a cook (「요리사가 되고 싶습니다」), so he is not one yet.",
+     "explain_ja": "「요리를 배웁니다」とあります。「요리사가 되고 싶습니다」と言っているので、まだ料理人ではありません。",
+     "explain_zh": "文中说「요리를 배웁니다」。他说「요리사가 되고 싶습니다」(想当厨师),所以现在还不是厨师。",
+     "explain_ko": "「요리를 배웁니다」라고 했습니다. 「요리사가 되고 싶습니다」라고 했으므로 아직 요리사는 아닙니다. 케냐에서 와서 지금은 대전에 삽니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n어제 동생하고 시장에 갔습니다. 동생은 티셔츠를 샀습니다. 저는 아무것도 안 샀습니다.",
+     "options": [
+      "저는 혼자 시장에 갔습니다.",
+      "동생은 바지를 샀습니다.",
+      "저는 어제 물건을 사지 않았습니다.",
+      "우리는 백화점에 갔습니다."
+     ],
+     "answer": 2,
+     "explain": "「아무것도 안 샀습니다」 means the writer bought nothing. The writer went with a sibling to a market.",
+     "explain_ja": "「아무것도 안 샀습니다」は何も買わなかったという意味です。弟(妹)と市場へ行きました。",
+     "explain_zh": "「아무것도 안 샀습니다」表示什么都没买。作者是和弟弟(妹妹)一起去市场的。",
+     "explain_ko": "「아무것도 안 샀습니다」는 물건을 하나도 사지 않았다는 뜻입니다. 동생과 함께 시장에 갔고 동생은 티셔츠를 샀습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "그래서",
+      "그러면",
+      "왜냐하면",
+      "하지만"
+     ],
+     "answer": 3,
+     "explain": "Weekdays (「식당 음식을 자주 먹습니다」) and weekends (「집에서 요리합니다」) are contrasted, so 「하지만」 fits.",
+     "explain_ja": "平日は「식당 음식을 자주 먹습니다」、週末は「집에서 요리합니다」と対比されているので「하지만」です。",
+     "explain_zh": "平日「식당 음식을 자주 먹습니다」,周末「집에서 요리합니다」,前后形成对比,所以用「하지만」。",
+     "explain_ko": "평일에는 「식당 음식을 자주 먹습니다」, 주말에는 「집에서 요리합니다」라는 반대의 내용이므로 「하지만」이 알맞습니다.",
+     "passage": 2
+    },
+    {
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "평일마다 집에서 요리합니다.",
+      "지난주에 떡볶이를 만들었습니다.",
+      "떡볶이는 아주 달았습니다.",
+      "친구가 떡볶이를 만들었습니다."
+     ],
+     "answer": 1,
+     "explain": "「지난주에는 떡볶이를 만들었습니다」. It was a bit salty (「조금 짰지만」), not sweet, and the friend only ate it.",
+     "explain_ja": "「지난주에는 떡볶이를 만들었습니다」とあります。味は「조금 짰지만」で、友達は食べただけです。",
+     "explain_zh": "文中说「지난주에는 떡볶이를 만들었습니다」。味道是「조금 짰지만」(有点咸),朋友只是吃了。",
+     "explain_ko": "「지난주에는 떡볶이를 만들었습니다」라고 했습니다. 맛은 「조금 짰지만」이고 친구는 만든 것이 아니라 먹었습니다.",
+     "passage": 2
+    },
+    {
+     "q": "이 사람이 평일에 식당 음식을 자주 먹는 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "평일에는 시간이 없습니다.",
+      "식당 음식이 아주 쌉니다.",
+      "요리를 전혀 못합니다.",
+      "친구가 식당을 좋아합니다."
+     ],
+     "answer": 0,
+     "explain": "「평일에는 아주 바쁩니다. 그래서 식당 음식을 자주 먹습니다」 gives the reason: there is no time on weekdays. The price is not mentioned, and the writer does cook at weekends.",
+     "explain_ja": "「평일에는 아주 바쁩니다. 그래서 식당 음식을 자주 먹습니다」とあり、平日は時間がないことが理由です。値段の話はなく、週末には料理もしています。",
+     "explain_zh": "「평일에는 아주 바쁩니다. 그래서 식당 음식을 자주 먹습니다」说明原因是平日没有时间。文中没有提到价格,而且作者周末会做饭。",
+     "explain_ko": "「평일에는 아주 바쁩니다. 그래서 식당 음식을 자주 먹습니다」라고 했으므로 평일에 시간이 없는 것이 이유입니다. 값에 대한 말은 없고, 주말에는 요리를 합니다.",
+     "passage": 2
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 그래서 스웨터를 벗었습니다.\n(나) 그런데 낮에는 날씨가 아주 더웠습니다.\n(다) 저는 아침에 스웨터를 입고 나갔습니다.",
+     "options": [
+      "(가)-(나)-(다)",
+      "(나)-(가)-(다)",
+      "(다)-(나)-(가)",
+      "(다)-(가)-(나)"
+     ],
+     "answer": 2,
+     "explain": "First the writer goes out in a sweater (다), then 「그런데」 introduces the hot weather at midday (나), and 「그래서」 gives the result, taking the sweater off (가).",
+     "explain_ja": "まずセーターを着て出かけ(다)、「그런데」で昼の暑さ(나)、「그래서」でセーターを脱ぐ(가)という順です。",
+     "explain_zh": "先穿着毛衣出门(다),「그런데」引出白天很热(나),「그래서」说明结果是脱掉毛衣(가)。",
+     "explain_ko": "아침에 스웨터를 입고 나갔고(다), 「그런데」 낮에는 날씨가 더워서(나), 「그래서」 스웨터를 벗은(가) 순서입니다."
+    }
+   ]
+  }
+ ]
+}

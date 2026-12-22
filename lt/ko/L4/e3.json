@@ -1,0 +1,924 @@
+{
+ "n": 3,
+ "sections": [
+  {
+   "id": "listen",
+   "name": "듣기",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "그럼 앞으로는 채소를 더 잘게 썰어서 숨겨야겠네요.",
+      "다행이에요. 우리 아이는 원래 채소를 제일 좋아해요.",
+      "그래요? 이번 주말에는 아이하고 샐러드를 만들어 봐야겠어요.",
+      "맞아요. 억지로라도 먹이는 것이 제일 빠르더라고요."
+     ],
+     "answer": 2,
+     "explain": "The woman advises shopping and cooking together, so planning to make a salad with the child fits. 「더 잘게 썰어서 숨겨야겠네요」 is wrong because he already tried hiding the vegetables and it failed.",
+     "explain_ja": "女性は「같이 장을 보고 요리도 시켜 보세요」と勧めているので、子どもとサラダを作ってみるという返事が自然です。「더 잘게 썰어서 숨겨야겠네요」は、すでに試して失敗した方法なので合いません。",
+     "explain_zh": "女子建议「같이 장을 보고 요리도 시켜 보세요」，所以回答周末和孩子一起做沙拉最合适。「더 잘게 썰어서 숨겨야겠네요」是男子已经试过且失败的办法。",
+     "explain_ko": "여자가 「같이 장을 보고 요리도 시켜 보세요」라고 권했으므로 아이와 샐러드를 만들어 보겠다는 말이 알맞습니다. 「더 잘게 썰어서 숨겨야겠네요」는 남자가 이미 해 보고 실패한 방법이므로 맞지 않습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "저희 아이는 밥에서 채소만 골라내서 식사 시간마다 전쟁이에요."
+      },
+      {
+       "s": "여",
+       "t": "저희 애도 그랬어요. 그런데 억지로 먹이면 더 싫어하게 되더라고요."
+      },
+      {
+       "s": "남",
+       "t": "그럼 어떻게 하셨어요? 잘게 썰어서 숨겨 봤는데도 다 찾아내거든요."
+      },
+      {
+       "s": "여",
+       "t": "같이 장을 보고 요리도 시켜 보세요. 자기가 직접 씻고 자른 당근은 신기하게도 잘 먹던데요."
+      }
+     ],
+     "k": "M: My child picks all the vegetables out of the rice, so every meal is a battle. W: Mine was like that too. But if you force them, they come to hate it even more. M: So what did you do? I tried chopping them up small to hide them, but every piece gets found. W: Try shopping together and letting your child help cook. Oddly enough, mine ate the carrots they had washed and cut themselves."
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "그럼 계약하기 전에 저녁 시간에 한 번 더 가 봐야겠어요.",
+      "잘됐네요. 벌써 이사를 마치셨으니 마음이 편하겠어요.",
+      "그러면 창문이 없는 방을 고르는 게 제일 낫겠네요.",
+      "맞아요. 저녁에 가 봤더니 정말 조용하더라고요."
+     ],
+     "answer": 0,
+     "explain": "The woman says she only saw the room at noon and the man advises checking the noise at night, so visiting again in the evening before signing fits. 「저녁에 가 봤더니」 is wrong because she has not gone in the evening yet.",
+     "explain_ja": "女性は昼にしか部屋を見ておらず、男性は夜の騒音確認を勧めているので、契約前に夕方もう一度行くという返事が合います。「저녁에 가 봤더니」は、まだ夕方に行っていないので誤りです。",
+     "explain_zh": "女子只在中午看过房子，男子建议晚上去确认噪音，所以说签约前傍晚再去一次最合适。「저녁에 가 봤더니」不对，因为她还没在晚上去过。",
+     "explain_ko": "여자는 「낮에만」 방을 봤고 남자가 밤의 소음을 확인하라고 했으므로, 계약 전에 저녁에 다시 가 보겠다는 말이 알맞습니다. 「저녁에 가 봤더니」는 아직 저녁에 가 본 적이 없으므로 틀립니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "선배, 어제 본 방이 마음에 들어서 내일 바로 계약하려고요."
+      },
+      {
+       "s": "남",
+       "t": "언제 가서 봤는데?"
+      },
+      {
+       "s": "여",
+       "t": "점심시간에 잠깐 들렀어요. 햇빛이 잘 들고 넓더라고요."
+      },
+      {
+       "s": "남",
+       "t": "낮에만 보면 모르는 게 많아. 큰길 옆이면 밤에 차 소리가 꽤 클 수 있어. 주변 가게들 때문에 시끄러운 곳도 있고."
+      }
+     ],
+     "k": "W: I liked the room I saw yesterday, so I'm going to sign the lease tomorrow. M: When did you see it? W: I dropped by at lunchtime. It was sunny and spacious. M: There's a lot you can't tell by day. Next to a main road, the traffic can be quite loud at night. Some places are noisy because of nearby shops, too."
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "맞아요. 오늘은 회의가 짧아서 정말 편했어요.",
+      "그래요? 그럼 용기를 내서 한번 말씀드려 볼게요.",
+      "그럼 내일부터는 회의를 두 번씩 해야겠네요.",
+      "아니요, 저는 아침 회의에 가 본 적이 없어요."
+     ],
+     "answer": 1,
+     "explain": "The man hesitates to bring the idea up, and the woman says the team leader welcomes opinions, so deciding to try telling them fits. 「회의가 짧아서」 contradicts the complaint that meetings are long.",
+     "explain_ja": "言い出しにくいという男性に、女性はチーム長は意見を歓迎すると教えているので、話してみると答えるのが自然です。「회의가 짧아서」は会議が長いという不満に反します。",
+     "explain_zh": "男子觉得难以开口，女子说组长喜欢听意见，所以回答鼓起勇气去说最自然。「회의가 짧아서」与会议太长的抱怨矛盾。",
+     "explain_ko": "말하기 어렵다는 남자에게 여자가 「팀장님은 의견 내는 걸 좋아하시는 분」이라고 알려 주었으므로 말씀드려 보겠다는 대답이 알맞습니다. 「회의가 짧아서」는 회의가 길다는 불만과 어긋납니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "아침 회의가 매번 한 시간이 넘으니까 오전에 일을 할 수가 없어요."
+      },
+      {
+       "s": "여",
+       "t": "저도 그래요. 각자 할 일만 미리 글로 올리면 이십 분이면 될 텐데요. 급하지 않은 이야기는 따로 하면 되고요."
+      },
+      {
+       "s": "남",
+       "t": "좋은 생각인데 제가 말하기는 좀 어려워요."
+      },
+      {
+       "s": "여",
+       "t": "팀장님은 의견 내는 걸 좋아하시는 분이에요."
+      }
+     ],
+     "k": "M: The morning meeting always runs over an hour, so I can't get any work done in the morning. W: Same here. If we each posted our tasks in writing beforehand, twenty minutes would do. Non-urgent things could be discussed separately. M: Good idea, but it's hard for me to bring it up. W: The team leader likes it when people offer ideas."
+    },
+    {
+     "q": "다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "출연자의 비행기표를 새로 예매한다.",
+      "녹화장의 조명을 직접 고친다.",
+      "공항에 가서 출연자를 태워 온다.",
+      "녹화 시간 변경을 방청객들에게 알린다."
+     ],
+     "answer": 3,
+     "explain": "The man takes care of the lights and asks the woman to text the audience about the new time, and she agrees. 「비행기표」 is not mentioned as something to book; the flight is only delayed.",
+     "explain_ja": "男性は照明を担当し、女性に観覧客へ時間変更を知らせるよう頼み、女性は「지금 바로 문자를 보낼게요」と答えます。飛行機の便は遅れただけで、予約し直す話はありません。",
+     "explain_zh": "男子负责灯光，请女子把时间变更通知观众，女子答应马上发短信。航班只是晚点，没有说要重新订票。",
+     "explain_ko": "남자가 방청객에게 알려 달라고 했고 여자가 「지금 바로 문자를 보낼게요」라고 했습니다. 비행기는 늦어졌을 뿐이며 표를 새로 사자는 말은 없습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "피디님, 초대 손님이 타신 비행기가 늦어져서 여섯 시쯤에야 도착하신대요."
+      },
+      {
+       "s": "남",
+       "t": "그럼 녹화를 두 시간 미뤄야겠네요. 방청객들은 벌써 연락받았어요?"
+      },
+      {
+       "s": "여",
+       "t": "아직요. 저는 조명 팀에 먼저 알리려고 했는데요."
+      },
+      {
+       "s": "남",
+       "t": "조명 팀에는 내가 갈 테니까 방청객들한테 바뀐 시간부터 알려 줘요."
+      },
+      {
+       "s": "여",
+       "t": "네, 지금 바로 문자를 보낼게요."
+      }
+     ],
+     "k": "W: The guest's flight is delayed and they won't arrive until around six. M: Then we'll have to push the recording back two hours. Has the studio audience been told? W: Not yet. I was going to tell the lighting team first. M: I'll go to the lighting team, so let the audience know the new time first. W: Yes, I'll text them right now."
+    },
+    {
+     "q": "다음을 듣고 남자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "봉투를 열어 편지를 읽어 본다.",
+      "전에 살던 사람에게 전화한다.",
+      "편지를 일 층 반송함에 넣는다.",
+      "집에서 저녁을 준비한다."
+     ],
+     "answer": 2,
+     "explain": "The woman explains the return box, and the man says 「지금 적어서 넣고 올게」. Opening the letter was his first idea, which she rejected, and it is the woman who prepares dinner.",
+     "explain_ja": "女性が返送箱のことを教え、男性は「지금 적어서 넣고 올게」と答えます。封を開けるのは最初の考えで、女性に止められました。夕食の準備をするのは女性です。",
+     "explain_zh": "女子说明了退信箱的用法，男子说「지금 적어서 넣고 올게」。拆信是他起初的想法，被女子制止了；准备晚饭的是女子。",
+     "explain_ko": "여자가 반송함에 넣으면 된다고 알려 주자 남자가 「지금 적어서 넣고 올게」라고 했습니다. 편지를 뜯는 것은 여자가 안 된다고 했고, 저녁을 준비하는 사람은 여자입니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "여보, 우편함에 전에 살던 사람 편지가 또 와 있어."
+      },
+      {
+       "s": "남",
+       "t": "벌써 세 번째네. 중요한 걸 수도 있으니까 한번 뜯어볼까?"
+      },
+      {
+       "s": "여",
+       "t": "남의 편지를 마음대로 뜯으면 안 되지. 봉투에 '이사 간 사람'이라고 적어서 일 층 반송함에 넣으면 우체국에서 가져간대."
+      },
+      {
+       "s": "남",
+       "t": "그래? 그럼 지금 적어서 넣고 올게."
+      },
+      {
+       "s": "여",
+       "t": "응, 부탁해. 나는 저녁 준비하고 있을게."
+      }
+     ],
+     "k": "W: Honey, there's another letter in our mailbox for the person who used to live here. M: That's the third one already. It might be important, so shall we open it? W: You can't just open someone else's letter. They say if you write 'moved away' on the envelope and put it in the return box on the first floor, the post office collects it. M: Really? Then I'll write that and go put it in now. W: Yes, please. I'll be getting dinner ready."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "지하에는 이미 운동 시설이 만들어졌다.",
+      "설문지는 관리 사무소에 직접 내야만 한다.",
+      "의견은 다음 달 말까지 낼 수 있다.",
+      "빈 공간의 사용 방법은 주민 의견을 듣고 정한다."
+     ],
+     "answer": 3,
+     "explain": "Residents are asked what the empty basement room should become, and the most chosen use will be adopted. Nothing is built yet, forms can go in a box at each entrance, and the deadline is this Sunday.",
+     "explain_ja": "地下の空き部屋の使い道を住民に尋ね、「가장 많이 선택된」案に決めます。まだ何も作られておらず、各棟入口の箱に出せて、締切は今週日曜です。",
+     "explain_zh": "就地下空房的用途征求住户意见，按选择最多的方案决定。目前尚未建设，可投入各楼入口的箱子，本周日截止。",
+     "explain_ko": "설문에서 「가장 많이 선택된 것」으로 정한다고 했으므로 주민 의견을 듣고 결정합니다. 설문지는 각 동 입구의 상자에 넣어도 되고 마감은 이번 주 일요일입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "입주민 여러분, 지하에 있는 빈 공간을 어떻게 쓰면 좋을지 의견을 여쭙니다. 운동실, 공부방, 창고 가운데 원하시는 것을 골라 주십시오. 가장 많이 선택된 것으로 정할 예정입니다. 설문지는 각 동 입구에 있는 상자에 넣으시면 되고, 마감은 이번 주 일요일까지입니다. 많은 참여 부탁드립니다."
+      }
+     ],
+     "k": "M: Dear residents, we'd like your views on how to use the empty space in the basement. Please choose an exercise room, a study room or storage. We plan to decide on the most chosen one. Put your form in the box at your building's entrance by this Sunday. We look forward to your participation."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자의 회사에서는 직급 대신 이름에 '님'을 붙여 부른다.",
+      "여자의 회사에서는 모두가 서로 반말을 사용한다.",
+      "남자의 회사도 작년에 부르는 방법을 바꿨다.",
+      "여자는 처음부터 새 방식이 편했다고 말한다."
+     ],
+     "answer": 0,
+     "explain": "The woman says they dropped job titles and call each other by name with 「님」. They still use polite speech, and she says it felt awkward at first.",
+     "explain_ja": "女性は職位の代わりに名前に「님」を付けて呼ぶと言っています。敬語は続けており、初めはぎこちなかったそうです。",
+     "explain_zh": "女子说不叫职位，改在名字后加「님」。仍然使用敬语，而且起初觉得别扭。",
+     "explain_ko": "여자는 과장, 부장 대신 「이름 뒤에 '님'」을 붙여 부른다고 했습니다. 존댓말은 그대로 쓰며, 처음에는 어색했고 남자의 회사는 아직 바꾸지 않았습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "아까 통화할 때 부장님을 '민수 님'이라고 부르던데?"
+      },
+      {
+       "s": "여",
+       "t": "우리 회사는 지난달부터 과장, 부장 같은 말을 안 쓰고 이름 뒤에 '님'을 붙여. 존댓말은 그대로 쓰고."
+      },
+      {
+       "s": "남",
+       "t": "우리는 아직 직급으로 부르는데. 안 어색해?"
+      },
+      {
+       "s": "여",
+       "t": "처음 며칠은 입이 안 떨어졌어. 그런데 지금은 회의에서 신입 사원도 의견을 편하게 말하더라."
+      }
+     ],
+     "k": "M: On the phone just now you called your department head 'Minsu-nim'? W: Since last month our company doesn't use titles like section chief or department head; we add 'nim' after the name. We still speak politely. M: We still use titles. Isn't it awkward? W: For the first few days the words wouldn't come out. But now even new staff speak their minds in meetings."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "이 프로그램은 매주 주말 아침에 방송된다.",
+      "시청자는 방송에 직접 나올 수 없다.",
+      "진행자는 요리사 출신의 배우이다.",
+      "첫 방송에서는 혼자 사는 노인의 하루를 다룬다."
+     ],
+     "answer": 3,
+     "explain": "The announcement says the first episode follows the day of an elderly person living alone. It airs on Monday evenings, viewers can apply to appear, and the host is an announcer.",
+     "explain_ja": "第1回は「혼자 사는 어르신의 하루」を扱います。放送は月曜の夜で、視聴者も出演を申し込めます。",
+     "explain_zh": "第一期讲述独居老人的一天。节目在周一晚上播出，观众可以报名参与。",
+     "explain_ko": "「첫 회에서는 혼자 사는 어르신의 하루」를 보여 준다고 했습니다. 방송 시간은 월요일 저녁이고, 시청자도 출연을 신청할 수 있습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "다음 달부터 새 교양 프로그램 '우리 동네 하루'가 매주 월요일 저녁에 찾아갑니다. 아나운서가 평범한 이웃을 만나 하루를 함께 보내는 프로그램인데요, 첫 회에서는 혼자 사는 어르신의 하루를 따라가 봅니다. 출연을 원하는 분은 방송국 누리집에 사연을 남겨 주세요. 많은 관심 바랍니다."
+      }
+     ],
+     "k": "M: From next month, the new programme 'A Day in Our Neighbourhood' comes to you every Monday evening. An announcer meets ordinary neighbours and spends a day with them; the first episode follows the day of an elderly person living alone. If you'd like to appear, leave your story on the station's website."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "수건 냄새는 세제를 많이 넣으면 없어진다.",
+      "수건을 말릴 때는 바람이 잘 통하게 하는 것이 중요하다.",
+      "젖은 수건은 세탁 바구니에 모아 두는 것이 좋다.",
+      "섬유 유연제는 수건이 물을 더 잘 빨아들이게 한다."
+     ],
+     "answer": 1,
+     "explain": "The woman explains that the smell comes from bacteria that grow while damp, so towels should be dried quickly where air flows. More detergent and fabric softener are said to have bad effects.",
+     "explain_ja": "臭いは湿った状態で増える細菌が原因なので、「바람이 잘 통하는 곳」で早く乾かすべきだと述べています。洗剤の入れすぎや柔軟剤は逆効果だと言っています。",
+     "explain_zh": "异味来自潮湿时繁殖的细菌，所以要在通风处尽快晾干。洗衣液过多和柔顺剂反而不好。",
+     "explain_ko": "냄새는 젖은 상태에서 늘어나는 세균 때문이므로 「바람이 잘 통하는 곳」에서 빨리 말려야 한다고 했습니다. 세제를 많이 넣거나 유연제를 쓰는 것은 좋지 않다고 했습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "깨끗이 빤 수건에서도 냄새가 날 때가 있지요? 젖어 있는 동안 세균이 늘어나기 때문입니다. 그래서 쓴 수건은 뭉쳐 두지 말고 펴서 널고, 세탁한 뒤에는 바람이 잘 통하는 곳에서 빨리 말려야 합니다. 세제를 많이 넣으면 찌꺼기가 남아 오히려 좋지 않고, 섬유 유연제는 물을 빨아들이는 힘을 떨어뜨립니다."
+      }
+     ],
+     "k": "W: Even freshly washed towels sometimes smell, don't they? That's because bacteria multiply while they're damp. So hang used towels spread out instead of bunched up, and after washing dry them quickly where air flows. Too much detergent leaves residue, and fabric softener reduces how well they absorb water."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 매운 음식을 먹어야 잠이 잘 온다.",
+      "여자는 순한 맛 떡볶이를 먹고 싶어 한다.",
+      "남자는 스트레스를 받으면 달리기를 한다.",
+      "남자는 예전부터 매운 음식을 싫어했다."
+     ],
+     "answer": 2,
+     "explain": "The man says that instead of eating spicy food he now runs a lap around the neighbourhood. Spicy food keeps him awake, and he used to look for it whenever he was stressed. The woman wants the spiciest one.",
+     "explain_ja": "男性は辛い物を食べる代わりに「동네를 한 바퀴 뛰어」と言っています。辛い物を食べると眠れず、以前はストレスのたびに食べていました。女性は一番辛いものを頼みたがっています。",
+     "explain_zh": "男子说现在不吃辣，而是「동네를 한 바퀴 뛰어」。他吃了辣就睡不着，以前一有压力就找辣的吃。女子想点最辣的。",
+     "explain_ko": "남자는 스트레스를 받으면 매운 것을 먹는 대신에 「동네를 한 바퀴 뛰어」라고 했습니다. 매운 것을 먹으면 잠을 못 자고, 예전에는 스트레스를 받을 때마다 매운 것을 찾았습니다. 여자는 제일 매운 맛을 시키자고 했습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "떡볶이 시키자. 제일 매운 걸로!"
+      },
+      {
+       "s": "남",
+       "t": "나는 순한 맛으로 할게. 요즘은 매운 걸 먹으면 속이 쓰려서 잠을 못 자거든."
+      },
+      {
+       "s": "여",
+       "t": "웬일이야? 스트레스를 받을 때마다 매운 것만 찾더니."
+      },
+      {
+       "s": "남",
+       "t": "그 버릇부터 고쳤지. 이제는 먹는 대신에 동네를 한 바퀴 뛰어."
+      },
+      {
+       "s": "여",
+       "t": "그게 효과가 있어?"
+      },
+      {
+       "s": "남",
+       "t": "응. 땀이 나는 건 똑같은데 다음 날 속이 편하더라고."
+      }
+     ],
+     "k": "W: Let's order tteokbokki. The spiciest one! M: I'll have the mild one. These days spicy food burns my stomach and I can't sleep. W: That's a surprise. You used to look for spicy food every time you were stressed. M: That's the first habit I fixed. Now, instead of eating, I run a lap around the neighbourhood. W: Does it work? M: Yes. I sweat just the same, but my stomach feels fine the next day."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "이 회사에서는 선배가 점심값을 직접 낸다.",
+      "신입 사원은 한 달에 한 번 선배와 점심을 먹는다.",
+      "신입 사원은 올해부터 혼자 점심을 먹어야 한다.",
+      "남자는 이 제도를 처음부터 반가워했다."
+     ],
+     "answer": 1,
+     "explain": "The man says new staff have lunch once a month with a senior from another team, and the company pays. He says he felt burdened at first.",
+     "explain_ja": "男性は「한 달에 한 번」他チームの先輩と昼食をとると言っています。食事代は会社持ちで、最初は負担に感じたそうです。",
+     "explain_zh": "男子说新员工每月一次和其他组的前辈吃午饭，费用由公司出，他起初还觉得有压力。",
+     "explain_ko": "남자는 「한 달에 한 번」 다른 팀 선배와 점심을 먹는다고 했습니다. 점심값은 회사가 내고, 남자는 처음에는 부담스러웠다고 했습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "입사한 지 석 달 됐지요? 회사 생활은 어때요?"
+      },
+      {
+       "s": "남",
+       "t": "좋아요. 특히 신입 사원은 한 달에 한 번 다른 팀 선배와 점심을 먹는 제도가 있는데, 도움이 많이 돼요."
+      },
+      {
+       "s": "여",
+       "t": "어색하지 않아요?"
+      },
+      {
+       "s": "남",
+       "t": "처음에는 부담스러웠어요. 그런데 밥값은 회사가 내 주고, 다른 팀이라서 오히려 고민을 편하게 말할 수 있더라고요."
+      }
+     ],
+     "k": "W: You've been here three months, right? How is work? M: Good. New staff have lunch once a month with a senior from another team, and it helps a lot. W: Isn't it awkward? M: It felt like a burden at first. But the company pays, and because they're on another team it's easier to share worries."
+    },
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "음식은 천천히 먹는 습관을 들여야 한다.",
+      "점심은 빨리 먹고 쉬는 것이 좋다.",
+      "식사량은 무조건 절반으로 줄여야 한다.",
+      "밥을 먹을 때는 영상을 보는 것이 좋다."
+     ],
+     "answer": 0,
+     "explain": "The man says eating slowly lets the body notice it is full, and suggests putting the spoon down between bites. He does not say to halve the amount.",
+     "explain_ja": "男性は「천천히 먹어야」満腹を感じられると言っています。量を半分にしろとは言っていません。",
+     "explain_zh": "男子认为要慢慢吃身体才能感到饱。他并没有说要把饭量减半。",
+     "explain_ko": "남자는 「천천히 먹어야」 배가 부른 것을 느낄 수 있다고 말합니다. 식사량을 절반으로 줄이라는 말은 하지 않았습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "벌써 다 먹었어? 오 분도 안 걸린 것 같은데."
+      },
+      {
+       "s": "여",
+       "t": "빨리 먹고 좀 쉬려고요."
+      },
+      {
+       "s": "남",
+       "t": "그렇게 급하게 먹으면 속도 불편하고 더 많이 먹게 돼. 배가 부르다는 신호가 오려면 이십 분 정도는 걸리거든. 천천히 먹어야 그걸 느낄 수 있어. 처음엔 한 입 먹고 숟가락을 잠깐 내려놓는 것부터 해 봐."
+      }
+     ],
+     "k": "M: Finished already? That didn't even take five minutes. W: I wanted to eat fast and rest. M: Eating that fast upsets your stomach and makes you eat more. It takes about twenty minutes for the full signal to arrive. You have to eat slowly to feel it. Start by putting your spoon down briefly after each bite."
+    },
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "좁은 집에 살면 빨리 큰 집으로 옮겨야 한다.",
+      "방을 넓게 쓰려면 가구를 새로 사야 한다.",
+      "수납장이 많을수록 방이 넓어 보인다.",
+      "집은 면적보다 물건을 어떻게 두느냐가 중요하다."
+     ],
+     "answer": 3,
+     "explain": "The woman argues that rearranging and getting rid of unused items makes a small room feel larger, rather than moving. She warns that more storage furniture makes it cramped.",
+     "explain_ja": "女性は引っ越さなくても「넓이보다 배치가 중요하더라고」と言っています。収納棚を増やすとかえって狭くなると述べています。",
+     "explain_zh": "女子认为不必搬家，关键在于怎么摆放物品。柜子多了反而更窄。",
+     "explain_ko": "여자는 「넓이보다 배치가 중요하더라고」라고 말합니다. 수납장을 더 사면 오히려 좁아진다고 했습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "방이 좁아서 답답해. 수납장을 하나 더 사든지 이사를 가든지 해야겠어."
+      },
+      {
+       "s": "여",
+       "t": "수납장을 사면 더 좁아질걸. 내 방도 네 방이랑 크기가 비슷하잖아."
+      },
+      {
+       "s": "남",
+       "t": "그런데 네 방은 훨씬 넓어 보여."
+      },
+      {
+       "s": "여",
+       "t": "안 쓰는 물건을 정리하고, 키 큰 가구를 창문에서 먼 벽으로 옮겼을 뿐이야. 넓이보다 배치가 중요하더라고."
+      }
+     ],
+     "k": "M: My room is so cramped. I need either another storage cabinet or a move. W: A cabinet would make it narrower. My room is about the same size as yours. M: But yours looks much bigger. W: I just cleared out things I don't use and moved the tall furniture to the wall away from the window. Arrangement matters more than size."
+    },
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "휴가는 일이 없는 달에만 몰아서 써야 한다.",
+      "휴가를 쓰는 사람에게 눈치를 주지 않는 분위기가 필요하다.",
+      "휴가를 가는 사람은 동료에게 선물을 해야 한다.",
+      "휴가 중에도 업무 전화는 꼭 받아야 한다."
+     ],
+     "answer": 1,
+     "explain": "The man says even with a good rule, people cannot rest if others make them feel uneasy, so seniors should take leave freely first. He does not say to take it only in slow months.",
+     "explain_ja": "男性は制度があっても「눈치가 보이면」使えないので、上の人が先に自由に休むべきだと言っています。暇な月だけ使えとは言っていません。",
+     "explain_zh": "男子认为即使有制度，看别人脸色也休不成，所以上级应先带头休假。并没有说只在闲月休。",
+     "explain_ko": "남자는 제도가 있어도 「눈치가 보이면」 쓸 수 없으니 윗사람부터 편하게 써야 한다고 말합니다. 일이 없는 달에만 쓰라는 말은 없습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "팀장님, 우리 팀은 왜 다들 휴가를 편하게 내는 것 같아요?"
+      },
+      {
+       "s": "남",
+       "t": "회사에 휴가 제도가 아무리 잘 되어 있어도 눈치가 보이면 못 쓰잖아요. 그래서 저부터 이유를 말하지 않고 휴가를 냅니다. 그리고 누가 쉬는 동안에는 연락하지 않기로 정했어요. 쉬는 걸 당연하게 여기는 분위기가 먼저예요."
+      }
+     ],
+     "k": "W: Why does everyone on your team seem to take leave so comfortably? M: However good the leave rules are, people can't use them if they feel watched. So I take leave first without giving a reason. And we agreed not to contact anyone while they're off. First you need an atmosphere where resting is taken for granted."
+    },
+    {
+     "q": "여자가 말하는 내용의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "음식 방송은 먹는 양보다 음식에 담긴 이야기를 보여 줘야 한다.",
+      "음식 방송은 밤늦은 시간에 내보내야 시청자가 많아진다.",
+      "음식 방송에는 많이 먹는 출연자가 꼭 있어야 한다.",
+      "음식 방송은 요리법만 짧고 정확하게 알려 줘야 한다."
+     ],
+     "answer": 0,
+     "explain": "The writer criticizes shows that only display quantity and says she includes the growers' stories. 「요리법만」 is narrower than what she values.",
+     "explain_ja": "女性は量ばかり見せる番組を問題にし、「재료를 기르는 사람의 이야기」を入れようとしています。作り方だけを伝えるという意見ではありません。",
+     "explain_zh": "女子批评只展示食量的节目，并坚持加入种植者的故事。她并不主张只讲做法。",
+     "explain_ko": "여자는 「얼마나 많이 먹는지만」 보여 주는 방송을 문제로 보고 재료를 기르는 사람의 이야기를 넣는다고 했습니다. 요리법만 알려 주자는 말은 아닙니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "작가님, 요즘 방송에서 '먹는 장면'이 참 많은데요. 음식 프로그램을 오래 만드신 입장에서 어떻게 보세요?"
+      },
+      {
+       "s": "여",
+       "t": "예전에는 음식이 어떻게 만들어지는지, 그 지역 사람들이 왜 그걸 먹는지를 보여 주려고 했어요. 그런데 요즘은 얼마나 많이 먹는지만 보여 주는 경우가 늘었습니다. 시청자가 늦은 밤에 그런 장면을 보다 보면 자기도 모르게 야식을 시키게 되지요. 그래서 저는 재료를 기르는 사람의 이야기를 꼭 넣으려고 합니다."
+      }
+     ],
+     "k": "M: There are so many eating scenes on TV lately. As someone who has long made food programmes, how do you see it? W: We used to try to show how food is made and why people in that region eat it. But more and more shows only display how much someone eats. Watching that late at night, viewers end up ordering late-night snacks without meaning to. So I always try to include the story of the people who grow the ingredients."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "예전 음식 방송은 먹는 양을 주로 보여 줬다.",
+      "여자는 늦은 밤에 방송을 보면 잠이 잘 온다고 말한다.",
+      "여자는 음식 프로그램을 만든 경험이 많다.",
+      "여자는 앞으로 음식 방송을 만들지 않을 것이다."
+     ],
+     "answer": 2,
+     "explain": "The man introduces her as someone who has long made food programmes. Showing quantity is what she says has increased recently, not in the past.",
+     "explain_ja": "男性は女性を「음식 프로그램을 오래 만드신」人と紹介しています。量を見せる番組は昔ではなく最近増えたものです。",
+     "explain_zh": "男子介绍她是长期制作美食节目的人。只展示食量是最近增多的现象，不是以前。",
+     "explain_ko": "남자가 「음식 프로그램을 오래 만드신 입장」이라고 했으므로 여자는 경험이 많습니다. 먹는 양만 보여 주는 것은 예전이 아니라 요즘 늘어난 일입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "작가님, 요즘 방송에서 '먹는 장면'이 참 많은데요. 음식 프로그램을 오래 만드신 입장에서 어떻게 보세요?"
+      },
+      {
+       "s": "여",
+       "t": "예전에는 음식이 어떻게 만들어지는지, 그 지역 사람들이 왜 그걸 먹는지를 보여 주려고 했어요. 그런데 요즘은 얼마나 많이 먹는지만 보여 주는 경우가 늘었습니다. 시청자가 늦은 밤에 그런 장면을 보다 보면 자기도 모르게 야식을 시키게 되지요. 그래서 저는 재료를 기르는 사람의 이야기를 꼭 넣으려고 합니다."
+      }
+     ],
+     "k": "M: There are so many eating scenes on TV lately. As someone who has long made food programmes, how do you see it? W: We used to try to show how food is made and why people in that region eat it. But more and more shows only display how much someone eats. Watching that late at night, viewers end up ordering late-night snacks without meaning to. So I always try to include the story of the people who grow the ingredients."
+    },
+    {
+     "q": "남자가 만들려고 하는 것으로 알맞은 것을 고르십시오.",
+     "options": [
+      "회사의 모든 규칙을 자세히 적은 책자",
+      "선배들의 인사말을 담은 교육 영상",
+      "퇴근 후 연락을 금지하는 새 규정",
+      "헷갈리는 상황을 골라 정리한 짧은 안내서"
+     ],
+     "answer": 3,
+     "explain": "The man plans a one-page guide covering ten confusing situations. A long book of rules is what the woman says people would not read.",
+     "explain_ja": "男性は紛らわしい状況を10個選んで「한 장짜리 안내서」を作ると言っています。規則を長くまとめたものは読まれないと女性が述べています。",
+     "explain_zh": "男子打算挑十种容易混淆的情况做成一页纸的指南。长篇规则正是女子认为没人看的。",
+     "explain_ko": "남자는 「실제로 헷갈리는 상황」 열 개를 골라 「한 장짜리 안내서」를 만들겠다고 했습니다. 긴 규칙 모음은 여자가 읽지 않을 것 같다고 한 것입니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "이 대리, 이번 신입 사원 교육 때 선배가 먼저 인사말 쓰는 법부터 가르치자고 했지요?"
+      },
+      {
+       "s": "남",
+       "t": "네, 메일이나 메신저에서 실수할까 봐 걱정하는 신입이 많더라고요."
+      },
+      {
+       "s": "여",
+       "t": "좋은데, 규칙을 길게 정리해서 나눠 주면 읽지 않을 것 같아요."
+      },
+      {
+       "s": "남",
+       "t": "그래서 실제로 헷갈리는 상황을 열 개 골라서 한 장짜리 안내서로 만들려고 합니다. 예를 들면 퇴근 후에 급한 일이 생기면 어떻게 연락할지 같은 것이요."
+      },
+      {
+       "s": "여",
+       "t": "그런 거라면 기존 직원들한테도 물어보고 고르세요."
+      }
+     ],
+     "k": "W: You suggested that in this year's new-employee training, seniors first teach how to write greetings, right? M: Yes, many new hires worry about making mistakes in email or messenger. W: Good, but if we hand out a long list of rules, I doubt they'll read it. M: So I plan to pick ten situations that are actually confusing and make a one-page guide, for example how to contact someone when something urgent comes up after hours. W: For that, ask existing staff too before choosing."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 이미 안내서를 모두에게 나눠 주었다.",
+      "여자는 긴 규칙 모음은 잘 읽히지 않을 것이라고 생각한다.",
+      "신입 사원들은 메일을 쓰는 것에 전혀 관심이 없다.",
+      "여자는 기존 직원의 의견은 필요 없다고 말한다."
+     ],
+     "answer": 1,
+     "explain": "The woman says a long list of rules would not be read. The guide is only planned, and she asks him to consult existing staff.",
+     "explain_ja": "女性は長い規則を配っても「읽지 않을 것 같아요」と言っています。案内書はまだ計画段階で、既存社員にも聞くよう勧めています。",
+     "explain_zh": "女子说规则太长恐怕没人看。指南还只是计划，她还让男子也问问老员工。",
+     "explain_ko": "여자는 규칙을 길게 정리하면 「읽지 않을 것 같아요」라고 했습니다. 안내서는 아직 만들 계획이고, 기존 직원에게도 물어보라고 했습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "이 대리, 이번 신입 사원 교육 때 선배가 먼저 인사말 쓰는 법부터 가르치자고 했지요?"
+      },
+      {
+       "s": "남",
+       "t": "네, 메일이나 메신저에서 실수할까 봐 걱정하는 신입이 많더라고요."
+      },
+      {
+       "s": "여",
+       "t": "좋은데, 규칙을 길게 정리해서 나눠 주면 읽지 않을 것 같아요."
+      },
+      {
+       "s": "남",
+       "t": "그래서 실제로 헷갈리는 상황을 열 개 골라서 한 장짜리 안내서로 만들려고 합니다. 예를 들면 퇴근 후에 급한 일이 생기면 어떻게 연락할지 같은 것이요."
+      },
+      {
+       "s": "여",
+       "t": "그런 거라면 기존 직원들한테도 물어보고 고르세요."
+      }
+     ],
+     "k": "W: You suggested that in this year's new-employee training, seniors first teach how to write greetings, right? M: Yes, many new hires worry about making mistakes in email or messenger. W: Good, but if we hand out a long list of rules, I doubt they'll read it. M: So I plan to pick ten situations that are actually confusing and make a one-page guide, for example how to contact someone when something urgent comes up after hours. W: For that, ask existing staff too before choosing."
+    },
+    {
+     "q": "여자가 말하는 내용의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "냉장고는 크면 클수록 전기를 아낄 수 있다.",
+      "냉장고의 모든 칸은 가득 채울수록 좋다.",
+      "냉장실과 냉동실은 채우는 방법이 서로 달라야 한다.",
+      "냉장고 문은 하루에 한 번만 열어야 한다."
+     ],
+     "answer": 2,
+     "explain": "The expert says the fridge should be about 70% full while the freezer is better packed tightly. 「모든 칸은 가득」 is wrong for the fridge compartment.",
+     "explain_ja": "冷蔵室は7割、冷凍室はすき間が少ないほどよいと説明しており、入れ方が違います。すべて満杯がよいというのは冷蔵室には当てはまりません。",
+     "explain_zh": "冷藏室装七成即可，冷冻室空隙越少越好，方法不同。说所有格子装满对冷藏室是错的。",
+     "explain_ko": "냉장실은 「칠십 퍼센트 정도」, 냉동실은 「빈틈이 적을수록」 좋다고 했으므로 채우는 방법이 다릅니다. 모든 칸을 가득 채우라는 것은 냉장실에는 맞지 않습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "박사님, 냉장고에 음식을 가득 채우면 전기가 더 많이 든다고 하는데 사실입니까?"
+      },
+      {
+       "s": "여",
+       "t": "냉장실은 그렇습니다. 차가운 공기가 돌아다닐 틈이 없으면 구석까지 온도가 내려가지 않아서 기계가 더 오래 일하게 되거든요. 그래서 냉장실은 칠십 퍼센트 정도만 채우는 것이 좋습니다. 그런데 냉동실은 반대예요. 꽁꽁 언 음식들이 서로 차가움을 지켜 주기 때문에 빈틈이 적을수록 좋습니다. 문을 열었을 때 온도가 덜 올라가거든요."
+      }
+     ],
+     "k": "M: Doctor, is it true that a fully packed fridge uses more electricity? W: For the fridge compartment, yes. If cold air has no room to move, corners don't cool down and the machine runs longer. So fill the fridge only about seventy percent. The freezer is the opposite. Frozen foods keep each other cold, so the fewer gaps the better: the temperature rises less when you open the door."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "냉동실은 가득 차 있으면 문을 열어도 온도가 덜 오른다.",
+      "냉장실은 찬 공기가 돌 틈이 없어야 잘 식는다.",
+      "냉장실을 칠십 퍼센트만 채우면 전기가 더 든다.",
+      "냉동실의 언 음식은 서로의 온도를 높인다."
+     ],
+     "answer": 0,
+     "explain": "She says a tightly packed freezer keeps the cold, so the temperature rises less when opened. The fridge compartment needs space for air.",
+     "explain_ja": "冷凍室はすき間が少ないほうがよく、「문을 열었을 때 온도가 덜 올라가거든요」と言っています。冷蔵室には冷気が回る隙間が必要です。",
+     "explain_zh": "冷冻室装得满，开门时温度上升得少。冷藏室则需要留出冷气流动的空间。",
+     "explain_ko": "여자는 냉동실은 빈틈이 적어야 「문을 열었을 때 온도가 덜 올라가거든요」라고 했습니다. 냉장실은 찬 공기가 돌 틈이 있어야 합니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "박사님, 냉장고에 음식을 가득 채우면 전기가 더 많이 든다고 하는데 사실입니까?"
+      },
+      {
+       "s": "여",
+       "t": "냉장실은 그렇습니다. 차가운 공기가 돌아다닐 틈이 없으면 구석까지 온도가 내려가지 않아서 기계가 더 오래 일하게 되거든요. 그래서 냉장실은 칠십 퍼센트 정도만 채우는 것이 좋습니다. 그런데 냉동실은 반대예요. 꽁꽁 언 음식들이 서로 차가움을 지켜 주기 때문에 빈틈이 적을수록 좋습니다. 문을 열었을 때 온도가 덜 올라가거든요."
+      }
+     ],
+     "k": "M: Doctor, is it true that a fully packed fridge uses more electricity? W: For the fridge compartment, yes. If cold air has no room to move, corners don't cool down and the machine runs longer. So fill the fridge only about seventy percent. The freezer is the opposite. Frozen foods keep each other cold, so the fewer gaps the better: the temperature rises less when you open the door."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "읽기",
+   "group": "read",
+   "passages": [
+    {
+     "text": "우리 팀은 한 달에 한 번 '실수 이야기 시간'을 갖는다. 각자 그달에 한 실수를 하나씩 말하고, 다시 그러지 않으려면 어떻게 해야 할지 함께 의논하는 자리이다. 처음에는 다른 사람 앞에서 자기 잘못을 (　　) 것이 부끄러워서 아무도 먼저 나서지 않았다. 그러자 팀장님이 신입 사원 때 한 실수를 웃으며 들려주었고, 그 뒤로 하나둘 입을 열기 시작했다. 지금은 문제가 생기면 숨기지 않고 바로 알리는 사람이 많아졌다. 덕분에 같은 실수를 되풀이하는 일도 크게 줄었다.",
+     "k": "Once a month our team has a 'talk about mistakes' session. Each person describes one mistake made that month, and we discuss together how to avoid repeating it. At first people were embarrassed to confess their own mistakes in front of others, so nobody came forward. Then the team leader laughed and told us about a mistake from their time as a new employee, and after that people began to open up one by one. Now more people report a problem right away instead of hiding it. Thanks to this, the same mistakes are repeated far less often."
+    },
+    {
+     "text": "자취를 시작한 첫 달, 나는 저녁마다 배달 음식을 시켜 먹었다. 그러던 어느 주말, 어머니가 보내 주신 반찬 상자를 열었다가 상한 나물을 발견했다. 바빠서 냉장고에 넣어 둔 채 잊어버렸던 것이다. 새벽부터 나물을 다듬었을 어머니의 손이 떠올라 한참 동안 상자를 버리지 못했다. 그날 이후 나는 일주일에 세 번은 집에서 밥을 차려 먹는다.",
+     "k": "In my first month living alone I ordered delivery food every evening. Then one weekend I opened the box of side dishes my mother had sent and found spoiled greens. I had been busy, so I had put them in the fridge and forgotten them. I pictured my mother's hands trimming the greens since dawn and could not throw the box away for a long while. Since that day I cook at home at least three times a week."
+    },
+    {
+     "text": "양파를 썰 때 눈물이 나는 것은 양파의 세포가 잘리면서 매운 성분이 공기 중으로 퍼지기 때문이다. 이 성분이 눈에 닿으면 눈은 그것을 씻어 내려고 눈물을 흘린다. 눈물을 줄이려면 성분이 (　　) 해야 한다. 양파를 미리 차게 해 두면 성분이 덜 날아간다. 또 잘 드는 칼을 쓰면 세포가 덜 망가져서 도움이 된다. 창문을 열어 공기가 잘 통하게 하는 것도 방법이다.",
+     "k": "You cry when cutting onions because their cells are broken and an irritating substance spreads into the air. When it reaches the eyes, they shed tears to wash it out. To reduce tears, you need to keep the substance from reaching your eyes. Chilling the onion beforehand makes less of it fly off. A sharp knife damages fewer cells, which helps. Opening a window for airflow is another way."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n동생이 요즘 요리를 배운다고 (　　) 어제는 혼자서 저녁상을 다 차렸다.",
+     "options": [
+      "하든지",
+      "하더니",
+      "하려면",
+      "하다시피"
+     ],
+     "answer": 1,
+     "explain": "「-더니」 links what was observed earlier about someone else to a later result. 「하든지」 means 'whether', which does not connect here.",
+     "explain_ja": "「-더니」は他の人について以前見聞きしたことと後の結果をつなぎます。「하든지」は選択を表すので合いません。",
+     "explain_zh": "「-더니」把之前观察到的他人情况与后来的结果连接起来。「하든지」表示选择，不合适。",
+     "explain_ko": "동생이 배운다고 하던 것을 보았는데 그 결과 상을 차렸으므로 「-더니」가 알맞습니다. 「하든지」는 선택을 나타내므로 맞지 않습니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n매일 조금씩이라도 계속 (　　) 언젠가는 요리 솜씨가 늘 거예요.",
+     "options": [
+      "만들었더니",
+      "만드는 바람에",
+      "만들 뻔해도",
+      "만들다 보면"
+     ],
+     "answer": 3,
+     "explain": "「-다 보면」 means that if you keep doing something, a result will come. 「만들었더니」 reports a past discovery and cannot go with 「늘 거예요」.",
+     "explain_ja": "「-다 보면」は続けていればいずれ結果が出るという意味です。「만들었더니」は過去の経験なので「늘 거예요」と合いません。",
+     "explain_zh": "「-다 보면」表示持续做下去终会有结果。「만들었더니」讲过去的发现，不能与「늘 거예요」搭配。",
+     "explain_ko": "계속하면 결과가 생긴다는 뜻이므로 「-다 보면」이 알맞습니다. 「만들었더니」는 지난 일을 말해 「늘 거예요」와 어울리지 않습니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n방송국 누리집에 신청서가 (　　) 담당자가 확인 전화를 드립니다.",
+     "options": [
+      "도착하는 즉시",
+      "도착하는 탓에",
+      "도착하는 대신에",
+      "도착하는 반면에"
+     ],
+     "answer": 0,
+     "explain": "「-는 즉시」 means 'immediately upon': the call is made as soon as the form arrives. 「도착하는 탓에」 blames something for a bad result, so it does not fit.",
+     "explain_ja": "「-는 즉시」は「～するとすぐに」という意味で、申込書が届いたらすぐ電話するという文に合います。「도착하는 탓에」は悪い結果の原因を責める言い方なので合いません。",
+     "explain_zh": "「-는 즉시」表示「一……就立刻」，即申请表一到就打电话确认。「도착하는 탓에」用于把坏结果归咎于某事，不合适。",
+     "explain_ko": "신청서가 오면 바로 전화를 한다는 뜻이므로 「-는 즉시」가 알맞습니다. 「도착하는 탓에」는 나쁜 결과의 원인을 탓할 때 쓰므로 맞지 않습니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n퇴근하려고 가방을 (　　) 팀장님이 급한 일을 맡기셨다.",
+     "options": [
+      "챙기는 김에",
+      "챙긴 끝에",
+      "챙기던 차에",
+      "챙기는 한"
+     ],
+     "answer": 2,
+     "explain": "「-던 차에」 means just as one was about to do something, something else happened. 「챙기는 김에」 means doing another thing while at it, but the second clause has a different subject.",
+     "explain_ja": "「-던 차에」はちょうどしようとしていた時という意味です。「-는 김에」は同じ人がついでに何かをする時に使います。",
+     "explain_zh": "「-던 차에」表示正要做某事时。「-는 김에」是同一人顺便做另一件事，这里主语不同。",
+     "explain_ko": "가방을 챙기려던 바로 그때 다른 일이 생겼으므로 「-던 차에」가 알맞습니다. 「챙기는 김에」는 같은 사람이 그 기회에 다른 일을 함께 할 때 씁니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n오전 내내 손님이 이어져서 【메일을 확인할 겨를이 없었어요】.",
+     "options": [
+      "메일을 확인할 필요가 없었어요",
+      "메일을 확인할 시간이 없었어요",
+      "메일을 확인할 생각이 없었어요",
+      "메일을 확인할 줄 몰랐어요"
+     ],
+     "answer": 1,
+     "explain": "「-(으)ㄹ 겨를이 없다」 means having no time to do something because one is busy. 「확인할 필요가 없었어요」 means there was no need to check, which is different.",
+     "explain_ja": "「-(으)ㄹ 겨를이 없다」は忙しくて何かをする暇がないという意味です。「확인할 필요가 없었어요」は確認しなくてもよかったという意味なので違います。",
+     "explain_zh": "「-(으)ㄹ 겨를이 없다」表示忙得没有时间做某事。「확인할 필요가 없었어요」是「没有必要确认」，意思不同。",
+     "explain_ko": "「-(으)ㄹ 겨를이 없다」는 바빠서 어떤 일을 할 시간이 없다는 뜻입니다. 「확인할 필요가 없었어요」는 확인하지 않아도 되었다는 뜻이므로 다릅니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n저는 선배가 시키는 대로 서류를 옮겨 【놓았을 뿐이에요】.",
+     "options": [
+      "놓을걸 그랬어요",
+      "놓은 줄 알았어요",
+      "놓기만 했어요",
+      "놓을 수밖에 없겠어요"
+     ],
+     "answer": 2,
+     "explain": "「-았/었을 뿐이다」 means 'only did', the same as 「-기만 했다」. 「놓을걸 그랬어요」 expresses regret for not doing it.",
+     "explain_ja": "「-(으)ㄹ 뿐이다」は「それだけだ」という意味で「-기만 했다」と同じです。「놓을걸 그랬어요」はしなかった後悔です。",
+     "explain_zh": "「-(으)ㄹ 뿐이다」意为「只是」，等于「-기만 했다」。「놓을걸 그랬어요」是后悔没做。",
+     "explain_ko": "「놓았을 뿐이에요」는 다른 일은 하지 않았다는 뜻이므로 「놓기만 했어요」와 같습니다. 「놓을걸 그랬어요」는 하지 않은 것을 후회하는 말입니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n이사하느라 하루 종일 짐을 옮겼더니 【팔이 떨어질 지경이에요】.",
+     "options": [
+      "팔이 떨어진 적이 있어요",
+      "팔이 떨어지면 안 돼요",
+      "팔이 떨어질 리가 없어요",
+      "팔이 떨어질 정도예요"
+     ],
+     "answer": 3,
+     "explain": "「-(으)ㄹ 지경이다」 describes an extreme state, like 「-(으)ㄹ 정도이다」: the arms hurt so much they feel about to fall off. 「떨어진 적이 있어요」 talks about past experience.",
+     "explain_ja": "「-(으)ㄹ 지경이다」は限界に近い状態を表し、「-(으)ㄹ 정도이다」と同じです。腕が取れそうなほどつらいという意味です。「떨어진 적이 있어요」は過去の経験です。",
+     "explain_zh": "「-(으)ㄹ 지경이다」表示到了极端的程度，相当于「-(으)ㄹ 정도이다」，即胳膊累得快要掉下来。「떨어진 적이 있어요」指过去的经历。",
+     "explain_ko": "「팔이 떨어질 지경」은 팔이 떨어질 것처럼 몹시 아프다는 뜻이므로 「팔이 떨어질 정도」와 같습니다. 「떨어진 적이 있어요」는 지난 경험을 말합니다."
+    },
+    {
+     "q": "다음은 무엇에 대한 글입니까? 알맞은 것을 고르십시오.\n눅눅한 방, 벽에 핀 곰팡이 걱정 끝! 공기 속의 물기를 하루 10리터까지 빨아들입니다. 빨래를 방에서 말릴 때도 좋아요.",
+     "options": [
+      "제습기",
+      "가습기",
+      "세탁기",
+      "선풍기"
+     ],
+     "answer": 0,
+     "explain": "It removes moisture from the air, so it is a dehumidifier. A 「가습기」 does the opposite, adding moisture.",
+     "explain_ja": "空気中の「물기를 하루 10리터까지 빨아들입니다」とあるので除湿機です。「가습기」は逆に湿気を加えます。",
+     "explain_zh": "吸收空气中的水分，所以是除湿机。「가습기」正相反，是增加湿度。",
+     "explain_ko": "「공기 속의 물기」를 빨아들인다고 했으므로 제습기입니다. 「가습기」는 반대로 물기를 더하는 기계입니다."
+    },
+    {
+     "q": "다음은 무엇에 대한 글입니까? 알맞은 것을 고르십시오.\n소파에서 뛰는 아이, 늦은 밤 돌아가는 청소기. 내 집에서는 작은 소리가 아래층에는 천둥이 됩니다. 조금만 살살, 서로 웃는 이웃.",
+     "options": [
+      "전기 절약하기",
+      "어린이 안전 지키기",
+      "가전제품 고르기",
+      "층간 소음 줄이기"
+     ],
+     "answer": 3,
+     "explain": "Jumping children and late-night vacuuming sound like thunder downstairs, so it asks to reduce noise between floors. Child safety is not mentioned.",
+     "explain_ja": "下の階には「천둥」に聞こえるという内容なので、上下階の騒音を減らそうという呼びかけです。子どもの安全の話ではありません。",
+     "explain_zh": "在楼下听来像打雷，是呼吁减少楼层噪音。没有谈儿童安全。",
+     "explain_ko": "집에서 내는 소리가 「아래층에는 천둥」이 된다고 했으므로 층간 소음을 줄이자는 글입니다. 아이의 안전에 대한 말은 없습니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n[새벽시장 앞 1인 반찬 가게 '한끼']\n• 영업: 화~일 11:00~20:00 (월요일 휴무)\n• 반찬 3종 9,000원, 빈 용기를 가져오면 500원 할인\n• 전날 저녁 8시까지 주문하면 오전에 받아 갈 수 있음",
+     "options": [
+      "가게는 일주일 내내 문을 연다.",
+      "주문은 당일 아침에만 받는다.",
+      "용기를 챙겨 가면 값을 깎아 준다.",
+      "반찬 한 종류의 값이 9,000원이다."
+     ],
+     "answer": 2,
+     "explain": "Bringing an empty container gives a 500-won discount. The shop closes on Mondays and 9,000 won buys three kinds.",
+     "explain_ja": "空の容器を持参すると500ウォン引きです。月曜は休みで、9,000ウォンは3種の値段です。",
+     "explain_zh": "自带空容器优惠500韩元。周一休息，9000韩元是三样小菜的价格。",
+     "explain_ko": "「빈 용기를 가져오면 500원 할인」이라고 했습니다. 월요일은 쉬고, 9,000원은 반찬 세 가지의 값입니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n푸른방송이 저녁 뉴스에 수어 통역 화면을 더 크게 넣기로 했다. 지금까지는 화면 구석의 작은 창으로 보여 줘 손동작이 잘 안 보인다는 의견이 많았다. 새 화면은 다음 달 1일부터 적용되며, 방송국은 반응을 살핀 뒤 다른 프로그램으로 넓힐지 결정한다.",
+     "options": [
+      "모든 프로그램의 통역 화면이 이미 커졌다.",
+      "작은 통역 화면에 대한 불만이 있었다.",
+      "방송국은 저녁 뉴스의 시간을 늘리기로 했다.",
+      "새 화면은 올해 초부터 이미 쓰이고 있다."
+     ],
+     "answer": 1,
+     "explain": "Many said the small window made hand movements hard to see. The change starts next month and only for the evening news so far.",
+     "explain_ja": "小さい画面では手の動きが見えにくいという意見が多くありました。適用は来月からで、今は夕方のニュースだけです。",
+     "explain_zh": "很多人反映小窗口看不清手势。新画面下月起实行，目前只限晚间新闻。",
+     "explain_ko": "「손동작이 잘 안 보인다는 의견」이 많았다고 했습니다. 새 화면은 다음 달부터 저녁 뉴스에 먼저 적용되며 다른 프로그램은 아직 정해지지 않았습니다."
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 그래서 지난달부터는 식탁에 휴대 전화를 가져오지 않기로 했다.\n(나) 나는 혼자 밥을 먹을 때마다 드라마를 틀어 놓는 버릇이 있었다.\n(다) 화면에 정신이 팔려서 무엇을 얼마나 먹었는지도 모를 때가 많았다.\n(라) 그랬더니 음식 맛도 더 잘 느껴지고 먹는 양도 저절로 줄었다.",
+     "options": [
+      "(나)-(가)-(다)-(라)",
+      "(다)-(라)-(나)-(가)",
+      "(가)-(라)-(나)-(다)",
+      "(나)-(다)-(가)-(라)"
+     ],
+     "answer": 3,
+     "explain": "The habit (나) comes first, then the problem it caused (다), then 「그래서」 the decision (가), and 「그랬더니」 the result (라).",
+     "explain_ja": "習慣(나)→それによる問題(다)→「그래서」で決めたこと(가)→「그랬더니」で結果(라)の順です。",
+     "explain_zh": "先是习惯(나)，然后是由此产生的问题(다)，再用「그래서」引出决定(가)，最后用「그랬더니」说结果(라)。",
+     "explain_ko": "버릇(나) 다음에 그 때문에 생긴 문제(다)가 오고, 「그래서」로 결심(가)을 말한 뒤 「그랬더니」로 결과(라)가 이어집니다."
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 그러면 안쪽 컵은 줄어들고 바깥쪽 컵은 늘어나서 쉽게 빠진다.\n(나) 유리컵 두 개를 겹쳐 두면 서로 꽉 끼어서 빠지지 않을 때가 있다.\n(다) 그보다는 안쪽 컵에 찬물을 붓고 바깥쪽 컵을 따뜻한 물에 담그는 것이 좋다.\n(라) 이럴 때 힘으로 잡아당기면 컵이 깨져서 손을 다칠 수 있다.",
+     "options": [
+      "(나)-(라)-(다)-(가)",
+      "(나)-(다)-(가)-(라)",
+      "(다)-(가)-(나)-(라)",
+      "(라)-(가)-(나)-(다)"
+     ],
+     "answer": 0,
+     "explain": "The problem (나) leads to 「이럴 때」 and the wrong way (라), then 「그보다는」 the better method (다), and 「그러면」 (가) gives the result.",
+     "explain_ja": "問題(나)→「이럴 때」で危ないやり方(라)→「그보다는」でよい方法(다)→「그러면」で結果(가)の順です。",
+     "explain_zh": "先提问题(나)，接「이럴 때」说危险的做法(라)，再用「그보다는」说更好的方法(다)，最后「그러면」说结果(가)。",
+     "explain_ko": "문제(나) 다음에 「이럴 때」로 위험한 방법(라)을 말하고, 「그보다는」으로 더 좋은 방법(다)을 알려 준 뒤 「그러면」으로 결과(가)를 말합니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "감추는",
+      "털어놓는",
+      "따지는",
+      "용서하는"
+     ],
+     "answer": 1,
+     "explain": "It is a time for telling others about one's own mistakes, and people were too embarrassed to go first, so 「털어놓는」 fits. 「감추는」 means hiding, the opposite of what the session asks for.",
+     "explain_ja": "自分の失敗を人に話す時間で、恥ずかしくて誰も先に話さなかったのですから「털어놓는」が合います。「감추는」は隠すという意味で、この時間にすることと反対です。",
+     "explain_zh": "这是向大家讲自己失误的时间，因为难为情而没人先开口，所以用「털어놓는」。「감추는」是「隐藏」，与这个活动要做的事相反。",
+     "explain_ko": "자기 실수를 말하는 시간인데 부끄러워서 아무도 먼저 말하지 못했다는 내용이므로 「털어놓는」이 알맞습니다. 「감추는」은 숨긴다는 뜻이라 이 시간에 하는 일과 반대입니다.",
+     "passage": 0
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "팀장은 자신의 실수를 끝까지 말하지 않았다.",
+      "이 시간에는 신입 사원만 참여할 수 있다.",
+      "요즘은 문제를 바로 알리는 사람이 늘었다.",
+      "같은 실수를 되풀이하는 일이 전보다 많아졌다."
+     ],
+     "answer": 2,
+     "explain": "The passage says more people now report problems right away. The team leader was the first to talk about a mistake, everyone on the team takes part, and repeated mistakes went down.",
+     "explain_ja": "今は問題を「숨기지 않고 바로 알리는 사람」が増えたとあります。チーム長は自分から失敗を話し、全員が参加し、同じ失敗は減りました。",
+     "explain_zh": "文中说现在「숨기지 않고 바로 알리는 사람」多了。组长率先讲了自己的失误，全组都参加，重复的失误也减少了。",
+     "explain_ko": "지금은 문제를 「숨기지 않고 바로 알리는 사람」이 많아졌다고 했습니다. 팀장은 먼저 자기 실수를 들려주었고, 팀원 모두가 참여하며, 같은 실수는 줄었습니다.",
+     "passage": 0
+    },
+    {
+     "q": "상한 나물을 발견했을 때 '나'의 심정으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "미안하고 마음이 아프다.",
+      "신기하고 재미있다.",
+      "억울하고 화가 난다.",
+      "홀가분하고 시원하다."
+     ],
+     "answer": 0,
+     "explain": "Picturing the mother's hands preparing the greens, the writer could not throw the box away, showing guilt and heartache. There is no anger at anyone.",
+     "explain_ja": "母の手を思い浮かべ、箱を捨てられなかったことから、申し訳なく胸が痛む気持ちがわかります。怒りはありません。",
+     "explain_zh": "想起母亲的手而舍不得扔箱子，可见既愧疚又心疼。并没有对谁生气。",
+     "explain_ko": "「어머니의 손이 떠올라 한참 동안 상자를 버리지 못했다」는 데서 미안하고 마음 아픈 심정을 알 수 있습니다. 누구를 탓하며 화내는 내용은 없습니다.",
+     "passage": 1
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "'나'는 지금 집에서 식사를 하는 날이 있다.",
+      "'나'는 어머니에게서 반찬을 받은 적이 없다.",
+      "'나'는 바로 상자를 버리고 배달을 시켰다.",
+      "'나'는 매일 직접 저녁을 만들어 먹는다."
+     ],
+     "answer": 0,
+     "explain": "Since that day the writer cooks at home three times a week. 「매일」 overstates it.",
+     "explain_ja": "その日以来「일주일에 세 번」は家で食事を作っています。「매일」ではありません。",
+     "explain_zh": "从那天起每周三次在家做饭，并非每天。",
+     "explain_ko": "「일주일에 세 번은 집에서 밥을 차려 먹는다」고 했으므로 집에서 먹는 날이 있습니다. 매일은 아닙니다.",
+     "passage": 1
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "냄새가 더 나게",
+      "물에 안 녹게",
+      "눈에 덜 닿게",
+      "맛이 진해지게"
+     ],
+     "answer": 2,
+     "explain": "Tears come when the substance touches the eyes, so to reduce tears it must reach the eyes less. The later tips all reduce how much flies off.",
+     "explain_ja": "成分が目に触れると涙が出るので、減らすには「눈에 덜 닿게」します。後の方法も飛び散りを抑えるものです。",
+     "explain_zh": "成分接触眼睛才流泪，所以要让它少碰到眼睛。后面的方法都是减少其飘散。",
+     "explain_ko": "이 성분이 눈에 닿으면 눈물이 난다고 했으므로 눈물을 줄이려면 「눈에 덜 닿게」 해야 합니다. 뒤의 방법들도 성분이 덜 퍼지게 하는 것입니다.",
+     "passage": 2
+    },
+    {
+     "q": "이 글의 주제로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "양파가 건강에 좋은 여러 가지 이유",
+      "양파를 오래 보관할 수 있는 방법",
+      "눈 건강을 지키는 생활 습관",
+      "양파를 썰 때 눈물을 줄이는 방법"
+     ],
+     "answer": 3,
+     "explain": "The passage explains why onions cause tears and how to reduce them. Storage and health benefits are not discussed.",
+     "explain_ja": "涙が出る理由と減らす方法を説明しています。保存法や健康効果の話はありません。",
+     "explain_zh": "文章解释流泪原因和减少方法，没有谈保存或健康功效。",
+     "explain_ko": "눈물이 나는 까닭과 줄이는 방법을 설명하는 글입니다. 보관법이나 건강에 좋은 점은 나오지 않습니다.",
+     "passage": 2
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "무딘 칼을 쓰면 눈물이 덜 난다.",
+      "차게 둔 양파는 매운 성분이 덜 날아간다.",
+      "눈물은 양파의 매운맛을 없애 준다.",
+      "창문을 닫고 썰어야 눈이 덜 맵다."
+     ],
+     "answer": 1,
+     "explain": "The passage says chilling the onion reduces how much of the substance flies off. A sharp knife and open windows help.",
+     "explain_ja": "冷やしておくと成分が「덜 날아간다」とあります。よく切れる包丁と換気が役立ちます。",
+     "explain_zh": "文中说事先冷藏可使成分少飘散。应该用快刀并开窗。",
+     "explain_ko": "「차게 해 두면 성분이 덜 날아간다」고 했습니다. 칼은 잘 드는 것을 쓰고 창문은 여는 것이 좋습니다.",
+     "passage": 2
+    }
+   ]
+  }
+ ]
+}

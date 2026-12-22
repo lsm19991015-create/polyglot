@@ -1,0 +1,878 @@
+{
+ "n": 4,
+ "sections": [
+  {
+   "id": "listen",
+   "name": "듣기",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "소비기한은 회사가 실험해서 정한 것이므로 믿고 따르면 된다.",
+      "표시된 날짜는 보관 조건을 지켰을 때에만 믿을 수 있다.",
+      "보관만 잘했다면 소비기한이 지난 식품도 먹을 수 있다.",
+      "더운 날에는 장을 본 뒤 식품부터 냉장고에 넣어야 한다."
+     ],
+     "answer": 1,
+     "explain": "The man says the testing assumed the written temperature was kept, so after time in the warm 「날짜는 더 이상 약속이 되지 못해요」. He speaks only of food still within its date, not of food past it.",
+     "explain_ja": "男性は、日付は表示の温度を守ることが前提で、暖かい所に置けば「날짜는 더 이상 약속이 되지 못해요」と言っています。期限が過ぎた食品の話はしていません。",
+     "explain_zh": "男子说日期以遵守标示温度为前提，在热处放久了「날짜는 더 이상 약속이 되지 못해요」。他并没有谈到过期的食品。",
+     "explain_ko": "남자는 날짜가 표시 온도를 지켰을 때의 것이라며 따뜻한 데 두었다면 「날짜는 더 이상 약속이 되지 못해요」라고 말합니다. 소비기한이 지난 식품을 먹어도 된다는 말은 하지 않았습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "두부 소비기한이 아직 이틀이나 남았으니까 안심하고 먹어도 되겠지요?"
+      },
+      {
+       "s": "남",
+       "t": "어제 장 본 봉투를 현관에 반나절 두었다고 하지 않았어요? 이 더위에 말이에요."
+      },
+      {
+       "s": "여",
+       "t": "그래도 날짜는 회사에서 실험해서 정한 거잖아요."
+      },
+      {
+       "s": "남",
+       "t": "그 실험은 적힌 온도를 계속 지켰다고 보고 한 거예요. 한참 따뜻한 데 있었다면 날짜는 더 이상 약속이 되지 못해요. 날짜만 볼 게 아니라 그동안 어떻게 보관했는지를 같이 따져야지요. 이번 건 상태를 보고 조금이라도 이상하면 버리세요."
+      }
+     ],
+     "k": "W: The tofu still has two days before its use-by date, so I can eat it without worry, right? M: Didn't you say you left yesterday's shopping bag in the entrance for half a day? In this heat? W: But the company set the date after testing. M: That testing assumed the written temperature was kept all along. If it sat somewhere warm for a good while, the date is no longer a promise. You shouldn't look only at the date; you have to consider how it was stored in the meantime. Check this one, and if anything is even slightly off, throw it out."
+    },
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "말실수는 그 자리에서 바로잡아야 버릇으로 굳지 않는다.",
+      "아이에게는 되도록 쉬운 말을 골라 짧게 들려주어야 한다.",
+      "말하기를 꺼리는 아이에게는 억지로 말을 시키지 말아야 한다.",
+      "아이의 그런 실수는 규칙을 익혀 가는 자연스러운 과정이다."
+     ],
+     "answer": 3,
+     "explain": "The woman says such forms show the child has found a rule: 「규칙을 찾아서 여기저기 적용해 보고 있다는 증거」. The child is not reluctant to speak now; she says drilling could make them so.",
+     "explain_ja": "女性はこうした言い間違いを「규칙을 찾아서 여기저기 적용해 보고 있다는 증거」と見ています。子どもが今話すのを嫌がっているのではなく、復唱させるとそうなりかねないと言っています。",
+     "explain_zh": "女子认为这类错误是孩子「규칙을 찾아서 여기저기 적용해 보고 있다는 증거」。孩子现在并不抗拒说话，她是说强迫跟读可能导致这种结果。",
+     "explain_ko": "여자는 그런 말이 「규칙을 찾아서 여기저기 적용해 보고 있다는 증거」라고 말합니다. 아이가 지금 말하기를 꺼리는 것이 아니라, 따라 하라고 시키면 그렇게 될 수 있다고 했습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "우리 애가 요즘 자꾸 ‘곰이가’, ‘삼촌이가’ 이래요. 전에는 안 그랬는데 말이 거꾸로 가는 것 같아서 걸려요."
+      },
+      {
+       "s": "여",
+       "t": "거꾸로 가는 게 아니라 앞으로 가는 거예요. 누가 그렇게 말하는 걸 들은 적이 없을 텐데 스스로 그런 말을 만들잖아요."
+      },
+      {
+       "s": "남",
+       "t": "그러니까요. 틀릴 때마다 고쳐 줘야 하지 않을까요?"
+      },
+      {
+       "s": "여",
+       "t": "따라 하라고 시키면 말하는 것 자체를 꺼릴 수 있어요. ‘그래, 곰이 왔네’ 하고 바른 말을 자연스럽게 들려주면 돼요. 저런 실수는 아이가 규칙을 찾아서 여기저기 적용해 보고 있다는 증거거든요."
+      }
+     ],
+     "k": "M: My child keeps saying 'gom-iga' and 'samchon-iga' these days, doubling the subject particle. They didn't before, so it bothers me that their speech seems to be going backwards. W: It's not going backwards but forwards. They've probably never heard anyone say that, yet they make such forms on their own. M: That's just it. Shouldn't I correct them every time they're wrong? W: If you make them repeat, they may become reluctant to speak at all. Just let them hear the correct form naturally, like 'Yes, the bear has come.' Mistakes like that are evidence that the child has found a rule and is trying it out here and there."
+    },
+    {
+     "q": "다음을 듣고 남자의 의도로 알맞은 것을 고르십시오.",
+     "options": [
+      "큰 장비를 사기 전에 먼저 가볍게 경험해 보라고 권하려고",
+      "별은 혼자보다 여럿이 함께 보는 편이 즐겁다고 알려 주려고",
+      "성능보다 값이 싼 망원경을 고르는 편이 낫다고 설득하려고",
+      "월급을 취미에 다 쓰는 소비 습관을 고치라고 충고하려고"
+     ],
+     "answer": 0,
+     "explain": "The man suggests binoculars and a club's observing nights first, saying 「그러고 나서 골라도 늦지 않아요」. The club is mentioned as a chance to try others' equipment, and he never brings up the price.",
+     "explain_ja": "男性はまず双眼鏡や観測会を勧め、「그러고 나서 골라도 늦지 않아요」と言っています。同好会は他の人の機材を試せる機会として挙げたもので、値段の話はしていません。",
+     "explain_zh": "男子建议先用双筒望远镜、参加观测活动，说「그러고 나서 골라도 늦지 않아요」。提到同好会是因为可以试用别人的器材，他也没有谈价格。",
+     "explain_ko": "남자는 쌍안경과 관측회를 먼저 권하며 「그러고 나서 골라도 늦지 않아요」라고 말합니다. 동호회는 남의 장비를 써 볼 기회로 든 것이고, 값에 대해서는 말하지 않았습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "별 보는 데 재미를 붙였어요. 이번 달 월급 받으면 제일 큰 망원경을 살 거예요."
+      },
+      {
+       "s": "남",
+       "t": "큰 게 좋긴 하지요. 그런데 옮기고 조립하는 데만 한참 걸려요. 지금 사는 곳에 둘 데는 있어요?"
+      },
+      {
+       "s": "여",
+       "t": "거기까지는 생각 못 했어요. 그래도 성능이 좋아야 제대로 보이잖아요."
+      },
+      {
+       "s": "남",
+       "t": "처음에는 쌍안경만으로도 달의 분화구나 목성 곁의 작은 점들을 볼 수 있어요. 동호회 관측회에 몇 번 나가면 남의 장비도 써 볼 수 있고요. 그러고 나서 골라도 늦지 않아요."
+      }
+     ],
+     "k": "W: I've gotten hooked on stargazing. When I get paid this month I'm going to buy the biggest telescope. M: Big ones are nice. But just carrying and assembling them takes ages. Do you have somewhere to keep it where you live now? W: I hadn't thought that far. Still, it has to perform well for you to see properly. M: At first, even binoculars let you see the Moon's craters and the small dots beside Jupiter. If you go to a club's observing nights a few times, you can try other people's equipment too. It's not too late to choose after that."
+    },
+    {
+     "q": "다음을 듣고 여자의 태도로 알맞은 것을 고르십시오.",
+     "options": [
+      "개인별 성과급이 직원들의 의욕을 꺾는다고 비판하고 있다.",
+      "연구 방법이 잘못되어 결과를 믿을 수 없다고 보고 있다.",
+      "연구 결과를 모든 업무에 그대로 적용하는 것을 경계하고 있다.",
+      "함께 하는 일일수록 보상을 늘려야 한다고 강조하고 있다."
+     ],
+     "answer": 2,
+     "explain": "The woman points out that the study covered countable work done alone, so joint work 「다를 수 있어요」. She doubts how widely the result applies, not the study itself, and proposes a trial.",
+     "explain_ja": "女性は研究対象が一人でする数えられる仕事だったことを指摘し、共同の仕事では「다를 수 있어요」と述べています。疑っているのは研究そのものではなく適用範囲で、試行を提案しています。",
+     "explain_zh": "女子指出研究对象是独立完成、可以计数的工作，多人合作的工作「다를 수 있어요」。她怀疑的不是研究本身，而是适用范围，因此主张先试行。",
+     "explain_ko": "여자는 연구 대상이 혼자 하고 개수로 셀 수 있는 일이었다며 여럿이 하는 일에서는 「다를 수 있어요」라고 말합니다. 연구 자체를 의심하는 것이 아니라 적용 범위를 따지며 시험해 보자고 합니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "일한 양만큼 돈을 더 주었더니 생산성이 크게 올랐다는 연구를 봤어요. 우리 회사도 개인별 성과급으로 바꾸면 되겠던데요."
+      },
+      {
+       "s": "여",
+       "t": "그 연구, 저도 읽었어요. 그런데 자동차 유리를 갈아 끼우는 것처럼 혼자 하고 개수로 셀 수 있는 일이 대상이었더라고요."
+      },
+      {
+       "s": "남",
+       "t": "그래도 보상이 확실하면 어떤 일이든 더 열심히 하지 않을까요?"
+      },
+      {
+       "s": "여",
+       "t": "그럴 수도 있지만 여럿이 함께 만들어 내는 일에서는 다를 수 있어요. 자기 몫만 챙기느라 옆 사람을 도울 까닭이 줄어들 수도 있고요. 한두 부서에서 시험해 보고 정하는 게 맞다고 봐요."
+      }
+     ],
+     "k": "M: I saw a study saying productivity rose sharply when people were paid more according to how much they did. Our company could just switch to individual performance pay. W: I read it too. But it looked at work done alone that can be counted, like replacing car windshields. M: Still, if the reward is certain, wouldn't people work harder at any job? W: They may, but it could be different for work that several people produce together. People might be so busy with their own share that they have less reason to help the person next to them. I think it's right to try it in one or two departments and then decide."
+    },
+    {
+     "q": "다음을 듣고 남자의 태도로 알맞은 것을 고르십시오.",
+     "options": [
+      "옛 건물의 어두운 실내를 지금 기준에 맞게 고치자고 제안하고 있다.",
+      "새 재료에 밀려 벽돌 쌓는 기술이 사라지는 것을 아쉬워하고 있다.",
+      "제약 속에서 해법을 찾아낸 옛 건축을 높이 평가하고 있다.",
+      "벽을 유리로 채운 요즘 건물이 약하다며 걱정하고 있다."
+     ],
+     "answer": 2,
+     "explain": "The man explains that wide windows were impossible and that builders made them tall to bring in light, adding 「지금 봐도 배울 게 많아요」. He mentions glass walls only to show how conditions have changed.",
+     "explain_ja": "男性は、窓を広げられない代わりに縦に長くして光を取り入れたと説明し、「지금 봐도 배울 게 많아요」と評価しています。ガラスの壁の話は条件が変わったことを示すためのものです。",
+     "explain_zh": "男子说明当时窗户不能开宽，于是做得又高又长来引入光线，并称赞「지금 봐도 배울 게 많아요」。提到玻璃墙只是为了说明条件已经不同。",
+     "explain_ko": "남자는 창을 넓힐 수 없는 대신 길게 내어 빛을 들였다고 설명하며 「지금 봐도 배울 게 많아요」라고 평가합니다. 유리 벽 이야기는 조건이 달라졌음을 보여 주려고 한 것입니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "저 백 년 된 벽돌 건물은 창이 왜 저렇게 좁고 길까요? 시원하게 좀 넓게 냈으면 좋았을 텐데 답답해 보여요."
+      },
+      {
+       "s": "남",
+       "t": "그때는 벽이 지붕과 위층의 무게를 다 떠받쳤거든요. 창을 옆으로 넓게 내면 벽이 버티기 어려웠어요."
+      },
+      {
+       "s": "여",
+       "t": "그럼 어쩔 수 없이 저렇게 만든 거네요."
+      },
+      {
+       "s": "남",
+       "t": "거기서 그친 게 아니에요. 폭을 못 넓히는 대신 위로 길게 내서 빛이 방 안쪽까지 깊이 들게 했어요. 요즘은 기둥이 무게를 받으니 벽을 통째로 유리로 해도 되지만, 안 되는 조건을 저렇게 풀어낸 솜씨는 지금 봐도 배울 게 많아요."
+      }
+     ],
+     "k": "W: Why are the windows of that hundred-year-old brick building so narrow and long? It would have been nice if they had made them wide and open; they look cramped. M: Back then the walls held up the whole weight of the roof and the upper floors. If windows were cut wide, it was hard for the wall to bear it. W: So they had no choice but to make them like that. M: It didn't stop there. Since they couldn't widen them, they made them tall instead, so that light would reach deep into the room. These days pillars take the weight, so a whole wall can be glass, but there is still a lot to learn from the skill with which they solved such a constraint."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "그림자 하나로 시각과 절기를 함께 알 수 있었다.",
+      "세종은 궁궐에 있던 것을 모두 길가로 옮기게 했다.",
+      "절기를 동물 그림으로 나타내어 글을 몰라도 읽을 수 있었다.",
+      "흐린 날에도 쓸 수 있도록 물시계를 그 안에 달아 두었다."
+     ],
+     "answer": 0,
+     "explain": "The guide says 「그림자 하나가 두 가지를 동시에 알려 주는 셈」: the time and the solar term. The animal pictures marked the hours, and the water clock was a separate device.",
+     "explain_ja": "「그림자 하나가 두 가지를 동시에 알려 주는 셈」で、時刻と節気がわかります。動物の絵が示したのは節気ではなく時刻で、水時計は別の装置です。",
+     "explain_zh": "讲解说「그림자 하나가 두 가지를 동시에 알려 주는 셈」，即时刻和节气。动物图案表示的是时刻而不是节气，水钟则是另外的装置。",
+     "explain_ko": "「그림자 하나가 두 가지를 동시에 알려 주는 셈」이라며 시각과 절기를 말했습니다. 동물 그림은 절기가 아니라 시각을 나타낸 것이고, 물시계는 따로 있던 장치입니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "이 전시실 가운데 있는 것은 조선 시대의 해시계인 앙부일구의 복제품입니다. 솥처럼 오목하게 생긴 것이 특징이지요. 안쪽에 선이 여러 개 그어져 있는데, 세로선으로는 시각을 읽고 가로선으로는 절기를 알 수 있습니다. 바늘 끝의 그림자 하나가 두 가지를 동시에 알려 주는 셈입니다. 세종 때에는 이것을 궁궐 안에만 두지 않고 사람들이 많이 다니는 길가에도 설치했고, 글을 모르는 백성을 위해 시각을 동물 그림으로 표시했다고 전합니다. 물론 해시계이니 흐린 날과 밤에는 쓸 수 없어서 물시계 같은 다른 장치가 함께 필요했습니다."
+      }
+     ],
+     "k": "W: What stands in the middle of this exhibition room is a replica of the angbuilgu, a sundial of the Joseon era. Its distinctive feature is its concave, cauldron-like shape. Several lines are drawn inside: with the vertical lines you read the time, and with the horizontal ones you can tell the solar term. So a single shadow from the tip of the needle tells two things at once. It is said that under King Sejong it was not kept only inside the palace but also installed by busy roads, and the hours were marked with animal pictures for people who could not read. Of course, being a sundial, it could not be used on cloudy days or at night, so other devices such as water clocks were needed alongside it."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "비가 많이 오면 건물 안에서 해설만 듣는다.",
+      "신청한 뒤 못 가게 되면 다음 답사에는 신청할 수 없다.",
+      "해설은 건물에서 일했던 사람들의 이야기를 중심으로 한다.",
+      "은행 건물은 이번 답사에서 내부에 들어갈 수 없다."
+     ],
+     "answer": 3,
+     "explain": "The bank is under repair and 「바깥에서만 보실 수 있습니다」. Only those who fail to turn up without notice are restricted, and the talk centers on brickwork and roof structure.",
+     "explain_ja": "銀行の建物は修理中で「바깥에서만 보실 수 있습니다」。次回の申し込みが制限されるのは連絡なしに欠席した場合だけで、解説はれんがの積み方と屋根の構造が中心です。",
+     "explain_zh": "银行大楼正在维修，「바깥에서만 보실 수 있습니다」。只有不打招呼就缺席的人才会被限制下次报名，讲解以砌砖方式和屋顶结构为主。",
+     "explain_ko": "은행 건물은 수리 중이라 「바깥에서만 보실 수 있습니다」라고 했습니다. 다음 신청이 제한되는 것은 연락 없이 빠졌을 때뿐이고, 해설은 벽돌 쌓은 방식과 지붕 구조를 중심으로 합니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "가을 근대 건축 답사에 참여하실 분들께 안내드립니다. 올해는 백 년 안팎이 된 옛 은행 건물과 기차역, 학교 강당을 걸어서 둘러봅니다. 세 곳 가운데 은행 건물은 지금 수리 중이라 바깥에서만 보실 수 있습니다. 해설은 건축사를 전공한 대학원생들이 맡으며, 벽돌을 쌓은 방식과 지붕 구조를 중심으로 설명합니다. 인원은 회당 열다섯 명이고, 비가 와도 예정대로 진행합니다. 참가비는 없지만 신청 후 연락 없이 불참하시면 다음 답사 신청이 제한되니, 못 오시게 되면 전날까지 알려 주시기 바랍니다."
+      }
+     ],
+     "k": "M: This is information for those joining the autumn tour of modern architecture. This year we'll walk around an old bank building, a railway station and a school auditorium, each about a hundred years old. Of the three, the bank building is under repair, so you can only see it from outside. Graduate students majoring in architectural history will guide you, focusing on how the bricks were laid and the roof structure. Each session takes fifteen people and goes ahead as planned even if it rains. There is no fee, but if you fail to attend without contacting us after applying, your next application will be restricted, so if you can't come, please let us know by the day before."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "밤에 일하는 사람이 낮에 일하는 사람보다 수면 문제가 많았다.",
+      "근무표를 늦게 알리는 곳에서 잠 문제를 호소한 사람이 더 많았다.",
+      "연구소는 근무 순서를 자주 바꾸어 부담을 나누자고 제안했다.",
+      "이번 조사로 교대 근무가 건강을 해친다는 사실이 확인되었다."
+     ],
+     "answer": 1,
+     "explain": "Sleep problems were reported far more where schedules came a week ahead than a month ahead (「훨씬 많았습니다」). The comparison is by notice period, not day versus night, and health itself was not measured.",
+     "explain_ja": "勤務表が一週間前に出る職場では、睡眠の問題を訴える回答が一か月前の職場より「훨씬 많았습니다」。比べたのは昼と夜ではなく通知の時期で、健康状態そのものは測っていません。",
+     "explain_zh": "排班表提前一周才公布的单位，反映睡眠问题的人比提前一个月公布的「훨씬 많았습니다」。比较的是通知时间而不是白班与夜班，健康状况本身也没有测量。",
+     "explain_ko": "근무표가 일주일 전에 나오는 곳에서 수면 문제 응답이 「훨씬 많았습니다」. 낮 근무와 밤 근무를 비교한 것이 아니며, 건강 상태를 직접 재지도 않았습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "두레빛노동연구소가 교대 근무자 천이백 명을 조사한 결과를 발표했습니다. 응답자들은 밤 근무 자체보다 근무 순서가 자주 바뀌는 것을 더 힘들어했습니다. 특히 근무표가 일주일 전에야 나오는 사업장에서는 수면에 문제가 있다는 응답이 한 달 전에 나오는 곳보다 훨씬 많았습니다. 연구소는 당장 밤 근무를 없애기 어려운 곳이라면 근무표를 일찍 알리고 낮, 저녁, 밤의 순서로 천천히 돌리는 것만으로도 부담을 덜 수 있다고 제안했습니다. 다만 이번 조사는 응답자의 느낌을 물은 것이어서, 건강 상태를 직접 측정하는 후속 연구가 필요하다고 덧붙였습니다."
+      }
+     ],
+     "k": "W: The Durebit Labor Institute has released the results of a survey of 1,200 shift workers. Respondents found frequent changes in the order of shifts harder than night work itself. In particular, in workplaces where the schedule comes out only a week ahead, far more reported sleep problems than where it comes out a month ahead. The institute suggested that where night shifts cannot be abolished right away, announcing schedules early and rotating slowly in the order of day, evening and night alone can ease the burden. It added, however, that since this survey asked about respondents' own impressions, follow-up research directly measuring health is needed."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "음식에 대해 많이 아는 지원자가 먼저 뽑힌다.",
+      "지원자는 네 번의 훈련을 마친 뒤에 구별 검사를 받는다.",
+      "평가가 끝난 뒤 한 시간 동안은 커피를 마실 수 없다.",
+      "평가단에게는 일관되게 점수를 매기는 능력이 중요하다."
+     ],
+     "answer": 3,
+     "explain": "What matters is whether one can 「늘 비슷한 점수를 줄 수」 to the same sample. The discrimination test comes before training, and coffee is banned for the hour before, not after.",
+     "explain_ja": "同じ試料に「늘 비슷한 점수를 줄 수」あるかが重要だと述べています。識別検査は訓練の前に行い、コーヒーが禁止されるのは評価の後ではなく前の一時間です。",
+     "explain_zh": "通知说重要的是能否对同一样品「늘 비슷한 점수를 줄 수」。辨别测试在训练之前进行，禁止喝咖啡的是评价前一小时，不是之后。",
+     "explain_ko": "같은 시료에 「늘 비슷한 점수를 줄 수」 있는지가 중요하다고 했습니다. 구별 검사는 훈련보다 먼저 받고, 커피를 마시면 안 되는 것은 평가가 끝난 뒤가 아니라 시작하기 한 시간 전부터입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "맛결식품연구원에서 맛 평가단을 모집합니다. 평가단은 새로 개발한 식품을 맛보고 짠맛과 씹는 느낌 따위를 점수로 매기게 됩니다. 미식가를 찾는 것이 아니므로 전문 지식은 필요 없고, 같은 시료에 늘 비슷한 점수를 줄 수 있는지가 중요합니다. 그래서 지원자는 간단한 구별 검사를 거친 뒤 네 번의 훈련을 받아야 합니다. 평가는 매주 수요일 오전에 진행하며, 시작 한 시간 전부터는 커피를 마시거나 담배를 피우시면 안 됩니다. 특정 식품에 알레르기가 있는 분도 지원할 수 있으나 신청서에 반드시 적어 주셔야 합니다."
+      }
+     ],
+     "k": "M: The Matgyeol Food Research Institute is recruiting a taste panel. Panelists taste newly developed foods and score things such as saltiness and texture. We are not looking for gourmets, so no expert knowledge is needed; what matters is whether you can consistently give similar scores to the same sample. So applicants take a simple discrimination test and then undergo four training sessions. Evaluations are held every Wednesday morning, and from an hour before the start you must not drink coffee or smoke. People with allergies to particular foods may also apply, but must write it on the application."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "돌 무렵의 아기는 모국어에 필요한 소리 차이에 더 예민해진다.",
+      "생후 몇 달 된 아기는 모국어의 소리에만 반응을 보인다.",
+      "아기는 첫 낱말을 말하면서부터 모국어의 소리를 익힌다.",
+      "어른이 외국어 발음을 구별하지 못하는 것은 청력이 약해져서이다."
+     ],
+     "answer": 0,
+     "explain": "Around the first birthday babies become more sensitive to 「모국어에서 뜻을 가르는 소리」. Younger babies notice even foreign sounds they have never heard, and adults' difficulty comes from this tuning, not from weaker hearing.",
+     "explain_ja": "一歳ごろには「모국어에서 뜻을 가르는 소리」により敏感になると述べています。生後数か月の赤ちゃんは聞いたことのない外国語の音も聞き分け、大人が苦手なのは聴力の衰えではなくこの調整のためです。",
+     "explain_zh": "一岁左右的婴儿对「모국어에서 뜻을 가르는 소리」更加敏感。几个月大的婴儿连没听过的外语音也能分辨；成人难以分辨与这种调整有关，而不是听力下降。",
+     "explain_ko": "돌 무렵에는 「모국어에서 뜻을 가르는 소리」에 더 예민해진다고 했습니다. 몇 달 된 아기는 들어 본 적 없는 외국어 소리도 구별하며, 어른이 어려워하는 것은 청력이 아니라 귀를 모국어에 맞추어 온 것과 관련이 있습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "갓난아기의 귀는 어른보다 둔할 것 같지만 말소리에 관해서는 그렇지 않습니다. 생후 몇 달 된 아기들은 주변에서 한 번도 들어 본 적 없는 외국어의 소리 차이까지 알아차립니다. 그런데 첫돌 무렵이 되면 이 능력이 달라집니다. 모국어에서 뜻을 가르는 소리에는 더 예민해지고, 그렇지 않은 차이에는 덜 반응하게 됩니다. 능력을 잃는다기보다 자기에게 필요한 쪽으로 귀를 맞추어 가는 것이지요. 아기가 말을 한마디도 하기 전에 이미 모국어 공부는 한창인 셈입니다. 어른이 외국어의 어떤 발음을 좀처럼 구별하지 못하는 것도 이와 관련이 있습니다."
+      }
+     ],
+     "k": "W: You might think a newborn's ears are duller than an adult's, but not when it comes to speech sounds. Babies a few months old notice even differences between sounds of foreign languages they have never once heard around them. But around the first birthday this ability changes. They become more sensitive to sounds that distinguish meaning in their mother tongue and respond less to other differences. Rather than losing an ability, they tune their ears toward what they need. So even before a baby says a single word, study of the mother tongue is already in full swing. That adults can hardly distinguish certain foreign pronunciations is related to this."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "망원경의 성능이 좋아질수록 별의 현재 모습에 가까이 다가간다.",
+      "별빛이 늦게 도착하는 탓에 천문학 연구에는 한계가 많다.",
+      "먼 천체를 보는 것은 우주의 과거를 관찰하는 일이 된다.",
+      "은하의 역사를 알려면 가까운 은하부터 자세히 살펴야 한다."
+     ],
+     "answer": 2,
+     "explain": "Because light takes time, looking farther means looking further back: 「망원경이 곧 과거를 들여다보는 도구」. The speaker calls the delay good luck rather than a limitation.",
+     "explain_ja": "光が届くには時間がかかるので「망원경이 곧 과거를 들여다보는 도구」になります。話者は光が遅れて届くことを限界ではなく幸運としています。",
+     "explain_zh": "光的传播需要时间，因此「망원경이 곧 과거를 들여다보는 도구」。讲者认为光到得晚是幸运，而不是局限。",
+     "explain_ko": "빛이 오는 데 시간이 걸리므로 「망원경이 곧 과거를 들여다보는 도구」라는 것이 중심입니다. 강연자는 빛이 늦게 오는 것을 한계가 아니라 행운이라고 합니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "지금 밤하늘에서 보이는 저 별은 정말 지금의 모습일까요? 빛은 아주 빠르지만 순식간에 어디든 닿는 것은 아닙니다. 햇빛이 우리에게 오는 데에도 팔 분 남짓 걸립니다. 별까지는 훨씬 멀어서 우리가 보는 빛은 짧게는 몇 년, 길게는 몇천 년 전에 출발한 것입니다. 그러니 밤하늘은 한순간의 풍경이 아니라 나이가 제각각인 옛 소식이 한꺼번에 도착한 화면인 셈입니다. 이것은 불편한 점처럼 들리지만 천문학자에게는 더없는 행운입니다. 먼 곳을 볼수록 더 오래전을 보게 되니, 망원경이 곧 과거를 들여다보는 도구가 되기 때문입니다. 아주 먼 은하들을 가까운 은하와 견주면 은하가 어떻게 자라 왔는지를 짐작할 수 있습니다."
+      }
+     ],
+     "k": "M: Is that star you see in the night sky now really as it is now? Light is very fast, but it does not reach everywhere in an instant. Even sunlight takes a little over eight minutes to reach us. Stars are far more distant, so the light we see set out years or even thousands of years ago. So the night sky is not the scenery of one moment but a screen where old news of different ages has arrived all at once. This may sound like an inconvenience, but for astronomers it is the greatest luck. The farther you look, the longer ago you see, so a telescope becomes a tool for peering into the past. By comparing very distant galaxies with nearby ones, we can infer how galaxies have grown."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "우리가 보는 해는 팔 분 남짓 전의 모습이다.",
+      "밤하늘에 함께 보이는 별빛은 비슷한 때에 출발한 것이다.",
+      "가까운 별일수록 더 오래전에 떠난 빛이 우리에게 닿는다.",
+      "먼 은하는 가까운 은하보다 지금에 더 가까운 모습을 보여 준다."
+     ],
+     "answer": 0,
+     "explain": "Sunlight takes 「팔 분 남짓」 to arrive, so we see the Sun as it was then. The starlight seen at one moment left at different times, and the farther the object, the older the light.",
+     "explain_ja": "太陽の光が届くのに「팔 분 남짓」かかるので、見えているのは八分余り前の太陽です。同時に見える星の光も出発した時期はまちまちで、遠いものほど古い光です。",
+     "explain_zh": "阳光到达需要「팔 분 남짓」，所以我们看到的是八分多钟前的太阳。同时看到的星光出发时间各不相同，越远的天体，光越古老。",
+     "explain_ko": "햇빛이 오는 데 「팔 분 남짓」 걸리므로 우리가 보는 것은 그만큼 전의 해입니다. 한꺼번에 보이는 별빛도 출발한 때는 제각각이고, 멀리 있을수록 더 오래된 빛입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "지금 밤하늘에서 보이는 저 별은 정말 지금의 모습일까요? 빛은 아주 빠르지만 순식간에 어디든 닿는 것은 아닙니다. 햇빛이 우리에게 오는 데에도 팔 분 남짓 걸립니다. 별까지는 훨씬 멀어서 우리가 보는 빛은 짧게는 몇 년, 길게는 몇천 년 전에 출발한 것입니다. 그러니 밤하늘은 한순간의 풍경이 아니라 나이가 제각각인 옛 소식이 한꺼번에 도착한 화면인 셈입니다. 이것은 불편한 점처럼 들리지만 천문학자에게는 더없는 행운입니다. 먼 곳을 볼수록 더 오래전을 보게 되니, 망원경이 곧 과거를 들여다보는 도구가 되기 때문입니다. 아주 먼 은하들을 가까운 은하와 견주면 은하가 어떻게 자라 왔는지를 짐작할 수 있습니다."
+      }
+     ],
+     "k": "M: Is that star you see in the night sky now really as it is now? Light is very fast, but it does not reach everywhere in an instant. Even sunlight takes a little over eight minutes to reach us. Stars are far more distant, so the light we see set out years or even thousands of years ago. So the night sky is not the scenery of one moment but a screen where old news of different ages has arrived all at once. This may sound like an inconvenience, but for astronomers it is the greatest luck. The farther you look, the longer ago you see, so a telescope becomes a tool for peering into the past. By comparing very distant galaxies with nearby ones, we can infer how galaxies have grown."
+    },
+    {
+     "q": "여자가 가장 중요하게 여기는 것으로 알맞은 것을 고르십시오.",
+     "options": [
+      "덧댄 부분을 걷어 내어 처음의 설계를 되찾는 것",
+      "건물에 남은 흔적에서 사람들이 살아온 모습을 읽는 것",
+      "오래된 도면과 실제 건물이 서로 다른 까닭을 밝히는 것",
+      "낡은 부분을 찾아 더 상하기 전에 손질해 두는 것"
+     ],
+     "answer": 1,
+     "explain": "The woman reads changes in how people lived from alterations and says architectural history should also be about use: 「사람들이 건물을 어떻게 써 왔는지의 역사」.",
+     "explain_ja": "女性は改造の跡から暮らしの変化を読み取り、建築史は「사람들이 건물을 어떻게 써 왔는지의 역사」でもあるべきだと述べています。",
+     "explain_zh": "女子从改建痕迹中读出生活的变化，认为建筑史也应是「사람들이 건물을 어떻게 써 왔는지의 역사」。",
+     "explain_ko": "여자는 고친 흔적에서 생활의 변화를 읽으며, 건축사는 「사람들이 건물을 어떻게 써 왔는지의 역사」이기도 해야 한다고 말합니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "선생님께서는 옛 건물을 조사할 때 고친 흔적을 특히 꼼꼼히 보신다고 들었습니다. 처음 지었을 때의 모습이 더 중요하지 않나요?"
+      },
+      {
+       "s": "여",
+       "t": "처음 모습도 궁금하지요. 하지만 건물은 완성된 날에 멈춘 게 아니에요. 문이 있던 자리를 벽으로 막거나 마루를 덧댄 자국을 보면 식구가 늘었구나, 쓰임이 바뀌었구나 하는 것이 읽혀요."
+      },
+      {
+       "s": "남",
+       "t": "원래 설계를 흐리는 것으로 보는 분들도 있던데요."
+      },
+      {
+       "s": "여",
+       "t": "지저분해 보일 수는 있지요. 그런데 그걸 다 걷어 내면 그 안에서 살았던 사람들이 사라져요. 저는 건축사가 잘 지은 형태의 역사만이 아니라 사람들이 건물을 어떻게 써 왔는지의 역사이기도 해야 한다고 생각해요. 그래서 도면에 없는 작은 못 자국까지 적어 둡니다."
+      }
+     ],
+     "k": "M: I hear you look especially carefully at traces of alteration when you investigate old buildings. Isn't the original appearance more important? W: I'm curious about the original too. But a building did not stop on the day it was finished. When you see where a doorway was walled up or a floor was added, you can read that the family grew, that the use changed. M: Some people see them as blurring the original design. W: They may look messy. But if you strip them all away, the people who lived inside disappear. I think architectural history should be not only a history of well-made forms but also a history of how people have used buildings. So I note down even small nail marks that aren't on the plans."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 처음 모습을 알 수 없는 건물은 조사하지 않는다.",
+      "여자는 덧댄 자국이 원래의 설계를 망쳤다고 여긴다.",
+      "남자는 고친 흔적이 많은 건물일수록 가치가 크다고 본다.",
+      "여자는 도면에 나타나지 않은 흔적도 기록한다."
+     ],
+     "answer": 3,
+     "explain": "She says 「도면에 없는 작은 못 자국까지 적어 둡니다」. The view that alterations blur the design belongs to other people whom the man mentions, not to her.",
+     "explain_ja": "「도면에 없는 작은 못 자국까지 적어 둡니다」と言っています。改造の跡が元の設計を曖昧にするというのは男性が紹介した他の人の見方で、女性の考えではありません。",
+     "explain_zh": "她说「도면에 없는 작은 못 자국까지 적어 둡니다」。认为改建痕迹模糊了原设计的，是男子提到的其他人，而不是她。",
+     "explain_ko": "여자는 「도면에 없는 작은 못 자국까지 적어 둡니다」라고 했습니다. 고친 흔적이 원래 설계를 흐린다는 것은 남자가 전한 다른 사람들의 생각이지 여자의 생각이 아닙니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "선생님께서는 옛 건물을 조사할 때 고친 흔적을 특히 꼼꼼히 보신다고 들었습니다. 처음 지었을 때의 모습이 더 중요하지 않나요?"
+      },
+      {
+       "s": "여",
+       "t": "처음 모습도 궁금하지요. 하지만 건물은 완성된 날에 멈춘 게 아니에요. 문이 있던 자리를 벽으로 막거나 마루를 덧댄 자국을 보면 식구가 늘었구나, 쓰임이 바뀌었구나 하는 것이 읽혀요."
+      },
+      {
+       "s": "남",
+       "t": "원래 설계를 흐리는 것으로 보는 분들도 있던데요."
+      },
+      {
+       "s": "여",
+       "t": "지저분해 보일 수는 있지요. 그런데 그걸 다 걷어 내면 그 안에서 살았던 사람들이 사라져요. 저는 건축사가 잘 지은 형태의 역사만이 아니라 사람들이 건물을 어떻게 써 왔는지의 역사이기도 해야 한다고 생각해요. 그래서 도면에 없는 작은 못 자국까지 적어 둡니다."
+      }
+     ],
+     "k": "M: I hear you look especially carefully at traces of alteration when you investigate old buildings. Isn't the original appearance more important? W: I'm curious about the original too. But a building did not stop on the day it was finished. When you see where a doorway was walled up or a floor was added, you can read that the family grew, that the use changed. M: Some people see them as blurring the original design. W: They may look messy. But if you strip them all away, the people who lived inside disappear. I think architectural history should be not only a history of well-made forms but also a history of how people have used buildings. So I note down even small nail marks that aren't on the plans."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "감정 노동자는 스스로 마음을 다스리는 법부터 익혀야 한다.",
+      "감정 노동의 부담은 조직 차원의 장치로 덜어 주어야 한다.",
+      "직원의 친절을 평가에 반영하는 제도는 없애야 한다.",
+      "직원을 배려하는 고객의 태도가 먼저 자리 잡아야 한다."
+     ],
+     "answer": 1,
+     "explain": "The speaker says advising individuals is not enough and that there are 「조직이 마련해야 할 장치」. Evaluation is named as part of the problem, but abolishing it is not what the talk asks for.",
+     "explain_ja": "個人への助言だけでは足りず、「조직이 마련해야 할 장치」があると述べています。評価の対象になることは問題の一部として挙げていますが、評価の廃止を求めてはいません。",
+     "explain_zh": "讲者认为只劝个人放宽心不够，还有「조직이 마련해야 할 장치」。被纳入考核是问题的一部分，但讲者并没有要求取消考核。",
+     "explain_ko": "개인에게 충고하는 것으로는 부족하고 「조직이 마련해야 할 장치」가 있다고 말합니다. 평가의 대상이 된다는 점을 문제로 들었지만 평가를 없애자고 하지는 않았습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "승객에게 늘 웃어야 하는 승무원, 화를 내는 고객 앞에서 차분해야 하는 상담원처럼 자기감정을 관리하는 것이 업무의 일부인 일을 감정 노동이라고 합니다. 친절은 좋은 것인데 무엇이 문제냐고 묻는 분도 계실 겁니다. 문제는 친절 자체가 아니라, 느끼는 것과 다른 표정을 오랜 시간 지어야 하고 그것이 평가의 대상이 된다는 데 있습니다. 게다가 이 노동은 눈에 잘 보이지 않아 쉬는 시간이나 보상을 따질 때 빠지기 쉽습니다. 개인에게 마음을 편히 먹으라고 충고하는 것으로는 부족합니다. 부당한 요구를 하는 고객과의 통화를 끝낼 수 있는 권한, 힘든 응대 뒤에 잠시 숨을 돌릴 시간처럼 조직이 마련해야 할 장치가 있습니다."
+      }
+     ],
+     "k": "W: Work where managing one's own feelings is part of the job, like flight attendants who must always smile at passengers or agents who must stay calm before angry customers, is called emotional labor. Some may ask what's wrong, since kindness is a good thing. The problem is not kindness itself but that one must wear for long hours an expression different from what one feels, and that it becomes an object of evaluation. Moreover, this labor is not readily visible, so it is easily left out when rest or compensation is considered. Advising individuals to take it easy is not enough. There are measures the organization must provide, such as the authority to end a call with a customer making unfair demands, and time to catch one's breath after a difficult response."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "감정 노동은 고객이 화를 낼 때에만 생긴다.",
+      "감정을 관리하는 일은 대개 보상을 충분히 받고 있다.",
+      "감정 노동은 보상을 따질 때 고려되지 않기 쉽다.",
+      "상담원은 고객의 요구를 끝까지 들어 주어야 한다."
+     ],
+     "answer": 2,
+     "explain": "This labor is hard to see, so when rest and pay are considered it is 「빠지기 쉽습니다」. Attendants who must always smile are an example too, and the speaker wants staff to be able to end unfair calls.",
+     "explain_ja": "見えにくいため、休憩や報酬を考える際に「빠지기 쉽습니다」と述べています。いつも笑顔を求められる乗務員も例に挙げ、不当な要求の電話は終えられる権限が必要だとしています。",
+     "explain_zh": "讲者说它不易被看见，考虑休息和报酬时「빠지기 쉽습니다」。总要保持微笑的乘务员也是例子，讲者还主张客服应有权结束无理要求的通话。",
+     "explain_ko": "눈에 잘 보이지 않아 쉬는 시간이나 보상을 따질 때 「빠지기 쉽습니다」라고 했습니다. 늘 웃어야 하는 승무원도 예로 들었고, 부당한 요구를 하는 고객과의 통화는 끝낼 수 있어야 한다고 했습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "승객에게 늘 웃어야 하는 승무원, 화를 내는 고객 앞에서 차분해야 하는 상담원처럼 자기감정을 관리하는 것이 업무의 일부인 일을 감정 노동이라고 합니다. 친절은 좋은 것인데 무엇이 문제냐고 묻는 분도 계실 겁니다. 문제는 친절 자체가 아니라, 느끼는 것과 다른 표정을 오랜 시간 지어야 하고 그것이 평가의 대상이 된다는 데 있습니다. 게다가 이 노동은 눈에 잘 보이지 않아 쉬는 시간이나 보상을 따질 때 빠지기 쉽습니다. 개인에게 마음을 편히 먹으라고 충고하는 것으로는 부족합니다. 부당한 요구를 하는 고객과의 통화를 끝낼 수 있는 권한, 힘든 응대 뒤에 잠시 숨을 돌릴 시간처럼 조직이 마련해야 할 장치가 있습니다."
+      }
+     ],
+     "k": "W: Work where managing one's own feelings is part of the job, like flight attendants who must always smile at passengers or agents who must stay calm before angry customers, is called emotional labor. Some may ask what's wrong, since kindness is a good thing. The problem is not kindness itself but that one must wear for long hours an expression different from what one feels, and that it becomes an object of evaluation. Moreover, this labor is not readily visible, so it is easily left out when rest or compensation is considered. Advising individuals to take it easy is not enough. There are measures the organization must provide, such as the authority to end a call with a customer making unfair demands, and time to catch one's breath after a difficult response."
+    },
+    {
+     "q": "남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "발음을 제대로 익히려면 되도록 어릴 때 시작해야 한다.",
+      "어른에게는 문법을 중심으로 외국어를 가르쳐야 한다.",
+      "어른도 아이처럼 하루 종일 외국어만 쓰며 배워야 한다.",
+      "외국어 학습에서는 나이보다 접하는 빈도와 질을 살펴야 한다."
+     ],
+     "answer": 3,
+     "explain": "The man advises looking first at 「얼마나 자주, 의미 있게 그 말을 접하느냐」 rather than the starting age. He grants that the young have an edge in pronunciation, but warns against stretching that further.",
+     "explain_ja": "男性は開始年齢より「얼마나 자주, 의미 있게 그 말을 접하느냐」を先に見るよう勧めています。発音は幼いほど有利だと認めますが、それを広げて考えるのは困ると言っています。",
+     "explain_zh": "男子建议先看「얼마나 자주, 의미 있게 그 말을 접하느냐」，而非起步年龄。他承认发音方面年纪越小越有利，但反对把这一点扩大化。",
+     "explain_ko": "남자는 시작한 나이보다 「얼마나 자주, 의미 있게 그 말을 접하느냐」를 먼저 보라고 합니다. 발음은 어릴수록 유리하다고 인정하지만 그것을 넓혀 생각하면 곤란하다고 합니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "외국어는 어릴 때 시작하지 않으면 소용없다는 말을 많이 하잖아요. 마흔이 넘은 저 같은 사람은 늦은 거겠지요?"
+      },
+      {
+       "s": "남",
+       "t": "발음처럼 어릴수록 유리한 영역이 있는 건 맞아요. 하지만 그걸 ‘어른은 못 배운다’로 넓히면 곤란해요."
+      },
+      {
+       "s": "여",
+       "t": "아이들은 금방 배우던데요."
+      },
+      {
+       "s": "남",
+       "t": "금방처럼 보이는 거예요. 아이는 하루 종일 그 말 속에서 살지만 어른은 일주일에 두어 시간 수업을 듣고 비교하잖아요. 같은 시간을 공부하면 초기에는 오히려 어른이 빠른 경우도 많아요. 문법을 이해하고 전략을 세울 줄 아니까요. 저는 몇 살에 시작했느냐보다 얼마나 자주, 의미 있게 그 말을 접하느냐를 먼저 보라고 말씀드려요."
+      }
+     ],
+     "k": "W: People often say it's useless to learn a foreign language unless you start young. Someone like me, over forty, is too late, right? M: It's true there are areas, such as pronunciation, where younger is better. But it's a problem to stretch that into 'adults can't learn'. W: Children seem to learn so fast. M: It only looks fast. A child lives inside the language all day, while we compare them with adults taking a couple of hours of class a week. When the study time is the same, adults are often faster in the early stage, because they can understand grammar and make strategies. I tell people to look first at how often and how meaningfully you encounter the language, rather than the age you started."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "공부 시간이 같으면 처음에는 어른이 앞서는 경우도 많다.",
+      "아이는 문법을 빨리 이해하기 때문에 말을 금방 배운다.",
+      "남자는 어른이 발음에서도 아이를 앞설 수 있다고 말한다.",
+      "여자는 외국어를 배우다가 나이 때문에 그만둔 적이 있다."
+     ],
+     "answer": 0,
+     "explain": "He says that with equal study time 「초기에는 오히려 어른이 빠른 경우도 많아요」. Understanding grammar is the adults' strength, and pronunciation is where he says the young have the edge.",
+     "explain_ja": "学習時間が同じなら「초기에는 오히려 어른이 빠른 경우도 많아요」と述べています。文法を理解できるのは大人の強みで、発音は幼いほど有利だとしています。",
+     "explain_zh": "他说学习时间相同时「초기에는 오히려 어른이 빠른 경우도 많아요」。能理解语法是成人的长处，而发音则是年纪越小越有利。",
+     "explain_ko": "같은 시간을 공부하면 「초기에는 오히려 어른이 빠른 경우도 많아요」라고 했습니다. 문법을 이해하는 것은 어른의 강점이고, 발음은 어릴수록 유리하다고 했습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "외국어는 어릴 때 시작하지 않으면 소용없다는 말을 많이 하잖아요. 마흔이 넘은 저 같은 사람은 늦은 거겠지요?"
+      },
+      {
+       "s": "남",
+       "t": "발음처럼 어릴수록 유리한 영역이 있는 건 맞아요. 하지만 그걸 ‘어른은 못 배운다’로 넓히면 곤란해요."
+      },
+      {
+       "s": "여",
+       "t": "아이들은 금방 배우던데요."
+      },
+      {
+       "s": "남",
+       "t": "금방처럼 보이는 거예요. 아이는 하루 종일 그 말 속에서 살지만 어른은 일주일에 두어 시간 수업을 듣고 비교하잖아요. 같은 시간을 공부하면 초기에는 오히려 어른이 빠른 경우도 많아요. 문법을 이해하고 전략을 세울 줄 아니까요. 저는 몇 살에 시작했느냐보다 얼마나 자주, 의미 있게 그 말을 접하느냐를 먼저 보라고 말씀드려요."
+      }
+     ],
+     "k": "W: People often say it's useless to learn a foreign language unless you start young. Someone like me, over forty, is too late, right? M: It's true there are areas, such as pronunciation, where younger is better. But it's a problem to stretch that into 'adults can't learn'. W: Children seem to learn so fast. M: It only looks fast. A child lives inside the language all day, while we compare them with adults taking a couple of hours of class a week. When the study time is the same, adults are often faster in the early stage, because they can understand grammar and make strategies. I tell people to look first at how often and how meaningfully you encounter the language, rather than the age you started."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "고기의 겉을 먼저 지져야 속의 수분을 지킬 수 있다.",
+      "고기를 물에 삶으면 재료 본래의 향을 더 잘 살릴 수 있다.",
+      "구운 음식의 풍미는 높은 온도에서 일어나는 반응에서 나온다.",
+      "부엌에서 전해 오는 요령은 대부분 과학적 근거가 있다."
+     ],
+     "answer": 2,
+     "explain": "The talk explains grilled flavor through the reaction of sugars and amino acids 「높은 온도에서」. Measurements deny that searing keeps moisture in, and kitchen tips are said to include misconceptions too.",
+     "explain_ja": "焼いた風味は「높은 온도에서」糖とアミノ酸が反応して生まれると説明しています。表面を焼けば水分が保てるという説は測定で否定され、台所のこつには誤解も混じっているとしています。",
+     "explain_zh": "讲座说明烤制风味来自糖和氨基酸「높은 온도에서」发生的反应。实测否定了煎封能锁住水分的说法，讲者还说厨房诀窍里也夹杂着误解。",
+     "explain_ko": "구울 때의 맛과 향은 「높은 온도에서」 당과 아미노산이 반응해 생긴다는 설명입니다. 겉을 지지면 수분이 지켜진다는 말은 실제로 재어 보면 맞지 않고, 요령 가운데에는 오해도 섞여 있다고 했습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "고기를 삶을 때와 구울 때 왜 냄새와 맛이 그렇게 다를까요? 흔히 센 불에 겉을 지지면 육즙이 갇힌다고들 하는데, 실제로 재어 보면 겉을 지진 고기에서도 수분은 계속 빠져나갑니다. 맛의 차이는 다른 데 있습니다. 높은 온도에서 식품 속의 당과 아미노산이 만나 반응하면 갈색 물질과 수백 가지 향이 생깁니다. 마이야르 반응이라고 하는 것이지요. 빵의 껍질, 볶은 커피의 향도 여기에서 나옵니다. 물에 삶으면 온도가 백 도 근처에 머물러 이 반응이 거의 일어나지 않습니다. 그래서 고기를 구울 때 겉의 물기를 닦아 주면 좋습니다. 물기가 남아 있으면 그것이 날아가는 동안 표면 온도가 잘 오르지 않기 때문입니다. 부엌의 요령에는 이렇게 이유가 있기도 하고, 이름만 그럴듯한 오해도 섞여 있습니다."
+      }
+     ],
+     "k": "M: Why do meat that is boiled and meat that is grilled smell and taste so different? People often say that searing the outside on high heat locks in the juices, but if you actually measure, moisture keeps escaping from seared meat too. The difference in flavor lies elsewhere. When sugars and amino acids in food meet and react at high temperature, brown substances and hundreds of aromas are produced. This is called the Maillard reaction. The crust of bread and the aroma of roasted coffee come from it too. Boiling keeps the temperature around a hundred degrees, so this reaction hardly occurs. That is why it helps to wipe the moisture off the surface when grilling meat: while remaining moisture evaporates, the surface temperature does not rise well. Kitchen tips may have reasons like this, and there are also plausible-sounding misconceptions mixed in."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "고기를 물에 오래 삶을수록 이 반응이 활발해진다.",
+      "겉의 물기는 표면 온도가 오르는 것을 늦춘다.",
+      "볶은 커피의 향은 이 반응과 다른 원리로 생긴다.",
+      "육즙이 갇힌다는 말은 실제로 재어 본 결과와 들어맞는다."
+     ],
+     "answer": 1,
+     "explain": "While moisture evaporates, 「표면 온도가 잘 오르지 않기 때문입니다」. Boiling stays near 100 degrees, so the reaction hardly occurs however long it lasts, and roasted coffee owes its aroma to the same reaction.",
+     "explain_ja": "水分が飛ぶ間は「표면 온도가 잘 오르지 않기 때문입니다」と述べています。ゆでると百度前後にとどまるため反応はほとんど起きず、コーヒーの香りも同じ反応から生まれます。",
+     "explain_zh": "讲者说水分蒸发期间「표면 온도가 잘 오르지 않기 때문입니다」。水煮温度停在一百度左右，反应几乎不发生；炒咖啡的香气也来自同一反应。",
+     "explain_ko": "물기가 날아가는 동안에는 「표면 온도가 잘 오르지 않기 때문입니다」라고 했습니다. 물에 삶으면 백 도 근처에 머물러 반응이 거의 일어나지 않고, 볶은 커피의 향도 같은 반응에서 나옵니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "고기를 삶을 때와 구울 때 왜 냄새와 맛이 그렇게 다를까요? 흔히 센 불에 겉을 지지면 육즙이 갇힌다고들 하는데, 실제로 재어 보면 겉을 지진 고기에서도 수분은 계속 빠져나갑니다. 맛의 차이는 다른 데 있습니다. 높은 온도에서 식품 속의 당과 아미노산이 만나 반응하면 갈색 물질과 수백 가지 향이 생깁니다. 마이야르 반응이라고 하는 것이지요. 빵의 껍질, 볶은 커피의 향도 여기에서 나옵니다. 물에 삶으면 온도가 백 도 근처에 머물러 이 반응이 거의 일어나지 않습니다. 그래서 고기를 구울 때 겉의 물기를 닦아 주면 좋습니다. 물기가 남아 있으면 그것이 날아가는 동안 표면 온도가 잘 오르지 않기 때문입니다. 부엌의 요령에는 이렇게 이유가 있기도 하고, 이름만 그럴듯한 오해도 섞여 있습니다."
+      }
+     ],
+     "k": "M: Why do meat that is boiled and meat that is grilled smell and taste so different? People often say that searing the outside on high heat locks in the juices, but if you actually measure, moisture keeps escaping from seared meat too. The difference in flavor lies elsewhere. When sugars and amino acids in food meet and react at high temperature, brown substances and hundreds of aromas are produced. This is called the Maillard reaction. The crust of bread and the aroma of roasted coffee come from it too. Boiling keeps the temperature around a hundred degrees, so this reaction hardly occurs. That is why it helps to wipe the moisture off the surface when grilling meat: while remaining moisture evaporates, the surface temperature does not rise well. Kitchen tips may have reasons like this, and there are also plausible-sounding misconceptions mixed in."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "읽기",
+   "group": "read",
+   "passages": [
+    {
+     "text": "아이에게 외국어를 들려주겠다며 하루 종일 영상을 틀어 놓는 가정이 있다. 많이 들을수록 좋으리라는 생각에서다. 그런데 어린아이의 말 배우기를 살핀 연구들은 조금 다른 이야기를 들려준다. 같은 시간 동안 같은 외국어를 접하게 해도, 화면을 본 아기보다 눈앞의 사람과 놀며 들은 아기가 그 소리를 더 잘 익혔다는 것이다. 사람은 아기가 무엇을 쳐다보는지 살피고, 옹알이에 대꾸하고, 못 알아듣는 눈치면 다시 말해 준다. 화면은 아기가 어떻게 하든 제 갈 길을 간다. 결국 어린아이의 말은 소리가 많이 흘러 들어올 때가 아니라 (　　) 때 는다고 할 수 있다. 그러니 값비싼 교재보다 아이의 손짓 하나에 말을 건네는 어른이 더 좋은 선생이다.",
+     "k": "Some families keep videos playing all day, saying they are letting their child hear a foreign language, on the idea that more listening is better. But studies of how young children learn speech tell a somewhat different story. Even with the same foreign language for the same length of time, babies who heard it while playing with a person in front of them learned its sounds better than babies who watched a screen. A person watches what the baby looks at, answers its babbling, and says it again if the baby seems not to understand. A screen goes its own way whatever the baby does. In the end, a young child's language grows not when lots of sound flows in but when (　　). So an adult who speaks in response to a child's single gesture is a better teacher than expensive materials."
+    },
+    {
+     "text": "갓 잡은 생선을 집 냉동실에 얼렸다가 녹이면 살이 푸석해지고 물이 흥건히 나오곤 한다. 생선 속의 물이 얼면서 생긴 얼음 때문이다. 물은 천천히 얼수록 얼음 알갱이가 크게 자란다. 이 커다란 알갱이는 주변의 조직을 밀어내고 찢어 놓는다. 얼어 있는 동안에는 티가 나지 않지만, 녹고 나면 상처 난 틈으로 수분과 맛 성분이 빠져나온다. 그래서 식품 공장에서는 아주 낮은 온도에서 빠르게 얼리는 방법을 쓴다. 집에서도 생선을 얇게 나누어 금속 쟁반에 올려 얼리면 도움이 된다. 냉동의 품질은 얼마나 차갑게 오래 두느냐보다 처음에 (　　)에 크게 좌우되는 것이다. 물론 잘 얼렸더라도 꺼냈다 다시 얼리기를 되풀이하면 소용이 없다.",
+     "k": "When freshly caught fish is frozen in a home freezer and then thawed, the flesh often turns mushy and a lot of water comes out. This is because of the ice formed as the water inside the fish froze. The more slowly water freezes, the larger the ice grains grow. These big grains push aside and tear the surrounding tissue. It does not show while frozen, but once thawed, moisture and flavor compounds escape through the damaged gaps. So food factories freeze quickly at very low temperatures. At home, too, it helps to divide fish into thin pieces and freeze them on a metal tray. The quality of freezing depends greatly, more than on how cold and how long it is kept, on (　　) at the start. Of course, even well-frozen food is no good if taken out and refrozen repeatedly."
+    },
+    {
+     "text": "아궁이에서 땐 불의 열기가 방바닥 밑을 지나며 방을 데우는 온돌은 한국 집의 모습을 크게 바꾸었다. 바닥이 따뜻하니 사람들은 의자에 앉기보다 바닥에 앉고 눕게 되었고, 가구는 앉은 눈높이에 맞추어 낮아졌다. 신발을 벗고 방에 들어가는 습관도 바닥을 깨끗이 해야 하는 생활과 맞물려 있다. 창을 낼 때에도 앉은 사람이 밖을 내다볼 수 있는 높이를 생각했다. 거꾸로, 바닥에 앉는 생활이 익숙해지자 아파트처럼 전혀 다른 건물이 들어선 뒤에도 사람들은 바닥을 데우는 난방을 원했다. 이처럼 건축과 생활은 한쪽이 다른 쪽을 일방적으로 정하는 것이 아니라 (　　). 옛집의 구조를 살피는 일이 곧 그 시대의 몸짓을 읽는 일이 되는 까닭이다.",
+     "k": "Ondol, in which the heat of a fire in the kitchen furnace passes beneath the floor and warms the room, greatly changed the look of the Korean house. Because the floor was warm, people came to sit and lie on it rather than on chairs, and furniture became low to match the eye level of a seated person. The habit of taking off shoes before entering a room is also tied to a life in which the floor must be kept clean. Windows, too, were made with a height in mind that let a seated person look out. Conversely, once people were used to living on the floor, they wanted floor heating even after entirely different buildings such as apartments appeared. Thus architecture and life are not such that one unilaterally determines the other, but (　　). This is why examining the structure of an old house becomes reading the bodily movements of that age."
+    },
+    {
+     "text": "가게마다 주문 기계가 들어서면서 직원의 일이 사라졌다고들 한다. 그런데 가만히 살펴보면 사정이 그리 간단하지 않다. 예전에 점원이 하던 메뉴 고르기 돕기, 주문 입력, 계산을 이제는 손님이 직접 한다. 글씨가 작아 헤매는 손님을 돕거나 잘못된 결제를 취소하는 일은 여전히 직원의 몫인데, 음식을 만들다 말고 달려가야 한다. 기계가 고장 나면 사과하는 것도 사람이다. 그러니 자동화의 효과를 따질 때에는 줄어든 인건비만 볼 것이 아니라, 일이 정말 없어진 것인지 아니면 (　　) 살펴야 한다. 값을 치르지 않는 일, 통계에 잡히지 않는 일은 계산에서 빠지기 쉽고, 빠진 만큼 누군가가 조용히 떠안고 있기 때문이다.",
+     "k": "They say that as ordering machines appear in every shop, employees' work has disappeared. But on a closer look, things are not so simple. Helping choose from the menu, entering the order and paying, which clerks used to do, customers now do themselves. Helping a customer who is lost because the letters are small, or canceling a wrong payment, is still up to staff, who have to run over in the middle of cooking. When the machine breaks, it is also a person who apologizes. So in judging the effects of automation, we should not look only at reduced labor costs but examine whether work has really gone or (　　). Unpaid work and work not caught in statistics is easily left out of the calculation, and to the extent it is left out, someone is quietly shouldering it."
+    },
+    {
+     "text": "여름이 더운 것은 지구가 태양에 가까워지기 때문이라고 생각하는 사람이 많다. (㉠) 그러나 지구가 태양에 가장 가까이 다가가는 것은 일월 초이다. (㉡) 계절을 만드는 주된 원인은 거리가 아니라 지구의 자전축이 기울어져 있다는 데 있다. (㉢) 기울어진 채로 태양 둘레를 돌기 때문에, 북반구가 태양 쪽으로 향할 때에는 햇빛이 높은 각도에서 오래 비추어 같은 넓이의 땅이 더 많은 열을 받는다. (㉣) 바로 그 시기에 남반구에서는 햇빛이 비스듬히 짧게 비추어 겨울이 된다. 만약 거리가 계절을 정한다면 두 반구는 언제나 같은 계절을 맞아야 할 것이다. 칠월에 뉴질랜드로 떠나는 여행객이 두꺼운 외투를 챙기는 것만 보아도 그렇지 않음을 알 수 있다.",
+     "k": "Many people think summer is hot because the Earth gets closer to the Sun. (㉠) But it is in early January that the Earth comes closest to the Sun. (㉡) The main cause of the seasons lies not in distance but in the tilt of the Earth's axis. (㉢) Because it orbits the Sun tilted, when the Northern Hemisphere faces the Sun, sunlight falls from a high angle for a long time, and the same area of ground receives more heat. (㉣) At that very time, in the Southern Hemisphere sunlight falls slantwise and briefly, making it winter. If distance decided the seasons, the two hemispheres should always have the same season. That this is not so is clear just from travelers to New Zealand in July packing thick coats."
+    },
+    {
+     "text": "우유를 그냥 두어 시큼해지면 상했다고 버리면서, 균을 넣어 시큼하게 만든 것은 요구르트라며 즐겨 먹는다. (㉠) 둘 다 미생물이 식품의 성분을 분해해 다른 물질로 바꾸는 일이다. (㉡) 그 결과가 사람에게 이롭고 먹을 만하면 발효라 부르고, 해롭거나 먹지 못하게 되면 부패라 부른다. (㉢) 그래서 어떤 지역에서 귀한 발효 음식이 다른 지역 사람에게는 상한 것처럼 느껴지기도 한다. (㉣) 푸른곰팡이가 핀 치즈를 앞에 두고 누구는 군침을 삼키고 누구는 얼굴을 찌푸리는 것이 그 예이다. 물론 이 구분이 순전히 마음먹기에 달린 것은 아니다. 해로운 균이 자란 음식은 누가 뭐라고 부르든 병을 일으킨다. 발효와 부패의 경계는 자연이 그은 선 위에 사람의 입맛과 문화가 덧그린 선인 셈이다.",
+     "k": "When milk left out turns sour we throw it away as spoiled, yet we enjoy milk made sour by adding bacteria, calling it yogurt. (㉠) Both are cases of microorganisms breaking down food components into other substances. (㉡) If the result is beneficial and edible to people we call it fermentation; if harmful or inedible, we call it spoilage. (㉢) So a fermented food prized in one region may seem rotten to people from another. (㉣) A cheese covered in blue mold, which makes some people's mouths water and others grimace, is an example. Of course, the distinction is not purely a matter of attitude. Food in which harmful bacteria have grown causes illness whatever anyone calls it. The border between fermentation and spoilage is, so to speak, a line that human taste and culture have drawn over a line laid down by nature."
+    },
+    {
+     "text": "일하는 시간을 이야기할 때 우리는 흔히 길이에만 주목한다. 일주일에 몇 시간을 일하는가는 분명 중요하다. 그러나 노동 현장을 연구해 온 학자들은 또 하나의 물음을 덧붙인다. 그 시간을 누가 정하는가 하는 것이다. 똑같이 하루 여덟 시간을 일해도 언제 시작하고 언제 쉴지를 어느 정도 스스로 고를 수 있는 사람과, 전날 밤에야 다음 날의 근무를 통보받는 사람의 삶은 같지 않다. 뒤의 사람은 병원 예약도, 아이와의 약속도 함부로 잡지 못한다. 일하지 않는 시간마저 대기하는 시간이 되어 버리는 것이다. 최근에는 원하는 때에 일할 수 있다고 내세우는 일자리가 늘었다. 그러나 일감이 언제 들어올지 모르고, 거절하면 다음 기회가 줄어든다면 그 자유는 이름뿐이기 쉽다. 따라서 일의 질을 따지려면 시간의 양과 함께 예측할 수 있는지, 거절할 수 있는지를 살펴야 한다. 선택할 수 없는 유연함은 일하는 사람이 아니라 일을 맡기는 쪽의 것이다.",
+     "k": "When we talk about working hours, we often pay attention only to length. How many hours a week one works certainly matters. But scholars who have studied workplaces add another question: who decides those hours? Even if both work eight hours a day, the life of someone who can to some extent choose when to start and when to rest is not the same as that of someone told only the night before about the next day's shift. The latter cannot freely book a hospital appointment or make a promise to their child. Even time off becomes time on standby. Recently jobs advertising that you can work whenever you want have increased. But if you do not know when work will come in, and refusing reduces the next chance, that freedom is likely to be in name only. So to judge the quality of work, we must look, along with the amount of time, at whether it can be predicted and whether it can be refused. Flexibility one cannot choose belongs not to the worker but to the side that hands out the work."
+    },
+    {
+     "text": "대학에 들어가려고 도시로 떠나기 전날 밤, 할아버지가 마당으로 나를 불러내셨다. 무슨 당부를 하시려나 했는데 고개를 들어 하늘만 보고 계셨다. 시골의 밤은 깜깜해서 별이 손에 잡힐 듯했다. 할아버지는 북쪽 하늘의 국자 모양을 짚어 보이시더니, 국자 끝의 두 별을 이은 선을 다섯 배쯤 늘이면 늘 같은 자리에 있는 별이 있다고 하셨다. “길 모르겠거든 저걸 찾아라.” 나는 요즘 누가 별을 보고 길을 찾느냐며 웃었다. 할아버지는 그러냐, 하시고는 더 말이 없었다. 도시의 하늘에서는 별이 거의 보이지 않았다. 일이 뜻대로 안 되던 어느 겨울밤, 나는 옥상에 올라가 한참을 북쪽만 쳐다보았다. 흐릿한 별 하나를 겨우 찾아냈을 때에야 할아버지가 가르쳐 주려던 것이 길만은 아니었음을 알았다. 그날 밤 나는 오랜만에 집에 전화를 걸었다.",
+     "k": "The night before I left for the city to start university, my grandfather called me out to the yard. I wondered what advice he was going to give, but he just stood looking up at the sky. The countryside night was pitch dark and the stars seemed within reach. My grandfather pointed out the dipper shape in the northern sky and said that if you extend the line joining the two stars at the end of the dipper about five times, there is a star that is always in the same place. 'If you lose your way, look for that.' I laughed, saying who finds their way by the stars these days. 'Is that so,' my grandfather said, and spoke no more. In the city sky hardly any stars could be seen. One winter night when things were not going my way, I went up to the roof and gazed only to the north for a long time. Only when I barely found one faint star did I realize that what my grandfather had wanted to teach me was not just the way. That night I phoned home for the first time in a long while."
+    },
+    {
+     "text": "다온시 건축 기록관에서 시민 여러분의 옛 사진을 찾습니다. 올해 말 문을 여는 상설 전시를 위해, 지금은 사라졌거나 크게 바뀐 시내 건물의 모습을 모으고 있습니다. 건물만 반듯하게 찍은 사진이 아니어도 좋습니다. 가게 앞에서 찍은 가족사진이나 졸업식 날 강당을 배경으로 한 사진에는 도면이 알려 주지 않는 간판, 창문, 계단의 모습이 남아 있곤 합니다. 사진은 원본을 가져오시면 그 자리에서 디지털 파일로 옮긴 뒤 바로 돌려드리며, 원본을 기증하실 필요는 없습니다. 찍은 시기와 장소를 정확히 모르셔도 괜찮습니다. 기억나는 만큼만 말씀해 주시면 연구원이 다른 자료와 견주어 확인하겠습니다. 전시에 사진이 실리는 분께는 도록을 한 권 드립니다. 접수는 평일 오전 열 시부터 오후 다섯 시까지 받습니다.",
+     "k": "The Daon City Architecture Archive is looking for citizens' old photographs. For a permanent exhibition opening at the end of this year, we are gathering images of downtown buildings that have now disappeared or changed greatly. They need not be photos of buildings alone taken squarely. Family photos taken in front of a shop, or photos with an auditorium in the background on graduation day, often preserve signs, windows and stairs that blueprints do not tell us about. If you bring the original, we will digitize it on the spot and return it right away; you need not donate the original. It is fine if you do not know exactly when and where it was taken. Just tell us what you remember, and our researchers will check it against other materials. Those whose photos appear in the exhibition will receive a catalogue. Submissions are accepted on weekdays from 10 a.m. to 5 p.m."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n처음에는 한마디도 안 들리던 외국어도 날마다 듣(　　) 어느새 귀가 트이는 순간이 온다.",
+     "options": [
+      "건만",
+      "거늘",
+      "노라면",
+      "던들"
+     ],
+     "answer": 2,
+     "explain": "「-노라면」 means 'as one goes on doing', leading to a natural later result. 「-건만」 is contrastive, 「-거늘」 'given that … how could', and 「-던들」 a counterfactual about the past.",
+     "explain_ja": "「-노라면」は「〜し続けていると」で、自然に生じる結果につながります。「-건만」は逆接、「-거늘」は「〜なのに、どうして」、「-던들」は過去の反実仮想です。",
+     "explain_zh": "「-노라면」意为“一直……下去就会”，引出自然的结果。「-건만」表转折，「-거늘」表“尚且……何况”，「-던들」表过去的反事实假设。",
+     "explain_ko": "「-노라면」은 어떤 일을 계속하다 보면 자연히 다음 일이 생긴다는 뜻입니다. 「-건만」은 반대, 「-거늘」은 당연한 사실을 내세운 반문, 「-던들」은 지난 일의 가정이어서 맞지 않습니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n회사가 문을 닫느니 마느니 하는 (　　) 새 책상을 들여놓을 까닭이 있겠는가.",
+     "options": [
+      "마당에",
+      "족족",
+      "길로",
+      "둥"
+     ],
+     "answer": 0,
+     "explain": "「-는 마당에」 means 'at a point when things have come to this', which fits the rhetorical 「까닭이 있겠는가」. 「-는 족족」 means 'every time', 「-는 길로」 'straight after', and 「-는 둥」 'as if half doing'.",
+     "explain_ja": "「-는 마당에」は「〜という状況になっているのに」の意で、反語の「까닭이 있겠는가」と合います。「-는 족족」は「〜するたびに」、「-는 길로」は「〜したその足で」、「-는 둥」は「〜するやらしないやら」です。",
+     "explain_zh": "「-는 마당에」意为“都到了……的地步”，与反问「까닭이 있겠는가」相配。「-는 족족」意为“每次……就”，「-는 길로」意为“一……就直接”，「-는 둥」意为“似……非……”。",
+     "explain_ko": "「-는 마당에」는 '이미 그런 처지가 된 상황에서'라는 뜻이어서 반문 「까닭이 있겠는가」와 어울립니다. 「-는 족족」은 '하는 때마다', 「-는 길로」는 '하자마자 바로', 「-는 둥」은 '하는 듯 마는 듯'의 뜻입니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n요리를 (　　) 부엌에 들어온 동생은 간장과 식초를 바꿔 넣어 국을 망쳐 놓았다.",
+     "options": [
+      "도울지언정",
+      "돕건대",
+      "돕느니만큼",
+      "돕는답시고"
+     ],
+     "answer": 3,
+     "explain": "「-는답시고」 means 'claiming to …' with a touch of irony, since the result was a ruined soup. 「-(으)ㄹ지언정」 is concessive, 「-건대」 introduces the speaker's view, and 「-느니만큼」 gives a reason.",
+     "explain_ja": "「-는답시고」は「〜すると言って」と皮肉を込めて言う形で、結局スープを台無しにしたという結果と合います。「-(으)ㄹ지언정」は譲歩、「-건대」は話し手の考えの前置き、「-느니만큼」は理由です。",
+     "explain_zh": "「-는답시고」带讽刺意味，表示“说是要……”，与最终把汤弄坏的结果相符。「-(으)ㄹ지언정」表让步，「-건대」引出说话人的看法，「-느니만큼」表理由。",
+     "explain_ko": "「-는답시고」는 그렇게 한다고 나섰지만 결과가 시원찮음을 비꼬는 말이어서 국을 망친 상황과 어울립니다. 「-(으)ㄹ지언정」은 양보, 「-건대」는 말하는 이의 생각을 꺼내는 말, 「-느니만큼」은 이유입니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n까닭을 알 수 없는 현상 앞에서 옛 관측자는 본 대로 【적을 따름이었다】.",
+     "options": [
+      "적을 뻔하였다",
+      "적었을 뿐이었다",
+      "적게 마련이었다",
+      "적을 리 없었다"
+     ],
+     "answer": 1,
+     "explain": "「-(으)ㄹ 따름이다」 means 'only, nothing more', the same as 「-았을 뿐이다」. 「-ㄹ 뻔하다」 means 'nearly', and 「-게 마련이다」 'bound to'.",
+     "explain_ja": "「-(으)ㄹ 따름이다」は「〜だけだ」で、「-았을 뿐이다」と同じです。「-ㄹ 뻔하다」は「危うく〜する」、「-게 마련이다」は「〜するものだ」です。",
+     "explain_zh": "「-(으)ㄹ 따름이다」意为“只是……而已”，同「-았을 뿐이다」。「-ㄹ 뻔하다」是“差点”，「-게 마련이다」是“难免会”。",
+     "explain_ko": "「-(으)ㄹ 따름이다」는 그것밖에 하지 않았다는 뜻이어서 「적었을 뿐이었다」와 같습니다. 「적을 뻔하였다」는 거의 적을 뻔했다는 말이고, 「적게 마련」은 당연히 그렇게 된다는 말입니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n조사해 보니 두 부서의 갈등은 【서로의 일을 모르는 데서 비롯되었다】.",
+     "options": [
+      "서로의 일을 모르는 채로 끝났다",
+      "서로의 일을 모르게 만들고 말았다",
+      "서로의 일을 모를 만큼 심해졌다",
+      "서로의 일을 모르는 것이 원인이었다"
+     ],
+     "answer": 3,
+     "explain": "「-는 데서 비롯되다」 means 'arise from', so not knowing each other's work was the cause. 「모르게 만들고 말았다」 reverses it, making the ignorance a result of the conflict.",
+     "explain_ja": "「-는 데서 비롯되다」は「〜ことに由来する」で、互いの仕事を知らないことが原因だという意味です。「모르게 만들고 말았다」は逆に、知らないことを対立の結果にしてしまいます。",
+     "explain_zh": "「-는 데서 비롯되다」意为“源于……”，即原因是互不了解对方的工作。「모르게 만들고 말았다」则颠倒了关系，把不了解说成了矛盾的结果。",
+     "explain_ko": "「-는 데서 비롯되다」는 거기에서 생겼다는 뜻이므로 서로의 일을 모르는 것이 원인이라는 말입니다. 「모르게 만들고 말았다」는 거꾸로 모르는 것을 갈등의 결과로 본 말입니다."
+    },
+    {
+     "q": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.\n너도나도 “경력 있는 분만”… 첫걸음 떼려는 청년, 발 디딜 곳 없다",
+     "options": [
+      "기업들이 경력자만 찾아 처음 취업하려는 청년들이 어려움을 겪고 있다.",
+      "경력을 쌓은 청년들이 더 나은 조건을 찾아 첫 직장을 떠나고 있다.",
+      "기업들이 청년의 첫 취업을 돕기 위해 경력을 묻지 않기로 했다.",
+      "청년들이 직장 근처에 살 집을 구하지 못해 취업을 포기하고 있다."
+     ],
+     "answer": 0,
+     "explain": "「“경력 있는 분만”」 is what employers ask for, and 「첫걸음 떼려는 청년」 are young people seeking a first job. 「발 디딜 곳 없다」 is a figure for having no job to start in, not for lacking a place to live.",
+     "explain_ja": "「“경력 있는 분만”」は企業側の条件、「첫걸음 떼려는 청년」は初めて就職しようとする若者のことです。「발 디딜 곳 없다」は始める職場がないという比喩で、住む家がないという意味ではありません。",
+     "explain_zh": "「“경력 있는 분만”」是企业的要求，「첫걸음 떼려는 청년」指初次求职的年轻人。「발 디딜 곳 없다」比喻找不到起步的岗位，不是说没有住处。",
+     "explain_ko": "「“경력 있는 분만”」은 기업이 내건 조건이고 「첫걸음 떼려는 청년」은 처음 취업하려는 청년입니다. 「발 디딜 곳 없다」는 일을 시작할 자리가 없다는 비유이지 살 집이 없다는 뜻이 아닙니다."
+    },
+    {
+     "q": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.\n불 끄자 쏟아진 별… 한 시간의 소등이 되찾아 준 밤하늘",
+     "options": [
+      "정전으로 한 시간 동안 어두워지자 주민들이 별을 보며 기다렸다.",
+      "별똥별이 떨어지는 한 시간 동안 관광객을 위해 불을 껐다.",
+      "불빛을 잠시 끄자 가려져 있던 별들이 잘 보이게 되었다.",
+      "한 시간씩 불을 끄고 별을 보는 행사가 여러 곳으로 퍼졌다."
+     ],
+     "answer": 2,
+     "explain": "「쏟아진 별」 is a figure for many stars becoming visible once lights were off, not falling stars. 「소등」 is turning lights off on purpose, not a power cut, and nothing is said of it spreading.",
+     "explain_ja": "「쏟아진 별」は灯りを消すと多くの星が見えたという比喩で、流れ星ではありません。「소등」は意図的な消灯であり停電ではなく、他の地域に広がったという話もありません。",
+     "explain_zh": "「쏟아진 별」比喻熄灯后看到满天星星，不是流星。「소등」是主动熄灯，不是停电；标题也没有说活动已推广到各地。",
+     "explain_ko": "「쏟아진 별」은 불을 끄자 별이 많이 보였다는 비유이지 별똥별이 아닙니다. 「소등」은 일부러 불을 끈 것이어서 정전이 아니며, 여러 곳으로 퍼졌다는 내용도 없습니다."
+    },
+    {
+     "passage": 0,
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "여러 나라 말의 소리를 번갈아 들으며 견주어 볼",
+      "자기의 반응에 맞추어 응답해 주는 상대가 있을",
+      "어른들이 자연스럽게 주고받는 대화를 곁에서 들을",
+      "정해진 시간에 같은 말을 되풀이해서 들을"
+     ],
+     "answer": 1,
+     "explain": "The contrast is that a person watches, answers and repeats while the screen ignores the baby, so what matters is a partner who responds to the baby's reactions.",
+     "explain_ja": "人は赤ちゃんを見て応じ言い直すが画面は一方的だという対比から、反応に合わせて応答する相手が必要だとわかります。",
+     "explain_zh": "对比在于人会观察、回应、重复，而屏幕只顾自己，因此关键是有按婴儿反应作答的对象。",
+     "explain_ko": "사람은 아기를 살피고 대꾸하지만 화면은 「제 갈 길을 간다」고 대비했으므로, 「반응에 맞추어 응답해 주는 상대」가 알맞습니다."
+    },
+    {
+     "passage": 1,
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "얼마나 신선한 생선을 골라 냉동실에 넣느냐",
+      "물기를 얼마나 꼼꼼히 닦아 내고 넣느냐",
+      "공기가 닿지 않도록 얼마나 단단히 싸느냐",
+      "얼음이 크게 자라기 전에 얼마나 빨리 얼리느냐"
+     ],
+     "answer": 3,
+     "explain": "Slow freezing grows large ice grains that tear tissue (「천천히 얼수록 얼음 알갱이가 크게 자란다」), so quality depends on how fast it freezes. The text says nothing about freshness, wiping or wrapping.",
+     "explain_ja": "「천천히 얼수록 얼음 알갱이가 크게 자란다」とあり、大きな氷が組織を壊すので、品質はいかに速く凍らせるかで決まります。鮮度や水気、包み方の話は出てきません。",
+     "explain_zh": "文中说「천천히 얼수록 얼음 알갱이가 크게 자란다」，大冰晶会撕裂组织，所以质量取决于冻结的速度。文中没有谈到新鲜度、擦干水分或包装。",
+     "explain_ko": "「천천히 얼수록 얼음 알갱이가 크게 자란다」고 했고 그것이 조직을 찢어 놓으므로 빨리 얼리는 것이 중요합니다. 신선도나 물기, 포장에 대해서는 말하지 않았습니다."
+    },
+    {
+     "passage": 2,
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "서로를 빚어 가며 함께 변해 왔다",
+      "저마다 다른 까닭으로 발전해 왔다",
+      "기후에 따라 나란히 결정되어 왔다",
+      "편리함을 좇아 점점 비슷해져 왔다"
+     ],
+     "answer": 0,
+     "explain": "The text shows heating shaping the habit of sitting on the floor, and then (「거꾸로」) that habit demanding floor heating in new buildings, so the two shape each other. Climate is not brought up as the cause.",
+     "explain_ja": "暖房が座る生活を生み、「거꾸로」その生活が新しい建物にも床暖房を求めたので、両者は互いを形づくってきたのです。気候が原因だという話は出てきません。",
+     "explain_zh": "供暖方式造就了坐地生活，「거꾸로」这种生活又让人在新建筑中要求地暖，可见两者相互塑造。文中并没有把气候当作原因。",
+     "explain_ko": "온돌이 바닥에 앉는 생활을 만들고, 「거꾸로」 그 생활이 새 건물에도 바닥 난방을 요구했으므로 서로를 빚어 왔다는 말이 맞습니다. 기후가 둘을 결정했다는 내용은 없습니다."
+    },
+    {
+     "passage": 3,
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "기계가 사람보다 정확하게 해내고 있는지",
+      "숙련된 직원만 할 수 있는 일로 바뀌었는지",
+      "눈에 덜 띄는 모습으로 다른 사람에게 옮겨 갔는지",
+      "줄어든 인건비만큼 음식값이 내려갔는지"
+     ],
+     "answer": 2,
+     "explain": "Clerk tasks 「이제는 손님이 직접 한다」, and leftover chores fall on the staff who are cooking. So the question is whether the work vanished or moved to others in a less visible form.",
+     "explain_ja": "店員の仕事は「이제는 손님이 직접 한다」とあり、後始末は調理中の職員に回っています。だから仕事が消えたのか、目立たない形で他の人に移ったのかを問うべきです。",
+     "explain_zh": "店员的工作「이제는 손님이 직접 한다」，善后的事又落到正在做菜的员工身上。因此要看工作是消失了，还是以不显眼的形式转给了别人。",
+     "explain_ko": "점원이 하던 일을 「이제는 손님이 직접 한다」고 했고, 뒤처리는 음식을 만들던 직원에게 돌아갔습니다. 그러므로 일이 없어진 것인지 다른 사람에게 옮겨 간 것인지를 살펴야 합니다."
+    },
+    {
+     "passage": 4,
+     "q": "다음 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.\n북반구에 사는 사람에게는 한겨울인 때이다.",
+     "options": [
+      "㉠",
+      "㉡",
+      "㉢",
+      "㉣"
+     ],
+     "answer": 1,
+     "explain": "「한겨울인 때」 refers back to 「일월 초」, so the sentence goes right after it, at ㉡.",
+     "explain_ja": "「한겨울인 때」は直前の「일월 초」を指すので、その直後の㉡に入ります。",
+     "explain_zh": "「한겨울인 때」指前面的「일월 초」，应放在紧接其后的㉡处。",
+     "explain_ko": "「때이다」가 가리키는 시기는 「일월 초」이므로 그 문장 바로 뒤인 ㉡이 알맞습니다."
+    },
+    {
+     "passage": 5,
+     "q": "다음 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.\n그런데 이 두 가지는 생각만큼 서로 먼 것이 아니다.",
+     "options": [
+      "㉠",
+      "㉡",
+      "㉢",
+      "㉣"
+     ],
+     "answer": 0,
+     "explain": "The sentence says 「이 두 가지」 (spoiled milk and yogurt) and is followed by 「둘 다 미생물이 … 바꾸는 일」, so ㉠.",
+     "explain_ja": "「이 두 가지」は傷んだ牛乳とヨーグルトで、直後の「둘 다 미생물이 …」がその説明なので㉠です。",
+     "explain_zh": "「이 두 가지」指变质的牛奶和酸奶，后面的「둘 다 미생물이 …」正是说明，故为㉠。",
+     "explain_ko": "「이 두 가지」는 상한 우유와 요구르트이고, 바로 뒤에 「둘 다 미생물이」 하는 같은 일이라는 설명이 이어지므로 ㉠이 알맞습니다."
+    },
+    {
+     "passage": 6,
+     "q": "이 글의 주제로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "일하는 사람의 건강을 위해 근무 시간을 지금보다 줄여야 한다.",
+      "원하는 때에 일할 수 있는 일자리를 더 많이 만들어야 한다.",
+      "일의 질은 시간의 길이와 함께 그 시간에 대한 선택권으로 따져야 한다.",
+      "근무 일정은 회사와 직원이 합의한 뒤에는 바꾸지 말아야 한다."
+     ],
+     "answer": 2,
+     "explain": "Beyond length, the text asks who decides the time: 「시간의 양과 함께 예측할 수 있는지, 거절할 수 있는지를 살펴야 한다」. It distrusts jobs that merely advertise free hours.",
+     "explain_ja": "長さだけでなく誰が決めるかを問い、「시간의 양과 함께 예측할 수 있는지, 거절할 수 있는지를 살펴야 한다」と述べています。好きな時に働けるとうたうだけの仕事には懐疑的です。",
+     "explain_zh": "文章指出除长短外还要看谁来决定：「시간의 양과 함께 예측할 수 있는지, 거절할 수 있는지를 살펴야 한다」。对只是标榜时间自由的工作，作者持怀疑态度。",
+     "explain_ko": "글은 「시간의 양과 함께 예측할 수 있는지, 거절할 수 있는지를 살펴야 한다」고 말합니다. 원하는 때에 일할 수 있다고 내세우기만 하는 일자리는 오히려 의심스럽게 봅니다."
+    },
+    {
+     "passage": 6,
+     "q": "이 글을 쓴 사람의 태도로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "유연한 일자리가 늘어난 것을 노동의 진보로 반기고 있다.",
+      "근무 시간의 길이는 이제 따질 필요가 없다고 보고 있다.",
+      "근무를 미리 정해 두는 방식이 비효율적이라고 지적하고 있다.",
+      "‘자유로운 근무’라는 말의 실상을 비판적으로 보고 있다."
+     ],
+     "answer": 3,
+     "explain": "The writer warns that the freedom can be 「이름뿐이기 쉽다」. They also say length is clearly important, so they do not dismiss it.",
+     "explain_ja": "筆者はその自由が「이름뿐이기 쉽다」と批判的に見ています。時間の長さも重要だと認めています。",
+     "explain_zh": "作者认为那种自由很可能「이름뿐이기 쉽다」，持批判态度。同时也肯定时长很重要。",
+     "explain_ko": "글쓴이는 그런 자유가 「이름뿐이기 쉽다」고 비판적으로 봅니다. 시간의 길이도 분명 중요하다고 했으므로 의미가 없다는 것은 아닙니다."
+    },
+    {
+     "passage": 6,
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "원하는 때에 일하는 사람은 일하지 않는 시간을 온전히 쉴 수 있다.",
+      "근무를 늦게 통보받으면 쉬는 날의 계획도 세우기 어렵다.",
+      "하루 여덟 시간보다 짧게 일하면 일의 질이 높아진다.",
+      "학자들은 근무 시간의 길이보다 업무의 종류를 중요하게 본다."
+     ],
+     "answer": 1,
+     "explain": "Those told only the night before 「병원 예약도, 아이와의 약속도 함부로 잡지 못한다」. People with on-demand work do not know when a job will come in, and what scholars add is the question of who decides the hours.",
+     "explain_ja": "前夜に通知される人は「병원 예약도, 아이와의 약속도 함부로 잡지 못한다」とあります。好きな時に働く人も仕事がいつ入るか分からず、学者が加えたのは誰が時間を決めるかという問いです。",
+     "explain_zh": "前一晚才接到通知的人「병원 예약도, 아이와의 약속도 함부로 잡지 못한다」。号称自由接活的人也不知道活儿何时会来；学者补充的是“由谁决定时间”这一问题。",
+     "explain_ko": "전날 밤에 통보받는 사람은 「병원 예약도, 아이와의 약속도 함부로 잡지 못한다」고 했습니다. 원하는 때에 일한다는 사람도 일감이 언제 올지 모르며, 학자들이 덧붙인 것은 그 시간을 누가 정하는가 하는 물음입니다."
+    },
+    {
+     "passage": 7,
+     "q": "옥상에서 별을 찾아냈을 때 ‘나’의 심정으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "할아버지의 마음이 뒤늦게 전해져 뭉클하다",
+      "할아버지의 말씀대로 별이 그 자리에 있어 신기하다",
+      "도시의 하늘이 고향과 너무 달라 서글프다",
+      "고향을 떠나온 것이 후회되어 막막하다"
+     ],
+     "answer": 0,
+     "explain": "Finding the faint star, the narrator realizes 「할아버지가 가르쳐 주려던 것이 길만은 아니었음」 and calls home. The feeling is about the grandfather's care, understood late, not surprise at the star's position.",
+     "explain_ja": "かすかな星を見つけて「할아버지가 가르쳐 주려던 것이 길만은 아니었음」に気づき、家に電話しています。星の位置への驚きではなく、遅れて伝わった祖父の思いに胸が熱くなっています。",
+     "explain_zh": "找到那颗暗星时，“我”明白了「할아버지가 가르쳐 주려던 것이 길만은 아니었음」，随后打电话回家。这是迟来的感动，而不是对星星位置感到惊奇。",
+     "explain_ko": "‘나’는 「할아버지가 가르쳐 주려던 것이 길만은 아니었음」을 뒤늦게 깨닫고 집에 전화합니다. 별의 위치가 신기한 것이 아니라 늦게 알게 된 할아버지의 마음에 뭉클해하는 것입니다."
+    },
+    {
+     "passage": 7,
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "할아버지는 ‘나’가 웃자 별을 찾는 법을 다시 설명하셨다.",
+      "‘나’는 옥상에 올라가자마자 북쪽의 별을 찾아냈다.",
+      "‘나’는 떠나기 전날에는 할아버지의 말씀을 가볍게 넘겼다.",
+      "‘나’는 별을 찾은 뒤 할아버지를 뵈러 고향에 내려갔다."
+     ],
+     "answer": 2,
+     "explain": "The narrator laughed, saying 「요즘 누가 별을 보고 길을 찾느냐」. The grandfather then said no more, the star was found only after a long look, and the narrator phoned rather than went home.",
+     "explain_ja": "「나」は「요즘 누가 별을 보고 길을 찾느냐」と笑いました。祖父はそれ以上何も言わず、星は長く見上げてやっと見つかり、その後「나」は帰郷ではなく電話をしました。",
+     "explain_zh": "“我”当时笑说「요즘 누가 별을 보고 길을 찾느냐」。祖父之后没再说什么；“我”望了很久才找到那颗星，后来是打电话而不是回乡。",
+     "explain_ko": "‘나’는 「요즘 누가 별을 보고 길을 찾느냐」며 웃었습니다. 할아버지는 그 뒤로 말이 없었고, 별은 한참을 쳐다본 끝에 겨우 찾았으며, ‘나’는 고향에 간 것이 아니라 전화를 걸었습니다."
+    },
+    {
+     "passage": 8,
+     "q": "이 글을 쓴 목적으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "새로 문을 여는 상설 전시에 시민들을 초대하려고",
+      "옛 건물의 모습이 담긴 사진을 제공해 달라고 부탁하려고",
+      "낡은 사진을 디지털로 되살려 주는 사업을 알리려고",
+      "시내에 남은 옛 건물을 보존하자는 의견을 모으려고"
+     ],
+     "answer": 1,
+     "explain": "The notice opens with 「옛 사진을 찾습니다」 and explains how to submit them. The exhibition is why the photos are needed, and digitizing is only the way they are collected.",
+     "explain_ja": "「옛 사진을 찾습니다」で始まり、提供方法を説明しています。展示は写真を集める理由で、デジタル化は収集の手段にすぎません。",
+     "explain_zh": "通知以「옛 사진을 찾습니다」开头并说明提交方式。展览是征集照片的原因，数字化只是收集的手段。",
+     "explain_ko": "「옛 사진을 찾습니다」라며 사진을 모으는 글입니다. 전시는 사진이 필요한 까닭이고, 디지털 파일로 옮기는 것은 모으는 방법일 뿐입니다."
+    },
+    {
+     "passage": 8,
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "건물이 사람 뒤에 배경으로만 나온 사진은 받지 않는다.",
+      "사진을 낼 때 찍은 시기와 장소를 확인해 적어야 한다.",
+      "원본을 기증하는 사람에게는 도록을 한 권 준다.",
+      "가져온 원본 사진은 파일로 옮긴 뒤 주인에게 돌려준다."
+     ],
+     "answer": 3,
+     "explain": "Originals are digitized and 「바로 돌려드리며」. Photos with a building in the background are welcome, staff check dates and places, and the catalogue goes to those whose photos are exhibited, not to donors.",
+     "explain_ja": "原本はファイル化した後「바로 돌려드리며」とあります。建物が背景の写真も歓迎され、時期や場所は研究員が確認し、図録は寄贈者ではなく写真が展示される人に贈られます。",
+     "explain_zh": "原件数字化后「바로 돌려드리며」。建筑只作背景的照片也可以，时间地点由研究员核实，图录送给照片入展者而不是捐赠者。",
+     "explain_ko": "원본은 파일로 옮긴 뒤 「바로 돌려드리며」 기증할 필요가 없다고 했습니다. 건물이 배경인 사진도 좋고, 시기와 장소는 연구원이 확인하며, 도록은 전시에 사진이 실리는 사람에게 줍니다."
+    }
+   ]
+  }
+ ]
+}

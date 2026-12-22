@@ -2,7 +2,8 @@
   'use strict';
   /* Polyglot studio: Japanese (built in) plus Korean, English and Chinese packs loaded on demand. */
   const jaLessons = globalThis.KotobaCurriculum?.lessons || [];
-  const jaWords = globalThis.KotobaVocabulary || [];
+  /* The Japanese word list (1.3 MB) loads with the word book, not with the site; the files build on each other in this order. */
+  const JA_WORDS = ['studio-vocabulary.js','studio-extra-vocabulary.js','studio-third-vocabulary.js'], NO_WORDS=[];
   const art = globalThis.KotobaScene || (() => '');
   const semantic = (args,free) => globalThis.KotobaSemanticArt?.pick?.(args,free)||null;
   const common = {travel:'여행',daily:'일상',business:'비즈니스',career:'직무'};
@@ -41,7 +42,7 @@
   const langOrder=['ja','ko','en','zh'];
   const packs = globalThis.KotobaStudioPacks ??= {};
   let lang='ja', L=LANGS.ja;
-  const cache={ja:{lessons:jaLessons,words:jaWords,byKey:null}};
+  const cache={ja:{lessons:jaLessons,byKey:null}};
   function lessonsOf(code){return code==='ja'?jaLessons:(packs[code]?.lessons||[]);}
   function parseWords(code){
     const p=packs[code];if(!p?.words||!p?.lessons)return null;
@@ -64,18 +65,18 @@
     cache[code]={...cache[code],words:list};
     return list;
   }
-  function wordsOf(code){return code==='ja'?jaWords:(parseWords(code)||[]);}
+  function wordsOf(code){return code==='ja'?(JA_WORDS.every(f=>loading.get(f)==='done')?globalThis.KotobaVocabulary||NO_WORDS:NO_WORDS):(parseWords(code)||[]);}
   const loading=new Map();
   function load(file){
     if(loading.has(file))return loading.get(file);
-    const s=document.createElement('script');s.src=file;s.defer=true;
+    const s=document.createElement('script');s.src=file;s.async=false;
     s.onload=()=>{loading.set(file,'done');render();document.dispatchEvent(new CustomEvent('polyglot:pack',{detail:file}));};
     s.onerror=()=>{loading.set(file,'error');render();document.dispatchEvent(new CustomEvent('polyglot:pack',{detail:file}));};
     loading.set(file,'pending');document.head.append(s);
     return 'pending';
   }
   function need(code,part){
-    if(code==='ja')return 'done';
+    if(code==='ja'){if(part==='lessons')return 'done';const st=JA_WORDS.map(load);return st.includes('error')?'error':st.every(x=>x==='done')?'done':'pending';}
     if(part==='lessons'){if(packs[code]?.lessons)return 'done';return load('studio-'+code+'.js');}
     const a=packs[code]?.lessons?'done':load('studio-'+code+'.js'), b=packs[code]?.words?'done':load('studio-'+code+'-words.js');
     return a==='error'||b==='error'?'error':a==='done'&&b==='done'?'done':'pending';
@@ -206,7 +207,7 @@
   let mode='all', level='all', track='all', wordMode='today', term='', limit=40, wordTrack='all',wordLevel='all',dialogLevel='all', role='', active=-1;
   let vocabQuiz=null, lessonLimit=24, lessonTerm='', courseSub='';
   let sessionToken=0, answers={}, current='', revealed = new Set(), showTranslations=false;
-  let lessons=jaLessons, words=jaWords;
+  let lessons=jaLessons, words=NO_WORDS;
   function wordByKey(key){
     const c=cache[lang]||(cache[lang]={});
     if(!c.byKey||c.byKeyFor!==words){c.byKey=new Map(words.map(w=>[encodeURIComponent(wordKey(w)),w]));c.byKeyFor=words;}
@@ -638,7 +639,8 @@
   globalThis.KotobaStudio={printable,render,languages:langOrder,stats,tracksInfo,levelsInfo,
     /* For the level lock (lock.js): the level track of a language and the track and level of one lesson. */
     mainTrack:code=>Object.keys(LANGS[code]?.tracks||{})[0],
-    lessonInfo:(code,id)=>{bootstrapSync();const l=lessonsOf(code).find(x=>x.id===id);return l?{track:l.track,level:l.level}:null;},ensure:code=>need(code,'lessons'),
+    lessonInfo:(code,id)=>{bootstrapSync();const l=lessonsOf(code).find(x=>x.id===id);return l?{track:l.track,level:l.level,title:l.title}:null;},
+    lessonList:code=>lessonsOf(code).map(l=>({id:l.id,title:l.title,level:l.level,track:LANGS[code].tracks[l.track]||''})),ensure:code=>need(code,'lessons'),
     /* Lesson ids of one level of the level track; null while the language's lessons are still loading. */
     levelLessons:(code,lv)=>{if(code!=='ja'&&!packs[code]?.lessons){need(code,'lessons');return null;}const main=Object.keys(LANGS[code].tracks)[0];return lessonsOf(code).filter(l=>l.track===main&&l.level===lv).map(l=>l.id);},names:Object.fromEntries(langOrder.map(c=>[c,LANGS[c].name]))};
   if(standalone){

@@ -1,0 +1,746 @@
+{
+ "no": "t5",
+ "title": "모의고사 5",
+ "title_en": "Mock Test 5",
+ "minutes": 60,
+ "sections": [
+  {
+   "name": "Listening (LC)",
+   "exercises": [
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자가 사다리 위에서 전구를 갈아 끼우고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 3,
+     "explain": "남자가 전구를 갈고 있으므로 'A man is changing a light bulb.'가 정답입니다. 'A man is painting a ladder.'는 사다리는 나오지만 칠하는 모습이 아닙니다.",
+     "script": [
+      {
+       "t": "(A) A man is lying on a bench."
+      },
+      {
+       "t": "(B) A man is painting a ladder."
+      },
+      {
+       "t": "(C) Some lamps are on sale in a store."
+      },
+      {
+       "t": "(D) A man is changing a light bulb."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 공원에서 한 여자가 개를 산책시키고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 1,
+     "explain": "여자가 개를 산책시키고 있으므로 'A woman is walking a dog.'가 정답입니다. 'A dog is sleeping on a bed.'는 개가 나오지만 침대에서 자고 있는 모습이 아닙니다.",
+     "script": [
+      {
+       "t": "(A) A woman is planting a tree."
+      },
+      {
+       "t": "(B) A woman is walking a dog."
+      },
+      {
+       "t": "(C) Everyone is leaving the park."
+      },
+      {
+       "t": "(D) A dog is sleeping on a bed."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 자전거 몇 대가 건물 벽에 기대어 세워져 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 2,
+     "explain": "자전거가 벽 옆에 세워져 있으므로 'Some bicycles are next to a wall.'이 정답입니다. 'Two boys are racing their bicycles.'는 사진에 타고 있는 사람이 없습니다.",
+     "script": [
+      {
+       "t": "(A) Two boys are racing their bicycles."
+      },
+      {
+       "t": "(B) A man is repairing a wheel."
+      },
+      {
+       "t": "(C) Some bicycles are next to a wall."
+      },
+      {
+       "t": "(D) Workers are painting the building."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 빵집에서 한 남자가 쟁반에 빵을 담고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 0,
+     "explain": "남자가 쟁반에 빵을 담고 있으므로 'A man is putting bread on a tray.'가 정답입니다. 'The bread is in a shopping bag.'은 빵이 나오지만 쇼핑백 안에 있다는 위치가 사진과 다릅니다.",
+     "script": [
+      {
+       "t": "(A) A man is putting bread on a tray."
+      },
+      {
+       "t": "(B) A man is eating a sandwich."
+      },
+      {
+       "t": "(C) A baker is cleaning the oven."
+      },
+      {
+       "t": "(D) The bread is in a shopping bag."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Until about noon.",
+      "It's a new car.",
+      "Yes, you can drive.",
+      "Behind the building."
+     ],
+     "answer": 3,
+     "explain": "Where는 장소를 묻는 말이므로 'Behind the building.'이 정답입니다. 'Until about noon.'은 주차할 수 있는 시간이 될 수는 있어도 장소가 아닙니다.",
+     "script": [
+      {
+       "t": "Where can I park my car?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "I think at night.",
+      "The waiter is new, too.",
+      "The soups look great.",
+      "No, I didn't order any pens."
+     ],
+     "answer": 2,
+     "explain": "What did you think of ~?는 의견을 묻는 말이므로 'The soups look great.'가 정답입니다. 'The waiter is new, too.'는 new를 반복했지만 메뉴에 대한 생각이 아닙니다.",
+     "script": [
+      {
+       "t": "What did you think of the new menu?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Yes, I took the bus.",
+      "No, please sit down.",
+      "It's in the second drawer.",
+      "The meeting room has ten."
+     ],
+     "answer": 1,
+     "explain": "자리에 주인이 있는지 묻는 말이므로 'No, please sit down.'이 자연스럽습니다. 'Yes, I took the bus.'는 taken의 take를 이용한 함정입니다.",
+     "script": [
+      {
+       "t": "Is this seat taken?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "About twice a week.",
+      "It was a birthday gift.",
+      "With a small bottle.",
+      "In a large pot."
+     ],
+     "answer": 0,
+     "explain": "How often는 횟수를 묻는 말이므로 'About twice a week.'가 정답입니다. 'With a small bottle.'은 물을 주는 방법이라 How에 대한 답입니다.",
+     "script": [
+      {
+       "t": "How often do you water the office plants?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "No, they're not my size.",
+      "Sure. Where to?",
+      "I bought a car yesterday.",
+      "Yes, she carried it."
+     ],
+     "answer": 1,
+     "explain": "도와 달라는 부탁에는 'Sure. Where to?'처럼 승낙하고 어디로 옮길지 묻는 것이 자연스럽습니다. 'Yes, she carried it.'은 부탁에 대한 답이 아닙니다.",
+     "script": [
+      {
+       "t": "Can you help me carry these boxes?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "The phone rang twice in class.",
+      "Turn left at the corner.",
+      "A window seat, if possible.",
+      "Let's call the taxi company."
+     ],
+     "answer": 3,
+     "explain": "택시에 전화기를 두고 내린 것 같다는 말에는 해결책인 'Let's call the taxi company.'가 알맞습니다. 'Turn left at the corner.'는 left를 '왼쪽'으로 쓴 함정입니다.",
+     "script": [
+      {
+       "t": "I think I left my phone in the taxi."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhere can the man get the number 35 bus?",
+     "options": [
+      "At the airport",
+      "Behind the drugstore",
+      "Across the street",
+      "At a downtown station"
+     ],
+     "answer": 2,
+     "explain": "여자가 'Across the street, in front of the drugstore.'라고 했으므로 'Across the street'가 정답입니다. 'Behind the drugstore'는 약국 '앞'이라는 말과 다릅니다.",
+     "script": [
+      {
+       "s": "Man",
+       "t": "Excuse me. Is this the bus to the airport?"
+      },
+      {
+       "s": "Woman",
+       "t": "No, you want the number 35. This one goes downtown."
+      },
+      {
+       "s": "Man",
+       "t": "Where does the number 35 stop?"
+      },
+      {
+       "s": "Woman",
+       "t": "Across the street, in front of the drugstore."
+      }
+     ],
+     "k": "남자: 실례합니다. 이 버스가 공항에 가나요?\n여자: 아니요, 35번을 타셔야 해요. 이 버스는 시내로 가요.\n남자: 35번은 어디에 서나요?\n여자: 길 건너편 약국 앞이요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman ask for?",
+     "options": [
+      "A drink",
+      "A sandwich",
+      "A newspaper",
+      "A ride to the store"
+     ],
+     "answer": 0,
+     "explain": "여자가 'Could you get me an orange juice?'라고 했으므로 'A drink'가 정답입니다. 'A sandwich'는 남자가 사려는 것입니다.",
+     "script": [
+      {
+       "s": "Woman",
+       "t": "Jun, are you going to the store?"
+      },
+      {
+       "s": "Man",
+       "t": "Yes, I'm going to buy some sandwiches. Do you want anything?"
+      },
+      {
+       "s": "Woman",
+       "t": "Could you get me an orange juice?"
+      },
+      {
+       "s": "Man",
+       "t": "No problem. I'll be back in ten minutes."
+      }
+     ],
+     "k": "여자: 준, 가게에 갈 거예요?\n남자: 네, 샌드위치를 사려고요. 뭐 필요한 거 있어요?\n여자: 오렌지 주스 하나 사다 줄래요?\n남자: 그럼요. 10분 후에 올게요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the man do?",
+     "options": [
+      "Arrange the chairs",
+      "Make some copies",
+      "Meet the clients at three",
+      "Order more chairs"
+     ],
+     "answer": 0,
+     "explain": "남자가 'I'll set up the chairs.'라고 했으므로 'Arrange the chairs'가 정답입니다. 'Make some copies'는 여자가 하겠다고 한 일입니다.",
+     "script": [
+      {
+       "s": "Man",
+       "t": "Ms. Lee, the clients are going to arrive at two, not three."
+      },
+      {
+       "s": "Woman",
+       "t": "Oh, then we have to get the room ready now."
+      },
+      {
+       "s": "Man",
+       "t": "I'll set up the chairs."
+      },
+      {
+       "s": "Woman",
+       "t": "Good. I'll make the copies."
+      }
+     ],
+     "k": "남자: 리 씨, 고객들이 3시가 아니라 2시에 도착해요.\n여자: 아, 그러면 지금 회의실을 준비해야겠네요.\n남자: 제가 의자를 놓을게요.\n여자: 좋아요. 저는 복사할게요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy can't the woman take the Monday class?",
+     "options": [
+      "She can't swim at all.",
+      "The class is already full.",
+      "The pool is closed on Mondays.",
+      "She has to work late."
+     ],
+     "answer": 3,
+     "explain": "여자가 'I work late on Mondays.'라고 했으므로 'She has to work late.'가 정답입니다. 'The class is already full.'은 대화에 나오지 않는 이유입니다.",
+     "script": [
+      {
+       "s": "Woman",
+       "t": "Hello. I'd like to join your swimming class."
+      },
+      {
+       "s": "Man",
+       "t": "Great. We have classes on Mondays and Wednesdays."
+      },
+      {
+       "s": "Woman",
+       "t": "I work late on Mondays."
+      },
+      {
+       "s": "Man",
+       "t": "Then the Wednesday class is good for you."
+      }
+     ],
+     "k": "여자: 안녕하세요. 수영 수업에 등록하고 싶어요.\n남자: 좋아요. 월요일과 수요일에 수업이 있습니다.\n여자: 저는 월요일에는 늦게까지 일해요.\n남자: 그러면 수요일 수업이 잘 맞으시겠네요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will the weather be like tomorrow morning?",
+     "options": [
+      "Sunny",
+      "Foggy",
+      "Windy and warm",
+      "Rainy"
+     ],
+     "answer": 1,
+     "explain": "'Tomorrow will be foggy in the morning'이라고 했으므로 'Foggy'가 정답입니다. 'Sunny'는 점심 이후의 날씨입니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Good evening, and here is the weather. Tonight will be cold and windy. Tomorrow will be foggy in the morning, so drive carefully on your way to work. It will be sunny after lunch."
+      }
+     ],
+     "k": "안녕하세요, 날씨를 전해 드립니다. 오늘 밤은 춥고 바람이 불겠습니다. 내일 오전에는 안개가 끼겠으니 출근길 운전 조심하세요. 점심 이후에는 맑겠습니다."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy is the speaker calling?",
+     "options": [
+      "A new bike is on sale.",
+      "The shop is closing forever.",
+      "A repair is finished.",
+      "A payment did not work."
+     ],
+     "answer": 2,
+     "explain": "'Your bike is ready.'와 타이어를 새로 갈았다는 말에서 'A repair is finished.'가 정답입니다. 'A new bike is on sale.'은 새로운 것이 타이어뿐이라 틀립니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Hello, this message is for Mr. Grant. I'm calling from Lee's Bike Shop. Your bike is ready. The new tire was thirty dollars. You can pick it up any day before seven o'clock."
+      }
+     ],
+     "k": "안녕하세요, 그랜트 씨께 남기는 메시지입니다. 리 자전거 가게입니다. 맡기신 자전거가 준비되었습니다. 새 타이어는 30달러였습니다. 아무 날이나 7시 전에 찾아가시면 됩니다."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy will the cafeteria close early?",
+     "options": [
+      "The coffee machines are broken.",
+      "The staff have a lunch party.",
+      "The kitchen will be cleaned.",
+      "There is no more food."
+     ],
+     "answer": 2,
+     "explain": "'because we are cleaning the kitchen'이라고 했으므로 'The kitchen will be cleaned.'가 정답입니다. 'The coffee machines are broken.'은 커피 자판기를 계속 쓸 수 있다는 말과 반대입니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Attention, everyone. The cafeteria will close early today, at one thirty, because we are cleaning the kitchen. Please finish your lunch before then. The coffee machines on the second floor are still open."
+      }
+     ],
+     "k": "여러분께 알립니다. 주방 청소 때문에 오늘은 구내식당이 1시 30분에 일찍 닫습니다. 그 전에 점심을 마쳐 주세요. 2층 커피 자판기는 계속 이용할 수 있습니다."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will listeners see on their right?",
+     "options": [
+      "A stone bridge",
+      "The city hall",
+      "A train station",
+      "A boat museum"
+     ],
+     "answer": 1,
+     "explain": "'you can see the city hall on your right'라고 했으므로 'The city hall'이 정답입니다. 'A stone bridge'는 먼저 그 아래를 지나가는 다리입니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Welcome aboard the Blue River boat tour. Our trip takes forty-five minutes. First, we will go under the old stone bridge. Then you can see the city hall on your right. Please stay in your seats."
+      }
+     ],
+     "k": "블루 리버 유람선에 타신 것을 환영합니다. 운항 시간은 45분입니다. 먼저 오래된 돌다리 아래를 지납니다. 그다음 오른쪽에 시청이 보입니다. 자리에 앉아 계셔 주세요."
+    }
+   ]
+  },
+  {
+   "name": "Reading (RC)",
+   "passages": [
+    {
+     "text": "To: All sales staff\nFrom: Irene Park\nSubject: Thank you\n\nHello team,\n\nThank you for [1] ------- so hard last month. We sold 300 heaters, our best result this year. To celebrate, we are going [2] ------- dinner together next Friday. The restaurant is small, [3] ------- please tell me today if you can come. If you [4] ------- late, just join us when you finish your work.\n\nIrene",
+     "p": "",
+     "k": "받는 사람: 영업팀 전원\n보내는 사람: 아이린 박\n제목: 감사합니다\n\n팀 여러분, 안녕하세요.\n\n지난달에 열심히 일해 주셔서 감사합니다. 난방기를 300대 팔았고, 올해 최고 실적입니다. 이를 축하하기 위해 다음 주 금요일에 함께 저녁을 먹으려고 합니다. 식당이 작으니 참석할 수 있는지 오늘 알려 주세요. 늦게 되면 일을 마치고 합류하세요.\n\n아이린"
+    },
+    {
+     "text": "CITY ZOO – WEEKEND FAMILY DAY\n\nSaturday, August 16, 10:00 a.m. – 4:00 p.m.\n\n• 11:00 a.m.: Feed the rabbits (Farm Area)\n• 1:00 p.m.: Meet the elephants (East Gate)\n• 3:00 p.m.: Drawing class for children (Green House)\n\nTickets: Adults $12, children $6\nChildren under 3 are free.\nDo not bring pets.\nIf it rains, Family Day will be on Sunday.",
+     "p": "",
+     "k": "시티 동물원 – 주말 가족의 날\n\n8월 16일 토요일, 오전 10시 – 오후 4시\n\n• 오전 11시: 토끼 먹이 주기 (농장 구역)\n• 오후 1시: 코끼리 만나기 (동문)\n• 오후 3시: 어린이 그림 교실 (그린 하우스)\n\n입장료: 성인 12달러, 어린이 6달러\n3세 미만 어린이는 무료입니다.\n반려동물은 데려오지 마세요.\n비가 오면 가족의 날은 일요일에 열립니다."
+    },
+    {
+     "text": "To: Personnel Team\nFrom: Daniel Cho\nSubject: Vacation request\n\nHello,\n\nI would like to take a vacation from June 3 to June 7. I am going to visit my parents in Busan. My coworker Nina Lopez will answer my phone and email while I am away. I finished the monthly report, and it is in the shared folder.\n\nPlease tell me if this is OK.\n\nThank you,\nDaniel",
+     "p": "",
+     "k": "받는 사람: 인사팀\n보내는 사람: 대니얼 조\n제목: 휴가 신청\n\n안녕하세요.\n\n6월 3일부터 6월 7일까지 휴가를 내고 싶습니다. 부산에 계신 부모님을 뵈러 갈 예정입니다. 제가 자리를 비우는 동안 동료 니나 로페즈가 제 전화와 이메일에 답할 것입니다. 월간 보고서는 마쳤고 공유 폴더에 있습니다.\n\n괜찮은지 알려 주세요.\n\n감사합니다.\n대니얼"
+    },
+    {
+     "text": "Leo (4:02 p.m.): Hana, is the flower shop near your house still open?\nHana (4:03 p.m.): Yes, until 8:00. Why?\nLeo (4:04 p.m.): Tomorrow is Ms. Carter's last day. I want to give her something.\nHana (4:05 p.m.): Nice idea. She likes yellow flowers.\nLeo (4:06 p.m.): Can you buy some on your way home? I'll pay you tomorrow.\nHana (4:07 p.m.): Sure. I'll bring them in the morning.",
+     "p": "",
+     "k": "리오 (오후 4:02): 하나, 너희 집 근처 꽃집 아직 열었어?\n하나 (오후 4:03): 응, 8시까지야. 왜?\n리오 (오후 4:04): 내일이 카터 씨 마지막 근무일이야. 뭔가 드리고 싶어.\n하나 (오후 4:05): 좋은 생각이야. 그분은 노란 꽃을 좋아하셔.\n리오 (오후 4:06): 집에 가는 길에 좀 사 줄 수 있어? 돈은 내일 줄게.\n하나 (오후 4:07): 그럼. 아침에 가져갈게."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe have a lot of ------- to do this week.",
+     "options": [
+      "work",
+      "works",
+      "job",
+      "a work"
+     ],
+     "answer": 0,
+     "explain": "'일'을 뜻하는 work는 셀 수 없는 명사라 a lot of 뒤에 그대로 'work'를 씁니다. 'job'은 셀 수 있는 명사라 복수형이 아니면 a lot of 뒤에 쓸 수 없습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMr. Choi ate all of his lunch. There is ------- on his plate now.",
+     "options": [
+      "anything",
+      "something",
+      "nothing",
+      "none of"
+     ],
+     "answer": 2,
+     "explain": "점심을 다 먹었다고 했으므로 '아무것도 없다'는 뜻의 'nothing'이 정답입니다. 'anything'은 보통 not과 함께 써야 이런 뜻이 되고, 'something'은 무언가 있다는 뜻이라 앞 문장과 맞지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nI ------- dinner when the doorbell rang.",
+     "options": [
+      "am cooking",
+      "was cooking",
+      "cook",
+      "will cook"
+     ],
+     "answer": 1,
+     "explain": "초인종이 울린 과거 시점에 하고 있던 일이므로 과거진행형 'was cooking'이 정답입니다. 'am cooking'은 지금 하는 일을 말합니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease carry these glasses -------.",
+     "options": [
+      "careful",
+      "care",
+      "more careful",
+      "carefully"
+     ],
+     "answer": 3,
+     "explain": "동사 carry를 꾸미는 자리이므로 부사 'carefully'가 정답입니다. 'careful'은 형용사라 동사를 꾸밀 수 없습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThese gloves are too small. Do you have bigger -------?",
+     "options": [
+      "it",
+      "one",
+      "ones",
+      "them"
+     ],
+     "answer": 2,
+     "explain": "앞의 복수 명사 gloves를 대신하면서 형용사 bigger 뒤에 올 수 있는 말은 'ones'입니다. 'one'은 단수 명사를 대신하고, 'them'은 형용사의 꾸밈을 받지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe company picnic is on June -------.",
+     "options": [
+      "three",
+      "thirdly",
+      "threes",
+      "third"
+     ],
+     "answer": 3,
+     "explain": "날짜는 서수로 읽으므로 'third'가 정답입니다. 'three'는 개수를 나타내는 기수입니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWash your hands before you ------- the kitchen.",
+     "options": [
+      "entering",
+      "enter",
+      "to enter",
+      "will enter"
+     ],
+     "answer": 1,
+     "explain": "before가 이끄는 절에는 주어 you 뒤에 현재형 'enter'를 씁니다. 'will enter'는 시간을 나타내는 절에서 쓰지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nI'm not sure, but Ms. Hill ------- be in the meeting room.",
+     "options": [
+      "might",
+      "is",
+      "does",
+      "has"
+     ],
+     "answer": 0,
+     "explain": "'I'm not sure'라고 했으므로 추측을 나타내고 동사원형 be 앞에 올 수 있는 'might'가 정답입니다. 'is'는 be 앞에 다시 쓸 수 없습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTomorrow is a holiday, so we ------- have to go to work.",
+     "options": [
+      "don't",
+      "aren't",
+      "mustn't",
+      "haven't"
+     ],
+     "answer": 0,
+     "explain": "휴일이라 일하러 갈 필요가 없으므로 'don't have to'를 씁니다. 'mustn't'는 뒤에 have to가 올 수 없습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nI'm ------- in the new marketing job.",
+     "options": [
+      "interesting",
+      "interest",
+      "interested",
+      "interests"
+     ],
+     "answer": 2,
+     "explain": "사람이 느끼는 감정은 -ed형이므로 'interested'가 정답입니다. 'interesting'은 흥미를 주는 대상을 말할 때 씁니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThis coffee is ------- hot to drink right now.",
+     "options": [
+      "very",
+      "enough",
+      "much",
+      "too"
+     ],
+     "answer": 3,
+     "explain": "뒤의 to drink와 함께 '너무 ~해서 …할 수 없다'는 'too'가 정답입니다. 'very'는 '아주 뜨겁다'는 뜻일 뿐 to drink와 이런 구조를 만들지 않습니다."
+    },
+    {
+     "type": "vocab",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nI forgot my pen. Can I ------- yours?",
+     "options": [
+      "deliver",
+      "borrow",
+      "arrive",
+      "invite"
+     ],
+     "answer": 1,
+     "explain": "펜을 잊고 왔다고 했으므로 '빌리다'라는 뜻의 'borrow'가 정답입니다. 'deliver'는 배달하다라는 뜻이라 상황에 맞지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n(1) Thank you for ------- so hard last month.",
+     "options": [
+      "work",
+      "worked",
+      "to work",
+      "working"
+     ],
+     "answer": 3,
+     "explain": "전치사 for 뒤에는 -ing형이 오므로 'working'이 정답입니다. 'to work'는 전치사 뒤에 쓸 수 없습니다.",
+     "passage": 0
+    },
+    {
+     "type": "grammar",
+     "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n(2) To celebrate, we are going ------- dinner together next Friday.",
+     "options": [
+      "to have",
+      "having",
+      "have",
+      "had"
+     ],
+     "answer": 0,
+     "explain": "'be going to' + 동사원형 구문이므로 'to have'가 정답입니다. 'have'만 쓰면 to가 빠져 문장이 맞지 않습니다.",
+     "passage": 0
+    },
+    {
+     "type": "grammar",
+     "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n(3) The restaurant is small, ------- please tell me today if you can come.",
+     "options": [
+      "but",
+      "or",
+      "so",
+      "because"
+     ],
+     "answer": 2,
+     "explain": "식당이 작다는 것이 오늘 알려 달라는 이유이므로 결과를 잇는 'so'가 정답입니다. 'because'는 뒤에 이유가 와야 해서 순서가 맞지 않습니다.",
+     "passage": 0
+    },
+    {
+     "type": "grammar",
+     "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n(4) If you ------- late, just join us when you finish your work.",
+     "options": [
+      "are",
+      "will be",
+      "were",
+      "do"
+     ],
+     "answer": 0,
+     "explain": "미래의 일이라도 if 절에는 현재형을 쓰므로 'are'가 정답입니다. 'will be'는 if 조건절에 쓰지 않습니다.",
+     "passage": 0
+    },
+    {
+     "type": "reading",
+     "passage": 1,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhere can visitors see the elephants?",
+     "options": [
+      "In the Farm Area",
+      "At the East Gate",
+      "In the Green House",
+      "At the West Gate"
+     ],
+     "answer": 1,
+     "explain": "'Meet the elephants (East Gate)'라고 되어 있으므로 'At the East Gate'가 정답입니다. 'In the Farm Area'는 토끼 먹이를 주는 곳입니다."
+    },
+    {
+     "type": "reading",
+     "passage": 1,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nHow much are tickets for two adults and one child?",
+     "options": [
+      "$18",
+      "$24",
+      "$36",
+      "$30"
+     ],
+     "answer": 3,
+     "explain": "성인 12달러 두 명과 어린이 6달러 한 명이므로 '$30'이 정답입니다. '$24'는 성인 두 명의 값만 더한 것입니다."
+    },
+    {
+     "type": "reading",
+     "passage": 1,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat will happen if it rains on Saturday?",
+     "options": [
+      "Tickets will be free.",
+      "The zoo will close all week.",
+      "The event will move to Sunday.",
+      "The class will be at 4:00 p.m."
+     ],
+     "answer": 2,
+     "explain": "'If it rains, Family Day will be on Sunday.'라고 했으므로 'The event will move to Sunday.'가 정답입니다. 'Tickets will be free.'는 3세 미만 어린이 무료 안내를 잘못 연결한 것입니다."
+    },
+    {
+     "type": "reading",
+     "passage": 2,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhy does Daniel want a vacation?",
+     "options": [
+      "To see his family",
+      "To attend a meeting",
+      "To write a report",
+      "To move to Busan"
+     ],
+     "answer": 0,
+     "explain": "'I am going to visit my parents'라고 했으므로 'To see his family'가 정답입니다. 'To move to Busan'은 방문일 뿐 이사가 아닙니다."
+    },
+    {
+     "type": "reading",
+     "passage": 2,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWho will answer Daniel's phone?",
+     "options": [
+      "His parents",
+      "The personnel team",
+      "No one",
+      "Nina Lopez"
+     ],
+     "answer": 3,
+     "explain": "'My coworker Nina Lopez will answer my phone and email'이라고 했으므로 'Nina Lopez'가 정답입니다. 'The personnel team'은 이 이메일을 받는 쪽입니다."
+    },
+    {
+     "type": "reading",
+     "passage": 3,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhen is Ms. Carter's last day at work?",
+     "options": [
+      "The same day",
+      "The next day",
+      "Next Friday",
+      "Next month"
+     ],
+     "answer": 1,
+     "explain": "'Tomorrow is Ms. Carter's last day.'라고 했으므로 대화한 날의 다음 날인 'The next day'가 정답입니다. 'The same day'는 tomorrow와 맞지 않습니다."
+    },
+    {
+     "type": "reading",
+     "passage": 3,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat will Hana do on the way home?",
+     "options": [
+      "Visit Ms. Carter",
+      "Pay Leo",
+      "Buy some flowers",
+      "Open a flower shop"
+     ],
+     "answer": 2,
+     "explain": "'Can you buy some on your way home?'의 some은 노란 꽃이며 Hana가 'Sure.'라고 했으므로 'Buy some flowers'가 정답입니다. 'Pay Leo'는 돈을 주고받는 방향이 반대입니다."
+    },
+    {
+     "type": "reading",
+     "passage": 3,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat does Leo say he will do tomorrow?",
+     "options": [
+      "Bring the flowers",
+      "Give Hana money",
+      "Close the shop",
+      "Take a day off"
+     ],
+     "answer": 1,
+     "explain": "'I'll pay you tomorrow.'라고 했으므로 'Give Hana money'가 정답입니다. 'Bring the flowers'는 Hana가 하겠다고 한 일입니다."
+    }
+   ]
+  }
+ ]
+}

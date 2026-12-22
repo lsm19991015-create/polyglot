@@ -1,0 +1,926 @@
+{
+ "n": 2,
+ "sections": [
+  {
+   "id": "listen",
+   "name": "듣기",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "모든 직원이 반드시 같은 시간에 출근하고 같은 시간에 퇴근해야 한다.",
+      "급한 일은 메신저로 연락하면 충분히 해결된다.",
+      "시간을 자유롭게 고르더라도 함께 일하는 시간은 정해야 한다.",
+      "일찍 출근하는 사람에게 더 많은 혜택을 주어야 한다."
+     ],
+     "answer": 2,
+     "explain": "He says 「자유롭게 일하되 함께하는 시간은 정해 둬야」. He does not oppose flexible hours, and he calls messaging alone insufficient.",
+     "explain_ja": "「자유롭게 일하되 함께하는 시간은 정해 둬야」と言っています。時差出勤に反対しているのではなく、メッセンジャーだけでは足りないと述べています。",
+     "explain_zh": "他说「자유롭게 일하되 함께하는 시간은 정해 둬야」。他并不反对弹性上班，且认为只靠即时通讯是不够的。",
+     "explain_ko": "남자는 「자유롭게 일하되 함께하는 시간은 정해 둬야」 한다고 합니다. 자율 출근 자체에 반대하는 것은 아니며 메신저만으로는 부족하다고 합니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "우리 부서도 다음 달부터 출근 시간을 각자 고를 수 있게 된다면서요? 저는 일곱 시에 나와서 네 시에 퇴근하려고요."
+      },
+      {
+       "s": "남",
+       "t": "아침형인 사람한테는 반가운 소식이겠네요. 그런데 다들 시간이 제각각이면 급한 일이 생겼을 때 담당자를 못 찾는 수가 있어요."
+      },
+      {
+       "s": "여",
+       "t": "메신저로 연락하면 되잖아요."
+      },
+      {
+       "s": "남",
+       "t": "그것만으로는 부족할 거예요. 적어도 열한 시부터 세 시까지는 모두 자리에 있기로 약속해 두는 게 좋겠어요. 자유롭게 일하되 함께하는 시간은 정해 둬야 제도가 오래가지요."
+      },
+      {
+       "s": "여",
+       "t": "하긴 불편하다는 말이 나오면 금방 없어질지도 모르니까요."
+      }
+     ],
+     "k": "W: I hear our department can also choose start times from next month? I'll come at seven and leave at four. M: Good news for morning people. But if everyone's hours differ, you may fail to find the person in charge when something urgent comes up. W: Can't we contact them by messenger? M: That alone won't be enough. We'd better promise that everyone is at their desk at least from eleven to three. Work freely, but set shared hours, and the system will last. W: True, if people say it's inconvenient, it might soon disappear."
+    },
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "못생긴 농산물도 버리지 말고 먹을 수 있게 해야 한다.",
+      "식량이 모자라지 않도록 농사를 더 많이 지어야 한다.",
+      "농산물은 모양이 고른 것을 골라야 맛이 좋다.",
+      "못생긴 농산물은 비싼 값에 따로 팔아야 한다."
+     ],
+     "answer": 0,
+     "explain": "She says 「키운 것부터 제대로 먹어야지요」 and suggests selling oddly shaped produce at a lower, not higher, price. Growing more is not mentioned.",
+     "explain_ja": "「키운 것부터 제대로 먹어야지요」と言い、形の悪い作物を少し安く売ることを提案しています。高値で売るのでも、生産を増やすのでもありません。",
+     "explain_zh": "她说「키운 것부터 제대로 먹어야지요」，建议把畸形农产品降价（而非高价）出售，并未提到扩大生产。",
+     "explain_ko": "여자는 「키운 것부터 제대로 먹어야지요」라며 모양이 고르지 않은 것을 값을 낮춰 팔자고 합니다. 비싸게 팔자거나 농사를 늘리자는 말은 없습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "이 당근 좀 보세요. 두 갈래로 갈라졌네요. 농장에서 이런 건 팔지도 못하고 밭에 버린대요."
+      },
+      {
+       "s": "여",
+       "t": "맛이나 영양은 다를 게 없는데 아깝지요. 모양이 고르지 않다는 이유만으로 버려지는 양이 생각보다 많다더라고요."
+      },
+      {
+       "s": "남",
+       "t": "그런데 손님 입장에서는 같은 값이면 예쁜 걸 고르게 되잖아요."
+      },
+      {
+       "s": "여",
+       "t": "그러니까 값을 조금 낮춰서 따로 팔면 되지요. 어떻게 생겼든 먹는 데 지장이 없다는 걸 자꾸 알리고요. 버리고 나서 식량이 모자란다고 걱정하는 건 앞뒤가 안 맞아요. 키운 것부터 제대로 먹어야지요."
+      },
+      {
+       "s": "남",
+       "t": "듣고 보니 저부터 장 볼 때 생각해 봐야겠네요."
+      }
+     ],
+     "k": "M: Look at this carrot, split in two. I hear farms can't even sell these and leave them in the field. W: Taste and nutrition are no different, so it's a waste. I heard more than you'd think is thrown away just for uneven shape. M: But as a shopper, at the same price you pick the pretty one. W: So sell them separately at a slightly lower price, and keep telling people the shape doesn't matter for eating. Throwing food away and then worrying about shortages doesn't add up. We should first properly eat what we grow. M: Now that I hear it, I should think about it when shopping."
+    },
+    {
+     "q": "다음을 듣고 남자의 의도로 알맞은 것을 고르십시오.",
+     "options": [
+      "유행하는 줄임말을 더 넣어 달라고 부탁하려고",
+      "안내문에 그림을 넣지 말라고 주의를 주려고",
+      "행사 대상을 젊은 사람으로 좁히자고 하려고",
+      "누구나 알아볼 수 있는 말로 고치도록 권하려고"
+     ],
+     "answer": 3,
+     "explain": "His advice is to spell out abbreviations (「줄임말은 풀어서 쓰고」) because people of all ages read the notice.",
+     "explain_ja": "誰もが読む案内文なので「줄임말은 풀어서 쓰고」と、分かる言葉に直すよう勧めています。",
+     "explain_zh": "因为各年龄层都会看通知，他建议「줄임말은 풀어서 쓰고」，改成人人能懂的说法。",
+     "explain_ko": "남자는 누구나 보는 안내문이므로 「줄임말은 풀어서 쓰」라고 권합니다. 그림은 오히려 친근함을 살리는 방법으로 제안합니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "선배, 제가 쓴 안내문 초안 보셨어요? 요즘 유행하는 줄임말을 넣었더니 친근해 보이지 않아요?"
+      },
+      {
+       "s": "남",
+       "t": "재미있게 쓰려고 애쓴 건 알겠어요. 젊은 사람들은 금방 웃고 넘어가겠지요."
+      },
+      {
+       "s": "여",
+       "t": "그렇지요? 딱딱한 것보다 낫잖아요."
+      },
+      {
+       "s": "남",
+       "t": "그런데 이 안내문은 도서관을 이용하는 누구나 보는 거잖아요. 어린아이도 보고 어르신도 보는데, 뜻을 모르는 말이 제목에 있으면 무슨 행사인지부터 헤매게 돼요. 줄임말은 풀어서 쓰고, 친근한 느낌은 말투나 그림으로 살려 보는 게 어때요?"
+      },
+      {
+       "s": "여",
+       "t": "아, 읽을 사람을 좁게 생각했네요. 다시 고쳐 볼게요."
+      }
+     ],
+     "k": "W: Senior, did you see my draft notice? Doesn't adding trendy abbreviations make it feel friendly? M: I can see you tried to make it fun. Young people would smile and move on. W: Right? Better than being stiff. M: But this notice is seen by anyone using the library. Children and the elderly see it too, and if an unfamiliar word is in the title, they're lost as to what the event even is. How about spelling out abbreviations and keeping the friendly feel through tone or pictures? W: Ah, I thought of readers too narrowly. I'll revise it."
+    },
+    {
+     "q": "다음을 듣고 여자의 태도로 알맞은 것을 고르십시오.",
+     "options": [
+      "남자의 걱정에 전적으로 동의하며 어머니의 일을 말리라고 권하고 있다.",
+      "자신의 경험을 들어 어머니의 뜻을 존중하도록 조언하고 있다.",
+      "어머니의 건강은 신경 쓸 필요가 없다고 말하고 있다.",
+      "남자가 어머니께 무심하다고 직접 비판하고 있다."
+     ],
+     "answer": 1,
+     "explain": "She cites her father's case and says 「말리기 전에 왜 하고 싶으신지부터 여쭤보세요」. She still mentions checking hours and health.",
+     "explain_ja": "父親の例を挙げ、「말리기 전에 왜 하고 싶으신지부터 여쭤보세요」と助言しています。時間の確認や健診にも触れているので、健康を無視してはいません。",
+     "explain_zh": "她以父亲为例，建议「말리기 전에 왜 하고 싶으신지부터 여쭤보세요」，也提到确认时长和体检，并非不顾健康。",
+     "explain_ko": "여자는 아버지의 사례를 들며 「말리기 전에 … 여쭤보세요」라고 합니다. 근무 시간과 건강 검진도 챙기라고 하므로 건강을 무시하는 것은 아닙니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "어머니께서 일흔이 넘으셨는데 다시 일을 하시겠대요. 이제는 좀 쉬셔도 되는데 말이에요."
+      },
+      {
+       "s": "여",
+       "t": "걱정되시겠어요. 무슨 일을 하신대요?"
+      },
+      {
+       "s": "남",
+       "t": "초등학교 앞에서 아이들 길 건너는 걸 도와주는 일이래요. 아침마다 서 계셔야 하는데 무리하시는 게 아닌가 싶어서요."
+      },
+      {
+       "s": "여",
+       "t": "그 마음은 알겠어요. 그런데 저희 아버지도 비슷한 일을 시작하시고 나서 오히려 밝아지셨어요. 갈 곳이 있고 기다리는 사람이 있다는 게 큰 힘이 되더라고요. 말리기 전에 왜 하고 싶으신지부터 여쭤보세요. 하루에 몇 시간인지 확인하고 건강 검진도 챙겨 드리면 되잖아요."
+      }
+     ],
+     "k": "M: My mother is over seventy and says she'll work again. She could rest now. W: You must be worried. What work? M: Helping children cross the road in front of an elementary school. She has to stand every morning, and I wonder if it's too much. W: I understand. But my father actually became brighter after starting similar work. Having somewhere to go and people waiting gives great strength. Before stopping her, ask why she wants to do it. You can check how many hours a day and arrange a health checkup."
+    },
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "오래된 건물은 기억이 담겨 있으므로 고쳐 쓸 가치가 있다.",
+      "낡은 건물은 안전을 위해 헐고 새로 짓는 것이 옳다.",
+      "건물을 고쳐 쓰면 새로 짓는 것보다 항상 돈이 적게 든다.",
+      "오래된 건물은 안팎을 손대지 말고 그대로 두어야 한다."
+     ],
+     "answer": 0,
+     "explain": "He values the memories that cannot be rebuilt and proposes keeping the exterior while changing the inside. He admits repair might cost more.",
+     "explain_ja": "建て直せない記憶を重視し、外観を残して内部を今の生活に合わせようと言います。改修費が高くなる可能性は認めています。",
+     "explain_zh": "他重视无法重建的记忆，主张保留外观、改造内部。他也承认修缮可能更贵。",
+     "explain_ko": "남자는 「기억은 한번 허물면 다시 만들 수가 없」다며 겉은 남기고 안을 바꾸자고 합니다. 고치는 비용이 더 들 수 있다는 것은 인정합니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "저 오래된 창고 건물 말이에요. 헐고 새로 짓는 게 낫지 않아요? 벽돌도 여기저기 깨졌던데요."
+      },
+      {
+       "s": "남",
+       "t": "안전 점검에서 뼈대는 튼튼하다고 나왔대요. 깨진 데는 고치면 되고요."
+      },
+      {
+       "s": "여",
+       "t": "고쳐 쓰는 게 돈이 더 들 수도 있다면서요."
+      },
+      {
+       "s": "남",
+       "t": "그럴 수도 있지요. 하지만 저 건물은 이 동네 사람들이 수십 년 동안 일하던 곳이에요. 새 건물은 언제든 지을 수 있지만 거기 담긴 기억은 한번 허물면 다시 만들 수가 없어요. 겉모습은 남기고 안을 요즘 생활에 맞게 바꾸면 쓸모도 살릴 수 있고요."
+      },
+      {
+       "s": "여",
+       "t": "하긴 동네 어른들은 섭섭해하시겠네요."
+      }
+     ],
+     "k": "W: That old warehouse: wouldn't it be better to tear it down and build anew? The bricks are cracked here and there. M: The safety inspection says the frame is sound. Cracks can be repaired. W: They say repairing might cost more. M: It might. But people in this neighborhood worked in that building for decades. A new building can be built any time, but the memories in it can't be recreated once demolished. Keep the exterior and change the inside for today's life, and it stays useful too. W: True, the older neighbors would be sad."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "금요일 근무를 줄이는 대신 월급도 함께 깎았다.",
+      "일부 부서는 정해진 업무량을 다 채우지 못했다.",
+      "이 제도는 올해부터 이미 정식으로 시행되고 있다.",
+      "상담 부서 직원들은 금요일 오후에 교대로 남아야 했다."
+     ],
+     "answer": 3,
+     "explain": "「직원들이 돌아가며 남아야 했다」 matches. Pay was unchanged, every department met its workload, and formal adoption starts next year.",
+     "explain_ja": "「직원들이 돌아가며 남아야 했다」と一致します。給与は据え置き、業務量を満たせない部署はなく、正式実施は来年からです。",
+     "explain_zh": "与「직원들이 돌아가며 남아야 했다」一致。工资不变，没有部门完不成工作量，明年才正式实施。",
+     "explain_ko": "상담 부서는 「직원들이 돌아가며 남아야 했다」고 합니다. 월급은 그대로였고 업무량을 못 채운 부서는 없었으며, 정식 시행은 내년부터입니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "다음은 생활 소식입니다. 한 중견 기업이 올해 상반기 동안 매주 금요일 근무를 네 시간으로 줄인 결과를 공개했습니다. 월급은 그대로 두고, 대신 회의 시간을 삼십 분 이내로 제한했는데요. 회사에 따르면 업무량을 채우지 못한 부서는 없었고, 병가를 쓰는 직원은 오히려 줄었습니다. 다만 고객 상담 부서는 금요일 오후에 전화가 몰려 직원들이 돌아가며 남아야 했다고 합니다. 회사는 이 부서의 인원을 늘린 뒤 내년부터 제도를 정식으로 시행할 계획입니다."
+      }
+     ],
+     "k": "W: Now lifestyle news. A mid-sized company released the results of cutting Friday work to four hours every week during the first half of this year. Pay stayed the same, and instead meetings were limited to thirty minutes. According to the company, no department failed to meet its workload, and fewer employees took sick leave. However, the customer service department had calls piling up on Friday afternoons, so staff had to take turns staying. The company plans to add staff there and formally adopt the system from next year."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "만든 음식은 각자 집으로 가져가서 먹어야 한다.",
+      "참가자들은 음식을 함께 만들어서 먹는다.",
+      "참가하는 사람은 재료비를 나누어 내야 한다.",
+      "신청은 복지관에 직접 가야만 할 수 있다."
+     ],
+     "answer": 1,
+     "explain": "「여럿이 모여 직접 만들어 드시는 자리」 matches. It is not a take-home service, the center pays for ingredients, and phone applications are accepted.",
+     "explain_ja": "「여럿이 모여 직접 만들어 드시는 자리」と一致します。持ち帰りではなく、材料費はセンター負担で、電話でも申し込めます。",
+     "explain_zh": "与「여럿이 모여 직접 만들어 드시는 자리」一致。不是领餐回家，材料费由福利馆承担，也可电话报名。",
+     "explain_ko": "「직접 만들어 드시는 자리」라고 합니다. 받아 가는 것이 아니며 재료비는 복지관이 내고, 전화로도 신청할 수 있습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "안녕하십니까, 시립 노인 복지관에서 안내 말씀 드립니다. 다음 달부터 혼자 사시는 어르신을 위한 '함께 저녁' 모임을 매주 수요일에 엽니다. 식사를 받아 가시는 것이 아니라 여럿이 모여 직접 만들어 드시는 자리입니다. 칼질이나 불을 쓰는 일이 어려우신 분은 상 차리기를 도와주시면 됩니다. 재료비는 복지관에서 부담하며, 참가를 원하시는 분은 일층 안내 창구에 직접 신청하시거나 전화로 알려 주십시오. 거동이 불편하신 분께는 차량을 보내 드립니다."
+      }
+     ],
+     "k": "M: Hello, this is an announcement from the city senior welfare center. From next month we will hold a 'Dinner Together' gathering every Wednesday for seniors living alone. It is not for picking up meals but for gathering to cook and eat together. Those who find chopping or using fire difficult can help set the table. The center covers ingredient costs; those who wish to join, please apply at the first-floor desk or by phone. We send a vehicle for those with mobility difficulties."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "이 집의 거실 창은 남쪽을 향해 있다.",
+      "벽을 모두 없애는 것이 유리창을 내는 것보다 공사비가 적게 든다.",
+      "벽 윗부분에 유리창을 내면 방을 따로 쓸 수 있다.",
+      "여자는 이미 현장에 가서 벽을 확인했다."
+     ],
+     "answer": 2,
+     "explain": "「방은 따로 쓸 수 있어요」 matches. The living-room window faces north, the glass is cheaper than removing the wall, and the wall has not been checked yet.",
+     "explain_ja": "「방은 따로 쓸 수 있어요」と一致します。居間の窓は北向きで、ガラス窓のほうが安く、壁の確認はまだです。",
+     "explain_zh": "与「방은 따로 쓸 수 있어요」一致。客厅窗户朝北，装玻璃窗更省钱，墙体尚未现场确认。",
+     "explain_ko": "벽 윗부분에 창을 내면 「방은 따로 쓸 수 있」다고 합니다. 거실 창은 북향이고 벽을 없애는 것보다 싸며, 벽은 아직 확인하지 않았습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "소장님, 저희 집 거실이 낮에도 어두워서 상담을 받으러 왔어요. 창을 더 크게 내면 될까요?"
+      },
+      {
+       "s": "여",
+       "t": "도면을 보니 거실 창이 북쪽을 향해 있네요. 창을 키우면 밝아지기는 하는데 겨울에 추워질 수 있어요."
+      },
+      {
+       "s": "남",
+       "t": "그럼 다른 방법이 있을까요?"
+      },
+      {
+       "s": "여",
+       "t": "거실과 남쪽 방 사이의 벽 윗부분에 유리창을 내는 방법이 있습니다. 남쪽에서 들어온 빛이 넘어오는 거지요. 벽을 통째로 없애는 것보다 공사비가 적게 들고 방은 따로 쓸 수 있어요."
+      },
+      {
+       "s": "남",
+       "t": "혹시 그 벽이 손대면 안 되는 벽은 아니지요?"
+      },
+      {
+       "s": "여",
+       "t": "그건 현장에 가서 확인해야 정확히 말씀드릴 수 있습니다."
+      }
+     ],
+     "k": "M: Director, I came for advice because our living room is dark even in daytime. Should I make the window bigger? W: From the drawing, the living room window faces north. A bigger window would brighten it but may make it colder in winter. M: Is there another way? W: You could put a glass window in the upper part of the wall between the living room and the south room, so light from the south comes over. It costs less than removing the whole wall, and the room can still be used separately. M: That wall isn't one that mustn't be touched, is it? W: I can only say accurately after checking on site."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "사전에 실린 낱말의 뜻풀이가 나중에 바뀌기도 한다.",
+      "새로 생긴 말은 모두 곧바로 사전에 실린다.",
+      "자주 쓰이는 말은 어떤 말이든 반드시 실린다.",
+      "사전 편찬자는 책에 쓰인 말은 살피지 않는다."
+     ],
+     "answer": 0,
+     "explain": "「뜻풀이를 고치거나 새 뜻을 덧붙이기도」 matches. Not every new word is listed, frequent in-group words may be excluded, and books are among the sources checked.",
+     "explain_ja": "「뜻풀이를 고치거나 새 뜻을 덧붙이기도」と一致します。新語がすべて載るわけではなく、仲間内の語は頻度が高くても外されることがあり、本も調査対象です。",
+     "explain_zh": "与「뜻풀이를 고치거나 새 뜻을 덧붙이기도」一致。并非所有新词都收录，圈内用语即使高频也可能不收，书籍也在调查范围内。",
+     "explain_ko": "「뜻풀이를 고치거나 새 뜻을 덧붙이기도」 한다고 합니다. 새말이 모두 실리지는 않고, 특정 모임의 말은 빈도가 높아도 빠질 수 있으며, 책도 살핍니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "오늘은 사전에 새 낱말이 오르는 과정을 알아보겠습니다. 새로 생긴 말이 모두 사전에 실리는 것은 아닙니다. 편찬하는 사람들은 신문과 방송, 책에서 그 말이 얼마나 자주, 얼마나 오랫동안 쓰이는지를 살핍니다. 잠깐 유행하다 사라지는 말도 많기 때문이지요. 또 특정한 모임 안에서만 통하는 말은 빈도가 높아도 싣지 않는 경우가 있습니다. 한번 올랐다고 끝나는 것도 아닙니다. 쓰임이 달라지면 뜻풀이를 고치거나 새 뜻을 덧붙이기도 합니다. 사전은 완성된 책이라기보다 계속 손보는 기록인 셈입니다."
+      }
+     ],
+     "k": "W: Today let's look at how new words get into dictionaries. Not every newly coined word is listed. Compilers check how often and how long it is used in newspapers, broadcasts and books, because many words are briefly popular and then vanish. Also, words understood only within a particular group are sometimes not listed even if frequent. Getting in isn't the end either. If usage changes, definitions are revised or new senses added. A dictionary is less a finished book than a continually revised record."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "식당에서 쓰는 채소는 종류에 상관없이 모두 옥상에서 거두고 있다.",
+      "배추와 무는 옥상에서 직접 키운 것을 사용한다.",
+      "음식 찌꺼기는 모아서 그대로 버리고 있다.",
+      "옥상 농사를 시작할 때 든 비용을 아직 다 건지지 못했다."
+     ],
+     "answer": 3,
+     "explain": "「아직 남는 장사는 아닙니다」 matches, because of the initial cost. Only some vegetables come from the roof, cabbage and radish are bought, and scraps become fertilizer.",
+     "explain_ja": "初期費用のため「아직 남는 장사는 아닙니다」と言っています。屋上で採れるのは一部で、白菜と大根は市場で買い、残飯は肥料にします。",
+     "explain_zh": "因初期投入，「아직 남는 장사는 아닙니다」。屋顶只产部分蔬菜，白菜和萝卜仍在市场买，厨余晒干作肥料。",
+     "explain_ko": "처음 비용이 많이 들어 「아직 남는 장사는 아닙니다」라고 합니다. 옥상에서는 일부 채소만 키우고, 배추와 무는 사 오며, 찌꺼기는 거름으로 씁니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "사장님, 옥상에서 채소를 키우신다면서요? 식당에서 쓰는 걸 전부 거기서 거두시는 거예요?"
+      },
+      {
+       "s": "남",
+       "t": "전부는 어림도 없고요. 상추랑 깻잎, 허브 정도만 따다 씁니다. 배추나 무처럼 많이 드는 건 여전히 시장에서 사 와요."
+      },
+      {
+       "s": "여",
+       "t": "그래도 비용은 꽤 줄었겠어요."
+      },
+      {
+       "s": "남",
+       "t": "처음 흙하고 화분을 들여놓는 데 돈이 많이 들어서 아직 남는 장사는 아닙니다. 다만 아침에 딴 걸 바로 내놓으니까 손님들이 맛이 다르다고 하세요. 남은 음식 찌꺼기는 말려서 거름으로 쓰니 버리는 것도 줄었고요."
+      }
+     ],
+     "k": "W: I hear you grow vegetables on the roof? Do you harvest everything your restaurant uses there? M: Not nearly everything. Just lettuce, perilla leaves and herbs. Things used in quantity, like cabbage and radish, I still buy at the market. W: Still, costs must have dropped a lot. M: Bringing in soil and pots at first cost a lot, so it's not profitable yet. But since I serve what I pick in the morning, customers say the taste is different. And I dry food scraps to use as fertilizer, so waste has dropped too."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "휴식은 일을 모두 끝낸 사람에게 주는 상이어야 한다.",
+      "휴식은 일의 일부로 여기고 미리 계획해야 한다.",
+      "실수를 줄이려면 일하는 시간을 더 늘려야 한다.",
+      "집중력이 높은 사람은 쉬지 않고 일해도 괜찮다."
+     ],
+     "answer": 1,
+     "explain": "「휴식은 일의 한 부분입니다」 and 「미리 계획에 넣어 두세요」 state the point; she rejects treating rest as a reward.",
+     "explain_ja": "「휴식은 일의 한 부분입니다」「미리 계획에 넣어 두세요」が要点です。休息をご褒美と考えることは否定しています。",
+     "explain_zh": "要点是「휴식은 일의 한 부분입니다」并「미리 계획에 넣어 두세요」，她反对把休息当作奖赏。",
+     "explain_ko": "「휴식은 일의 한 부분」이니 「미리 계획에 넣어 두」라는 것이 핵심입니다. 휴식을 상처럼 여기지 말라고 합니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "일을 오래 붙들고 있을수록 성과가 좋아질까요? 처음 몇 시간은 그럴지도 모릅니다. 하지만 사람의 집중력에는 한계가 있습니다. 지친 상태에서는 평소라면 안 할 실수를 하고, 그 실수를 바로잡느라 시간을 또 쓰게 됩니다. 늦게까지 남은 만큼 일이 늘어나는 게 아니라 같은 일을 두 번 하는 셈이지요. 그래서 저는 휴식을 일이 끝난 뒤에 받는 상처럼 여기지 말라고 말씀드립니다. 휴식은 일의 한 부분입니다. 오십 분 일하고 십 분은 자리에서 일어나는 식으로 미리 계획에 넣어 두세요. 쉴 시간이 정해져 있으면 그 안에 끝내려고 오히려 더 집중하게 됩니다."
+      }
+     ],
+     "k": "W: Does performance improve the longer you hang on to work? Perhaps for the first few hours. But human concentration has limits. When tired, you make mistakes you normally wouldn't, then spend more time fixing them. Staying late doesn't add work done; you are doing the same work twice. So I tell you not to treat rest as a prize after work is done. Rest is part of work. Plan it in advance, such as working fifty minutes and getting up for ten. With set break times you actually concentrate harder to finish within them."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "지쳐 있을 때는 평소보다 실수를 덜 하게 된다.",
+      "늦게까지 남으면 남은 만큼 성과가 꼭 늘어난다.",
+      "쉴 시간이 정해져 있으면 집중에 도움이 될 수 있다.",
+      "여자는 십 분 일하고 오십 분 쉬라고 권한다."
+     ],
+     "answer": 2,
+     "explain": "「그 안에 끝내려고 오히려 더 집중하게 됩니다」 matches. Fatigue increases mistakes, staying late does not add results, and her example is fifty minutes of work to ten of rest.",
+     "explain_ja": "「그 안에 끝내려고 오히려 더 집중하게 됩니다」と一致します。疲れるとミスが増え、残業が成果に比例するわけではなく、例に挙げているのは50分働いて10分休む方法です。",
+     "explain_zh": "与「그 안에 끝내려고 오히려 더 집중하게 됩니다」一致。疲劳会增加失误，加班不等于成果增加，她的例子是工作五十分钟休息十分钟。",
+     "explain_ko": "쉴 시간이 정해져 있으면 「오히려 더 집중하게」 된다고 합니다. 지치면 실수가 늘고, 예로 든 것은 오십 분 일하고 십 분 쉬는 방식입니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "일을 오래 붙들고 있을수록 성과가 좋아질까요? 처음 몇 시간은 그럴지도 모릅니다. 하지만 사람의 집중력에는 한계가 있습니다. 지친 상태에서는 평소라면 안 할 실수를 하고, 그 실수를 바로잡느라 시간을 또 쓰게 됩니다. 늦게까지 남은 만큼 일이 늘어나는 게 아니라 같은 일을 두 번 하는 셈이지요. 그래서 저는 휴식을 일이 끝난 뒤에 받는 상처럼 여기지 말라고 말씀드립니다. 휴식은 일의 한 부분입니다. 오십 분 일하고 십 분은 자리에서 일어나는 식으로 미리 계획에 넣어 두세요. 쉴 시간이 정해져 있으면 그 안에 끝내려고 오히려 더 집중하게 됩니다."
+      }
+     ],
+     "k": "W: Does performance improve the longer you hang on to work? Perhaps for the first few hours. But human concentration has limits. When tired, you make mistakes you normally wouldn't, then spend more time fixing them. Staying late doesn't add work done; you are doing the same work twice. So I tell you not to treat rest as a prize after work is done. Rest is part of work. Plan it in advance, such as working fifty minutes and getting up for ten. With set break times you actually concentrate harder to finish within them."
+    },
+    {
+     "q": "여자의 의견으로 알맞은 것을 고르십시오.",
+     "options": [
+      "곤충은 식량 문제를 더는 데 도움이 되는 하나의 선택이다.",
+      "곤충이 앞으로 모든 고기를 대신해야 한다.",
+      "곤충은 모양 때문에 거부감이 커서 앞으로도 식품으로 쓰기 어렵다.",
+      "곤충은 모양 그대로 먹어야 영양을 얻는다."
+     ],
+     "answer": 0,
+     "explain": "She calls insects 「눈여겨볼 만한 대안」 and 「선택할 수 있는 식품이 하나 늘어난다」, explicitly denying that they must replace all meat.",
+     "explain_ja": "「눈여겨볼 만한 대안」「선택할 수 있는 식품이 하나 늘어난다」と述べ、すべての肉の代わりになるべきだとは考えていません。",
+     "explain_zh": "她称之为「눈여겨볼 만한 대안」，是多一种可选食品，并明确否认应取代所有肉类。",
+     "explain_ko": "여자는 곤충을 「눈여겨볼 만한 대안」이자 선택할 식품이 하나 느는 것으로 봅니다. 모든 고기를 대신해야 한다고는 생각하지 않는다고 말합니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "박사님, 곤충을 식량으로 연구하고 계시다고 들었습니다. 솔직히 먹는다고 생각하면 좀 망설여지는데요."
+      },
+      {
+       "s": "여",
+       "t": "당연합니다. 낯선 음식은 누구나 그렇지요. 그런데 곤충은 소나 돼지에 비해 훨씬 적은 물과 땅, 사료로 단백질을 얻을 수 있습니다. 앞으로 식량을 마련하는 데 눈여겨볼 만한 대안이에요."
+      },
+      {
+       "s": "남",
+       "t": "그래도 모양 때문에 거부감이 클 것 같아요."
+      },
+      {
+       "s": "여",
+       "t": "그래서 가루로 만들어 과자나 국수 반죽에 섞는 연구를 많이 합니다. 다만 새우나 게에 알레르기가 있는 분은 조심해야 해서, 표시를 분명히 하는 것이 중요합니다. 그리고 곤충이 고기를 모두 대신해야 한다고 생각하지는 않아요. 선택할 수 있는 식품이 하나 늘어난다고 보시면 됩니다."
+      }
+     ],
+     "k": "M: Doctor, I hear you research insects as food. Frankly, I hesitate at the thought of eating them. W: Naturally; anyone does with unfamiliar food. But compared with cattle or pigs, insects yield protein with far less water, land and feed. They're an alternative worth watching for securing food in the future. M: Still, their appearance must cause strong reluctance. W: So much research grinds them into powder to mix into snack or noodle dough. But people allergic to shrimp or crab should be careful, so clear labeling matters. And I don't think insects must replace all meat. Think of it as one more food choice."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "곤충을 기를 때에는 소보다 많은 땅이 필요하다.",
+      "곤충 가루는 과자에 섞는 것이 금지되어 있다.",
+      "남자는 곤충을 먹는 데 전혀 거부감이 없다.",
+      "알레르기 때문에 곤충을 조심해서 먹어야 하는 사람도 있다."
+     ],
+     "answer": 3,
+     "explain": "「새우나 게에 알레르기가 있는 분은 조심해야」 matches. Insects need less land, powder is being mixed into snacks in research, and the man admits hesitation.",
+     "explain_ja": "「새우나 게에 알레르기가 있는 분은 조심해야」と一致します。必要な土地は少なく、粉は菓子に混ぜる研究があり、男性はためらうと言っています。",
+     "explain_zh": "与「새우나 게에 알레르기가 있는 분은 조심해야」一致。昆虫所需土地更少，虫粉正被研究掺入点心，男子承认有些犹豫。",
+     "explain_ko": "「새우나 게에 알레르기가 있는 분은 조심해야」 한다고 합니다. 곤충은 땅이 적게 들고, 가루는 과자에 섞는 연구를 하며, 남자는 망설여진다고 합니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "박사님, 곤충을 식량으로 연구하고 계시다고 들었습니다. 솔직히 먹는다고 생각하면 좀 망설여지는데요."
+      },
+      {
+       "s": "여",
+       "t": "당연합니다. 낯선 음식은 누구나 그렇지요. 그런데 곤충은 소나 돼지에 비해 훨씬 적은 물과 땅, 사료로 단백질을 얻을 수 있습니다. 앞으로 식량을 마련하는 데 눈여겨볼 만한 대안이에요."
+      },
+      {
+       "s": "남",
+       "t": "그래도 모양 때문에 거부감이 클 것 같아요."
+      },
+      {
+       "s": "여",
+       "t": "그래서 가루로 만들어 과자나 국수 반죽에 섞는 연구를 많이 합니다. 다만 새우나 게에 알레르기가 있는 분은 조심해야 해서, 표시를 분명히 하는 것이 중요합니다. 그리고 곤충이 고기를 모두 대신해야 한다고 생각하지는 않아요. 선택할 수 있는 식품이 하나 늘어난다고 보시면 됩니다."
+      }
+     ],
+     "k": "M: Doctor, I hear you research insects as food. Frankly, I hesitate at the thought of eating them. W: Naturally; anyone does with unfamiliar food. But compared with cattle or pigs, insects yield protein with far less water, land and feed. They're an alternative worth watching for securing food in the future. M: Still, their appearance must cause strong reluctance. W: So much research grinds them into powder to mix into snack or noodle dough. But people allergic to shrimp or crab should be careful, so clear labeling matters. And I don't think insects must replace all meat. Think of it as one more food choice."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "학교 복도는 좁고 곧게 만들어야 안전하다.",
+      "학교 건물은 복도 면적을 줄여서 공사 비용을 아끼는 것이 중요하다.",
+      "학교 복도는 아이들이 머무는 공간으로 설계해야 한다.",
+      "아이들이 쉬는 시간에는 교실에만 있게 해야 한다."
+     ],
+     "answer": 2,
+     "explain": "He argues that children stay in corridors during breaks, so they should be designed for staying, not just passing. Narrow straight corridors are the common idea he questions.",
+     "explain_ja": "子どもが休み時間に長く過ごす場所なので、通路ではなく居場所として設計すべきだという話です。狭くまっすぐな廊下は疑問視されている考えです。",
+     "explain_zh": "他指出课间孩子多停留在走廊，应按可停留的空间来设计。又窄又直是他所质疑的常见想法。",
+     "explain_ko": "남자는 아이들이 복도에 가장 많이 머무르므로 지나는 길 이상으로 설계해야 한다고 합니다. 좁고 곧은 복도는 그가 문제 삼는 생각입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "저는 학교 건물을 설계할 때 복도를 가장 오래 고민합니다. 흔히 복도는 교실에서 교실로 지나가는 길이라고만 생각하지요. 그래서 되도록 좁고 곧게 만들려고 합니다. 그런데 아이들이 쉬는 시간에 가장 많이 머무는 곳이 바로 복도입니다. 저는 지난번에 지은 초등학교에서 복도 군데군데를 넓히고 창가에 앉을 수 있는 턱을 만들었습니다. 면적을 늘리느라 비용이 조금 더 들었지요. 하지만 뛰다가 부딪히는 일이 줄었고, 아이들이 삼삼오오 모여 이야기하는 모습이 자주 보인다고 선생님들이 전해 주셨습니다. 건축은 벽을 세우는 일이지만, 그 사이에서 어떤 일이 일어날지를 그리는 일이기도 합니다."
+      }
+     ],
+     "k": "M: When designing school buildings, I ponder the corridors longest. People usually think of a corridor only as a path from classroom to classroom, so they try to make it as narrow and straight as possible. But the place children stay most during breaks is the corridor. In the elementary school I built last time, I widened parts of the corridor and made ledges by the windows to sit on. Enlarging the area cost a little more. But teachers told me there are fewer collisions from running, and children are often seen gathering in small groups to talk. Architecture is raising walls, but also imagining what will happen between them."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "복도를 넓혔지만 공사 비용은 오히려 줄었다.",
+      "복도를 넓힌 학교에서는 부딪히는 일이 줄었다.",
+      "창가의 턱은 아이들이 앉지 못하게 만든 것이다.",
+      "남자는 아직 학교 건물을 지어 본 적이 없다."
+     ],
+     "answer": 1,
+     "explain": "「뛰다가 부딪히는 일이 줄었고」 matches. It cost a little more, the ledges are for sitting, and he has already built an elementary school.",
+     "explain_ja": "「뛰다가 부딪히는 일이 줄었고」と一致します。費用は少し増え、窓辺の段は座るためのもので、すでに小学校を建てています。",
+     "explain_zh": "与「뛰다가 부딪히는 일이 줄었고」一致。费用略增，窗台是供人坐的，他已建过小学。",
+     "explain_ko": "「부딪히는 일이 줄었」다고 합니다. 비용은 조금 더 들었고 턱은 앉으라고 만든 것이며, 남자는 이미 초등학교를 지었습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "저는 학교 건물을 설계할 때 복도를 가장 오래 고민합니다. 흔히 복도는 교실에서 교실로 지나가는 길이라고만 생각하지요. 그래서 되도록 좁고 곧게 만들려고 합니다. 그런데 아이들이 쉬는 시간에 가장 많이 머무는 곳이 바로 복도입니다. 저는 지난번에 지은 초등학교에서 복도 군데군데를 넓히고 창가에 앉을 수 있는 턱을 만들었습니다. 면적을 늘리느라 비용이 조금 더 들었지요. 하지만 뛰다가 부딪히는 일이 줄었고, 아이들이 삼삼오오 모여 이야기하는 모습이 자주 보인다고 선생님들이 전해 주셨습니다. 건축은 벽을 세우는 일이지만, 그 사이에서 어떤 일이 일어날지를 그리는 일이기도 합니다."
+      }
+     ],
+     "k": "M: When designing school buildings, I ponder the corridors longest. People usually think of a corridor only as a path from classroom to classroom, so they try to make it as narrow and straight as possible. But the place children stay most during breaks is the corridor. In the elementary school I built last time, I widened parts of the corridor and made ledges by the windows to sit on. Enlarging the area cost a little more. But teachers told me there are fewer collisions from running, and children are often seen gathering in small groups to talk. Architecture is raising walls, but also imagining what will happen between them."
+    },
+    {
+     "q": "남자의 태도로 알맞은 것을 고르십시오.",
+     "options": [
+      "새로운 쓰임을 인정해서는 안 된다고 강하게 반대하고 있다.",
+      "'너무'가 다른 말보다 뛰어나다며 쓰기를 적극 권하고 있다.",
+      "말의 규칙은 절대로 바뀌지 않는다고 주장하고 있다.",
+      "변화를 받아들이면서도 표현이 단순해지는 것을 아쉬워하고 있다."
+     ],
+     "answer": 3,
+     "explain": "He says 「자연스럽게 받아들입니다」 but adds 「다만 아쉬운 점」: using only 「너무」 makes expression monotonous.",
+     "explain_ja": "「자연스럽게 받아들입니다」と言いつつ「다만 아쉬운 점」として、「너무」ばかり使うと表現が単調になると述べています。",
+     "explain_zh": "他说「자연스럽게 받아들입니다」，又补充「다만 아쉬운 점」：只用「너무」会使表达单调。",
+     "explain_ko": "남자는 「자연스럽게 받아들입니다」라고 하면서 「너무」만 쓰면 표현이 단조로워지는 것이 아쉽다고 합니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "선생님, 학교 다닐 때 '너무 좋다'는 틀린 말이라고 배웠는데, 이제는 써도 된다면서요?"
+      },
+      {
+       "s": "남",
+       "t": "네, 원래 '너무'는 지나쳐서 문제가 될 때 쓰는 말이었지요. 그런데 워낙 많은 사람이 좋은 뜻으로도 쓰니까 표준어를 정하는 기관에서 그 쓰임을 인정했습니다."
+      },
+      {
+       "s": "여",
+       "t": "많이 쓰면 틀린 말도 맞는 말이 되는 건가요? 좀 이상한데요."
+      },
+      {
+       "s": "남",
+       "t": "전부 그런 건 아니지만 말의 규칙은 사람들의 쓰임을 뒤따라가는 면이 있어요. 저는 이번 일을 자연스럽게 받아들입니다. 다만 아쉬운 점은 있어요. '아주', '정말', '무척'처럼 결이 다른 말이 많은데 '너무' 하나만 쓰면 표현이 단조로워지거든요. 써도 된다는 것과 그것만 써도 좋다는 것은 다르지요."
+      }
+     ],
+     "k": "W: Sir, in school I learned that 'neomu good' was wrong, but now it's allowed? M: Yes. 'Neomu' was originally used when something was excessive enough to be a problem. But so many people used it in a good sense too that the body that sets the standard language recognized that usage. W: So a wrong expression becomes right if used a lot? That's strange. M: Not always, but language rules do follow people's usage to some extent. I accept this naturally. I do have one regret, though. There are many words with different shades like 'aju', 'jeongmal' and 'mucheok', and if you use only 'neomu', expression becomes monotonous. Being allowed to use it and it being fine to use only that are different."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "'너무'는 본래 정도가 지나쳐 문제가 될 때 쓰던 말이다.",
+      "'너무 좋다'는 지금도 표준으로 인정받지 못한다.",
+      "여자는 학교에 다닐 때 '너무 좋다'를 맞는 말이라고 배웠다.",
+      "남자는 '아주'나 '무척'을 쓰지 말자고 한다."
+     ],
+     "answer": 0,
+     "explain": "「원래 '너무'는 지나쳐서 문제가 될 때 쓰는 말」 matches. The positive use is now accepted, the woman learned it was wrong, and the man recommends variety.",
+     "explain_ja": "「원래 '너무'는 지나쳐서 문제가 될 때 쓰는 말」と一致します。肯定の用法は今は認められ、女性は誤りだと習い、男性は多様な言葉を勧めています。",
+     "explain_zh": "与「원래 '너무'는 지나쳐서 문제가 될 때 쓰는 말」一致。肯定用法现已被认可，女子上学时学到的是“这种说法不对”，男子提倡用词多样。",
+     "explain_ko": "「너무」는 원래 「지나쳐서 문제가 될 때」 쓰는 말이었다고 합니다. 지금은 좋은 뜻으로도 인정되고, 여자는 틀린 말이라고 배웠으며, 남자는 여러 말을 골라 쓰기를 바랍니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "선생님, 학교 다닐 때 '너무 좋다'는 틀린 말이라고 배웠는데, 이제는 써도 된다면서요?"
+      },
+      {
+       "s": "남",
+       "t": "네, 원래 '너무'는 지나쳐서 문제가 될 때 쓰는 말이었지요. 그런데 워낙 많은 사람이 좋은 뜻으로도 쓰니까 표준어를 정하는 기관에서 그 쓰임을 인정했습니다."
+      },
+      {
+       "s": "여",
+       "t": "많이 쓰면 틀린 말도 맞는 말이 되는 건가요? 좀 이상한데요."
+      },
+      {
+       "s": "남",
+       "t": "전부 그런 건 아니지만 말의 규칙은 사람들의 쓰임을 뒤따라가는 면이 있어요. 저는 이번 일을 자연스럽게 받아들입니다. 다만 아쉬운 점은 있어요. '아주', '정말', '무척'처럼 결이 다른 말이 많은데 '너무' 하나만 쓰면 표현이 단조로워지거든요. 써도 된다는 것과 그것만 써도 좋다는 것은 다르지요."
+      }
+     ],
+     "k": "W: Sir, in school I learned that 'neomu good' was wrong, but now it's allowed? M: Yes. 'Neomu' was originally used when something was excessive enough to be a problem. But so many people used it in a good sense too that the body that sets the standard language recognized that usage. W: So a wrong expression becomes right if used a lot? That's strange. M: Not always, but language rules do follow people's usage to some extent. I accept this naturally. I do have one regret, though. There are many words with different shades like 'aju', 'jeongmal' and 'mucheok', and if you use only 'neomu', expression becomes monotonous. Being allowed to use it and it being fine to use only that are different."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "어르신이 스스로 배우려는 마음을 가지는 것이 가장 중요하다.",
+      "어르신 교육과 함께 기계도 쓰기 편하게 바꾸어야 한다.",
+      "무인 주문기는 불편하므로 모두 없애야 한다.",
+      "어르신을 위한 주문기를 따로 만들어 두어야 한다."
+     ],
+     "answer": 1,
+     "explain": "She says education is needed but 「교육만으로는 부족」, so machines must change too. She neither blames the elderly nor proposes removing or separating machines.",
+     "explain_ja": "教育は必要だが「교육만으로는 부족」なので機械も改めるべきだと言います。高齢者を責めず、撤去や専用機も提案していません。",
+     "explain_zh": "她认为需要教育但「교육만으로는 부족」，机器也须改进；并未责怪老人，也没主张撤除或另设机器。",
+     "explain_ko": "교육은 필요하지만 「교육만으로는 부족」하니 기계도 바꾸어야 한다는 것입니다. 기계를 없애거나 따로 만들자는 말은 없습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "요즘 무인 주문기 앞에서 한참 서 계시는 어르신을 자주 봅니다. 이를 두고 배우지 않으려 한다고 말하는 분도 있는데, 저는 그렇게 보지 않습니다. 화면의 글씨는 작고, 시간 안에 누르지 않으면 처음으로 돌아가 버립니다. 뒤에 줄이라도 서 있으면 누구라도 손이 떨리지요. 교육은 필요합니다. 실제로 제가 일하는 센터에서는 연습용 기계를 두고 반복해서 눌러 보게 하는데 효과가 좋습니다. 하지만 교육만으로는 부족합니다. 기계를 만드는 쪽에서 글씨를 키우고, 기다리는 시간을 늘리고, 직원을 부르는 단추를 눈에 띄게 두어야 합니다. 나이 든 사람이 편한 기계는 결국 모두에게 편한 기계입니다."
+      }
+     ],
+     "k": "W: These days I often see elderly people standing a long while before kiosks. Some say they don't want to learn, but I don't see it that way. The letters are small, and if you don't press in time it returns to the start. With a line behind, anyone's hands would shake. Education is needed. In fact, at the center where I work we keep practice machines and have people press repeatedly, with good results. But education alone isn't enough. Makers must enlarge the letters, extend the waiting time and place a staff-call button where it's noticeable. A machine comfortable for older people is in the end comfortable for everyone."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "무인 주문기는 누를 때까지 화면이 계속 기다려 준다.",
+      "여자는 어르신들이 배우기 싫어한다고 생각한다.",
+      "센터의 연습용 기계를 이용한 교육은 효과를 보고 있다.",
+      "직원을 부르는 단추는 이미 잘 보이는 곳에 있다."
+     ],
+     "answer": 2,
+     "explain": "「연습용 기계를 두고 … 효과가 좋습니다」 matches. The screen resets if not pressed in time, she rejects the idea that they refuse to learn, and the button should be made visible.",
+     "explain_ja": "「연습용 기계」を使った教育は「효과가 좋습니다」と述べています。画面は時間内に押さないと戻り、呼び出しボタンは目立つ場所に置くべきだと言っています。",
+     "explain_zh": "她说用练习机的教育「효과가 좋습니다」。超时画面会回到开头，她不认为老人不愿学，呼叫按钮应改到醒目处。",
+     "explain_ko": "연습용 기계를 둔 교육이 「효과가 좋」다고 합니다. 화면은 시간이 지나면 처음으로 돌아가고, 여자는 배우기 싫어한다고 보지 않으며, 단추는 눈에 띄게 두어야 한다고 합니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "요즘 무인 주문기 앞에서 한참 서 계시는 어르신을 자주 봅니다. 이를 두고 배우지 않으려 한다고 말하는 분도 있는데, 저는 그렇게 보지 않습니다. 화면의 글씨는 작고, 시간 안에 누르지 않으면 처음으로 돌아가 버립니다. 뒤에 줄이라도 서 있으면 누구라도 손이 떨리지요. 교육은 필요합니다. 실제로 제가 일하는 센터에서는 연습용 기계를 두고 반복해서 눌러 보게 하는데 효과가 좋습니다. 하지만 교육만으로는 부족합니다. 기계를 만드는 쪽에서 글씨를 키우고, 기다리는 시간을 늘리고, 직원을 부르는 단추를 눈에 띄게 두어야 합니다. 나이 든 사람이 편한 기계는 결국 모두에게 편한 기계입니다."
+      }
+     ],
+     "k": "W: These days I often see elderly people standing a long while before kiosks. Some say they don't want to learn, but I don't see it that way. The letters are small, and if you don't press in time it returns to the start. With a line behind, anyone's hands would shake. Education is needed. In fact, at the center where I work we keep practice machines and have people press repeatedly, with good results. But education alone isn't enough. Makers must enlarge the letters, extend the waiting time and place a staff-call button where it's noticeable. A machine comfortable for older people is in the end comfortable for everyone."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "읽기",
+   "group": "read",
+   "passages": [
+    {
+     "text": "말은 소리만 바뀌는 것이 아니라 뜻도 바뀐다. '어리다'는 오래전에는 '어리석다'는 뜻이었지만 지금은 나이가 적다는 뜻으로 쓰인다. '어여쁘다'도 옛글에서는 '불쌍하다'는 뜻으로 쓰였다. 그래서 옛글을 읽을 때 오늘날의 뜻만 떠올리면 (　　). 백성을 불쌍히 여긴다고 쓴 대목을 예쁘게 여긴다는 말로 받아들일 수 있기 때문이다. 이럴 때에는 그 낱말이 쓰인 시대의 다른 글을 함께 찾아보는 것이 좋다. 뜻이 달라진 과정을 따라가다 보면, 늘 쓰던 말도 처음부터 지금과 같은 모습은 아니었다는 사실을 깨닫게 된다. 우리가 오늘 쓰는 말 역시 먼 훗날의 사람들에게는 낯설게 읽힐지 모른다.",
+     "k": "Words change not only in sound but also in meaning. Long ago 'eorida' meant 'to be foolish', but now it means 'to be young'. 'Eoyeoppeuda' (now 'pretty') was likewise used in old writings to mean 'pitiable'. So if you think only of today's meanings when reading old writings, (　　). That is because you may take a passage saying that someone pities the people to mean that they find them pretty. In such cases it is good to look up other writings from the period when the word was used. As you follow how a meaning changed, you realize that even words you always use did not have their present form from the start. The words we use today may also read strangely to people in the distant future."
+    },
+    {
+     "text": "세계에서 생산되는 식량은 모든 사람을 먹이기에 부족하지 않다는 분석이 있다. 그런데도 한쪽에서는 굶주리는 사람이 있고 다른 쪽에서는 먹을 수 있는 음식이 버려진다. 저장 시설이 모자라 수확한 곡식이 상하기도 하고, 유통 기한이 얼마 남지 않았다는 이유로 가게에서 치워지기도 한다. 식당이나 가정에서 남겨 버리는 음식도 적지 않다. 이렇게 보면 식량 문제는 (　　) 문제이기도 하다. 생산량을 늘리는 기술도 필요하지만, 이미 있는 식량이 필요한 사람에게 제때 닿게 하는 길을 함께 찾아야 한다.",
+     "k": "Some analyses hold that the food produced in the world is not insufficient to feed everyone. Yet on one side people go hungry and on the other edible food is thrown away. Harvested grain spoils for lack of storage, and goods are removed from shops because little time remains before the sell-by date. Much food is also left over and thrown away in restaurants and homes. Seen this way, the food problem is also a problem of (　　). Technology to raise output is needed, but we must also find ways for existing food to reach those who need it in time."
+    },
+    {
+     "text": "옛집의 처마는 지붕이 벽 바깥으로 길게 나온 부분이다. 비가 벽에 들이치는 것을 막아 주는데, 하는 일은 그뿐이 아니다. 해가 높이 뜨는 여름에는 처마가 햇빛을 가려 방 안이 덜 더워진다. 반대로 해가 낮게 뜨는 겨울에는 햇빛이 처마 밑으로 방 깊숙이 들어온다. 즉 처마의 길이는 (　　) 정해진 것이다. 기계의 힘을 빌리지 않고도 계절에 맞춰 집 안의 온도를 조절한 셈이니, 에너지를 아껴야 하는 오늘날의 건축에도 참고할 만하다. 옛것이라고 해서 모두 불편하기만 한 것은 아니다.",
+     "k": "The eaves of an old house are the part where the roof extends far beyond the walls. They keep rain from hitting the walls, but that is not all. In summer, when the sun is high, the eaves block sunlight so rooms heat up less. In winter, when the sun is low, sunlight enters deep into the room beneath them. In other words, the length of the eaves was set (　　). They regulated indoor temperature by season without machines, so they are worth consulting in today's architecture, which must save energy. Not everything old is merely inconvenient."
+    },
+    {
+     "text": "나이가 들면 새로운 것을 배우기 어렵다는 생각이 널리 퍼져 있다. 물론 외우는 속도가 젊을 때만 못한 것은 사실이다. 하지만 살면서 쌓은 경험은 새 지식을 이해하는 데 든든한 바탕이 된다. 예순이 넘어 글쓰기를 시작한 사람이 깊이 있는 글을 내놓는 것도 그래서일 것이다. 문제는 능력보다 (　　) 데 있다. 이 나이에 무엇을 하겠느냐며 스스로 문을 닫으면 배울 기회는 오지 않는다. 늦었다고 생각하는 마음부터 내려놓아야 한다. 작은 목표를 정해 하나씩 이루어 가다 보면 자신감도 따라붙기 마련이다.",
+     "k": "The idea that learning new things is hard as you age is widespread. It is true that memorizing speed is not what it was when young. But experience accumulated through life is a solid foundation for understanding new knowledge. That is probably why people who take up writing after sixty produce works of depth. The problem lies less in ability than in (　　). If you close the door yourself, asking what you could do at this age, the chance to learn will not come. You must first let go of the feeling that it is too late. As you set small goals and reach them one by one, confidence naturally follows."
+    },
+    {
+     "text": "근무 시간이 줄면 소득도 함께 줄까 봐 걱정하는 사람이 있다. ( ㉠ ) 특히 일한 시간만큼 돈을 받는 사람에게는 생활비가 걸려 있어 가볍게 넘길 문제가 아니다. ( ㉡ ) 시간당 받는 돈이 그대로라면 한 달 수입이 줄 수밖에 없기 때문이다. ( ㉢ ) 따라서 근무 시간을 줄이는 정책을 펼 때에는 이들의 생활을 어떻게 보장할지를 함께 논의해야 한다. ( ㉣ ) 그러지 않으면 여가가 늘어도 쓸 돈이 없어 삶이 나아졌다고 말하기 어렵다. 시간과 소득을 함께 살펴야 하는 까닭이다.",
+     "k": "Some worry that if working hours fall, income will fall too. ( ㉠ ) Especially for those paid by the hour worked, it is no light matter, since living expenses are at stake. ( ㉡ ) If the hourly rate stays the same, monthly income is bound to drop. ( ㉢ ) So policies cutting working hours must also discuss how to guarantee these people's livelihoods. ( ㉣ ) Otherwise, even with more leisure there would be no money to spend, and it would be hard to say life had improved. That is why time and income must be considered together."
+    },
+    {
+     "text": "벼는 더위에 강한 작물로 알려져 있다. ( ㉠ ) 그러나 꽃이 피는 시기에 지나치게 높은 기온이 이어지면 낟알이 제대로 여물지 않는다. 실제로 여름 더위가 길어지면서 쌀의 품질이 떨어졌다는 농가도 나오고 있다. 이 때문에 연구자들은 높은 온도를 잘 견디는 품종을 개발하는 데 힘을 쏟고 있다. ( ㉡ ) 여러 해에 걸쳐 시험 재배를 하며 맛과 수확량까지 따져야 하기 때문이다. ( ㉢ ) 그래서 기후가 더 나빠지기 전에 연구에 속도를 내야 한다는 목소리가 높다. ( ㉣ )",
+     "k": "Rice is known as a heat-resistant crop. ( ㉠ ) However, if excessively high temperatures continue during flowering, the grains do not ripen properly. Indeed, some farms report that rice quality has fallen as summer heat lasts longer. For this reason researchers are striving to develop varieties that withstand heat. ( ㉡ ) That is because trial cultivation over several years must weigh taste and yield as well. ( ㉢ ) So many say research must be sped up before the climate worsens further. ( ㉣ )"
+    },
+    {
+     "text": "목수 일을 배운 지 석 달째 되던 날, 처음으로 창틀 하나를 혼자 맡았다. 하루 종일 매달려 겨우 끼워 넣었는데, 다음 날 가 보니 창문이 끝까지 닫히지 않았다. 나는 혼날 각오를 하고 스승을 찾아갔다. 스승은 말없이 창틀을 빼더니 오래된 자를 건네며 같이 다시 재 보자고 하셨다. 한쪽 모서리가 삼 밀리미터 벗어나 있었다. \"나도 첫 창틀은 세 번 뜯었다.\" 지나가는 말처럼 던지신 그 한마디에 나는 얼른 고개를 숙이고 자를 고쳐 잡았다. 코끝이 시큰해졌기 때문이다. 그날 창문이 소리 없이 닫히는 것을 보고서야 우리는 늦은 점심을 먹으러 갔다.",
+     "k": "On the day that marked my third month of learning carpentry, I was given a window frame to do on my own for the first time. I worked on it all day and barely managed to fit it in, but when I went back the next day the window would not close all the way. I went to my master, prepared to be scolded. Without a word, my master took the frame out, handed me an old ruler and suggested we measure it again together. One corner was off by three millimeters. \"I tore out my first window frame three times, too.\" At that remark, tossed out as if in passing, I quickly lowered my head and took a fresh grip on the ruler, because I felt tears coming. Only after we saw the window close without a sound that day did we go for a late lunch."
+    },
+    {
+     "text": "새 아파트 단지를 지을 때 흔히 높이와 가구 수부터 따진다. 같은 땅에 집을 많이 지을수록 이익이 커지기 때문이다. 그러나 사람은 집 안에서만 살지 않는다. 문을 나서서 버스를 타러 가는 길, 아이가 뛰노는 빈터, 이웃과 잠깐 인사를 나누는 벤치가 모두 사는 곳의 일부이다. 동과 동 사이가 지나치게 좁으면 낮에도 햇볕이 들지 않고 바람길이 막힌다. 그런 곳에서는 사람들이 바깥에 머물 이유가 없어 서로 마주칠 일도 줄어든다. 좋은 주거 공간은 집의 넓이만으로 정해지지 않는다. 설계 단계에서부터 집 밖의 시간을 함께 그려야 한다.",
+     "k": "When building new apartment complexes, height and number of households are often considered first, because more homes on the same land means more profit. But people do not live only inside their homes. The path from the door to the bus, the open lot where a child plays, the bench where neighbors briefly greet each other are all part of where we live. If buildings are too close together, sunlight does not enter even by day and the wind's path is blocked. In such places people have no reason to stay outside and meet each other less. A good living space is not determined by the size of the home alone. From the design stage, time spent outside the home must be imagined too."
+    },
+    {
+     "text": "퇴근한 뒤에도 업무 연락을 받는 직장인이 적지 않다. 답장을 당장 하지 않아도 된다는 말을 듣더라도, 알림이 울리면 하던 일을 멈추고 화면부터 들여다보게 된다. 이 때문에 몇몇 나라에서는 근무 시간 외의 연락에 응답하지 않을 권리를 법으로 (　　). 우리나라의 일부 회사도 밤 시간에는 메신저 알림이 가지 않도록 하는 제도를 두고 있다. 그러나 해외 거래처를 상대하거나 긴급한 고장을 처리하는 부서처럼 한꺼번에 막기 어려운 경우도 있다. 그러므로 모든 연락을 금지하기보다는 어떤 일이 긴급한지, 그때 누가 맡을지, 그 시간을 어떻게 보상할지를 미리 정해 두는 편이 현실적이다. 쉬는 시간은 선의에만 맡겨서는 지켜지기 어렵다.",
+     "k": "Quite a few workers receive work messages even after leaving. Even if told they need not reply at once, when an alert sounds they stop what they are doing and look at the screen first. For this reason some countries (　　) by law the right not to respond to contact outside working hours. Some companies in Korea also have systems preventing messenger alerts at night. But there are cases hard to block all at once, such as departments dealing with overseas clients or handling urgent breakdowns. So rather than banning all contact, it is more realistic to decide in advance what counts as urgent, who takes it then, and how that time is compensated. Rest time is hard to protect if left only to good will."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n날마다 밤늦게까지 일하며 건강을 해치(　　) 차라리 월급이 조금 적은 직장으로 옮기겠다.",
+     "options": [
+      "기는커녕",
+      "느니",
+      "다시피",
+      "고서야"
+     ],
+     "answer": 1,
+     "explain": "「-느니 (차라리)」 rejects the first choice in favor of the second (「옮기겠다」). 「-기는커녕」 means 'far from', 「-다시피」 'as' or 'practically', and 「-고서야」 'only after'.",
+     "explain_ja": "「-느니 (차라리)」は前の選択を退けて後の選択を取る表現です。「-기는커녕」は「〜するどころか」、「-다시피」は「〜のとおり・ほとんど〜するように」、「-고서야」は「〜してはじめて」です。",
+     "explain_zh": "「-느니 (차라리)」表示与其前者，宁可选择后者。「-기는커녕」意为“别说……反而”，「-다시피」意为“正如、几乎等于”，「-고서야」意为“只有……之后才”。",
+     "explain_ko": "「-느니 (차라리)」는 앞의 일보다 뒤의 일이 낫다고 고를 때 씁니다. 「-기는커녕」은 앞의 일은 말할 것도 없다는 뜻, 「-다시피」는 '-는 바와 같이'나 '거의 그렇게', 「-고서야」는 '-ㄴ 뒤에야'라는 뜻입니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n내년에는 비가 적게 내릴 것으로 보여 밀 생산량이 올해보다 크게 (　　).",
+     "options": [
+      "줄어들기 일쑤였다",
+      "줄어들 리가 없다",
+      "줄어들 뻔했다",
+      "줄어들 전망이다"
+     ],
+     "answer": 3,
+     "explain": "A forecast for next year takes 「-(으)ㄹ 전망이다」. 「-기 일쑤였다」 is a repeated past habit, 「-(으)ㄹ 리가 없다」 contradicts the cause, and 「-(으)ㄹ 뻔했다」 means it did not happen.",
+     "explain_ja": "来年の予測には「-(으)ㄹ 전망이다」を使います。「-기 일쑤였다」は過去の反復、「-(으)ㄹ 리가 없다」は原因と矛盾し、「-(으)ㄹ 뻔했다」は実際には起きなかったことを表します。",
+     "explain_zh": "对明年的预测用「-(으)ㄹ 전망이다」。「-기 일쑤였다」指过去经常发生，「-(으)ㄹ 리가 없다」与原因矛盾，「-(으)ㄹ 뻔했다」表示实际没发生。",
+     "explain_ko": "내년 일을 내다볼 때는 「-(으)ㄹ 전망이다」를 씁니다. 「-기 일쑤였다」는 지난날의 잦은 일, 「-(으)ㄹ 리가 없다」는 앞 내용과 반대, 「-(으)ㄹ 뻔했다」는 일어나지 않은 일입니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n새로 지은 주민 회관은 채광이 (　　) 단열도 잘되어 난방비가 적게 든다.",
+     "options": [
+      "좋을뿐더러",
+      "좋을지라도",
+      "좋은 반면에",
+      "좋을까 봐"
+     ],
+     "answer": 0,
+     "explain": "Two merits are added together, so 「-(으)ㄹ뿐더러」 (not only … but also) fits. 「-(으)ㄹ지라도」 and 「-(으)ㄴ 반면에」 set up a contrast, and 「-(으)ㄹ까 봐」 expresses worry.",
+     "explain_ja": "二つの長所を重ねるので「-(으)ㄹ뿐더러」が合います。「-(으)ㄹ지라도」「-(으)ㄴ 반면에」は対比、「-(으)ㄹ까 봐」は心配を表します。",
+     "explain_zh": "两个优点并列递进，应用「-(으)ㄹ뿐더러」。「-(으)ㄹ지라도」「-(으)ㄴ 반면에」表对比，「-(으)ㄹ까 봐」表担心。",
+     "explain_ko": "좋은 점 두 가지를 더해 말하므로 「-(으)ㄹ뿐더러」가 맞습니다. 「-(으)ㄹ지라도」와 「-(으)ㄴ 반면에」는 반대되는 내용을, 「-(으)ㄹ까 봐」는 걱정을 나타냅니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n할머니는 젊은 사람들의 줄임말을 하도 못 알아들어 【답답하다 못해】 화가 날 지경이라고 하셨다.",
+     "options": [
+      "답답하지 않아서",
+      "답답해할 새도 없이",
+      "답답한 정도를 넘어",
+      "답답한 척하다가"
+     ],
+     "answer": 2,
+     "explain": "「-다 못해」 means a state goes so far that it turns into something beyond it.",
+     "explain_ja": "「-다 못해」は程度が極まって、それを超えるという意味です。",
+     "explain_zh": "「-다 못해」表示程度达到极点甚至超出。",
+     "explain_ko": "「-다 못해」는 어떤 상태가 아주 심해져 그 정도를 넘어선다는 뜻입니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n이번에 발표된 대책은 문제를 【지적하는 데 그쳤다】.",
+     "options": [
+      "지적하기만 했을 뿐이다",
+      "지적조차 하지 않았다",
+      "지적할 수도 없었다",
+      "지적하고도 남았다"
+     ],
+     "answer": 0,
+     "explain": "「-는 데 그치다」 means going no further than that, i.e. only pointing out the problem.",
+     "explain_ja": "「-는 데 그치다」はそれ以上は進まず、指摘しただけという意味です。",
+     "explain_zh": "「-는 데 그치다」表示仅止于此，即只是指出了问题。",
+     "explain_ko": "「-는 데 그치다」는 그 이상 나아가지 못했다는 뜻이므로 지적만 했다는 말입니다."
+    },
+    {
+     "q": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.\n'저녁 있는 삶' 확산… 문화 강좌에 직장인 몰려",
+     "options": [
+      "문화 강좌가 늘어나면서 직장인들의 퇴근이 빨라졌다.",
+      "직장인들이 저녁 근무 때문에 문화 강좌를 그만두고 있다.",
+      "직장인을 위한 문화 강좌가 사라지면서 불만이 커졌다.",
+      "퇴근 후 여유가 생긴 직장인들이 문화 강좌를 많이 찾는다."
+     ],
+     "answer": 3,
+     "explain": "「저녁 있는 삶」 means having free evenings after work, and 「몰려」 means many are flocking to classes.",
+     "explain_ja": "「저녁 있는 삶」は退勤後に自分の時間がある生活、「몰려」は人が集まることです。",
+     "explain_zh": "「저녁 있는 삶」指下班后有闲暇的生活，「몰려」指蜂拥而至。",
+     "explain_ko": "「저녁 있는 삶」은 퇴근 뒤에 여유가 있는 생활을, 「몰려」는 많은 사람이 모이는 것을 뜻합니다."
+    },
+    {
+     "q": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.\n폭염에 배추는 '금값'… 식당 김치 인심도 '뚝'",
+     "options": [
+      "더위로 입맛을 잃어 식당에서 김치를 찾는 손님이 크게 줄었다.",
+      "배춧값이 크게 내려 식당들이 김치를 전보다 넉넉히 내놓는다.",
+      "더위로 배춧값이 많이 올라 식당들이 김치를 넉넉히 주지 않는다.",
+      "배추가 잘 팔리지 않아 농가가 식당에 김치를 무료로 보내고 있다."
+     ],
+     "answer": 2,
+     "explain": "「금값」 (the price of gold) means cabbage has become very expensive, and 「인심도 '뚝'」 means restaurants' generosity with kimchi has dropped off sharply. The cause is the heat wave (「폭염」).",
+     "explain_ja": "「금값」は金のように高い値段になったこと、「인심도 '뚝'」は食堂がキムチを気前よく出さなくなったことを表します。原因は猛暑（「폭염」）です。",
+     "explain_zh": "「금값」指白菜贵得像金子一样，「인심도 '뚝'」指餐馆给泡菜不再像以前那样大方。原因是酷暑（「폭염」）。",
+     "explain_ko": "「금값」은 배춧값이 금처럼 비싸졌다는 뜻이고, 「인심도 '뚝'」은 식당이 김치를 전처럼 넉넉히 주지 않게 되었다는 뜻입니다. 그 원인은 「폭염」, 즉 심한 더위입니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "옛사람의 발음을 그대로 따라 하게 된다",
+      "글쓴이의 뜻을 엉뚱하게 이해할 수 있다",
+      "글을 읽는 속도가 눈에 띄게 느려진다",
+      "요즘 쓰는 말의 뜻까지 잊어버리기 쉽다"
+     ],
+     "answer": 1,
+     "explain": "The next sentence gives the reason: a passage about pitying the people may be taken to mean finding them pretty. That is a misunderstanding of what the writer meant; pronunciation and reading speed are not discussed.",
+     "explain_ja": "次の文で、民を「불쌍히 여긴다」という箇所を「예쁘게 여긴다」と受け取りかねないと理由を述べています。つまり書き手の意図を取り違えるということで、発音や読む速さの話ではありません。",
+     "explain_zh": "后句说明原因：写着「불쌍히 여긴다」（怜悯）的地方可能被理解成「예쁘게 여긴다」（觉得漂亮），也就是误解作者的意思。文中没有谈到发音或阅读速度。",
+     "explain_ko": "뒤 문장에서 「불쌍히 여긴다」고 쓴 대목을 「예쁘게 여긴다」는 말로 받아들일 수 있다고 까닭을 밝히므로, 글쓴이의 뜻을 잘못 이해한다는 말이 맞습니다. 발음이나 읽는 속도는 다루지 않습니다.",
+     "passage": 0
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "어떤 곡식이 맛이 좋으냐 하는 취향의",
+      "얼마나 비싼 값을 받느냐 하는 이익의",
+      "누가 가장 먼저 심기 시작했느냐 하는 역사의",
+      "얼마나 만드느냐보다 어떻게 나누느냐의"
+     ],
+     "answer": 3,
+     "explain": "The passage says output is not short but food does not reach people, and the last sentence stresses getting existing food to them: distribution rather than quantity.",
+     "explain_ja": "生産は足りないわけではないのに届いていないという内容で、最後の文も必要な人に届ける道を強調しています。量より分配の問題です。",
+     "explain_zh": "文章指出产量并非不足而是送不到人手中，末句强调让现有粮食送达，即重在分配而非产量。",
+     "explain_ko": "식량이 모자라지 않는데도 버려지고 닿지 않는다는 내용이므로, 마지막 문장처럼 나누는 방법이 문제라는 말이 맞습니다.",
+     "passage": 1
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "계절마다 달라지는 해의 높이를 고려해",
+      "집주인의 재산이 많고 적음에 맞추어",
+      "지붕을 되도록 화려하게 보이게 하려고",
+      "마당에 비가 고이지 않게 하는 데 초점을 두어"
+     ],
+     "answer": 0,
+     "explain": "The preceding sentences contrast the high summer sun and low winter sun, so the length was set with the sun's height in mind.",
+     "explain_ja": "直前で夏の高い太陽と冬の低い太陽を対比しているので、太陽の高さを考えて決めたことになります。",
+     "explain_zh": "前文对比夏季高、冬季低的太阳，可见檐长是考虑太阳高度而定的。",
+     "explain_ko": "앞에서 여름의 높은 해와 겨울의 낮은 해를 견주었으므로, 해의 높이를 고려해 길이를 정했다는 말이 맞습니다.",
+     "passage": 2
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "젊은 사람보다 많이 외우려고 하는",
+      "지난 경험을 지나치게 많이 떠올리는",
+      "시작해 보기도 전에 포기하는",
+      "글쓰기처럼 어려운 일에만 도전하는"
+     ],
+     "answer": 2,
+     "explain": "The next sentence describes people who close the door themselves before trying, so giving up before starting is meant.",
+     "explain_ja": "次の文で、試す前に自ら扉を閉ざす人を述べているので、始める前に諦めることが問題です。",
+     "explain_zh": "下一句说自己关上门的人，即问题在于还没开始就放弃。",
+     "explain_ko": "뒤에서 「스스로 문을 닫으면」이라고 했으므로 시작하기도 전에 포기하는 것이 문제라는 말입니다.",
+     "passage": 3
+    },
+    {
+     "q": "다음 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.\n실제로 이들 중 일부는 부족한 수입을 메우려고 일자리를 하나 더 구하기도 한다.",
+     "options": [
+      "㉠",
+      "㉡",
+      "㉢",
+      "㉣"
+     ],
+     "answer": 2,
+     "explain": "「이들」 are the hourly workers and 「부족한 수입」 refers to the drop explained just before; 「따라서」 then draws the policy conclusion.",
+     "explain_ja": "「이들」は時給で働く人、「부족한 수입」は直前で説明した収入減を指します。その後「따라서」で政策の結論になります。",
+     "explain_zh": "「이들」指按时计薪者，「부족한 수입」指前句所说的收入减少，之后由「따라서」引出政策结论。",
+     "explain_ko": "「이들」은 시간만큼 돈을 받는 사람이고 「부족한 수입」은 바로 앞에서 설명한 수입 감소입니다. 뒤의 「따라서」가 결론을 이끕니다.",
+     "passage": 4
+    },
+    {
+     "q": "다음 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.\n하지만 새 품종 하나가 농가에 보급되기까지는 보통 오랜 시간이 걸린다.",
+     "options": [
+      "㉠",
+      "㉡",
+      "㉢",
+      "㉣"
+     ],
+     "answer": 1,
+     "explain": "「하지만 새 품종」 follows the mention of developing varieties, and the next sentence 「여러 해에 걸쳐」 explains why it takes long.",
+     "explain_ja": "品種開発の話を受けて「하지만 새 품종」が続き、次の「여러 해에 걸쳐」が時間がかかる理由を説明します。",
+     "explain_zh": "该句承接品种研发，下一句「여러 해에 걸쳐」解释为何耗时很久。",
+     "explain_ko": "품종 개발 이야기를 「하지만 새 품종」으로 이어받고, 뒤의 「여러 해에 걸쳐」가 오래 걸리는 까닭을 설명합니다.",
+     "passage": 5
+    },
+    {
+     "q": "스승의 말을 들었을 때 '나'의 심정으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "억울하고 답답하다",
+      "고맙고 마음이 놓인다",
+      "지루하고 귀찮다",
+      "부럽고 샘이 난다"
+     ],
+     "answer": 1,
+     "explain": "The writer expected a scolding, but the master said 「나도 첫 창틀은 세 번 뜯었다」, and the writer's nose stung with held-back tears (「코끝이 시큰해졌기 때문」). That is gratitude and relief at being comforted, not a sense of injustice.",
+     "explain_ja": "叱られる覚悟をしていたのに、師匠は「나도 첫 창틀은 세 번 뜯었다」と言ってくれました。「코끝이 시큰해졌기 때문」は涙が出そうになったということで、慰められて有り難く、ほっとした気持ちです。悔しさではありません。",
+     "explain_zh": "“我”本来做好了挨骂的准备，师傅却说「나도 첫 창틀은 세 번 뜯었다」。「코끝이 시큰해졌기 때문」指鼻子发酸、差点落泪，是受到安慰后的感激和安心，而不是委屈。",
+     "explain_ko": "혼날 각오를 했는데 스승은 「나도 첫 창틀은 세 번 뜯었다」고 했습니다. 「코끝이 시큰해졌기 때문」이라는 말에서 위로를 받아 고맙고 안심한 마음이 드러납니다. 억울한 마음은 아닙니다.",
+     "passage": 6
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "'나'가 처음 만든 창틀은 치수가 조금 맞지 않았다.",
+      "스승은 창틀을 보자마자 '나'를 크게 꾸짖었다.",
+      "스승은 자신의 첫 창틀을 한 번에 완성했다고 말했다.",
+      "두 사람은 점심을 먹고 나서 창틀을 다시 손보았다."
+     ],
+     "answer": 0,
+     "explain": "「한쪽 모서리가 삼 밀리미터 벗어나 있었다」 matches. The master did not scold but measured again together, had redone the first frame three times, and lunch came after the window was fixed.",
+     "explain_ja": "「한쪽 모서리가 삼 밀리미터 벗어나 있었다」と一致します。師匠は叱らずに一緒に測り直し、自分の最初の窓枠は三度やり直したと言いました。昼食は窓を直した後です。",
+     "explain_zh": "与「한쪽 모서리가 삼 밀리미터 벗어나 있었다」一致。师傅没有责骂，而是一起重新测量，还说自己的第一个窗框拆了三次。午饭是在修好窗户之后才吃的。",
+     "explain_ko": "「한쪽 모서리가 삼 밀리미터 벗어나 있었다」고 합니다. 스승은 꾸짖지 않고 함께 다시 쟀으며, 자신도 첫 창틀을 세 번 뜯었다고 했습니다. 점심은 창문을 고친 뒤에 먹었습니다.",
+     "passage": 6
+    },
+    {
+     "q": "이 글의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "같은 땅에 되도록 많은 집을 짓는 것이 가장 효율적이다.",
+      "좋은 집을 만들려면 무엇보다 실내를 넓혀야 한다.",
+      "아파트는 높게 짓지 말고 모두 낮게 지어야 한다.",
+      "주거 공간을 설계할 때에는 집 바깥의 생활도 고려해야 한다."
+     ],
+     "answer": 3,
+     "explain": "The last sentence 「집 밖의 시간을 함께 그려야 한다」 gives the main point. Low-rise construction is not argued.",
+     "explain_ja": "最後の「집 밖의 시간을 함께 그려야 한다」が中心です。低層にせよとは主張していません。",
+     "explain_zh": "末句「집 밖의 시간을 함께 그려야 한다」是中心思想，文中并未主张一律建低层。",
+     "explain_ko": "마지막의 「집 밖의 시간을 함께 그려야 한다」가 중심 생각입니다. 모두 낮게 지어야 한다는 주장은 없습니다.",
+     "passage": 7
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "가구 수를 늘려도 짓는 쪽의 이익은 달라지지 않는다.",
+      "벤치와 빈터는 사는 곳의 일부라고 보기 어렵다.",
+      "건물 사이가 너무 좁으면 바람이 잘 통하지 않는다.",
+      "건물 사이가 좁으면 이웃끼리 더 자주 마주친다."
+     ],
+     "answer": 2,
+     "explain": "「바람길이 막힌다」 matches. More households mean more profit, benches and lots are part of where we live, and narrow gaps reduce encounters.",
+     "explain_ja": "「바람길이 막힌다」と一致します。戸数が多いほど利益が増え、ベンチや空き地も住まいの一部で、間隔が狭いと出会いは減ります。",
+     "explain_zh": "与「바람길이 막힌다」一致。户数越多利润越大，长椅和空地是居住场所的一部分，楼距过窄反而减少相遇。",
+     "explain_ko": "「바람길이 막힌다」고 했습니다. 가구가 많을수록 이익이 커지고, 벤치와 빈터도 사는 곳의 일부이며, 좁으면 마주칠 일이 줄어듭니다.",
+     "passage": 7
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "미루고 있다",
+      "빼앗고 있다",
+      "감추고 있다",
+      "보장하고 있다"
+     ],
+     "answer": 3,
+     "explain": "To protect workers from after-hours contact, countries guarantee the right by law.",
+     "explain_ja": "時間外の連絡から守るため、法律で権利を「保障している」が合います。",
+     "explain_zh": "为使员工免受下班后联络之扰，应是以法律“保障”该权利。",
+     "explain_ko": "퇴근 뒤 연락 문제를 막으려는 것이므로 응답하지 않을 권리를 법으로 보장한다는 말이 맞습니다.",
+     "passage": 8
+    },
+    {
+     "q": "이 글의 주제로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "퇴근 후 업무 연락을 줄이기 위한 현실적인 방안",
+      "해외 거래처와 연락할 때 지켜야 하는 예절",
+      "메신저 알림이 업무 속도에 주는 좋은 영향",
+      "긴급한 고장을 빠르게 고치는 기술의 발전"
+     ],
+     "answer": 0,
+     "explain": "The text raises the problem of after-hours contact and ends by proposing realistic rules (urgency, person in charge, compensation).",
+     "explain_ja": "時間外連絡の問題を示し、緊急の基準・担当・補償を決めるという現実的な方法を提案しています。",
+     "explain_zh": "文章提出下班后联络问题，并建议事先确定紧急标准、负责人和补偿等现实办法。",
+     "explain_ko": "퇴근 뒤 연락 문제를 말하고, 긴급한 일·담당자·보상을 미리 정하자는 현실적인 방법을 제안합니다.",
+     "passage": 8
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "답장을 안 해도 된다고 하면 직장인은 마음 편히 쉰다.",
+      "긴급한 일을 맡는 부서는 연락을 한꺼번에 막기 어렵다.",
+      "우리나라의 회사에는 밤 알림을 막는 제도가 전혀 없다.",
+      "글쓴이는 근무 시간 외의 모든 연락을 금지해야 한다고 본다."
+     ],
+     "answer": 1,
+     "explain": "「긴급한 고장을 처리하는 부서처럼 한꺼번에 막기 어려운 경우」 matches. Alerts still make people stop and look at the screen, some companies have such systems, and the writer prefers rules to a total ban.",
+     "explain_ja": "「한꺼번에 막기 어려운 경우」として緊急対応の部署を挙げています。通知が鳴ると手を止めて画面を見てしまい、制度を持つ会社もあり、全面禁止には賛成していません。",
+     "explain_zh": "文中举处理紧急故障的部门为「한꺼번에 막기 어려운 경우」。提示音一响，人们就会停下手头的事先看屏幕，部分公司已有该制度，作者不主张全面禁止。",
+     "explain_ko": "「긴급한 고장을 처리하는 부서」는 한꺼번에 막기 어렵다고 합니다. 알림이 울리면 하던 일을 멈추게 되고, 일부 회사에는 제도가 있으며, 글쓴이는 전면 금지보다 규칙을 권합니다.",
+     "passage": 8
+    }
+   ]
+  }
+ ]
+}

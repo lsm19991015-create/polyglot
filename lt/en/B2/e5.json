@@ -1,0 +1,777 @@
+{
+ "n": 5,
+ "sections": [
+  {
+   "id": "lc",
+   "name": "Listening (LC)",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 포도밭에서 두 사람이 포도송이를 따서 바구니에 담고 있다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) Some bottles are being labeled."
+      },
+      {
+       "s": "M",
+       "t": "(B) Some grapes are being gathered into baskets."
+      },
+      {
+       "s": "M",
+       "t": "(C) Two people are planting young trees."
+      },
+      {
+       "s": "M",
+       "t": "(D) A basket is hanging on a wall."
+      }
+     ],
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 1,
+     "explain": "포도를 따서 바구니에 담고 있으므로 'Some grapes are being gathered into baskets.'가 정답입니다. 'A basket is hanging on a wall.'은 바구니는 나오지만 벽에 걸려 있지 않습니다."
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 넓은 들판에서 한 남자가 두 손에 조종기를 들고 있고, 그 위로 소형 드론이 떠 있다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "(A) A man is packing equipment into a case."
+      },
+      {
+       "s": "W",
+       "t": "(B) An airplane is parked on a runway."
+      },
+      {
+       "s": "W",
+       "t": "(C) A man is taking a picture with his phone."
+      },
+      {
+       "s": "W",
+       "t": "(D) A small aircraft is hovering above a field."
+      }
+     ],
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 3,
+     "explain": "드론이 들판 위에 떠 있으므로 'A small aircraft is hovering above a field.'가 정답입니다. 'A man is taking a picture with his phone.'은 손에 든 것이 휴대전화가 아니라 조종기라서 틀립니다."
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 오래된 건물 앞 비계 위에서 한 작업자가 돌 장식을 솔로 닦고 있다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) A worker is brushing a stone carving."
+      },
+      {
+       "s": "M",
+       "t": "(B) A worker is taking down a scaffold."
+      },
+      {
+       "s": "M",
+       "t": "(C) Some windows are being replaced."
+      },
+      {
+       "s": "M",
+       "t": "(D) A man is painting a wooden fence."
+      }
+     ],
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 0,
+     "explain": "작업자가 돌 장식을 솔질하고 있으므로 'A worker is brushing a stone carving.'이 정답입니다. 'A worker is taking down a scaffold.'는 작업자가 비계를 해체하는 것이 아니라 그 위에서 일하고 있어 틀립니다."
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "script": [
+      {
+       "s": "W",
+       "t": "When will the wine shipment reach the importer in Osaka?"
+      }
+     ],
+     "options": [
+      "In a refrigerated container.",
+      "Yes, it's a very important order.",
+      "Sometime in the second week of April.",
+      "It was an excellent year."
+     ],
+     "answer": 2,
+     "explain": "When 질문에 시점으로 답한 'Sometime in the second week of April.'이 정답입니다. 'In a refrigerated container.'는 운송 방법에 대한 답입니다."
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Isn't the drone's battery supposed to last twenty-five minutes?"
+      }
+     ],
+     "options": [
+      "Only when there's no wind.",
+      "They're twenty-five dollars each.",
+      "No, he arrived last.",
+      "The charger is dark gray."
+     ],
+     "answer": 0,
+     "explain": "25분 가야 하지 않느냐는 질문에 바람이 없을 때만 그렇다고 답한 'Only when there's no wind.'가 정답입니다. 'No, he arrived last.'는 last를 다른 뜻으로 이용한 함정입니다."
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Have you been paired with a mentor yet?"
+      }
+     ],
+     "options": [
+      "I ate a pear at lunch.",
+      "Yes, those colors go well together.",
+      "For about an hour each time.",
+      "I'm meeting someone from the finance group on Monday."
+     ],
+     "answer": 3,
+     "explain": "멘토가 정해졌느냐는 질문에 월요일에 재무팀 사람을 만난다고 답한 'I'm meeting someone from the finance group on Monday.'가 정답입니다. 'For about an hour each time.'은 시간 길이를 묻는 말에 대한 답입니다."
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Would you like to see a sample box before we order ten thousand?"
+      }
+     ],
+     "options": [
+      "The boxing match starts at eight.",
+      "I saw the ocean from there.",
+      "They're listed in alphabetical order.",
+      "Definitely. Could you bring one to my office?"
+     ],
+     "answer": 3,
+     "explain": "샘플을 보겠느냐는 제안에 가져다 달라고 답한 'Definitely. Could you bring one to my office?'가 정답입니다. 'They're listed in alphabetical order.'는 order를 '순서'라는 뜻으로 이용한 함정입니다."
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "script": [
+      {
+       "s": "W",
+       "t": "The stone for the east wall still hasn't been delivered."
+      }
+     ],
+     "options": [
+      "It's on the east side of town.",
+      "Then let's have the masons start on the window frames.",
+      "Yes, I delivered the speech.",
+      "About a stone's throw away."
+     ],
+     "answer": 1,
+     "explain": "자재가 안 왔다는 말에 다른 작업을 먼저 시키자고 제안한 'Then let's have the masons start on the window frames.'가 정답입니다. 'Yes, I delivered the speech.'는 deliver를 다른 뜻으로 이용한 함정입니다."
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Which distributor are the auditors visiting first?"
+      }
+     ],
+     "options": [
+      "On the first floor, I think.",
+      "They're staying for two days.",
+      "I believe the schedule starts with the southern one.",
+      "Yes, it's widely distributed."
+     ],
+     "answer": 2,
+     "explain": "Which distributor에 대해 남부 업체라고 지목한 'I believe the schedule starts with the southern one.'이 정답입니다. 'On the first floor, I think.'는 first를 반복했지만 장소를 말할 뿐입니다."
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Do you mind if I sit in on your session with the new trainee?"
+      }
+     ],
+     "options": [
+      "Let me ask whether they're comfortable with that.",
+      "He trained as a chef.",
+      "In Meeting Room B.",
+      "The seat by the door is broken."
+     ],
+     "answer": 0,
+     "explain": "참관해도 되느냐는 요청에 상대가 괜찮은지 물어보겠다고 한 'Let me ask whether they're comfortable with that.'이 정답입니다. 'In Meeting Room B.'는 장소를 말할 뿐 허락 여부에 답하지 않습니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the man most likely do next?",
+     "script": [
+      {
+       "s": "W",
+       "t": "Matteo, our buyer in Copenhagen wants the allergen information on the labels in Danish."
+      },
+      {
+       "s": "M",
+       "t": "The print shop already has the English file. Could we just add a sticker later?"
+      },
+      {
+       "s": "W",
+       "t": "The buyer says stickers often peel off in cold storage."
+      },
+      {
+       "s": "M",
+       "t": "Then I'll ask the print shop to hold the job until we have the translation."
+      }
+     ],
+     "k": "여자: 마테오, 코펜하겐 바이어가 라벨의 알레르기 정보를 덴마크어로 넣어 달라고 해요.\n남자: 인쇄소에는 이미 영어 파일이 가 있어요. 나중에 스티커만 붙이면 안 될까요?\n여자: 바이어 말로는 냉장 보관 중에 스티커가 자주 떨어진대요.\n남자: 그럼 번역본이 나올 때까지 작업을 보류해 달라고 인쇄소에 요청할게요.",
+     "options": [
+      "Order stickers for the finished bottles",
+      "Ask for a printing job to be delayed",
+      "Translate the label into Danish himself",
+      "Look for a buyer in another country"
+     ],
+     "answer": 1,
+     "explain": "번역이 나올 때까지 인쇄를 보류해 달라고 하겠다고 했으므로 'Ask for a printing job to be delayed'가 정답입니다. 'Order stickers for the finished bottles'는 스티커가 떨어진다는 이유로 받아들여지지 않은 방법입니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman plan to do tomorrow?",
+     "script": [
+      {
+       "s": "M",
+       "t": "Saoirse, how did yesterday's test flight go?"
+      },
+      {
+       "s": "W",
+       "t": "The camera worked well, but the drone drifted whenever it got close to the metal grain silos."
+      },
+      {
+       "s": "M",
+       "t": "That sounds like the compass being disturbed."
+      },
+      {
+       "s": "W",
+       "t": "I thought so too. Tomorrow I'll fly the same route, but thirty meters farther from them."
+      }
+     ],
+     "k": "남자: 시어셔, 어제 시험 비행은 어땠어요?\n여자: 카메라는 잘 작동했는데, 드론이 금속 곡물 저장탑에 가까워질 때마다 옆으로 밀렸어요.\n남자: 나침반이 방해를 받은 것 같네요.\n여자: 저도 그렇게 생각해요. 내일은 같은 경로를 저장탑에서 30미터 더 떨어져 비행할게요.",
+     "options": [
+      "Replace the camera on the drone",
+      "Test a new route over a different farm",
+      "Fly farther away from some structures",
+      "Have the compass repaired by the maker"
+     ],
+     "answer": 2,
+     "explain": "저장탑에서 더 떨어져 같은 경로를 비행하겠다고 했으므로 'Fly farther away from some structures'가 정답입니다. 'Test a new route over a different farm'은 같은 경로를 다시 비행한다고 했으므로 틀립니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman finally suggest?",
+     "script": [
+      {
+       "s": "M",
+       "t": "Rhea, I've been asked to mentor Anselm, but I'll be in the Dublin office for most of March."
+      },
+      {
+       "s": "W",
+       "t": "You could meet by video."
+      },
+      {
+       "s": "M",
+       "t": "I'd rather have the first few meetings in person."
+      },
+      {
+       "s": "W",
+       "t": "Then why not begin in April? The six months can start any time before summer."
+      }
+     ],
+     "k": "남자: 리아, 안셀름의 멘토를 맡아 달라는데, 3월 대부분을 더블린 사무실에서 보내요.\n여자: 화상으로 만나면 되잖아요.\n남자: 처음 몇 번은 직접 만나고 싶어요.\n여자: 그럼 4월에 시작하면 어때요? 6개월 과정은 여름 전이면 언제든 시작할 수 있어요.",
+     "options": [
+      "Holding the meetings by video",
+      "Starting the mentoring later",
+      "Finding a different mentor",
+      "Shortening the program"
+     ],
+     "answer": 1,
+     "explain": "직접 만나고 싶다는 말에 4월에 시작하자고 했으므로 'Starting the mentoring later'가 정답입니다. 'Holding the meetings by video'는 처음에 한 제안이고 남자가 선호하지 않았습니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy will the cost of the project increase?",
+     "script": [
+      {
+       "s": "W",
+       "t": "The city's preservation officer stopped by the old bank building this morning."
+      },
+      {
+       "s": "M",
+       "t": "Did she have any concerns?"
+      },
+      {
+       "s": "W",
+       "t": "She wants the replacement windows to be wood, like the originals, not aluminum."
+      },
+      {
+       "s": "M",
+       "t": "That'll add about six thousand dollars."
+      },
+      {
+       "s": "W",
+       "t": "I'll send the owner a revised estimate before we order anything."
+      }
+     ],
+     "k": "여자: 시의 문화재 담당관이 오늘 아침 옛 은행 건물에 들렀어요.\n남자: 지적 사항이 있었나요?\n여자: 교체 창문은 알루미늄이 아니라 원래처럼 나무로 해 달래요.\n남자: 그러면 약 6천 달러가 더 들겠네요.\n여자: 뭐든 주문하기 전에 건물주에게 수정 견적서를 보낼게요.",
+     "options": [
+      "More windows need to be replaced.",
+      "The original windows were damaged during work.",
+      "The owner has asked for a larger design.",
+      "A different window material is required."
+     ],
+     "answer": 3,
+     "explain": "알루미늄 대신 나무 창문을 써야 해서 비용이 늘므로 'A different window material is required.'가 정답입니다. 'More windows need to be replaced.'는 창문 수에 대한 언급이 없어 틀립니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat problem did shoppers have with the new box?",
+     "script": [
+      {
+       "s": "W",
+       "t": "We've shown the new light bulb box to shoppers. They liked the colors, but many couldn't tell how bright the bulb was."
+      },
+      {
+       "s": "M",
+       "t": "We printed the brightness on the side."
+      },
+      {
+       "s": "W",
+       "t": "That's the trouble. On a shelf, people see only the front."
+      },
+      {
+       "s": "M",
+       "t": "All right, let's move it to the front and test again."
+      }
+     ],
+     "k": "여자: 새 전구 상자를 소비자들에게 보여 줬어요. 색상은 좋아했지만 많은 사람이 전구가 얼마나 밝은지 알 수 없었대요.\n남자: 밝기는 옆면에 인쇄했는데요.\n여자: 그게 문제예요. 진열대에서는 앞면만 보여요.\n남자: 좋아요, 앞면으로 옮기고 다시 시험해 봅시다.",
+     "options": [
+      "Some information was hard to see.",
+      "The colors were unattractive.",
+      "The box was difficult to open.",
+      "The box did not fit on the shelf."
+     ],
+     "answer": 0,
+     "explain": "밝기가 옆면에 인쇄되어 진열대에서 보이지 않았으므로 'Some information was hard to see.'가 정답입니다. 'The colors were unattractive.'는 색상은 좋아했다고 했으므로 틀립니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man agree to do?",
+     "script": [
+      {
+       "s": "M",
+       "t": "Good morning, Galloway Framing."
+      },
+      {
+       "s": "W",
+       "t": "Hi, this is Yelena. You're framing four posters for our lobby. It gets a lot of sun, so could you use glass that prevents fading?"
+      },
+      {
+       "s": "M",
+       "t": "I'd have to order that, so they'd be ready next Monday instead of this Thursday."
+      },
+      {
+       "s": "W",
+       "t": "That's fine. We'd rather wait."
+      },
+      {
+       "s": "M",
+       "t": "All right, I'll order the glass today."
+      }
+     ],
+     "k": "남자: 안녕하세요, 갤러웨이 액자입니다.\n여자: 안녕하세요, 옐레나예요. 저희 로비에 걸 포스터 네 장을 액자에 넣고 계시죠. 로비에 햇빛이 많이 드는데, 색이 바래는 것을 막는 유리를 써 주실 수 있나요?\n남자: 그 유리는 따로 주문해야 해서, 이번 주 목요일이 아니라 다음 주 월요일에 완성됩니다.\n여자: 괜찮아요. 기다리는 편이 나아요.\n남자: 알겠습니다. 오늘 유리를 주문할게요.",
+     "options": [
+      "Finish the work by Thursday",
+      "Hang some posters in a lobby",
+      "Use a different kind of glass",
+      "Replace some faded posters"
+     ],
+     "answer": 2,
+     "explain": "색이 바래는 것을 막는 유리를 주문하겠다고 했으므로 'Use a different kind of glass'가 정답입니다. 'Finish the work by Thursday'는 유리를 새로 주문하면 다음 주 월요일에 완성되므로 틀립니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy must the loading be finished by nine o'clock?",
+     "script": [
+      {
+       "s": "M",
+       "t": "Everyone, the container for our first shipment to Singapore arrives at six tomorrow morning."
+      },
+      {
+       "s": "M",
+       "t": "Wine suffers in the heat, so all forty pallets need to be inside and the doors closed before nine."
+      },
+      {
+       "s": "M",
+       "t": "Renzo will check each pallet against the packing list."
+      },
+      {
+       "s": "M",
+       "t": "Please park behind the barn so the truck has room to turn."
+      }
+     ],
+     "k": "여러분, 싱가포르행 첫 선적용 컨테이너가 내일 아침 6시에 도착합니다.\n와인은 열에 약하므로 팔레트 40개를 모두 싣고 9시 전에 문을 닫아야 합니다.\n렌조가 팔레트마다 포장 명세서와 대조할 겁니다.\n트럭이 돌 공간이 있도록 헛간 뒤에 주차해 주세요.",
+     "options": [
+      "The port closes early in the morning.",
+      "The truck has another job afterward.",
+      "Heat could damage the product.",
+      "The parking area will be needed by visitors."
+     ],
+     "answer": 2,
+     "explain": "와인이 열에 약하다고 했으므로 'Heat could damage the product.'가 정답입니다. 'The truck has another job afterward.'는 트럭의 다른 일정이 언급되지 않아 틀립니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker emphasize about mentors?",
+     "script": [
+      {
+       "s": "W",
+       "t": "Welcome, everyone, to the start of our mentoring program."
+      },
+      {
+       "s": "W",
+       "t": "Please remember that your mentor is not your manager and has no part in your performance review."
+      },
+      {
+       "s": "W",
+       "t": "So feel free to discuss the things you find difficult."
+      },
+      {
+       "s": "W",
+       "t": "Before your first meeting, choose one goal you'd like to work on."
+      }
+     ],
+     "k": "멘토링 프로그램의 시작에 오신 여러분을 환영합니다.\n멘토는 여러분의 관리자가 아니며 인사 평가에 관여하지 않는다는 점을 기억해 주세요.\n그러니 어렵게 느끼는 것들을 편하게 이야기하세요.\n첫 만남 전에 노력하고 싶은 목표를 하나 정하세요.",
+     "options": [
+      "They do not evaluate job performance.",
+      "They are all senior managers.",
+      "They report problems to the company.",
+      "They choose their partners' goals."
+     ],
+     "answer": 0,
+     "explain": "멘토는 인사 평가에 관여하지 않는다고 강조했으므로 'They do not evaluate job performance.'가 정답입니다. 'They choose their partners' goals.'는 목표를 참가자가 직접 정하므로 틀립니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy is the speaker calling?",
+     "script": [
+      {
+       "s": "W",
+       "t": "Hello, Mr. Ashgrove, this is Nadine from Cobble and Lime Restoration."
+      },
+      {
+       "s": "W",
+       "t": "While removing the old plaster in your front hall, we found a painted border near the ceiling."
+      },
+      {
+       "s": "W",
+       "t": "We've stopped work in that room for now."
+      },
+      {
+       "s": "W",
+       "t": "Would you like a specialist to examine it? The visit would cost three hundred dollars. Please let me know."
+      }
+     ],
+     "k": "애시그로브 씨, 코블 앤드 라임 복원 회사의 네이딘입니다.\n현관 홀의 오래된 회반죽을 제거하다가 천장 근처에서 그려진 테두리 장식을 발견했습니다.\n지금은 그 방의 작업을 멈췄습니다.\n전문가에게 살펴보게 할까요? 방문 비용은 300달러입니다. 알려 주세요.",
+     "options": [
+      "To ask for payment for completed work",
+      "To announce that the hall is finished",
+      "To report damage caused by workers",
+      "To get a decision about an unexpected find"
+     ],
+     "answer": 3,
+     "explain": "뜻밖에 발견한 장식을 전문가에게 보일지 결정해 달라는 전화이므로 'To get a decision about an unexpected find'가 정답입니다. 'To report damage caused by workers'는 손상이 생겼다는 말이 없어 틀립니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is mentioned about the trial?",
+     "script": [
+      {
+       "s": "M",
+       "t": "In business news, Skerrow Aerial has finished a six-week trial of drones carrying lab samples between two rural clinics."
+      },
+      {
+       "s": "M",
+       "t": "The drones made two hundred flights and cut the delivery time from an hour to twelve minutes."
+      },
+      {
+       "s": "M",
+       "t": "Flights were canceled only during heavy rain."
+      },
+      {
+       "s": "M",
+       "t": "The firm now plans to apply to add a third clinic."
+      }
+     ],
+     "k": "경제 소식입니다. 스케로 에어리얼이 두 시골 진료소 사이에서 드론으로 검체를 나르는 6주간의 시험을 마쳤습니다.\n드론은 200회 비행했고 배송 시간을 1시간에서 12분으로 줄였습니다.\n비행은 폭우 때에만 취소되었습니다.\n회사는 이제 세 번째 진료소를 추가하기 위한 신청을 할 계획입니다.",
+     "options": [
+      "Three clinics took part in it.",
+      "Bad weather sometimes stopped flights.",
+      "Each delivery took about an hour by drone.",
+      "Approval to expand has already been given."
+     ],
+     "answer": 1,
+     "explain": "폭우 때에는 비행이 취소되었으므로 'Bad weather sometimes stopped flights.'가 정답입니다. 'Three clinics took part in it.'은 세 번째 진료소를 앞으로 추가하려는 단계라 틀립니다."
+    }
+   ]
+  },
+  {
+   "id": "rc",
+   "name": "Reading (RC)",
+   "group": "read",
+   "passages": [
+    {
+     "text": "Dear Retail Partners,\n\nStarting in July, our Orchard Lane soaps will arrive in new packaging. We (1) ------- the change after many of you told us that the old boxes were easily crushed. The new cartons are made of thicker recycled board and have held up well in shipping tests. (2) -------. You will therefore not need to rearrange your shelves. Prices and product codes will also stay the same. (3) -------, you can continue to order exactly as you do now.\n\nUntil our current stock runs out, you may receive a mix of old and new boxes. Please sell the old ones first (4) ------- customers will see a uniform display afterward.",
+     "k": "소매 협력업체 여러분께,\n\n7월부터 오처드 레인 비누가 새 포장으로 배송됩니다. 기존 상자가 쉽게 찌그러진다는 많은 분들의 말씀에 따라 변경을 결정했습니다. 새 상자는 더 두꺼운 재생 판지로 만들었고 배송 시험에서 잘 견뎠습니다. 또한 크기가 이전 것과 정확히 같습니다. 따라서 진열대를 다시 배치하실 필요가 없습니다. 가격과 제품 코드도 그대로입니다. 그 결과, 지금과 똑같이 계속 주문하시면 됩니다.\n\n현재 재고가 소진될 때까지는 옛 상자와 새 상자가 섞여 배송될 수 있습니다. 이후 고객이 통일된 진열을 볼 수 있도록 옛 상자를 먼저 판매해 주세요."
+    },
+    {
+     "text": "Grain Hall to Reopen After Two-Year Restoration\n\nELLSMERE — The town's Grain Hall, built in 1887, will reopen to the public on May 18. The building had stood empty since a furniture store moved out nine years ago. The restoration, led by the firm Amoah & Reed, cost $3.2 million.\n\nWorkers removed a low ceiling installed in the 1960s, uncovering the original iron roof frame. \"Nobody on the team expected it to be in such good condition,\" said project architect Josephine Amoah. Because the frame needed only cleaning, money set aside for repairing it went instead to the clock above the entrance, which had not been part of the original plan.\n\nThe ground floor will host a weekly food market, and the upper rooms will be rented out as studios. Eight of the ten studios have already been reserved. Free guided visits will be offered on the opening weekend; places must be booked on the town website.",
+     "k": "곡물 회관, 2년간의 복원 끝에 재개관\n\n엘스미어 — 1887년에 지어진 이 마을의 곡물 회관이 5월 18일 일반에 다시 문을 연다. 이 건물은 9년 전 가구점이 나간 뒤 비어 있었다. 아모아 앤드 리드 사가 이끈 복원에는 320만 달러가 들었다.\n\n작업자들은 1960년대에 설치한 낮은 천장을 철거해 원래의 철제 지붕 골조를 드러냈다. 프로젝트 건축가 조지핀 아모아는 \"팀의 누구도 상태가 이렇게 좋으리라고 예상하지 못했다\"고 말했다. 골조는 청소만 하면 되었기 때문에, 수리를 위해 떼어 둔 예산은 원래 계획에 없던 입구 위 시계에 쓰였다.\n\n1층에서는 매주 식품 시장이 열리고, 위층 방들은 작업실로 임대된다. 작업실 10곳 중 8곳은 이미 예약되었다. 개관 주말에는 무료 안내 관람이 제공되며, 마을 웹사이트에서 예약해야 한다."
+    },
+    {
+     "text": "To: Benedikt Roth, Manager, Northvale Distribution\nFrom: Anjali Raghavan, Audit Team, Cindervale Appliances\nDate: November 3\n\nAs part of our yearly review of regional distributors, two auditors will visit your site on November 17 and 18. On the first day, we will count all Cindervale products starting at 8:00 A.M. Please stop outgoing shipments of our items until the count is finished, which should be by noon. On the second day, we will review invoices, return forms, and warranty claims from January through September. Please upload scanned warranty claims to our shared folder by November 10 so that we can check a sample in advance. The other documents can simply be made available on site. Last year's report noted that returned items were not kept apart from new stock, and we would like to see how this has been handled.\n\n---\n\nTo: Anjali Raghavan\nFrom: Benedikt Roth\nDate: November 4\n\nThe dates work for us, but there is one difficulty. A large order of your heaters is due to leave at 10:00 A.M. on the 17th, and the customer cannot accept a later delivery. Could the heaters be counted first so that the truck can leave on time? As for returned items, we set up a fenced area for them in February, and I would be happy to show it to you.",
+     "k": "수신: 베네딕트 로트, 노스베일 유통 매니저\n발신: 안잘리 라가반, 신더베일 가전 감사팀\n날짜: 11월 3일\n\n지역 유통업체 연례 점검의 일환으로 감사 담당자 두 명이 11월 17일과 18일에 귀사를 방문합니다. 첫날에는 오전 8시부터 모든 신더베일 제품의 수량을 셉니다. 수량 확인이 끝날 때까지 저희 제품의 출고를 중단해 주시고, 확인은 정오까지 끝날 것입니다. 둘째 날에는 1월부터 9월까지의 송장, 반품 서류, 보증 청구를 검토합니다. 표본을 미리 확인할 수 있도록 11월 10일까지 보증 청구 스캔본을 공유 폴더에 올려 주세요. 다른 서류는 현장에서 볼 수 있게만 해 주시면 됩니다. 작년 보고서에서 반품된 물품이 새 재고와 분리 보관되지 않았다고 지적했는데, 어떻게 처리되었는지 보고 싶습니다.\n\n---\n\n수신: 안잘리 라가반\n발신: 베네딕트 로트\n날짜: 11월 4일\n\n날짜는 괜찮습니다만 한 가지 어려움이 있습니다. 귀사의 히터 대량 주문이 17일 오전 10시에 출고될 예정이고, 고객은 더 늦은 배송을 받을 수 없습니다. 트럭이 제시간에 출발할 수 있도록 히터를 먼저 세어 주실 수 있을까요? 반품 물품은 2월에 울타리를 친 구역을 마련했으니 기꺼이 보여 드리겠습니다."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe vineyard's overseas sales have grown steadily ------- it hired an agent in Singapore.",
+     "options": [
+      "until",
+      "during",
+      "since",
+      "by"
+     ],
+     "answer": 2,
+     "explain": "현재완료와 함께 '~한 이후로'를 뜻하며 절을 이끄는 'since'가 정답입니다. 'during'은 전치사라 뒤에 절이 올 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEach prototype must pass a series of ------- tests before it is approved for sale.",
+     "options": [
+      "rigorous",
+      "rigor",
+      "rigorously",
+      "rigors"
+     ],
+     "answer": 0,
+     "explain": "명사 tests를 꾸미는 형용사 'rigorous'가 정답입니다. 'rigorously'는 부사라 명사를 꾸밀 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nParticipants in the mentoring scheme are expected to meet ------- least once a month.",
+     "options": [
+      "in",
+      "on",
+      "by",
+      "at"
+     ],
+     "answer": 3,
+     "explain": "'적어도'는 at least이므로 'at'이 정답입니다. 'by'는 least와 결합해 이런 뜻을 만들지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe restoration team took great care to keep the original staircase -------.",
+     "options": [
+      "wholly",
+      "intact",
+      "solely",
+      "entirely"
+     ],
+     "answer": 1,
+     "explain": "keep+목적어 뒤의 목적격 보어 자리이므로 형용사 'intact'(온전한)가 정답입니다. 'entirely'는 부사라 보어가 될 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new carton folds flat, ------- saving space in the stockroom.",
+     "options": [
+      "whereby",
+      "therein",
+      "so that",
+      "thereby"
+     ],
+     "answer": 3,
+     "explain": "앞 내용의 결과를 분사구로 연결하는 'thereby'(그렇게 함으로써)가 정답입니다. 'so that'은 뒤에 주어와 동사가 있는 절이 와야 합니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe auditors will need access to all delivery records, ------- those stored at other sites.",
+     "options": [
+      "included",
+      "including",
+      "inclusive",
+      "include"
+     ],
+     "answer": 1,
+     "explain": "뒤의 대명사 those를 목적어로 취해 '~을 포함하여'를 뜻하는 전치사 'including'이 정답입니다. 'inclusive'는 형용사라 뒤에 목적어를 바로 쓸 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe distributor ------- the missing stock to a labeling error at the port.",
+     "options": [
+      "attributed",
+      "blamed",
+      "explained",
+      "accounted"
+     ],
+     "answer": 0,
+     "explain": "'A를 B의 탓으로 보다'는 attribute A to B이므로 'attributed'가 정답입니다. 'blamed'는 뜻은 비슷하지만 전치사 on을 써서 blame A on B로 씁니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMr. Adebayo found the mentoring sessions so ------- that he signed up for another year.",
+     "options": [
+      "rewarded",
+      "reward",
+      "rewarding",
+      "rewardingly"
+     ],
+     "answer": 2,
+     "explain": "find+목적어+형용사 구조에서 모임이 보람을 '주는' 것이므로 'rewarding'이 정답입니다. 'rewarded'는 모임이 보상을 받았다는 뜻이 되어 어색합니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAccording to focus groups, the revised box design is ------- appealing to younger shoppers.",
+     "options": [
+      "particular",
+      "particularly",
+      "particularity",
+      "particulars"
+     ],
+     "answer": 1,
+     "explain": "형용사 appealing을 꾸미는 부사 'particularly'가 정답입니다. 'particular'는 형용사라 형용사를 꾸밀 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe inspector recommended replacing several roof beams, ------- condition had worsened over the winter.",
+     "options": [
+      "who",
+      "what",
+      "them",
+      "whose"
+     ],
+     "answer": 3,
+     "explain": "beams의 condition이라는 소유 관계이면서 두 절을 연결해야 하므로 'whose'가 정답입니다. 'them'은 접속 기능이 없어 문장이 연결되지 않습니다."
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "decided on",
+      "decide on",
+      "are deciding on",
+      "will decide on"
+     ],
+     "answer": 0,
+     "explain": "7월부터 새 포장이 온다고 확정해 알리므로 결정은 이미 끝난 일이어서 과거형 'decided on'이 정답입니다. 'will decide on'은 아직 결정하지 않았다는 뜻이 되어 앞 문장과 모순됩니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (2)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "Unfortunately, many of them arrived damaged.",
+      "We will stop producing soap at the end of July.",
+      "They are also exactly the same size as the old ones.",
+      "Our office will be closed during the holiday."
+     ],
+     "answer": 2,
+     "explain": "뒤에서 '따라서 진열대를 다시 배치할 필요가 없다'고 하므로 크기가 같다는 'They are also exactly the same size as the old ones.'가 정답입니다. 'Unfortunately, many of them arrived damaged.'는 배송 시험에서 잘 견뎠다는 내용과 어긋납니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (3)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "Nevertheless",
+      "Instead",
+      "Otherwise",
+      "As a result"
+     ],
+     "answer": 3,
+     "explain": "가격과 코드가 그대로이므로 '그 결과' 지금처럼 주문하면 된다는 'As a result'가 정답입니다. 'Nevertheless'는 앞 내용과 반대되는 말이 이어질 때 씁니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (4)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "as if",
+      "so that",
+      "even though",
+      "in case of"
+     ],
+     "answer": 1,
+     "explain": "옛 상자를 먼저 파는 목적을 나타내므로 'so that'이 정답입니다. 'in case of'는 전치사구라 절을 이끌 수 없습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat was the Grain Hall most recently used for?",
+     "options": [
+      "Trading grain",
+      "Renting studios to artists",
+      "Selling furniture",
+      "Repairing clocks"
+     ],
+     "answer": 2,
+     "explain": "9년 전 가구점이 나간 뒤 비어 있었으므로 마지막 용도는 'Selling furniture'입니다. 'Trading grain'은 건물 이름에서 짐작되는 옛 용도일 뿐 가장 최근 용도가 아닙니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhy was it possible to restore the clock?",
+     "options": [
+      "Money for roof repairs was not needed.",
+      "A furniture company made a donation.",
+      "The clock had been included from the start.",
+      "Future studio tenants paid for the work."
+     ],
+     "answer": 0,
+     "explain": "지붕 골조는 청소만 하면 되어 수리비를 시계에 썼으므로 'Money for roof repairs was not needed.'가 정답입니다. 'The clock had been included from the start.'는 원래 계획에 없었다고 했으므로 틀립니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is indicated about the studios?",
+     "options": [
+      "They are located on the ground floor.",
+      "Most of them have already been reserved.",
+      "They can be used free of charge.",
+      "They will host a market every week."
+     ],
+     "answer": 1,
+     "explain": "10곳 중 8곳이 예약되었으므로 'Most of them have already been reserved.'가 정답입니다. 'They can be used free of charge.'는 무료인 것은 개관 주말의 안내 관람이라 틀립니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat should Mr. Roth provide before the visit?",
+     "options": [
+      "Copies of all invoices",
+      "A list of returned items",
+      "A count of the products in stock",
+      "Copies of warranty claims"
+     ],
+     "answer": 3,
+     "explain": "11월 10일까지 보증 청구 스캔본을 올려 달라고 했으므로 'Copies of warranty claims'가 정답입니다. 'Copies of all invoices'는 틀립니다. 송장은 현장에서 볼 수 있게만 하면 됩니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat does Mr. Roth request?",
+     "options": [
+      "That some products be counted first",
+      "That the visit be moved to a later date",
+      "That the count take place on the second day",
+      "That the scanned documents be submitted on site"
+     ],
+     "answer": 0,
+     "explain": "트럭이 제시간에 출발하도록 히터를 먼저 세어 달라고 했으므로 'That some products be counted first'가 정답입니다. 'That the visit be moved to a later date'는 날짜는 괜찮다고 했으므로 틀립니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is suggested about the fenced area?",
+     "options": [
+      "It holds the heaters for the large order.",
+      "It was built after Ms. Raghavan's message arrived.",
+      "It was set up in response to an earlier finding.",
+      "It is where the auditors will review documents."
+     ],
+     "answer": 2,
+     "explain": "작년 보고서에서 반품이 분리 보관되지 않았다고 지적했고 2월에 구역을 마련했으므로 'It was set up in response to an earlier finding.'이 정답입니다. 'It was built after Ms. Raghavan's message arrived.'는 11월 메일보다 앞선 2월에 만들어 틀립니다.",
+     "passage": 2
+    }
+   ]
+  }
+ ]
+}

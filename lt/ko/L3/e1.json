@@ -1,0 +1,956 @@
+{
+ "n": 1,
+ "sections": [
+  {
+   "id": "listen",
+   "name": "듣기",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "그래요? 그럼 제가 먼저 확인해 보고 고칠게요.",
+      "네, 회의가 생각보다 일찍 끝났어요.",
+      "아니요, 저는 아직 그 보고서를 읽어 볼 시간이 없었어요.",
+      "그럼 회의 자료는 안 만들어도 되겠네요."
+     ],
+     "answer": 0,
+     "explain": "The man says the sales figures in the report look wrong, so saying she will check and fix them fits. 「숫자가 좀 이상하던데요」 is about an error, not about when the meeting ended.",
+     "explain_ja": "男性は報告書の数字がおかしいと言っているので、確認して直すという返事が自然です。「숫자가 좀 이상하던데요」は誤りの指摘で、会議が早く終わった話ではありません。",
+     "explain_zh": "男子说报告里的数字有点奇怪，所以回答先核对再修改最自然。「숫자가 좀 이상하던데요」指出的是错误，与会议何时结束无关。",
+     "explain_ko": "남자가 「숫자가 좀 이상하던데요」라고 잘못된 부분을 알려 주었으므로 확인해서 고치겠다는 대답이 알맞습니다. 회의가 일찍 끝났다는 말은 지적에 대한 대답이 아닙니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "수진 씨, 아까 보내 준 보고서 잘 받았어요. 바쁠 텐데 빨리 정리해 줬네요."
+      },
+      {
+       "s": "여",
+       "t": "아니에요, 과장님. 혹시 고칠 부분이 있을까요?"
+      },
+      {
+       "s": "남",
+       "t": "전체적인 내용은 아주 좋아요. 그런데 내일 회의에서 발표할 자료라서 자세히 봤는데, 지난달 판매량 숫자가 좀 이상하던데요."
+      }
+     ],
+     "k": "M: Sujin, I got the report you sent earlier. You put it together quickly even though you must be busy. W: Not at all, sir. Is there anything to fix? M: The content as a whole is very good. But since it's for tomorrow's meeting I looked closely, and last month's sales figure seemed a bit odd."
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "응, 어제 빨래를 벌써 다 했어.",
+      "그럼 우산을 쓰지 말고 그냥 나가자.",
+      "알았어. 비 오기 전에 내가 얼른 걷을게.",
+      "아니, 세탁기를 새로 살 필요는 없어."
+     ],
+     "answer": 2,
+     "explain": "The woman is worried the laundry on the veranda will get wet and asks him to bring it in, so agreeing to take it down quickly fits. 「빨래 좀 걷어 줄래?」 asks him to collect it, not to wash it.",
+     "explain_ja": "女性は干した洗濯物がぬれることを心配して取り込んでほしいと頼んでいるので、すぐ取り込むという返事が自然です。「빨래 좀 걷어 줄래?」は洗うことではなく取り込む依頼です。",
+     "explain_zh": "女子担心晾着的衣服被淋湿，请他收进来，所以答应马上去收最自然。「빨래 좀 걷어 줄래?」是请他收衣服，而不是洗衣服。",
+     "explain_ko": "여자가 비를 걱정하며 「빨래 좀 걷어 줄래?」라고 부탁했으므로 얼른 걷겠다는 대답이 알맞습니다. 빨래를 이미 했다는 말은 부탁에 대한 대답이 아닙니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "민호야, 밖에 하늘이 흐려지는 걸 보니까 곧 비가 오겠어."
+      },
+      {
+       "s": "남",
+       "t": "그러네. 아침에는 그렇게 맑았는데 갑자기 왜 이러지?"
+      },
+      {
+       "s": "여",
+       "t": "어떡하지? 베란다 밖에 빨래를 잔뜩 널어 놨는데."
+      },
+      {
+       "s": "남",
+       "t": "오늘 아침에 빨았던 이불도 거기에 있어?"
+      },
+      {
+       "s": "여",
+       "t": "응. 나는 지금 설거지하는 중이니까 네가 빨래 좀 걷어 줄래?"
+      }
+     ],
+     "k": "W: Minho, judging by the sky clouding over, it'll rain soon. M: Yeah, it was so clear this morning; why the sudden change? W: What should we do? I hung lots of laundry outside the veranda. M: Is the blanket you washed this morning there too? W: Yes. I'm washing dishes right now, so could you bring the laundry in?"
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "저는 그 뮤지컬을 벌써 두 번이나 봤어요.",
+      "그럼 토요일 낮 공연으로 예매하는 게 어때요?",
+      "표가 다 팔리기 전에 취소해야겠네요.",
+      "공연장에서는 사진을 찍으면 안 된대요."
+     ],
+     "answer": 1,
+     "explain": "Friday evening is sold out and the man says any weekend daytime is fine, so suggesting the Saturday matinee fits. 「금요일 저녁 공연은 벌써 매진」 means they need another time, not a cancellation.",
+     "explain_ja": "金曜の夜は売り切れで、男性は週末の昼ならいつでもいいと言っているので、土曜の昼公演を提案するのが自然です。「금요일 저녁 공연은 벌써 매진」なので別の時間が必要で、取り消す話ではありません。",
+     "explain_zh": "周五晚场已售罄，男子说周末白天都可以，所以建议订周六日场最自然。「금요일 저녁 공연은 벌써 매진」说明要换时间，而不是取消。",
+     "explain_ko": "「금요일 저녁 공연은 벌써 매진」이고 남자가 주말 낮은 괜찮다고 했으므로 토요일 낮 공연을 제안하는 말이 알맞습니다. 예매한 표가 없으므로 취소한다는 말은 맞지 않습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "지훈 씨, 우리가 보려던 그 뮤지컬 있잖아요. 금요일 저녁 공연은 벌써 매진이래요."
+      },
+      {
+       "s": "남",
+       "t": "정말요? 인기가 그렇게 많은 줄 몰랐어요. 미리 예매할 걸 그랬네요."
+      },
+      {
+       "s": "여",
+       "t": "그러게요. 혹시 다른 날도 괜찮아요?"
+      },
+      {
+       "s": "남",
+       "t": "일요일 밤만 아니면 돼요. 특히 주말 낮이라면 언제든지 좋아요."
+      }
+     ],
+     "k": "W: Jihun, you know that musical we wanted to see? I hear the Friday evening show is already sold out. M: Really? I didn't know it was that popular. We should have booked earlier. W: Right. Is another day okay? M: Anything but Sunday night. A weekend daytime is good any time."
+    },
+    {
+     "q": "다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "거래처에 가서 손님을 모셔 온다.",
+      "회의 자료를 다시 인쇄한다.",
+      "팀원들에게 점심을 주문해 준다.",
+      "회의실 예약 시간을 바꾼다."
+     ],
+     "answer": 3,
+     "explain": "The man says the visitors will come at three instead of two and asks her to change the room booking, and she says she will do it right now. 「자료는 제가 벌써 준비했어요」 shows printing is not needed.",
+     "explain_ja": "男性は来客が2時ではなく3時に来るので会議室の予約を変えてほしいと頼み、女性はすぐにすると答えます。「자료는 제가 벌써 준비했어요」から資料の印刷は不要です。",
+     "explain_zh": "男子说客人改为三点到，请她改会议室预约，女子答应马上办。「자료는 제가 벌써 준비했어요」说明不需要再印资料。",
+     "explain_ko": "남자가 「회의실 예약 시간을 좀 바꿔 주세요」라고 했고 여자가 지금 바로 하겠다고 했습니다. 자료는 남자가 이미 준비했으므로 다시 인쇄할 필요가 없습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "은지 씨, 조금 전에 거래처에서 전화가 왔는데 손님들이 두 시가 아니라 세 시에 오신대요."
+      },
+      {
+       "s": "여",
+       "t": "그래요? 그럼 회의 준비는 어떻게 할까요?"
+      },
+      {
+       "s": "남",
+       "t": "발표 자료는 제가 벌써 준비했어요. 은지 씨는 회의실 예약 시간을 좀 바꿔 주세요."
+      },
+      {
+       "s": "여",
+       "t": "네, 다른 팀이 먼저 예약하기 전에 지금 바로 할게요."
+      }
+     ],
+     "k": "M: Eunji, the client just called and the visitors say they'll come at three, not two. W: Really? What about the meeting preparations? M: I've already prepared the presentation materials. Please change the meeting room booking time. W: Yes, I'll do it right now before another team books it."
+    },
+    {
+     "q": "다음을 듣고 남자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "거실 바닥을 닦는다.",
+      "욕실 청소를 한다.",
+      "음식물 쓰레기를 버리러 간다.",
+      "마트에 세제를 사러 간다."
+     ],
+     "answer": 1,
+     "explain": "The woman will take the floor, and the man says he will start on the bathroom right away since there is still detergent left. 「지난번에 산 게 남아 있으니까」 means he does not need to go shopping.",
+     "explain_ja": "女性は床を担当し、男性は洗剤が残っているのですぐ浴室を掃除すると言います。「지난번에 산 게 남아 있으니까」なので買いに行く必要はありません。",
+     "explain_zh": "女子负责地板，男子说洗涤剂还有，马上去打扫浴室。「지난번에 산 게 남아 있으니까」说明不用去买。",
+     "explain_ko": "남자가 「바로 욕실부터 청소할게」라고 말했습니다. 세제가 남아 있다고 했으므로 마트에는 가지 않고, 거실 바닥은 여자가 닦기로 했습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "저녁에 손님이 오니까 같이 청소 좀 하자. 나는 거실 바닥을 닦을게."
+      },
+      {
+       "s": "남",
+       "t": "알았어. 그럼 나는 먼저 음식물 쓰레기를 버리고 올까?"
+      },
+      {
+       "s": "여",
+       "t": "그건 내가 아까 버렸어. 그것보다 욕실이 좀 지저분하던데."
+      },
+      {
+       "s": "남",
+       "t": "그래? 세제는 지난번에 산 게 남아 있으니까 바로 욕실부터 청소할게."
+      }
+     ],
+     "k": "W: Guests are coming tonight, so let's clean together. I'll mop the living room floor. M: Okay. Then shall I take out the food waste first? W: I did that earlier. Rather, the bathroom was a bit dirty. M: Really? We still have the detergent we bought last time, so I'll start on the bathroom right away."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 지난 주말에 전시를 관람했다.",
+      "월요일에도 미술관에 갈 수 있다.",
+      "학생은 무료로 입장할 수 있다.",
+      "이번 전시는 다음 주 일요일까지이다."
+     ],
+     "answer": 3,
+     "explain": "The woman says the photo exhibition runs until next Sunday. The museum is closed on Mondays, and students get half price, not free entry: 「학생은 반값」.",
+     "explain_ja": "女性は写真展が来週の日曜日までだと言います。美術館は月曜休館で、学生は無料ではなく「학생은 반값」（半額）です。",
+     "explain_zh": "女子说摄影展到下周日结束。美术馆周一闭馆，学生不是免费而是「학생은 반값」（半价）。",
+     "explain_ko": "여자가 전시는 「다음 주 일요일까지」라고 했습니다. 월요일은 쉬는 날이고 학생은 무료가 아니라 반값입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "수연 씨, 시립 미술관에서 하는 사진전 봤어요? 옛날 동네 모습을 찍은 사진들이래요."
+      },
+      {
+       "s": "여",
+       "t": "네, 지난 주말에 다녀왔는데 정말 좋더라고요. 다음 주 일요일까지니까 서두르세요."
+      },
+      {
+       "s": "남",
+       "t": "제가 이번 주 월요일에 쉬는데 그날 가면 되겠네요."
+      },
+      {
+       "s": "여",
+       "t": "월요일은 미술관이 문을 닫아요. 참, 학생은 반값이래요."
+      }
+     ],
+     "k": "M: Suyeon, have you seen the photo exhibition at the city art museum? They say it's photos of old neighborhoods. W: Yes, I went last weekend and it was really good. It runs until next Sunday, so hurry. M: I'm off this Monday, so I can go then. W: The museum is closed on Mondays. Oh, and students pay half price."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 요즘 점심을 먹고 나서 걷는다.",
+      "남자는 아침마다 공원에서 달린다.",
+      "여자는 벌써 남자와 같이 걷고 있다.",
+      "남자는 걷기를 시작한 후에 잠을 못 잔다."
+     ],
+     "answer": 0,
+     "explain": "The man says he now walks for twenty minutes after lunch. He says he sleeps better, not worse: 「밤에 잠도 잘 오더라고요」.",
+     "explain_ja": "男性は昼食後に20分歩いていると言います。眠れないのではなく「밤에 잠도 잘 오더라고요」とよく眠れるようになりました。",
+     "explain_zh": "男子说现在午饭后走二十分钟。他不是睡不着，而是「밤에 잠도 잘 오더라고요」，睡得更好了。",
+     "explain_ko": "남자는 「점심을 먹고 나서 이십 분씩 회사 근처를 걷고 있어요」라고 했습니다. 걷고 나서 밤에 잠이 잘 온다고 했으므로 잠을 못 잔다는 것은 틀립니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "요즘 얼굴이 좋아 보여요. 무슨 운동이라도 시작했어요?"
+      },
+      {
+       "s": "남",
+       "t": "대단한 건 아니고 점심을 먹고 나서 이십 분씩 회사 근처를 걷고 있어요. 그렇게 하니까 밤에 잠도 잘 오더라고요."
+      },
+      {
+       "s": "여",
+       "t": "저도 건강 검진에서 운동하라는 말을 들었는데 같이 걸어도 돼요?"
+      },
+      {
+       "s": "남",
+       "t": "그럼요. 혼자 걷는 것보다 훨씬 좋지요."
+      }
+     ],
+     "k": "W: You look well these days. Did you start some exercise? M: Nothing big; after lunch I walk near the office for twenty minutes. Now that I do, I sleep better at night too. W: I was told at my checkup to exercise; can I walk with you? M: Of course. It's much better than walking alone."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "도서관은 시장 건너편에 생긴다.",
+      "도서관은 밤 열두 시까지 연다.",
+      "새 도서관은 다음 달에 문을 연다.",
+      "여자는 도서관에서 일하게 되었다."
+     ],
+     "answer": 2,
+     "explain": "The man says he heard the new library opens next month. It is being built next to the community center, not across from the market, and is open until ten: 「밤 열 시까지」.",
+     "explain_ja": "男性は新しい図書館が来月開館すると聞いたと言います。場所は市場の向かいではなく住民センターの隣で、利用は「밤 열 시까지」です。",
+     "explain_zh": "男子说听说新图书馆下个月开馆。位置在居民中心旁边而不是市场对面，开放到「밤 열 시까지」。",
+     "explain_ko": "남자가 도서관이 「다음 달에 문을 연대요」라고 했습니다. 위치는 주민 센터 옆이고 밤 열 시까지 엽니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "주민 센터 옆에 짓던 건물이 거의 다 된 것 같던데요."
+      },
+      {
+       "s": "남",
+       "t": "아, 그거 구립 도서관이래요. 다음 달에 문을 연대요."
+      },
+      {
+       "s": "여",
+       "t": "잘됐네요. 지금은 도서관에 가려면 버스를 타고 삼십 분이나 가야 하잖아요."
+      },
+      {
+       "s": "남",
+       "t": "게다가 평일에는 밤 열 시까지 연다고 하니까 퇴근하고 나서도 갈 수 있겠어요."
+      }
+     ],
+     "k": "W: The building going up next to the community center looks almost finished. M: Oh, I hear it's a district library. It opens next month. W: That's great. Right now we have to ride a bus for thirty minutes to get to a library. M: Besides, they say it's open until 10 p.m. on weekdays, so we can go even after work."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자의 새 회사는 전에 다니던 회사보다 가깝다.",
+      "남자는 매일 회사에 나가서 일해야 한다.",
+      "남자는 새 회사에서 출근 시간을 고를 수 있다.",
+      "여자는 남자와 같은 회사에 다닌다."
+     ],
+     "answer": 2,
+     "explain": "The man says he can choose to start between eight and ten. The commute is longer now, and he can work from home once a week: 「일주일에 한 번은 집에서」.",
+     "explain_ja": "男性は8時から10時の間で出勤時間を選べると言います。通勤は前より長くなり、「일주일에 한 번은 집에서」働けます。",
+     "explain_zh": "男子说可以在八点到十点之间选择上班时间。现在通勤更远了，并且「일주일에 한 번은 집에서」办公。",
+     "explain_ko": "남자는 출근 시간을 「여덟 시에서 열 시 사이에 고를 수 있어서」 좋다고 했습니다. 거리는 더 멀어졌고 일주일에 한 번은 집에서 일할 수 있습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "새로 옮긴 회사는 어때요? 다닐 만해요?"
+      },
+      {
+       "s": "남",
+       "t": "전에 다니던 곳보다 멀어지기는 했지만 출근 시간을 여덟 시에서 열 시 사이에 고를 수 있어서 괜찮아요."
+      },
+      {
+       "s": "여",
+       "t": "부럽네요. 저는 아침마다 지각할까 봐 뛰어다니거든요. 재택근무도 해요?"
+      },
+      {
+       "s": "남",
+       "t": "네, 일주일에 한 번은 집에서 일해요."
+      }
+     ],
+     "k": "W: How's the company you moved to? Is it all right? M: It's farther than the old one, but I can choose a start time between eight and ten, so it's fine. W: I envy you. Every morning I run for fear of being late. Do you work from home too? M: Yes, once a week."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "연극은 쉬는 시간 없이 세 시간 동안 한다.",
+      "연극이 시작한 후에는 바로 들어갈 수 없다.",
+      "공연장 안에 간식을 가지고 들어갈 수 있다.",
+      "사진은 공연 중에만 찍을 수 있다."
+     ],
+     "answer": 1,
+     "explain": "The announcement says latecomers must wait and enter during a scene change, so they cannot go straight in. The play lasts one hour forty minutes, and only water may be brought in: 「물만 가지고」.",
+     "explain_ja": "案内では、遅れた人は場面が変わる時まで待って入ると言っています。上演は1時間40分で、持ち込めるのは「물만」です。",
+     "explain_zh": "广播说迟到的观众要等到换场时才能进入。演出时长一小时四十分钟，只能带水「물만」。",
+     "explain_ko": "「늦으신 분은 장면이 바뀔 때까지 기다리셔야 합니다」라고 했으므로 시작한 후에는 바로 들어갈 수 없습니다. 공연은 한 시간 사십 분이고 물만 가지고 들어갈 수 있습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "관객 여러분께 안내 말씀드립니다. 잠시 후 연극이 시작됩니다. 공연은 쉬는 시간 없이 한 시간 사십 분 동안 진행됩니다. 늦으신 분은 장면이 바뀔 때까지 기다리셔야 합니다. 공연장 안에는 물만 가지고 들어오실 수 있고, 사진 촬영은 공연이 끝난 후에만 가능합니다."
+      }
+     ],
+     "k": "W: Attention, audience. The play will begin shortly. It runs one hour and forty minutes without an intermission. Latecomers must wait until a scene change. Only water may be brought in, and photos are allowed only after the performance."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "동네 청소는 토요일 오전 내내 계속된다.",
+      "빗자루는 각자 집에서 가져와야 한다.",
+      "청소를 시작하기 전에 떡을 나누어 준다.",
+      "청소에 참여하는 사람은 장갑을 준비해야 한다."
+     ],
+     "answer": 3,
+     "explain": "The center provides the brooms and bags and asks people to bring only gloves: 「장갑만 가지고 나오시면 됩니다」. The cleaning lasts one hour, and the rice cakes come after it.",
+     "explain_ja": "ほうきとごみ袋はセンターが用意し、住民は「장갑만 가지고 나오시면 됩니다」と言っています。掃除は1時間で、餅が出るのは掃除の後です。",
+     "explain_zh": "扫帚和垃圾袋由居民中心准备，居民「장갑만 가지고 나오시면 됩니다」，只需带手套。打扫时间是一小时，年糕是打扫结束后才发。",
+     "explain_ko": "「장갑만 가지고 나오시면 됩니다」라고 했으므로 장갑은 각자 준비해야 합니다. 빗자루는 주민 센터에서 준비하고, 청소는 한 시간 동안 하며, 떡은 청소가 끝난 후에 줍니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "행복동 주민 센터에서 알려 드립니다. 이번 주 토요일 아침 아홉 시에 주민들이 함께 동네를 청소합니다. 주민 센터 앞에 모여서 한 시간 동안 골목을 청소할 예정입니다. 빗자루와 쓰레기봉투는 저희가 준비하니까 장갑만 가지고 나오시면 됩니다. 청소가 끝난 후에는 따뜻한 차와 떡을 드리겠습니다. 많은 참여 바랍니다."
+      }
+     ],
+     "k": "M: This is the Haengbok-dong community center. This Saturday at nine in the morning, residents will clean the neighborhood together. We'll meet in front of the community center and clean the alleys for an hour. We'll provide brooms and trash bags, so just bring gloves. After the cleaning we'll serve warm tea and rice cakes. We hope many of you will join."
+    },
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "회의는 미리 준비해서 짧게 하는 것이 좋다.",
+      "회의는 되도록 자주 할수록 팀에 도움이 된다.",
+      "회의 중에는 휴대폰을 사용하면 안 된다.",
+      "회의 시간은 아침으로 정해야 한다."
+     ],
+     "answer": 0,
+     "explain": "The man says that if people read the material beforehand, thirty minutes is enough, and long meetings only tire people out. 「삼십 분이면 충분해요」 is the point; he says nothing about holding meetings more often.",
+     "explain_ja": "男性は資料を事前に読んでおけば30分で十分で、長い会議は疲れるだけだと言います。「삼십 분이면 충분해요」が要点で、頻繁に開くべきだとは言っていません。",
+     "explain_zh": "男子认为事先看好资料三十分钟就够了，会开得长只会让人累。重点是「삼십 분이면 충분해요」，并没有说要多开会。",
+     "explain_ko": "남자는 자료를 미리 읽고 오면 「삼십 분이면 충분해요」라고 하며 긴 회의를 좋지 않게 생각합니다. 회의를 자주 해야 한다는 말은 없습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "오늘 회의는 두 시간이나 걸렸네요."
+      },
+      {
+       "s": "남",
+       "t": "자료를 회의 시간에 처음 읽으니까 그럴 수밖에 없지요. 미리 읽고 오면 삼십 분이면 충분해요."
+      },
+      {
+       "s": "여",
+       "t": "그래도 길게 이야기해야 좋은 생각이 나오지 않을까요?"
+      },
+      {
+       "s": "남",
+       "t": "오래 앉아 있다 보면 다들 지쳐서 오히려 말을 안 하게 되더라고요."
+      }
+     ],
+     "k": "W: Today's meeting took a whole two hours. M: Of course, since people read the materials for the first time during the meeting. If they read them beforehand, thirty minutes is enough. W: But don't good ideas come from talking at length? M: When people sit a long time they get tired and end up saying less."
+    },
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "집안일은 시간이 많은 사람이 하면 된다.",
+      "아이에게는 집안일을 시키지 않는 것이 좋다.",
+      "집안일은 가족이 함께 나누어 해야 한다.",
+      "집안일을 잘하려면 좋은 기계를 사야 한다."
+     ],
+     "answer": 2,
+     "explain": "The woman says housework is not one person's job and even the children should take a share. 「같이 사는 집이니까」 is her reason; the man's idea that whoever has time should do it is what she disagrees with.",
+     "explain_ja": "女性は家事は一人の仕事ではなく、子どもも分担すべきだと言います。理由は「같이 사는 집이니까」で、時間のある人がすればいいという男性の考えには反対しています。",
+     "explain_zh": "女子认为家务不是一个人的事，孩子也应该分担。理由是「같이 사는 집이니까」，她并不赞同男子“谁有空谁做”的想法。",
+     "explain_ko": "여자는 「같이 사는 집이니까」 아이도 자기가 할 수 있는 일을 맡아야 한다고 말합니다. 시간 있는 사람이 하면 된다는 남자의 말에는 동의하지 않습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "집안일은 그냥 그때그때 시간 있는 사람이 하면 되지 않아?"
+      },
+      {
+       "s": "여",
+       "t": "그러면 결국 하는 사람만 하게 되잖아. 같이 사는 집이니까 각자 맡은 일이 있어야 해."
+      },
+      {
+       "s": "남",
+       "t": "아이들은 아직 어린데?"
+      },
+      {
+       "s": "여",
+       "t": "어려도 자기 신발 정리나 식탁 닦기는 할 수 있어."
+      }
+     ],
+     "k": "M: Can't whoever has time just do the housework as it comes? W: Then only the same person ends up doing it. It's a home we share, so everyone should have their own tasks. M: But the kids are still young. W: Even young, they can tidy their shoes or wipe the table."
+    },
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "주말에는 늦게까지 잠을 자도 괜찮다.",
+      "잠이 부족하면 커피를 마시는 것이 좋다.",
+      "운동은 밤늦게 해야 효과가 있다.",
+      "건강을 위해서는 규칙적으로 자는 것이 중요하다."
+     ],
+     "answer": 3,
+     "explain": "The man says catching up on sleep at the weekend is not enough and that going to bed and getting up at the same time matters more. 「몰아서 자는 것보다」 rejects sleeping in on weekends.",
+     "explain_ja": "男性は週末の寝だめより、毎日同じ時間に寝起きすることが大切だと言います。「몰아서 자는 것보다」は寝だめを否定する表現です。",
+     "explain_zh": "男子认为周末补觉不如每天按时睡觉起床重要。「몰아서 자는 것보다」否定了周末补觉。",
+     "explain_ko": "남자는 「몰아서 자는 것보다」 매일 같은 시간에 자고 일어나는 것이 낫다고 말합니다. 주말에 늦게까지 자면 된다는 것은 여자의 생각입니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "저는 평일에는 네다섯 시간만 자고 주말에 열두 시간씩 몰아서 자요."
+      },
+      {
+       "s": "남",
+       "t": "계속 그러다가는 몸이 더 피곤해질 수 있어요."
+      },
+      {
+       "s": "여",
+       "t": "평일에 부족했던 잠을 채우는 거니까 괜찮지 않아요?"
+      },
+      {
+       "s": "남",
+       "t": "그렇게 몰아서 자는 것보다 매일 같은 시간에 자고 일어나는 게 훨씬 나아요."
+      }
+     ],
+     "k": "W: On weekdays I sleep only four or five hours, and on weekends I sleep twelve hours at once. M: Keep that up and you could get even more tired. W: I'm making up the sleep I missed on weekdays, so isn't it fine? M: Going to bed and getting up at the same time every day is far better than sleeping it all at once like that."
+    },
+    {
+     "q": "남자가 전화한 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "주차장 전등이 고장 난 것을 알리려고",
+      "주차할 자리를 새로 신청하려고",
+      "아이가 다친 것을 보상받으려고",
+      "관리비가 잘못 나온 것을 확인하려고"
+     ],
+     "answer": 0,
+     "explain": "The man says he is calling because a light in the underground parking lot has been out for days. His child nearly fell but did not get hurt: 「넘어질 뻔했어요」.",
+     "explain_ja": "男性は地下駐車場の電灯が何日も消えているので電話したと言います。子どもは「넘어질 뻔했어요」で、けがはしていません。",
+     "explain_zh": "男子说地下停车场的灯好几天不亮，所以打电话。孩子只是「넘어질 뻔했어요」（差点摔倒），并没有受伤。",
+     "explain_ko": "남자는 「지하 주차장 전등이 며칠째 꺼져 있어서」 전화했습니다. 아이는 넘어질 뻔했을 뿐 다치지 않았으므로 보상을 받으려는 것이 아닙니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "여보세요, 거기 햇살 아파트 관리 사무소지요? 지하 주차장 전등이 며칠째 꺼져 있어서 전화드렸어요."
+      },
+      {
+       "s": "여",
+       "t": "어느 쪽 전등인지 알 수 있을까요?"
+      },
+      {
+       "s": "남",
+       "t": "백삼 동 입구 앞이에요. 너무 어두워서 어제는 아이가 넘어질 뻔했어요."
+      },
+      {
+       "s": "여",
+       "t": "불편하셨겠어요. 오늘 오후에 기사님이 가서 바꿔 드리도록 하겠습니다."
+      }
+     ],
+     "k": "M: Hello, is this the Haetsal Apartment management office? I'm calling because a light in the underground parking lot has been out for days. W: Could you tell me which one? M: In front of the entrance to building 103. It's so dark that my child nearly fell yesterday. W: That must have been inconvenient. We'll have a technician replace it this afternoon."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "전등은 오늘 아침에 처음 꺼졌다.",
+      "오늘 오후에 전등을 바꿔 주기로 했다.",
+      "남자의 아이는 주차장에서 넘어져서 다쳤다.",
+      "여자는 남자에게 직접 전등을 바꾸라고 했다."
+     ],
+     "answer": 1,
+     "explain": "The woman says a technician will come and replace the light this afternoon. The light has been out for days, not since this morning: 「며칠째」.",
+     "explain_ja": "女性は今日の午後、担当者が行って交換すると言います。電灯は今朝からではなく「며칠째」消えています。",
+     "explain_zh": "女子说今天下午派师傅去更换。灯并非今早才灭，而是「며칠째」。",
+     "explain_ko": "여자가 「오늘 오후에 기사님이 가서 바꿔 드리도록 하겠습니다」라고 했습니다. 전등은 며칠 전부터 꺼져 있었고 아이는 넘어질 뻔했을 뿐입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "여보세요, 거기 햇살 아파트 관리 사무소지요? 지하 주차장 전등이 며칠째 꺼져 있어서 전화드렸어요."
+      },
+      {
+       "s": "여",
+       "t": "어느 쪽 전등인지 알 수 있을까요?"
+      },
+      {
+       "s": "남",
+       "t": "백삼 동 입구 앞이에요. 너무 어두워서 어제는 아이가 넘어질 뻔했어요."
+      },
+      {
+       "s": "여",
+       "t": "불편하셨겠어요. 오늘 오후에 기사님이 가서 바꿔 드리도록 하겠습니다."
+      }
+     ],
+     "k": "M: Hello, is this the Haetsal Apartment management office? I'm calling because a light in the underground parking lot has been out for days. W: Could you tell me which one? M: In front of the entrance to building 103. It's so dark that my child nearly fell yesterday. W: That must have been inconvenient. We'll have a technician replace it this afternoon."
+    },
+    {
+     "q": "남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "신입 사원에게는 모든 일을 한 번에 설명해야 한다.",
+      "교육 자료는 자세할수록 좋다.",
+      "일은 직접 해 보면서 배우는 것이 효과적이다.",
+      "신입 사원에게는 어려운 일부터 맡겨야 한다."
+     ],
+     "answer": 2,
+     "explain": "The man advises letting the new employee try easy tasks first and explaining when questions arise. 「직접 해 보게 하세요」 is his main point; handing out materials alone is not enough for him.",
+     "explain_ja": "男性は簡単な仕事から実際にやらせ、疑問が出たら説明するよう助言します。「직접 해 보게 하세요」が中心で、資料を配るだけでは不十分だと考えています。",
+     "explain_zh": "男子建议先让新员工亲手做简单的工作，有疑问时再讲解。核心是「직접 해 보게 하세요」，只发资料在他看来不够。",
+     "explain_ko": "남자는 쉬운 일부터 「직접 해 보게 하세요」라고 조언합니다. 한꺼번에 설명하면 기억하기 어렵다고 했고 어려운 일부터 맡기라고 하지 않았습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "팀장님, 이번에 들어온 신입 사원 교육을 제가 맡게 됐는데요. 어떻게 하면 좋을까요?"
+      },
+      {
+       "s": "남",
+       "t": "처음부터 일을 한꺼번에 설명하면 기억하기 어려울 거예요."
+      },
+      {
+       "s": "여",
+       "t": "그럼 자료를 만들어서 나눠 줄까요?"
+      },
+      {
+       "s": "남",
+       "t": "그것도 좋지만 쉬운 일부터 직접 해 보게 하세요. 해 보다 보면 궁금한 게 생기고 그때 설명해 주면 잘 잊지 않더라고요."
+      }
+     ],
+     "k": "W: Team leader, I've been put in charge of training the new employee. How should I do it? M: If you explain all the work at once from the start, it'll be hard to remember. W: Then shall I make materials and hand them out? M: That's good too, but let them try easy tasks themselves first. As they do, questions come up, and if you explain then, they won't easily forget."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 이번에 회사에 새로 들어왔다.",
+      "남자는 교육 자료를 만들지 말라고 했다.",
+      "여자는 혼자서 교육 자료를 다 만들었다.",
+      "여자는 신입 사원을 교육하게 되었다."
+     ],
+     "answer": 3,
+     "explain": "The woman says she has been put in charge of training the new employee. The man says handing out materials is also good: 「그것도 좋지만」.",
+     "explain_ja": "女性は新入社員の教育を任されたと言います。男性は資料配布も「그것도 좋지만」と認めています。",
+     "explain_zh": "女子说自己负责培训新员工。男子对发资料也说「그것도 좋지만」，并没有反对。",
+     "explain_ko": "여자가 「신입 사원 교육을 제가 맡게 됐는데요」라고 했습니다. 남자는 자료를 만드는 것도 좋다고 했고 여자는 아직 자료를 만들지 않았습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "팀장님, 이번에 들어온 신입 사원 교육을 제가 맡게 됐는데요. 어떻게 하면 좋을까요?"
+      },
+      {
+       "s": "남",
+       "t": "처음부터 일을 한꺼번에 설명하면 기억하기 어려울 거예요."
+      },
+      {
+       "s": "여",
+       "t": "그럼 자료를 만들어서 나눠 줄까요?"
+      },
+      {
+       "s": "남",
+       "t": "그것도 좋지만 쉬운 일부터 직접 해 보게 하세요. 해 보다 보면 궁금한 게 생기고 그때 설명해 주면 잘 잊지 않더라고요."
+      }
+     ],
+     "k": "W: Team leader, I've been put in charge of training the new employee. How should I do it? M: If you explain all the work at once from the start, it'll be hard to remember. W: Then shall I make materials and hand them out? M: That's good too, but let them try easy tasks themselves first. As they do, questions come up, and if you explain then, they won't easily forget."
+    },
+    {
+     "q": "여자가 극장을 연 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "유명한 배우가 되는 꿈을 이루려고",
+      "가까운 곳에서 연극을 볼 수 있게 하려고",
+      "동네 주민들에게 새 일자리를 주려고",
+      "시내에 있는 극장을 옮겨 오려고"
+     ],
+     "answer": 1,
+     "explain": "She says she had to travel an hour downtown to see one play and wished people could watch close by. 「가까운 곳에서 편하게」 gives the reason.",
+     "explain_ja": "女性は芝居を一本見るのに市内まで1時間かかったので、近くで見られたらと思ったと言います。理由は「가까운 곳에서 편하게」です。",
+     "explain_zh": "女子说看一场话剧要花一小时去市里，希望能在附近观看。原因就是「가까운 곳에서 편하게」。",
+     "explain_ko": "여자는 「가까운 곳에서 편하게 볼 수 있으면 좋겠다고」 생각해서 극장을 열었습니다. 배우가 되려고 했다는 말은 없습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "오늘은 동네 작은 극장을 운영하시는 윤서영 대표님을 만나 보겠습니다. 극장을 여신 계기가 있나요?"
+      },
+      {
+       "s": "여",
+       "t": "연극을 한 편 보려면 시내까지 한 시간이나 가야 했어요. 가까운 곳에서 편하게 볼 수 있으면 좋겠다고 생각했지요."
+      },
+      {
+       "s": "남",
+       "t": "운영이 쉽지 않으셨을 텐데요."
+      },
+      {
+       "s": "여",
+       "t": "처음에는 관객이 열 명도 안 됐어요. 그런데 주민들이 배우로 참여하는 연극을 만든 뒤부터 가족과 이웃들이 많이 찾아오기 시작했어요."
+      }
+     ],
+     "k": "M: Today we meet Yoon Seoyoung, who runs a small neighborhood theater. What led you to open it? W: To see one play I had to travel a whole hour downtown. I wished we could watch comfortably somewhere close. M: Running it can't have been easy. W: At first there weren't even ten people in the audience. But after we made a play with residents as actors, lots of families and neighbors started coming."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "주민이 참여한 연극을 만든 후에 관객이 늘었다.",
+      "극장을 열자마자 관객이 많이 왔다.",
+      "극장은 시내 한가운데에 있다.",
+      "이 극장에서는 유명한 배우만 공연한다."
+     ],
+     "answer": 0,
+     "explain": "After they made a play with residents acting, many families and neighbors began to come. At first there were fewer than ten people: 「열 명도 안 됐어요」.",
+     "explain_ja": "住民が俳優として参加する芝居を作ってから、家族や近所の人がたくさん来るようになりました。最初は「열 명도 안 됐어요」でした。",
+     "explain_zh": "制作了居民当演员的话剧之后，很多家人和邻居开始来看。起初观众「열 명도 안 됐어요」。",
+     "explain_ko": "「주민들이 배우로 참여하는 연극을 만든 뒤부터」 사람들이 많이 오기 시작했습니다. 처음에는 관객이 열 명도 안 됐습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "오늘은 동네 작은 극장을 운영하시는 윤서영 대표님을 만나 보겠습니다. 극장을 여신 계기가 있나요?"
+      },
+      {
+       "s": "여",
+       "t": "연극을 한 편 보려면 시내까지 한 시간이나 가야 했어요. 가까운 곳에서 편하게 볼 수 있으면 좋겠다고 생각했지요."
+      },
+      {
+       "s": "남",
+       "t": "운영이 쉽지 않으셨을 텐데요."
+      },
+      {
+       "s": "여",
+       "t": "처음에는 관객이 열 명도 안 됐어요. 그런데 주민들이 배우로 참여하는 연극을 만든 뒤부터 가족과 이웃들이 많이 찾아오기 시작했어요."
+      }
+     ],
+     "k": "M: Today we meet Yoon Seoyoung, who runs a small neighborhood theater. What led you to open it? W: To see one play I had to travel a whole hour downtown. I wished we could watch comfortably somewhere close. M: Running it can't have been easy. W: At first there weren't even ten people in the audience. But after we made a play with residents as actors, lots of families and neighbors started coming."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "읽기",
+   "group": "read",
+   "passages": [
+    {
+     "text": "우리 회사에는 지난봄부터 '집중 근무 시간'이 생겼다. 오전 열 시부터 열두 시까지는 회의를 하지 않고 메신저도 보내지 않는다. 처음에는 급한 일을 바로 물어볼 수 없어서 불편해하는 사람이 많았다. (　　) 시간이 지나면서 자기 일에만 집중할 수 있어서 좋다는 의견이 늘었다. 야근도 전보다 눈에 띄게 줄었다.",
+     "k": "Since last spring our company has had 'focused work hours'. From 10 a.m. to noon there are no meetings and no messenger messages. At first many people found it inconvenient not to be able to ask urgent things right away. (　　) over time more people said they liked being able to concentrate on their own work. Overtime has also noticeably decreased."
+    },
+    {
+     "text": "나는 설거지를 정말 싫어해서 그릇을 싱크대에 쌓아 두곤 했다. 그런데 한 달 전부터 '식사 후 십 분 안에 설거지하기'를 실천하고 있다. 바로 하니까 음식이 말라붙지 않아서 시간이 훨씬 적게 든다. 게다가 깨끗한 부엌을 보면 다음에 요리할 때도 기분이 좋다. 진작 이렇게 (　　) 하는 생각이 든다.",
+     "k": "I really hate washing dishes, so I used to pile them up in the sink. But for the past month I've been practicing 'washing up within ten minutes of eating'. Doing it right away, food doesn't dry on, so it takes far less time. Besides, seeing a clean kitchen puts me in a good mood when I cook next. I think I (　　) done this sooner."
+    },
+    {
+     "text": "우리 동네 언덕길에는 지난달부터 작은 의자 열 개가 놓여 있다. 이 길은 버스 정류장에서 집까지 가는 가장 빠른 길이지만 오르막이 길어서 나이가 많은 주민들은 한 번에 올라가기가 힘들었다. 그 이야기를 들은 동네 가구점 주인이 남은 나무로 의자를 만들어 주었고, 주민들은 주말에 모여 색을 칠했다. 의자가 생긴 후로는 잠깐 앉아서 이웃과 이야기를 나누는 사람도 많아졌다. 주민들은 다음 달에 의자 옆에 화분도 놓을 생각이다.",
+     "k": "Since last month there have been ten small chairs along the hill road in our neighborhood. This road is the fastest way home from the bus stop, but the climb is long, so older residents found it hard to walk up in one go. Hearing about this, the owner of a local furniture shop made chairs from leftover wood, and residents gathered on a weekend to paint them. Since the chairs appeared, more people also sit for a while and chat with their neighbors. The residents plan to put flowerpots next to the chairs next month."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n버스에서 졸(　　) 내려야 할 정류장을 지나쳤어요.",
+     "options": [
+      "든지",
+      "다가",
+      "도록",
+      "거나"
+     ],
+     "answer": 1,
+     "explain": "「졸다가」 shows that while dozing, something else happened: the stop was missed. 「-거나」 and 「-든지」 only list choices.",
+     "explain_ja": "「졸다가」は居眠りしている途中で停留所を通り過ぎたことを表します。「-거나」「-든지」は選択を並べる表現です。",
+     "explain_zh": "「졸다가」表示打瞌睡的过程中坐过了站。「-거나」「-든지」只表示选择。",
+     "explain_ko": "조는 동안에 다른 일이 생겼으므로 「-다가」를 씁니다. 「-거나」와 「-든지」는 여러 가지 중에서 고를 때 쓰는 말입니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n가: 지수 씨가 오늘 회사에 안 왔네요.\n나: 아까 지수 씨한테서 들었는데 감기 때문에 하루 (　　).",
+     "options": [
+      "쉬재요",
+      "쉬냬요",
+      "쉬래요",
+      "쉰대요"
+     ],
+     "answer": 3,
+     "explain": "The speaker is passing on a statement heard earlier, so the reported statement 「쉰대요」 is right. 「쉬래요」 passes on a command and 「쉬재요」 a suggestion.",
+     "explain_ja": "聞いた話を伝えているので、平叙文の引用「쉰대요」が正解です。「쉬래요」は命令、「쉬재요」は勧誘の引用です。",
+     "explain_zh": "这是转述听到的陈述，应该用「쉰대요」。「쉬래요」转述命令，「쉬재요」转述建议。",
+     "explain_ko": "「지수 씨한테서 들었는데」라고 했으므로 들은 사실을 전하는 「쉰대요」가 맞습니다. 「쉬래요」는 시키는 말을, 「쉬재요」는 같이 하자는 말을 전합니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n늦게 일어나서 하마터면 첫 회의에 (　　).",
+     "options": [
+      "늦을 뻔했어요",
+      "늦을 만했어요",
+      "늦은 척했어요",
+      "늦으려던 참이었어요"
+     ],
+     "answer": 0,
+     "explain": "「하마터면」 goes with 「-(으)ㄹ 뻔하다」: something almost happened but did not. 「늦은 척」 would mean pretending to be late.",
+     "explain_ja": "「하마터면」は「-(으)ㄹ 뻔하다」と一緒に使い、もう少しでそうなるところだったという意味です。「늦은 척」は遅れたふりです。",
+     "explain_zh": "「하마터면」与「-(으)ㄹ 뻔하다」搭配，表示差一点发生。「늦은 척」是假装迟到。",
+     "explain_ko": "「하마터면」은 「-(으)ㄹ 뻔하다」와 함께 써서 그 일이 실제로는 일어나지 않았지만 거의 그렇게 될 상황이었다는 뜻을 나타냅니다. 「늦은 척했다」는 늦지 않았는데 늦은 것처럼 행동했다는 말이라 맞지 않습니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n매일 조금씩 스트레칭을 (　　) 아팠던 어깨가 많이 좋아졌어요.",
+     "options": [
+      "하려다가",
+      "하는 대신에",
+      "하다 보니",
+      "할까 봐"
+     ],
+     "answer": 2,
+     "explain": "「하다 보니」 means that a change came about as the action was kept up. 「하려다가」 means one was about to do it but did not, so the shoulder could not improve.",
+     "explain_ja": "「하다 보니」は続けているうちに変化が起きたことを表します。「하려다가」はしようとしてやめた意味なので、肩がよくなるはずがありません。",
+     "explain_zh": "「하다 보니」表示持续做着便出现了变化。「하려다가」是本想做却没做，肩膀不会因此好转。",
+     "explain_ko": "어떤 일을 계속한 결과를 말할 때 「-다 보니」를 씁니다. 「하려다가」는 하려고 했지만 하지 않았다는 뜻이라 결과와 맞지 않습니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n공연이 시작될 때까지 한 시간이나 남았으니까 그렇게 【서두를 것 없어요】.",
+     "options": [
+      "서두를 수밖에 없어요",
+      "서두를 필요가 없어요",
+      "서두른 적이 없어요",
+      "서두를 리가 없어요"
+     ],
+     "answer": 1,
+     "explain": "「-(으)ㄹ 것 없다」 means there is no need to do something, the same as 「-(으)ㄹ 필요가 없다」. 「서두를 수밖에 없어요」 is the opposite: one has no choice but to hurry.",
+     "explain_ja": "「-(으)ㄹ 것 없다」は「〜する必要がない」という意味で、「-(으)ㄹ 필요가 없다」と同じです。「서두를 수밖에 없어요」は「急ぐしかない」で、反対の意味になります。",
+     "explain_zh": "「-(으)ㄹ 것 없다」表示没有必要做某事，与「-(으)ㄹ 필요가 없다」意思相同。「서두를 수밖에 없어요」是“只好赶快”，意思相反。",
+     "explain_ko": "「서두를 것 없어요」는 시간이 많으니까 서두르지 않아도 된다는 뜻이므로 「서두를 필요가 없어요」와 비슷합니다. 「서두를 수밖에 없어요」는 꼭 서둘러야 한다는 말이라 뜻이 반대입니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n저녁을 직접 【만들려다가】 너무 피곤해서 그냥 시켜 먹었어요.",
+     "options": [
+      "만들고 나서",
+      "만들 때마다",
+      "만들기만 하면",
+      "만들려고 했지만"
+     ],
+     "answer": 3,
+     "explain": "「-(으)려다가」 means someone was going to do something but changed course, so 「만들려고 했지만」 is closest. 「만들고 나서」 would mean dinner was actually made.",
+     "explain_ja": "「-(으)려다가」は、しようとしたが途中でやめて別のことをしたという意味なので、「만들려고 했지만」が最も近いです。「만들고 나서」だと実際に作ったことになります。",
+     "explain_zh": "「-(으)려다가」表示本来打算做某事，后来改变了主意，所以「만들려고 했지만」最接近。「만들고 나서」则表示已经做好了饭。",
+     "explain_ko": "「-(으)려다가」는 어떤 일을 하려고 했지만 하지 않고 다른 일을 했다는 뜻이므로 「만들려고 했지만」과 비슷합니다. 「만들고 나서」는 저녁을 정말 만들었다는 말이 되어 맞지 않습니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n이 그림은 볼수록 마음이 【편안해지는 것 같아요】.",
+     "options": [
+      "편안해질 뻔해요",
+      "편안해질 리가 없어요",
+      "편안해지는 듯해요",
+      "편안해질 수밖에 없어요"
+     ],
+     "answer": 2,
+     "explain": "「-는 것 같다」 is a soft guess or impression, and 「-는 듯하다」 means the same. 「리가 없어요」 would deny it.",
+     "explain_ja": "「-는 것 같다」は控えめな推測で、「-는 듯하다」も同じ意味です。「리가 없어요」は否定になります。",
+     "explain_zh": "「-는 것 같다」是委婉的推测，「-는 듯하다」意思相同。「리가 없어요」则是否定。",
+     "explain_ko": "「편안해지는 것 같아요」는 느낌이나 추측을 말하므로 「편안해지는 듯해요」와 같은 뜻입니다. 「리가 없어요」는 그럴 가능성이 없다는 뜻입니다."
+    },
+    {
+     "q": "다음은 무엇에 대한 글입니까? 알맞은 것을 고르십시오.\n잠깐! 한 시간에 한 번은 자리에서 일어나 주세요.\n몸을 쭉 펴고 먼 곳을 바라보면 눈과 허리가 편안해집니다.",
+     "options": [
+      "건강 습관",
+      "전기 절약",
+      "교통 안전",
+      "회의 예절"
+     ],
+     "answer": 0,
+     "explain": "It asks you to get up once an hour, stretch and look into the distance for your eyes and back. 「눈과 허리가 편안해집니다」 shows it is about health.",
+     "explain_ja": "1時間に一度立って伸びをし、遠くを見るように勧める内容です。「눈과 허리가 편안해집니다」から健康習慣だと分かります。",
+     "explain_zh": "内容是建议每小时起身伸展、眺望远处。「눈과 허리가 편안해집니다」说明是健康习惯。",
+     "explain_ko": "일어나서 몸을 쭉 펴면 「눈과 허리가 편안해집니다」라고 했으므로 몸을 건강하게 하는 습관에 대한 글입니다. 전기를 아끼자는 말은 없습니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n[전시 안내]\n'손으로 만든 하루' 생활 도자기전\n• 기간: 5월 3일~5월 19일\n• 시간: 오전 10시~오후 6시\n• 입장료: 무료\n• 체험: 토요일에만 컵 만들기 (재료비 1만 원, 미리 신청)",
+     "options": [
+      "전시를 보려면 입장료 만 원을 내야 한다.",
+      "오후 일곱 시에도 전시를 볼 수 있다.",
+      "컵 만들기는 매일 할 수 있다.",
+      "컵 만들기를 하려면 미리 신청해야 한다."
+     ],
+     "answer": 3,
+     "explain": "The cup-making activity requires advance sign-up. The exhibition is free; the 10,000 won is only for materials: 「재료비 1만 원」.",
+     "explain_ja": "コップ作り体験は事前申し込みが必要です。展示は無料で、1万ウォンは「재료비」（材料費）だけです。",
+     "explain_zh": "做杯子的体验需要提前报名。展览免费，一万韩元只是「재료비」（材料费）。",
+     "explain_ko": "컵 만들기에는 「미리 신청」이라고 되어 있습니다. 입장료는 무료이고 전시는 오후 6시에 끝나며 체험은 토요일에만 합니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n[사내 게시판]\n다음 주부터 1층 휴게실 공사를 합니다. 공사는 2주 동안 진행되며, 그동안 커피 기계는 3층 회의실 앞에 옮겨 놓겠습니다. 소음이 큰 작업은 직원들이 퇴근한 저녁 7시 이후에 하겠습니다.",
+     "options": [
+      "휴게실 공사는 이번 주에 끝난다.",
+      "공사 중에는 3층에서 커피를 마실 수 있다.",
+      "시끄러운 작업은 오전에 한다.",
+      "공사하는 동안에는 커피 기계를 사용할 수 없다."
+     ],
+     "answer": 1,
+     "explain": "The coffee machine will be moved to the third floor during the work, so coffee is available there. Noisy work is done after 7 p.m.: 「저녁 7시 이후」.",
+     "explain_ja": "工事中はコーヒーマシンを3階に移すので、3階で飲めます。騒音の大きい作業は「저녁 7시 이후」です。",
+     "explain_zh": "施工期间咖啡机搬到三楼，所以可以在三楼喝咖啡。噪音大的作业在「저녁 7시 이후」进行。",
+     "explain_ko": "커피 기계를 「3층 회의실 앞에」 옮겨 놓는다고 했습니다. 공사는 다음 주부터 2주 동안이고 시끄러운 작업은 저녁에 합니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n한솔동 주민 센터는 지난 3월부터 '공구 빌려주기' 서비스를 시작했다. 못을 박거나 가구를 고칠 때 필요한 공구를 최대 3일 동안 무료로 빌릴 수 있다. 신분증을 가지고 직접 방문해야 하며, 한솔동에 사는 사람만 이용할 수 있다.",
+     "options": [
+      "공구를 빌릴 때에는 신분증이 필요하다.",
+      "공구를 일주일 동안 빌릴 수 있다.",
+      "공구를 빌리려면 돈을 내야 한다.",
+      "다른 동네에 사는 사람도 빌릴 수 있다."
+     ],
+     "answer": 0,
+     "explain": "You must visit in person with ID. Loans are free, up to three days, and only for residents: 「한솔동에 사는 사람만」.",
+     "explain_ja": "身分証を持って直接訪問する必要があります。最長3日間無料で、利用できるのは「한솔동에 사는 사람만」です。",
+     "explain_zh": "需要带身份证亲自到访。最多免费借三天，而且只有本地居民才能借：「한솔동에 사는 사람만」。",
+     "explain_ko": "「신분증을 가지고 직접 방문해야」 한다고 했습니다. 기간은 최대 3일이고 무료이며 한솔동 주민만 이용할 수 있습니다."
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 이렇게 정리하고 나니까 방이 넓어 보이고 물건을 찾기도 쉬워졌다.\n(나) 옷장이 꽉 차서 옷 하나를 찾는 데에도 한참 걸리곤 했다.\n(다) 그래서 지난 주말에 일 년 동안 안 입은 옷을 모두 꺼냈다.\n(라) 그중에서 상태가 좋은 옷은 필요한 사람들에게 보냈다.",
+     "options": [
+      "(나)-(가)-(다)-(라)",
+      "(다)-(라)-(나)-(가)",
+      "(나)-(다)-(라)-(가)",
+      "(가)-(나)-(다)-(라)"
+     ],
+     "answer": 2,
+     "explain": "(나) states the problem, (다) follows with 「그래서」, (라) refers back to those clothes with 「그중에서」, and (가) gives the result with 「정리하고 나니까」.",
+     "explain_ja": "(나)が問題を述べ、「그래서」の(다)が続き、「그중에서」の(라)がその服を指し、「정리하고 나니까」の(가)が結果です。",
+     "explain_zh": "(나)提出问题，接着是「그래서」开头的(다)，(라)用「그중에서」指那些衣服，最后(가)用「정리하고 나니까」说结果。",
+     "explain_ko": "문제가 나오는 (나) 다음에 「그래서」 옷을 꺼낸 (다)가 옵니다. 「그중에서」는 꺼낸 옷을 가리키고, 「정리하고 나니까」로 시작하는 (가)가 마지막 결과입니다."
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 하지만 막상 시작해 보니 배우는 속도가 생각보다 빨랐다.\n(나) 입사한 지 석 달 만에 큰 행사 준비를 맡게 되었다.\n(다) 경험이 없어서 처음에는 잘할 수 있을지 걱정이 되었다.\n(라) 행사가 끝난 날에는 동료들에게 수고했다는 말도 들었다.",
+     "options": [
+      "(다)-(가)-(나)-(라)",
+      "(나)-(다)-(가)-(라)",
+      "(나)-(라)-(가)-(다)",
+      "(가)-(다)-(나)-(라)"
+     ],
+     "answer": 1,
+     "explain": "(나) introduces the task, (다) gives the initial worry, (가) turns it around with 「하지만 막상 시작해 보니」, and (라) comes after the event ends.",
+     "explain_ja": "(나)で仕事を任され、(다)で最初の心配、(가)の「하지만 막상 시작해 보니」で逆転し、(라)は行事が終わった後です。",
+     "explain_zh": "(나)引出任务，(다)是起初的担心，(가)用「하지만 막상 시작해 보니」转折，(라)是活动结束后。",
+     "explain_ko": "행사를 맡은 (나)가 먼저이고, 걱정하는 (다) 뒤에 「하지만 막상 시작해 보니」의 (가)가 옵니다. (라)는 행사가 끝난 뒤의 일입니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "그래서",
+      "게다가",
+      "그러나",
+      "예를 들면"
+     ],
+     "answer": 2,
+     "explain": "Before the blank people found it inconvenient; after it more people liked it, so a contrast word is needed. 「그래서」 would make inconvenience the cause of liking it.",
+     "explain_ja": "空欄の前は不便だという反応、後は良いという意見の増加なので、逆接の「그러나」が必要です。「그래서」だと不便が理由になってしまいます。",
+     "explain_zh": "空格前说不方便，后面说叫好的人增多，需要转折词「그러나」。用「그래서」就变成因为不方便才喜欢了。",
+     "explain_ko": "앞에는 불편해했다는 내용이, 뒤에는 좋다는 의견이 늘었다는 내용이 있으므로 반대되는 내용을 잇는 「그러나」가 알맞습니다. 「그래서」는 앞의 내용이 원인일 때 씁니다.",
+     "passage": 0
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "집중 근무 시간 덕분에 야근이 줄었다.",
+      "집중 근무 시간은 하루 종일이다.",
+      "이 시간에는 메신저로만 회의를 한다.",
+      "처음부터 모두가 이 제도를 좋아했다."
+     ],
+     "answer": 0,
+     "explain": "The last sentence says overtime has dropped noticeably. The hours are only 10 to noon, and messenger is not used either: 「메신저도 보내지 않는다」.",
+     "explain_ja": "最後の文に残業が目に見えて減ったとあります。時間は10時から12時だけで、「메신저도 보내지 않는다」です。",
+     "explain_zh": "最后一句说加班明显减少。该时段只是十点到十二点，而且「메신저도 보내지 않는다」。",
+     "explain_ko": "마지막에 「야근도 전보다 눈에 띄게 줄었다」고 했습니다. 처음에는 불편해하는 사람이 많았고 이 시간에는 메신저도 보내지 않습니다.",
+     "passage": 0
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "할 리가",
+      "하자마자",
+      "할 텐데도",
+      "할걸"
+     ],
+     "answer": 3,
+     "explain": "After a month the writer is glad and wishes they had started earlier; 「진작 -(으)ㄹ걸」 expresses that regret. 「할 리가」 would deny the possibility.",
+     "explain_ja": "1か月やってよかったので、もっと早くすればよかったという気持ちです。「진작 -(으)ㄹ걸」はその後悔を表します。「할 리가」は可能性の否定です。",
+     "explain_zh": "实践后觉得很好，后悔没早点做，用「진작 -(으)ㄹ걸」。「할 리가」是否定可能性。",
+     "explain_ko": "바로 설거지하니 좋은 점이 많으므로 더 일찍 하지 않은 것을 아쉬워하는 「진작 할걸」이 알맞습니다. 「할 리가」는 그럴 수 없다는 뜻입니다.",
+     "passage": 1
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "식사 후에 바로 설거지하면 시간이 덜 걸린다.",
+      "글쓴이는 원래 설거지를 좋아했다.",
+      "글쓴이는 일 년 전부터 이 방법을 실천했다.",
+      "설거지를 바로 하면 음식이 잘 말라붙는다."
+     ],
+     "answer": 0,
+     "explain": "Because the food does not dry on, washing right away takes much less time. The writer started only a month ago: 「한 달 전부터」.",
+     "explain_ja": "すぐ洗うと食べ物がこびりつかないので時間がずっと少なくて済みます。始めたのは「한 달 전부터」です。",
+     "explain_zh": "马上洗，食物不会粘干，所以省很多时间。作者是「한 달 전부터」才开始的。",
+     "explain_ko": "「음식이 말라붙지 않아서 시간이 훨씬 적게 든다」고 했습니다. 글쓴이는 설거지를 싫어했고 이 방법은 한 달 전부터 시작했습니다.",
+     "passage": 1
+    },
+    {
+     "q": "이 글은 무엇에 대한 글입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "언덕길에 새로 생긴 버스 정류장",
+      "나무 의자를 튼튼하게 만드는 방법",
+      "주민들이 함께 만든 언덕길 의자",
+      "동네 가구점에서 하는 할인 행사"
+     ],
+     "answer": 2,
+     "explain": "The text tells why the chairs were put on the hill road, how residents made them together and what changed. 「작은 의자 열 개가 놓여 있다」 introduces the topic; the bus stop is only mentioned to explain the road.",
+     "explain_ja": "坂道に椅子を置いた理由、住民が一緒に作った過程、その後の変化についての文章です。「작은 의자 열 개가 놓여 있다」が話題を示していて、バス停は道の説明に出てくるだけです。",
+     "explain_zh": "文章讲了坡路上放椅子的原因、居民一起制作的过程以及之后的变化。「작은 의자 열 개가 놓여 있다」点出话题，公交站只是用来说明这条路。",
+     "explain_ko": "첫 문장에서 언덕길에 「작은 의자 열 개가 놓여 있다」고 하고, 의자를 놓은 이유와 만든 과정을 설명합니다. 버스 정류장은 길을 설명할 때 나올 뿐입니다.",
+     "passage": 2
+    },
+    {
+     "q": "언덕길에 의자를 놓은 이유로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "가구점을 사람들에게 널리 알리고 싶어서",
+      "나이 많은 주민들이 한 번에 올라가기 힘들어서",
+      "이웃끼리 이야기를 나눌 장소가 필요해서",
+      "버스를 기다리는 사람들이 앉을 자리가 없어서"
+     ],
+     "answer": 1,
+     "explain": "The climb is long, so older residents 「한 번에 올라가기가 힘들었다」, and the shop owner made the chairs after hearing this. Neighbors chatting there is something that happened after the chairs appeared.",
+     "explain_ja": "上り坂が長く、年配の住民は「한 번에 올라가기가 힘들었다」とあり、それを聞いた家具店の主人が椅子を作りました。近所の人との会話は、椅子ができた後の変化です。",
+     "explain_zh": "因为上坡路长，年长的居民「한 번에 올라가기가 힘들었다」，家具店老板听说后做了椅子。邻居们坐下来聊天是有了椅子之后的变化。",
+     "explain_ko": "오르막이 길어서 나이가 많은 주민들이 「한 번에 올라가기가 힘들었다」고 했고, 그 이야기를 듣고 의자를 만들었습니다. 이웃과 이야기를 나누는 것은 의자가 생긴 후의 변화입니다.",
+     "passage": 2
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "의자는 작년부터 언덕길에 놓여 있었다.",
+      "의자는 주민들이 돈을 모아서 산 것이다.",
+      "의자 옆에는 벌써 화분이 여러 개 있다.",
+      "의자의 색은 주민들이 주말에 칠했다."
+     ],
+     "answer": 3,
+     "explain": "The residents painted the chairs: 「주말에 모여 색을 칠했다」. The chairs have been there since last month, the shop owner made them, and the flowerpots will come next month.",
+     "explain_ja": "住民が「주말에 모여 색을 칠했다」とあります。椅子は先月からあり、家具店の主人が作ったもので、植木鉢を置くのは来月です。",
+     "explain_zh": "居民们「주말에 모여 색을 칠했다」。椅子是上个月才有的，由家具店老板制作，花盆要下个月才放。",
+     "explain_ko": "주민들이 「주말에 모여 색을 칠했다」고 했습니다. 의자는 지난달부터 있었고 가구점 주인이 만들어 주었으며, 화분은 다음 달에 놓을 생각입니다.",
+     "passage": 2
+    }
+   ]
+  }
+ ]
+}
