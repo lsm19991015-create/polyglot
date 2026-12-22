@@ -5,23 +5,23 @@
   "group": "listen",
   "exercises": [
    {
-    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 사무실 창가에서 물뿌리개로 화분에 물을 주고 있다.",
+    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 사무실에서 서류 보관장의 서랍을 당겨 열고 있다.",
     "script": [
      {
       "s": "W",
-      "t": "(A) A woman is opening a window."
+      "t": "(A) A woman is stacking some boxes."
      },
      {
       "s": "W",
-      "t": "(B) A woman is planting a tree outdoors."
+      "t": "(B) A woman is locking an office door."
      },
      {
       "s": "W",
-      "t": "(C) A woman is watering a potted plant."
+      "t": "(C) A woman is pulling open a drawer."
      },
      {
       "s": "W",
-      "t": "(D) A woman is washing her hands."
+      "t": "(D) A woman is writing on a folder."
      }
     ],
     "options": [
@@ -31,7 +31,7 @@
      "(D)"
     ],
     "answer": 2,
-    "explain": "여자가 화분에 물을 주고 있으므로 (C) 'A woman is watering a potted plant.'가 정답입니다. (A) 'A woman is opening a window.'는 창가라는 배경만 맞습니다."
+    "explain": "여자가 서랍을 당겨 열고 있으므로 (C) 'A woman is pulling open a drawer.'가 정답입니다. (D) 'A woman is writing on a folder.'는 서류라는 배경에서 연상한 것으로 쓰는 동작이 없습니다."
    },
    {
     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자가 가게 유리창 안쪽에 큰 포스터를 테이프로 붙이고 있다.",
@@ -240,7 +240,7 @@
     "options": [
      "No, thanks, I brought my own.",
      "Because it was too heavy.",
-     "They're in the back row.",
+     "They're kept in the back row of shelves.",
      "I need to be there by two."
     ],
     "answer": 0,
@@ -268,17 +268,17 @@
     "script": [
      {
       "s": "W",
-      "t": "The light over the back door has burned out."
+      "t": "The hand dryer in the restroom has stopped working."
      }
     ],
     "options": [
-     "I'll get a new bulb from the closet.",
-     "Yes, he's right behind the door.",
-     "It's much lighter than the old one.",
-     "The sunburn should heal soon."
+     "I'll let the building manager know.",
+     "Yes, it's much drier than last summer.",
+     "He works in the room next to mine.",
+     "Just hand it to the receptionist."
     ],
     "answer": 0,
-    "explain": "전등이 나갔다는 말에 새 전구를 가져오겠다는 'I'll get a new bulb from the closet.'이 정답입니다. 'It's much lighter than the old one.'은 light의 '가벼운' 뜻을 이용한 함정입니다."
+    "explain": "손 건조기가 고장 났다는 말에 관리인에게 알리겠다는 'I'll let the building manager know.'가 정답입니다. 'Yes, it's much drier than last summer.'는 dryer의 소리를 노린 함정입니다."
    },
    {
     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
@@ -306,13 +306,13 @@
      }
     ],
     "options": [
-     "Yes, I mailed it on Friday.",
+     "Yes, I mailed it to them last Friday.",
      "The letter B, I believe.",
      "Not at all. Leave it on my desk.",
      "He'd rather read the paper."
     ],
     "answer": 2,
-    "explain": "교정을 부탁하는 말에 'Not at all. Leave it on my desk.'라고 수락한 것이 정답입니다. 'Yes, I mailed it on Friday.'는 send에서 연상한 함정입니다."
+    "explain": "교정을 부탁하는 말에 'Not at all. Leave it on my desk.'라고 수락한 것이 정답입니다. 'Yes, I mailed it to them last Friday.'는 send에서 연상한 함정입니다."
    },
    {
     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
@@ -323,7 +323,7 @@
      }
     ],
     "options": [
-     "Sometime before noon.",
+     "Probably late in the morning.",
      "The one next to the loading area.",
      "He drives very carefully.",
      "There's no entrance fee."
@@ -336,7 +336,7 @@
     "script": [
      {
       "s": "W",
-      "t": "You've met our new accountant, haven't you?"
+      "t": "You've been introduced to our new accountant, haven't you?"
      }
     ],
     "options": [
@@ -391,7 +391,7 @@
      }
     ],
     "options": [
-     "I'd like to order the soup, please.",
+     "I'd like to order the mushroom risotto, please.",
      "Sooner or later, he'll move out.",
      "Not unless we pay for express shipping.",
      "It's in alphabetical order."
@@ -438,7 +438,7 @@
     "script": [
      {
       "s": "W",
-      "t": "When is the lease on our office up for renewal?"
+      "t": "When does the license for our design software expire?"
      }
     ],
     "options": [
@@ -455,14 +455,14 @@
     "script": [
      {
       "s": "M",
-      "t": "I can't find the key to the supply cabinet."
+      "t": "I've misplaced the key to the storage room."
      }
     ],
     "options": [
-     "We supply restaurants across the region.",
+     "We store goods for firms all across the region.",
      "Have you tried the top drawer at reception?",
      "The key point is to stay calm.",
-     "A cabinet meeting was held."
+     "It's a very large storage capacity."
     ],
     "answer": 1,
     "explain": "열쇠를 못 찾겠다는 말에 찾아볼 곳을 되묻는 'Have you tried the top drawer at reception?'이 정답입니다. 'The key point is to stay calm.'은 key의 다른 뜻을 이용했습니다."
@@ -506,34 +506,34 @@
     "script": [
      {
       "s": "W",
-      "t": "We should probably hire another person for the front counter."
+      "t": "I think the staff photos on our website are out of date."
      }
     ],
     "options": [
-     "He's counting the money now.",
-     "We can barely cover the current payroll.",
-     "The counter is made of marble.",
-     "Higher than the one in front."
+     "The date is printed on the ticket.",
+     "A few of those people left ages ago.",
+     "Yes, I took the stairs instead.",
+     "It's a website for booking hotels."
     ],
     "answer": 1,
-    "explain": "한 명 더 뽑자는 말에 지금 인건비도 빠듯하다며 반대하는 'We can barely cover the current payroll.'이 정답입니다. 'Higher than the one in front.'는 hire와 higher의 소리를 노렸습니다."
+    "explain": "직원 사진이 오래된 것 같다는 말에 그중 몇 명은 오래전에 퇴사했다며 동의하는 'A few of those people left ages ago.'가 정답입니다. 'The date is printed on the ticket.'은 date를 되풀이한 함정입니다."
    },
    {
     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
     "script": [
      {
       "s": "M",
-      "t": "Where are we holding the retirement party?"
+      "t": "Where are we going to store the holiday decorations?"
      }
     ],
     "options": [
-     "After thirty years with us.",
-     "He's holding a large box.",
-     "On the twelfth of June.",
-     "Nerissa is still comparing a few places."
+     "Right after the first week of January.",
+     "He's decorating his new apartment.",
+     "At the department store downtown.",
+     "Nerissa's been clearing out a closet."
     ],
     "answer": 3,
-    "explain": "어디서 여는지 묻는 말에 아직 장소를 비교 중이라는 'Nerissa is still comparing a few places.'가 정답입니다. 'On the twelfth of June.'은 날짜라 When 질문의 답입니다."
+    "explain": "어디에 보관할지 묻는 말에 누가 벽장을 비우고 있다고 알려 주는 'Nerissa's been clearing out a closet.'이 정답입니다. 'Right after the first week of January.'는 시점이라 When 질문의 답입니다."
    },
    {
     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
@@ -544,7 +544,7 @@
      }
     ],
     "options": [
-     "Yes, it's perfectly safe to drink.",
+     "Yes, the water here is perfectly safe to drink.",
      "Put it down over there, please.",
      "I posted the letter this morning.",
      "The maintenance team is short-staffed this week."
@@ -596,7 +596,7 @@
     ],
     "options": [
      "Let's hold off until the dates are confirmed.",
-     "It was a very smooth flight.",
+     "It was a surprisingly smooth flight both ways.",
      "I've already read that book.",
      "Gate seventeen, I think."
     ],
@@ -612,7 +612,7 @@
      },
      {
       "s": "M",
-      "t": "Hi, this is Anselm at Tollgate Partners. Two of the tall plants you look after in our lobby have leaves turning brown."
+      "t": "Hi, this is Osric at Tollgate Partners. Two of the tall plants you look after in our lobby have leaves turning brown."
      },
      {
       "s": "W",
@@ -627,7 +627,7 @@
       "t": "That's likely the cause. Please move them away from it. I'll have someone stop by on Thursday to check them."
      }
     ],
-    "k": "여: 안녕하세요, 그린스퍼 사무실 화분 서비스입니다. 무엇을 도와드릴까요?\n남: 안녕하세요, 톨게이트 파트너스의 안셀름입니다. 관리해 주시는 로비의 큰 화분 두 개의 잎이 갈색으로 변하고 있어요.\n여: 죄송합니다. 최근에 옮긴 적이 있나요?\n남: 네, 있어요. 가구를 다시 배치하면서 히터 옆으로 밀어 두었어요.\n여: 그게 원인일 거예요. 히터에서 떨어뜨려 주세요. 목요일에 직원을 보내 확인하겠습니다.",
+    "k": "여: 안녕하세요, 그린스퍼 사무실 화분 서비스입니다. 무엇을 도와드릴까요?\n남: 안녕하세요, 톨게이트 파트너스의 오스릭입니다. 관리해 주시는 로비의 큰 화분 두 개의 잎이 갈색으로 변하고 있어요.\n여: 죄송합니다. 최근에 옮긴 적이 있나요?\n남: 네, 있어요. 가구를 다시 배치하면서 히터 옆으로 밀어 두었어요.\n여: 그게 원인일 거예요. 히터에서 떨어뜨려 주세요. 목요일에 직원을 보내 확인하겠습니다.",
     "options": [
      "A delivery has not arrived.",
      "Some plants are not doing well.",
@@ -646,7 +646,7 @@
      },
      {
       "s": "M",
-      "t": "Hi, this is Anselm at Tollgate Partners. Two of the tall plants you look after in our lobby have leaves turning brown."
+      "t": "Hi, this is Osric at Tollgate Partners. Two of the tall plants you look after in our lobby have leaves turning brown."
      },
      {
       "s": "W",
@@ -661,7 +661,7 @@
       "t": "That's likely the cause. Please move them away from it. I'll have someone stop by on Thursday to check them."
      }
     ],
-    "k": "여: 안녕하세요, 그린스퍼 사무실 화분 서비스입니다. 무엇을 도와드릴까요?\n남: 안녕하세요, 톨게이트 파트너스의 안셀름입니다. 관리해 주시는 로비의 큰 화분 두 개의 잎이 갈색으로 변하고 있어요.\n여: 죄송합니다. 최근에 옮긴 적이 있나요?\n남: 네, 있어요. 가구를 다시 배치하면서 히터 옆으로 밀어 두었어요.\n여: 그게 원인일 거예요. 히터에서 떨어뜨려 주세요. 목요일에 직원을 보내 확인하겠습니다.",
+    "k": "여: 안녕하세요, 그린스퍼 사무실 화분 서비스입니다. 무엇을 도와드릴까요?\n남: 안녕하세요, 톨게이트 파트너스의 오스릭입니다. 관리해 주시는 로비의 큰 화분 두 개의 잎이 갈색으로 변하고 있어요.\n여: 죄송합니다. 최근에 옮긴 적이 있나요?\n남: 네, 있어요. 가구를 다시 배치하면서 히터 옆으로 밀어 두었어요.\n여: 그게 원인일 거예요. 히터에서 떨어뜨려 주세요. 목요일에 직원을 보내 확인하겠습니다.",
     "options": [
      "It rearranged its furniture.",
      "It moved to a new building.",
@@ -680,7 +680,7 @@
      },
      {
       "s": "M",
-      "t": "Hi, this is Anselm at Tollgate Partners. Two of the tall plants you look after in our lobby have leaves turning brown."
+      "t": "Hi, this is Osric at Tollgate Partners. Two of the tall plants you look after in our lobby have leaves turning brown."
      },
      {
       "s": "W",
@@ -695,22 +695,22 @@
       "t": "That's likely the cause. Please move them away from it. I'll have someone stop by on Thursday to check them."
      }
     ],
-    "k": "여: 안녕하세요, 그린스퍼 사무실 화분 서비스입니다. 무엇을 도와드릴까요?\n남: 안녕하세요, 톨게이트 파트너스의 안셀름입니다. 관리해 주시는 로비의 큰 화분 두 개의 잎이 갈색으로 변하고 있어요.\n여: 죄송합니다. 최근에 옮긴 적이 있나요?\n남: 네, 있어요. 가구를 다시 배치하면서 히터 옆으로 밀어 두었어요.\n여: 그게 원인일 거예요. 히터에서 떨어뜨려 주세요. 목요일에 직원을 보내 확인하겠습니다.",
+    "k": "여: 안녕하세요, 그린스퍼 사무실 화분 서비스입니다. 무엇을 도와드릴까요?\n남: 안녕하세요, 톨게이트 파트너스의 오스릭입니다. 관리해 주시는 로비의 큰 화분 두 개의 잎이 갈색으로 변하고 있어요.\n여: 죄송합니다. 최근에 옮긴 적이 있나요?\n남: 네, 있어요. 가구를 다시 배치하면서 히터 옆으로 밀어 두었어요.\n여: 그게 원인일 거예요. 히터에서 떨어뜨려 주세요. 목요일에 직원을 보내 확인하겠습니다.",
     "options": [
-     "New plants will be delivered.",
+     "Replacement plants will be delivered.",
      "Someone will visit to check the plants.",
      "A heater will be removed.",
      "A bill will be sent out."
     ],
     "answer": 1,
-    "explain": "'I'll have someone stop by on Thursday to check them.'이라고 했으므로 'Someone will visit to check the plants.'가 정답입니다. 'New plants will be delivered.'는 교체 이야기가 없어 틀립니다."
+    "explain": "'I'll have someone stop by on Thursday to check them.'이라고 했으므로 'Someone will visit to check the plants.'가 정답입니다. 'Replacement plants will be delivered.'는 교체 이야기가 없어 틀립니다."
    },
    {
     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat are the speakers discussing?",
     "script": [
      {
       "s": "M",
-      "t": "Orla, the coach of the Hillside youth football team stopped by. They're looking for a sponsor for their new jerseys."
+      "t": "Orla, the coach of the Amberfield youth football team stopped by. They're looking for a sponsor for their new jerseys."
      },
      {
       "s": "W",
@@ -729,7 +729,7 @@
       "t": "Great. They need the logo file by Friday, so I'll ask the designer for it today."
      }
     ],
-    "k": "남: 올라, 힐사이드 유소년 축구팀 코치가 들렀어요. 새 유니폼 후원사를 찾고 있대요.\n여: 제 조카가 그 리그에서 뛰어요. 얼마를 요청하나요?\n남: 400달러요. 그러면 모든 셔츠 앞에 우리 로고가 들어가요.\n여: 온 동네 부모들이 그 경기를 보니까 괜찮은 가격이네요. 합시다.\n남: 좋아요. 금요일까지 로고 파일이 필요하다니까 오늘 디자이너에게 요청할게요.",
+    "k": "남: 올라, 앰버필드 유소년 축구팀 코치가 들렀어요. 새 유니폼 후원사를 찾고 있대요.\n여: 제 조카가 그 리그에서 뛰어요. 얼마를 요청하나요?\n남: 400달러요. 그러면 모든 셔츠 앞에 우리 로고가 들어가요.\n여: 온 동네 부모들이 그 경기를 보니까 괜찮은 가격이네요. 합시다.\n남: 좋아요. 금요일까지 로고 파일이 필요하다니까 오늘 디자이너에게 요청할게요.",
     "options": [
      "Sponsoring a sports team",
      "Organizing a company picnic",
@@ -744,7 +744,7 @@
     "script": [
      {
       "s": "M",
-      "t": "Orla, the coach of the Hillside youth football team stopped by. They're looking for a sponsor for their new jerseys."
+      "t": "Orla, the coach of the Amberfield youth football team stopped by. They're looking for a sponsor for their new jerseys."
      },
      {
       "s": "W",
@@ -763,7 +763,7 @@
       "t": "Great. They need the logo file by Friday, so I'll ask the designer for it today."
      }
     ],
-    "k": "남: 올라, 힐사이드 유소년 축구팀 코치가 들렀어요. 새 유니폼 후원사를 찾고 있대요.\n여: 제 조카가 그 리그에서 뛰어요. 얼마를 요청하나요?\n남: 400달러요. 그러면 모든 셔츠 앞에 우리 로고가 들어가요.\n여: 온 동네 부모들이 그 경기를 보니까 괜찮은 가격이네요. 합시다.\n남: 좋아요. 금요일까지 로고 파일이 필요하다니까 오늘 디자이너에게 요청할게요.",
+    "k": "남: 올라, 앰버필드 유소년 축구팀 코치가 들렀어요. 새 유니폼 후원사를 찾고 있대요.\n여: 제 조카가 그 리그에서 뛰어요. 얼마를 요청하나요?\n남: 400달러요. 그러면 모든 셔츠 앞에 우리 로고가 들어가요.\n여: 온 동네 부모들이 그 경기를 보니까 괜찮은 가격이네요. 합시다.\n남: 좋아요. 금요일까지 로고 파일이 필요하다니까 오늘 디자이너에게 요청할게요.",
     "options": [
      "The price is lower than last year's.",
      "Her company has plenty of extra money.",
@@ -778,7 +778,7 @@
     "script": [
      {
       "s": "M",
-      "t": "Orla, the coach of the Hillside youth football team stopped by. They're looking for a sponsor for their new jerseys."
+      "t": "Orla, the coach of the Amberfield youth football team stopped by. They're looking for a sponsor for their new jerseys."
      },
      {
       "s": "W",
@@ -797,7 +797,7 @@
       "t": "Great. They need the logo file by Friday, so I'll ask the designer for it today."
      }
     ],
-    "k": "남: 올라, 힐사이드 유소년 축구팀 코치가 들렀어요. 새 유니폼 후원사를 찾고 있대요.\n여: 제 조카가 그 리그에서 뛰어요. 얼마를 요청하나요?\n남: 400달러요. 그러면 모든 셔츠 앞에 우리 로고가 들어가요.\n여: 온 동네 부모들이 그 경기를 보니까 괜찮은 가격이네요. 합시다.\n남: 좋아요. 금요일까지 로고 파일이 필요하다니까 오늘 디자이너에게 요청할게요.",
+    "k": "남: 올라, 앰버필드 유소년 축구팀 코치가 들렀어요. 새 유니폼 후원사를 찾고 있대요.\n여: 제 조카가 그 리그에서 뛰어요. 얼마를 요청하나요?\n남: 400달러요. 그러면 모든 셔츠 앞에 우리 로고가 들어가요.\n여: 온 동네 부모들이 그 경기를 보니까 괜찮은 가격이네요. 합시다.\n남: 좋아요. 금요일까지 로고 파일이 필요하다니까 오늘 디자이너에게 요청할게요.",
     "options": [
      "Send a payment to the coach",
      "Attend a football match",
@@ -844,7 +844,7 @@
      "Some tiles arrived broken.",
      "Some tiles do not match the others.",
      "She received too few boxes.",
-     "She was charged the wrong price."
+     "She was charged more than the price shown."
     ],
     "answer": 1,
     "explain": "세 상자의 타일이 나머지보다 짙다(noticeably darker than the rest)고 했으므로 'Some tiles do not match the others.'가 정답입니다. 'She received too few boxes.'는 12상자 수량에는 문제가 없습니다."
@@ -938,7 +938,7 @@
     "script": [
      {
       "s": "W1",
-      "t": "Chef, Ivo, I've had the Japanese version of our menu checked by a friend who grew up in Kobe."
+      "t": "Chef, Benno, I've had the Japanese version of our menu checked by a friend who grew up in Kobe."
      },
      {
       "s": "M1",
@@ -965,7 +965,7 @@
       "t": "I can take those on Monday, when we're closed and the light in the dining room is good."
      }
     ],
-    "k": "여1: 셰프님, 이보, 고베에서 자란 친구에게 일본어판 메뉴를 검토받았어요.\n남1: 좋아요. 일본 관광객이 매달 늘고 있으니까요. 번역은 괜찮았나요?\n여1: 대체로요. 그런데 우리가 '파머스 팟'이라고 부르는 요리가 '농부가 소유한 냄비' 같은 뜻이 됐어요.\n남2: 손님들이 어리둥절하겠네요. 이름을 번역하지 말고 안에 든 것을 설명하면 어때요?\n남1: 그거 좋네요. 뿌리채소를 곁들여 천천히 익힌 소고기.\n여1: 인기 요리 사진을 넣으라는 제안도 했어요.\n남2: 식당이 쉬고 홀에 빛이 잘 드는 월요일에 제가 찍을게요.",
+    "k": "여1: 셰프님, 베노, 고베에서 자란 친구에게 일본어판 메뉴를 검토받았어요.\n남1: 좋아요. 일본 관광객이 매달 늘고 있으니까요. 번역은 괜찮았나요?\n여1: 대체로요. 그런데 우리가 '파머스 팟'이라고 부르는 요리가 '농부가 소유한 냄비' 같은 뜻이 됐어요.\n남2: 손님들이 어리둥절하겠네요. 이름을 번역하지 말고 안에 든 것을 설명하면 어때요?\n남1: 그거 좋네요. 뿌리채소를 곁들여 천천히 익힌 소고기.\n여1: 인기 요리 사진을 넣으라는 제안도 했어요.\n남2: 식당이 쉬고 홀에 빛이 잘 드는 월요일에 제가 찍을게요.",
     "options": [
      "A new cooking method",
      "A trip to Japan",
@@ -980,7 +980,7 @@
     "script": [
      {
       "s": "W1",
-      "t": "Chef, Ivo, I've had the Japanese version of our menu checked by a friend who grew up in Kobe."
+      "t": "Chef, Benno, I've had the Japanese version of our menu checked by a friend who grew up in Kobe."
      },
      {
       "s": "M1",
@@ -1007,7 +1007,7 @@
       "t": "I can take those on Monday, when we're closed and the light in the dining room is good."
      }
     ],
-    "k": "여1: 셰프님, 이보, 고베에서 자란 친구에게 일본어판 메뉴를 검토받았어요.\n남1: 좋아요. 일본 관광객이 매달 늘고 있으니까요. 번역은 괜찮았나요?\n여1: 대체로요. 그런데 우리가 '파머스 팟'이라고 부르는 요리가 '농부가 소유한 냄비' 같은 뜻이 됐어요.\n남2: 손님들이 어리둥절하겠네요. 이름을 번역하지 말고 안에 든 것을 설명하면 어때요?\n남1: 그거 좋네요. 뿌리채소를 곁들여 천천히 익힌 소고기.\n여1: 인기 요리 사진을 넣으라는 제안도 했어요.\n남2: 식당이 쉬고 홀에 빛이 잘 드는 월요일에 제가 찍을게요.",
+    "k": "여1: 셰프님, 베노, 고베에서 자란 친구에게 일본어판 메뉴를 검토받았어요.\n남1: 좋아요. 일본 관광객이 매달 늘고 있으니까요. 번역은 괜찮았나요?\n여1: 대체로요. 그런데 우리가 '파머스 팟'이라고 부르는 요리가 '농부가 소유한 냄비' 같은 뜻이 됐어요.\n남2: 손님들이 어리둥절하겠네요. 이름을 번역하지 말고 안에 든 것을 설명하면 어때요?\n남1: 그거 좋네요. 뿌리채소를 곁들여 천천히 익힌 소고기.\n여1: 인기 요리 사진을 넣으라는 제안도 했어요.\n남2: 식당이 쉬고 홀에 빛이 잘 드는 월요일에 제가 찍을게요.",
     "options": [
      "Removing it from the menu",
      "Giving it a Japanese name",
@@ -1018,11 +1018,11 @@
     "explain": "이름을 번역하지 말고 안에 든 것을 설명하자(describe what's in it)고 했으므로 'Describing its ingredients'가 정답입니다. 'Hiring a professional translator'는 제안되지 않았습니다."
    },
    {
-    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will Ivo most likely do on Monday?",
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will Benno most likely do on Monday?",
     "script": [
      {
       "s": "W1",
-      "t": "Chef, Ivo, I've had the Japanese version of our menu checked by a friend who grew up in Kobe."
+      "t": "Chef, Benno, I've had the Japanese version of our menu checked by a friend who grew up in Kobe."
      },
      {
       "s": "M1",
@@ -1049,7 +1049,7 @@
       "t": "I can take those on Monday, when we're closed and the light in the dining room is good."
      }
     ],
-    "k": "여1: 셰프님, 이보, 고베에서 자란 친구에게 일본어판 메뉴를 검토받았어요.\n남1: 좋아요. 일본 관광객이 매달 늘고 있으니까요. 번역은 괜찮았나요?\n여1: 대체로요. 그런데 우리가 '파머스 팟'이라고 부르는 요리가 '농부가 소유한 냄비' 같은 뜻이 됐어요.\n남2: 손님들이 어리둥절하겠네요. 이름을 번역하지 말고 안에 든 것을 설명하면 어때요?\n남1: 그거 좋네요. 뿌리채소를 곁들여 천천히 익힌 소고기.\n여1: 인기 요리 사진을 넣으라는 제안도 했어요.\n남2: 식당이 쉬고 홀에 빛이 잘 드는 월요일에 제가 찍을게요.",
+    "k": "여1: 셰프님, 베노, 고베에서 자란 친구에게 일본어판 메뉴를 검토받았어요.\n남1: 좋아요. 일본 관광객이 매달 늘고 있으니까요. 번역은 괜찮았나요?\n여1: 대체로요. 그런데 우리가 '파머스 팟'이라고 부르는 요리가 '농부가 소유한 냄비' 같은 뜻이 됐어요.\n남2: 손님들이 어리둥절하겠네요. 이름을 번역하지 말고 안에 든 것을 설명하면 어때요?\n남1: 그거 좋네요. 뿌리채소를 곁들여 천천히 익힌 소고기.\n여1: 인기 요리 사진을 넣으라는 제안도 했어요.\n남2: 식당이 쉬고 홀에 빛이 잘 드는 월요일에 제가 찍을게요.",
     "options": [
      "Photograph some dishes",
      "Serve a group of tourists",
@@ -1222,7 +1222,7 @@
      "Organize a retirement celebration",
      "Write a letter to hospital buyers",
      "Take responsibility for a coworker's clients",
-     "Train a newly hired salesperson"
+     "Prepare training for a newly hired salesperson"
     ],
     "answer": 2,
     "explain": "하웰 씨의 병원 거래처를 맡아 달라(take over his hospital accounts)고 했으므로 \"Take responsibility for a coworker's clients\"가 정답입니다. 'Write a letter to hospital buyers'는 편지로 끝내고 싶지 않다고 했습니다."
@@ -1262,7 +1262,7 @@
     "k": "남: 리젤, 하웰 씨가 6월에 퇴직하기 전에 당신이 그분의 병원 거래처를 맡았으면 해요.\n여: 전부요? 몇몇 구매 담당자는 그분과 20년을 거래했는데요.\n남: 그래서 편지 한 통 보내고 끝내고 싶지 않아요. 봄 동안 그분 방문에 동행하세요.\n여: 그러면 도움이 되겠네요. 그런데 제 담당 구역만으로도 주의 대부분이 차요.\n남: 4월 1일부터 당신의 약국 고객은 퀜틴에게 넘길 거예요.\n여: 그렇다면 기꺼이 할게요. 하웰 씨가 구매 담당자별로 적어 둔 게 있나요?\n남: 별로 없어요. 대부분 머릿속에 있으니 메모를 잘 하세요.",
     "options": [
      "Mr. Harwell will delay his retirement.",
-     "She will make fewer visits in the spring.",
+     "She will be allowed to make fewer visits in spring.",
      "Some of her customers will go to someone else.",
      "An assistant will take notes for her."
     ],
@@ -1442,7 +1442,7 @@
     "script": [
      {
       "s": "M",
-      "t": "Thanks for drawing up the plan for the strip in front of our office, Jolene. Hana and I have looked it over."
+      "t": "Thanks for drawing up the plan for the strip in front of our office, Jolene. Darragh and I have looked it over."
      },
      {
       "s": "W1",
@@ -1473,7 +1473,7 @@
       "t": "Then please price the shrub version, Jolene."
      }
     ],
-    "k": "남: 사무실 앞 띠 모양 땅의 설계안을 만들어 주셔서 감사해요, 졸린. 하나와 제가 살펴봤어요.\n여1: 별말씀을요. 일 년 내내 단정해 보이는 녹지를 원하셨죠.\n여2: 그림의 잔디는 예뻐요. 걱정은 지난여름 시에서 도입한 물 주기 규정이에요.\n여1: 맞아요. 6월부터 9월까지 스프링클러는 주 1회만 허용돼요. 잔디가 누렇게 될 거예요.\n남: 정문 바로 옆에 그러면 안 되죠. 다른 방법이 있나요?\n여1: 낮은 관목 사이에 자갈을 까는 거예요. 심는 비용은 더 들지만 물이나 깎기가 거의 필요 없어요.\n여2: 잔디 깎기 비용을 안 내면 2년쯤이면 차액을 회수할 거예요.\n남: 그럼 관목안의 견적을 내 주세요, 졸린.",
+    "k": "남: 사무실 앞 띠 모양 땅의 설계안을 만들어 주셔서 감사해요, 졸린. 대러와 제가 살펴봤어요.\n여1: 별말씀을요. 일 년 내내 단정해 보이는 녹지를 원하셨죠.\n여2: 그림의 잔디는 예뻐요. 걱정은 지난여름 시에서 도입한 물 주기 규정이에요.\n여1: 맞아요. 6월부터 9월까지 스프링클러는 주 1회만 허용돼요. 잔디가 누렇게 될 거예요.\n남: 정문 바로 옆에 그러면 안 되죠. 다른 방법이 있나요?\n여1: 낮은 관목 사이에 자갈을 까는 거예요. 심는 비용은 더 들지만 물이나 깎기가 거의 필요 없어요.\n여2: 잔디 깎기 비용을 안 내면 2년쯤이면 차액을 회수할 거예요.\n남: 그럼 관목안의 견적을 내 주세요, 졸린.",
     "options": [
      "A city official",
      "A building owner",
@@ -1488,7 +1488,7 @@
     "script": [
      {
       "s": "M",
-      "t": "Thanks for drawing up the plan for the strip in front of our office, Jolene. Hana and I have looked it over."
+      "t": "Thanks for drawing up the plan for the strip in front of our office, Jolene. Darragh and I have looked it over."
      },
      {
       "s": "W1",
@@ -1519,7 +1519,7 @@
       "t": "Then please price the shrub version, Jolene."
      }
     ],
-    "k": "남: 사무실 앞 띠 모양 땅의 설계안을 만들어 주셔서 감사해요, 졸린. 하나와 제가 살펴봤어요.\n여1: 별말씀을요. 일 년 내내 단정해 보이는 녹지를 원하셨죠.\n여2: 그림의 잔디는 예뻐요. 걱정은 지난여름 시에서 도입한 물 주기 규정이에요.\n여1: 맞아요. 6월부터 9월까지 스프링클러는 주 1회만 허용돼요. 잔디가 누렇게 될 거예요.\n남: 정문 바로 옆에 그러면 안 되죠. 다른 방법이 있나요?\n여1: 낮은 관목 사이에 자갈을 까는 거예요. 심는 비용은 더 들지만 물이나 깎기가 거의 필요 없어요.\n여2: 잔디 깎기 비용을 안 내면 2년쯤이면 차액을 회수할 거예요.\n남: 그럼 관목안의 견적을 내 주세요, 졸린.",
+    "k": "남: 사무실 앞 띠 모양 땅의 설계안을 만들어 주셔서 감사해요, 졸린. 대러와 제가 살펴봤어요.\n여1: 별말씀을요. 일 년 내내 단정해 보이는 녹지를 원하셨죠.\n여2: 그림의 잔디는 예뻐요. 걱정은 지난여름 시에서 도입한 물 주기 규정이에요.\n여1: 맞아요. 6월부터 9월까지 스프링클러는 주 1회만 허용돼요. 잔디가 누렇게 될 거예요.\n남: 정문 바로 옆에 그러면 안 되죠. 다른 방법이 있나요?\n여1: 낮은 관목 사이에 자갈을 까는 거예요. 심는 비용은 더 들지만 물이나 깎기가 거의 필요 없어요.\n여2: 잔디 깎기 비용을 안 내면 2년쯤이면 차액을 회수할 거예요.\n남: 그럼 관목안의 견적을 내 주세요, 졸린.",
     "options": [
      "The grass would block the front door.",
      "The city does not permit new lawns.",
@@ -1530,11 +1530,11 @@
     "explain": "여름에 스프링클러가 주 1회만 허용되어 잔디가 누렇게 될 것(Grass would likely turn yellow)이므로 'Limits on watering would harm the grass.'가 정답입니다. 'The city does not permit new lawns.'는 금지가 아니라 물 주기 제한입니다."
    },
    {
-    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does Hana suggest about the second option?",
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does Darragh suggest about the second option?",
     "script": [
      {
       "s": "M",
-      "t": "Thanks for drawing up the plan for the strip in front of our office, Jolene. Hana and I have looked it over."
+      "t": "Thanks for drawing up the plan for the strip in front of our office, Jolene. Darragh and I have looked it over."
      },
      {
       "s": "W1",
@@ -1565,15 +1565,15 @@
       "t": "Then please price the shrub version, Jolene."
      }
     ],
-    "k": "남: 사무실 앞 띠 모양 땅의 설계안을 만들어 주셔서 감사해요, 졸린. 하나와 제가 살펴봤어요.\n여1: 별말씀을요. 일 년 내내 단정해 보이는 녹지를 원하셨죠.\n여2: 그림의 잔디는 예뻐요. 걱정은 지난여름 시에서 도입한 물 주기 규정이에요.\n여1: 맞아요. 6월부터 9월까지 스프링클러는 주 1회만 허용돼요. 잔디가 누렇게 될 거예요.\n남: 정문 바로 옆에 그러면 안 되죠. 다른 방법이 있나요?\n여1: 낮은 관목 사이에 자갈을 까는 거예요. 심는 비용은 더 들지만 물이나 깎기가 거의 필요 없어요.\n여2: 잔디 깎기 비용을 안 내면 2년쯤이면 차액을 회수할 거예요.\n남: 그럼 관목안의 견적을 내 주세요, 졸린.",
+    "k": "남: 사무실 앞 띠 모양 땅의 설계안을 만들어 주셔서 감사해요, 졸린. 대러와 제가 살펴봤어요.\n여1: 별말씀을요. 일 년 내내 단정해 보이는 녹지를 원하셨죠.\n여2: 그림의 잔디는 예뻐요. 걱정은 지난여름 시에서 도입한 물 주기 규정이에요.\n여1: 맞아요. 6월부터 9월까지 스프링클러는 주 1회만 허용돼요. 잔디가 누렇게 될 거예요.\n남: 정문 바로 옆에 그러면 안 되죠. 다른 방법이 있나요?\n여1: 낮은 관목 사이에 자갈을 까는 거예요. 심는 비용은 더 들지만 물이나 깎기가 거의 필요 없어요.\n여2: 잔디 깎기 비용을 안 내면 2년쯤이면 차액을 회수할 거예요.\n남: 그럼 관목안의 견적을 내 주세요, 졸린.",
     "options": [
      "It should be planted after September.",
      "Its higher cost could be recovered over time.",
      "It would look poor during the winter.",
-     "It requires more frequent maintenance."
+     "It requires more maintenance than a lawn does."
     ],
     "answer": 1,
-    "explain": "깎기 비용이 안 들어 2년쯤이면 차액을 회수한다(earn back the difference)고 했으므로 'Its higher cost could be recovered over time.'이 정답입니다. 'It requires more frequent maintenance.'는 관리가 거의 필요 없다고 해서 반대입니다."
+    "explain": "깎기 비용이 안 들어 2년쯤이면 차액을 회수한다(earn back the difference)고 했으므로 'Its higher cost could be recovered over time.'이 정답입니다. 'It requires more maintenance than a lawn does.'는 관리가 거의 필요 없다고 해서 반대입니다."
    },
    {
     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman propose?",
@@ -1654,10 +1654,10 @@
      "Borrowing is more expensive than the discount.",
      "The client's orders have become costlier.",
      "Penalties would cost the client too much.",
-     "The bank has raised its monthly service fee."
+     "The bank has sharply raised its monthly service fee."
     ],
     "answer": 0,
-    "explain": "은행에서 빌려 공백을 메우는 비용이 2% 할인보다 크다는 뜻이므로 'Borrowing is more expensive than the discount.'가 정답입니다. 'The bank has raised its monthly service fee.'는 수수료 인상 이야기가 없습니다."
+    "explain": "은행에서 빌려 공백을 메우는 비용이 2% 할인보다 크다는 뜻이므로 'Borrowing is more expensive than the discount.'가 정답입니다. 'The bank has sharply raised its monthly service fee.'는 수수료 인상 이야기가 없습니다."
    },
    {
     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the man do if the figures are convincing?",
@@ -1780,7 +1780,7 @@
      "The report would not stay closed properly.",
      "The staples would damage the thin paper.",
      "Gluing can no longer be done on time.",
-     "The finance section needs color printing."
+     "The finance section has to be printed in color."
     ],
     "answer": 0,
     "explain": "두꺼운 종이 56쪽을 철심으로 묶으면 닫힌 채로 눕지 않는다(it won't lie closed)고 했으므로 'The report would not stay closed properly.'가 정답입니다. 'The staples would damage the thin paper.'는 얇은 종이는 철심을 유지하는 대안입니다."
@@ -2080,7 +2080,7 @@
     "explain": "택배 회사에도 알려 달라(let the courier company know)고 했으므로 'Notify a delivery company'가 정답입니다. 'Pay the floor company'는 비용 지불 이야기가 없습니다."
    },
    {
-    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\n[서류함 카탈로그] Model — Drawers / Lock / Price\nAldwin — 2 / No / $90\nBrisby — 4 / No / $150\nCorvel — 3 / Yes / $175\nDunmore — 4 / Yes / $230\nLook at the graphic. Which model will the woman most likely order?",
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\n[서류함 카탈로그] Model — Drawers / Lock / Price\nAldwin — 2 / No / $90\nBrisby — 4 / No / $150\nCorvel — 3 / Yes / $175\nEastley — 4 / Yes / $230\nLook at the graphic. Which model will the woman most likely order?",
     "script": [
      {
       "s": "W",
@@ -2114,15 +2114,15 @@
     "k": "여: 퍼시벌, 인사 기록용 서류함이 하나 더 필요해요. 이건 거래처 카탈로그 페이지예요.\n남: 그 서류는 잠가 두어야 해요. 법적 의무예요.\n여: 맞아요. 그리고 지금 서류철이 서랍 세 개 분량이에요.\n남: 그럼 3단이면 되겠네요?\n여: 지금은요. 하지만 봄에 12명을 채용하는데 그 서류도 넣어야 해요.\n남: 그렇네요. 6월에 또 사느니 한 번에 더 내는 게 낫죠. 두 조건을 다 만족하는 걸 주문해요.\n여: 복도의 고장 난 것을 가져가 줄 수 있는지도 물어볼게요.",
     "options": [
      "Corvel",
-     "Dunmore",
+     "Eastley",
      "Brisby",
      "Aldwin"
     ],
     "answer": 1,
-    "explain": "잠금장치가 필요하고 채용 서류까지 넣을 여유가 있어야 하므로 4단에 잠금이 있는 'Dunmore'가 정답입니다. 'Corvel'은 3단이라 봄에 늘어날 서류를 넣을 수 없습니다."
+    "explain": "잠금장치가 필요하고 채용 서류까지 넣을 여유가 있어야 하므로 4단에 잠금이 있는 'Eastley'가 정답입니다. 'Corvel'은 3단이라 봄에 늘어날 서류를 넣을 수 없습니다."
    },
    {
-    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\n[서류함 카탈로그] Model — Drawers / Lock / Price\nAldwin — 2 / No / $90\nBrisby — 4 / No / $150\nCorvel — 3 / Yes / $175\nDunmore — 4 / Yes / $230\nWhat will happen in the spring?",
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\n[서류함 카탈로그] Model — Drawers / Lock / Price\nAldwin — 2 / No / $90\nBrisby — 4 / No / $150\nCorvel — 3 / Yes / $175\nEastley — 4 / Yes / $230\nWhat will happen in the spring?",
     "script": [
      {
       "s": "W",
@@ -2164,7 +2164,7 @@
     "explain": "봄에 12명을 채용한다(we're hiring twelve people in the spring)고 했으므로 'The company will take on new staff.'가 정답입니다. 'A legal requirement will change.'는 잠금 의무만 언급했습니다."
    },
    {
-    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\n[서류함 카탈로그] Model — Drawers / Lock / Price\nAldwin — 2 / No / $90\nBrisby — 4 / No / $150\nCorvel — 3 / Yes / $175\nDunmore — 4 / Yes / $230\nWhat will the woman ask the supplier about?",
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\n[서류함 카탈로그] Model — Drawers / Lock / Price\nAldwin — 2 / No / $90\nBrisby — 4 / No / $150\nCorvel — 3 / Yes / $175\nEastley — 4 / Yes / $230\nWhat will the woman ask the supplier about?",
     "script": [
      {
       "s": "W",
@@ -2228,12 +2228,12 @@
     "k": "페니와이즈 마켓 고객 여러분께 알립니다.\n카드 결제 시스템이 작동을 멈춰 지금은 현금만 받을 수 있습니다.\n현금이 필요하시면 북쪽 문 바로 안쪽에 인출기가 있으며, 부과되는 수수료는 환급해 드립니다. 서비스 데스크에 명세표를 보여 주시기만 하면 됩니다.\n기다리시겠다면 직원이 최대 두 시간 동안 카트를 냉장 보관실에 맡아 드립니다.",
     "options": [
      "Card payments cannot be accepted.",
-     "A cash machine is out of order.",
+     "The store's cash machine is out of order.",
      "The north doors are locked.",
      "A cold room has broken down."
     ],
     "answer": 0,
-    "explain": "카드 결제 시스템이 멈춰 현금만 받는다(we can accept only cash)고 했으므로 'Card payments cannot be accepted.'가 정답입니다. 'A cash machine is out of order.'는 인출기는 이용하라고 안내했습니다."
+    "explain": "카드 결제 시스템이 멈춰 현금만 받는다(we can accept only cash)고 했으므로 'Card payments cannot be accepted.'가 정답입니다. 'The store's cash machine is out of order.'는 인출기는 이용하라고 안내했습니다."
    },
    {
     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat should shoppers show at the service desk to get a refund?",
@@ -2260,7 +2260,7 @@
      "A receipt for their groceries",
      "A store membership card",
      "A slip from the cash machine",
-     "A form of identification"
+     "Their driver's license"
     ],
     "answer": 2,
     "explain": "인출기 수수료를 환급받으려면 명세표를 보여 달라(show the slip)고 했으므로 'A slip from the cash machine'이 정답입니다. 'A receipt for their groceries'는 장 본 영수증이 아닙니다."
@@ -2402,11 +2402,11 @@
     "script": [
      {
       "s": "W",
-      "t": "Hello, Mr. Lindqvist, it's Xiomara at Keystone Property."
+      "t": "Hello, Mr. Rosewell, it's Xiomara at Keystone Property."
      },
      {
       "s": "W",
-      "t": "I'm calling about the office on Juniper Street that you're due to see tomorrow at ten."
+      "t": "I'm calling about the office on Sorrel Street that you're due to see tomorrow at ten."
      },
      {
       "s": "W",
@@ -2421,7 +2421,7 @@
       "t": "Could you text me by this evening to let me know whether four works?"
      }
     ],
-    "k": "여보세요, 린드크비스트 씨, 키스톤 부동산의 시오마라입니다.\n내일 10시에 보시기로 한 주니퍼 거리 사무실 때문에 전화드립니다.\n현재 임차인이 오전에 손님이 있다며 4시에 와 줄 수 있냐고 합니다.\n좋은 점은 오후에는 건물주가 있어서 임대 연장에 대해 직접 물어보실 수 있다는 것입니다.\n4시가 괜찮은지 오늘 저녁까지 문자로 알려 주시겠어요?",
+    "k": "여보세요, 로즈웰 씨, 키스톤 부동산의 시오마라입니다.\n내일 10시에 보시기로 한 소럴 거리 사무실 때문에 전화드립니다.\n현재 임차인이 오전에 손님이 있다며 4시에 와 줄 수 있냐고 합니다.\n좋은 점은 오후에는 건물주가 있어서 임대 연장에 대해 직접 물어보실 수 있다는 것입니다.\n4시가 괜찮은지 오늘 저녁까지 문자로 알려 주시겠어요?",
     "options": [
      "To report that an office has been rented",
      "To propose a new time for a visit",
@@ -2436,11 +2436,11 @@
     "script": [
      {
       "s": "W",
-      "t": "Hello, Mr. Lindqvist, it's Xiomara at Keystone Property."
+      "t": "Hello, Mr. Rosewell, it's Xiomara at Keystone Property."
      },
      {
       "s": "W",
-      "t": "I'm calling about the office on Juniper Street that you're due to see tomorrow at ten."
+      "t": "I'm calling about the office on Sorrel Street that you're due to see tomorrow at ten."
      },
      {
       "s": "W",
@@ -2455,7 +2455,7 @@
       "t": "Could you text me by this evening to let me know whether four works?"
      }
     ],
-    "k": "여보세요, 린드크비스트 씨, 키스톤 부동산의 시오마라입니다.\n내일 10시에 보시기로 한 주니퍼 거리 사무실 때문에 전화드립니다.\n현재 임차인이 오전에 손님이 있다며 4시에 와 줄 수 있냐고 합니다.\n좋은 점은 오후에는 건물주가 있어서 임대 연장에 대해 직접 물어보실 수 있다는 것입니다.\n4시가 괜찮은지 오늘 저녁까지 문자로 알려 주시겠어요?",
+    "k": "여보세요, 로즈웰 씨, 키스톤 부동산의 시오마라입니다.\n내일 10시에 보시기로 한 소럴 거리 사무실 때문에 전화드립니다.\n현재 임차인이 오전에 손님이 있다며 4시에 와 줄 수 있냐고 합니다.\n좋은 점은 오후에는 건물주가 있어서 임대 연장에 대해 직접 물어보실 수 있다는 것입니다.\n4시가 괜찮은지 오늘 저녁까지 문자로 알려 주시겠어요?",
     "options": [
      "The parking will be easier in the afternoon.",
      "The listener will be able to meet the owner.",
@@ -2470,11 +2470,11 @@
     "script": [
      {
       "s": "W",
-      "t": "Hello, Mr. Lindqvist, it's Xiomara at Keystone Property."
+      "t": "Hello, Mr. Rosewell, it's Xiomara at Keystone Property."
      },
      {
       "s": "W",
-      "t": "I'm calling about the office on Juniper Street that you're due to see tomorrow at ten."
+      "t": "I'm calling about the office on Sorrel Street that you're due to see tomorrow at ten."
      },
      {
       "s": "W",
@@ -2489,7 +2489,7 @@
       "t": "Could you text me by this evening to let me know whether four works?"
      }
     ],
-    "k": "여보세요, 린드크비스트 씨, 키스톤 부동산의 시오마라입니다.\n내일 10시에 보시기로 한 주니퍼 거리 사무실 때문에 전화드립니다.\n현재 임차인이 오전에 손님이 있다며 4시에 와 줄 수 있냐고 합니다.\n좋은 점은 오후에는 건물주가 있어서 임대 연장에 대해 직접 물어보실 수 있다는 것입니다.\n4시가 괜찮은지 오늘 저녁까지 문자로 알려 주시겠어요?",
+    "k": "여보세요, 로즈웰 씨, 키스톤 부동산의 시오마라입니다.\n내일 10시에 보시기로 한 소럴 거리 사무실 때문에 전화드립니다.\n현재 임차인이 오전에 손님이 있다며 4시에 와 줄 수 있냐고 합니다.\n좋은 점은 오후에는 건물주가 있어서 임대 연장에 대해 직접 물어보실 수 있다는 것입니다.\n4시가 괜찮은지 오늘 저녁까지 문자로 알려 주시겠어요?",
     "options": [
      "Sign a lease agreement",
      "Visit the property office",
@@ -2766,7 +2766,7 @@
      "The work is mostly done by machines.",
      "The positions are only temporary.",
      "The company will provide paid training.",
-     "There are too few local applicants."
+     "There are too few applicants in the area."
     ],
     "answer": 2,
     "explain": "회사가 8주 교육 비용을 댄다(Arrowcrest will pay for eight weeks of training)고 했으므로 'The company will provide paid training.'이 정답입니다. 'The positions are only temporary.'는 임시직이라는 말이 없습니다."
@@ -2810,7 +2810,7 @@
     "script": [
      {
       "s": "W",
-      "t": "Welcome to the Dunmarrow warehouse, and thanks for joining us for the busy season."
+      "t": "Welcome to the Ellsmere warehouse, and thanks for joining us for the busy season."
      },
      {
       "s": "W",
@@ -2833,7 +2833,7 @@
       "t": "Now, please try on your safety shoes, and speak up if they pinch. You'll walk about twelve kilometers a day in them."
      }
     ],
-    "k": "던매로 창고에 오신 것을 환영하며, 성수기에 함께해 주셔서 감사합니다.\n현장에 나가기 전에 몇 가지 말씀드립니다.\n노란 선은 걸어도 되는 곳을 표시합니다. 넓은 회색 통로는 비어 보여도 지게차 전용입니다.\n스캐너가 어느 선반으로 갈지 알려 주지만 상자가 파손됐는지는 모릅니다. 그건 여러분 몫입니다. 파손된 것은 빨간 수레에 두세요.\n첫 주에는 각자 지난겨울에 일했던 사람과 짝이 됩니다.\n이제 안전화를 신어 보시고 조이면 말씀하세요. 하루에 12킬로미터쯤 걷게 됩니다.",
+    "k": "엘스미어 창고에 오신 것을 환영하며, 성수기에 함께해 주셔서 감사합니다.\n현장에 나가기 전에 몇 가지 말씀드립니다.\n노란 선은 걸어도 되는 곳을 표시합니다. 넓은 회색 통로는 비어 보여도 지게차 전용입니다.\n스캐너가 어느 선반으로 갈지 알려 주지만 상자가 파손됐는지는 모릅니다. 그건 여러분 몫입니다. 파손된 것은 빨간 수레에 두세요.\n첫 주에는 각자 지난겨울에 일했던 사람과 짝이 됩니다.\n이제 안전화를 신어 보시고 조이면 말씀하세요. 하루에 12킬로미터쯤 걷게 됩니다.",
     "options": [
      "They lead to the emergency exits.",
      "They are reserved for forklifts.",
@@ -2848,7 +2848,7 @@
     "script": [
      {
       "s": "W",
-      "t": "Welcome to the Dunmarrow warehouse, and thanks for joining us for the busy season."
+      "t": "Welcome to the Ellsmere warehouse, and thanks for joining us for the busy season."
      },
      {
       "s": "W",
@@ -2871,7 +2871,7 @@
       "t": "Now, please try on your safety shoes, and speak up if they pinch. You'll walk about twelve kilometers a day in them."
      }
     ],
-    "k": "던매로 창고에 오신 것을 환영하며, 성수기에 함께해 주셔서 감사합니다.\n현장에 나가기 전에 몇 가지 말씀드립니다.\n노란 선은 걸어도 되는 곳을 표시합니다. 넓은 회색 통로는 비어 보여도 지게차 전용입니다.\n스캐너가 어느 선반으로 갈지 알려 주지만 상자가 파손됐는지는 모릅니다. 그건 여러분 몫입니다. 파손된 것은 빨간 수레에 두세요.\n첫 주에는 각자 지난겨울에 일했던 사람과 짝이 됩니다.\n이제 안전화를 신어 보시고 조이면 말씀하세요. 하루에 12킬로미터쯤 걷게 됩니다.",
+    "k": "엘스미어 창고에 오신 것을 환영하며, 성수기에 함께해 주셔서 감사합니다.\n현장에 나가기 전에 몇 가지 말씀드립니다.\n노란 선은 걸어도 되는 곳을 표시합니다. 넓은 회색 통로는 비어 보여도 지게차 전용입니다.\n스캐너가 어느 선반으로 갈지 알려 주지만 상자가 파손됐는지는 모릅니다. 그건 여러분 몫입니다. 파손된 것은 빨간 수레에 두세요.\n첫 주에는 각자 지난겨울에 일했던 사람과 짝이 됩니다.\n이제 안전화를 신어 보시고 조이면 말씀하세요. 하루에 12킬로미터쯤 걷게 됩니다.",
     "options": [
      "Find the correct shelf",
      "Count the steps they walk",
@@ -2886,7 +2886,7 @@
     "script": [
      {
       "s": "W",
-      "t": "Welcome to the Dunmarrow warehouse, and thanks for joining us for the busy season."
+      "t": "Welcome to the Ellsmere warehouse, and thanks for joining us for the busy season."
      },
      {
       "s": "W",
@@ -2909,9 +2909,9 @@
       "t": "Now, please try on your safety shoes, and speak up if they pinch. You'll walk about twelve kilometers a day in them."
      }
     ],
-    "k": "던매로 창고에 오신 것을 환영하며, 성수기에 함께해 주셔서 감사합니다.\n현장에 나가기 전에 몇 가지 말씀드립니다.\n노란 선은 걸어도 되는 곳을 표시합니다. 넓은 회색 통로는 비어 보여도 지게차 전용입니다.\n스캐너가 어느 선반으로 갈지 알려 주지만 상자가 파손됐는지는 모릅니다. 그건 여러분 몫입니다. 파손된 것은 빨간 수레에 두세요.\n첫 주에는 각자 지난겨울에 일했던 사람과 짝이 됩니다.\n이제 안전화를 신어 보시고 조이면 말씀하세요. 하루에 12킬로미터쯤 걷게 됩니다.",
+    "k": "엘스미어 창고에 오신 것을 환영하며, 성수기에 함께해 주셔서 감사합니다.\n현장에 나가기 전에 몇 가지 말씀드립니다.\n노란 선은 걸어도 되는 곳을 표시합니다. 넓은 회색 통로는 비어 보여도 지게차 전용입니다.\n스캐너가 어느 선반으로 갈지 알려 주지만 상자가 파손됐는지는 모릅니다. 그건 여러분 몫입니다. 파손된 것은 빨간 수레에 두세요.\n첫 주에는 각자 지난겨울에 일했던 사람과 짝이 됩니다.\n이제 안전화를 신어 보시고 조이면 말씀하세요. 하루에 12킬로미터쯤 걷게 됩니다.",
     "options": [
-     "To warn that the job may not suit everyone",
+     "To warn that the job may be too tiring for some people",
      "To explain why scanners record distance",
      "To stress that the shoes should fit comfortably",
      "To suggest bringing a second pair of shoes"
@@ -2928,7 +2928,7 @@
      },
      {
       "s": "M",
-      "t": "Our guest, Beatriz Calloway, ran a hotel kitchen for twelve years before she started advising others."
+      "t": "Our guest, Beatriz Thorne, ran a hotel kitchen for twelve years before she started advising others."
      },
      {
       "s": "M",
@@ -2947,7 +2947,7 @@
       "t": "Questions will have to wait until she's finished, so jot them down on the cards at your table."
      }
     ],
-    "k": "좋은 아침입니다, 여러분. 식당 업주 조찬 모임에 오신 것을 환영합니다.\n오늘의 연사 베아트리스 캘러웨이는 12년간 호텔 주방을 맡은 뒤 다른 곳들에 자문을 시작했습니다.\n전환점은 강좌나 책이 아니라 직원들이 버리는 모든 것의 무게를 잰 한 주였다고 말씀하실 겁니다.\n가장 많은 것은 빵이었는데, 아무도 말할 생각조차 못 했던 것입니다.\n베아트리스는 오늘 규칙 목록을 나눠 주지 않습니다. 대신 용기 있게 내놓는 분이 있다면 메뉴 하나를 받아 낭비가 어디에 숨어 있는지 보여 드릴 겁니다.\n질문은 발표가 끝난 뒤에 받으니 테이블의 카드에 적어 두세요.",
+    "k": "좋은 아침입니다, 여러분. 식당 업주 조찬 모임에 오신 것을 환영합니다.\n오늘의 연사 베아트리스 쏜은 12년간 호텔 주방을 맡은 뒤 다른 곳들에 자문을 시작했습니다.\n전환점은 강좌나 책이 아니라 직원들이 버리는 모든 것의 무게를 잰 한 주였다고 말씀하실 겁니다.\n가장 많은 것은 빵이었는데, 아무도 말할 생각조차 못 했던 것입니다.\n베아트리스는 오늘 규칙 목록을 나눠 주지 않습니다. 대신 용기 있게 내놓는 분이 있다면 메뉴 하나를 받아 낭비가 어디에 숨어 있는지 보여 드릴 겁니다.\n질문은 발표가 끝난 뒤에 받으니 테이블의 카드에 적어 두세요.",
     "options": [
      "Measuring what her kitchen discarded",
      "Reading a book about running hotels",
@@ -2966,7 +2966,7 @@
      },
      {
       "s": "M",
-      "t": "Our guest, Beatriz Calloway, ran a hotel kitchen for twelve years before she started advising others."
+      "t": "Our guest, Beatriz Thorne, ran a hotel kitchen for twelve years before she started advising others."
      },
      {
       "s": "M",
@@ -2985,10 +2985,10 @@
       "t": "Questions will have to wait until she's finished, so jot them down on the cards at your table."
      }
     ],
-    "k": "좋은 아침입니다, 여러분. 식당 업주 조찬 모임에 오신 것을 환영합니다.\n오늘의 연사 베아트리스 캘러웨이는 12년간 호텔 주방을 맡은 뒤 다른 곳들에 자문을 시작했습니다.\n전환점은 강좌나 책이 아니라 직원들이 버리는 모든 것의 무게를 잰 한 주였다고 말씀하실 겁니다.\n가장 많은 것은 빵이었는데, 아무도 말할 생각조차 못 했던 것입니다.\n베아트리스는 오늘 규칙 목록을 나눠 주지 않습니다. 대신 용기 있게 내놓는 분이 있다면 메뉴 하나를 받아 낭비가 어디에 숨어 있는지 보여 드릴 겁니다.\n질문은 발표가 끝난 뒤에 받으니 테이블의 카드에 적어 두세요.",
+    "k": "좋은 아침입니다, 여러분. 식당 업주 조찬 모임에 오신 것을 환영합니다.\n오늘의 연사 베아트리스 쏜은 12년간 호텔 주방을 맡은 뒤 다른 곳들에 자문을 시작했습니다.\n전환점은 강좌나 책이 아니라 직원들이 버리는 모든 것의 무게를 잰 한 주였다고 말씀하실 겁니다.\n가장 많은 것은 빵이었는데, 아무도 말할 생각조차 못 했던 것입니다.\n베아트리스는 오늘 규칙 목록을 나눠 주지 않습니다. 대신 용기 있게 내놓는 분이 있다면 메뉴 하나를 받아 낭비가 어디에 숨어 있는지 보여 드릴 겁니다.\n질문은 발표가 끝난 뒤에 받으니 테이블의 카드에 적어 두세요.",
     "options": [
      "It was the most expensive item to buy.",
-     "It was removed from the hotel's menu.",
+     "It was eventually removed from the hotel's menu.",
      "The staff had not realized how much was wasted.",
      "Guests often asked for more of it."
     ],
@@ -2996,7 +2996,7 @@
     "explain": "가장 많이 버려진 것이 빵인데 아무도 말할 생각을 못 했다(nobody had thought to mention)고 했으므로 'The staff had not realized how much was wasted.'가 정답입니다. 'It was the most expensive item to buy.'는 가격 이야기가 없습니다."
    },
    {
-    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will Ms. Calloway probably do during her talk?",
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will Ms. Thorne probably do during her talk?",
     "script": [
      {
       "s": "M",
@@ -3004,7 +3004,7 @@
      },
      {
       "s": "M",
-      "t": "Our guest, Beatriz Calloway, ran a hotel kitchen for twelve years before she started advising others."
+      "t": "Our guest, Beatriz Thorne, ran a hotel kitchen for twelve years before she started advising others."
      },
      {
       "s": "M",
@@ -3023,7 +3023,7 @@
       "t": "Questions will have to wait until she's finished, so jot them down on the cards at your table."
      }
     ],
-    "k": "좋은 아침입니다, 여러분. 식당 업주 조찬 모임에 오신 것을 환영합니다.\n오늘의 연사 베아트리스 캘러웨이는 12년간 호텔 주방을 맡은 뒤 다른 곳들에 자문을 시작했습니다.\n전환점은 강좌나 책이 아니라 직원들이 버리는 모든 것의 무게를 잰 한 주였다고 말씀하실 겁니다.\n가장 많은 것은 빵이었는데, 아무도 말할 생각조차 못 했던 것입니다.\n베아트리스는 오늘 규칙 목록을 나눠 주지 않습니다. 대신 용기 있게 내놓는 분이 있다면 메뉴 하나를 받아 낭비가 어디에 숨어 있는지 보여 드릴 겁니다.\n질문은 발표가 끝난 뒤에 받으니 테이블의 카드에 적어 두세요.",
+    "k": "좋은 아침입니다, 여러분. 식당 업주 조찬 모임에 오신 것을 환영합니다.\n오늘의 연사 베아트리스 쏜은 12년간 호텔 주방을 맡은 뒤 다른 곳들에 자문을 시작했습니다.\n전환점은 강좌나 책이 아니라 직원들이 버리는 모든 것의 무게를 잰 한 주였다고 말씀하실 겁니다.\n가장 많은 것은 빵이었는데, 아무도 말할 생각조차 못 했던 것입니다.\n베아트리스는 오늘 규칙 목록을 나눠 주지 않습니다. 대신 용기 있게 내놓는 분이 있다면 메뉴 하나를 받아 낭비가 어디에 숨어 있는지 보여 드릴 겁니다.\n질문은 발표가 끝난 뒤에 받으니 테이블의 카드에 적어 두세요.",
     "options": [
      "Distribute a list of rules",
      "Examine a listener's menu",
@@ -3067,7 +3067,7 @@
     ],
     "k": "개편 이후 온라인 상점 방문 추이를 보겠습니다.\n다들 가장 높은 막대를 가리키는 걸 압니다. 그때는 어느 TV 진행자가 우연히 우리 모자를 쓴 주였고, 그런 일이 또 생기리라 계획할 수는 없습니다.\n제가 살펴보셨으면 하는 달은 그다음 달입니다.\n예상대로 방문자는 줄었지만 4월보다 훨씬 높은 수준을 유지했고, 3분의 1은 이전에 구매한 분들이었습니다.\n제게는 새로 얻은 고객이 다시 오고 있다는 뜻입니다.\n그래서 올가을 광고비를 늘리기보다 적립 제도를 시작하자고 제안합니다.\n루카, 금요일까지 비용이 얼마일지 알아봐 줄래요?",
     "options": [
-     "The company redesigned its Web site.",
+     "The company completely redesigned its Web site.",
      "A television personality wore a product.",
      "A large advertising campaign was run.",
      "A rewards program was introduced."
@@ -3164,7 +3164,7 @@
     "script": [
      {
       "s": "M",
-      "t": "Hi, Noor, it's Casper. I've left the office supply coupons on your keyboard."
+      "t": "Hi, Tavish, it's Casper. I've left the office supply coupons on your keyboard."
      },
      {
       "s": "M",
@@ -3183,7 +3183,7 @@
       "t": "Oh, and if the blue folders are sold out, don't switch colors. Our members know us by that blue, so order them and have them sent here."
      }
     ],
-    "k": "안녕하세요, 누르, 캐스퍼예요. 사무용품 쿠폰을 당신 키보드 위에 두었어요.\n오늘이 5월 8일이니 고르기 전에 날짜를 확인하세요.\n회원 우편 발송용 서류철, 봉투, 라벨이 필요한데, 지난번에는 90달러쯤 나왔어요.\n더 높은 금액을 채우려고 물건을 더 사지 말고 그 금액에서 가장 많이 아끼는 쿠폰을 쓰세요.\n아, 파란 서류철이 품절이면 색을 바꾸지 마세요. 회원들이 그 파란색으로 우리를 알아보니 주문해서 이리로 배송받으세요.",
+    "k": "안녕하세요, 태비시, 캐스퍼예요. 사무용품 쿠폰을 당신 키보드 위에 두었어요.\n오늘이 5월 8일이니 고르기 전에 날짜를 확인하세요.\n회원 우편 발송용 서류철, 봉투, 라벨이 필요한데, 지난번에는 90달러쯤 나왔어요.\n더 높은 금액을 채우려고 물건을 더 사지 말고 그 금액에서 가장 많이 아끼는 쿠폰을 쓰세요.\n아, 파란 서류철이 품절이면 색을 바꾸지 마세요. 회원들이 그 파란색으로 우리를 알아보니 주문해서 이리로 배송받으세요.",
     "options": [
      "A mailing to members",
      "A new employee's desk",
@@ -3194,11 +3194,11 @@
     "explain": "'for the membership mailing'이라고 했으므로 'A mailing to members'가 정답입니다. 'A year-end filing project'는 서류철에서 연상한 것입니다."
    },
    {
-    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\n[오크 앤 퀼 사무용품 쿠폰] $5 off $30 — ends May 10 · $12 off $75 — ends May 17 · $20 off $120 — ends May 3 · $35 off $200 — ends May 24\nLook at the graphic. Which discount will Noor most likely use?",
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\n[오크 앤 퀼 사무용품 쿠폰] $5 off $30 — ends May 10 · $12 off $75 — ends May 17 · $20 off $120 — ends May 3 · $35 off $200 — ends May 24\nLook at the graphic. Which discount will Tavish most likely use?",
     "script": [
      {
       "s": "M",
-      "t": "Hi, Noor, it's Casper. I've left the office supply coupons on your keyboard."
+      "t": "Hi, Tavish, it's Casper. I've left the office supply coupons on your keyboard."
      },
      {
       "s": "M",
@@ -3217,7 +3217,7 @@
       "t": "Oh, and if the blue folders are sold out, don't switch colors. Our members know us by that blue, so order them and have them sent here."
      }
     ],
-    "k": "안녕하세요, 누르, 캐스퍼예요. 사무용품 쿠폰을 당신 키보드 위에 두었어요.\n오늘이 5월 8일이니 고르기 전에 날짜를 확인하세요.\n회원 우편 발송용 서류철, 봉투, 라벨이 필요한데, 지난번에는 90달러쯤 나왔어요.\n더 높은 금액을 채우려고 물건을 더 사지 말고 그 금액에서 가장 많이 아끼는 쿠폰을 쓰세요.\n아, 파란 서류철이 품절이면 색을 바꾸지 마세요. 회원들이 그 파란색으로 우리를 알아보니 주문해서 이리로 배송받으세요.",
+    "k": "안녕하세요, 태비시, 캐스퍼예요. 사무용품 쿠폰을 당신 키보드 위에 두었어요.\n오늘이 5월 8일이니 고르기 전에 날짜를 확인하세요.\n회원 우편 발송용 서류철, 봉투, 라벨이 필요한데, 지난번에는 90달러쯤 나왔어요.\n더 높은 금액을 채우려고 물건을 더 사지 말고 그 금액에서 가장 많이 아끼는 쿠폰을 쓰세요.\n아, 파란 서류철이 품절이면 색을 바꾸지 마세요. 회원들이 그 파란색으로 우리를 알아보니 주문해서 이리로 배송받으세요.",
     "options": [
      "$5 off",
      "$20 off",
@@ -3228,11 +3228,11 @@
     "explain": "약 90달러 구매이고 120달러 이상 쿠폰은 금액을 억지로 채워야 하며 만료(5월 3일)되었으므로, 5월 17일까지인 75달러 이상 '$12 off'가 정답입니다. '$5 off'는 쓸 수 있지만 덜 절약됩니다."
    },
    {
-    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\n[오크 앤 퀼 사무용품 쿠폰] $5 off $30 — ends May 10 · $12 off $75 — ends May 17 · $20 off $120 — ends May 3 · $35 off $200 — ends May 24\nWhat should Noor do if the blue folders are sold out?",
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\n[오크 앤 퀼 사무용품 쿠폰] $5 off $30 — ends May 10 · $12 off $75 — ends May 17 · $20 off $120 — ends May 3 · $35 off $200 — ends May 24\nWhat should Tavish do if the blue folders are sold out?",
     "script": [
      {
       "s": "M",
-      "t": "Hi, Noor, it's Casper. I've left the office supply coupons on your keyboard."
+      "t": "Hi, Tavish, it's Casper. I've left the office supply coupons on your keyboard."
      },
      {
       "s": "M",
@@ -3251,10 +3251,10 @@
       "t": "Oh, and if the blue folders are sold out, don't switch colors. Our members know us by that blue, so order them and have them sent here."
      }
     ],
-    "k": "안녕하세요, 누르, 캐스퍼예요. 사무용품 쿠폰을 당신 키보드 위에 두었어요.\n오늘이 5월 8일이니 고르기 전에 날짜를 확인하세요.\n회원 우편 발송용 서류철, 봉투, 라벨이 필요한데, 지난번에는 90달러쯤 나왔어요.\n더 높은 금액을 채우려고 물건을 더 사지 말고 그 금액에서 가장 많이 아끼는 쿠폰을 쓰세요.\n아, 파란 서류철이 품절이면 색을 바꾸지 마세요. 회원들이 그 파란색으로 우리를 알아보니 주문해서 이리로 배송받으세요.",
+    "k": "안녕하세요, 태비시, 캐스퍼예요. 사무용품 쿠폰을 당신 키보드 위에 두었어요.\n오늘이 5월 8일이니 고르기 전에 날짜를 확인하세요.\n회원 우편 발송용 서류철, 봉투, 라벨이 필요한데, 지난번에는 90달러쯤 나왔어요.\n더 높은 금액을 채우려고 물건을 더 사지 말고 그 금액에서 가장 많이 아끼는 쿠폰을 쓰세요.\n아, 파란 서류철이 품절이면 색을 바꾸지 마세요. 회원들이 그 파란색으로 우리를 알아보니 주문해서 이리로 배송받으세요.",
     "options": [
      "Buy a different color",
-     "Visit another branch",
+     "Visit a different branch",
      "Postpone the mailing",
      "Order them for delivery"
     ],
