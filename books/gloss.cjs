@@ -37,7 +37,7 @@ function source(lang,level){
  return res;
 }
 /* Korean runs inside a source text must come through unchanged. */
-const koRuns=s=>(s.match(/[가-힣ㄱ-ㅎㅏ-ㅣ][가-힣ㄱ-ㅎㅏ-ㅣ0-9\s·~\-()/(으)]*[가-힣ㄱ-ㅎㅏ-ㅣ)]|[가-힣]/g)||[]).map(x=>x.trim()).filter(Boolean);
+const koRuns=s=>(s.match(/[가-힣ㄱ-ㅎㅏ-ㅣ][가-힣ㄱ-ㅎㅏ-ㅣ0-9\s·~\-()/(으)]*[가-힣ㄱ-ㅎㅏ-ㅣ)]|[가-힣]/g)||[]).map(x=>x.trim()).map(x=>{while(x.endsWith(")")&&(x.match(/\)/g)||[]).length>(x.match(/\(/g)||[]).length)x=x.slice(0,-1).trim();return x;}).filter(Boolean);
 function check(lang,level,target){
  const src=source(lang,level),dir=path.join(ROOT,lang,level,"gloss",target);
  let errors=0,warnings=0,missing=0,done=0;
