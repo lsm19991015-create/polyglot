@@ -4,7 +4,7 @@
    - 처음 실행: 브라우저에서 Google 로그인을 한 번 하고, 시험으로 1편만 올려 공개 범위가 맞는지 확인한다.
    - 다시 실행: 아직 안 올린 영상만 이어서 올린다. 하루 한도에 걸리면 멈추고, 다음 날 다시 실행하면 이어진다.
    - 결과는 연결목록.txt 에 쌓인다. 로그인 정보(token.json)는 이 컴퓨터에만 저장된다."""
-import base64, hashlib, http.server, io, json, os, re, secrets, sys, time, urllib.error, urllib.parse, urllib.request, webbrowser, zipfile
+import base64, hashlib, http.server as http_server, json, os, re, secrets, sys, threading, time, urllib.error, urllib.parse, urllib.request, webbrowser, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 P = lambda n: os.path.join(HERE, n)
@@ -59,12 +59,13 @@ WAIT = float(os.environ.get('YT_WAIT', '2'))
 # ---------- 로그인 ----------
 class Auth:
     def __init__(self):
-        c = load('client_secret.json', None)
+        f = sorted(x for x in os.listdir(HERE) if x.startswith('client_secret') and x.endswith('.json'))      # 받은 이름 그대로 두어도 됨
+        c = load(f[0], None) if f else None
         if not c:
-            raise Stop('client_secret.json 이 없습니다. 안내문 2단계에서 내려받아 이 폴더에 넣어 주세요.')
+            raise Stop('로그인 키 파일(client_secret….json)이 없습니다. 안내문 3단계에서 내려받아 이 폴더에 넣어 주세요.')
         self.c = c.get('installed')
         if not self.c:
-            raise Stop("client_secret.json 의 종류가 다릅니다. 안내문대로 '데스크톱 앱'으로 만들어 주세요.")
+            raise Stop("로그인 키 파일의 종류가 다릅니다. 안내문대로 '데스크톱 앱'으로 만들어 주세요.")
         self.t = load('token.json', {})
 
     def ask(self, form):
@@ -109,7 +110,7 @@ class Auth:
         ch = base64.urlsafe_b64encode(hashlib.sha256(ver.encode()).digest()).rstrip(b'=').decode()
         url = self.c['auth_uri'] + '?' + urllib.parse.urlencode({'client_id': self.c['client_id'], 'redirect_uri': back, 'response_type': 'code', 'scope': SCOPE, 'access_type': 'offline', 'prompt': 'consent', 'state': state, 'code_challenge': ch, 'code_challenge_method': 'S256'})
         print('\n브라우저에서 Google 로그인을 해 주세요. 창이 안 열리면 이 주소를 붙여 넣으세요:\n' + url + '\n')
-        webbrowser.open(url)
+        threading.Thread(target=webbrowser.open, args=(url,), daemon=True).start()
         while not got:
             srv.handle_request()
         srv.server_close()
@@ -119,9 +120,6 @@ class Auth:
         if s != 200:
             raise Stop('로그인하지 못했습니다: ' + str(r.get('error_description') or r.get('error')))
         self.keep(r)
-
-
-http_server = http.server
 
 
 def api(auth, method, path, body=None):
