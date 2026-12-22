@@ -1,0 +1,419 @@
+{
+  "no": 1,
+  "title": "동사 형태 최종 판단",
+  "title_en": "Getting the Verb Exactly Right",
+  "goal": "수·태·시제를 동시에 따져 빈칸에 들어갈 동사 형태를 정확히 고를 수 있다.",
+  "grammar": [
+    {
+      "pattern": "수·태·시제 동시 판단 (동사 자리 3단계 점검)",
+      "meaning": "빈칸이 동사 자리일 때 ① 주어의 수 ② 능동/수동 ③ 시제를 차례로 확인한다",
+      "explain": "고난도 Part 5의 동사 문제는 선택지가 같은 동사의 변화형(receives / is received / will receive / having received)으로만 구성되는 경우가 많아서, 세 가지를 순서대로 점검해야 합니다. 첫째 주어가 단수인지 복수인지, 둘째 주어가 행위를 하는지 받는지(목적어가 뒤에 없으면 수동 의심), 셋째 시간 표현이 가리키는 시제입니다. 예를 들어 'Any proxy that ------- after the deadline will be rejected'에서는 proxy가 '받는' 대상이므로 수동태 is received가 정답이고, receives는 뒤에 목적어가 없어서 탈락합니다. 시간·조건 부사절(by the time, if, when)에서는 미래 의미라도 현재 시제를 쓰는 점도 자주 함정이 됩니다. 한국어 화자는 '접수되다'를 능동 receive로 옮기는 ×The proxy receives by the agent 식의 실수를 자주 하므로, 빈칸 뒤에 목적어가 없고 by + 행위자나 부사만 있으면 수동태를 먼저 의심하세요.",
+      "examples": [
+        {
+          "t": "Any proxy that is received after the deadline will be returned to the shareholder.",
+          "p": "",
+          "k": "마감 이후에 접수되는 위임장은 주주에게 반송됩니다."
+        },
+        {
+          "t": "By the time the meeting ends, the board will have voted on all four resolutions.",
+          "p": "",
+          "k": "회의가 끝날 무렵이면 이사회는 네 건의 결의안 모두에 대해 표결을 마쳤을 것입니다."
+        },
+        {
+          "t": "Every shareholder who holds more than five percent of the shares has been notified in writing.",
+          "p": "",
+          "k": "지분을 5퍼센트 넘게 보유한 모든 주주에게 서면으로 통지가 이루어졌습니다."
+        },
+        {
+          "t": "The annual report was reviewed by the audit committee before it was released to the public.",
+          "p": "",
+          "k": "연차 보고서는 일반에 공개되기 전에 감사위원회의 검토를 받았습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "본동사 vs 준동사 (절의 동사 개수 세기)",
+      "meaning": "한 문장(절)에는 본동사가 하나만 있어야 하며, 나머지 동사 형태는 분사·to부정사·동명사 같은 준동사이다",
+      "explain": "문장에 이미 본동사가 있으면 빈칸에는 또 다른 정동사(was prepared, has prepared)를 넣을 수 없고, 앞 명사를 꾸미는 분사(prepared, preparing)나 to부정사가 들어가야 합니다. 'The resolution ------- by the audit committee was approved'에서는 was approved가 본동사이므로 빈칸은 수식어 자리이고, 수동 의미의 과거분사 prepared가 정답입니다. 반대로 문장에 본동사가 하나도 없다면 빈칸이 정동사 자리이므로 -ing나 to부정사를 고르면 오답입니다. 분사의 능동/수동은 수식받는 명사와의 관계로 정하며(Shareholders attending the meeting = 참석하는 주주, the report prepared by = 작성된 보고서), 뒤에 목적어가 있으면 현재분사, by + 행위자나 부사가 오면 과거분사입니다. 한국어에는 이 구분이 없어서 ×The proposal was discussed was rejected처럼 동사를 두 개 쓰는 실수가 많습니다. 먼저 절 안의 동사를 세어 보세요.",
+      "examples": [
+        {
+          "t": "Shareholders attending the meeting must present photo identification at registration.",
+          "p": "",
+          "k": "회의에 참석하는 주주는 접수 시 사진이 부착된 신분증을 제시해야 합니다."
+        },
+        {
+          "t": "The report prepared by the auditors reveals several weaknesses in the internal controls.",
+          "p": "",
+          "k": "감사인이 작성한 보고서는 내부 통제의 몇 가지 약점을 보여 줍니다."
+        },
+        {
+          "t": "The proposal to be voted on tomorrow requires a two-thirds majority to pass.",
+          "p": "",
+          "k": "내일 표결에 부쳐질 안건은 통과되려면 3분의 2 이상의 찬성이 필요합니다."
+        },
+        {
+          "t": "The committee, having reviewed the nominees' records, recommends all four candidates.",
+          "p": "",
+          "k": "위원회는 후보자들의 이력을 검토한 뒤 네 명 모두를 추천합니다."
+        }
+      ]
+    },
+    {
+      "pattern": "요구·명령 문맥의 동사원형 (It is imperative that he be)",
+      "meaning": "요구·제안·필수를 나타내는 표현 뒤 that절에서는 주어와 시제에 상관없이 동사원형(should 생략)을 쓴다",
+      "explain": "require, request, insist, recommend, propose, demand, suggest 같은 동사와 imperative, essential, vital, crucial, necessary 같은 형용사 뒤의 that절은 동사원형을 씁니다. 따라서 It is imperative that each director sign the form처럼 주어가 단수여도 ×signs로 쓰지 않으며, 수동은 be + 과거분사(be received), 부정은 not + 동사원형(that she not abstain)입니다. 영국식 영어에서는 should를 넣어 that each director should sign으로도 쓰지만 TOEIC 선택지에는 대개 원형 대 -s형·과거형·진행형이 대비됩니다. 주절이 과거(The board insisted that the vote ...)여도 that절은 원형 그대로이며 ×was postponed로 시제를 맞추지 않습니다. 단, insist가 '사실을 주장한다'는 뜻이면 직설법을 쓰므로 요구의 의미인지 확인하세요. 한국어에서는 이 구문의 어미 변화가 드러나지 않아 시제 일치로 착각하기 쉽습니다.",
+      "examples": [
+        {
+          "t": "It is imperative that each director sign the conflict-of-interest form before the meeting.",
+          "p": "",
+          "k": "모든 이사가 회의 전에 이해 상충 신고서에 서명하는 것이 반드시 필요합니다."
+        },
+        {
+          "t": "The bylaws require that every proxy be received at least forty-eight hours in advance.",
+          "p": "",
+          "k": "정관은 모든 위임장이 최소 48시간 전에 접수될 것을 요구합니다."
+        },
+        {
+          "t": "The chairperson insisted that the vote take place only after the auditors had presented their findings.",
+          "p": "",
+          "k": "의장은 감사인이 조사 결과를 발표한 뒤에만 표결이 이루어져야 한다고 주장했습니다."
+        },
+        {
+          "t": "Counsel recommended that the board not abstain from the ratification vote.",
+          "p": "",
+          "k": "법률 자문은 이사회가 승인 표결에서 기권하지 말 것을 권고했습니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "shareholder",
+      "r": "",
+      "k": "(명) 주주"
+    },
+    {
+      "w": "quorum",
+      "r": "",
+      "k": "(명) 정족수"
+    },
+    {
+      "w": "proxy",
+      "r": "",
+      "k": "(명) 위임장, 대리인"
+    },
+    {
+      "w": "resolution",
+      "r": "",
+      "k": "(명) 결의안, 결의"
+    },
+    {
+      "w": "dividend",
+      "r": "",
+      "k": "(명) 배당금"
+    },
+    {
+      "w": "bylaws",
+      "r": "",
+      "k": "(명) 정관, 내규"
+    },
+    {
+      "w": "board of directors",
+      "r": "",
+      "k": "(명) 이사회"
+    },
+    {
+      "w": "amendment",
+      "r": "",
+      "k": "(명) 개정(안)"
+    },
+    {
+      "w": "abstain",
+      "r": "",
+      "k": "(동) 기권하다"
+    },
+    {
+      "w": "disclosure",
+      "r": "",
+      "k": "(명) 공시, 정보 공개"
+    },
+    {
+      "w": "compliance",
+      "r": "",
+      "k": "(명) 법규 준수, 준법"
+    },
+    {
+      "w": "audit committee",
+      "r": "",
+      "k": "(명) 감사위원회"
+    },
+    {
+      "w": "nominee",
+      "r": "",
+      "k": "(명) 후보자"
+    },
+    {
+      "w": "ballot",
+      "r": "",
+      "k": "(명) 투표, 투표 용지"
+    },
+    {
+      "w": "convene",
+      "r": "",
+      "k": "(동) 소집하다, 모이다"
+    },
+    {
+      "w": "ratify",
+      "r": "",
+      "k": "(동) 비준하다, 승인하다"
+    },
+    {
+      "w": "fiscal year",
+      "r": "",
+      "k": "(명) 회계연도"
+    },
+    {
+      "w": "minutes",
+      "r": "",
+      "k": "(명) 회의록"
+    },
+    {
+      "w": "fiduciary duty",
+      "r": "",
+      "k": "(명) 수탁자 의무, 신인 의무"
+    },
+    {
+      "w": "equity stake",
+      "r": "",
+      "k": "(명) 지분"
+    }
+  ],
+  "dialogue": {
+    "scene": "상장 기업 Sterling Ridge Holdings 본사 회의실에서, 기업 비서역(corporate secretary) 에벌린 하틀리(Evelyn Hartley)와 법률 자문 라시드 만수르(Rashid Mansour)가 주주총회 소집 통지문 초안을 함께 검토한다",
+    "lines": [
+      {
+        "s": "Evelyn",
+        "t": "Rashid, the draft notice for the annual meeting is ready. Could you check the proxy section before it goes to the printer?",
+        "p": "",
+        "k": "라시드, 정기 주주총회 소집 통지문 초안이 준비됐어요. 인쇄소로 보내기 전에 위임장 부분을 확인해 주시겠어요?"
+      },
+      {
+        "s": "Rashid",
+        "t": "Of course. First, the bylaws require that the notice be mailed at least thirty days before the board convenes the meeting. Has the date been fixed?",
+        "p": "",
+        "k": "물론이죠. 먼저, 정관은 이사회가 총회를 소집하기 최소 30일 전에 통지문을 발송하도록 요구합니다. 날짜는 확정됐나요?"
+      },
+      {
+        "s": "Evelyn",
+        "t": "Yes, it has been set for 18 April, so the mailing is scheduled for the second week of March.",
+        "p": "",
+        "k": "네, 4월 18일로 정해졌어요. 그래서 발송은 3월 둘째 주로 잡혀 있습니다."
+      },
+      {
+        "s": "Rashid",
+        "t": "Good. Now, it is imperative that every proxy be received by the transfer agent forty-eight hours before the meeting. Is that stated clearly?",
+        "p": "",
+        "k": "좋습니다. 그리고 모든 위임장이 총회 48시간 전까지 명의개서 대행사에 도착해야 하는 것이 필수예요. 그게 분명하게 적혀 있나요?"
+      },
+      {
+        "s": "Evelyn",
+        "t": "It is. I also added that a shareholder who has submitted a proxy may still attend and cast a ballot in person.",
+        "p": "",
+        "k": "적혀 있어요. 위임장을 제출한 주주도 직접 참석해서 투표할 수 있다는 내용도 넣었고요."
+      },
+      {
+        "s": "Rashid",
+        "t": "Perfect. What about the quorum? Our bylaws say that a majority of the outstanding shares must be represented.",
+        "p": "",
+        "k": "완벽하네요. 정족수는요? 정관에는 발행 주식의 과반수가 참석해야 한다고 되어 있어요."
+      },
+      {
+        "s": "Evelyn",
+        "t": "That is included, along with the resolution to ratify the auditors and the proposed dividend.",
+        "p": "",
+        "k": "그것도 들어 있어요. 감사인 선임 승인 결의안과 배당 안건과 함께요."
+      },
+      {
+        "s": "Rashid",
+        "t": "One more thing: shareholders who abstain are counted toward the quorum but not toward the votes cast. Let's say so explicitly.",
+        "p": "",
+        "k": "한 가지 더요. 기권하는 주주는 정족수에는 포함되지만 투표수에는 포함되지 않아요. 그 점을 명시합시다."
+      },
+      {
+        "s": "Evelyn",
+        "t": "Done. The nominees' biographies, prepared by the audit committee, will be enclosed as well.",
+        "p": "",
+        "k": "그렇게 할게요. 감사위원회가 작성한 후보자 약력도 함께 동봉할 예정입니다."
+      },
+      {
+        "s": "Rashid",
+        "t": "Then I recommend that the notice go out only after the full board has approved it. I'll confirm the fiduciary language by Friday.",
+        "p": "",
+        "k": "그렇다면 통지문은 이사회 전체의 승인을 받은 뒤에만 발송하길 권합니다. 수탁자 의무 관련 문구는 금요일까지 확인해 드릴게요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "공지: 정기 주주총회 소집 안내",
+    "text": "NOTICE OF ANNUAL MEETING OF SHAREHOLDERS\nSterling Ridge Holdings, Inc.\n\nTo All Shareholders of Record:\n\nNotice is hereby given that the Annual Meeting of Shareholders of Sterling Ridge Holdings, Inc. will be held on Thursday, 18 April, at 10:00 a.m. in the Grand Ballroom of the Westmere Conference Center, 400 Harbor Street. The board of directors has convened the meeting in accordance with the company's bylaws to consider the following matters:\n\n1. To elect four directors, each to serve a three-year term. The nominees, whose biographies were prepared by the audit committee, are listed in the enclosed proxy statement.\n2. To ratify the appointment of Calloway & Pryce LLP as the independent auditor for the fiscal year ending 31 December.\n3. To approve an amendment to the bylaws that would lower the equity stake required to submit a shareholder proposal from two percent to one percent.\n4. To vote on a resolution to declare a dividend of $0.42 per share.\n\nWho May Vote. Only shareholders who owned shares at the close of business on 1 March are entitled to vote at the meeting. A quorum, defined as holders of a majority of the outstanding shares, must be present in person or by proxy before any business can be transacted. Shareholders who abstain will be counted as present for quorum purposes but will not be counted as votes cast.\n\nHow to Vote. Shareholders who are unable to attend may appoint a proxy. The board requires that all proxies be received by Meridian Transfer Services no later than 10:00 a.m. on 16 April; proxies that arrive after that time will not be counted. A shareholder who has submitted a proxy may revoke it by delivering a written notice to the transfer agent or by casting a ballot in person at the meeting. Registration opens at 9:00 a.m., and photo identification will be required. Persons representing a corporation or trust must also present a signed letter of authorization.\n\nAnnual Report and Disclosure. The Annual Report, which contains the audited financial statements and the disclosures required by securities regulators, is available on the Investor Relations page of our website. Printed copies will be mailed on request. As part of our commitment to compliance and transparency, the minutes of last year's meeting will also be posted online no later than 1 April.\n\nQuestions about the meeting should be sent to the Office of the Corporate Secretary by 11 April. Questions received after that date may not be answered during the meeting.\n\nBy order of the Board of Directors,\nEvelyn Hartley\nCorporate Secretary",
+    "p": "",
+    "k": "정기 주주총회 소집 공지\nSterling Ridge Holdings, Inc.\n\n명부상의 모든 주주님께:\n\nSterling Ridge Holdings, Inc.의 정기 주주총회가 4월 18일 목요일 오전 10시에 하버 가 400번지 웨스트미어 컨퍼런스 센터의 그랜드 볼룸에서 개최됨을 알려 드립니다. 이사회는 회사 정관에 따라 다음 안건을 심의하기 위해 총회를 소집했습니다.\n\n1. 임기 3년의 이사 네 명 선출. 후보자는 감사위원회가 약력을 작성했으며, 동봉된 위임장 설명서에 나와 있습니다.\n2. 12월 31일에 끝나는 회계연도의 독립 감사인으로 Calloway & Pryce LLP를 선임하는 안건의 승인.\n3. 주주 제안을 제출하는 데 필요한 지분 요건을 2퍼센트에서 1퍼센트로 낮추는 정관 개정안 승인.\n4. 주당 0.42달러의 배당을 결정하는 결의안 표결.\n\n의결권 행사 자격. 3월 1일 영업 종료 시점에 주식을 보유한 주주만 총회에서 의결권을 행사할 수 있습니다. 어떤 안건이든 처리하려면 발행 주식의 과반수를 보유한 주주로 정의되는 정족수가 직접 또는 위임장으로 참석해야 합니다. 기권하는 주주는 정족수 산정에서는 참석한 것으로 계산되지만 투표수에는 포함되지 않습니다.\n\n투표 방법. 참석할 수 없는 주주는 대리인을 지정할 수 있습니다. 이사회는 모든 위임장이 4월 16일 오전 10시까지 Meridian Transfer Services에 도착할 것을 요구하며, 그 시간 이후에 도착한 위임장은 집계되지 않습니다. 위임장을 제출한 주주는 명의개서 대행사에 서면 통지를 보내거나 총회에서 직접 투표함으로써 위임을 철회할 수 있습니다. 등록은 오전 9시에 시작되며 사진이 부착된 신분증이 필요합니다. 법인이나 신탁을 대표하는 사람은 서명된 위임 권한 확인서도 제시해야 합니다.\n\n연차 보고서 및 공시. 감사를 받은 재무제표와 증권 규제 당국이 요구하는 공시 사항이 담긴 연차 보고서는 당사 웹사이트의 투자자 관계 페이지에서 볼 수 있습니다. 요청하시면 인쇄본을 우편으로 보내 드립니다. 준법과 투명성에 대한 당사의 의지에 따라, 지난해 총회의 회의록도 4월 1일까지 온라인에 게시됩니다.\n\n총회와 관련한 질문은 4월 11일까지 기업 비서실로 보내 주십시오. 그 이후에 받은 질문은 총회 중에 답변되지 않을 수 있습니다.\n\n이사회 명에 의하여,\n에벌린 하틀리\n기업 비서(Corporate Secretary)"
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "Yes, more than half of the outstanding shares are represented.",
+        "No, the conference room is on the third floor.",
+        "The dividend was announced last quarter.",
+        "I have already confirmed my flight to Boston."
+      ],
+      "answer": 0,
+      "explain": "'Has the quorum been confirmed?'는 정족수 충족 여부를 묻는 질문이므로 '발행 주식의 절반 이상이 참석했다'고 답한 Yes, more than half of the outstanding shares are represented.가 자연스럽습니다. The dividend was announced last quarter.는 financial 어휘가 겹치는 함정이지만 질문과 무관합니다.",
+      "script": [
+        {
+          "t": "Has the quorum been confirmed for tomorrow's meeting?"
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman suggest doing about the late proxies?",
+      "options": [
+        "Rejecting all of them immediately",
+        "Putting the matter on the agenda for the board's call",
+        "Postponing the shareholder meeting",
+        "Contacting each shareholder directly"
+      ],
+      "answer": 1,
+      "explain": "여자는 'Then let's put it on the agenda for the board's call tomorrow.'라고 하며 이사회 전화 회의 안건에 올리자고 제안합니다. 처음 언급된 정관 규정 때문에 Rejecting all of them을 고르기 쉽지만, 남자가 이사회에 재량이 있다고 말했고 여자도 이를 따르려 하므로 즉시 거부를 제안한 것은 아닙니다.",
+      "script": [
+        {
+          "s": "Man",
+          "t": "Ms. Alvarez, the transfer agent just called. About two hundred proxies arrived after the deadline."
+        },
+        {
+          "s": "Woman",
+          "t": "Our bylaws require that late proxies be rejected, don't they?"
+        },
+        {
+          "s": "Man",
+          "t": "Counsel says the board has discretion to accept them, but only if it votes to do so before the meeting begins."
+        },
+        {
+          "s": "Woman",
+          "t": "Then let's put it on the agenda for the board's call tomorrow. I'd rather not risk a challenge to the result."
+        },
+        {
+          "s": "Man",
+          "t": "Understood. I'll draft the resolution tonight."
+        }
+      ],
+      "k": "남자: 알바레스 씨, 방금 명의개서 대행사에서 전화가 왔어요. 위임장 약 200통이 마감 후에 도착했답니다.\n여자: 우리 정관은 늦게 도착한 위임장은 거부하도록 요구하지 않나요?\n남자: 법률 자문은 이사회에 수락할 재량이 있지만, 총회가 시작되기 전에 이사회가 그렇게 표결해야만 한다고 합니다.\n여자: 그러면 내일 이사회 전화 회의 안건에 올립시다. 결과에 대한 이의 제기 위험은 지고 싶지 않아요.\n남자: 알겠습니다. 오늘 밤에 결의안을 작성하겠습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nAccording to the speaker, what should shareholders do if they do not want to vote on an item?",
+      "options": [
+        "Leave the ballot at the registration desk",
+        "Raise a hand during the discussion",
+        "Write \"abstain\" next to the item",
+        "Sign the back of the ballot"
+      ],
+      "answer": 2,
+      "explain": "담화에서 'If you prefer not to vote on an item, simply write the word \"abstain\" beside it.'라고 하므로 정답은 Write \"abstain\" next to the item입니다. Leave the ballot at the registration desk는 등록 데스크가 언급된 데서 오는 함정이지만, 투표용지는 등록 때 받는 것이고 반납 장소가 아닙니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Good morning, shareholders, and welcome to our annual meeting. Before we begin voting, a few reminders. The ballots you received at the registration desk should be marked with one box for each of the four items. If you prefer not to vote on an item, simply write the word \"abstain\" beside it; your ballot will still count toward the quorum. Ushers will collect the ballots at eleven thirty, and the results will be announced after lunch."
+        }
+      ],
+      "k": "안녕하세요, 주주 여러분. 정기 주주총회에 오신 것을 환영합니다. 투표를 시작하기 전에 몇 가지 안내를 드리겠습니다. 등록 데스크에서 받으신 투표용지에는 네 개의 안건마다 한 칸씩 표시해 주세요. 어떤 안건에 투표하고 싶지 않으시면 그 옆에 \"abstain(기권)\"이라고 적으시면 됩니다. 그래도 그 투표용지는 정족수에 포함됩니다. 안내원이 11시 30분에 투표용지를 걷을 것이며, 결과는 점심 식사 후에 발표됩니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nIt is imperative that each director ------- the conflict-of-interest form before the annual meeting.",
+      "options": [
+        "signs",
+        "signing",
+        "sign",
+        "has signed"
+      ],
+      "answer": 2,
+      "explain": "It is imperative that 뒤의 that절은 필수·요구를 나타내므로 주어가 단수여도 동사원형 sign을 씁니다. 주어 each director가 단수라서 signs를 고르기 쉽지만 이 구문에서는 -s를 붙이지 않으며, has signed도 '서명해야 한다'는 요구의 뜻을 담지 못합니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe resolution ------- by the audit committee was approved without a single objection.",
+      "options": [
+        "preparing",
+        "prepared",
+        "was prepared",
+        "has prepared"
+      ],
+      "answer": 1,
+      "explain": "문장의 본동사는 이미 was approved이므로 빈칸에는 resolution을 뒤에서 꾸미는 준동사가 와야 합니다. '위원회가 작성한(by the audit committee)' 결의안이므로 수동 의미의 과거분사 prepared가 정답입니다. was prepared는 정동사라서 본동사가 두 개가 되고, preparing은 능동이라 by 행위자와 맞지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAny proxy that ------- after 10:00 a.m. on 16 April will not be counted toward the quorum.",
+      "options": [
+        "receives",
+        "will receive",
+        "having received",
+        "is received"
+      ],
+      "answer": 3,
+      "explain": "proxy는 '접수되는' 대상이고 빈칸 뒤에 목적어가 없으므로 수동태가 필요하며, 확정된 규정을 말하는 관계절이라 현재 시제 is received가 맞습니다. receives는 능동이라 목적어가 필요하고, will receive는 시제도 수동도 맞지 않으며, having received는 관계절의 정동사 자리에 올 수 없습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nShareholders who ------- from voting are still counted toward the quorum.",
+      "options": [
+        "abstain",
+        "ratify",
+        "convene",
+        "nominate"
+      ],
+      "answer": 0,
+      "explain": "'투표에서 기권하다'는 abstain from voting입니다. convene은 '(회의를) 소집하다/모이다'라서 from voting과 쓰이지 않고, ratify(승인하다)와 nominate(지명하다)는 전치사 from과 호응하지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEach member of the board owes a ------- duty to put the interests of shareholders ahead of personal gain.",
+      "options": [
+        "fiscal",
+        "equity",
+        "fiduciary",
+        "annual"
+      ],
+      "answer": 2,
+      "explain": "이사가 주주의 이익을 개인의 이익보다 앞세워야 하는 법적 의무는 fiduciary duty(수탁자 의무)입니다. fiscal duty는 '재정적 의무'로 의미가 다르고 equity와 annual은 duty를 이렇게 수식하지 않습니다. fiscal은 fiscal year와 함께 쓰는 단어라 혼동하기 쉽습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 공지문을 읽고 질문에 답하세요.\nWhich person would be unable to vote at the meeting?",
+      "options": [
+        "A person who owned shares on 1 March and cannot travel to the meeting",
+        "A person who plans to abstain on every item",
+        "A person who represents a trust",
+        "A person who first bought shares on 5 March"
+      ],
+      "answer": 3,
+      "explain": "공지에는 'Only shareholders who owned shares at the close of business on 1 March are entitled to vote'라고 되어 있으므로 3월 5일에 처음 주식을 산 사람은 의결권이 없습니다. 참석할 수 없는 주주는 대리인(proxy)을 지정할 수 있고, 기권도 투표 참여에 포함되며, 신탁 대표자는 위임 권한 확인서를 내면 되므로 나머지는 모두 해당되지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 공지문을 읽고 질문에 답하세요.\nAccording to the notice, how can a shareholder cancel a proxy that was already submitted?",
+      "options": [
+        "By calling Meridian Transfer Services on 16 April",
+        "By casting a ballot in person at the meeting",
+        "By abstaining on all four items",
+        "By registering before 9:00 a.m."
+      ],
+      "answer": 1,
+      "explain": "공지는 'may revoke it by delivering a written notice ... or by casting a ballot in person at the meeting'라고 밝힙니다. 따라서 직접 투표하는 것이 정답입니다. 전화 연락은 허용된 방법이 아니고(서면 통지여야 함), 오전 9시 등록은 신분 확인 절차일 뿐 위임 철회와 관계가 없습니다."
+    }
+  ]
+}

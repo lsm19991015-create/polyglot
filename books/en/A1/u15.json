@@ -1,0 +1,408 @@
+{
+ "no": 15,
+ "title": "영수증 주시겠어요?",
+ "title_en": "Can I Have a Receipt?",
+ "goal": "계산할 때 결제 방법을 말하고 영수증·봉투 등을 요청할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "목적격 대명사 me/you/him/her/us/them (목적어 자리)",
+   "meaning": "나를/나에게, 너를, 그를, 그녀를, 우리를, 그들을",
+   "explain": "목적격 대명사는 동사나 전치사 뒤의 목적어 자리에 씁니다. 주격 I/you/he/she/we/they에 대응해 me, you, him, her, us, them으로 바뀌고, it은 주격과 목적격의 형태가 같습니다. 예를 들어 The cashier helps me. / I will scan them. / Please call us.처럼 쓰입니다. 전치사 뒤에도 목적격을 씁니다: for her, with them. TOEIC Part 5에서는 빈칸이 동사나 전치사 뒤인지 주어 자리인지를 보고 주격과 목적격 중 하나를 고르는 문제가 자주 나옵니다. ×Please help I, ×The cashier gave he a receipt, ×She helps we는 틀린 문장입니다. 한국어는 '나를'과 '나는'처럼 조사가 구분해 주지만 영어는 대명사의 형태 자체가 바뀌므로 위치를 먼저 확인하세요.",
+   "examples": [
+    {
+     "t": "The cashier helps me with the bag.",
+     "p": "",
+     "k": "계산원이 제가 봉투에 물건 담는 것을 도와줍니다."
+    },
+    {
+     "t": "Please call us tomorrow.",
+     "p": "",
+     "k": "내일 저희에게 전화해 주세요."
+    },
+    {
+     "t": "I will scan them now.",
+     "p": "",
+     "k": "지금 그것들을 스캔하겠습니다."
+    },
+    {
+     "t": "This receipt is for her.",
+     "p": "",
+     "k": "이 영수증은 그분께 드릴 것입니다."
+    }
+   ]
+  },
+  {
+   "pattern": "give/send/show + 사람 + 물건 (수여동사 기초)",
+   "meaning": "~에게 ~을 주다/보내다/보여 주다",
+   "explain": "give, send, show 같은 동사는 '누구에게 무엇을'이라는 두 가지 목적어를 가질 수 있습니다. 어순은 동사 + 사람 + 물건이며, 사람 자리에는 목적격 대명사를 씁니다: Please give me a receipt. The clerk shows us the new items. 같은 뜻을 동사 + 물건 + to + 사람으로도 말할 수 있습니다: Please give a receipt to me. 두 형태 모두 맞지만 동사 바로 뒤의 사람 앞에 to를 붙이는 실수에 주의하세요: ×give to me a receipt, ×send to us the bill은 틀린 문장입니다. 사람 자리에 대명사가 오면 반드시 목적격(me, him, her, us, them)이어야 하므로 ×Send I the file, ×Show he the card가 오답입니다. TOEIC Part 5에서는 이 어순과 대명사의 형태를 함께 묻는 문제가 나옵니다.",
+   "examples": [
+    {
+     "t": "Please give me a receipt.",
+     "p": "",
+     "k": "저에게 영수증을 주세요."
+    },
+    {
+     "t": "The cashier gave him a bag.",
+     "p": "",
+     "k": "계산원이 그에게 봉투를 주었습니다."
+    },
+    {
+     "t": "Can you send us the bill by email?",
+     "p": "",
+     "k": "계산서를 이메일로 보내 주시겠어요?"
+    },
+    {
+     "t": "I will show you my membership card.",
+     "p": "",
+     "k": "제 회원 카드를 보여 드리겠습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "cashier",
+   "r": "",
+   "k": "(명) 계산원"
+  },
+  {
+   "w": "checkout",
+   "r": "",
+   "k": "(명) 계산대"
+  },
+  {
+   "w": "receipt",
+   "r": "",
+   "k": "(명) 영수증"
+  },
+  {
+   "w": "cash",
+   "r": "",
+   "k": "(명) 현금"
+  },
+  {
+   "w": "credit card",
+   "r": "",
+   "k": "(명) 신용카드"
+  },
+  {
+   "w": "change",
+   "r": "",
+   "k": "(명) 거스름돈"
+  },
+  {
+   "w": "total",
+   "r": "",
+   "k": "(명) 합계, 총액"
+  },
+  {
+   "w": "subtotal",
+   "r": "",
+   "k": "(명) 소계"
+  },
+  {
+   "w": "tax",
+   "r": "",
+   "k": "(명) 세금"
+  },
+  {
+   "w": "bag",
+   "r": "",
+   "k": "(명) 가방, 봉투"
+  },
+  {
+   "w": "refund",
+   "r": "",
+   "k": "(명) 환불"
+  },
+  {
+   "w": "pay",
+   "r": "",
+   "k": "(동) 지불하다"
+  },
+  {
+   "w": "payment",
+   "r": "",
+   "k": "(명) 결제, 지불"
+  },
+  {
+   "w": "scan",
+   "r": "",
+   "k": "(동) 스캔하다"
+  },
+  {
+   "w": "amount",
+   "r": "",
+   "k": "(명) 금액, 양"
+  },
+  {
+   "w": "card reader",
+   "r": "",
+   "k": "(명) 카드 단말기"
+  },
+  {
+   "w": "membership card",
+   "r": "",
+   "k": "(명) 회원 카드"
+  },
+  {
+   "w": "item",
+   "r": "",
+   "k": "(명) 상품, 품목"
+  },
+  {
+   "w": "cart",
+   "r": "",
+   "k": "(명) 카트, 장바구니"
+  },
+  {
+   "w": "discount",
+   "r": "",
+   "k": "(명) 할인"
+  }
+ ],
+ "dialogue": {
+  "scene": "프레시마트 식료품점(Freshmart Grocery)의 계산원 로사 델가도(Rosa Delgado)가 손님 이선 브룩스(Ethan Brooks)의 결제를 도와주고 있습니다.",
+  "lines": [
+   {
+    "s": "Rosa",
+    "t": "Hello. Did you find everything today?",
+    "p": "",
+    "k": "안녕하세요. 오늘 필요한 것은 다 찾으셨나요?"
+   },
+   {
+    "s": "Ethan",
+    "t": "Yes, thank you. Here are the items from my cart.",
+    "p": "",
+    "k": "네, 고마워요. 카트에 있던 물건 여기 있어요."
+   },
+   {
+    "s": "Rosa",
+    "t": "Great. I will scan them now. Do you have a membership card?",
+    "p": "",
+    "k": "좋아요. 지금 스캔할게요. 회원 카드 있으세요?"
+   },
+   {
+    "s": "Ethan",
+    "t": "Yes. I'll show you my card. Does it give me a discount?",
+    "p": "",
+    "k": "네. 카드를 보여 드릴게요. 할인을 받을 수 있나요?"
+   },
+   {
+    "s": "Rosa",
+    "t": "Not today, sorry. It gives you a discount only on Fridays. Your total is twenty-five dollars and twenty cents with tax.",
+    "p": "",
+    "k": "오늘은 안 돼요, 죄송해요. 할인은 금요일에만 받으실 수 있어요. 세금 포함 합계는 25달러 20센트입니다."
+   },
+   {
+    "s": "Ethan",
+    "t": "Can I pay by credit card?",
+    "p": "",
+    "k": "신용카드로 결제해도 될까요?"
+   },
+   {
+    "s": "Rosa",
+    "t": "Sure. Please put it in the card reader. The payment is almost done.",
+    "p": "",
+    "k": "물론이죠. 카드 단말기에 넣어 주세요. 결제가 거의 끝났어요."
+   },
+   {
+    "s": "Ethan",
+    "t": "Thank you. Could you give me a bag, too?",
+    "p": "",
+    "k": "고마워요. 봉투도 하나 주시겠어요?"
+   },
+   {
+    "s": "Rosa",
+    "t": "Of course. Here is your bag. I'll give you the receipt, too.",
+    "p": "",
+    "k": "물론이죠. 봉투 여기 있어요. 영수증도 드릴게요."
+   },
+   {
+    "s": "Ethan",
+    "t": "Can you send me the receipt by email? I may need a refund later.",
+    "p": "",
+    "k": "영수증을 이메일로 보내 주시겠어요? 나중에 환불이 필요할 수도 있어서요."
+   },
+   {
+    "s": "Rosa",
+    "t": "Yes, I'll send it to you today. Have a nice day!",
+    "p": "",
+    "k": "네, 오늘 보내 드릴게요. 좋은 하루 보내세요!"
+   }
+  ]
+ },
+ "reading": {
+  "title": "영수증: 식료품점 영수증",
+  "text": "Freshmart Grocery\n45 Main Street\nMarch 8, 4:15 p.m.\nCashier: Rosa D.\n\nApples (3) – $4.50\nBread – $3.00\nMilk – $2.50\nRice – $6.00\nCoffee – $8.00\n\nSubtotal: $24.00\nTax: $1.20\nTotal: $25.20\nPaid by credit card\nChange: $0.00\n\nThank you for shopping at Freshmart! Please keep this receipt. You can return an item within 14 days. Show us the receipt, and we will give you a refund. Our members get a discount every Friday. Ask the cashier about a membership card.",
+  "p": "",
+  "k": "프레시마트 식료품점\n메인가 45번지\n3월 8일 오후 4시 15분\n계산원: 로사 D.\n\n사과(3개) – 4.50달러\n빵 – 3.00달러\n우유 – 2.50달러\n쌀 – 6.00달러\n커피 – 8.00달러\n\n소계: 24.00달러\n세금: 1.20달러\n합계: 25.20달러\n신용카드 결제\n거스름돈: 0.00달러\n\n프레시마트를 이용해 주셔서 감사합니다! 이 영수증을 보관해 주세요. 상품은 14일 이내에 반품하실 수 있습니다. 영수증을 보여 주시면 환불해 드립니다. 회원은 매주 금요일에 할인을 받습니다. 회원 카드에 대해서는 계산원에게 문의하세요."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 계산대에서 계산원이 손님에게 장바구니 봉투를 건네고 있다. 카운터 위에는 물건 몇 개가 놓여 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 1,
+   "explain": "계산원이 손님에게 봉투를 건네고 있으므로 'The cashier is giving a bag to a customer.'가 정답입니다. 'The cashier is counting boxes.'는 상자를 세는 모습이 아니라서 틀리고, 'The shelves are empty.'는 사진에서 확인할 수 없습니다.",
+   "script": [
+    {
+     "t": "(A) The cashier is counting boxes."
+    },
+    {
+     "t": "(B) The cashier is giving a bag to a customer."
+    },
+    {
+     "t": "(C) The customers are waiting outside."
+    },
+    {
+     "t": "(D) The shelves are empty."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "It is twenty dollars.",
+    "Yes, I am a cashier.",
+    "I paid by cash.",
+    "Sure, here you are."
+   ],
+   "answer": 3,
+   "explain": "영수증을 요청했으므로 건네주며 승낙하는 'Sure, here you are.'가 알맞은 응답입니다. 'I paid by cash.'는 결제 방법을 말한 것이라 요청에 대한 응답이 되지 못합니다.",
+   "script": [
+    {
+     "t": "Can I have a receipt, please?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man ask for?",
+   "options": [
+    "A receipt and a bag",
+    "A refund and a coupon",
+    "Cash and change",
+    "A card and a cart"
+   ],
+   "answer": 0,
+   "explain": "남자는 마지막에 'Could you give me a receipt and a bag, please?'라고 요청했으므로 'A receipt and a bag'이 정답입니다. 신용카드는 결제 수단일 뿐 요청한 물건이 아니고, 현금과 거스름돈은 이야기에 나오지 않습니다.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Your total is forty dollars."
+    },
+    {
+     "s": "Man",
+     "t": "Can I pay by credit card?"
+    },
+    {
+     "s": "Woman",
+     "t": "Sure. Please put it in the card reader."
+    },
+    {
+     "s": "Man",
+     "t": "Thanks. Could you give me a receipt and a bag, please?"
+    }
+   ],
+   "k": "여자: 합계는 40달러입니다.\n남자: 신용카드로 결제해도 될까요?\n여자: 물론이죠. 카드 단말기에 넣어 주세요.\n남자: 고마워요. 영수증과 봉투를 주시겠어요?"
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat should members do?",
+   "options": [
+    "Pay with cash",
+    "Go to the customer desk",
+    "Show their cards to the cashier",
+    "Wait outside"
+   ],
+   "answer": 2,
+   "explain": "화자가 'If you have a membership card, please show it to the cashier.'라고 했으므로 'Show their cards to the cashier'가 정답입니다. 현금 결제나 고객 센터 방문은 언급되지 않았습니다.",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Attention, Freshmart customers. Checkout lanes five and six are now open. If you have a membership card, please show it to the cashier. Members get five percent off today. We will also give you a free bag if you spend more than fifty dollars. Thank you for shopping with us."
+    }
+   ],
+   "k": "프레시마트 고객 여러분께 알려 드립니다. 5번과 6번 계산대가 지금 열려 있습니다. 회원 카드가 있으시면 계산원에게 보여 주세요. 회원은 오늘 5퍼센트 할인을 받습니다. 50달러 넘게 구매하시면 봉투도 무료로 드립니다. 이용해 주셔서 감사합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Park is a new cashier. Please show ------- the checkout.",
+   "options": [
+    "she",
+    "her",
+    "hers",
+    "herself"
+   ],
+   "answer": 1,
+   "explain": "동사 show 뒤에서 '그녀에게'를 뜻하는 목적어 자리이므로 목적격 her가 정답입니다. she는 주격이고, hers는 '그녀의 것'이라는 소유대명사이며, herself는 주어와 같은 사람일 때 쓰는 재귀대명사입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe manager sent ------- a new work schedule.",
+   "options": [
+    "we",
+    "our",
+    "ours",
+    "us"
+   ],
+   "answer": 3,
+   "explain": "'send + 사람 + 물건'에서 사람 자리에는 목적격이 오므로 us가 정답입니다. we는 주격이고, our는 소유격이라 뒤에 명사가 필요하며, ours는 소유대명사입니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease keep your ------- if you want a refund.",
+   "options": [
+    "receipt",
+    "cart",
+    "cashier",
+    "tax"
+   ],
+   "answer": 0,
+   "explain": "환불을 받으려면 구매 증거인 영수증을 보관해야 하므로 receipt가 정답입니다. cart는 카트, cashier는 사람, tax는 세금이라서 보관하는 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe ------- of your bill is $48 with tax.",
+   "options": [
+    "change",
+    "bag",
+    "total",
+    "scan"
+   ],
+   "answer": 2,
+   "explain": "세금을 포함한 계산서의 총액을 말하므로 total이 정답입니다. change는 거스름돈이라서 계산서 금액이 될 수 없고, bag과 scan은 의미가 맞지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat is the total amount on the receipt?",
+   "options": [
+    "$24.00",
+    "$25.20",
+    "$1.20",
+    "$4.50"
+   ],
+   "answer": 1,
+   "explain": "영수증에 'Total: $25.20'이라고 적혀 있습니다. $24.00은 세금을 더하기 전의 소계(Subtotal), $1.20은 세금, $4.50은 사과의 가격입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat should customers do to get a refund?",
+   "options": [
+    "Call the store",
+    "Pay with a card",
+    "Wait for 30 days",
+    "Show the receipt"
+   ],
+   "answer": 3,
+   "explain": "'Show us the receipt, and we will give you a refund.'라고 했으므로 영수증을 보여 주면 됩니다. 반품 기간은 14일이므로 30일을 기다리는 것은 알맞지 않습니다."
+  }
+ ]
+}

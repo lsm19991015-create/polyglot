@@ -1,0 +1,388 @@
+{
+ "no": 15,
+ "title": "시제 단서 찾기",
+ "title_en": "Checking Project Progress",
+ "goal": "시간 부사를 단서로 알맞은 시제를 고를 수 있다.",
+ "grammar": [
+  {
+   "pattern": "시제 단서 부사 recently/currently/next/soon (시제 판단)",
+   "meaning": "시간 부사가 문장의 시제를 알려 주는 가장 확실한 단서다",
+   "explain": "Part 5에서는 빈칸 주변의 시간 부사를 단서로 시제를 판단하는 문제가 자주 나온다. recently(최근에)는 과거나 현재완료와 쓰이고(We recently completed the first phase), currently(현재)는 현재시제나 현재진행과 쓰이며(We are currently testing the app), next(다음 ~)와 soon(곧)은 미래 표현과 쓰인다(The report will be ready soon). 반대로 ago, last, yesterday는 과거시제, since와 for는 현재완료를 부르는 단서다. 빈칸이 시제가 아니라 부사 자체인 문제도 있으니, 동사 형태를 먼저 보고 그 시제와 어울리는 부사를 고른다. 한국인 학습자는 '최근에'와 '현재'를 같은 흐름으로 느끼기 쉬워서 ×We will recently finish, ×We currently finished 같은 조합을 틀리지 못하는 경우가 많다. 문장의 시제와 부사가 서로 충돌하면 그 선택지는 오답이다.",
+   "examples": [
+    {
+     "t": "We recently completed the first phase of the project.",
+     "p": "",
+     "k": "저희는 최근에 프로젝트의 1단계를 완료했습니다."
+    },
+    {
+     "t": "The team is currently testing the payment feature.",
+     "p": "",
+     "k": "팀은 현재 결제 기능을 테스트하고 있습니다."
+    },
+    {
+     "t": "The new schedule will be ready soon.",
+     "p": "",
+     "k": "새 일정표는 곧 준비될 것입니다."
+    },
+    {
+     "t": "Our next milestone is the product launch.",
+     "p": "",
+     "k": "우리의 다음 이정표는 제품 출시입니다."
+    }
+   ]
+  },
+  {
+   "pattern": "현재완료진행 have been + -ing (기초)",
+   "meaning": "과거에 시작해 지금도 계속되고 있는 동작은 have/has been + -ing로 말한다",
+   "explain": "현재완료진행은 have/has been + 동사원형-ing 형태로, 과거에 시작해 지금까지 계속되고 있는 동작을 강조한다: I have been testing the app since Monday. since(~이후로), for(~ 동안), lately(최근에), all day 같은 표현이 단서이므로 Part 5에서는 이 표현을 먼저 찾자. 주어가 3인칭 단수이면 has been을 쓰고(×She have been working), 동사는 반드시 -ing 형태여야 한다(×have been work, ×have been worked). 현재진행(am testing)은 지금 하고 있다는 사실만 말하지만, 현재완료진행은 '얼마 동안 계속해 왔는지'를 함께 나타낸다. 시작 시점이 없이 now만 있으면 현재진행을, since나 for가 있으면 현재완료진행을 고른다. know, need 같은 상태 동사는 이 형태로 쓰지 않는다.",
+   "examples": [
+    {
+     "t": "I have been testing the software since Monday.",
+     "p": "",
+     "k": "저는 월요일부터 소프트웨어를 테스트해 오고 있습니다."
+    },
+    {
+     "t": "The designers have been working on the new screens for three days.",
+     "p": "",
+     "k": "디자이너들은 3일 동안 새 화면을 작업해 오고 있습니다."
+    },
+    {
+     "t": "Ravi has been fixing urgent errors all morning.",
+     "p": "",
+     "k": "라비는 아침 내내 긴급한 오류를 고치고 있습니다."
+    },
+    {
+     "t": "We have been waiting for the client's reply since last week.",
+     "p": "",
+     "k": "저희는 지난주부터 고객의 회신을 기다려 오고 있습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "project",
+   "r": "",
+   "k": "(명) 프로젝트, 사업"
+  },
+  {
+   "w": "progress",
+   "r": "",
+   "k": "(명) 진행 상황, 진척"
+  },
+  {
+   "w": "deadline",
+   "r": "",
+   "k": "(명) 마감 기한"
+  },
+  {
+   "w": "milestone",
+   "r": "",
+   "k": "(명) 중요 단계, 이정표"
+  },
+  {
+   "w": "delay",
+   "r": "",
+   "k": "(명) 지연"
+  },
+  {
+   "w": "update",
+   "r": "",
+   "k": "(명) 최신 정보, 업데이트"
+  },
+  {
+   "w": "phase",
+   "r": "",
+   "k": "(명) 단계"
+  },
+  {
+   "w": "budget",
+   "r": "",
+   "k": "(명) 예산"
+  },
+  {
+   "w": "deliverable",
+   "r": "",
+   "k": "(명) 납품물, 산출물"
+  },
+  {
+   "w": "launch",
+   "r": "",
+   "k": "(동) 출시하다"
+  },
+  {
+   "w": "complete",
+   "r": "",
+   "k": "(동) 완료하다"
+  },
+  {
+   "w": "deliver",
+   "r": "",
+   "k": "(동) 전달하다, 납품하다"
+  },
+  {
+   "w": "submit",
+   "r": "",
+   "k": "(동) 제출하다"
+  },
+  {
+   "w": "extend",
+   "r": "",
+   "k": "(동) 연장하다"
+  },
+  {
+   "w": "track",
+   "r": "",
+   "k": "(동) 추적하다, 관리하다"
+  },
+  {
+   "w": "resolve",
+   "r": "",
+   "k": "(동) 해결하다"
+  },
+  {
+   "w": "on schedule",
+   "r": "",
+   "k": "(구) 일정대로"
+  },
+  {
+   "w": "behind schedule",
+   "r": "",
+   "k": "(구) 일정보다 늦은"
+  },
+  {
+   "w": "urgent",
+   "r": "",
+   "k": "(형) 긴급한"
+  },
+  {
+   "w": "ongoing",
+   "r": "",
+   "k": "(형) 진행 중인"
+  }
+ ],
+ "dialogue": {
+  "scene": "노스브리지 소프트웨어의 프로젝트 매니저 에밀리 카터가 개발자 라비 카푸어와 모바일 앱 프로젝트의 진행 상황을 점검하고 있다.",
+  "lines": [
+   {
+    "s": "Emily",
+    "t": "Hi, Ravi. How is the mobile app project going? Are we on schedule?",
+    "p": "",
+    "k": "안녕하세요, 라비. 모바일 앱 프로젝트는 어떻게 되어 가고 있나요? 일정대로 가고 있나요?"
+   },
+   {
+    "s": "Ravi",
+    "t": "Mostly. We recently completed the first phase, and we are currently testing the payment feature.",
+    "p": "",
+    "k": "대체로요. 최근에 1단계를 완료했고, 지금은 결제 기능을 테스트하고 있어요."
+   },
+   {
+    "s": "Emily",
+    "t": "Good. How long have you been testing it?",
+    "p": "",
+    "k": "좋아요. 얼마 동안 테스트해 오셨나요?"
+   },
+   {
+    "s": "Ravi",
+    "t": "I have been testing it since Monday. We found two urgent errors, and we are resolving them now.",
+    "p": "",
+    "k": "월요일부터 테스트해 왔어요. 긴급한 오류 두 개를 발견했고, 지금 해결하고 있어요."
+   },
+   {
+    "s": "Emily",
+    "t": "Will they cause a delay?",
+    "p": "",
+    "k": "그 때문에 지연이 생길까요?"
+   },
+   {
+    "s": "Ravi",
+    "t": "A small one. The second phase is two days behind schedule because our designer has been waiting for the final text.",
+    "p": "",
+    "k": "조금요. 디자이너가 최종 문구를 기다려 오고 있어서 2단계가 이틀 늦어졌어요."
+   },
+   {
+    "s": "Emily",
+    "t": "Can we still meet the deadline? I can extend it by a few days if the budget allows.",
+    "p": "",
+    "k": "그래도 마감 기한을 맞출 수 있나요? 예산이 허락하면 며칠 연장할 수도 있어요."
+   },
+   {
+    "s": "Ravi",
+    "t": "I think so. We will submit the next deliverable on Friday, and the launch is next month.",
+    "p": "",
+    "k": "그럴 거예요. 다음 납품물은 금요일에 제출할 것이고, 출시는 다음 달입니다."
+   },
+   {
+    "s": "Emily",
+    "t": "Great. Please track the ongoing tasks in the shared chart and add the next milestone.",
+    "p": "",
+    "k": "좋아요. 진행 중인 작업을 공유 차트에서 관리하고 다음 이정표를 추가해 주세요."
+   },
+   {
+    "s": "Ravi",
+    "t": "Sure. I'll send you an update soon.",
+    "p": "",
+    "k": "알겠습니다. 곧 최신 상황을 보내 드릴게요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "이메일: 프로젝트 진행 상황 안내",
+  "p": "",
+  "text": "Subject: Weekly Status Update – Customer Portal Project\nTo: All team members\nFrom: Emily Carter\n\nHi everyone,\n\nHere is this week's update on the Customer Portal project.\n\nProgress: We recently completed Phase 1, and the team is currently working on Phase 2. The designers have been preparing the new screens since Monday. The developers have been testing the login feature for three days, and they have resolved most of the problems. The budget and the ongoing tests are on schedule.\n\nDelays: Phase 2 is two days behind schedule because we received the final text late.\n\nDeadlines: We will deliver the Phase 2 deliverable on Friday, October 25. If we cannot finish on time, we will ask the client to extend the deadline. Next week, we will submit a progress report to the client, and we are going to launch the portal on November 18.\n\nPlease send me your updates by noon on Thursday.\n\nThanks,\nEmily",
+  "k": "제목: 주간 진행 상황 – 고객 포털 프로젝트\n받는 사람: 전체 팀원\n보낸 사람: 에밀리 카터\n\n안녕하세요, 여러분.\n\n고객 포털 프로젝트의 이번 주 소식을 전합니다.\n\n진행 상황: 최근 1단계를 완료했고, 팀은 현재 2단계를 작업하고 있습니다. 디자이너들은 월요일부터 새 화면을 준비해 오고 있습니다. 개발자들은 3일 동안 로그인 기능을 테스트해 왔고 대부분의 문제를 해결했습니다. 예산과 진행 중인 테스트는 일정대로 가고 있습니다.\n\n지연: 최종 문구를 늦게 받아서 2단계는 이틀 늦어졌습니다.\n\n마감 기한: 2단계 납품물은 10월 25일 금요일에 전달할 것입니다. 제때 끝내지 못하면 고객에게 마감 기한을 연장해 달라고 요청하겠습니다. 다음 주에는 고객에게 진행 보고서를 제출할 것이며, 11월 18일에 포털을 출시할 예정입니다.\n\n목요일 정오까지 각자의 최신 상황을 보내 주세요.\n\n감사합니다.\n에밀리"
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "t": "Have you finished the budget report yet?"
+    }
+   ],
+   "options": [
+    "A budget of fifty thousand dollars.",
+    "Not yet. I'll send it tomorrow.",
+    "Yes, the project is in Phase 2.",
+    "Since last Tuesday."
+   ],
+   "answer": 1,
+   "explain": "보고서를 벌써 끝냈는지 묻는 질문이므로 'Not yet. I'll send it tomorrow.'가 자연스러운 응답입니다. 'A budget of fifty thousand dollars.'는 budget이 들려서 고르기 쉽지만 질문의 내용과 무관하고, 'Since last Tuesday.'는 how long 질문의 응답입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy is the project behind schedule?",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Is the website launch still on schedule?"
+    },
+    {
+     "s": "Woman",
+     "t": "Not exactly. The testers have been finding errors since Monday, so we are two days behind."
+    },
+    {
+     "s": "Man",
+     "t": "Can we still launch next Friday?"
+    },
+    {
+     "s": "Woman",
+     "t": "Yes, if the team resolves the urgent errors by Wednesday."
+    }
+   ],
+   "k": "남: 웹사이트 출시는 아직 일정대로인가요?\n여: 정확히는 아니에요. 테스트 담당자들이 월요일부터 오류를 계속 찾아내서 이틀 늦어졌어요.\n남: 그래도 다음 주 금요일에 출시할 수 있나요?\n여: 네, 팀이 수요일까지 긴급한 오류를 해결하면요.",
+   "options": [
+    "The budget was cut.",
+    "The client changed the deadline.",
+    "Some errors were found during testing.",
+    "Some workers are on vacation."
+   ],
+   "answer": 2,
+   "explain": "여자가 'The testers have been finding errors since Monday, so we are two days behind.'라고 했으므로 'Some errors were found during testing.'이 정답입니다. 'The client changed the deadline.'는 마감 기한이 언급되어 헷갈릴 수 있지만 고객이 기한을 바꿨다는 말은 없습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will happen next week?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good morning, team. Here is a quick update. We have been working on the mobile app for six months, and we recently finished the main design. Next week, the testing team will begin its work, and the launch is going to be in March. If you find any problems, please report them to me immediately."
+    }
+   ],
+   "k": "화자: 안녕하세요, 여러분. 간단한 최신 소식입니다. 우리는 6개월 동안 모바일 앱을 작업해 왔고, 최근 주요 디자인을 마쳤습니다. 다음 주에는 테스트 팀이 작업을 시작하며, 출시는 3월로 예정되어 있습니다. 문제를 발견하면 즉시 저에게 보고해 주세요.",
+   "options": [
+    "Testing will begin.",
+    "The app will be launched.",
+    "The design will be finished.",
+    "A new team will be hired."
+   ],
+   "answer": 0,
+   "explain": "화자가 'Next week, the testing team will begin its work'라고 했으므로 'Testing will begin.'이 정답입니다. 'The app will be launched.'는 출시가 언급되어 고르기 쉽지만 출시는 3월이고, 'The design will be finished.'는 이미 최근에 끝났습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new software will be ready -------, so please prepare to test it.",
+   "options": [
+    "recently",
+    "currently",
+    "ago",
+    "soon"
+   ],
+   "answer": 3,
+   "explain": "will be ready는 미래이므로 미래와 어울리는 soon(곧)이 정답입니다. recently와 ago는 과거를, currently는 현재를 나타내는 부사라서 미래 표현 will be와 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOur designers ------- on the new website since January.",
+   "options": [
+    "work",
+    "have been working",
+    "are working",
+    "will work"
+   ],
+   "answer": 1,
+   "explain": "since January는 1월부터 지금까지 계속되는 동작을 나타내므로 현재완료진행 have been working이 정답입니다. are working은 지금 하고 있다는 사실만 말해 since와 어울리지 않고, work와 will work도 since와 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe ------- completed the first phase, and we are now starting the second.",
+   "options": [
+    "next",
+    "currently",
+    "recently",
+    "soon"
+   ],
+   "answer": 2,
+   "explain": "completed는 과거형이므로 과거와 어울리는 recently(최근에)가 정답입니다. next와 soon은 미래를 나타내고, currently는 현재를 나타내서 과거형 completed 앞에 쓰면 시제가 충돌합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice: The development team ------- the final tests right now, so please do not change any files.",
+   "options": [
+    "is running",
+    "ran",
+    "has run",
+    "will run"
+   ],
+   "answer": 0,
+   "explain": "right now는 지금 진행 중인 일을 나타내므로 현재진행 is running이 정답입니다. ran은 과거, will run은 미래라서 right now와 맞지 않고, has run은 완료 의미라 '지금 하고 있으니 파일을 바꾸지 말라'는 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe client agreed to ------- the deadline by two days.",
+   "options": [
+    "launch",
+    "submit",
+    "track",
+    "extend"
+   ],
+   "answer": 3,
+   "explain": "'마감 기한을 이틀 연장하기로 했다'는 뜻이므로 extend(연장하다)가 정답입니다. submit(제출하다)은 'submit the deadline'으로 쓰지 않고, launch(출시하다)와 track(관리하다)도 deadline과 어울리지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 이메일을 읽고 질문에 답하세요.\nWhat is the email mainly about?",
+   "options": [
+    "A new hire",
+    "A budget change",
+    "The status of a project",
+    "A client meeting"
+   ],
+   "answer": 2,
+   "explain": "제목과 본문 모두 고객 포털 프로젝트의 진행, 지연, 마감을 설명하므로 'The status of a project'가 정답입니다. 'A budget change'는 예산이 언급되지만 예산이 일정대로 가고 있다는 한 문장일 뿐 주제가 아니며, 'A client meeting'은 고객에게 보고서를 제출한다는 내용뿐입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 이메일을 읽고 질문에 답하세요.\nWhat will happen on November 18?",
+   "options": [
+    "The client will extend the deadline.",
+    "The portal will be launched.",
+    "Phase 2 will be completed.",
+    "A progress report will be sent."
+   ],
+   "answer": 1,
+   "explain": "'we are going to launch the portal on November 18'이라고 했으므로 'The portal will be launched.'가 정답입니다. 'Phase 2 will be completed.'는 2단계 납품물이 10월 25일 마감이므로 틀리고, 'A progress report will be sent.'는 다음 주의 일입니다."
+  }
+ ]
+}

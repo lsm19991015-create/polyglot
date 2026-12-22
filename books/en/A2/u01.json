@@ -1,0 +1,405 @@
+{
+ "no": 1,
+ "title": "명사 자리 찾기",
+ "title_en": "Where Nouns Go",
+ "goal": "관사·소유격·형용사 뒤의 명사 자리를 찾고 명사 어미로 품사를 구별할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "명사 자리: a/the/my + (형용사) + 명사",
+   "meaning": "관사·소유격 뒤, 형용사 뒤에는 명사가 온다",
+   "explain": "명사는 주어, 목적어, 전치사의 목적어, 그리고 관사(a/an/the)·소유격(my, our, their)·형용사 뒤에 온다. Part 5에서 빈칸 앞에 the, your, a new, final 같은 말이 있고 뒤에 동사나 전치사가 이어지면 명사를 고르는 문제라고 보면 된다: Please check the ------- of the report. 여기서는 accurate(형용사)나 accurately(부사)가 아니라 accuracy(명사)가 답이다. 소유격 뒤에 동사를 쓰는 ×Please submit your approve는 틀리고, your approval이 맞다. 또 셀 수 있는 단수 명사는 관사 없이 쓸 수 없다: ×We need approval form은 틀리고 We need an approval form이나 the approval form이어야 한다. 한국어는 '승인', '승인하다'처럼 모양이 같아서 한국인 학습자가 형태를 자주 혼동하므로, 해석보다 빈칸 앞뒤 단어를 먼저 보는 습관을 들이자.",
+   "examples": [
+    {
+     "t": "Please send the invoice to the client by Friday.",
+     "p": "",
+     "k": "금요일까지 고객에게 송장을 보내 주세요."
+    },
+    {
+     "t": "Our supervisor gave final approval this morning.",
+     "p": "",
+     "k": "우리 상사가 오늘 아침 최종 승인을 했습니다."
+    },
+    {
+     "t": "A clear explanation will help the reviewer.",
+     "p": "",
+     "k": "명확한 설명은 검토자에게 도움이 될 것입니다."
+    },
+    {
+     "t": "You must attach an original receipt to the form.",
+     "p": "",
+     "k": "양식에 영수증 원본을 첨부해야 합니다."
+    }
+   ]
+  },
+  {
+   "pattern": "명사 어미: -tion/-ment/-ance/-ity",
+   "meaning": "-tion, -ment, -ance, -ity로 끝나는 말은 대부분 명사다",
+   "explain": "단어의 끝모양만 봐도 품사를 알 수 있다. -tion/-sion(submission), -ment, -ance/-ence, -ity, -ness로 끝나면 대개 명사다: information, payment, assistance, security, accuracy. 동사나 형용사에서 명사를 만든다: submit → submission, pay → payment, assist → assistance, able → ability, accurate → accuracy. TOEIC 보기에는 같은 어근의 여러 품사가 나란히 나온다: reimburse / reimbursement / reimbursing / reimbursed. 빈칸 앞에 the, a, 형용사, 소유격이 있으면 이 가운데 -ment형을 고른다. 주의할 점은 -ant, -ent로 끝나는 assistant, applicant, student는 '사람'을 뜻하는 명사라서 assistance(도움)와 뜻이 다르다는 것이다. 또 -ive, -al로 끝나는 말은 형용사(effective, annual)이므로 명사 어미와 섞지 않도록 한다.",
+   "examples": [
+    {
+     "t": "The company offers assistance with travel costs.",
+     "p": "",
+     "k": "회사는 출장 경비에 대한 지원을 제공합니다."
+    },
+    {
+     "t": "Late submission may delay your reimbursement.",
+     "p": "",
+     "k": "제출이 늦으면 환급이 지연될 수 있습니다."
+    },
+    {
+     "t": "The accuracy of the records is very important.",
+     "p": "",
+     "k": "기록의 정확성은 매우 중요합니다."
+    },
+    {
+     "t": "We need your payment before the deadline.",
+     "p": "",
+     "k": "마감일 전에 귀하의 결제가 필요합니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "invoice",
+   "r": "",
+   "k": "(명) 송장, 청구서"
+  },
+  {
+   "w": "receipt",
+   "r": "",
+   "k": "(명) 영수증"
+  },
+  {
+   "w": "expense",
+   "r": "",
+   "k": "(명) 비용, 경비"
+  },
+  {
+   "w": "reimbursement",
+   "r": "",
+   "k": "(명) 환급, 상환"
+  },
+  {
+   "w": "submission",
+   "r": "",
+   "k": "(명) 제출"
+  },
+  {
+   "w": "approval",
+   "r": "",
+   "k": "(명) 승인"
+  },
+  {
+   "w": "deadline",
+   "r": "",
+   "k": "(명) 마감일"
+  },
+  {
+   "w": "attachment",
+   "r": "",
+   "k": "(명) 첨부 파일"
+  },
+  {
+   "w": "signature",
+   "r": "",
+   "k": "(명) 서명"
+  },
+  {
+   "w": "file",
+   "r": "",
+   "k": "(명) 파일, 서류철"
+  },
+  {
+   "w": "form",
+   "r": "",
+   "k": "(명) 서식, 양식"
+  },
+  {
+   "w": "record",
+   "r": "",
+   "k": "(명) 기록"
+  },
+  {
+   "w": "supervisor",
+   "r": "",
+   "k": "(명) 상사, 감독자"
+  },
+  {
+   "w": "client",
+   "r": "",
+   "k": "(명) 고객, 의뢰인"
+  },
+  {
+   "w": "explanation",
+   "r": "",
+   "k": "(명) 설명"
+  },
+  {
+   "w": "review",
+   "r": "",
+   "k": "(명) 검토"
+  },
+  {
+   "w": "submit",
+   "r": "",
+   "k": "(동) 제출하다"
+  },
+  {
+   "w": "attach",
+   "r": "",
+   "k": "(동) 첨부하다"
+  },
+  {
+   "w": "accurate",
+   "r": "",
+   "k": "(형) 정확한"
+  },
+  {
+   "w": "compare",
+   "r": "",
+   "k": "(동) 비교하다"
+  }
+ ],
+ "dialogue": {
+  "scene": "홀러웨이 앤드 그랜트 컨설팅의 사무실 관리자 레이철 번과 비서 대니얼 여가 고객 파일을 준비하고 있다.",
+  "lines": [
+   {
+    "s": "Rachel",
+    "t": "Daniel, is the client file ready?",
+    "p": "",
+    "k": "대니얼, 고객 파일은 준비됐어요?"
+   },
+   {
+    "s": "Daniel",
+    "t": "Almost. I'm still waiting for the signature on the final invoice.",
+    "p": "",
+    "k": "거의요. 최종 송장에 받을 서명을 아직 기다리고 있어요."
+   },
+   {
+    "s": "Rachel",
+    "t": "Who needs to give approval?",
+    "p": "",
+    "k": "누가 승인해 줘야 하죠?"
+   },
+   {
+    "s": "Daniel",
+    "t": "Our supervisor, Ms. Grant. I sent her the attachment this morning.",
+    "p": "",
+    "k": "상사인 그랜트 씨요. 오늘 아침에 첨부 파일을 보냈어요."
+   },
+   {
+    "s": "Rachel",
+    "t": "Good. Please check the accuracy of the expense records, too.",
+    "p": "",
+    "k": "좋아요. 비용 기록의 정확성도 확인해 주세요."
+   },
+   {
+    "s": "Daniel",
+    "t": "I already compared each receipt with the form. One receipt has a wrong date.",
+    "p": "",
+    "k": "이미 영수증마다 양식과 비교해 봤어요. 영수증 하나에 날짜가 틀려 있어요."
+   },
+   {
+    "s": "Rachel",
+    "t": "Then please correct the information before the deadline.",
+    "p": "",
+    "k": "그럼 마감일 전에 정보를 고쳐 주세요."
+   },
+   {
+    "s": "Daniel",
+    "t": "Sure. Should I add a short explanation to the file?",
+    "p": "",
+    "k": "그럴게요. 파일에 짧은 설명을 덧붙일까요?"
+   },
+   {
+    "s": "Rachel",
+    "t": "Yes. A clear explanation will help the reviewer.",
+    "p": "",
+    "k": "네. 명확한 설명은 검토자에게 도움이 될 거예요."
+   },
+   {
+    "s": "Daniel",
+    "t": "I'll send you the whole package for a final review this afternoon.",
+    "p": "",
+    "k": "오늘 오후에 최종 검토용으로 전체 자료를 보내 드릴게요."
+   },
+   {
+    "s": "Rachel",
+    "t": "Perfect. Thanks for your quick action.",
+    "p": "",
+    "k": "좋아요. 빠르게 처리해 줘서 고마워요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "메모: 월별 경비 보고서 제출 안내",
+  "p": "",
+  "text": "MEMO\nTo: All employees\nFrom: Finance Department\nDate: March 3\nSubject: Monthly Expense Reports\n\nPlease submit your expense report for February by March 10. A late submission will delay your reimbursement.\n\nEach report must include a completed form and an original receipt for every purchase. Receipts for purchases under $10 are not required, but please list those purchases on the form. A report that is missing a required receipt will be returned to the employee.\n\nYour supervisor must sign the form before you send it to us. After approval, payment will arrive within five business days, and we will confirm every payment by email.\n\nIf you need help, please contact Nadia Rossi at extension 214. A sample form is also available on the company website, so you can see a correct example before you begin.\n\nThank you for your cooperation.",
+  "k": "메모\n수신: 전 직원\n발신: 재무팀\n날짜: 3월 3일\n제목: 월별 경비 보고서\n\n2월분 경비 보고서를 3월 10일까지 제출해 주십시오. 제출이 늦어지면 환급이 지연됩니다.\n\n각 보고서에는 작성을 마친 양식과 모든 구매 건의 영수증 원본이 포함되어야 합니다. 10달러 미만의 구매는 영수증이 필요하지 않지만, 해당 구매 내역은 양식에 적어 주십시오. 필요한 영수증이 빠진 보고서는 해당 직원에게 반송됩니다.\n\n양식은 저희에게 보내기 전에 상사의 서명을 받아야 합니다. 승인 후 영업일 기준 5일 이내에 대금이 입금되며, 모든 지급 내역은 이메일로 확인해 드립니다.\n\n도움이 필요하시면 내선 214번 나디아 로시에게 연락해 주십시오. 시작하기 전에 올바른 예시를 볼 수 있도록 견본 양식도 회사 웹사이트에 올려 두었습니다.\n\n협조해 주셔서 감사합니다."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 사무실 책상 앞에서 한 여성이 동료에게 서류를 건네고 있다. 책상 위에는 노트북이 놓여 있다.",
+   "script": [
+    {
+     "t": "(A) A man is typing on a laptop."
+    },
+    {
+     "t": "(B) A woman is handing a document to a colleague."
+    },
+    {
+     "t": "(C) Some people are carrying boxes."
+    },
+    {
+     "t": "(D) A printer is being repaired."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 1,
+   "explain": "여성이 동료에게 서류를 건네는 장면이므로 (B) A woman is handing a document to a colleague.가 맞습니다. (A)는 노트북이 있어 헷갈릴 수 있지만 타자를 치는 사람은 없고, (C)와 (D)는 사진에 없는 내용입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "t": "Where should I put the signed forms?"
+    }
+   ],
+   "options": [
+    "Yes, I signed it yesterday.",
+    "At nine o'clock tomorrow.",
+    "Because the printer is broken.",
+    "On the supervisor's desk, please."
+   ],
+   "answer": 3,
+   "explain": "Where 의문문은 장소를 묻는 질문이므로 장소로 답한 'On the supervisor's desk, please.'가 맞습니다. 'Yes, I signed it yesterday.'는 signed라는 단어가 겹쳐 들리지만 Yes/No로 답할 수 없는 질문이고, 'At nine o'clock tomorrow.'는 시간을 말하므로 틀립니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat is the man waiting for?",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Did you send the invoice to the client?"
+    },
+    {
+     "s": "Man",
+     "t": "Not yet. I'm waiting for my supervisor's approval."
+    },
+    {
+     "s": "Woman",
+     "t": "When will you get it?"
+    },
+    {
+     "s": "Man",
+     "t": "She said by noon. Then I'll attach the receipts and send everything."
+    },
+    {
+     "s": "Woman",
+     "t": "Good. The client wants it today."
+    }
+   ],
+   "k": "여: 고객에게 송장 보냈나요?\n남: 아직이요. 상사의 승인을 기다리고 있어요.\n여: 언제 받을 수 있나요?\n남: 정오까지 해 주겠다고 했어요. 그러면 영수증을 첨부해서 전부 보낼게요.\n여: 좋아요. 고객이 오늘 받길 원해요.",
+   "options": [
+    "Approval from his supervisor",
+    "A new invoice form",
+    "A reply from the client",
+    "A delivery of receipts"
+   ],
+   "answer": 0,
+   "explain": "남자가 'I'm waiting for my supervisor's approval.'이라고 했으므로 'Approval from his supervisor'가 정답입니다. 'A reply from the client'는 고객이 대화에 나오지만 남자가 기다리는 것은 고객의 답장이 아니라 상사의 승인이며, 영수증은 남자가 직접 첨부할 것입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe ------- of the new form will make reporting easier.",
+   "options": [
+    "introduce",
+    "introductory",
+    "introduction",
+    "introduced"
+   ],
+   "answer": 2,
+   "explain": "빈칸 앞에 관사 The가 있고 뒤에 of가 이어지므로 명사 자리이며, -tion으로 끝나는 introduction이 정답입니다. introductory는 형용사라서 'The introductory of'라고 쓸 수 없고, introduce와 introduced는 동사 형태입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Grant gave her ------- to the budget plan yesterday.",
+   "options": [
+    "approval",
+    "approve",
+    "approved",
+    "approvingly"
+   ],
+   "answer": 0,
+   "explain": "소유격 her 뒤에는 명사가 오므로 approval(승인)이 정답입니다. approve는 동사원형이라서 소유격 뒤에 올 수 없고, approved는 형용사로 쓰려면 뒤에 명사가 와야 하는데 바로 뒤가 to입니다. approvingly는 부사입니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nKeep every ------- from your business trip so that the company can pay you back.",
+   "options": [
+    "signature",
+    "deadline",
+    "supervisor",
+    "receipt"
+   ],
+   "answer": 3,
+   "explain": "출장 비용을 돌려받으려면 영수증을 보관해야 하므로 receipt가 정답입니다. signature(서명)와 deadline(마감일)은 '보관하다'와 어울리지 않고, supervisor(상사)는 사람이라서 출장에서 챙겨 와 보관할 대상이 아닙니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice: Our new filing ------- starts on June 1. Please move all paper records to the shared folder by May 30.",
+   "options": [
+    "systematic",
+    "system",
+    "systematize",
+    "systematically"
+   ],
+   "answer": 1,
+   "explain": "filing 뒤에서 'filing system(파일 정리 시스템)'이라는 명사가 필요하고, 뒤의 starts의 주어가 되므로 system이 정답입니다. systematic은 형용사, systematize는 동사, systematically는 부사이므로 주어 자리에 올 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe company offers ------- with travel costs for all sales staff.",
+   "options": [
+    "assist",
+    "assistant",
+    "assistance",
+    "assisted"
+   ],
+   "answer": 2,
+   "explain": "빈칸은 동사 offers의 목적어 자리이고 앞에 관사가 없으므로 셀 수 없는 명사 assistance(지원)가 맞습니다. assistant도 명사지만 '보조원'이라는 사람이고 셀 수 있는 단수 명사라서 관사 없이 쓸 수 없습니다. assist와 assisted는 동사 형태입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 메모를 읽고 질문에 답하세요.\nWhat is the purpose of the memo?",
+   "options": [
+    "To announce a new office location",
+    "To explain how to submit expense reports",
+    "To ask employees to buy new equipment",
+    "To introduce a new member of the Finance Department"
+   ],
+   "answer": 1,
+   "explain": "메모 제목이 Monthly Expense Reports이고 제출 기한, 필요한 서류, 서명, 지급 절차를 안내하므로 'To explain how to submit expense reports'가 정답입니다. 재무팀의 Nadia Rossi가 언급되지만 새 직원 소개가 아니라 문의 담당자로 나오므로 마지막 보기는 틀립니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 메모를 읽고 질문에 답하세요.\nWhat will happen to a report that is missing a required receipt?",
+   "options": [
+    "It will be approved by a supervisor.",
+    "It will be paid within five days.",
+    "It will be posted on the website.",
+    "It will be returned to the employee."
+   ],
+   "answer": 3,
+   "explain": "메모에 'A report that is missing a required receipt will be returned to the employee.'라고 되어 있으므로 정답은 'It will be returned to the employee.'입니다. 5영업일 이내 지급은 승인된 보고서에만 해당하므로 'It will be paid within five days.'는 맞지 않습니다."
+  }
+ ]
+}

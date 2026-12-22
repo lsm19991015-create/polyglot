@@ -1,0 +1,163 @@
+{
+ "no": 7,
+ "title": "계속적 용법",
+ "title_en": "The Company, Which Was Founded in 1998",
+ "goal": "콤마 뒤 관계절로 정보를 덧붙이고 that을 쓸 수 없는 경우를 구별할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "콤마 + who/which (계속적 용법, that 불가)",
+   "meaning": "쉼표 뒤에서 앞의 명사에 부가 정보를 덧붙이는 관계절로, who(사람)/which(사물)만 쓴다",
+   "explain": "관계절 앞에 쉼표를 찍으면 선행사를 한정하는 것이 아니라 이미 정해진 명사에 정보를 덧붙이는 ‘계속적 용법’이 됩니다: Kaizen Robotics, which was founded in 1998, is expanding. 이때 선행사가 사람이면 who, 사물이면 which를 쓰고 that은 쓸 수 없습니다. ×Ms. Shiraishi, that founded the company는 오답입니다. 고유명사나 이미 특정된 명사 뒤에는 쉼표가 있는 관계절이 자연스럽고, 이 관계절을 빼도 문장이 성립합니다. 쉼표 뒤 관계절의 동사도 선행사에 수를 일치시켜야 하며, Part 5에서는 ‘쉼표 + ------- + 동사’ 형태에서 that을 정답에서 제외하는 문제가 자주 나옵니다. 한국 학습자는 쉼표를 빼고 ×the company which was founded in 1998처럼 쓰거나, 계속적 용법에서 whom을 주격으로 잘못 쓰는 실수를 합니다. 또 계속적 용법에서는 what을 쓰지 못한다는 점도 기억하세요.",
+   "examples": [
+    {"t": "Kaizen Robotics, which was founded in 1998, is building a new plant.", "p": "", "k": "1998년에 설립된 카이젠 로보틱스는 새 공장을 짓고 있습니다."},
+    {"t": "Ms. Shiraishi, who leads the company, announced the expansion.", "p": "", "k": "회사를 이끄는 시라이시 씨가 확장 계획을 발표했습니다."},
+    {"t": "The new facility, which has two production lines, will open in September.", "p": "", "k": "생산 라인이 두 개인 새 시설은 9월에 문을 엽니다."},
+    {"t": "Our subsidiary in Osaka, which builds sensors, will hire thirty people.", "p": "", "k": "센서를 만드는 오사카 자회사가 서른 명을 채용할 것입니다."}
+   ]
+  },
+  {
+   "pattern": "콤마 + which (앞 문장 전체를 받는 용법)",
+   "meaning": "쉼표 뒤의 which가 앞 문장(절) 전체의 내용을 받아 ‘그것은 ~하다’라고 덧붙인다",
+   "explain": "쉼표 뒤의 which는 앞의 명사 하나가 아니라 앞 문장 전체의 내용을 받을 수 있습니다: The company opened a new plant, which created 300 jobs.(= 새 공장을 연 것이 300개 일자리를 만들었다) 이 용법에서 which는 단수로 취급하므로 뒤의 동사도 단수입니다. 여기에서도 that은 쓸 수 없고, what도 쓸 수 없습니다. ×The firm opened a plant, that created jobs는 오답입니다. 또한 ×…plant, it created 300 jobs처럼 대명사로 이으면 두 문장이 쉼표만으로 연결되는 오류(comma splice)가 되므로 접속 기능이 있는 which가 필요합니다. Part 5에서는 앞 문장 전체를 받는지 직전 명사만 받는지에 따라 동사 수가 달라지는 점을 확인하세요. 한국어로는 ‘그리고 그것은 ~했다’에 해당하는 느낌으로 이해하면 쉽습니다.",
+   "examples": [
+    {"t": "The company opened a second plant, which created 300 jobs.", "p": "", "k": "그 회사는 두 번째 공장을 열었고, 이는 300개의 일자리를 만들었습니다."},
+    {"t": "Revenue grew by 25 percent, which pushed the plant beyond its capacity.", "p": "", "k": "매출이 25퍼센트 늘었고, 이 때문에 공장이 수용 능력을 넘어섰습니다."},
+    {"t": "Several staff members will relocate to Riverton, which means new housing is needed.", "p": "", "k": "여러 직원이 리버턴으로 이전할 예정이며, 이는 새 주거지가 필요하다는 뜻입니다."},
+    {"t": "The merger was cancelled, which surprised many investors.", "p": "", "k": "합병이 취소되었고, 이는 많은 투자자를 놀라게 했습니다."}
+   ]
+  }
+ ],
+ "vocab": [
+  {"w": "expand", "r": "", "k": "(동) 확장하다"},
+  {"w": "plant", "r": "", "k": "(명) 공장"},
+  {"w": "acquire", "r": "", "k": "(동) 인수하다"},
+  {"w": "merger", "r": "", "k": "(명) 합병"},
+  {"w": "subsidiary", "r": "", "k": "(명) 자회사"},
+  {"w": "revenue", "r": "", "k": "(명) 매출, 수익"},
+  {"w": "workforce", "r": "", "k": "(명) 노동력, 전체 직원"},
+  {"w": "facility", "r": "", "k": "(명) 시설"},
+  {"w": "invest", "r": "", "k": "(동) 투자하다"},
+  {"w": "break ground", "r": "", "k": "(동) 착공하다"},
+  {"w": "grand opening", "r": "", "k": "(명) 개업식, 개장"},
+  {"w": "announce", "r": "", "k": "(동) 발표하다"},
+  {"w": "found", "r": "", "k": "(동) 설립하다"},
+  {"w": "growth", "r": "", "k": "(명) 성장"},
+  {"w": "capacity", "r": "", "k": "(명) 생산 능력, 수용력"},
+  {"w": "production line", "r": "", "k": "(명) 생산 라인"},
+  {"w": "partnership", "r": "", "k": "(명) 제휴, 협력 관계"},
+  {"w": "competitor", "r": "", "k": "(명) 경쟁사"},
+  {"w": "market share", "r": "", "k": "(명) 시장 점유율"},
+  {"w": "relocate", "r": "", "k": "(동) 이전하다, 이주시키다"}
+ ],
+ "dialogue": {
+  "scene": "경제 기자 대니얼 애셔(Daniel Asher)가 카이젠 로보틱스(Kaizen Robotics)의 시라이시 마리코(Mariko Shiraishi) 대표를 인터뷰하며 회사의 확장 계획을 묻는 자리",
+  "lines": [
+   {"s": "Daniel", "t": "Thank you for joining us, Ms. Shiraishi. Kaizen Robotics, which was founded in 1998, is now expanding overseas.", "p": "", "k": "함께해 주셔서 감사합니다, 시라이시 대표님. 1998년에 설립된 카이젠 로보틱스가 이제 해외로 확장하고 있죠."},
+   {"s": "Mariko", "t": "That's right. We will break ground on a second plant next month, which is a big step for us.", "p": "", "k": "맞습니다. 다음 달에 두 번째 공장을 착공하는데, 우리에게는 큰 걸음입니다."},
+   {"s": "Daniel", "t": "Why did you decide to invest in Riverton?", "p": "", "k": "왜 리버턴에 투자하기로 하셨나요?"},
+   {"s": "Mariko", "t": "The town has a skilled workforce, which is hard to find, and it is close to a port.", "p": "", "k": "그 도시에는 찾기 어려운 숙련된 인력이 있고, 항구도 가깝습니다."},
+   {"s": "Daniel", "t": "Your revenue rose sharply last year. Is that the reason for the growth?", "p": "", "k": "작년에 매출이 급증했죠. 그것이 이번 성장의 이유인가요?"},
+   {"s": "Mariko", "t": "Partly. Demand grew faster than our capacity, which meant long delays for some customers.", "p": "", "k": "일부는요. 수요가 우리 생산 능력보다 빠르게 늘어서 일부 고객은 오래 기다려야 했습니다."},
+   {"s": "Daniel", "t": "Are you planning to acquire another firm, or is a merger possible?", "p": "", "k": "다른 회사를 인수할 계획이 있나요, 아니면 합병 가능성이 있나요?"},
+   {"s": "Mariko", "t": "No mergers are planned. But our subsidiary in Osaka, which builds sensors, may start a new partnership with a Canadian company.", "p": "", "k": "합병 계획은 없습니다. 하지만 센서를 만드는 오사카 자회사는 캐나다 회사와 새 제휴를 시작할 수도 있습니다."},
+   {"s": "Daniel", "t": "How will you compete with larger competitors for market share?", "p": "", "k": "더 큰 경쟁사들을 상대로 시장 점유율은 어떻게 확보하실 건가요?"},
+   {"s": "Mariko", "t": "We will focus on quality and fast delivery. We will announce the date of the grand opening soon, when visitors can see the new production line and the facility. Some of our staff will relocate there from Osaka.", "p": "", "k": "품질과 빠른 납품에 집중할 겁니다. 곧 개업식 날짜를 발표할 텐데, 그때 방문객들이 새 생산 라인과 시설을 볼 수 있습니다. 일부 직원은 오사카에서 그곳으로 이전합니다."}
+  ]
+ },
+ "reading": {
+  "title": "기사: 카이젠 로보틱스, 새 공장 착공",
+  "text": "Kaizen Robotics Breaks Ground on New Plant\nRIVERTON (May 12) - Kaizen Robotics, which was founded in 1998 by Mariko Shiraishi, announced on Monday that it will build a second plant in Riverton. The company has invested $60 million in the project, which is expected to create 300 jobs over the next three years.\nAt a ceremony on the building site, Ms. Shiraishi said that strong revenue growth had made the decision easy. Sales rose 25 percent last year, which pushed the existing plant beyond its capacity. \"We could no longer keep up with demand,\" she said. \"Expanding here lets us serve our customers faster.\"\nThe new facility will include two production lines and a training center, both of which will be open to local students. The company will relocate about forty skilled staff from its headquarters in Osaka, but most of the workforce will be hired locally. Riverton was chosen because it offers experienced workers, a nearby port, and lower costs, all of which matter to a growing manufacturer.\nMayor Tomas Berg, who attended the ceremony, called the partnership a major step for the city. Kaizen's main competitor, Orbit Machines, has not commented on the news, which analysts say could change the market share of both companies.\nProduction is scheduled to begin next September, and a grand opening will be held in the fall. Kaizen is the parent of two subsidiary companies, one of which supplies the company's sensors.",
+  "p": "",
+  "k": "카이젠 로보틱스, 새 공장 착공\n리버턴(5월 12일) - 시라이시 마리코가 1998년에 설립한 카이젠 로보틱스는 월요일에 리버턴에 두 번째 공장을 짓겠다고 발표했습니다. 이 회사는 이 사업에 6천만 달러를 투자했으며, 사업은 향후 3년간 300개의 일자리를 만들 것으로 예상됩니다.\n공사 부지에서 열린 기념식에서 시라이시 대표는 매출이 크게 늘어 결정이 쉬웠다고 말했습니다. 지난해 매출이 25퍼센트 올라 기존 공장이 생산 능력의 한계를 넘어섰습니다. 시라이시 대표는 “더 이상 수요를 따라잡을 수 없었습니다. 이곳에서 확장하면 고객에게 더 빨리 제품을 공급할 수 있습니다.”라고 말했습니다.\n새 시설에는 생산 라인 두 개와 교육 센터가 들어서며, 두 곳 모두 지역 학생들에게 개방됩니다. 회사는 오사카 본사의 숙련 직원 약 마흔 명을 이전시킬 예정이지만, 대부분의 인력은 현지에서 채용됩니다. 리버턴이 선택된 이유는 숙련된 인력과 가까운 항구, 낮은 비용 덕분이며, 이는 모두 성장하는 제조업체에게 중요한 요소입니다.\n기념식에 참석한 토머스 베르그 시장은 이번 협력이 시에 중요한 진전이라고 말했습니다. 카이젠의 주요 경쟁사인 오빗 머신스는 이번 소식에 대한 입장을 내놓지 않았는데, 분석가들은 이것이 두 회사의 시장 점유율을 바꿀 수 있다고 말합니다.\n생산은 내년 9월에 시작될 예정이며, 개업식은 가을에 열립니다. 카이젠은 두 개의 자회사를 거느린 모회사이며, 그중 하나는 이 회사의 센서를 공급합니다."
+ },
+ "exercises": [
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nKaizen Robotics, ------- was founded in 1998, will open a new plant next year.",
+   "options": ["that", "which", "what", "who"],
+   "answer": 1,
+   "explain": "쉼표 뒤에서 사물인 Kaizen Robotics에 정보를 덧붙이므로 which가 맞습니다. 계속적 용법에서는 that을 쓸 수 없고, what은 선행사를 받지 못하며, who는 사람에게 쓰므로 오답입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe firm opened a second factory, ------- created about 300 new jobs.",
+   "options": ["which", "that", "what", "it"],
+   "answer": 0,
+   "explain": "쉼표 뒤에서 앞 문장 전체를 받아 주어 역할을 하는 which가 맞습니다. that은 쉼표 뒤 계속적 용법에 쓸 수 없고, what은 선행사를 취하지 않으며, it을 쓰면 접속 기능이 없어 쉼표만으로 두 문장이 이어지는 오류가 됩니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 보도 자료의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPress Release\nKaizen Robotics will expand into Ohio. Mariko Shiraishi, ------- founded the company in 1998, said the new plant will double output.",
+   "options": ["that", "which", "who", "whom"],
+   "answer": 2,
+   "explain": "쉼표 뒤에서 사람인 Mariko Shiraishi에 정보를 덧붙이고 뒤에 동사 founded가 바로 오므로 주격 who가 맞습니다. that은 쉼표 뒤에 쓸 수 없고, which는 사물에 쓰며, whom은 목적격이라 뒤에 주어가 와야 합니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe firm plans to ------- its production capacity by building a second plant.",
+   "options": ["relocate", "announce", "invest", "expand"],
+   "answer": 3,
+   "explain": "‘생산 능력을 확장하다’라는 의미로 목적어를 바로 취하는 expand가 맞습니다. invest는 ‘invest in’처럼 전치사가 필요하고, relocate는 ‘이전하다’, announce는 ‘발표하다’라서 capacity와 의미가 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 안전모를 쓴 여러 사람이 공사 부지에 나란히 서서 삽을 들고 흙을 파고 있다.",
+   "script": [
+    {"t": "(A) Several people are holding shovels at a building site."},
+    {"t": "(B) A man is operating a crane."},
+    {"t": "(C) Workers are packing boxes in a warehouse."},
+    {"t": "(D) A woman is painting a wall."}
+   ],
+   "options": ["(A)", "(B)", "(C)", "(D)"],
+   "answer": 0,
+   "explain": "안전모를 쓴 사람들이 공사 부지에서 삽을 들고 있으므로 ‘Several people are holding shovels at a building site.’가 맞습니다. 크레인을 조작하거나 상자를 포장하거나 벽을 칠하는 모습은 사진에 없으며, ‘Workers are packing boxes’는 창고 장면이라 사진과 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [{"s": "Man", "t": "When will the new plant start production?"}],
+   "options": ["At the industrial park near the airport.", "About three hundred employees.", "Next September, if the schedule holds.", "Yes, it was founded in 1998."],
+   "answer": 2,
+   "explain": "When 의문문에는 시점으로 답한 ‘Next September, if the schedule holds.’가 맞습니다. ‘At the industrial park...’는 Where 질문에 어울리는 답이고, ‘About three hundred employees.’는 How many 질문에 맞는 답이며, ‘Yes, ...’는 의문사 질문에 Yes로 답해 어긋납니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhy is the company hiring more workers?",
+   "script": [
+    {"s": "Woman", "t": "I heard we're hiring fifty more people for the main plant."},
+    {"s": "Man", "t": "Yes. Our revenue grew twenty percent this year, which means we need a larger workforce."},
+    {"s": "Woman", "t": "That makes sense. Will they work on the new production line?"},
+    {"s": "Man", "t": "Most of them will. The line starts operating in the spring."}
+   ],
+   "k": "여자: 본 공장에 오십 명을 더 채용한다고 들었어요.\n남자: 네. 올해 매출이 20퍼센트 늘었는데, 그래서 더 많은 인력이 필요합니다.\n여자: 그렇군요. 새 생산 라인에서 일하게 되나요?\n남자: 대부분 그렇습니다. 그 라인은 봄에 가동을 시작합니다.",
+   "options": ["The company is moving to a new office.", "Sales have increased.", "Several workers have retired.", "A competitor has closed its plant."],
+   "answer": 1,
+   "explain": "남자가 ‘Our revenue grew twenty percent this year, which means we need a larger workforce.’라고 했으므로 매출이 늘었기 때문입니다. 새 생산 라인이 언급되지만 그것은 일할 장소일 뿐 채용 이유가 아니며, 이전·퇴직·경쟁사 폐쇄는 언급되지 않았습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat can visitors do on Saturday?",
+   "script": [
+    {"s": "Speaker", "t": "Good morning, and welcome to this Saturday's grand opening of Northgate Foods' new facility, which has been under construction for two years. Today's program begins at ten. Visitors can sample our products in the main hall, and every hour a guide will lead a group through the production line. Please remember that the tour starts at the east gate. Thank you for joining us."}
+   ],
+   "k": "안녕하세요, 2년 동안 공사를 해 온 노스게이트 푸즈의 새 시설 토요일 개업식에 오신 것을 환영합니다. 오늘 프로그램은 10시에 시작합니다. 방문객은 중앙 홀에서 제품을 시식할 수 있고, 매시간 안내원이 생산 라인을 안내합니다. 견학은 동쪽 출입구에서 시작한다는 점을 기억해 주세요. 함께해 주셔서 감사합니다.",
+   "options": ["Apply for a job", "Buy products at a discount", "Visit a nearby port", "Tour the production line"],
+   "answer": 3,
+   "explain": "‘every hour a guide will lead a group through the production line’이라고 했으므로 생산 라인을 견학할 수 있습니다. 제품은 ‘sample’(시식)할 수 있다고 했을 뿐 할인 판매한다는 말은 없으므로 ‘Buy products at a discount’는 오답이고, 구직이나 항구 방문은 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhy was Riverton selected for the new plant?",
+   "options": ["It has experienced workers and a nearby port.", "The mayor offered free land.", "Orbit Machines already operates there.", "Most customers live in Riverton."],
+   "answer": 0,
+   "explain": "‘Riverton was chosen because it offers experienced workers, a nearby port, and lower costs’라고 했으므로 숙련된 인력과 가까운 항구가 이유입니다. 시장은 협력을 환영했을 뿐 무상 토지 제공은 언급되지 않았고, 경쟁사 Orbit Machines는 이곳과 관련해 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is stated about the new plant?",
+   "options": ["It will open next month.", "It will be built in Osaka.", "It will be owned by a subsidiary.", "It will create about 300 jobs."],
+   "answer": 3,
+   "explain": "기사에 ‘expected to create 300 jobs over the next three years’라고 되어 있으므로 일자리 약 300개가 정답입니다. 생산은 내년 9월에 시작되므로 다음 달 개장은 틀리고, 오사카는 본사 위치이며, 자회사는 센서를 공급할 뿐 공장을 소유하지 않습니다."
+  }
+ ]
+}

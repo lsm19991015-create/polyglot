@@ -1,0 +1,402 @@
+{
+ "no": 34,
+ "title": "길 좀 알려 주세요",
+ "title_en": "Could You Tell Me the Way?",
+ "goal": "목적지까지 가는 길을 묻고 간단히 안내할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "명령문으로 길 안내 go straight/turn left (길 안내)",
+   "meaning": "쭉 가세요 / 왼쪽으로 도세요",
+   "explain": "길을 안내할 때는 주어 없이 동사원형으로 시작하는 명령문을 씁니다: Go straight. Turn left at the corner. Cross the bridge. 순서대로 설명할 때는 then(그다음에), and(그리고), after that(그 후에)으로 이어 가고, 정중하게 하려면 Please를 붙입니다. 부정 명령은 Don't + 동사원형(Don't turn right.)입니다. 'turn left'처럼 방향 부사는 동사 뒤에 두고, 장소를 말할 때는 at the traffic light, at the bank처럼 전치사를 씁니다. TOEIC Part 5에서는 명령문 자리에 -s형, -ing형, -ed형을 넣은 선택지가 오답으로 나오고, Part 2·3에서는 길 안내 문장을 듣고 목적지 위치를 고르는 문제가 자주 나옵니다. ×Turns left, ×Going straight(명령의 뜻으로)는 틀린 표현입니다.",
+   "examples": [
+    {
+     "t": "Go straight for two blocks.",
+     "p": "",
+     "k": "두 블록 직진하세요."
+    },
+    {
+     "t": "Turn left at the traffic light.",
+     "p": "",
+     "k": "신호등에서 왼쪽으로 도세요."
+    },
+    {
+     "t": "Turn right at the bank.",
+     "p": "",
+     "k": "은행에서 오른쪽으로 도세요."
+    },
+    {
+     "t": "Don't cross the bridge.",
+     "p": "",
+     "k": "다리를 건너지 마세요."
+    }
+   ]
+  },
+  {
+   "pattern": "전치사 across from/around/on the corner (위치 4)",
+   "meaning": "~ 맞은편에 / ~ 모퉁이를 돌아서 / ~ 모퉁이에",
+   "explain": "위치를 말하는 전치사 표현입니다. across from은 '~의 맞은편에'로, The bank is across from the post office.처럼 길 건너 마주 보는 위치를 나타냅니다. around the corner는 '모퉁이를 돌면 바로'라는 뜻이며, on the corner는 '모퉁이에(교차로 한 귀퉁이에)' 있다는 뜻입니다: The pharmacy is on the corner. 이 밖에 next to(~ 옆에), near(~ 근처에)도 함께 쓰입니다. TOEIC Part 1·3에서는 위치 표현을 듣고 정확한 장소를 고르는 문제가 나오고, Part 5에서는 across 뒤의 from 빠짐이나 on 대신 in/at을 쓴 선택지가 오답으로 나옵니다. ×The bank is across the post office(위치 표현으로는 어색함), ×The shop is in the corner of the street는 흔한 오류입니다.",
+   "examples": [
+    {
+     "t": "The office is across from the post office.",
+     "p": "",
+     "k": "사무실은 우체국 맞은편에 있습니다."
+    },
+    {
+     "t": "The parking lot is around the corner.",
+     "p": "",
+     "k": "주차장은 모퉁이를 돌면 바로 있습니다."
+    },
+    {
+     "t": "There is a bank on the corner.",
+     "p": "",
+     "k": "모퉁이에 은행이 있습니다."
+    },
+    {
+     "t": "The pharmacy is next to the station.",
+     "p": "",
+     "k": "약국은 역 옆에 있습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "street",
+   "r": "",
+   "k": "(명) 거리, 도로"
+  },
+  {
+   "w": "intersection",
+   "r": "",
+   "k": "(명) 교차로"
+  },
+  {
+   "w": "corner",
+   "r": "",
+   "k": "(명) 모퉁이, 길모퉁이"
+  },
+  {
+   "w": "block",
+   "r": "",
+   "k": "(명) 블록, 길 구획"
+  },
+  {
+   "w": "traffic light",
+   "r": "",
+   "k": "(명) 신호등"
+  },
+  {
+   "w": "bridge",
+   "r": "",
+   "k": "(명) 다리"
+  },
+  {
+   "w": "bank",
+   "r": "",
+   "k": "(명) 은행"
+  },
+  {
+   "w": "pharmacy",
+   "r": "",
+   "k": "(명) 약국"
+  },
+  {
+   "w": "post office",
+   "r": "",
+   "k": "(명) 우체국"
+  },
+  {
+   "w": "parking lot",
+   "r": "",
+   "k": "(명) 주차장"
+  },
+  {
+   "w": "station",
+   "r": "",
+   "k": "(명) 역"
+  },
+  {
+   "w": "bus stop",
+   "r": "",
+   "k": "(명) 버스 정류장"
+  },
+  {
+   "w": "map",
+   "r": "",
+   "k": "(명) 지도"
+  },
+  {
+   "w": "address",
+   "r": "",
+   "k": "(명) 주소"
+  },
+  {
+   "w": "lost",
+   "r": "",
+   "k": "(형) 길을 잃은"
+  },
+  {
+   "w": "nearby",
+   "r": "",
+   "k": "(형) 가까운, 근처의"
+  },
+  {
+   "w": "straight",
+   "r": "",
+   "k": "(부) 똑바로, 곧장"
+  },
+  {
+   "w": "turn",
+   "r": "",
+   "k": "(동) 돌다, 방향을 바꾸다"
+  },
+  {
+   "w": "across from",
+   "r": "",
+   "k": "(표현) ~의 맞은편에"
+  },
+  {
+   "w": "around the corner",
+   "r": "",
+   "k": "(표현) 모퉁이를 돌면 바로"
+  }
+ ],
+ "dialogue": {
+  "scene": "방문객 엠마 램버트(Emma Lambert)가 동네 가게 주인 굽타(Gupta) 씨에게 타이드워터 컨설팅(Tidewater Consulting) 사무실로 가는 길을 묻고 있습니다.",
+  "lines": [
+   {
+    "s": "Emma",
+    "t": "Excuse me. I am lost. Where is Tidewater Consulting? The address is 24 Pine Street.",
+    "p": "",
+    "k": "실례합니다. 길을 잃었어요. 타이드워터 컨설팅이 어디에 있나요? 주소는 파인 스트리트 24번지예요."
+   },
+   {
+    "s": "Mr. Gupta",
+    "t": "It is nearby. Go straight on this street for two blocks.",
+    "p": "",
+    "k": "가까워요. 이 거리를 따라 두 블록 쭉 가세요."
+   },
+   {
+    "s": "Emma",
+    "t": "Two blocks. Then what?",
+    "p": "",
+    "k": "두 블록이요. 그다음엔요?"
+   },
+   {
+    "s": "Mr. Gupta",
+    "t": "Turn left at the traffic light. You will see a bank on the corner.",
+    "p": "",
+    "k": "신호등에서 왼쪽으로 도세요. 모퉁이에 은행이 보일 거예요."
+   },
+   {
+    "s": "Emma",
+    "t": "Is the office near the bank?",
+    "p": "",
+    "k": "사무실이 은행 근처인가요?"
+   },
+   {
+    "s": "Mr. Gupta",
+    "t": "Yes. Turn right at the bank, and the office is around the corner, across from the post office.",
+    "p": "",
+    "k": "네. 은행에서 오른쪽으로 돌면 모퉁이를 돌아서 우체국 맞은편에 사무실이 있어요."
+   },
+   {
+    "s": "Emma",
+    "t": "Is it far? Should I take a bus from the bus stop?",
+    "p": "",
+    "k": "멀어요? 버스 정류장에서 버스를 타야 할까요?"
+   },
+   {
+    "s": "Mr. Gupta",
+    "t": "Don't take the bus. It is only a five-minute walk. Don't cross the bridge, though.",
+    "p": "",
+    "k": "버스는 타지 마세요. 걸어서 5분밖에 안 걸려요. 하지만 다리는 건너지 마세요."
+   },
+   {
+    "s": "Emma",
+    "t": "Great. Is there a parking lot? My colleague is coming by car from the station.",
+    "p": "",
+    "k": "좋아요. 주차장이 있나요? 동료가 역에서 차로 올 거예요."
+   },
+   {
+    "s": "Mr. Gupta",
+    "t": "Yes, the parking lot is next to the office. Here, take this map. It is free.",
+    "p": "",
+    "k": "네, 사무실 옆에 주차장이 있어요. 자, 이 지도를 가져가세요. 무료예요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "웹페이지: 타이드워터 컨설팅 찾아오시는 길",
+  "text": "Tidewater Consulting – How to Find Us\nAddress: 24 Pine Street\n\nFrom Central Station\nGo straight on Main Street for three blocks. Don't cross the bridge. At the intersection of Main Street and Pine Street, turn left. Our office is next to the bank, across from the pharmacy.\n\nBy bus\nTake Bus 12 to the Pine Street bus stop. Walk one block. Turn right at the traffic light.\n\nBy car\nThe parking lot is around the corner on Oak Street. Visitors park for free. Please don't park on Pine Street.\n\nNeed a map? Click the link below.",
+  "p": "",
+  "k": "타이드워터 컨설팅 – 찾아오시는 길\n주소: 파인 스트리트 24번지\n\n센트럴 역에서\n메인 스트리트를 따라 세 블록 직진하세요. 다리는 건너지 마세요. 메인 스트리트와 파인 스트리트가 만나는 교차로에서 왼쪽으로 도세요. 저희 사무실은 은행 옆, 약국 맞은편에 있습니다.\n\n버스로\n12번 버스를 타고 파인 스트리트 정류장에서 내리세요. 한 블록 걸어오세요. 신호등에서 오른쪽으로 도세요.\n\n자동차로\n주차장은 오크 스트리트의 모퉁이를 돌면 바로 있습니다. 방문객은 무료로 주차할 수 있습니다. 파인 스트리트에는 주차하지 마세요.\n\n지도가 필요하세요? 아래 링크를 클릭하세요."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 거리 모퉁이에서 한 여성이 손에 든 지도를 보고 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 1,
+   "explain": "여성이 지도를 보고 있으므로 'A woman is looking at a map.'이 정답입니다. 'A woman is crossing a bridge.'는 길과 관련된 장면이지만 사진에 다리를 건너는 모습은 없습니다.",
+   "script": [
+    {
+     "t": "(A) A woman is crossing a bridge."
+    },
+    {
+     "t": "(B) A woman is looking at a map."
+    },
+    {
+     "t": "(C) A man is parking a car."
+    },
+    {
+     "t": "(D) A man is buying a ticket."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "It leaves at six o'clock.",
+    "Yes, I have a ticket.",
+    "About ten dollars.",
+    "Turn right at the traffic light."
+   ],
+   "answer": 3,
+   "explain": "역에 가는 방법을 묻는 질문이므로 길을 안내하는 'Turn right at the traffic light.'가 정답입니다. 'It leaves at six o'clock.'은 station이라는 말에서 떠올릴 수 있는 열차 출발 시각 이야기라서 함정입니다.",
+   "script": [
+    {
+     "t": "How do I get to the station?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhere is the pharmacy?",
+   "options": [
+    "Across from the bank",
+    "Next to the station",
+    "Behind the bridge",
+    "Across from the post office"
+   ],
+   "answer": 0,
+   "explain": "여자가 'It is on the corner, across from the bank.'라고 했으므로 'Across from the bank'가 정답입니다. 'Across from the post office'는 장소 이름만 바꾼 오답이며 대화에 나오지 않습니다.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Excuse me, is there a pharmacy near here?"
+    },
+    {
+     "s": "Woman",
+     "t": "Yes. Go straight for one block. It is on the corner, across from the bank."
+    },
+    {
+     "s": "Man",
+     "t": "Across from the bank? Thank you."
+    },
+    {
+     "s": "Woman",
+     "t": "You're welcome."
+    }
+   ],
+   "k": "남자: 실례합니다, 이 근처에 약국이 있나요?\n여자: 네. 한 블록 쭉 가세요. 모퉁이에 있고 은행 맞은편이에요.\n남자: 은행 맞은편이요? 감사합니다.\n여자: 천만에요."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhere is the parking lot?",
+   "options": [
+    "In front of the bank",
+    "Across from the station",
+    "Next to the building",
+    "Behind the bridge"
+   ],
+   "answer": 2,
+   "explain": "화자가 'The parking lot is next to our building.'이라고 했으므로 'Next to the building'이 정답입니다. 'In front of the bank'는 주차하지 말라고 한 곳이라 반대입니다.",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Welcome to Tidewater Consulting. Our office is at 24 Pine Street. Turn left at the traffic light and go straight for one block. The parking lot is next to our building. Please don't park in front of the bank. Call us if you are lost."
+    }
+   ],
+   "k": "타이드워터 컨설팅에 오신 것을 환영합니다. 저희 사무실은 파인 스트리트 24번지입니다. 신호등에서 왼쪽으로 돌아 한 블록 직진하세요. 주차장은 저희 건물 옆에 있습니다. 은행 앞에는 주차하지 마세요. 길을 잃으셨다면 전화해 주세요."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- left at the traffic light, and the bank is on the corner.",
+   "options": [
+    "Turns",
+    "Turned",
+    "Turn",
+    "Turning"
+   ],
+   "answer": 2,
+   "explain": "길 안내는 주어 없이 동사원형으로 시작하는 명령문이므로 Turn이 정답입니다. Turns와 Turned, Turning은 모두 명령문의 형태가 아닙니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe pharmacy is ------- from the bank.",
+   "options": [
+    "across",
+    "cross",
+    "crossing",
+    "crossed"
+   ],
+   "answer": 0,
+   "explain": "'~ 맞은편에'는 across from이므로 across가 정답입니다. cross, crossing, crossed는 동사 형태라서 from 앞에 위치를 나타내는 말로 쓸 수 없습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease stop at the red -------.",
+   "options": [
+    "station",
+    "traffic light",
+    "address",
+    "map"
+   ],
+   "answer": 1,
+   "explain": "빨간불에서 멈추라는 문맥이므로 traffic light(신호등)가 정답입니다. station, address, map에는 red라는 말이 어울리지 않고 멈추는 대상도 아닙니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nI cannot find the office. I am -------.",
+   "options": [
+    "nearby",
+    "straight",
+    "far",
+    "lost"
+   ],
+   "answer": 3,
+   "explain": "사무실을 찾지 못한다고 했으므로 '길을 잃은'이라는 뜻의 lost가 정답입니다. far는 거리가 멀다는 뜻이라 사람의 상태를 나타내는 I am ------- 구문에 어울리지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nHow many blocks should a visitor go straight on Main Street from Central Station?",
+   "options": [
+    "Three",
+    "One",
+    "Two",
+    "Five"
+   ],
+   "answer": 0,
+   "explain": "안내문에 'Go straight on Main Street for three blocks.'라고 쓰여 있으므로 Three가 정답입니다. One은 버스로 올 때 정류장에서 걸어야 하는 블록 수입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhere can visitors park for free?",
+   "options": [
+    "On Pine Street",
+    "In front of the bank",
+    "In the parking lot",
+    "At the bus stop"
+   ],
+   "answer": 2,
+   "explain": "안내문에 'The parking lot is around the corner on Oak Street. Visitors park for free.'라고 되어 있으므로 'In the parking lot'이 정답입니다. 'On Pine Street'는 주차하지 말라고 한 곳이라 틀립니다."
+  }
+ ]
+}

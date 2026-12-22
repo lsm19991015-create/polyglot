@@ -1,0 +1,402 @@
+{
+ "no": 35,
+ "title": "날씨와 일정",
+ "title_en": "Weather and Travel Plans",
+ "goal": "날씨·시간·거리를 말하고 날씨에 따라 일정을 바꿀 수 있다.",
+ "grammar": [
+  {
+   "pattern": "비인칭 주어 it (날씨·시간·거리)",
+   "meaning": "(날씨·시간·거리를 말할 때의) 그것",
+   "explain": "영어는 문장에 주어가 꼭 있어야 하는데, 날씨·시간·거리·날짜를 말할 때는 뜻이 없는 it을 주어로 씁니다. 날씨는 It is sunny. / It rains a lot in June., 시간은 It is nine o'clock. / It is 5 p.m., 거리는 It is two kilometers to the station.처럼 말합니다. 질문은 What is the weather like? / What time is it? / How far is it?로 하고, it을 '그것'으로 해석하지 않습니다. TOEIC Part 5에서는 주어 자리에 It 대신 He, This, There를 넣은 선택지가 오답으로 나옵니다. 한국어는 '비가 온다'처럼 주어를 쓰지 않아 ×Is raining today.처럼 주어를 빠뜨리기 쉽고, ×There is sunny, ×Today is rain도 흔한 오류입니다.",
+   "examples": [
+    {
+     "t": "It is sunny and warm today.",
+     "p": "",
+     "k": "오늘은 맑고 따뜻합니다."
+    },
+    {
+     "t": "It is nine o'clock now.",
+     "p": "",
+     "k": "지금은 9시입니다."
+    },
+    {
+     "t": "It is two kilometers to the castle.",
+     "p": "",
+     "k": "성까지는 2킬로미터입니다."
+    },
+    {
+     "t": "It is windy in the afternoon.",
+     "p": "",
+     "k": "오후에는 바람이 붑니다."
+    }
+   ]
+  },
+  {
+   "pattern": "If + 현재, will (조건 기초)",
+   "meaning": "만약 ~하면, ~할 것이다",
+   "explain": "조건을 나타낼 때 If절에는 현재형을, 주절에는 will + 동사원형을 씁니다. If it rains tomorrow, we will cancel the tour.(내일 비가 오면 투어를 취소할 것입니다.)처럼 앞으로 일어날 수 있는 일을 말합니다. 미래의 일이어도 If절 안에는 will을 쓰지 않는다는 점이 핵심이고, 3인칭 단수 주어에는 현재형 -s를 붙입니다(If the weather is good ...). If절이 문장 앞에 오면 쉼표를 찍고, 뒤에 오면 쉼표가 필요 없습니다: We will stay inside if it rains. TOEIC Part 5에서는 If절에 will rain이나 rained를 넣은 선택지가 오답으로 나옵니다. ×If it will rain, ×If it rain(-s 빠짐)은 대표적인 오류입니다.",
+   "examples": [
+    {
+     "t": "If it rains, we will stay inside.",
+     "p": "",
+     "k": "비가 오면 우리는 실내에 있을 것입니다."
+    },
+    {
+     "t": "If the weather is good, the tour starts at ten.",
+     "p": "",
+     "k": "날씨가 좋으면 투어는 10시에 시작합니다."
+    },
+    {
+     "t": "I will bring an umbrella if it is cloudy.",
+     "p": "",
+     "k": "흐리면 우산을 가져가겠습니다."
+    },
+    {
+     "t": "If there is a storm, we will postpone the meeting.",
+     "p": "",
+     "k": "폭풍이 오면 회의를 연기할 것입니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "weather",
+   "r": "",
+   "k": "(명) 날씨"
+  },
+  {
+   "w": "forecast",
+   "r": "",
+   "k": "(명) 예보"
+  },
+  {
+   "w": "sunny",
+   "r": "",
+   "k": "(형) 맑은, 화창한"
+  },
+  {
+   "w": "cloudy",
+   "r": "",
+   "k": "(형) 흐린"
+  },
+  {
+   "w": "rainy",
+   "r": "",
+   "k": "(형) 비가 오는"
+  },
+  {
+   "w": "windy",
+   "r": "",
+   "k": "(형) 바람이 부는"
+  },
+  {
+   "w": "temperature",
+   "r": "",
+   "k": "(명) 기온, 온도"
+  },
+  {
+   "w": "degree",
+   "r": "",
+   "k": "(명) (온도의) 도"
+  },
+  {
+   "w": "storm",
+   "r": "",
+   "k": "(명) 폭풍, 폭풍우"
+  },
+  {
+   "w": "umbrella",
+   "r": "",
+   "k": "(명) 우산"
+  },
+  {
+   "w": "jacket",
+   "r": "",
+   "k": "(명) 재킷, 겉옷"
+  },
+  {
+   "w": "tour",
+   "r": "",
+   "k": "(명) 관광, 투어"
+  },
+  {
+   "w": "outdoor",
+   "r": "",
+   "k": "(형) 야외의"
+  },
+  {
+   "w": "indoor",
+   "r": "",
+   "k": "(형) 실내의"
+  },
+  {
+   "w": "cancel",
+   "r": "",
+   "k": "(동) 취소하다"
+  },
+  {
+   "w": "postpone",
+   "r": "",
+   "k": "(동) 연기하다"
+  },
+  {
+   "w": "pack",
+   "r": "",
+   "k": "(동) (짐을) 싸다"
+  },
+  {
+   "w": "chance",
+   "r": "",
+   "k": "(명) 가능성, 확률"
+  },
+  {
+   "w": "warm",
+   "r": "",
+   "k": "(형) 따뜻한"
+  },
+  {
+   "w": "cold",
+   "r": "",
+   "k": "(형) 추운, 차가운"
+  }
+ ],
+ "dialogue": {
+  "scene": "투어 가이드 마테오 루이스(Mateo Ruiz)와 출장 온 여행객 한나 베버(Hannah Weber)가 리스본의 호텔 로비에서 내일의 일정을 의논하고 있습니다.",
+  "lines": [
+   {
+    "s": "Mateo",
+    "t": "Good evening, Ms. Weber. Let's talk about tomorrow's tour.",
+    "p": "",
+    "k": "안녕하세요, 베버 씨. 내일 투어에 대해 이야기해 봐요."
+   },
+   {
+    "s": "Hannah",
+    "t": "Yes, please. What is the weather forecast for tomorrow?",
+    "p": "",
+    "k": "네, 좋아요. 내일 일기 예보는 어때요?"
+   },
+   {
+    "s": "Mateo",
+    "t": "It is sunny in the morning, but it is cloudy and windy in the afternoon. There is a chance of a storm at night.",
+    "p": "",
+    "k": "오전에는 맑지만 오후에는 흐리고 바람이 불어요. 밤에는 폭풍이 올 가능성이 있어요."
+   },
+   {
+    "s": "Hannah",
+    "t": "What is the temperature? Is it warm?",
+    "p": "",
+    "k": "기온은 어때요? 따뜻한가요?"
+   },
+   {
+    "s": "Mateo",
+    "t": "It is 22 degrees in the day, so it is warm. But it is cold at night, about 14 degrees.",
+    "p": "",
+    "k": "낮에는 22도라 따뜻해요. 하지만 밤에는 약 14도로 추워요."
+   },
+   {
+    "s": "Hannah",
+    "t": "Should I pack an umbrella and a jacket?",
+    "p": "",
+    "k": "우산이랑 재킷을 챙겨야 할까요?"
+   },
+   {
+    "s": "Mateo",
+    "t": "Yes, please pack both. If it rains, we will visit the museum. It is an indoor tour.",
+    "p": "",
+    "k": "네, 둘 다 챙기세요. 비가 오면 박물관을 방문할 거예요. 실내 투어예요."
+   },
+   {
+    "s": "Hannah",
+    "t": "And if there is a storm? Will we cancel the outdoor tour? Also, how far is the castle?",
+    "p": "",
+    "k": "폭풍이 오면요? 야외 투어는 취소하나요? 그리고 성까지는 얼마나 먼가요?"
+   },
+   {
+    "s": "Mateo",
+    "t": "If there is a storm, we will postpone the tour until Thursday. It is only two kilometers to the castle, so it is a thirty-minute walk.",
+    "p": "",
+    "k": "폭풍이 오면 투어를 목요일로 연기할 거예요. 성까지는 2킬로미터밖에 안 돼서 걸어서 30분이에요."
+   },
+   {
+    "s": "Hannah",
+    "t": "Great. It is seven o'clock now. If the weather is good, I will meet you in the lobby at nine.",
+    "p": "",
+    "k": "좋아요. 지금 7시네요. 날씨가 좋으면 9시에 로비에서 만나요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "일기 예보: 출장지 리스본의 주간 날씨",
+  "text": "Lisbon Weather Forecast – Week of June 9\n\nMonday: sunny, 25 degrees\nTuesday: cloudy, 22 degrees\nWednesday: rainy, 19 degrees (80% chance of rain)\nThursday: cloudy and windy, 20 degrees\nFriday: sunny and warm, 26 degrees\n\nNotes for travelers\nIt is cool in the morning and cold at night, so please pack a jacket. If it rains on Wednesday, bring an umbrella. If there is a storm on Thursday, the outdoor city tour will be postponed to Friday. The indoor museum tour will stay open on all days. Ask the hotel front desk for the latest forecast.",
+  "p": "",
+  "k": "리스본 일기 예보 – 6월 9일 주간\n\n월요일: 맑음, 25도\n화요일: 흐림, 22도\n수요일: 비, 19도(비 올 확률 80%)\n목요일: 흐리고 바람, 20도\n금요일: 맑고 따뜻함, 26도\n\n여행객 안내\n아침에는 선선하고 밤에는 추우니 재킷을 챙기세요. 수요일에 비가 오면 우산을 가져가세요. 목요일에 폭풍이 오면 야외 시내 투어는 금요일로 연기됩니다. 실내 박물관 투어는 모든 요일에 운영됩니다. 최신 예보는 호텔 프런트 데스크에 문의하세요."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 비 오는 거리에서 한 사람이 우산을 쓰고 걸어가고 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 1,
+   "explain": "우산을 쓰고 걸어가는 모습이므로 'A person is walking with an umbrella.'가 정답입니다. 'The street is sunny and dry.'는 비 오는 날씨와 반대되는 설명입니다.",
+   "script": [
+    {
+     "t": "(A) The street is sunny and dry."
+    },
+    {
+     "t": "(B) A person is walking with an umbrella."
+    },
+    {
+     "t": "(C) A person is packing a suitcase."
+    },
+    {
+     "t": "(D) The people are eating outdoors."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "It is nine o'clock.",
+    "Yes, I like tea.",
+    "It is two kilometers.",
+    "It is cloudy and cool."
+   ],
+   "answer": 3,
+   "explain": "날씨를 묻는 질문이므로 날씨를 설명하는 'It is cloudy and cool.'이 정답입니다. 'It is nine o'clock.'은 같은 it으로 시작하지만 시각을 말하는 대답이라서 함정입니다.",
+   "script": [
+    {
+     "t": "What is the weather like today?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will happen if it rains?",
+   "options": [
+    "The lunch will be moved indoors.",
+    "The lunch will be canceled.",
+    "The lunch will start earlier.",
+    "The lunch will be moved to Sunday."
+   ],
+   "answer": 0,
+   "explain": "여자가 'If it rains, we will move it indoors.'라고 했으므로 'The lunch will be moved indoors.'가 정답입니다. 'The lunch will be canceled.'는 남자가 물어본 내용이지만 여자가 'No.'라고 부정했습니다.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "What is the forecast for Saturday?"
+    },
+    {
+     "s": "Woman",
+     "t": "It is cloudy, and there is a chance of rain in the afternoon."
+    },
+    {
+     "s": "Man",
+     "t": "If it rains, will you cancel the company lunch?"
+    },
+    {
+     "s": "Woman",
+     "t": "No. If it rains, we will move it indoors."
+    }
+   ],
+   "k": "남자: 토요일 예보는 어때요?\n여자: 흐리고 오후에는 비 올 가능성이 있어요.\n남자: 비가 오면 회사 점심 행사를 취소하나요?\n여자: 아니요. 비가 오면 실내로 옮길 거예요."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will the weather be like tonight?",
+   "options": [
+    "Sunny and hot",
+    "Cold and snowy",
+    "Windy with a chance of a storm",
+    "Cloudy and warm"
+   ],
+   "answer": 2,
+   "explain": "화자가 'Tonight it will be windy, and there is a chance of a storm.'이라고 했으므로 'Windy with a chance of a storm'이 정답입니다. 'Sunny and hot'은 오늘 낮의 날씨를 가리켜 시간대를 혼동하게 만드는 함정입니다.",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good morning. This is the weather report for Lisbon. Today is sunny, and the temperature is 25 degrees. Tonight it will be windy, and there is a chance of a storm. If you have an outdoor event, please check the forecast again in the evening."
+    }
+   ],
+   "k": "안녕하세요. 리스본의 일기 예보입니다. 오늘은 맑고 기온은 25도입니다. 오늘 밤에는 바람이 불고 폭풍이 올 가능성이 있습니다. 야외 행사가 있으시면 저녁에 예보를 다시 확인해 주세요."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- is raining in Lisbon today.",
+   "options": [
+    "He",
+    "This",
+    "It",
+    "There"
+   ],
+   "answer": 2,
+   "explain": "날씨를 말할 때는 의미 없는 주어 It을 쓰므로 It is raining이 정답입니다. He와 This는 특정한 대상을 가리키는 말이고, There is raining은 문법에 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nIf it ------- tomorrow, we will cancel the outdoor tour.",
+   "options": [
+    "rains",
+    "will rain",
+    "rained",
+    "raining"
+   ],
+   "answer": 0,
+   "explain": "If절에서는 미래의 일도 현재형으로 쓰고 주어 it이 3인칭 단수이므로 rains가 정답입니다. will rain은 If절에 쓸 수 없고, rained는 과거형이라 조건의 뜻과 맞지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe company will ------- the meeting until next week because of the storm.",
+   "options": [
+    "pack",
+    "postpone",
+    "forecast",
+    "warm"
+   ],
+   "answer": 1,
+   "explain": "폭풍 때문에 회의를 다음 주로 미룬다는 문맥이므로 postpone(연기하다)이 정답입니다. pack(짐을 싸다)과 warm(따뜻한)은 의미가 맞지 않고, forecast는 'until'과 호응하지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTake a ------- because it is cold tonight.",
+   "options": [
+    "tour",
+    "chance",
+    "storm",
+    "jacket"
+   ],
+   "answer": 3,
+   "explain": "밤에 춥다고 했으므로 몸에 걸칠 수 있는 jacket이 정답입니다. storm은 '가져가다(take)'의 대상이 될 수 없고 tour와 chance도 추위와 관련이 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat is the weather on Wednesday?",
+   "options": [
+    "Rainy",
+    "Sunny",
+    "Windy",
+    "Cloudy"
+   ],
+   "answer": 0,
+   "explain": "예보에 'Wednesday: rainy, 19 degrees'라고 쓰여 있으므로 Rainy가 정답입니다. Cloudy는 화요일의 날씨이고, Windy는 목요일의 날씨입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat will happen to the outdoor city tour if there is a storm on Thursday?",
+   "options": [
+    "It will be moved indoors.",
+    "It will be canceled.",
+    "It will be postponed to Friday.",
+    "It will start at noon."
+   ],
+   "answer": 2,
+   "explain": "'If there is a storm on Thursday, the outdoor city tour will be postponed to Friday.'라고 했으므로 'It will be postponed to Friday.'가 정답입니다. 'It will be canceled.'는 '취소'가 아니라 '연기'라서 틀립니다."
+  }
+ ]
+}

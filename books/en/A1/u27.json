@@ -1,0 +1,408 @@
+{
+  "no": 27,
+  "title": "전화 메시지 남기기",
+  "title_en": "Leaving a Phone Message",
+  "goal": "전화로 사람을 찾고 메시지를 남기거나 받을 수 있다.",
+  "grammar": [
+    {
+      "pattern": "Could you ~? / May I ~? (정중한 요청·허락)",
+      "meaning": "~해 주시겠어요? / ~해도 될까요?",
+      "explain": "Could you + 동사원형 ~?은 상대에게 정중하게 부탁할 때, May I + 동사원형 ~?은 내가 허락을 구할 때 씁니다. Could you hold, please? (잠시 기다려 주시겠어요?), May I speak to Ms. Duarte? (Duarte 씨와 통화할 수 있을까요?)처럼 전화에서 매우 자주 쓰입니다. 두 표현 모두 뒤에는 주어가 아니라 동사원형이 오고, 의문문이어도 주어와 동사를 다시 바꾸지 않습니다. 대답은 Sure. / Of course. / I'm sorry, but ~.처럼 합니다. TOEIC Part 2에서는 요청 문장에 알맞은 승낙·거절 응답을 고르는 문제가, Part 5에서는 ×Could you to send, ×Could you sending, ×May I speaks처럼 동사 형태를 틀리게 만든 보기가 나옵니다. Can보다 Could와 May가 더 공손하다는 점도 알아 두세요.",
+      "examples": [
+        {
+          "t": "Could you hold, please?",
+          "p": "",
+          "k": "잠시 기다려 주시겠어요?"
+        },
+        {
+          "t": "Could you repeat your phone number?",
+          "p": "",
+          "k": "전화번호를 다시 말씀해 주시겠어요?"
+        },
+        {
+          "t": "May I speak to the manager?",
+          "p": "",
+          "k": "관리자와 통화할 수 있을까요?"
+        },
+        {
+          "t": "May I leave a message?",
+          "p": "",
+          "k": "메시지를 남겨도 될까요?"
+        }
+      ]
+    },
+    {
+      "pattern": "This is ~ (speaking). (전화 표현)",
+      "meaning": "저는 ~입니다 (전화에서 자기소개)",
+      "explain": "영어 전화에서는 자기를 소개할 때 I am이 아니라 This is ~(speaking).라고 말합니다. This is Tyler Reed. 또는 This is Keiko speaking.처럼 말하고, 상대가 누구인지 물을 때는 Who is calling?이나 Who's this?를 씁니다. '~ 씨 좀 바꿔 주세요'는 May I speak to Ms. Duarte?라고 하며, 자기 자신을 가리킬 때는 This is she.보다 Speaking.이 자연스럽습니다. 회사 이름을 함께 말하면 This is Tyler Reed from Brightline Supply.처럼 from을 붙입니다. TOEIC Part 2·3에서는 전화 첫 문장의 표현을 이해하는 문제가 나오고, Part 5에서는 ×I am Tyler처럼 전화 표현이 어색한 보기, ×That is Tyler speaking(자기 소개에 that 사용)이 오답으로 나옵니다. 한국어의 '저는 ~입니다'를 그대로 I am으로 옮기지 않는 것이 포인트입니다.",
+      "examples": [
+        {
+          "t": "This is Tyler Reed from Brightline Supply.",
+          "p": "",
+          "k": "저는 브라이트라인 서플라이의 타일러 리드입니다."
+        },
+        {
+          "t": "This is Keiko speaking.",
+          "p": "",
+          "k": "저는 케이코입니다. (전화 받는 쪽)"
+        },
+        {
+          "t": "Hello, this is Ms. Park from the sales office.",
+          "p": "",
+          "k": "안녕하세요, 영업부의 박 씨입니다."
+        },
+        {
+          "t": "This is the front desk. How can I help you?",
+          "p": "",
+          "k": "프런트 데스크입니다. 무엇을 도와드릴까요?"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "call",
+      "r": "",
+      "k": "(동) 전화하다 (명) 통화"
+    },
+    {
+      "w": "message",
+      "r": "",
+      "k": "(명) 메시지, 전언"
+    },
+    {
+      "w": "voicemail",
+      "r": "",
+      "k": "(명) 음성 사서함"
+    },
+    {
+      "w": "extension",
+      "r": "",
+      "k": "(명) 내선 번호"
+    },
+    {
+      "w": "line",
+      "r": "",
+      "k": "(명) 전화선, 회선"
+    },
+    {
+      "w": "hold",
+      "r": "",
+      "k": "(동) 전화를 끊지 않고 기다리다"
+    },
+    {
+      "w": "transfer",
+      "r": "",
+      "k": "(동) 전화를 돌려 주다"
+    },
+    {
+      "w": "available",
+      "r": "",
+      "k": "(형) 통화할 수 있는, 시간이 되는"
+    },
+    {
+      "w": "busy",
+      "r": "",
+      "k": "(형) 바쁜, 통화 중인"
+    },
+    {
+      "w": "call back",
+      "r": "",
+      "k": "(표현) 다시 전화하다"
+    },
+    {
+      "w": "leave a message",
+      "r": "",
+      "k": "(표현) 메시지를 남기다"
+    },
+    {
+      "w": "speak to",
+      "r": "",
+      "k": "(표현) ~와 통화하다"
+    },
+    {
+      "w": "phone number",
+      "r": "",
+      "k": "(명) 전화번호"
+    },
+    {
+      "w": "ring",
+      "r": "",
+      "k": "(동) (전화가) 울리다"
+    },
+    {
+      "w": "dial",
+      "r": "",
+      "k": "(동) 전화를 걸다, 번호를 누르다"
+    },
+    {
+      "w": "repeat",
+      "r": "",
+      "k": "(동) 반복하다, 다시 말하다"
+    },
+    {
+      "w": "spell",
+      "r": "",
+      "k": "(동) 철자를 말하다"
+    },
+    {
+      "w": "supplier",
+      "r": "",
+      "k": "(명) 공급업체"
+    },
+    {
+      "w": "order",
+      "r": "",
+      "k": "(명) 주문"
+    },
+    {
+      "w": "reach",
+      "r": "",
+      "k": "(동) ~와 연락이 닿다"
+    }
+  ],
+  "dialogue": {
+    "scene": "공급업체 직원 타일러 리드(Tyler Reed)가 메드웨이 일렉트로닉스(Medway Electronics) 구매 부서에 전화해 비서 케이코 이토(Keiko Ito)와 통화하고 있습니다.",
+    "lines": [
+      {
+        "s": "Keiko",
+        "t": "Good morning, Medway Electronics. This is Keiko speaking.",
+        "p": "",
+        "k": "안녕하세요, 메드웨이 일렉트로닉스입니다. 케이코입니다."
+      },
+      {
+        "s": "Tyler",
+        "t": "Hello, Keiko. This is Tyler Reed from Brightline Supply. May I speak to Ms. Duarte?",
+        "p": "",
+        "k": "안녕하세요, 케이코 씨. 브라이트라인 서플라이의 타일러 리드입니다. 두아르테 씨와 통화할 수 있을까요?"
+      },
+      {
+        "s": "Keiko",
+        "t": "I'm sorry, she is not available. She is busy on another line. Could you hold, or would you like to call back later?",
+        "p": "",
+        "k": "죄송하지만 지금 통화가 어렵습니다. 다른 통화 중이세요. 기다리시겠어요, 아니면 나중에 다시 전화하시겠어요?"
+      },
+      {
+        "s": "Tyler",
+        "t": "Could I leave a message instead?",
+        "p": "",
+        "k": "대신 메시지를 남겨도 될까요?"
+      },
+      {
+        "s": "Keiko",
+        "t": "Of course. Go ahead.",
+        "p": "",
+        "k": "물론이죠. 말씀하세요."
+      },
+      {
+        "s": "Tyler",
+        "t": "Please tell her the order will arrive on Tuesday. I'm her supplier for the new parts.",
+        "p": "",
+        "k": "주문품이 화요일에 도착한다고 전해 주세요. 제가 새 부품의 공급업체 담당입니다."
+      },
+      {
+        "s": "Keiko",
+        "t": "OK. Could you repeat your phone number, please?",
+        "p": "",
+        "k": "알겠습니다. 전화번호를 다시 말씀해 주시겠어요?"
+      },
+      {
+        "s": "Tyler",
+        "t": "Yes. It's 555-0142, extension 31.",
+        "p": "",
+        "k": "네. 555-0142, 내선 31번입니다."
+      },
+      {
+        "s": "Keiko",
+        "t": "Could you spell your last name?",
+        "p": "",
+        "k": "성의 철자를 말씀해 주시겠어요?"
+      },
+      {
+        "s": "Tyler",
+        "t": "It's R-E-E-D. If you can't reach me, the phone will ring and go to voicemail.",
+        "p": "",
+        "k": "R-E-E-D입니다. 연락이 안 되면 전화가 울리다가 음성 사서함으로 넘어갈 거예요."
+      },
+      {
+        "s": "Keiko",
+        "t": "Thank you, Mr. Reed. I'll give her your message today.",
+        "p": "",
+        "k": "감사합니다, 리드 씨. 오늘 메시지를 전해 드리겠습니다."
+      }
+    ]
+  },
+  "reading": {
+    "title": "음성 메시지 기록과 메시지 양식",
+    "text": "Voicemail from Tyler Reed, 9:10 a.m.\n\"Hello, this is Tyler Reed from Brightline Supply. I'm calling for Ms. Duarte. The order will arrive on Tuesday, not Monday. Could you call me back this afternoon? My number is 555-0142, extension 31. Thank you.\"\n\nMessage Form\nTo: Ms. Duarte\nFrom: Tyler Reed, Brightline Supply\nDate: Monday\nPhone: 555-0142, extension 31\nMessage: The order will arrive on Tuesday. Please call back this afternoon.\nTaken by: Keiko Ito\n\nNote: Ms. Duarte is in a meeting until 2 p.m. Please do not transfer calls to her line before then. After 2 p.m., dial extension 24.",
+    "p": "",
+    "k": "타일러 리드의 음성 메시지, 오전 9시 10분\n\"안녕하세요, 브라이트라인 서플라이의 타일러 리드입니다. 두아르테 씨께 전화드렸습니다. 주문품은 월요일이 아니라 화요일에 도착합니다. 오늘 오후에 저에게 다시 전화해 주시겠어요? 제 번호는 555-0142, 내선 31번입니다. 감사합니다.\"\n\n메시지 양식\n받는 사람: 두아르테 씨\n보낸 사람: 타일러 리드, 브라이트라인 서플라이\n날짜: 월요일\n전화번호: 555-0142, 내선 31번\n메시지: 주문품은 화요일에 도착합니다. 오늘 오후에 다시 전화해 주세요.\n받은 사람: 케이코 이토\n\n참고: 두아르테 씨는 오후 2시까지 회의 중입니다. 그 전에는 통화를 돌리지 마세요. 오후 2시 이후에는 내선 24번을 누르세요."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남성이 사무실 책상에 앉아 전화기로 통화를 하고 있고, 책상 위에는 노트북이 놓여 있다.",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 1,
+      "explain": "남성이 전화로 통화하고 있으므로 'A man is talking on the phone.'이 정답입니다. 'A woman is typing a letter.'는 사진 속 인물의 성별과 동작이 모두 맞지 않습니다.",
+      "script": [
+        {
+          "t": "(A) A woman is typing a letter."
+        },
+        {
+          "t": "(B) A man is talking on the phone."
+        },
+        {
+          "t": "(C) The people are walking along the hall."
+        },
+        {
+          "t": "(D) A man is carrying a box."
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "She is in a meeting.",
+        "It rang twice.",
+        "On the second floor.",
+        "Sure, it's 555-0198."
+      ],
+      "answer": 3,
+      "explain": "전화번호를 다시 말해 달라는 요청이므로 번호를 알려 주는 'Sure, it's 555-0198.'이 알맞습니다. 'It rang twice.'는 전화가 울린 횟수를 말하는 것이라 요청과 맞지 않습니다.",
+      "script": [
+        {
+          "t": "Could you repeat your phone number?"
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man decide to do?",
+      "options": [
+        "Hold the line",
+        "Leave a message",
+        "Call back tomorrow",
+        "Transfer the call"
+      ],
+      "answer": 0,
+      "explain": "남자가 'I'll hold, thanks.'라고 했으므로 'Hold the line'이 정답입니다. 'Leave a message'는 여자가 제안한 또 다른 선택이었지만 남자가 고르지 않았습니다.",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "Mr. Lopez's office. How can I help you?"
+        },
+        {
+          "s": "Man",
+          "t": "Hello, this is Dan Wu. May I speak to Mr. Lopez?"
+        },
+        {
+          "s": "Woman",
+          "t": "He is on another line. Could you hold for a minute, or would you like to leave a message?"
+        },
+        {
+          "s": "Man",
+          "t": "I'll hold, thanks."
+        }
+      ],
+      "k": "여자: 로페스 씨 사무실입니다. 무엇을 도와드릴까요?\n남자: 안녕하세요, 댄 우입니다. 로페스 씨와 통화할 수 있을까요?\n여자: 지금 다른 통화 중이십니다. 잠시 기다려 주시겠어요, 아니면 메시지를 남기시겠어요?\n남자: 기다릴게요, 감사합니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat should a caller do to reach the purchasing office?",
+      "options": [
+        "Wait for the tone",
+        "Dial 1",
+        "Dial 2",
+        "Call back tomorrow"
+      ],
+      "answer": 2,
+      "explain": "화자가 'For the purchasing office, dial 2.'라고 했으므로 'Dial 2'가 정답입니다. 'Dial 1'은 영업부로 연결되는 번호라서 함정입니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Hello. You have reached Medway Electronics. Our office is closed now. For the sales office, dial 1. For the purchasing office, dial 2. To leave a message, please wait for the tone. Our office hours are nine to five."
+        }
+      ],
+      "k": "안녕하세요. 메드웨이 일렉트로닉스입니다. 지금은 영업 시간이 아닙니다. 영업부는 1번, 구매부는 2번을 눌러 주세요. 메시지를 남기시려면 신호음이 울릴 때까지 기다려 주세요. 영업 시간은 오전 9시부터 오후 5시까지입니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- I speak to the sales manager, please?",
+      "options": [
+        "May",
+        "Am",
+        "Do",
+        "Are"
+      ],
+      "answer": 0,
+      "explain": "허락을 구하는 정중한 표현은 May I + 동사원형이므로 May가 정답입니다. Am, Do, Are는 뒤의 'I speak'와 자연스러운 의문문을 만들지 못합니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nHello, ------- is Maria Lopez speaking.",
+      "options": [
+        "That",
+        "These",
+        "This",
+        "There"
+      ],
+      "answer": 2,
+      "explain": "전화에서 자기를 소개할 때는 This is ~ speaking이라고 하므로 This가 정답입니다. That is는 자기 자신을 가리키는 전화 표현으로 쓰지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nCould you ------- me the price list by email?",
+      "options": [
+        "sending",
+        "send",
+        "sends",
+        "to send"
+      ],
+      "answer": 1,
+      "explain": "Could you 뒤에는 동사원형이 오므로 send가 정답입니다. sending과 to send는 Could you 뒤에 올 수 없고, sends는 3인칭 단수형이라 맞지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nI'm sorry, Ms. Duarte is not ------- to take your call.",
+      "options": [
+        "spelled",
+        "dialed",
+        "reached",
+        "available"
+      ],
+      "answer": 3,
+      "explain": "통화할 수 있는 상태가 아니라는 뜻이므로 available이 정답입니다. reached는 be동사 뒤에서 '연락이 닿은'이라는 뜻이 되어 to take your call과 어울리지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat time did Tyler Reed call?",
+      "options": [
+        "8:10 a.m.",
+        "9:00 a.m.",
+        "9:10 a.m.",
+        "2:00 p.m."
+      ],
+      "answer": 2,
+      "explain": "음성 메시지 맨 위에 'Voicemail from Tyler Reed, 9:10 a.m.'이라고 쓰여 있으므로 9:10 a.m.이 정답입니다. 2:00 p.m.은 Ms. Duarte의 회의가 끝나는 시간입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat does Tyler Reed want Ms. Duarte to do?",
+      "options": [
+        "Call him back this afternoon",
+        "Send him an order",
+        "Visit his office on Monday",
+        "Dial extension 24"
+      ],
+      "answer": 0,
+      "explain": "음성 메시지에서 'Could you call me back this afternoon?'이라고 했으므로 'Call him back this afternoon'이 정답입니다. 'Dial extension 24'는 Ms. Duarte의 내선 번호이며 Reed 씨의 요청이 아닙니다."
+    }
+  ]
+}

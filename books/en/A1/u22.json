@@ -1,0 +1,395 @@
+{
+  "no": 22,
+  "title": "간단한 업무 이메일",
+  "title_en": "Writing a Simple Email",
+  "goal": "감사·요청을 담은 짧은 업무 이메일을 읽고 쓸 수 있다.",
+  "grammar": [
+    {
+      "pattern": "접속사 and/but/so (문장 연결)",
+      "meaning": "그리고 / 그러나 / 그래서",
+      "explain": "and, but, so는 두 개의 단어나 문장을 이어 주는 접속사입니다. and는 비슷한 내용을 더할 때(그리고), but은 반대되는 내용을 연결할 때(그러나), so는 앞 문장이 원인이고 뒤 문장이 결과일 때(그래서) 씁니다. 문장 둘을 이을 때는 보통 접속사 앞에 쉼표를 씁니다: We received your order, and we are ready to start. TOEIC Part 5에서는 문장의 의미 관계(추가·대조·결과)를 보고 알맞은 접속사를 고르는 문제가 나옵니다. so는 '그래서'라는 결과를 이끌므로 ×I was busy, so I did not reply because처럼 because와 겹쳐 쓰면 틀립니다. 한국어에서는 '그래서'가 문장 맨 앞에 자주 오지만, 영어의 so는 두 문장 사이에 쓰는 것이 기본입니다.",
+      "examples": [
+        {
+          "t": "I sent the email, and she replied.",
+          "p": "",
+          "k": "저는 이메일을 보냈고, 그분이 답장했습니다."
+        },
+        {
+          "t": "The form is ready, but it has no signature.",
+          "p": "",
+          "k": "서류는 준비되었지만 서명이 없습니다."
+        },
+        {
+          "t": "The client is waiting, so please call today.",
+          "p": "",
+          "k": "고객이 기다리고 있으니 오늘 전화해 주세요."
+        },
+        {
+          "t": "Please attach the file and send it.",
+          "p": "",
+          "k": "파일을 첨부해서 보내 주세요."
+        }
+      ]
+    },
+    {
+      "pattern": "Thank you for + 명사/-ing (감사 표현과 for)",
+      "meaning": "~해 주셔서 감사합니다",
+      "explain": "Thank you for 뒤에는 감사하는 이유를 명사나 동명사(-ing)로 말합니다. Thank you for your email.처럼 명사를 쓰거나 Thank you for waiting.처럼 -ing를 씁니다. 전치사 for 뒤에는 동사원형이나 to부정사를 쓸 수 없으므로 ×Thank you for wait, ×Thank you for to wait는 틀립니다. 격식을 높이려면 Thank you very much for ~ 또는 I appreciate ~를 쓰기도 합니다. TOEIC Part 5에서는 빈칸에 for를 고르는 문제나 for 뒤에 알맞은 -ing 형태를 고르는 문제가 자주 나오고, 비즈니스 이메일의 첫 문장과 끝 문장에 자주 등장합니다. 한국어의 '~해 줘서 고마워요'를 그대로 옮겨 to를 쓰거나 for를 빼먹기 쉬우니 주의하세요.",
+      "examples": [
+        {
+          "t": "Thank you for your quick reply.",
+          "p": "",
+          "k": "빠른 답장 감사합니다."
+        },
+        {
+          "t": "Thank you for sending the documents.",
+          "p": "",
+          "k": "서류를 보내 주셔서 감사합니다."
+        },
+        {
+          "t": "Thank you for waiting.",
+          "p": "",
+          "k": "기다려 주셔서 감사합니다."
+        },
+        {
+          "t": "Thank you for your help with the order.",
+          "p": "",
+          "k": "주문 건에 대한 도움에 감사드립니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "email",
+      "r": "",
+      "k": "(명) 이메일"
+    },
+    {
+      "w": "attachment",
+      "r": "",
+      "k": "(명) 첨부 파일"
+    },
+    {
+      "w": "attach",
+      "r": "",
+      "k": "(동) 첨부하다"
+    },
+    {
+      "w": "client",
+      "r": "",
+      "k": "(명) 고객, 의뢰인"
+    },
+    {
+      "w": "document",
+      "r": "",
+      "k": "(명) 서류, 문서"
+    },
+    {
+      "w": "request",
+      "r": "",
+      "k": "(명) 요청"
+    },
+    {
+      "w": "receive",
+      "r": "",
+      "k": "(동) 받다"
+    },
+    {
+      "w": "send",
+      "r": "",
+      "k": "(동) 보내다"
+    },
+    {
+      "w": "forward",
+      "r": "",
+      "k": "(동) 전달하다"
+    },
+    {
+      "w": "subject",
+      "r": "",
+      "k": "(명) 제목, 주제"
+    },
+    {
+      "w": "reply",
+      "r": "",
+      "k": "(명/동) 답장(하다)"
+    },
+    {
+      "w": "regards",
+      "r": "",
+      "k": "(명) 안부 (이메일 맺음말)"
+    },
+    {
+      "w": "urgent",
+      "r": "",
+      "k": "(형) 긴급한"
+    },
+    {
+      "w": "as soon as possible",
+      "r": "",
+      "k": "(표현) 가능한 한 빨리"
+    },
+    {
+      "w": "contact",
+      "r": "",
+      "k": "(동) 연락하다"
+    },
+    {
+      "w": "message",
+      "r": "",
+      "k": "(명) 메시지"
+    },
+    {
+      "w": "inbox",
+      "r": "",
+      "k": "(명) 받은 편지함"
+    },
+    {
+      "w": "sign",
+      "r": "",
+      "k": "(동) 서명하다"
+    },
+    {
+      "w": "form",
+      "r": "",
+      "k": "(명) 서식, 양식"
+    },
+    {
+      "w": "copy",
+      "r": "",
+      "k": "(명) 사본"
+    }
+  ],
+  "dialogue": {
+    "scene": "비비드 프린트(Vivid Print)의 마케팅 어시스턴트 히로 나카무라(Hiro Nakamura)와 상사 로라 베넷(Laura Bennett)이 고객에게 보낼 이메일을 함께 확인하고 있습니다.",
+    "lines": [
+      {
+        "s": "Hiro",
+        "t": "Ms. Bennett, I wrote an email to the client at Vivid Print. Can you check it?",
+        "p": "",
+        "k": "베넷 씨, 비비드 프린트의 고객에게 보낼 이메일을 썼어요. 확인해 주실 수 있나요?"
+      },
+      {
+        "s": "Laura",
+        "t": "Sure. \"Thank you for your order, and we are happy to work with you.\" That is a nice start.",
+        "p": "",
+        "k": "물론이죠. \"주문해 주셔서 감사합니다. 함께 일하게 되어 기쁩니다.\" 시작이 좋네요."
+      },
+      {
+        "s": "Hiro",
+        "t": "Thanks. I also asked for the signed form, but I forgot the attachment.",
+        "p": "",
+        "k": "감사합니다. 서명된 서식도 요청했는데, 첨부 파일을 깜빡했어요."
+      },
+      {
+        "s": "Laura",
+        "t": "Please attach the form, and write the due date in the email.",
+        "p": "",
+        "k": "서식을 첨부하고, 이메일에 기한도 쓰세요."
+      },
+      {
+        "s": "Hiro",
+        "t": "Should I write \"urgent\" in the subject?",
+        "p": "",
+        "k": "제목에 '긴급'이라고 써야 할까요?"
+      },
+      {
+        "s": "Laura",
+        "t": "No, the client is not late, so write \"Request for Signed Form\" instead. It is clear and polite.",
+        "p": "",
+        "k": "아니요, 고객이 늦은 게 아니니 대신 \"서명된 서식 요청\"이라고 쓰세요. 분명하고 공손해요."
+      },
+      {
+        "s": "Hiro",
+        "t": "I want to say thank you for waiting at the end. Is that too long?",
+        "p": "",
+        "k": "끝에 기다려 주셔서 감사하다고 쓰고 싶은데, 너무 긴가요?"
+      },
+      {
+        "s": "Laura",
+        "t": "\"Thank you for waiting\" is perfect. It is short, but it is polite.",
+        "p": "",
+        "k": "\"Thank you for waiting\"이면 완벽해요. 짧지만 공손하죠."
+      },
+      {
+        "s": "Hiro",
+        "t": "I will send it now and forward a copy to you.",
+        "p": "",
+        "k": "지금 보내고 사본을 전달해 드릴게요."
+      },
+      {
+        "s": "Laura",
+        "t": "Good. Add \"Best regards\" and your phone number at the bottom.",
+        "p": "",
+        "k": "좋아요. 맨 아래에 \"Best regards\"와 전화번호를 추가하세요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "이메일: 서류 요청",
+    "text": "Subject: Request for Documents\n\nDear Ms. Alvarez,\n\nThank you for choosing Vivid Print. We received your order, and we are ready to start. But we need two documents first. Please send us the signed contract and your company logo. You can attach both files to a reply. We want to print your brochures this week, so please send them by Wednesday. Thank you for your help. If you have any questions, please contact me.\n\nBest regards,\nHiro Nakamura\nMarketing Assistant, Vivid Print",
+    "p": "",
+    "k": "제목: 서류 요청\n\n알바레스 님께,\n\nVivid Print를 선택해 주셔서 감사합니다. 주문을 받았고 작업을 시작할 준비가 되었습니다. 하지만 먼저 서류 두 가지가 필요합니다. 서명된 계약서와 귀사의 로고를 보내 주세요. 두 파일 모두 답장에 첨부하시면 됩니다. 이번 주에 브로슈어를 인쇄하고 싶으니 수요일까지 보내 주세요. 도와주셔서 감사합니다. 질문이 있으시면 저에게 연락해 주세요.\n\n안부를 전하며,\n히로 나카무라\n마케팅 어시스턴트, Vivid Print"
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남성이 책상에 앉아 노트북 컴퓨터로 글을 입력하고 있다. 책상 한쪽에 전화기가 놓여 있다.",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 1,
+      "explain": "남성이 노트북으로 입력하고 있으므로 'A man is typing on a laptop.'인 (B)가 정답입니다. 'He is answering the phone.'은 전화기가 놓여 있을 뿐 통화하지 않아 틀리고, 'The laptop is closed.'는 사진과 반대입니다.",
+      "script": [
+        {
+          "t": "(A) He is answering the phone."
+        },
+        {
+          "t": "(B) A man is typing on a laptop."
+        },
+        {
+          "t": "(C) A man is carrying boxes."
+        },
+        {
+          "t": "(D) The laptop is closed."
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "It is on the second floor.",
+        "No, I am a client.",
+        "A long email.",
+        "Yes, I sent it this morning."
+      ],
+      "answer": 3,
+      "explain": "'Did you send the email to the client?'는 보냈는지 묻는 질문이므로 'Yes, I sent it this morning.'이 알맞습니다. 'No, I am a client.'는 질문의 client만 반복한 함정이고, 'It is on the second floor.'는 장소를 묻는 질문에 맞는 응답입니다.",
+      "script": [
+        {
+          "t": "Did you send the email to the client?"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe report is ready, ------- Mr. Park has not read it yet.",
+      "options": [
+        "but",
+        "so",
+        "or",
+        "then"
+      ],
+      "answer": 0,
+      "explain": "보고서는 준비되었지만 읽지 않았다는 대조 관계이므로 but이 알맞습니다. so는 '그래서'라는 결과를 이끌어 의미가 맞지 않고, or는 선택을 나타냅니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThank you ------- sending the documents so quickly.",
+      "options": [
+        "to",
+        "of",
+        "with",
+        "for"
+      ],
+      "answer": 3,
+      "explain": "'~해 주셔서 감사합니다'는 Thank you for ~ing로 표현하므로 for가 정답입니다. to, of, with는 감사의 이유를 나타내는 Thank you 뒤에 쓰지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease open the ------- in my email to see the price list.",
+      "options": [
+        "subject",
+        "attachment",
+        "regards",
+        "reply"
+      ],
+      "answer": 1,
+      "explain": "이메일에 붙은 가격표를 보려고 여는 것은 첨부 파일이므로 attachment가 알맞습니다. subject는 제목이라 열어서 볼 내용이 아니고, regards는 맺음말입니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the man do?",
+      "options": [
+        "Forward a file",
+        "Call Tom",
+        "Write the email",
+        "Print the list"
+      ],
+      "answer": 0,
+      "explain": "남자가 'I have the file. I will forward it.'이라고 했으므로 Forward a file이 정답입니다. 톰은 오늘 자리에 없다고만 했으니 Call Tom은 틀리고, 이메일을 쓰는 사람은 여자입니다.",
+      "script": [
+        {
+          "s": "Man",
+          "t": "Did you answer the client's email?"
+        },
+        {
+          "s": "Woman",
+          "t": "Not yet. I need the price list, so I will ask Tom."
+        },
+        {
+          "s": "Man",
+          "t": "Tom is out today, but I have the file. I will forward it."
+        },
+        {
+          "s": "Woman",
+          "t": "Thank you for helping me."
+        }
+      ],
+      "k": "남자: 고객 이메일에 답장했어요?\n여자: 아직요. 가격표가 필요해서 톰에게 물어볼게요.\n남자: 톰은 오늘 자리에 없지만 제게 그 파일이 있어요. 전달해 드릴게요.\n여자: 도와주셔서 감사합니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe client needs the form today, ------- please send it as soon as possible.",
+      "options": [
+        "but",
+        "or",
+        "if",
+        "so"
+      ],
+      "answer": 3,
+      "explain": "고객이 오늘 서식이 필요하다는 것이 이유이고 가능한 한 빨리 보내 달라는 것이 결과이므로 so가 알맞습니다. but은 대조를 나타내 흐름이 맞지 않고, or는 선택을 나타냅니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThank you for ------- us your price list.",
+      "options": [
+        "sending",
+        "send",
+        "sent",
+        "to send"
+      ],
+      "answer": 0,
+      "explain": "전치사 for 뒤에는 동명사가 오므로 sending이 정답입니다. 동사원형 send나 to send는 전치사 뒤에 쓸 수 없고, sent는 과거형이라 맞지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat does Hiro Nakamura ask Ms. Alvarez to send?",
+      "options": [
+        "A price list",
+        "A new order",
+        "A signed contract and a logo",
+        "A printed brochure"
+      ],
+      "answer": 2,
+      "explain": "이메일에 'Please send us the signed contract and your company logo.'라고 했으므로 A signed contract and a logo가 정답입니다. 주문은 이미 받았으므로 A new order는 틀리고, 브로슈어는 회사가 인쇄할 것입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nBy when should Ms. Alvarez send the files?",
+      "options": [
+        "Monday",
+        "Wednesday",
+        "Friday",
+        "Next month"
+      ],
+      "answer": 1,
+      "explain": "'please send them by Wednesday'라고 했으므로 Wednesday가 정답입니다. 다른 날짜나 시기는 이메일에 나오지 않습니다."
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+ "no": 42,
+ "title": "주문 확인",
+ "title_en": "Checking an Order",
+ "goal": "주문 내용을 확인하며 둘 중 하나를 고르도록 묻고 답할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "A or B? (선택 의문문, Part 2)",
+   "meaning": "A입니까, B입니까? / A와 B 중 어느 쪽입니까?",
+   "explain": "선택 의문문은 두 가지 이상의 선택지를 or로 연결해 어느 쪽인지 묻는 문장입니다: Do you want the black lamp or the white lamp? 일반 의문문과 달리 Yes/No로 답하지 않고 선택한 것을 말합니다(The black one, please.). 선택지를 말할 때 문장 끝은 A에서 올리고 B에서 내립니다. TOEIC Part 2에서는 Is the delivery on Friday or on Saturday?에 대해 Yes, it is.로 답하는 보기가 가장 흔한 함정이고, 'Either is fine.', 'The second one.', 'Whichever is cheaper.'처럼 고르는 대답이 정답이 됩니다. 선택지는 같은 형태끼리 짝을 맞춥니다(on Friday or on Saturday). Part 5에서는 or 자리에 and, but, so를 넣어 속이는 문제가 나옵니다. 한국어 '금요일이에요, 토요일이에요?'처럼 '네/아니요'로 답하지 않는다는 점에 주의하세요.",
+   "examples": [
+    {
+     "t": "Do you want the black lamp or the white lamp?",
+     "p": "",
+     "k": "검은색 램프로 하시겠습니까, 흰색 램프로 하시겠습니까?"
+    },
+    {
+     "t": "Is the delivery on Friday or on Saturday?",
+     "p": "",
+     "k": "배송은 금요일입니까, 토요일입니까?"
+    },
+    {
+     "t": "Will you pay by credit card or by cash?",
+     "p": "",
+     "k": "신용카드로 결제하시겠습니까, 현금으로 하시겠습니까?"
+    },
+    {
+     "t": "Is your order number 7731 or 7713?",
+     "p": "",
+     "k": "주문 번호가 7731번입니까, 7713번입니까?"
+    }
+   ]
+  },
+  {
+   "pattern": "명사의 복수형 불규칙 people/children/feet",
+   "meaning": "사람들, 아이들, 피트(길이)·발",
+   "explain": "대부분의 명사는 -s를 붙여 복수형을 만들지만 일부는 모양이 불규칙하게 바뀝니다. person의 복수형은 people이고, child는 children, foot은 feet, man은 men, woman은 women입니다. people은 이미 복수형이므로 ×peoples, ×persons를 쓰지 않고 복수 동사를 받습니다(Many people order online. / The people are in line.). children도 같은 방식이며 ×childs, ×childrens는 틀린 형태입니다. 길이를 말할 때 6 feet long, 5 feet tall처럼 숫자 뒤에는 feet을 씁니다. TOEIC Part 5에서는 'Many ------- visit our store.'처럼 복수 형태를 고르는 문제로 나오며, 수량 표현(many, several, two) 뒤에는 복수형이 와야 합니다. 한국어에는 복수 형태 변화가 없어 ×many people → ×many person 같은 실수가 잦습니다.",
+   "examples": [
+    {
+     "t": "Many people order online.",
+     "p": "",
+     "k": "많은 사람들이 온라인으로 주문합니다."
+    },
+    {
+     "t": "Three children are in the store.",
+     "p": "",
+     "k": "아이 세 명이 매장에 있습니다."
+    },
+    {
+     "t": "The cord is six feet long.",
+     "p": "",
+     "k": "전선 길이는 6피트입니다."
+    },
+    {
+     "t": "The people in line need a receipt.",
+     "p": "",
+     "k": "줄을 선 사람들은 영수증이 필요합니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "order",
+   "r": "",
+   "k": "(명/동) 주문(하다)"
+  },
+  {
+   "w": "item",
+   "r": "",
+   "k": "(명) 품목, 물품"
+  },
+  {
+   "w": "quantity",
+   "r": "",
+   "k": "(명) 수량"
+  },
+  {
+   "w": "size",
+   "r": "",
+   "k": "(명) 크기, 치수"
+  },
+  {
+   "w": "color",
+   "r": "",
+   "k": "(명) 색상"
+  },
+  {
+   "w": "price",
+   "r": "",
+   "k": "(명) 가격"
+  },
+  {
+   "w": "total",
+   "r": "",
+   "k": "(명) 합계"
+  },
+  {
+   "w": "shipping fee",
+   "r": "",
+   "k": "(명) 배송비"
+  },
+  {
+   "w": "payment",
+   "r": "",
+   "k": "(명) 결제, 지불"
+  },
+  {
+   "w": "credit card",
+   "r": "",
+   "k": "(명) 신용카드"
+  },
+  {
+   "w": "confirm",
+   "r": "",
+   "k": "(동) 확인하다"
+  },
+  {
+   "w": "cancel",
+   "r": "",
+   "k": "(동) 취소하다"
+  },
+  {
+   "w": "change",
+   "r": "",
+   "k": "(동) 변경하다"
+  },
+  {
+   "w": "in stock",
+   "r": "",
+   "k": "(표현) 재고가 있는"
+  },
+  {
+   "w": "out of stock",
+   "r": "",
+   "k": "(표현) 재고가 없는"
+  },
+  {
+   "w": "available",
+   "r": "",
+   "k": "(형) 구입 가능한"
+  },
+  {
+   "w": "discount",
+   "r": "",
+   "k": "(명) 할인"
+  },
+  {
+   "w": "order number",
+   "r": "",
+   "k": "(명) 주문 번호"
+  },
+  {
+   "w": "delivery date",
+   "r": "",
+   "k": "(명) 배송일"
+  },
+  {
+   "w": "return",
+   "r": "",
+   "k": "(동) 반품하다"
+  }
+ ],
+ "dialogue": {
+  "scene": "홈베이스 온라인(Homebase Online)의 고객 서비스 상담원 프레셔스 은들로부(Precious Ndlovu)가 전화로 고객 마틴 크라우스(Martin Kraus)와 주문 내용을 확인하고 있습니다.",
+  "lines": [
+   {
+    "s": "Precious",
+    "t": "Thank you for calling Homebase Online. How can I help you?",
+    "p": "",
+    "k": "홈베이스 온라인에 전화해 주셔서 감사합니다. 무엇을 도와 드릴까요?"
+   },
+   {
+    "s": "Martin",
+    "t": "Hello. I want to confirm my order. The order number is 7731.",
+    "p": "",
+    "k": "안녕하세요. 주문을 확인하고 싶어요. 주문 번호는 7731입니다."
+   },
+   {
+    "s": "Precious",
+    "t": "One moment, please. You ordered two lamps for your children's room, right? Do you want the small size or the large size?",
+    "p": "",
+    "k": "잠시만요. 아이들 방에 쓸 램프 두 개를 주문하셨죠? 작은 사이즈로 하시겠어요, 큰 사이즈로 하시겠어요?"
+   },
+   {
+    "s": "Martin",
+    "t": "The small size, please. The cord is six feet long, right?",
+    "p": "",
+    "k": "작은 사이즈로 주세요. 전선 길이가 6피트 맞죠?"
+   },
+   {
+    "s": "Precious",
+    "t": "Yes, it is six feet long. Do you want the lamps in white or in black? The white lamp is out of stock, but the black one is available.",
+    "p": "",
+    "k": "네, 6피트입니다. 램프는 흰색으로 하시겠어요, 검은색으로 하시겠어요? 흰색은 재고가 없지만 검은색은 구입하실 수 있어요."
+   },
+   {
+    "s": "Martin",
+    "t": "Black is fine. What is the total price?",
+    "p": "",
+    "k": "검은색으로 할게요. 총 가격이 얼마예요?"
+   },
+   {
+    "s": "Precious",
+    "t": "The price is $30 each, so the total is $60 plus a $5 shipping fee. Will you make the payment by credit card or by gift card?",
+    "p": "",
+    "k": "가격이 개당 30달러라서 합계는 60달러에 배송비 5달러입니다. 결제는 신용카드로 하시겠어요, 기프트 카드로 하시겠어요?"
+   },
+   {
+    "s": "Martin",
+    "t": "By credit card. Do you have a discount for new customers? Many people say there is one.",
+    "p": "",
+    "k": "신용카드로요. 신규 고객 할인이 있나요? 많은 사람들이 있다고 하던데요."
+   },
+   {
+    "s": "Precious",
+    "t": "Yes, there is. It takes $6 off your order. Do you want delivery on Friday or on Saturday?",
+    "p": "",
+    "k": "네, 있어요. 주문에서 6달러가 빠집니다. 배송은 금요일에 받으시겠어요, 토요일에 받으시겠어요?"
+   },
+   {
+    "s": "Martin",
+    "t": "Friday, please. Can I change or cancel the order later? And can I return the lamps if I do not like them?",
+    "p": "",
+    "k": "금요일로 해 주세요. 나중에 주문을 변경하거나 취소할 수 있나요? 마음에 안 들면 램프를 반품할 수 있나요?"
+   },
+   {
+    "s": "Precious",
+    "t": "Yes, you can. You can change or cancel the order before Thursday, and you can return an item in 30 days. I will send a confirmation email now.",
+    "p": "",
+    "k": "네, 가능합니다. 목요일 전까지 주문을 변경하거나 취소하실 수 있고, 30일 안에 물품을 반품하실 수 있어요. 지금 확인 이메일을 보내 드릴게요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "이메일: 주문 확인서",
+  "text": "Subject: Order confirmation – No. 7731\n\nDear Mr. Kraus,\n\nThank you for your order from Homebase Online. Here are your order details.\n\nItem: Desk lamp (small, black)\nQuantity: 2\nPrice: $30 each\nDiscount: –$6\nShipping fee: $5\nTotal: $59\nPayment: Credit card ending in 4410\nDelivery date: Friday, March 14\n\nYou can change or cancel your order before Thursday at 5 p.m. Do you want to return an item? You have 30 days. Please keep this email.\n\nThank you for shopping with Homebase Online.",
+  "p": "",
+  "k": "제목: 주문 확인 – 7731번\n\n크라우스 님께,\n\n홈베이스 온라인에서 주문해 주셔서 감사합니다. 주문 내역은 다음과 같습니다.\n\n품목: 데스크 램프 (소형, 검은색)\n수량: 2\n가격: 개당 30달러\n할인: –6달러\n배송비: 5달러\n합계: 59달러\n결제: 끝자리 4410 신용카드\n배송일: 3월 14일 금요일\n\n목요일 오후 5시 전까지 주문을 변경하거나 취소하실 수 있습니다. 물품을 반품하고 싶으신가요? 30일 안에 가능합니다. 이 이메일을 보관해 주세요.\n\n홈베이스 온라인에서 쇼핑해 주셔서 감사합니다."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 여자가 헤드셋을 쓰고 컴퓨터 앞에 앉아 통화하고 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 2,
+   "explain": "헤드셋으로 통화하며 컴퓨터 앞에 앉아 있으므로 (C) 'A woman is talking on a headset at a computer.'가 정답입니다. (B)는 상자를 나르는 동작이라서 사진과 맞지 않고, (D)는 두 사람이 필요한 장면입니다.",
+   "script": [
+    {
+     "t": "(A) A woman is cooking dinner."
+    },
+    {
+     "t": "(B) A woman is carrying boxes."
+    },
+    {
+     "t": "(C) A woman is talking on a headset at a computer."
+    },
+    {
+     "t": "(D) Two people are shaking hands."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "The small one, please.",
+    "Yes, I do.",
+    "It costs thirty dollars.",
+    "At the store."
+   ],
+   "answer": 0,
+   "explain": "선택 의문문에는 선택지 중 하나를 골라 답하므로 'The small one, please.'가 정답입니다. 'Yes, I do.'는 or 의문문에 Yes로 답해서 틀리고, 'It costs thirty dollars.'는 가격을 말하는 엉뚱한 답입니다.",
+   "script": [
+    {
+     "t": "Do you want the large size or the small size?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat color does the man choose?",
+   "options": [
+    "Gray",
+    "Black",
+    "White",
+    "Blue"
+   ],
+   "answer": 3,
+   "explain": "여자가 blue와 gray 중에서 묻자 남자가 'Blue.'라고 했으므로 'Blue'가 정답입니다. Gray는 선택하지 않은 다른 선택지이고, Black과 White는 언급되지 않았습니다.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "I want to order a jacket."
+    },
+    {
+     "s": "Woman",
+     "t": "Sure. Do you want the blue one or the gray one?"
+    },
+    {
+     "s": "Man",
+     "t": "Blue, please."
+    },
+    {
+     "s": "Woman",
+     "t": "Is the size medium or large?"
+    },
+    {
+     "s": "Man",
+     "t": "Large. I will pay by credit card."
+    }
+   ],
+   "k": "남자: 재킷을 주문하고 싶어요.\n여자: 네. 파란색으로 하시겠어요, 회색으로 하시겠어요?\n남자: 파란색으로 주세요.\n여자: 사이즈는 M이세요, L이세요?\n남자: L이요. 신용카드로 결제할게요."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nIs the delivery on Friday ------- on Saturday?",
+   "options": [
+    "and",
+    "or",
+    "but",
+    "so"
+   ],
+   "answer": 1,
+   "explain": "두 날짜 중 하나를 고르는 선택 의문문이므로 or가 정답입니다. and는 둘 다를 뜻하고, but과 so는 연결 의미가 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMany ------- order lamps from our website.",
+   "options": [
+    "person",
+    "peoples",
+    "people",
+    "persons"
+   ],
+   "answer": 2,
+   "explain": "many 뒤에는 복수형이 와야 하고 person의 복수형은 people입니다. peoples와 persons는 이 문맥에서 쓰지 않는 형태이고, person은 단수입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe cord is six ------- long.",
+   "options": [
+    "foot",
+    "feet",
+    "foots",
+    "feets"
+   ],
+   "answer": 1,
+   "explain": "foot의 불규칙 복수형은 feet이므로 six feet long이 됩니다. foot은 단수이고 foots와 feets는 존재하지 않는 형태입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThree ------- are in the store with their parents.",
+   "options": [
+    "child",
+    "childs",
+    "childes",
+    "children"
+   ],
+   "answer": 3,
+   "explain": "숫자 three 뒤에는 복수형이 필요하고 child의 복수형은 children입니다. child는 단수이고 childs와 childes는 틀린 형태입니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe blue jacket is ------- , so we cannot ship it today.",
+   "options": [
+    "in stock",
+    "available",
+    "out of stock",
+    "discounted"
+   ],
+   "answer": 2,
+   "explain": "오늘 배송할 수 없다는 뒤의 내용으로 보아 재고가 없다는 뜻의 out of stock이 정답입니다. in stock과 available은 반대 의미라서 cannot ship과 모순되고, discounted는 이유가 되지 못합니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat is the total price of the order?",
+   "options": [
+    "$59",
+    "$65",
+    "$60",
+    "$30"
+   ],
+   "answer": 0,
+   "explain": "주문서에 'Total: $59'라고 나와 있으므로 $59가 정답입니다. $60은 할인 전 상품 금액이고 $30은 램프 한 개의 가격입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nUntil when can Mr. Kraus change the order?",
+   "options": [
+    "Until Friday morning",
+    "Until Thursday at 5 p.m.",
+    "For 30 days",
+    "Until March 30"
+   ],
+   "answer": 1,
+   "explain": "'You can change or cancel your order before Thursday at 5 p.m.'이라고 했으므로 'Until Thursday at 5 p.m.'이 정답입니다. 'For 30 days'는 반품 가능 기간이라서 변경 기한과 다릅니다."
+  }
+ ]
+}

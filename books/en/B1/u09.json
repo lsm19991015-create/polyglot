@@ -1,0 +1,164 @@
+{
+ "no": 9,
+ "title": "채용 공고 읽기",
+ "title_en": "Reading a Job Posting",
+ "goal": "관계사를 종합해 채용 공고의 자격 요건을 정확히 이해할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "관계사 종합 (who/which/that/whose/what 선택)",
+   "meaning": "선행사의 종류와 관계절 안에서의 역할(주어·목적어·소유)에 따라 알맞은 관계사를 고른다",
+   "explain": "관계사를 고를 때는 순서를 정해 두면 실수가 줄어듭니다. 먼저 선행사가 있는지 보세요. 선행사가 없고 ‘~하는 것’의 의미이면 what, 선행사가 있으면 그 종류(사람/사물)를 확인합니다. 다음으로 빈칸 뒤를 봅니다. 동사가 바로 오면 주격(who/which/that), 주어 + 동사가 오면 목적격(whom/which/that, 생략 가능), 명사가 오면 소유격 whose입니다: a candidate whose experience includes lab work. 채용 공고에는 ‘a team whose research…’, ‘applicants who hold…’, ‘what we value most is…’ 같은 문장이 자주 나옵니다. what은 선행사를 취하지 않는다는 점이 가장 큰 함정이라 ×an assistant what is careful 같은 오답을 걸러 내야 합니다. 한국 학습자는 whose 뒤에 관사를 붙이는 ×whose the experience나, 사람 선행사에 which를 쓰는 실수를 자주 합니다. 전치사가 앞에 오면 whom/which만 가능하다는 것도 함께 확인하세요.",
+   "examples": [
+    {"t": "We are seeking an assistant whose experience includes laboratory safety.", "p": "", "k": "저희는 실험실 안전 경력이 있는 보조 인력을 찾고 있습니다."},
+    {"t": "Applicants who hold a safety certification are preferred.", "p": "", "k": "안전 자격증을 보유한 지원자를 우대합니다."},
+    {"t": "What the position requires most is attention to detail.", "p": "", "k": "이 직무가 가장 요구하는 것은 세부 사항에 대한 주의력입니다."},
+    {"t": "Medisphere Labs, which develops diagnostic tests, is hiring a new assistant.", "p": "", "k": "진단 검사를 개발하는 메디스피어 랩스가 새 보조 인력을 채용합니다."}
+   ]
+  },
+  {
+   "pattern": "be required/preferred + 명사·to부정사 (자격 표현)",
+   "meaning": "‘~이 필수/우대이다’, ‘~해야 한다/하는 것이 우대된다’를 나타내는 채용 공고의 표현",
+   "explain": "채용 공고에서는 ‘A is required’(A가 필수), ‘A is preferred’(A 우대), ‘Applicants are required to + 동사원형’(~해야 한다), ‘Candidates are preferred to…’보다는 ‘Candidates who … are preferred’ 형태가 흔합니다. required와 preferred 다음에는 명사가 오는 주어(A degree is required) 또는 to부정사가 오는 구조(be required to submit)가 됩니다. required는 ‘필수’이고 preferred는 ‘있으면 좋은’이라는 점을 구별하면 Part 7에서 ‘반드시 필요한 조건이 무엇인가’를 묻는 문제를 풀 수 있습니다. Part 5의 함정은 ×are required submit(to 누락), ×are required submitting(동명사)과 요구 사항 뒤의 형태입니다. 또 형용사 required는 명사 앞에서도 쓰여 required documents(필수 서류)처럼 씁니다. 한국 학습자는 ×require to submit처럼 능동형을 쓰거나 prefer를 ×is preferring으로 쓰는 실수를 하니, 수동 ‘be required/preferred’가 한 덩어리임을 기억하세요.",
+   "examples": [
+    {"t": "A bachelor's degree in biology is required.", "p": "", "k": "생물학 학사 학위가 필수입니다."},
+    {"t": "Applicants are required to submit a resume and two references.", "p": "", "k": "지원자는 이력서와 추천인 두 명의 정보를 제출해야 합니다."},
+    {"t": "Experience with laboratory equipment is preferred but not required.", "p": "", "k": "실험 장비 경험은 우대하지만 필수는 아닙니다."},
+    {"t": "Candidates who speak a second language are preferred.", "p": "", "k": "제2외국어를 구사하는 지원자를 우대합니다."}
+   ]
+  }
+ ],
+ "vocab": [
+  {"w": "applicant", "r": "", "k": "(명) 지원자"},
+  {"w": "candidate", "r": "", "k": "(명) 후보자"},
+  {"w": "position", "r": "", "k": "(명) 직책, 일자리"},
+  {"w": "qualification", "r": "", "k": "(명) 자격, 자질"},
+  {"w": "requirement", "r": "", "k": "(명) 요건, 필요 조건"},
+  {"w": "degree", "r": "", "k": "(명) 학위"},
+  {"w": "resume", "r": "", "k": "(명) 이력서"},
+  {"w": "experience", "r": "", "k": "(명) 경력, 경험"},
+  {"w": "apply", "r": "", "k": "(동) 지원하다"},
+  {"w": "certification", "r": "", "k": "(명) 자격증, 인증"},
+  {"w": "preferred", "r": "", "k": "(형) 우대되는, 선호되는"},
+  {"w": "required", "r": "", "k": "(형) 필수의"},
+  {"w": "deadline", "r": "", "k": "(명) 마감 기한"},
+  {"w": "submit", "r": "", "k": "(동) 제출하다"},
+  {"w": "reference", "r": "", "k": "(명) 추천인, 추천서"},
+  {"w": "entry-level", "r": "", "k": "(형) 신입 수준의"},
+  {"w": "full-time", "r": "", "k": "(형) 정규직의, 전일제의"},
+  {"w": "benefits", "r": "", "k": "(명) 복리후생"},
+  {"w": "salary", "r": "", "k": "(명) 급여"},
+  {"w": "responsibilities", "r": "", "k": "(명) 직무, 책임"}
+ ],
+ "dialogue": {
+  "scene": "커리어 상담사 탄디웨 쿠말로(Thandiwe Khumalo)가 구직자 오스카 린드베리(Oscar Lindberg)와 함께 메디스피어 랩스(Medisphere Labs)의 채용 공고를 읽어 보는 자리",
+  "lines": [
+   {"s": "Thandiwe", "t": "Let's read the posting together, Oscar. This is an entry-level, full-time position at Medisphere Labs.", "p": "", "k": "오스카, 공고를 같이 읽어 봅시다. 메디스피어 랩스의 신입 수준 정규직 자리예요."},
+   {"s": "Oscar", "t": "The salary looks good. But what are the responsibilities of the job?", "p": "", "k": "급여가 괜찮아 보여요. 그런데 이 직무의 업무는 무엇인가요?"},
+   {"s": "Thandiwe", "t": "The assistant prepares samples and records results. What the lab values most is accuracy.", "p": "", "k": "보조 인력은 샘플을 준비하고 결과를 기록합니다. 실험실이 가장 중시하는 것은 정확성이에요."},
+   {"s": "Oscar", "t": "I have a degree in chemistry. Is that enough for the requirement?", "p": "", "k": "저는 화학 학위가 있어요. 그 정도면 요건에 충분한가요?"},
+   {"s": "Thandiwe", "t": "Yes. A degree in biology, chemistry, or a related field is required. Applicants who hold a safety certification are preferred.", "p": "", "k": "네. 생물학, 화학 또는 관련 분야 학위가 필수예요. 안전 자격증을 가진 지원자는 우대하고요."},
+   {"s": "Oscar", "t": "I don't have that certification yet. Can I still apply?", "p": "", "k": "저는 아직 그 자격증이 없어요. 그래도 지원할 수 있나요?"},
+   {"s": "Thandiwe", "t": "Of course. It is preferred, not required. Your experience in a university lab will count as a strong qualification.", "p": "", "k": "물론이죠. 우대일 뿐 필수는 아니에요. 대학 실험실 경력은 강한 자격으로 인정될 겁니다."},
+   {"s": "Oscar", "t": "What do I need to submit?", "p": "", "k": "무엇을 제출해야 하나요?"},
+   {"s": "Thandiwe", "t": "Applicants are required to submit a resume and two references. The deadline is June 30.", "p": "", "k": "지원자는 이력서와 추천인 두 명 정보를 제출해야 해요. 마감 기한은 6월 30일입니다."},
+   {"s": "Oscar", "t": "I'll update my resume tonight. Does the company offer good benefits?", "p": "", "k": "오늘 밤에 이력서를 수정할게요. 회사의 복리후생은 좋은가요?"},
+   {"s": "Thandiwe", "t": "Yes. The posting mentions health insurance and paid vacation, which are available from the first month.", "p": "", "k": "네. 공고에 건강보험과 유급 휴가가 나와 있고, 첫 달부터 적용됩니다."}
+  ]
+ },
+ "reading": {
+  "title": "채용 공고: 실험실 보조",
+  "text": "Medisphere Labs - Job Posting\nPosition: Laboratory Assistant (full-time, entry-level)\nMedisphere Labs, which develops diagnostic tests for hospitals across the region, is looking for a laboratory assistant who is detail-oriented and reliable. The successful candidate will work with a team of scientists whose research focuses on blood analysis.\nResponsibilities: The assistant will prepare samples, maintain equipment, and record results in the lab database. What we value most is accuracy and a commitment to safety.\nQualifications: A bachelor's degree in biology, chemistry, or a related field is required. Applicants are required to have strong communication skills and to be able to lift 10 kilograms. One year of laboratory experience is preferred but not required. Candidates who hold a safety certification are also preferred.\nBenefits: The salary is $38,000 to $44,000 per year, depending on experience. Benefits include health insurance, paid vacation, and training programs, all of which begin in the first month.\nHow to apply: Applicants should submit a resume, a cover letter, and the names of two references through our website. The deadline is June 30. Only candidates who are selected for an interview will be contacted. Medisphere Labs welcomes applicants from all backgrounds and does not require previous work in a hospital.",
+  "p": "",
+  "k": "메디스피어 랩스 - 채용 공고\n직책: 실험실 보조(정규직, 신입)\n지역 병원에 진단 검사를 개발해 공급하는 메디스피어 랩스는 꼼꼼하고 믿음직한 실험실 보조 인력을 찾고 있습니다. 채용된 분은 혈액 분석 연구를 하는 과학자 팀과 함께 일하게 됩니다.\n직무: 보조 인력은 샘플을 준비하고 장비를 관리하며 실험실 데이터베이스에 결과를 기록합니다. 저희가 가장 중시하는 것은 정확성과 안전에 대한 헌신입니다.\n자격 요건: 생물학, 화학 또는 관련 분야의 학사 학위가 필수입니다. 지원자는 우수한 의사소통 능력이 필요하며 10킬로그램을 들 수 있어야 합니다. 실험실 경력 1년은 우대하지만 필수는 아닙니다. 안전 자격증을 보유한 지원자도 우대합니다.\n복리후생: 급여는 경력에 따라 연 38,000달러에서 44,000달러입니다. 복리후생에는 건강보험, 유급 휴가, 교육 프로그램이 있으며 모두 첫 달부터 적용됩니다.\n지원 방법: 지원자는 웹사이트를 통해 이력서, 자기소개서, 추천인 두 명의 이름을 제출해 주세요. 마감은 6월 30일입니다. 면접에 선발된 후보자에게만 연락드립니다. 메디스피어 랩스는 모든 배경의 지원자를 환영하며 병원 근무 경력은 요구하지 않습니다."
+ },
+ "exercises": [
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe are looking for an assistant ------- experience includes laboratory safety.",
+   "options": ["who", "which", "whose", "what"],
+   "answer": 2,
+   "explain": "빈칸 뒤에 명사 experience가 오므로 소유격 whose가 맞습니다(assistant의 경력). who는 뒤에 동사가 와야 하고, which는 사물에 쓰며, what은 선행사를 취하지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- the position requires most is attention to detail.",
+   "options": ["That", "What", "Which", "Whose"],
+   "answer": 1,
+   "explain": "문장의 주어가 되는 명사절이며 requires의 목적어가 빠져 있고 선행사가 없으므로 ‘~하는 것’을 뜻하는 What이 맞습니다. That은 뒤에 완전한 절이 와야 해서 requires의 목적어가 없는 이 문장에는 맞지 않고, Which와 Whose는 선행사나 뒤 명사가 필요합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 공고문의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nQualifications\nA bachelor's degree is required. Candidates ------- hold a valid safety certification are preferred.",
+   "options": ["who", "whose", "what", "whom"],
+   "answer": 0,
+   "explain": "선행사 Candidates가 사람이고 뒤에 동사 hold가 바로 오므로 주격 who가 맞습니다. whose는 뒤에 명사가 와야 하고, what은 선행사를 취하지 않으며, whom은 목적격이라 뒤에 주어가 필요합니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe ------- for submitting applications is June 30.",
+   "options": ["entry", "benefit", "reference", "deadline"],
+   "answer": 3,
+   "explain": "‘지원서 제출 마감 기한’이라는 의미이므로 deadline이 맞습니다. entry는 ‘입장’, benefit은 ‘혜택’, reference는 ‘추천인’이라서 for submitting applications와 어울리지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 흰 가운을 입은 한 사람이 실험대에서 시험관을 살펴보고 있다.",
+   "script": [
+    {"t": "(A) A person in a white coat is examining a sample."},
+    {"t": "(B) Some people are interviewing at a desk."},
+    {"t": "(C) A technician is mopping the floor."},
+    {"t": "(D) Boxes are being loaded onto a truck."}
+   ],
+   "options": ["(A)", "(B)", "(C)", "(D)"],
+   "answer": 0,
+   "explain": "흰 가운을 입은 사람이 시험관을 살피는 장면이므로 ‘A person in a white coat is examining a sample.’이 맞습니다. 면접 장면이나 바닥 청소, 트럭에 상자를 싣는 모습은 사진에 없습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [{"s": "Woman", "t": "Which position are you applying for?"}],
+   "options": ["Yes, I submitted my resume.", "By the end of the month.", "At the front desk.", "The laboratory assistant position."],
+   "answer": 3,
+   "explain": "‘어느 직책에 지원하나요?’라는 질문에는 직책명으로 답한 ‘The laboratory assistant position.’이 맞습니다. ‘Yes, I submitted my resume.’는 Which 의문문에 Yes로 답해 어긋나고, ‘By the end of the month.’는 When 질문에, ‘At the front desk.’는 Where 질문에 어울립니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat is the woman concerned about?",
+   "script": [
+    {"s": "Man", "t": "The posting says a degree in biology is required."},
+    {"s": "Woman", "t": "I have a degree in chemistry. Is that acceptable?"},
+    {"s": "Man", "t": "Candidates whose degrees are in related fields can still apply, but laboratory experience is preferred."},
+    {"s": "Woman", "t": "Good. I worked in a university lab for two years, so I'll send my resume today."}
+   ],
+   "k": "남자: 공고에는 생물학 학위가 필수라고 되어 있어요.\n여자: 저는 화학 학위가 있어요. 그래도 괜찮을까요?\n남자: 관련 분야 학위를 가진 지원자도 지원할 수 있지만 실험실 경력은 우대합니다.\n여자: 다행이네요. 대학 실험실에서 2년간 일했으니 오늘 이력서를 보낼게요.",
+   "options": ["The salary", "Her degree", "The deadline", "The work schedule"],
+   "answer": 1,
+   "explain": "여자가 ‘I have a degree in chemistry. Is that acceptable?’라고 물었으므로 학위가 걱정입니다. 급여·마감·근무 일정에 대한 이야기는 나오지 않으며, 이력서를 보내겠다는 말은 걱정이 아니라 후속 계획입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat should job seekers bring to the career fair?",
+   "script": [
+    {"s": "Speaker", "t": "Welcome to the Riverside Career Fair. More than thirty companies that are hiring this season are here today. Job seekers who bring a printed resume will be interviewed first, so please have your copies ready. Several entry-level positions are available, most of which are full-time. The information desk is near the main entrance."}
+   ],
+   "k": "리버사이드 취업 박람회에 오신 것을 환영합니다. 이번 시즌에 채용 중인 서른 곳이 넘는 회사가 오늘 참가했습니다. 출력한 이력서를 가져온 구직자가 먼저 면접을 보게 되니 사본을 준비해 주세요. 신입 수준의 자리가 여럿 있으며 대부분 정규직입니다. 안내 데스크는 중앙 출입구 근처에 있습니다.",
+   "options": ["A signed contract", "A letter of recommendation", "A printed resume", "A photo ID"],
+   "answer": 2,
+   "explain": "‘Job seekers who bring a printed resume will be interviewed first’라고 했으므로 출력한 이력서가 정답입니다. 계약서, 추천서, 신분증은 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is required of all applicants?",
+   "options": ["A degree in a science-related field", "A safety certification", "One year of laboratory experience", "Previous work in a hospital"],
+   "answer": 0,
+   "explain": "‘A bachelor's degree in biology, chemistry, or a related field is required.’이므로 과학 관련 분야 학위가 필수입니다. 안전 자격증과 1년의 실험실 경력은 ‘preferred’(우대)일 뿐이며, 병원 근무 경력은 요구하지 않는다고 했습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow should applicants apply for the position?",
+   "options": ["By visiting the laboratory", "Through the company's website", "By calling Medisphere Labs", "At a career fair"],
+   "answer": 1,
+   "explain": "‘Applicants should submit a resume, a cover letter, and the names of two references through our website.’라고 했으므로 회사 웹사이트를 통해 지원합니다. 실험실 방문, 전화, 취업 박람회는 지원 방법으로 언급되지 않았습니다."
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "no": 4,
+ "title": "의자가 몇 개 필요해요?",
+ "title_en": "How Many Chairs Do We Need?",
+ "goal": "교육실 준비에 필요한 물건의 수량을 묻고 말할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "a/an + 단수 명사, 명사 + -s/-es (단수·복수)",
+   "meaning": "하나의 ~ (a/an), 둘 이상의 ~ (-s/-es)",
+   "explain": "셀 수 있는 명사가 하나일 때는 앞에 a나 an을 붙이고, 둘 이상이면 명사 끝에 -s나 -es를 붙입니다. 자음 소리로 시작하는 단어 앞에는 a(a desk), 모음 소리로 시작하는 단어 앞에는 an(an envelope, an extra chair)을 씁니다. 복수형은 대부분 -s(tables, chairs)이고, s/x/ch/sh로 끝나면 -es(boxes, benches)를 붙입니다. 관사 a/an은 복수 명사 앞에 쓰지 않습니다. TOEIC Part 5에서는 빈칸 앞뒤의 수량 표현을 보고 단수·복수 형태를 고르는 문제가 자주 나옵니다: three ------- → boxes, ×three box. 한국어에는 복수 표시가 없어서 ×two chair, ×a chairs 같은 실수가 흔하니 숫자와 명사의 형태를 꼭 맞추세요.",
+   "examples": [
+    {
+     "t": "We need an extra chair for the new participant.",
+     "p": "",
+     "k": "새 참가자를 위해 여분의 의자가 하나 필요합니다."
+    },
+    {
+     "t": "There is a projector in the training room.",
+     "p": "",
+     "k": "교육실에 프로젝터가 한 대 있습니다."
+    },
+    {
+     "t": "Please bring two boxes of handouts.",
+     "p": "",
+     "k": "유인물 두 상자를 가져와 주세요."
+    },
+    {
+     "t": "There are six laptops and three tables.",
+     "p": "",
+     "k": "노트북 여섯 대와 테이블 세 개가 있습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "some/any (긍정문·부정문·의문문)",
+   "meaning": "약간의, 몇몇의 / (부정문·의문문에서) 조금도, 아무",
+   "explain": "some과 any는 정확한 수나 양을 말하지 않고 '약간, 몇 개'라고 할 때 씁니다. 긍정문에서는 some을 씁니다: There are some markers. 부정문과 의문문에서는 보통 any를 씁니다: There aren't any markers. / Are there any markers? 셀 수 있는 복수 명사와 셀 수 없는 명사(water, paper) 앞에 모두 쓸 수 있지만, 단수 명사(×some chair) 앞에는 쓰지 않습니다. 다만 Would you like some coffee?처럼 권유하거나 부탁하는 의문문에서는 some을 씁니다. TOEIC Part 5에서는 부정문 빈칸에 ×some을 넣게 하는 함정이 자주 나옵니다. 한국어 '조금도 없다'는 ×There aren't some이 아니라 There aren't any입니다.",
+   "examples": [
+    {
+     "t": "There are some markers on the table.",
+     "p": "",
+     "k": "테이블 위에 마커가 몇 개 있습니다."
+    },
+    {
+     "t": "There aren't any extra chairs.",
+     "p": "",
+     "k": "여분의 의자가 하나도 없습니다."
+    },
+    {
+     "t": "Are there any cables in the cabinet?",
+     "p": "",
+     "k": "캐비닛에 케이블이 있나요?"
+    },
+    {
+     "t": "Please bring some water for the participants.",
+     "p": "",
+     "k": "참가자들을 위해 물을 좀 가져와 주세요."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "projector",
+   "r": "",
+   "k": "(명) 프로젝터"
+  },
+  {
+   "w": "whiteboard",
+   "r": "",
+   "k": "(명) 화이트보드"
+  },
+  {
+   "w": "marker",
+   "r": "",
+   "k": "(명) 마커, 사인펜"
+  },
+  {
+   "w": "table",
+   "r": "",
+   "k": "(명) 테이블, 탁자"
+  },
+  {
+   "w": "laptop",
+   "r": "",
+   "k": "(명) 노트북 컴퓨터"
+  },
+  {
+   "w": "cable",
+   "r": "",
+   "k": "(명) 케이블"
+  },
+  {
+   "w": "power strip",
+   "r": "",
+   "k": "(명) 멀티탭"
+  },
+  {
+   "w": "storage room",
+   "r": "",
+   "k": "(명) 창고"
+  },
+  {
+   "w": "handout",
+   "r": "",
+   "k": "(명) 유인물"
+  },
+  {
+   "w": "extra",
+   "r": "",
+   "k": "(형) 여분의, 추가의"
+  },
+  {
+   "w": "enough",
+   "r": "",
+   "k": "(형) 충분한"
+  },
+  {
+   "w": "set up",
+   "r": "",
+   "k": "(동) 설치하다, 준비하다"
+  },
+  {
+   "w": "training room",
+   "r": "",
+   "k": "(명) 교육실"
+  },
+  {
+   "w": "participant",
+   "r": "",
+   "k": "(명) 참가자"
+  },
+  {
+   "w": "check",
+   "r": "",
+   "k": "(동) 확인하다, 점검하다"
+  },
+  {
+   "w": "inventory",
+   "r": "",
+   "k": "(명) 재고 목록, 물품 목록"
+  },
+  {
+   "w": "missing",
+   "r": "",
+   "k": "(형) 없어진, 부족한"
+  },
+  {
+   "w": "order",
+   "r": "",
+   "k": "(동) 주문하다"
+  },
+  {
+   "w": "how many",
+   "r": "",
+   "k": "(표현) 몇 개의"
+  },
+  {
+   "w": "a few",
+   "r": "",
+   "k": "(표현) 몇 개의, 조금의"
+  }
+ ],
+ "dialogue": {
+  "scene": "행사 담당자 사토 하나(Hana Sato)와 시설 관리 직원 루이스 모레노(Luis Moreno)가 파인크레스트 은행(Pinecrest Bank)의 교육실을 준비하고 있습니다.",
+  "lines": [
+   {
+    "s": "Hana",
+    "t": "Luis, the next training is on April 10. How many chairs are here?",
+    "p": "",
+    "k": "루이스, 다음 교육이 4월 10일이에요. 여기 의자가 몇 개 있나요?"
+   },
+   {
+    "s": "Luis",
+    "t": "There are twelve chairs and three tables.",
+    "p": "",
+    "k": "의자 열두 개와 테이블 세 개가 있습니다."
+   },
+   {
+    "s": "Hana",
+    "t": "We have twenty participants, so there are not enough chairs. We need eight more.",
+    "p": "",
+    "k": "참가자가 스무 명이라 의자가 부족해요. 여덟 개가 더 필요해요."
+   },
+   {
+    "s": "Luis",
+    "t": "Are there any extra chairs in the storage room?",
+    "p": "",
+    "k": "창고에 여분의 의자가 있나요?"
+   },
+   {
+    "s": "Hana",
+    "t": "Yes, there are some. Please bring them here. Also, is there a projector?",
+    "p": "",
+    "k": "네, 몇 개 있어요. 여기로 가져다주세요. 그리고 프로젝터는 있나요?"
+   },
+   {
+    "s": "Luis",
+    "t": "Yes, there is a projector, but there aren't any cables.",
+    "p": "",
+    "k": "네, 프로젝터는 있는데 케이블이 하나도 없네요."
+   },
+   {
+    "s": "Hana",
+    "t": "Is there a cable in the cabinet?",
+    "p": "",
+    "k": "캐비닛에 케이블이 있나요?"
+   },
+   {
+    "s": "Luis",
+    "t": "Let me check. Yes, there is one cable here. There is also a power strip.",
+    "p": "",
+    "k": "확인해 볼게요. 네, 여기 케이블이 하나 있어요. 멀티탭도 하나 있습니다."
+   },
+   {
+    "s": "Hana",
+    "t": "Great. Are there any markers for the whiteboard?",
+    "p": "",
+    "k": "좋아요. 화이트보드용 마커는 있나요?"
+   },
+   {
+    "s": "Luis",
+    "t": "No, there aren't any markers. I have a few in my office.",
+    "p": "",
+    "k": "아니요, 마커는 하나도 없어요. 제 사무실에 몇 개 있어요."
+   },
+   {
+    "s": "Hana",
+    "t": "Perfect. Thank you for your help.",
+    "p": "",
+    "k": "완벽해요. 도와주셔서 고맙습니다."
+   }
+  ]
+ },
+ "reading": {
+  "title": "목록: 교육실 비품 점검표",
+  "text": "Pinecrest Bank – Training Room 3 Inventory List\nChecked by: Luis Moreno | Date: April 8\n\nItem – Number – Notes\nTables – 3 – Good\nChairs – 12 – We need 8 more chairs.\nLaptops – 6 – Two laptops are old.\nProjector – 1 – Good\nCables – 1 – Please order two more cables.\nWhiteboard markers – 0 – There aren't any markers. Please order a box.\nHandouts – 25 – Good\n\nMessage: The next training starts on April 10 with twenty participants. There are some missing items, so please send them to Training Room 3 by April 9. Thank you for your help.",
+  "p": "",
+  "k": "Pinecrest Bank – 3번 교육실 비품 목록\n점검자: 루이스 모레노 | 날짜: 4월 8일\n\n품목 – 수량 – 비고\n테이블 – 3 – 양호\n의자 – 12 – 의자 8개가 더 필요합니다.\n노트북 – 6 – 두 대는 오래되었습니다.\n프로젝터 – 1 – 양호\n케이블 – 1 – 케이블 2개를 더 주문해 주세요.\n화이트보드 마커 – 0 – 마커가 하나도 없습니다. 한 상자를 주문해 주세요.\n유인물 – 25 – 양호\n\n전달 사항: 다음 교육은 4월 10일에 참가자 20명으로 시작됩니다. 부족한 품목이 있으니 4월 9일까지 3번 교육실로 보내 주세요. 도와주셔서 감사합니다."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 교육실에 의자 여러 개와 테이블 하나가 있고, 화이트보드가 벽에 걸려 있다. 노트북은 없다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 1,
+   "explain": "사진에는 의자 여러 개가 있으므로 (B) 'There are some chairs in the room.'이 정답입니다. (A)는 의자가 하나도 없다고 해서 반대이고, (D)는 사진에 없는 노트북을 말합니다.",
+   "script": [
+    {
+     "t": "(A) There are no chairs in the room."
+    },
+    {
+     "t": "(B) There are some chairs in the room."
+    },
+    {
+     "t": "(C) The whiteboard is on the floor."
+    },
+    {
+     "t": "(D) There are some laptops on the chairs."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "Yes, it is.",
+    "I need a chair.",
+    "No, there aren't any.",
+    "Yes, I am."
+   ],
+   "answer": 2,
+   "explain": "'Are there any markers ~?'에는 'No, there aren't any.'가 자연스러운 응답입니다. 'Yes, it is.'와 'Yes, I am.'은 there are 질문에 맞지 않는 be동사 대답이고, 'I need a chair.'는 마커와 상관없는 말입니다.",
+   "script": [
+    {
+     "t": "Are there any markers in the cabinet?"
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe need ------- extra chair for the new employee.",
+   "options": [
+    "an",
+    "a",
+    "some",
+    "two"
+   ],
+   "answer": 0,
+   "explain": "extra는 모음 소리로 시작하고 chair가 단수이므로 an이 알맞습니다. a는 자음 소리 앞에 쓰고, some과 two는 복수 명사와 함께 써야 하므로 단수 chair와 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThere are three ------- in the storage room.",
+   "options": [
+    "box",
+    "boxs",
+    "boxing",
+    "boxes"
+   ],
+   "answer": 3,
+   "explain": "three 뒤에는 복수 명사가 와야 하고, x로 끝나는 box의 복수형은 -es를 붙인 boxes입니다. 'boxs'는 잘못된 철자이고, box는 단수, boxing은 '권투'라는 다른 단어입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThere aren't ------- markers in the cabinet.",
+   "options": [
+    "some",
+    "any",
+    "a",
+    "an"
+   ],
+   "answer": 1,
+   "explain": "부정문에서는 '하나도 없다'는 뜻으로 any를 씁니다. some은 긍정문에 쓰는 말이고, a와 an은 단수 명사 앞에만 쓸 수 있어 복수 markers와 맞지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease ------- up the projector before the training starts.",
+   "options": [
+    "take",
+    "get",
+    "set",
+    "make"
+   ],
+   "answer": 2,
+   "explain": "'set up'은 '설치하다, 준비하다'라는 뜻으로 projector와 잘 어울립니다. 'get up'은 '일어나다', 'take up'과 'make up'은 projector를 대상으로 하는 의미가 되지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow many more chairs are needed?",
+   "options": [
+    "Five",
+    "Ten",
+    "Fifteen",
+    "Twenty"
+   ],
+   "answer": 0,
+   "explain": "여자는 의자가 열 개이고 참가자가 열다섯 명이라고 했으므로 15 − 10 = 5, 즉 다섯 개가 더 필요합니다. Ten은 현재 의자 수, Fifteen은 참가자 수라서 추가로 필요한 수가 아닙니다.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Is the training room ready?"
+    },
+    {
+     "s": "Woman",
+     "t": "Almost. There are enough tables, but there aren't enough chairs."
+    },
+    {
+     "s": "Man",
+     "t": "How many chairs are there?"
+    },
+    {
+     "s": "Woman",
+     "t": "There are ten. We have fifteen participants today."
+    },
+    {
+     "s": "Man",
+     "t": "I have five extra chairs in the storage room."
+    }
+   ],
+   "k": "남자: 교육실 준비는 다 됐나요?\n여자: 거의요. 테이블은 충분한데 의자가 부족해요.\n남자: 의자가 몇 개 있나요?\n여자: 열 개요. 오늘 참가자가 열다섯 명이거든요.\n남자: 창고에 여분의 의자가 다섯 개 있어요."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease bring ------- water for the participants.",
+   "options": [
+    "a",
+    "an",
+    "two",
+    "some"
+   ],
+   "answer": 3,
+   "explain": "water는 셀 수 없는 명사이므로 some이 알맞습니다. a/an은 셀 수 있는 단수 명사 앞에, two는 셀 수 있는 복수 명사 앞에 쓰므로 water와 맞지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat does Training Room 3 not have at all?",
+   "options": [
+    "Tables",
+    "Handouts",
+    "Markers",
+    "A projector"
+   ],
+   "answer": 2,
+   "explain": "목록에서 'Whiteboard markers – 0 – There aren't any markers.'라고 했으므로 마커는 하나도 없습니다. 테이블, 유인물, 프로젝터는 모두 수량이 있고 'Good'이라고 표시되어 있습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nHow many more chairs does the room need?",
+   "options": [
+    "Four",
+    "Eight",
+    "Twelve",
+    "Twenty"
+   ],
+   "answer": 1,
+   "explain": "의자 항목의 비고에 'We need 8 more chairs.'라고 쓰여 있으므로 8개입니다. Twelve는 현재 의자 수, Twenty는 참가자 수로 더 필요한 수가 아닙니다."
+  }
+ ]
+}

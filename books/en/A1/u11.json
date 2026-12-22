@@ -1,0 +1,402 @@
+{
+ "no": 11,
+ "title": "점심 뭐 먹을까요?",
+ "title_en": "What Should We Have for Lunch?",
+ "goal": "동료에게 점심 메뉴와 장소를 제안하고 음식·음료의 양을 말할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "Let's + 동사원형 (~하자, 제안)",
+   "meaning": "~합시다, ~하자",
+   "explain": "Let's는 Let us의 줄임말로, 함께 하자고 제안할 때 씁니다. 뒤에는 항상 동사원형이 옵니다: Let's go. Let's have lunch. 부정 제안은 Let's not + 동사원형(Let's not wait.)으로 말합니다. 제안에 대한 대답은 Good idea. / Sure. / OK, let's do that. 등이 자연스럽습니다. TOEIC Part 5에서는 Let's 뒤에 동사원형이 아닌 -s형, -ed형, -ing형을 넣은 선택지가 오답으로 나오고, Part 2에서는 제안 문장에 알맞은 승낙·거절 응답을 고르는 문제가 자주 나옵니다. ×Let's goes, ×Let's meeting, ×Lets go(아포스트로피 빠짐)는 모두 틀린 표현입니다. 한국어의 '~합시다'는 동사 어미만 바꾸지만 영어는 Let's 뒤에서 동사 자체는 변하지 않는다는 점을 기억하세요.",
+   "examples": [
+    {
+     "t": "Let's have lunch at noon.",
+     "p": "",
+     "k": "정오에 점심을 먹읍시다."
+    },
+    {
+     "t": "Let's go to the food court.",
+     "p": "",
+     "k": "푸드코트에 갑시다."
+    },
+    {
+     "t": "Let's order two sandwiches.",
+     "p": "",
+     "k": "샌드위치 두 개를 주문합시다."
+    },
+    {
+     "t": "Let's not wait for the others.",
+     "p": "",
+     "k": "다른 사람들을 기다리지 맙시다."
+    }
+   ]
+  },
+  {
+   "pattern": "셀 수 없는 명사와 단위 a cup of/a glass of (물질명사)",
+   "meaning": "한 잔의, 한 그릇의, 한 조각의",
+   "explain": "water, coffee, juice, rice, soup처럼 형태가 일정하지 않은 음식·음료는 셀 수 없는 명사라서 a/an을 붙이거나 -s를 붙여 복수로 만들지 않습니다. 양을 말할 때는 단위를 붙여 a cup of coffee(커피 한 잔), a glass of water(물 한 잔), a bowl of soup(수프 한 그릇), a slice of cake(케이크 한 조각)처럼 표현합니다. 둘 이상이면 단위를 복수로 바꿉니다: two cups of coffee, three bowls of rice. 즉 -s는 단위에 붙고 물질명사에는 붙지 않습니다. TOEIC Part 5에서는 two ------- of coffee에서 cup과 cups 중 알맞은 형태를 고르거나, 알맞은 단위(cup, glass, bowl, slice)를 고르는 문제가 나옵니다. ×a water, ×two cup of coffee, ×a cup of coffees는 흔한 오류입니다.",
+   "examples": [
+    {
+     "t": "I want a cup of coffee.",
+     "p": "",
+     "k": "저는 커피 한 잔을 원합니다."
+    },
+    {
+     "t": "She drinks a glass of water after lunch.",
+     "p": "",
+     "k": "그분은 점심 후에 물을 한 잔 마십니다."
+    },
+    {
+     "t": "We need two bowls of soup.",
+     "p": "",
+     "k": "우리는 수프 두 그릇이 필요합니다."
+    },
+    {
+     "t": "He eats a slice of cake at four o'clock.",
+     "p": "",
+     "k": "그는 4시에 케이크 한 조각을 먹습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "lunch",
+   "r": "",
+   "k": "(명) 점심(식사)"
+  },
+  {
+   "w": "menu",
+   "r": "",
+   "k": "(명) 메뉴, 차림표"
+  },
+  {
+   "w": "sandwich",
+   "r": "",
+   "k": "(명) 샌드위치"
+  },
+  {
+   "w": "salad",
+   "r": "",
+   "k": "(명) 샐러드"
+  },
+  {
+   "w": "soup",
+   "r": "",
+   "k": "(명) 수프"
+  },
+  {
+   "w": "coffee",
+   "r": "",
+   "k": "(명) 커피"
+  },
+  {
+   "w": "tea",
+   "r": "",
+   "k": "(명) 차"
+  },
+  {
+   "w": "juice",
+   "r": "",
+   "k": "(명) 주스"
+  },
+  {
+   "w": "noodles",
+   "r": "",
+   "k": "(명) 국수, 면"
+  },
+  {
+   "w": "dessert",
+   "r": "",
+   "k": "(명) 후식"
+  },
+  {
+   "w": "hungry",
+   "r": "",
+   "k": "(형) 배고픈"
+  },
+  {
+   "w": "delicious",
+   "r": "",
+   "k": "(형) 맛있는"
+  },
+  {
+   "w": "price",
+   "r": "",
+   "k": "(명) 가격"
+  },
+  {
+   "w": "special",
+   "r": "",
+   "k": "(명) 오늘의 특별 메뉴"
+  },
+  {
+   "w": "takeout",
+   "r": "",
+   "k": "(명) 포장 음식"
+  },
+  {
+   "w": "food court",
+   "r": "",
+   "k": "(명) 푸드코트"
+  },
+  {
+   "w": "a cup of",
+   "r": "",
+   "k": "(표현) 한 잔의"
+  },
+  {
+   "w": "a glass of",
+   "r": "",
+   "k": "(표현) 한 잔의(유리잔)"
+  },
+  {
+   "w": "a bowl of",
+   "r": "",
+   "k": "(표현) 한 그릇의"
+  },
+  {
+   "w": "a slice of",
+   "r": "",
+   "k": "(표현) 한 조각의"
+  }
+ ],
+ "dialogue": {
+  "scene": "같은 회사 동료인 나디아 하다드(Nadia Haddad)와 피터 노바크(Peter Novak)가 사무실 근처 푸드코트에서 점심 장소를 정하고 있습니다.",
+  "lines": [
+   {
+    "s": "Nadia",
+    "t": "I'm hungry, Peter. Let's have lunch now.",
+    "p": "",
+    "k": "배고파요, 피터. 지금 점심 먹읍시다."
+   },
+   {
+    "s": "Peter",
+    "t": "Good idea. Let's go to the food court.",
+    "p": "",
+    "k": "좋은 생각이에요. 푸드코트로 가요."
+   },
+   {
+    "s": "Nadia",
+    "t": "OK. What do you want to eat?",
+    "p": "",
+    "k": "좋아요. 뭐 먹고 싶어요?"
+   },
+   {
+    "s": "Peter",
+    "t": "Let's try the noodle shop. The noodles are delicious, and the price is low.",
+    "p": "",
+    "k": "국숫집에 가 봐요. 국수가 맛있고 가격도 싸요."
+   },
+   {
+    "s": "Nadia",
+    "t": "I want a sandwich. The café has a special today: a sandwich and a bowl of soup.",
+    "p": "",
+    "k": "저는 샌드위치를 먹고 싶어요. 카페에 오늘의 특별 메뉴가 있어요. 샌드위치와 수프 한 그릇이에요."
+   },
+   {
+    "s": "Peter",
+    "t": "That sounds good. Let's go to the café, then.",
+    "p": "",
+    "k": "좋네요. 그럼 카페로 가요."
+   },
+   {
+    "s": "Nadia",
+    "t": "Do you want a cup of coffee or a glass of juice?",
+    "p": "",
+    "k": "커피 한 잔 드실래요, 주스 한 잔 드실래요?"
+   },
+   {
+    "s": "Peter",
+    "t": "A glass of juice, please. I don't drink coffee after noon.",
+    "p": "",
+    "k": "주스 한 잔이요. 저는 정오 이후엔 커피를 안 마셔요."
+   },
+   {
+    "s": "Nadia",
+    "t": "OK. Let's not forget dessert. Let's get a slice of cake, too.",
+    "p": "",
+    "k": "좋아요. 후식도 잊지 맙시다. 케이크도 한 조각 사요."
+   },
+   {
+    "s": "Peter",
+    "t": "Let's share it. Takeout is also fine if the café is full.",
+    "p": "",
+    "k": "나눠 먹어요. 카페가 꽉 차면 포장해도 괜찮아요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "메뉴: 메이플 코너 카페 점심",
+  "text": "Maple Corner Café – Lunch Menu\nOpen Monday to Friday, 11 a.m. to 2 p.m.\n\nChicken sandwich – $7\nGarden salad – $6\nNoodles with vegetables – $8\nA bowl of tomato soup – $4\nA cup of coffee – $2\nA glass of orange juice – $3\nWater – free\nDessert: a slice of cake – $4\n\nToday's special: a sandwich and a bowl of soup for only $9!\n\nTakeout is available. Please order at the counter and we will pack your lunch in a bag. Tea is free with every special on Friday. Let's meet at Maple Corner for a delicious lunch!",
+  "p": "",
+  "k": "메이플 코너 카페 – 점심 메뉴\n영업시간: 월~금, 오전 11시~오후 2시\n\n치킨 샌드위치 – 7달러\n가든 샐러드 – 6달러\n야채 국수 – 8달러\n토마토 수프 한 그릇 – 4달러\n커피 한 잔 – 2달러\n오렌지 주스 한 잔 – 3달러\n물 – 무료\n후식: 케이크 한 조각 – 4달러\n\n오늘의 특별 메뉴: 샌드위치와 수프 한 그릇이 단 9달러!\n\n포장 가능합니다. 카운터에서 주문하시면 점심을 봉투에 담아 드립니다. 금요일에는 특별 메뉴를 주문하시면 차가 무료입니다. 메이플 코너에서 맛있는 점심 함께해요!"
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 푸드코트의 한 테이블에서 두 사람이 샌드위치를 먹고 있고, 테이블 위에는 커피 두 잔이 놓여 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 1,
+   "explain": "두 사람이 샌드위치를 먹고 있으므로 'They are eating sandwiches.'가 정답입니다. 'The people are cooking lunch.'는 요리하는 모습이 아니라서 틀리고, 'The table is empty.'는 테이블 위에 음식과 커피가 있어 틀립니다.",
+   "script": [
+    {
+     "t": "(A) The people are cooking lunch."
+    },
+    {
+     "t": "(B) They are eating sandwiches."
+    },
+    {
+     "t": "(C) The coffee is on the floor."
+    },
+    {
+     "t": "(D) The table is empty."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "It costs five dollars.",
+    "Yes, I have lunch every day.",
+    "He is at lunch now.",
+    "Sure, that sounds good."
+   ],
+   "answer": 3,
+   "explain": "함께 점심을 먹자는 제안이므로 승낙하는 'Sure, that sounds good.'이 자연스러운 응답입니다. 'Yes, I have lunch every day.'는 제안이 아니라 습관을 묻는 질문에 맞는 대답이라 어울리지 않습니다.",
+   "script": [
+    {
+     "t": "Let's have lunch together at noon."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman want for lunch?",
+   "options": [
+    "Soup and tea",
+    "A sandwich and juice",
+    "Noodles and water",
+    "A salad and coffee"
+   ],
+   "answer": 0,
+   "explain": "여자는 'I want a bowl of soup and a cup of tea.'라고 했으므로 'Soup and tea'가 정답입니다. 'A sandwich and juice'는 남자가 고른 메뉴라서 함정입니다.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "I'm hungry. Let's go to the food court."
+    },
+    {
+     "s": "Woman",
+     "t": "OK. What do you want for lunch?"
+    },
+    {
+     "s": "Man",
+     "t": "A sandwich and a glass of juice. How about you?"
+    },
+    {
+     "s": "Woman",
+     "t": "I want a bowl of soup and a cup of tea."
+    }
+   ],
+   "k": "남자: 배고파요. 푸드코트에 가요.\n여자: 좋아요. 점심으로 뭐 드시고 싶어요?\n남자: 샌드위치와 주스 한 잔이요. 당신은요?\n여자: 저는 수프 한 그릇과 차 한 잔을 먹고 싶어요."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nHow much is today's lunch special?",
+   "options": [
+    "$2",
+    "$4",
+    "$9",
+    "$7"
+   ],
+   "answer": 2,
+   "explain": "화자가 'The price is nine dollars.'라고 했으므로 '$9'가 정답입니다. '$2'는 커피 한 잔의 가격이라서 숫자를 혼동하기 쉬운 오답입니다.",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good morning, everyone. This is Julia from Maple Corner Café. Today's lunch special is a sandwich and a bowl of soup. The price is nine dollars. A cup of coffee is two dollars. Takeout is also available at the counter. Let's meet for lunch at noon!"
+    }
+   ],
+   "k": "안녕하세요, 여러분. 메이플 코너 카페의 줄리아입니다. 오늘의 점심 특별 메뉴는 샌드위치와 수프 한 그릇입니다. 가격은 9달러입니다. 커피 한 잔은 2달러입니다. 포장도 카운터에서 가능합니다. 정오에 점심 먹으러 오세요!"
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- meet in the lobby at noon.",
+   "options": [
+    "Let",
+    "Lets",
+    "Let's",
+    "To let"
+   ],
+   "answer": 2,
+   "explain": "'함께 ~하자'는 제안은 Let's + 동사원형이므로 Let's meet가 알맞습니다. Let은 'Let us meet'처럼 뒤에 목적어가 있어야 하고, Lets는 아포스트로피가 빠진 형태(주어가 필요한 3인칭 단수 동사)라서 틀립니다. To let도 이 문장의 동사 자리에 올 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nLet's ------- the menu before we order.",
+   "options": [
+    "check",
+    "checks",
+    "checked",
+    "checking"
+   ],
+   "answer": 0,
+   "explain": "Let's 뒤에는 항상 동사원형이 오므로 check가 정답입니다. checks와 checked, checking은 동사의 형태가 바뀐 것이라 Let's 뒤에 쓸 수 없습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Lee drinks a ------- of orange juice every morning.",
+   "options": [
+    "piece",
+    "glass",
+    "slice",
+    "bowl"
+   ],
+   "answer": 1,
+   "explain": "주스는 액체라서 잔 단위인 glass를 써서 a glass of orange juice라고 합니다. piece와 slice는 케이크나 빵 같은 고체에, bowl은 수프나 밥에 쓰는 단위라서 어울리지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe soup at this café is hot and -------.",
+   "options": [
+    "hungry",
+    "price",
+    "menu",
+    "delicious"
+   ],
+   "answer": 3,
+   "explain": "수프의 맛을 설명하는 형용사가 필요하므로 '맛있는'이라는 뜻의 delicious가 정답입니다. hungry는 사람이 배고플 때 쓰는 말이라 음식을 설명할 수 없고, price와 menu는 명사입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nHow much is a cup of coffee at Maple Corner Café?",
+   "options": [
+    "$2",
+    "$3",
+    "$4",
+    "$9"
+   ],
+   "answer": 0,
+   "explain": "메뉴에 'A cup of coffee – $2'라고 되어 있으므로 $2가 정답입니다. $3은 오렌지 주스, $4는 수프와 케이크, $9는 특별 메뉴의 가격입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat is included in today's special?",
+   "options": [
+    "A salad and a coffee",
+    "A cake and juice",
+    "A sandwich and a bowl of soup",
+    "Noodles and water"
+   ],
+   "answer": 2,
+   "explain": "'Today's special: a sandwich and a bowl of soup for only $9!'라고 쓰여 있으므로 'A sandwich and a bowl of soup'이 정답입니다. 케이크는 따로 파는 후식이고, 금요일에 특별 메뉴와 함께 무료인 것은 차입니다."
+  }
+ ]
+}

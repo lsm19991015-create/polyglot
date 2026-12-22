@@ -1,0 +1,388 @@
+{
+ "no": 12,
+ "title": "과거와 현재완료",
+ "title_en": "My Work History",
+ "goal": "과거시제와 현재완료를 구별해 경력을 설명할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "과거시제 + 과거 시점 표현 (ago, last, in 2023)",
+   "meaning": "과거의 한 시점을 나타내는 표현이 있으면 과거시제를 쓴다",
+   "explain": "과거시제는 이미 끝난 일을 말하며 동사에 -ed를 붙이거나 불규칙 과거형(go-went, hold-held, buy-bought)을 쓴다. 과거시제의 단서는 yesterday, last week, three years ago, in 2023, when I was a student처럼 과거의 특정 시점을 가리키는 표현이다. Part 5에서는 이런 표현이 보이면 현재완료를 고르는 함정에 빠지지 말고 ×has joined three years ago가 아니라 joined three years ago를 고른다. ago는 현재를 기준으로 '~ 전에'를 뜻하고 반드시 과거시제와 함께 쓰이며, last는 last month처럼 앞에 전치사 없이 쓴다(×in last month). 한국어에서는 '3년 전에 입사했다'와 '3년 동안 일해 왔다'가 둘 다 자연스러워서 시제를 혼동하기 쉬우니 시점 표현이 있는지를 먼저 확인하자.",
+   "examples": [
+    {
+     "t": "Ms. Tran joined the marketing team three years ago.",
+     "p": "",
+     "k": "트란 씨는 3년 전에 마케팅팀에 입사했습니다."
+    },
+    {
+     "t": "I graduated from Seaview University in 2019.",
+     "p": "",
+     "k": "저는 2019년에 시뷰 대학교를 졸업했습니다."
+    },
+    {
+     "t": "The company hired two engineers last month.",
+     "p": "",
+     "k": "회사는 지난달에 기술자 두 명을 채용했습니다."
+    },
+    {
+     "t": "Mr. Osei resigned from his previous job in March.",
+     "p": "",
+     "k": "오세이 씨는 3월에 이전 직장을 그만두었습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "현재완료 + since/for/already/yet (계속·완료)",
+   "meaning": "과거부터 지금까지 이어진 일이나 지금과 연결된 완료는 have/has + p.p.로 말한다",
+   "explain": "현재완료는 have/has + 과거분사 형태로, 과거에 시작해 지금까지 이어지는 계속(I have worked here for five years)이나 과거의 일이 지금에 영향을 주는 완료(I have already sent the résumé)를 나타낸다. since 뒤에는 시작 시점(since 2019, since last May)이, for 뒤에는 기간(for three years)이 오는 점이 Part 5의 단골 포인트다. already는 긍정문에서 '이미', yet은 부정문과 의문문에서 '아직, 벌써'를 뜻하므로 ×We have yet received처럼 긍정문에 yet을 쓰면 틀린다. 주어가 3인칭 단수이면 has를 쓰고(×She have worked), 과거분사형(×have went → have gone)도 확인해야 한다. 한국어로는 '일해 왔다'처럼 번역되는 것이 현재완료이고, since/for가 보이면 과거시제가 아니라 현재완료를 먼저 떠올리자.",
+   "examples": [
+    {
+     "t": "Mr. Kim has worked in sales for six years.",
+     "p": "",
+     "k": "김 씨는 6년 동안 영업 분야에서 일해 왔습니다."
+    },
+    {
+     "t": "We have received more than a hundred applications since Monday.",
+     "p": "",
+     "k": "저희는 월요일 이후로 100건이 넘는 지원서를 받았습니다."
+    },
+    {
+     "t": "I have already sent my résumé to the hiring manager.",
+     "p": "",
+     "k": "저는 채용 담당자에게 이미 이력서를 보냈습니다."
+    },
+    {
+     "t": "Have you completed the training course yet?",
+     "p": "",
+     "k": "교육 과정을 벌써 마치셨나요?"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "experience",
+   "r": "",
+   "k": "(명) 경력, 경험"
+  },
+  {
+   "w": "résumé",
+   "r": "",
+   "k": "(명) 이력서"
+  },
+  {
+   "w": "qualification",
+   "r": "",
+   "k": "(명) 자격, 자격 요건"
+  },
+  {
+   "w": "degree",
+   "r": "",
+   "k": "(명) 학위"
+  },
+  {
+   "w": "skill",
+   "r": "",
+   "k": "(명) 기술, 능력"
+  },
+  {
+   "w": "background",
+   "r": "",
+   "k": "(명) 배경, 이력"
+  },
+  {
+   "w": "employer",
+   "r": "",
+   "k": "(명) 고용주"
+  },
+  {
+   "w": "internship",
+   "r": "",
+   "k": "(명) 인턴 근무"
+  },
+  {
+   "w": "certificate",
+   "r": "",
+   "k": "(명) 자격증, 수료증"
+  },
+  {
+   "w": "reference",
+   "r": "",
+   "k": "(명) 추천인, 추천서"
+  },
+  {
+   "w": "target",
+   "r": "",
+   "k": "(명) 목표(량)"
+  },
+  {
+   "w": "graduate",
+   "r": "",
+   "k": "(동) 졸업하다"
+  },
+  {
+   "w": "apply",
+   "r": "",
+   "k": "(동) 지원하다"
+  },
+  {
+   "w": "join",
+   "r": "",
+   "k": "(동) 입사하다, 합류하다"
+  },
+  {
+   "w": "manage",
+   "r": "",
+   "k": "(동) 관리하다"
+  },
+  {
+   "w": "promote",
+   "r": "",
+   "k": "(동) 승진시키다"
+  },
+  {
+   "w": "achieve",
+   "r": "",
+   "k": "(동) 달성하다"
+  },
+  {
+   "w": "resign",
+   "r": "",
+   "k": "(동) 사임하다, 퇴사하다"
+  },
+  {
+   "w": "previous",
+   "r": "",
+   "k": "(형) 이전의"
+  },
+  {
+   "w": "relevant",
+   "r": "",
+   "k": "(형) 관련 있는"
+  }
+ ],
+ "dialogue": {
+  "scene": "버텍스 리크루팅에서 채용 담당자 한나 슐츠가 지원자 콰베나 멘사의 경력에 대해 묻고 있다.",
+  "lines": [
+   {
+    "s": "Hannah",
+    "t": "Thank you for coming, Mr. Mensah. I read your résumé last night. You graduated from university in 2019, right?",
+    "p": "",
+    "k": "와 주셔서 감사합니다, 멘사 씨. 어젯밤에 이력서를 읽었어요. 2019년에 대학을 졸업하셨죠?"
+   },
+   {
+    "s": "Kwabena",
+    "t": "Yes. I earned a business degree in 2019, and then I did a six-month internship at a software company.",
+    "p": "",
+    "k": "네. 2019년에 경영학 학위를 받았고, 그다음에 소프트웨어 회사에서 6개월간 인턴으로 일했습니다."
+   },
+   {
+    "s": "Hannah",
+    "t": "Was that experience relevant to sales?",
+    "p": "",
+    "k": "그 경험이 영업과 관련이 있었나요?"
+   },
+   {
+    "s": "Kwabena",
+    "t": "Somewhat. My previous job is more relevant. I joined Delta Print four years ago, and I have worked there ever since.",
+    "p": "",
+    "k": "어느 정도는요. 이전 직장이 더 관련이 있습니다. 4년 전에 델타 프린트에 입사했고, 그 후로 계속 일해 왔습니다."
+   },
+   {
+    "s": "Hannah",
+    "t": "Have they promoted you yet?",
+    "p": "",
+    "k": "벌써 승진하셨나요?"
+   },
+   {
+    "s": "Kwabena",
+    "t": "Yes. They promoted me to team leader last year, and I have managed five people for twelve months.",
+    "p": "",
+    "k": "네. 작년에 팀장으로 승진했고, 12개월 동안 다섯 명을 관리해 왔습니다."
+   },
+   {
+    "s": "Hannah",
+    "t": "Have you achieved your sales targets?",
+    "p": "",
+    "k": "영업 목표는 달성하셨나요?"
+   },
+   {
+    "s": "Kwabena",
+    "t": "I have already achieved this year's target, and I increased sales by 15 percent last quarter.",
+    "p": "",
+    "k": "올해 목표는 이미 달성했고, 지난 분기에는 매출을 15퍼센트 늘렸습니다."
+   },
+   {
+    "s": "Hannah",
+    "t": "Impressive. Have you resigned from Delta Print yet?",
+    "p": "",
+    "k": "인상적이네요. 델타 프린트에서 벌써 퇴사하셨나요?"
+   },
+   {
+    "s": "Kwabena",
+    "t": "Not yet. I wanted to talk with you first. I can send my references, too.",
+    "p": "",
+    "k": "아직 아닙니다. 먼저 말씀을 나누고 싶었습니다. 추천인 정보도 보내 드릴 수 있습니다."
+   }
+  ]
+ },
+ "reading": {
+  "title": "자기소개서: 영업직 지원",
+  "p": "",
+  "text": "Dear Ms. Romero,\n\nI am writing to apply for the Sales Representative position at Lumen Office Supplies. I saw your advertisement on your website last week, and I believe my background is a good match for the job.\n\nI graduated from Westbrook University in 2018 with a degree in marketing. In 2019, I joined Pinecrest Furniture, and I have worked there for more than five years. I have managed twelve key accounts since 2021. Last year, I achieved my annual sales target in only nine months, and my employer promoted me to senior sales associate. I also earned a customer service certificate in 2022.\n\nI have not resigned yet, but I can start with one month's notice. My résumé and two references are attached. I would be happy to discuss my qualifications and skills in an interview.\n\nSincerely,\nTomás Reyes",
+  "k": "로메로 씨께,\n\n루멘 사무용품의 영업 사원 직책에 지원하고자 이 글을 씁니다. 지난주 귀사 웹사이트에서 광고를 보았으며, 제 이력이 이 일에 잘 맞는다고 생각합니다.\n\n저는 2018년에 웨스트브룩 대학교에서 마케팅 학위를 받고 졸업했습니다. 2019년에 파인크레스트 가구에 입사해 5년 넘게 일해 오고 있습니다. 2021년부터 주요 거래처 열두 곳을 관리해 왔습니다. 작년에는 연간 영업 목표를 9개월 만에 달성했고, 고용주는 저를 선임 영업 사원으로 승진시켰습니다. 또한 2022년에 고객 서비스 자격증을 취득했습니다.\n\n아직 퇴사하지는 않았지만 한 달 전 통보로 근무를 시작할 수 있습니다. 이력서와 추천인 두 분의 정보를 첨부했습니다. 면접에서 제 자격과 기술에 대해 기꺼이 말씀드리겠습니다.\n\n감사합니다.\n토마스 레예스"
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "t": "How long have you worked at Delta Print?"
+    }
+   ],
+   "options": [
+    "Yes, I left last month.",
+    "At the main office downtown.",
+    "Because the salary is higher.",
+    "For about four years."
+   ],
+   "answer": 3,
+   "explain": "근무 기간을 묻는 How long 질문에는 'For about four years.'처럼 기간으로 답해야 합니다. 'Yes, I left last month.'는 how long 질문에 Yes로 답했고 내용도 맞지 않으며, 'At the main office downtown.'은 Where 질문의 응답입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat did the man do in March?",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Mr. Costa, your résumé says you managed a team in Lima."
+    },
+    {
+     "s": "Man",
+     "t": "Yes, I managed it for two years, but I resigned in March."
+    },
+    {
+     "s": "Woman",
+     "t": "Have you found a new job yet?"
+    },
+    {
+     "s": "Man",
+     "t": "Not yet. I applied to three companies last week."
+    }
+   ],
+   "k": "여: 코스타 씨, 이력서에 리마에서 팀을 관리하셨다고 되어 있네요.\n남: 네, 2년 동안 관리했지만 3월에 퇴사했습니다.\n여: 새 직장은 벌써 구하셨나요?\n남: 아직이요. 지난주에 세 회사에 지원했습니다.",
+   "options": [
+    "He left his job",
+    "He started an internship",
+    "He earned a degree",
+    "He was promoted"
+   ],
+   "answer": 0,
+   "explain": "남자가 'I resigned in March'라고 했으므로 'He left his job'이 정답입니다. 'He was promoted'는 팀을 관리했다는 말 때문에 떠올리기 쉽지만 승진했다는 언급은 없습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker ask the listener to do?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Hello, this is Joanna from Starfield Hiring. I received your application yesterday, and I have already read your résumé. Your background looks very relevant. We haven't received your references yet, so please email them by Friday. Then we will schedule an interview."
+    }
+   ],
+   "k": "화자: 안녕하세요, 스타필드 채용의 조애나입니다. 어제 지원서를 받았고 이력서는 이미 읽었습니다. 이력이 매우 관련성이 높아 보입니다. 아직 추천인 정보를 받지 못했으니 금요일까지 이메일로 보내 주세요. 그러면 면접 일정을 잡겠습니다.",
+   "options": [
+    "Complete a degree",
+    "Visit the office on Friday",
+    "Send some references",
+    "Update a résumé"
+   ],
+   "answer": 2,
+   "explain": "화자가 'We haven't received your references yet, so please email them by Friday.'라고 했으므로 'Send some references'가 정답입니다. 'Update a résumé'는 이력서가 언급되어 헷갈릴 수 있지만, 화자는 이력서를 이미 읽었다고 했으므로 수정을 요청하지 않았습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Tran ------- the marketing team three years ago.",
+   "options": [
+    "has joined",
+    "joined",
+    "joins",
+    "is joining"
+   ],
+   "answer": 1,
+   "explain": "three years ago는 과거의 한 시점을 나타내므로 과거시제 joined가 정답입니다. has joined는 현재완료라서 ago와 함께 쓸 수 없고, joins와 is joining은 현재 시제라서 과거 표현과 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe company ------- in the printing business since 2005.",
+   "options": [
+    "has been",
+    "was",
+    "is being",
+    "will be"
+   ],
+   "answer": 0,
+   "explain": "since 2005는 2005년부터 지금까지 이어진 기간을 나타내므로 현재완료 has been이 정답입니다. was는 과거시제라서 since와 함께 쓰면 지금까지의 계속이라는 의미가 사라지고, is being과 will be는 시제가 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe have ------- received more than two hundred applications for the position.",
+   "options": [
+    "yet",
+    "ago",
+    "since",
+    "already"
+   ],
+   "answer": 3,
+   "explain": "긍정문에서 '이미'를 뜻하는 already가 정답입니다. yet은 부정문이나 의문문에서 쓰므로 긍정문에는 맞지 않고, ago는 과거시제와 쓰며, since는 뒤에 시작 시점이 와야 합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDear Mr. Alvarez, thank you for your application. We ------- your résumé last week, and we have not made a decision yet.",
+   "options": [
+    "have received",
+    "received",
+    "receive",
+    "are receiving"
+   ],
+   "answer": 1,
+   "explain": "last week은 과거의 한 시점이므로 과거시제 received가 정답입니다. have received는 현재완료라서 last week과 함께 쓸 수 없고, receive와 are receiving은 현재 시제라서 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nApplicants should have at least two years of ------- in customer service.",
+   "options": [
+    "degree",
+    "reference",
+    "experience",
+    "certificate"
+   ],
+   "answer": 2,
+   "explain": "'고객 서비스 분야의 2년 이상의 경력'이라는 뜻이므로 experience가 정답입니다. degree(학위)와 certificate(자격증)는 '2년의 ~'와 어울리지 않고, reference(추천인)도 기간과 함께 쓰이지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 편지를 읽고 질문에 답하세요.\nWhy did Mr. Reyes write the letter?",
+   "options": [
+    "To apply for a job",
+    "To resign from a job",
+    "To ask for a reference",
+    "To announce a promotion"
+   ],
+   "answer": 0,
+   "explain": "첫 문장에서 'I am writing to apply for the Sales Representative position'이라고 했으므로 'To apply for a job'이 정답입니다. 'To announce a promotion'은 승진 이야기가 나오지만 이는 그의 경력 설명일 뿐이고, 'To resign from a job'은 아직 퇴사하지 않았다고 했으므로 틀립니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 편지를 읽고 질문에 답하세요.\nWhat did Mr. Reyes do last year?",
+   "options": [
+    "He earned a degree",
+    "He reached his sales target early",
+    "He joined Pinecrest Furniture",
+    "He began an internship"
+   ],
+   "answer": 1,
+   "explain": "'Last year, I achieved my annual sales target in only nine months'라고 했으므로 'He reached his sales target early'가 정답입니다. 'He joined Pinecrest Furniture'는 2019년의 일이고, 'He earned a degree'는 2018년에 졸업한 일입니다."
+  }
+ ]
+}

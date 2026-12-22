@@ -1,0 +1,395 @@
+{
+  "no": 21,
+  "title": "회의 시간 정하기",
+  "title_en": "Setting a Meeting Time",
+  "goal": "회의 날짜와 시간을 제안하고 정할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "How about + 명사/-ing? (제안하기)",
+      "meaning": "~은 어때요? / ~하는 건 어때요?",
+      "explain": "How about 뒤에는 명사 또는 동명사(-ing)가 와서 '~은 어때요?', '~하는 건 어때요?'라는 가벼운 제안을 합니다. 시간·장소를 정할 때 특히 자주 쓰며 How about Tuesday?, How about meeting at 3:00?처럼 말합니다. How about 뒤에는 to부정사나 동사원형이 아니라 반드시 명사나 -ing 형태가 옵니다. ×How about meet on Friday?, ×How about to meet on Friday?는 틀린 문장이고 How about meeting on Friday?가 맞습니다. 제안에 대한 답은 'Sounds good.', 'That works for me.', 'I am sorry, I am busy then.' 등으로 합니다. TOEIC Part 5에서는 How about 뒤 빈칸에 동사의 올바른 형태(-ing)를 고르는 문제가 나오고, Part 2에서는 제안 질문에 알맞은 응답을 고르는 문제가 나옵니다. 한국어의 '~하는 건 어때요?'를 그대로 옮겨 to부정사를 쓰기 쉬우니 주의하세요.",
+      "examples": [
+        {
+          "t": "How about Tuesday afternoon?",
+          "p": "",
+          "k": "화요일 오후는 어때요?"
+        },
+        {
+          "t": "How about meeting at 3:00?",
+          "p": "",
+          "k": "3시에 만나는 건 어때요?"
+        },
+        {
+          "t": "How about a short meeting after lunch?",
+          "p": "",
+          "k": "점심 식사 후에 짧게 회의하는 건 어때요?"
+        },
+        {
+          "t": "How about sending the agenda today?",
+          "p": "",
+          "k": "오늘 안건을 보내는 건 어때요?"
+        }
+      ]
+    },
+    {
+      "pattern": "시간 전치사 before/after/until (순서·계속)",
+      "meaning": "~전에 / ~후에 / ~까지 (계속)",
+      "explain": "before는 '~전에', after는 '~후에'를 뜻하며 시간이나 사건의 순서를 나타냅니다. until은 '~까지'라는 뜻으로 어떤 상태나 동작이 그때까지 계속될 때 씁니다. 예를 들어 I am busy until noon.은 정오까지 계속 바쁘다는 뜻이고, Please call me before noon.은 정오 이전의 어느 때든 전화하라는 뜻입니다. 세 단어 모두 뒤에 시각, 요일, 명사가 옵니다: before 3:00, after lunch, until Friday. TOEIC Part 5에서는 문맥(계속인지, 순서인지)에 따라 until과 before/after를 구별하는 문제가 자주 나옵니다. ×I will wait you until 3:00처럼 동사 뒤 목적어를 빼먹거나, '~까지'라는 한국어 때문에 계속되지 않는 동작에도 until을 쓰는 것이 흔한 실수입니다.",
+      "examples": [
+        {
+          "t": "The conference room is free after 3:00.",
+          "p": "",
+          "k": "회의실은 3시 이후에 비어 있습니다."
+        },
+        {
+          "t": "Please arrive before the meeting starts.",
+          "p": "",
+          "k": "회의가 시작되기 전에 도착해 주세요."
+        },
+        {
+          "t": "I am busy until noon on Tuesday.",
+          "p": "",
+          "k": "저는 화요일 정오까지 바쁩니다."
+        },
+        {
+          "t": "We can talk after lunch.",
+          "p": "",
+          "k": "점심 식사 후에 이야기할 수 있어요."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "meeting",
+      "r": "",
+      "k": "(명) 회의"
+    },
+    {
+      "w": "schedule",
+      "r": "",
+      "k": "(명) 일정, 시간표"
+    },
+    {
+      "w": "agenda",
+      "r": "",
+      "k": "(명) 안건, 의제"
+    },
+    {
+      "w": "available",
+      "r": "",
+      "k": "(형) 시간이 되는, 이용 가능한"
+    },
+    {
+      "w": "conference room",
+      "r": "",
+      "k": "(명) 회의실"
+    },
+    {
+      "w": "calendar",
+      "r": "",
+      "k": "(명) 달력, 일정표"
+    },
+    {
+      "w": "invitation",
+      "r": "",
+      "k": "(명) 초대(장)"
+    },
+    {
+      "w": "confirm",
+      "r": "",
+      "k": "(동) 확인하다, 확정하다"
+    },
+    {
+      "w": "attend",
+      "r": "",
+      "k": "(동) 참석하다"
+    },
+    {
+      "w": "postpone",
+      "r": "",
+      "k": "(동) 연기하다"
+    },
+    {
+      "w": "cancel",
+      "r": "",
+      "k": "(동) 취소하다"
+    },
+    {
+      "w": "reschedule",
+      "r": "",
+      "k": "(동) 일정을 다시 잡다"
+    },
+    {
+      "w": "appointment",
+      "r": "",
+      "k": "(명) 약속, 예약"
+    },
+    {
+      "w": "deadline",
+      "r": "",
+      "k": "(명) 마감일"
+    },
+    {
+      "w": "on time",
+      "r": "",
+      "k": "(표현) 제시간에"
+    },
+    {
+      "w": "in advance",
+      "r": "",
+      "k": "(표현) 미리"
+    },
+    {
+      "w": "weekly",
+      "r": "",
+      "k": "(형) 매주의"
+    },
+    {
+      "w": "free",
+      "r": "",
+      "k": "(형) 한가한, 비어 있는"
+    },
+    {
+      "w": "reply",
+      "r": "",
+      "k": "(동) 답장하다"
+    },
+    {
+      "w": "project",
+      "r": "",
+      "k": "(명) 프로젝트"
+    }
+  ],
+  "dialogue": {
+    "scene": "노스스타 엔지니어링(Northstar Engineering)의 프로젝트 어시스턴트 줄리아 베커(Julia Becker)와 엔지니어 콰메 아산테(Kwame Asante)가 프로젝트 회의 시간을 찾고 있습니다.",
+    "lines": [
+      {
+        "s": "Julia",
+        "t": "Kwame, we need a time for the project meeting. Are you available on Tuesday?",
+        "p": "",
+        "k": "콰메, 프로젝트 회의 시간을 정해야 해요. 화요일에 시간 되세요?"
+      },
+      {
+        "s": "Kwame",
+        "t": "I am busy until noon. How about Tuesday afternoon?",
+        "p": "",
+        "k": "정오까지는 바빠요. 화요일 오후는 어때요?"
+      },
+      {
+        "s": "Julia",
+        "t": "Tuesday afternoon is fine. How about 2:00 in the conference room?",
+        "p": "",
+        "k": "화요일 오후 좋아요. 회의실에서 2시는 어때요?"
+      },
+      {
+        "s": "Kwame",
+        "t": "The sales team has the room until 3:00. It is free after that.",
+        "p": "",
+        "k": "영업팀이 3시까지 그 방을 써요. 그 후에는 비어 있어요."
+      },
+      {
+        "s": "Julia",
+        "t": "Then how about meeting at 3:30? I will send the invitation and the agenda today.",
+        "p": "",
+        "k": "그럼 3시 30분에 만나는 건 어때요? 오늘 초대장과 안건을 보낼게요."
+      },
+      {
+        "s": "Kwame",
+        "t": "Sounds good. Please confirm the time with Mr. Okafor before you send it.",
+        "p": "",
+        "k": "좋아요. 보내기 전에 오카포 씨와 시간을 확인해 주세요."
+      },
+      {
+        "s": "Julia",
+        "t": "I will check his calendar now. He has a call until 3:00, so 3:30 should be fine.",
+        "p": "",
+        "k": "지금 그분 일정표를 볼게요. 3시까지 통화가 있으니 3시 30분이면 괜찮을 거예요."
+      },
+      {
+        "s": "Kwame",
+        "t": "Great. We should not postpone this meeting. The deadline is next week.",
+        "p": "",
+        "k": "좋아요. 이 회의는 미루면 안 돼요. 마감일이 다음 주예요."
+      },
+      {
+        "s": "Julia",
+        "t": "I agree. I will reply to everyone after I check with Mr. Okafor.",
+        "p": "",
+        "k": "동의해요. 오카포 씨에게 확인한 뒤 모두에게 답장할게요."
+      },
+      {
+        "s": "Kwame",
+        "t": "Thanks, Julia. I will arrive before 3:30 so we can start on time.",
+        "p": "",
+        "k": "고마워요, 줄리아. 제시간에 시작하도록 3시 30분 전에 도착할게요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "이메일: 목요일 프로젝트 회의 초대",
+    "text": "Subject: Project Meeting on Thursday\n\nHello team,\n\nPlease join our weekly project meeting on Thursday, March 14. We will meet in Conference Room B from 10:00 to 11:00 a.m. Please arrive before 10:00 because we will start on time. How about bringing your laptop? We will check the schedule together. The manager will stay until noon, so you can ask questions after the meeting. If you cannot attend, please reply by Wednesday.\n\nThank you.\nJulia Becker\nProject Assistant, Northstar Engineering",
+    "p": "",
+    "k": "제목: 목요일 프로젝트 회의\n\n팀 여러분께,\n\n3월 14일 목요일 주간 프로젝트 회의에 참석해 주세요. 회의는 오전 10시부터 11시까지 B 회의실에서 열립니다. 정시에 시작할 것이므로 10시 전에 도착해 주세요. 노트북을 가져오시는 건 어떨까요? 일정을 함께 확인하겠습니다. 매니저님이 정오까지 계시니 회의 후에 질문하셔도 됩니다. 참석하지 못하시면 수요일까지 답장해 주세요.\n\n감사합니다.\n줄리아 베커\n프로젝트 어시스턴트, Northstar Engineering"
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여성이 벽에 걸린 달력을 가리키고 있고, 두 사람이 탁자에 앉아 그것을 바라보고 있다.",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 2,
+      "explain": "여성이 달력을 가리키고 있으므로 'A woman is pointing at a calendar.'인 (C)가 정답입니다. 'The people are eating lunch.'는 식사 장면이 아니라서 틀리고, 'The table is empty.'는 두 사람이 앉아 있어 맞지 않습니다.",
+      "script": [
+        {
+          "t": "(A) The people are eating lunch."
+        },
+        {
+          "t": "(B) The table is empty."
+        },
+        {
+          "t": "(C) A woman is pointing at a calendar."
+        },
+        {
+          "t": "(D) Everyone is standing outside."
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "Friday is fine. I am free all day.",
+        "Yes, I am a manager.",
+        "In the conference room.",
+        "It was last Friday."
+      ],
+      "answer": 0,
+      "explain": "'How about meeting on Friday?'는 금요일을 제안하는 말이므로 수락하는 'Friday is fine. I am free all day.'가 알맞습니다. 'Yes, I am a manager.'는 제안과 상관없는 대답이고, 'In the conference room.'은 장소를 묻는 질문에 맞는 응답입니다.",
+      "script": [
+        {
+          "t": "How about meeting on Friday?"
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nHow about ------- the meeting to Monday?",
+      "options": [
+        "move",
+        "moves",
+        "moved",
+        "moving"
+      ],
+      "answer": 3,
+      "explain": "How about 뒤에는 명사나 -ing 형태가 오므로 moving이 알맞습니다. move와 moved 같은 동사 형태는 How about 뒤에 바로 쓸 수 없고, moves도 마찬가지입니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nI will be at my desk ------- 5:00, so please call me before then.",
+      "options": [
+        "after",
+        "until",
+        "during",
+        "from"
+      ],
+      "answer": 1,
+      "explain": "5시까지 계속 자리에 있다는 뜻이므로 계속을 나타내는 until이 알맞습니다. after 5:00은 5시 이후라서 뒤의 'call me before then'과 모순되고, during은 기간을 나타내는 명사 앞에 씁니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease ------- the meeting time by email before Friday.",
+      "options": [
+        "attend",
+        "invite",
+        "confirm",
+        "postpone"
+      ],
+      "answer": 2,
+      "explain": "회의 시간을 이메일로 확인해 달라는 문맥이므로 confirm이 알맞습니다. attend는 회의에 '참석하다'라서 시간이라는 목적어와 맞지 않고, postpone은 회의를 '연기하다'라는 뜻이라 문맥에 맞지 않습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat time will the speakers meet?",
+      "options": [
+        "At 2:00",
+        "At 3:00",
+        "At 2:30",
+        "At noon"
+      ],
+      "answer": 1,
+      "explain": "여자가 2시를 제안했지만 남자가 2시 30분까지 통화가 있다고 하여 3시를 제안했고, 여자가 'Three o'clock is fine.'이라고 했으므로 At 3:00이 정답입니다. At 2:00은 처음 제안된 시간이고 거절되었으며, At 2:30은 남자의 통화가 끝나는 시간입니다.",
+      "script": [
+        {
+          "s": "Man",
+          "t": "Can we meet on Monday?"
+        },
+        {
+          "s": "Woman",
+          "t": "I am free after lunch. How about 2:00?"
+        },
+        {
+          "s": "Man",
+          "t": "I have a call until 2:30. How about 3:00?"
+        },
+        {
+          "s": "Woman",
+          "t": "Three o'clock is fine. I will book the room."
+        }
+      ],
+      "k": "남자: 월요일에 만날 수 있을까요?\n여자: 점심 후에는 시간이 돼요. 2시는 어때요?\n남자: 2시 30분까지 통화가 있어요. 3시는 어때요?\n여자: 3시 좋아요. 제가 회의실을 예약할게요."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- about a short break before the meeting?",
+      "options": [
+        "How",
+        "Who",
+        "Whose",
+        "When"
+      ],
+      "answer": 0,
+      "explain": "'~은 어때요?'라는 제안 표현은 How about이므로 How가 알맞습니다. Who about, Whose about, When about은 제안 표현으로 쓰이지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease arrive ------- 9:00 so that we can start on time.",
+      "options": [
+        "until",
+        "after",
+        "during",
+        "before"
+      ],
+      "answer": 3,
+      "explain": "정시에 시작하려면 9시 이전에 도착해야 하므로 before가 알맞습니다. after 9:00은 시작 시간 이후이므로 맞지 않고, until은 '9시까지 계속 도착한다'는 어색한 의미가 됩니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhere will the weekly meeting be held?",
+      "options": [
+        "In Julia's office",
+        "In Conference Room B",
+        "In the lobby",
+        "At a client's office"
+      ],
+      "answer": 1,
+      "explain": "이메일에 'We will meet in Conference Room B'라고 쓰여 있으므로 In Conference Room B가 정답입니다. 다른 장소는 글에 언급되지 않았습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat should people do if they cannot attend?",
+      "options": [
+        "Reply by Wednesday",
+        "Bring a laptop",
+        "Arrive before 10:00",
+        "Call the manager at noon"
+      ],
+      "answer": 0,
+      "explain": "마지막에 'If you cannot attend, please reply by Wednesday.'라고 했으므로 Reply by Wednesday가 정답입니다. Bring a laptop과 Arrive before 10:00은 참석자가 할 일이고, 참석 불가 시의 행동이 아닙니다."
+    }
+  ]
+}

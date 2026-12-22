@@ -1,0 +1,415 @@
+{
+ "no": 3,
+ "title": "시제 일치와 화법",
+ "title_en": "She Said the Deal Had Closed",
+ "goal": "간접화법에서 시제 일치와 그 예외를 적용할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "시제 일치 said that + had p.p. (과거보다 앞선 일)",
+   "meaning": "~했었다고 말했다 (전달하는 시점보다 앞선 일)",
+   "explain": "간접화법에서 전달 동사(said, told, explained, reported 등)가 과거이면 전달되는 내용의 시제도 한 단계 과거로 옮깁니다(시제 일치). 현재는 과거로, 과거와 현재완료는 과거완료(had p.p.)로, will은 would로, can은 could로 바뀝니다. 그래서 \"The contract expired last month.\"는 He said that the contract had expired the month before.가 됩니다. 한국어는 '~했다고 말했다'처럼 시제가 바뀌지 않아 ×He said that the deal has closed로 쓰기 쉬운데, Part 5에서는 said/told 뒤의 that절 동사가 과거완료인지 would + 동사원형인지 묻는 문제가 자주 나옵니다. tell은 'tell + 사람 + that', say는 'say (to + 사람) that'으로 구조가 다르므로 ×He said me, ×He told that도 오답입니다. 전달 동사가 현재(says, reports)이면 시제를 바꾸지 않습니다.",
+   "examples": [
+    {
+     "t": "The supplier said that the contract had expired the previous month.",
+     "p": "",
+     "k": "공급업체는 계약이 지난달에 만료되었다고 말했다."
+    },
+    {
+     "t": "Ms. Conti told us that she had already sent the revised offer.",
+     "p": "",
+     "k": "콘티 씨는 이미 수정된 제안서를 보냈다고 우리에게 말했다."
+    },
+    {
+     "t": "Mr. Oh reported that the supplier had agreed to the new price.",
+     "p": "",
+     "k": "오 씨는 공급업체가 새 가격에 동의했다고 보고했다."
+    },
+    {
+     "t": "The buyer admitted that the shipment had arrived two days late.",
+     "p": "",
+     "k": "구매자는 화물이 이틀 늦게 도착했다고 인정했다."
+    }
+   ]
+  },
+  {
+   "pattern": "시제 일치의 예외 (현재 사실·일반 진리)",
+   "meaning": "지금도 사실인 일은 시제를 바꾸지 않아도 된다",
+   "explain": "전달 동사가 과거여도 that절의 내용이 지금도 변하지 않는 사실, 일반적 진리, 습관, 아직 유효한 계약 조건이면 현재시제를 그대로 쓸 수 있습니다. 예를 들어 The manager said that the contract expires on March 31.은 계약 만료일이 아직 앞으로 남아 있을 때 자연스럽습니다. 이 예외는 선택이므로 과거로 바꿔 쓴 문장도 문법적으로 틀리지는 않지만, 시험에서는 문맥이 '지금도 사실'임을 분명히 보여 줄 때 현재시제 보기가 정답이 되는 경우가 있습니다. 역사적 사실(She said that the company was founded in 1990.)은 과거시제를 유지하며, 이미 끝난 일을 현재로 쓰면 오답입니다. 한국어 화자는 모든 that절을 과거로 바꾸려는 경향이 있어서, 'keeps rising', 'is based in Milan' 같은 현재의 사실을 불필요하게 ×had been based로 바꾸는 실수를 하기도 합니다.",
+   "examples": [
+    {
+     "t": "The manager said that the contract expires on March 31.",
+     "p": "",
+     "k": "관리자는 계약이 3월 31일에 만료된다고 말했다."
+    },
+    {
+     "t": "The supplier reminded us that the price of cotton fluctuates with the season.",
+     "p": "",
+     "k": "공급업체는 면화 가격이 계절에 따라 변동한다고 우리에게 상기시켰다."
+    },
+    {
+     "t": "She told me that the company is based in Milan.",
+     "p": "",
+     "k": "그녀는 그 회사가 밀라노에 본사를 두고 있다고 내게 말했다."
+    },
+    {
+     "t": "The report noted that demand for organic fabric keeps rising.",
+     "p": "",
+     "k": "보고서는 유기농 직물에 대한 수요가 계속 늘고 있다고 언급했다."
+    }
+   ]
+  },
+  {
+   "pattern": "reported speech 시간 부사 변화 (the next day, the previous week)",
+   "meaning": "직접화법의 시간·장소 표현을 전달하는 시점에 맞게 바꾼다",
+   "explain": "간접화법에서는 시제뿐 아니라 시간과 장소 표현도 말한 시점 기준으로 바뀝니다. now는 then, today는 that day, yesterday는 the day before(the previous day), tomorrow는 the next day(the following day), last week는 the previous week(the week before), next month는 the following month, ago는 before, here는 there, this는 that으로 옮깁니다. 따라서 \"I will call you tomorrow.\"는 He said that he would call me the next day.가 됩니다. 다만 말한 날 같은 날에 전달할 때는 tomorrow, last week를 그대로 써도 되므로, Part 5에서는 과거 전달 동사와 the following, the previous 같은 보기가 함께 있을 때 이 규칙을 적용합니다. ×He said that he would call the next day yesterday처럼 서로 다른 기준의 표현을 섞는 것은 오답입니다.",
+   "examples": [
+    {
+     "t": "He said that he would call us the next day.",
+     "p": "",
+     "k": "그는 다음 날 우리에게 전화하겠다고 말했다."
+    },
+    {
+     "t": "The supplier said that the samples had been shipped the previous week.",
+     "p": "",
+     "k": "공급업체는 샘플이 지난주에 발송되었다고 말했다."
+    },
+    {
+     "t": "Ms. Conti told us that the talks would resume the following Monday.",
+     "p": "",
+     "k": "콘티 씨는 협상이 그다음 월요일에 재개될 것이라고 우리에게 말했다."
+    },
+    {
+     "t": "They said that the order had been placed three days before.",
+     "p": "",
+     "k": "그들은 주문이 3일 전에 들어왔다고 말했다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "counteroffer",
+   "r": "",
+   "k": "(명) 수정 제안, 역제안"
+  },
+  {
+   "w": "concession",
+   "r": "",
+   "k": "(명) 양보, 할인 등의 양보 조건"
+  },
+  {
+   "w": "compromise",
+   "r": "",
+   "k": "(명) 타협, 절충"
+  },
+  {
+   "w": "bulk order",
+   "r": "",
+   "k": "(명) 대량 주문"
+  },
+  {
+   "w": "discount",
+   "r": "",
+   "k": "(명) 할인"
+  },
+  {
+   "w": "quote",
+   "r": "",
+   "k": "(명) 견적(서)"
+  },
+  {
+   "w": "lock in",
+   "r": "",
+   "k": "(동) (가격 등을) 확정하다, 고정하다"
+  },
+  {
+   "w": "binding",
+   "r": "",
+   "k": "(형) 구속력 있는"
+  },
+  {
+   "w": "tentative",
+   "r": "",
+   "k": "(형) 잠정적인"
+  },
+  {
+   "w": "deposit",
+   "r": "",
+   "k": "(명) 계약금, 보증금"
+  },
+  {
+   "w": "terms and conditions",
+   "r": "",
+   "k": "(명) 계약 조건"
+  },
+  {
+   "w": "proposal",
+   "r": "",
+   "k": "(명) 제안(서)"
+  },
+  {
+   "w": "persuade",
+   "r": "",
+   "k": "(동) 설득하다"
+  },
+  {
+   "w": "reach an agreement",
+   "r": "",
+   "k": "(구) 합의에 이르다"
+  },
+  {
+   "w": "deal",
+   "r": "",
+   "k": "(명) 거래, 계약"
+  },
+  {
+   "w": "margin",
+   "r": "",
+   "k": "(명) 이윤, 마진"
+  },
+  {
+   "w": "revise",
+   "r": "",
+   "k": "(동) 수정하다"
+  },
+  {
+   "w": "acceptable",
+   "r": "",
+   "k": "(형) 받아들일 만한"
+  },
+  {
+   "w": "verbal",
+   "r": "",
+   "k": "(형) 구두의"
+  },
+  {
+   "w": "in writing",
+   "r": "",
+   "k": "(구) 서면으로"
+  }
+ ],
+ "dialogue": {
+  "scene": "Orchid Textiles 사무실에서 협상 담당자 Alessandra Conti와 Jae-hyun Oh가 공급업체 협상 결과를 책임자 Mateo Silva 이사에게 보고한다",
+  "lines": [
+   {
+    "s": "Mateo",
+    "t": "How did the talks with Lumina Fabrics go yesterday?",
+    "p": "",
+    "k": "어제 루미나 패브릭스와의 협상은 어땠나요?"
+   },
+   {
+    "s": "Alessandra",
+    "t": "Well. They said that they had reviewed our proposal carefully.",
+    "p": "",
+    "k": "좋았습니다. 그쪽은 우리 제안서를 꼼꼼히 검토했다고 말했어요."
+   },
+   {
+    "s": "Jae-hyun",
+    "t": "And they told us that they would give a ten percent discount if we increased the order volume.",
+    "p": "",
+    "k": "그리고 주문량을 늘리면 10퍼센트 할인을 해 주겠다고 우리에게 말했습니다."
+   },
+   {
+    "s": "Mateo",
+    "t": "Did they say when they could deliver?",
+    "p": "",
+    "k": "언제 납품할 수 있는지는 말했나요?"
+   },
+   {
+    "s": "Alessandra",
+    "t": "Their sales director said that the first shipment would leave the port the following Monday.",
+    "p": "",
+    "k": "그쪽 영업이사가 첫 화물이 그다음 월요일에 항구를 떠날 거라고 했어요."
+   },
+   {
+    "s": "Jae-hyun",
+    "t": "She also mentioned that the price of raw cotton goes up every autumn, so we should lock in the rate now.",
+    "p": "",
+    "k": "또 원면 가격이 해마다 가을에 오르니 지금 가격을 확정하는 게 좋겠다고도 했습니다."
+   },
+   {
+    "s": "Mateo",
+    "t": "That makes sense. Did they agree to put the discount in writing?",
+    "p": "",
+    "k": "일리가 있네요. 할인을 서면으로 남기는 데 동의했나요?"
+   },
+   {
+    "s": "Alessandra",
+    "t": "Yes. I persuaded them to do it, and they promised that the revised contract would reach us by the end of the week.",
+    "p": "",
+    "k": "네. 제가 설득했고, 수정된 계약서를 이번 주말까지 보내 주겠다고 약속했어요."
+   },
+   {
+    "s": "Jae-hyun",
+    "t": "I told them that we had already informed our finance team and that we were ready to sign.",
+    "p": "",
+    "k": "저는 이미 재무팀에 알렸고 서명할 준비가 되어 있다고 전했습니다."
+   },
+   {
+    "s": "Mateo",
+    "t": "Excellent. That sounds like a good deal. Please write a summary for the board.",
+    "p": "",
+    "k": "훌륭하군요. 좋은 거래 같습니다. 이사회에 올릴 요약본을 써 주세요."
+   },
+   {
+    "s": "Alessandra",
+    "t": "I will send it tomorrow morning.",
+    "p": "",
+    "k": "내일 아침에 보내겠습니다."
+   }
+  ]
+ },
+ "reading": {
+  "title": "이메일: 협상 결과 요약",
+  "text": "Subject: Summary of Negotiations with Lumina Fabrics\nTo: Mateo Silva\nFrom: Alessandra Conti\nCc: Jae-hyun Oh\n\nDear Mateo,\n\nAs requested, here is a summary of yesterday's meeting with Lumina Fabrics.\n\nAt the start of the meeting, Lumina's sales director, Ms. Okafor, said that the company had reviewed our proposal and was prepared to make a counteroffer. She explained that, because raw cotton prices had risen sharply the previous quarter, they could not accept our original quote. We responded that we valued the long relationship but needed a lower price in order to remain competitive.\n\nAfter two hours of discussion, we reached an agreement on a compromise. Lumina will give us a ten percent discount on any bulk order of more than 20,000 meters, which she described as the largest concession the company had ever offered a customer of our size. She added that the discount still leaves them a healthy margin. In return, Orchid Textiles will pay a deposit of fifteen percent when the contract is signed, instead of the usual ten percent.\n\nMs. Okafor also said that the first shipment would leave the port the following Monday and that delivery would take about three weeks. She promised that the terms and conditions would be sent to us in writing by Friday. Please note that the agreement is still tentative, since only a verbal commitment has been made. It will become binding only after both sides sign the revised contract.\n\nJae-hyun suggested that we lock in the cotton price now, because Lumina had warned that it usually rises in autumn. I agree, and I recommend that we approve the order this week. If you have no objections, I will ask our legal team to review the contract as soon as it arrives.\n\nPlease let me know if these terms are acceptable or if you would like to discuss any of the details.\n\nBest regards,\nAlessandra Conti\nSenior Negotiator, Orchid Textiles",
+  "p": "",
+  "k": "제목: 루미나 패브릭스와의 협상 요약\n수신: Mateo Silva\n발신: Alessandra Conti\n참조: Jae-hyun Oh\n\nMateo 이사님께,\n\n요청하신 대로 어제 루미나 패브릭스와의 회의 내용을 요약해 드립니다.\n\n회의 초반에 루미나의 영업이사 오카포 씨는 회사가 우리 제안서를 검토했으며 수정 제안을 할 준비가 되어 있다고 말했습니다. 그녀는 지난 분기에 원면 가격이 급등했기 때문에 우리의 최초 견적은 받아들일 수 없다고 설명했습니다. 우리는 오랜 거래 관계를 소중히 여기지만 경쟁력을 유지하려면 더 낮은 가격이 필요하다고 답했습니다.\n\n두 시간의 논의 끝에 우리는 타협안에 합의했습니다. 루미나는 2만 미터를 넘는 모든 대량 주문에 10퍼센트 할인을 해 주기로 했으며, 오카포 씨는 이것이 우리 규모의 고객에게 회사가 제시한 가장 큰 양보라고 설명했습니다. 이 할인으로도 여전히 충분한 이윤이 남는다고 덧붙였습니다. 그 대가로 오키드 텍스타일은 계약 체결 시 평소의 10퍼센트 대신 15퍼센트의 계약금을 지급합니다.\n\n오카포 씨는 또 첫 화물이 그다음 월요일에 항구를 떠나며 배송에는 약 3주가 걸릴 것이라고 말했습니다. 그녀는 계약 조건을 금요일까지 서면으로 보내 주겠다고 약속했습니다. 현재는 구두 약속만 이루어진 상태이므로 이 합의가 아직 잠정적이라는 점에 유의해 주십시오. 양측이 수정된 계약서에 서명한 뒤에야 구속력을 갖게 됩니다.\n\nJae-hyun은 지금 면화 가격을 확정하자고 제안했습니다. 루미나가 보통 가을에 가격이 오른다고 경고했기 때문입니다. 저도 동의하며 이번 주에 주문을 승인할 것을 권합니다. 이의가 없으시면 계약서가 도착하는 대로 법무팀에 검토를 요청하겠습니다.\n\n이 조건이 받아들일 만한지, 또는 세부 사항을 논의하고 싶으신지 알려 주십시오.\n\n감사합니다.\nAlessandra Conti\n오키드 텍스타일 수석 협상 담당"
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "What did the supplier say about the delivery date?"
+    }
+   ],
+   "options": [
+    "(A) By express mail.",
+    "(B) That the shipment would arrive on Monday.",
+    "(C) At the supplier's office.",
+    "(D) No, I didn't say anything."
+   ],
+   "answer": 1,
+   "explain": "공급업체가 배송일에 대해 무엇이라고 했는지 묻는 질문이므로 '화물이 월요일에 도착할 것이라고 했다'는 (B)가 자연스럽습니다. (A)는 배송 방법, (C)는 장소를 답한 것이라 질문과 맞지 않고, (D)는 what 의문문에 No로 답한 오답입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat does the client want?",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Did you talk to the client about the price?"
+    },
+    {
+     "s": "Woman",
+     "t": "Yes, this morning. She said that her company had received a lower quote from another supplier."
+    },
+    {
+     "s": "Man",
+     "t": "Did she say they would switch?"
+    },
+    {
+     "s": "Woman",
+     "t": "No. She told me that they would stay with us if we matched the price by Friday."
+    }
+   ],
+   "k": "남자: 고객과 가격에 대해 이야기해 보셨나요?\n여자: 네, 오늘 아침에요. 고객은 다른 공급업체에서 더 낮은 견적을 받았다고 하더군요.\n남자: 거래처를 바꾸겠다고 하던가요?\n여자: 아니요. 금요일까지 우리가 가격을 맞춰 주면 계속 우리와 거래하겠다고 했어요.",
+   "options": [
+    "A longer payment period",
+    "A larger delivery",
+    "A new contact person",
+    "A price match by Friday"
+   ],
+   "answer": 3,
+   "explain": "여자의 마지막 말 'they would stay with us if we matched the price by Friday'에서 고객이 원하는 것은 금요일까지의 가격 맞춤임을 알 수 있어 (D)가 정답입니다. 다른 공급업체가 더 낮은 견적을 냈다는 것은 가격 문제이지 결제 기간이나 담당자 변경이 아닙니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe buyer told us that the order ------- shipped the previous week.",
+   "options": [
+    "had been",
+    "has been",
+    "will be",
+    "is"
+   ],
+   "answer": 0,
+   "explain": "전달 동사 told가 과거이고 'the previous week'가 쓰였으므로 that절은 과거완료 'had been'이 맞습니다. (B) has been은 현재완료이며 직접화법에서만 가능한 시제이고, (C) will be와 (D) is는 과거에 일어난 일을 말하는 문맥과 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Conti promised that she ------- the revised contract to us the following day.",
+   "options": [
+    "sent",
+    "has sent",
+    "would send",
+    "sends"
+   ],
+   "answer": 2,
+   "explain": "promised는 앞으로 할 일을 전달하는 동사이고 'the following day'도 미래를 가리키므로 will이 한 단계 과거로 바뀐 'would send'가 맞습니다. (A) sent는 이미 보낸 일을 뜻하므로 약속의 내용과 맞지 않고, (B)(D)는 시제 일치를 어긴 형태입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 다음 중 문법적으로 올바른 문장을 고르세요.",
+   "options": [
+    "She told that the talks would resume the following Monday.",
+    "She said that the talks would resume the following Monday.",
+    "She said us that the talks would resume the following Monday.",
+    "She said that the talks will resume the Monday before."
+   ],
+   "answer": 1,
+   "explain": "say 뒤에 that절이 바로 오고, 시제는 would, 시간 표현은 the following Monday로 바뀐 (B)가 올바릅니다. (A)는 tell이 목적어(사람) 없이 쓰였고, (C)는 say 뒤에 사람 목적어를 직접 썼으며, (D)는 will과 the Monday before가 전달 시점에 맞지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nLumina made a major ------- by offering a ten percent discount on all large orders.",
+   "options": [
+    "deposit",
+    "quote",
+    "bargain",
+    "concession"
+   ],
+   "answer": 3,
+   "explain": "협상에서 상대를 위해 조건을 낮춰 주는 것은 concession(양보)이며 'make a concession'이 자주 쓰이는 collocation입니다. deposit은 계약금, quote는 견적, bargain은 싸게 산 물건을 뜻하므로 'make a ~'로 할인을 제공하는 행위를 나타내지 못합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 이메일의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.\nDear Ms. Alvarez,\nI called the supplier this morning. The manager said that your samples (1) ------- on Tuesday and that they would arrive at your office by Friday. Please let me know if they do not.\nSincerely,\nTom Reyes",
+   "options": [
+    "had been shipped",
+    "are shipped",
+    "will be shipped",
+    "have been shipping"
+   ],
+   "answer": 0,
+   "explain": "담당자가 말한 시점(오늘 아침)보다 앞선 화요일의 일이므로 과거완료 수동태 'had been shipped'가 맞습니다. (B) are shipped와 (C) will be shipped는 시제 일치에 맞지 않고, (D)는 샘플이 '발송하는 쪽'이 되는 능동 진행형이라 의미가 어색합니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe agreement is only ------- until both parties sign the final contract.",
+   "options": [
+    "binding",
+    "reluctant",
+    "tentative",
+    "spacious"
+   ],
+   "answer": 2,
+   "explain": "서명 전까지는 '잠정적인' 합의이므로 tentative가 맞습니다. binding(구속력 있는)은 서명 후의 상태를 뜻해 'only ~ until'과 반대 의미이고, reluctant(내키지 않는)와 spacious(널찍한)는 agreement를 설명하지 못합니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nAccording to the email, why could Lumina not accept the original quote?",
+   "options": [
+    "Raw cotton prices had risen sharply.",
+    "The order was smaller than expected.",
+    "Orchid Textiles had paid late before.",
+    "The shipment date could not be met."
+   ],
+   "answer": 0,
+   "explain": "두 번째 단락에서 'because raw cotton prices had risen sharply the previous quarter, they could not accept our original quote'라고 했으므로 (A)가 정답입니다. 주문 규모, 지급 지연, 선적일은 거절 이유로 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is stated about the agreement?",
+   "options": [
+    "It has already been signed by both sides.",
+    "It will become binding after the revised contract is signed.",
+    "It requires a deposit of ten percent.",
+    "It applies only to orders under 20,000 meters."
+   ],
+   "answer": 1,
+   "explain": "네 번째 단락의 'It will become binding only after both sides sign the revised contract'가 근거이므로 (B)가 정답입니다. 아직 구두 약속뿐이라 서명은 되지 않았고, 계약금은 평소 10퍼센트가 아닌 15퍼센트이며, 할인은 20,000미터를 넘는 주문에 적용됩니다."
+  }
+ ]
+}

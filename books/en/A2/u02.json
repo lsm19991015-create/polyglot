@@ -1,0 +1,384 @@
+{
+ "no": 2,
+ "title": "동사 자리 찾기",
+ "title_en": "Where Verbs Go",
+ "goal": "문장에서 동사가 들어갈 자리를 찾고 동사 어미를 알아볼 수 있다.",
+ "grammar": [
+  {
+   "pattern": "동사 자리: 주어 뒤, 조동사 + 동사원형",
+   "meaning": "주어 바로 뒤에는 동사가, will/can/must/should 뒤에는 동사원형이 온다",
+   "explain": "모든 문장에는 주어 뒤에 동사가 있어야 한다. 빈칸 앞이 주어(The manager, Employees, We)이고 뒤에 목적어나 전치사구가 이어지면 동사를 고르는 문제다: The manager ------- the schedule. 이때 현재형 verifies, 과거형 verified처럼 시제와 수에 맞는 동사를 고른다. will, can, must, should, may 같은 조동사 뒤에는 반드시 동사원형이 온다: ×The system will updates, ×You can modifying은 틀리고 The system will update, You can modify가 맞다. to 뒤에도 동사원형이 오지만 이 단원에서는 조동사에 집중한다. 보기에 명사·형용사·부사가 섞여 있다면 동사가 필요한 자리인지부터 판단하고 나머지를 지워 가면 쉽다. 한국어는 동사가 문장 끝에 와서 자리 감각이 약하므로, 영어에서는 '주어 + 동사' 순서를 눈으로 먼저 확인하자.",
+   "examples": [
+    {
+     "t": "The HR team verifies every record each month.",
+     "p": "",
+     "k": "인사팀은 매달 모든 기록을 확인합니다."
+    },
+    {
+     "t": "You can modify your address in the portal.",
+     "p": "",
+     "k": "포털에서 주소를 수정할 수 있습니다."
+    },
+    {
+     "t": "The system will notify us automatically.",
+     "p": "",
+     "k": "시스템이 우리에게 자동으로 알려 줄 것입니다."
+    },
+    {
+     "t": "All employees must confirm their phone numbers.",
+     "p": "",
+     "k": "모든 직원은 전화번호를 확인해야 합니다."
+    }
+   ]
+  },
+  {
+   "pattern": "동사 어미: -ize/-ify/-en",
+   "meaning": "-ize, -ify, -en으로 끝나는 말은 대부분 동사다",
+   "explain": "어미를 보면 동사임을 알 수 있다. -ize는 finalize, organize, authorize, -ify는 simplify, clarify, verify, notify, -en은 shorten, strengthen, broaden처럼 쓰인다. 형용사나 명사에서 동사를 만든다: simple → simplify, short → shorten, final → finalize. TOEIC에서는 같은 어근의 여러 품사가 한 문제에 나온다: The team will ------- the plan. 보기가 final / finally / finalize / finalized라면 조동사 will 뒤이므로 동사원형 finalize를 고른다. finalized는 과거형이라서 will 뒤에 올 수 없다. 반대로 -ive(active), -al(final)은 형용사 어미이므로 동사 자리에 넣지 않는다. 한국인 학습자가 흔히 ×We will organization the files처럼 명사 어미를 동사 자리에 쓰는 실수를 하는데, organization은 명사이고 동사는 organize다.",
+   "examples": [
+    {
+     "t": "We will finalize the schedule on Friday.",
+     "p": "",
+     "k": "금요일에 일정을 확정할 것입니다."
+    },
+    {
+     "t": "The new form simplifies the process.",
+     "p": "",
+     "k": "새 양식은 절차를 단순화합니다."
+    },
+    {
+     "t": "Please clarify the deadline for the team.",
+     "p": "",
+     "k": "팀에 마감일을 명확히 알려 주세요."
+    },
+    {
+     "t": "The manager decided to shorten the meeting.",
+     "p": "",
+     "k": "관리자는 회의를 단축하기로 결정했습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "update",
+   "r": "",
+   "k": "(동) 갱신하다, 최신으로 하다"
+  },
+  {
+   "w": "verify",
+   "r": "",
+   "k": "(동) 확인하다, 검증하다"
+  },
+  {
+   "w": "notify",
+   "r": "",
+   "k": "(동) 알리다, 통지하다"
+  },
+  {
+   "w": "confirm",
+   "r": "",
+   "k": "(동) 확정하다, 확인하다"
+  },
+  {
+   "w": "modify",
+   "r": "",
+   "k": "(동) 수정하다"
+  },
+  {
+   "w": "finalize",
+   "r": "",
+   "k": "(동) 마무리하다, 확정하다"
+  },
+  {
+   "w": "organize",
+   "r": "",
+   "k": "(동) 정리하다, 조직하다"
+  },
+  {
+   "w": "authorize",
+   "r": "",
+   "k": "(동) 허가하다"
+  },
+  {
+   "w": "simplify",
+   "r": "",
+   "k": "(동) 단순화하다"
+  },
+  {
+   "w": "clarify",
+   "r": "",
+   "k": "(동) 명확히 하다"
+  },
+  {
+   "w": "shorten",
+   "r": "",
+   "k": "(동) 단축하다"
+  },
+  {
+   "w": "strengthen",
+   "r": "",
+   "k": "(동) 강화하다"
+  },
+  {
+   "w": "require",
+   "r": "",
+   "k": "(동) 요구하다, 필요로 하다"
+  },
+  {
+   "w": "remind",
+   "r": "",
+   "k": "(동) 상기시키다"
+  },
+  {
+   "w": "employee",
+   "r": "",
+   "k": "(명) 직원"
+  },
+  {
+   "w": "emergency contact",
+   "r": "",
+   "k": "(명) 비상 연락처"
+  },
+  {
+   "w": "address",
+   "r": "",
+   "k": "(명) 주소"
+  },
+  {
+   "w": "information",
+   "r": "",
+   "k": "(명) 정보"
+  },
+  {
+   "w": "process",
+   "r": "",
+   "k": "(명) 과정, 절차"
+  },
+  {
+   "w": "promptly",
+   "r": "",
+   "k": "(부) 신속하게"
+  }
+ ],
+ "dialogue": {
+  "scene": "페어몬트 시스템즈의 인사 담당 직원 마리아나 로페스가 엔지니어 요나스 베리에게 개인 정보를 갱신하라고 알려 주고 있다.",
+  "lines": [
+   {
+    "s": "Mariana",
+    "t": "Hi, Jonas. Do you have a minute? Our system will update all employee records on Friday.",
+    "p": "",
+    "k": "안녕하세요, 요나스. 잠깐 시간 있어요? 금요일에 시스템이 전 직원 기록을 갱신할 거예요."
+   },
+   {
+    "s": "Jonas",
+    "t": "Sure. What should I do?",
+    "p": "",
+    "k": "그럼요. 제가 뭘 해야 하죠?"
+   },
+   {
+    "s": "Mariana",
+    "t": "Please verify your address and phone number in the portal.",
+    "p": "",
+    "k": "포털에서 주소와 전화번호를 확인해 주세요."
+   },
+   {
+    "s": "Jonas",
+    "t": "I moved last month, so I need to change my address. Can I modify it myself?",
+    "p": "",
+    "k": "지난달에 이사해서 주소를 바꿔야 해요. 제가 직접 수정할 수 있나요?"
+   },
+   {
+    "s": "Mariana",
+    "t": "Yes, you can modify it online. Then the system will notify me automatically.",
+    "p": "",
+    "k": "네, 온라인으로 수정할 수 있어요. 그러면 시스템이 저에게 자동으로 알려 줄 거예요."
+   },
+   {
+    "s": "Jonas",
+    "t": "Good. What about my emergency contact?",
+    "p": "",
+    "k": "좋네요. 비상 연락처는요?"
+   },
+   {
+    "s": "Mariana",
+    "t": "You should confirm that too. Several employees forgot it last year.",
+    "p": "",
+    "k": "그것도 확인하셔야 해요. 작년에 몇몇 직원이 깜빡했거든요."
+   },
+   {
+    "s": "Jonas",
+    "t": "I'll finalize everything today. Does it take long?",
+    "p": "",
+    "k": "오늘 전부 마무리할게요. 오래 걸리나요?"
+   },
+   {
+    "s": "Mariana",
+    "t": "No, we simplified the form, so it only takes five minutes.",
+    "p": "",
+    "k": "아니요, 양식을 단순화해서 5분밖에 안 걸려요."
+   },
+   {
+    "s": "Jonas",
+    "t": "Great. Thanks for the reminder.",
+    "p": "",
+    "k": "좋아요. 알려 줘서 고마워요."
+   },
+   {
+    "s": "Mariana",
+    "t": "No problem. Please complete it promptly.",
+    "p": "",
+    "k": "별말씀을요. 신속히 마쳐 주세요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "공지: 직원 연락처 정보 갱신 요청",
+  "p": "",
+  "text": "FAIRMONT SYSTEMS\nNotice to All Employees\nDate: September 12\nSubject: Contact Information Update\n\nOur records show that some employee information is out of date. To avoid problems, all employees must verify their contact details by September 30.\n\nPlease log in to the Employee Portal and check your home address, phone number, and emergency contact. If anything is wrong, you may modify it yourself. The system will notify the HR team automatically, and HR will confirm each change within two days.\n\nThis update is important. In an emergency, we must be able to reach your family quickly. We have also shortened the online form, so it should take only about five minutes.\n\nEmployees who do not respond by the deadline will receive a reminder from their manager. If you have any trouble with the portal, please contact Mariana Lopes in Human Resources at extension 305.\n\nThank you for your help.",
+  "k": "페어몬트 시스템즈\n전 직원 공지\n날짜: 9월 12일\n제목: 연락처 정보 갱신\n\n기록을 확인한 결과 일부 직원의 정보가 최신이 아닙니다. 문제를 피하기 위해 모든 직원은 9월 30일까지 연락처 정보를 확인해야 합니다.\n\n직원 포털에 로그인하여 집 주소, 전화번호, 비상 연락처를 확인해 주십시오. 잘못된 부분이 있으면 직접 수정하셔도 됩니다. 시스템이 인사팀에 자동으로 알려 주며, 인사팀이 2일 이내에 변경 사항을 각각 확인해 드립니다.\n\n이번 갱신은 중요합니다. 비상시에는 가족에게 신속히 연락할 수 있어야 하기 때문입니다. 온라인 양식도 짧게 줄였으니 5분 정도만 걸릴 것입니다.\n\n마감일까지 응답하지 않은 직원은 담당 관리자에게서 알림을 받게 됩니다. 포털 이용에 문제가 있으면 인사팀 마리아나 로페스에게 내선 305번으로 연락해 주십시오.\n\n협조해 주셔서 감사합니다."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남성이 책상에 앉아 컴퓨터에 정보를 입력하고 있다. 책상 옆에는 서류 캐비닛이 있다.",
+   "script": [
+    {
+     "t": "(A) A man is answering a telephone."
+    },
+    {
+     "t": "(B) A man is carrying a folder."
+    },
+    {
+     "t": "(C) A man is entering information into a computer."
+    },
+    {
+     "t": "(D) A man is organizing the shelves."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 2,
+   "explain": "남성이 컴퓨터에 정보를 입력하는 장면이므로 (C)가 정답입니다. (D)는 서류 캐비닛이 보여서 organizing을 떠올릴 수 있지만 남성이 선반을 정리하고 있지는 않습니다. (A)와 (B)는 사진에 없는 동작입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will happen on Saturday?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Attention, all employees. The HR portal will be closed for maintenance on Saturday. Please update your contact information before then. When the system reopens on Monday, you will need to verify your password."
+    }
+   ],
+   "k": "직원 여러분께 알립니다. 인사 포털이 토요일에 점검으로 닫힙니다. 그 전에 연락처 정보를 갱신해 주십시오. 월요일에 시스템이 다시 열리면 비밀번호를 확인하셔야 합니다.",
+   "options": [
+    "The portal will be closed for maintenance.",
+    "A new form will be introduced.",
+    "Employees will receive new passwords.",
+    "The HR office will move."
+   ],
+   "answer": 0,
+   "explain": "화자가 'The HR portal will be closed for maintenance on Saturday.'라고 했으므로 'The portal will be closed for maintenance.'가 정답입니다. 비밀번호는 월요일에 확인해야 한다고만 했을 뿐 새 비밀번호를 받는다는 말이 없어서 'Employees will receive new passwords.'는 틀립니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll employees must ------- their contact information by Friday.",
+   "options": [
+    "updates",
+    "updating",
+    "updated",
+    "update"
+   ],
+   "answer": 3,
+   "explain": "조동사 must 뒤에는 동사원형이 오므로 update가 정답입니다. updates는 3인칭 단수 현재형, updating은 -ing형, updated는 과거형·과거분사로 모두 조동사 뒤에 올 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe team will ------- the schedule before the meeting.",
+   "options": [
+    "final",
+    "finalize",
+    "finally",
+    "finalized"
+   ],
+   "answer": 1,
+   "explain": "조동사 will 뒤에 동사원형이 필요하고 -ize로 끝나는 finalize가 동사입니다. finalized는 과거형이라 will 뒤에 쓸 수 없고, final은 형용사, finally는 부사입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new software will ------- our ordering process.",
+   "options": [
+    "simple",
+    "simplicity",
+    "simplify",
+    "simply"
+   ],
+   "answer": 2,
+   "explain": "will 뒤에는 동사원형이 오며, -ify로 끝나는 simplify(단순화하다)가 동사입니다. simple은 형용사, simplicity는 명사, simply는 부사이므로 동사 자리에 맞지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease ------- your appointment by replying to this email.",
+   "options": [
+    "confirm",
+    "require",
+    "shorten",
+    "remind"
+   ],
+   "answer": 0,
+   "explain": "이메일에 답장해서 약속을 확정하라는 뜻이므로 confirm이 정답입니다. require(요구하다)는 appointment를 목적어로 쓰면 어색하고, shorten(단축하다)과 remind(상기시키다)는 '이메일 회신으로 약속을 …하다'라는 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice: Because of the holiday, we plan to ------- the Monday meeting from 90 minutes to 60 minutes. Please bring your reports.",
+   "options": [
+    "short",
+    "shortly",
+    "shortness",
+    "shorten"
+   ],
+   "answer": 3,
+   "explain": "to 뒤에는 동사원형이 오고, -en으로 끝나는 shorten(단축하다)이 동사입니다. short은 형용사, shortly는 부사, shortness는 명사입니다. 뒤에 the Monday meeting이라는 목적어가 있으므로 동사가 필요합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Lopes will ------- all employees when the portal reopens.",
+   "options": [
+    "notice",
+    "notify",
+    "notification",
+    "notified"
+   ],
+   "answer": 1,
+   "explain": "will 뒤에는 동사원형이 필요하고 '직원들에게 알리다'라는 뜻의 notify가 정답입니다. notified는 과거형이라 will 뒤에 쓸 수 없고, notification은 명사입니다. notice도 동사원형이지만 '알아차리다'라는 뜻이라 '포털이 다시 열릴 때 직원 전체에게 …' 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 공지를 읽고 질문에 답하세요.\nWhat are employees asked to do?",
+   "options": [
+    "Attend a training session",
+    "Take a new photo for an ID card",
+    "Check their contact details online",
+    "Visit the HR office in person"
+   ],
+   "answer": 2,
+   "explain": "공지에서 직원 포털에 로그인해 주소, 전화번호, 비상 연락처를 확인하라고 했으므로 'Check their contact details online'이 정답입니다. 인사팀의 마리아나 로페스가 문의 담당으로 나오지만 직접 방문하라는 내용은 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 공지를 읽고 질문에 답하세요.\nWhat will happen to employees who do not respond by the deadline?",
+   "options": [
+    "They will lose access to the portal.",
+    "They will receive a reminder from their manager.",
+    "They will be called by Mariana Lopes.",
+    "They will pay a late fee."
+   ],
+   "answer": 1,
+   "explain": "공지에 'Employees who do not respond by the deadline will receive a reminder from their manager.'라고 되어 있어 'They will receive a reminder from their manager.'가 정답입니다. 마리아나 로페스는 포털에 문제가 있을 때 연락할 담당자일 뿐 미응답자에게 전화하는 사람으로 나오지 않습니다."
+  }
+ ]
+}

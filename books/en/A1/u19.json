@@ -1,0 +1,403 @@
+{
+ "no": 19,
+ "title": "병원 예약하기",
+ "title_en": "Making a Doctor's Appointment",
+ "goal": "전화로 병원 예약 날짜와 시간을 정할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "will + 동사원형 (미래·즉석 결정)",
+   "meaning": "~할 것이다, ~하겠다",
+   "explain": "will은 미래의 일이나 말하는 순간에 정한 결정, 약속을 나타내며 뒤에는 항상 동사원형이 옵니다: I will call you tomorrow. 모든 주어에 같은 형태를 쓰고, 줄임형은 I'll, you'll, we'll이며 부정은 will not(won't)입니다. 의문문은 Will을 주어 앞으로 보냅니다: Will the doctor see me today? TOEIC Part 5에서는 tomorrow, next week, soon 같은 미래 시간 표현과 will 뒤의 동사원형을 고르는 문제가 자주 나옵니다. ×She will calls you, ×I will to call you, ×The nurse will meets you처럼 will 뒤에 -s나 to를 붙이는 것이 흔한 실수입니다. 병원 예약 전화에서는 'I will take April 4th.'처럼 즉석에서 결정할 때도 쓰입니다.",
+   "examples": [
+    {
+     "t": "I will call you tomorrow morning.",
+     "p": "",
+     "k": "내일 아침에 전화드리겠습니다."
+    },
+    {
+     "t": "The doctor will see you at ten.",
+     "p": "",
+     "k": "의사 선생님이 10시에 진료하실 것입니다."
+    },
+    {
+     "t": "We will not be open on Sunday.",
+     "p": "",
+     "k": "저희는 일요일에 문을 열지 않습니다."
+    },
+    {
+     "t": "Will you come on Monday?",
+     "p": "",
+     "k": "월요일에 오실 건가요?"
+    }
+   ]
+  },
+  {
+   "pattern": "서수 first/second/third와 날짜 읽기 (May 3rd)",
+   "meaning": "첫째, 둘째, 셋째 / 5월 3일",
+   "explain": "순서를 나타내는 서수는 first(1st), second(2nd), third(3rd)가 불규칙이고, 4번째부터는 four → fourth처럼 대부분 -th를 붙입니다. 날짜는 'May 3rd'처럼 쓰고 'May third' 또는 'the third of May'로 읽으며, 앞에 전치사 on을 씁니다: on May 3rd. 시간은 at, 요일과 날짜는 on, 월은 in으로 구분합니다. TOEIC Part 5와 듣기에서는 'on the second Tuesday of June' 같은 표현과 날짜 숫자를 정확히 듣고 고르는 문제가 나옵니다. ×May three, ×the threeth day, ×in May 3rd는 틀린 표현이고, twelfth, twentieth처럼 철자가 바뀌는 서수도 주의하세요. 한국어의 '3일'을 그대로 숫자 three로 읽지 않고 서수로 읽는다는 점이 핵심입니다.",
+   "examples": [
+    {
+     "t": "My appointment is on May 3rd.",
+     "p": "",
+     "k": "제 예약은 5월 3일입니다."
+    },
+    {
+     "t": "Dr. Okafor is free on the second Tuesday of June.",
+     "p": "",
+     "k": "오카포 선생님은 6월 두 번째 화요일에 시간이 있습니다."
+    },
+    {
+     "t": "Today is the twenty-first of March.",
+     "p": "",
+     "k": "오늘은 3월 21일입니다."
+    },
+    {
+     "t": "Please come on September 12th at 9:30 a.m.",
+     "p": "",
+     "k": "9월 12일 오전 9시 30분에 와 주세요."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "appointment",
+   "r": "",
+   "k": "(명) 예약, 진료 약속"
+  },
+  {
+   "w": "doctor",
+   "r": "",
+   "k": "(명) 의사"
+  },
+  {
+   "w": "patient",
+   "r": "",
+   "k": "(명) 환자"
+  },
+  {
+   "w": "clinic",
+   "r": "",
+   "k": "(명) 병원, 진료소"
+  },
+  {
+   "w": "check-up",
+   "r": "",
+   "k": "(명) 건강 검진"
+  },
+  {
+   "w": "fever",
+   "r": "",
+   "k": "(명) 열"
+  },
+  {
+   "w": "headache",
+   "r": "",
+   "k": "(명) 두통"
+  },
+  {
+   "w": "medicine",
+   "r": "",
+   "k": "(명) 약"
+  },
+  {
+   "w": "prescription",
+   "r": "",
+   "k": "(명) 처방전"
+  },
+  {
+   "w": "nurse",
+   "r": "",
+   "k": "(명) 간호사"
+  },
+  {
+   "w": "insurance",
+   "r": "",
+   "k": "(명) 보험"
+  },
+  {
+   "w": "reschedule",
+   "r": "",
+   "k": "(동) 일정을 변경하다"
+  },
+  {
+   "w": "cancel",
+   "r": "",
+   "k": "(동) 취소하다"
+  },
+  {
+   "w": "available",
+   "r": "",
+   "k": "(형) 시간이 되는, 이용 가능한"
+  },
+  {
+   "w": "waiting room",
+   "r": "",
+   "k": "(명) 대기실"
+  },
+  {
+   "w": "pharmacy",
+   "r": "",
+   "k": "(명) 약국"
+  },
+  {
+   "w": "receptionist",
+   "r": "",
+   "k": "(명) 접수 담당자"
+  },
+  {
+   "w": "pain",
+   "r": "",
+   "k": "(명) 통증"
+  },
+  {
+   "w": "reminder",
+   "r": "",
+   "k": "(명) 알림"
+  },
+  {
+   "w": "symptom",
+   "r": "",
+   "k": "(명) 증상"
+  }
+ ],
+ "dialogue": {
+  "scene": "레이크사이드 메디컬 센터(Lakeside Medical Center)의 접수 담당자 조이 멘사(Joy Mensah)가 환자 로버트 랭(Robert Lang)의 전화를 받고 진료 예약을 잡아 줍니다.",
+  "lines": [
+   {
+    "s": "Joy",
+    "t": "Good morning, Lakeside Medical Center. This is Joy speaking. How can I help you?",
+    "p": "",
+    "k": "안녕하세요, 레이크사이드 메디컬 센터입니다. 조이입니다. 무엇을 도와드릴까요?"
+   },
+   {
+    "s": "Robert",
+    "t": "Hello, this is Robert Lang. I have a bad headache and a fever, so I need a doctor's appointment.",
+    "p": "",
+    "k": "안녕하세요, 로버트 랭입니다. 두통이 심하고 열이 나서 진료 예약이 필요해요."
+   },
+   {
+    "s": "Joy",
+    "t": "I'm sorry to hear that. Dr. Patel will be available on April 4th at 10:30 a.m. or on April 5th at 2:00 p.m.",
+    "p": "",
+    "k": "안타깝네요. 파텔 선생님은 4월 4일 오전 10시 30분이나 4월 5일 오후 2시에 가능하세요."
+   },
+   {
+    "s": "Robert",
+    "t": "I will take April 4th, please.",
+    "p": "",
+    "k": "4월 4일로 할게요."
+   },
+   {
+    "s": "Joy",
+    "t": "Good. I will write your name in the schedule. Please bring your insurance card.",
+    "p": "",
+    "k": "좋습니다. 일정에 성함을 적어 둘게요. 보험 카드를 가져와 주세요."
+   },
+   {
+    "s": "Robert",
+    "t": "Okay, I will. Will the doctor see me right away?",
+    "p": "",
+    "k": "네, 그럴게요. 의사 선생님이 바로 봐 주실까요?"
+   },
+   {
+    "s": "Joy",
+    "t": "The nurse will meet you in the waiting room first and check your symptoms.",
+    "p": "",
+    "k": "간호사가 먼저 대기실에서 만나 증상을 확인할 거예요."
+   },
+   {
+    "s": "Robert",
+    "t": "Thank you. Will I get a reminder?",
+    "p": "",
+    "k": "감사합니다. 알림을 받을 수 있나요?"
+   },
+   {
+    "s": "Joy",
+    "t": "Yes, we will send you a text message on April 3rd. If you can't come, please call us and cancel or reschedule.",
+    "p": "",
+    "k": "네, 4월 3일에 문자 메시지를 보내 드릴게요. 오실 수 없으면 전화로 취소하거나 일정을 변경해 주세요."
+   },
+   {
+    "s": "Robert",
+    "t": "Great. I will be there on the fourth. Thank you.",
+    "p": "",
+    "k": "좋아요. 4일에 가겠습니다. 감사합니다."
+   }
+  ]
+ },
+ "reading": {
+  "title": "문자 메시지: 진료 예약 알림",
+  "text": "Lakeside Medical Center – Appointment Reminder\n\nHello, Mr. Lang. This is a reminder from Lakeside Medical Center. Your appointment with Dr. Patel is on Thursday, April 4th, at 10:30 a.m. in Room 3.\n\nPlease arrive ten minutes early and bring your insurance card. The receptionist will give you a form. Please write your symptoms on it. If you have pain, tell the nurse. Dr. Patel will write a prescription if you need medicine. The pharmacy next door is open until 6 p.m.\n\nCan't come? Please call 555-0166 to cancel or reschedule your visit.",
+  "p": "",
+  "k": "레이크사이드 메디컬 센터 – 예약 알림\n\n랭 님, 안녕하세요. 레이크사이드 메디컬 센터에서 보내는 알림입니다. 파텔 선생님과의 진료 예약은 4월 4일 목요일 오전 10시 30분, 3호실입니다.\n\n10분 일찍 도착하시고 보험 카드를 가져와 주세요. 접수 담당자가 양식을 드립니다. 양식에 증상을 적어 주세요. 통증이 있으면 간호사에게 말씀해 주세요. 약이 필요하시면 파텔 선생님이 처방전을 써 드립니다. 옆 건물 약국은 오후 6시까지 엽니다.\n\n오실 수 없으신가요? 555-0166으로 전화하셔서 방문을 취소하거나 일정을 변경해 주세요."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 병원 접수대에서 한 직원이 수화기를 들고 통화하며 컴퓨터 화면을 보고 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 2,
+   "explain": "접수대 직원이 전화 통화를 하고 있으므로 (C) 'The receptionist is talking on the phone.'이 정답입니다. (B) 대기실에서 책을 읽는 환자는 사진에 없어 틀리고, (A) 상자를 나르는 간호사와 (D) 처방전을 쓰는 의사도 사진과 맞지 않습니다.",
+   "script": [
+    {
+     "t": "(A) The nurse is carrying a box."
+    },
+    {
+     "t": "(B) The patient is reading a book in the waiting room."
+    },
+    {
+     "t": "(C) The receptionist is talking on the phone."
+    },
+    {
+     "t": "(D) The doctor is writing a prescription."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "Yes, you can.",
+    "The doctor is very kind.",
+    "At the clinic on Main Street.",
+    "The doctor is available on May 3rd at nine."
+   ],
+   "answer": 3,
+   "explain": "'When can I see the doctor?'는 시간을 묻는 질문이므로 날짜와 시각을 알려 주는 'The doctor is available on May 3rd at nine.'이 알맞습니다. 'At the clinic on Main Street.'는 장소를 말해 의문사 When과 맞지 않고, 'Yes, you can.'은 의문사 질문에 Yes로 답해 어색합니다.",
+   "script": [
+    {
+     "t": "When can I see the doctor?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhen will the woman come to the office?",
+   "options": [
+    "June 3rd at 3:30 p.m.",
+    "June 2nd at 3:00 p.m.",
+    "June 3rd at 3:00 p.m.",
+    "June 2nd at 3:30 p.m."
+   ],
+   "answer": 0,
+   "explain": "여자는 2일에는 일을 해야 해서 올 수 없다며 3일을 택했고, 남자가 3:30 p.m.이 가능하다고 해서 'June 3rd at 3:30 p.m.'이 정답입니다. 2일을 포함한 선택지는 여자가 거절한 날짜이고, 3:00 p.m.은 처음 제안된 시간이지만 3일에는 가능하지 않았습니다.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Dr. Silva's office. How can I help you?"
+    },
+    {
+     "s": "Woman",
+     "t": "Hello. I would like an appointment for a check-up."
+    },
+    {
+     "s": "Man",
+     "t": "Can you come on June 2nd at 3 p.m.?"
+    },
+    {
+     "s": "Woman",
+     "t": "Sorry, I can't come on the second. I will be at work. Is the third free?"
+    },
+    {
+     "s": "Man",
+     "t": "Yes, the third is free, but only 3:30 p.m. is available."
+    },
+    {
+     "s": "Woman",
+     "t": "Good. I will take it."
+    }
+   ],
+   "k": "남자: 실바 선생님 진료실입니다. 무엇을 도와드릴까요?\n여자: 안녕하세요. 건강 검진 예약을 하고 싶어요.\n남자: 6월 2일 오후 3시에 오실 수 있나요?\n여자: 죄송하지만 2일에는 안 돼요. 일하고 있을 거예요. 3일은 비어 있나요?\n남자: 네, 3일은 비어 있는데 오후 3시 30분만 가능합니다.\n여자: 좋아요. 그 시간으로 할게요."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nI ------- call you tomorrow morning.",
+   "options": [
+    "am",
+    "will",
+    "did",
+    "has"
+   ],
+   "answer": 1,
+   "explain": "tomorrow morning은 미래 시간 표현이고 뒤에 동사원형 call이 있으므로 will이 알맞습니다. am과 has는 동사원형 call 앞에 쓸 수 없고, did는 과거를 나타내 tomorrow와 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nYour appointment is on the ------- of May.",
+   "options": [
+    "three",
+    "threeth",
+    "third",
+    "thirds"
+   ],
+   "answer": 2,
+   "explain": "날짜는 서수로 읽으므로 'the third of May'가 맞습니다. three는 기수이고, threeth와 thirds는 존재하지 않는 형태입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe nurse ------- not be here on Sunday.",
+   "options": [
+    "will",
+    "is",
+    "does",
+    "are"
+   ],
+   "answer": 0,
+   "explain": "빈칸 뒤에 'not be'가 있으므로 동사원형 앞에 쓰는 조동사 will이 알맞습니다. is와 are는 be 앞에 올 수 없고, does not be는 틀린 형태입니다(be는 does로 부정하지 않습니다)."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease ------- your appointment if you can't come.",
+   "options": [
+    "write",
+    "bring",
+    "wait",
+    "cancel"
+   ],
+   "answer": 3,
+   "explain": "오지 못할 때 예약에 대해 하는 행동이므로 cancel(취소하다)이 알맞습니다. write, bring, wait는 appointment를 목적어로 두는 뜻이 자연스럽지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMr. Lang has a high -------, so he wants to see a doctor today.",
+   "options": [
+    "pharmacy",
+    "fever",
+    "reminder",
+    "insurance"
+   ],
+   "answer": 1,
+   "explain": "의사를 만나고 싶은 이유가 되는 증상이므로 fever(열)가 알맞습니다. pharmacy는 약국, reminder는 알림, insurance는 보험이라서 'a high' 뒤에 와서 몸의 상태를 나타내지 못합니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat does the clinic ask patients to do?",
+   "options": [
+    "Buy medicine first",
+    "Call before the visit",
+    "Arrive ten minutes early",
+    "Send a text message"
+   ],
+   "answer": 2,
+   "explain": "'Please arrive ten minutes early and bring your insurance card.'에서 10분 일찍 도착하라고 했으므로 'Arrive ten minutes early'가 정답입니다. 약은 처방 후에 약국에서 받고, 전화는 취소나 일정 변경이 필요할 때만 하며, 문자는 병원이 보낸 것입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhere can patients get medicine?",
+   "options": [
+    "At the pharmacy next door",
+    "In the waiting room",
+    "From the receptionist",
+    "At the nurse's desk"
+   ],
+   "answer": 0,
+   "explain": "'The pharmacy next door is open until 6 p.m.'에서 약은 옆 건물 약국에서 받는다는 것을 알 수 있어 'At the pharmacy next door'가 정답입니다. 접수 담당자는 양식을 주고, 간호사는 통증을 확인하며, 대기실에서 약을 준다는 내용은 없습니다."
+  }
+ ]
+}

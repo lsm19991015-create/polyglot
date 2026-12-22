@@ -1,0 +1,401 @@
+{
+ "no": 2,
+ "title": "이건 제 책상이에요",
+ "title_en": "This Is My Desk",
+ "goal": "사무실 물건을 가리키며 누구의 것인지 말할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "this/that/these/those (지시대명사·지시형용사)",
+   "meaning": "이것/저것/이것들/저것들, 이/저 ~",
+   "explain": "this와 that은 단수, these와 those는 복수에 씁니다. 가까이 있는 것은 this/these, 멀리 있는 것은 that/those로 가리킵니다. 단독으로 쓰면 지시대명사(This is my desk.), 명사 앞에 쓰면 지시형용사(this desk, those chairs)입니다. 뒤따르는 명사와 be동사의 수를 반드시 맞춰야 합니다: This is ~ / These are ~, That is ~ / Those are ~. TOEIC Part 5에서는 빈칸 뒤의 명사가 단수인지 복수인지 보고 this/these를 고르는 문제가 자주 나옵니다. ×these desk, ×those printer, ×This are my folders는 모두 틀린 문장입니다. 한국어는 '이 책상들'과 '이 책상'의 형태가 비슷해서 복수 표시를 빼먹기 쉬우니 주의하세요.",
+   "examples": [
+    {
+     "t": "This is the new printer.",
+     "p": "",
+     "k": "이것이 새 프린터입니다."
+    },
+    {
+     "t": "That cabinet is in the next room.",
+     "p": "",
+     "k": "저 캐비닛은 옆방에 있습니다."
+    },
+    {
+     "t": "These envelopes are for the client.",
+     "p": "",
+     "k": "이 봉투들은 고객용입니다."
+    },
+    {
+     "t": "Are those boxes on the shelf?",
+     "p": "",
+     "k": "저 상자들은 선반 위에 있나요?"
+    }
+   ]
+  },
+  {
+   "pattern": "소유격 my/your/his/her/our/their (~의)",
+   "meaning": "나의/너의/그의/그녀의/우리의/그들의",
+   "explain": "소유격은 '누구의 것'인지를 나타내며 반드시 명사 앞에 씁니다. 주격 I/you/he/she/we/they에 대응하여 my, your, his, her, our, their로 바뀝니다. 소유격 뒤에는 명사가 오며 관사를 함께 쓰지 않습니다: my desk (○), ×my the desk, ×a my desk. TOEIC Part 5에서는 빈칸이 명사 앞이면 소유격을, 동사 앞 주어 자리이면 주격을 고르는 문제가 나옵니다. ×He desk is near the window(주격을 명사 앞에 씀), ×Our is the team office(소유격을 명사 없이 씀)처럼 형태를 잘못 쓰는 것이 흔한 실수입니다. 또 한국어에서는 '내 책상'을 자주 '책상'으로 줄이지만 영어에서는 소유 관계를 분명히 말하는 경우가 많습니다.",
+   "examples": [
+    {
+     "t": "My desk is near the window.",
+     "p": "",
+     "k": "제 책상은 창가 근처에 있습니다."
+    },
+    {
+     "t": "Her monitor is on the left.",
+     "p": "",
+     "k": "그분의 모니터는 왼쪽에 있습니다."
+    },
+    {
+     "t": "Our team uses this printer.",
+     "p": "",
+     "k": "우리 팀은 이 프린터를 사용합니다."
+    },
+    {
+     "t": "Their order is on your desk.",
+     "p": "",
+     "k": "그들의 주문서는 당신 책상 위에 있습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "desk",
+   "r": "",
+   "k": "(명) 책상"
+  },
+  {
+   "w": "chair",
+   "r": "",
+   "k": "(명) 의자"
+  },
+  {
+   "w": "monitor",
+   "r": "",
+   "k": "(명) 모니터"
+  },
+  {
+   "w": "printer",
+   "r": "",
+   "k": "(명) 프린터"
+  },
+  {
+   "w": "stapler",
+   "r": "",
+   "k": "(명) 스테이플러"
+  },
+  {
+   "w": "notebook",
+   "r": "",
+   "k": "(명) 공책"
+  },
+  {
+   "w": "folder",
+   "r": "",
+   "k": "(명) 폴더, 서류철"
+  },
+  {
+   "w": "envelope",
+   "r": "",
+   "k": "(명) 봉투"
+  },
+  {
+   "w": "drawer",
+   "r": "",
+   "k": "(명) 서랍"
+  },
+  {
+   "w": "cabinet",
+   "r": "",
+   "k": "(명) 캐비닛, 수납장"
+  },
+  {
+   "w": "shelf",
+   "r": "",
+   "k": "(명) 선반"
+  },
+  {
+   "w": "lamp",
+   "r": "",
+   "k": "(명) 램프, 스탠드"
+  },
+  {
+   "w": "supplies",
+   "r": "",
+   "k": "(명) 비품, 용품"
+  },
+  {
+   "w": "order",
+   "r": "",
+   "k": "(명) 주문(서)"
+  },
+  {
+   "w": "quantity",
+   "r": "",
+   "k": "(명) 수량"
+  },
+  {
+   "w": "item",
+   "r": "",
+   "k": "(명) 품목, 물품"
+  },
+  {
+   "w": "paper",
+   "r": "",
+   "k": "(명) 종이, 용지"
+  },
+  {
+   "w": "keyboard",
+   "r": "",
+   "k": "(명) 키보드"
+  },
+  {
+   "w": "over there",
+   "r": "",
+   "k": "(표현) 저쪽에"
+  },
+  {
+   "w": "intern",
+   "r": "",
+   "k": "(명) 인턴, 실습 사원"
+  }
+ ],
+ "dialogue": {
+  "scene": "케스트럴 디자인(Kestrel Design)의 사무실 관리자 그레이스 리우(Grace Liu)가 새로 온 인턴 토마스 리베라(Tomás Rivera)에게 탁 트인 사무실을 안내하고 있습니다.",
+  "lines": [
+   {
+    "s": "Grace",
+    "t": "Tomás, this is your desk.",
+    "p": "",
+    "k": "토마스, 여기가 당신 책상이에요."
+   },
+   {
+    "s": "Tomás",
+    "t": "Thank you, Ms. Liu. Is this my chair, too?",
+    "p": "",
+    "k": "감사합니다, 리우 씨. 이것도 제 의자인가요?"
+   },
+   {
+    "s": "Grace",
+    "t": "Yes, it is. That is your monitor, and this is your keyboard.",
+    "p": "",
+    "k": "네, 맞아요. 저건 당신 모니터이고, 이건 키보드예요."
+   },
+   {
+    "s": "Tomás",
+    "t": "Great. What are those boxes on the shelf?",
+    "p": "",
+    "k": "좋네요. 선반 위의 저 상자들은 뭔가요?"
+   },
+   {
+    "s": "Grace",
+    "t": "They have our paper and envelopes. These are my folders, so please use the blue folders over there.",
+    "p": "",
+    "k": "그 안에 우리 용지와 봉투가 있어요. 이 폴더들은 제 것이니 저쪽의 파란 폴더를 쓰세요."
+   },
+   {
+    "s": "Tomás",
+    "t": "Is that printer for everyone?",
+    "p": "",
+    "k": "저 프린터는 모두가 쓰나요?"
+   },
+   {
+    "s": "Grace",
+    "t": "Yes, it is. Our whole team uses it. That cabinet has our supplies.",
+    "p": "",
+    "k": "네, 우리 팀 전체가 써요. 저 캐비닛에 우리 비품이 있어요."
+   },
+   {
+    "s": "Tomás",
+    "t": "And is that his lamp?",
+    "p": "",
+    "k": "그럼 저 램프는 저분 것인가요?"
+   },
+   {
+    "s": "Grace",
+    "t": "No, that is her lamp. She is the designer at the next desk.",
+    "p": "",
+    "k": "아니요, 그건 그녀의 램프예요. 그녀는 옆 책상의 디자이너예요."
+   },
+   {
+    "s": "Tomás",
+    "t": "Their desks are very tidy.",
+    "p": "",
+    "k": "그분들 책상은 아주 깔끔하네요."
+   },
+   {
+    "s": "Grace",
+    "t": "Yes, they are. Now, let's order your pens and notebooks.",
+    "p": "",
+    "k": "네, 그렇죠. 자, 당신 펜과 공책을 주문합시다."
+   }
+  ]
+ },
+ "reading": {
+  "title": "주문서: 사무용품 주문",
+  "text": "Kestrel Design – Office Supply Order Form\nDate: June 12\nOrdered by: Grace Liu, Office Manager\nDeliver to: 4th floor, Room 410\n\nItem – Quantity\nBlack pens – 20\nBlue folders – 15\nNotebooks – 10\nStaplers – 3\nPrinter paper (boxes) – 5\nEnvelopes (boxes) – 2\n\nNotes: Our new intern starts on Monday, so please send this order by Friday. Our desks are ready, but our supply cabinet is almost empty. These items are for the design team. Please call me at extension 204 if you have a question.",
+  "p": "",
+  "k": "Kestrel Design – 사무용품 주문서\n날짜: 6월 12일\n주문자: 그레이스 리우, 사무실 관리자\n배송지: 4층 410호\n\n품목 – 수량\n검은색 볼펜 – 20\n파란색 폴더 – 15\n공책 – 10\n스테이플러 – 3\n프린터 용지(상자) – 5\n봉투(상자) – 2\n\n비고: 새 인턴이 월요일에 출근하니 이 주문품을 금요일까지 보내 주세요. 책상은 준비되어 있지만 비품 캐비닛이 거의 비어 있습니다. 이 물품들은 디자인팀용입니다. 질문이 있으시면 내선 204번으로 전화 주세요."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 빈 의자 앞의 책상 위에 모니터 한 대와 공책 두 권이 놓여 있다. 사람은 없다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 2,
+   "explain": "사진에는 책상 위에 모니터가 있으므로 (C) 'The monitor is on the desk.'가 정답입니다. (A) 'The desk is empty.'는 책상 위에 물건이 있어 틀리고, (D)는 사진에 사람이 없어 틀립니다.",
+   "script": [
+    {
+     "t": "(A) The desk is empty."
+    },
+    {
+     "t": "(B) The chairs are on the desk."
+    },
+    {
+     "t": "(C) The monitor is on the desk."
+    },
+    {
+     "t": "(D) The people are at the desk."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "Yes, it is. It is near the window.",
+    "No, they are not.",
+    "Yes, I am.",
+    "It is on the shelf."
+   ],
+   "answer": 0,
+   "explain": "'Is that your desk?'는 be동사 의문문이므로 'Yes, it is.'로 대답하는 'Yes, it is. It is near the window.'가 알맞습니다. 'No, they are not.'은 복수 주어(they)라서 질문과 맞지 않고, 'Yes, I am.'은 주어 I가 맞지 않습니다.",
+   "script": [
+    {
+     "t": "Is that your desk?"
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease put ------- folders on the shelf.",
+   "options": [
+    "this",
+    "these",
+    "that",
+    "it"
+   ],
+   "answer": 1,
+   "explain": "뒤의 folders가 복수 명사이므로 복수형 지시형용사 these가 알맞습니다. this와 that은 단수 명사 앞에 쓰고, it은 명사를 꾸밀 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMr. Reyes is in a meeting. ------- laptop is on the desk.",
+   "options": [
+    "He",
+    "Him",
+    "Hers",
+    "His"
+   ],
+   "answer": 3,
+   "explain": "빈칸 뒤에 명사 laptop이 있으므로 명사를 꾸미는 소유격 His가 알맞습니다. He는 주격, Him은 목적격이라 명사 앞에 쓸 수 없고, Hers는 소유대명사라서 뒤에 명사가 오지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe are a design team. ------- office is on the fourth floor.",
+   "options": [
+    "We",
+    "Us",
+    "Our",
+    "Ours"
+   ],
+   "answer": 2,
+   "explain": "빈칸 뒤 명사 office를 꾸미는 소유격이 필요하므로 Our가 정답입니다. We는 주격이라 명사 앞에 쓸 수 없고, Ours는 뒤에 명사가 오지 않는 소유대명사입니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease put the paper in the top ------- of the cabinet.",
+   "options": [
+    "lamp",
+    "drawer",
+    "order",
+    "monitor"
+   ],
+   "answer": 1,
+   "explain": "캐비닛의 맨 위 칸에 종이를 넣는 문맥이므로 서랍을 뜻하는 drawer가 알맞습니다. lamp와 monitor는 캐비닛 안에 종이를 넣는 장소가 될 수 없고, order는 '주문'이라는 뜻입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat is in the boxes?",
+   "options": [
+    "Chairs and lamps",
+    "Folders and envelopes",
+    "A monitor and a keyboard",
+    "Notebooks and pens"
+   ],
+   "answer": 3,
+   "explain": "여자가 'Those are your notebooks and pens.'라고 했으므로 'Notebooks and pens'가 정답입니다. 의자와 모니터는 상자가 아니라 책상 주변에 있다고 언급되었고, folders와 envelopes는 대화에 나오지 않습니다.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Hi, Nina. Is this my new desk?"
+    },
+    {
+     "s": "Woman",
+     "t": "Yes, it is. Your chair is over there, and your monitor is on the desk."
+    },
+    {
+     "s": "Man",
+     "t": "Great. Are those boxes for me?"
+    },
+    {
+     "s": "Woman",
+     "t": "Yes, they are. Those are your notebooks and pens."
+    }
+   ],
+   "k": "남자: 안녕하세요, 니나 씨. 여기가 제 새 책상인가요?\n여자: 네, 맞아요. 의자는 저쪽에 있고, 모니터는 책상 위에 있어요.\n남자: 좋네요. 저 상자들은 제 것인가요?\n여자: 네, 맞아요. 저건 당신의 공책과 펜이에요."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- are my notebooks on the desk over there.",
+   "options": [
+    "Those",
+    "That",
+    "This",
+    "It"
+   ],
+   "answer": 0,
+   "explain": "be동사 are에 맞는 복수 지시대명사가 필요하고 'over there'(멀리)이므로 Those가 정답입니다. That과 This는 단수라 are와 맞지 않고, It도 단수 주어입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nHow many staplers does Kestrel Design want?",
+   "options": [
+    "Five",
+    "Ten",
+    "Three",
+    "Fifteen"
+   ],
+   "answer": 2,
+   "explain": "주문서의 'Staplers – 3'에서 스테이플러는 3개입니다. Five는 프린터 용지 상자 수, Ten은 공책 수, Fifteen은 폴더 수로 모두 다른 품목의 수량입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhy does Grace Liu want the order by Friday?",
+   "options": [
+    "The office is closed on Monday.",
+    "A new intern starts on Monday.",
+    "The supply cabinet is full.",
+    "The printer is broken."
+   ],
+   "answer": 1,
+   "explain": "비고에 'Our new intern starts on Monday, so please send this order by Friday.'라고 쓰여 있으므로 'A new intern starts on Monday.'가 정답입니다. 캐비닛은 'almost empty'라서 'The supply cabinet is full.'과 반대이고, 프린터 고장이나 휴무는 언급되지 않았습니다."
+  }
+ ]
+}

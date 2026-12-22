@@ -1,0 +1,383 @@
+{
+ "no": 14,
+ "title": "과거진행과 과거완료",
+ "title_en": "What Happened During the Outage",
+ "goal": "과거의 한 시점에 하던 일과 그보다 먼저 일어난 일을 구별해 말할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "과거진행 was/were + -ing (과거의 진행)",
+   "meaning": "과거의 한 시점에 진행 중이던 일을 was/were + -ing로 말한다",
+   "explain": "과거진행은 was/were + 동사원형-ing 형태로, 과거의 어느 시점에 한창 진행 중이던 일을 나타낸다: I was working at my desk when the lights went out. 짧게 끝난 사건(went out)은 과거시제, 그때 계속되고 있던 배경 동작(was working)은 과거진행을 쓰는 것이 기본 패턴이다. when이나 while이 이끄는 절, at 2:30 yesterday 같은 시점 표현이 단서이므로 Part 5에서는 이 표현을 먼저 찾자. 주어에 따라 was와 were를 구별해야 하고(×We was, ×The technicians was), be동사 없이 -ing만 쓰거나 ×was work처럼 원형을 쓰는 것도 흔한 오답이다. know, want 같은 상태 동사는 과거에도 진행형으로 쓰지 않는다(×was knowing).",
+   "examples": [
+    {
+     "t": "I was working at my desk when the lights went out.",
+     "p": "",
+     "k": "불이 나갔을 때 저는 제 책상에서 일하고 있었습니다."
+    },
+    {
+     "t": "The technicians were repairing the cable at noon.",
+     "p": "",
+     "k": "기술자들은 정오에 케이블을 수리하고 있었습니다."
+    },
+    {
+     "t": "While we were leaving the building, the alarm stopped.",
+     "p": "",
+     "k": "우리가 건물을 나서는 동안 경보가 멈췄습니다."
+    },
+    {
+     "t": "Mr. Diaz was writing a report when the phone rang.",
+     "p": "",
+     "k": "전화가 울렸을 때 디아스 씨는 보고서를 쓰고 있었습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "과거완료 had + p.p. (과거보다 앞선 일, 기초)",
+   "meaning": "과거의 어느 시점보다 먼저 일어난 일은 had + p.p.로 말한다",
+   "explain": "과거완료는 had + 과거분사 형태로, 과거의 기준 시점보다 앞서 이미 일어난 일을 나타낸다: When I arrived, the meeting had already started. 이야기의 기준이 되는 일은 과거시제(arrived)로, 그보다 먼저 끝난 일은 과거완료(had started)로 쓴다. before, by the time, when, already, 'by + 과거 시점' 같은 표현이 대표적인 단서다. 주어가 무엇이든 had를 쓰므로 had는 주어 수에 맞출 필요가 없지만, 과거분사형을 정확히 써야 한다(×had went → had gone). 두 일이 순서대로 일어났다는 점을 분명히 할 때만 쓰며, 기준이 되는 과거 표현이 없으면 쓰지 않는다. 한국어에서는 둘 다 '~했다'로 번역되어 구별이 어려우니 '먼저 일어난 일'을 찾아 had + p.p.를 고르자.",
+   "examples": [
+    {
+     "t": "By the time the technician arrived, the power had come back.",
+     "p": "",
+     "k": "기술자가 도착했을 때는 이미 전기가 다시 들어와 있었습니다."
+    },
+    {
+     "t": "The lights had flickered before the outage occurred.",
+     "p": "",
+     "k": "정전이 발생하기 전에 불이 여러 번 깜박였습니다."
+    },
+    {
+     "t": "When I got to the office, the staff had already left.",
+     "p": "",
+     "k": "제가 사무실에 도착했을 때 직원들은 이미 퇴근한 뒤였습니다."
+    },
+    {
+     "t": "Nina had told security about the problem earlier that day.",
+     "p": "",
+     "k": "니나는 그날 일찍 경비팀에 그 문제를 말해 둔 상태였습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "incident",
+   "r": "",
+   "k": "(명) 사건, 사고"
+  },
+  {
+   "w": "report",
+   "r": "",
+   "k": "(명) 보고서"
+  },
+  {
+   "w": "outage",
+   "r": "",
+   "k": "(명) 정전, 가동 중단"
+  },
+  {
+   "w": "damage",
+   "r": "",
+   "k": "(명) 손상, 피해"
+  },
+  {
+   "w": "hazard",
+   "r": "",
+   "k": "(명) 위험 요소"
+  },
+  {
+   "w": "emergency",
+   "r": "",
+   "k": "(명) 비상 상황"
+  },
+  {
+   "w": "witness",
+   "r": "",
+   "k": "(명) 목격자"
+  },
+  {
+   "w": "safety",
+   "r": "",
+   "k": "(명) 안전"
+  },
+  {
+   "w": "cause",
+   "r": "",
+   "k": "(명) 원인"
+  },
+  {
+   "w": "repair",
+   "r": "",
+   "k": "(동) 수리하다"
+  },
+  {
+   "w": "investigate",
+   "r": "",
+   "k": "(동) 조사하다"
+  },
+  {
+   "w": "occur",
+   "r": "",
+   "k": "(동) 발생하다"
+  },
+  {
+   "w": "notice",
+   "r": "",
+   "k": "(동) 알아차리다"
+  },
+  {
+   "w": "evacuate",
+   "r": "",
+   "k": "(동) 대피하다"
+  },
+  {
+   "w": "prevent",
+   "r": "",
+   "k": "(동) 막다, 예방하다"
+  },
+  {
+   "w": "restore",
+   "r": "",
+   "k": "(동) 복구하다"
+  },
+  {
+   "w": "inform",
+   "r": "",
+   "k": "(동) 알리다"
+  },
+  {
+   "w": "immediately",
+   "r": "",
+   "k": "(부) 즉시"
+  },
+  {
+   "w": "temporary",
+   "r": "",
+   "k": "(형) 임시의"
+  },
+  {
+   "w": "unexpected",
+   "r": "",
+   "k": "(형) 예상치 못한"
+  }
+ ],
+ "dialogue": {
+  "scene": "킹스웨이 플라자의 건물 관리자 페드로 알베스가 사무직 직원 니나 페트로바에게 어제 있었던 정전에 대해 묻고 있다.",
+  "lines": [
+   {
+    "s": "Pedro",
+    "t": "Nina, thank you for talking with me. I'm writing a report about yesterday's outage. What were you doing when the lights went out?",
+    "p": "",
+    "k": "니나, 이야기를 나눠 줘서 고마워요. 어제 정전에 대한 보고서를 쓰고 있어요. 불이 나갔을 때 무엇을 하고 계셨나요?"
+   },
+   {
+    "s": "Nina",
+    "t": "I was working at my desk on the fifth floor. It occurred at about 2:30 P.M.",
+    "p": "",
+    "k": "5층 제 책상에서 일하고 있었어요. 오후 2시 30분쯤 발생했습니다."
+   },
+   {
+    "s": "Pedro",
+    "t": "Did you notice anything unusual before that?",
+    "p": "",
+    "k": "그 전에 이상한 점을 알아차리셨나요?"
+   },
+   {
+    "s": "Nina",
+    "t": "Yes. The lights had flickered several times that morning, and I had already told security about it.",
+    "p": "",
+    "k": "네. 그날 아침에 불이 여러 번 깜박였고, 저는 이미 경비팀에 그 일을 말해 두었어요."
+   },
+   {
+    "s": "Pedro",
+    "t": "I know. What happened after the lights went out?",
+    "p": "",
+    "k": "알고 있어요. 불이 나간 뒤에는 어떻게 됐나요?"
+   },
+   {
+    "s": "Nina",
+    "t": "Security told us to evacuate immediately. While we were walking down the stairs, the emergency lights were working fine.",
+    "p": "",
+    "k": "경비팀이 즉시 대피하라고 했어요. 우리가 계단을 내려가는 동안 비상등은 잘 작동하고 있었어요."
+   },
+   {
+    "s": "Pedro",
+    "t": "Good. Was there any damage in your area?",
+    "p": "",
+    "k": "좋네요. 담당 구역에 피해가 있었나요?"
+   },
+   {
+    "s": "Nina",
+    "t": "The server room was very hot because the air conditioning had stopped, but nothing was broken.",
+    "p": "",
+    "k": "에어컨이 멈춰서 서버실이 매우 더웠지만 망가진 것은 없었어요."
+   },
+   {
+    "s": "Pedro",
+    "t": "Thank you. The technicians repaired the cable and restored the power by four. We're still investigating the cause.",
+    "p": "",
+    "k": "고마워요. 기술자들이 케이블을 수리해 네 시까지 전기를 복구했어요. 원인은 아직 조사 중입니다."
+   },
+   {
+    "s": "Nina",
+    "t": "I'm happy to be a witness. I hope you can prevent another outage and keep everyone safe.",
+    "p": "",
+    "k": "목격자가 되어 드릴 수 있어서 기뻐요. 또 정전이 나지 않도록 막고 모두의 안전을 지킬 수 있길 바랍니다."
+   }
+  ]
+ },
+ "reading": {
+  "title": "보고서: 정전 사고 보고서 양식",
+  "p": "",
+  "text": "INCIDENT REPORT FORM\nKingsway Plaza, Building Management Office\n\nReport number: 0412\nDate: March 18, 2:30 P.M.\nReported by: Pedro Alves, Building Manager\nLocation: Floors 3–6 and the server room\n\nDescription: An unexpected power outage occurred at 2:30 P.M. Employees were working at their desks when the lights went out. Security staff informed everyone and asked them to evacuate the building immediately. Earlier that morning, an office worker had told security about flickering lights.\n\nCause: A construction crew had cut an underground cable before the outage.\n\nDamage: The computers in the server room shut down. No injuries were reported.\n\nAction taken: Technicians repaired the cable and restored the power at 4:05 P.M. A temporary generator will be installed this week to prevent another outage.\n\nWitnesses: Nina Petrova (5th floor), Tomas Reed (security)",
+  "k": "사고 보고서 양식\n킹스웨이 플라자, 건물 관리 사무소\n\n보고서 번호: 0412\n일시: 3월 18일 오후 2시 30분\n보고자: 페드로 알베스, 건물 관리자\n장소: 3~6층 및 서버실\n\n상황 설명: 오후 2시 30분에 예상치 못한 정전이 발생했다. 직원들은 책상에서 일하고 있었고 그때 불이 나갔다. 경비 직원이 모두에게 알리고 건물에서 즉시 대피하도록 요청했다. 그날 아침 일찍 한 사무직 직원이 경비팀에 불이 깜박인다고 알린 상태였다.\n\n원인: 정전 전에 공사팀이 지하 케이블을 절단한 상태였다.\n\n피해: 서버실의 컴퓨터가 꺼졌다. 부상자는 보고되지 않았다.\n\n조치 사항: 기술자들이 케이블을 수리하여 오후 4시 5분에 전기를 복구했다. 또 다른 정전을 막기 위해 이번 주에 임시 발전기를 설치할 예정이다.\n\n목격자: 니나 페트로바(5층), 토머스 리드(경비)"
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 직원들이 건물 안의 계단을 줄지어 내려가고 있다.",
+   "script": [
+    {
+     "t": "(A) Some workers are painting a ceiling."
+    },
+    {
+     "t": "(B) Some people are walking down the stairs."
+    },
+    {
+     "t": "(C) A man is repairing a car."
+    },
+    {
+     "t": "(D) A woman is opening a window."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 1,
+   "explain": "사람들이 계단을 내려가는 장면이므로 (B) Some people are walking down the stairs.가 맞습니다. (A)와 (D)는 건물 안 장면과 어울리지만 천장을 칠하거나 창문을 여는 사람이 없고, (C)는 사진에 없는 내용입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "t": "What were you doing when the power went out?"
+    }
+   ],
+   "options": [
+    "I was finishing a report.",
+    "At about three o'clock.",
+    "Yes, the power is on now.",
+    "On the third floor."
+   ],
+   "answer": 0,
+   "explain": "무엇을 하고 있었는지 묻는 질문이므로 'I was finishing a report.'가 자연스러운 응답입니다. 'At about three o'clock.'은 when이 들려서 고르기 쉽지만 시간이 아니라 하던 일을 묻는 질문이고, 'Yes, the power is on now.'는 의문사 질문에 Yes로 답했습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy is the lobby closed?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "This is an announcement from building management. At nine o'clock this morning, a water pipe broke on the fourth floor. By the time the staff noticed it, water had already reached the lobby. The pipe is repaired now, but the lobby will be closed until noon. Please use the side entrance."
+    }
+   ],
+   "k": "화자: 건물 관리실에서 알려 드립니다. 오늘 아침 9시에 4층에서 수도관이 파열되었습니다. 직원들이 알아차렸을 때는 이미 물이 로비까지 흘러내린 상태였습니다. 수도관은 이제 수리되었지만 로비는 정오까지 폐쇄됩니다. 옆문을 이용해 주십시오.",
+   "options": [
+    "A meeting is being held.",
+    "A new door is being installed.",
+    "The floor is being painted.",
+    "Water spread there."
+   ],
+   "answer": 3,
+   "explain": "화자가 'water had already reached the lobby'라고 했으므로 물이 번졌다는 'Water spread there.'가 정답입니다. 'A new door is being installed.'는 옆문 이용 안내 때문에 헷갈릴 수 있지만 문을 설치한다는 말은 없었습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWhen the fire alarm rang, the employees ------- in the conference room.",
+   "options": [
+    "meet",
+    "have met",
+    "were meeting",
+    "will meet"
+   ],
+   "answer": 2,
+   "explain": "알람이 울린 과거의 시점에 진행 중이던 일이므로 과거진행 were meeting이 정답입니다. meet은 현재형이라 과거 시점과 맞지 않고, have met과 will meet은 각각 현재완료와 미래라서 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBy the time the technician arrived, the power ------- back on.",
+   "options": [
+    "comes",
+    "had come",
+    "is coming",
+    "come"
+   ],
+   "answer": 1,
+   "explain": "by the time 뒤의 과거 시점(arrived)보다 먼저 일어난 일이므로 과거완료 had come이 정답입니다. comes와 is coming은 현재 시제라서 과거 시점과 맞지 않고, come은 주어 뒤에서 단독으로 쓰면 시제가 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAt 2:30 P.M., Mr. Diaz ------- a report when the lights suddenly went out.",
+   "options": [
+    "was writing",
+    "wrote",
+    "has written",
+    "writes"
+   ],
+   "answer": 0,
+   "explain": "불이 나간 과거의 시점에 진행 중이던 동작이므로 과거진행 was writing이 정답입니다. wrote는 이미 끝난 동작을 뜻해서 '쓰고 있던 중'이라는 의미가 되지 않고, has written은 현재완료이며 writes는 현재형이라 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nReport: When the guard arrived at the server room, the alarm ------- already stopped.",
+   "options": [
+    "is",
+    "has",
+    "was",
+    "had"
+   ],
+   "answer": 3,
+   "explain": "경비원이 도착한 과거 시점보다 먼저 알람이 멈춘 상태였으므로 had(already stopped)가 정답입니다. has already stopped는 현재완료라서 과거 시점 when절과 맞지 않고, is와 was는 stopped 앞에 쓰면 문장 구조가 맞지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease ------- the safety officer immediately if you see any hazard in the building.",
+   "options": [
+    "prevent",
+    "restore",
+    "inform",
+    "repair"
+   ],
+   "answer": 2,
+   "explain": "'위험 요소를 보면 안전 담당자에게 즉시 알려 달라'는 뜻이므로 inform(알리다)이 정답입니다. prevent와 repair는 '담당자를 막다/수리하다'가 되어 어색하고, restore는 '복구하다'라서 사람을 목적어로 받지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 보고서를 읽고 질문에 답하세요.\nWhat caused the outage?",
+   "options": [
+    "A construction crew cut a cable.",
+    "A server stopped working.",
+    "A storm hit the building.",
+    "A repair was planned."
+   ],
+   "answer": 0,
+   "explain": "원인 항목에 'A construction crew had cut an underground cable'이라고 되어 있으므로 'A construction crew cut a cable.'이 정답입니다. 'A server stopped working.'은 서버실 컴퓨터가 꺼진 것이 정전의 결과였으므로 원인이 아닙니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 보고서를 읽고 질문에 답하세요.\nWhat will the building do to prevent another outage?",
+   "options": [
+    "Close the server room",
+    "Install a temporary generator",
+    "Hire more security staff",
+    "Move to another building"
+   ],
+   "answer": 1,
+   "explain": "'A temporary generator will be installed this week to prevent another outage.'라고 했으므로 'Install a temporary generator'가 정답입니다. 'Close the server room'은 서버실의 컴퓨터가 꺼졌다는 내용 때문에 연상되지만 폐쇄 계획은 없습니다."
+  }
+ ]
+}

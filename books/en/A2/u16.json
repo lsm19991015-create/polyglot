@@ -1,0 +1,401 @@
+{
+ "no": 16,
+ "title": "주어와 동사의 수 일치",
+ "title_en": "Our Company Policies",
+ "goal": "수식어가 붙은 긴 주어에서도 동사의 수를 맞출 수 있다.",
+ "grammar": [
+  {
+   "pattern": "단수 주어 + 단수 동사 (수식어 건너뛰기)",
+   "meaning": "주어 뒤에 전치사구나 수식어가 길게 붙어도, 동사는 핵심 명사(머리 명사)의 수에 맞춘다",
+   "explain": "현재시제에서 단수 주어에는 -s/-es가 붙은 동사나 is/has를, 복수 주어에는 동사원형이나 are/have를 쓴다. Part 5의 함정은 주어와 동사 사이에 of, in, on, for 같은 전치사구를 끼워 넣어 동사 바로 앞의 명사에 속게 하는 것이다: The list of new regulations is on the wall. 여기서 주어는 regulations가 아니라 단수인 list이므로 is가 맞다. 전치사구를 괄호로 묶어 지우고 남은 머리 명사를 찾는 습관을 들이자. 한국어는 '규정 목록이 붙어 있다'처럼 수 일치가 없어서 가까운 복수 명사를 보고 ×The list of regulations are라고 쓰기 쉽다. 시험에서는 is/are, has/have, 동사의 -s 유무로 자주 출제된다. 주어가 단수이면 현재완료도 has been이고, 복수이면 have been이다.",
+   "examples": [
+    {
+     "t": "The policy on overtime pay is clear.",
+     "p": "",
+     "k": "초과근무 수당에 관한 방침은 명확합니다."
+    },
+    {
+     "t": "The list of required documents is on our Web site.",
+     "p": "",
+     "k": "필수 서류 목록은 저희 웹사이트에 있습니다."
+    },
+    {
+     "t": "The manager of the two branch offices approves all leave requests.",
+     "p": "",
+     "k": "두 지점의 관리자가 모든 휴가 신청을 승인합니다."
+    },
+    {
+     "t": "A copy of the new regulations is attached to this e-mail.",
+     "p": "",
+     "k": "새 규정 사본이 이 이메일에 첨부되어 있습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "There is/There are + 명사 (수 일치)",
+   "meaning": "There is/are 뒤에 오는 명사가 단수인지 복수인지에 따라 be동사를 고른다",
+   "explain": "There is/There are는 '~이 있다'는 뜻으로, 주어는 be동사 뒤에 오는 명사다. 뒤의 명사가 단수이거나 셀 수 없는 명사이면 There is, 복수이면 There are를 쓴다: There is a new guideline. / There are three exceptions. 'there'는 주어가 아니므로 형태에 영향을 주지 않는다. Part 5에서는 빈칸 뒤의 명사에 -s가 붙었는지 먼저 확인하면 답이 보인다. 한국어의 '~이 있습니다'는 수와 상관없이 같은 형태라서 ×There is many rules처럼 쓰는 실수가 흔하다. 부정문은 There is no ~ / There are no ~이고, 의문문은 Is there ~? / Are there ~?로 be동사를 앞으로 보낸다. 과거의 일이면 There was/There were를 쓴다.",
+   "examples": [
+    {
+     "t": "There is a new guideline for visitors.",
+     "p": "",
+     "k": "방문객을 위한 새로운 지침이 있습니다."
+    },
+    {
+     "t": "There are three exceptions to this rule.",
+     "p": "",
+     "k": "이 규칙에는 세 가지 예외가 있습니다."
+    },
+    {
+     "t": "There are no parking spaces for visitors today.",
+     "p": "",
+     "k": "오늘은 방문객용 주차 공간이 없습니다."
+    },
+    {
+     "t": "Is there a fitness room for all employees?",
+     "p": "",
+     "k": "모든 직원을 위한 운동 시설이 있나요?"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "policy",
+   "r": "",
+   "k": "(명) 방침, 정책"
+  },
+  {
+   "w": "regulation",
+   "r": "",
+   "k": "(명) 규정"
+  },
+  {
+   "w": "guideline",
+   "r": "",
+   "k": "(명) 지침"
+  },
+  {
+   "w": "handbook",
+   "r": "",
+   "k": "(명) 안내서, 편람"
+  },
+  {
+   "w": "dress code",
+   "r": "",
+   "k": "(명) 복장 규정"
+  },
+  {
+   "w": "attendance",
+   "r": "",
+   "k": "(명) 출근, 출석"
+  },
+  {
+   "w": "benefit",
+   "r": "",
+   "k": "(명) 복리후생, 혜택"
+  },
+  {
+   "w": "overtime",
+   "r": "",
+   "k": "(명) 초과근무, 시간 외 근무"
+  },
+  {
+   "w": "leave",
+   "r": "",
+   "k": "(명) 휴가"
+  },
+  {
+   "w": "probation",
+   "r": "",
+   "k": "(명) 수습 기간"
+  },
+  {
+   "w": "comply",
+   "r": "",
+   "k": "(동) 따르다, 준수하다"
+  },
+  {
+   "w": "require",
+   "r": "",
+   "k": "(동) 요구하다, 필요로 하다"
+  },
+  {
+   "w": "follow",
+   "r": "",
+   "k": "(동) 따르다"
+  },
+  {
+   "w": "enforce",
+   "r": "",
+   "k": "(동) 시행하다, 집행하다"
+  },
+  {
+   "w": "permit",
+   "r": "",
+   "k": "(동) 허용하다"
+  },
+  {
+   "w": "approve",
+   "r": "",
+   "k": "(동) 승인하다"
+  },
+  {
+   "w": "mandatory",
+   "r": "",
+   "k": "(형) 의무적인, 필수의"
+  },
+  {
+   "w": "flexible",
+   "r": "",
+   "k": "(형) 유연한, 융통성 있는"
+  },
+  {
+   "w": "confidential",
+   "r": "",
+   "k": "(형) 기밀의"
+  },
+  {
+   "w": "appropriate",
+   "r": "",
+   "k": "(형) 적절한"
+  }
+ ],
+ "dialogue": {
+  "scene": "메리디언 푸즈의 인사 담당자 나탈리아 쿠즈네초바가 신입 직원 브랜던 리에게 회사 방침을 설명하고 있다.",
+  "lines": [
+   {
+    "s": "Natalia",
+    "t": "Welcome to Meridian Foods, Brandon. Today I'll explain our main company policies.",
+    "p": "",
+    "k": "메리디언 푸즈에 오신 것을 환영해요, 브랜던 씨. 오늘은 우리 회사의 주요 방침을 설명해 드릴게요."
+   },
+   {
+    "s": "Brandon",
+    "t": "Thank you. Is there an employee handbook I can read?",
+    "p": "",
+    "k": "감사합니다. 제가 읽어 볼 수 있는 직원 안내서가 있나요?"
+   },
+   {
+    "s": "Natalia",
+    "t": "Yes. The handbook on your desk lists every regulation and guideline. Please follow the attendance rules first: each employee arrives by 8:30.",
+    "p": "",
+    "k": "네. 책상 위의 안내서에 모든 규정과 지침이 나와 있어요. 먼저 출근 규칙을 따라 주세요. 모든 직원은 8시 30분까지 도착합니다."
+   },
+   {
+    "s": "Brandon",
+    "t": "What about the dress code? Is a casual shirt appropriate on Fridays?",
+    "p": "",
+    "k": "복장 규정은요? 금요일에 캐주얼한 셔츠는 적절한가요?"
+   },
+   {
+    "s": "Natalia",
+    "t": "Yes, casual clothes are permitted on Fridays. The policy for client meetings requires business clothes, though.",
+    "p": "",
+    "k": "네, 금요일에는 캐주얼한 옷이 허용돼요. 하지만 고객 회의에 관한 방침은 정장을 요구해요."
+   },
+   {
+    "s": "Brandon",
+    "t": "I see. Is overtime possible when the schedule is busy?",
+    "p": "",
+    "k": "알겠습니다. 일정이 바쁠 때는 초과근무가 가능한가요?"
+   },
+   {
+    "s": "Natalia",
+    "t": "Overtime must be approved by your manager. Also, there are flexible hours for some teams.",
+    "p": "",
+    "k": "초과근무는 관리자의 승인을 받아야 해요. 또 일부 팀에는 유연 근무 시간이 있어요."
+   },
+   {
+    "s": "Brandon",
+    "t": "And what is the rule about leave and benefits?",
+    "p": "",
+    "k": "그럼 휴가와 복리후생에 관한 규정은 무엇인가요?"
+   },
+   {
+    "s": "Natalia",
+    "t": "The list of benefits is on page ten. During probation, an employee can take only unpaid leave.",
+    "p": "",
+    "k": "복리후생 목록은 10쪽에 있어요. 수습 기간에는 무급 휴가만 쓸 수 있어요."
+   },
+   {
+    "s": "Natalia",
+    "t": "One more thing: all customer files are confidential. The company will enforce this rule strictly, so it is mandatory to comply with it.",
+    "p": "",
+    "k": "한 가지 더요. 모든 고객 파일은 기밀이에요. 회사는 이 규칙을 엄격하게 시행하니, 반드시 지켜야 해요."
+   },
+   {
+    "s": "Brandon",
+    "t": "Understood. I'll read the handbook tonight.",
+    "p": "",
+    "k": "알겠습니다. 오늘 밤에 안내서를 읽어 볼게요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "공지: 새 복장 규정 안내",
+  "p": "",
+  "text": "NOTICE TO ALL EMPLOYEES\nMeridian Foods, Human Resources\n\nNew Dress Code Policy\n\nBeginning on Monday, June 3, a new dress code policy takes effect at all Meridian Foods offices. The purpose of the policy is to keep a professional image for our visitors and clients.\n\nThe main guidelines are:\n- Employees who work in the main office should wear business clothes from Monday to Thursday.\n- On Fridays, casual clothes are appropriate, but sports shirts and sandals are not permitted.\n- Each employee in the production area must wear the required safety shoes and a clean uniform.\n\nThere are two exceptions. Staff who meet clients on Fridays should follow the regular business dress code. In addition, there is a special rule for very hot days: managers may approve lighter clothing.\n\nThe full policy is in the employee handbook. If you have a question, please contact Natalia Kuznetsova in Human Resources.",
+  "k": "전 직원 공지\n메리디언 푸즈 인사팀\n\n새 복장 규정\n\n6월 3일 월요일부터 모든 메리디언 푸즈 사무실에서 새 복장 규정이 시행됩니다. 이 규정의 목적은 방문객과 고객에게 전문적인 이미지를 유지하는 것입니다.\n\n주요 지침은 다음과 같습니다.\n- 본사 사무실에서 일하는 직원은 월요일부터 목요일까지 정장을 입어야 합니다.\n- 금요일에는 캐주얼한 옷이 적절하지만, 운동복 셔츠와 샌들은 허용되지 않습니다.\n- 생산 구역의 모든 직원은 필수 안전화와 깨끗한 작업복을 착용해야 합니다.\n\n두 가지 예외가 있습니다. 금요일에 고객을 만나는 직원은 평소의 정장 복장 규정을 따라야 합니다. 또한 매우 더운 날에 대한 특별 규칙이 있는데, 관리자가 더 가벼운 복장을 승인할 수 있습니다.\n\n전체 방침은 직원 안내서에 있습니다. 질문이 있으면 인사팀의 나탈리아 쿠즈네초바에게 연락해 주십시오."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 사람이 게시판에 공지문을 붙이고 있다. 근처에는 아무도 없다.",
+   "script": [
+    {
+     "t": "(A) A woman is watering some plants."
+    },
+    {
+     "t": "(B) A man is posting a notice on a board."
+    },
+    {
+     "t": "(C) Some people are eating lunch together."
+    },
+    {
+     "t": "(D) A worker is repairing a window."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 1,
+   "explain": "공지문을 게시판에 붙이는 장면이므로 (B) A man is posting a notice on a board.가 맞습니다. (A)는 화분에 물을 주는 사람이, (C)는 함께 점심을 먹는 사람들이, (D)는 창문을 고치는 작업자가 있어야 하는데 사진에는 없습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "t": "Where can I find the employee handbook?"
+    }
+   ],
+   "options": [
+    "Yes, I have a new job.",
+    "Next Monday morning.",
+    "About twenty pages.",
+    "On the company Web site."
+   ],
+   "answer": 3,
+   "explain": "Where 의문문이므로 장소를 답하는 'On the company Web site.'가 정답입니다. 'Next Monday morning.'은 When 질문에 맞는 대답이고, 'About twenty pages.'는 분량을 묻는 질문에 맞는 대답입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman say about Fridays?",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Is it okay to wear jeans to work?"
+    },
+    {
+     "s": "Woman",
+     "t": "Not from Monday to Thursday. The dress code says casual clothes are fine only on Fridays."
+    },
+    {
+     "s": "Man",
+     "t": "Does that include client meetings?"
+    },
+    {
+     "s": "Woman",
+     "t": "No. Anyone who meets a client should wear business clothes."
+    }
+   ],
+   "k": "남: 청바지를 입고 출근해도 되나요?\n여: 월요일부터 목요일까지는 안 돼요. 복장 규정에 따르면 캐주얼한 옷은 금요일에만 괜찮아요.\n남: 고객 회의도 그런가요?\n여: 아니요. 고객을 만나는 사람은 정장을 입어야 해요.",
+   "options": [
+    "Casual clothes are allowed.",
+    "Jeans are not permitted.",
+    "Clients visit the office.",
+    "The office closes early."
+   ],
+   "answer": 0,
+   "explain": "여자가 'casual clothes are fine only on Fridays'라고 했으므로 'Casual clothes are allowed.'가 정답입니다. 'Jeans are not permitted.'는 월~목에 해당하는 내용이어서 금요일에 대한 설명으로는 틀립니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe list of new regulations ------- on the bulletin board.",
+   "options": [
+    "are",
+    "be",
+    "is",
+    "have been"
+   ],
+   "answer": 2,
+   "explain": "주어는 regulations가 아니라 단수 명사 list이므로 단수 동사 is가 정답입니다. are와 have been은 복수 주어에 쓰는 형태이고, be는 현재시제의 동사로 쓸 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThere ------- several new guidelines in the employee handbook.",
+   "options": [
+    "is",
+    "are",
+    "has",
+    "being"
+   ],
+   "answer": 1,
+   "explain": "빈칸 뒤 guidelines가 복수 명사이므로 There are가 정답입니다. is는 단수 명사 앞에 쓰고, has는 There 구문에 쓰지 않으며, being은 동사 자리에 올 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEach employee in the sales department ------- a copy of the policy.",
+   "options": [
+    "receive",
+    "are receiving",
+    "have received",
+    "receives"
+   ],
+   "answer": 3,
+   "explain": "주어는 Each employee로 3인칭 단수이므로 현재시제 receives가 정답입니다. receive와 have received는 복수 주어용이고, are receiving도 복수 주어에 쓰는 진행형이라 수가 맞지 않습니다. 전치사구 in the sales department 안의 department에 속지 않도록 주의하세요."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll staff must ------- with the safety regulations at the factory.",
+   "options": [
+    "permit",
+    "approve",
+    "comply",
+    "require"
+   ],
+   "answer": 2,
+   "explain": "'규정을 준수하다'는 comply with로 쓰므로 comply가 정답입니다. permit과 approve는 with와 함께 쓰지 않고 목적어를 바로 받으며, require도 'with'와 어울리지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice: The company ------- all visitors to sign in at the front desk. There is a form on the counter.",
+   "options": [
+    "requires",
+    "require",
+    "requiring",
+    "to require"
+   ],
+   "answer": 0,
+   "explain": "주어 The company가 3인칭 단수이므로 requires가 정답입니다. require는 복수 주어용이고, requiring과 to require는 문장의 동사가 될 수 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 공지를 읽고 질문에 답하세요.\nWhat is NOT permitted on Fridays?",
+   "options": [
+    "Casual shirts",
+    "Sports shirts and sandals",
+    "Business clothes",
+    "Clean uniforms"
+   ],
+   "answer": 1,
+   "explain": "공지에서 금요일에는 'sports shirts and sandals are not permitted'라고 했으므로 'Sports shirts and sandals'가 정답입니다. 'Casual shirts'는 금요일에 적절하다고 했으므로 틀린 보기입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 공지를 읽고 질문에 답하세요.\nWho should employees contact with questions?",
+   "options": [
+    "A production manager",
+    "A client",
+    "Natalia Kuznetsova",
+    "A safety officer"
+   ],
+   "answer": 2,
+   "explain": "마지막 문장에서 질문이 있으면 'Natalia Kuznetsova in Human Resources'에게 연락하라고 했으므로 'Natalia Kuznetsova'가 정답입니다. 관리자는 더운 날 가벼운 복장을 승인하는 역할일 뿐 문의 담당자가 아닙니다."
+  }
+ ]
+}

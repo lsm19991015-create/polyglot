@@ -1,0 +1,414 @@
+{
+ "no": 37,
+ "title": "출장 보고하기",
+ "title_en": "Reporting on My Trip",
+ "goal": "출장에서 있었던 일을 순서대로 보고할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "과거 시간 표현 ago / last / yesterday (과거 시점)",
+   "meaning": "~ 전에 / 지난~ / 어제 (과거의 한 시점)",
+   "explain": "ago, last, yesterday는 과거에 일어난 일의 시점을 말하는 표현이라서 동사도 과거형(visited, sent, attended)과 함께 씁니다. ago는 기간 뒤에 붙여 '~ 전에'라는 뜻이 됩니다: two days ago, three weeks ago, a year ago. last는 week, month, year, Monday, night 앞에 놓아 '지난~'을 나타내고 앞에 the를 붙이지 않습니다: last week, last Friday. yesterday는 '어제'이며 yesterday morning, yesterday afternoon처럼 쓰지만 ×yesterday night 대신 last night를 씁니다. TOEIC Part 5에서는 과거 시간 표현이 있는데 ×will send, ×sends 같은 시제를 고르게 하는 함정과, ×ago two days처럼 순서를 바꾼 보기가 나옵니다. ×the last week, ×before two days도 틀린 표현입니다. 한국어의 '이틀 전에'는 시간 표현이 앞에 오지만 영어 ago는 기간 뒤에 온다는 점을 기억하세요.",
+   "examples": [
+    {
+     "t": "I returned from Berlin two days ago.",
+     "p": "",
+     "k": "저는 이틀 전에 베를린에서 돌아왔습니다."
+    },
+    {
+     "t": "The trade show started last Monday.",
+     "p": "",
+     "k": "무역 박람회는 지난 월요일에 시작했습니다."
+    },
+    {
+     "t": "Ryan sent the quote to the client yesterday.",
+     "p": "",
+     "k": "라이언은 어제 고객에게 견적서를 보냈습니다."
+    },
+    {
+     "t": "We visited our new client last month.",
+     "p": "",
+     "k": "저희는 지난달에 새 고객을 방문했습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "interested vs interesting (감정 형용사 기초)",
+   "meaning": "관심이 있는 (사람의 감정) vs 흥미로운 (사물의 성격)",
+   "explain": "감정을 나타내는 형용사는 -ed로 끝나는 형태와 -ing로 끝나는 형태가 있습니다. -ed 형은 사람이 느끼는 감정을 말하고(I am interested in the product), -ing 형은 그 감정을 일으키는 사물이나 일을 설명합니다(The product is interesting). interested는 보통 in과 함께 써서 be interested in ~(~에 관심이 있다)의 형태를 만듭니다. 같은 방식으로 bored와 boring, excited와 exciting, tired와 tiring이 짝을 이룹니다. TOEIC Part 5에서는 주어가 사람인지 사물인지 보고 -ed와 -ing 중 하나를 고르게 합니다. ×The client was interesting in our samples, ×The report is interested는 틀린 문장입니다. 사람이 느끼면 -ed, 사물이 그런 느낌을 주면 -ing라고 외우세요.",
+   "examples": [
+    {
+     "t": "The client is interested in our new product.",
+     "p": "",
+     "k": "고객은 우리 신제품에 관심이 있습니다."
+    },
+    {
+     "t": "The presentation was very interesting.",
+     "p": "",
+     "k": "발표는 매우 흥미로웠습니다."
+    },
+    {
+     "t": "Mr. Costa was interested in a large order.",
+     "p": "",
+     "k": "코스타 씨는 대량 주문에 관심이 있었습니다."
+    },
+    {
+     "t": "The trade show was interesting for our team.",
+     "p": "",
+     "k": "그 박람회는 우리 팀에게 흥미로웠습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "business trip",
+   "r": "",
+   "k": "(명) 출장"
+  },
+  {
+   "w": "trade show",
+   "r": "",
+   "k": "(명) 무역 박람회"
+  },
+  {
+   "w": "booth",
+   "r": "",
+   "k": "(명) 부스, 전시 공간"
+  },
+  {
+   "w": "attend",
+   "r": "",
+   "k": "(동) 참석하다"
+  },
+  {
+   "w": "client",
+   "r": "",
+   "k": "(명) 고객, 의뢰인"
+  },
+  {
+   "w": "meet with",
+   "r": "",
+   "k": "(표현) ~와 만나 논의하다"
+  },
+  {
+   "w": "presentation",
+   "r": "",
+   "k": "(명) 발표"
+  },
+  {
+   "w": "sample",
+   "r": "",
+   "k": "(명) 견본, 샘플"
+  },
+  {
+   "w": "discuss",
+   "r": "",
+   "k": "(동) 논의하다"
+  },
+  {
+   "w": "proposal",
+   "r": "",
+   "k": "(명) 제안서"
+  },
+  {
+   "w": "quote",
+   "r": "",
+   "k": "(명) 견적서"
+  },
+  {
+   "w": "contract",
+   "r": "",
+   "k": "(명) 계약(서)"
+  },
+  {
+   "w": "order",
+   "r": "",
+   "k": "(명) 주문"
+  },
+  {
+   "w": "agree",
+   "r": "",
+   "k": "(동) 동의하다"
+  },
+  {
+   "w": "follow up",
+   "r": "",
+   "k": "(표현) 후속 조치를 하다"
+  },
+  {
+   "w": "business card",
+   "r": "",
+   "k": "(명) 명함"
+  },
+  {
+   "w": "flight",
+   "r": "",
+   "k": "(명) 항공편, 비행"
+  },
+  {
+   "w": "visit",
+   "r": "",
+   "k": "(동) 방문하다"
+  },
+  {
+   "w": "report",
+   "r": "",
+   "k": "(명) 보고서"
+  },
+  {
+   "w": "result",
+   "r": "",
+   "k": "(명) 결과"
+  }
+ ],
+ "dialogue": {
+  "scene": "영업 관리자 올가 이바노바(Olga Ivanova)가 박람회 출장에서 돌아온 영업 담당자 라이언 쿠퍼(Ryan Cooper)의 출장 보고를 듣고 있습니다.",
+  "lines": [
+   {
+    "s": "Olga",
+    "t": "Welcome back, Ryan. How was your business trip?",
+    "p": "",
+    "k": "돌아온 걸 환영해요, 라이언 씨. 출장은 어땠어요?"
+   },
+   {
+    "s": "Ryan",
+    "t": "It was great, Olga. I returned two days ago. My flight was late, but the trade show was very interesting.",
+    "p": "",
+    "k": "아주 좋았어요, 올가 씨. 이틀 전에 돌아왔어요. 항공편은 늦었지만 박람회는 정말 흥미로웠습니다."
+   },
+   {
+    "s": "Olga",
+    "t": "When did the show start?",
+    "p": "",
+    "k": "박람회는 언제 시작했나요?"
+   },
+   {
+    "s": "Ryan",
+    "t": "It started last Monday. We had a booth, and I met with many clients.",
+    "p": "",
+    "k": "지난 월요일에 시작했어요. 저희 부스가 있었고 많은 고객을 만났습니다."
+   },
+   {
+    "s": "Olga",
+    "t": "Did you give a presentation?",
+    "p": "",
+    "k": "발표도 했나요?"
+   },
+   {
+    "s": "Ryan",
+    "t": "Yes, on Tuesday. A client from Spain was very interested in our new product, so I showed a sample.",
+    "p": "",
+    "k": "네, 화요일에요. 스페인에서 온 고객이 신제품에 아주 관심이 있어서 샘플을 보여 줬습니다."
+   },
+   {
+    "s": "Olga",
+    "t": "That is good news. Did you discuss the price?",
+    "p": "",
+    "k": "좋은 소식이네요. 가격도 논의했나요?"
+   },
+   {
+    "s": "Ryan",
+    "t": "Yes. I sent a quote and a proposal to the client yesterday.",
+    "p": "",
+    "k": "네. 어제 고객에게 견적서와 제안서를 보냈습니다."
+   },
+   {
+    "s": "Olga",
+    "t": "Did the client agree to a contract?",
+    "p": "",
+    "k": "고객이 계약에 동의했나요?"
+   },
+   {
+    "s": "Ryan",
+    "t": "Not yet. The client is interested in a large order, so I will follow up next week. I also got many business cards.",
+    "p": "",
+    "k": "아직요. 고객이 대량 주문에 관심이 있어서 다음 주에 후속 연락을 할 겁니다. 명함도 많이 받았어요."
+   },
+   {
+    "s": "Olga",
+    "t": "Great. Please write a report about the results and attend Friday's team meeting.",
+    "p": "",
+    "k": "좋아요. 결과에 대한 보고서를 쓰고 금요일 팀 회의에 참석해 주세요."
+   },
+   {
+    "s": "Ryan",
+    "t": "I will. I finished the first part an hour ago.",
+    "p": "",
+    "k": "그럴게요. 첫 부분은 한 시간 전에 끝냈어요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "보고서: 출장 보고",
+  "text": "Trip Report: Berlin Trade Show\nTo: Olga Ivanova\nFrom: Ryan Cooper\n\nLast week, I visited Berlin for the Global Foods Trade Show. My flight left on Sunday, and I arrived the same evening. I attended the show from Monday to Wednesday. Our booth was busy, and I met with about 30 clients.\n\nA client from Spain was very interested in our new snacks and asked for a sample. Two days ago, I sent a proposal to Nordic Market, and the manager agreed to review it. The result of the trip was good: we received three new orders.\n\nI returned home on Thursday. Next week, I will follow up with every client.",
+  "p": "",
+  "k": "출장 보고서: 베를린 무역 박람회\n수신: 올가 이바노바\n발신: 라이언 쿠퍼\n\n지난주에 저는 글로벌 푸드 무역 박람회 참석차 베를린을 방문했습니다. 항공편은 일요일에 출발했고 같은 날 저녁에 도착했습니다. 저는 월요일부터 수요일까지 박람회에 참석했습니다. 저희 부스는 붐볐고 약 30명의 고객을 만났습니다.\n\n스페인에서 온 한 고객은 저희 신제품 간식에 아주 관심이 있어서 샘플을 요청했습니다. 이틀 전에는 노르딕 마켓에 제안서를 보냈고, 담당 매니저가 검토하는 데 동의했습니다. 이번 출장의 결과는 좋았습니다. 새 주문을 세 건 받았습니다.\n\n저는 목요일에 귀국했습니다. 다음 주에는 모든 고객에게 후속 연락을 하겠습니다."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 박람회 부스에서 두 사람이 악수를 하고 있고, 뒤쪽에 제품이 진열되어 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 2,
+   "explain": "두 사람이 부스에서 악수를 하고 있으므로 (C) 'They are shaking hands at a booth.'가 정답입니다. (A)는 상자 운반, (B)는 비행기 탑승, (D)는 보고서 작성이라 사진과 맞지 않습니다.",
+   "script": [
+    {
+     "t": "(A) They are carrying boxes."
+    },
+    {
+     "t": "(B) They are sitting on a plane."
+    },
+    {
+     "t": "(C) They are shaking hands at a booth."
+    },
+    {
+     "t": "(D) They are writing a report."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "Two days ago.",
+    "In Berlin.",
+    "Yes, it was interesting.",
+    "By plane."
+   ],
+   "answer": 0,
+   "explain": "When 질문에는 시점으로 답해야 하므로 'Two days ago.'가 알맞습니다. 'In Berlin.'은 장소, 'By plane.'은 방법을 말하고, 'Yes, it was interesting.'은 When 질문에 Yes로 답해 어색합니다.",
+   "script": [
+    {
+     "t": "When did you return from Berlin?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhen did the man meet the client?",
+   "options": [
+    "Yesterday",
+    "Two days ago",
+    "Tomorrow",
+    "Last Friday"
+   ],
+   "answer": 3,
+   "explain": "남자가 'I met her last Friday.'라고 했으므로 'Last Friday'가 정답입니다. 'Yesterday'와 'Two days ago'는 언급되지 않았고, 'Tomorrow'는 견적서를 보낼 시점입니다.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Did you meet the client from Osaka?"
+    },
+    {
+     "s": "Man",
+     "t": "Yes, I met her last Friday. She was very interested in our samples."
+    },
+    {
+     "s": "Woman",
+     "t": "Did she place an order?"
+    },
+    {
+     "s": "Man",
+     "t": "Not yet. I will send a quote tomorrow."
+    }
+   ],
+   "k": "여자: 오사카에서 온 고객을 만났나요?\n남자: 네, 지난 금요일에 만났어요. 그분은 우리 샘플에 아주 관심이 있었습니다.\n여자: 주문은 했나요?\n남자: 아직요. 내일 견적서를 보낼 거예요."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat did the speaker do yesterday?",
+   "options": [
+    "Attended a trade show",
+    "Sent quotes to five clients",
+    "Wrote a trip report",
+    "Visited a client in Seoul"
+   ],
+   "answer": 1,
+   "explain": "화자가 'Yesterday, I sent quotes to five clients.'라고 했으므로 'Sent quotes to five clients'가 정답입니다. 박람회 참석은 지난달의 일이고, 출장 보고서는 오늘 쓰라고 요청한 일입니다.",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good morning, everyone. Last month, our team attended a trade show in Seoul. The show was very interesting, and many clients visited our booth. Yesterday, I sent quotes to five clients. Today, please write your trip reports."
+    }
+   ],
+   "k": "안녕하세요, 여러분. 지난달에 우리 팀은 서울에서 열린 무역 박람회에 참석했습니다. 박람회는 아주 흥미로웠고 많은 고객이 우리 부스를 찾았습니다. 어제 저는 고객 다섯 곳에 견적서를 보냈습니다. 오늘은 각자 출장 보고서를 써 주세요."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe sales team returned from Berlin two days -------.",
+   "options": [
+    "before",
+    "ago",
+    "last",
+    "past"
+   ],
+   "answer": 1,
+   "explain": "기간 two days 뒤에 붙어 '이틀 전에'를 뜻하는 말은 ago입니다. before는 기준 시점이 따로 있어야 하고, last와 past는 two days 뒤에 쓸 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe client sent the contract ------- Monday.",
+   "options": [
+    "ago",
+    "yesterday",
+    "last",
+    "next"
+   ],
+   "answer": 2,
+   "explain": "'지난 월요일에'는 last Monday라고 하므로 last가 정답입니다. ago는 기간 뒤에 오고, yesterday는 Monday와 함께 쓰지 않으며, next Monday는 미래이므로 과거형 sent와 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Lee is ------- in our new product.",
+   "options": [
+    "interested",
+    "interesting",
+    "interest",
+    "interests"
+   ],
+   "answer": 0,
+   "explain": "사람(Ms. Lee)이 관심을 느끼는 것이므로 be interested in ~ 형태가 알맞습니다. interesting은 사물을 설명할 때 쓰고, interest와 interests는 명사·동사라 be동사 뒤 형용사 자리에 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe presentation was very -------, so many clients stayed.",
+   "options": [
+    "interested",
+    "interest",
+    "interestingly",
+    "interesting"
+   ],
+   "answer": 3,
+   "explain": "주어 The presentation은 사물이고 '흥미로운 발표'라는 뜻이므로 interesting이 알맞습니다. interested는 사람의 감정에 쓰고, interest는 명사, interestingly는 부사라서 be동사 뒤 보어 자리에 맞지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhen did Ryan return home?",
+   "options": [
+    "On Sunday",
+    "On Monday",
+    "On Wednesday",
+    "On Thursday"
+   ],
+   "answer": 3,
+   "explain": "보고서에 'I returned home on Thursday.'라고 나와 있으므로 'On Thursday'가 정답입니다. 일요일은 항공편이 출발한 날이고, 월요일부터 수요일까지는 박람회에 참석한 기간입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat did a client from Spain ask for?",
+   "options": [
+    "A sample",
+    "A proposal",
+    "A business card",
+    "A flight ticket"
+   ],
+   "answer": 0,
+   "explain": "'was very interested in our new snacks and asked for a sample'이라고 했으므로 'A sample'이 정답입니다. 제안서는 라이언이 노르딕 마켓에 보낸 것이고, 명함과 항공권은 스페인 고객이 요청했다는 내용이 없습니다."
+  }
+ ]
+}

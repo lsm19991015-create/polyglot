@@ -1,0 +1,428 @@
+{
+  "no": 2,
+  "title": "수 일치 함정",
+  "title_en": "Agreement Traps",
+  "goal": "까다로운 구조 속에서 주어와 동사의 수를 정확히 일치시킬 수 있다.",
+  "grammar": [
+    {
+      "pattern": "one of the + 복수명사 + that + 복수 동사 (관계절 수 일치)",
+      "meaning": "'~ 중 하나'의 뒤에 오는 관계절의 동사는 복수 명사에 일치시키고, 주절 동사는 one에 일치시킨다",
+      "explain": "one of the + 복수명사가 주어일 때 문장의 본동사는 one에 맞춰 단수입니다: One of the policies has been revised. 그러나 one of the + 복수명사 뒤에 관계절(who/that)이 붙으면 선행사는 복수 명사이므로 관계절의 동사는 복수가 됩니다: She is one of the pilots who have earned the certification. 가까이 있는 단수 one 때문에 ×who has earned를 고르는 것이 가장 흔한 함정입니다. 반대로 the only one of the + 복수명사 + that은 선행사가 the only one(단수)이므로 관계절 동사도 단수(has)를 씁니다. 선택지에 has와 have가 나란히 있으면 먼저 빈칸이 본동사인지 관계절 안의 동사인지, 그리고 관계사 앞의 선행사가 무엇인지부터 확인하세요. 한국어에는 수 일치가 없어서 '~ 중 하나이다'라는 말에 끌려 단수로 쓰는 실수가 많습니다.",
+      "examples": [
+        {
+          "t": "Ms. Okafor is one of the pilots who have earned the new safety certification.",
+          "p": "",
+          "k": "오카포 씨는 새 안전 인증을 취득한 기장들 중 한 명입니다."
+        },
+        {
+          "t": "Remote work is one of the options that are available to eligible staff.",
+          "p": "",
+          "k": "원격 근무는 자격이 되는 직원이 이용할 수 있는 선택지 중 하나입니다."
+        },
+        {
+          "t": "One of the new policies has already taken effect.",
+          "p": "",
+          "k": "새 정책 중 하나는 이미 시행되었습니다."
+        },
+        {
+          "t": "This is the only one of our benefits that requires prior approval.",
+          "p": "",
+          "k": "이것은 우리 복리후생 중 사전 승인이 필요한 유일한 항목입니다."
+        }
+      ]
+    },
+    {
+      "pattern": "주어 + 동격·삽입구 + 동사 (along with, as well as)",
+      "meaning": "along with, as well as, together with, in addition to 뒤의 명사는 주어에 포함되지 않으며, 동사는 앞의 주어에 일치시킨다",
+      "explain": "along with, together with, as well as, in addition to, accompanied by는 접속사가 아니라 전치사(구)이므로 뒤에 오는 명사를 더해도 주어가 복수가 되지 않습니다. 동사는 이 구 앞의 진짜 주어에 일치시킵니다: The director, along with two deputies, is reviewing the grievance. 이때 삽입구는 쉼표로 묶여 있는 경우가 많아서 쉼표 안쪽을 지우고 읽으면 주어와 동사의 관계가 분명해집니다. 반면 and는 접속사이므로 The director and two deputies are reviewing처럼 복수 동사를 씁니다. 가까운 명사 two deputies(복수)에 이끌려 ×are를 고르는 근접 일치 함정이 가장 흔하고, 'not only A but also B'나 'either A or B'는 B에 일치시키는 다른 규칙이라는 점도 구별해야 합니다. 한국어 '~와 함께'는 복수 의미로 느껴지지만 영어에서는 동사의 수에 영향을 주지 않습니다.",
+      "examples": [
+        {
+          "t": "The director, along with two deputies, is reviewing the employee's grievance.",
+          "p": "",
+          "k": "이사는 부이사 두 명과 함께 해당 직원의 고충 신청을 검토하고 있습니다."
+        },
+        {
+          "t": "Pilots, as well as ground staff, are required to attend the safety briefing.",
+          "p": "",
+          "k": "기장들은 물론 지상 근무 직원도 안전 교육에 참석해야 합니다."
+        },
+        {
+          "t": "The handbook, together with its appendices, has been posted on the intranet.",
+          "p": "",
+          "k": "직원 안내서는 부록과 함께 사내 인트라넷에 게시되었습니다."
+        },
+        {
+          "t": "The finance manager, in addition to her assistants, was commended for the accurate payroll report.",
+          "p": "",
+          "k": "재무 팀장은 보조 직원들과 함께 정확한 급여 보고서를 작성한 공로로 칭찬을 받았습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "집합명사 staff/personnel/police (복수 취급)",
+      "meaning": "police, personnel은 복수 취급하고, staff는 구성원 개개인에 초점을 두면 복수, 한 덩어리로 보면 단수로 쓴다",
+      "explain": "the police는 항상 복수 동사를 받습니다: The police are investigating the incident. personnel도 '직원들'이라는 뜻으로 쓰일 때는 복수 취급하며(Security personnel are required to wear badges), 부서를 가리키는 personnel department는 단수 명사 department에 일치시킵니다. staff는 '직원 전체'라는 집합명사로 구성원이 각자 행동하는 문맥에서는 복수(Our customer service staff are available around the clock), 한 조직 단위로 말하면 단수(The staff is small)로도 쓰입니다. 시험에서는 대개 'staff 뒤에 복수 동사가 필요하다'는 방향의 문제가 나오며, 한 명을 가리킬 때는 a staff member처럼 member를 붙입니다. ×a staff, ×staffs, ×polices는 모두 오류입니다. 한국어에서는 '직원'이 단수 복수 구분 없이 쓰여서 a staff 같은 실수를 하기 쉽습니다.",
+      "examples": [
+        {
+          "t": "All airport security personnel are required to display identification at all times.",
+          "p": "",
+          "k": "공항 보안 요원은 모두 항상 신분증을 보이게 착용해야 합니다."
+        },
+        {
+          "t": "The police were called to the terminal after the alarm sounded.",
+          "p": "",
+          "k": "경보가 울린 뒤 경찰이 터미널로 출동했습니다."
+        },
+        {
+          "t": "Our customer service staff are available around the clock to assist passengers.",
+          "p": "",
+          "k": "당사 고객 서비스 직원들은 승객을 돕기 위해 24시간 대기하고 있습니다."
+        },
+        {
+          "t": "Each staff member must complete the training module before the end of the month.",
+          "p": "",
+          "k": "직원은 누구나 이달 말까지 교육 과정을 이수해야 합니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "onboarding",
+      "r": "",
+      "k": "(명) 신입 직원 적응 교육, 온보딩"
+    },
+    {
+      "w": "probationary period",
+      "r": "",
+      "k": "(명) 수습 기간"
+    },
+    {
+      "w": "grievance",
+      "r": "",
+      "k": "(명) 불만, 고충 (신청)"
+    },
+    {
+      "w": "severance pay",
+      "r": "",
+      "k": "(명) 퇴직 위로금, 해고 수당"
+    },
+    {
+      "w": "overtime",
+      "r": "",
+      "k": "(명) 초과 근무 (수당)"
+    },
+    {
+      "w": "harassment",
+      "r": "",
+      "k": "(명) 괴롭힘, 희롱"
+    },
+    {
+      "w": "payroll",
+      "r": "",
+      "k": "(명) 급여 대장, 급여 업무"
+    },
+    {
+      "w": "performance appraisal",
+      "r": "",
+      "k": "(명) 인사 고과, 성과 평가"
+    },
+    {
+      "w": "turnover",
+      "r": "",
+      "k": "(명) 이직률, 인력 교체"
+    },
+    {
+      "w": "retention",
+      "r": "",
+      "k": "(명) 인재 유지"
+    },
+    {
+      "w": "disciplinary action",
+      "r": "",
+      "k": "(명) 징계 조치"
+    },
+    {
+      "w": "termination",
+      "r": "",
+      "k": "(명) 해고, 계약 종료"
+    },
+    {
+      "w": "parental leave",
+      "r": "",
+      "k": "(명) 육아 휴직"
+    },
+    {
+      "w": "non-compete clause",
+      "r": "",
+      "k": "(명) 경업 금지 조항"
+    },
+    {
+      "w": "compensation",
+      "r": "",
+      "k": "(명) 보상, 보수"
+    },
+    {
+      "w": "whistleblower",
+      "r": "",
+      "k": "(명) 내부 고발자"
+    },
+    {
+      "w": "confidentiality agreement",
+      "r": "",
+      "k": "(명) 비밀 유지 계약"
+    },
+    {
+      "w": "eligibility",
+      "r": "",
+      "k": "(명) 자격, 적격성"
+    },
+    {
+      "w": "mandatory",
+      "r": "",
+      "k": "(형) 의무적인, 필수의"
+    },
+    {
+      "w": "entitlement",
+      "r": "",
+      "k": "(명) 받을 권리, 수급 자격"
+    }
+  ],
+  "dialogue": {
+    "scene": "Halcyon Airlines 인사부 회의실에서, 인사 총괄 이사 시모네 악터베르크(Simone Achterberg)와 노동법 전문 변호사 콰베나 아사레(Kwabena Asare)가 인사 정책 개정안을 검토한다",
+    "lines": [
+      {
+        "s": "Simone",
+        "t": "Kwabena, thanks for coming in. The revised handbook has to be circulated on Monday, so I'd like your sign-off today.",
+        "p": "",
+        "k": "콰베나, 와 주셔서 고마워요. 개정 직원 안내서를 월요일에 배포해야 해서, 오늘 승인을 받고 싶어요."
+      },
+      {
+        "s": "Kwabena",
+        "t": "Glad to help. One of the clauses that concern me is the non-compete language in section four.",
+        "p": "",
+        "k": "도움이 되어 기쁩니다. 제가 우려하는 조항 중 하나는 4항의 경업 금지 문구예요."
+      },
+      {
+        "s": "Simone",
+        "t": "It's one of the provisions that were carried over from the old handbook. We planned to tighten it.",
+        "p": "",
+        "k": "이전 안내서에서 그대로 가져온 조항 중 하나예요. 그 부분은 다듬을 계획이었어요."
+      },
+      {
+        "s": "Kwabena",
+        "t": "Good. Also, the pilots, as well as the ground staff, are covered by the same confidentiality agreement, correct?",
+        "p": "",
+        "k": "좋습니다. 그리고 기장들은 물론 지상 근무 직원도 같은 비밀 유지 계약의 적용을 받는 거죠?"
+      },
+      {
+        "s": "Simone",
+        "t": "Yes. All personnel are required to sign it within thirty days of onboarding.",
+        "p": "",
+        "k": "네. 모든 직원은 입사 적응 교육 후 30일 안에 서명해야 합니다."
+      },
+      {
+        "s": "Kwabena",
+        "t": "Now, the grievance procedure. The policy, together with the new flowchart, makes it clear who handles each complaint.",
+        "p": "",
+        "k": "이제 고충 처리 절차를 보죠. 정책은 새 순서도와 함께 각 불만을 누가 처리하는지 분명히 해 줍니다."
+      },
+      {
+        "s": "Simone",
+        "t": "That was important to us. Our turnover has been rising, and one of the reasons that employees cite is slow responses.",
+        "p": "",
+        "k": "우리에게 중요한 부분이었어요. 이직률이 오르고 있는데, 직원들이 드는 이유 중 하나가 느린 대응이거든요."
+      },
+      {
+        "s": "Kwabena",
+        "t": "I see. What about the parental leave entitlement? The text says eligibility begins after six months of service.",
+        "p": "",
+        "k": "그렇군요. 육아 휴직 수급 자격은요? 본문에는 6개월 근속 후부터 자격이 생긴다고 되어 있네요."
+      },
+      {
+        "s": "Simone",
+        "t": "Right, it used to be twelve months. The staff are very pleased with that change.",
+        "p": "",
+        "k": "맞아요, 예전에는 12개월이었어요. 직원들이 그 변경을 무척 반기고 있어요."
+      },
+      {
+        "s": "Kwabena",
+        "t": "Then I only need to see the revised non-compete clause. Send it over this afternoon and I'll approve it by five.",
+        "p": "",
+        "k": "그럼 수정된 경업 금지 조항만 보면 됩니다. 오늘 오후에 보내 주시면 5시까지 승인해 드리겠습니다."
+      }
+    ]
+  },
+  "reading": {
+    "title": "사내 공지: 직원 안내서 개정 안내",
+    "text": "MEMORANDUM\n\nTo: All Halcyon Airlines Employees\nFrom: Simone Achterberg, Director of Human Resources\nDate: 3 June\nSubject: Updates to the Employee Handbook, effective 1 July\n\nFollowing a six-month review conducted with outside employment counsel, the Human Resources Department has revised the Employee Handbook. One of the changes that will affect the largest number of employees is the new overtime procedure. Beginning 1 July, all overtime must be approved in advance by a direct supervisor through the online portal. Hours worked without approval will generally not be compensated, although HR will review exceptions caused by weather delays or safety emergencies.\n\nA second change concerns parental leave. Eligibility has been extended to employees who have completed six months of service, down from twelve. Eligible employees are entitled to sixteen weeks of leave, fourteen of which are paid at full salary. Pilots, along with all ground staff, are covered by the revised policy, and cabin crew on temporary contracts may apply after their contracts are renewed.\n\nThird, the grievance procedure has been simplified. An employee with a concern should first speak with a supervisor. If the matter is not resolved within ten working days, a written complaint may be submitted to HR, which will begin an investigation and respond within twenty days. The company strictly prohibits retaliation against any employee who files a grievance in good faith, and the whistleblower protections described in Section 9 remain unchanged.\n\nFinally, all personnel hired after 1 July must complete the mandatory onboarding modules within their first two weeks. The probationary period remains three months for every position, and performance appraisals will continue to be held every six months.\n\nThe revised handbook, together with a one-page summary of the changes, is posted on the intranet under \"HR Documents.\" Staff are asked to confirm that they have read it by submitting the acknowledgment form no later than 15 July. Managers will hold short briefings during the week of 17 June. Questions about compensation or payroll should be directed to the payroll office at extension 2210; all other questions may be sent to hr@halcyonair.example.",
+    "p": "",
+    "k": "사내 공문\n\n수신: Halcyon Airlines 전 직원\n발신: 시모네 악터베르크, 인사 총괄 이사\n날짜: 6월 3일\n제목: 7월 1일 시행 직원 안내서 개정 사항\n\n외부 노동법 자문과 함께 6개월간 검토를 진행한 끝에 인사부는 직원 안내서를 개정했습니다. 가장 많은 직원에게 영향을 줄 변경 사항 중 하나는 새로운 초과 근무 절차입니다. 7월 1일부터 모든 초과 근무는 온라인 포털을 통해 직속 상급자의 사전 승인을 받아야 합니다. 승인 없이 근무한 시간은 원칙적으로 보상되지 않으나, 기상 악화로 인한 지연이나 안전 비상 상황으로 발생한 예외는 인사부가 검토합니다.\n\n두 번째 변경은 육아 휴직과 관련됩니다. 자격 요건이 근속 12개월에서 6개월로 완화되었습니다. 자격을 갖춘 직원은 16주의 휴직을 받을 수 있으며 그중 14주는 급여 전액이 지급됩니다. 기장과 모든 지상 근무 직원이 개정 정책의 적용을 받으며, 임시 계약직 객실 승무원은 계약이 갱신된 후에 신청할 수 있습니다.\n\n세 번째로, 고충 처리 절차가 간소화되었습니다. 우려 사항이 있는 직원은 먼저 상급자와 이야기해야 합니다. 10영업일 안에 해결되지 않으면 인사부에 서면 신청서를 제출할 수 있으며, 인사부는 조사를 시작해 20일 이내에 답변합니다. 회사는 선의로 고충을 제기한 직원에 대한 보복을 엄격히 금지하며, 제9조에 규정된 내부 고발자 보호 조치는 변함없이 유지됩니다.\n\n마지막으로, 7월 1일 이후 입사하는 모든 직원은 첫 2주 안에 필수 입사 교육 과정을 이수해야 합니다. 수습 기간은 모든 직무에서 3개월로 유지되고, 인사 고과는 계속해서 6개월마다 실시됩니다.\n\n개정된 안내서는 한 쪽짜리 변경 사항 요약본과 함께 인트라넷의 'HR Documents' 항목에 게시되어 있습니다. 직원 여러분은 늦어도 7월 15일까지 확인서를 제출하여 내용을 읽었음을 확인해 주시기 바랍니다. 관리자들은 6월 17일 주에 짧은 설명회를 열 예정입니다. 보상이나 급여에 관한 문의는 내선 2210번 급여 담당 부서로, 그 밖의 문의는 hr@halcyonair.example로 보내 주십시오."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 공항 체크인 카운터에서 제복을 입은 직원이 카운터 너머의 여행객에게 서류를 건네고 있다.",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 2,
+      "explain": "사진에서 직원이 여행객에게 서류를 건네고 있으므로 (C) A staff member is handing a document to a traveler.가 정답입니다. (A)는 탑승 장면이고 (B)는 카운터를 닦는 동작, (D)는 바닥의 여행 가방을 여는 동작이어서 사진에 없는 내용입니다.",
+      "script": [
+        {
+          "t": "(A) Passengers are boarding a plane."
+        },
+        {
+          "t": "(B) A worker is wiping down a counter."
+        },
+        {
+          "t": "(C) A staff member is handing a document to a traveler."
+        },
+        {
+          "t": "(D) A suitcase is being opened on the floor."
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man say about extending the probationary period?",
+      "options": [
+        "It is already allowed by the handbook.",
+        "It requires the written consent of current employees.",
+        "It would apply only to the flight crew.",
+        "It must be approved by a union vote."
+      ],
+      "answer": 1,
+      "explain": "남자는 'Changing it would require each employee's written consent.'라고 하며 기존 직원의 서면 동의가 필요하다고 말합니다. 'handbook update alone won't be binding on existing staff'라고 했으므로 안내서만으로 가능하다는 It is already allowed by the handbook.은 반대입니다.",
+      "script": [
+        {
+          "s": "Woman 1",
+          "t": "Kwabena, Dana and I would like to extend the probationary period for ground staff from three months to six."
+        },
+        {
+          "s": "Man",
+          "t": "I understand the reason, but the current employment contracts say three months. Changing it would require each employee's written consent."
+        },
+        {
+          "s": "Woman 2",
+          "t": "So we can't simply announce it in the handbook?"
+        },
+        {
+          "s": "Man",
+          "t": "No. A handbook update alone won't be binding on existing staff. For new hires, it's fine, though."
+        },
+        {
+          "s": "Woman 1",
+          "t": "Then let's apply the six-month period to new hires only, starting in July."
+        }
+      ],
+      "k": "여자 1: 콰베나, 다나와 저는 지상 근무 직원의 수습 기간을 3개월에서 6개월로 늘리고 싶어요.\n남자: 이유는 이해합니다만, 현재 근로 계약서에는 3개월로 되어 있어요. 바꾸려면 직원 각자의 서면 동의가 필요합니다.\n여자 2: 그럼 그냥 안내서에서 공지하면 안 되는 건가요?\n남자: 안 됩니다. 안내서 개정만으로는 기존 직원에게 구속력이 없어요. 신규 입사자에게는 괜찮지만요.\n여자 1: 그렇다면 7월부터 신규 입사자에게만 6개월 기간을 적용합시다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are new employees asked to do by Friday?",
+      "options": [
+        "Choose a parental leave plan",
+        "Complete a performance appraisal",
+        "Meet with their supervisor",
+        "Submit their payroll forms"
+      ],
+      "answer": 3,
+      "explain": "담화에서 'please hand in your payroll forms to Ms. Lindgren by Friday'라고 하므로 정답은 Submit their payroll forms입니다. 신입 직원이므로 Complete a performance appraisal을 고르기 쉽지만, 인사 고과는 담화에서 6개월 후에 있을 일로만 언급됩니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Welcome to Halcyon Airlines, everyone. Over the next two weeks, you will complete the mandatory onboarding modules in the training center. Your supervisors will meet you on Wednesday, and your first performance appraisal will take place in six months. One important reminder: please hand in your payroll forms to Ms. Lindgren by Friday so that your first paycheck is not delayed."
+        }
+      ],
+      "k": "여러분, Halcyon Airlines에 오신 것을 환영합니다. 앞으로 2주 동안 교육 센터에서 필수 입사 교육 과정을 이수하게 됩니다. 상급자들은 수요일에 여러분을 만날 것이며, 첫 인사 고과는 6개월 후에 실시됩니다. 중요한 안내 하나 드립니다. 첫 급여 지급이 늦어지지 않도록 금요일까지 급여 관련 서식을 린드그렌 씨에게 제출해 주세요."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Weiss is one of the pilots who ------- the new safety certification this year.",
+      "options": [
+        "has earned",
+        "have earned",
+        "earns",
+        "is earning"
+      ],
+      "answer": 1,
+      "explain": "'one of the pilots who' 뒤 관계절의 선행사는 복수인 pilots이므로 관계절 동사도 복수 have earned를 씁니다. 바로 앞의 one 때문에 has earned를 고르기 쉽지만 이는 선행사를 잘못 잡은 함정입니다. earns와 is earning도 단수 동사라 오답입니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe head of Human Resources, along with three department managers, ------- scheduled to meet the union representatives on Tuesday.",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "answer": 2,
+      "explain": "along with는 전치사구이므로 뒤의 three department managers는 주어에 포함되지 않고, 주어는 단수 The head입니다. 따라서 단수 동사 is가 맞습니다. 가까운 복수 명사에 이끌린 are, were, have been은 모두 복수 동사라서 오답입니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe police ------- investigating the missing luggage at the terminal since early this morning.",
+      "options": [
+        "is",
+        "have been",
+        "was",
+        "has been"
+      ],
+      "answer": 1,
+      "explain": "the police는 항상 복수 취급하므로 복수 동사가 필요하고, since early this morning이 있어 현재완료진행 have been investigating이 됩니다. -s로 끝나지 않아 단수로 보이기 쉽지만 is, was, has been은 모두 단수 동사입니다. 과거형 was는 since와도 맞지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 문맥상 빈칸에 들어갈 가장 알맞은 문장을 고르세요.\nTo: All Halcyon Airlines Employees\nSubject: Updated overtime policy\n\nEffective 1 July, all overtime must be approved in advance by a direct supervisor. -------. Employees who work additional hours without approval may not be compensated.",
+      "options": [
+        "Requests should be submitted through the online portal before the extra hours are worked.",
+        "All flight attendants must renew their passports before June.",
+        "The new payroll software was installed last winter.",
+        "Several managers have asked for more training on scheduling software."
+      ],
+      "answer": 0,
+      "explain": "앞 문장은 초과 근무에 사전 승인이 필요하다고 했고 뒤 문장은 승인 없이 일한 경우를 다루므로, 승인 요청 방법을 알려 주는 'Requests should be submitted through the online portal ...'가 자연스럽게 이어집니다. 급여 소프트웨어나 관리자 교육, 여권 갱신은 초과 근무 승인 절차와 무관한 내용입니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe company's employee ------- rate fell to eight percent after it introduced flexible work schedules.",
+      "options": [
+        "payroll",
+        "grievance",
+        "severance",
+        "turnover"
+      ],
+      "answer": 3,
+      "explain": "'이직률'은 employee turnover rate라고 합니다. payroll rate와 grievance rate는 쓰이지 않는 조합이며, severance는 퇴직 위로금을 뜻해 rate의 성격과 맞지 않습니다. 선택지 중 turnover만이 유연 근무 도입으로 줄어든 대상이 될 수 있는 수치입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 공문을 읽고 질문에 답하세요.\nAccording to the memo, what will generally happen to overtime hours worked without prior approval?",
+      "options": [
+        "They will lead to disciplinary action.",
+        "They will be paid at a higher rate.",
+        "They will not be paid.",
+        "They will be reviewed by outside counsel."
+      ],
+      "answer": 2,
+      "explain": "공문은 'Hours worked without approval will generally not be compensated'라고 하므로 They will not be paid.가 정답입니다. 승인 없는 근무가 징계로 이어진다는 언급은 없어서 disciplinary action은 지문에 없는 내용이며, 외부 변호사는 개정 안내서 검토에만 관여했습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 공문을 읽고 질문에 답하세요.\nWhat is indicated about parental leave?",
+      "options": [
+        "Leave is now fully paid for sixteen weeks.",
+        "Employees can now qualify after six months of service.",
+        "Ground staff are eligible for the first time.",
+        "Temporary cabin crew can apply immediately."
+      ],
+      "answer": 1,
+      "explain": "공문은 'Eligibility has been extended to employees who have completed six months of service, down from twelve'라고 밝힙니다. 16주 중 유급은 14주이므로 fully paid for sixteen weeks는 틀리고, 지상 근무 직원이 처음 포함되었다는 언급은 없으며, 임시 계약 승무원은 계약 갱신 후에 신청할 수 있습니다."
+    }
+  ]
+}

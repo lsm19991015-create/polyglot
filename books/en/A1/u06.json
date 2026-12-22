@@ -1,0 +1,401 @@
+{
+  "no": 6,
+  "title": "몇 시에 출근하세요?",
+  "title_en": "What Time Do You Start Work?",
+  "goal": "근무 시간과 요일별 일정을 묻고 답할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "Do/Does + 주어 + 동사원형? (일반동사 의문문)",
+      "meaning": "~합니까? / ~하나요? (일반동사 의문문)",
+      "explain": "be동사가 아닌 일반동사 문장을 의문문으로 만들 때는 문장 맨 앞에 Do나 Does를 놓고 그 뒤에 주어와 동사원형을 씁니다. 주어가 I, you, we, they, 복수명사이면 Do, he, she, it, 단수명사(Ms. Rossi, the store)이면 Does를 씁니다. 대답은 Yes, I do. / No, she doesn't.처럼 do/does로 합니다. TOEIC Part 5에서는 Does 뒤에 동사원형이 와야 하는데 ×Does the store opens?처럼 -s를 붙인 형태를 오답으로 제시합니다. 또 한국어 화자는 Is the store open at 9?(be동사 + 형용사 open)와 Does the store open at 9?(일반동사 open)의 구조를 혼동하거나, 일반동사 앞에 be동사를 붙여 ×Are you work here?라고 하는 실수를 자주 합니다. Part 2에서는 Do you ~?에 Yes, I do. 또는 구체적인 시간으로 답하는 흐름을 익혀 두세요.",
+      "examples": [
+        {
+          "t": "Do you start work at 8:00?",
+          "p": "",
+          "k": "8시에 근무를 시작하세요?"
+        },
+        {
+          "t": "Does the store close on Sundays?",
+          "p": "",
+          "k": "그 매장은 일요일마다 문을 닫나요?"
+        },
+        {
+          "t": "What time does your shift finish?",
+          "p": "",
+          "k": "근무는 몇 시에 끝나나요?"
+        },
+        {
+          "t": "Do the new employees work on weekends?",
+          "p": "",
+          "k": "신입 직원들은 주말에도 일하나요?"
+        }
+      ]
+    },
+    {
+      "pattern": "시간 전치사 at/on/in (시각·요일·월)",
+      "meaning": "at + 시각, on + 요일·날짜, in + 월·계절·오전/오후",
+      "explain": "시간 앞에서는 전치사를 구분해 씁니다. 시각에는 at (at 9:00, at noon), 요일과 날짜에는 on (on Monday, on March 3), 월·연도·계절과 하루의 때(in the morning, in the afternoon, in the evening)에는 in을 씁니다. 다만 at night와 at noon은 예외로 외워 두세요. TOEIC Part 5의 대표 함정은 ×in Monday, ×on 9:00, ×at December처럼 전치사를 바꿔 놓은 선택지입니다. 한국어에서는 '월요일에', '9시에', '12월에'가 모두 '에'로 끝나서 한국어 화자가 자주 혼동합니다. 또 this, next, every 앞에는 전치사를 쓰지 않습니다: ×on next Monday가 아니라 next Monday입니다.",
+      "examples": [
+        {
+          "t": "The meeting starts at 10:30.",
+          "p": "",
+          "k": "회의는 10시 30분에 시작합니다."
+        },
+        {
+          "t": "We are closed on Sundays.",
+          "p": "",
+          "k": "저희는 일요일마다 쉽니다."
+        },
+        {
+          "t": "The store is very busy in December.",
+          "p": "",
+          "k": "그 매장은 12월에 매우 바쁩니다."
+        },
+        {
+          "t": "I usually work in the morning and rest in the afternoon.",
+          "p": "",
+          "k": "저는 보통 오전에 일하고 오후에 쉽니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "shift",
+      "r": "",
+      "k": "(명) 교대 근무(조)"
+    },
+    {
+      "w": "schedule",
+      "r": "",
+      "k": "(명) 일정(표), 근무표"
+    },
+    {
+      "w": "start",
+      "r": "",
+      "k": "(동) 시작하다"
+    },
+    {
+      "w": "finish",
+      "r": "",
+      "k": "(동) 끝나다, 끝내다"
+    },
+    {
+      "w": "weekday",
+      "r": "",
+      "k": "(명) 평일"
+    },
+    {
+      "w": "weekend",
+      "r": "",
+      "k": "(명) 주말"
+    },
+    {
+      "w": "day off",
+      "r": "",
+      "k": "(명) 쉬는 날"
+    },
+    {
+      "w": "lunch break",
+      "r": "",
+      "k": "(명) 점심시간"
+    },
+    {
+      "w": "noon",
+      "r": "",
+      "k": "(명) 정오, 낮 12시"
+    },
+    {
+      "w": "overtime",
+      "r": "",
+      "k": "(명) 초과 근무"
+    },
+    {
+      "w": "clock in",
+      "r": "",
+      "k": "(동) 출근 시간을 기록하다"
+    },
+    {
+      "w": "on time",
+      "r": "",
+      "k": "(부) 정시에, 제시간에"
+    },
+    {
+      "w": "early",
+      "r": "",
+      "k": "(부) 일찍"
+    },
+    {
+      "w": "late",
+      "r": "",
+      "k": "(형) 늦은, 지각한"
+    },
+    {
+      "w": "open",
+      "r": "",
+      "k": "(동) 문을 열다, 열다"
+    },
+    {
+      "w": "close",
+      "r": "",
+      "k": "(동) 문을 닫다, 닫다"
+    },
+    {
+      "w": "supervisor",
+      "r": "",
+      "k": "(명) 감독자, 상사"
+    },
+    {
+      "w": "hours",
+      "r": "",
+      "k": "(명) 근무·영업 시간"
+    },
+    {
+      "w": "morning",
+      "r": "",
+      "k": "(명) 아침, 오전"
+    },
+    {
+      "w": "evening",
+      "r": "",
+      "k": "(명) 저녁"
+    }
+  ],
+  "dialogue": {
+    "scene": "하버 서플라이(Harbor Supply)의 인사 담당자 소피아 로시(Sofia Rossi)가 신입 창고 직원 벤 아데예미(Ben Adeyemi)에게 근무 시간을 설명해 줍니다.",
+    "lines": [
+      {
+        "s": "Sofia",
+        "t": "Good morning, Ben. Welcome to Harbor Supply. Let me explain your schedule.",
+        "p": "",
+        "k": "좋은 아침이에요, 벤. 하버 서플라이에 오신 걸 환영해요. 근무 일정을 설명해 드릴게요."
+      },
+      {
+        "s": "Ben",
+        "t": "Thank you. What time do I start work?",
+        "p": "",
+        "k": "감사합니다. 몇 시에 근무를 시작하나요?"
+      },
+      {
+        "s": "Sofia",
+        "t": "You start at 7:00 in the morning, and you finish at 3:30 in the afternoon.",
+        "p": "",
+        "k": "오전 7시에 시작해서 오후 3시 30분에 끝나요."
+      },
+      {
+        "s": "Ben",
+        "t": "Do I work on weekends?",
+        "p": "",
+        "k": "주말에도 일하나요?"
+      },
+      {
+        "s": "Sofia",
+        "t": "No, you don't. You work from Monday to Friday. Saturday and Sunday are your days off.",
+        "p": "",
+        "k": "아니요, 안 해요. 월요일부터 금요일까지 일하고, 토요일과 일요일은 쉬는 날이에요."
+      },
+      {
+        "s": "Ben",
+        "t": "Does the warehouse close for lunch?",
+        "p": "",
+        "k": "점심시간에는 창고가 문을 닫나요?"
+      },
+      {
+        "s": "Sofia",
+        "t": "No, it doesn't, but you have a one-hour lunch break at noon.",
+        "p": "",
+        "k": "아니요, 닫지는 않지만 정오에 한 시간 점심시간이 있어요."
+      },
+      {
+        "s": "Ben",
+        "t": "Do I need to clock in every day?",
+        "p": "",
+        "k": "매일 출근 기록을 해야 하나요?"
+      },
+      {
+        "s": "Sofia",
+        "t": "Yes, you do. The card machine is by the door. Please be on time.",
+        "p": "",
+        "k": "네, 해야 해요. 카드 기계는 문 옆에 있어요. 정시에 오세요."
+      },
+      {
+        "s": "Ben",
+        "t": "Does the company pay overtime in December?",
+        "p": "",
+        "k": "12월에는 회사가 초과 근무 수당을 주나요?"
+      },
+      {
+        "s": "Sofia",
+        "t": "Yes, it does. December is a busy month. But please ask your supervisor before you work overtime.",
+        "p": "",
+        "k": "네, 줘요. 12월은 바쁜 달이거든요. 하지만 초과 근무를 하기 전에 상사에게 먼저 물어보세요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "근무표: 그린필드 마켓 주간 직원 일정",
+    "text": "Greenfield Market – Staff Schedule, Week of March 3\nPlease check your shift and arrive ten minutes early.\nWeekday store hours: 8:00 a.m. – 10:00 p.m.\nMorning shift (8:00 a.m. – 4:00 p.m.)\nMonday to Friday: Dana Kim and Kofi Mensah\nEvening shift (2:00 p.m. – 10:00 p.m.)\nMonday to Thursday: Lena Novak\nFriday: Raj Patel\nSaturday\nThe store opens at 10:00 a.m. and closes at 6:00 p.m. Dana and Raj work on Saturday.\nSunday\nThe store is closed. Everyone has the day off.\nYour lunch break is 30 minutes. Please take it between 12:00 noon and 2:00 p.m.\nIf you cannot come on time, call the manager before 7:00 a.m.",
+    "p": "",
+    "k": "그린필드 마켓 – 3월 3일 주간 직원 근무표\n근무 조를 확인하시고 10분 일찍 도착해 주세요.\n평일 매장 영업시간: 오전 8:00 – 오후 10:00\n오전 조 (오전 8:00 – 오후 4:00)\n월요일~금요일: 다나 김, 코피 멘사\n저녁 조 (오후 2:00 – 오후 10:00)\n월요일~목요일: 레나 노바크\n금요일: 라지 파텔\n토요일\n매장은 오전 10시에 열고 오후 6시에 닫습니다. 다나와 라지가 토요일에 근무합니다.\n일요일\n매장은 문을 닫습니다. 모두 쉬는 날입니다.\n점심시간은 30분입니다. 낮 12시부터 오후 2시 사이에 쓰세요.\n제시간에 올 수 없으면 오전 7시 전에 매니저에게 전화하세요."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자가 출입문 옆에 있는 기계에 카드를 대고 있다.",
+      "script": [
+        {
+          "t": "(A) A man is typing on a laptop."
+        },
+        {
+          "t": "(B) A woman is carrying some boxes."
+        },
+        {
+          "t": "(C) A man is using a card machine by a door."
+        },
+        {
+          "t": "(D) Some people are eating lunch."
+        }
+      ],
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 2,
+      "explain": "사진 속 남자는 문 옆의 기계에 카드를 대고 있으므로 (C) A man is using a card machine by a door.가 정답입니다. (A)는 노트북을 치고 있다는 말이라 사진과 맞지 않고, (D)는 사람들이 점심을 먹는 장면이라 틀립니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+      "script": [
+        {
+          "t": "What time does the store open?"
+        }
+      ],
+      "options": [
+        "Yes, it does.",
+        "At nine o'clock.",
+        "On Monday.",
+        "It's in Room 4."
+      ],
+      "answer": 1,
+      "explain": "What time으로 시각을 물었으므로 'At nine o'clock.'이 알맞습니다. 'Yes, it does.'는 Does로 묻는 질문에 하는 대답이고, 'On Monday.'는 요일을 말하므로 시각을 묻는 질문에 맞지 않습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 알맞은 답을 고르세요.\nWhat time does the woman finish work on Fridays?",
+      "script": [
+        {
+          "s": "Man",
+          "t": "Do you work on Saturdays, Hana?"
+        },
+        {
+          "s": "Woman",
+          "t": "No, I don't. I work from Monday to Friday."
+        },
+        {
+          "s": "Man",
+          "t": "What time do you finish?"
+        },
+        {
+          "s": "Woman",
+          "t": "I finish at 4:00 on Mondays, but on Fridays I finish at 6:00."
+        }
+      ],
+      "k": "남자: 하나 씨, 토요일에도 일하세요?\n여자: 아니요, 안 해요. 월요일부터 금요일까지 일해요.\n남자: 몇 시에 끝나세요?\n여자: 월요일에는 4시에 끝나지만 금요일에는 6시에 끝나요.",
+      "options": [
+        "At 3:00",
+        "At 4:00",
+        "At 5:00",
+        "At 6:00"
+      ],
+      "answer": 3,
+      "explain": "여자는 on Fridays I finish at 6:00이라고 했으므로 'At 6:00'이 정답입니다. At 4:00은 월요일(Mondays)의 퇴근 시각이라 함정입니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- Ms. Rossi start work at 8:00?",
+      "options": [
+        "Does",
+        "Do",
+        "Is",
+        "Are"
+      ],
+      "answer": 0,
+      "explain": "Ms. Rossi는 단수 주어이고 뒤에 동사원형 start가 있으므로 Does가 맞습니다. Do는 복수 주어에 쓰는 말이라 틀리고, Is/Are 뒤에는 일반동사 원형이 올 수 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe training session starts ------- 9:00 a.m. on Tuesday.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "of"
+      ],
+      "answer": 2,
+      "explain": "정확한 시각 앞에는 전치사 at을 씁니다. on은 on Tuesday처럼 요일 앞에 쓰기 때문에 9:00 앞에서는 틀립니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe office closes early ------- December 24.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "to"
+      ],
+      "answer": 1,
+      "explain": "특정 날짜 앞에는 on을 씁니다: on December 24. in은 in December처럼 월 이름만 있을 때 쓰므로 날짜가 붙은 이 문장에서는 틀립니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEmployees must ------- in with a card every morning.",
+      "options": [
+        "turn",
+        "make",
+        "pass",
+        "clock"
+      ],
+      "answer": 3,
+      "explain": "clock in은 '출근 시간을 기록하다'라는 뜻의 표현입니다. turn in, make in, pass in은 이 의미로 쓰이지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nKofi works the morning ------- from 8:00 a.m. to 4:00 p.m.",
+      "options": [
+        "shift",
+        "holiday",
+        "meeting",
+        "weekend"
+      ],
+      "answer": 0,
+      "explain": "the morning shift는 '오전 근무 조'라는 뜻으로 시간대(from 8:00 a.m. to 4:00 p.m.)와 어울립니다. holiday와 weekend는 morning 뒤에 이런 뜻으로 오지 않고, meeting은 근무 시간 범위와 맞지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 글의 내용에 맞는 답을 고르세요.\nWho works the evening shift on Friday?",
+      "options": [
+        "Dana Kim",
+        "Raj Patel",
+        "Lena Novak",
+        "Kofi Mensah"
+      ],
+      "answer": 1,
+      "explain": "글의 Evening shift 부분에 Friday: Raj Patel이라고 되어 있습니다. Lena Novak은 월요일부터 목요일까지만 저녁 조이므로 함정입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 글의 내용에 맞는 답을 고르세요.\nWhat time does the store close on Saturday?",
+      "options": [
+        "At 9:00 a.m.",
+        "At 4:00 p.m.",
+        "At 6:00 p.m.",
+        "At 10:00 p.m."
+      ],
+      "answer": 2,
+      "explain": "Saturday 항목에 The store opens at 10:00 a.m. and closes at 6:00 p.m.이라고 쓰여 있으므로 'At 6:00 p.m.'이 정답입니다. 10:00 p.m.은 평일 저녁 조의 종료 시각이라 함정입니다."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+ "no": 2,
+ "title": "목적격 관계대명사",
+ "title_en": "The Proposal You Sent",
+ "goal": "목적격 관계대명사와 그 생략을 이해하고 문장을 정확히 분석할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "목적격 관계대명사 who(m)/which/that (생략 가능)",
+   "meaning": "관계절 안에서 목적어 역할을 하는 who(m)/which/that",
+   "explain": "목적격 관계대명사는 관계절 안에서 동사나 전치사의 목적어 자리를 대신합니다. 따라서 관계대명사 뒤에는 ‘주어 + 동사’가 오고, 동사 뒤에는 목적어가 빠져 있는 불완전한 문장이 이어집니다: the report that Ms. Lund wrote (wrote의 목적어가 report). 선행사가 사람이면 whom(또는 구어에서 who), 사물이면 which, 둘 다 가능한 that을 씁니다. Part 5에서는 빈칸 뒤에 주어(we, Ms. Lund 등)가 오면 주격 who가 아니라 목적격 whom/which/that을 고르는 문제가 자주 나옵니다. 한국 학습자는 ×The report that Ms. Lund wrote it처럼 목적어를 한 번 더 쓰는 실수를 자주 하는데, 관계대명사가 이미 목적어이므로 it을 쓰면 안 됩니다. 또 whom은 사람에게만 쓰며 ×the report whom은 틀립니다.",
+   "examples": [
+    {"t": "The report that Ms. Lund wrote has been approved.", "p": "", "k": "룬드 씨가 작성한 보고서는 승인되었습니다."},
+    {"t": "The consultant whom we hired last month starts on Monday.", "p": "", "k": "우리가 지난달에 채용한 컨설턴트가 월요일에 시작합니다."},
+    {"t": "The template which we used has an old logo.", "p": "", "k": "우리가 사용한 서식에는 예전 로고가 들어 있습니다."},
+    {"t": "Please review the draft that I attached to this email.", "p": "", "k": "이 이메일에 제가 첨부한 초안을 검토해 주세요."}
+   ]
+  },
+  {
+   "pattern": "관계대명사 생략 구문 분석 (the report I wrote)",
+   "meaning": "목적격 관계대명사는 생략하고 ‘명사 + 주어 + 동사’로 쓸 수 있다",
+   "explain": "목적격 관계대명사는 생략할 수 있어서 실제 시험 지문에서는 the report I wrote, the figures we received처럼 ‘명사 + 주어 + 동사’가 연달아 나오는 구조를 자주 만납니다. 이때 명사 뒤에 또 다른 주어가 나오면 관계대명사가 생략되었다고 생각하고 해석하면 ‘우리가 받은 수치’처럼 자연스럽게 읽힙니다. 반대로 주격 관계대명사는 생략할 수 없으므로 ×The manager oversees the team is Mr. Patel은 틀리고 who를 넣어야 합니다. 쉼표를 쓴 계속적 용법(Mr. Lee, whom we met)과 ‘전치사 + 관계대명사’(the room in which)에서도 생략할 수 없습니다. Part 5·7에서는 빈칸에 동사가 들어가는 문제인 것처럼 보이지만 사실은 명사를 꾸미는 관계절의 일부인 경우가 있으니, 앞뒤 문장 구조를 먼저 확인하세요.",
+   "examples": [
+    {"t": "The proposal Mr. Bankole wrote needs final approval.", "p": "", "k": "뱅콜 씨가 작성한 제안서는 최종 승인이 필요합니다."},
+    {"t": "The figures I received from finance were incomplete.", "p": "", "k": "제가 재무팀에서 받은 수치는 불완전했습니다."},
+    {"t": "Is this the version the client prefers?", "p": "", "k": "이것이 고객이 선호하는 버전인가요?"},
+    {"t": "The feedback we got from the client was very helpful.", "p": "", "k": "고객에게서 받은 의견은 매우 도움이 되었습니다."}
+   ]
+  }
+ ],
+ "vocab": [
+  {"w": "draft", "r": "", "k": "(명) 초안"},
+  {"w": "revise", "r": "", "k": "(동) 수정하다, 개정하다"},
+  {"w": "revision", "r": "", "k": "(명) 수정, 개정본"},
+  {"w": "proposal", "r": "", "k": "(명) 제안서"},
+  {"w": "approve", "r": "", "k": "(동) 승인하다"},
+  {"w": "attach", "r": "", "k": "(동) 첨부하다"},
+  {"w": "enclosed", "r": "", "k": "(형) 동봉된"},
+  {"w": "deadline", "r": "", "k": "(명) 마감 기한"},
+  {"w": "submit", "r": "", "k": "(동) 제출하다"},
+  {"w": "review", "r": "", "k": "(동) 검토하다"},
+  {"w": "signature", "r": "", "k": "(명) 서명"},
+  {"w": "feedback", "r": "", "k": "(명) 의견, 피드백"},
+  {"w": "finalize", "r": "", "k": "(동) 마무리하다, 확정하다"},
+  {"w": "edit", "r": "", "k": "(동) 편집하다, 수정하다"},
+  {"w": "circulate", "r": "", "k": "(동) 배포하다, 돌려 보게 하다"},
+  {"w": "proofread", "r": "", "k": "(동) 교정하다"},
+  {"w": "template", "r": "", "k": "(명) 서식, 견본"},
+  {"w": "version", "r": "", "k": "(명) 버전, 판본"},
+  {"w": "clarify", "r": "", "k": "(동) 명확히 하다"},
+  {"w": "sign off on", "r": "", "k": "(동) ~을 최종 승인하다"}
+ ],
+ "dialogue": {
+  "scene": "스트래턴 파트너스(Stratton Partners)에서 프로젝트 책임자 에리카 룬드와 컨설턴트 올루미데 뱅콜이 고객사에 보낼 제안서를 함께 수정하는 장면",
+  "lines": [
+   {"s": "Erika", "t": "Olumide, did you see the proposal that I sent to Halden Foods yesterday?", "p": "", "k": "올루미데, 제가 어제 할덴 푸즈에 보낸 제안서 봤어요?"},
+   {"s": "Olumide", "t": "Yes, I reviewed the draft you attached, and I have a few revisions.", "p": "", "k": "네, 첨부해 주신 초안을 검토했고 수정할 부분이 몇 군데 있습니다."},
+   {"s": "Erika", "t": "Good. Which section needs the most editing?", "p": "", "k": "좋아요. 어느 부분을 가장 많이 고쳐야 하나요?"},
+   {"s": "Olumide", "t": "The budget table. The numbers the client asked for last week aren't there yet.", "p": "", "k": "예산표요. 고객이 지난주에 요청한 수치가 아직 들어가 있지 않아요."},
+   {"s": "Erika", "t": "Right. The figures I received from finance were incomplete, so I'll clarify them today.", "p": "", "k": "맞아요. 재무팀에서 받은 수치가 불완전해서 오늘 확인해 정리할게요."},
+   {"s": "Olumide", "t": "Also, the template we used has an old logo. The version the client prefers is the blue one.", "p": "", "k": "또 우리가 쓴 서식에 예전 로고가 들어 있어요. 고객이 선호하는 버전은 파란색이에요."},
+   {"s": "Erika", "t": "Good catch. The consultant whom we hired last month can proofread it.", "p": "", "k": "잘 찾았네요. 지난달에 채용한 컨설턴트가 교정을 봐 줄 수 있어요."},
+   {"s": "Olumide", "t": "Should I circulate the new version to the team?", "p": "", "k": "새 버전을 팀에 배포할까요?"},
+   {"s": "Erika", "t": "Yes, but please wait until I sign off on it. The feedback I get from Mr. Halden will decide the final timing.", "p": "", "k": "네, 하지만 제가 최종 승인할 때까지 기다려 주세요. 할덴 씨에게서 받는 의견에 따라 마지막 일정이 정해질 거예요."},
+   {"s": "Olumide", "t": "Understood. The deadline we set is Friday, so I'll finalize it by Thursday.", "p": "", "k": "알겠습니다. 우리가 정한 마감일이 금요일이니 목요일까지 마무리하겠습니다."}
+  ]
+ },
+ "reading": {
+  "title": "이메일: 수정된 제안서 송부",
+  "text": "To: Erika Lund\nFrom: Olumide Bankole\nSubject: Revised Proposal for Halden Foods\nDate: June 12\n\nDear Erika,\nI have attached the revised proposal that you asked me to prepare. The version you reviewed on Monday has been edited in several places, and I think it now reflects the feedback we received from Halden Foods.\nHere are the main revisions:\n1. The budget table now includes the training costs the client requested. The total they will see is 8 percent lower than in the first draft because we removed the equipment fees they already pay for.\n2. The timeline, which was unclear before, now shows each milestone with a specific date.\n3. The logo has been replaced with the one the client prefers.\nI also sent a copy to Mei Tanaka, whom you hired to proofread our documents. She found only two small errors, and both have been corrected.\nCould you approve the final version by Wednesday? The proposal must be submitted by Friday at noon, and Mr. Halden needs time to collect the signatures he requires from his own directors. Once you sign off, I will circulate the finished copy to the project team and upload it to the client portal.\nIf anything needs to be clarified, please call me before 10 A.M. tomorrow because I will be with a client in the afternoon.\nBest regards,\nOlumide Bankole\nSenior Consultant, Stratton Partners",
+  "p": "",
+  "k": "받는 사람: 에리카 룬드\n보낸 사람: 올루미데 뱅콜\n제목: 할덴 푸즈 수정 제안서\n날짜: 6월 12일\n\n에리카 님께,\n요청하신 수정 제안서를 첨부합니다. 월요일에 검토하신 버전은 여러 군데 수정되었고, 이제 할덴 푸즈에서 받은 의견이 반영되었다고 생각합니다.\n주요 수정 사항은 다음과 같습니다.\n1. 예산표에 고객이 요청한 교육 비용이 포함되었습니다. 고객이 이미 부담하고 있는 장비 비용을 뺐기 때문에, 고객이 보게 될 총액은 첫 초안보다 8퍼센트 낮습니다.\n2. 이전에는 불분명했던 일정표에 각 단계가 구체적인 날짜와 함께 표시되었습니다.\n3. 로고는 고객이 선호하는 것으로 교체되었습니다.\n우리 문서의 교정을 맡기시려고 채용하신 타나카 메이 씨에게도 사본을 보냈습니다. 작은 오류 두 개만 발견되었고 둘 다 수정되었습니다.\n수요일까지 최종본을 승인해 주실 수 있을까요? 제안서는 금요일 정오까지 제출되어야 하며, 할덴 씨는 자사 이사들에게 필요한 서명을 받을 시간이 필요합니다. 승인해 주시면 완성본을 프로젝트 팀에 배포하고 고객 포털에 올리겠습니다.\n명확히 해야 할 점이 있으면 내일 오전 10시 전에 전화해 주세요. 오후에는 고객과 함께 있을 예정입니다.\n올루미데 뱅콜 드림\n스트래턴 파트너스 선임 컨설턴트"
+ },
+ "exercises": [
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe report ------- Ms. Lund wrote last week has been approved.",
+   "options": ["who", "whose", "which", "what"],
+   "answer": 2,
+   "explain": "선행사 The report는 사물이고, 빈칸 뒤에 주어 Ms. Lund와 동사 wrote가 이어지며 wrote의 목적어가 빠져 있으므로 목적격 which가 맞습니다. who는 사람에게 쓰고, whose는 뒤에 명사가 와야 하며, what은 선행사를 가지지 않으므로 오답입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe consultant ------- we hired last month will proofread the document.",
+   "options": ["whom", "whose", "which", "what"],
+   "answer": 0,
+   "explain": "선행사 The consultant는 사람이고, 뒤에 주어 we와 동사 hired가 있어 hired의 목적어가 빠져 있으므로 목적격 whom이 맞습니다. which는 사물 선행사에 쓰므로 오답이고, whose는 소유 관계를 나타내 뒤에 명사가 와야 합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe proposal Mr. Bankole ------- needs final approval.",
+   "options": ["wrote it", "wrote", "writing", "to write"],
+   "answer": 1,
+   "explain": "The proposal 뒤에 목적격 관계대명사가 생략되어 있으므로 ‘Mr. Bankole wrote’(뱅콜 씨가 쓴)로 관계절을 완성해야 합니다. wrote it은 목적어가 중복되어 오답이고, writing과 to write는 주어 Mr. Bankole 뒤에서 정동사 역할을 하지 못합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 이메일의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDear Ms. Lund,\nThank you for the feedback ------- you sent on Tuesday. We have changed the schedule as you suggested, and the new version is attached.",
+   "options": ["who", "what", "whose", "that"],
+   "answer": 3,
+   "explain": "빈칸 뒤에 주어 you와 동사 sent가 있고 선행사 the feedback이 사물이므로 목적격 관계대명사 that이 맞습니다. what은 앞에 선행사 the feedback이 이미 있어 쓸 수 없고, who는 사람에게, whose는 뒤에 명사가 올 때 쓰므로 오답입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [{"s": "Woman", "t": "Have you finished the draft that I gave you?"}],
+   "options": ["He gave it to the client.", "The meeting room is on the left.", "I prefer the blue folder.", "Almost. I just need to proofread it."],
+   "answer": 3,
+   "explain": "‘초안을 다 끝냈나요?’라는 질문에는 ‘거의요. 교정만 보면 됩니다.’라고 진행 상황을 말하는 것이 자연스럽습니다. ‘He gave it to the client.’는 질문의 gave를 반복했지만 주어가 달라 어울리지 않고, 나머지는 장소나 선호를 말하는 답이라 질문과 무관합니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat problem does the man mention?",
+   "script": [
+    {"s": "Woman", "t": "Did you get the contract that Legal sent this morning?"},
+    {"s": "Man", "t": "Yes, but the signature page is missing. The version I received ends on page eleven."},
+    {"s": "Woman", "t": "Oh, I'll ask them to send the complete file. Do you need it today?"},
+    {"s": "Man", "t": "Yes. The client we're meeting at three wants to review it before we begin."}
+   ],
+   "k": "여자: 오늘 아침에 법무팀에서 보낸 계약서 받으셨어요?\n남자: 네, 그런데 서명 페이지가 빠져 있어요. 제가 받은 버전은 11쪽에서 끝나요.\n여자: 아, 완전한 파일을 보내 달라고 요청할게요. 오늘 필요하세요?\n남자: 네. 3시에 만나는 고객이 시작 전에 검토하고 싶어 해요.",
+   "options": ["A page is missing from a document.", "A meeting was canceled.", "A client arrived late.", "A file is too large."],
+   "answer": 0,
+   "explain": "남자는 ‘the signature page is missing’이라고 했으므로 문서에서 한 페이지가 빠졌다는 것이 문제입니다. 3시 회의는 문서가 필요한 이유일 뿐 취소되지 않았고, 고객의 지각이나 파일 크기에 대한 언급도 없습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 음성 메시지를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat does the speaker ask the listener to do?",
+   "script": [
+    {"s": "Speaker", "t": "Hello, Ms. Park, this is Tomas from Orchard Print. The brochure files that you uploaded this morning contain a few errors. The photo you chose for page three is too small, and the phone number which appears on the back cover is missing a digit. Please send corrected files by noon, and we will print them this afternoon. Call me at extension 204 if you have questions."}
+   ],
+   "k": "안녕하세요, 박 선생님. 오차드 프린트의 토마스입니다. 오늘 아침에 올려 주신 브로슈어 파일에 오류가 몇 군데 있습니다. 3쪽에 고르신 사진은 너무 작고, 뒤표지에 있는 전화번호는 숫자 하나가 빠져 있습니다. 정오까지 수정된 파일을 보내 주시면 오늘 오후에 인쇄하겠습니다. 문의 사항은 내선 204번으로 전화해 주세요.",
+   "options": ["Visit the print shop", "Choose a different color", "Send corrected files", "Pay an invoice"],
+   "answer": 2,
+   "explain": "화자는 ‘Please send corrected files by noon’이라고 요청하므로 수정된 파일을 보내는 것이 정답입니다. 전화를 하라는 말은 있지만 가게를 방문하라는 말은 없고, 색상 변경이나 대금 지불에 대한 언급도 없습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease ------- the signed contract to the HR office by Friday.",
+   "options": ["circulate", "submit", "clarify", "proofread"],
+   "answer": 1,
+   "explain": "‘서명된 계약서를 인사부에 제출하다’는 submit ... to로 쓰므로 submit이 맞습니다. circulate는 여러 사람에게 돌려 보게 한다는 뜻이라 특정 부서 제출에는 어색하고, clarify(명확히 하다)와 proofread(교정하다)는 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat was changed in the budget table?",
+   "options": ["Equipment fees were added.", "The total increased by 8 percent.", "Training costs were included.", "The timeline was removed."],
+   "answer": 2,
+   "explain": "수정 사항 1번에 ‘The budget table now includes the training costs the client requested.’라고 되어 있습니다. 총액은 8퍼센트 낮아졌고 장비 비용은 오히려 제외되었으며, 일정표는 삭제된 것이 아니라 날짜가 구체화되었습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat does Mr. Bankole ask Ms. Lund to do by Wednesday?",
+   "options": ["Call a client", "Upload a file to the portal", "Hire a proofreader", "Approve the final version"],
+   "answer": 3,
+   "explain": "이메일에서 ‘Could you approve the final version by Wednesday?’라고 요청합니다. 포털에 올리는 것은 승인 후에 뱅콜 씨가 하겠다고 한 일이고, 교정 담당자는 이미 채용되었으며 전화는 고객과 관련해 내일 오전에 하라는 것이어서 오답입니다."
+  }
+ ]
+}

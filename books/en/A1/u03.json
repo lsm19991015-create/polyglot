@@ -1,0 +1,401 @@
+{
+ "no": 3,
+ "title": "회의실은 3층에 있어요",
+ "title_en": "The Meeting Room Is on the Third Floor",
+ "goal": "건물 안에서 사무실·회의실이 어디에 있는지 묻고 답할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "There is/There are (~이 있다)",
+   "meaning": "~이 있다 (단수 There is, 복수 There are)",
+   "explain": "There is/are는 어떤 장소에 무엇이 '있다'는 사실을 처음 알릴 때 쓰는 표현입니다. 뒤에 오는 명사가 단수이면 There is, 복수이면 There are를 씁니다: There is a cafeteria. / There are two elevators. be동사는 앞의 there가 아니라 뒤의 명사에 맞춥니다. 부정문은 There is not(isn't) / There are not(aren't), 의문문은 Is there ~? / Are there ~?이고 대답은 Yes, there is. / No, there isn't.입니다. TOEIC Part 5에서는 뒤 명사의 수를 보고 is/are를 고르는 문제가 자주 나옵니다. ×There are a meeting room, ×There is three elevators는 틀립니다. 또 ×It has a restroom on this floor처럼 한국어 '~이 있어요'를 has로 옮기지 않도록 주의하세요.",
+   "examples": [
+    {
+     "t": "There is a meeting room on the third floor.",
+     "p": "",
+     "k": "3층에 회의실이 하나 있습니다."
+    },
+    {
+     "t": "There are two elevators in the lobby.",
+     "p": "",
+     "k": "로비에 엘리베이터가 두 대 있습니다."
+    },
+    {
+     "t": "There is not a cafeteria in this building.",
+     "p": "",
+     "k": "이 건물에는 구내식당이 없습니다."
+    },
+    {
+     "t": "Is there a restroom near the entrance?",
+     "p": "",
+     "k": "입구 근처에 화장실이 있나요?"
+    }
+   ]
+  },
+  {
+   "pattern": "장소 전치사 in/on/at (위치 기초)",
+   "meaning": "~안에 / ~위에·~층에 / ~에(지점)",
+   "explain": "in은 건물·방·도시처럼 둘러싸인 공간 '안'을 나타냅니다(in the lobby, in Seoul). on은 표면 '위'나 층·거리에 붙어 있는 위치를 나타내며, 층은 on the third floor처럼 on을 씁니다. at은 하나의 지점이나 장소를 가리킬 때 씁니다(at the front desk, at the entrance, at 120 Main Street). 간단히 정리하면 넓은 공간은 in, 표면과 층은 on, 지점은 at입니다. TOEIC Part 5에서는 빈칸 뒤의 명사를 보고 알맞은 전치사를 고르는 문제가 나옵니다. ×Our office is in the third floor처럼 한국어 '~에'를 모두 같은 말로 옮기는 실수를 조심하세요. 전치사 뒤에는 명사가 오고 동사는 올 수 없습니다.",
+   "examples": [
+    {
+     "t": "The visitors are in the lobby.",
+     "p": "",
+     "k": "방문객들은 로비에 있습니다."
+    },
+    {
+     "t": "The directory is on the wall.",
+     "p": "",
+     "k": "안내판은 벽에 붙어 있습니다."
+    },
+    {
+     "t": "Mr. Sato is at the front desk.",
+     "p": "",
+     "k": "사토 씨는 안내 데스크에 있습니다."
+    },
+    {
+     "t": "Our office is on the fifth floor.",
+     "p": "",
+     "k": "저희 사무실은 5층에 있습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "lobby",
+   "r": "",
+   "k": "(명) 로비"
+  },
+  {
+   "w": "floor",
+   "r": "",
+   "k": "(명) 층, 바닥"
+  },
+  {
+   "w": "elevator",
+   "r": "",
+   "k": "(명) 엘리베이터"
+  },
+  {
+   "w": "stairs",
+   "r": "",
+   "k": "(명) 계단"
+  },
+  {
+   "w": "restroom",
+   "r": "",
+   "k": "(명) 화장실"
+  },
+  {
+   "w": "cafeteria",
+   "r": "",
+   "k": "(명) 구내식당"
+  },
+  {
+   "w": "parking lot",
+   "r": "",
+   "k": "(명) 주차장"
+  },
+  {
+   "w": "basement",
+   "r": "",
+   "k": "(명) 지하층"
+  },
+  {
+   "w": "ground floor",
+   "r": "",
+   "k": "(명) 1층"
+  },
+  {
+   "w": "meeting room",
+   "r": "",
+   "k": "(명) 회의실"
+  },
+  {
+   "w": "hallway",
+   "r": "",
+   "k": "(명) 복도"
+  },
+  {
+   "w": "visitor",
+   "r": "",
+   "k": "(명) 방문객"
+  },
+  {
+   "w": "directory",
+   "r": "",
+   "k": "(명) 안내판, 건물 층별 명단"
+  },
+  {
+   "w": "security guard",
+   "r": "",
+   "k": "(명) 보안 요원"
+  },
+  {
+   "w": "suite",
+   "r": "",
+   "k": "(명) (사무실의) 호실"
+  },
+  {
+   "w": "entrance",
+   "r": "",
+   "k": "(명) 입구"
+  },
+  {
+   "w": "next to",
+   "r": "",
+   "k": "(표현) ~ 옆에"
+  },
+  {
+   "w": "across from",
+   "r": "",
+   "k": "(표현) ~ 맞은편에"
+  },
+  {
+   "w": "on the left",
+   "r": "",
+   "k": "(표현) 왼쪽에"
+  },
+  {
+   "w": "sign in",
+   "r": "",
+   "k": "(동) 방문 등록을 하다, 서명하고 들어가다"
+  }
+ ],
+ "dialogue": {
+  "scene": "방문객 프리야 나이르(Priya Nair)가 노발 타워(Norvale Tower) 로비에서 보안 요원 오웬 미첼(Owen Mitchell)에게 길을 묻고 있습니다.",
+  "lines": [
+   {
+    "s": "Priya",
+    "t": "Excuse me. Is there a meeting room on this floor?",
+    "p": "",
+    "k": "실례합니다. 이 층에 회의실이 있나요?"
+   },
+   {
+    "s": "Owen",
+    "t": "No, there isn't. The meeting rooms are on the third floor.",
+    "p": "",
+    "k": "아니요, 없습니다. 회의실은 3층에 있습니다."
+   },
+   {
+    "s": "Priya",
+    "t": "Oh, I see. Is there an elevator?",
+    "p": "",
+    "k": "아, 그렇군요. 엘리베이터가 있나요?"
+   },
+   {
+    "s": "Owen",
+    "t": "Yes, there is. It is next to the café, on the left.",
+    "p": "",
+    "k": "네, 있습니다. 카페 옆, 왼쪽에 있어요."
+   },
+   {
+    "s": "Priya",
+    "t": "Thank you. Are there restrooms on the third floor?",
+    "p": "",
+    "k": "감사합니다. 3층에 화장실이 있나요?"
+   },
+   {
+    "s": "Owen",
+    "t": "Yes, there are two restrooms in the hallway across from the meeting rooms.",
+    "p": "",
+    "k": "네, 회의실 맞은편 복도에 화장실이 두 곳 있습니다."
+   },
+   {
+    "s": "Priya",
+    "t": "My client is Lumen Health, in Suite 502. Is that on the fifth floor?",
+    "p": "",
+    "k": "제 고객사는 502호의 루멘 헬스예요. 5층인가요?"
+   },
+   {
+    "s": "Owen",
+    "t": "Yes, it is. But first, please sign in at the desk. There is a visitor card for you.",
+    "p": "",
+    "k": "네, 맞아요. 하지만 먼저 데스크에서 방문 등록을 해 주세요. 방문증이 준비되어 있습니다."
+   },
+   {
+    "s": "Priya",
+    "t": "OK. Is there a parking lot for visitors?",
+    "p": "",
+    "k": "알겠습니다. 방문객용 주차장이 있나요?"
+   },
+   {
+    "s": "Owen",
+    "t": "Yes, there is. It is in the basement.",
+    "p": "",
+    "k": "네, 있습니다. 지하에 있어요."
+   },
+   {
+    "s": "Priya",
+    "t": "Great, thanks.",
+    "p": "",
+    "k": "좋네요, 고맙습니다."
+   }
+  ]
+ },
+ "reading": {
+  "title": "공지: 건물 방문객 안내",
+  "text": "NORVALE TOWER – VISITOR NOTICE\n\nWelcome to Norvale Tower. Please sign in at the security desk in the lobby.\n\nGround floor: Lobby, Security Desk, Café\nFloor 2: Harbor Travel, Suite 201\nFloor 3: Meeting Rooms 301–306\nFloor 4: Orion Software, Suite 401\nFloor 5: Lumen Health, Suite 502\nBasement: Parking Lot\n\nThere are three elevators next to the café. The stairs are at the end of the hallway. There are restrooms on every floor. Visitor parking is in the basement. The building is open from 7:00 a.m. to 8:00 p.m. Please ask the security guard if you have a question.",
+  "p": "",
+  "k": "노발 타워 – 방문객 안내\n\n노발 타워에 오신 것을 환영합니다. 로비의 보안 데스크에서 방문 등록을 해 주세요.\n\n1층: 로비, 보안 데스크, 카페\n2층: 하버 트래블, 201호\n3층: 회의실 301~306호\n4층: 오리온 소프트웨어, 401호\n5층: 루멘 헬스, 502호\n지하: 주차장\n\n카페 옆에 엘리베이터가 세 대 있습니다. 계단은 복도 끝에 있습니다. 모든 층에 화장실이 있습니다. 방문객 주차장은 지하에 있습니다. 건물은 오전 7시부터 오후 8시까지 문을 엽니다. 궁금한 점이 있으면 보안 요원에게 문의해 주세요."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 건물 로비에 엘리베이터 두 대가 나란히 있고, 한 사람이 엘리베이터 옆에 서 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 3,
+   "explain": "사진에 엘리베이터가 두 대 있으므로 (D) 'There are two elevators in the lobby.'가 정답입니다. (B)는 세 대라고 말해 숫자가 틀리고, (A)와 (C)는 사진에 없는 자동차와 계단을 말합니다.",
+   "script": [
+    {
+     "t": "(A) There is a car in the lobby."
+    },
+    {
+     "t": "(B) There are three elevators."
+    },
+    {
+     "t": "(C) The people are on the stairs."
+    },
+    {
+     "t": "(D) There are two elevators in the lobby."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "Yes, they are.",
+    "Yes, there is. It is on the ground floor.",
+    "No, I am not.",
+    "It is on Friday."
+   ],
+   "answer": 1,
+   "explain": "'Is there a cafeteria ~?'에는 'Yes, there is.'로 답하고 위치를 덧붙인 'Yes, there is. It is on the ground floor.'가 자연스럽습니다. 'Yes, they are.'는 there is 질문에 복수로 답해 틀리고, 'It is on Friday.'는 장소가 아닌 요일입니다.",
+   "script": [
+    {
+     "t": "Is there a cafeteria in this building?"
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- three elevators in the lobby.",
+   "options": [
+    "There are",
+    "There is",
+    "It is",
+    "They is"
+   ],
+   "answer": 0,
+   "explain": "뒤의 three elevators가 복수이므로 There are가 정답입니다. There is는 단수 명사에만 쓰고, 'They is'는 주어와 동사의 수가 맞지 않으며, 'It is'는 '있다'를 뜻하지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOur office is ------- the fifth floor.",
+   "options": [
+    "in",
+    "at",
+    "on",
+    "to"
+   ],
+   "answer": 2,
+   "explain": "층을 말할 때는 전치사 on을 씁니다: on the fifth floor. in은 방이나 건물 안, at은 하나의 지점에 쓰므로 floor 앞에는 어색하고, to는 위치가 아니라 방향을 나타냅니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease wait ------- the security desk.",
+   "options": [
+    "on",
+    "in",
+    "to",
+    "at"
+   ],
+   "answer": 3,
+   "explain": "security desk는 하나의 지점이므로 전치사 at이 알맞습니다. in은 건물이나 방 같은 둘러싸인 공간에 쓰고, on은 책상 위에 올라가라는 뜻처럼 들리며, to는 위치를 나타내지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe ------- is on the ground floor, and you can buy lunch there.",
+   "options": [
+    "basement",
+    "cafeteria",
+    "directory",
+    "elevator"
+   ],
+   "answer": 1,
+   "explain": "점심을 살 수 있는 곳이므로 구내식당을 뜻하는 cafeteria가 알맞습니다. directory는 안내판, elevator는 승강기, basement는 지하층이라서 점심을 사는 장소로 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhere is the visitor parking lot?",
+   "options": [
+    "In the basement",
+    "On the ground floor",
+    "Next to the café",
+    "On the third floor"
+   ],
+   "answer": 0,
+   "explain": "남자가 'It is in the basement.'라고 답했으므로 'In the basement'가 정답입니다. 엘리베이터가 로비 데스크 옆에 있다는 말이 나오지만 그것은 주차장이 아니라 엘리베이터의 위치입니다.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Excuse me. Is there a parking lot for visitors?"
+    },
+    {
+     "s": "Man",
+     "t": "Yes, there is. It is in the basement."
+    },
+    {
+     "s": "Woman",
+     "t": "Is it open now?"
+    },
+    {
+     "s": "Man",
+     "t": "Yes, it is. Take the elevator next to the lobby desk."
+    }
+   ],
+   "k": "여자: 실례합니다. 방문객용 주차장이 있나요?\n남자: 네, 있습니다. 지하에 있어요.\n여자: 지금 열려 있나요?\n남자: 네, 열려 있어요. 로비 데스크 옆 엘리베이터를 타세요."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThere ------- a visitor card on the desk.",
+   "options": [
+    "are",
+    "am",
+    "is",
+    "be"
+   ],
+   "answer": 2,
+   "explain": "a visitor card가 단수이므로 There is가 정답입니다. are는 복수 명사 앞에 쓰고, am은 I와만 쓰며, be는 원형이라 이 자리에 쓸 수 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhere can visitors park?",
+   "options": [
+    "In the basement",
+    "On the ground floor",
+    "On the second floor",
+    "Next to the café"
+   ],
+   "answer": 0,
+   "explain": "안내문의 'Visitor parking is in the basement.'에서 지하에 주차한다고 알 수 있습니다. 카페 옆에는 엘리베이터가 있고, 1층에는 로비·보안 데스크·카페가 있을 뿐 주차장은 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhich company is on the fourth floor?",
+   "options": [
+    "Harbor Travel",
+    "Orion Software",
+    "Lumen Health",
+    "Norvale Tower"
+   ],
+   "answer": 1,
+   "explain": "4층에는 'Orion Software, Suite 401'이 있습니다. Harbor Travel은 2층, Lumen Health는 5층이며, Norvale Tower는 회사가 아니라 건물 이름입니다."
+  }
+ ]
+}

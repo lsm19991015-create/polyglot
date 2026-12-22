@@ -1,0 +1,414 @@
+{
+ "no": 36,
+ "title": "렌터카 빌리기",
+ "title_en": "Renting a Car",
+ "goal": "렌터카를 빌릴 때 필요한 정보와 비용을 묻고 말할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "many / much / a lot of (수량 형용사)",
+   "meaning": "많은 (many: 셀 수 있는 복수 명사, much: 셀 수 없는 명사, a lot of: 둘 다)",
+   "explain": "many는 셀 수 있는 복수 명사 앞에(many cars, many customers), much는 셀 수 없는 명사 앞에(much time, much money) 씁니다. a lot of는 둘 다에 쓸 수 있어서 car와 money 모두 앞에 놓을 수 있습니다(a lot of cars, a lot of money). 일상 영어에서 many와 much는 주로 부정문과 의문문에 쓰입니다: We don't have many cars. / Do you have much luggage? 긍정문에서는 a lot of가 더 자연스럽습니다: We have a lot of cars. TOEIC Part 5에서는 뒤의 명사가 셀 수 있는지 먼저 확인하는 문제가 나옵니다. ×many money, ×much cars는 틀린 표현이고, ×a lot cars처럼 of를 빼는 실수도 자주 나옵니다. 한국어는 '많은'이 모든 명사에 똑같이 쓰여서 구별하기 어려우니, 명사가 복수형인지 셀 수 없는 명사인지 보고 고르세요.",
+   "examples": [
+    {
+     "t": "There are many cars in the parking lot.",
+     "p": "",
+     "k": "주차장에 차가 많이 있습니다."
+    },
+    {
+     "t": "We do not have much time before the meeting.",
+     "p": "",
+     "k": "회의 전까지 시간이 많지 않습니다."
+    },
+    {
+     "t": "Roadway has a lot of customers in summer.",
+     "p": "",
+     "k": "로드웨이는 여름에 고객이 많습니다."
+    },
+    {
+     "t": "Do you have much luggage?",
+     "p": "",
+     "k": "짐이 많으신가요?"
+    }
+   ]
+  },
+  {
+   "pattern": "also / too / either (~도)",
+   "meaning": "~도, 또한 (also·too: 긍정문, either: 부정문)",
+   "explain": "also, too, either는 모두 '~도'라는 뜻으로 앞에서 말한 내용에 덧붙일 때 씁니다. also는 일반동사 앞이나 be동사 뒤에 놓습니다: We also offer insurance. / She is also a driver. too는 문장 끝에 쓰고 보통 앞에 쉼표를 둡니다: I need a car, too. either는 부정문의 끝에 쓰며 too와 달리 부정에 덧붙일 때만 씁니다: I don't have a license, and he doesn't either. TOEIC Part 5에서는 부정문 끝에 ×too를 넣거나 긍정문 끝에 ×either를 넣어 속이는 함정이 자주 나옵니다. ×I don't drive, too는 틀립니다. 한국어의 '~도'는 긍정과 부정에 모두 쓰이므로 영어에서는 문장이 긍정인지 부정인지 먼저 보세요.",
+   "examples": [
+    {
+     "t": "We also need a deposit.",
+     "p": "",
+     "k": "저희는 보증금도 필요합니다."
+    },
+    {
+     "t": "I want an automatic car, too.",
+     "p": "",
+     "k": "저도 자동변속기 차를 원합니다."
+    },
+    {
+     "t": "My colleague does not have a license either.",
+     "p": "",
+     "k": "제 동료도 면허증이 없습니다."
+    },
+    {
+     "t": "The SUV is also available today.",
+     "p": "",
+     "k": "SUV도 오늘 이용할 수 있습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "rental",
+   "r": "",
+   "k": "(명) 대여, 임대"
+  },
+  {
+   "w": "reserve",
+   "r": "",
+   "k": "(동) 예약하다"
+  },
+  {
+   "w": "reservation",
+   "r": "",
+   "k": "(명) 예약"
+  },
+  {
+   "w": "driver's license",
+   "r": "",
+   "k": "(명) 운전면허증"
+  },
+  {
+   "w": "insurance",
+   "r": "",
+   "k": "(명) 보험"
+  },
+  {
+   "w": "deposit",
+   "r": "",
+   "k": "(명) 보증금, 예치금"
+  },
+  {
+   "w": "mileage",
+   "r": "",
+   "k": "(명) 주행 거리"
+  },
+  {
+   "w": "full tank",
+   "r": "",
+   "k": "(명) 연료 가득"
+  },
+  {
+   "w": "return",
+   "r": "",
+   "k": "(동) 반납하다, 돌려주다"
+  },
+  {
+   "w": "pick up",
+   "r": "",
+   "k": "(표현) (차 등을) 찾아가다, 인수하다"
+  },
+  {
+   "w": "compact car",
+   "r": "",
+   "k": "(명) 소형차"
+  },
+  {
+   "w": "SUV",
+   "r": "",
+   "k": "(명) 스포츠 유틸리티 차량"
+  },
+  {
+   "w": "automatic",
+   "r": "",
+   "k": "(형) 자동변속의"
+  },
+  {
+   "w": "rate",
+   "r": "",
+   "k": "(명) 요금"
+  },
+  {
+   "w": "per day",
+   "r": "",
+   "k": "(표현) 하루당"
+  },
+  {
+   "w": "extra",
+   "r": "",
+   "k": "(형) 추가의, 별도의"
+  },
+  {
+   "w": "sign",
+   "r": "",
+   "k": "(동) 서명하다"
+  },
+  {
+   "w": "agreement",
+   "r": "",
+   "k": "(명) 계약서, 합의"
+  },
+  {
+   "w": "available",
+   "r": "",
+   "k": "(형) 이용할 수 있는"
+  },
+  {
+   "w": "damage",
+   "r": "",
+   "k": "(명) 손상, 파손"
+  }
+ ],
+ "dialogue": {
+  "scene": "로드웨이 렌터카(Roadway Car Rental) 카운터에서 직원 소피 뒤부아(Sophie Dubois)가 고객 대니얼 음왕기(Daniel Mwangi)가 차를 고르는 것을 돕고 있습니다.",
+  "lines": [
+   {
+    "s": "Sophie",
+    "t": "Welcome to Roadway Car Rental. Do you have a reservation?",
+    "p": "",
+    "k": "로드웨이 렌터카에 오신 것을 환영합니다. 예약하셨나요?"
+   },
+   {
+    "s": "Daniel",
+    "t": "Yes. I reserved a compact car for three days. I will pick up the car today.",
+    "p": "",
+    "k": "네. 소형차를 3일 동안 예약했어요. 오늘 차를 찾아가려고 합니다."
+   },
+   {
+    "s": "Sophie",
+    "t": "Thank you, Mr. Mwangi. May I see your driver's license, please?",
+    "p": "",
+    "k": "감사합니다, 음왕기 님. 운전면허증을 보여 주시겠어요?"
+   },
+   {
+    "s": "Daniel",
+    "t": "Here you are. How much is the rate per day?",
+    "p": "",
+    "k": "여기 있습니다. 하루 요금이 얼마인가요?"
+   },
+   {
+    "s": "Sophie",
+    "t": "It is 40 dollars per day. Insurance is extra, and we also need a deposit of 100 dollars.",
+    "p": "",
+    "k": "하루에 40달러입니다. 보험은 별도이고, 보증금 100달러도 필요합니다."
+   },
+   {
+    "s": "Daniel",
+    "t": "OK. I don't have much cash, but I have a credit card, too.",
+    "p": "",
+    "k": "알겠습니다. 현금은 많지 않지만 신용카드도 있어요."
+   },
+   {
+    "s": "Sophie",
+    "t": "That is fine. You can drive 200 kilometers a day. Extra mileage costs a little more.",
+    "p": "",
+    "k": "괜찮습니다. 하루에 200킬로미터까지 운전하실 수 있어요. 주행 거리가 넘으면 약간 더 듭니다."
+   },
+   {
+    "s": "Daniel",
+    "t": "Is the car automatic? I can't drive a manual car, and my colleague can't either.",
+    "p": "",
+    "k": "차는 자동변속기인가요? 저는 수동 차를 운전하지 못하고, 제 동료도 못해요."
+   },
+   {
+    "s": "Sophie",
+    "t": "Yes, it is automatic. Please return it with a full tank, because fuel is not included.",
+    "p": "",
+    "k": "네, 자동변속기입니다. 연료는 포함되어 있지 않으니 연료를 가득 채워 반납해 주세요."
+   },
+   {
+    "s": "Daniel",
+    "t": "Understood. Is an SUV available? I have a lot of bags.",
+    "p": "",
+    "k": "알겠습니다. SUV도 이용할 수 있나요? 가방이 많아서요."
+   },
+   {
+    "s": "Sophie",
+    "t": "Yes, but the rate is higher. Please check the car for damage and sign the agreement.",
+    "p": "",
+    "k": "네, 하지만 요금이 더 높습니다. 차에 손상이 없는지 확인하시고 계약서에 서명해 주세요."
+   },
+   {
+    "s": "Daniel",
+    "t": "Then I will keep the compact car. Where do I sign?",
+    "p": "",
+    "k": "그럼 소형차로 하겠습니다. 어디에 서명하면 되나요?"
+   }
+  ]
+ },
+ "reading": {
+  "title": "양식: 렌터카 계약서",
+  "text": "Roadway Car Rental – Rental Agreement\n\nCustomer: Daniel Mwangi\nCar: Compact car (automatic)\nPick-up: June 3, 9:00 a.m.\nReturn: June 6, 9:00 a.m.\n\nRate: $40 per day\nInsurance: $12 per day (extra)\nDeposit: $100 (credit card)\nMileage: 200 kilometers per day. Extra kilometers cost $0.30 each.\nFuel: Please return the car with a full tank. We charge extra if the tank is not full.\n\nNotes: The customer must have a valid driver's license. A second driver also needs a license. Please tell us about any damage right away. Please do not drive the car outside the country.\n\nI have read this agreement and I accept it.\nSignature: ____________ Date: ____________",
+  "p": "",
+  "k": "로드웨이 렌터카 – 대여 계약서\n\n고객: 대니얼 음왕기\n차량: 소형차(자동변속기)\n인수: 6월 3일 오전 9시\n반납: 6월 6일 오전 9시\n\n요금: 하루 40달러\n보험: 하루 12달러(별도)\n보증금: 100달러(신용카드)\n주행 거리: 하루 200킬로미터. 초과 킬로미터는 1킬로미터당 0.30달러입니다.\n연료: 연료를 가득 채워 반납해 주세요. 연료가 가득 차 있지 않으면 추가 요금이 부과됩니다.\n\n유의 사항: 고객은 유효한 운전면허증이 있어야 합니다. 두 번째 운전자도 면허증이 필요합니다. 손상이 있으면 즉시 알려 주세요. 차를 국외로 운전해 가지 마세요.\n\n본인은 이 계약서를 읽었으며 동의합니다.\n서명: ____________ 날짜: ____________"
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 렌터카 카운터에서 직원이 손님에게 자동차 열쇠를 건네고 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 1,
+   "explain": "직원이 손님에게 열쇠를 건네고 있으므로 (B) 'The woman is giving a key to the man.'이 정답입니다. (A)는 세차, (C)는 점심 식사, (D)는 운전하는 모습이라 사진의 동작과 맞지 않습니다.",
+   "script": [
+    {
+     "t": "(A) The man is washing a car."
+    },
+    {
+     "t": "(B) The woman is giving a key to the man."
+    },
+    {
+     "t": "(C) They are eating lunch."
+    },
+    {
+     "t": "(D) Two people are driving."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "Yes, it is automatic.",
+    "Next to the counter.",
+    "It is 55 dollars per day.",
+    "In June."
+   ],
+   "answer": 2,
+   "explain": "How much 질문에는 금액으로 답해야 하므로 'It is 55 dollars per day.'가 알맞습니다. 'Yes, it is automatic.'은 How much 질문에 Yes로 답해 틀리고, 'Next to the counter.'는 장소, 'In June.'은 시기를 말해 질문과 맞지 않습니다.",
+   "script": [
+    {
+     "t": "How much is the SUV per day?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the man choose the compact car?",
+   "options": [
+    "It costs less.",
+    "It is bigger.",
+    "It has a full tank.",
+    "It is automatic."
+   ],
+   "answer": 0,
+   "explain": "남자가 'I don't have much money, so I will take the compact car.'라고 했고 소형차가 하루 40달러로 SUV(60달러)보다 싸므로 'It costs less.'가 정답입니다. 'It is bigger.'는 SUV에 해당하는 설명이고, 연료와 변속기는 대화에서 언급되지 않았습니다.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Is the SUV available for two days?"
+    },
+    {
+     "s": "Woman",
+     "t": "Yes, it is. It is 60 dollars per day. The compact car is 40 dollars per day."
+    },
+    {
+     "s": "Man",
+     "t": "I don't have much money, so I will take the compact car."
+    },
+    {
+     "s": "Woman",
+     "t": "OK. Please show me your driver's license."
+    }
+   ],
+   "k": "남자: SUV를 이틀 동안 빌릴 수 있나요?\n여자: 네, 가능합니다. 하루 60달러입니다. 소형차는 하루 40달러예요.\n남자: 돈이 많지 않아서 소형차로 하겠습니다.\n여자: 알겠습니다. 운전면허증을 보여 주세요."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 안내 방송을 듣고 질문에 답하세요.\nWhat must customers do before they return a car?",
+   "options": [
+    "Pay the deposit again.",
+    "Buy more insurance.",
+    "Sign a new agreement.",
+    "Fill the tank with fuel."
+   ],
+   "answer": 3,
+   "explain": "안내 방송에서 'Please return your car with a full tank.'라고 했으므로 연료를 가득 채우는 'Fill the tank with fuel.'이 정답입니다. 'Pay the deposit again.'은 언급되지 않았고, 보험과 계약서에 대한 말도 없습니다.",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Welcome to Roadway Car Rental. Please return your car by 5 p.m. with a full tank. If you return it late, you must pay extra. Our office closes at 6 p.m."
+    }
+   ],
+   "k": "안녕하세요, 로드웨이 렌터카입니다. 오후 5시까지 연료를 가득 채워 차를 반납해 주세요. 늦게 반납하면 추가 요금을 내셔야 합니다. 저희 사무실은 오후 6시에 문을 닫습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThere are not ------- SUVs available today.",
+   "options": [
+    "much",
+    "many",
+    "a little",
+    "a lot"
+   ],
+   "answer": 1,
+   "explain": "SUVs는 셀 수 있는 복수 명사이므로 부정문에서 many가 알맞습니다. much는 셀 수 없는 명사 앞에 쓰고, a little도 셀 수 없는 명사에 쓰며, a lot은 of 없이는 명사 앞에 쓸 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe do not have ------- time to fill the tank.",
+   "options": [
+    "many",
+    "a few",
+    "several",
+    "much"
+   ],
+   "answer": 3,
+   "explain": "time은 셀 수 없는 명사이므로 부정문에서 much가 알맞습니다. many, a few, several은 셀 수 있는 복수 명사 앞에 쓰는 말이라 time과 어울리지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nI do not have a driver's license, and my brother does not -------.",
+   "options": [
+    "too",
+    "also",
+    "either",
+    "so"
+   ],
+   "answer": 2,
+   "explain": "부정문에 '~도'를 덧붙일 때는 문장 끝에 either를 씁니다. too와 also는 긍정문에 쓰는 말이고, so는 뜻이 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOur company ------- offers free insurance for drivers.",
+   "options": [
+    "also",
+    "either",
+    "very",
+    "many"
+   ],
+   "answer": 0,
+   "explain": "also는 일반동사 offers 앞에 놓여 '보험도 제공한다'는 뜻이 되므로 정답입니다. either는 부정문 끝에 쓰고, very와 many는 이 자리에서 문장의 뜻이 통하지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nHow much is the rate per day?",
+   "options": [
+    "$12",
+    "$40",
+    "$100",
+    "$0.30"
+   ],
+   "answer": 1,
+   "explain": "계약서에 'Rate: $40 per day'라고 나와 있으므로 '$40'이 정답입니다. '$12'는 보험료, '$100'은 보증금, '$0.30'은 초과 킬로미터당 요금입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat does a second driver need?",
+   "options": [
+    "A credit card",
+    "A deposit of $100",
+    "A valid driver's license",
+    "A full tank"
+   ],
+   "answer": 2,
+   "explain": "'A second driver also needs a license.'라고 했으므로 'A valid driver's license'가 정답입니다. 신용카드와 보증금은 고객에 대한 항목이고, 연료는 반납 조건이라 두 번째 운전자의 요건이 아닙니다."
+  }
+ ]
+}

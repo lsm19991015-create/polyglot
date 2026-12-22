@@ -1,0 +1,395 @@
+{
+ "no": 8,
+ "title": "수량 표현",
+ "title_en": "How Much Stock Do We Have?",
+ "goal": "셀 수 있는 명사와 셀 수 없는 명사에 맞는 수량 표현을 쓸 수 있다.",
+ "grammar": [
+  {
+   "pattern": "many/much, a few/a little: 가산·불가산 수량사",
+   "meaning": "셀 수 있는 명사와 셀 수 없는 명사에 쓰는 수량 표현이 다르다",
+   "explain": "many와 a few는 셀 수 있는 복수 명사 앞에 쓰고(many boxes, a few items), much와 a little은 셀 수 없는 명사 앞에 쓴다(much space, a little time). a few와 a little은 '조금 있다'는 긍정의 뜻이고, 관사 a가 없는 few와 little은 '거의 없다'는 부정의 뜻이다. Part 5에서는 빈칸 뒤의 명사가 복수인지 셀 수 없는 명사인지를 먼저 확인하고 수량사를 고른다. 예를 들어 information, equipment, furniture, space는 셀 수 없는 명사이므로 many가 아니라 much나 a little과 쓴다. 한국인 학습자는 '많은 정보'를 ×many information으로 쓰는 실수를 자주 한다. 또 much는 긍정문에서 a lot of로 바꿔 쓰는 경우가 많고, 부정문과 의문문에서는 much를 그대로 쓴다.",
+   "examples": [
+    {
+     "t": "We don't have much space on the shelves.",
+     "p": "",
+     "k": "선반에 공간이 별로 많지 않습니다."
+    },
+    {
+     "t": "Many customers asked about the new items.",
+     "p": "",
+     "k": "많은 고객이 신제품에 대해 물어보았습니다."
+    },
+    {
+     "t": "There are only a few boxes left in the warehouse.",
+     "p": "",
+     "k": "창고에는 상자가 몇 개밖에 남지 않았습니다."
+    },
+    {
+     "t": "We still have a little ink in stock.",
+     "p": "",
+     "k": "잉크 재고가 아직 조금 있습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "each/every + 단수, all/most of + 복수: 수량사와 수 일치",
+   "meaning": "each/every 뒤에는 단수 명사와 단수 동사, all/most of 뒤에는 복수 명사가 온다",
+   "explain": "each와 every는 '하나하나'를 가리키므로 뒤에 단수 명사와 단수 동사가 온다: Each box has a label. Every employee needs a badge. 반면 all of, most of, some of 뒤에는 the나 these 같은 한정사와 함께 복수 명사가 오고, 동사도 복수형을 쓴다: Most of the boxes are ready. Part 5에서는 빈칸 뒤 명사의 수와 동사의 수를 함께 보면 정답이 보인다. ×Every items, ×each boxes처럼 복수 명사를 붙이면 틀린다. 또 each of 뒤에는 복수 명사가 오지만 동사는 단수다: Each of the units has a code. 한국어에서는 '모든 상품'이 복수처럼 느껴져서 ×every products라고 쓰기 쉬우니 주의한다. all은 all employees나 all of the employees처럼 쓰고, all employee라고는 쓰지 않는다.",
+   "examples": [
+    {
+     "t": "Each box has a label with a code number.",
+     "p": "",
+     "k": "각 상자에는 코드 번호가 적힌 라벨이 붙어 있습니다."
+    },
+    {
+     "t": "Every shipment arrives with a packing list.",
+     "p": "",
+     "k": "모든 배송품은 포장 명세서와 함께 도착합니다."
+    },
+    {
+     "t": "All of the items on this shelf are in stock.",
+     "p": "",
+     "k": "이 선반에 있는 모든 물품은 재고가 있습니다."
+    },
+    {
+     "t": "Most of the units were delivered on Monday.",
+     "p": "",
+     "k": "대부분의 제품은 월요일에 배송되었습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "inventory",
+   "r": "",
+   "k": "(명) 재고, 재고 조사"
+  },
+  {
+   "w": "stock",
+   "r": "",
+   "k": "(명) 재고, 비축량"
+  },
+  {
+   "w": "warehouse",
+   "r": "",
+   "k": "(명) 창고"
+  },
+  {
+   "w": "shipment",
+   "r": "",
+   "k": "(명) 배송품, 선적"
+  },
+  {
+   "w": "supplier",
+   "r": "",
+   "k": "(명) 공급업체"
+  },
+  {
+   "w": "shortage",
+   "r": "",
+   "k": "(명) 부족"
+  },
+  {
+   "w": "shelf",
+   "r": "",
+   "k": "(명) 선반"
+  },
+  {
+   "w": "space",
+   "r": "",
+   "k": "(명) 공간"
+  },
+  {
+   "w": "item",
+   "r": "",
+   "k": "(명) 물품, 항목"
+  },
+  {
+   "w": "unit",
+   "r": "",
+   "k": "(명) 개, 단위"
+  },
+  {
+   "w": "label",
+   "r": "",
+   "k": "(명) 라벨, 표"
+  },
+  {
+   "w": "pallet",
+   "r": "",
+   "k": "(명) 팔레트"
+  },
+  {
+   "w": "restock",
+   "r": "",
+   "k": "(동) 재고를 다시 채우다"
+  },
+  {
+   "w": "reorder",
+   "r": "",
+   "k": "(동) 재주문하다"
+  },
+  {
+   "w": "count",
+   "r": "",
+   "k": "(동) 세다"
+  },
+  {
+   "w": "condition",
+   "r": "",
+   "k": "(명) 상태"
+  },
+  {
+   "w": "damaged",
+   "r": "",
+   "k": "(형) 손상된"
+  },
+  {
+   "w": "missing",
+   "r": "",
+   "k": "(형) 없어진, 빠진"
+  },
+  {
+   "w": "in stock",
+   "r": "",
+   "k": "(구) 재고가 있는"
+  },
+  {
+   "w": "out of stock",
+   "r": "",
+   "k": "(구) 재고가 없는"
+  }
+ ],
+ "dialogue": {
+  "scene": "아틀라스 유통의 창고 감독관 라제시 아이어와 직원 모니크 르페브르가 재고를 세고 있다.",
+  "lines": [
+   {
+    "s": "Rajesh",
+    "t": "Monique, how many pallets did we count this morning?",
+    "p": "",
+    "k": "모니크, 오늘 아침에 팔레트를 몇 개나 셌어요?"
+   },
+   {
+    "s": "Monique",
+    "t": "About forty. We don't have much space on the shelves in Aisle 3.",
+    "p": "",
+    "k": "약 마흔 개요. 3번 통로 선반에는 공간이 별로 없어요."
+   },
+   {
+    "s": "Rajesh",
+    "t": "Are there many damaged items?",
+    "p": "",
+    "k": "손상된 물품이 많아요?"
+   },
+   {
+    "s": "Monique",
+    "t": "Only a few. Each box has a label, so I found them quickly.",
+    "p": "",
+    "k": "몇 개뿐이에요. 상자마다 라벨이 있어서 금방 찾았어요."
+   },
+   {
+    "s": "Rajesh",
+    "t": "How much printer ink is left?",
+    "p": "",
+    "k": "프린터 잉크는 얼마나 남았어요?"
+   },
+   {
+    "s": "Monique",
+    "t": "Just a little. Most of the colors are out of stock, so we need to reorder.",
+    "p": "",
+    "k": "조금뿐이에요. 대부분의 색상이 재고가 없어서 재주문해야 해요."
+   },
+   {
+    "s": "Rajesh",
+    "t": "Please call the supplier. Every shipment this month has arrived late.",
+    "p": "",
+    "k": "공급업체에 전화해 주세요. 이번 달 배송은 모두 늦게 도착했어요."
+   },
+   {
+    "s": "Monique",
+    "t": "I will. They said all of the missing items will come with the next shipment.",
+    "p": "",
+    "k": "그럴게요. 빠진 물품은 모두 다음 배송에 온다고 했어요."
+   },
+   {
+    "s": "Rajesh",
+    "t": "Great. We have a few days before the shortage becomes a problem.",
+    "p": "",
+    "k": "좋아요. 부족이 문제가 되기까지 며칠은 여유가 있어요."
+   },
+   {
+    "s": "Monique",
+    "t": "I'll restock the shelves as soon as the boxes arrive.",
+    "p": "",
+    "k": "상자가 도착하는 대로 선반을 다시 채울게요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "보고서: 재고 현황",
+  "p": "",
+  "text": "INVENTORY STATUS REPORT\nAtlas Distribution, Central Warehouse\nWeek ending: May 24\nPrepared by: Rajesh Iyer, Warehouse Supervisor\n\nWe counted all of the items in the warehouse on Friday. Most of the stock is in good condition, but there are a few problems.\n\n- Copy paper: We have a lot of paper. There is not much space left on the shelves, so we will stop ordering it for two weeks.\n- Printer ink: Only a little remains in stock. Every unit will be gone by June 1, so we reordered 200 units from our supplier. The shipment will arrive on May 30.\n- Cleaning supplies: Many boxes were damaged during transport. Each damaged box has a red label, and we have reported all of them to the supplier.\n\nPlease contact me if you need more information about any item.",
+  "k": "재고 현황 보고서\n아틀라스 유통, 중앙 창고\n주간 마감일: 5월 24일\n작성자: 라제시 아이어, 창고 감독관\n\n금요일에 창고의 모든 물품을 세었습니다. 대부분의 재고는 상태가 좋지만 몇 가지 문제가 있습니다.\n\n- 복사 용지: 용지가 많습니다. 선반에 남은 공간이 많지 않아서 2주 동안 주문을 중단하겠습니다.\n- 프린터 잉크: 재고가 조금밖에 남지 않았습니다. 6월 1일이면 모든 제품이 소진될 예정이어서 공급업체에 200개를 재주문했습니다. 배송은 5월 30일에 도착합니다.\n- 청소용품: 운송 중에 많은 상자가 손상되었습니다. 손상된 상자마다 빨간색 라벨이 붙어 있으며, 전부 공급업체에 신고했습니다.\n\n어떤 물품이든 더 필요한 정보가 있으면 저에게 연락해 주십시오."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 창고 선반에 상자들이 쌓여 있다. 사진에는 사람이 보이지 않는다.",
+   "script": [
+    {
+     "t": "(A) A man is sweeping the floor."
+    },
+    {
+     "t": "(B) Some workers are loading a truck."
+    },
+    {
+     "t": "(C) Boxes are being delivered to a store."
+    },
+    {
+     "t": "(D) Boxes are stacked on the shelves."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 3,
+   "explain": "선반 위에 상자가 쌓여 있는 장면이므로 (D) Boxes are stacked on the shelves.가 맞습니다. (C)는 상자가 있어서 헷갈리기 쉽지만 배달되는 동작이 보이지 않고, (A)와 (B)는 사진에 사람이 없으므로 틀립니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "t": "How much paper do we have left?"
+    }
+   ],
+   "options": [
+    "Next to the printer.",
+    "Yes, a lot of colors.",
+    "Only a little.",
+    "At three o'clock."
+   ],
+   "answer": 2,
+   "explain": "How much 질문은 양을 묻는 말이므로 'Only a little.'이 정답입니다. 'Yes, a lot of colors.'는 Yes로 답할 수 없는 의문사 질문이고, 'Next to the printer.'는 장소를 말하므로 Where 질문에 어울립니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy can't the order be sent today?",
+   "script": [
+    {
+     "s": "Man",
+     "t": "How many boxes are still in the warehouse?"
+    },
+    {
+     "s": "Woman",
+     "t": "Around sixty. Most of them are for the Lee Store order."
+    },
+    {
+     "s": "Man",
+     "t": "Can we send all of them today?"
+    },
+    {
+     "s": "Woman",
+     "t": "Not today. A few boxes are damaged, so I need to check them first."
+    }
+   ],
+   "k": "남: 창고에 아직 상자가 몇 개 남아 있나요?\n여: 60개쯤이에요. 대부분 리 스토어 주문품이에요.\n남: 오늘 전부 보낼 수 있나요?\n여: 오늘은 안 돼요. 몇 개가 손상되어서 먼저 확인해야 해요.",
+   "options": [
+    "The truck is late.",
+    "Some boxes are damaged.",
+    "The label is missing.",
+    "The supplier canceled it."
+   ],
+   "answer": 1,
+   "explain": "여자가 'A few boxes are damaged, so I need to check them first.'라고 했으므로 'Some boxes are damaged.'가 정답입니다. 'The truck is late.'는 대화에 트럭이 나오지 않으며, 라벨 누락이나 공급업체의 취소도 언급되지 않았습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEach ------- in the warehouse must have a clear label.",
+   "options": [
+    "shelf",
+    "shelves",
+    "shelved",
+    "two shelves"
+   ],
+   "answer": 0,
+   "explain": "Each 뒤에는 단수 명사가 오므로 shelf가 정답입니다. shelves와 two shelves는 복수 명사라서 each와 함께 쓸 수 없고, shelved는 동사 형태입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe do not have ------- space left in the storage room.",
+   "options": [
+    "many",
+    "few",
+    "much",
+    "several"
+   ],
+   "answer": 2,
+   "explain": "space는 셀 수 없는 명사이므로 부정문에서 양을 나타내는 much가 정답입니다. many, few, several은 셀 수 있는 복수 명사 앞에 쓰는 수량사라서 space와 함께 쓸 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMost of the ------- were delivered on time last month.",
+   "options": [
+    "shipment",
+    "shipments",
+    "a shipment",
+    "shipping"
+   ],
+   "answer": 1,
+   "explain": "'Most of the' 뒤에는 복수 명사가 오고 동사가 were이므로 shipments가 정답입니다. shipment와 a shipment는 단수라서 복수 동사 were와 맞지 않고, shipping은 셀 수 없는 명사로 were와 쓸 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice to staff: ------- employee must wear a safety vest in the warehouse. Vests are available at the front desk.",
+   "options": [
+    "All",
+    "Many",
+    "Most",
+    "Every"
+   ],
+   "answer": 3,
+   "explain": "빈칸 뒤 명사 employee가 단수이므로 단수 명사와 쓰는 Every가 정답입니다. All, Many, Most는 복수 명사(employees) 앞에 써야 하므로 단수 employee와는 어울리지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe warehouse will ------- the shelves as soon as the new shipment arrives.",
+   "options": [
+    "restock",
+    "apologize",
+    "reserve",
+    "postpone"
+   ],
+   "answer": 0,
+   "explain": "새 배송품이 도착하면 선반을 다시 채운다는 뜻이므로 restock이 정답입니다. apologize(사과하다)는 목적어를 바로 받지 못하는 자동사이고, reserve(예약하다)와 postpone(연기하다)은 선반과 어울리지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 보고서를 읽고 질문에 답하세요.\nWhy will the warehouse stop ordering copy paper?",
+   "options": [
+    "The supplier is closed.",
+    "The paper is damaged.",
+    "There is little space on the shelves.",
+    "Customers do not buy it."
+   ],
+   "answer": 2,
+   "explain": "보고서에 'There is not much space left on the shelves, so we will stop ordering it for two weeks.'라고 되어 있으므로 'There is little space on the shelves.'가 정답입니다. 손상된 것은 복사 용지가 아니라 청소용품 상자이므로 'The paper is damaged.'는 틀립니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 보고서를 읽고 질문에 답하세요.\nWhen will the printer ink shipment arrive?",
+   "options": [
+    "May 24",
+    "May 30",
+    "June 1",
+    "June 15"
+   ],
+   "answer": 1,
+   "explain": "프린터 잉크 항목에 'The shipment will arrive on May 30.'이라고 되어 있으므로 May 30이 정답입니다. June 1은 재고가 모두 소진될 것으로 예상되는 날짜이고, May 24는 보고서의 주간 마감일입니다."
+  }
+ ]
+}

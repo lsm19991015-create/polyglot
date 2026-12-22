@@ -1,0 +1,402 @@
+{
+ "no": 13,
+ "title": "이 셔츠 얼마예요?",
+ "title_en": "How Much Is This Shirt?",
+ "goal": "상점에서 가격과 수량을 묻고 물건에 대해 간단히 평가할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "How much/How many (가격·수량 묻기)",
+   "meaning": "얼마예요?, 몇 개예요?",
+   "explain": "How much는 가격이나 셀 수 없는 명사의 양을, How many는 셀 수 있는 복수 명사의 수를 물을 때 씁니다. 가격을 물을 때는 How much is this shirt? / How much are these pants?처럼 뒤따르는 be동사를 주어의 수에 맞춥니다. 수량을 물을 때는 How many + 복수 명사 + do/does + 주어 ~?의 어순입니다: How many shirts do you need? 셀 수 없는 명사에는 How much coffee do you want?처럼 How much를 씁니다. TOEIC Part 2에서는 How much 질문에 It's twenty dollars., How many 질문에 Three. / About ten. 같은 숫자 응답이 정답으로 자주 나옵니다. ×How much shirts, ×How many money, ×How many is this?는 흔한 오류입니다. 한국어는 '얼마'와 '몇 개'를 구분해서 말하지만, 영어에서는 명사가 셀 수 있는지가 기준이라는 점을 기억하세요.",
+   "examples": [
+    {
+     "t": "How much is this jacket?",
+     "p": "",
+     "k": "이 재킷은 얼마입니까?"
+    },
+    {
+     "t": "How much are these ties?",
+     "p": "",
+     "k": "이 넥타이들은 얼마입니까?"
+    },
+    {
+     "t": "How many shirts do you need?",
+     "p": "",
+     "k": "셔츠가 몇 장 필요하세요?"
+    },
+    {
+     "t": "How much water do we have?",
+     "p": "",
+     "k": "물이 얼마나 있습니까?"
+    }
+   ]
+  },
+  {
+   "pattern": "too + 형용사 (너무 ~한)",
+   "meaning": "너무 ~한",
+   "explain": "too는 형용사나 부사 앞에 놓여 '너무 ~하다, ~해서 문제다'라는 부정적인 느낌을 나타냅니다: The shirt is too small. This jacket is too expensive. 어순은 too + 형용사이며 be동사 뒤에 옵니다. 같은 자리에 very를 쓰면 '아주 ~한'이라는 단순한 강조일 뿐 문제가 있다는 뜻은 아닙니다. 또 too 뒤에 much나 many를 따로 붙여 ×too much big처럼 쓰지 않습니다. TOEIC Part 5에서는 too와 very, so의 쓰임을 구분하거나, too 뒤에 형용사 원급을 고르는 문제가 나옵니다. These pants are large, too.처럼 too를 문장 끝에 쓰면 '이 바지도 크다'라는 뜻이 되어 의미가 달라집니다. 한국어의 '너무 크다'는 좋은 뜻으로도 쓰이지만 영어의 too는 대개 불만이나 문제를 나타냅니다.",
+   "examples": [
+    {
+     "t": "This shirt is too big for me.",
+     "p": "",
+     "k": "이 셔츠는 저에게 너무 큽니다."
+    },
+    {
+     "t": "The price is too high.",
+     "p": "",
+     "k": "가격이 너무 높습니다."
+    },
+    {
+     "t": "These pants are too long.",
+     "p": "",
+     "k": "이 바지는 너무 깁니다."
+    },
+    {
+     "t": "The fitting room is too small.",
+     "p": "",
+     "k": "탈의실이 너무 좁습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "shirt",
+   "r": "",
+   "k": "(명) 셔츠"
+  },
+  {
+   "w": "jacket",
+   "r": "",
+   "k": "(명) 재킷"
+  },
+  {
+   "w": "pants",
+   "r": "",
+   "k": "(명) 바지"
+  },
+  {
+   "w": "tie",
+   "r": "",
+   "k": "(명) 넥타이"
+  },
+  {
+   "w": "size",
+   "r": "",
+   "k": "(명) 치수, 사이즈"
+  },
+  {
+   "w": "small",
+   "r": "",
+   "k": "(형) 작은"
+  },
+  {
+   "w": "large",
+   "r": "",
+   "k": "(형) 큰"
+  },
+  {
+   "w": "price",
+   "r": "",
+   "k": "(명) 가격"
+  },
+  {
+   "w": "discount",
+   "r": "",
+   "k": "(명) 할인"
+  },
+  {
+   "w": "sale",
+   "r": "",
+   "k": "(명) 세일, 판매"
+  },
+  {
+   "w": "coupon",
+   "r": "",
+   "k": "(명) 쿠폰"
+  },
+  {
+   "w": "cheap",
+   "r": "",
+   "k": "(형) 싼"
+  },
+  {
+   "w": "expensive",
+   "r": "",
+   "k": "(형) 비싼"
+  },
+  {
+   "w": "fitting room",
+   "r": "",
+   "k": "(명) 탈의실"
+  },
+  {
+   "w": "try on",
+   "r": "",
+   "k": "(동) 입어 보다"
+  },
+  {
+   "w": "outlet",
+   "r": "",
+   "k": "(명) 아울렛, 할인 판매점"
+  },
+  {
+   "w": "clerk",
+   "r": "",
+   "k": "(명) 점원"
+  },
+  {
+   "w": "customer",
+   "r": "",
+   "k": "(명) 손님, 고객"
+  },
+  {
+   "w": "cotton",
+   "r": "",
+   "k": "(명) 면, 면직물"
+  },
+  {
+   "w": "tag",
+   "r": "",
+   "k": "(명) 가격표, 꼬리표"
+  }
+ ],
+ "dialogue": {
+  "scene": "웨스트게이트 아울렛(Westgate Outlet)에서 손님 레일라 카리미(Leila Karimi)가 점원 잭 톰프슨(Jack Thompson)에게 셔츠에 대해 묻고 있습니다.",
+  "lines": [
+   {
+    "s": "Leila",
+    "t": "Excuse me. How much is this blue shirt?",
+    "p": "",
+    "k": "실례합니다. 이 파란 셔츠는 얼마예요?"
+   },
+   {
+    "s": "Jack",
+    "t": "It's thirty dollars. It's cotton, and the color is very popular.",
+    "p": "",
+    "k": "30달러예요. 면 소재이고 색상이 아주 인기가 많아요."
+   },
+   {
+    "s": "Leila",
+    "t": "Hmm, that's too expensive for me. Do you have any cheap shirts?",
+    "p": "",
+    "k": "음, 저한테는 너무 비싸네요. 싼 셔츠가 있나요?"
+   },
+   {
+    "s": "Jack",
+    "t": "Yes. The shirts on that table are on sale. They are fifteen dollars.",
+    "p": "",
+    "k": "네. 저 테이블의 셔츠는 세일 중이에요. 15달러예요."
+   },
+   {
+    "s": "Leila",
+    "t": "How many shirts are on the sale table?",
+    "p": "",
+    "k": "세일 테이블에는 셔츠가 몇 장 있나요?"
+   },
+   {
+    "s": "Jack",
+    "t": "About thirty. What size are you?",
+    "p": "",
+    "k": "서른 장쯤 있어요. 사이즈가 어떻게 되세요?"
+   },
+   {
+    "s": "Leila",
+    "t": "I'm usually a medium, but this one is too small. I need a large.",
+    "p": "",
+    "k": "보통은 미디엄인데 이건 너무 작네요. 라지가 필요해요."
+   },
+   {
+    "s": "Jack",
+    "t": "Here is a large. Please try it on. The fitting room is over there.",
+    "p": "",
+    "k": "여기 라지가 있어요. 입어 보세요. 탈의실은 저쪽입니다."
+   },
+   {
+    "s": "Leila",
+    "t": "Thank you. Do you take coupons? I have one for a ten percent discount.",
+    "p": "",
+    "k": "고마워요. 쿠폰도 받나요? 10퍼센트 할인 쿠폰이 하나 있어요."
+   },
+   {
+    "s": "Jack",
+    "t": "Yes, we do. The tag on this shirt is red, so you can use your coupon.",
+    "p": "",
+    "k": "네, 받아요. 이 셔츠는 가격표가 빨간색이라 쿠폰을 쓰실 수 있어요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "광고: 주말 세일 안내",
+  "text": "Westgate Outlet – Weekend Sale!\nSaturday and Sunday only, 9 a.m. to 8 p.m.\n\nCotton shirts – $15 (regular price $30)\nJackets – 30% off\nPants – $20\nTies – 3 for $10\n\nHow many ties do you need? Buy three and save! Our prices are not too high this weekend, and every customer gets a gift bag.\n\nBring this coupon for an extra 10% discount on any item with a red tag. Fitting rooms are open all day, and our clerks can help you find the right size. Sizes are small, medium and large. The sale ends on Sunday at 8 p.m.",
+  "p": "",
+  "k": "웨스트게이트 아울렛 – 주말 세일!\n토·일요일만, 오전 9시~오후 8시\n\n면 셔츠 – 15달러(정가 30달러)\n재킷 – 30% 할인\n바지 – 20달러\n넥타이 – 3개에 10달러\n\n넥타이가 몇 개 필요하세요? 세 개 사고 절약하세요! 이번 주말에는 가격 부담이 없으며, 모든 고객께 선물 가방을 드립니다.\n\n이 쿠폰을 가져오시면 빨간 가격표가 붙은 모든 상품에 10% 추가 할인을 받으실 수 있습니다. 탈의실은 하루 종일 열려 있고, 점원이 알맞은 사이즈를 찾도록 도와드립니다. 사이즈는 스몰, 미디엄, 라지입니다. 세일은 일요일 오후 8시에 끝납니다."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 상점에서 점원이 손님에게 셔츠 한 벌을 보여 주고 있고, 뒤쪽 옷걸이에는 셔츠가 여러 벌 걸려 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 0,
+   "explain": "점원이 손님에게 셔츠를 보여 주고 있으므로 'The clerk is showing a shirt to a customer.'가 정답입니다. 'The shirts are on the floor.'는 셔츠가 옷걸이에 걸려 있어 틀리고, 'The store is closed.'는 손님이 있어 틀립니다.",
+   "script": [
+    {
+     "t": "(A) The clerk is showing a shirt to a customer."
+    },
+    {
+     "t": "(B) The shirts are on the floor."
+    },
+    {
+     "t": "(C) Two customers are standing in a line."
+    },
+    {
+     "t": "(D) The store is closed."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "I have two jackets.",
+    "In the fitting room.",
+    "It's sixty dollars.",
+    "Yes, it is too big."
+   ],
+   "answer": 2,
+   "explain": "How much는 가격을 묻는 질문이므로 금액으로 답한 'It's sixty dollars.'가 정답입니다. 'I have two jackets.'는 수량을 말하는 응답이라 질문과 맞지 않습니다.",
+   "script": [
+    {
+     "t": "How much is this jacket?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow many ties will the man buy?",
+   "options": [
+    "Two",
+    "Three",
+    "Ten",
+    "Four"
+   ],
+   "answer": 1,
+   "explain": "남자가 'I'll take three.'라고 했으므로 Three가 정답입니다. Ten은 넥타이 한 개의 가격(ten dollars)이라서 수량과 혼동하기 쉬운 오답입니다.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Excuse me. How much are these ties? I need some for my new job."
+    },
+    {
+     "s": "Woman",
+     "t": "They are ten dollars each."
+    },
+    {
+     "s": "Man",
+     "t": "That's cheap! I'll take three."
+    },
+    {
+     "s": "Woman",
+     "t": "OK. Please pay at the counter."
+    }
+   ],
+   "k": "남자: 실례합니다. 이 넥타이들은 얼마예요? 새 직장에 쓸 게 필요해서요.\n여자: 개당 10달러예요.\n남자: 싸네요! 세 개 살게요.\n여자: 좋아요. 계산대에서 계산해 주세요."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhere are the fitting rooms?",
+   "options": [
+    "Near the door",
+    "On the first floor",
+    "At the counter",
+    "On the second floor"
+   ],
+   "answer": 3,
+   "explain": "화자가 'The fitting rooms are on the second floor.'라고 했으므로 'On the second floor'가 정답입니다. 계산대(counter)는 쿠폰을 가져가는 곳이라서 함정입니다.",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Attention, shoppers. Westgate Outlet has a big sale this weekend. All jackets are thirty percent off, and cotton shirts are only fifteen dollars. Please bring your coupon to the counter for an extra discount. The fitting rooms are on the second floor. Thank you for shopping with us."
+    }
+   ],
+   "k": "쇼핑객 여러분께 알려 드립니다. 웨스트게이트 아울렛이 이번 주말에 큰 세일을 합니다. 모든 재킷은 30% 할인이고, 면 셔츠는 단 15달러입니다. 추가 할인을 받으시려면 쿠폰을 계산대로 가져오세요. 탈의실은 2층에 있습니다. 저희 매장을 이용해 주셔서 감사합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- shirts do you need for the team?",
+   "options": [
+    "How much",
+    "How far",
+    "How many",
+    "How old"
+   ],
+   "answer": 2,
+   "explain": "shirts는 셀 수 있는 복수 명사이므로 수량을 묻는 How many가 정답입니다. How much는 가격이나 셀 수 없는 명사의 양을 물을 때 쓰므로 shirts와 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThese pants are ------- for me. I need a smaller size.",
+   "options": [
+    "too large",
+    "too largely",
+    "too much large",
+    "large too"
+   ],
+   "answer": 0,
+   "explain": "'너무 ~한'은 too + 형용사의 어순이므로 too large가 정답입니다. 'large too'는 '~도 크다'라는 뜻이 되고, 'too much large'와 'too largely'는 올바른 형태가 아닙니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease try on the jacket in the ------- room.",
+   "options": [
+    "sale",
+    "price",
+    "tag",
+    "fitting"
+   ],
+   "answer": 3,
+   "explain": "옷을 입어 보는 곳은 fitting room(탈의실)이므로 fitting이 정답입니다. sale, price, tag를 넣으면 옷을 입어 보는 곳이라는 뜻이 되지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe store offers a 30 percent ------- on all jackets this weekend.",
+   "options": [
+    "tag",
+    "discount",
+    "size",
+    "tie"
+   ],
+   "answer": 1,
+   "explain": "30 percent 뒤에서 '30퍼센트 할인'이라는 뜻을 만드는 discount가 정답입니다. tag는 가격표, size는 치수, tie는 넥타이라서 30 percent와 어울리지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nHow much is a cotton shirt during the sale?",
+   "options": [
+    "$30",
+    "$20",
+    "$15",
+    "$10"
+   ],
+   "answer": 2,
+   "explain": "광고에 'Cotton shirts – $15 (regular price $30)'라고 되어 있으므로 세일 중에는 $15입니다. $30은 정가, $20은 바지, $10은 넥타이 세 개의 가격입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat can customers do with the coupon?",
+   "options": [
+    "Get an extra discount",
+    "Get a free tie",
+    "Try on shirts for free",
+    "Buy pants for $20"
+   ],
+   "answer": 0,
+   "explain": "'Bring this coupon for an extra 10% discount on any item with a red tag.'라고 했으므로 추가 할인을 받을 수 있습니다. 무료 넥타이는 언급되지 않았고, 바지는 쿠폰 없이도 $20입니다."
+  }
+ ]
+}
