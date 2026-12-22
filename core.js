@@ -38,6 +38,7 @@ const PATHS = {
  headphones:'<path d="M3 14v-3a9 9 0 0 1 18 0v3"/><rect x="3" y="12" width="4" height="8" rx="2"/><rect x="17" y="12" width="4" height="8" rx="2"/>',
  flag:'<path d="M5 21V3c5-3 8 4 14 0v10c-6 4-9-3-14 0"/>',list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1"/>',
  info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10h.01"/>',
+ brush:'<path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.9 0-1.4-1-1.7-1-2.8 0-1 .8-1.8 1.9-1.8H17a4 4 0 0 0 4-4C21 6.200 17 3 12 3Z"/><path d="M7.500 11.500h.01M10 7.500h.01M15 7.500h.01" stroke-width="2.600"/>',
  download:'<path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/>',
  share:'<path d="M12 15V3m-4 4 4-4 4 4"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2"/>',
  phone:'<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/>',

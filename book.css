@@ -85,9 +85,9 @@ a.bk-row:hover b{color:var(--red)}
 .bk-opt:disabled{cursor:default;color:inherit;opacity:1}.bk-opt:disabled:not(.right,.wrong){opacity:.62}
 .bk-n{display:grid;place-items:center;flex:none;width:22px;height:22px;border-radius:50%;background:#efede5;font-size:12px;font-weight:650}
 .bk-opt.right{border-color:#7aa58d;background:#eaf4ee}.bk-opt.right .bk-n{background:var(--green);color:#fff}
-.bk-opt.wrong{border-color:#d69a8b;background:#fbefeb}.bk-opt.wrong .bk-n{background:var(--red);color:#fff}
+.bk-opt.wrong{border-color:#d69a8b;background:#fbefeb}.bk-opt.wrong .bk-n{background:var(--wrong);color:#fff}
 .bk-explain{margin:8px 0 0;font-size:13.5px;line-height:1.7;color:#3f4a47;background:#f6f4ee;border-radius:8px;padding:9px 12px}
-.bk-q.good .bk-explain b{color:var(--green)}.bk-q.bad .bk-explain b{color:var(--red)}
+.bk-q.good .bk-explain b{color:var(--green)}.bk-q.bad .bk-explain b{color:var(--wrong)}
 .bk-result{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:18px;padding:14px 16px;border-radius:10px;background:#eef4f0}
 .bk-passage-box{list-style:none;margin-left:-1.6em;border:1px solid #ebe8de;border-radius:11px;padding:14px 16px;background:#fffdf8}
 .bk-passage-box .micro{display:block;font-size:11px;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}
@@ -280,7 +280,7 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#fff)}
 .lt-table th,.lt-table td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
 .lt-table thead th{font-size:12px;color:var(--muted);font-weight:600}.lt-table tbody th a{color:var(--ink);font-weight:700}.lt-table tbody th a:hover{color:var(--red)}
 .lt-sum th,.lt-sum td{font-weight:700;border-bottom:0}
-.lt-pass{color:#2f6b4c}.lt-fail{color:var(--red)}.muted{color:var(--muted)}
+.lt-pass{color:#2f6b4c}.lt-fail{color:var(--wrong)}.muted{color:var(--muted)}
 .lt-est{margin-top:10px;font-size:13px;color:var(--muted)}.lt-note{font-size:13px;margin-top:12px}.lt-panel h2+.lt-note{margin:-2px 0 12px}
 .lt-list{margin:10px 0 18px;padding-left:20px;line-height:1.8;font-size:14px;color:#4c5654}
 .lt-hist{list-style:none;margin:0;padding:0}.lt-hist a{display:flex;gap:14px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:14px;font-variant-numeric:tabular-nums}.lt-hist a:hover{color:var(--red)}

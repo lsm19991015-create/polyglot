@@ -15,6 +15,7 @@
 - **오답 복습:** 교재, 모의고사, 레벨 테스트에서 틀린 문제가 복습 카드로 저장됩니다(`wrong.js`).
 - **숙제:** 관리자와 교사가 단원, 시험, 연습을 숙제로 내고 학생별 완료 여부와 점수를 봅니다(`homework.js`). 숙제는 회원 문서(`members/{uid}.homework`)에 저장됩니다.
 - **화면 모드:** 기기의 라이트·다크 설정을 따르고, 설정에서 바꿀 수 있습니다(`theme.js`). `dark.css`는 만들어지는 파일이므로 CSS 색을 바꾼 뒤 `node theme/build.cjs`를 실행합니다.
+- **화면 꾸미기:** `#display`에서 언어마다 테마(그 나라 분위기의 색과 SVG 장식), 글꼴, 글자 크기, 줄·글자 간격을 따로 고릅니다. 기본은 테마가 없는 원래 모습입니다(`look.js`, `look.css`).
 - **화면 언어:** 메뉴·버튼·안내문을 한국어, 영어, 일본어, 중국어로 바꿀 수 있습니다. 로그인 화면 오른쪽 위나 학습 설정에서 고릅니다. 처음에는 브라우저 언어를 따르며, 레슨 본문은 한국어로 유지됩니다. 번역은 `i18n-dict.js`에 있습니다.
 - **자동 번역 리모컨:** 화면 오른쪽 아래 ‘번역’ 버튼으로 해설·문제·단어 뜻까지 자동 번역을 켜고 끕니다. 브라우저에 내장된 기기 내 번역(PC용 최신 Chrome의 Translator API)을 쓰며, 처음 한 번 번역 모델을 내려받습니다. 학습 중인 언어의 문장은 번역하지 않습니다. 이 기능이 없는 Safari, Firefox, 휴대폰 브라우저에서는 Google 웹사이트 번역기(`translate.google.com/translate_a/element.js`)로 자동 전환되며, 이때 해설 문장이 Google로 전송됩니다. 학습 문장과 학습자 이름·이메일에는 `translate="no"`를 달아 번역기로 보내지 않습니다. 코드는 `autotr.js`에 있습니다.
 
@@ -40,7 +41,7 @@
 | Firebase JS SDK (`vendor/`) | Apache License 2.0 |
 | 학습 로드맵·교재 표지 그림 (`scenes-levels.js`) | 코드로 직접 그린 SVG 일러스트 |
 | 장면·상황 그림 (`studio-scenes.js`, `scenes-more.js`, `scenes-heroes.js`) | 직접 그린 SVG (코드와 같은 조건) |
-| 글꼴 | Pretendard, Pretendard JP, Noto Sans SC (SIL OFL 1.1, `assets/fonts/`, `licenses/`) |
+| 글꼴 | Pretendard, Pretendard JP, Noto Sans SC (SIL OFL 1.1, `assets/fonts/`, `licenses/`). 고를 수 있는 글꼴: Noto Serif KR·JP·SC, Klee One, LXGW WenKai, Source Serif 4, Atkinson Hyperlegible, Gowun Dodum (SIL OFL 1.1, `assets/fonts/<글꼴>/LICENSE.txt`) |
 
 - 영어 단어의 A1~C1 등급은 빈도로 나눈 추정치이며 공식 CEFR 분류가 아닙니다.
 - 중국어 단어의 한국어 뜻은 CC-CEDICT를 기계 번역한 자료라 일부 어색할 수 있습니다.
