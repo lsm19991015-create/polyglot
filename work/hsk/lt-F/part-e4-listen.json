@@ -1,0 +1,608 @@
+{
+ "section": {
+  "id": "listen",
+  "name": "Listening (LC)",
+  "group": "listen",
+  "exercises": [
+   {
+    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자가 버스 옆면의 열린 짐칸에 여행 가방을 밀어 넣고 있다.",
+    "script": [
+     {
+      "s": "M",
+      "t": "(A) A man is boarding a bus."
+     },
+     {
+      "s": "M",
+      "t": "(B) A man is loading a suitcase into a bus."
+     },
+     {
+      "s": "M",
+      "t": "(C) A man is washing the side of a bus."
+     },
+     {
+      "s": "M",
+      "t": "(D) A man is unpacking some clothes."
+     }
+    ],
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "answer": 1,
+    "explain": "남자가 버스 짐칸에 가방을 싣고 있으므로 (B) 'A man is loading a suitcase into a bus.'가 정답입니다. (A) 'A man is boarding a bus.'는 버스에 올라타는 동작이라 다릅니다."
+   },
+   {
+    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 거울 앞에 서서 챙이 넓은 모자를 써 보고 있다. 옆 선반에는 다른 모자들이 놓여 있다.",
+    "script": [
+     {
+      "s": "W",
+      "t": "(A) A woman is trying on a hat."
+     },
+     {
+      "s": "W",
+      "t": "(B) A woman is paying for a hat."
+     },
+     {
+      "s": "W",
+      "t": "(C) A woman is hanging a mirror on a wall."
+     },
+     {
+      "s": "W",
+      "t": "(D) A woman is arranging hats on a shelf."
+     }
+    ],
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "answer": 0,
+    "explain": "여자가 거울 앞에서 모자를 써 보고 있으므로 (A) 'A woman is trying on a hat.'이 정답입니다. (D) 'A woman is arranging hats on a shelf.'는 선반의 모자를 이용한 함정으로, 여자는 모자를 정리하지 않습니다."
+   },
+   {
+    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 가게 앞 보관대에 쇼핑 카트 여러 대가 서로 겹쳐 한 줄로 밀어 넣어져 있다. 사람은 없다.",
+    "script": [
+     {
+      "s": "M",
+      "t": "(A) Shoppers are pushing carts down an aisle."
+     },
+     {
+      "s": "M",
+      "t": "(B) Some carts are being filled with groceries."
+     },
+     {
+      "s": "M",
+      "t": "(C) Some carts have been lined up outside a store."
+     },
+     {
+      "s": "M",
+      "t": "(D) A cart has been left in the middle of a road."
+     }
+    ],
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "answer": 2,
+    "explain": "카트들이 가게 앞에 한 줄로 놓여 있으므로 (C) 'Some carts have been lined up outside a store.'가 정답입니다. (B) 'Some carts are being filled with groceries.'는 물건을 담는 사람이 없어 맞지 않습니다."
+   },
+   {
+    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 창고에서 휴대용 스캐너를 상자의 바코드 라벨에 대고 있다.",
+    "script": [
+     {
+      "s": "W",
+      "t": "(A) A woman is sealing a box with tape."
+     },
+     {
+      "s": "W",
+      "t": "(B) A woman is lifting a box onto a truck."
+     },
+     {
+      "s": "W",
+      "t": "(C) A woman is writing an address on a label."
+     },
+     {
+      "s": "W",
+      "t": "(D) A woman is scanning a label on a box."
+     }
+    ],
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "answer": 3,
+    "explain": "스캐너를 상자 라벨에 대고 있으므로 (D) 'A woman is scanning a label on a box.'가 정답입니다. (C) 'A woman is writing an address on a label.'은 라벨만 맞고 쓰는 동작은 없습니다."
+   },
+   {
+    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 식당 야외 테라스에 탁자와 의자가 놓여 있고, 탁자마다 있는 파라솔은 모두 접혀 있다. 손님은 없다.",
+    "script": [
+     {
+      "s": "M",
+      "t": "(A) The umbrellas have all been closed."
+     },
+     {
+      "s": "M",
+      "t": "(B) Diners are seated under the umbrellas."
+     },
+     {
+      "s": "M",
+      "t": "(C) The chairs have been stacked on the tables."
+     },
+     {
+      "s": "M",
+      "t": "(D) A server is setting one of the tables."
+     }
+    ],
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "answer": 0,
+    "explain": "파라솔이 모두 접혀 있으므로 (A) 'The umbrellas have all been closed.'가 정답입니다. (C) 'The chairs have been stacked on the tables.'는 의자가 탁자 위에 쌓여 있지 않아 틀립니다."
+   },
+   {
+    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 회의실 긴 탁자 위에 자리마다 물병 하나와 서류철 하나가 똑같이 놓여 있다. 의자는 모두 비어 있다.",
+    "script": [
+     {
+      "s": "W",
+      "t": "(A) Some people are taking their seats at a table."
+     },
+     {
+      "s": "W",
+      "t": "(B) Documents are being handed out at a meeting."
+     },
+     {
+      "s": "W",
+      "t": "(C) A folder has been placed at each seat."
+     },
+     {
+      "s": "W",
+      "t": "(D) The bottles are being collected from a table."
+     }
+    ],
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "answer": 2,
+    "explain": "자리마다 서류철이 놓여 있으므로 (C) 'A folder has been placed at each seat.'가 정답입니다. (B) 'Documents are being handed out at a meeting.'는 나눠 주는 동작이 진행 중이라는 뜻인데 사람이 없습니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "When does the post office close today?"
+     }
+    ],
+    "options": [
+     "Yes, it's quite close.",
+     "At half past five.",
+     "On Cedar Avenue.",
+     "I mailed it for you."
+    ],
+    "answer": 1,
+    "explain": "When 질문에 시각으로 답한 'At half past five.'가 정답입니다. 'Yes, it's quite close.'는 close의 다른 뜻을 이용한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Who left this scarf in the break room?"
+     }
+    ],
+    "options": [
+     "It's on the second floor.",
+     "No, I didn't take a break.",
+     "I think it's Annika's.",
+     "A very warm one."
+    ],
+    "answer": 2,
+    "explain": "Who 질문에 주인을 말한 'I think it's Annika's.'가 정답입니다. 'No, I didn't take a break.'는 break를 반복한 함정이며 의문사 질문에 No로 답할 수 없습니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "Where do we keep the extra light bulbs?"
+     }
+    ],
+    "options": [
+     "They're much brighter now.",
+     "About once a month.",
+     "In the closet beside the stairs.",
+     "Yes, you can keep it."
+    ],
+    "answer": 2,
+    "explain": "Where 질문에 장소로 답한 'In the closet beside the stairs.'가 정답입니다. 'They're much brighter now.'는 light에서 연상한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Would you like me to open a window?"
+     }
+    ],
+    "options": [
+     "Yes, it is a bit warm.",
+     "The store opens at nine.",
+     "He sits by the window.",
+     "No, I haven't opened the letter."
+    ],
+    "answer": 0,
+    "explain": "창문을 열어 줄지 묻는 제안에 'Yes, it is a bit warm.'이라고 수락하는 것이 자연스럽습니다. 'He sits by the window.'는 window만 반복한 응답입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "How much did the new signs cost?"
+     }
+    ],
+    "options": [
+     "Near the main road.",
+     "They were put up on Friday.",
+     "Less than we expected.",
+     "A sign painter in town."
+    ],
+    "answer": 2,
+    "explain": "How much 질문에 비용 수준으로 답한 'Less than we expected.'가 정답입니다. 'They were put up on Friday.'는 설치 시점이라 값을 말하지 않습니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Did you water the flowers in the lobby?"
+     }
+    ],
+    "options": [
+     "A glass of water, please.",
+     "The lobby is very spacious.",
+     "They sell them at the market.",
+     "Yes, first thing this morning."
+    ],
+    "answer": 3,
+    "explain": "물을 주었는지 묻는 말에 'Yes, first thing this morning.'이 정답입니다. 'A glass of water, please.'는 water를 이용한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "Why did Hamza leave the office early?"
+     }
+    ],
+    "options": [
+     "He had a train to catch.",
+     "At around three o'clock.",
+     "The office on the left.",
+     "Yes, he leaves them there."
+    ],
+    "answer": 0,
+    "explain": "Why 질문에 이유를 말한 'He had a train to catch.'가 정답입니다. 'At around three o'clock.'은 When 질문에 맞는 답입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Which of these folders has the signed lease?"
+     }
+    ],
+    "options": [
+     "He signed it in April.",
+     "The blue one, I believe.",
+     "We need more folders.",
+     "For another two years."
+    ],
+    "answer": 1,
+    "explain": "Which 질문에 'The blue one, I believe.'로 폴더를 고른 것이 정답입니다. 'He signed it in April.'은 signed를 반복했지만 어느 폴더인지 답하지 않습니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "Are you driving to the client's office or taking the subway?"
+     }
+    ],
+    "options": [
+     "Yes, I have a driver's license.",
+     "The client arrived an hour ago.",
+     "I'll take another copy.",
+     "The subway, since parking's so hard there."
+    ],
+    "answer": 3,
+    "explain": "둘 중 선택을 묻는 말에 'The subway, since parking's so hard there.'가 정답입니다. 'Yes, I have a driver's license.'는 선택 의문문에 Yes로 답해 맞지 않습니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "The microwave on our floor has stopped working."
+     }
+    ],
+    "options": [
+     "I usually walk to work.",
+     "A small cup of soup.",
+     "Use the one downstairs for now.",
+     "Yes, she works on that floor."
+    ],
+    "answer": 2,
+    "explain": "전자레인지 고장을 알리는 말에 대안을 제시한 'Use the one downstairs for now.'가 정답입니다. 'I usually walk to work.'는 work를 이용한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "You've met our new accountant, haven't you?"
+     }
+    ],
+    "options": [
+     "Yes, she showed me around the department.",
+     "The account was closed last week.",
+     "Let's meet in the small room.",
+     "No, I haven't counted them yet."
+    ],
+    "answer": 0,
+    "explain": "만난 적이 있는지 확인하는 말에 'Yes, she showed me around the department.'가 정답입니다. 'No, I haven't counted them yet.'는 accountant와 발음이 비슷한 count를 이용한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Could you send me the minutes from yesterday's meeting?"
+     }
+    ],
+    "options": [
+     "It lasted about forty minutes.",
+     "The meeting room upstairs.",
+     "I sent for a repair person.",
+     "You should already have them."
+    ],
+    "answer": 3,
+    "explain": "회의록을 보내 달라는 부탁에 'You should already have them.'(이미 받았을 것)이 정답입니다. 'It lasted about forty minutes.'는 minutes의 다른 뜻을 이용한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "How soon can your crew repaint our hallway?"
+     }
+    ],
+    "options": [
+     "A light shade of gray.",
+     "It's at the end of the hall.",
+     "Twice, as far as I remember.",
+     "Not until the week after next."
+    ],
+    "answer": 3,
+    "explain": "How soon 질문에 가능한 시점으로 답한 'Not until the week after next.'가 정답입니다. 'A light shade of gray.'는 색을 묻는 질문의 답입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Why don't we order sandwiches for the afternoon session?"
+     }
+    ],
+    "options": [
+     "Because the session was very long.",
+     "Didn't people just have lunch?",
+     "I'd like mine in alphabetical order.",
+     "At the shop on the corner."
+    ],
+    "answer": 1,
+    "explain": "Why don't we 제안에 'Didn't people just have lunch?'라고 되물어 필요 없다는 뜻을 전하는 것이 정답입니다. 'Because the session was very long.'은 Why를 이유 질문으로 착각한 답입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "Isn't the elevator supposed to be fixed by now?"
+     }
+    ],
+    "options": [
+     "They're still waiting for a part.",
+     "No, I suppose I'll take the stairs tomorrow as well.",
+     "It goes up to the tenth floor.",
+     "He fixed the date for the party."
+    ],
+    "answer": 0,
+    "explain": "고쳐졌어야 하지 않느냐는 말에 부품을 기다리는 중이라는 'They're still waiting for a part.'가 정답입니다. 'It goes up to the tenth floor.'는 수리 여부와 무관합니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Who should I talk to about changing my vacation dates?"
+     }
+    ],
+    "options": [
+     "We went to the coast last year.",
+     "Any date after the tenth suits me.",
+     "Your team leader has to approve that.",
+     "There's some change on the desk."
+    ],
+    "answer": 2,
+    "explain": "Who 질문에 담당자를 알려 주는 'Your team leader has to approve that.'가 정답입니다. 'Any date after the tenth suits me.'는 date만 이어받은 답입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "Has the courier picked up the samples yet?"
+     }
+    ],
+    "options": [
+     "I picked the green ones.",
+     "They're still sitting by the front door.",
+     "A sample menu is available.",
+     "Yes, the course starts next Monday."
+    ],
+    "answer": 1,
+    "explain": "가져갔는지 묻는 말에 'They're still sitting by the front door.'(아직 문 옆에 있다)가 간접적인 '아직'이라는 답입니다. 'I picked the green ones.'는 pick을 이용한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "We've received more applications than we can read this week."
+     }
+    ],
+    "options": [
+     "Yes, I applied for it online.",
+     "I read an interesting article.",
+     "The receipt is in your mailbox.",
+     "Should I ask Laszlo to lend a hand?"
+    ],
+    "answer": 3,
+    "explain": "지원서가 너무 많다는 말에 도움을 제안하는 'Should I ask Laszlo to lend a hand?'가 정답입니다. 'Yes, I applied for it online.'는 application에서 연상한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "Do you know why the shipment is being held at the border?"
+     }
+    ],
+    "options": [
+     "One of the forms wasn't filled in.",
+     "By a trucking company from the south.",
+     "Hold it with both hands, please.",
+     "No, I've never lived near there."
+    ],
+    "answer": 0,
+    "explain": "이유를 아는지 묻는 말에 'One of the forms wasn't filled in.'이 정답입니다. 'By a trucking company from the south.'는 누가 운송하는지를 말할 뿐입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Where are we going to put the three temporary workers?"
+     }
+    ],
+    "options": [
+     "Aren't there empty desks in accounting?",
+     "They'll start at the beginning of June.",
+     "From a staffing agency downtown.",
+     "For about six weeks, I'd say."
+    ],
+    "answer": 0,
+    "explain": "자리를 어디에 마련할지 묻는 말에 'Aren't there empty desks in accounting?'으로 장소를 제안하는 것이 정답입니다. 'From a staffing agency downtown.'은 어디서 오는 사람인지에 대한 답입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "When are you going to announce the new holiday schedule?"
+     }
+    ],
+    "options": [
+     "It was announced on the radio.",
+     "A four-day weekend would be nice.",
+     "I'm going to the coast.",
+     "The director hasn't signed off on it."
+    ],
+    "answer": 3,
+    "explain": "When 질문에 'The director hasn't signed off on it.'(아직 승인 전이라 모른다)이 정답입니다. 'It was announced on the radio.'는 announce를 반복한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Should we renew the contract with our current cleaning company?"
+     }
+    ],
+    "options": [
+     "The floors were cleaned last night.",
+     "Have you heard any complaints?",
+     "Yes, it's a very new company.",
+     "I'll contact you with the current rate."
+    ],
+    "answer": 1,
+    "explain": "갱신 여부를 묻는 말에 판단 기준을 되묻는 'Have you heard any complaints?'가 정답입니다. 'The floors were cleaned last night.'는 clean만 이어받았습니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "The keynote speaker's microphone kept cutting out, didn't it?"
+     }
+    ],
+    "options": [
+     "I was too far back to notice.",
+     "He cut the ribbon at noon.",
+     "The speech is about marketing.",
+     "Yes, please keep it until Friday."
+    ],
+    "answer": 0,
+    "explain": "마이크가 끊기지 않았냐는 확인에 'I was too far back to notice.'(뒤에 있어 몰랐다)가 정답입니다. 'He cut the ribbon at noon.'은 cut을 이용한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Can we get these brochures printed in color?"
+     }
+    ],
+    "options": [
+     "I'd prefer the dark blue cover.",
+     "That depends on what's left in the budget.",
+     "The printer is next to the copier.",
+     "About two hundred of them."
+    ],
+    "answer": 1,
+    "explain": "컬러 인쇄가 가능한지 묻는 말에 'That depends on what's left in the budget.'이 정답입니다. 'About two hundred of them.'은 수량을 묻는 질문의 답입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "I can't decide what to wear to the awards dinner."
+     }
+    ],
+    "options": [
+     "The winner will be announced after dessert.",
+     "I wore out my old pair.",
+     "The invitation says business attire.",
+     "No, we haven't decided on a venue."
+    ],
+    "answer": 2,
+    "explain": "옷차림을 고민하는 말에 초대장의 복장 규정을 알려 주는 'The invitation says business attire.'가 정답입니다. 'The winner will be announced after dessert.'는 awards dinner에서 연상한 말입니다."
+   }
+  ]
+ }
+}

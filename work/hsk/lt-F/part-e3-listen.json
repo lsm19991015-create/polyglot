@@ -1,0 +1,3206 @@
+{
+ "section": {
+  "id": "listen",
+  "name": "Listening (LC)",
+  "group": "listen",
+  "exercises": [
+   {
+    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 창구에서 작은 소포를 저울에 올려놓고 있다.",
+    "script": [
+     {
+      "s": "W",
+      "t": "(A) A woman is sealing an envelope."
+     },
+     {
+      "s": "W",
+      "t": "(B) A woman is handing over some money."
+     },
+     {
+      "s": "W",
+      "t": "(C) A woman is weighing a package."
+     },
+     {
+      "s": "W",
+      "t": "(D) A woman is stacking boxes on a cart."
+     }
+    ],
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "answer": 2,
+    "explain": "소포를 저울에 올려놓고 있으므로 'A woman is weighing a package.'가 정답입니다. 'A woman is sealing an envelope.'는 봉투를 붙이는 동작이라 사진과 다릅니다."
+   },
+   {
+    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자가 발판 사다리에 올라서서 높은 선반의 서류철로 손을 뻗고 있다.",
+    "script": [
+     {
+      "s": "M",
+      "t": "(A) A man is reaching for a binder on a high shelf."
+     },
+     {
+      "s": "M",
+      "t": "(B) A man is folding up a stepladder."
+     },
+     {
+      "s": "M",
+      "t": "(C) A man is putting documents into a drawer."
+     },
+     {
+      "s": "M",
+      "t": "(D) A man is installing a shelf on the wall."
+     }
+    ],
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "answer": 0,
+    "explain": "발판에 올라 높은 선반의 서류철에 손을 뻗고 있으므로 'A man is reaching for a binder on a high shelf.'가 정답입니다. 'A man is folding up a stepladder.'는 사다리를 접는 것이 아니라 그 위에 서 있어 틀립니다."
+   },
+   {
+    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 야외 안내판 앞에서 두 사람이 서서 지도의 한 지점을 손으로 가리키고 있다.",
+    "script": [
+     {
+      "s": "W",
+      "t": "(A) Some people are folding a map."
+     },
+     {
+      "s": "W",
+      "t": "(B) A sign is being taken down."
+     },
+     {
+      "s": "W",
+      "t": "(C) Some people are sitting on a bench."
+     },
+     {
+      "s": "W",
+      "t": "(D) Some people are pointing at a map."
+     }
+    ],
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "answer": 3,
+    "explain": "두 사람이 지도의 한 지점을 가리키고 있으므로 'Some people are pointing at a map.'이 정답입니다. 'Some people are folding a map.'은 지도가 안내판에 붙어 있고 접는 동작이 없어 틀립니다."
+   },
+   {
+    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 가게 앞 보도에서 빗자루로 낙엽을 쓸고 있다.",
+    "script": [
+     {
+      "s": "M",
+      "t": "(A) A woman is raking a flower bed."
+     },
+     {
+      "s": "M",
+      "t": "(B) A woman is sweeping the sidewalk."
+     },
+     {
+      "s": "M",
+      "t": "(C) A woman is washing a shop window."
+     },
+     {
+      "s": "M",
+      "t": "(D) A woman is carrying a bag of leaves."
+     }
+    ],
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "answer": 1,
+    "explain": "빗자루로 보도의 낙엽을 쓸고 있으므로 'A woman is sweeping the sidewalk.'가 정답입니다. 'A woman is carrying a bag of leaves.'는 낙엽은 보이지만 자루를 들고 있지 않습니다."
+   },
+   {
+    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 넓은 홀 한쪽 구석에 의자들이 여러 겹으로 포개져 쌓여 있다. 사람은 없다.",
+    "script": [
+     {
+      "s": "W",
+      "t": "(A) Some chairs are being set out in rows."
+     },
+     {
+      "s": "W",
+      "t": "(B) People are taking their seats in a hall."
+     },
+     {
+      "s": "W",
+      "t": "(C) Some chairs have been stacked in a corner."
+     },
+     {
+      "s": "W",
+      "t": "(D) A table has been covered with a cloth."
+     }
+    ],
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "answer": 2,
+    "explain": "의자들이 구석에 포개져 있는 상태이므로 'Some chairs have been stacked in a corner.'가 정답입니다. 'Some chairs are being set out in rows.'는 의자를 배치하는 사람이 없어 틀립니다."
+   },
+   {
+    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 잔잔한 호숫가의 나무 선착장을 따라 작은 배 여러 척이 묶여 있다. 사람은 보이지 않는다.",
+    "script": [
+     {
+      "s": "M",
+      "t": "(A) Several boats are tied up along a dock."
+     },
+     {
+      "s": "M",
+      "t": "(B) Several boats are sailing across a lake."
+     },
+     {
+      "s": "M",
+      "t": "(C) A dock is being repaired by some workers."
+     },
+     {
+      "s": "M",
+      "t": "(D) Some people are climbing into a boat."
+     }
+    ],
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "answer": 0,
+    "explain": "배들이 선착장을 따라 묶여 있으므로 'Several boats are tied up along a dock.'이 정답입니다. 'Several boats are sailing across a lake.'는 배가 움직이고 있지 않아 틀립니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "Where can I leave my umbrella?"
+     }
+    ],
+    "options": [
+     "It rained all morning, didn't it?",
+     "Yes, you may leave early.",
+     "There's a stand by the door.",
+     "A large black one."
+    ],
+    "answer": 2,
+    "explain": "Where 질문에 장소로 답한 'There's a stand by the door.'가 정답입니다. 'Yes, you may leave early.'는 leave를 반복한 함정이며 의문사 질문에 Yes로 답할 수 없습니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "What day is the window installer coming?"
+     }
+    ],
+    "options": [
+     "He's installing three of them.",
+     "This Friday, I think.",
+     "No, I closed it already.",
+     "About two hundred dollars."
+    ],
+    "answer": 1,
+    "explain": "What day 질문에 요일로 답한 'This Friday, I think.'가 정답입니다. 'He's installing three of them.'은 install을 반복했을 뿐 날짜를 말하지 않습니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "Who's ordering lunch for the workshop?"
+     }
+    ],
+    "options": [
+     "In the large room on the second floor.",
+     "It was mostly sandwiches and salad.",
+     "No, I haven't eaten.",
+     "Marisela already took care of it."
+    ],
+    "answer": 3,
+    "explain": "Who 질문에 마리셀라가 이미 처리했다고 답한 'Marisela already took care of it.'이 정답입니다. 'In the large room on the second floor.'는 워크숍 장소를 묻는 말에 대한 답입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Would you like some coffee before we start?"
+     }
+    ],
+    "options": [
+     "We started a little after nine.",
+     "No, thank you. I just had some.",
+     "The copy is on your chair.",
+     "I'd say it takes an hour."
+    ],
+    "answer": 1,
+    "explain": "커피를 권하는 말에 방금 마셨다며 사양한 'No, thank you. I just had some.'이 정답입니다. 'The copy is on your chair.'는 coffee와 발음이 비슷한 copy를 이용한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "How long does it take to drive to the warehouse?"
+     }
+    ],
+    "options": [
+     "Around twenty-five minutes.",
+     "It's a silver delivery truck.",
+     "Since last spring.",
+     "Yes, I have a driver's license."
+    ],
+    "answer": 0,
+    "explain": "How long 질문에 걸리는 시간으로 답한 'Around twenty-five minutes.'가 정답입니다. 'Since last spring.'은 언제부터였는지를 말하는 답입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Why is the parking lot so empty today?"
+     }
+    ],
+    "options": [
+     "You can park behind the building.",
+     "It was emptied into the bin.",
+     "From eight until six.",
+     "Most of the staff are at the trade show."
+    ],
+    "answer": 3,
+    "explain": "Why 질문에 직원들이 박람회에 갔다는 이유로 답한 'Most of the staff are at the trade show.'가 정답입니다. 'You can park behind the building.'은 park를 반복한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "Have you tried the new sandwich shop across the street?"
+     }
+    ],
+    "options": [
+     "I went there for lunch yesterday.",
+     "The street was just repaved last month.",
+     "It's a new pair of glasses.",
+     "Twelve, if I counted correctly."
+    ],
+    "answer": 0,
+    "explain": "가 봤느냐는 질문에 어제 점심에 갔다고 답한 'I went there for lunch yesterday.'가 정답입니다. 'The street was just repaved last month.'는 street를 반복했을 뿐입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Should I email the agenda or hand out copies?"
+     }
+    ],
+    "options": [
+     "The meeting room on the left.",
+     "Email is fine.",
+     "Yes, I agree with the new agent.",
+     "He handed it in late."
+    ],
+    "answer": 1,
+    "explain": "둘 중 하나를 고르는 질문에 이메일이 좋다고 답한 'Email is fine.'이 정답입니다. 'He handed it in late.'는 hand를 이용한 함정이며 방법을 고르지 않습니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "You ordered the name plates for the new hires, didn't you?"
+     }
+    ],
+    "options": [
+     "Yes, they should be here Monday.",
+     "We're hiring two more designers.",
+     "No, I ordered the soup.",
+     "A plate fell off the counter."
+    ],
+    "answer": 0,
+    "explain": "주문했는지 확인하는 말에 월요일에 도착할 것이라고 답한 'Yes, they should be here Monday.'가 정답입니다. 'We're hiring two more designers.'는 hire를 반복한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "The air conditioner in the showroom is making a rattling noise."
+     }
+    ],
+    "options": [
+     "The show starts in ten minutes.",
+     "Yes, the conditions are quite reasonable.",
+     "It's in excellent condition.",
+     "I'll ask someone to take a look."
+    ],
+    "answer": 3,
+    "explain": "고장 소리를 알리는 말에 사람을 불러 살펴보겠다고 답한 'I'll ask someone to take a look.'이 정답입니다. 'It's in excellent condition.'은 conditioner와 비슷한 condition을 이용한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "When is the quarterly tax payment due?"
+     }
+    ],
+    "options": [
+     "Yes, we paid by card.",
+     "To the city revenue office.",
+     "Ask Tobiah in accounting.",
+     "It's a quarter past four."
+    ],
+    "answer": 2,
+    "explain": "When 질문에 회계팀에 물어보라고 답한 'Ask Tobiah in accounting.'이 정답입니다. 'It's a quarter past four.'는 quarterly와 비슷한 quarter를 이용한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Can you cover the reception desk while I'm at the bank?"
+     }
+    ],
+    "options": [
+     "The cover is made of leather.",
+     "The reception was lovely, thank you.",
+     "I bank there too.",
+     "Sure, how long will you be?"
+    ],
+    "answer": 3,
+    "explain": "자리를 봐 달라는 부탁에 수락하며 얼마나 걸리는지 되물은 'Sure, how long will you be?'가 정답입니다. 'The reception was lovely, thank you.'는 연회라는 뜻의 reception을 이용한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "Which supplier are we using for the napkins now?"
+     }
+    ],
+    "options": [
+     "White ones with a blue border.",
+     "I'm using it right now, sorry.",
+     "The same one as before.",
+     "We're nearly out of them."
+    ],
+    "answer": 2,
+    "explain": "Which supplier 질문에 전과 같은 업체라고 답한 'The same one as before.'가 정답입니다. 'White ones with a blue border.'는 냅킨 모양을 말할 뿐 업체를 답하지 않습니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Why don't we offer a discount to first-time customers?"
+     }
+    ],
+    "options": [
+     "Because the first one had to be canceled.",
+     "That worked well for us last summer.",
+     "He counted them twice already.",
+     "The customer left about an hour ago."
+    ],
+    "answer": 1,
+    "explain": "할인 제안에 지난여름에 효과가 좋았다고 답한 'That worked well for us last summer.'가 정답입니다. 'Because the first one had to be canceled.'는 Why don't we를 이유를 묻는 말로 잘못 들었을 때의 오답입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "Isn't the new intern starting this week?"
+     }
+    ],
+    "options": [
+     "No, the start date was moved to next month.",
+     "Yes, I started the engine.",
+     "The internet has been slow.",
+     "It's a weekly report."
+    ],
+    "answer": 0,
+    "explain": "이번 주에 시작하지 않느냐는 질문에 다음 달로 미뤄졌다고 답한 'No, the start date was moved to next month.'가 정답입니다. 'Yes, I started the engine.'은 start를 반복한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Do you know if the cafeteria takes credit cards?"
+     }
+    ],
+    "options": [
+     "I took the stairs.",
+     "She deserves a lot of credit for it.",
+     "Only the ones with a chip.",
+     "The soup of the day is tomato."
+    ],
+    "answer": 2,
+    "explain": "카드를 받는지 묻는 말에 칩이 있는 카드만 된다고 답한 'Only the ones with a chip.'이 정답입니다. 'She deserves a lot of credit for it.'은 공로라는 뜻의 credit을 이용한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "I don't think this fabric will hold up to daily use."
+     }
+    ],
+    "options": [
+     "Should we ask for a heavier sample, then?",
+     "The store on Main Street is open daily.",
+     "Hold on, I'll get the door.",
+     "I use it every single morning."
+    ],
+    "answer": 0,
+    "explain": "천이 오래 못 갈 것 같다는 말에 더 두꺼운 견본을 요청하자고 한 'Should we ask for a heavier sample, then?'이 정답입니다. 'The store on Main Street is open daily.'는 daily를 반복한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Where should we hold the farewell lunch for Mr. Bassey?"
+     }
+    ],
+    "options": [
+     "He's been here for twelve years.",
+     "Just hold it with both hands.",
+     "Sometime around noon on the last Friday of the month.",
+     "Hasn't Yara already booked somewhere?"
+    ],
+    "answer": 3,
+    "explain": "장소를 묻는 말에 이미 예약해 둔 것 아니냐고 되물은 'Hasn't Yara already booked somewhere?'가 정답입니다. 'Sometime around noon on the last Friday of the month.'는 때를 말할 뿐 장소가 아닙니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "Are the revised contracts ready for signature?"
+     }
+    ],
+    "options": [
+     "The lawyer is still going over one clause.",
+     "Please sign in at the front desk.",
+     "It's a two-year contract.",
+     "I'm ready for a short break, too."
+    ],
+    "answer": 0,
+    "explain": "서명 준비가 됐느냐는 질문에 변호사가 아직 한 조항을 검토 중이라고 답한 'The lawyer is still going over one clause.'가 정답입니다. 'It's a two-year contract.'는 계약 기간을 말할 뿐 준비 여부에 답하지 않습니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Who's going to present the sales figures on Thursday?"
+     }
+    ],
+    "options": [
+     "They were higher than we expected.",
+     "By using a few simple charts.",
+     "It was a very thoughtful present.",
+     "The meeting has been called off."
+    ],
+    "answer": 3,
+    "explain": "누가 발표하느냐는 질문에 회의가 취소되었다고 답해 발표자가 필요 없음을 알린 'The meeting has been called off.'가 정답입니다. 'They were higher than we expected.'는 수치의 결과를 말할 뿐 발표자를 답하지 않습니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "Could we push the client call back half an hour?"
+     }
+    ],
+    "options": [
+     "Yes, push the green button.",
+     "They have another appointment right after.",
+     "I called in sick on Wednesday.",
+     "The back half of the building."
+    ],
+    "answer": 1,
+    "explain": "통화를 30분 미루자는 요청에 상대가 바로 뒤에 다른 약속이 있다고 답해 어렵다는 뜻을 전한 'They have another appointment right after.'가 정답입니다. 'Yes, push the green button.'은 push를 반복한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "How did you manage to get tickets to the industry dinner?"
+     }
+    ],
+    "options": [
+     "The manager will be there.",
+     "A vendor had two to spare.",
+     "It was a three-course meal.",
+     "At the Harbor Hotel ballroom."
+    ],
+    "answer": 1,
+    "explain": "어떻게 표를 구했느냐는 질문에 거래처에 남는 표가 있었다고 답한 'A vendor had two to spare.'가 정답입니다. 'The manager will be there.'는 manage와 비슷한 manager를 이용한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "We're almost out of packing tape, aren't we?"
+     }
+    ],
+    "options": [
+     "There's a whole carton under the counter.",
+     "I'm packing for my trip tonight.",
+     "No, we didn't tape the interview.",
+     "The exit is straight ahead."
+    ],
+    "answer": 0,
+    "explain": "테이프가 거의 떨어졌느냐는 말에 계산대 아래에 한 상자가 있다고 답한 'There's a whole carton under the counter.'가 정답입니다. 'No, we didn't tape the interview.'는 녹화하다라는 뜻의 tape를 이용한 함정입니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "M",
+      "t": "Do you want to take the early train or drive to the seminar?"
+     }
+    ],
+    "options": [
+     "Training was held in the seminar room.",
+     "Yes, I'd like that very much.",
+     "Depends on whether we're bringing the displays.",
+     "The driver was very friendly."
+    ],
+    "answer": 2,
+    "explain": "기차와 운전 중 고르라는 말에 전시물을 가져가는지에 달렸다고 답한 'Depends on whether we're bringing the displays.'가 정답입니다. 'Yes, I'd like that very much.'는 선택 의문문에 Yes로 답해 틀립니다."
+   },
+   {
+    "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+    "script": [
+     {
+      "s": "W",
+      "t": "The client wants the whole garden design finished before the wedding."
+     }
+    ],
+    "options": [
+     "Congratulations, I hope you'll both be very happy together!",
+     "The garden center closes at five.",
+     "Did you tell them how long the paving takes?",
+     "I finished the book last night."
+    ],
+    "answer": 2,
+    "explain": "결혼식 전까지 완성해 달라는 말에 포장 공사 기간을 알려 주었는지 되물은 'Did you tell them how long the paving takes?'가 정답입니다. 'Congratulations, I hope you'll both be very happy together!'는 wedding만 듣고 고르기 쉬운 오답입니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy is the woman calling?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Hello, Oakfield Home Store. How can I help you?"
+     },
+     {
+      "s": "W",
+      "t": "Hi, I bought a bed frame on Sunday, and it's due to arrive Wednesday morning. Could you bring it after six instead?"
+     },
+     {
+      "s": "M",
+      "t": "Our crews finish at five, but we do deliver on Saturdays."
+     },
+     {
+      "s": "W",
+      "t": "Saturday works. I should warn you that the stairs in my building are very narrow."
+     },
+     {
+      "s": "M",
+      "t": "That's fine. The frame comes in pieces, and the crew will put it together in the bedroom."
+     }
+    ],
+    "k": "남: 안녕하세요, 오크필드 홈 스토어입니다. 무엇을 도와드릴까요?\n여: 안녕하세요, 일요일에 침대 틀을 샀는데 수요일 오전에 도착 예정이에요. 대신 6시 이후에 가져다주실 수 있나요?\n남: 배송팀은 5시에 끝나지만 토요일에도 배송합니다.\n여: 토요일 좋아요. 미리 말씀드리면 저희 건물 계단이 아주 좁아요.\n남: 괜찮습니다. 틀은 분해된 상태로 가고, 직원들이 침실에서 조립해 드립니다.",
+    "options": [
+     "To report a missing part",
+     "To change a delivery time",
+     "To return a damaged bed frame",
+     "To ask about a sale price"
+    ],
+    "answer": 1,
+    "explain": "6시 이후에 가져다줄 수 있는지 물었으므로 'To change a delivery time'이 정답입니다. 'To return a damaged bed frame'은 반품 이야기가 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman warn the man about?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Hello, Oakfield Home Store. How can I help you?"
+     },
+     {
+      "s": "W",
+      "t": "Hi, I bought a bed frame on Sunday, and it's due to arrive Wednesday morning. Could you bring it after six instead?"
+     },
+     {
+      "s": "M",
+      "t": "Our crews finish at five, but we do deliver on Saturdays."
+     },
+     {
+      "s": "W",
+      "t": "Saturday works. I should warn you that the stairs in my building are very narrow."
+     },
+     {
+      "s": "M",
+      "t": "That's fine. The frame comes in pieces, and the crew will put it together in the bedroom."
+     }
+    ],
+    "k": "남: 안녕하세요, 오크필드 홈 스토어입니다. 무엇을 도와드릴까요?\n여: 안녕하세요, 일요일에 침대 틀을 샀는데 수요일 오전에 도착 예정이에요. 대신 6시 이후에 가져다주실 수 있나요?\n남: 배송팀은 5시에 끝나지만 토요일에도 배송합니다.\n여: 토요일 좋아요. 미리 말씀드리면 저희 건물 계단이 아주 좁아요.\n남: 괜찮습니다. 틀은 분해된 상태로 가고, 직원들이 침실에서 조립해 드립니다.",
+    "options": [
+     "A broken elevator",
+     "A lack of parking",
+     "Some narrow stairs",
+     "A locked front gate"
+    ],
+    "answer": 2,
+    "explain": "'the stairs in my building are very narrow'라고 했으므로 'Some narrow stairs'가 정답입니다. 'A broken elevator'는 엘리베이터 언급이 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man say the delivery crew will do?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Hello, Oakfield Home Store. How can I help you?"
+     },
+     {
+      "s": "W",
+      "t": "Hi, I bought a bed frame on Sunday, and it's due to arrive Wednesday morning. Could you bring it after six instead?"
+     },
+     {
+      "s": "M",
+      "t": "Our crews finish at five, but we do deliver on Saturdays."
+     },
+     {
+      "s": "W",
+      "t": "Saturday works. I should warn you that the stairs in my building are very narrow."
+     },
+     {
+      "s": "M",
+      "t": "That's fine. The frame comes in pieces, and the crew will put it together in the bedroom."
+     }
+    ],
+    "k": "남: 안녕하세요, 오크필드 홈 스토어입니다. 무엇을 도와드릴까요?\n여: 안녕하세요, 일요일에 침대 틀을 샀는데 수요일 오전에 도착 예정이에요. 대신 6시 이후에 가져다주실 수 있나요?\n남: 배송팀은 5시에 끝나지만 토요일에도 배송합니다.\n여: 토요일 좋아요. 미리 말씀드리면 저희 건물 계단이 아주 좁아요.\n남: 괜찮습니다. 틀은 분해된 상태로 가고, 직원들이 침실에서 조립해 드립니다.",
+    "options": [
+     "Assemble the furniture",
+     "Remove an old mattress",
+     "Call ahead from the truck",
+     "Carry it up by elevator"
+    ],
+    "answer": 0,
+    "explain": "직원들이 침실에서 조립해 준다고 했으므로 'Assemble the furniture'가 정답입니다. 'Remove an old mattress'는 언급되지 않았습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat problem does the woman describe?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Thanks for coming. This is the meeting room. In the afternoon, nobody can see the screen because of the glare."
+     },
+     {
+      "s": "M",
+      "t": "These windows face west, so I'm not surprised. Were you thinking of curtains or blinds?"
+     },
+     {
+      "s": "W",
+      "t": "Blinds. But we'd still like some daylight to come in."
+     },
+     {
+      "s": "M",
+      "t": "Then I'd suggest a light-filtering fabric. Let me measure the windows, and I'll send you a quote tomorrow."
+     },
+     {
+      "s": "W",
+      "t": "Great. We have investors visiting on the twenty-first, so we need them up before then."
+     }
+    ],
+    "k": "여: 와 주셔서 감사합니다. 여기가 회의실이에요. 오후에는 눈부심 때문에 아무도 화면을 볼 수가 없어요.\n남: 창이 서향이니 그럴 만하네요. 커튼과 블라인드 중 어느 쪽을 생각하셨나요?\n여: 블라인드요. 그래도 햇빛은 좀 들어오면 좋겠어요.\n남: 그럼 빛을 걸러 주는 원단을 권합니다. 창 치수를 재고 내일 견적을 보내 드릴게요.\n여: 좋아요. 21일에 투자자들이 방문하니 그 전에 설치해야 해요.",
+    "options": [
+     "The room is too cold for meetings.",
+     "One of the windows will not close properly.",
+     "Street noise interrupts presentations.",
+     "The screen is hard to see in the afternoon."
+    ],
+    "answer": 3,
+    "explain": "눈부심 때문에 오후에 화면이 안 보인다고 했으므로 'The screen is hard to see in the afternoon.'이 정답입니다. 'One of the windows will not close properly.'는 창문 고장 이야기가 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the man probably do next?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Thanks for coming. This is the meeting room. In the afternoon, nobody can see the screen because of the glare."
+     },
+     {
+      "s": "M",
+      "t": "These windows face west, so I'm not surprised. Were you thinking of curtains or blinds?"
+     },
+     {
+      "s": "W",
+      "t": "Blinds. But we'd still like some daylight to come in."
+     },
+     {
+      "s": "M",
+      "t": "Then I'd suggest a light-filtering fabric. Let me measure the windows, and I'll send you a quote tomorrow."
+     },
+     {
+      "s": "W",
+      "t": "Great. We have investors visiting on the twenty-first, so we need them up before then."
+     }
+    ],
+    "k": "여: 와 주셔서 감사합니다. 여기가 회의실이에요. 오후에는 눈부심 때문에 아무도 화면을 볼 수가 없어요.\n남: 창이 서향이니 그럴 만하네요. 커튼과 블라인드 중 어느 쪽을 생각하셨나요?\n여: 블라인드요. 그래도 햇빛은 좀 들어오면 좋겠어요.\n남: 그럼 빛을 걸러 주는 원단을 권합니다. 창 치수를 재고 내일 견적을 보내 드릴게요.\n여: 좋아요. 21일에 투자자들이 방문하니 그 전에 설치해야 해요.",
+    "options": [
+     "Hang a sample curtain",
+     "Move the projection screen",
+     "Order a roll of fabric",
+     "Take some measurements"
+    ],
+    "answer": 3,
+    "explain": "'Let me measure the windows'라고 했으므로 'Take some measurements'가 정답입니다. 'Order a roll of fabric'은 견적 전이라 이릅니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will happen on the twenty-first?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Thanks for coming. This is the meeting room. In the afternoon, nobody can see the screen because of the glare."
+     },
+     {
+      "s": "M",
+      "t": "These windows face west, so I'm not surprised. Were you thinking of curtains or blinds?"
+     },
+     {
+      "s": "W",
+      "t": "Blinds. But we'd still like some daylight to come in."
+     },
+     {
+      "s": "M",
+      "t": "Then I'd suggest a light-filtering fabric. Let me measure the windows, and I'll send you a quote tomorrow."
+     },
+     {
+      "s": "W",
+      "t": "Great. We have investors visiting on the twenty-first, so we need them up before then."
+     }
+    ],
+    "k": "여: 와 주셔서 감사합니다. 여기가 회의실이에요. 오후에는 눈부심 때문에 아무도 화면을 볼 수가 없어요.\n남: 창이 서향이니 그럴 만하네요. 커튼과 블라인드 중 어느 쪽을 생각하셨나요?\n여: 블라인드요. 그래도 햇빛은 좀 들어오면 좋겠어요.\n남: 그럼 빛을 걸러 주는 원단을 권합니다. 창 치수를 재고 내일 견적을 보내 드릴게요.\n여: 좋아요. 21일에 투자자들이 방문하니 그 전에 설치해야 해요.",
+    "options": [
+     "The blinds will be delivered.",
+     "A quote will expire.",
+     "Some investors will visit.",
+     "The office will be repainted."
+    ],
+    "answer": 2,
+    "explain": "'We have investors visiting on the twenty-first'라고 했으므로 'Some investors will visit.'가 정답입니다. 'The blinds will be delivered.'는 그날 전에 설치를 원하는 것일 뿐입니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat are the speakers discussing?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Rosalba, there's a chip in the windshield of the delivery van. A stone hit it on the highway."
+     },
+     {
+      "s": "W",
+      "t": "How big is it? If it's small, they can usually fill it instead of replacing the glass."
+     },
+     {
+      "s": "M",
+      "t": "Smaller than a coin, but it's right in front of the driver."
+     },
+     {
+      "s": "W",
+      "t": "Then get it looked at today, before it spreads. The repair shop we use will come to our parking lot."
+     },
+     {
+      "s": "M",
+      "t": "I have deliveries until three."
+     },
+     {
+      "s": "W",
+      "t": "I'll ask them to come at half past. And take a photo now for the insurance company."
+     }
+    ],
+    "k": "남: 로살바, 배송용 밴 앞 유리에 흠집이 났어요. 고속도로에서 돌이 튀었어요.\n여: 얼마나 커요? 작으면 보통 유리를 교체하지 않고 메울 수 있어요.\n남: 동전보다 작은데, 바로 운전석 앞이에요.\n여: 그럼 번지기 전에 오늘 봐 달라고 해요. 우리가 이용하는 수리점은 주차장으로 와 줘요.\n남: 3시까지는 배송이 있어요.\n여: 3시 30분에 오라고 할게요. 그리고 지금 보험사에 보낼 사진을 찍어 두세요.",
+    "options": [
+     "A change in a delivery route",
+     "The purchase of a new van",
+     "Damage to a company vehicle",
+     "A fine for a parking violation"
+    ],
+    "answer": 2,
+    "explain": "배송용 밴 앞 유리에 흠집이 났다는 이야기이므로 'Damage to a company vehicle'이 정답입니다. 'A change in a delivery route'는 경로 이야기가 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman say about the repair shop?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Rosalba, there's a chip in the windshield of the delivery van. A stone hit it on the highway."
+     },
+     {
+      "s": "W",
+      "t": "How big is it? If it's small, they can usually fill it instead of replacing the glass."
+     },
+     {
+      "s": "M",
+      "t": "Smaller than a coin, but it's right in front of the driver."
+     },
+     {
+      "s": "W",
+      "t": "Then get it looked at today, before it spreads. The repair shop we use will come to our parking lot."
+     },
+     {
+      "s": "M",
+      "t": "I have deliveries until three."
+     },
+     {
+      "s": "W",
+      "t": "I'll ask them to come at half past. And take a photo now for the insurance company."
+     }
+    ],
+    "k": "남: 로살바, 배송용 밴 앞 유리에 흠집이 났어요. 고속도로에서 돌이 튀었어요.\n여: 얼마나 커요? 작으면 보통 유리를 교체하지 않고 메울 수 있어요.\n남: 동전보다 작은데, 바로 운전석 앞이에요.\n여: 그럼 번지기 전에 오늘 봐 달라고 해요. 우리가 이용하는 수리점은 주차장으로 와 줘요.\n남: 3시까지는 배송이 있어요.\n여: 3시 30분에 오라고 할게요. 그리고 지금 보험사에 보낼 사진을 찍어 두세요.",
+    "options": [
+     "It closes at three o'clock.",
+     "It can do the work on-site.",
+     "It charges less than others.",
+     "It is located near a highway."
+    ],
+    "answer": 1,
+    "explain": "수리점이 주차장으로 와 준다고 했으므로 'It can do the work on-site.'가 정답입니다. 'It closes at three o'clock.'의 3시는 남자의 배송이 끝나는 시각입니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman ask the man to do?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Rosalba, there's a chip in the windshield of the delivery van. A stone hit it on the highway."
+     },
+     {
+      "s": "W",
+      "t": "How big is it? If it's small, they can usually fill it instead of replacing the glass."
+     },
+     {
+      "s": "M",
+      "t": "Smaller than a coin, but it's right in front of the driver."
+     },
+     {
+      "s": "W",
+      "t": "Then get it looked at today, before it spreads. The repair shop we use will come to our parking lot."
+     },
+     {
+      "s": "M",
+      "t": "I have deliveries until three."
+     },
+     {
+      "s": "W",
+      "t": "I'll ask them to come at half past. And take a photo now for the insurance company."
+     }
+    ],
+    "k": "남: 로살바, 배송용 밴 앞 유리에 흠집이 났어요. 고속도로에서 돌이 튀었어요.\n여: 얼마나 커요? 작으면 보통 유리를 교체하지 않고 메울 수 있어요.\n남: 동전보다 작은데, 바로 운전석 앞이에요.\n여: 그럼 번지기 전에 오늘 봐 달라고 해요. 우리가 이용하는 수리점은 주차장으로 와 줘요.\n남: 3시까지는 배송이 있어요.\n여: 3시 30분에 오라고 할게요. 그리고 지금 보험사에 보낼 사진을 찍어 두세요.",
+    "options": [
+     "Photograph the damage",
+     "Cancel his deliveries",
+     "Telephone the insurer",
+     "Drive to the repair shop"
+    ],
+    "answer": 0,
+    "explain": "'take a photo now for the insurance company'라고 했으므로 'Photograph the damage'가 정답입니다. 'Telephone the insurer'는 전화가 아니라 사진을 부탁했습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the man mention the mugs?",
+    "script": [
+     {
+      "s": "W",
+      "t": "The team from our Osaka partner arrives Monday. Should we leave something in their hotel rooms?"
+     },
+     {
+      "s": "M",
+      "t": "Last time we gave mugs with our logo, and two people left them behind."
+     },
+     {
+      "s": "W",
+      "t": "They're heavy to fly home with. What about baskets of local snacks?"
+     },
+     {
+      "s": "M",
+      "t": "Good idea. Just check for allergies first."
+     },
+     {
+      "s": "W",
+      "t": "I'll ask their coordinator this afternoon. How many are coming, five?"
+     },
+     {
+      "s": "M",
+      "t": "It was five, but their director has joined, so make it six."
+     }
+    ],
+    "k": "여: 우리 오사카 협력사 팀이 월요일에 도착해요. 호텔 객실에 뭘 놓아둘까요?\n남: 지난번에 로고 머그잔을 드렸는데 두 분이 두고 가셨어요.\n여: 비행기로 가져가기엔 무겁죠. 지역 간식 바구니는 어때요?\n남: 좋은 생각이에요. 알레르기만 먼저 확인하세요.\n여: 오늘 오후에 담당 조율자에게 물어볼게요. 몇 분이 오시죠, 다섯 분?\n남: 다섯이었는데 이사님이 합류하셨으니 여섯으로 해요.",
+    "options": [
+     "To suggest ordering more of them",
+     "To explain a delay in a shipment",
+     "To point out an error in a logo",
+     "To show that a past gift was not ideal"
+    ],
+    "answer": 3,
+    "explain": "두 사람이 머그잔을 두고 갔다고 말해 지난 선물이 적절하지 않았음을 알리므로 'To show that a past gift was not ideal'이 정답입니다. 'To suggest ordering more of them'은 그 반대입니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the woman ask the coordinator about?",
+    "script": [
+     {
+      "s": "W",
+      "t": "The team from our Osaka partner arrives Monday. Should we leave something in their hotel rooms?"
+     },
+     {
+      "s": "M",
+      "t": "Last time we gave mugs with our logo, and two people left them behind."
+     },
+     {
+      "s": "W",
+      "t": "They're heavy to fly home with. What about baskets of local snacks?"
+     },
+     {
+      "s": "M",
+      "t": "Good idea. Just check for allergies first."
+     },
+     {
+      "s": "W",
+      "t": "I'll ask their coordinator this afternoon. How many are coming, five?"
+     },
+     {
+      "s": "M",
+      "t": "It was five, but their director has joined, so make it six."
+     }
+    ],
+    "k": "여: 우리 오사카 협력사 팀이 월요일에 도착해요. 호텔 객실에 뭘 놓아둘까요?\n남: 지난번에 로고 머그잔을 드렸는데 두 분이 두고 가셨어요.\n여: 비행기로 가져가기엔 무겁죠. 지역 간식 바구니는 어때요?\n남: 좋은 생각이에요. 알레르기만 먼저 확인하세요.\n여: 오늘 오후에 담당 조율자에게 물어볼게요. 몇 분이 오시죠, 다섯 분?\n남: 다섯이었는데 이사님이 합류하셨으니 여섯으로 해요.",
+    "options": [
+     "Flight arrival times",
+     "Hotel room numbers",
+     "Food allergies",
+     "The visitors' job titles"
+    ],
+    "answer": 2,
+    "explain": "알레르기를 먼저 확인하라는 말에 조율자에게 묻겠다고 했으므로 'Food allergies'가 정답입니다. 'Flight arrival times'는 묻겠다고 한 내용이 아닙니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow many baskets will most likely be prepared?",
+    "script": [
+     {
+      "s": "W",
+      "t": "The team from our Osaka partner arrives Monday. Should we leave something in their hotel rooms?"
+     },
+     {
+      "s": "M",
+      "t": "Last time we gave mugs with our logo, and two people left them behind."
+     },
+     {
+      "s": "W",
+      "t": "They're heavy to fly home with. What about baskets of local snacks?"
+     },
+     {
+      "s": "M",
+      "t": "Good idea. Just check for allergies first."
+     },
+     {
+      "s": "W",
+      "t": "I'll ask their coordinator this afternoon. How many are coming, five?"
+     },
+     {
+      "s": "M",
+      "t": "It was five, but their director has joined, so make it six."
+     }
+    ],
+    "k": "여: 우리 오사카 협력사 팀이 월요일에 도착해요. 호텔 객실에 뭘 놓아둘까요?\n남: 지난번에 로고 머그잔을 드렸는데 두 분이 두고 가셨어요.\n여: 비행기로 가져가기엔 무겁죠. 지역 간식 바구니는 어때요?\n남: 좋은 생각이에요. 알레르기만 먼저 확인하세요.\n여: 오늘 오후에 담당 조율자에게 물어볼게요. 몇 분이 오시죠, 다섯 분?\n남: 다섯이었는데 이사님이 합류하셨으니 여섯으로 해요.",
+    "options": [
+     "Six",
+     "Two",
+     "Five",
+     "Seven"
+    ],
+    "answer": 0,
+    "explain": "다섯이었지만 이사가 합류해 여섯으로 하자고 했으므로 'Six'가 정답입니다. 'Five'는 바뀌기 전 인원입니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the woman want the lock changed?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Good morning, Stroud Lock and Key."
+     },
+     {
+      "s": "W",
+      "t": "Hello. I manage a small accounting office on Fulton Road. A former employee never returned a key, so we'd like our front door lock changed."
+     },
+     {
+      "s": "M",
+      "t": "If the lock is in good shape, I can simply rekey it. That's cheaper, and the old key stops working."
+     },
+     {
+      "s": "W",
+      "t": "Oh, I like that. We'd need nine new keys."
+     },
+     {
+      "s": "M",
+      "t": "No problem. I can stop by at noon."
+     },
+     {
+      "s": "W",
+      "t": "Could you make it after five? We have clients in all day."
+     }
+    ],
+    "k": "남: 안녕하세요, 스트라우드 열쇠점입니다.\n여: 안녕하세요. 풀턴 로드의 작은 회계 사무소를 관리하고 있어요. 퇴사한 직원이 열쇠를 반납하지 않아서 현관 자물쇠를 바꾸고 싶어요.\n남: 자물쇠 상태가 좋으면 키 조합만 바꾸면 됩니다. 더 저렴하고 예전 열쇠는 안 맞게 돼요.\n여: 오, 그거 좋네요. 새 열쇠가 아홉 개 필요해요.\n남: 문제없습니다. 정오에 들를 수 있어요.\n여: 5시 이후로 해 주시겠어요? 하루 종일 손님이 있어요.",
+    "options": [
+     "A key was not given back.",
+     "The lock has stopped turning.",
+     "The office is moving to a new floor.",
+     "A door was damaged by a client."
+    ],
+    "answer": 0,
+    "explain": "퇴사한 직원이 열쇠를 반납하지 않았다고 했으므로 'A key was not given back.'이 정답입니다. 'The lock has stopped turning.'은 자물쇠 고장이 아닙니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man say about rekeying?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Good morning, Stroud Lock and Key."
+     },
+     {
+      "s": "W",
+      "t": "Hello. I manage a small accounting office on Fulton Road. A former employee never returned a key, so we'd like our front door lock changed."
+     },
+     {
+      "s": "M",
+      "t": "If the lock is in good shape, I can simply rekey it. That's cheaper, and the old key stops working."
+     },
+     {
+      "s": "W",
+      "t": "Oh, I like that. We'd need nine new keys."
+     },
+     {
+      "s": "M",
+      "t": "No problem. I can stop by at noon."
+     },
+     {
+      "s": "W",
+      "t": "Could you make it after five? We have clients in all day."
+     }
+    ],
+    "k": "남: 안녕하세요, 스트라우드 열쇠점입니다.\n여: 안녕하세요. 풀턴 로드의 작은 회계 사무소를 관리하고 있어요. 퇴사한 직원이 열쇠를 반납하지 않아서 현관 자물쇠를 바꾸고 싶어요.\n남: 자물쇠 상태가 좋으면 키 조합만 바꾸면 됩니다. 더 저렴하고 예전 열쇠는 안 맞게 돼요.\n여: 오, 그거 좋네요. 새 열쇠가 아홉 개 필요해요.\n남: 문제없습니다. 정오에 들를 수 있어요.\n여: 5시 이후로 해 주시겠어요? 하루 종일 손님이 있어요.",
+    "options": [
+     "It takes more than one day.",
+     "It requires a different door.",
+     "It costs less than a new lock.",
+     "It can be done only at his shop."
+    ],
+    "answer": 2,
+    "explain": "'That's cheaper'라고 했으므로 'It costs less than a new lock.'이 정답입니다. 'It can be done only at his shop.'은 방문하겠다고 했으므로 틀립니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the woman ask for a later visit?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Good morning, Stroud Lock and Key."
+     },
+     {
+      "s": "W",
+      "t": "Hello. I manage a small accounting office on Fulton Road. A former employee never returned a key, so we'd like our front door lock changed."
+     },
+     {
+      "s": "M",
+      "t": "If the lock is in good shape, I can simply rekey it. That's cheaper, and the old key stops working."
+     },
+     {
+      "s": "W",
+      "t": "Oh, I like that. We'd need nine new keys."
+     },
+     {
+      "s": "M",
+      "t": "No problem. I can stop by at noon."
+     },
+     {
+      "s": "W",
+      "t": "Could you make it after five? We have clients in all day."
+     }
+    ],
+    "k": "남: 안녕하세요, 스트라우드 열쇠점입니다.\n여: 안녕하세요. 풀턴 로드의 작은 회계 사무소를 관리하고 있어요. 퇴사한 직원이 열쇠를 반납하지 않아서 현관 자물쇠를 바꾸고 싶어요.\n남: 자물쇠 상태가 좋으면 키 조합만 바꾸면 됩니다. 더 저렴하고 예전 열쇠는 안 맞게 돼요.\n여: 오, 그거 좋네요. 새 열쇠가 아홉 개 필요해요.\n남: 문제없습니다. 정오에 들를 수 있어요.\n여: 5시 이후로 해 주시겠어요? 하루 종일 손님이 있어요.",
+    "options": [
+     "She has a lunch meeting with a client.",
+     "Clients will be in the office.",
+     "The new keys are not ready.",
+     "Parking is free after five."
+    ],
+    "answer": 1,
+    "explain": "'We have clients in all day'라고 했으므로 'Clients will be in the office.'가 정답입니다. 'She has a lunch meeting with a client.'은 정오라는 말에서 지어낸 오답입니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhere do the speakers most likely work?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Table six just complained. Our website says the seafood stew is fourteen dollars, but the printed menu says seventeen."
+     },
+     {
+      "s": "M1",
+      "t": "That's the spring price. I thought the website was updated weeks ago."
+     },
+     {
+      "s": "M2",
+      "t": "I changed the lunch page, but I didn't touch the dinner page. Sorry about that."
+     },
+     {
+      "s": "W",
+      "t": "It happens. For tonight, let's charge them the lower price."
+     },
+     {
+      "s": "M1",
+      "t": "Agreed. Leandro, can you fix it before we open tomorrow?"
+     },
+     {
+      "s": "M2",
+      "t": "I'll do it tonight. I'll check the drink prices while I'm at it."
+     }
+    ],
+    "k": "여: 6번 테이블에서 방금 항의했어요. 웹사이트에는 해물 스튜가 14달러인데 인쇄 메뉴에는 17달러예요.\n남1: 그건 봄 가격이에요. 웹사이트는 몇 주 전에 업데이트된 줄 알았어요.\n남2: 점심 페이지는 고쳤는데 저녁 페이지는 손대지 않았어요. 죄송해요.\n여: 그럴 수 있죠. 오늘 밤은 낮은 가격으로 받읍시다.\n남1: 동의해요. 레안드로, 내일 문 열기 전에 고칠 수 있어요?\n남2: 오늘 밤에 할게요. 하는 김에 음료 가격도 확인할게요.",
+    "options": [
+     "At a print shop",
+     "At a fish market",
+     "At a restaurant",
+     "At a web design firm"
+    ],
+    "answer": 2,
+    "explain": "테이블 손님, 메뉴, 저녁 가격 이야기가 나오므로 'At a restaurant'이 정답입니다. 'At a web design firm'은 웹사이트만 듣고 고르기 쉬운 오답입니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat has caused the complaint?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Table six just complained. Our website says the seafood stew is fourteen dollars, but the printed menu says seventeen."
+     },
+     {
+      "s": "M1",
+      "t": "That's the spring price. I thought the website was updated weeks ago."
+     },
+     {
+      "s": "M2",
+      "t": "I changed the lunch page, but I didn't touch the dinner page. Sorry about that."
+     },
+     {
+      "s": "W",
+      "t": "It happens. For tonight, let's charge them the lower price."
+     },
+     {
+      "s": "M1",
+      "t": "Agreed. Leandro, can you fix it before we open tomorrow?"
+     },
+     {
+      "s": "M2",
+      "t": "I'll do it tonight. I'll check the drink prices while I'm at it."
+     }
+    ],
+    "k": "여: 6번 테이블에서 방금 항의했어요. 웹사이트에는 해물 스튜가 14달러인데 인쇄 메뉴에는 17달러예요.\n남1: 그건 봄 가격이에요. 웹사이트는 몇 주 전에 업데이트된 줄 알았어요.\n남2: 점심 페이지는 고쳤는데 저녁 페이지는 손대지 않았어요. 죄송해요.\n여: 그럴 수 있죠. 오늘 밤은 낮은 가격으로 받읍시다.\n남1: 동의해요. 레안드로, 내일 문 열기 전에 고칠 수 있어요?\n남2: 오늘 밤에 할게요. 하는 김에 음료 가격도 확인할게요.",
+    "options": [
+     "A dish was served to the wrong table.",
+     "A printed menu is missing a page.",
+     "A web page shows an outdated price.",
+     "A drink was left off a bill."
+    ],
+    "answer": 2,
+    "explain": "웹사이트에 예전 봄 가격이 남아 있었으므로 'A web page shows an outdated price.'가 정답입니다. 'A printed menu is missing a page.'는 인쇄 메뉴가 맞는 가격입니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman decide to do?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Table six just complained. Our website says the seafood stew is fourteen dollars, but the printed menu says seventeen."
+     },
+     {
+      "s": "M1",
+      "t": "That's the spring price. I thought the website was updated weeks ago."
+     },
+     {
+      "s": "M2",
+      "t": "I changed the lunch page, but I didn't touch the dinner page. Sorry about that."
+     },
+     {
+      "s": "W",
+      "t": "It happens. For tonight, let's charge them the lower price."
+     },
+     {
+      "s": "M1",
+      "t": "Agreed. Leandro, can you fix it before we open tomorrow?"
+     },
+     {
+      "s": "M2",
+      "t": "I'll do it tonight. I'll check the drink prices while I'm at it."
+     }
+    ],
+    "k": "여: 6번 테이블에서 방금 항의했어요. 웹사이트에는 해물 스튜가 14달러인데 인쇄 메뉴에는 17달러예요.\n남1: 그건 봄 가격이에요. 웹사이트는 몇 주 전에 업데이트된 줄 알았어요.\n남2: 점심 페이지는 고쳤는데 저녁 페이지는 손대지 않았어요. 죄송해요.\n여: 그럴 수 있죠. 오늘 밤은 낮은 가격으로 받읍시다.\n남1: 동의해요. 레안드로, 내일 문 열기 전에 고칠 수 있어요?\n남2: 오늘 밤에 할게요. 하는 김에 음료 가격도 확인할게요.",
+    "options": [
+     "Take the stew off tonight's menu",
+     "Offer the table a free dessert",
+     "Close the website until tomorrow",
+     "Charge the customers the lower amount"
+    ],
+    "answer": 3,
+    "explain": "'let's charge them the lower price'라고 했으므로 'Charge the customers the lower amount'가 정답입니다. 'Offer the table a free dessert'는 언급되지 않았습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy can't the man extend the checkout to three?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Good evening. I'm in room 508. I'd like to keep the room until three tomorrow, if that's possible."
+     },
+     {
+      "s": "M",
+      "t": "Let me see. We're fully booked tomorrow night, so the latest I can offer is one o'clock."
+     },
+     {
+      "s": "W",
+      "t": "The thing is, I have an online presentation from one to two."
+     },
+     {
+      "s": "M",
+      "t": "We have a small business room on the second floor with a door that closes. Guests can use it free of charge."
+     },
+     {
+      "s": "W",
+      "t": "That would be perfect. Can I leave my suitcase with you as well?"
+     },
+     {
+      "s": "M",
+      "t": "Of course. Just bring it to the desk when you check out."
+     }
+    ],
+    "k": "여: 안녕하세요. 508호인데요, 가능하면 내일 3시까지 방을 쓰고 싶어요.\n남: 확인해 보겠습니다. 내일 밤은 만실이라 가장 늦게 드릴 수 있는 시간이 1시입니다.\n여: 실은 1시부터 2시까지 온라인 발표가 있어요.\n남: 2층에 문이 닫히는 작은 비즈니스룸이 있습니다. 투숙객은 무료로 쓰실 수 있어요.\n여: 딱 좋네요. 여행 가방도 맡길 수 있나요?\n남: 물론이죠. 체크아웃하실 때 프런트로 가져오세요.",
+    "options": [
+     "The room needs some repairs.",
+     "A group is arriving that morning.",
+     "The desk closes in the afternoon.",
+     "The hotel is full the next night."
+    ],
+    "answer": 3,
+    "explain": "'We're fully booked tomorrow night'라고 했으므로 'The hotel is full the next night.'가 정답입니다. 'A group is arriving that morning.'은 단체 손님 언급이 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman imply when she says, \"I have an online presentation from one to two\"?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Good evening. I'm in room 508. I'd like to keep the room until three tomorrow, if that's possible."
+     },
+     {
+      "s": "M",
+      "t": "Let me see. We're fully booked tomorrow night, so the latest I can offer is one o'clock."
+     },
+     {
+      "s": "W",
+      "t": "The thing is, I have an online presentation from one to two."
+     },
+     {
+      "s": "M",
+      "t": "We have a small business room on the second floor with a door that closes. Guests can use it free of charge."
+     },
+     {
+      "s": "W",
+      "t": "That would be perfect. Can I leave my suitcase with you as well?"
+     },
+     {
+      "s": "M",
+      "t": "Of course. Just bring it to the desk when you check out."
+     }
+    ],
+    "k": "여: 안녕하세요. 508호인데요, 가능하면 내일 3시까지 방을 쓰고 싶어요.\n남: 확인해 보겠습니다. 내일 밤은 만실이라 가장 늦게 드릴 수 있는 시간이 1시입니다.\n여: 실은 1시부터 2시까지 온라인 발표가 있어요.\n남: 2층에 문이 닫히는 작은 비즈니스룸이 있습니다. 투숙객은 무료로 쓰실 수 있어요.\n여: 딱 좋네요. 여행 가방도 맡길 수 있나요?\n남: 물론이죠. 체크아웃하실 때 프런트로 가져오세요.",
+    "options": [
+     "A one o'clock checkout will not solve her problem.",
+     "She would like the man to attend her talk.",
+     "She needs someone to help her set up a computer.",
+     "She plans to leave the hotel before noon."
+    ],
+    "answer": 0,
+    "explain": "1시까지만 가능하다는 말 직후에 1시부터 발표가 있다고 했으므로 'A one o'clock checkout will not solve her problem.'이 정답입니다. 'She needs someone to help her set up a computer.'는 장소가 필요한 것이지 설치 도움이 아닙니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man offer the woman?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Good evening. I'm in room 508. I'd like to keep the room until three tomorrow, if that's possible."
+     },
+     {
+      "s": "M",
+      "t": "Let me see. We're fully booked tomorrow night, so the latest I can offer is one o'clock."
+     },
+     {
+      "s": "W",
+      "t": "The thing is, I have an online presentation from one to two."
+     },
+     {
+      "s": "M",
+      "t": "We have a small business room on the second floor with a door that closes. Guests can use it free of charge."
+     },
+     {
+      "s": "W",
+      "t": "That would be perfect. Can I leave my suitcase with you as well?"
+     },
+     {
+      "s": "M",
+      "t": "Of course. Just bring it to the desk when you check out."
+     }
+    ],
+    "k": "여: 안녕하세요. 508호인데요, 가능하면 내일 3시까지 방을 쓰고 싶어요.\n남: 확인해 보겠습니다. 내일 밤은 만실이라 가장 늦게 드릴 수 있는 시간이 1시입니다.\n여: 실은 1시부터 2시까지 온라인 발표가 있어요.\n남: 2층에 문이 닫히는 작은 비즈니스룸이 있습니다. 투숙객은 무료로 쓰실 수 있어요.\n여: 딱 좋네요. 여행 가방도 맡길 수 있나요?\n남: 물론이죠. 체크아웃하실 때 프런트로 가져오세요.",
+    "options": [
+     "A discount on a second night",
+     "The use of a quiet room",
+     "A larger room on a higher floor",
+     "A taxi to the airport"
+    ],
+    "answer": 1,
+    "explain": "2층의 문 닫히는 비즈니스룸을 무료로 쓰라고 했으므로 'The use of a quiet room'이 정답입니다. 'A discount on a second night'는 만실이라 해당이 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat did the speakers ask the city for permission to do?",
+    "script": [
+     {
+      "s": "M1",
+      "t": "The city's answer about our sidewalk tables came this morning."
+     },
+     {
+      "s": "W",
+      "t": "And? Can we put them out in April?"
+     },
+     {
+      "s": "M1",
+      "t": "Yes, but only four tables, and they have to leave two meters for people walking by."
+     },
+     {
+      "s": "M2",
+      "t": "I measured last week. With two meters clear, four small round ones will just fit."
+     },
+     {
+      "s": "W",
+      "t": "Then we can't use the square tables in the basement."
+     },
+     {
+      "s": "M2",
+      "t": "No. I'll price some round ones. Should they fold?"
+     },
+     {
+      "s": "W",
+      "t": "Definitely. We have to bring everything inside at night."
+     }
+    ],
+    "k": "남1: 보도 테이블에 대한 시의 답변이 오늘 아침에 왔어요.\n여: 그래서요? 4월에 내놓을 수 있어요?\n남1: 네, 다만 테이블은 네 개만이고, 보행자를 위해 2미터를 비워야 해요.\n남2: 지난주에 재 봤어요. 2미터를 비우면 작은 원형 네 개가 딱 들어가요.\n여: 그럼 지하의 사각 테이블은 못 쓰겠네요.\n남2: 네. 원형 가격을 알아볼게요. 접이식이어야 할까요?\n여: 당연하죠. 밤에는 전부 안으로 들여야 해요.",
+    "options": [
+     "Place tables outside",
+     "Extend their opening hours",
+     "Widen the front entrance",
+     "Park a van on the sidewalk"
+    ],
+    "answer": 0,
+    "explain": "보도 테이블에 대한 시의 답변을 받은 것이므로 'Place tables outside'가 정답입니다. 'Widen the front entrance'는 2미터라는 폭에서 지어낸 오답입니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy will the square tables probably not be used?",
+    "script": [
+     {
+      "s": "M1",
+      "t": "The city's answer about our sidewalk tables came this morning."
+     },
+     {
+      "s": "W",
+      "t": "And? Can we put them out in April?"
+     },
+     {
+      "s": "M1",
+      "t": "Yes, but only four tables, and they have to leave two meters for people walking by."
+     },
+     {
+      "s": "M2",
+      "t": "I measured last week. With two meters clear, four small round ones will just fit."
+     },
+     {
+      "s": "W",
+      "t": "Then we can't use the square tables in the basement."
+     },
+     {
+      "s": "M2",
+      "t": "No. I'll price some round ones. Should they fold?"
+     },
+     {
+      "s": "W",
+      "t": "Definitely. We have to bring everything inside at night."
+     }
+    ],
+    "k": "남1: 보도 테이블에 대한 시의 답변이 오늘 아침에 왔어요.\n여: 그래서요? 4월에 내놓을 수 있어요?\n남1: 네, 다만 테이블은 네 개만이고, 보행자를 위해 2미터를 비워야 해요.\n남2: 지난주에 재 봤어요. 2미터를 비우면 작은 원형 네 개가 딱 들어가요.\n여: 그럼 지하의 사각 테이블은 못 쓰겠네요.\n남2: 네. 원형 가격을 알아볼게요. 접이식이어야 할까요?\n여: 당연하죠. 밤에는 전부 안으로 들여야 해요.",
+    "options": [
+     "They have been damaged in storage.",
+     "They do not match the chairs.",
+     "They are too heavy for one person.",
+     "They would take up too much space."
+    ],
+    "answer": 3,
+    "explain": "2미터를 비우면 작은 원형만 겨우 들어가므로 'They would take up too much space.'가 정답입니다. 'They have been damaged in storage.'는 파손 언급이 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the woman want folding tables?",
+    "script": [
+     {
+      "s": "M1",
+      "t": "The city's answer about our sidewalk tables came this morning."
+     },
+     {
+      "s": "W",
+      "t": "And? Can we put them out in April?"
+     },
+     {
+      "s": "M1",
+      "t": "Yes, but only four tables, and they have to leave two meters for people walking by."
+     },
+     {
+      "s": "M2",
+      "t": "I measured last week. With two meters clear, four small round ones will just fit."
+     },
+     {
+      "s": "W",
+      "t": "Then we can't use the square tables in the basement."
+     },
+     {
+      "s": "M2",
+      "t": "No. I'll price some round ones. Should they fold?"
+     },
+     {
+      "s": "W",
+      "t": "Definitely. We have to bring everything inside at night."
+     }
+    ],
+    "k": "남1: 보도 테이블에 대한 시의 답변이 오늘 아침에 왔어요.\n여: 그래서요? 4월에 내놓을 수 있어요?\n남1: 네, 다만 테이블은 네 개만이고, 보행자를 위해 2미터를 비워야 해요.\n남2: 지난주에 재 봤어요. 2미터를 비우면 작은 원형 네 개가 딱 들어가요.\n여: 그럼 지하의 사각 테이블은 못 쓰겠네요.\n남2: 네. 원형 가격을 알아볼게요. 접이식이어야 할까요?\n여: 당연하죠. 밤에는 전부 안으로 들여야 해요.",
+    "options": [
+     "The city limits the weight of the tables.",
+     "The tables will be rented to other shops.",
+     "The furniture must be taken in every night.",
+     "The basement will soon be remodeled."
+    ],
+    "answer": 2,
+    "explain": "밤에는 전부 안으로 들여야 한다고 했으므로 'The furniture must be taken in every night.'가 정답입니다. 'The city limits the weight of the tables.'는 무게 제한 이야기가 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat are the speakers considering?",
+    "script": [
+     {
+      "s": "W",
+      "t": "So, the city bike program is offering companies a group membership. What do you two think?"
+     },
+     {
+      "s": "M1",
+      "t": "I'd use it. The station by the train stop is a ten-minute walk otherwise."
+     },
+     {
+      "s": "M2",
+      "t": "I like the idea, but who pays if a bike gets damaged?"
+     },
+     {
+      "s": "W",
+      "t": "The rider isn't charged for normal wear. Only for a lost bike."
+     },
+     {
+      "s": "M2",
+      "t": "That's reasonable. How much is it per person?"
+     },
+     {
+      "s": "W",
+      "t": "It depends on the number of members, and we need at least twenty."
+     },
+     {
+      "s": "M1",
+      "t": "Why don't I send a quick poll to the whole office? Then we'll know by Friday."
+     }
+    ],
+    "k": "여: 시 자전거 프로그램에서 회사 단체 회원권을 제안했어요. 두 분 생각은요?\n남1: 저는 쓸 거예요. 안 그러면 기차역 옆 정류장까지 걸어서 10분이거든요.\n남2: 좋은데, 자전거가 파손되면 누가 내죠?\n여: 일반적인 마모는 이용자에게 청구하지 않아요. 분실한 경우만요.\n남2: 합리적이네요. 1인당 얼마예요?\n여: 회원 수에 따라 다르고, 최소 20명이 필요해요.\n남1: 제가 사무실 전체에 간단한 설문을 보낼까요? 그럼 금요일까지 알 수 있어요.",
+    "options": [
+     "Joining a bicycle-sharing program",
+     "Installing bike racks by the office",
+     "Moving closer to a train station",
+     "Buying bicycles for delivery staff"
+    ],
+    "answer": 0,
+    "explain": "시 자전거 프로그램의 단체 회원권 제안을 두고 의견을 묻고 있으므로 'Joining a bicycle-sharing program'이 정답입니다. 'Buying bicycles for delivery staff'는 구매가 아니라 공유 프로그램입니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nAccording to the woman, when would a rider have to pay extra?",
+    "script": [
+     {
+      "s": "W",
+      "t": "So, the city bike program is offering companies a group membership. What do you two think?"
+     },
+     {
+      "s": "M1",
+      "t": "I'd use it. The station by the train stop is a ten-minute walk otherwise."
+     },
+     {
+      "s": "M2",
+      "t": "I like the idea, but who pays if a bike gets damaged?"
+     },
+     {
+      "s": "W",
+      "t": "The rider isn't charged for normal wear. Only for a lost bike."
+     },
+     {
+      "s": "M2",
+      "t": "That's reasonable. How much is it per person?"
+     },
+     {
+      "s": "W",
+      "t": "It depends on the number of members, and we need at least twenty."
+     },
+     {
+      "s": "M1",
+      "t": "Why don't I send a quick poll to the whole office? Then we'll know by Friday."
+     }
+    ],
+    "k": "여: 시 자전거 프로그램에서 회사 단체 회원권을 제안했어요. 두 분 생각은요?\n남1: 저는 쓸 거예요. 안 그러면 기차역 옆 정류장까지 걸어서 10분이거든요.\n남2: 좋은데, 자전거가 파손되면 누가 내죠?\n여: 일반적인 마모는 이용자에게 청구하지 않아요. 분실한 경우만요.\n남2: 합리적이네요. 1인당 얼마예요?\n여: 회원 수에 따라 다르고, 최소 20명이 필요해요.\n남1: 제가 사무실 전체에 간단한 설문을 보낼까요? 그럼 금요일까지 알 수 있어요.",
+    "options": [
+     "When a tire wears out",
+     "When a bicycle is lost",
+     "When a trip lasts too long",
+     "When a bike is left at a station"
+    ],
+    "answer": 1,
+    "explain": "'Only for a lost bike'라고 했으므로 'When a bicycle is lost'가 정답입니다. 'When a tire wears out'은 일반적인 마모라 청구하지 않습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the first man offer to do?",
+    "script": [
+     {
+      "s": "W",
+      "t": "So, the city bike program is offering companies a group membership. What do you two think?"
+     },
+     {
+      "s": "M1",
+      "t": "I'd use it. The station by the train stop is a ten-minute walk otherwise."
+     },
+     {
+      "s": "M2",
+      "t": "I like the idea, but who pays if a bike gets damaged?"
+     },
+     {
+      "s": "W",
+      "t": "The rider isn't charged for normal wear. Only for a lost bike."
+     },
+     {
+      "s": "M2",
+      "t": "That's reasonable. How much is it per person?"
+     },
+     {
+      "s": "W",
+      "t": "It depends on the number of members, and we need at least twenty."
+     },
+     {
+      "s": "M1",
+      "t": "Why don't I send a quick poll to the whole office? Then we'll know by Friday."
+     }
+    ],
+    "k": "여: 시 자전거 프로그램에서 회사 단체 회원권을 제안했어요. 두 분 생각은요?\n남1: 저는 쓸 거예요. 안 그러면 기차역 옆 정류장까지 걸어서 10분이거든요.\n남2: 좋은데, 자전거가 파손되면 누가 내죠?\n여: 일반적인 마모는 이용자에게 청구하지 않아요. 분실한 경우만요.\n남2: 합리적이네요. 1인당 얼마예요?\n여: 회원 수에 따라 다르고, 최소 20명이 필요해요.\n남1: 제가 사무실 전체에 간단한 설문을 보낼까요? 그럼 금요일까지 알 수 있어요.",
+    "options": [
+     "Negotiate a lower fee",
+     "Visit the nearest station",
+     "Survey his coworkers",
+     "Collect membership payments"
+    ],
+    "answer": 2,
+    "explain": "사무실 전체에 설문을 보내겠다고 했으므로 'Survey his coworkers'가 정답입니다. 'Negotiate a lower fee'는 가격 협상 이야기가 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat is the man's concern?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Paloma, I've just seen your request to take the last week of June off."
+     },
+     {
+      "s": "W",
+      "t": "Is there a problem? I booked the flights months ago."
+     },
+     {
+      "s": "M",
+      "t": "Don't worry about the flights. It's just that Matthias asked for the same week, and one of you has to be here for the inventory count."
+     },
+     {
+      "s": "W",
+      "t": "The count is on the thirtieth, isn't it? Could it be moved up to the twenty-first?"
+     },
+     {
+      "s": "M",
+      "t": "I'd have to clear that with the warehouse."
+     },
+     {
+      "s": "W",
+      "t": "If they agree, I'll run it myself before I leave."
+     }
+    ],
+    "k": "남: 팔로마, 6월 마지막 주에 쉬겠다는 신청서를 방금 봤어요.\n여: 문제가 있나요? 항공권은 몇 달 전에 예약했어요.\n남: 항공권은 걱정 마세요. 마티아스도 같은 주를 신청했는데, 재고 조사 때 둘 중 한 명은 있어야 해서요.\n여: 조사는 30일이죠? 21일로 앞당길 수 있을까요?\n남: 창고 쪽에 확인받아야 해요.\n여: 그쪽이 동의하면 떠나기 전에 제가 직접 진행할게요.",
+    "options": [
+     "A vacation request was submitted too late.",
+     "Two employees want the same week off.",
+     "Some flights have been canceled.",
+     "The warehouse will be closed in June."
+    ],
+    "answer": 1,
+    "explain": "마티아스도 같은 주를 신청했고 한 명은 남아야 하므로 'Two employees want the same week off.'가 정답입니다. 'A vacation request was submitted too late.'는 늦었다는 말이 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman suggest?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Paloma, I've just seen your request to take the last week of June off."
+     },
+     {
+      "s": "W",
+      "t": "Is there a problem? I booked the flights months ago."
+     },
+     {
+      "s": "M",
+      "t": "Don't worry about the flights. It's just that Matthias asked for the same week, and one of you has to be here for the inventory count."
+     },
+     {
+      "s": "W",
+      "t": "The count is on the thirtieth, isn't it? Could it be moved up to the twenty-first?"
+     },
+     {
+      "s": "M",
+      "t": "I'd have to clear that with the warehouse."
+     },
+     {
+      "s": "W",
+      "t": "If they agree, I'll run it myself before I leave."
+     }
+    ],
+    "k": "남: 팔로마, 6월 마지막 주에 쉬겠다는 신청서를 방금 봤어요.\n여: 문제가 있나요? 항공권은 몇 달 전에 예약했어요.\n남: 항공권은 걱정 마세요. 마티아스도 같은 주를 신청했는데, 재고 조사 때 둘 중 한 명은 있어야 해서요.\n여: 조사는 30일이죠? 21일로 앞당길 수 있을까요?\n남: 창고 쪽에 확인받아야 해요.\n여: 그쪽이 동의하면 떠나기 전에 제가 직접 진행할게요.",
+    "options": [
+     "Hiring a temporary worker",
+     "Holding a count on an earlier date",
+     "Changing her flight tickets",
+     "Splitting the week with a coworker"
+    ],
+    "answer": 1,
+    "explain": "30일 조사를 21일로 앞당기자고 했으므로 'Holding a count on an earlier date'가 정답입니다. 'Changing her flight tickets'는 항공권은 걱정 말라고 했습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man say he would need to do?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Paloma, I've just seen your request to take the last week of June off."
+     },
+     {
+      "s": "W",
+      "t": "Is there a problem? I booked the flights months ago."
+     },
+     {
+      "s": "M",
+      "t": "Don't worry about the flights. It's just that Matthias asked for the same week, and one of you has to be here for the inventory count."
+     },
+     {
+      "s": "W",
+      "t": "The count is on the thirtieth, isn't it? Could it be moved up to the twenty-first?"
+     },
+     {
+      "s": "M",
+      "t": "I'd have to clear that with the warehouse."
+     },
+     {
+      "s": "W",
+      "t": "If they agree, I'll run it myself before I leave."
+     }
+    ],
+    "k": "남: 팔로마, 6월 마지막 주에 쉬겠다는 신청서를 방금 봤어요.\n여: 문제가 있나요? 항공권은 몇 달 전에 예약했어요.\n남: 항공권은 걱정 마세요. 마티아스도 같은 주를 신청했는데, 재고 조사 때 둘 중 한 명은 있어야 해서요.\n여: 조사는 30일이죠? 21일로 앞당길 수 있을까요?\n남: 창고 쪽에 확인받아야 해요.\n여: 그쪽이 동의하면 떠나기 전에 제가 직접 진행할게요.",
+    "options": [
+     "Get the warehouse's approval",
+     "Check the company's travel policy",
+     "Speak with a travel agent",
+     "Count the stock himself"
+    ],
+    "answer": 0,
+    "explain": "'I'd have to clear that with the warehouse'라고 했으므로 'Get the warehouse's approval'이 정답입니다. 'Count the stock himself'는 여자가 직접 하겠다고 했습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\n[엽서 인쇄 가격] Quantity — Total price\n100 — $30\n300 — $70\n600 — $115\n1,000 — $160\nLook at the graphic. How much will the client most likely pay?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Brisco Studio wants to hand out postcards of its new pottery line at the craft market. Here's our price list."
+     },
+     {
+      "s": "M",
+      "t": "How many did they ask for?"
+     },
+     {
+      "s": "W",
+      "t": "Three hundred at first, but they called back and said to double it."
+     },
+     {
+      "s": "M",
+      "t": "All right. They'd better approve the proof by Wednesday, or we can't print before the weekend."
+     },
+     {
+      "s": "W",
+      "t": "They're worried about the glaze colors, so they want to see a printed sample, not just a file."
+     },
+     {
+      "s": "M",
+      "t": "I'll run one this afternoon and drop it off on my way home."
+     }
+    ],
+    "k": "여: 브리스코 스튜디오가 공예 시장에서 새 도자기 라인 엽서를 나눠 주고 싶어 해요. 여기 우리 가격표예요.\n남: 몇 장을 요청했죠?\n여: 처음에는 300장이었는데 다시 전화해서 두 배로 해 달라고 했어요.\n남: 알겠어요. 수요일까지 교정본을 승인해야지, 안 그러면 주말 전에 인쇄 못 해요.\n여: 유약 색을 걱정해서 파일만 말고 인쇄 견본을 보고 싶어 해요.\n남: 오늘 오후에 하나 뽑아서 퇴근길에 갖다 줄게요.",
+    "options": [
+     "$70",
+     "$115",
+     "$30",
+     "$160"
+    ],
+    "answer": 1,
+    "explain": "처음 요청한 300장의 두 배인 600장이므로 '$115'가 정답입니다. '$70'은 바뀌기 전 300장 가격입니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the client want a printed sample?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Brisco Studio wants to hand out postcards of its new pottery line at the craft market. Here's our price list."
+     },
+     {
+      "s": "M",
+      "t": "How many did they ask for?"
+     },
+     {
+      "s": "W",
+      "t": "Three hundred at first, but they called back and said to double it."
+     },
+     {
+      "s": "M",
+      "t": "All right. They'd better approve the proof by Wednesday, or we can't print before the weekend."
+     },
+     {
+      "s": "W",
+      "t": "They're worried about the glaze colors, so they want to see a printed sample, not just a file."
+     },
+     {
+      "s": "M",
+      "t": "I'll run one this afternoon and drop it off on my way home."
+     }
+    ],
+    "k": "여: 브리스코 스튜디오가 공예 시장에서 새 도자기 라인 엽서를 나눠 주고 싶어 해요. 여기 우리 가격표예요.\n남: 몇 장을 요청했죠?\n여: 처음에는 300장이었는데 다시 전화해서 두 배로 해 달라고 했어요.\n남: 알겠어요. 수요일까지 교정본을 승인해야지, 안 그러면 주말 전에 인쇄 못 해요.\n여: 유약 색을 걱정해서 파일만 말고 인쇄 견본을 보고 싶어 해요.\n남: 오늘 오후에 하나 뽑아서 퇴근길에 갖다 줄게요.",
+    "options": [
+     "To choose a thicker kind of paper",
+     "To show it to a market organizer",
+     "To confirm the size of the cards",
+     "To check how the colors look"
+    ],
+    "answer": 3,
+    "explain": "유약 색을 걱정해 인쇄 견본을 보고 싶어 하므로 'To check how the colors look'가 정답입니다. 'To confirm the size of the cards'는 크기 언급이 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the man do on his way home?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Brisco Studio wants to hand out postcards of its new pottery line at the craft market. Here's our price list."
+     },
+     {
+      "s": "M",
+      "t": "How many did they ask for?"
+     },
+     {
+      "s": "W",
+      "t": "Three hundred at first, but they called back and said to double it."
+     },
+     {
+      "s": "M",
+      "t": "All right. They'd better approve the proof by Wednesday, or we can't print before the weekend."
+     },
+     {
+      "s": "W",
+      "t": "They're worried about the glaze colors, so they want to see a printed sample, not just a file."
+     },
+     {
+      "s": "M",
+      "t": "I'll run one this afternoon and drop it off on my way home."
+     }
+    ],
+    "k": "여: 브리스코 스튜디오가 공예 시장에서 새 도자기 라인 엽서를 나눠 주고 싶어 해요. 여기 우리 가격표예요.\n남: 몇 장을 요청했죠?\n여: 처음에는 300장이었는데 다시 전화해서 두 배로 해 달라고 했어요.\n남: 알겠어요. 수요일까지 교정본을 승인해야지, 안 그러면 주말 전에 인쇄 못 해요.\n여: 유약 색을 걱정해서 파일만 말고 인쇄 견본을 보고 싶어 해요.\n남: 오늘 오후에 하나 뽑아서 퇴근길에 갖다 줄게요.",
+    "options": [
+     "Buy some printing paper",
+     "Visit the craft market",
+     "Pick up a signed form",
+     "Deliver a sample"
+    ],
+    "answer": 3,
+    "explain": "견본을 뽑아 퇴근길에 갖다 주겠다고 했으므로 'Deliver a sample'이 정답입니다. 'Visit the craft market'은 시장에 간다는 말이 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\n[남은 부스] Booth — Location — Water — Fee\n4 — Entrance — Yes — $500\n11 — Center aisle — No — $420\n17 — Near food court — Yes — $380\n23 — Back wall — No — $260\nLook at the graphic. Which booth will the speakers reserve?",
+    "script": [
+     {
+      "s": "M",
+      "t": "The organizers of the home show sent the list of booths that are still free."
+     },
+     {
+      "s": "W",
+      "t": "We'll be doing paint demonstrations, so we need running water."
+     },
+     {
+      "s": "M",
+      "t": "That leaves two. One is right by the entrance."
+     },
+     {
+      "s": "W",
+      "t": "It's tempting, but last year people rushed past the front booths to get inside."
+     },
+     {
+      "s": "M",
+      "t": "True. Then let's take the other one with water."
+     },
+     {
+      "s": "W",
+      "t": "Fine. Reserve it today, and ask whether they provide a table. I'd rather not haul ours across town."
+     }
+    ],
+    "k": "남: 주택 박람회 주최 측에서 아직 남은 부스 목록을 보냈어요.\n여: 페인트 시연을 할 거라 수도가 필요해요.\n남: 그럼 두 곳이 남네요. 하나는 입구 바로 옆이에요.\n여: 끌리긴 하는데, 작년에 사람들이 안으로 들어가려고 앞쪽 부스를 그냥 지나쳤어요.\n남: 맞아요. 그럼 수도가 있는 다른 곳으로 해요.\n여: 좋아요. 오늘 예약하고 탁자를 주는지 물어보세요. 우리 걸 시내 건너편까지 끌고 가고 싶지 않아요.",
+    "options": [
+     "Booth 4",
+     "Booth 11",
+     "Booth 17",
+     "Booth 23"
+    ],
+    "answer": 2,
+    "explain": "수도가 있는 두 곳 중 입구 옆이 아닌 곳을 고르므로 'Booth 17'이 정답입니다. 'Booth 4'는 수도는 있지만 입구 옆이라 제외했습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman say happened last year?",
+    "script": [
+     {
+      "s": "M",
+      "t": "The organizers of the home show sent the list of booths that are still free."
+     },
+     {
+      "s": "W",
+      "t": "We'll be doing paint demonstrations, so we need running water."
+     },
+     {
+      "s": "M",
+      "t": "That leaves two. One is right by the entrance."
+     },
+     {
+      "s": "W",
+      "t": "It's tempting, but last year people rushed past the front booths to get inside."
+     },
+     {
+      "s": "M",
+      "t": "True. Then let's take the other one with water."
+     },
+     {
+      "s": "W",
+      "t": "Fine. Reserve it today, and ask whether they provide a table. I'd rather not haul ours across town."
+     }
+    ],
+    "k": "남: 주택 박람회 주최 측에서 아직 남은 부스 목록을 보냈어요.\n여: 페인트 시연을 할 거라 수도가 필요해요.\n남: 그럼 두 곳이 남네요. 하나는 입구 바로 옆이에요.\n여: 끌리긴 하는데, 작년에 사람들이 안으로 들어가려고 앞쪽 부스를 그냥 지나쳤어요.\n남: 맞아요. 그럼 수도가 있는 다른 곳으로 해요.\n여: 좋아요. 오늘 예약하고 탁자를 주는지 물어보세요. 우리 걸 시내 건너편까지 끌고 가고 싶지 않아요.",
+    "options": [
+     "Visitors passed the front booths quickly.",
+     "The water supply to some booths was shut off.",
+     "A booth was double-booked.",
+     "A table was damaged on the way."
+    ],
+    "answer": 0,
+    "explain": "사람들이 앞쪽 부스를 지나쳐 갔다고 했으므로 'Visitors passed the front booths quickly.'가 정답입니다. 'The water supply to some booths was shut off.'는 단수 이야기가 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman want the man to ask about?",
+    "script": [
+     {
+      "s": "M",
+      "t": "The organizers of the home show sent the list of booths that are still free."
+     },
+     {
+      "s": "W",
+      "t": "We'll be doing paint demonstrations, so we need running water."
+     },
+     {
+      "s": "M",
+      "t": "That leaves two. One is right by the entrance."
+     },
+     {
+      "s": "W",
+      "t": "It's tempting, but last year people rushed past the front booths to get inside."
+     },
+     {
+      "s": "M",
+      "t": "True. Then let's take the other one with water."
+     },
+     {
+      "s": "W",
+      "t": "Fine. Reserve it today, and ask whether they provide a table. I'd rather not haul ours across town."
+     }
+    ],
+    "k": "남: 주택 박람회 주최 측에서 아직 남은 부스 목록을 보냈어요.\n여: 페인트 시연을 할 거라 수도가 필요해요.\n남: 그럼 두 곳이 남네요. 하나는 입구 바로 옆이에요.\n여: 끌리긴 하는데, 작년에 사람들이 안으로 들어가려고 앞쪽 부스를 그냥 지나쳤어요.\n남: 맞아요. 그럼 수도가 있는 다른 곳으로 해요.\n여: 좋아요. 오늘 예약하고 탁자를 주는지 물어보세요. 우리 걸 시내 건너편까지 끌고 가고 싶지 않아요.",
+    "options": [
+     "Whether the fee can be reduced",
+     "When the doors will open",
+     "Where vehicles can unload",
+     "Whether a table is included"
+    ],
+    "answer": 3,
+    "explain": "탁자를 제공하는지 물어보라고 했으므로 'Whether a table is included'가 정답입니다. 'Whether the fee can be reduced'는 요금 할인 언급이 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\n[공항 셔틀 시간표] Shuttle — Departs\nA — 8:15\nB — 8:55\nC — 9:35\nD — 10:00\nLook at the graphic. Which shuttle will the man most likely take?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Nadim, what time is your flight to Montreal tomorrow?"
+     },
+     {
+      "s": "M",
+      "t": "Twelve fifteen. I was going to take the airport shuttle from in front of our building."
+     },
+     {
+      "s": "W",
+      "t": "Here's the timetable. The ride usually takes forty-five minutes, but there's roadwork this week, so allow an hour."
+     },
+     {
+      "s": "M",
+      "t": "I want to be at the airport at least ninety minutes before takeoff."
+     },
+     {
+      "s": "W",
+      "t": "Then pick the latest one that still gets you there in time."
+     },
+     {
+      "s": "M",
+      "t": "Got it. I'll print my boarding pass tonight so I can go straight to security."
+     }
+    ],
+    "k": "여: 나딤, 내일 몬트리올행 비행기가 몇 시예요?\n남: 12시 15분이요. 우리 건물 앞에서 공항 셔틀을 타려고 했어요.\n여: 시간표 여기요. 보통 45분 걸리지만 이번 주는 도로 공사가 있으니 한 시간 잡으세요.\n남: 이륙 최소 90분 전에는 공항에 있고 싶어요.\n여: 그럼 시간에 맞게 도착하는 것 중 가장 늦은 걸 타세요.\n남: 알겠어요. 보안 검색대로 바로 가게 오늘 밤에 탑승권을 인쇄할게요.",
+    "options": [
+     "Shuttle A",
+     "Shuttle C",
+     "Shuttle B",
+     "Shuttle D"
+    ],
+    "answer": 1,
+    "explain": "12시 15분의 90분 전인 10시 45분까지 도착해야 하고 한 시간이 걸리므로 9시 45분 이전 출발 중 가장 늦은 'Shuttle C'가 정답입니다. 'Shuttle D'는 45분 기준으로만 맞고 한 시간이면 11시에 도착해 늦습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the woman advise allowing extra time?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Nadim, what time is your flight to Montreal tomorrow?"
+     },
+     {
+      "s": "M",
+      "t": "Twelve fifteen. I was going to take the airport shuttle from in front of our building."
+     },
+     {
+      "s": "W",
+      "t": "Here's the timetable. The ride usually takes forty-five minutes, but there's roadwork this week, so allow an hour."
+     },
+     {
+      "s": "M",
+      "t": "I want to be at the airport at least ninety minutes before takeoff."
+     },
+     {
+      "s": "W",
+      "t": "Then pick the latest one that still gets you there in time."
+     },
+     {
+      "s": "M",
+      "t": "Got it. I'll print my boarding pass tonight so I can go straight to security."
+     }
+    ],
+    "k": "여: 나딤, 내일 몬트리올행 비행기가 몇 시예요?\n남: 12시 15분이요. 우리 건물 앞에서 공항 셔틀을 타려고 했어요.\n여: 시간표 여기요. 보통 45분 걸리지만 이번 주는 도로 공사가 있으니 한 시간 잡으세요.\n남: 이륙 최소 90분 전에는 공항에 있고 싶어요.\n여: 그럼 시간에 맞게 도착하는 것 중 가장 늦은 걸 타세요.\n남: 알겠어요. 보안 검색대로 바로 가게 오늘 밤에 탑승권을 인쇄할게요.",
+    "options": [
+     "The shuttle often leaves late.",
+     "Work is being done on the road.",
+     "Security lines are long this week.",
+     "The airport has moved a terminal."
+    ],
+    "answer": 1,
+    "explain": "이번 주 도로 공사가 있다고 했으므로 'Work is being done on the road.'가 정답입니다. 'Security lines are long this week.'는 보안 검색 줄 이야기가 없습니다."
+   },
+   {
+    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the man do tonight?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Nadim, what time is your flight to Montreal tomorrow?"
+     },
+     {
+      "s": "M",
+      "t": "Twelve fifteen. I was going to take the airport shuttle from in front of our building."
+     },
+     {
+      "s": "W",
+      "t": "Here's the timetable. The ride usually takes forty-five minutes, but there's roadwork this week, so allow an hour."
+     },
+     {
+      "s": "M",
+      "t": "I want to be at the airport at least ninety minutes before takeoff."
+     },
+     {
+      "s": "W",
+      "t": "Then pick the latest one that still gets you there in time."
+     },
+     {
+      "s": "M",
+      "t": "Got it. I'll print my boarding pass tonight so I can go straight to security."
+     }
+    ],
+    "k": "여: 나딤, 내일 몬트리올행 비행기가 몇 시예요?\n남: 12시 15분이요. 우리 건물 앞에서 공항 셔틀을 타려고 했어요.\n여: 시간표 여기요. 보통 45분 걸리지만 이번 주는 도로 공사가 있으니 한 시간 잡으세요.\n남: 이륙 최소 90분 전에는 공항에 있고 싶어요.\n여: 그럼 시간에 맞게 도착하는 것 중 가장 늦은 걸 타세요.\n남: 알겠어요. 보안 검색대로 바로 가게 오늘 밤에 탑승권을 인쇄할게요.",
+    "options": [
+     "Print a travel document",
+     "Pack a suitcase",
+     "Book a shuttle seat",
+     "Check the weather forecast"
+    ],
+    "answer": 0,
+    "explain": "오늘 밤 탑승권을 인쇄하겠다고 했으므로 'Print a travel document'가 정답입니다. 'Book a shuttle seat'는 예약한다는 말이 없습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy is the speaker calling?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Hello, this is a message for Ms. Tremblay. It's Juno from Clearfin, the company that looks after your fish tank."
+     },
+     {
+      "s": "M",
+      "t": "I was due to clean the tank in your hotel lobby on Friday morning, but my van is in the shop until the weekend."
+     },
+     {
+      "s": "M",
+      "t": "I could come on Monday at the same time, before your guests start coming down."
+     },
+     {
+      "s": "M",
+      "t": "If it has to be Friday, a coworker of mine can do the job at the same price."
+     },
+     {
+      "s": "M",
+      "t": "Please call me back by tomorrow and let me know which you prefer."
+     }
+    ],
+    "k": "안녕하세요, 트랑블레 씨께 남기는 메시지입니다. 수조 관리 업체 클리어핀의 주노입니다.\n금요일 오전에 호텔 로비 수조를 청소하기로 했는데, 제 밴이 주말까지 정비소에 있습니다.\n월요일 같은 시간, 손님들이 내려오기 전에 갈 수 있습니다.\n꼭 금요일이어야 한다면 제 동료가 같은 가격에 해 드릴 수 있습니다.\n내일까지 전화 주셔서 어느 쪽이 좋은지 알려 주세요.",
+    "options": [
+     "He wants to raise his service fee.",
+     "He left a tool behind at a hotel.",
+     "He is confirming a recent payment.",
+     "He cannot keep an appointment."
+    ],
+    "answer": 3,
+    "explain": "밴이 정비소에 있어 금요일 방문이 어렵다고 알렸으므로 'He cannot keep an appointment.'가 정답입니다. 'He wants to raise his service fee.'는 같은 가격이라고 했습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhere is the fish tank?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Hello, this is a message for Ms. Tremblay. It's Juno from Clearfin, the company that looks after your fish tank."
+     },
+     {
+      "s": "M",
+      "t": "I was due to clean the tank in your hotel lobby on Friday morning, but my van is in the shop until the weekend."
+     },
+     {
+      "s": "M",
+      "t": "I could come on Monday at the same time, before your guests start coming down."
+     },
+     {
+      "s": "M",
+      "t": "If it has to be Friday, a coworker of mine can do the job at the same price."
+     },
+     {
+      "s": "M",
+      "t": "Please call me back by tomorrow and let me know which you prefer."
+     }
+    ],
+    "k": "안녕하세요, 트랑블레 씨께 남기는 메시지입니다. 수조 관리 업체 클리어핀의 주노입니다.\n금요일 오전에 호텔 로비 수조를 청소하기로 했는데, 제 밴이 주말까지 정비소에 있습니다.\n월요일 같은 시간, 손님들이 내려오기 전에 갈 수 있습니다.\n꼭 금요일이어야 한다면 제 동료가 같은 가격에 해 드릴 수 있습니다.\n내일까지 전화 주셔서 어느 쪽이 좋은지 알려 주세요.",
+    "options": [
+     "In a pet store",
+     "In a hotel lobby",
+     "In a repair shop",
+     "In a seafood restaurant"
+    ],
+    "answer": 1,
+    "explain": "'the tank in your hotel lobby'라고 했으므로 'In a hotel lobby'가 정답입니다. 'In a repair shop'은 화자의 밴이 있는 곳입니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is the listener asked to do?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Hello, this is a message for Ms. Tremblay. It's Juno from Clearfin, the company that looks after your fish tank."
+     },
+     {
+      "s": "M",
+      "t": "I was due to clean the tank in your hotel lobby on Friday morning, but my van is in the shop until the weekend."
+     },
+     {
+      "s": "M",
+      "t": "I could come on Monday at the same time, before your guests start coming down."
+     },
+     {
+      "s": "M",
+      "t": "If it has to be Friday, a coworker of mine can do the job at the same price."
+     },
+     {
+      "s": "M",
+      "t": "Please call me back by tomorrow and let me know which you prefer."
+     }
+    ],
+    "k": "안녕하세요, 트랑블레 씨께 남기는 메시지입니다. 수조 관리 업체 클리어핀의 주노입니다.\n금요일 오전에 호텔 로비 수조를 청소하기로 했는데, 제 밴이 주말까지 정비소에 있습니다.\n월요일 같은 시간, 손님들이 내려오기 전에 갈 수 있습니다.\n꼭 금요일이어야 한다면 제 동료가 같은 가격에 해 드릴 수 있습니다.\n내일까지 전화 주셔서 어느 쪽이 좋은지 알려 주세요.",
+    "options": [
+     "Arrange a ride for the speaker",
+     "Choose between two options",
+     "Pay a deposit in advance",
+     "Feed the fish before Monday"
+    ],
+    "answer": 1,
+    "explain": "월요일 방문과 금요일 동료 방문 중 어느 쪽인지 알려 달라고 했으므로 'Choose between two options'가 정답입니다. 'Arrange a ride for the speaker'는 태워 달라는 말이 없습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat service is being announced?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Good afternoon, shoppers, and welcome to Greenhollow Garden Center."
+     },
+     {
+      "s": "W",
+      "t": "Have your house plants outgrown their pots?"
+     },
+     {
+      "s": "W",
+      "t": "Until five o'clock today, our staff will move them into bigger ones at the table beside the herb section."
+     },
+     {
+      "s": "W",
+      "t": "The service is free when you buy the new pot here. You only pay for the pot and any soil."
+     },
+     {
+      "s": "W",
+      "t": "Didn't bring your plant? Take a voucher from any cashier and come back with it before the end of the month."
+     }
+    ],
+    "k": "손님 여러분, 안녕하세요. 그린할로 원예점에 오신 것을 환영합니다.\n실내 화초가 화분보다 커졌나요?\n오늘 5시까지 허브 코너 옆 테이블에서 직원이 더 큰 화분으로 옮겨 심어 드립니다.\n새 화분을 여기서 사시면 서비스는 무료입니다. 화분과 흙값만 내시면 됩니다.\n화초를 안 가져오셨나요? 계산원에게 교환권을 받아 이달 말 전에 가져오세요.",
+    "options": [
+     "Repotting plants",
+     "Delivering soil",
+     "Trimming trees",
+     "Designing gardens"
+    ],
+    "answer": 0,
+    "explain": "화초를 더 큰 화분으로 옮겨 심어 준다고 했으므로 'Repotting plants'가 정답입니다. 'Delivering soil'은 흙은 말했지만 배달은 없습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat must customers do to receive the service for free?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Good afternoon, shoppers, and welcome to Greenhollow Garden Center."
+     },
+     {
+      "s": "W",
+      "t": "Have your house plants outgrown their pots?"
+     },
+     {
+      "s": "W",
+      "t": "Until five o'clock today, our staff will move them into bigger ones at the table beside the herb section."
+     },
+     {
+      "s": "W",
+      "t": "The service is free when you buy the new pot here. You only pay for the pot and any soil."
+     },
+     {
+      "s": "W",
+      "t": "Didn't bring your plant? Take a voucher from any cashier and come back with it before the end of the month."
+     }
+    ],
+    "k": "손님 여러분, 안녕하세요. 그린할로 원예점에 오신 것을 환영합니다.\n실내 화초가 화분보다 커졌나요?\n오늘 5시까지 허브 코너 옆 테이블에서 직원이 더 큰 화분으로 옮겨 심어 드립니다.\n새 화분을 여기서 사시면 서비스는 무료입니다. 화분과 흙값만 내시면 됩니다.\n화초를 안 가져오셨나요? 계산원에게 교환권을 받아 이달 말 전에 가져오세요.",
+    "options": [
+     "Join a membership program",
+     "Arrive before noon",
+     "Buy a pot at the store",
+     "Bring their own soil"
+    ],
+    "answer": 2,
+    "explain": "'free when you buy the new pot here'라고 했으므로 'Buy a pot at the store'가 정답입니다. 'Bring their own soil'은 흙값을 낸다고 했을 뿐입니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat can customers without a plant get from a cashier?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Good afternoon, shoppers, and welcome to Greenhollow Garden Center."
+     },
+     {
+      "s": "W",
+      "t": "Have your house plants outgrown their pots?"
+     },
+     {
+      "s": "W",
+      "t": "Until five o'clock today, our staff will move them into bigger ones at the table beside the herb section."
+     },
+     {
+      "s": "W",
+      "t": "The service is free when you buy the new pot here. You only pay for the pot and any soil."
+     },
+     {
+      "s": "W",
+      "t": "Didn't bring your plant? Take a voucher from any cashier and come back with it before the end of the month."
+     }
+    ],
+    "k": "손님 여러분, 안녕하세요. 그린할로 원예점에 오신 것을 환영합니다.\n실내 화초가 화분보다 커졌나요?\n오늘 5시까지 허브 코너 옆 테이블에서 직원이 더 큰 화분으로 옮겨 심어 드립니다.\n새 화분을 여기서 사시면 서비스는 무료입니다. 화분과 흙값만 내시면 됩니다.\n화초를 안 가져오셨나요? 계산원에게 교환권을 받아 이달 말 전에 가져오세요.",
+    "options": [
+     "A free herb",
+     "A care booklet",
+     "A price list",
+     "A voucher"
+    ],
+    "answer": 3,
+    "explain": "계산원에게 교환권을 받으라고 했으므로 'A voucher'가 정답입니다. 'A free herb'는 허브 코너라는 말에서 지어낸 오답입니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is being advertised?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Moving your home or office? Then you know what comes after: a mountain of flattened cardboard."
+     },
+     {
+      "s": "M",
+      "t": "CrateLoop rents you sturdy plastic crates instead."
+     },
+     {
+      "s": "M",
+      "t": "We drop them off a week before your move, already clean and ready to stack."
+     },
+     {
+      "s": "M",
+      "t": "There's no tape and no folding. Just snap the lids shut."
+     },
+     {
+      "s": "M",
+      "t": "When you've unpacked, we come and take them away."
+     },
+     {
+      "s": "M",
+      "t": "Book by the fifteenth, and we'll lend you a wheeled cart at no extra charge."
+     }
+    ],
+    "k": "집이나 사무실을 옮기시나요? 그럼 그 뒤에 뭐가 남는지 아시죠. 산더미처럼 납작하게 접은 골판지입니다.\n크레이트루프는 대신 튼튼한 플라스틱 상자를 빌려 드립니다.\n이사 일주일 전에 깨끗하고 바로 쌓을 수 있는 상태로 가져다 드립니다.\n테이프도 접기도 필요 없습니다. 뚜껑만 딱 닫으세요.\n짐을 다 풀면 저희가 수거해 갑니다.\n15일까지 예약하시면 바퀴 달린 수레를 추가 비용 없이 빌려 드립니다.",
+    "options": [
+     "A rental service for packing containers",
+     "A company that drives moving trucks",
+     "A recycling program for cardboard",
+     "A store that sells office furniture"
+    ],
+    "answer": 0,
+    "explain": "이사용 플라스틱 상자를 빌려준다고 했으므로 'A rental service for packing containers'가 정답입니다. 'A recycling program for cardboard'는 골판지를 대신하는 것이지 재활용이 아닙니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will the company do after customers unpack?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Moving your home or office? Then you know what comes after: a mountain of flattened cardboard."
+     },
+     {
+      "s": "M",
+      "t": "CrateLoop rents you sturdy plastic crates instead."
+     },
+     {
+      "s": "M",
+      "t": "We drop them off a week before your move, already clean and ready to stack."
+     },
+     {
+      "s": "M",
+      "t": "There's no tape and no folding. Just snap the lids shut."
+     },
+     {
+      "s": "M",
+      "t": "When you've unpacked, we come and take them away."
+     },
+     {
+      "s": "M",
+      "t": "Book by the fifteenth, and we'll lend you a wheeled cart at no extra charge."
+     }
+    ],
+    "k": "집이나 사무실을 옮기시나요? 그럼 그 뒤에 뭐가 남는지 아시죠. 산더미처럼 납작하게 접은 골판지입니다.\n크레이트루프는 대신 튼튼한 플라스틱 상자를 빌려 드립니다.\n이사 일주일 전에 깨끗하고 바로 쌓을 수 있는 상태로 가져다 드립니다.\n테이프도 접기도 필요 없습니다. 뚜껑만 딱 닫으세요.\n짐을 다 풀면 저희가 수거해 갑니다.\n15일까지 예약하시면 바퀴 달린 수레를 추가 비용 없이 빌려 드립니다.",
+    "options": [
+     "Clean the new office",
+     "Put the furniture together",
+     "Send a customer survey",
+     "Pick up the containers"
+    ],
+    "answer": 3,
+    "explain": "짐을 푼 뒤 수거해 간다고 했으므로 'Pick up the containers'가 정답입니다. 'Clean the new office'는 청소 언급이 없습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nHow can customers borrow a cart without paying extra?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Moving your home or office? Then you know what comes after: a mountain of flattened cardboard."
+     },
+     {
+      "s": "M",
+      "t": "CrateLoop rents you sturdy plastic crates instead."
+     },
+     {
+      "s": "M",
+      "t": "We drop them off a week before your move, already clean and ready to stack."
+     },
+     {
+      "s": "M",
+      "t": "There's no tape and no folding. Just snap the lids shut."
+     },
+     {
+      "s": "M",
+      "t": "When you've unpacked, we come and take them away."
+     },
+     {
+      "s": "M",
+      "t": "Book by the fifteenth, and we'll lend you a wheeled cart at no extra charge."
+     }
+    ],
+    "k": "집이나 사무실을 옮기시나요? 그럼 그 뒤에 뭐가 남는지 아시죠. 산더미처럼 납작하게 접은 골판지입니다.\n크레이트루프는 대신 튼튼한 플라스틱 상자를 빌려 드립니다.\n이사 일주일 전에 깨끗하고 바로 쌓을 수 있는 상태로 가져다 드립니다.\n테이프도 접기도 필요 없습니다. 뚜껑만 딱 닫으세요.\n짐을 다 풀면 저희가 수거해 갑니다.\n15일까지 예약하시면 바퀴 달린 수레를 추가 비용 없이 빌려 드립니다.",
+    "options": [
+     "By renting a minimum number of crates",
+     "By booking by a certain date",
+     "By moving on a weekday",
+     "By recommending the company to a friend"
+    ],
+    "answer": 1,
+    "explain": "'Book by the fifteenth'라고 했으므로 'By booking by a certain date'가 정답입니다. 'By renting a minimum number of crates'는 수량 조건이 없습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWho are the listeners most likely to be?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Before you put your headsets on, there's one change to tell you about."
+     },
+     {
+      "s": "W",
+      "t": "Starting today, customers who've waited more than three minutes can press one and get a call back."
+     },
+     {
+      "s": "W",
+      "t": "It doesn't mean fewer calls for us. It means the same calls, spread out through the day."
+     },
+     {
+      "s": "W",
+      "t": "The part I need you to watch is the note box. Each callback shows what the customer chose from the phone menu."
+     },
+     {
+      "s": "W",
+      "t": "Read it before you dial, so they don't have to explain everything twice."
+     },
+     {
+      "s": "W",
+      "t": "We'll look at how it went at Friday's huddle."
+     }
+    ],
+    "k": "헤드셋을 쓰기 전에 알려 드릴 변경 사항이 하나 있습니다.\n오늘부터 3분 넘게 기다린 고객은 1번을 눌러 회신 전화를 받을 수 있습니다.\n통화가 줄어든다는 뜻은 아닙니다. 같은 통화가 하루에 걸쳐 분산되는 것입니다.\n여러분이 살펴야 할 곳은 메모 칸입니다. 회신 건마다 고객이 전화 메뉴에서 고른 항목이 표시됩니다.\n전화를 걸기 전에 읽어서 고객이 두 번 설명하지 않게 해 주세요.\n어땠는지는 금요일 짧은 회의에서 보겠습니다.",
+    "options": [
+     "Customer service representatives",
+     "Telephone repair technicians",
+     "Delivery drivers",
+     "Sales trainers from another firm"
+    ],
+    "answer": 0,
+    "explain": "헤드셋을 쓰고 고객 전화를 받는 사람들에게 말하므로 'Customer service representatives'가 정답입니다. 'Telephone repair technicians'는 수리 이야기가 없습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker mean when she says, \"It doesn't mean fewer calls for us\"?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Before you put your headsets on, there's one change to tell you about."
+     },
+     {
+      "s": "W",
+      "t": "Starting today, customers who've waited more than three minutes can press one and get a call back."
+     },
+     {
+      "s": "W",
+      "t": "It doesn't mean fewer calls for us. It means the same calls, spread out through the day."
+     },
+     {
+      "s": "W",
+      "t": "The part I need you to watch is the note box. Each callback shows what the customer chose from the phone menu."
+     },
+     {
+      "s": "W",
+      "t": "Read it before you dial, so they don't have to explain everything twice."
+     },
+     {
+      "s": "W",
+      "t": "We'll look at how it went at Friday's huddle."
+     }
+    ],
+    "k": "헤드셋을 쓰기 전에 알려 드릴 변경 사항이 하나 있습니다.\n오늘부터 3분 넘게 기다린 고객은 1번을 눌러 회신 전화를 받을 수 있습니다.\n통화가 줄어든다는 뜻은 아닙니다. 같은 통화가 하루에 걸쳐 분산되는 것입니다.\n여러분이 살펴야 할 곳은 메모 칸입니다. 회신 건마다 고객이 전화 메뉴에서 고른 항목이 표시됩니다.\n전화를 걸기 전에 읽어서 고객이 두 번 설명하지 않게 해 주세요.\n어땠는지는 금요일 짧은 회의에서 보겠습니다.",
+    "options": [
+     "The new feature has already failed.",
+     "Some staff positions will be added.",
+     "The workload will not be reduced.",
+     "Customers will be charged per call."
+    ],
+    "answer": 2,
+    "explain": "바로 뒤에 같은 통화가 분산될 뿐이라고 했으므로 'The workload will not be reduced.'가 정답입니다. 'Some staff positions will be added.'는 충원 이야기가 없습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are the listeners asked to do before returning a call?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Before you put your headsets on, there's one change to tell you about."
+     },
+     {
+      "s": "W",
+      "t": "Starting today, customers who've waited more than three minutes can press one and get a call back."
+     },
+     {
+      "s": "W",
+      "t": "It doesn't mean fewer calls for us. It means the same calls, spread out through the day."
+     },
+     {
+      "s": "W",
+      "t": "The part I need you to watch is the note box. Each callback shows what the customer chose from the phone menu."
+     },
+     {
+      "s": "W",
+      "t": "Read it before you dial, so they don't have to explain everything twice."
+     },
+     {
+      "s": "W",
+      "t": "We'll look at how it went at Friday's huddle."
+     }
+    ],
+    "k": "헤드셋을 쓰기 전에 알려 드릴 변경 사항이 하나 있습니다.\n오늘부터 3분 넘게 기다린 고객은 1번을 눌러 회신 전화를 받을 수 있습니다.\n통화가 줄어든다는 뜻은 아닙니다. 같은 통화가 하루에 걸쳐 분산되는 것입니다.\n여러분이 살펴야 할 곳은 메모 칸입니다. 회신 건마다 고객이 전화 메뉴에서 고른 항목이 표시됩니다.\n전화를 걸기 전에 읽어서 고객이 두 번 설명하지 않게 해 주세요.\n어땠는지는 금요일 짧은 회의에서 보겠습니다.",
+    "options": [
+     "Read a customer's menu selection",
+     "Ask a supervisor to approve the call",
+     "Check the length of the wait",
+     "Send the customer a text message"
+    ],
+    "answer": 0,
+    "explain": "고객이 고른 메뉴가 표시된 메모를 읽고 걸라고 했으므로 'Read a customer's menu selection'이 정답입니다. 'Check the length of the wait'의 3분은 회신 신청 조건입니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is the report mainly about?",
+    "script": [
+     {
+      "s": "M",
+      "t": "In community news, the Saturday farmers' market is moving indoors, or nearly so."
+     },
+     {
+      "s": "M",
+      "t": "From December through March, stalls will be set up on the ground floor of the Cobblestone Street parking garage."
+     },
+     {
+      "s": "M",
+      "t": "Last winter, rain kept so many shoppers away that several growers stopped coming by January."
+     },
+     {
+      "s": "M",
+      "t": "The garage keeps everyone dry and already has lighting and restrooms."
+     },
+     {
+      "s": "M",
+      "t": "Drivers can still park on the upper floors, free for the first two hours on market days."
+     },
+     {
+      "s": "M",
+      "t": "The market returns to the town square in April."
+     }
+    ],
+    "k": "지역 소식입니다. 토요 농산물 장터가 실내로, 아니 거의 실내로 옮깁니다.\n12월부터 3월까지 코블스톤가 주차 건물 1층에 가판이 차려집니다.\n지난겨울에는 비 때문에 손님이 너무 줄어 여러 재배 농가가 1월부터 나오지 않았습니다.\n주차 건물은 비를 막아 주고 조명과 화장실도 이미 있습니다.\n운전자는 위층에 주차할 수 있으며 장날에는 처음 두 시간이 무료입니다.\n장터는 4월에 시청 앞 광장으로 돌아갑니다.",
+    "options": [
+     "The construction of a parking garage",
+     "A temporary new location for a market",
+     "A change in the market's day of the week",
+     "A plan to redesign a town square"
+    ],
+    "answer": 1,
+    "explain": "12월부터 3월까지 장터가 주차 건물로 옮긴다는 소식이므로 'A temporary new location for a market'이 정답입니다. 'The construction of a parking garage'는 이미 있는 건물입니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat problem occurred last winter?",
+    "script": [
+     {
+      "s": "M",
+      "t": "In community news, the Saturday farmers' market is moving indoors, or nearly so."
+     },
+     {
+      "s": "M",
+      "t": "From December through March, stalls will be set up on the ground floor of the Cobblestone Street parking garage."
+     },
+     {
+      "s": "M",
+      "t": "Last winter, rain kept so many shoppers away that several growers stopped coming by January."
+     },
+     {
+      "s": "M",
+      "t": "The garage keeps everyone dry and already has lighting and restrooms."
+     },
+     {
+      "s": "M",
+      "t": "Drivers can still park on the upper floors, free for the first two hours on market days."
+     },
+     {
+      "s": "M",
+      "t": "The market returns to the town square in April."
+     }
+    ],
+    "k": "지역 소식입니다. 토요 농산물 장터가 실내로, 아니 거의 실내로 옮깁니다.\n12월부터 3월까지 코블스톤가 주차 건물 1층에 가판이 차려집니다.\n지난겨울에는 비 때문에 손님이 너무 줄어 여러 재배 농가가 1월부터 나오지 않았습니다.\n주차 건물은 비를 막아 주고 조명과 화장실도 이미 있습니다.\n운전자는 위층에 주차할 수 있으며 장날에는 처음 두 시간이 무료입니다.\n장터는 4월에 시청 앞 광장으로 돌아갑니다.",
+    "options": [
+     "The restrooms in the square were closed.",
+     "The lights in the square stopped working.",
+     "Bad weather reduced the number of shoppers.",
+     "High parking fees discouraged some of the growers."
+    ],
+    "answer": 2,
+    "explain": "'rain kept so many shoppers away'라고 했으므로 'Bad weather reduced the number of shoppers.'가 정답입니다. 'High parking fees discouraged some of the growers.'는 요금 문제가 아니었습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker say about parking on market days?",
+    "script": [
+     {
+      "s": "M",
+      "t": "In community news, the Saturday farmers' market is moving indoors, or nearly so."
+     },
+     {
+      "s": "M",
+      "t": "From December through March, stalls will be set up on the ground floor of the Cobblestone Street parking garage."
+     },
+     {
+      "s": "M",
+      "t": "Last winter, rain kept so many shoppers away that several growers stopped coming by January."
+     },
+     {
+      "s": "M",
+      "t": "The garage keeps everyone dry and already has lighting and restrooms."
+     },
+     {
+      "s": "M",
+      "t": "Drivers can still park on the upper floors, free for the first two hours on market days."
+     },
+     {
+      "s": "M",
+      "t": "The market returns to the town square in April."
+     }
+    ],
+    "k": "지역 소식입니다. 토요 농산물 장터가 실내로, 아니 거의 실내로 옮깁니다.\n12월부터 3월까지 코블스톤가 주차 건물 1층에 가판이 차려집니다.\n지난겨울에는 비 때문에 손님이 너무 줄어 여러 재배 농가가 1월부터 나오지 않았습니다.\n주차 건물은 비를 막아 주고 조명과 화장실도 이미 있습니다.\n운전자는 위층에 주차할 수 있으며 장날에는 처음 두 시간이 무료입니다.\n장터는 4월에 시청 앞 광장으로 돌아갑니다.",
+    "options": [
+     "It costs nothing for two hours.",
+     "It is limited to sellers only.",
+     "It is moved across the street.",
+     "It requires a ticket from a stall."
+    ],
+    "answer": 0,
+    "explain": "처음 두 시간이 무료라고 했으므로 'It costs nothing for two hours.'가 정답입니다. 'It is limited to sellers only.'는 운전자가 위층에 댈 수 있다고 했습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWho is the speaker addressing?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Welcome to the Regent Cinema, and thank you for joining us for the holiday season."
+     },
+     {
+      "s": "W",
+      "t": "Most of you will start at the snack counter or the ticket doors, and you'll swap positions halfway through each shift."
+     },
+     {
+      "s": "W",
+      "t": "People think the busiest moment is before a film. It's actually the fifteen minutes after one ends."
+     },
+     {
+      "s": "W",
+      "t": "That's when a room that seats three hundred has to be cleared, swept, and checked."
+     },
+     {
+      "s": "W",
+      "t": "Everyone helps with that, whatever your post."
+     },
+     {
+      "s": "W",
+      "t": "Now, please follow me to the lockers, where you'll find your shirts."
+     }
+    ],
+    "k": "리전트 시네마에 오신 것을 환영합니다. 연말 시즌에 함께해 주셔서 감사합니다.\n대부분 매점이나 검표구에서 시작하고, 근무 중간에 자리를 바꿉니다.\n가장 바쁜 때가 영화 시작 전이라고 생각하시지만, 실은 영화가 끝난 뒤 15분입니다.\n그때 300석 상영관을 비우고 쓸고 점검해야 합니다.\n맡은 자리와 상관없이 모두가 돕습니다.\n이제 저를 따라 사물함으로 오세요. 거기 셔츠가 있습니다.",
+    "options": [
+     "Members of a film club",
+     "A tour group of students",
+     "New temporary employees",
+     "Cleaning contractors"
+    ],
+    "answer": 2,
+    "explain": "연말 시즌에 합류한 사람들에게 근무 방법을 설명하므로 'New temporary employees'가 정답입니다. 'Cleaning contractors'는 모두가 청소를 돕는다는 말일 뿐입니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nAccording to the speaker, when is the busiest time?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Welcome to the Regent Cinema, and thank you for joining us for the holiday season."
+     },
+     {
+      "s": "W",
+      "t": "Most of you will start at the snack counter or the ticket doors, and you'll swap positions halfway through each shift."
+     },
+     {
+      "s": "W",
+      "t": "People think the busiest moment is before a film. It's actually the fifteen minutes after one ends."
+     },
+     {
+      "s": "W",
+      "t": "That's when a room that seats three hundred has to be cleared, swept, and checked."
+     },
+     {
+      "s": "W",
+      "t": "Everyone helps with that, whatever your post."
+     },
+     {
+      "s": "W",
+      "t": "Now, please follow me to the lockers, where you'll find your shirts."
+     }
+    ],
+    "k": "리전트 시네마에 오신 것을 환영합니다. 연말 시즌에 함께해 주셔서 감사합니다.\n대부분 매점이나 검표구에서 시작하고, 근무 중간에 자리를 바꿉니다.\n가장 바쁜 때가 영화 시작 전이라고 생각하시지만, 실은 영화가 끝난 뒤 15분입니다.\n그때 300석 상영관을 비우고 쓸고 점검해야 합니다.\n맡은 자리와 상관없이 모두가 돕습니다.\n이제 저를 따라 사물함으로 오세요. 거기 셔츠가 있습니다.",
+    "options": [
+     "Just before a movie begins",
+     "When ticket sales first open",
+     "Halfway through each shift",
+     "Just after a movie finishes"
+    ],
+    "answer": 3,
+    "explain": "영화가 끝난 뒤 15분이라고 했으므로 'Just after a movie finishes'가 정답입니다. 'Just before a movie begins'는 사람들이 흔히 하는 오해라고 했습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will the listeners do next?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Welcome to the Regent Cinema, and thank you for joining us for the holiday season."
+     },
+     {
+      "s": "W",
+      "t": "Most of you will start at the snack counter or the ticket doors, and you'll swap positions halfway through each shift."
+     },
+     {
+      "s": "W",
+      "t": "People think the busiest moment is before a film. It's actually the fifteen minutes after one ends."
+     },
+     {
+      "s": "W",
+      "t": "That's when a room that seats three hundred has to be cleared, swept, and checked."
+     },
+     {
+      "s": "W",
+      "t": "Everyone helps with that, whatever your post."
+     },
+     {
+      "s": "W",
+      "t": "Now, please follow me to the lockers, where you'll find your shirts."
+     }
+    ],
+    "k": "리전트 시네마에 오신 것을 환영합니다. 연말 시즌에 함께해 주셔서 감사합니다.\n대부분 매점이나 검표구에서 시작하고, 근무 중간에 자리를 바꿉니다.\n가장 바쁜 때가 영화 시작 전이라고 생각하시지만, 실은 영화가 끝난 뒤 15분입니다.\n그때 300석 상영관을 비우고 쓸고 점검해야 합니다.\n맡은 자리와 상관없이 모두가 돕습니다.\n이제 저를 따라 사물함으로 오세요. 거기 셔츠가 있습니다.",
+    "options": [
+     "Get their uniforms",
+     "Watch a safety video",
+     "Practice selling snacks",
+     "Sign their contracts"
+    ],
+    "answer": 0,
+    "explain": "셔츠가 있는 사물함으로 따라오라고 했으므로 'Get their uniforms'가 정답입니다. 'Practice selling snacks'는 다음 일정이 아닙니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will the guest most likely speak about?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Thanks for bringing your sandwiches to this month's lunch talk."
+     },
+     {
+      "s": "M",
+      "t": "Our guest, Signe Amundsen, spent eighteen years as an air traffic controller."
+     },
+     {
+      "s": "M",
+      "t": "Now, none of us is going to land a plane this afternoon."
+     },
+     {
+      "s": "M",
+      "t": "But Signe's old job depended on saying things once and being understood, and after last month's mix-up with the two delivery dates, I think we can use that."
+     },
+     {
+      "s": "M",
+      "t": "Signe will talk for half an hour, and then we'll practice in pairs."
+     },
+     {
+      "s": "M",
+      "t": "So finish chewing, and please give our guest a warm welcome."
+     }
+    ],
+    "k": "이번 달 점심 강연에 샌드위치를 들고 와 주셔서 감사합니다.\n초청 강사 시그네 아문센은 18년간 항공 교통 관제사로 일했습니다.\n물론 오늘 오후에 우리 중 누가 비행기를 착륙시킬 일은 없습니다.\n하지만 시그네의 예전 일은 한 번 말해서 알아듣게 하는 데 달려 있었고, 지난달 배송 날짜 두 개가 뒤섞인 일을 생각하면 우리에게도 도움이 될 것 같습니다.\n시그네가 30분 강연한 뒤 둘씩 짝지어 연습하겠습니다.\n그러니 마저 씹으시고, 따뜻하게 맞아 주세요.",
+    "options": [
+     "Managing air travel costs",
+     "Planning delivery routes",
+     "Eating well at work",
+     "Communicating clearly"
+    ],
+    "answer": 3,
+    "explain": "한 번 말해서 알아듣게 하는 일이 우리에게 도움이 된다고 했으므로 'Communicating clearly'가 정답입니다. 'Planning delivery routes'는 배송 날짜 혼동에서 지어낸 오답입니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy does the speaker mention last month's mix-up?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Thanks for bringing your sandwiches to this month's lunch talk."
+     },
+     {
+      "s": "M",
+      "t": "Our guest, Signe Amundsen, spent eighteen years as an air traffic controller."
+     },
+     {
+      "s": "M",
+      "t": "Now, none of us is going to land a plane this afternoon."
+     },
+     {
+      "s": "M",
+      "t": "But Signe's old job depended on saying things once and being understood, and after last month's mix-up with the two delivery dates, I think we can use that."
+     },
+     {
+      "s": "M",
+      "t": "Signe will talk for half an hour, and then we'll practice in pairs."
+     },
+     {
+      "s": "M",
+      "t": "So finish chewing, and please give our guest a warm welcome."
+     }
+    ],
+    "k": "이번 달 점심 강연에 샌드위치를 들고 와 주셔서 감사합니다.\n초청 강사 시그네 아문센은 18년간 항공 교통 관제사로 일했습니다.\n물론 오늘 오후에 우리 중 누가 비행기를 착륙시킬 일은 없습니다.\n하지만 시그네의 예전 일은 한 번 말해서 알아듣게 하는 데 달려 있었고, 지난달 배송 날짜 두 개가 뒤섞인 일을 생각하면 우리에게도 도움이 될 것 같습니다.\n시그네가 30분 강연한 뒤 둘씩 짝지어 연습하겠습니다.\n그러니 마저 씹으시고, 따뜻하게 맞아 주세요.",
+    "options": [
+     "To apologize for disappointing a customer",
+     "To introduce a new delivery firm",
+     "To blame a schedule on the guest",
+     "To explain why the topic is relevant"
+    ],
+    "answer": 3,
+    "explain": "지난달 혼동이 있었으니 도움이 되겠다고 했으므로 'To explain why the topic is relevant'가 정답입니다. 'To apologize for disappointing a customer'는 고객에게 하는 말이 아닙니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will the listeners do after the talk?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Thanks for bringing your sandwiches to this month's lunch talk."
+     },
+     {
+      "s": "M",
+      "t": "Our guest, Signe Amundsen, spent eighteen years as an air traffic controller."
+     },
+     {
+      "s": "M",
+      "t": "Now, none of us is going to land a plane this afternoon."
+     },
+     {
+      "s": "M",
+      "t": "But Signe's old job depended on saying things once and being understood, and after last month's mix-up with the two delivery dates, I think we can use that."
+     },
+     {
+      "s": "M",
+      "t": "Signe will talk for half an hour, and then we'll practice in pairs."
+     },
+     {
+      "s": "M",
+      "t": "So finish chewing, and please give our guest a warm welcome."
+     }
+    ],
+    "k": "이번 달 점심 강연에 샌드위치를 들고 와 주셔서 감사합니다.\n초청 강사 시그네 아문센은 18년간 항공 교통 관제사로 일했습니다.\n물론 오늘 오후에 우리 중 누가 비행기를 착륙시킬 일은 없습니다.\n하지만 시그네의 예전 일은 한 번 말해서 알아듣게 하는 데 달려 있었고, 지난달 배송 날짜 두 개가 뒤섞인 일을 생각하면 우리에게도 도움이 될 것 같습니다.\n시그네가 30분 강연한 뒤 둘씩 짝지어 연습하겠습니다.\n그러니 마저 씹으시고, 따뜻하게 맞아 주세요.",
+    "options": [
+     "Tour a control tower",
+     "Work in pairs",
+     "Fill out a feedback form",
+     "Have lunch together"
+    ],
+    "answer": 1,
+    "explain": "강연 뒤 둘씩 연습하겠다고 했으므로 'Work in pairs'가 정답입니다. 'Have lunch together'는 지금 점심을 먹으며 듣는 중입니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy has the program been changed?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Good evening, and welcome to Belmonte Hall."
+     },
+     {
+      "s": "W",
+      "t": "We have a change to tonight's program. Our violin soloist is unwell and unable to perform."
+     },
+     {
+      "s": "W",
+      "t": "We're very grateful to Mirko Vidal, a cellist with our own orchestra, who has agreed to step in."
+     },
+     {
+      "s": "W",
+      "t": "Because of this, the violin concerto will be replaced by a cello concerto, played after the intermission rather than before it."
+     },
+     {
+      "s": "W",
+      "t": "If you came especially for the violin, the box office will exchange your ticket for another date."
+     },
+     {
+      "s": "W",
+      "t": "Please see them before the music begins."
+     }
+    ],
+    "k": "안녕하세요, 벨몬테 홀에 오신 것을 환영합니다.\n오늘 밤 프로그램에 변경이 있습니다. 바이올린 독주자가 몸이 좋지 않아 연주할 수 없습니다.\n저희 관현악단의 첼로 연주자 미르코 비달이 대신 서기로 해 주어 매우 감사드립니다.\n이에 따라 바이올린 협주곡은 첼로 협주곡으로 바뀌며, 휴식 시간 전이 아니라 후에 연주됩니다.\n특별히 바이올린 때문에 오신 분은 매표소에서 다른 날짜 표로 바꿔 드립니다.\n음악이 시작되기 전에 매표소로 가 주세요.",
+    "options": [
+     "An instrument was damaged.",
+     "The orchestra arrived late.",
+     "A performer is sick.",
+     "A piece was not rehearsed."
+    ],
+    "answer": 2,
+    "explain": "바이올린 독주자가 몸이 좋지 않다고 했으므로 'A performer is sick.'이 정답입니다. 'An instrument was damaged.'는 악기 파손 언급이 없습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker say about the cello concerto?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Good evening, and welcome to Belmonte Hall."
+     },
+     {
+      "s": "W",
+      "t": "We have a change to tonight's program. Our violin soloist is unwell and unable to perform."
+     },
+     {
+      "s": "W",
+      "t": "We're very grateful to Mirko Vidal, a cellist with our own orchestra, who has agreed to step in."
+     },
+     {
+      "s": "W",
+      "t": "Because of this, the violin concerto will be replaced by a cello concerto, played after the intermission rather than before it."
+     },
+     {
+      "s": "W",
+      "t": "If you came especially for the violin, the box office will exchange your ticket for another date."
+     },
+     {
+      "s": "W",
+      "t": "Please see them before the music begins."
+     }
+    ],
+    "k": "안녕하세요, 벨몬테 홀에 오신 것을 환영합니다.\n오늘 밤 프로그램에 변경이 있습니다. 바이올린 독주자가 몸이 좋지 않아 연주할 수 없습니다.\n저희 관현악단의 첼로 연주자 미르코 비달이 대신 서기로 해 주어 매우 감사드립니다.\n이에 따라 바이올린 협주곡은 첼로 협주곡으로 바뀌며, 휴식 시간 전이 아니라 후에 연주됩니다.\n특별히 바이올린 때문에 오신 분은 매표소에서 다른 날짜 표로 바꿔 드립니다.\n음악이 시작되기 전에 매표소로 가 주세요.",
+    "options": [
+     "It was written by an orchestra member.",
+     "It is shorter than the violin piece.",
+     "It will be played in the second half.",
+     "It will open the evening's concert."
+    ],
+    "answer": 2,
+    "explain": "휴식 시간 뒤에 연주된다고 했으므로 'It will be played in the second half.'가 정답입니다. 'It will open the evening's concert.'는 앞이 아니라 뒤입니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat can some listeners do at the box office?",
+    "script": [
+     {
+      "s": "W",
+      "t": "Good evening, and welcome to Belmonte Hall."
+     },
+     {
+      "s": "W",
+      "t": "We have a change to tonight's program. Our violin soloist is unwell and unable to perform."
+     },
+     {
+      "s": "W",
+      "t": "We're very grateful to Mirko Vidal, a cellist with our own orchestra, who has agreed to step in."
+     },
+     {
+      "s": "W",
+      "t": "Because of this, the violin concerto will be replaced by a cello concerto, played after the intermission rather than before it."
+     },
+     {
+      "s": "W",
+      "t": "If you came especially for the violin, the box office will exchange your ticket for another date."
+     },
+     {
+      "s": "W",
+      "t": "Please see them before the music begins."
+     }
+    ],
+    "k": "안녕하세요, 벨몬테 홀에 오신 것을 환영합니다.\n오늘 밤 프로그램에 변경이 있습니다. 바이올린 독주자가 몸이 좋지 않아 연주할 수 없습니다.\n저희 관현악단의 첼로 연주자 미르코 비달이 대신 서기로 해 주어 매우 감사드립니다.\n이에 따라 바이올린 협주곡은 첼로 협주곡으로 바뀌며, 휴식 시간 전이 아니라 후에 연주됩니다.\n특별히 바이올린 때문에 오신 분은 매표소에서 다른 날짜 표로 바꿔 드립니다.\n음악이 시작되기 전에 매표소로 가 주세요.",
+    "options": [
+     "Switch to a different performance",
+     "Receive a free copy of the evening's program",
+     "Collect a signed recording",
+     "Move to a better seat"
+    ],
+    "answer": 0,
+    "explain": "다른 날짜 표로 바꿔 준다고 했으므로 'Switch to a different performance'가 정답입니다. 'Move to a better seat'는 좌석 이야기가 없습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\n[조식 개선 요청] Request — Number of cards\nLonger hours — 47\nHotter food — 33\nShorter lines — 26\nMore fruit — 12\nLook at the graphic. What does the speaker want to work on this week?",
+    "script": [
+     {
+      "s": "W",
+      "t": "I've put this month's breakfast comment cards into a chart."
+     },
+     {
+      "s": "W",
+      "t": "It shows what guests asked us to improve, and how often."
+     },
+     {
+      "s": "W",
+      "t": "Longer hours came first again, but head office sets those, so I've sent them the figures."
+     },
+     {
+      "s": "W",
+      "t": "Hotter food is second, and new warming trays are already on order."
+     },
+     {
+      "s": "W",
+      "t": "That leaves the next one down, which we can fix ourselves, starting this week."
+     },
+     {
+      "s": "W",
+      "t": "Chef Quintero thinks a second station by the window would help, and I'd like the servers to try it on Saturday, our busiest morning."
+     }
+    ],
+    "k": "이번 달 조식 의견 카드를 도표로 정리했습니다.\n손님들이 개선해 달라고 한 것과 그 횟수를 보여 줍니다.\n운영 시간 연장이 또 1위였지만 본사가 정하는 것이라 수치를 보내 두었습니다.\n더 따뜻한 음식이 2위인데, 새 보온 트레이를 이미 주문했습니다.\n남은 것은 그다음 항목으로, 이번 주부터 우리가 직접 고칠 수 있습니다.\n퀸테로 셰프는 창가에 배식대를 하나 더 두면 도움이 된다고 보는데, 가장 바쁜 토요일 아침에 서빙 직원들이 시험해 보면 좋겠습니다.",
+    "options": [
+     "Longer hours",
+     "Shorter lines",
+     "Hotter food",
+     "More fruit"
+    ],
+    "answer": 1,
+    "explain": "2위인 따뜻한 음식 다음 항목을 직접 고치겠다고 했으므로 3위인 'Shorter lines'가 정답입니다. 'Hotter food'는 보온 트레이를 이미 주문해 둔 2위 항목입니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat has the speaker sent to head office?",
+    "script": [
+     {
+      "s": "W",
+      "t": "I've put this month's breakfast comment cards into a chart."
+     },
+     {
+      "s": "W",
+      "t": "It shows what guests asked us to improve, and how often."
+     },
+     {
+      "s": "W",
+      "t": "Longer hours came first again, but head office sets those, so I've sent them the figures."
+     },
+     {
+      "s": "W",
+      "t": "Hotter food is second, and new warming trays are already on order."
+     },
+     {
+      "s": "W",
+      "t": "That leaves the next one down, which we can fix ourselves, starting this week."
+     },
+     {
+      "s": "W",
+      "t": "Chef Quintero thinks a second station by the window would help, and I'd like the servers to try it on Saturday, our busiest morning."
+     }
+    ],
+    "k": "이번 달 조식 의견 카드를 도표로 정리했습니다.\n손님들이 개선해 달라고 한 것과 그 횟수를 보여 줍니다.\n운영 시간 연장이 또 1위였지만 본사가 정하는 것이라 수치를 보내 두었습니다.\n더 따뜻한 음식이 2위인데, 새 보온 트레이를 이미 주문했습니다.\n남은 것은 그다음 항목으로, 이번 주부터 우리가 직접 고칠 수 있습니다.\n퀸테로 셰프는 창가에 배식대를 하나 더 두면 도움이 된다고 보는데, 가장 바쁜 토요일 아침에 서빙 직원들이 시험해 보면 좋겠습니다.",
+    "options": [
+     "Some warming trays",
+     "Some figures",
+     "A new menu",
+     "A staff schedule"
+    ],
+    "answer": 1,
+    "explain": "'I've sent them the figures'라고 했으므로 'Some figures'가 정답입니다. 'Some warming trays'는 주문한 물건이지 본사에 보낸 것이 아닙니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy does the speaker choose Saturday for a trial?",
+    "script": [
+     {
+      "s": "W",
+      "t": "I've put this month's breakfast comment cards into a chart."
+     },
+     {
+      "s": "W",
+      "t": "It shows what guests asked us to improve, and how often."
+     },
+     {
+      "s": "W",
+      "t": "Longer hours came first again, but head office sets those, so I've sent them the figures."
+     },
+     {
+      "s": "W",
+      "t": "Hotter food is second, and new warming trays are already on order."
+     },
+     {
+      "s": "W",
+      "t": "That leaves the next one down, which we can fix ourselves, starting this week."
+     },
+     {
+      "s": "W",
+      "t": "Chef Quintero thinks a second station by the window would help, and I'd like the servers to try it on Saturday, our busiest morning."
+     }
+    ],
+    "k": "이번 달 조식 의견 카드를 도표로 정리했습니다.\n손님들이 개선해 달라고 한 것과 그 횟수를 보여 줍니다.\n운영 시간 연장이 또 1위였지만 본사가 정하는 것이라 수치를 보내 두었습니다.\n더 따뜻한 음식이 2위인데, 새 보온 트레이를 이미 주문했습니다.\n남은 것은 그다음 항목으로, 이번 주부터 우리가 직접 고칠 수 있습니다.\n퀸테로 셰프는 창가에 배식대를 하나 더 두면 도움이 된다고 보는데, 가장 바쁜 토요일 아침에 서빙 직원들이 시험해 보면 좋겠습니다.",
+    "options": [
+     "It is the busiest morning.",
+     "The chef is off on other days.",
+     "The new trays will arrive then.",
+     "Head office staff will visit."
+    ],
+    "answer": 0,
+    "explain": "'our busiest morning'이라고 했으므로 'It is the busiest morning.'이 정답입니다. 'The new trays will arrive then.'은 도착일 언급이 없습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\n[건강의 날 일정] Time — Activity\n9:30 — Health check\n11:00 — Stretching class\n1:00 — Sleep talk\n2:30 — Cooking demonstration\nLook at the graphic. What time will the stretching class now begin?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Morning, all. A quick note about next Wednesday's staff wellness day."
+     },
+     {
+      "s": "M",
+      "t": "The schedule went out on Monday, but the woman leading the stretching class has a conflict."
+     },
+     {
+      "s": "M",
+      "t": "She's asked to trade times with the cooking demonstration, and the chef has kindly agreed."
+     },
+     {
+      "s": "M",
+      "t": "Everything else stays where it is."
+     },
+     {
+      "s": "M",
+      "t": "If you've signed up for stretching, please wear comfortable clothes, and bring a towel if you like."
+     },
+     {
+      "s": "M",
+      "t": "One more thing: the health check has only a few openings left, so book yours by Friday on the staff website."
+     }
+    ],
+    "k": "여러분, 안녕하세요. 다음 주 수요일 직원 건강의 날에 관해 짧게 알려 드립니다.\n일정표는 월요일에 나갔는데, 스트레칭 수업 강사에게 겹치는 일정이 생겼습니다.\n요리 시연과 시간을 바꿔 달라고 요청했고, 셰프가 흔쾌히 동의해 주었습니다.\n나머지는 그대로입니다.\n스트레칭을 신청하신 분은 편한 옷을 입고, 원하시면 수건을 가져오세요.\n한 가지 더, 건강 검진은 자리가 몇 개 안 남았으니 금요일까지 직원 웹사이트에서 예약하세요.",
+    "options": [
+     "9:30",
+     "2:30",
+     "11:00",
+     "1:00"
+    ],
+    "answer": 1,
+    "explain": "요리 시연과 시간을 바꾸므로 스트레칭은 원래 요리 시연 시간인 '2:30'에 시작합니다. '11:00'은 바뀌기 전 시간입니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are stretching class participants advised to wear?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Morning, all. A quick note about next Wednesday's staff wellness day."
+     },
+     {
+      "s": "M",
+      "t": "The schedule went out on Monday, but the woman leading the stretching class has a conflict."
+     },
+     {
+      "s": "M",
+      "t": "She's asked to trade times with the cooking demonstration, and the chef has kindly agreed."
+     },
+     {
+      "s": "M",
+      "t": "Everything else stays where it is."
+     },
+     {
+      "s": "M",
+      "t": "If you've signed up for stretching, please wear comfortable clothes, and bring a towel if you like."
+     },
+     {
+      "s": "M",
+      "t": "One more thing: the health check has only a few openings left, so book yours by Friday on the staff website."
+     }
+    ],
+    "k": "여러분, 안녕하세요. 다음 주 수요일 직원 건강의 날에 관해 짧게 알려 드립니다.\n일정표는 월요일에 나갔는데, 스트레칭 수업 강사에게 겹치는 일정이 생겼습니다.\n요리 시연과 시간을 바꿔 달라고 요청했고, 셰프가 흔쾌히 동의해 주었습니다.\n나머지는 그대로입니다.\n스트레칭을 신청하신 분은 편한 옷을 입고, 원하시면 수건을 가져오세요.\n한 가지 더, 건강 검진은 자리가 몇 개 안 남았으니 금요일까지 직원 웹사이트에서 예약하세요.",
+    "options": [
+     "Running shoes",
+     "A name badge",
+     "A company shirt",
+     "Comfortable clothing"
+    ],
+    "answer": 3,
+    "explain": "'please wear comfortable clothes'라고 했으므로 'Comfortable clothing'이 정답입니다. 'Running shoes'는 신발 언급이 없습니다."
+   },
+   {
+    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nAccording to the speaker, what should listeners do by Friday?",
+    "script": [
+     {
+      "s": "M",
+      "t": "Morning, all. A quick note about next Wednesday's staff wellness day."
+     },
+     {
+      "s": "M",
+      "t": "The schedule went out on Monday, but the woman leading the stretching class has a conflict."
+     },
+     {
+      "s": "M",
+      "t": "She's asked to trade times with the cooking demonstration, and the chef has kindly agreed."
+     },
+     {
+      "s": "M",
+      "t": "Everything else stays where it is."
+     },
+     {
+      "s": "M",
+      "t": "If you've signed up for stretching, please wear comfortable clothes, and bring a towel if you like."
+     },
+     {
+      "s": "M",
+      "t": "One more thing: the health check has only a few openings left, so book yours by Friday on the staff website."
+     }
+    ],
+    "k": "여러분, 안녕하세요. 다음 주 수요일 직원 건강의 날에 관해 짧게 알려 드립니다.\n일정표는 월요일에 나갔는데, 스트레칭 수업 강사에게 겹치는 일정이 생겼습니다.\n요리 시연과 시간을 바꿔 달라고 요청했고, 셰프가 흔쾌히 동의해 주었습니다.\n나머지는 그대로입니다.\n스트레칭을 신청하신 분은 편한 옷을 입고, 원하시면 수건을 가져오세요.\n한 가지 더, 건강 검진은 자리가 몇 개 안 남았으니 금요일까지 직원 웹사이트에서 예약하세요.",
+    "options": [
+     "Pay for a cooking class",
+     "Return a borrowed towel",
+     "Reserve a health check",
+     "Vote on a new schedule"
+    ],
+    "answer": 2,
+    "explain": "자리가 얼마 없으니 금요일까지 검진을 예약하라고 했으므로 'Reserve a health check'가 정답입니다. 'Vote on a new schedule'은 투표 이야기가 없습니다."
+   }
+  ]
+ }
+}
