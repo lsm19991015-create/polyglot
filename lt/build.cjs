@@ -29,7 +29,7 @@ for(const lang of fs.readdirSync(SRC).filter(d=>fs.statSync(path.join(SRC,d)).is
      if(!(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<=3))err(w,"answer must be 0-3");
      if(!q.explain)err(w,"no explain");
      else if(lang!=="ko"&&!/[가-힣]/.test(q.explain))err(w,"explain must be in Korean");
-     if(lang==="ko")for(const g of ["ja","zh"])if(!q["explain_"+g])err(w,"missing explain_"+g);
+     if(lang==="ko")for(const g of ["ja","zh","ko"])if(!q["explain_"+g])err(w,"missing explain_"+g);
      if(q.passage!=null&&!s.passages?.[q.passage])err(w,"passage "+q.passage+" missing");
      if(s.group==="listen"&&(!Array.isArray(q.script)||!q.script.length||q.script.some(l=>!l.t)))err(w,"listening needs a script");
      const sig=(q.script?q.script.map(l=>l.t).join("|"):"")+"#"+q.q+"#"+q.options.join("|");
