@@ -112,7 +112,7 @@ function memberLevels(m){
 function levelDialog(index){
  const m=adminItems[index],L=globalThis.PolyglotLock,T=globalThis.PolyglotLT;if(!m||!L||!T)return;
  const langs=LANG_SHORT.filter(([c])=>L.on(c));
- openDialog('<div class="modal-top"><h2>'+esc(m.name)+' · <span>레벨</span></h2><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div>'+
+ openDialog('<div class="modal-top"><h2>'+esc(m.name)+' · <span>레벨</span></h2><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div>'+(viewer.role==="owner"?(globalThis.PolyglotGiven?.form(index,m)||''):'')+
   (langs.length?langs.map(([c,n])=>{
    const auto=L.auto(c,m.study),man=Number.isInteger(m.levels?.[c])?m.levels[c]:null,o=man!=null?man:auto,b=L.book(c,o,m.study),cs=b?null:L.course(c,o,m.study);
    const ctl=m.teacher?'<p class="muted">교사는 레벨 잠금이 없습니다.</p>':
@@ -200,7 +200,7 @@ document.addEventListener("visibilitychange",()=>{if(document.visibilityState===
 window.addEventListener("pagehide",flush);
 async function boot(){
  try{PolyglotAccount.start(({viewer:v,saved})=>{viewer=v;saved=saved&&typeof saved==="object"?saved:{};
- state={...structuredClone(EMPTY),...saved,settings:{...EMPTY.settings,name:v.name||EMPTY.settings.name,...saved.settings}};baseline=snapshot();render();checkBadges();setTimeout(()=>globalThis.PolyglotLT?.fillCards(),3000);});
+ state={...structuredClone(EMPTY),...saved,settings:{...EMPTY.settings,name:v.name||EMPTY.settings.name,...saved.settings}};baseline=snapshot();render();checkBadges();setTimeout(async()=>{await globalThis.PolyglotLT?.fillCards();globalThis.PolyglotGiven?.apply();},3000);});
  }catch{document.querySelector("#layout").innerHTML='<main><section class="empty-panel"><h1>학습실을 열지 못했습니다</h1><p>연결을 확인한 뒤 다시 시도해 주세요.</p><a class="btn" href="./">다시 열기</a></section></main>';}
 }
 globalThis.KotobaStudioSync={get:()=>state.studio,write(key,value){if(!viewer)return;if(value===undefined)delete state.studio[key];else state.studio[key]=value;persist();},activity(){if(viewer)activity();}};
