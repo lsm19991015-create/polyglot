@@ -232,9 +232,10 @@ function make(u, next, { lang, level, hangul, collect }) {
   const norm = (l, t) => {
     const c = COM[l];
     t = t.replace(/\s*[→⇒↔≒＝]\s*/g, c).replace(/[■□●○◆※★☆▶▷☎✕×•₁₂₃🎧]/g, ' ').replace(/[〇]{2,}/g, l === 'ko' ? '땡땡 ' : '').replace(/ı/g, 'i').replace(/±/g, l === 'ko' ? '플러스 마이너스 ' : ' plus or minus ').replace(/÷/g, l === 'ko' ? ' 나누기 ' : ' divided by ').replace(/…+/g, l === 'en' || l === 'ko' ? ', ' : '…');
-    if (l === 'ko' || l === 'en') t = t.replace(/？/g, '?').replace(/！/g, '!').replace(/：/g, ': ').replace(/[「」『』“”]/g, ' ').replace(/[‘’](?![a-z])/g, ' ').replace(/’/g, "'").replace(/\s*[·―–]\s*/g, ', ').replace(/\s*−\s*/g, MIN[l])
+    if (l === 'ko' || l === 'en') t = t.replace(/？/g, '?').replace(/！/g, '!').replace(/：/g, ': ').replace(/；/g, ', ').replace(/[「」『』“”]/g, ' ').replace(/[‘’](?![a-z])/g, ' ').replace(/’/g, "'").replace(/\s*[·―–]\s*/g, ', ').replace(/\s*−\s*/g, MIN[l])
       .replace(/[①-⑨]/g, x => ' ' + (x.charCodeAt(0) - 0x245f) + (l === 'ko' ? '번, ' : ', ')).replace(l === 'en' ? /[\u3400-\u9fff]+/g : /[\u3040-\u30ff\u3400-\u9fff]+/g, ' ');
     if (l === 'en') t = t.replace(/(^|\s)-(?=[a-zA-Z])/g, '$1');
+    if (l === 'ja') t = t.replace(/체면/g, 'チェミョン'); // N1 48과: 일본어 지문 속 한국어 낱말
     return t.replace(/\s+([,.?!:;、。，])/g, '$1').replace(/([?!])[.,]/g, '$1').replace(/([,、，:])(?:\s*[,、，:])+/g, '$1').replace(/([.。])\s*[,、，]/g, '$1').replace(/^[\s,、，.:]+/, '').replace(/\s{2,}/g, ' ').trim();
   };
   for (const s of slides) for (const g of s.segs) { if (g.parts) { for (const x of g.parts) x.s = norm(x.l, x.s); g.parts = g.parts.filter(x => /[\p{L}\p{N}]/u.test(x.s)); g.s = g.parts.map(x => x.s).join(' '); } else g.s = norm(g.l, g.s); }
