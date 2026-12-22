@@ -8,10 +8,12 @@
 const BOOKS={
  ja:{exam:"JLPT",levels:["N5","N4","N3","N2","N1"],attr:"ja",trans:"한국어 해석"},
  ko:{exam:"TOPIK",levels:["TOPIK1","TOPIK2","TOPIK3","TOPIK4","TOPIK5","TOPIK6"],attr:"ko",trans:"English"},
- en:{exam:"CEFR",levels:["A1","A2","B1","B2","C1"],attr:"en",trans:"한국어 해석"},
+ en:{exam:"TOEIC",levels:["A1","A2","B1","B2","C1"],attr:"en",trans:"한국어 해석"},
  zh:{exam:"HSK",levels:["HSK1","HSK2","HSK3","HSK4","HSK5","HSK6"],attr:"zh-CN",trans:"한국어 해석"}
 };
-const label=(lang,level)=>lang==="ko"?level.replace("TOPIK","")+"급":lang==="zh"?level.replace("HSK","HSK "):level;
+/* English books are TOEIC books by target score; their internal level codes stay A1–C1 (shared with the CEFR courses and the level lock). */
+const TOEIC={A1:"300",A2:"450",B1:"600",B2:"750",C1:"900"};
+const label=(lang,level)=>lang==="ko"?level.replace("TOPIK","")+"급":lang==="zh"?level.replace("HSK","HSK "):lang==="en"?(TOEIC[level]||level):level;
 /* The level's SVG picture (levelArt in hub.js, drawn in scenes-levels.js). */
 const cover=(lang,l)=>{const a=levelArt(lang,l);return a?'<span class="bk-art" aria-hidden="true">'+a+'</span>':'';};
 const index=()=>globalThis.PolyglotBookIndex||{};
@@ -141,9 +143,11 @@ function exercise(lang,key,x,i,passages,allDone,mode){
  const passage=x.passage!=null&&passages?.[x.passage]?'<p class="bk-ref">'+ic("book",13)+'지문 '+(x.passage+1)+'</p>':"";
  const id=mode?' id="bk-q-'+mode.no+'"':'';
  const verdict=picked==null?'<b>풀지 않은 문제입니다. 정답은 '+(x.answer+1)+'번입니다.</b> ':ok?'<b>정답입니다.</b> ':'<b>정답은 '+(x.answer+1)+'번입니다.</b> <span class="bk-mine">(고른 답 '+(picked+1)+'번)</span> ';
- return '<li class="bk-q'+(done?(ok?" good":" bad"):"")+(graded&&picked==null?" skipped":"")+'"'+id+' data-no-furi>'+passage+'<p class="bk-qtext" lang="'+BOOKS[lang].attr+'"'+NT(lang)+'>'+esc(x.q)+'</p><div class="bk-options"'+NT(lang)+'>'+
+ const listen=Array.isArray(x.script)&&x.script.length?'<div class="bk-listen">'+sayBtn(lang,x.script.map(l=>l.t).join(" "),"듣기")+'<span class="micro">듣기 문제 · 버튼을 눌러 들으세요</span></div>':'';
+ const script=listen&&done?'<div class="bk-script" lang="'+BOOKS[lang].attr+'"'+NT(lang)+'>'+x.script.map(l=>'<p>'+(l.s?'<b>'+esc(l.s)+'</b> ':'')+esc(l.t)+'</p>').join("")+(x.k?'<p class="bk-k" lang="ko">'+esc(x.k)+'</p>':'')+'</div>':'';
+ return '<li class="bk-q'+(done?(ok?" good":" bad"):"")+(graded&&picked==null?" skipped":"")+'"'+id+' data-no-furi>'+passage+listen+'<p class="bk-qtext" lang="'+BOOKS[lang].attr+'"'+NT(lang)+'>'+esc(x.q)+'</p><div class="bk-options"'+NT(lang)+'>'+
   x.options.map((o,j)=>'<button type="button" class="bk-opt'+(done&&j===x.answer?" right":"")+(done&&j===picked&&j!==x.answer?" wrong":"")+(exam&&j===picked?" chosen":"")+'" data-bk-pick="'+i+'" data-bk-opt="'+j+'" data-bk-key="'+attr(key)+'"'+(exam?' aria-pressed="'+(j===picked)+'"':'')+(done?" disabled":"")+'><span class="bk-n">'+(j+1)+'</span><span lang="'+BOOKS[lang].attr+'">'+esc(o)+'</span></button>').join("")+
-  '</div>'+(done?'<p class="bk-explain"'+(allDone?'':NT(lang))+'>'+verdict+'<span'+EX(lang)+'>'+esc(x.explain)+'</span></p>':'')+'</li>';
+  '</div>'+script+(done?'<p class="bk-explain"'+(allDone?'':NT(lang))+'>'+verdict+'<span'+EX(lang)+'>'+esc(x.explain)+'</span></p>':'')+'</li>';
 }
 function quiz(lang,key,list,title,passages,boxes,mode){
  const a=answers.get(key)||{},count=Object.keys(a).length,score=list.filter((x,i)=>a[i]===x.answer).length,rec=store()[key];
@@ -320,7 +324,7 @@ const CIRCLED="①②③④⑤";
 function printQs(lang,list,opts,start,passages){
  return '<ol class="pr-qs" start="'+start+'">'+list.map(x=>{
   const [first,...rest]=String(x.q).split("\n");
-  return '<li class="pr-q">'+(x.passage!=null&&passages?.[x.passage]?'<span class="pr-ref">지문 '+(x.passage+1)+'</span> ':'')+'<span'+EX(lang)+'>'+esc(first)+'</span>'+(rest.length?'<div class="pr-prompt" lang="'+BOOKS[lang].attr+'">'+rest.map(esc).join("<br>")+'</div>':'')+
+  return '<li class="pr-q">'+(x.passage!=null&&passages?.[x.passage]?'<span class="pr-ref">지문 '+(x.passage+1)+'</span> ':'')+(Array.isArray(x.script)&&x.script.length?'<div class="pr-prompt" lang="'+BOOKS[lang].attr+'"><b>[듣기 대본]</b> '+x.script.map(l=>(l.s?esc(l.s)+': ':'')+esc(l.t)).join(" / ")+'</div>':'')+'<span'+EX(lang)+'>'+esc(first)+'</span>'+(rest.length?'<div class="pr-prompt" lang="'+BOOKS[lang].attr+'">'+rest.map(esc).join("<br>")+'</div>':'')+
    '<ol class="pr-opts">'+x.options.map((o,j)=>'<li class="'+(opts.kind==="teacher"&&j===x.answer?"right":"")+'"><span class="pr-n">'+CIRCLED[j]+'</span><span lang="'+BOOKS[lang].attr+'">'+esc(o)+'</span></li>').join("")+'</ol>'+
    (opts.kind==="teacher"?'<p class="pr-ans"><b>정답 '+CIRCLED[x.answer]+'</b> <span'+EX(lang)+'>'+esc(x.explain||"")+'</span></p>':'')+'</li>';}).join("")+'</ol>';
 }

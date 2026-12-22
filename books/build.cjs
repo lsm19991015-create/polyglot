@@ -27,6 +27,7 @@ function checkExercises(list,file,lang,min,max){
   }
   if(!Number.isInteger(x.answer)||x.answer<0||x.answer>3)errs.push(at+": answer must be 0–3");
   if(typeof x.explain!=="string"||x.explain.trim().length<6)errs.push(at+": explain too short");
+  if(x.script!=null&&(!Array.isArray(x.script)||!x.script.length||x.script.some(l=>typeof l.t!=="string"||!l.t.trim())))errs.push(at+": script must be a list of {s?, t}");
  });
  return errs;
 }

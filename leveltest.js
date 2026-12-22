@@ -16,6 +16,13 @@ const TESTS={
  zh:[["HSK1","HSK 1급",{minutes:40,pass:120,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0}]}],
      ["HSK2","HSK 2급",{minutes:55,pass:120,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0}]}],
      ["HSK3","HSK 3급",{minutes:90,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}]],
+/* TOEIC (English): one test per target score; LC and RC 100 points each, 120 of 200 (60%) to reach the level.
+   The ids are the CEFR codes the English books and the level lock use (A1 = TOEIC 300 … C1 = TOEIC 900). */
+ en:[["A1","TOEIC 300",{minutes:45,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
+     ["A2","TOEIC 450",{minutes:50,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
+     ["B1","TOEIC 600",{minutes:60,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
+     ["B2","TOEIC 750",{minutes:70,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
+     ["C1","TOEIC 900",{minutes:75,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}]],
  ko:[["I","TOPIK I",{minutes:100,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[1,80],[2,140]]}],
      ["II","TOPIK II",{minutes:130,scale:1.5,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[3,120],[4,150],[5,190],[6,230]]}]]
 };
@@ -198,7 +205,7 @@ document.addEventListener("click",e=>{
   const c=document.querySelector(".lt-done");if(c)c.textContent=Object.keys(run.a).length;return;}
  const s=e.target.closest("[data-lt-say]");
  if(s){const [lang,id,n]=(location.hash.slice(4)).split("/"),num=Number(String(n).replace("r","")),ex=data(lang,id)?.[num-1];const [si,qi]=s.dataset.ltSay.split("-").map(Number);
-  const x=ex?.sections[si]?.exercises[qi];if(x?.script)say(lang,[x.q,...x.script.map(l=>l.t),x.q]);return;}
+  const x=ex?.sections[si]?.exercises[qi];if(x?.script){const q=/[가-힣]/.test(x.q)&&lang!=="ko"?[]:[x.q];say(lang,[...q,...x.script.map(l=>l.t),...q]);}return;}
  const sub=e.target.closest("[data-lt-submit]");
  if(sub){const key=sub.dataset.ltSubmit,[lang,id,n]=key.split("/"),ex=data(lang,id)?.[Number(n)-1],run=runs()[key];if(!ex||!run)return;
   const total=ex.sections.reduce((a,s)=>a+s.exercises.length,0),rest=total-Object.keys(run.a).length;

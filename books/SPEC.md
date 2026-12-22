@@ -120,3 +120,33 @@ Reading questions may refer to a passage with `"passage": 0` (index into `passag
 - Names and settings: varied (company, school, travel, family, city life), people of many
   backgrounds; no stereotypes; nothing political, religious or adult.
 - Keep each unit self-contained: its exercises test its own grammar and vocabulary.
+
+## English books = TOEIC books (books/en/A1 … C1)
+
+The English textbooks prepare for the TOEIC Listening & Reading test. The folders keep the CEFR codes
+because the level lock, the CEFR courses and the scene lessons use them; the site shows each book by its
+target score: A1 → TOEIC 300, A2 → 450, B1 → 600, B2 → 750, C1 → 900.
+
+- Settings: workplace and everyday business life (offices, meetings, hiring, travel for work, shopping,
+  restaurants, banks, deliveries, events, manufacturing, real estate, health care…), as on the real test.
+  Everything original; company and person names invented; varied, international names.
+- Studied text (`t`, `text`, dialogue, options) is English; `k`, explanations, titles and question wording
+  are Korean (title: Korean, `title_en`: English). `p` and vocab `r` are "".
+- Grammar progression by book: 300 basic sentence patterns, tenses, parts of speech; 450 the core grammar of
+  Part 5; 600 all Part 5/6 grammar (relative clauses, participles, conjunctions vs prepositions…);
+  750 advanced grammar and collocations; 900 the hardest Part 5/6 points, paraphrase and inference.
+- Exercises use TOEIC part types. Put the part in the Korean instruction line, e.g.
+  "Part 5 · 빈칸에 알맞은 말을 고르세요." Types:
+  - Part 1 (`listening-script`): `q` = Korean description of the photo ("사진: 두 사람이 …"),
+    `script` = four spoken statements [{"t":"(A) …"},…], options "(A)" "(B)" "(C)" "(D)".
+  - Part 2 (`listening-script`): `script` = the spoken question or statement; options = four written
+    responses (only one natural reply).
+  - Part 3/4 (`listening-script`): `script` = a conversation [{"s":"Man","t":"…"},{"s":"Woman","t":"…"}] or a
+    talk [{"s":"Speaker","t":"…"}]; `q` = the written question; `k` = Korean translation of the script.
+  - Part 5 (`grammar` / `vocab`): one sentence with a blank `-------`.
+  - Part 6: a short text with numbered blanks as a passage, questions refer to it.
+  - Part 7 (`reading`): questions about `reading` or a passage (emails, notices, ads, articles, chats).
+- Study units: 10 exercises = at least 2 listening (Part 1–4, often built on the unit's dialogue theme),
+  at least 4 Part 5/6, at least 2 Part 7 on the unit's reading.
+- Reviews: 20–25 items mixing all parts. Mock tests: "Listening" (Part 1–4, about 40%) and "Reading"
+  (Part 5–7) sections, 40–45 questions, minutes 60 (300/450) or 75 (600–900).

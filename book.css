@@ -331,3 +331,8 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#fff)}
 .bk-summary .bk-sum-secs div{white-space:nowrap}
 .bk-summary .bk-sum-secs div span{color:#5d655f}
 .lt-sec .bk-q[id]{scroll-margin-top:80px}
+/* TOEIC listening questions: play button above the question, script after answering. */
+.bk-listen{display:flex;align-items:center;gap:8px;margin:0 0 6px}
+.bk-listen .micro{color:var(--muted)}
+.bk-script{margin:8px 0 2px;padding:8px 12px;border-left:3px solid var(--line,#e4e2d8);background:#fbfaf5;border-radius:6px;font-size:14px;display:grid;gap:3px}
+.bk-script b{font-weight:600;margin-right:4px}

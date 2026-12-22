@@ -8,8 +8,8 @@ const LMETA={
   sub:"JLPT N5부터 N1까지의 커리큘럼, 일상 회화와 실무 일본어, 장면 레슨을 한곳에서 학습하세요."},
  ko:{name:"한국어",eng:"KOREAN",glyph:"한",attr:"ko",color:"#3d6f8e",tint:"#dfeaf1",tag:"TOPIK 1–6급 · 여행 · 직무",
   sub:"외국인 학습자를 위한 한국어. TOPIK 1~6급 레슨과 여행·일상·비즈니스·직무 장면을 쉬운 설명과 영어 번역으로 익혀요."},
- en:{name:"영어",eng:"ENGLISH",glyph:"En",attr:"en",color:"#4f7a63",tint:"#e1ebdf",tag:"CEFR A1–C1 · 회화 · 비즈니스",
-  sub:"CEFR 단계별 코스로 문법과 표현을 익히고, 여행·일상·비즈니스·직무 장면 레슨으로 실전 영어를 연습하세요."},
+ en:{name:"영어",eng:"ENGLISH",glyph:"En",attr:"en",color:"#4f7a63",tint:"#e1ebdf",tag:"TOEIC 교재 · CEFR 코스 · 회화 · 비즈니스",
+  sub:"토익 목표 점수별 교재와 CEFR 단계별 코스로 문법과 표현을 익히고, 여행·일상·비즈니스·직무 장면 레슨으로 실전 영어를 연습하세요."},
  zh:{name:"중국어",eng:"CHINESE",glyph:"中",attr:"zh-CN",color:"#9a5a62",tint:"#f1e1e3",tag:"HSK 1–6급 · 회화 · 비즈니스",
   sub:"HSK 급수별 코스로 발음과 문형을 익히고, 병음과 함께 여행·일상·비즈니스·직무 장면 레슨을 학습하세요."}
 };
@@ -17,7 +17,7 @@ const LMETA={
 const LANG_MENU={
  ja:[["ja","home","일본어 홈"],["book/ja","textbook","JLPT 교재"],["courses","map","JLPT 커리큘럼"],["script/ja","letters","히라가나·가타카나"],["daily","chat","일상 회화","p"],["business","brief","실무 일본어"],["studio/courses","layers","장면 레슨"],["studio/dialogues","headphones","대화 재생"],["studio/reading","book","긴 지문"],["studio/words","list","단어장"]],
  ko:[["ko","home","한국어 홈"],["book/ko","textbook","TOPIK 교재"],["studio/ko/courses/topik","map","TOPIK 코스"],["script/ko","letters","한글 기초"],["ko/daily","chat","일상 회화","p"],["ko/business","brief","실무 한국어"],["studio/ko/courses","layers","장면 레슨"],["studio/ko/dialogues","headphones","대화 재생"],["studio/ko/reading","book","긴 지문"],["studio/ko/words","list","단어장"]],
- en:[["en","home","영어 홈"],["book/en","textbook","CEFR 교재"],["en/courses","map","CEFR 코스"],["script/en","letters","알파벳·파닉스"],["en/daily","chat","일상 회화","p"],["en/business","brief","비즈니스 영어"],["studio/en/courses","layers","장면 레슨"],["studio/en/dialogues","headphones","대화 재생"],["studio/en/reading","book","긴 지문"],["studio/en/words","list","단어장"]],
+ en:[["en","home","영어 홈"],["book/en","textbook","토익 교재"],["en/courses","map","CEFR 코스"],["script/en","letters","알파벳·파닉스"],["en/daily","chat","일상 회화","p"],["en/business","brief","비즈니스 영어"],["studio/en/courses","layers","장면 레슨"],["studio/en/dialogues","headphones","대화 재생"],["studio/en/reading","book","긴 지문"],["studio/en/words","list","단어장"]],
  zh:[["zh","home","중국어 홈"],["book/zh","textbook","HSK 교재"],["zh/courses","map","HSK 코스"],["script/zh","letters","병음·성조·필획"],["zh/daily","chat","일상 회화","p"],["zh/business","brief","비즈니스 중국어"],["studio/zh/courses","layers","장면 레슨"],["studio/zh/dialogues","headphones","대화 재생"],["studio/zh/reading","book","긴 지문"],["studio/zh/words","list","단어장"]]
 };
 /* Which language a route belongs to; null for shared pages (home, review, records, admin). */

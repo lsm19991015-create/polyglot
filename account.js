@@ -31,7 +31,7 @@ const msg=e=>ERR[e?.code]||"문제가 생겼습니다. 다시 시도해 주세�
 
 /* ---------- screens before the app opens ---------- */
 const MARK='<img src="assets/mark.svg" alt="">';
-const LANGS=[["あ","일본어","JLPT N5~N1 · 회화 · 실무","#bc5139"],["한","한국어","TOPIK 1~6급 · 여행 · 직무","#3a6d8c"],["En","영어","CEFR A1~C1 · 회화 · 비즈니스","#4d7a5e"],["中","중국어","HSK 1~6급 · 회화 · 비즈니스","#9a4f5c"]];
+const LANGS=[["あ","일본어","JLPT N5~N1 · 회화 · 실무","#bc5139"],["한","한국어","TOPIK 1~6급 · 여행 · 직무","#3a6d8c"],["En","영어","TOEIC · CEFR A1~C1 · 회화 · 비즈니스","#4d7a5e"],["中","중국어","HSK 1~6급 · 회화 · 비즈니스","#9a4f5c"]];
 function shell(panel){
  return '<div class="acc-shell"><header class="acc-nav"><a class="brand" href="./">'+MARK+'<span><strong>폴리글롯</strong><small>POLYGLOT</small></span></a>'+(globalThis.PolyglotI18n?PolyglotI18n.picker("acc-ui-lang"):"")+'</header>'+
  '<main id="main" class="acc-main"><section class="acc-hero"><span class="acc-label">폴리글롯 외국어 학습실</span><h1>첫 글자부터<br>실무 외국어까지</h1>'+
