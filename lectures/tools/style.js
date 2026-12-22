@@ -178,4 +178,6 @@ main:has(.tight) .dl .dt{font-size:34px}main:has(.tight) .dl .dm{font-size:28px}
 .sum .sx{color:#4a4540;font-size:.86em}
 .auto .title h1{line-height:1.15}
 `;
-module.exports = { LANGS, UIS, css };
+// 자막 속 병음은 Pretendard 로: 중국어 글꼴에는 ā·ō 같은 1성 글자가 없어 부호가 옆으로 밀려 보임
+const pinyin = h => h.replace(/[a-zü'’ -]*[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ][a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü'’ -]*/gi, x => `<span class="pn">${x}</span>`);
+module.exports = { LANGS, UIS, css, pinyin };

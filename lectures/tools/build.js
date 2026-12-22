@@ -25,7 +25,7 @@ const ONLY_FRAMES = process.argv.includes('--frames');
 const css = STYLE.css(LANG);
 
 function page(slide, si, seg) {
-  const cap = seg.c || seg.s;
+  const cap = meta.lang === 'zh' ? STYLE.pinyin(seg.c || seg.s) : seg.c || seg.s;
   return `<!doctype html><html lang="${meta.ui || 'ko'}"><head><meta charset="utf-8">
 <link rel="stylesheet" href="assets/fonts/pretendard/pretendardvariable-dynamic-subset.css">
 <link rel="stylesheet" href="assets/fonts/noto-sans-sc/noto-sans-sc.css">
