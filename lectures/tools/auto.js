@@ -9,8 +9,9 @@ const esc = L.esc;
 const ROOT = path.join(__dirname, '..', '..');
 const LV = {
   zh: l => ['중국어', l.replace('HSK', 'HSK ') + '급'], ja: l => ['일본어', 'JLPT ' + l], ko: l => ['Korean', 'TOPIK ' + l.slice(5)],
+  en: l => ['영어', 'TOEIC ' + ({ A1: 300, A2: 450, B1: 600, B2: 750, C1: 900 })[l] + '점'],
 };
-const EASY = new Set(['HSK1', 'HSK2', 'N5', 'N4', 'TOPIK1', 'TOPIK2']);
+const EASY = new Set(['HSK1', 'HSK2', 'N5', 'N4', 'TOPIK1', 'TOPIK2', 'A1', 'A2']);
 const HAN = /[가-힣]/, CJK = '\\u3005\\u3040-\\u30ff\\u3400-\\u9fff々ー';
 // 목표 언어 조각: 한자·가나와 그 사이의 문장 부호
 const RUN = { zh: new RegExp(`[${CJK}]+(?:[，、…·—\\s]*[${CJK}]+)*`, 'g'), ja: new RegExp(`[${CJK}]+(?:[ \\u3000、〜]*[${CJK}]+)*`, 'g') };
@@ -82,8 +83,8 @@ function make(u, next, { lang, level, hangul, collect }) {
   const clean = s => s.replace(/(?<=[a-zA-Z])[’'](?=[a-z])/g, '\u0001').replace(/["“”'‘’「」『』《》【】]/g, '').replace(/\u0001/g, "'").replace(/[~〜～…×✕○◯★\[\]*]/g, ' ').replace(/[＋+]/g, en ? ' plus ' : ' 더하기 ').replace(/\s*(?:→|⇒|=|\/|／|·|・|—|–|\|)\s*/g, ', ')
     .replace(/，|、/g, ', ').replace(/。/g, '. ').replace(/\s+([,.!?])/g, '$1').replace(/([,.:;])(?:\s*,)+/g, '$1').replace(/^\s*;\s*/, '').replace(/,\s*\./g, '.').replace(/^[\s,.]+/, '').replace(/\s+/g, ' ').trim();
   // 목표 언어 낭독문
-  const tgt = s => String(s).replace(/[（(]([^（）()]*)[）)]/g, lang === 'ko' ? '$1' : (m, x) => /[a-zA-Z가-힣+＋]/.test(x) ? '' : x).replace(/[〜～~×✕*]/g, '').replace(/^\s*-|(?<=[\s/])-/g, '')
-    .replace(/\s*[/／・]\s*/g, lang === 'ko' ? ', ' : '、').replace(/——|—/g, lang === 'zh' ? '。' : ', ').replace(/([。！？!?.])[。]/g, '$1').trim();
+  const tgt = s => String(s).replace(/[（(]([^（）()]*)[）)]/g, lang === 'ko' ? '$1' : lang === 'en' ? (m, x) => /^[A-D]$/.test(x) ? x + '. ' : HAN.test(x) ? '' : ', ' + x + ', ' : (m, x) => /[a-zA-Z가-힣+＋]/.test(x) ? '' : x).replace(/[〜～~×✕*]/g, '').replace(/^\s*-|(?<=[\s/])-/g, '')
+    .replace(/\s*[/／・]\s*/g, lang === 'ko' || lang === 'en' ? ', ' : '、').replace(/——|—/g, lang === 'zh' ? '。' : ', ').replace(/([。！？!?.])[。]/g, '$1').replace(/^[\s,]+/, '').replace(/\s+,/g, ',').trim();
   // 영어 해설 속 한국어는 한국어 음성으로 이어 읽는다
   const enParts = s => {
     const parts = []; let i = 0; s = String(s);
@@ -96,7 +97,18 @@ function make(u, next, { lang, level, hangul, collect }) {
     push('en', clean(s.slice(i).replace(/[()（）]/g, ', ')));
     return parts;
   };
+  // 한국어 해설 속 영어: 세 낱말 이상은 영어 음성으로, 짧은 말은 한국어 음성이 그대로 읽는다
+  const koEn = s => {
+    const parts = []; let i = 0; s = String(s).replace(/\((명|동|형|부|전|접|구|구동사|표현)\)/g, ' ').replace(/(?<=[a-zA-Z])\s*\/\s*(?=[a-zA-Z])/g, ', ').replace(/-{3,}/g, ', ');
+    const push = (l, t) => { t = clean(t); if (!/[a-zA-Z0-9가-힣]/.test(t)) return; const q = parts[parts.length - 1]; if (q && q.l === l) q.s += (l === 'en' && !/[,.?!]$/.test(q.s) ? ', ' : ' ') + t; else parts.push({ l, s: t }); };
+    for (const m of s.matchAll(/[a-zA-Z$][a-zA-Z0-9$%.,:;?!'’"“”() -]*[a-zA-Z0-9.?!)]/g)) {
+      if ((m[0].match(/[a-zA-Z]+/g) || []).length < 3) continue;
+      push('ko', s.slice(i, m.index).replace(/[()（）]/g, ', ')); push('en', m[0].replace(/[()]/g, ', ')); i = m.index + m[0].length;
+    }
+    push('ko', s.slice(i).replace(/[()（）]/g, ', ')); return parts;
+  };
   const ex = (s, h, p, c) => {   // 해설 구간
+    if (lang === 'en') { const parts = koEn(s); return { l: 'ko', parts, s: parts.map(x => x.s).join(' '), c: esc(c ?? s), h, p }; }
     if (!en) return { l: 'ko', s: koSay(s), c: esc(c ?? s), h, p };
     const parts = enParts(s); return { l: 'en', parts, s: parts.map(x => x.s).join(' '), c: esc(c ?? s), h, p };
   };
@@ -163,17 +175,17 @@ function make(u, next, { lang, level, hangul, collect }) {
   ]));
   // 7. 읽기: 교재 글을 앞에서부터, 길면 일부만
   const R = u.reading, pt = R.text.split('\n').map(x => sents(x, lang)), pk = (R.k || '').split('\n').map(x => sents(x, ui));
-  const units = []; pt.forEach((S, i) => { const K = pk.length === pt.length ? pk[i] : null; if (K && K.length === S.length) S.forEach((t, j) => units.push({ t, k: K[j], end: j === S.length - 1 })); else units.push({ t: S.join(lang === 'ko' ? ' ' : ''), S, k: K ? K.join(' ') : '', end: true }); });
-  const LIM = lang === 'ko' ? 430 : lang === 'ja' ? 420 : 300; let used = 0; const take = []; let cut = false;
+  const units = []; pt.forEach((S, i) => { if (!S.join('').trim()) return; const K = pk.length === pt.length ? pk[i] : null; if (K && K.length === S.length) S.forEach((t, j) => units.push({ t, k: K[j], end: j === S.length - 1 })); else if (S.length) units.push({ t: S.join(lang === 'ko' || lang === 'en' ? ' ' : ''), S, k: K ? K.join(' ') : '', end: true }); });
+  const LIM = lang === 'en' ? 850 : lang === 'ko' ? 430 : lang === 'ja' ? 420 : 300; let used = 0; const take = []; let cut = false;
   for (const x of units) { if (take.length && used + x.t.length > LIM) { cut = true; break; } take.push(x); used += x.t.length; }
   // 쪽 나누기: 높이는 이어 붙인 길이로 어림하고, 쪽마다 분량을 고르게
-  const ph = P => Math.ceil(P.reduce((a, x) => a + wid(x.t), 0) / 41) * 58 + (P.some(x => x.k) ? Math.ceil(P.reduce((a, x) => a + wid(x.k), 0) / 50) * 43 : 0);
+  const ph = P => Math.ceil(P.reduce((a, x) => a + wid(x.t), 0) / 41) * 58 + (P.some(x => x.k) ? Math.ceil(P.reduce((a, x) => a + wid(x.k), 0) / 50) * 43 : 0) + (lang === 'en' ? P.filter(x => x.end).length * 38 : 0);
   let np = 1; while (np < take.length && ph(take) / np > 545) np++;
   const rp = []; { let rest = take.slice(); for (let left = np; left > 0; left--) { const goal = ph(rest) / left, P = [rest.shift()]; while (rest.length >= left && (left === 1 || ph([...P, rest[0]]) <= Math.max(goal + 40, 0))) P.push(rest.shift()); rp.push(P); } }
   rp.forEach((P, i) => {
     const head = T('읽기', 'Reading') + (rp.length > 1 ? ` ${i + 1} / ${rp.length}` : '');
     const bits = P.flatMap((x, a) => (x.S || [x.t]).map((t, b) => ({ t, k: `r${a}_${b}` })));
-    const body = P.map((x, a) => (x.S || [x.t]).map((t, b) => `<span data-k="r${a}_${b}">${esc(t)}</span>`).join(lang === 'ko' ? ' ' : '')).join(lang === 'ko' ? ' ' : '');
+    const body = P.map((x, a) => (x.S || [x.t]).map((t, b) => `<span data-k="r${a}_${b}">${esc(t)}</span>`).join(lang === 'ko' || lang === 'en' ? ' ' : '') + (lang === 'en' && x.end && a < P.length - 1 ? '<br>' : '')).join(lang === 'ko' || lang === 'en' ? ' ' : '');
     add([rp.length > 1 ? `읽기 ${i + 1}` : '읽기', i ? null : 'reading', rp.length > 1 ? `Reading ${i + 1}` : 'Reading'], `<h2 class="L">${head}</h2><div class="rd"><div class="rd-t zh">${esc(R.title)}</div><div class="rd-x zh">${body}</div></div>${P.some(x => x.k) ? `<div class="rd-m">${esc(P.map(x => x.k).join(' '))}</div>` : ''}`, [
       ...(i ? [] : [ex(T('교재의 읽기 글입니다. 눈으로 따라가며 들어 보세요.', 'Now, the reading. Follow the text as you listen.'))]),
       ...bits.flatMap(b => chop(b.t, 84).map(x => say(x, x, b.k, 350, false))),
@@ -181,27 +193,29 @@ function make(u, next, { lang, level, hangul, collect }) {
     ]);
   });
   // 8. 퀴즈 3문제: 지문 없이 풀 수 있는 것, 유형을 섞어서
-  const okQ = u.exercises.filter(e => e.type !== 'reading' && !/지문|본문|대화문|윗글|위 글|passage|the text|the dialogue|reading/i.test(e.q));
-  const pick = []; for (const ty of ['grammar', 'vocab', 'order', 'usage', 'grammar', 'kanji', 'vocab', 'grammar', 'usage']) { if (pick.length === 3) break; const e = okQ.find(x => x.type === ty && !pick.includes(x)); if (e) pick.push(e); }
+  const okQ = u.exercises.filter(e => e.type !== 'reading' && !e.script && !/지문|본문|대화문|윗글|위 글|passage|the text|the dialogue|reading/i.test(e.q));
+  const pick = []; const lis = lang === 'en' && u.exercises.find(e => e.script && e.script.length <= 4 && /Part [12]/.test(e.q)); if (lis) pick.push(lis);
+  for (const ty of ['grammar', 'vocab', 'order', 'usage', 'grammar', 'kanji', 'vocab', 'grammar', 'usage']) { if (pick.length === 3) break; const e = okQ.find(x => x.type === ty && !pick.includes(x)); if (e) pick.push(e); }
   for (const e of [...okQ, ...u.exercises]) { if (pick.length >= 3) break; if (!pick.includes(e)) pick.push(e); }
   const NUM = T(['첫 번째', '두 번째', '마지막'], ['Question one', 'Question two', 'The last question']);
   pick.forEach((e, i) => {
-    const blank = /[（(][\s\u3000]*[）)]|_{2,}/g, last = e.q.split('\n').pop().trim(), body = en ? (e.q.includes('\n') ? last : '') : last.replace(/^.*[가-힣][^\u3040-\u30ff\u3400-\u9fff（(]*[.?:]?\s+(?=[\u3040-\u30ff\u3400-\u9fff（(“「A-Z])/, '');
+    const blank = /[（(][\s\u3000]*[）)]|_{2,}|-{4,}/g, last = e.q.split('\n').pop().trim(), body = en ? (e.q.includes('\n') ? last : '') : last.replace(/^.*[가-힣][^\u3040-\u30ff\u3400-\u9fff（(]*[.?:]?\s+(?=[\u3040-\u30ff\u3400-\u9fff（(“「A-Z])/, '');
     let full = null; const opt = e.options[e.answer];
     if (body && (body.match(blank) || []).length === 1) full = body.replace(blank, () => opt);
-    else if (opt.length > 6) full = opt;
-    if (full && (en ? !HAN.test(full) || /[a-zA-Z]{3}/.test(full) : HAN.test(full) || !new RegExp(`[${CJK}]`).test(full))) full = null;
+    else if (opt.length > 6 && lang !== 'en') full = opt;
+    if (e.script) full = null;
+    if (full && (lang === 'en' ? HAN.test(full) : en ? !HAN.test(full) || /[a-zA-Z]{3}/.test(full) : HAN.test(full) || !new RegExp(`[${CJK}]`).test(full))) full = null;
     const E = sents(e.explain, ui); let expl = [], n = 0; for (const s of E) { if (expl.length && n + s.length > (en ? 240 : 130)) break; expl.push(s); n += s.length; }
     const q = L.quiz({
       head: `${T('확인 퀴즈', 'Quiz')} ${i + 1} / 3`, q: esc(e.q).replace(/\n/g, '<br>'), opts: e.options.map(esc), a: e.answer, small: e.options.some(o => wid(o) > 11),
-      ask: [ex(T(`${i ? '' : '퀴즈 시간입니다. '}${NUM[i]} 문제. 화면의 문제를 읽고 알맞은 답을 고르세요.`, `${i ? '' : "It's quiz time. "}${NUM[i]}. Read the question and choose the best answer.`))],
+      ask: [ex(T(`${i ? '' : '퀴즈 시간입니다. '}${NUM[i]} 문제. 화면의 문제를 읽고 알맞은 답을 고르세요.`.replace('화면의 문제를 읽고', e.script ? '잘 듣고' : '화면의 문제를 읽고'), `${i ? '' : "It's quiz time. "}${NUM[i]}. Read the question and choose the best answer.`)), ...(e.script || []).map(x => say(x.t, '🎧 듣기', null, 600))],
       pause: ex(T('잠시 멈추고 생각해 보세요.', 'Pause and think.'), null, 3500),
-      ans: [ex(T(`정답은 ${e.answer + 1}번입니다.`, `The answer is number ${e.answer + 1}.`), null, 300, T('정답은 ', 'Answer: ') + '①②③④⑤'[e.answer] + ' ' + opt), ...expl.flatMap(s => chop(s, en ? 74 : 72).map(x => ex(x))), ...(full ? [say(full, full, null, 700)] : [])],
+      ans: [ex(T(`정답은 ${e.answer + 1}번입니다.`, `The answer is number ${e.answer + 1}.`), null, 300, T('정답은 ', 'Answer: ') + '①②③④⑤'[e.answer] + ' ' + opt), ...expl.flatMap(s => chop(s, en ? 74 : 72).map(x => ex(x))), ...(e.script ? e.script.filter((x, j) => e.script.length === 1 || j === e.answer).map(x => say(x.t, x.t, null, 500)) : []), ...(e.script && e.script.length === 1 ? [say(opt, opt, null, 700)] : []), ...(full ? [say(full, full, null, 700)] : [])],
     });
     add(['확인 퀴즈' + (i ? ' ' + (i + 1) : ''), i ? null : 'quiz', i ? `Quiz ${i + 1}` : 'Quiz', i > 0], q.html, q.segs);
   });
   // 9. 정리
-  const fin = { zh: ['再见！', '再见！ — 안녕히 가세요!'], ja: ['さようなら。', 'さようなら。 — 안녕히 가세요.'], ko: ['안녕히 계세요!', '안녕히 계세요! — Goodbye!'] }[lang];
+  const fin = { zh: ['再见！', '再见！ — 안녕히 가세요!'], ja: ['さようなら。', 'さようなら。 — 안녕히 가세요.'], en: ['Goodbye!', 'Goodbye! — 안녕히 가세요!'], ko: ['안녕히 계세요!', '안녕히 계세요! — Goodbye!'] }[lang];
   add(['오늘의 정리'], L.summary(T('오늘의 정리', 'Summary'), G.map(g => { const e = g.examples[0]; return `<b class="zh">${esc(g.pattern)}</b> ${esc(g.meaning)}<br><span class="zh sx">${esc(e.t)}</span>`; }), next ? (en ? `Next time · Unit ${next.no} <b>${esc(next.title)}</b> ${esc(next.title_en || '')}` : `다음 시간 · ${next.no}과 <b>${esc(next.title)}</b>`) : null), [
     ex(T('오늘 배운 내용을 정리하겠습니다.', "Let's review today's lesson.")),
     ...G.flatMap((g, i) => [ex(en ? `${g.pattern}: ${g.meaning}.` : `${g.pattern}. ${g.meaning}.`, 's' + (i + 1), 250, `${g.pattern} — ${g.meaning}`), say(g.examples[0].t, withK(g.examples[0].t, g.examples[0].k), 's' + (i + 1), 500)]),

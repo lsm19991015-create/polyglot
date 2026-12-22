@@ -3,6 +3,7 @@
 const LANGS = {
   zh: { color: '#9a5a62', tint: '#f1e1e3', font: '"Poly Latin","Noto Sans SC Variable",sans-serif', tts: 'zh-CN', slow: '0.6', badge: '🔊 중국어' },
   ja: { color: '#3d6684', tint: '#e1eaf2', font: '"Pretendard JP Variable","Pretendard Variable",sans-serif', tts: 'ja', slow: '0.24', badge: '🔊 일본어' },
+  en: { color: '#44755a', tint: '#e0ece4', font: '"Pretendard Variable",sans-serif', tts: 'en', slow: '0.24', badge: '🔊 영어' },
   ko: { color: '#2f6f73', tint: '#dcecec', font: '"Pretendard Variable",sans-serif', tts: 'ko', slow: '0.24', badge: '🔊 Korean' },
 };
 const UIS = { ko: { tts: 'ko', badge: '설명' }, en: { tts: 'en', badge: 'Guide' } };

@@ -10,7 +10,7 @@ const A = require('./auto'), STYLE = require('./style');
 const [book, from, to, OUT, ...flags] = process.argv.slice(2);
 const [lang, level] = book.split('/'), ONLY = flags.includes('--frames');
 const WORK = path.join(__dirname, 'work'), TTS = path.join(WORK, 'tts'); fs.mkdirSync(TTS, { recursive: true }); fs.mkdirSync(OUT, { recursive: true });
-const hangul = lang === 'ko' ? {} : JSON.parse(fs.readFileSync(path.join(WORK, `hangul-${lang}.json`), 'utf8'));
+const hangul = lang === 'ko' || lang === 'en' ? {} : JSON.parse(fs.readFileSync(path.join(WORK, `hangul-${lang}.json`), 'utf8'));
 const LANG = STYLE.LANGS[lang], UI = STYLE.UIS[lang === 'ko' ? 'en' : 'ko'], css = STYLE.css(LANG);
 const RATE = 24000, sh = s => crypto.createHash('sha1').update(s).digest('hex');
 const run = (cmd, args, opt = {}) => new Promise((ok, no) => { const p = spawn(cmd, args, { stdio: ['pipe', 'pipe', 'pipe'] }); const o = []; let e = ''; p.stdout.on('data', d => o.push(d)); p.stderr.on('data', d => e += d); p.on('close', c => c ? no(new Error(cmd + ' ' + c + ' ' + e.slice(-400))) : ok(Buffer.concat(o))); p.stdin.on('error', () => {}); p.stdin.end(opt.input); });
