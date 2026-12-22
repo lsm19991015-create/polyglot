@@ -219,17 +219,17 @@
      "script": [
       {
        "s": "M",
-       "t": "Who's picking up the guests from the station?"
+       "t": "Who's taking notes at the board meeting?"
       }
      ],
      "options": [
       "I believe Magnus is.",
-      "The station on Third Avenue.",
-      "A table for six guests.",
-      "They picked a nice color."
+      "The board by the window.",
+      "It took about an hour.",
+      "A notebook and two pens."
      ],
      "answer": 0,
-     "explain": "Who 질문에 사람 이름으로 답한 'I believe Magnus is.'가 정답입니다. 'The station on Third Avenue.'는 장소라 Where 질문의 답입니다."
+     "explain": "Who 질문에 사람 이름으로 답한 'I believe Magnus is.'가 정답입니다. 'A notebook and two pens.'는 notes에서 연상한 함정입니다."
     },
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
@@ -270,34 +270,34 @@
      "script": [
       {
        "s": "W",
-       "t": "The hand dryer in the restroom has stopped working."
+       "t": "There's no soap left in the second-floor restroom."
       }
      ],
      "options": [
       "I'll let the building manager know.",
-      "Yes, it's much drier than last summer.",
-      "He works in the room next to mine.",
-      "Just hand it to the receptionist."
+      "Yes, she left on the second.",
+      "The soup comes with bread.",
+      "Just rest for a few minutes."
      ],
      "answer": 0,
-     "explain": "손 건조기가 고장 났다는 말에 관리인에게 알리겠다는 'I'll let the building manager know.'가 정답입니다. 'Yes, it's much drier than last summer.'는 dryer의 소리를 노린 함정입니다."
+     "explain": "화장실에 비누가 떨어졌다는 말에 건물 관리인에게 알리겠다는 'I'll let the building manager know.'가 정답입니다. 'The soup comes with bread.'는 soap과 soup의 비슷한 소리를 노린 함정입니다."
     },
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
      "script": [
       {
        "s": "M",
-       "t": "Why was the meeting with the designers canceled?"
+       "t": "Why is the west staircase closed off?"
       }
      ],
      "options": [
-      "In the small conference room.",
-      "No, I didn't sign it.",
-      "A very creative design.",
-      "Two of them are out sick."
+      "At the end of the hall.",
+      "No, I'm not that close to her.",
+      "About thirty steps in all.",
+      "The railing's being replaced."
      ],
      "answer": 3,
-     "explain": "Why 질문에 두 사람이 아프다는 이유를 댄 'Two of them are out sick.'이 정답입니다. 'A very creative design.'은 designers에서 연상한 함정입니다."
+     "explain": "Why 질문에 난간을 교체하는 중이라는 이유를 댄 'The railing's being replaced.'가 정답입니다. 'About thirty steps in all.'은 staircase에서 연상한 계단 수라 이유가 될 수 없습니다."
     },
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
@@ -338,34 +338,34 @@
      "script": [
       {
        "s": "W",
-       "t": "You've been introduced to our new accountant, haven't you?"
+       "t": "You speak Portuguese, don't you?"
       }
      ],
      "options": [
-      "Yes, we had coffee yesterday.",
-      "I'll open a new account.",
-      "The meat was very good.",
-      "No, I haven't counted them."
+      "Only enough to order a meal.",
+      "The speakers are in the closet.",
+      "I'd like a window seat, please.",
+      "No, I sent it by airmail."
      ],
      "answer": 0,
-     "explain": "만났는지 확인하는 질문에 어제 커피를 마셨다는 'Yes, we had coffee yesterday.'가 정답입니다. 'I'll open a new account.'는 accountant와 account의 비슷한 소리를 노렸습니다."
+     "explain": "포르투갈어를 하는지 확인하는 질문에 식사를 주문할 정도만 한다는 'Only enough to order a meal.'이 정답입니다. 'The speakers are in the closet.'은 speak와 speaker의 비슷한 소리를 노렸습니다."
     },
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
      "script": [
       {
        "s": "M",
-       "t": "Is the café on the first floor open on weekends?"
+       "t": "Does this jacket come in a smaller size?"
       }
      ],
      "options": [
-      "It's on the first of May.",
-      "I'll open the windows.",
-      "Only on Saturday mornings.",
-      "Yes, the floor is wet."
+      "It came this morning.",
+      "No, I'm wearing gloves.",
+      "Only in the gray.",
+      "The small meeting room."
      ],
      "answer": 2,
-     "explain": "주말에 여는지 묻는 말에 'Only on Saturday mornings.'라고 답한 것이 정답입니다. 'It's on the first of May.'는 first를 되풀이한 함정입니다."
+     "explain": "더 작은 사이즈가 있는지 묻는 말에 회색만 있다고 답한 'Only in the gray.'가 정답입니다. 'It came this morning.'은 come을 '도착하다'로 착각하게 하는 함정입니다."
     },
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
@@ -457,17 +457,17 @@
      "script": [
       {
        "s": "M",
-       "t": "I've misplaced the key to the storage room."
+       "t": "None of these pens work."
       }
      ],
      "options": [
-      "We store goods for firms all across the region.",
+      "We open at nine on weekdays.",
       "Have you tried the top drawer at reception?",
-      "The key point is to stay calm.",
-      "It's a very large storage capacity."
+      "It worked out well for both of us.",
+      "No, she works on the tenth floor."
      ],
      "answer": 1,
-     "explain": "열쇠를 못 찾겠다는 말에 찾아볼 곳을 되묻는 'Have you tried the top drawer at reception?'이 정답입니다. 'The key point is to stay calm.'은 key의 다른 뜻을 이용했습니다."
+     "explain": "나오는 펜이 하나도 없다는 말에 찾아볼 곳을 되묻는 'Have you tried the top drawer at reception?'이 정답입니다. 'It worked out well for both of us.'는 work의 다른 뜻을 이용했습니다."
     },
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
@@ -508,17 +508,17 @@
      "script": [
       {
        "s": "W",
-       "t": "I think the staff photos on our website are out of date."
+       "t": "I think this phone list is out of date."
       }
      ],
      "options": [
       "The date is printed on the ticket.",
       "A few of those people left ages ago.",
       "Yes, I took the stairs instead.",
-      "It's a website for booking hotels."
+      "My phone is charging, thanks."
      ],
      "answer": 1,
-     "explain": "직원 사진이 오래된 것 같다는 말에 그중 몇 명은 오래전에 퇴사했다며 동의하는 'A few of those people left ages ago.'가 정답입니다. 'The date is printed on the ticket.'은 date를 되풀이한 함정입니다."
+     "explain": "전화번호 목록이 오래된 것 같다는 말에 그중 몇 명은 오래전에 퇴사했다며 동의하는 'A few of those people left ages ago.'가 정답입니다. 'The date is printed on the ticket.'은 date를 되풀이한 함정입니다."
     },
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
@@ -531,7 +531,7 @@
      "options": [
       "Right after the first week of January.",
       "He's decorating his new apartment.",
-      "At the department store downtown.",
+      "The department store was very crowded.",
       "Nerissa's been clearing out a closet."
      ],
      "answer": 3,
@@ -576,17 +576,17 @@
      "script": [
       {
        "s": "W",
-       "t": "The quarterly figures look better than last time."
+       "t": "Sales at our airport shop have doubled this year."
       }
      ],
      "options": [
-      "He figured it was about an hour.",
-      "Wait until you see the expenses.",
-      "A quarter to eleven.",
-      "I looked everywhere for it."
+      "A double room, please.",
+      "Wait until you see the rent there.",
+      "My flight leaves at ten.",
+      "It's on sale until Sunday."
      ],
      "answer": 1,
-     "explain": "실적이 좋아 보인다는 말에 비용을 보면 생각이 달라질 것이라는 'Wait until you see the expenses.'가 정답입니다. 'A quarter to eleven.'은 quarterly의 소리를 노렸습니다."
+     "explain": "공항 매장 매출이 두 배가 됐다는 말에 임대료를 보면 생각이 달라질 것이라는 'Wait until you see the rent there.'가 정답입니다. 'A double room, please.'는 double을 되풀이한 함정입니다."
     },
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
@@ -2212,7 +2212,7 @@
      "script": [
       {
        "s": "W",
-       "t": "Attention, Pennywise Market shoppers."
+       "t": "Attention, Thistledown Market shoppers."
       },
       {
        "s": "W",
@@ -2227,7 +2227,7 @@
        "t": "If you'd rather wait, our staff will keep your cart in the cold room for up to two hours."
       }
      ],
-     "k": "페니와이즈 마켓 고객 여러분께 알립니다.\n카드 결제 시스템이 작동을 멈춰 지금은 현금만 받을 수 있습니다.\n현금이 필요하시면 북쪽 문 바로 안쪽에 인출기가 있으며, 부과되는 수수료는 환급해 드립니다. 서비스 데스크에 명세표를 보여 주시기만 하면 됩니다.\n기다리시겠다면 직원이 최대 두 시간 동안 카트를 냉장 보관실에 맡아 드립니다.",
+     "k": "시슬다운 마켓 고객 여러분께 알립니다.\n카드 결제 시스템이 작동을 멈춰 지금은 현금만 받을 수 있습니다.\n현금이 필요하시면 북쪽 문 바로 안쪽에 인출기가 있으며, 부과되는 수수료는 환급해 드립니다. 서비스 데스크에 명세표를 보여 주시기만 하면 됩니다.\n기다리시겠다면 직원이 최대 두 시간 동안 카트를 냉장 보관실에 맡아 드립니다.",
      "options": [
       "Card payments cannot be accepted.",
       "The store's cash machine is out of order.",
@@ -2242,7 +2242,7 @@
      "script": [
       {
        "s": "W",
-       "t": "Attention, Pennywise Market shoppers."
+       "t": "Attention, Thistledown Market shoppers."
       },
       {
        "s": "W",
@@ -2257,7 +2257,7 @@
        "t": "If you'd rather wait, our staff will keep your cart in the cold room for up to two hours."
       }
      ],
-     "k": "페니와이즈 마켓 고객 여러분께 알립니다.\n카드 결제 시스템이 작동을 멈춰 지금은 현금만 받을 수 있습니다.\n현금이 필요하시면 북쪽 문 바로 안쪽에 인출기가 있으며, 부과되는 수수료는 환급해 드립니다. 서비스 데스크에 명세표를 보여 주시기만 하면 됩니다.\n기다리시겠다면 직원이 최대 두 시간 동안 카트를 냉장 보관실에 맡아 드립니다.",
+     "k": "시슬다운 마켓 고객 여러분께 알립니다.\n카드 결제 시스템이 작동을 멈춰 지금은 현금만 받을 수 있습니다.\n현금이 필요하시면 북쪽 문 바로 안쪽에 인출기가 있으며, 부과되는 수수료는 환급해 드립니다. 서비스 데스크에 명세표를 보여 주시기만 하면 됩니다.\n기다리시겠다면 직원이 최대 두 시간 동안 카트를 냉장 보관실에 맡아 드립니다.",
      "options": [
       "A receipt for their groceries",
       "A store membership card",
@@ -2272,7 +2272,7 @@
      "script": [
       {
        "s": "W",
-       "t": "Attention, Pennywise Market shoppers."
+       "t": "Attention, Thistledown Market shoppers."
       },
       {
        "s": "W",
@@ -2287,7 +2287,7 @@
        "t": "If you'd rather wait, our staff will keep your cart in the cold room for up to two hours."
       }
      ],
-     "k": "페니와이즈 마켓 고객 여러분께 알립니다.\n카드 결제 시스템이 작동을 멈춰 지금은 현금만 받을 수 있습니다.\n현금이 필요하시면 북쪽 문 바로 안쪽에 인출기가 있으며, 부과되는 수수료는 환급해 드립니다. 서비스 데스크에 명세표를 보여 주시기만 하면 됩니다.\n기다리시겠다면 직원이 최대 두 시간 동안 카트를 냉장 보관실에 맡아 드립니다.",
+     "k": "시슬다운 마켓 고객 여러분께 알립니다.\n카드 결제 시스템이 작동을 멈춰 지금은 현금만 받을 수 있습니다.\n현금이 필요하시면 북쪽 문 바로 안쪽에 인출기가 있으며, 부과되는 수수료는 환급해 드립니다. 서비스 데스크에 명세표를 보여 주시기만 하면 됩니다.\n기다리시겠다면 직원이 최대 두 시간 동안 카트를 냉장 보관실에 맡아 드립니다.",
      "options": [
       "Bring them a free drink",
       "Deliver their purchases to their homes",
@@ -2302,96 +2302,96 @@
      "script": [
       {
        "s": "M",
-       "t": "Why buy a tool you'll use once a year?"
+       "t": "Children get tired of toys fast. So why keep buying new ones?"
       },
       {
        "s": "M",
-       "t": "At Borrowdale Tool Library, members can borrow drills, sanders, hedge trimmers and more than three hundred other items."
+       "t": "At Borrowdale Toy Library, families can borrow puzzles, building sets, ride-on cars and more than three hundred other items."
       },
       {
        "s": "M",
-       "t": "Membership is just eight dollars a month, and every tool is tested before it goes out."
+       "t": "Membership is just eight dollars a month, and every toy is washed and checked before it goes out."
       },
       {
        "s": "M",
-       "t": "Not sure how to use one? Come to our free demonstration on the first Saturday of each month."
+       "t": "Not sure what your child will like? Come to our play morning on the first Saturday of each month and try out anything on the shelves."
       },
       {
        "s": "M",
        "t": "Join before the end of April, and your first two months cost nothing."
       }
      ],
-     "k": "일 년에 한 번 쓸 공구를 왜 사시나요?\n보로데일 공구 도서관에서는 회원이 드릴, 샌더, 울타리 다듬기 등 300가지가 넘는 물품을 빌릴 수 있습니다.\n회비는 월 8달러이며 모든 공구는 대여 전에 점검합니다.\n사용법을 모르시나요? 매달 첫째 토요일 무료 시연에 오세요.\n4월 말 전에 가입하시면 첫 두 달은 무료입니다.",
+     "k": "아이들은 장난감에 금세 싫증을 냅니다. 그런데 왜 계속 새로 사시나요?\n보로데일 장난감 도서관에서는 가족 회원이 퍼즐, 블록 세트, 타는 자동차 등 300가지가 넘는 물품을 빌릴 수 있습니다.\n회비는 월 8달러이며 모든 장난감은 대여 전에 세척하고 점검합니다.\n아이가 무엇을 좋아할지 모르시겠나요? 매달 첫째 토요일 놀이 행사에 오셔서 선반에 있는 것은 무엇이든 써 보세요.\n4월 말 전에 가입하시면 첫 두 달은 무료입니다.",
      "options": [
-      "A hardware store sale",
-      "A gardening company",
-      "A repair workshop",
-      "A service that lends tools"
+      "A toy store sale",
+      "A children's day camp",
+      "A toy repair shop",
+      "A service that lends toys"
      ],
      "answer": 3,
-     "explain": "회원이 공구를 빌린다(members can borrow drills, sanders)고 했으므로 'A service that lends tools'가 정답입니다. 'A hardware store sale'은 판매가 아니라 대여입니다."
+     "explain": "가족 회원이 퍼즐, 블록 세트 등을 빌린다(families can borrow puzzles, building sets)고 했으므로 'A service that lends toys'가 정답입니다. 'A toy store sale'은 판매가 아니라 대여라서 틀립니다."
     },
     {
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat happens on the first Saturday of each month?",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat can families do on the first Saturday of each month?",
      "script": [
       {
        "s": "M",
-       "t": "Why buy a tool you'll use once a year?"
+       "t": "Children get tired of toys fast. So why keep buying new ones?"
       },
       {
        "s": "M",
-       "t": "At Borrowdale Tool Library, members can borrow drills, sanders, hedge trimmers and more than three hundred other items."
+       "t": "At Borrowdale Toy Library, families can borrow puzzles, building sets, ride-on cars and more than three hundred other items."
       },
       {
        "s": "M",
-       "t": "Membership is just eight dollars a month, and every tool is tested before it goes out."
+       "t": "Membership is just eight dollars a month, and every toy is washed and checked before it goes out."
       },
       {
        "s": "M",
-       "t": "Not sure how to use one? Come to our free demonstration on the first Saturday of each month."
+       "t": "Not sure what your child will like? Come to our play morning on the first Saturday of each month and try out anything on the shelves."
       },
       {
        "s": "M",
        "t": "Join before the end of April, and your first two months cost nothing."
       }
      ],
-     "k": "일 년에 한 번 쓸 공구를 왜 사시나요?\n보로데일 공구 도서관에서는 회원이 드릴, 샌더, 울타리 다듬기 등 300가지가 넘는 물품을 빌릴 수 있습니다.\n회비는 월 8달러이며 모든 공구는 대여 전에 점검합니다.\n사용법을 모르시나요? 매달 첫째 토요일 무료 시연에 오세요.\n4월 말 전에 가입하시면 첫 두 달은 무료입니다.",
+     "k": "아이들은 장난감에 금세 싫증을 냅니다. 그런데 왜 계속 새로 사시나요?\n보로데일 장난감 도서관에서는 가족 회원이 퍼즐, 블록 세트, 타는 자동차 등 300가지가 넘는 물품을 빌릴 수 있습니다.\n회비는 월 8달러이며 모든 장난감은 대여 전에 세척하고 점검합니다.\n아이가 무엇을 좋아할지 모르시겠나요? 매달 첫째 토요일 놀이 행사에 오셔서 선반에 있는 것은 무엇이든 써 보세요.\n4월 말 전에 가입하시면 첫 두 달은 무료입니다.",
      "options": [
-      "New members pay no fee.",
-      "Use of the tools is demonstrated.",
-      "Old tools are sold to the public.",
-      "Broken items are collected."
+      "Join at no cost",
+      "Try out some toys",
+      "Buy used items",
+      "Donate old toys"
      ],
      "answer": 1,
-     "explain": "매달 첫째 토요일에 무료 시연(free demonstration)이 있으므로 'Use of the tools is demonstrated.'가 정답입니다. 'New members pay no fee.'는 4월 말 전 가입 혜택입니다."
+     "explain": "매달 첫째 토요일 놀이 행사에서 무엇이든 써 볼 수 있다(try out anything on the shelves)고 했으므로 'Try out some toys'가 정답입니다. 'Join at no cost'는 4월 말 전에 가입할 때의 혜택과 혼동한 것입니다."
     },
     {
      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat can people receive if they join before the end of April?",
      "script": [
       {
        "s": "M",
-       "t": "Why buy a tool you'll use once a year?"
+       "t": "Children get tired of toys fast. So why keep buying new ones?"
       },
       {
        "s": "M",
-       "t": "At Borrowdale Tool Library, members can borrow drills, sanders, hedge trimmers and more than three hundred other items."
+       "t": "At Borrowdale Toy Library, families can borrow puzzles, building sets, ride-on cars and more than three hundred other items."
       },
       {
        "s": "M",
-       "t": "Membership is just eight dollars a month, and every tool is tested before it goes out."
+       "t": "Membership is just eight dollars a month, and every toy is washed and checked before it goes out."
       },
       {
        "s": "M",
-       "t": "Not sure how to use one? Come to our free demonstration on the first Saturday of each month."
+       "t": "Not sure what your child will like? Come to our play morning on the first Saturday of each month and try out anything on the shelves."
       },
       {
        "s": "M",
        "t": "Join before the end of April, and your first two months cost nothing."
       }
      ],
-     "k": "일 년에 한 번 쓸 공구를 왜 사시나요?\n보로데일 공구 도서관에서는 회원이 드릴, 샌더, 울타리 다듬기 등 300가지가 넘는 물품을 빌릴 수 있습니다.\n회비는 월 8달러이며 모든 공구는 대여 전에 점검합니다.\n사용법을 모르시나요? 매달 첫째 토요일 무료 시연에 오세요.\n4월 말 전에 가입하시면 첫 두 달은 무료입니다.",
+     "k": "아이들은 장난감에 금세 싫증을 냅니다. 그런데 왜 계속 새로 사시나요?\n보로데일 장난감 도서관에서는 가족 회원이 퍼즐, 블록 세트, 타는 자동차 등 300가지가 넘는 물품을 빌릴 수 있습니다.\n회비는 월 8달러이며 모든 장난감은 대여 전에 세척하고 점검합니다.\n아이가 무엇을 좋아할지 모르시겠나요? 매달 첫째 토요일 놀이 행사에 오셔서 선반에 있는 것은 무엇이든 써 보세요.\n4월 말 전에 가입하시면 첫 두 달은 무료입니다.",
      "options": [
-      "A free set of hand tools",
+      "A free set of building blocks",
       "A discount on monthly dues for a year",
       "Priority booking for popular items",
       "Two months of free membership"
@@ -2404,7 +2404,7 @@
      "script": [
       {
        "s": "W",
-       "t": "Hello, Mr. Rosewell, it's Xiomara at Keystone Property."
+       "t": "Hello, Mr. Rosewell, it's Xiomara at Larkstone Property."
       },
       {
        "s": "W",
@@ -2423,7 +2423,7 @@
        "t": "Could you text me by this evening to let me know whether four works?"
       }
      ],
-     "k": "여보세요, 로즈웰 씨, 키스톤 부동산의 시오마라입니다.\n내일 10시에 보시기로 한 소럴 거리 사무실 때문에 전화드립니다.\n현재 임차인이 오전에 손님이 있다며 4시에 와 줄 수 있냐고 합니다.\n좋은 점은 오후에는 건물주가 있어서 임대 연장에 대해 직접 물어보실 수 있다는 것입니다.\n4시가 괜찮은지 오늘 저녁까지 문자로 알려 주시겠어요?",
+     "k": "여보세요, 로즈웰 씨, 라크스톤 부동산의 시오마라입니다.\n내일 10시에 보시기로 한 소럴 거리 사무실 때문에 전화드립니다.\n현재 임차인이 오전에 손님이 있다며 4시에 와 줄 수 있냐고 합니다.\n좋은 점은 오후에는 건물주가 있어서 임대 연장에 대해 직접 물어보실 수 있다는 것입니다.\n4시가 괜찮은지 오늘 저녁까지 문자로 알려 주시겠어요?",
      "options": [
       "To report that an office has been rented",
       "To propose a new time for a visit",
@@ -2438,7 +2438,7 @@
      "script": [
       {
        "s": "W",
-       "t": "Hello, Mr. Rosewell, it's Xiomara at Keystone Property."
+       "t": "Hello, Mr. Rosewell, it's Xiomara at Larkstone Property."
       },
       {
        "s": "W",
@@ -2457,7 +2457,7 @@
        "t": "Could you text me by this evening to let me know whether four works?"
       }
      ],
-     "k": "여보세요, 로즈웰 씨, 키스톤 부동산의 시오마라입니다.\n내일 10시에 보시기로 한 소럴 거리 사무실 때문에 전화드립니다.\n현재 임차인이 오전에 손님이 있다며 4시에 와 줄 수 있냐고 합니다.\n좋은 점은 오후에는 건물주가 있어서 임대 연장에 대해 직접 물어보실 수 있다는 것입니다.\n4시가 괜찮은지 오늘 저녁까지 문자로 알려 주시겠어요?",
+     "k": "여보세요, 로즈웰 씨, 라크스톤 부동산의 시오마라입니다.\n내일 10시에 보시기로 한 소럴 거리 사무실 때문에 전화드립니다.\n현재 임차인이 오전에 손님이 있다며 4시에 와 줄 수 있냐고 합니다.\n좋은 점은 오후에는 건물주가 있어서 임대 연장에 대해 직접 물어보실 수 있다는 것입니다.\n4시가 괜찮은지 오늘 저녁까지 문자로 알려 주시겠어요?",
      "options": [
       "The parking will be easier in the afternoon.",
       "The listener will be able to meet the owner.",
@@ -2472,7 +2472,7 @@
      "script": [
       {
        "s": "W",
-       "t": "Hello, Mr. Rosewell, it's Xiomara at Keystone Property."
+       "t": "Hello, Mr. Rosewell, it's Xiomara at Larkstone Property."
       },
       {
        "s": "W",
@@ -2491,7 +2491,7 @@
        "t": "Could you text me by this evening to let me know whether four works?"
       }
      ],
-     "k": "여보세요, 로즈웰 씨, 키스톤 부동산의 시오마라입니다.\n내일 10시에 보시기로 한 소럴 거리 사무실 때문에 전화드립니다.\n현재 임차인이 오전에 손님이 있다며 4시에 와 줄 수 있냐고 합니다.\n좋은 점은 오후에는 건물주가 있어서 임대 연장에 대해 직접 물어보실 수 있다는 것입니다.\n4시가 괜찮은지 오늘 저녁까지 문자로 알려 주시겠어요?",
+     "k": "여보세요, 로즈웰 씨, 라크스톤 부동산의 시오마라입니다.\n내일 10시에 보시기로 한 소럴 거리 사무실 때문에 전화드립니다.\n현재 임차인이 오전에 손님이 있다며 4시에 와 줄 수 있냐고 합니다.\n좋은 점은 오후에는 건물주가 있어서 임대 연장에 대해 직접 물어보실 수 있다는 것입니다.\n4시가 괜찮은지 오늘 저녁까지 문자로 알려 주시겠어요?",
      "options": [
       "Sign a lease agreement",
       "Visit the property office",
@@ -2608,109 +2608,109 @@
      "script": [
       {
        "s": "W",
-       "t": "Next on the agenda: meeting rooms."
+       "t": "Next on the agenda: the company cars."
       },
       {
        "s": "W",
-       "t": "I keep hearing that you can't find one, and yet when I walked the floor last Wednesday, three rooms marked as booked were empty."
+       "t": "I keep hearing that there's never one free, and yet last Wednesday afternoon, three cars that were down as booked were sitting in our parking lot."
       },
       {
        "s": "W",
-       "t": "So from the first of next month, whoever books a room has to tap the panel by the door within ten minutes of the start time."
+       "t": "So from the first of next month, whoever books a car has to collect the key from reception within fifteen minutes of the start time."
       },
       {
        "s": "W",
-       "t": "If nobody does, the booking is dropped, and the room shows as free on the calendar."
+       "t": "If nobody does, the booking is dropped, and the car goes to the next person on the waiting list."
       },
       {
        "s": "W",
-       "t": "I know some of you block a room every week just in case. Please go through your calendar this week and delete the ones you don't really need."
+       "t": "I know some of you reserve a car every Friday just in case. Please go through your bookings this week and delete the ones you don't really need."
       }
      ],
-     "k": "다음 안건은 회의실입니다.\n회의실을 못 구한다는 말을 계속 듣는데, 지난 수요일에 층을 돌아보니 예약됨으로 표시된 방 세 곳이 비어 있었습니다.\n그래서 다음 달 1일부터는 예약한 사람이 시작 시간 10분 안에 문 옆 패널을 눌러야 합니다.\n아무도 누르지 않으면 예약이 취소되고 달력에 빈 방으로 표시됩니다.\n만약을 위해 매주 방을 잡아 두는 분들이 있는 걸 압니다. 이번 주에 달력을 확인해 꼭 필요하지 않은 예약은 지워 주세요.",
+     "k": "다음 안건은 회사 차량입니다.\n빈 차가 없다는 말을 계속 듣는데, 지난 수요일 오후에 보니 예약된 것으로 되어 있던 차 세 대가 우리 주차장에 서 있었습니다.\n그래서 다음 달 1일부터는 차를 예약한 사람이 시작 시간부터 15분 안에 안내 데스크에서 열쇠를 받아 가야 합니다.\n아무도 받아 가지 않으면 예약이 취소되고 차는 대기자 명단의 다음 사람에게 갑니다.\n만약을 위해 매주 금요일에 차를 잡아 두는 분들이 있는 걸 압니다. 이번 주에 예약을 살펴보고 꼭 필요하지 않은 것은 지워 주세요.",
      "options": [
       "To remind staff of a meeting they missed",
-      "To show that booked rooms often go unused",
-      "To explain when a new panel was installed",
-      "To complain that rooms were left untidy"
+      "To show that booked cars often go unused",
+      "To report damage to one of the cars",
+      "To complain that the parking lot was full"
      ],
      "answer": 1,
-     "explain": "예약된 방 세 곳이 비어 있었다(three rooms marked as booked were empty)는 관찰은 회의실 부족의 원인을 보여 주므로 'To show that booked rooms often go unused'가 정답입니다. 'To complain that rooms were left untidy'는 정리 상태 이야기가 아닙니다."
+     "explain": "예약된 차 세 대가 주차장에 서 있었다(three cars that were down as booked were sitting in our parking lot)는 관찰은 빈 차가 없다는 불만의 원인을 보여 주므로 'To show that booked cars often go unused'가 정답입니다. 'To complain that the parking lot was full'은 주차 공간 이야기가 아닙니다."
     },
     {
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will happen if no one taps the panel in time?",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will happen if no one collects a key in time?",
      "script": [
       {
        "s": "W",
-       "t": "Next on the agenda: meeting rooms."
+       "t": "Next on the agenda: the company cars."
       },
       {
        "s": "W",
-       "t": "I keep hearing that you can't find one, and yet when I walked the floor last Wednesday, three rooms marked as booked were empty."
+       "t": "I keep hearing that there's never one free, and yet last Wednesday afternoon, three cars that were down as booked were sitting in our parking lot."
       },
       {
        "s": "W",
-       "t": "So from the first of next month, whoever books a room has to tap the panel by the door within ten minutes of the start time."
+       "t": "So from the first of next month, whoever books a car has to collect the key from reception within fifteen minutes of the start time."
       },
       {
        "s": "W",
-       "t": "If nobody does, the booking is dropped, and the room shows as free on the calendar."
+       "t": "If nobody does, the booking is dropped, and the car goes to the next person on the waiting list."
       },
       {
        "s": "W",
-       "t": "I know some of you block a room every week just in case. Please go through your calendar this week and delete the ones you don't really need."
+       "t": "I know some of you reserve a car every Friday just in case. Please go through your bookings this week and delete the ones you don't really need."
       }
      ],
-     "k": "다음 안건은 회의실입니다.\n회의실을 못 구한다는 말을 계속 듣는데, 지난 수요일에 층을 돌아보니 예약됨으로 표시된 방 세 곳이 비어 있었습니다.\n그래서 다음 달 1일부터는 예약한 사람이 시작 시간 10분 안에 문 옆 패널을 눌러야 합니다.\n아무도 누르지 않으면 예약이 취소되고 달력에 빈 방으로 표시됩니다.\n만약을 위해 매주 방을 잡아 두는 분들이 있는 걸 압니다. 이번 주에 달력을 확인해 꼭 필요하지 않은 예약은 지워 주세요.",
+     "k": "다음 안건은 회사 차량입니다.\n빈 차가 없다는 말을 계속 듣는데, 지난 수요일 오후에 보니 예약된 것으로 되어 있던 차 세 대가 우리 주차장에 서 있었습니다.\n그래서 다음 달 1일부터는 차를 예약한 사람이 시작 시간부터 15분 안에 안내 데스크에서 열쇠를 받아 가야 합니다.\n아무도 받아 가지 않으면 예약이 취소되고 차는 대기자 명단의 다음 사람에게 갑니다.\n만약을 위해 매주 금요일에 차를 잡아 두는 분들이 있는 걸 압니다. 이번 주에 예약을 살펴보고 꼭 필요하지 않은 것은 지워 주세요.",
      "options": [
       "A fee will be charged to the department.",
-      "The door will lock automatically.",
+      "The car will be sent for repairs.",
       "The reservation will be canceled.",
       "The manager will receive a warning."
      ],
      "answer": 2,
-     "explain": "아무도 누르지 않으면 예약이 취소된다(the booking is dropped)고 했으므로 'The reservation will be canceled.'가 정답입니다. 'The door will lock automatically.'는 잠금 이야기가 없습니다."
+     "explain": "아무도 열쇠를 받아 가지 않으면 예약이 취소된다(the booking is dropped)고 했으므로 'The reservation will be canceled.'가 정답입니다. 'A fee will be charged to the department.'는 요금 이야기가 없습니다."
     },
     {
      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are the listeners asked to do this week?",
      "script": [
       {
        "s": "W",
-       "t": "Next on the agenda: meeting rooms."
+       "t": "Next on the agenda: the company cars."
       },
       {
        "s": "W",
-       "t": "I keep hearing that you can't find one, and yet when I walked the floor last Wednesday, three rooms marked as booked were empty."
+       "t": "I keep hearing that there's never one free, and yet last Wednesday afternoon, three cars that were down as booked were sitting in our parking lot."
       },
       {
        "s": "W",
-       "t": "So from the first of next month, whoever books a room has to tap the panel by the door within ten minutes of the start time."
+       "t": "So from the first of next month, whoever books a car has to collect the key from reception within fifteen minutes of the start time."
       },
       {
        "s": "W",
-       "t": "If nobody does, the booking is dropped, and the room shows as free on the calendar."
+       "t": "If nobody does, the booking is dropped, and the car goes to the next person on the waiting list."
       },
       {
        "s": "W",
-       "t": "I know some of you block a room every week just in case. Please go through your calendar this week and delete the ones you don't really need."
+       "t": "I know some of you reserve a car every Friday just in case. Please go through your bookings this week and delete the ones you don't really need."
       }
      ],
-     "k": "다음 안건은 회의실입니다.\n회의실을 못 구한다는 말을 계속 듣는데, 지난 수요일에 층을 돌아보니 예약됨으로 표시된 방 세 곳이 비어 있었습니다.\n그래서 다음 달 1일부터는 예약한 사람이 시작 시간 10분 안에 문 옆 패널을 눌러야 합니다.\n아무도 누르지 않으면 예약이 취소되고 달력에 빈 방으로 표시됩니다.\n만약을 위해 매주 방을 잡아 두는 분들이 있는 걸 압니다. 이번 주에 달력을 확인해 꼭 필요하지 않은 예약은 지워 주세요.",
+     "k": "다음 안건은 회사 차량입니다.\n빈 차가 없다는 말을 계속 듣는데, 지난 수요일 오후에 보니 예약된 것으로 되어 있던 차 세 대가 우리 주차장에 서 있었습니다.\n그래서 다음 달 1일부터는 차를 예약한 사람이 시작 시간부터 15분 안에 안내 데스크에서 열쇠를 받아 가야 합니다.\n아무도 받아 가지 않으면 예약이 취소되고 차는 대기자 명단의 다음 사람에게 갑니다.\n만약을 위해 매주 금요일에 차를 잡아 두는 분들이 있는 걸 압니다. 이번 주에 예약을 살펴보고 꼭 필요하지 않은 것은 지워 주세요.",
      "options": [
       "Remove unnecessary bookings",
-      "Test the panels by the doors",
-      "Suggest a new meeting time",
-      "Share rooms with other teams"
+      "Return their parking passes",
+      "Fill the cars with fuel",
+      "Share rides with other teams"
      ],
      "answer": 0,
-     "explain": "꼭 필요하지 않은 예약을 지워 달라(delete the ones you don't really need)고 했으므로 'Remove unnecessary bookings'가 정답입니다. 'Test the panels by the doors'는 요청하지 않았습니다."
+     "explain": "꼭 필요하지 않은 예약을 지워 달라(delete the ones you don't really need)고 했으므로 'Remove unnecessary bookings'가 정답입니다. 'Share rides with other teams'는 요청하지 않았습니다."
     },
     {
      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is the news report mainly about?",
      "script": [
       {
        "s": "M",
-       "t": "In business news, Arrowcrest, the maker of cycling helmets, has confirmed that it will open a second plant here in Langford."
+       "t": "In business news, Arrowcrest, the maker of camping stoves, has confirmed that it will open a second plant here in Langford."
       },
       {
        "s": "M",
@@ -2726,25 +2726,25 @@
       },
       {
        "s": "M",
-       "t": "A job fair will be held at the public library on the fourteenth."
+       "t": "Applications will be accepted at the public library starting on the fourteenth."
       }
      ],
-     "k": "경제 뉴스입니다. 자전거 헬멧 제조업체 애로크레스트가 이곳 랭퍼드에 두 번째 공장을 연다고 확정했습니다.\n회사는 6년간 비어 있던 킬른 로드의 옛 유제품 공장 건물을 사용합니다.\n약 120명을 채용하며, 회사가 8주 교육 비용을 대므로 경력은 필요 없습니다.\n시장은 정문에 버스 정류장을 신설하겠다고 약속해 더 큰 두 경쟁 도시를 제치고 사업을 유치했다고 말합니다.\n채용 박람회는 14일 공공 도서관에서 열립니다.",
+     "k": "경제 뉴스입니다. 캠핑용 버너 제조업체 애로크레스트가 이곳 랭퍼드에 두 번째 공장을 연다고 확정했습니다.\n회사는 6년간 비어 있던 킬른 로드의 옛 유제품 공장 건물을 사용합니다.\n약 120명을 채용하며, 회사가 8주 교육 비용을 대므로 경력은 필요 없습니다.\n시장은 정문에 버스 정류장을 신설하겠다고 약속해 더 큰 두 경쟁 도시를 제치고 사업을 유치했다고 말합니다.\n지원서는 14일부터 공공 도서관에서 받습니다.",
      "options": [
       "A company opening a new factory",
       "A dairy starting production again",
       "A change to the city's bus routes",
-      "A safety rule for cyclists"
+      "A new campground near the city"
      ],
      "answer": 0,
-     "explain": "헬멧 업체가 두 번째 공장을 연다(will open a second plant)는 내용이므로 'A company opening a new factory'가 정답입니다. 'A dairy starting production again'은 옛 유제품 건물을 쓴다는 말일 뿐입니다."
+     "explain": "캠핑용 버너 업체가 두 번째 공장을 연다(will open a second plant)는 내용이므로 'A company opening a new factory'가 정답입니다. 'A dairy starting production again'은 옛 유제품 건물을 쓴다는 말일 뿐입니다."
     },
     {
      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy is experience not required for the jobs?",
      "script": [
       {
        "s": "M",
-       "t": "In business news, Arrowcrest, the maker of cycling helmets, has confirmed that it will open a second plant here in Langford."
+       "t": "In business news, Arrowcrest, the maker of camping stoves, has confirmed that it will open a second plant here in Langford."
       },
       {
        "s": "M",
@@ -2760,10 +2760,10 @@
       },
       {
        "s": "M",
-       "t": "A job fair will be held at the public library on the fourteenth."
+       "t": "Applications will be accepted at the public library starting on the fourteenth."
       }
      ],
-     "k": "경제 뉴스입니다. 자전거 헬멧 제조업체 애로크레스트가 이곳 랭퍼드에 두 번째 공장을 연다고 확정했습니다.\n회사는 6년간 비어 있던 킬른 로드의 옛 유제품 공장 건물을 사용합니다.\n약 120명을 채용하며, 회사가 8주 교육 비용을 대므로 경력은 필요 없습니다.\n시장은 정문에 버스 정류장을 신설하겠다고 약속해 더 큰 두 경쟁 도시를 제치고 사업을 유치했다고 말합니다.\n채용 박람회는 14일 공공 도서관에서 열립니다.",
+     "k": "경제 뉴스입니다. 캠핑용 버너 제조업체 애로크레스트가 이곳 랭퍼드에 두 번째 공장을 연다고 확정했습니다.\n회사는 6년간 비어 있던 킬른 로드의 옛 유제품 공장 건물을 사용합니다.\n약 120명을 채용하며, 회사가 8주 교육 비용을 대므로 경력은 필요 없습니다.\n시장은 정문에 버스 정류장을 신설하겠다고 약속해 더 큰 두 경쟁 도시를 제치고 사업을 유치했다고 말합니다.\n지원서는 14일부터 공공 도서관에서 받습니다.",
      "options": [
       "The work is mostly done by machines.",
       "The positions are only temporary.",
@@ -2778,7 +2778,7 @@
      "script": [
       {
        "s": "M",
-       "t": "In business news, Arrowcrest, the maker of cycling helmets, has confirmed that it will open a second plant here in Langford."
+       "t": "In business news, Arrowcrest, the maker of camping stoves, has confirmed that it will open a second plant here in Langford."
       },
       {
        "s": "M",
@@ -2794,10 +2794,10 @@
       },
       {
        "s": "M",
-       "t": "A job fair will be held at the public library on the fourteenth."
+       "t": "Applications will be accepted at the public library starting on the fourteenth."
       }
      ],
-     "k": "경제 뉴스입니다. 자전거 헬멧 제조업체 애로크레스트가 이곳 랭퍼드에 두 번째 공장을 연다고 확정했습니다.\n회사는 6년간 비어 있던 킬른 로드의 옛 유제품 공장 건물을 사용합니다.\n약 120명을 채용하며, 회사가 8주 교육 비용을 대므로 경력은 필요 없습니다.\n시장은 정문에 버스 정류장을 신설하겠다고 약속해 더 큰 두 경쟁 도시를 제치고 사업을 유치했다고 말합니다.\n채용 박람회는 14일 공공 도서관에서 열립니다.",
+     "k": "경제 뉴스입니다. 캠핑용 버너 제조업체 애로크레스트가 이곳 랭퍼드에 두 번째 공장을 연다고 확정했습니다.\n회사는 6년간 비어 있던 킬른 로드의 옛 유제품 공장 건물을 사용합니다.\n약 120명을 채용하며, 회사가 8주 교육 비용을 대므로 경력은 필요 없습니다.\n시장은 정문에 버스 정류장을 신설하겠다고 약속해 더 큰 두 경쟁 도시를 제치고 사업을 유치했다고 말합니다.\n지원서는 14일부터 공공 도서관에서 받습니다.",
      "options": [
       "A reduction in local business taxes",
       "A larger building than its rivals had",
@@ -3162,106 +3162,94 @@
      "explain": "적립 제도의 비용을 금요일까지 알아봐 달라(find out ... what that would cost)고 했으므로 'Estimate the cost of a program'이 정답입니다. 'Increase the autumn advertising'은 광고비를 늘리지 말자고 했습니다."
     },
     {
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\n[오크 앤 퀼 사무용품 쿠폰] $5 off $30 — ends May 10 · $12 off $75 — ends May 17 · $20 off $120 — ends May 3 · $35 off $200 — ends May 24\nWhat are the supplies needed for?",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\n[30초 라디오 광고 1회 요금] 6–10 A.M. — $95 · 10 A.M.–3 P.M. — $45 · 3–7 P.M. — $60 · 7–11 P.M. — $30\nWhat does the speaker want to advertise?",
      "script": [
       {
        "s": "M",
-       "t": "Hi, Tavish, it's Casper. I've left the office supply coupons on your keyboard."
+       "t": "Hi, Tavish, it's Casper. The radio station has sent over its price list for thirty-second ads. I've left it on your keyboard."
       },
       {
        "s": "M",
-       "t": "Today's the eighth of May, so please look at the dates before you pick one."
+       "t": "This is for our spring membership drive, so we want as many people as possible to hear it."
       },
       {
        "s": "M",
-       "t": "We need folders, envelopes and labels for the membership mailing, and last time that came to about ninety dollars."
+       "t": "The higher the price, the bigger the audience, so go for the most expensive time we can afford. We need ten ads, and we have six hundred dollars to spend."
       },
       {
        "s": "M",
-       "t": "Use whichever coupon saves us the most on that without buying things just to reach a higher total."
-      },
-      {
-       "s": "M",
-       "t": "Oh, and if the blue folders are sold out, don't switch colors. Our members know us by that blue, so order them and have them sent here."
+       "t": "Oh, and if that time is already taken next week, don't switch to a different one. Just book it for the week after."
       }
      ],
-     "k": "안녕하세요, 태비시, 캐스퍼예요. 사무용품 쿠폰을 당신 키보드 위에 두었어요.\n오늘이 5월 8일이니 고르기 전에 날짜를 확인하세요.\n회원 우편 발송용 서류철, 봉투, 라벨이 필요한데, 지난번에는 90달러쯤 나왔어요.\n더 높은 금액을 채우려고 물건을 더 사지 말고 그 금액에서 가장 많이 아끼는 쿠폰을 쓰세요.\n아, 파란 서류철이 품절이면 색을 바꾸지 마세요. 회원들이 그 파란색으로 우리를 알아보니 주문해서 이리로 배송받으세요.",
+     "k": "안녕하세요, 태비시, 캐스퍼예요. 라디오 방송국에서 30초 광고 요금표를 보내왔어요. 당신 키보드 위에 두었어요.\n봄 회원 모집 광고라서 되도록 많은 사람이 들었으면 해요.\n요금이 비쌀수록 청취자가 많으니 우리가 감당할 수 있는 가장 비싼 시간대로 하세요. 광고는 열 번 필요하고 쓸 수 있는 돈은 600달러예요.\n아, 다음 주에 그 시간대가 이미 찼으면 다른 시간대로 바꾸지 마세요. 그냥 그다음 주로 예약하세요.",
      "options": [
-      "A mailing to members",
-      "A new employee's desk",
+      "A membership campaign",
+      "A new radio program",
       "A training workshop",
-      "A year-end filing project"
+      "A spring clothing sale"
      ],
      "answer": 0,
-     "explain": "'for the membership mailing'이라고 했으므로 'A mailing to members'가 정답입니다. 'A year-end filing project'는 서류철에서 연상한 것입니다."
+     "explain": "봄 회원 모집을 위한 것(This is for our spring membership drive)이라고 했으므로 'A membership campaign'이 정답입니다. 'A new radio program'은 방송국 요금표 이야기를 프로그램으로 착각한 것입니다."
     },
     {
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\n[오크 앤 퀼 사무용품 쿠폰] $5 off $30 — ends May 10 · $12 off $75 — ends May 17 · $20 off $120 — ends May 3 · $35 off $200 — ends May 24\nLook at the graphic. Which discount will Tavish most likely use?",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\n[30초 라디오 광고 1회 요금] 6–10 A.M. — $95 · 10 A.M.–3 P.M. — $45 · 3–7 P.M. — $60 · 7–11 P.M. — $30\nLook at the graphic. Which time will Tavish most likely choose?",
      "script": [
       {
        "s": "M",
-       "t": "Hi, Tavish, it's Casper. I've left the office supply coupons on your keyboard."
+       "t": "Hi, Tavish, it's Casper. The radio station has sent over its price list for thirty-second ads. I've left it on your keyboard."
       },
       {
        "s": "M",
-       "t": "Today's the eighth of May, so please look at the dates before you pick one."
+       "t": "This is for our spring membership drive, so we want as many people as possible to hear it."
       },
       {
        "s": "M",
-       "t": "We need folders, envelopes and labels for the membership mailing, and last time that came to about ninety dollars."
+       "t": "The higher the price, the bigger the audience, so go for the most expensive time we can afford. We need ten ads, and we have six hundred dollars to spend."
       },
       {
        "s": "M",
-       "t": "Use whichever coupon saves us the most on that without buying things just to reach a higher total."
-      },
-      {
-       "s": "M",
-       "t": "Oh, and if the blue folders are sold out, don't switch colors. Our members know us by that blue, so order them and have them sent here."
+       "t": "Oh, and if that time is already taken next week, don't switch to a different one. Just book it for the week after."
       }
      ],
-     "k": "안녕하세요, 태비시, 캐스퍼예요. 사무용품 쿠폰을 당신 키보드 위에 두었어요.\n오늘이 5월 8일이니 고르기 전에 날짜를 확인하세요.\n회원 우편 발송용 서류철, 봉투, 라벨이 필요한데, 지난번에는 90달러쯤 나왔어요.\n더 높은 금액을 채우려고 물건을 더 사지 말고 그 금액에서 가장 많이 아끼는 쿠폰을 쓰세요.\n아, 파란 서류철이 품절이면 색을 바꾸지 마세요. 회원들이 그 파란색으로 우리를 알아보니 주문해서 이리로 배송받으세요.",
+     "k": "안녕하세요, 태비시, 캐스퍼예요. 라디오 방송국에서 30초 광고 요금표를 보내왔어요. 당신 키보드 위에 두었어요.\n봄 회원 모집 광고라서 되도록 많은 사람이 들었으면 해요.\n요금이 비쌀수록 청취자가 많으니 우리가 감당할 수 있는 가장 비싼 시간대로 하세요. 광고는 열 번 필요하고 쓸 수 있는 돈은 600달러예요.\n아, 다음 주에 그 시간대가 이미 찼으면 다른 시간대로 바꾸지 마세요. 그냥 그다음 주로 예약하세요.",
      "options": [
-      "$5 off",
-      "$20 off",
-      "$35 off",
-      "$12 off"
+      "6–10 A.M.",
+      "10 A.M.–3 P.M.",
+      "7–11 P.M.",
+      "3–7 P.M."
      ],
      "answer": 3,
-     "explain": "약 90달러 구매이고 120달러 이상 쿠폰은 금액을 억지로 채워야 하며 만료(5월 3일)되었으므로, 5월 17일까지인 75달러 이상 '$12 off'가 정답입니다. '$5 off'는 쓸 수 있지만 덜 절약됩니다."
+     "explain": "600달러로 광고 열 번을 해야 하므로 1회 60달러까지 쓸 수 있고, 그중 가장 비싼 시간대를 고르라고 했으므로 60달러인 '3–7 P.M.'이 정답입니다. '6–10 A.M.'은 열 번이면 950달러라 예산을 넘습니다."
     },
     {
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\n[오크 앤 퀼 사무용품 쿠폰] $5 off $30 — ends May 10 · $12 off $75 — ends May 17 · $20 off $120 — ends May 3 · $35 off $200 — ends May 24\nWhat should Tavish do if the blue folders are sold out?",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\n[30초 라디오 광고 1회 요금] 6–10 A.M. — $95 · 10 A.M.–3 P.M. — $45 · 3–7 P.M. — $60 · 7–11 P.M. — $30\nWhat should Tavish do if the chosen time is not available next week?",
      "script": [
       {
        "s": "M",
-       "t": "Hi, Tavish, it's Casper. I've left the office supply coupons on your keyboard."
+       "t": "Hi, Tavish, it's Casper. The radio station has sent over its price list for thirty-second ads. I've left it on your keyboard."
       },
       {
        "s": "M",
-       "t": "Today's the eighth of May, so please look at the dates before you pick one."
+       "t": "This is for our spring membership drive, so we want as many people as possible to hear it."
       },
       {
        "s": "M",
-       "t": "We need folders, envelopes and labels for the membership mailing, and last time that came to about ninety dollars."
+       "t": "The higher the price, the bigger the audience, so go for the most expensive time we can afford. We need ten ads, and we have six hundred dollars to spend."
       },
       {
        "s": "M",
-       "t": "Use whichever coupon saves us the most on that without buying things just to reach a higher total."
-      },
-      {
-       "s": "M",
-       "t": "Oh, and if the blue folders are sold out, don't switch colors. Our members know us by that blue, so order them and have them sent here."
+       "t": "Oh, and if that time is already taken next week, don't switch to a different one. Just book it for the week after."
       }
      ],
-     "k": "안녕하세요, 태비시, 캐스퍼예요. 사무용품 쿠폰을 당신 키보드 위에 두었어요.\n오늘이 5월 8일이니 고르기 전에 날짜를 확인하세요.\n회원 우편 발송용 서류철, 봉투, 라벨이 필요한데, 지난번에는 90달러쯤 나왔어요.\n더 높은 금액을 채우려고 물건을 더 사지 말고 그 금액에서 가장 많이 아끼는 쿠폰을 쓰세요.\n아, 파란 서류철이 품절이면 색을 바꾸지 마세요. 회원들이 그 파란색으로 우리를 알아보니 주문해서 이리로 배송받으세요.",
+     "k": "안녕하세요, 태비시, 캐스퍼예요. 라디오 방송국에서 30초 광고 요금표를 보내왔어요. 당신 키보드 위에 두었어요.\n봄 회원 모집 광고라서 되도록 많은 사람이 들었으면 해요.\n요금이 비쌀수록 청취자가 많으니 우리가 감당할 수 있는 가장 비싼 시간대로 하세요. 광고는 열 번 필요하고 쓸 수 있는 돈은 600달러예요.\n아, 다음 주에 그 시간대가 이미 찼으면 다른 시간대로 바꾸지 마세요. 그냥 그다음 주로 예약하세요.",
      "options": [
-      "Buy a different color",
-      "Visit a different branch",
-      "Postpone the mailing",
-      "Order them for delivery"
+      "Choose a cheaper time",
+      "Contact a different station",
+      "Record a shorter ad",
+      "Reserve it for the following week"
      ],
      "answer": 3,
-     "explain": "색을 바꾸지 말고 주문해 배송받으라(order them and have them sent here)고 했으므로 'Order them for delivery'가 정답입니다. 'Buy a different color'는 하지 말라고 한 일입니다."
+     "explain": "시간대를 바꾸지 말고 그다음 주로 예약하라(book it for the week after)고 했으므로 'Reserve it for the following week'가 정답입니다. 'Choose a cheaper time'은 하지 말라고 한 일입니다."
     }
    ]
   },
