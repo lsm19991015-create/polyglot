@@ -29,6 +29,9 @@ function data(lang,level){
  const out=structuredClone(bk);
  const put=(obj,path,v)=>{const ks=path.split(".");let o=obj;for(let i=0;i<ks.length-1;i++){o=o?.[ks[i]];if(o==null)return;}if(o&&typeof o[ks.at(-1)]==="string")o[ks.at(-1)]=v;};
  const apply=(obj,id)=>{const m=gl[id];if(m)for(const [p,v] of Object.entries(m))put(obj,p,v);};
+ /* A Korean explanation does not translate Korean sentences: drop every translation except word meanings. */
+ if(g==="ko"){const drop=(o,key)=>{if(Array.isArray(o))o.forEach(x=>drop(x,key));else if(o&&typeof o==="object")for(const [k,v] of Object.entries(o)){if(k==="k"&&typeof v==="string"&&key!=="vocab")o[k]="";else drop(v,k);}};
+  const keep=(u)=>u.vocab?.map(v=>v.k);[...out.units,...out.reviews,...out.tests].forEach(x=>{const m=keep(x);drop(x,"");m&&x.vocab.forEach((v,i)=>v.k=m[i]);});}
  out.units.forEach(u=>apply(u,"u"+String(u.no).padStart(2,"0")));
  out.reviews.forEach(r=>apply(r,r.no));out.tests.forEach(t=>apply(t,t.no));
  if(gl.book?.intro)out.intro=gl.book.intro;
@@ -53,8 +56,10 @@ const transName=lang=>lang==="ko"?GLOSS[glossFor(glossLevel)].name:BOOKS[lang].t
 /* The TOPIK book explains Korean in English: keep those parts out of the Korean-to-X translator. */
 /* The ko books explain Korean in English, Japanese or Chinese (books/gloss.cjs): the learner picks one.
    Unset, it follows the interface language. A language without its file yet shows English. */
-const GLOSS={en:{name:"English",attr:"en"},ja:{name:"日本語",attr:"ja"},zh:{name:"中文",attr:"zh-CN"}};
-function glossLang(){const g=state.settings.koGloss||globalThis.PolyglotI18n?.lang;return GLOSS[g]?g:"en";}
+/* Korean (ko) explains in Korean for learners who read it; it is only used when picked, never because the
+   interface is Korean (the default interface), and it has no sentence translations (k), only word meanings. */
+const GLOSS={en:{name:"English",attr:"en"},ja:{name:"日本語",attr:"ja"},zh:{name:"中文",attr:"zh-CN"},ko:{name:"한국어",attr:"ko"}};
+function glossLang(){const ui=globalThis.PolyglotI18n?.lang,g=state.settings.koGloss||(ui!=="ko"?ui:"");return GLOSS[g]?g:"en";}
 const glossReady=(level,g)=>g==="en"||(index()["ko/"+level]?.gloss||[]).includes(g)||!!(globalThis.PolyglotBookGloss||{})["ko/"+level+"/"+g];
 /* The language actually shown for the ko book being rendered. */
 let glossLevel="";
@@ -188,7 +193,7 @@ function unitPage(lang,level,bk,u){
  const dialogue='<p class="bk-scene"'+EX(lang)+'>'+ic("info",14)+esc(d.scene)+'</p><ol class="bk-lines">'+d.lines.map(l=>'<li><span class="bk-speaker" lang="'+BOOKS[lang].attr+'">'+esc(l.s)+'</span><div class="grow">'+T(lang,l.t)+P(l.p)+K(lang,l.k)+'</div>'+sayBtn(lang,l.t)+'</li>').join("")+'</ol>';
  const r=u.reading;
  const reading='<h3 class="bk-rtitle">'+T(lang,r.title)+'</h3><div class="bk-passage">'+r.text.split(/\n+/).map(p=>'<p lang="'+BOOKS[lang].attr+'">'+esc(p)+'</p>').join("")+'</div>'+(r.p?'<p class="bk-p-block">'+P(r.p)+'</p>':'')+
-  '<details class="bk-trans"'+(showTrans?"":"")+'><summary>'+esc(transName(lang))+' 보기</summary>'+r.k.split(/\n+/).map(p=>'<p'+EX(lang)+'>'+esc(p)+'</p>').join("")+'</details>';
+  (r.k?'<details class="bk-trans"><summary>'+esc(transName(lang))+' 보기</summary>'+r.k.split(/\n+/).map(p=>'<p'+EX(lang)+'>'+esc(p)+'</p>').join("")+'</details>':'');
  const sec=(id,icon,title,body,extra="")=>'<section class="panel bk-sec" id="bk-'+id+'"><div class="bk-sec-head"><h2>'+ic(icon,18)+esc(title)+'</h2>'+extra+'</div>'+body+'</section>';
  /* A unit with a lecture video (lecture.js) shows it where the scene picture would be. */
  const lecture=globalThis.PolyglotLecture?PolyglotLecture.panel(lang,level,u.no):"";

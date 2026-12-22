@@ -1,7 +1,7 @@
 "use strict";
-/* Japanese and Chinese explanations for the Korean (TOPIK) books.
+/* Japanese, Chinese and Korean explanations for the Korean (TOPIK) books.
    The ko books are written with English explanations. Each other explanation language lives beside the book
-   as one file per unit, review or test: books/ko/<level>/gloss/<ja|zh>/<u01|r1|t1|book>.json, a flat map
+   as one file per unit, review or test: books/ko/<level>/gloss/<ja|zh|ko>/<u01|r1|t1|book>.json, a flat map
    from a field path (as in the book file, e.g. "grammar.0.explain") to the translated text.
    books/ko/<level>/gloss/src/ holds the English source in the same shape, made by `extract`.
 
@@ -10,7 +10,9 @@
    build.cjs calls emit() to write book-ko-<level>-<ja|zh>.js for the site. */
 const fs=require("fs"),path=require("path");
 const ROOT=__dirname,SITE=path.join(__dirname,"..");
-const LANGS=["ja","zh"];
+const LANGS=["ja","zh","ko"];
+/* Korean explanations leave Korean sentences untranslated: of the "k" fields only word meanings (vocab.N.k) stay. */
+const wanted=(target,map)=>target!=="ko"?map:Object.fromEntries(Object.entries(map).filter(([k])=>!/(^|\.)k$/.test(k)||/^vocab\.\d+\.k$/.test(k)));
 const HANGUL=/[가-힣ㄱ-ㅎㅏ-ㅣ]/;
 /* Fields written in the explanation language. Options are translated only when they hold no Korean. */
 const KEYS=new Set(["title_en","goal","meaning","explain","k","scene","q","name","intro"]);
@@ -39,8 +41,8 @@ const koRuns=s=>(s.match(/[가-힣ㄱ-ㅎㅏ-ㅣ][가-힣ㄱ-ㅎㅏ-ㅣ0-9\s·~\
 function check(lang,level,target){
  const src=source(lang,level),dir=path.join(ROOT,lang,level,"gloss",target);
  let errors=0,warnings=0,missing=0,done=0;
- for(const [id,map] of Object.entries(src)){
-  const p=path.join(dir,id+".json");
+ for(const [id,all] of Object.entries(src)){
+  const map=wanted(target,all),p=path.join(dir,id+".json");
   if(!fs.existsSync(p)){missing++;continue;}
   let t;try{t=read(p);}catch(e){console.log("E "+target+"/"+id+": not JSON ("+e.message+")");errors++;continue;}
   done++;
@@ -63,8 +65,8 @@ function emit(lang,level,write=true){
  for(const target of LANGS){
   const dir=path.join(ROOT,lang,level,"gloss",target);if(!fs.existsSync(dir))continue;
   const data={};let all=true;
-  for(const [id,map] of Object.entries(src)){
-   const p=path.join(dir,id+".json");if(!fs.existsSync(p)){all=false;continue;}
+  for(const [id,full] of Object.entries(src)){
+   const map=wanted(target,full),p=path.join(dir,id+".json");if(!fs.existsSync(p)){all=false;continue;}
    const t=read(p),keep={};for(const k of Object.keys(map))if(typeof t[k]==="string"&&t[k].trim())keep[k]=t[k];else all=false;
    data[id]=keep;
   }
