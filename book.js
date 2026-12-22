@@ -92,12 +92,13 @@ const T=(lang,text,cls="")=>'<span class="bk-t'+(cls?" "+cls:"")+'" lang="'+BOOK
 const P=p=>p?'<span class="bk-p" lang="'+(p.match(/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/)?"zh-Latn":"ko-Latn")+'">'+esc(p)+'</span>':"";
 const K=(lang,k)=>k?'<span class="bk-k"'+EX(lang)+(showTrans?'':' hidden')+'>'+esc(k)+'</span>':"";
 const sayBtn=(lang,text,lbl="듣기")=>'<button type="button" class="round bk-say" data-bk-say="'+attr(text)+'" data-bk-lang="'+lang+'" aria-label="'+attr(lbl)+'" title="'+attr(lbl)+'">'+ic("volume",15)+'</button>';
-function sayText(lang,text){
- if(lang==="ja"){speak(text);return;}
- if(lang!=="ko"&&globalThis.KotobaLang){KotobaLang.say(text,lang);return;}
+/* rate: a slower or faster reading than the learner's own speed (tools.js). */
+function sayText(lang,text,rate){
+ if(lang==="ja"&&!rate){speak(text);return;}
+ if(lang!=="ko"&&!rate&&globalThis.KotobaLang){KotobaLang.say(text,lang);return;}
  if(!("speechSynthesis" in window)){toast("이 브라우저에서는 음성 재생을 지원하지 않습니다.");return;}
- stopSpeech();const u=new SpeechSynthesisUtterance(text);u.lang="ko-KR";
- const v=speechSynthesis.getVoices().find(x=>/^ko[-_]/i.test(x.lang));if(v)u.voice=v;u.rate=speechRate();speechSynthesis.speak(u);
+ const tag={ja:"ja-JP",ko:"ko-KR",en:"en-US",zh:"zh-CN"}[lang];stopSpeech();const u=new SpeechSynthesisUtterance(text);u.lang=tag;
+ const vs=speechSynthesis.getVoices(),v=vs.find(x=>x.lang.replace("_","-")===tag)||vs.find(x=>x.lang.toLowerCase().startsWith(lang));if(v)u.voice=v;u.rate=rate?Math.max(SPEED_MIN,rate*speechRate()):speechRate();speechSynthesis.speak(u);
 }
 function head(lang,level,title,sub,side=""){
  return '<nav class="bk-crumbs" aria-label="교재 위치"><a href="#book/'+lang+'">'+esc(LMETA[lang].name)+' 교재</a>'+(level?'<span>›</span><a href="#book/'+lang+'/'+level+'">'+(lang==="zh"?'':esc(BOOKS[lang].exam)+' ')+esc(label(lang,level))+'</a>':'')+'</nav>'+pageHead(title,sub,side);
@@ -245,7 +246,7 @@ const clock=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
 function submitTest(key,auto){
  if(submitted.has(key))return;submitted.add(key);
  const T=timers.get(key);if(T&&!T.end)T.end=Date.now();
- record(key+"#0",true);render(false);window.scrollTo(0,0);
+ record(key+"#0",true);missedTest(key);render(false);window.scrollTo(0,0);
  toast(auto?"시간이 끝나 자동으로 제출했습니다.":"제출했습니다. 틀린 문제와 해설을 확인하세요.");
 }
 function timerText(key,el,noAuto){
@@ -274,8 +275,14 @@ function testSummary(key,t){
   (skipped.length?'<p class="bk-sum-row"><span class="bk-sum-label skp">풀지 않은 문제 '+skipped.length+'</span><span class="bk-sum-links">'+links(skipped)+'</span></p>':'')+
   (!wrong.length&&!skipped.length?'<p class="bk-sum-row"><b>모두 맞혔습니다.</b></p>':'<p class="bk-note">번호를 누르면 그 문제의 해설로 이동합니다.</p>')+'</section>';
 }
+/* A test finished earlier opens with its result; "처음부터 다시" starts it anew. */
+function restore(key,t){
+ const r=store()[key];if(timers.has(key)||submitted.has(key)||!r?.a||r.a.length!==t.sections.length||t.sections.some((s,i)=>s.exercises.length!==r.a[i].length))return;
+ r.a.forEach((l,si)=>{const a={};l.forEach((v,i)=>{if(v>=0)a[i]=v;});answers.set(key+"#"+si,a);});
+ const now=Date.now();timers.set(key,{start:now-(r.u||0)*1000,end:now});submitted.add(key);
+}
 function testPage(lang,level,bk,t){
- const key=unitKey(lang,level,t.no),graded=submitted.has(key);
+ const key=unitKey(lang,level,t.no);restore(key,t);const graded=submitted.has(key);
  let offset=0;
  const sections=t.sections.map((s,si)=>{
   const secKey=key+"#"+si;
@@ -311,6 +318,16 @@ function page(lang,level,unit){
 }
 
 /* ---------- actions ---------- */
+/* Missed questions become review cards (wrong.js): one by one in units and reviews, all at once after a mock test. */
+function missed(base,i,j){
+ const [lang,level,no]=base.split("/"),bk=data(lang,level),u=/^\d+$/.test(no)?bk?.units.find(x=>x.no===Number(no)):bk?.reviews.find(x=>x.no===no),x=u?.exercises[i];
+ if(x&&j!==x.answer)globalThis.PolyglotWrong?.add(lang,"book/"+base,i+1,x,x.type==="reading"?u.reading?.text:"");
+}
+function missedTest(key){
+ const [lang,level,no]=key.split("/"),t=data(lang,level)?.tests.find(x=>x.no===no);if(!t)return;let n=0;const list=[];
+ t.sections.forEach((s,si)=>{const a=answers.get(key+"#"+si)||{};s.exercises.forEach((x,i)=>{n++;if(a[i]!=null&&a[i]!==x.answer)list.push([n,x,s.passages?.[x.passage]?.text]);});});
+ globalThis.PolyglotWrong?.addTest(lang,"book/"+key,list);
+}
 function record(key,force){
  /* A mock test is recorded when every section is answered. */
  const [base]=key.split("#");const parts=base.split("/");const [lang,level,no]=parts;const bk=data(lang,level);if(!bk)return;
@@ -320,7 +337,11 @@ function record(key,force){
  let s=0,n=0;
  if(/^t\d$/.test(no)&&!force)return;
  for(const [k,list] of lists){const a=answers.get(k)||{};if(!force&&Object.keys(a).length<list.length)return;list.forEach((x,i)=>{n++;if(a[i]===x.answer)s++;});}
- store()[base]={s,n,d:todayKey()};activity();persist();
+ const rec={s,n,d:todayKey()};
+ /* A mock test keeps the chosen answers (-1: blank), the seconds it took and the scores before, so its result can be opened again. */
+ if(/^t\d$/.test(no)){const old=store()[base],T=timers.get(base);rec.a=lists.map(([k,list])=>{const a=answers.get(k)||{};return list.map((x,i)=>a[i]??-1);});rec.u=T?Math.round(((T.end||Date.now())-T.start)/1000):0;
+  if(old)rec.h=[...(old.h||[]),{s:old.s,n:old.n,d:old.d}].slice(-5);}
+ store()[base]=rec;activity();persist();
 }
 document.addEventListener("click",e=>{
  const gl=e.target.closest("[data-bk-gloss]");
@@ -330,6 +351,7 @@ document.addEventListener("click",e=>{
   const key=pick.dataset.bkKey,i=Number(pick.dataset.bkPick),j=Number(pick.dataset.bkOpt);
   const base=key.split("#")[0],exam=/\/t\d$/.test(base);if(exam&&submitted.has(base))return;
   const a=answers.get(key)||{};if(a[i]!=null&&!exam)return;a[i]=j;answers.set(key,a);record(key);
+  if(!exam)missed(base,i,j);
   const y=window.scrollY;render(false);window.scrollTo(0,y);return;
  }
  const reset=e.target.closest("[data-bk-reset]");
@@ -339,7 +361,7 @@ document.addEventListener("click",e=>{
  const jump=e.target.closest("[data-bk-jump]");
  if(jump){e.preventDefault();if(step(jump.dataset.bkJump.slice(3)))return;document.getElementById(jump.dataset.bkJump)?.scrollIntoView({behavior:"smooth",block:"start"});return;}
  const sub=e.target.closest("[data-bk-submit]");
- if(sub){const k=sub.dataset.bkSubmit,tk=document.querySelector("[data-bk-tkey]"),left=Number(tk?.querySelector("[data-bk-left]")?.dataset.bkLeft||0);if(left&&!confirm("아직 풀지 않은 문제가 "+left+"개 있습니다. 제출할까요? 풀지 않은 문제는 틀린 것으로 채점됩니다."))return;submitTest(k);return;}
+ if(sub){const k=sub.dataset.bkSubmit,tk=document.querySelector("[data-bk-tkey]"),left=Number(tk?.querySelector("[data-bk-left]")?.dataset.bkLeft||0);if(left&&!confirm((globalThis.PolyglotI18n?.tr||String)("아직 풀지 않은 문제가 "+left+"개 있습니다. 제출할까요? 풀지 않은 문제는 틀린 것으로 채점됩니다.")))return;submitTest(k);return;}
 const restart=e.target.closest("[data-bk-restart]");
  if(restart){const k=restart.dataset.bkRestart;submitted.delete(k);for(let i=0;i<Number(restart.dataset.bkNsec);i++)answers.delete(k+"#"+i);timers.set(k,{start:Date.now()});render(false);window.scrollTo(0,0);return;}
 });
@@ -460,5 +482,5 @@ function nextBook(lang){
 }
 /* Mock tests of one book, from the index. */
 const testsOf=(lang,level)=>index()[lang+"/"+level]?.tests||0;
-globalThis.PolyglotBook={step,printDocs,nextBook,testsOf,glossPicker,setGloss,glossLang,GLOSS,page,progress,available,label,levels:l=>BOOKS[l]?.levels||[]};
+globalThis.PolyglotBook={data,ensure,say:sayText,step,printDocs,nextBook,testsOf,glossPicker,setGloss,glossLang,GLOSS,page,progress,available,label,levels:l=>BOOKS[l]?.levels||[]};
 })();

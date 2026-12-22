@@ -88,7 +88,7 @@ async function enter(u){
   const saved=await loadState();
   watch(ref,"left");
   /* role: owner (the admin), teacher (a member the admin gave teacher rights: teacher prints and answer keys) or member. */
-  const viewer={id:u.uid,role:admin?"owner":m.teacher===true?"teacher":"member",name:m.name,email:u.email||"",levels:m.levels||{}};current=viewer;
+  const viewer={id:u.uid,role:admin?"owner":m.teacher===true?"teacher":"member",name:m.name,email:u.email||"",levels:m.levels||{},homework:m.homework||{},missed:m.missed||{}};current=viewer;
   if(!started){started=true;onReady({viewer,saved});}else location.reload();
  }catch(e){console.warn(e);show('<h2>학습실을 열지 못했습니다</h2><p>'+h(msg(e))+'</p><div class="acc-actions"><button type="button" class="acc-secondary" data-acc="recheck">다시 시도</button><button type="button" class="acc-link" data-acc="logout">로그아웃</button></div>');}
 }
@@ -100,7 +100,11 @@ function watch(ref,kind){
  unwatch=ref.onSnapshot(s=>{const d=s.data(),st=d?.status;if(kind==="approved"&&st==="approved")enter(user);if(kind==="left"&&st!=="approved")location.reload();
   if(kind==="left"&&st==="approved"&&current&&current.role!=="owner")current.role=d?.teacher===true?"teacher":"member";
   /* Levels opened by the admin (members/{uid}.levels) apply at once. */
-  if(kind==="left"&&current){const lv=JSON.stringify(d?.levels||{});if(lv!==JSON.stringify(current.levels||{})){current.levels=d?.levels||{};if(started&&typeof render==="function")render(false);}}},()=>{});
+  /* Homework given or removed by a teacher shows up at once. */
+  if(kind==="left"&&current){const hw=JSON.stringify(d?.homework||{});if(hw!==JSON.stringify(current.homework||{})){current.homework=d?.homework||{};if(started&&typeof render==="function"&&/^#?(home|homework|ja|ko|en|zh)?$/.test(location.hash.replace("#","")))render(false);}}
+  if(kind==="left"&&current){const lv=JSON.stringify(d?.levels||{});if(lv!==JSON.stringify(current.levels||{})){current.levels=d?.levels||{};if(started&&typeof render==="function")render(false);}}
+  /* Missed questions entered by the admin (given.js). */
+  if(kind==="left"&&current&&JSON.stringify(d?.missed||{})!==JSON.stringify(current.missed||{})){current.missed=d?.missed||{};if(started)globalThis.PolyglotGiven?.apply();}},()=>{});
 }
 async function loadState(){
  const cacheKey="polyglot-cache:"+user.uid;let server=null,cache=null;
@@ -186,10 +190,14 @@ globalThis.PolyglotAccount={
   const [ms,ss]=await Promise.all([db.collection("members").get(),db.collection("states").get()]);
   const sums=Object.fromEntries(ss.docs.map(d=>[d.id,d.data().summary||null]));
   /* The parts of each learner's state the level table and level lock need: level tests and textbook progress. */
-  const studies=Object.fromEntries(ss.docs.map(d=>{let x={};try{x=JSON.parse(d.data().data||"{}");}catch{}return [d.id,{lt:x.lt||{},book:x.book||{},lang:x.lang||{},studio:x.studio||{}}];}));
-  return ms.docs.map(d=>{const m=d.data();return {id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",teacher:m.teacher===true,provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sums[d.id],levels:m.levels||{},study:studies[d.id]||{lt:{},book:{},lang:{},studio:{}}};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
+  const studies=Object.fromEntries(ss.docs.map(d=>{let x={};try{x=JSON.parse(d.data().data||"{}");}catch{}return [d.id,{lt:x.lt||{},book:x.book||{},lang:x.lang||{},studio:x.studio||{},drill:x.drill||{}}];}));
+  return ms.docs.map(d=>{const m=d.data();return {id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",teacher:m.teacher===true,provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sums[d.id],levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},study:studies[d.id]||{lt:{},book:{},lang:{},studio:{},drill:{}}};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
  },
  async setStatus(id,to){await db.collection("members").doc(id).update({status:to});},
+ /* One homework (homework.js) in the learner's member document; null removes it. */
+ async setHomework(id,hw,data){await db.collection("members").doc(id).update({["homework."+hw]:data||firebase.firestore.FieldValue.delete()});},
+ /* Question numbers missed in one test (given.js); the member's page makes review cards of them. */
+ async setMissed(id,key,data){await db.collection("members").doc(id).update({["missed."+key]:data});},
  async setTeacher(id,on){await db.collection("members").doc(id).update({teacher:!!on});},
  /* The level a learner may study up to in one language (index into the exam's levels); null returns it to automatic. */
  async setLevel(id,lang,idx){await db.collection("members").doc(id).update({["levels."+lang]:idx==null?firebase.firestore.FieldValue.delete():idx});}

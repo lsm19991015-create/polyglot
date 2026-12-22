@@ -26,18 +26,19 @@ function langOfRoute(route){
  if(p==="ja"||p==="courses"||p==="daily"||p==="business"||p==="lesson")return "ja";
  if(p==="ko"||p==="en"||p==="zh")return p;
  if(p==="studio")return ["ko","en","zh"].includes(a)?a:"ja";
- if(p==="book"||p==="script"||p==="lt"||p==="practice")return LANG_CODES.includes(a)?a:null;
+ if(p==="book"||p==="script"||p==="lt"||p==="practice"||p==="display"||globalThis.PolyglotTools?.has(p))return LANG_CODES.includes(a)?a:null;
  return null;
 }
 function currentLang(route){return langOfRoute(route)||(LANG_CODES.includes(state.settings.lang)?state.settings.lang:"ja");}
 /* The menu is the same seven places in every language; what they open depends on the language chosen above them. */
 const COURSE_HOME={ja:"courses",ko:"studio/ko/courses/topik",en:"en/courses",zh:"zh/courses"};
-const mainMenu=code=>[["home",code,"home","오늘"],["book","book/"+code,"textbook","교재"],["course",COURSE_HOME[code],"map","코스"],["practice","practice/"+code,"headphones","연습"],...(globalThis.PolyglotLT?.has(code)?[["lt","lt/"+code,"target","레벨 테스트"]]:[]),["review","review","repeat","복습"],["records","records","chart","성장"]];
+const mainMenu=code=>[["home",code,"home","홈"],["book","book/"+code,"textbook","교재"],["course",COURSE_HOME[code],"map","코스"],["practice","practice/"+code,"headphones","연습"],...(globalThis.PolyglotLT?.has(code)?[["lt","lt/"+code,"target","레벨 테스트"]]:[]),["review","review","repeat","복습"],["records","records","chart","성장"]];
 /* The menu place a route belongs to. */
 function menuPlace(route){
  const [p,a,b,c]=route.split("/");
  if(p==="home"||LANG_CODES.includes(p)&&!a)return "home";
- if(["book","lt","practice","review","records","admin","download"].includes(p))return p;
+ if(["book","lt","practice","review","records","display","admin","download","homework"].includes(p))return p;
+ if(globalThis.PolyglotTools?.has(p))return "practice";
  if(p==="courses"||p==="lesson"&&LEVELS.includes(a)||(p==="en"||p==="zh")&&a!=="daily"&&a!=="business"||p==="studio"&&a==="ko"&&b==="courses"&&c==="topik")return "course";
  return langOfRoute(route)?"practice":"home";
 }
@@ -84,8 +85,8 @@ function heroArt(code){if(HERO_PICK[code])return HERO_PICK[code];
 /* What a language offers for practice, in a few plain groups (#practice/<lang>). */
 function practicePage(code){
  const pre="studio/"+(code==="ja"?"":code+"/"),talk=code==="ja"?"":code+"/",work={ja:"실무 일본어",ko:"실무 한국어",en:"비즈니스 영어",zh:"비즈니스 중국어"}[code];
- const groups=[["듣고 말하기",[[talk+"daily","chat","일상 회화","인사, 식당, 여행 대화"],[talk+"business","brief",work,"메일, 회의, 거래처 대화"],[pre+"dialogues","headphones","대화 재생","역할을 맡아 따라 말하기"]]],
-  ["읽고 외우기",[[pre+"words","list","단어장","하루 10개와 퀴즈"],[pre+"reading","book","긴 지문","지문 읽고 문제 풀기"]]],
+ const groups=[["듣고 말하기",[[talk+"daily","chat","일상 회화","인사, 식당, 여행 대화"],[talk+"business","brief",work,"메일, 회의, 거래처 대화"],[pre+"dialogues","headphones","대화 재생","역할을 맡아 따라 말하기"],["speaking/"+code,"mic","말하기 연습","따라 말하면 발음을 확인"],["dictation/"+code,"pen","받아쓰기","교재 문장을 듣고 적기"]]],
+  ["읽고 외우기",[["words/"+code,"check","교재 단어 시험","카드, 뜻 고르기, 듣고 고르기"],["grammar/"+code,"search","문법 사전","급수별 문법과 문형 비교"],[pre+"words","list","단어장","하루 10개와 퀴즈"],[pre+"reading","book","긴 지문","지문 읽고 문제 풀기"]]],
   ["기초와 장면",[["script/"+code,"letters",SCRIPT_NAME[code],"읽기와 발음"],[pre+"courses","layers","장면 레슨","그림으로 배우는 상황별 표현"]]]];
  return pageHead("연습","")+'<div class="pr-groups">'+groups.map(([t,list])=>'<section><h2>'+t+'</h2><div class="panel pr-list">'+list.map(([h,i,n,d])=>'<a class="pr-row" href="#'+h+'">'+ic(i,20)+'<span class="grow"><b>'+esc(n)+'</b><small>'+d+'</small></span>'+ic("chev",15)+'</a>').join("")+'</div></section>').join("")+'</div>';
 }

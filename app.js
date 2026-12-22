@@ -6,7 +6,7 @@ function sidebar(route=""){
  const due=dueCount(),code=currentLang(route),place=menuPlace(route);
  const nav=([k,href,icon,t])=>'<a href="#'+href+'" class="nav-item '+(place===k?"active":"")+'" '+(place===k?'aria-current="page"':'')+'>'+ic(icon,19)+'<span>'+esc(t)+'</span>'+(k==="review"?'<em class="nav-badge"'+(due?'':' hidden')+'>'+(due>99?"99+":due)+'</em>':'')+'</a>';
  const admin=viewer?.role==="owner"?["admin","admin","list","회원 관리"]:viewer?.role==="teacher"?["admin","admin","list","학생 레벨"]:null;
- return '<aside id="sidebar" class="sidebar" aria-label="주 메뉴">'+langPick(code)+'<nav>'+mainMenu(code).map(nav).join("")+'</nav><div class="side-foot">'+(admin?nav(admin):'')+(globalThis.PolyglotApp?.inProgram()?'':nav(["download","download","download","앱 설치"]))+
+ return '<aside id="sidebar" class="sidebar" aria-label="주 메뉴">'+langPick(code)+'<nav>'+mainMenu(code).map(nav).join("")+'</nav><div class="side-foot">'+(admin?nav(admin)+(globalThis.PolyglotHomework?nav(["homework","homework","pen","숙제 관리"]):''):globalThis.PolyglotHomework?.any()?nav(["homework","homework","pen","숙제"]):'')+(globalThis.PolyglotApp?.inProgram()?'':nav(["download","download","download","앱 설치"]))+
  '<button type="button" class="nav-item" data-do="search">'+ic("search",19)+'<span>검색</span><kbd aria-hidden="true">Ctrl K</kbd></button><button type="button" class="nav-item" data-do="settings">'+ic("settings",19)+'<span>설정</span></button></div></aside>';
 }
 function render(scroll=true){
@@ -17,22 +17,27 @@ function render(scroll=true){
  let content;
  const code=langOfRoute(route);
  if(code&&state.settings.lang!==code){state.settings.lang=code;persist();}
+ /* Before the page is built: cards and icons take their colours from the language's theme. */
+ globalThis.PolyglotLook?.apply(route);
  if(page==="studio"&&(!a||(["ko","en","zh"].includes(a)&&!b))){location.replace("#"+(a||"ja"));return;}
  const lockPage=viewer.role==="member"&&globalThis.PolyglotLock?PolyglotLock.check(route):null;
  if(lockPage){content=lockPage;}
  else if(page==="home")content=home();
  else if(page==="ko"&&(a==="daily"||a==="business")&&globalThis.KotobaLang)content=KotobaLang.page("ko",a,b);
  else if(LANG_CODES.includes(page)&&!a||page==="ja"||page==="ko")content=today(page);
+ else if(page==="display"&&globalThis.PolyglotLook)content=PolyglotLook.page(a);
  else if(page==="practice"&&LANG_CODES.includes(a))content=practicePage(a);
  else if(page==="studio")content='';
  else if((page==="en"||page==="zh")&&a==="courses"&&!b)content=levelCourses(page);
  else if((page==="en"||page==="zh")&&globalThis.KotobaLang)content=KotobaLang.page(page,a,b);
  else if(page==="book"&&globalThis.PolyglotBook)content=PolyglotBook.page(a,b,c);
  else if(page==="lt"&&globalThis.PolyglotLT)content=PolyglotLT.page(a,b,c);
+ else if(globalThis.PolyglotTools?.has(page))content=PolyglotTools.page(page,a,b,c,route.split("/")[4]);
+ else if(page==="homework"&&globalThis.PolyglotHomework)content=PolyglotHomework.page();
  else if(page==="script"&&globalThis.PolyglotScript)content=PolyglotScript.page(a,b);
  else if(page==="courses")content=courses(a);
  else if(page==="daily"||page==="business")content=coursePage(page);
- else if(page==="review")content=review();
+ else if(page==="review")content=review(a);
  else if(page==="records")content=records();
  else if(page==="lesson"&&COURSES[a]&&/^\d+$/.test(b||"")){content=openLesson(a,Number(b));}
  else if(page==="admin"&&(viewer.role==="owner"||viewer.role==="teacher"))content=adminPage();
@@ -40,7 +45,7 @@ function render(scroll=true){
  else content=home();
  const chartOpen=document.querySelector("#kana-chart")?.open;const prev=window.scrollY;
  const study=lockPage?null:studyOf(route);
- document.querySelector("#layout").innerHTML=study?'<div class="main-shell study-shell">'+(reviewRun?'':studyBar(study)+'<div class="spd-pop" id="spd-pop" hidden>'+speedControl()+'</div>')+'<main id="main" tabindex="-1"'+(scroll?' class="enter"':'')+'>'+content+'</main></div>':sidebar(route)+'<button class="scrim" data-do="menu" aria-label="메뉴 닫기"></button><div class="main-shell"><div class="mobile-bar">'+langPick(currentLang(route))+'<button class="bar-icon" data-do="search" aria-label="검색">'+ic("search",21)+'</button><button class="bar-icon" data-do="settings" aria-label="설정">'+ic("settings",21)+'</button></div><main id="main" tabindex="-1"'+(scroll?' class="enter"':'')+'>'+content+'</main></div>'+tabbar(route);
+ document.querySelector("#layout").innerHTML=study?'<div class="main-shell study-shell">'+(reviewRun?'':studyBar(study)+'<div class="spd-pop" id="spd-pop" hidden>'+speedControl()+'</div>')+'<main id="main" tabindex="-1"'+(scroll?' class="enter"':'')+'>'+content+'</main></div>':sidebar(route)+'<button class="scrim" data-do="menu" aria-label="메뉴 닫기"></button><div class="main-shell">'+(globalThis.PolyglotLook?.ornament(route)||"")+'<div class="mobile-bar">'+langPick(currentLang(route))+'<button class="bar-icon" data-do="search" aria-label="검색">'+ic("search",21)+'</button><button class="bar-icon" data-do="settings" aria-label="설정">'+ic("settings",21)+'</button></div><main id="main" tabindex="-1"'+(scroll?' class="enter"':'')+'>'+content+'</main></div>'+tabbar(route);
  if(!scroll&&chartOpen&&document.querySelector("#kana-chart"))document.querySelector("#kana-chart").open=true;
  if(scroll){window.scrollTo(0,0);}else{window.scrollTo(0,prev);}
  if(page==="studio"&&!lockPage)globalThis.KotobaStudio?.render();
@@ -53,7 +58,7 @@ function render(scroll=true){
 function openDialog(html){const d=document.querySelector("#modal");d.innerHTML=html;if(!d.open)d.showModal();}
 function closeDialog(){document.querySelector("#modal").close();}
 function settings(){
- openDialog('<div class="modal-top"><h2>학습 설정</h2><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div><div class="field ui-lang-field"><span>화면 언어</span>'+PolyglotI18n.picker()+'</div><form id="settings-form"><label class="field">화면에 표시할 이름<input type="text" id="user-name" required maxlength="50" value="'+attr(state.settings.name)+'"></label><label class="field">주간 학습 목표<select id="goal-days">'+[1,2,3,4,5,6,7].map(n=>'<option value="'+n+'" '+(state.settings.days===n?"selected":"")+'>주 '+n+'일</option>').join("")+'</select></label><div class="field">'+speedControl()+'</div><button class="plain set-tr" type="button" data-do="translate">'+ic("globe",16)+'<span>화면 번역 설정</span></button><p class="foot-note">'+esc(viewer.email)+' · <span>학습 기록은 계정에 저장되어 어느 기기에서나 이어집니다.</span></p><div class="group"><button class="plain" type="button" data-do="logout">로그아웃</button>'+(globalThis.PolyglotAccount?.canResetPassword()?'<button class="plain" type="button" data-do="password">비밀번호 변경 메일</button>':'')+'<button class="btn primary" type="submit">설정 저장</button></div></form>');
+ openDialog('<div class="modal-top"><h2>학습 설정</h2><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div><div class="field ui-lang-field"><span>화면 언어</span>'+PolyglotI18n.picker()+'</div>'+PolyglotTheme.picker()+'<button type="button" class="set-look" data-do="display">'+ic("brush",19)+'<span>화면 꾸미기<small>언어별 테마, 글꼴, 글자 크기</small></span>'+ic("chev",15)+'</button><form id="settings-form"><label class="field">화면에 표시할 이름<input type="text" id="user-name" required maxlength="50" value="'+attr(state.settings.name)+'"></label><label class="field">주간 학습 목표<select id="goal-days">'+[1,2,3,4,5,6,7].map(n=>'<option value="'+n+'" '+(state.settings.days===n?"selected":"")+'>주 '+n+'일</option>').join("")+'</select></label><div class="field">'+speedControl()+'</div><button class="plain set-tr" type="button" data-do="translate">'+ic("globe",16)+'<span>화면 번역 설정</span></button><p class="foot-note">'+esc(viewer.email)+' · <span>학습 기록은 계정에 저장되어 어느 기기에서나 이어집니다.</span></p><div class="group"><button class="plain" type="button" data-do="logout">로그아웃</button>'+(globalThis.PolyglotAccount?.canResetPassword()?'<button class="plain" type="button" data-do="password">비밀번호 변경 메일</button>':'')+'<button class="btn primary" type="submit">설정 저장</button></div></form>');
 }
 function adminPage(){
  if(viewer.role==="teacher")return pageHead("학생 레벨","학생별 레벨 테스트 결과와 열린 레벨을 확인하세요.")+'<section class="panel list-panel member-panel"><div id="member-list"><p class="empty-small">회원 목록을 불러오는 중입니다.</p></div></section>';
@@ -107,7 +112,7 @@ function memberLevels(m){
 function levelDialog(index){
  const m=adminItems[index],L=globalThis.PolyglotLock,T=globalThis.PolyglotLT;if(!m||!L||!T)return;
  const langs=LANG_SHORT.filter(([c])=>L.on(c));
- openDialog('<div class="modal-top"><h2>'+esc(m.name)+' · <span>레벨</span></h2><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div>'+
+ openDialog('<div class="modal-top"><h2>'+esc(m.name)+' · <span>레벨</span></h2><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div>'+(viewer.role==="owner"?(globalThis.PolyglotGiven?.form(index,m)||''):'')+
   (langs.length?langs.map(([c,n])=>{
    const auto=L.auto(c,m.study),man=Number.isInteger(m.levels?.[c])?m.levels[c]:null,o=man!=null?man:auto,b=L.book(c,o,m.study),cs=b?null:L.course(c,o,m.study);
    const ctl=m.teacher?'<p class="muted">교사는 레벨 잠금이 없습니다.</p>':
@@ -140,6 +145,7 @@ async function applyMember(btn){
 function handleAction(act){
  if(act==="speed"){const pop=document.querySelector("#spd-pop");if(pop){pop.hidden=!pop.hidden;document.querySelector('.study-bar [data-do="speed"]')?.setAttribute("aria-expanded",String(!pop.hidden));}return;}
  if(act==="menu"){const el=document.querySelector(".sidebar"),on=el.classList.toggle("open");document.querySelector(".scrim").classList.toggle("shown",on);document.querySelector('.tabs-bottom [data-do="menu"]')?.setAttribute("aria-expanded",String(on));if(on)el.querySelector("a")?.focus({preventScroll:true});}
+ if(act==="display"){closeDialog();go("display/"+currentLang(currentRoute));}
  if(act==="translate"){closeDialog();document.querySelector(".tr-fab")?.click();}
  if(act==="search"){if(document.querySelector(".sidebar.open"))handleAction("menu");openSearch();}
  if(act==="settings")settings();if(act==="advance")advance();if(act==="finish")finishLesson();
@@ -194,7 +200,7 @@ document.addEventListener("visibilitychange",()=>{if(document.visibilityState===
 window.addEventListener("pagehide",flush);
 async function boot(){
  try{PolyglotAccount.start(({viewer:v,saved})=>{viewer=v;saved=saved&&typeof saved==="object"?saved:{};
- state={...structuredClone(EMPTY),...saved,settings:{...EMPTY.settings,name:v.name||EMPTY.settings.name,...saved.settings}};baseline=snapshot();render();checkBadges();});
+ state={...structuredClone(EMPTY),...saved,settings:{...EMPTY.settings,name:v.name||EMPTY.settings.name,...saved.settings}};baseline=snapshot();render();checkBadges();setTimeout(async()=>{await globalThis.PolyglotLT?.fillCards();globalThis.PolyglotGiven?.apply();},3000);});
  }catch{document.querySelector("#layout").innerHTML='<main><section class="empty-panel"><h1>학습실을 열지 못했습니다</h1><p>연결을 확인한 뒤 다시 시도해 주세요.</p><a class="btn" href="./">다시 열기</a></section></main>';}
 }
 globalThis.KotobaStudioSync={get:()=>state.studio,write(key,value){if(!viewer)return;if(value===undefined)delete state.studio[key];else state.studio[key]=value;persist();},activity(){if(viewer)activity();}};
