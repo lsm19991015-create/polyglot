@@ -9,7 +9,7 @@
    "exercises": [
     {
      "type": "listening-script",
-     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 요리사 한 명이 주방에서 접시에 음식을 담고 있다.",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 옷가게에서 셔츠들을 옷걸이 진열대에 걸고 있다.",
      "options": [
       "(A)",
       "(B)",
@@ -17,25 +17,25 @@
       "(D)"
      ],
      "answer": 2,
-     "explain": "요리사가 접시에 음식을 담고 있으므로 (C) 'A chef is arranging food on a plate.'가 정답입니다. (B) 'Some dishes are being washed in a sink.'는 주방 배경에는 어울리지만 설거지하는 모습은 사진에 없습니다.",
+     "explain": "여자가 셔츠를 진열대에 걸고 있으므로 (C) 'A woman is hanging shirts on a rack.'이 정답입니다. (A) 'A customer is trying on a jacket.'은 옷가게 배경에는 어울리지만 옷을 입어 보는 손님은 사진에 없습니다.",
      "script": [
       {
-       "t": "(A) A waiter is carrying a tray outside."
+       "t": "(A) A customer is trying on a jacket."
       },
       {
-       "t": "(B) Some dishes are being washed in a sink."
+       "t": "(B) Some boxes are being opened on the floor."
       },
       {
-       "t": "(C) A chef is arranging food on a plate."
+       "t": "(C) A woman is hanging shirts on a rack."
       },
       {
-       "t": "(D) A customer is paying a bill."
+       "t": "(D) Some shoppers are leaving the store."
       }
      ]
     },
     {
      "type": "listening-script",
-     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 여행객 몇 명이 공항 카운터 앞에 줄을 서서 기다리고 있다.",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 여행객 몇 명이 공항 수하물 컨베이어 벨트 옆에 서서 짐이 나오기를 기다리고 있다.",
      "options": [
       "(A)",
       "(B)",
@@ -43,10 +43,10 @@
       "(D)"
      ],
      "answer": 0,
-     "explain": "여행객들이 카운터 앞에 줄을 서 있으므로 (A) 'Some travelers are waiting in line at a counter.'가 정답입니다. (D) 'A woman is buying a ticket from a machine.'은 공항 배경은 맞지만 발권기를 쓰는 사람은 사진에 없습니다.",
+     "explain": "여행객들이 수하물 벨트 옆에서 짐을 기다리고 있으므로 (A) 'Some travelers are waiting for their luggage.'가 정답입니다. (D) 'A woman is buying a ticket from a machine.'은 공항 배경은 맞지만 발권기를 쓰는 사람은 사진에 없습니다.",
      "script": [
       {
-       "t": "(A) Some travelers are waiting in line at a counter."
+       "t": "(A) Some travelers are waiting for their luggage."
       },
       {
        "t": "(B) A plane is taking off."
@@ -201,15 +201,15 @@
      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
      "options": [
       "Low prices at the market.",
-      "The paper was very good.",
+      "The boxes were very heavy.",
       "He's running the meeting tomorrow.",
       "I'll order some this afternoon."
      ],
      "answer": 3,
-     "explain": "문제 상황을 알리는 말에는 해결책을 말하는 'I'll order some this afternoon.'이 자연스럽습니다. 'He's running the meeting tomorrow.'는 running 소리만 겹칠 뿐 내용이 맞지 않습니다.",
+     "explain": "물품이 떨어져 간다는 말에는 해결책을 말하는 'I'll order some this afternoon.'이 자연스럽습니다. 'He's running the meeting tomorrow.'는 running이라는 단어만 겹칠 뿐 내용이 맞지 않습니다.",
      "script": [
       {
-       "t": "We're running low on printer paper."
+       "t": "We're running low on shipping boxes."
       }
      ]
     },
@@ -217,32 +217,32 @@
      "type": "listening-script",
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat is included in the rent?",
      "options": [
-      "Electricity",
-      "Water",
-      "Internet",
+      "A lock",
+      "Insurance",
+      "Moving boxes",
       "Parking"
      ],
      "answer": 1,
-     "explain": "여자가 'The rent is $1,350 a month, and water is included.'라고 했으므로 'Water'가 정답입니다. 'Electricity'와 'Internet'은 세입자가 직접 내는 항목입니다.",
+     "explain": "여자가 'The rent is $135 a month, and insurance is included.'라고 했으므로 'Insurance'가 정답입니다. 'A lock'과 'Moving boxes'는 따로 판매한다고 했습니다.",
      "script": [
       {
        "s": "Woman",
-       "t": "Westside Realty. How can I help you?"
+       "t": "Westside Self Storage. How can I help you?"
       },
       {
        "s": "Man",
-       "t": "Hi, I saw your ad for the two-bedroom apartment on Pine Street. Is it still available?"
+       "t": "Hi, I saw your ad for the medium-size storage units on Pine Street. Are any still available?"
       },
       {
        "s": "Woman",
-       "t": "Yes, it is. The rent is $1,350 a month, and water is included. You pay for electricity and internet yourself."
+       "t": "Yes, we have two left. The rent is $135 a month, and insurance is included. Locks and moving boxes are sold separately."
       },
       {
        "s": "Man",
-       "t": "That's a little more than I planned, but I'd like to see it. Can I come tomorrow?"
+       "t": "That's a little more than I planned, but I'd like to see one. Can I come by tomorrow?"
       }
      ],
-     "k": "여자: 웨스트사이드 부동산입니다. 무엇을 도와드릴까요?\n남자: 안녕하세요, 파인가의 방 두 개짜리 아파트 광고를 봤는데요. 아직 가능한가요?\n여자: 네, 가능합니다. 월세는 1,350달러이고 수도 요금이 포함되어 있어요. 전기와 인터넷은 직접 내셔야 합니다.\n남자: 제가 생각한 것보다 조금 비싸지만 보고 싶습니다. 내일 가도 될까요?"
+     "k": "여자: 웨스트사이드 셀프 스토리지입니다. 무엇을 도와드릴까요?\n남자: 안녕하세요, 파인가에 있는 중형 창고 광고를 봤는데요. 아직 남아 있나요?\n여자: 네, 두 개 남았습니다. 월 이용료는 135달러이고 보험이 포함되어 있어요. 자물쇠와 이삿짐 상자는 따로 판매합니다.\n남자: 제가 생각한 것보다 조금 비싸지만 한번 보고 싶어요. 내일 들러도 될까요?"
     },
     {
      "type": "listening-script",
@@ -266,14 +266,14 @@
       },
       {
        "s": "Woman",
-       "t": "Not yet. I'll call the Denver manager this afternoon and ask what happened first."
+       "t": "Not yet. First, I'll call the Denver manager this afternoon and ask what happened."
       },
       {
        "s": "Man",
        "t": "Okay. Let me know if you need data from our system."
       }
      ],
-     "k": "여자: 덴버 지사의 매출이 예상보다 낮아요. 이유를 알아보고 싶어요.\n남자: 제가 보고서를 준비할까요?\n여자: 아직은 아니에요. 오늘 오후에 덴버 지점장에게 전화해서 먼저 무슨 일이 있었는지 물어볼게요.\n남자: 알겠습니다. 우리 시스템 자료가 필요하면 알려 주세요."
+     "k": "여자: 덴버 지사의 매출이 예상보다 낮아요. 이유를 알아보고 싶어요.\n남자: 제가 보고서를 준비할까요?\n여자: 아직은 아니에요. 먼저 오늘 오후에 덴버 지점장에게 전화해서 무슨 일이 있었는지 물어볼게요.\n남자: 알겠습니다. 우리 시스템 자료가 필요하면 알려 주세요."
     },
     {
      "type": "listening-script",
@@ -369,20 +369,20 @@
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman suggest?",
      "options": [
       "Moving an event to the lobby",
-      "Canceling an inspection",
+      "Postponing the carpet work",
       "Hiring more staff",
       "Printing new tickets"
      ],
      "answer": 0,
-     "explain": "여자가 'Let's move the event to the first-floor lobby.'라고 제안했으므로 'Moving an event to the lobby'가 정답입니다. 'Canceling an inspection'은 엘리베이터 점검을 취소하자는 말이 없습니다.",
+     "explain": "여자가 'Let's move the event to the first-floor lobby.'라고 제안했으므로 'Moving an event to the lobby'가 정답입니다. 'Postponing the carpet work'는 카펫 공사를 미루자는 말이 없습니다.",
      "script": [
       {
        "s": "Woman",
-       "t": "The elevator in our building will be out of service on Saturday for an inspection."
+       "t": "The carpet on the fourth floor will be replaced on Saturday."
       },
       {
        "s": "Man",
-       "t": "That's the day of our open house, though. Visitors would have to climb the stairs to the fourth floor."
+       "t": "That's the day of our client reception, though. The workers will need the whole floor."
       },
       {
        "s": "Woman",
@@ -393,68 +393,68 @@
        "t": "Good idea. I'll make new signs this week."
       }
      ],
-     "k": "여자: 우리 건물 엘리베이터가 토요일에 점검 때문에 운행을 멈춰요.\n남자: 그날이 우리 오픈 하우스인데요. 방문객들이 4층까지 계단으로 올라가야 하겠네요.\n여자: 행사를 1층 로비로 옮겨요.\n남자: 좋은 생각이에요. 이번 주에 새 표지판을 만들게요."
+     "k": "여자: 토요일에 4층 카펫을 교체한대요.\n남자: 그날이 우리 고객 초청 행사 날인데요. 작업자들이 층 전체를 써야 할 거예요.\n여자: 행사를 1층 로비로 옮겨요.\n남자: 좋은 생각이에요. 이번 주에 새 안내판을 만들게요."
     },
     {
      "type": "listening-script",
      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will the listeners do first?",
      "options": [
-      "Attend a safety training",
-      "Complete personnel forms",
+      "Take a boat ride",
+      "Play outdoor games",
       "Eat lunch",
-      "Tour the warehouse"
+      "Go on a nature walk"
      ],
      "answer": 0,
-     "explain": "'We begin with a safety training session in Room 2'라고 했으므로 'Attend a safety training'이 정답입니다. 'Complete personnel forms'는 안전 교육 다음 순서입니다.",
+     "explain": "'We'll begin with a short boat ride across the lake'라고 했으므로 'Take a boat ride'가 정답입니다. 'Play outdoor games'는 보트를 탄 다음 순서입니다.",
      "script": [
       {
        "s": "Speaker",
-       "t": "Welcome to Delmar Logistics, and thank you for joining us. Today's schedule is simple. We begin with a safety training session in Room 2, which lasts one hour. After that, you will complete your personnel forms with Human Resources. Lunch will be provided in the cafeteria at noon, and in the afternoon, a supervisor will take you on a tour of the warehouse. Please pick up your ID badge at the security desk before you leave today."
+       "t": "Good morning, everyone, and welcome to our annual company outing at Pinecrest Lake. Here's the plan for today. We'll begin with a short boat ride across the lake, which takes about thirty minutes. After that, you'll join your team for some outdoor games. Lunch will be served by the lake at noon, and in the afternoon, you can choose between a nature walk and a cooking class. Please be back at the parking lot by five o'clock, when the buses leave."
       }
      ],
-     "k": "델마 물류에 오신 것을 환영하며 함께하게 되어 감사합니다. 오늘 일정은 간단합니다. 먼저 2호실에서 한 시간 동안 안전 교육을 받습니다. 그다음에는 인사부와 함께 인사 서류를 작성합니다. 점심은 정오에 구내식당에서 제공되며, 오후에는 관리자가 창고를 안내해 드립니다. 오늘 퇴근하기 전에 보안 데스크에서 사원증을 받아 가세요."
+     "k": "안녕하세요, 여러분. 파인크레스트 호수에서 열리는 연례 회사 야유회에 오신 것을 환영합니다. 오늘 일정을 알려 드리겠습니다. 먼저 30분 정도 보트를 타고 호수를 건넙니다. 그다음에는 팀별로 야외 게임을 합니다. 점심은 정오에 호숫가에서 제공되며, 오후에는 자연 산책과 요리 교실 중 하나를 고를 수 있습니다. 버스가 출발하는 5시까지 주차장으로 돌아와 주세요."
     },
     {
      "type": "listening-script",
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are drivers advised to do?",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are listeners advised to do?",
      "options": [
-      "Wait near the bridge",
-      "Use Harper Road",
-      "Take the Blue Line",
-      "Avoid driving until six o'clock"
+      "Visit a library this morning",
+      "Stay out of the sun in the afternoon",
+      "Take public transportation",
+      "Leave work early"
      ],
      "answer": 1,
-     "explain": "'Drivers heading downtown should use Harper Road instead'라고 했으므로 'Use Harper Road'가 정답입니다. 'Take the Blue Line'은 열차가 정상 운행 중이라고만 했을 뿐 권하지는 않았습니다.",
+     "explain": "'Listeners are advised to drink plenty of water and stay out of the sun between noon and four p.m.'라고 했으므로 'Stay out of the sun in the afternoon'이 정답입니다. 'Visit a library this morning'은 도서관이 오늘 밤 9시까지 문을 연다고 했을 뿐 아침에 가라고 권하지 않았습니다.",
      "script": [
       {
        "s": "Speaker",
-       "t": "This is your midday traffic report. The Route 9 bridge is closed in both directions because of an accident and is expected to remain closed until six o'clock this evening. Drivers heading downtown should use Harper Road instead, but expect delays of about twenty minutes. Trains on the Blue Line are running normally."
+       "t": "This is your midday weather update. Temperatures will reach thirty-eight degrees this afternoon, the highest so far this year. Listeners are advised to drink plenty of water and stay out of the sun between noon and four p.m. The city's public libraries and community centers will stay open until nine tonight for anyone who needs a cool place. Cooler weather is expected by Saturday."
       }
      ],
-     "k": "정오 교통 정보입니다. 9번 도로의 다리가 사고로 양방향 통제되었고 오늘 저녁 6시까지 통제될 것으로 보입니다. 시내로 가시는 운전자께서는 대신 하퍼 로드를 이용하시되 약 20분의 지연을 예상하세요. 블루 라인 열차는 정상 운행 중입니다."
+     "k": "정오 날씨 소식입니다. 오늘 오후 기온은 올해 들어 가장 높은 38도까지 오르겠습니다. 청취자 여러분은 물을 충분히 드시고 정오부터 오후 4시까지는 햇볕을 피하시기 바랍니다. 시립 도서관과 주민 센터는 더위를 피할 곳이 필요한 분들을 위해 오늘 밤 9시까지 문을 엽니다. 토요일쯤에는 더위가 누그러질 것으로 보입니다."
     },
     {
      "type": "listening-script",
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nBy how much did sales increase?",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nBy how much did downloads increase?",
      "options": [
-      "$240,000",
-      "$2.4 million",
-      "$400,000",
-      "$4 million"
+      "240,000",
+      "2.4 million",
+      "400,000",
+      "4 million"
      ],
      "answer": 2,
-     "explain": "매출이 200만 달러에서 240만 달러가 되었으므로 '$400,000'가 늘었습니다. '$2.4 million'은 늘어난 금액이 아니라 이번 분기 전체 매출입니다.",
+     "explain": "다운로드 수가 200만 건에서 240만 건으로 늘었으므로 '400,000'이 증가분입니다. '2.4 million'은 늘어난 수가 아니라 작년 전체 다운로드 수입니다.",
      "script": [
       {
        "s": "Speaker",
-       "t": "Good afternoon, everyone. I have some good news about last quarter. Our total sales reached $2.4 million, compared with $2.0 million the quarter before. The compact blender was our best-selling product, followed by the coffee maker. To thank everyone for your hard work, the company will hold a team lunch on Friday."
+       "t": "In business news, Tellwick Games announced today that its puzzle app was downloaded 2.4 million times last year, compared with 2.0 million the year before. The company says a new feature that lets friends play together was the main reason for the growth. Tellwick plans to release a version for smart TVs in the spring."
       }
      ],
-     "k": "안녕하세요, 여러분. 지난 분기에 대한 좋은 소식이 있습니다. 총매출이 직전 분기의 200만 달러에서 240만 달러에 이르렀습니다. 가장 많이 팔린 제품은 소형 블렌더였고 그다음은 커피메이커였습니다. 여러분의 노고에 감사하기 위해 회사는 금요일에 팀 점심 식사를 열겠습니다."
+     "k": "비즈니스 소식입니다. 텔윅 게임즈는 오늘 자사 퍼즐 앱의 작년 다운로드 수가 전년의 200만 건에서 늘어난 240만 건이었다고 발표했습니다. 회사는 친구끼리 함께 게임을 할 수 있는 새 기능이 성장의 주된 이유라고 밝혔습니다. 텔윅은 봄에 스마트 TV용 버전을 출시할 계획입니다."
     },
     {
      "type": "listening-script",
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat must a patient do to avoid a fee?",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat must the listener do to avoid a fee?",
      "options": [
       "Arrive ten minutes early",
       "Pay in advance",
@@ -462,14 +462,14 @@
       "Call at least a day before"
      ],
      "answer": 3,
-     "explain": "'If you cannot come, please call us at least twenty-four hours before your appointment, or you will be charged a $25 fee.'라고 했으므로 'Call at least a day before'가 정답입니다. 'Arrive ten minutes early'는 서류 작성을 위한 요청이며 수수료와 관련이 없습니다.",
+     "explain": "'If you cannot come, please call us at least twenty-four hours before your session, or you will be charged a $25 fee.'라고 했으므로 'Call at least a day before'가 정답입니다. 'Arrive ten minutes early'는 서류 작성을 위한 요청이며 수수료와 관련이 없습니다.",
      "script": [
       {
        "s": "Speaker",
-       "t": "Hello, this is Maple Dental Clinic with a reminder about your cleaning appointment on Tuesday at 2:30 p.m. Please arrive ten minutes early to fill out a form. If you cannot come, please call us at least twenty-four hours before your appointment, or you will be charged a $25 fee. Our number is 555-0147."
+       "t": "Hello, this is Brightlens Photo Studio with a reminder about your portrait session on Tuesday at 2:30 p.m. Please arrive ten minutes early to fill out a form. If you cannot come, please call us at least twenty-four hours before your session, or you will be charged a $25 fee. Our number is 555-0147."
       }
      ],
-     "k": "안녕하세요, 메이플 치과입니다. 화요일 오후 2시 30분 스케일링 예약을 알려 드립니다. 서류를 작성하실 수 있도록 10분 일찍 오세요. 오실 수 없는 경우 예약 시간 최소 24시간 전에 전화해 주시지 않으면 25달러의 수수료가 부과됩니다. 전화번호는 555-0147입니다."
+     "k": "안녕하세요, 브라이트렌즈 사진관입니다. 화요일 오후 2시 30분 프로필 사진 촬영 예약을 알려 드립니다. 서류를 작성하실 수 있도록 10분 일찍 오세요. 오실 수 없는 경우 촬영 최소 24시간 전에 전화해 주셔야 하며, 그렇지 않으면 25달러의 수수료가 부과됩니다. 전화번호는 555-0147입니다."
     }
    ]
   },
@@ -482,19 +482,19 @@
      "k": "받는 사람: 전 직원\n보내는 사람: 인사부\n제목: 유연 근무제\n\n다음 달부터 직원들은 오전 7시에서 10시 사이에서 출근 시간을 직접 선택할 수 있습니다. 모든 직원은 여전히 하루 8시간을 일해야 하며 오전 10시부터 오후 3시까지는 사무실에 있어야 합니다.\n\n이 제도를 이용하려면 신청서를 작성해 25일까지 상사에게 제출해 주세요. 신청서는 사내 인트라넷에서 받을 수 있으며, 대부분의 요청은 관리자가 이틀 안에 승인합니다. 직원이 출근 시간을 다시 바꿔야 한다면 새 신청서를 제출해야 합니다.\n\n새 제도가 부모와 통근자의 생활을 훨씬 편하게 해 줄 것으로 기대합니다."
     },
     {
-     "text": "Harlow Foods to Open New Bakery in Eastbridge\n\nEASTBRIDGE (March 12) — Harlow Foods announced yesterday that it will open a new bakery in Eastbridge this autumn. The 4,000-square-meter facility will produce bread and pastries for about sixty grocery stores in the region. The company expects to hire 120 workers, and about half of the jobs will be in production. Hiring will begin in June.\n\n\"Eastbridge was our first choice because of its excellent transportation links,\" said operations director Lucia Ferrari. \"Our trucks can reach the highway in five minutes.\" The city offered Harlow Foods a reduction in property taxes for the first three years in exchange for creating local jobs.\n\nSome residents have raised concerns about increased truck traffic. In response, the company promised to limit deliveries to the hours between 6 a.m. and 6 p.m. and to hold a public meeting on April 9 so that residents can ask questions.\n\nThe bakery is Harlow Foods' fourth production site. Its other facilities are in Dunmore, Pellham and Orrin Bay.",
+     "text": "Harlow Foods to Open New Pasta Factory in Eastbridge\n\nEASTBRIDGE (March 12) — Harlow Foods announced yesterday that it will open a new pasta factory in Eastbridge this autumn. The 4,000-square-meter facility will produce fresh and dried pasta for about sixty grocery stores in the region. The company expects to hire 120 workers, and about half of the jobs will be in production. Hiring will begin in June.\n\n\"Eastbridge was our first choice because of its excellent transportation links,\" said operations director Lucia Romano. \"Our trucks can reach the highway in five minutes.\" The city offered Harlow Foods a reduction in property taxes for the first three years in exchange for creating local jobs.\n\nSome residents have raised concerns about increased truck traffic. In response, the company promised to limit deliveries to the hours between 6 a.m. and 6 p.m. and to hold a public meeting on April 9 so that residents can ask questions.\n\nThe factory is Harlow Foods' fourth production site. Its other facilities are in Kessling, Pellham and Orrin Bay.",
      "p": "",
-     "k": "할로 푸즈, 이스트브리지에 새 제빵 공장 개설\n\n이스트브리지(3월 12일) — 할로 푸즈는 어제 올가을 이스트브리지에 새 제빵 공장을 열겠다고 발표했다. 4,000제곱미터 규모의 이 시설은 지역 식료품점 약 60곳에 공급할 빵과 페이스트리를 생산한다. 회사는 120명을 고용할 예정이며, 일자리의 절반가량은 생산직이다. 채용은 6월에 시작된다.\n\n\"이스트브리지는 뛰어난 교통 여건 때문에 우리의 첫 번째 선택이었습니다.\" 운영 이사 루치아 페라리는 이렇게 말했다. \"우리 트럭은 5분이면 고속도로에 닿을 수 있습니다.\" 시는 지역 일자리를 창출하는 대가로 할로 푸즈에 처음 3년간 재산세 감면을 제공했다.\n\n일부 주민들은 트럭 교통량 증가를 우려했다. 이에 회사는 배송을 오전 6시부터 오후 6시 사이로 제한하고, 주민들이 질문할 수 있도록 4월 9일에 공청회를 열겠다고 약속했다.\n\n이 제빵 공장은 할로 푸즈의 네 번째 생산 시설이다. 나머지 시설은 던모어, 펠럼, 오린 베이에 있다."
+     "k": "할로 푸즈, 이스트브리지에 새 파스타 공장 개설\n\n이스트브리지(3월 12일) — 할로 푸즈는 어제 올가을 이스트브리지에 새 파스타 공장을 열겠다고 발표했다. 4,000제곱미터 규모의 이 시설은 지역 식료품점 약 60곳에 공급할 생파스타와 건파스타를 생산한다. 회사는 120명을 고용할 예정이며, 일자리의 절반가량은 생산직이다. 채용은 6월에 시작된다.\n\n\"이스트브리지는 뛰어난 교통 여건 때문에 우리의 첫 번째 선택이었습니다.\" 운영 이사 루치아 로마노는 이렇게 말했다. \"우리 트럭은 5분이면 고속도로에 닿을 수 있습니다.\" 시는 지역 일자리를 창출하는 대가로 할로 푸즈에 처음 3년간 재산세 감면을 제공했다.\n\n일부 주민들은 트럭 교통량 증가를 우려했다. 이에 회사는 배송을 오전 6시부터 오후 6시 사이로 제한하고, 주민들이 질문할 수 있도록 4월 9일에 공청회를 열겠다고 약속했다.\n\n이 파스타 공장은 할로 푸즈의 네 번째 생산 시설이다. 나머지 시설은 케슬링, 펠럼, 오린 베이에 있다."
     },
     {
-     "text": "Brookfield Adult Learning Center – Spring Schedule\n\nExcel for Beginners: Mondays, 6:00–8:00 p.m., Room 12, $90\nPublic Speaking: Wednesdays, 6:30–8:30 p.m., Room 8, $110\nPhotography Basics: Saturdays, 10:00 a.m.–12:00 p.m., Room 3, $75\n\nAll classes run for six weeks beginning the week of April 7. Register online or at the front desk. Students who register for two classes receive 10 percent off the total.\n\n------------------------------\n\nFrom: Tomas Weiss\nTo: Registration Office, Brookfield Adult Learning Center\nDate: March 20\nSubject: Registration change\n\nDear Registration Office,\n\nI registered for Excel for Beginners last week, but I have just learned that I must attend a staff meeting on Monday evenings during April. I would like to switch to the Saturday class if possible. I would also like to add the Public Speaking class. Could you tell me the new total?\n\nThank you,\nTomas Weiss",
+     "text": "Ashby Adult Learning Center – Spring Schedule\n\nBookkeeping Basics: Mondays, 6:00–8:00 p.m., Room 12, $90\nBusiness Writing: Wednesdays, 6:30–8:30 p.m., Room 8, $110\nVideo Editing: Saturdays, 10:00 a.m.–12:00 p.m., Room 3, $75\n\nAll classes run for six weeks beginning the week of April 7. Register online or at the front desk. Students who register for two classes receive 10 percent off the total.\n\n------------------------------\n\nFrom: Tomas Weiss\nTo: Registration Office, Ashby Adult Learning Center\nDate: March 20\nSubject: Registration change\n\nDear Registration Office,\n\nI registered for Bookkeeping Basics last week, but I have just learned that I must attend a staff meeting on Monday evenings during April. I would like to switch to the Saturday class if possible. I would also like to add the Business Writing class. Could you tell me the new total?\n\nThank you,\nTomas Weiss",
      "p": "",
-     "k": "브룩필드 성인 교육원 – 봄 학기 일정\n\n초급 엑셀: 월요일, 오후 6:00~8:00, 12호실, 90달러\n스피치: 수요일, 오후 6:30~8:30, 8호실, 110달러\n사진 기초: 토요일, 오전 10:00~낮 12:00, 3호실, 75달러\n\n모든 강좌는 4월 7일이 있는 주부터 6주간 진행됩니다. 온라인 또는 안내 데스크에서 등록하세요. 두 강좌를 등록하는 수강생은 합계에서 10퍼센트를 할인받습니다.\n\n------------------------------\n\n보내는 사람: 토마스 바이스\n받는 사람: 브룩필드 성인 교육원 등록 사무실\n날짜: 3월 20일\n제목: 등록 변경\n\n등록 사무실 담당자께,\n\n지난주에 초급 엑셀을 등록했는데, 4월 동안 월요일 저녁에 직원 회의에 참석해야 한다는 것을 방금 알게 되었습니다. 가능하다면 토요일 강좌로 바꾸고 싶습니다. 또한 스피치 강좌도 추가하고 싶습니다. 새 합계를 알려 주시겠어요?\n\n감사합니다.\n토마스 바이스"
+     "k": "애시비 성인 교육원 – 봄 학기 일정\n\n기초 회계: 월요일, 오후 6:00~8:00, 12호실, 90달러\n비즈니스 글쓰기: 수요일, 오후 6:30~8:30, 8호실, 110달러\n동영상 편집: 토요일, 오전 10:00~낮 12:00, 3호실, 75달러\n\n모든 강좌는 4월 7일이 있는 주부터 6주간 진행됩니다. 온라인 또는 안내 데스크에서 등록하세요. 두 강좌를 등록하는 수강생은 합계에서 10퍼센트를 할인받습니다.\n\n------------------------------\n\n보내는 사람: 토마스 바이스\n받는 사람: 애시비 성인 교육원 등록 사무실\n날짜: 3월 20일\n제목: 등록 변경\n\n등록 사무실 담당자께,\n\n지난주에 기초 회계를 등록했는데, 4월 동안 월요일 저녁에 직원 회의에 참석해야 한다는 것을 방금 알게 되었습니다. 가능하다면 토요일 강좌로 바꾸고 싶습니다. 또한 비즈니스 글쓰기 강좌도 추가하고 싶습니다. 새 합계를 알려 주시겠어요?\n\n감사합니다.\n토마스 바이스"
     },
     {
-     "text": "NOTICE TO CUSTOMERS – Trident Appliances Service Update\n\nStarting June 1, repair requests for our appliances can be made online only. Customers will no longer be able to book repairs by phone. To request a repair, visit our website, enter the product's serial number (found on the back), and choose a time slot. A technician will visit within three business days.\n\nProducts under warranty are repaired free of charge. For other products, a $45 visit fee applies, and parts are extra.\n\nCustomers who do not have internet access may visit any Trident service center, where staff will help them complete the request.",
+     "text": "NOTICE TO CUSTOMERS – Norvale Appliances Service Update\n\nStarting June 1, repair requests for our appliances can be made online only. Customers will no longer be able to book repairs by phone. To request a repair, visit our website, enter the product's serial number (found on the back), and choose a time slot. A technician will visit within three business days.\n\nProducts under warranty are repaired free of charge. For other products, a $45 visit fee applies, and parts are extra.\n\nCustomers who do not have internet access may visit any Norvale service center, where staff will help them complete the request.",
      "p": "",
-     "k": "고객 안내 – 트라이던트 가전 서비스 변경\n\n6월 1일부터 당사 가전제품의 수리 요청은 온라인으로만 하실 수 있습니다. 더 이상 전화로 수리를 예약하실 수 없습니다. 수리를 요청하려면 웹사이트에 방문해 제품의 일련번호(뒷면에 있음)를 입력하고 시간대를 선택하세요. 기사가 영업일 기준 3일 이내에 방문합니다.\n\n보증 기간 내 제품은 무료로 수리해 드립니다. 그 외 제품은 방문비 45달러가 부과되며 부품 비용은 별도입니다.\n\n인터넷을 사용할 수 없는 고객은 가까운 트라이던트 서비스 센터를 방문하시면 직원이 요청서 작성을 도와드립니다."
+     "k": "고객 안내 – 노베일 가전 서비스 변경\n\n6월 1일부터 당사 가전제품의 수리 요청은 온라인으로만 하실 수 있습니다. 더 이상 전화로 수리를 예약하실 수 없습니다. 수리를 요청하려면 웹사이트에 방문해 제품의 일련번호(뒷면에 있음)를 입력하고 시간대를 선택하세요. 기사가 영업일 기준 3일 이내에 방문합니다.\n\n보증 기간 내 제품은 무료로 수리해 드립니다. 그 외 제품은 방문비 45달러가 부과되며 부품 비용은 별도입니다.\n\n인터넷을 사용할 수 없는 고객은 가까운 노베일 서비스 센터를 방문하시면 직원이 요청서 작성을 도와드립니다."
     }
    ],
    "exercises": [
@@ -556,7 +556,7 @@
       "very"
      ],
      "answer": 0,
-     "explain": "of all the candidates는 셋 이상 중의 비교이므로 최상급 'the most qualified'가 됩니다. 'more'는 둘을 비교할 때 쓰며 the와 함께 쓰지 않습니다."
+     "explain": "of all the candidates는 셋 이상 중에서 비교하므로 최상급 'the most qualified'가 됩니다. 'more'를 쓴 the more qualified는 둘 중에서 비교할 때만 쓰므로 여기에는 맞지 않습니다."
     },
     {
      "type": "grammar",
@@ -623,7 +623,7 @@
      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe software update is ------- with older versions of the program.",
      "options": [
       "capable",
-      "available",
+      "considerable",
       "responsible",
       "compatible"
      ],
@@ -699,13 +699,13 @@
      "passage": 1,
      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat is the article mainly about?",
      "options": [
-      "A company's plan for a new bakery",
+      "A company's plan for a new factory",
       "A change in grocery store prices",
       "A new highway near Eastbridge",
       "A city's tax increase"
      ],
      "answer": 0,
-     "explain": "할로 푸즈가 이스트브리지에 새 제빵 공장을 연다는 기사이므로 'A company's plan for a new bakery'가 정답입니다. 'A city's tax increase'는 오히려 시가 재산세 감면을 제공한다고 했습니다."
+     "explain": "할로 푸즈가 이스트브리지에 새 파스타 공장을 연다는 기사이므로 'A company's plan for a new factory'가 정답입니다. 'A city's tax increase'는 오히려 시가 재산세 감면을 제공한다고 했습니다."
     },
     {
      "type": "reading",
@@ -728,7 +728,7 @@
       "To build a new road",
       "To hire only local workers",
       "To limit delivery hours",
-      "To lower bread prices"
+      "To lower pasta prices"
      ],
      "answer": 2,
      "explain": "'the company promised to limit deliveries to the hours between 6 a.m. and 6 p.m.'라고 했으므로 'To limit delivery hours'가 정답입니다. 'To hire only local workers'는 기사에 나오지 않는 약속입니다."
@@ -757,7 +757,7 @@
       "Room 10"
      ],
      "answer": 0,
-     "explain": "토요일 강좌는 사진 기초이고 일정표에 3호실로 되어 있으므로 'Room 3'이 정답입니다. 'Room 12'는 그가 원래 등록했던 월요일 엑셀 강좌의 교실입니다."
+     "explain": "토요일 강좌는 동영상 편집이고 일정표에 3호실로 되어 있으므로 'Room 3'이 정답입니다. 'Room 12'는 그가 원래 등록했던 월요일 기초 회계 강좌의 교실입니다."
     },
     {
      "type": "reading",
@@ -770,7 +770,7 @@
       "$275"
      ],
      "answer": 1,
-     "explain": "사진 기초 75달러와 스피치 110달러의 합계 185달러에서 10퍼센트를 할인하면 '$166.50'입니다. '$185'는 할인 전 금액입니다."
+     "explain": "동영상 편집 75달러와 비즈니스 글쓰기 110달러의 합계 185달러에서 10퍼센트를 할인하면 '$166.50'입니다. '$185'는 할인 전 금액입니다."
     },
     {
      "type": "reading",

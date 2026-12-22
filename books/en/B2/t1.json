@@ -1,0 +1,844 @@
+{
+ "no": "t1",
+ "title": "모의고사 1",
+ "title_en": "Mock Test 1",
+ "minutes": 75,
+ "sections": [
+  {
+   "name": "Listening (LC)",
+   "exercises": [
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 공사 현장에서 한 남자가 흙을 가득 실은 외바퀴 손수레를 밀고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 1,
+     "explain": "남자가 외바퀴 손수레를 밀고 있으므로 (B) 'A man is pushing a wheelbarrow.'가 정답입니다. (A) 'A man is digging a hole with a shovel.'은 흙이 있는 공사 현장과 관련이 있지만 삽으로 땅을 파는 동작은 사진에 없습니다.",
+     "script": [
+      {
+       "t": "(A) A man is digging a hole with a shovel."
+      },
+      {
+       "t": "(B) A man is pushing a wheelbarrow."
+      },
+      {
+       "t": "(C) Some bricks are being stacked against a wall."
+      },
+      {
+       "t": "(D) A man is climbing a ladder."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 세탁소에서 한 남자가 다림질대 위에 셔츠를 펼쳐 놓고 다림질하고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 0,
+     "explain": "남자가 다림질대 위에서 셔츠를 다리고 있으므로 (A) 'A man is ironing a shirt.'가 정답입니다. (C) 'A man is hanging a jacket in a closet.'은 옷이 나오지만 옷장에 재킷을 거는 동작은 사진에 없습니다.",
+     "script": [
+      {
+       "t": "(A) A man is ironing a shirt."
+      },
+      {
+       "t": "(B) Some shirts are being packed into boxes."
+      },
+      {
+       "t": "(C) A man is hanging a jacket in a closet."
+      },
+      {
+       "t": "(D) A washing machine is being installed."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 빈 강당에 의자들이 무대를 향해 여러 줄로 놓여 있다. 사람은 보이지 않는다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 1,
+     "explain": "의자들이 무대를 향해 여러 줄로 놓여 있으므로 (B) 'Chairs have been arranged in rows facing a stage.'가 정답입니다. (A) 'An audience is applauding a speaker.'는 강당이라는 배경은 맞지만 사진에 사람이 없습니다.",
+     "script": [
+      {
+       "t": "(A) An audience is applauding a speaker."
+      },
+      {
+       "t": "(B) Chairs have been arranged in rows facing a stage."
+      },
+      {
+       "t": "(C) A speaker is adjusting a microphone."
+      },
+      {
+       "t": "(D) A curtain is being hung across the stage."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자가 바닥에 무릎을 꿇고 앉아 새 타일을 깔고 있다. 옆에 타일 상자들이 놓여 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 2,
+     "explain": "남자가 무릎을 꿇고 바닥에 타일을 깔고 있으므로 (C) 'A man is kneeling to lay floor tiles.'가 정답입니다. (B) 'Some tiles are being unloaded from a van.'은 타일이 나오지만 승합차에서 내리는 장면은 사진에 없습니다.",
+     "script": [
+      {
+       "t": "(A) A man is mopping a hallway."
+      },
+      {
+       "t": "(B) Some tiles are being unloaded from a van."
+      },
+      {
+       "t": "(C) A man is kneeling to lay floor tiles."
+      },
+      {
+       "t": "(D) A man is painting a door frame."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "It's due on the thirty-first.",
+      "About two hundred dollars.",
+      "Yes, it was reviewed twice.",
+      "Ms. Okafor from Finance is."
+     ],
+     "answer": 3,
+     "explain": "Who 질문이므로 사람을 말하는 'Ms. Okafor from Finance is.'가 정답입니다. 'It's due on the thirty-first.'는 마감일을 말해 When 질문의 답입니다.",
+     "script": [
+      {
+       "t": "Who's in charge of the quarterly budget review?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Not yet—the supplier promised them by Thursday.",
+      "The arrival hall is on the left.",
+      "I wore my badge yesterday.",
+      "Yes, they're very comfortable."
+     ],
+     "answer": 0,
+     "explain": "아직 도착하지 않았는지 묻는 부정 의문문이므로 'Not yet—the supplier promised them by Thursday.'가 자연스러운 응답입니다. 'The arrival hall is on the left.'는 arrived와 비슷한 arrival로 혼동을 노린 오답입니다.",
+     "script": [
+      {
+       "t": "Haven't the new badges arrived yet?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Because it was very crowded.",
+      "It's next to the bank.",
+      "I'd rather not—we've already sent out the invitations.",
+      "Yes, I opened it myself."
+     ],
+     "answer": 2,
+     "explain": "Why don't we ~?는 제안이므로 이유를 들어 정중히 거절하는 'I'd rather not—we've already sent out the invitations.'가 정답입니다. 'Because it was very crowded.'는 Why를 이유를 묻는 질문으로 착각하게 하는 오답으로, 제안에 대한 응답이 되지 않습니다.",
+     "script": [
+      {
+       "t": "Why don't we postpone the store opening until spring?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "At the front counter.",
+      "An invoice will be easier for our accountant.",
+      "Yes, I prefer it.",
+      "Twice a month."
+     ],
+     "answer": 1,
+     "explain": "A or B 질문에는 하나를 고르는 응답이 필요하므로 'An invoice will be easier for our accountant.'가 정답입니다. 'Yes, I prefer it.'은 or 질문에 Yes로 답해 어느 쪽인지 알 수 없습니다.",
+     "script": [
+      {
+       "t": "Would you prefer to pay by invoice or by credit card?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Several orders were delayed.",
+      "Denver is a long way from here.",
+      "I label everything by hand.",
+      "Check the folder next to the scanner."
+     ],
+     "answer": 3,
+     "explain": "라벨을 찾지 못한다는 말에는 찾을 곳을 알려 주는 'Check the folder next to the scanner.'가 알맞은 응답입니다. 'Denver is a long way from here.'는 Denver를 반복했지만 문제 해결과 관계가 없습니다.",
+     "script": [
+      {
+       "t": "I can't find the shipping label for the Denver order."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Only the first half so far.",
+      "The legal department is on the fifth floor.",
+      "He reviewed the restaurant.",
+      "A three-year contract."
+     ],
+     "answer": 0,
+     "explain": "확인을 구하는 부가의문문이므로 진행 상황을 말하는 'Only the first half so far.'가 정답입니다. 'The legal department is on the fifth floor.'는 장소를 말하고 질문과 맞지 않습니다.",
+     "script": [
+      {
+       "t": "You've already reviewed the contract, haven't you?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy is the man concerned?",
+     "options": [
+      "A delivery will arrive too late",
+      "A price has increased",
+      "An order was canceled",
+      "A machine has stopped working"
+     ],
+     "answer": 0,
+     "explain": "공급업체의 부품이 화요일이 아닌 목요일에 도착하는데 조립 라인은 수요일 오후까지 필요하다고 했으므로 'A delivery will arrive too late'가 정답입니다. 'A price has increased'는 다른 업체의 가격이 12퍼센트 더 높다는 이야기일 뿐 남자가 걱정하는 이유가 아닙니다.",
+     "script": [
+      {
+       "s": "Woman",
+       "t": "Stefan, the supplier called. The steel brackets we ordered will arrive Thursday instead of Tuesday."
+      },
+      {
+       "s": "Man",
+       "t": "That's a problem. The assembly line needs them by Wednesday afternoon."
+      },
+      {
+       "s": "Woman",
+       "t": "I could ask our other supplier. They can deliver two hundred brackets tomorrow, but at a higher price."
+      },
+      {
+       "s": "Man",
+       "t": "How much higher?"
+      },
+      {
+       "s": "Woman",
+       "t": "About twelve percent."
+      },
+      {
+       "s": "Man",
+       "t": "Go ahead. A delay would cost us more than that."
+      }
+     ],
+     "k": "여자: 스테판, 공급업체에서 전화가 왔어요. 주문한 강철 브래킷이 화요일이 아니라 목요일에 도착한대요.\n남자: 문제네요. 조립 라인에는 수요일 오후까지 필요해요.\n여자: 다른 공급업체에 물어볼 수 있어요. 내일 브래킷 200개를 배송해 줄 수 있지만 가격이 더 높아요.\n남자: 얼마나 더 높죠?\n여자: 약 12퍼센트요.\n남자: 진행하세요. 지연되면 그보다 더 큰 비용이 들 테니까요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhen can the man work from home?",
+     "options": [
+      "As soon as he starts",
+      "Only on Fridays",
+      "Starting in March",
+      "After a three-month trial period"
+     ],
+     "answer": 3,
+     "explain": "여자가 'After a three-month trial period, yes.'라고 했으므로 'After a three-month trial period'가 정답입니다. 'Starting in March'는 남자의 현재 계약이 끝나는 시기이지 재택근무 시작 시기가 아닙니다.",
+     "script": [
+      {
+       "s": "Woman",
+       "t": "Thanks for coming in, Mr. Dubois. I've reviewed your résumé, and your experience in logistics is impressive."
+      },
+      {
+       "s": "Man",
+       "t": "Thank you. I should mention that I'm working under a contract that ends in March."
+      },
+      {
+       "s": "Woman",
+       "t": "That works for us. The position starts on April first. Do you have any questions about the schedule?"
+      },
+      {
+       "s": "Man",
+       "t": "Yes. Would I be able to work from home one day a week?"
+      },
+      {
+       "s": "Woman",
+       "t": "After a three-month trial period, yes. Until then, everyone works on site."
+      }
+     ],
+     "k": "여자: 와 주셔서 감사합니다, 뒤부아 씨. 이력서를 검토했는데 물류 분야 경력이 인상적이네요.\n남자: 감사합니다. 현재 3월에 끝나는 계약으로 일하고 있다는 점을 말씀드려야겠네요.\n여자: 저희에게는 문제없습니다. 그 자리는 4월 1일에 시작합니다. 근무 일정에 대해 질문 있으세요?\n남자: 네. 일주일에 하루 재택근무를 할 수 있을까요?\n여자: 3개월 수습 기간이 지나면 가능합니다. 그때까지는 모두 사무실에서 근무합니다."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does Hana promise to do?",
+     "options": [
+      "Survey some customers",
+      "Lower a shipping price",
+      "Contact a box manufacturer",
+      "Compare two suppliers"
+     ],
+     "answer": 2,
+     "explain": "하나(두 번째 여자)가 마지막에 'I'll ask the manufacturer and let you know tomorrow.'라고 했으므로 'Contact a box manufacturer'가 정답입니다. 'Survey some customers'는 이미 끝난 설문 조사이고 하나가 약속한 일이 아닙니다.",
+     "script": [
+      {
+       "s": "Man",
+       "t": "I have the results of the packaging survey. Most customers prefer the smaller box."
+      },
+      {
+       "s": "Woman 1",
+       "t": "But the smaller box costs more per unit, doesn't it, Hana?"
+      },
+      {
+       "s": "Woman 2",
+       "t": "Yes, about forty cents more. But it's lighter, so shipping is sixty cents cheaper."
+      },
+      {
+       "s": "Woman 1",
+       "t": "So we'd save twenty cents on every package."
+      },
+      {
+       "s": "Woman 2",
+       "t": "Exactly."
+      },
+      {
+       "s": "Man",
+       "t": "Then let's switch. Can we have the new boxes by the end of next month?"
+      },
+      {
+       "s": "Woman 2",
+       "t": "I'll ask the manufacturer and let you know tomorrow."
+      }
+     ],
+     "k": "남자: 포장 설문 조사 결과가 나왔어요. 고객 대부분이 더 작은 상자를 선호해요.\n여자 1: 하지만 작은 상자는 개당 비용이 더 들죠, 하나?\n여자 2: 네, 약 40센트 더 들어요. 하지만 더 가벼워서 배송비가 60센트 저렴해요.\n여자 1: 그러면 포장 하나당 20센트를 절약하는 거네요.\n여자 2: 맞아요.\n남자: 그럼 바꿉시다. 새 상자를 다음 달 말까지 받을 수 있을까요?\n여자 2: 제조업체에 문의해 보고 내일 알려 드릴게요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman mean when she says, \"I wouldn't count on it\"?",
+     "options": [
+      "She does not know about the trade fair",
+      "She doubts the road work will be completed in time",
+      "She expects the work to be finished early",
+      "She wants to count the exhibitors"
+     ],
+     "answer": 1,
+     "explain": "공사가 2주 동안 절반만 끝났다는 설명이 이어지므로 'I wouldn't count on it'은 제때 끝나지 않을 것이라는 뜻의 'She doubts the road work will be completed in time'입니다. 'She expects the work to be finished early'는 정반대 의미입니다.",
+     "script": [
+      {
+       "s": "Man",
+       "t": "Do you think the road work on Harbor Street will be finished before the trade fair?"
+      },
+      {
+       "s": "Woman",
+       "t": "I wouldn't count on it. The city completed only half of it in the last two weeks."
+      },
+      {
+       "s": "Man",
+       "t": "Then our truck drivers will have to use the highway, which adds about forty minutes."
+      },
+      {
+       "s": "Woman",
+       "t": "I'll ask the dispatcher to plan new routes and let the exhibitors know."
+      }
+     ],
+     "k": "남자: 하버가의 도로 공사가 무역박람회 전에 끝날 거라고 보세요?\n여자: 기대하지 않는 게 좋겠어요. 시에서 지난 2주 동안 절반밖에 끝내지 못했어요.\n남자: 그러면 트럭 기사들이 고속도로를 이용해야 하는데, 약 40분이 더 걸리죠.\n여자: 배차 담당자에게 새 경로를 짜 달라고 하고 참가 업체들에도 알릴게요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow much more will the woman pay for the larger room, including equipment?",
+     "options": [
+      "$80",
+      "$220",
+      "$300",
+      "$380"
+     ],
+     "answer": 1,
+     "explain": "Atrium Room은 장비 포함으로 300달러가 더 비싸고, Garden Room에서는 장비가 80달러 추가이므로 300 − 80 = '$220'입니다. '$300'은 장비 비용을 빼지 않은 금액입니다.",
+     "script": [
+      {
+       "s": "Man",
+       "t": "Good morning, Rosewood Conference Hall."
+      },
+      {
+       "s": "Woman",
+       "t": "Hello. I booked the Garden Room for a seminar on the twelfth, but our attendance has grown from forty to seventy."
+      },
+      {
+       "s": "Man",
+       "t": "The Garden Room seats only fifty. The Atrium Room seats a hundred, and it's available that day."
+      },
+      {
+       "s": "Woman",
+       "t": "What's the difference in price?"
+      },
+      {
+       "s": "Man",
+       "t": "The Atrium Room is three hundred dollars more, but that includes a projector and a microphone, which cost eighty dollars extra in the Garden Room."
+      },
+      {
+       "s": "Woman",
+       "t": "Then I'll take the Atrium Room. Could you send me a new confirmation?"
+      }
+     ],
+     "k": "남자: 안녕하세요, 로즈우드 컨퍼런스 홀입니다.\n여자: 안녕하세요. 12일 세미나로 가든룸을 예약했는데, 참석 인원이 40명에서 70명으로 늘었어요.\n남자: 가든룸은 50명까지만 앉을 수 있습니다. 아트리움룸은 100명이 앉을 수 있고 그날 이용 가능합니다.\n여자: 가격 차이는 얼마예요?\n남자: 아트리움룸이 300달러 더 비싸지만, 프로젝터와 마이크가 포함되어 있습니다. 가든룸에서는 그 장비가 80달러 추가고요.\n여자: 그럼 아트리움룸으로 할게요. 새 확인서를 보내 주시겠어요?"
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman suggest the man do?",
+     "options": [
+      "Request a larger file limit",
+      "Submit paper forms to the accountant",
+      "Scan the receipts instead of photographing them",
+      "Install a software update"
+     ],
+     "answer": 2,
+     "explain": "여자는 영수증을 복사 센터에서 스캔하라고 했으므로 'Scan the receipts instead of photographing them'이 정답입니다. 'Request a larger file limit'은 한도를 늘려 달라는 말이 없으므로 맞지 않습니다.",
+     "script": [
+      {
+       "s": "Man",
+       "t": "I tried to submit my travel expenses, but the new system keeps rejecting my receipts."
+      },
+      {
+       "s": "Woman",
+       "t": "Are the files bigger than five megabytes? That's the limit."
+      },
+      {
+       "s": "Man",
+       "t": "Some of them probably are. They're photos from my phone."
+      },
+      {
+       "s": "Woman",
+       "t": "Scan them at the copy center instead. Scanned files are usually much smaller."
+      },
+      {
+       "s": "Man",
+       "t": "I'll do that this afternoon. Thanks."
+      }
+     ],
+     "k": "남자: 출장비를 제출하려는데 새 시스템이 계속 제 영수증을 거부해요.\n여자: 파일이 5메가바이트보다 큰가요? 그게 한도예요.\n남자: 일부는 그럴 거예요. 휴대폰으로 찍은 사진이거든요.\n여자: 대신 복사 센터에서 스캔하세요. 스캔 파일은 보통 훨씬 작아요.\n남자: 오늘 오후에 그렇게 할게요. 고맙습니다."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat should the listeners do by Wednesday at five?",
+     "options": [
+      "Meet the inspectors",
+      "Clear their work areas",
+      "Finish an online safety course",
+      "Submit a newsletter article"
+     ],
+     "answer": 2,
+     "explain": "'must do so by Wednesday at five'에서 so는 온라인 안전 교육 수강을 가리키므로 'Finish an online safety course'가 정답입니다. 'Clear their work areas'는 점검 전에 해야 할 일이지만 수요일 5시까지의 일은 아닙니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Good morning, team. This is Rita from Quality Control. Before Thursday's safety inspection, please make sure your work areas are free of boxes and loose cables. The inspectors will arrive at ten o'clock and will walk through Lines A and B first. Anyone who has not completed the online safety course must do so by Wednesday at five. You can find the link in the staff newsletter. Thank you."
+      }
+     ],
+     "k": "좋은 아침입니다, 여러분. 품질관리부의 리타입니다. 목요일 안전 점검 전에 작업 구역에 상자와 정리되지 않은 케이블이 없도록 해 주세요. 점검단은 10시에 도착해 A라인과 B라인부터 둘러볼 예정입니다. 온라인 안전 교육을 아직 이수하지 않은 분은 수요일 5시까지 마쳐야 합니다. 링크는 사내 소식지에서 찾으실 수 있습니다. 감사합니다."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the company offer if a repair takes longer than a day?",
+     "options": [
+      "A full refund",
+      "A free replacement machine",
+      "A discount on ink",
+      "A free inspection visit"
+     ],
+     "answer": 1,
+     "explain": "수리가 24시간 넘게 걸리면 'we'll lend you a replacement machine free of charge'라고 했으므로 'A free replacement machine'이 정답입니다. 'A free inspection visit'은 점검 방문이 190달러짜리 유지 관리 플랜에 포함된 것이지 무료로 제공되는 것이 아닙니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Is your office printer or copier acting up again? Call Marbury Office Machines. Our technicians repair all major models, and most repairs are finished on the same day you call. If your repair takes longer than twenty-four hours, we'll lend you a replacement machine free of charge until yours is ready. Business customers can also sign up for our maintenance plan, which includes four inspection visits a year for one hundred ninety dollars. Call 555-0183 or book a visit on our website."
+      }
+     ],
+     "k": "사무실 프린터나 복사기가 또 말썽인가요? 마버리 사무기기에 전화하세요. 저희 기술자들은 주요 기종을 모두 수리하며, 대부분의 수리는 전화하신 당일에 끝납니다. 수리가 24시간 넘게 걸리면 고객님의 기계가 준비될 때까지 대체 기계를 무료로 빌려 드립니다. 기업 고객은 연 4회 점검 방문이 포함된 유지 관리 플랜에 190달러로 가입하실 수도 있습니다. 555-0183으로 전화하시거나 웹사이트에서 방문을 예약하세요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nAccording to the speaker, what is one benefit of the new app?",
+     "options": [
+      "Fares will be lower",
+      "Buses will run more often",
+      "Riders can ride free on Saturdays",
+      "Riders can see where buses are"
+     ],
+     "answer": 3,
+     "explain": "앱이 각 버스의 위치를 실시간으로 보여 준다고 했으므로 'Riders can see where buses are'가 정답입니다. 'Fares will be lower'는 'Fares will stay the same'이라고 했으므로 틀립니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "In local news, Westmoor Transit announced today that riders will soon be able to pay their bus fares with a new mobile app. Starting June first, passengers can buy single tickets and monthly passes on their phones and simply scan them when they board. The app will also show where each bus is in real time, so riders will know exactly when to head to their stop. Fares will stay the same, and paper tickets will continue to be sold at stations until the end of the year. Free demonstrations of the app will be held at the Central Bus Station every Saturday in May."
+      }
+     ],
+     "k": "지역 뉴스입니다. 웨스트무어 교통공사는 오늘 승객들이 곧 새 모바일 앱으로 버스 요금을 낼 수 있게 된다고 발표했습니다. 6월 1일부터 승객들은 휴대전화로 1회권과 월 정기권을 구입하고 탑승할 때 스캔하기만 하면 됩니다. 앱은 또 각 버스의 위치를 실시간으로 보여 주므로, 승객들은 언제 정류장으로 가야 할지 정확히 알 수 있습니다. 요금은 그대로이며, 종이 승차권은 연말까지 계속 역에서 판매됩니다. 앱 무료 시연회는 5월 매주 토요일 중앙 버스 터미널에서 열립니다."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker ask the listener to do before Friday?",
+     "options": [
+      "Call to reserve a date",
+      "Confirm the number of guests",
+      "Pay a deposit online",
+      "Send a menu"
+     ],
+     "answer": 0,
+     "explain": "Friday까지 전화해서 날짜를 예약하라고 했으므로 'Call to reserve a date'가 정답입니다. 'Confirm the number of guests'는 이미 60명으로 언급되었고 요청받은 일이 아닙니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Hello, Mr. Lindgren, this is Pilar from Oakmont Catering, returning your call. You asked about our lunch buffet for your company picnic on June twenty-first. Unfortunately, we're fully booked that day, but we have openings on both the twentieth and the twenty-second. The buffet for sixty guests would be eleven hundred dollars on either date. If you'd like to reserve one of those dates, please call me back before Friday, because we hold dates for only three days. My number is 555-0147."
+      }
+     ],
+     "k": "안녕하세요, 린드그렌 씨, 오크먼트 케이터링의 필라르입니다. 전화 주셔서 회신드립니다. 회사 야유회가 있는 6월 21일의 점심 뷔페를 문의하셨죠. 아쉽게도 그날은 예약이 모두 찼지만 20일과 22일에는 자리가 있습니다. 60명분 뷔페는 어느 날짜든 1,100달러입니다. 그 두 날짜 중 하나를 예약하시려면 금요일 전에 다시 전화 주세요. 저희는 날짜를 3일간만 잡아 두기 때문입니다. 제 번호는 555-0147입니다."
+    }
+   ]
+  },
+  {
+   "name": "Reading (RC)",
+   "passages": [
+    {
+     "text": "To: All department heads\nFrom: Accounts Payable\nSubject: Transition to electronic invoicing\n\nBeginning with the March billing cycle, the company will cease [1] ------- paper invoices and will accept only electronic ones. Suppliers have been notified of the change and have been given a link to register on our new portal.\n\n[2] -------. Once an invoice is uploaded, it is routed automatically to the person who approved the purchase, [3] ------- saves several days compared with the current process. Approvers will receive an email reminder if an invoice remains unapproved after five working days.\n\nTraining sessions will be held on February 18 and 20 in Room 4B. Please [4] ------- that the staff in your department who approve purchases attend one of them.",
+     "p": "",
+     "k": "받는 사람: 전 부서장\n보내는 사람: 매입채무팀\n제목: 전자 청구서로의 전환\n\n3월 청구 주기부터 회사는 종이 청구서 접수를 중단하고 전자 청구서만 받습니다. 공급업체에는 이 변경 사항이 통보되었으며, 새 포털에 등록할 수 있는 링크도 제공되었습니다.\n\n새 시스템에서는 공급업체가 각 청구서를 포털에 직접 업로드합니다. 청구서가 업로드되면 구매를 승인한 사람에게 자동으로 전달되며, 이는 현재 절차에 비해 며칠을 단축해 줍니다. 청구서가 영업일 5일이 지나도 승인되지 않으면 승인자에게 이메일 알림이 갑니다.\n\n교육은 2월 18일과 20일에 4B호실에서 열립니다. 부서에서 구매를 승인하는 직원들이 둘 중 한 번에는 반드시 참석하도록 해 주십시오."
+    },
+    {
+     "text": "PORT ELLIS (June 3) — Larkfield Roasters, a regional coffee company, announced yesterday that it will switch all of its packaged coffee from plastic bags to compostable paper bags. The change will begin in October with the company's three best-selling blends and is expected to cover all 14 of its products by next April.\n\nOperations director Tomasz Wilk said the decision followed a customer survey conducted in the spring. \"Of the 3,200 customers who responded, nearly two-thirds said they would choose a brand with greener packaging,\" he said. \"We had discussed the change for years, but those results convinced us to act.\"\n\nThe switch will not be cheap. Each paper bag costs about eight cents more than the current plastic bag, which will add roughly $190,000 a year to the company's costs. Larkfield plans to absorb most of that amount and will raise the price of a 12-ounce bag by only ten cents.\n\nRetailers have generally welcomed the move, but there is one drawback. The paper bags keep coffee fresh for about six months, compared with nine months for the plastic ones, so stores will receive smaller, more frequent deliveries. The first paper-bag products will reach store shelves only after a final freshness test is completed in September.",
+     "p": "",
+     "k": "포트 엘리스(6월 3일) — 지역 커피 회사인 라크필드 로스터스는 어제 포장 커피 전 제품을 비닐봉지에서 퇴비화할 수 있는 종이봉지로 바꾸겠다고 발표했다. 이 변화는 10월에 가장 잘 팔리는 블렌드 세 가지부터 시작되며, 내년 4월까지 14개 제품 전체로 확대될 예정이다.\n\n운영 이사 토마시 빌크는 이번 결정이 봄에 실시한 고객 설문 조사에 따른 것이라고 말했다. \"응답한 고객 3,200명 중 거의 3분의 2가 더 친환경적인 포장을 쓰는 브랜드를 고르겠다고 답했습니다.\" 그는 이렇게 말했다. \"수년 동안 이 변화를 논의해 왔지만, 그 결과를 보고 실행하기로 마음을 굳혔습니다.\"\n\n전환에는 적지 않은 비용이 든다. 종이봉지는 현재의 비닐봉지보다 개당 약 8센트 비싸서, 회사 비용이 연간 약 19만 달러 늘어난다. 라크필드는 그 금액의 대부분을 자체 부담하고, 12온스 한 봉지의 가격은 10센트만 올릴 계획이다.\n\n소매업체들은 대체로 이번 조치를 반겼지만, 한 가지 단점이 있다. 종이봉지는 커피를 약 6개월간 신선하게 유지하는 반면 비닐봉지는 9개월간 유지하므로, 매장에는 더 적은 양이 더 자주 배송될 것이다. 첫 종이봉지 제품은 9월에 최종 신선도 시험이 끝난 뒤에야 매장 진열대에 오른다."
+    },
+    {
+     "text": "PINECREST DOCUMENT SERVICES — Business Rates\n\nOne-time pickup: $85 per visit, plus $12 per box of paper\nMonthly service (one visit a month, up to 10 boxes): $110 per month\nQuarterly service (one visit every three months, up to 30 boxes): $240 per visit\nAdditional boxes on monthly and quarterly visits: $9 each\n\nAll paper is shredded on site in our secure truck, so your documents never leave your sight. A certificate of destruction is provided after every visit. Customers who sign a 12-month contract receive their first visit free. Old computer hard drives can also be destroyed for $20 each. We serve businesses Monday through Saturday.\n\n- - - - - - - - - -\n\nFrom: Dmitri Salvatore\nTo: Bookings, Pinecrest Document Services\nDate: April 28\nSubject: One-time pickup\n\nHello,\n\nOur firm, Penrose Freight, is moving to a new building next month, and we are clearing out our archive room. We have 40 boxes of old files and six computer hard drives that need to be destroyed. This will be a one-time job, so we are not interested in a contract. Could you come on May 9, and could you confirm the total cost? Also, our office manager would like to watch the shredding. I assume that will be possible.\n\nThank you,\nDmitri Salvatore",
+     "p": "",
+     "k": "파인크레스트 문서 서비스 — 기업 요금\n\n1회 수거: 방문당 85달러, 종이 상자당 12달러 추가\n월간 서비스(월 1회 방문, 최대 10상자): 월 110달러\n분기 서비스(3개월마다 1회 방문, 최대 30상자): 방문당 240달러\n월간·분기 방문 시 추가 상자: 개당 9달러\n\n모든 종이는 저희 보안 트럭 안에서 현장 파쇄되므로 고객님의 문서가 고객님의 눈앞을 벗어나지 않습니다. 매 방문 후 파기 증명서를 드립니다. 12개월 계약을 맺는 고객은 첫 방문이 무료입니다. 오래된 컴퓨터 하드 드라이브도 개당 20달러에 파기해 드립니다. 월요일부터 토요일까지 기업 고객을 대상으로 서비스합니다.\n\n- - - - - - - - - -\n\n보내는 사람: 드미트리 살바토레\n받는 사람: 파인크레스트 문서 서비스 예약 담당\n날짜: 4월 28일\n제목: 1회 수거\n\n안녕하세요,\n\n저희 회사 펜로즈 프레이트가 다음 달 새 건물로 이전하게 되어 문서 보관실을 정리하고 있습니다. 파기해야 할 오래된 서류 40상자와 컴퓨터 하드 드라이브 6개가 있습니다. 이번 한 번만 맡길 일이라 계약에는 관심이 없습니다. 5월 9일에 와 주실 수 있는지, 그리고 총비용을 확인해 주실 수 있는지요? 또 저희 사무실 관리자가 파쇄 과정을 지켜보고 싶어 합니다. 가능하리라 생각합니다.\n\n감사합니다,\n드미트리 살바토레"
+    },
+    {
+     "text": "Lena Fischer (7:40 a.m.): The driver from the Halden plant just called. The river bridge is closed, so he has to take a long detour. He'll be about ninety minutes late.\nArturo Ruiz (7:42 a.m.): So he'll get here around 10:00 instead of 8:30. The forklift crew is supposed to leave for safety training at 10:30.\nLena Fischer (7:43 a.m.): And unloading usually takes about an hour, right?\nArturo Ruiz (7:44 a.m.): Yes. They wouldn't finish in time.\nMira Novak (7:46 a.m.): I'll ask the trainer to move our session to 11:30. Only our crew is registered for it.\nLena Fischer (7:47 a.m.): Please do. Arturo, could you let the Belford store know that their order will go out this afternoon instead of this morning?\nArturo Ruiz (7:49 a.m.): Will do.",
+     "p": "",
+     "k": "레나 피셔 (오전 7:40): 할든 공장 트럭 기사가 방금 전화했어요. 강 다리가 폐쇄돼서 멀리 돌아와야 한대요. 90분쯤 늦을 거예요.\n아르투로 루이스 (오전 7:42): 그럼 8시 30분이 아니라 10시쯤 도착하겠네요. 지게차 작업조는 10시 30분에 안전 교육을 받으러 나가야 하는데요.\n레나 피셔 (오전 7:43): 하역은 보통 한 시간쯤 걸리죠?\n아르투로 루이스 (오전 7:44): 네. 제시간에 못 끝낼 거예요.\n미라 노박 (오전 7:46): 강사에게 우리 교육을 11시 30분으로 옮겨 달라고 할게요. 그 시간에는 우리 작업조만 등록되어 있거든요.\n레나 피셔 (오전 7:47): 그렇게 해 주세요. 아르투로, 벨퍼드 매장에 주문품이 오늘 오전이 아니라 오후에 출발한다고 알려 줄래요?\n아르투로 루이스 (오전 7:49): 그럴게요."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nHad the technician checked the wiring more carefully, the alarm system ------- during the storm.",
+     "options": [
+      "would not have failed",
+      "will not fail",
+      "does not fail",
+      "had not failed"
+     ],
+     "answer": 0,
+     "explain": "Had + 주어 + 과거분사는 if를 생략한 가정법 과거완료이므로 주절에는 'would not have failed'가 와야 합니다. 'had not failed'는 would 없이 과거완료만 써서 주절 형태가 맞지 않습니다."
+    },
+    {
+     "type": "vocab",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe board decided to ------- the proposal until more data on regional sales became available.",
+     "options": [
+      "resume",
+      "defer",
+      "convince",
+      "assume"
+     ],
+     "answer": 1,
+     "explain": "'defer the proposal until ...'은 '~까지 제안을 미루다'라는 뜻의 연어이므로 'defer'가 정답입니다. 'resume'은 '다시 시작하다'여서 until 이하의 의미와 맞지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNot only ------- the new software reduce processing time, but it also lowers the risk of errors.",
+     "options": [
+      "do",
+      "is",
+      "does",
+      "has"
+     ],
+     "answer": 2,
+     "explain": "Not only가 문두에 오면 주어·동사가 도치되며, 주어 software가 단수이므로 조동사 'does'가 알맞습니다. 'do'는 복수 주어에 쓰는 형태입니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOvertime work is subject ------- prior approval from a department manager.",
+     "options": [
+      "with",
+      "for",
+      "on",
+      "to"
+     ],
+     "answer": 3,
+     "explain": "be subject to는 '~을 조건으로 하다, ~을 받아야 하다'를 뜻하는 고정 표현이므로 'to'가 정답입니다. 'for'는 이 표현에서 쓰이지 않습니다."
+    },
+    {
+     "type": "vocab",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe warranty is ------- only if the product is registered within thirty days.",
+     "options": [
+      "valuable",
+      "valid",
+      "reliable",
+      "feasible"
+     ],
+     "answer": 1,
+     "explain": "보증이 '유효하다'는 의미이므로 'valid'가 정답입니다. 'valuable'은 '값진'이라는 뜻으로 보증서의 효력을 나타내지 못합니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe report, ------- findings were published last week, has drawn attention from several investors.",
+     "options": [
+      "that",
+      "which",
+      "its",
+      "whose"
+     ],
+     "answer": 3,
+     "explain": "뒤에 명사 findings가 이어지고 report의 소유를 나타내므로 소유격 관계대명사 'whose'가 정답입니다. 'which'는 뒤에 명사구가 바로 이어지는 형태로는 쓸 수 없습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- its higher price, the new model has outsold every other blender in our store.",
+     "options": [
+      "Although",
+      "Because",
+      "Despite",
+      "Whereas"
+     ],
+     "answer": 2,
+     "explain": "뒤에 절이 아니라 명사구 its higher price가 오므로 전치사 'Despite'가 정답입니다. 'Although'는 접속사라서 주어와 동사가 있는 절이 와야 합니다."
+    },
+    {
+     "type": "vocab",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe revised safety regulations will come into ------- on March 1.",
+     "options": [
+      "force",
+      "strength",
+      "power",
+      "energy"
+     ],
+     "answer": 0,
+     "explain": "'come into force'는 '(법·규정이) 시행되다, 발효되다'라는 뜻의 연어이므로 'force'가 정답입니다. 'power'는 come into power가 '정권을 잡다'라는 뜻이라 규정에는 쓰지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBy the time the new terminal opens next spring, the airport ------- more than two hundred security staff.",
+     "options": [
+      "has hired",
+      "hires",
+      "would hire",
+      "will have hired"
+     ],
+     "answer": 3,
+     "explain": "By the time + 현재 시제 절은 미래 시점을 나타내며 그때까지 완료될 일은 미래완료 'will have hired'로 씁니다. 'has hired'는 현재완료라서 미래의 기준 시점과 맞지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNeither the architect nor the engineers ------- informed of the budget cut until Friday.",
+     "options": [
+      "was",
+      "were",
+      "is",
+      "has been"
+     ],
+     "answer": 1,
+     "explain": "neither A nor B에서는 동사를 가까운 B(the engineers)에 일치시키며 복수이므로 'were'가 정답입니다. 'was'는 단수 주어에 쓰는 형태입니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe investors have requested that the quarterly figures ------- verified by an independent auditor.",
+     "options": [
+      "are",
+      "will be",
+      "be",
+      "were"
+     ],
+     "answer": 2,
+     "explain": "request 같은 요구 동사 뒤의 that절에서는 동사원형(가정법 현재)을 쓰므로 'be'가 정답이며, be verified라는 수동태가 됩니다. 'are'는 사실을 말하는 직설법 현재라서 이 구문에 맞지 않습니다."
+    },
+    {
+     "type": "vocab",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBecause of the ------- shortage of qualified technicians, the clinic has extended its hiring campaign.",
+     "options": [
+      "persistent",
+      "assertive",
+      "reluctant",
+      "insistent"
+     ],
+     "answer": 0,
+     "explain": "기술자 부족이 '계속되는'이라는 의미이므로 'persistent'가 정답입니다. 'reluctant'는 사람의 태도를 나타내는 말로 shortage를 꾸밀 수 없습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n(1) the company will cease ------- paper invoices and will accept only electronic ones.",
+     "options": [
+      "accept",
+      "accepting",
+      "to accepting",
+      "being accepted"
+     ],
+     "answer": 1,
+     "explain": "cease는 동명사나 to부정사를 목적어로 취하므로 보기 중에서는 동명사 'accepting'이 정답입니다. 'to accepting'은 to 뒤에 동명사가 온 틀린 형태이고, 'accept'는 원형이라 cease 바로 뒤에 올 수 없습니다.",
+     "passage": 0
+    },
+    {
+     "type": "grammar",
+     "q": "Part 6 · 글의 빈칸 [2]에 들어갈 가장 알맞은 문장을 고르세요.\n(2) -------",
+     "options": [
+      "The accounting department moved to the third floor last year.",
+      "Last year's audit found no major errors.",
+      "Please bring your own laptop to the training session.",
+      "Under the new system, suppliers upload each invoice directly to the portal."
+     ],
+     "answer": 3,
+     "explain": "바로 뒤의 'Once an invoice is uploaded'와 자연스럽게 이어지려면 업로드 방식을 설명하는 'Under the new system, suppliers upload each invoice directly to the portal.'이 와야 합니다. 'Last year's audit found no major errors.'는 회계와 관련은 있지만 문단 흐름과 이어지지 않습니다.",
+     "passage": 0
+    },
+    {
+     "type": "grammar",
+     "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n(3) Once an invoice is uploaded, it is routed automatically to the person who approved the purchase, ------- saves several days compared with the current process.",
+     "options": [
+      "which",
+      "what",
+      "it",
+      "that"
+     ],
+     "answer": 0,
+     "explain": "앞 절 전체를 받는 계속적 용법의 관계대명사가 필요하므로 'which'가 정답입니다. 'it'을 쓰면 접속사 없이 두 절이 이어져 문장이 성립하지 않습니다.",
+     "passage": 0
+    },
+    {
+     "type": "grammar",
+     "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n(4) Please ------- that the staff in your department who approve purchases attend one of them.",
+     "options": [
+      "assure",
+      "remind",
+      "ensure",
+      "reassure"
+     ],
+     "answer": 2,
+     "explain": "'~을 확실히 하다'라는 뜻으로 that절을 바로 목적어로 취하는 동사는 'ensure'입니다. 'assure', 'remind', 'reassure'는 사람 목적어가 먼저 와야 하므로(assure someone that ~) 이 자리에 쓸 수 없습니다.",
+     "passage": 0
+    },
+    {
+     "type": "reading",
+     "passage": 1,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nHow much shorter will Larkfield's coffee stay fresh in the new bags?",
+     "options": [
+      "Three months",
+      "Six months",
+      "Nine months",
+      "Twelve months"
+     ],
+     "answer": 0,
+     "explain": "비닐봉지는 9개월, 종이봉지는 약 6개월 동안 커피를 신선하게 유지하므로 9 − 6 = 'Three months'만큼 짧아집니다. 'Six months'는 종이봉지의 신선도 유지 기간 자체입니다."
+    },
+    {
+     "type": "reading",
+     "passage": 1,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat is mentioned as a reason for Larkfield's decision?",
+     "options": [
+      "Paper bags are cheaper than plastic ones",
+      "Many customers prefer greener packaging",
+      "A new law bans plastic bags",
+      "A large retailer requested the change"
+     ],
+     "answer": 1,
+     "explain": "설문에 응답한 고객의 거의 3분의 2가 친환경 포장 브랜드를 고르겠다고 했고 그 결과가 결정을 이끌었으므로 'Many customers prefer greener packaging'이 정답입니다. 'Paper bags are cheaper than plastic ones'는 종이봉지가 개당 약 8센트 더 비싸다는 내용과 반대입니다."
+    },
+    {
+     "type": "reading",
+     "passage": 1,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat must happen before the new bags reach stores?",
+     "options": [
+      "A second survey must be conducted",
+      "Stores must order larger shipments",
+      "A freshness test must be completed",
+      "All 14 products must be redesigned"
+     ],
+     "answer": 2,
+     "explain": "마지막 문장에서 9월에 최종 신선도 시험이 끝난 뒤에야 첫 종이봉지 제품이 매장에 나온다고 했으므로 'A freshness test must be completed'가 정답입니다. 'Stores must order larger shipments'는 매장에 더 적은 양이 더 자주 배송된다는 내용과 맞지 않습니다."
+    },
+    {
+     "type": "reading",
+     "passage": 2,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhy is Mr. Salvatore writing the email?",
+     "options": [
+      "To sign a 12-month contract",
+      "To complain about a missing certificate",
+      "To change the date of a visit",
+      "To book a one-time service and ask about the cost"
+     ],
+     "answer": 3,
+     "explain": "서류 40상자와 하드 드라이브를 한 번만 파기하려고 5월 9일 방문과 총비용 확인을 요청했으므로 'To book a one-time service and ask about the cost'가 정답입니다. 'To sign a 12-month contract'는 계약에는 관심이 없다고 했으므로 틀립니다."
+    },
+    {
+     "type": "reading",
+     "passage": 2,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nHow much will Penrose Freight most likely pay?",
+     "options": [
+      "$685",
+      "$565",
+      "$600",
+      "$805"
+     ],
+     "answer": 0,
+     "explain": "1회 수거는 방문비 85달러에 상자당 12달러이므로 85 + 40 × 12 = 565달러이고, 여기에 하드 드라이브 6개 × 20달러 = 120달러를 더하면 '$685'입니다. '$565'는 하드 드라이브 비용을 빠뜨린 금액입니다."
+    },
+    {
+     "type": "reading",
+     "passage": 2,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat is indicated about Pinecrest Document Services?",
+     "options": [
+      "It shreds documents at its own facility",
+      "It gives customers proof that documents were destroyed",
+      "It does not accept hard drives",
+      "It requires every customer to sign a contract"
+     ],
+     "answer": 1,
+     "explain": "매 방문 후 파기 증명서(certificate of destruction)를 제공한다고 했으므로 'It gives customers proof that documents were destroyed'가 정답입니다. 'It shreds documents at its own facility'는 보안 트럭 안에서 현장 파쇄한다는 내용과 맞지 않습니다."
+    },
+    {
+     "type": "reading",
+     "passage": 3,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhen was the truck originally expected to arrive?",
+     "options": [
+      "7:40 a.m.",
+      "10:00 a.m.",
+      "8:30 a.m.",
+      "10:30 a.m."
+     ],
+     "answer": 2,
+     "explain": "피셔 씨가 트럭이 약 90분 늦는다고 하자 루이스 씨가 'around 10:00 instead of 8:30'이라고 했으므로 원래 도착 예정 시간은 '8:30 a.m.'입니다. '10:00 a.m.'은 지연된 뒤의 예상 도착 시간입니다."
+    },
+    {
+     "type": "reading",
+     "passage": 3,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhy will Ms. Novak contact the trainer?",
+     "options": [
+      "To cancel the training",
+      "To register more workers",
+      "To report that a bridge is closed",
+      "To give the crew time to unload the truck"
+     ],
+     "answer": 3,
+     "explain": "트럭이 10시쯤 도착하고 하역에 약 1시간이 걸리면 10시 30분 교육 전에 끝낼 수 없으므로 노박 씨가 교육을 11시 30분으로 옮기려는 것입니다. 따라서 'To give the crew time to unload the truck'이 정답입니다. 'To cancel the training'은 교육을 취소하는 것이 아니라 시간을 옮기는 것이므로 틀립니다."
+    }
+   ]
+  }
+ ]
+}

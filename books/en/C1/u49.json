@@ -247,7 +247,7 @@
       },
       {
         "s": "Yoo-jin",
-        "t": "It closed from October 20 to 22 for a renovation, so I treated it as an outlier and left it out of the quarter trend. For November, we forecast $4.6 million, but a forecast is only an estimate.",
+        "t": "It closed from October 20 to 22 for a renovation, so I treated it as an outlier and left it out of the quarterly trend. For November, we forecast $4.6 million, but a forecast is only an estimate.",
         "p": "",
         "k": "10월 20일부터 22일까지 개조 공사로 문을 닫았기 때문에 이상치로 보고 분기 추세에서 뺐습니다. 11월에는 460만 달러를 예상하지만, 예측은 추정치일 뿐이에요."
       }
@@ -279,15 +279,15 @@
     },
     {
       "type": "listening-script",
-      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy was Store 14 left out of the quarter trend?",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nAccording to the man, what would happen if Store 14 were included in the trend?",
       "options": [
-        "It closed for a renovation for three days.",
-        "It has too few customers.",
-        "Its manager asked to be excluded.",
-        "It opened in October."
+        "The trend would look worse than it actually is.",
+        "The November forecast would rise.",
+        "The West region would lose its lead.",
+        "The store would have to close again."
       ],
       "answer": 0,
-      "explain": "남자가 'It closed from October 20 to 22 for a renovation'이라고 하므로 It closed for a renovation for three days.가 정답입니다. 나머지 이유는 대화에 언급되지 않았습니다.",
+      "explain": "남자가 'Including it would make the trend look worse than it is'라고 하므로 The trend would look worse than it actually is.가 정답입니다. The November forecast would rise., The West region would lose its lead., The store would have to close again.은 대화에 나오지 않는 내용입니다.",
       "script": [
         {
           "s": "Woman",
@@ -299,7 +299,7 @@
         },
         {
           "s": "Woman",
-          "t": "So you left it out of the quarter trend?"
+          "t": "So you left it out of the quarterly trend?"
         },
         {
           "s": "Man",
@@ -318,7 +318,7 @@
         "$4.6 million"
       ],
       "answer": 3,
-      "explain": "화자가 'we forecast revenue of $4.6 million for November'라고 하므로 $4.6 million이 정답입니다. $4.2 million은 10월 실제 매출이고 $4.0 million은 10월 목표입니다.",
+      "explain": "화자가 'For November, we forecast revenue of $4.6 million'이라고 하므로 $4.6 million이 정답입니다. $4.2 million은 10월 실제 매출이고 $4.0 million은 10월 목표이며, $5.0 million은 언급되지 않았습니다.",
       "script": [
         {
           "s": "Speaker",
@@ -385,7 +385,7 @@
         "The conversion rate met its target."
       ],
       "answer": 1,
-      "explain": "보고서는 'exceeding the monthly target of $4.0 million by 5 percent'라고 하므로 Revenue in October was higher than the target.이 정답입니다. The Fall Sale caused the higher order value.는 보고서가 원인을 설명하지 않는다고 밝힌 내용을 상상한 과잉 추론입니다."
+      "explain": "보고서는 'exceeding the monthly target of $4.0 million by 5 percent'라고 하므로 Revenue in October was higher than the target.이 정답입니다. The Fall Sale caused the higher order value.는 보고서가 원인을 설명하지 않는다고 밝혔는데도 이유를 덧붙인 과잉 추론이고, Store 14 will close permanently.는 지문에 없으며, The conversion rate met its target.은 0.4퍼센트포인트 부족했다는 내용과 반대입니다."
     },
     {
       "type": "reading",
@@ -397,7 +397,7 @@
         "Average order value"
       ],
       "answer": 0,
-      "explain": "전환율은 목표 3.5퍼센트에 못 미친 3.1퍼센트이므로 Conversion rate가 정답입니다. 유지율은 기준을 1포인트 웃돌고, 총이익률과 평균 주문 금액은 모두 올랐습니다."
+      "explain": "전환율은 목표 3.5퍼센트에 못 미친 3.1퍼센트이므로 Conversion rate가 정답입니다. Loyalty-program retention은 81퍼센트로 기준 80퍼센트를 웃돌고, Gross margin은 기준선 37.0퍼센트에서 38.5퍼센트로, Average order value는 64달러에서 68달러로 올랐습니다."
     },
     {
       "type": "reading",
@@ -409,7 +409,7 @@
         "It stopped selling online."
       ],
       "answer": 2,
-      "explain": "보고서는 매장이 'October 20 to 22 for a floor renovation' 문을 닫아 매출이 낮았다고 설명하므로 It was closed for three days for a renovation.이 정답입니다. 나머지 보기는 보고서에 나오지 않는 내용이며, 오히려 매출은 예측보다 31퍼센트 낮았습니다."
+      "explain": "보고서는 14번 매장이 'October 20 to 22 for a floor renovation' 동안 문을 닫아 매출이 낮았다고 설명하므로 It was closed for three days for a renovation.이 정답입니다. It had the highest sales in October.는 매출이 예측보다 31퍼센트 낮았다는 내용과 반대이고, Its customers moved to a competitor.와 It stopped selling online.은 보고서에 나오지 않습니다."
     }
   ]
 }

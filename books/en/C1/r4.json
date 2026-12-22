@@ -154,16 +154,16 @@
       "type": "listening-script",
       "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
       "options": [
-        "Which one do you mean, the catering invoice or the courier's?",
+        "Which one, the printer quote or the signage quote?",
         "Yes, I'm always on time.",
         "It's near the lobby.",
         "Every other Tuesday."
       ],
       "answer": 0,
-      "explain": "요청에 되묻는 응답 'Which one do you mean, the catering invoice or the courier's?'가 자연스럽습니다. 'Yes, I'm always on time.'은 시간 엄수 이야기라 무관하고, 'It's near the lobby.'는 장소, 'Every other Tuesday.'는 빈도를 말해 요청에 응답하지 않습니다. (Unit 31)",
+      "explain": "요청에 되묻는 응답 'Which one, the printer quote or the signage quote?'가 자연스럽습니다. 'Yes, I'm always on time.'은 시간 엄수 이야기라 무관하고, 'It's near the lobby.'는 장소, 'Every other Tuesday.'는 빈도를 말해 요청에 응답하지 않습니다. (Unit 31)",
       "script": [
         {
-          "t": "Could you send me the invoice?"
+          "t": "Can you forward me the quote?"
         }
       ]
     },
@@ -172,15 +172,15 @@
       "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
       "options": [
         "The meeting starts at noon.",
-        "I've already filed a requisition for six cartridges.",
+        "I put in an order this morning, so they'll arrive Thursday.",
         "Yes, it's quite expensive.",
         "I prefer the window seat."
       ],
       "answer": 1,
-      "explain": "토너가 거의 떨어졌다는 문제 제기에는 해결책을 알리는 'I've already filed a requisition for six cartridges.'가 알맞습니다. 'The meeting starts at noon.'과 'I prefer the window seat.'은 화제와 무관하고, 'Yes, it's quite expensive.'는 평서문의 내용과 맞지 않는 가격 이야기입니다. (Unit 31)",
+      "explain": "커피 필터가 부족하다는 문제 제기에는 해결책을 알리는 'I put in an order this morning, so they'll arrive Thursday.'가 알맞습니다. 'The meeting starts at noon.'과 'I prefer the window seat.'은 화제와 무관하고, 'Yes, it's quite expensive.'는 평서문의 내용과 맞지 않는 가격 이야기입니다. (Unit 31)",
       "script": [
         {
-          "t": "We're almost out of toner."
+          "t": "We're running low on coffee filters."
         }
       ]
     },
@@ -191,13 +191,13 @@
         "I'd say about thirty.",
         "Yes, in the north stairwell.",
         "No, I'd rather take the bus.",
-        "Yes, it was, this morning."
+        "Yes, it was, around nine."
       ],
       "answer": 3,
-      "explain": "부가 의문문에는 사실 기준으로 답하므로 확정되었다는 'Yes, it was, this morning.'이 정답입니다. 'I'd say about thirty.'는 수량, 'Yes, in the north stairwell.'은 Yes 뒤에 장소를 말해 어색하며, 'No, I'd rather take the bus.'는 교통수단 선호라 무관합니다. (Unit 31)",
+      "explain": "부가 의문문에는 사실 기준으로 답하므로 검사했다는 'Yes, it was, around nine.'이 정답입니다. 'I'd say about thirty.'는 수량, 'Yes, in the north stairwell.'은 Yes 뒤에 장소를 말해 어색하며, 'No, I'd rather take the bus.'는 교통수단 선호라 무관합니다. (Unit 31)",
       "script": [
         {
-          "t": "The catering order was confirmed, wasn't it?"
+          "t": "The shipment was inspected before it left, wasn't it?"
         }
       ]
     },
@@ -205,25 +205,25 @@
       "type": "listening-script",
       "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will Mr. Sato probably do this afternoon?",
       "options": [
-        "Present the renderings",
+        "Present the new design",
         "Contact a mold maker",
         "Interview more testers",
         "Test a new finish"
       ],
       "answer": 1,
-      "explain": "사토 씨는 'lead engineer'로 금형 비용을 우려한 남자 2이고, 마지막에 'I'll email them this afternoon.'이라고 했으므로 'Contact a mold maker'가 정답입니다. 렌더링 설명은 홀트 씨가 이미 했고, 테스터 추가 면담과 새 마감 시험은 언급되지 않았습니다. (Unit 32)",
+      "explain": "사토 씨는 'lead engineer'로 금형을 우려한 남자 2이고, 마지막에 'I'll email them this afternoon.'이라고 했으므로 'Contact a mold maker'가 정답입니다. 'Present the new design'은 홀트 씨가 이미 한 일이고, 'Interview more testers'와 'Test a new finish'는 언급되지 않았습니다. (Unit 32)",
       "script": [
         {
           "s": "Woman",
-          "t": "Thanks for joining us, Mr. Holt and Mr. Sato. Mr. Holt, could you walk us through the renderings of the new handle?"
+          "t": "Thanks for joining us, Mr. Holt and Mr. Sato. Mr. Holt, could you take us through the new bottle design?"
         },
         {
           "s": "Man 1",
-          "t": "Sure. We shortened the grip and chose a heat-resistant finish. Nine of the twelve testers preferred the curved shape."
+          "t": "Certainly. We made the neck narrower and chose a recyclable plastic. Seven of ten focus-group members preferred the matte finish."
         },
         {
           "s": "Man 2",
-          "t": "As the lead engineer, I'm concerned about tooling. The curved mold will raise the unit cost."
+          "t": "As the lead engineer, I'm worried about the mold. A matte surface will raise the unit cost."
         },
         {
           "s": "Woman",
@@ -234,11 +234,11 @@
           "t": "I'll email them this afternoon."
         }
       ],
-      "k": "여자: 홀트 씨, 사토 씨, 참석해 주셔서 감사합니다. 홀트 씨, 새 손잡이 렌더링을 설명해 주시겠어요?\n남자 1: 네. 손잡이를 짧게 하고 내열 마감을 택했습니다. 테스터 열두 명 중 아홉 명이 곡선 형태를 선호했어요.\n남자 2: 수석 엔지니어로서 금형 제작이 걱정됩니다. 곡선 금형은 단가를 높일 거예요.\n여자: 그럼 승인하기 전에 금형 업체에서 견적을 받아 봅시다.\n남자 2: 오늘 오후에 그쪽에 이메일을 보낼게요."
+      "k": "여자: 홀트 씨, 사토 씨, 참석해 주셔서 감사합니다. 홀트 씨, 새 병 디자인을 설명해 주시겠어요?\n남자 1: 네. 병목을 좁히고 재활용 가능한 플라스틱을 택했습니다. 포커스 그룹 열 명 중 일곱 명이 무광 마감을 선호했어요.\n남자 2: 수석 엔지니어로서 금형이 걱정됩니다. 무광 표면은 단가를 높일 거예요.\n여자: 그럼 승인하기 전에 금형 업체에서 견적을 받아 봅시다.\n남자 2: 오늘 오후에 그쪽에 이메일을 보낼게요."
     },
     {
       "type": "listening-script",
-      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the woman say, \"I'm not sure the budget will cover that\"?",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the woman say, \"I'm afraid we may be over budget already\"?",
       "options": [
         "She is concerned about the cost.",
         "She wants to cancel the project.",
@@ -246,7 +246,7 @@
         "She prefers a different material."
       ],
       "answer": 0,
-      "explain": "예산이 감당될지 모르겠다며 이미 대부분 썼다고 했으므로 'She is concerned about the cost.'가 의도입니다. 프로젝트 취소나 요청 이해 부족은 아니고, 다른 소재를 선호한다는 말도 없으며 오히려 금속 버전 소량 시험에 동의합니다. (Unit 32)",
+      "explain": "이미 예산을 넘겼을지 모른다며 대부분 썼다고 했으므로 'She is concerned about the cost.'가 의도입니다. 프로젝트 취소나 요청 이해 부족은 아니고, 다른 소재를 선호한다는 말도 없으며 오히려 금속 버전 소량 시험에 동의합니다. (Unit 32)",
       "script": [
         {
           "s": "Man",
@@ -254,7 +254,7 @@
         },
         {
           "s": "Woman",
-          "t": "I'm not sure the budget will cover that. We've already spent most of the prototype allowance."
+          "t": "I'm afraid we may be over budget already. We've spent most of the prototype allowance."
         },
         {
           "s": "Man",
@@ -265,19 +265,19 @@
           "t": "That might work. Send me a cost estimate."
         }
       ],
-      "k": "남자: 금속 손잡이를 단 시제품 모형을 한 차례 더 주문하고 싶어요.\n여자: 예산으로 감당될지 모르겠어요. 시제품 예산은 이미 대부분 썼거든요.\n남자: 맞아요. 금속 버전을 두 개만 시험해 보면 어떨까요?\n여자: 그건 될 수도 있겠네요. 비용 견적을 보내 주세요."
+      "k": "남자: 금속 손잡이를 단 시제품 모형을 한 차례 더 주문하고 싶어요.\n여자: 이미 예산을 넘겼을지도 몰라요. 시제품 예산은 대부분 썼거든요.\n남자: 맞아요. 금속 버전을 두 개만 시험해 보면 어떨까요?\n여자: 그건 될 수도 있겠네요. 비용 견적을 보내 주세요."
     },
     {
       "type": "listening-script",
-      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nLook at the graphic. Which room will the man book?\n\n[3층 회의실 안내표]\nRoom | Seats | Location\nBirch | 8 | next to the elevators\nCedar | 12 | end of the corridor\nMaple | 20 | beside the stairwell\nSpruce | 30 | opposite reception",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nLook at the graphic. Which room will the man book?\n\n[3층 회의실 안내표]\nRoom | Seats | Location\nAlder | 8 | next to the elevators\nCedar | 12 | end of the corridor\nMaple | 20 | beside the stairwell\nSpruce | 30 | opposite reception",
       "options": [
-        "Birch",
+        "Alder",
         "Cedar",
         "Maple",
         "Spruce"
       ],
       "answer": 2,
-      "explain": "16명을 수용하는 방은 Maple(20석)과 Spruce(30석)뿐이고, 접수처 맞은편인 Spruce는 시끄럽다고 했습니다. 남자가 계단 옆 방(beside the stairwell)을 고르므로 'Maple'이 정답입니다. 'Birch'(8석)와 'Cedar'(12석)는 16명을 수용하지 못하고, 'Spruce'는 소음 때문에 제외됩니다. (Unit 33)",
+      "explain": "16명을 수용하는 방은 Maple(20석)과 Spruce(30석)뿐이고, 접수처 맞은편인 Spruce는 시끄럽다고 했습니다. 남자가 계단 옆 방(beside the stairwell)을 고르므로 'Maple'이 정답입니다. 'Alder'(8석)와 'Cedar'(12석)는 16명을 수용하지 못하고, 'Spruce'는 소음 때문에 제외됩니다. (Unit 33)",
       "script": [
         {
           "s": "Man",
@@ -296,34 +296,34 @@
     },
     {
       "type": "listening-script",
-      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nLook at the graphic. How much will the man pay in total?\n\n[사무용품 가격표]\nMonitor arm | $45 each\nDesk lamp | $30 each\nFootrest | $25 each\n* Orders of ten or more of the same item receive 10 percent off that item.",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nLook at the graphic. How much will the man pay in total?\n\n[사무용품 가격표]\nTask chair | $120 each\nWhiteboard | $50 each\nFiling cabinet | $80 each\n* 15 percent off any item ordered in quantities of eight or more",
       "options": [
-        "$636",
-        "$690",
-        "$621",
-        "$486"
+        "$1,118",
+        "$1,280",
+        "$1,088",
+        "$918"
       ],
       "answer": 0,
-      "explain": "모니터 암 12개는 12×$45=$540에서 10% 할인한 $486이고, 램프 5개는 10개 미만이라 할인 없이 5×$30=$150이므로 합계 $636입니다. '$690'은 할인을 적용하지 않은 금액, '$621'은 전체에 할인을 적용한 금액, '$486'은 암 값만 계산한 금액입니다. (Unit 33)",
+      "explain": "의자 9개는 9×$120=$1,080에서 15% 할인한 $918이고, 화이트보드 4개는 8개 미만이라 할인 없이 4×$50=$200이므로 합계 '$1,118'이 정답입니다. '$1,280'은 할인을 적용하지 않은 금액, '$1,088'은 전체에 할인을 적용한 금액, '$918'은 의자 값만 계산한 금액입니다. (Unit 33)",
       "script": [
         {
           "s": "Man",
-          "t": "I'd like twelve monitor arms and five desk lamps for the new open-plan floor."
+          "t": "I'd like nine task chairs and four whiteboards for the new training room."
         },
         {
           "s": "Woman",
-          "t": "Twelve arms qualify for the ten-percent discount, but five lamps don't."
+          "t": "Nine chairs qualify for the fifteen-percent discount, but four whiteboards don't."
         },
         {
           "s": "Man",
           "t": "That's fine. Please place the order."
         }
       ],
-      "k": "남자: 새 오픈 플랜 층에 쓸 모니터 암 열두 개와 데스크 램프 다섯 개를 주문하고 싶어요.\n여자: 암 열두 개는 10퍼센트 할인 대상이지만 램프 다섯 개는 아니에요.\n남자: 괜찮습니다. 주문해 주세요."
+      "k": "남자: 새 교육실에 쓸 업무용 의자 아홉 개와 화이트보드 네 개를 주문하고 싶어요.\n여자: 의자 아홉 개는 15퍼센트 할인 대상이지만 화이트보드 네 개는 아니에요.\n남자: 괜찮습니다. 주문해 주세요."
     },
     {
       "type": "listening-script",
-      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man mean when he says, \"It's out of my hands\"?",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man mean when he says, \"my hands are tied\"?",
       "options": [
         "He has already approved the request.",
         "He is too busy to help.",
@@ -331,79 +331,79 @@
         "He does not have the authority to decide."
       ],
       "answer": 3,
-      "explain": "'I'd approve it if I could, but it's out of my hands. The release date was set by the board.'는 결정 권한이 없다는 뜻이므로 'He does not have the authority to decide.'가 정답입니다. 이미 승인했다면 거절 문맥이 아니고, 바빠서 도울 수 없다거나 문서를 분실했다는 말은 없습니다. (Unit 37)",
+      "explain": "'I wish I could, but my hands are tied. The release date was fixed by the board.'는 결정 권한이 없다는 뜻이므로 'He does not have the authority to decide.'가 정답입니다. 이미 승인했다면 거절 문맥이 아니고, 바빠서 도울 수 없다거나 문서를 분실했다는 말은 없습니다. (Unit 37)",
       "script": [
         {
           "s": "Woman",
-          "t": "Could you approve two extra days for the client's review?"
+          "t": "Could you sign off on two extra days for the client's review?"
         },
         {
           "s": "Man",
-          "t": "I'd approve it if I could, but it's out of my hands. The release date was set by the board."
+          "t": "I wish I could, but my hands are tied. The release date was fixed by the board."
         },
         {
           "s": "Woman",
           "t": "Then I'll ask Ms. Weiss to raise it with them."
         }
       ],
-      "k": "여자: 고객 검토 기간을 이틀 더 승인해 주실 수 있나요?\n남자: 할 수 있다면 승인하겠지만 제 손을 떠난 일이에요. 출시일은 이사회가 정했거든요.\n여자: 그럼 와이스 씨에게 이사회에 건의해 달라고 부탁할게요."
+      "k": "여자: 고객 검토 기간을 이틀 더 승인해 주실 수 있나요?\n남자: 그러고 싶지만 제 권한 밖이에요. 출시일은 이사회가 확정했거든요.\n여자: 그럼 와이스 씨에게 이사회에 건의해 달라고 부탁할게요."
     },
     {
       "type": "listening-script",
       "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker ask the listeners to do?",
       "options": [
-        "Close more mortgages this month",
-        "Submit a plan for keeping customers",
+        "Approve more small-business loans this month",
+        "Send in a plan for staffing",
         "Prepare loan files for an audit",
         "Attend a regional conference"
       ],
       "answer": 1,
-      "explain": "'I'd like you all to submit a retention plan for your branch by Friday'라고 했으므로 'Submit a plan for keeping customers'가 정답입니다. 주택담보대출은 부진의 원인으로만 언급됐고, 감사 준비나 지역 회의 참석은 언급되지 않았습니다. (Unit 34)",
+      "explain": "'I'd like every branch manager to send me a staffing plan by Friday'라고 했으므로 'Send in a plan for staffing'이 정답입니다. 소기업 대출은 목표 미달의 원인으로만 언급되었을 뿐 이번 달에 더 승인하라는 요청은 없었고, 감사 준비나 지역 회의 참석도 언급되지 않았습니다. (Unit 34)",
       "script": [
         {
           "s": "Speaker",
-          "t": "The purpose of this meeting is to review our third-quarter results. Revenue reached twelve million dollars, up six percent year over year, but we missed our target by four hundred thousand, mostly because of a shortfall in mortgage lending. As your regional director, I'd like you all to submit a retention plan for your branch by Friday, October thirty-first."
+          "t": "I've called this meeting to go over last quarter's results. Revenue came in at nine point four million dollars, three percent higher than a year ago, but we fell short of our target by two hundred thousand dollars, largely because small-business loan volume was weaker than expected. As head of the lending division, I'd like every branch manager to send me a staffing plan by Friday, November fourteenth."
         }
       ],
-      "k": "화자: 이번 회의의 목적은 3분기 실적을 검토하는 것입니다. 매출은 1,200만 달러로 전년 대비 6퍼센트 늘었지만, 주로 주택담보대출 부진 때문에 목표에 40만 달러 모자랐습니다. 지역 본부장으로서 여러분 모두 10월 31일 금요일까지 각 지점의 고객 유지 계획을 제출해 주시기 바랍니다."
+      "k": "화자: 지난 분기 실적을 살펴보려고 회의를 소집했습니다. 매출은 940만 달러로 1년 전보다 3퍼센트 늘었지만, 주로 소기업 대출 실적이 예상보다 저조해서 목표에 20만 달러 못 미쳤습니다. 대출 부문장으로서 지점장 여러분 모두 11월 14일 금요일까지 인력 운영 계획을 보내 주시기 바랍니다."
     },
     {
       "type": "listening-script",
-      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is offered with a full windshield replacement?",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is offered with a full repiping job?",
       "options": [
-        "A fifteen percent discount",
-        "A fifty-dollar discount",
-        "Free installation",
-        "A free second windshield"
+        "A thirteen percent discount",
+        "A thirty-dollar discount",
+        "A free service call",
+        "A free inspection"
       ],
       "answer": 0,
-      "explain": "'take fifteen percent off a full replacement'라고 했으므로 'A fifteen percent discount'가 정답입니다. 50달러는 출장 설치비이지 할인액이 아니므로 'A fifty-dollar discount'는 숫자 함정이고, 설치는 무료가 아니며, 두 번째 유리는 언급되지 않았습니다. (Unit 35)",
+      "explain": "'take thirteen percent off a full repiping job'이라고 했으므로 'A thirteen percent discount'가 정답입니다. 30달러는 출장 점검비이지 할인액이 아니므로 'A thirty-dollar discount'는 숫자 함정이고, 점검은 무료가 아니며, 무료 정밀 검사도 언급되지 않았습니다. (Unit 35)",
       "script": [
         {
           "s": "Speaker",
-          "t": "Tired of a cracked windshield? Larkin Auto Glass can replace it in about an hour, right in your driveway. This month only, mobile installation is just fifty dollars, that's five-zero, or take fifteen percent off a full replacement. Call 555-0188 today, and drive with confidence tomorrow."
+          "t": "Tired of a leaking faucet? Stillwater Plumbing can fix it in about an hour, right at your home. This month only, a service call is just thirty dollars, that's three-zero, or take thirteen percent off a full repiping job. Call 555-0188 today, and say goodbye to drips tomorrow."
         }
       ],
-      "k": "화자: 금이 간 앞유리 때문에 걱정이신가요? 라킨 오토 글라스가 약 한 시간이면 집 앞 진입로에서 교체해 드립니다. 이번 달에 한해 출장 설치비는 단돈 50달러, 오-영이고요, 전체 교체 시에는 15퍼센트를 할인해 드립니다. 오늘 555-0188로 전화하시고 내일부터 안심하고 운전하세요."
+      "k": "화자: 수도꼭지가 새서 걱정이신가요? 스틸워터 배관이 약 한 시간이면 댁에서 고쳐 드립니다. 이번 달에 한해 출장 점검비는 단돈 30달러, 삼-영이고요, 배관 전체 교체 시에는 13퍼센트를 할인해 드립니다. 오늘 555-0188로 전화하시고 내일부터 물 새는 걱정을 덜어 보세요."
     },
     {
       "type": "listening-script",
-      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker ask the listener to do if the arrival time is not convenient?",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker ask the listener to do if the visit time is not convenient?",
       "options": [
         "Press a number on the phone menu",
-        "Leave a message on Thursday morning",
-        "Call back before Wednesday evening",
-        "Send an email to the crew"
+        "Wait at the office on Thursday",
+        "Call back before Thursday afternoon",
+        "Send an email to the technician"
       ],
       "answer": 2,
-      "explain": "'please return my call at extension 214 before five p.m. on Wednesday'를 바꿔 쓴 'Call back before Wednesday evening'이 정답입니다. 전화 메뉴 번호 선택은 자동 응답 안내가 아니라 해당되지 않고, 목요일 아침은 작업 시간이며, 직원에게 이메일을 보내라는 말은 없습니다. (Unit 36)",
+      "explain": "'please return my call at extension 318 before noon on Thursday'를 바꿔 쓴 'Call back before Thursday afternoon'이 정답입니다. 전화 메뉴 번호 선택은 음성 메시지의 요청이 아니고, 목요일에 사무실에서 기다리라는 말은 없으며, 기술자에게 이메일을 보내라는 말도 없습니다. (Unit 36)",
       "script": [
         {
           "s": "Speaker",
-          "t": "Hello, this is Marta Ruiz from Brightway Utilities, calling for Mr. Adeyemi. I'm calling to confirm that a crew will arrive at your warehouse on Thursday between eight and ten a.m. to restore your power. The estimated restoration time is noon. If you need to reschedule, please return my call at extension 214 before five p.m. on Wednesday. Thank you."
+          "t": "Hello, this is Tobias Lindgren from Eastgate Telecom, calling for Ms. Park. I'm calling to let you know that a technician will visit your office on Friday between one and three p.m. to repair your internet line. The estimated repair time is one hour. If you need to reschedule, please return my call at extension 318 before noon on Thursday. Thank you."
         }
       ],
-      "k": "화자: 안녕하세요, 브라이트웨이 유틸리티의 마르타 루이스입니다. 아데예미 씨께 전화드렸습니다. 목요일 오전 8시에서 10시 사이에 직원들이 귀사 창고에 도착해 전력을 복구할 예정임을 확인해 드리려고 전화했습니다. 복구 예상 시각은 정오입니다. 일정을 바꾸셔야 한다면 수요일 오후 5시 전에 내선 214번으로 회신 전화 주세요. 감사합니다."
+      "k": "화자: 안녕하세요, 이스트게이트 텔레콤의 토비아스 린드그렌입니다. 박 씨께 전화드렸습니다. 금요일 오후 1시에서 3시 사이에 기술자가 사무실을 방문해 인터넷 회선을 수리할 예정임을 알려 드리려고 전화했습니다. 수리 예상 시간은 한 시간입니다. 일정을 바꾸셔야 한다면 목요일 정오 전에 내선 318번으로 회신 전화 주세요. 감사합니다."
     },
     {
       "type": "listening-script",
@@ -411,41 +411,41 @@
       "options": [
         "They are promising but not yet final.",
         "The compound is ready for approval.",
-        "Several participants had serious reactions.",
+        "Several participants had serious side effects.",
         "The placebo lowered blood pressure more."
       ],
       "answer": 0,
-      "explain": "예비 결과가 긍정적이지만 추적 관찰이 끝나지 않았다고 했으므로 'They are promising but not yet final.'이 추론됩니다. 승인 신청은 내년까지 하지 않는다고 했고, 심각한 반응은 없었으며, 위약보다 성분의 효과가 더 컸습니다. (Unit 38)",
+      "explain": "'The early data point to a larger drop in blood pressure'라며 긍정적인 초기 결과를 말하면서도 추적 방문이 아직 진행 중이라고 했으므로 'They are promising but not yet final.'이 추론됩니다. 승인 신청은 내년 전에는 하지 않는다고 했으므로 'The compound is ready for approval.'은 틀리고, 심각한 부작용은 없었으며, 혈압은 위약군보다 신약 성분 투여군에서 더 많이 내려갔습니다. (Unit 38)",
       "script": [
         {
           "s": "Speaker",
-          "t": "Today I'll report on a twenty-four-week clinical trial of a new compound for hypertension. A total of four hundred eighty participants were randomly assigned to receive either the compound or a placebo, and neither the participants nor the doctors knew who received which. Preliminary results suggest that the compound lowered blood pressure more than the placebo did. So far, no participant has had a serious reaction, but the follow-up is not yet complete, so the team will not seek regulatory approval until next year."
+          "t": "Today I'll report on a twenty-four-week clinical trial of a new compound for hypertension. We enrolled four hundred eighty volunteers and assigned them at random to the compound or to a placebo, and the study was blinded for patients and investigators alike. The early data point to a larger drop in blood pressure in the compound group than in the placebo group. To date, there have been no serious side effects. However, follow-up visits are still under way, so we won't apply for regulatory approval before next year."
         }
       ],
-      "k": "화자: 오늘은 고혈압 신약 성분에 대한 24주 임상 시험을 보고하겠습니다. 총 480명의 참가자가 무작위로 이 성분 또는 위약을 받도록 배정되었고, 참가자도 의사도 누가 무엇을 받았는지 알지 못했습니다. 예비 결과는 이 성분이 위약보다 혈압을 더 낮췄음을 시사합니다. 지금까지 심각한 반응을 보인 참가자는 없지만, 추적 관찰이 아직 끝나지 않았으므로 연구팀은 내년까지 규제 당국의 승인을 신청하지 않을 것입니다."
+      "k": "화자: 오늘은 고혈압 신약 성분에 대한 24주 임상 시험을 보고하겠습니다. 자원자 480명을 모집해 이 성분 또는 위약을 받도록 무작위로 배정했고, 환자와 연구자 모두 누가 무엇을 받는지 모르게 진행했습니다. 초기 데이터는 위약군보다 신약 성분 투여군에서 혈압이 더 많이 떨어졌음을 보여 줍니다. 지금까지 심각한 부작용은 없었습니다. 하지만 추적 방문이 아직 진행 중이어서 내년이 되기 전에는 규제 당국에 승인을 신청하지 않을 것입니다."
     },
     {
       "type": "listening-script",
       "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat interest rate would the listener pay on the fixed-rate loan with automatic payments?",
       "options": [
-        "6 percent",
-        "5.75 percent",
         "5 percent",
-        "4.75 percent"
+        "4.5 percent",
+        "4 percent",
+        "3.5 percent"
       ],
       "answer": 1,
-      "explain": "고정 금리 6퍼센트에서 자동이체로 0.25퍼센트포인트를 빼면 '5.75 percent'입니다. '6 percent'는 할인 전 금리이고, '5 percent'는 변동 금리의 시작 금리이며, '4.75 percent'는 변동 금리에 자동이체 할인을 적용한 값입니다. (Unit 39)",
+      "explain": "고정 금리 5퍼센트에서 자동이체 할인 0.5퍼센트포인트를 빼면 4.5퍼센트이므로 '4.5 percent'가 정답입니다. '5 percent'는 할인 전 금리이고, '4 percent'는 변동 금리의 시작 금리이며, '3.5 percent'는 변동 금리에 자동이체 할인을 적용한 값입니다. (Unit 39)",
       "script": [
         {
           "s": "Speaker",
-          "t": "Based on your credit history, you qualify for either option. The fixed rate is six percent for seven years. The variable rate starts at five percent, but it can rise with the bank's base rate. Setting up automatic payments lowers either rate by a quarter of a percent. Since you plan to keep the property for the full term and want predictable payments, I'd go with the fixed rate."
+          "t": "Based on your credit history, you qualify for either option. The fixed rate is five percent for ten years. The variable option begins at four percent, but it's reviewed every six months and could go up. If you pay by automatic transfer, either rate drops by half a percentage point. Since you plan to keep the property for the full term and want predictable payments, I'd recommend locking in the fixed rate."
         }
       ],
-      "k": "화자: 신용 이력을 보면 두 가지 상품 모두 이용하실 수 있습니다. 고정 금리는 7년간 6퍼센트입니다. 변동 금리는 5퍼센트에서 시작하지만 은행의 기준 금리에 따라 오를 수 있습니다. 자동이체를 설정하면 어느 쪽이든 금리가 0.25퍼센트포인트 낮아집니다. 전 기간 동안 부동산을 보유할 계획이고 납입액이 예측 가능하기를 원하시니 고정 금리를 권해 드립니다."
+      "k": "화자: 신용 이력을 보면 두 상품 모두 이용하실 수 있습니다. 고정 금리는 10년간 5퍼센트입니다. 변동 금리 상품은 4퍼센트에서 시작하지만 6개월마다 재조정되어 오를 수 있습니다. 자동이체로 납부하시면 어느 쪽이든 금리가 0.5퍼센트포인트 내려갑니다. 전 기간 동안 부동산을 보유하실 계획이고 납입액이 예측 가능하기를 원하시니 고정 금리로 확정하시기를 권해 드립니다."
     },
     {
       "type": "vocab",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBecause of a ------- in mortgage lending, the branch missed its quarterly target.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBecause of a ------- in small-business lending, the Eastside branch did not reach its quarterly target.",
       "options": [
         "surplus",
         "deposit",
@@ -469,7 +469,7 @@
     },
     {
       "type": "vocab",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe trial was double-blind, so neither the participants nor the doctors knew who had received the -------.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nHalf of the volunteers took the active drug, while the other half were given a -------, an inactive pill that looked exactly the same.",
       "options": [
         "endpoint",
         "placebo",
@@ -477,7 +477,7 @@
         "hypertension"
       ],
       "answer": 1,
-      "explain": "이중맹검 시험에서 참가자와 의사가 모르는 것은 누가 위약을 받았는지이므로 'placebo'가 정답입니다. 'endpoint'는 평가 지표, 'dosage'는 복용량, 'hypertension'은 고혈압이라 received의 목적어로 문맥에 맞지 않습니다. (Unit 38)"
+      "explain": "겉모습은 같지만 약효 성분이 없는 알약(an inactive pill)이므로 '위약'을 뜻하는 'placebo'가 정답입니다. 'endpoint'는 평가 지표, 'dosage'는 복용량, 'hypertension'은 고혈압이라 '효과 없는 알약'을 가리킬 수 없습니다. (Unit 38)"
     },
     {
       "type": "vocab",
@@ -505,7 +505,7 @@
     },
     {
       "type": "reading",
-      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: Ms. Valentina Cardoso\nFrom: Northfield Commercial Bank\nSubject: Your business loan approval\n\nDear Ms. Cardoso,\n\nWe are pleased to inform you that your application for a $240,000 business loan has been approved. The loan carries a fixed interest rate of 7 percent for seven years. Enrolling in automatic payments lowers the rate by half a percent.\n\nThe loan is secured by collateral: the four delivery vehicles listed in your application. If you pay off the loan within the first two years, a prepayment penalty of one percent of the outstanding balance will apply. Funds will be disbursed within five business days after you sign the enclosed agreement.\n\nPlease contact your loan officer, Mr. Daniel Osei, with any questions.\n\nWhat would happen if Ms. Cardoso paid off the loan in its first year?",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: Ms. Valentina Cardoso\nFrom: Northfield Commercial Bank\nSubject: Your business loan approval\n\nDear Ms. Cardoso,\n\nCongratulations! Northfield Commercial Bank has approved your request for a $240,000 loan to expand your catering business. Your rate is fixed at 6.75 percent for the five-year term, and it will be reduced by half a percentage point if you arrange for monthly payments to be deducted automatically from your Northfield checking account.\n\nAs agreed, the four delivery vans listed in your application will serve as security for the loan. You are free to repay the full amount early; however, if you do so before the second anniversary of the loan, a fee equal to one percent of the remaining balance will be charged. Once we receive the signed loan agreement, the money will be transferred to your account within a week.\n\nYour loan officer, Mr. Daniel Osei, will be happy to answer any questions.\n\nWhat would happen if Ms. Cardoso paid off the loan in its first year?",
       "options": [
         "Her interest rate would rise.",
         "The bank would keep the vehicles.",
@@ -513,23 +513,23 @@
         "She would receive a refund of interest."
       ],
       "answer": 2,
-      "explain": "'If you pay off the loan within the first two years, a prepayment penalty ... will apply.'라고 했으므로 'She would be charged a penalty.'가 정답입니다. 금리 인상, 차량 몰수, 이자 환급은 언급되지 않았습니다. (Unit 39)"
+      "explain": "'if you do so before the second anniversary of the loan, a fee equal to one percent of the remaining balance will be charged'라고 했으므로 'She would be charged a penalty.'가 정답입니다. 금리 인상, 은행의 차량 처분, 이자 환급은 언급되지 않았습니다. (Unit 39)"
     },
     {
       "type": "reading",
-      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: Ms. Valentina Cardoso\nFrom: Northfield Commercial Bank\nSubject: Your business loan approval\n\nDear Ms. Cardoso,\n\nWe are pleased to inform you that your application for a $240,000 business loan has been approved. The loan carries a fixed interest rate of 7 percent for seven years. Enrolling in automatic payments lowers the rate by half a percent.\n\nThe loan is secured by collateral: the four delivery vehicles listed in your application. If you pay off the loan within the first two years, a prepayment penalty of one percent of the outstanding balance will apply. Funds will be disbursed within five business days after you sign the enclosed agreement.\n\nPlease contact your loan officer, Mr. Daniel Osei, with any questions.\n\nWhat interest rate will Ms. Cardoso pay if she enrolls in automatic payments?",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: Ms. Valentina Cardoso\nFrom: Northfield Commercial Bank\nSubject: Your business loan approval\n\nDear Ms. Cardoso,\n\nCongratulations! Northfield Commercial Bank has approved your request for a $240,000 loan to expand your catering business. Your rate is fixed at 6.75 percent for the five-year term, and it will be reduced by half a percentage point if you arrange for monthly payments to be deducted automatically from your Northfield checking account.\n\nAs agreed, the four delivery vans listed in your application will serve as security for the loan. You are free to repay the full amount early; however, if you do so before the second anniversary of the loan, a fee equal to one percent of the remaining balance will be charged. Once we receive the signed loan agreement, the money will be transferred to your account within a week.\n\nYour loan officer, Mr. Daniel Osei, will be happy to answer any questions.\n\nWhat interest rate will Ms. Cardoso pay if she enrolls in automatic payments?",
       "options": [
-        "6.5 percent",
-        "7 percent",
-        "7.5 percent",
-        "3.5 percent"
+        "6.25 percent",
+        "6.75 percent",
+        "7.25 percent",
+        "3.375 percent"
       ],
       "answer": 0,
-      "explain": "고정 금리 7퍼센트에서 자동이체로 0.5퍼센트포인트가 낮아지므로 '6.5 percent'가 정답입니다. '7 percent'는 할인 전 금리이고, '7.5 percent'는 할인이 아니라 인상한 값이며, '3.5 percent'는 계산이 맞지 않습니다. (Unit 39)"
+      "explain": "고정 금리 6.75퍼센트가 자동 납부 시 0.5퍼센트포인트 낮아지므로 '6.25 percent'가 정답입니다. '6.75 percent'는 할인 전 금리이고, '7.25 percent'는 0.5퍼센트포인트를 더한 값이며, '3.375 percent'는 금리를 절반으로 나눈 잘못된 계산입니다. (Unit 39)"
     },
     {
       "type": "reading",
-      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nExhibitor Guide: Northgate Trade Show\n\nSet-up: Monday, 7:00 a.m. to 11:00 a.m. Each exhibitor receives one three-meter booth, a six-foot table and two badges. Additional badges cost $15 each and may be requested at the registration desk.\n\nGiveaways may be handed out only inside your booth; please keep the aisles clear at all times. Brochures and catalogs may be displayed on your table.\n\nThe show opens to trade visitors on Tuesday at 9:00 a.m. and closes at 5:00 p.m. Admission is free for trade visitors who register online in advance; walk-in admission is $20. A free shuttle runs every fifteen minutes between Central Station and the main hall.\n\nQuestions about booth assignments should be sent to the exhibitor liaison before the end of the week.\n\nWhere may exhibitors distribute giveaways?",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nExhibitor Guide: Northgate Trade Show\n\nSet-up: Monday, 7:00 a.m. to 11:00 a.m. Every exhibitor is assigned a three-meter booth with a six-foot table and two badges. Extra badges are available at the registration desk for $15 each.\n\nTo keep foot traffic moving, promotional items such as tote bags and pens may be distributed only within your assigned space, and nothing may be placed in the aisles. Brochures and catalogs may be displayed on your table.\n\nTrade visitors are welcome on Tuesday from 9:00 a.m. to 5:00 p.m. Visitors who register on our website beforehand are admitted free of charge, while those who register on the day pay $20. Complimentary buses leave the Central Station taxi stand for the main hall every twenty minutes.\n\nQuestions about booth assignments should be sent to the exhibitor liaison before the end of the week.\n\nWhere may exhibitors distribute giveaways?",
       "options": [
         "In the aisles near the entrance",
         "At the registration desk",
@@ -537,11 +537,11 @@
         "Only within their own booths"
       ],
       "answer": 3,
-      "explain": "'Giveaways may be handed out only inside your booth'라고 했으므로 'Only within their own booths'가 정답입니다. 통로는 비워 두라고 했으므로 'In the aisles near the entrance'는 틀리고, 접수처와 중앙역은 증정품 배포 장소로 언급되지 않았습니다. (Unit 40)"
+      "explain": "'promotional items such as tote bags and pens may be distributed only within your assigned space'라고 했으므로 'Only within their own booths'가 정답입니다. 통로에는 아무것도 두지 말라고 했으므로 'In the aisles near the entrance'는 틀리고, 접수처는 추가 배지를 받는 곳이며, 중앙역은 무료 버스가 출발하는 곳입니다. (Unit 40)"
     },
     {
       "type": "reading",
-      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nExhibitor Guide: Northgate Trade Show\n\nSet-up: Monday, 7:00 a.m. to 11:00 a.m. Each exhibitor receives one three-meter booth, a six-foot table and two badges. Additional badges cost $15 each and may be requested at the registration desk.\n\nGiveaways may be handed out only inside your booth; please keep the aisles clear at all times. Brochures and catalogs may be displayed on your table.\n\nThe show opens to trade visitors on Tuesday at 9:00 a.m. and closes at 5:00 p.m. Admission is free for trade visitors who register online in advance; walk-in admission is $20. A free shuttle runs every fifteen minutes between Central Station and the main hall.\n\nQuestions about booth assignments should be sent to the exhibitor liaison before the end of the week.\n\nWhat is indicated about trade visitors who register online in advance?",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nExhibitor Guide: Northgate Trade Show\n\nSet-up: Monday, 7:00 a.m. to 11:00 a.m. Every exhibitor is assigned a three-meter booth with a six-foot table and two badges. Extra badges are available at the registration desk for $15 each.\n\nTo keep foot traffic moving, promotional items such as tote bags and pens may be distributed only within your assigned space, and nothing may be placed in the aisles. Brochures and catalogs may be displayed on your table.\n\nTrade visitors are welcome on Tuesday from 9:00 a.m. to 5:00 p.m. Visitors who register on our website beforehand are admitted free of charge, while those who register on the day pay $20. Complimentary buses leave the Central Station taxi stand for the main hall every twenty minutes.\n\nQuestions about booth assignments should be sent to the exhibitor liaison before the end of the week.\n\nWhat is indicated about trade visitors who register online in advance?",
       "options": [
         "They may enter on Monday morning.",
         "They do not have to pay admission.",
@@ -549,7 +549,7 @@
         "They pay $15 for a badge."
       ],
       "answer": 1,
-      "explain": "'Admission is free for trade visitors who register online in advance'라고 했으므로 'They do not have to pay admission.'이 정답입니다. 월요일 오전은 부스 설치 시간이고, 두 개의 배지는 참가 업체에 주어지며, 15달러는 참가 업체의 추가 배지 가격입니다. (Unit 40)"
+      "explain": "'Visitors who register on our website beforehand are admitted free of charge'라고 했으므로 'They do not have to pay admission.'이 정답입니다. 월요일 오전은 참가 업체의 부스 설치 시간이고, 배지 두 개는 참가 업체에 지급되며, 15달러는 참가 업체의 추가 배지 가격입니다. (Unit 40)"
     }
   ]
 }

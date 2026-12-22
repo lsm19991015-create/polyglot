@@ -159,15 +159,15 @@
       "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
       "options": [
         "The meeting room is on the ninth floor.",
-        "Yes, more than half of the directors have registered.",
+        "Yes, seven of the nine directors have signed in.",
         "The ballots will be printed in color.",
         "It was approved by a show of hands."
       ],
       "answer": 1,
-      "explain": "정족수(quorum)가 확인되었는지 묻는 Yes/No 질문이므로 'Yes, more than half of the directors have registered.'가 정답입니다. 'The meeting room is on the ninth floor.'는 장소, 'The ballots will be printed in color.'는 투표용지 인쇄에 관한 말로 질문과 무관하며, 'It was approved by a show of hands.'는 의결 방식을 말해 확인 여부에 답하지 않습니다. (Unit 01)",
+      "explain": "정족수(quorum)가 충족되었는지 묻는 질문이므로 'Yes, seven of the nine directors have signed in.'이 정답입니다. 'The meeting room is on the ninth floor.'는 nine과 비슷한 ninth를 이용한 함정이고, 'The ballots will be printed in color.'는 투표용지 인쇄에 관한 말이며, 'It was approved by a show of hands.'는 아직 열리지 않은 표결이 이미 끝난 것처럼 말해 질문에 답하지 않습니다. (Unit 01)",
       "script": [
         {
-          "t": "Has the quorum been confirmed for tomorrow's meeting?"
+          "t": "Do we have a quorum for this afternoon's board vote?"
         }
       ]
     },
@@ -285,7 +285,7 @@
       "script": [
         {
           "s": "Man",
-          "t": "Given that both firms have strong brands, I assumed the integration would be smooth. But the due diligence report shows their warehouse leases run until 2031."
+          "t": "Given that the two firms sell such similar products, I expected the integration to be simple. But the due diligence report shows their warehouse leases run until 2031."
         },
         {
           "s": "Woman",
@@ -296,26 +296,26 @@
           "t": "Likely, yes. We should talk to the landlords before we announce any synergy figures."
         }
       ],
-      "k": "남자: 두 회사 모두 브랜드가 강하니 통합이 순조로울 거라 생각했어요. 그런데 실사 보고서를 보니 그쪽 창고 임대 계약이 2031년까지예요.\n여자: 그러면 창고를 통합할 때 위약금을 내야 한다는 건가요?\n남자: 아마 그럴 거예요. 시너지 수치를 발표하기 전에 건물주들과 먼저 이야기해야 해요."
+      "k": "남자: 두 회사가 파는 제품이 아주 비슷하니 통합이 간단할 거라고 생각했어요. 그런데 실사 보고서를 보니 그쪽 창고 임대 계약이 2031년까지예요.\n여자: 그러면 창고를 통합할 때 위약금을 내야 한다는 건가요?\n남자: 아마 그럴 거예요. 시너지 수치를 발표하기 전에 건물주들과 먼저 이야기해야 해요."
     },
     {
       "type": "listening-script",
-      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat should guests do to be told about a change?",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat should employees do to be told about a change?",
       "options": [
-        "Check the weather report on the terrace",
-        "Arrive at the atrium before ten a.m.",
-        "Leave a phone number at the registration desk",
+        "Check the weather report at the park",
+        "Arrive at the cafeteria before noon",
+        "Add a phone number to a sign-up sheet",
         "Confirm their attendance by email"
       ],
       "answer": 2,
-      "explain": "화자가 'leave their mobile number at the registration desk'라고 했으므로 'Leave a phone number at the registration desk'가 정답입니다. 'Arrive at the atrium before ten a.m.'은 장소가 바뀔 경우일 뿐 안내받는 방법이 아니고, 일기 예보 확인이나 이메일 참석 확인은 언급되지 않았습니다. (Unit 04)",
+      "explain": "화자가 'add their mobile number to the sign-up sheet in the lobby'라고 했으므로 'Add a phone number to a sign-up sheet'가 정답입니다. 'Arrive at the cafeteria before noon'은 비가 올 때의 장소일 뿐 안내받는 방법이 아니고, 일기 예보 확인이나 이메일 참석 확인은 언급되지 않았습니다. (Unit 04)",
       "script": [
         {
           "s": "Speaker",
-          "t": "Good afternoon, guests. Weather permitting, tomorrow's product launch will be held on the rooftop terrace beginning at ten a.m. However, if the forecast shows gusts above thirty kilometers per hour, we will move the event to the ground-floor atrium. Guests who wish to be notified of any change should leave their mobile number at the registration desk before five p.m. today."
+          "t": "Good afternoon, everyone. Weather permitting, tomorrow's staff picnic will be held in Riverside Park starting at noon. However, if the forecast shows heavy rain, we will move the event to the company cafeteria. Employees who wish to be notified of any change should add their mobile number to the sign-up sheet in the lobby before five p.m. today."
         }
       ],
-      "k": "화자: 안녕하세요, 손님 여러분. 날씨가 허락하면 내일 제품 출시 행사는 오전 10시에 옥상 테라스에서 열립니다. 다만 예보에 시속 30킬로미터가 넘는 돌풍이 나오면 행사를 1층 아트리움으로 옮기겠습니다. 변경 사항을 안내받고 싶은 분은 오늘 오후 5시 전까지 접수처에 휴대전화 번호를 남겨 주십시오."
+      "k": "화자: 안녕하세요, 여러분. 날씨가 허락하면 내일 직원 야유회는 정오에 리버사이드 공원에서 열립니다. 다만 예보에 폭우가 나오면 행사를 회사 구내식당으로 옮기겠습니다. 변경 사항을 안내받고 싶은 분은 오늘 오후 5시 전까지 로비의 신청서에 휴대전화 번호를 적어 주십시오."
     },
     {
       "type": "listening-script",
@@ -338,19 +338,19 @@
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nIt is imperative that every nominee ------- a signed disclosure form before the vote.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe chairperson proposed that the committee ------- the draft report before Friday.",
       "options": [
-        "submit",
-        "submits",
-        "submitted",
-        "submitting"
+        "review",
+        "reviews",
+        "reviewed",
+        "reviewing"
       ],
       "answer": 0,
-      "explain": "'It is imperative that' 뒤 that절에서는 주어의 수와 시제에 상관없이 동사원형을 쓰므로 'submit'이 정답입니다. 'submits'는 3인칭 단수 현재형이라 요구 문맥의 동사원형 규칙에 어긋나고, 'submitted'는 과거형·과거분사, 'submitting'은 동명사라 이 자리에 쓸 수 없습니다. (Unit 01)"
+      "explain": "'proposed that' 뒤 that절에서는 주어의 수와 시제에 상관없이 동사원형을 쓰므로 'review'가 정답입니다. 'reviews'는 3인칭 단수 현재형이라 제안 문맥의 동사원형 규칙에 어긋나고, 'reviewed'는 과거형·과거분사, 'reviewing'은 동명사라 이 자리에 쓸 수 없습니다. (Unit 01)"
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe director, along with three regional managers, ------- scheduled to present the revised severance policy.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe treasurer, together with two auditors, ------- scheduled to brief the board on the revised dividend.",
       "options": [
         "are",
         "were",
@@ -358,11 +358,11 @@
         "is"
       ],
       "answer": 3,
-      "explain": "along with 뒤의 명사는 주어에 포함되지 않으므로 동사는 단수 주어 The director에 일치시켜 'is'가 정답입니다. 'are', 'were', 'have been'은 모두 복수 주어에 쓰는 동사라 단수 주어와 맞지 않습니다. (Unit 02)"
+      "explain": "together with 뒤의 명사는 주어에 포함되지 않으므로 동사는 단수 주어 The treasurer에 일치시켜 'is'가 정답입니다. 'are', 'were', 'have been'은 모두 복수 주어에 쓰는 동사라 단수 주어와 맞지 않습니다. (Unit 02)"
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe will use ------- little space remains on the site for a visitor parking area.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe tenants will share ------- little storage remains in the annex.",
       "options": [
         "that",
         "which",
@@ -370,11 +370,11 @@
         "those"
       ],
       "answer": 2,
-      "explain": "'what + little + 명사'는 '얼마 안 되지만 남아 있는 ~ 전부'라는 뜻의 명사절을 만들어 use의 목적어가 되므로 'what'이 정답입니다. 'that', 'which', 'those'는 선행사 없이 이 자리에서 명사절을 이끌 수 없어 'remains'의 주어를 갖춘 문장이 되지 못합니다. (Unit 03)"
+      "explain": "'what + little + 명사'는 '얼마 안 되지만 남아 있는 ~ 전부'라는 뜻의 명사절을 만들어 share의 목적어가 되므로 'what'이 정답입니다. 'that', 'which', 'those'는 선행사 없이 이 자리에서 명사절을 이끌 수 없어 'remains'의 주어를 갖춘 문장이 되지 못합니다. (Unit 03)"
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- the primary server go offline, staff will switch to the recovery site within minutes.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- the generator stop during the test, technicians will restart it manually.",
       "options": [
         "Would",
         "Should",
@@ -382,11 +382,11 @@
         "Might"
       ],
       "answer": 1,
-      "explain": "if를 생략한 가정법 도치는 'Should + 주어 + 동사원형' 형태이므로 'Should'가 정답입니다. 'Would', 'Did', 'Might'는 조건절을 도치로 이끄는 형태가 아니므로 'go offline'과 어울리지 않습니다. (Unit 05)"
+      "explain": "if를 생략한 가정법 도치는 'Should + 주어 + 동사원형' 형태이므로 'Should'가 정답입니다. 'Would', 'Did', 'Might'는 조건절을 도치로 이끄는 형태가 아니므로 'stop'과 어울리지 않습니다. (Unit 05)"
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new lens coating is ------- sensitive to extreme temperature changes.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new adhesive is ------- effective in humid conditions.",
       "options": [
         "highly",
         "high",
@@ -394,7 +394,7 @@
         "height"
       ],
       "answer": 0,
-      "explain": "형용사 sensitive를 꾸미는 자리이므로 '매우'라는 뜻의 부사 'highly'가 정답입니다. 'high'는 형용사·부사이지만 '높이'를 뜻해 sensitive를 강조하지 못하고, 'higher'는 비교급, 'height'는 명사입니다. (Unit 06)"
+      "explain": "형용사 effective를 꾸미는 자리이므로 '매우'라는 뜻의 부사 'highly'가 정답입니다. 'high'는 형용사·부사이지만 '높이'를 뜻해 effective를 강조하지 못하고, 'higher'는 비교급, 'height'는 명사입니다. (Unit 06)"
     },
     {
       "type": "grammar",
@@ -410,19 +410,19 @@
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBoth firms will share one distribution center, ------- reducing their logistics costs.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe airline retired its oldest jets last year, ------- lowering its maintenance bill.",
       "options": [
         "whereas",
         "thereby",
         "because",
-        "so"
+        "so that"
       ],
       "answer": 1,
-      "explain": "콤마 뒤에서 분사구문 reducing을 이끌며 '그렇게 함으로써'를 뜻하는 부사 'thereby'가 정답입니다. 'whereas'와 'because'는 접속사라 뒤에 절이 와야 하고, 'so'도 절을 이끌어 분사구문 앞에 쓸 수 없습니다. (Unit 08)"
+      "explain": "콤마 뒤에서 분사구문 lowering을 이끌며 '그렇게 함으로써'를 뜻하는 부사 'thereby'가 정답입니다. 'whereas', 'because', 'so that'은 모두 접속사라 뒤에 '주어 + 동사'를 갖춘 절이 와야 하므로 분사 lowering 앞에 쓸 수 없습니다. (Unit 08)"
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe committee has yet to decide ------- to extend the pilot study into a second year.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe panel has yet to determine ------- to renew the study for a second year.",
       "options": [
         "if",
         "that",
@@ -430,7 +430,7 @@
         "what"
       ],
       "answer": 2,
-      "explain": "'decide ------- to extend'처럼 뒤에 to부정사가 오면 '~인지 아닌지'를 뜻하는 'whether'만 쓸 수 있습니다. 'if'는 to부정사와 함께 쓸 수 없고, 'that'은 to부정사를 이끌 수 없으며, 'what'은 뒤에 목적어가 이미 있어 맞지 않습니다. (Unit 09)"
+      "explain": "'determine ------- to renew'처럼 뒤에 to부정사가 오면 '~인지 아닌지'를 뜻하는 'whether'만 쓸 수 있습니다. 'if'는 to부정사와 함께 쓸 수 없고, 'that'은 to부정사를 이끌 수 없으며, 'what'은 뒤에 목적어가 이미 있어 맞지 않습니다. (Unit 09)"
     },
     {
       "type": "grammar",
@@ -446,7 +446,7 @@
     },
     {
       "type": "grammar",
-      "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTo: Conference delegates\nThe shuttle schedule is subject to change. Please do not ------- on the printed program alone; check the mobile app for room and time updates.",
+      "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTo: Conference delegates\nRoom assignments may change at short notice. Please do not ------- on the session list in your welcome packet; check the mobile app for the latest updates.",
       "options": [
         "rely",
         "reliance",
@@ -458,51 +458,51 @@
     },
     {
       "type": "reading",
-      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nNotice of Annual Meeting of Shareholders\n\nBrightwell Holdings will convene its annual meeting on Tuesday, May 20, at 10:00 a.m. at the Marlow Conference Center. Shareholders of record as of April 4 are entitled to vote. A quorum, defined in the bylaws as holders of a majority of the outstanding shares, must be present before any resolution can be considered.\n\nShareholders unable to attend may vote by proxy. It is essential that every proxy be received by the corporate secretary no later than 5:00 p.m. on Friday, May 16; proxies received after that time will not be counted. Attendees must present photo identification at registration, which opens at 9:00 a.m. Items on the agenda include the election of three directors and the ratification of the auditor.\n\nBy when must a proxy be received in order to be counted?",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nNotice of Special Meeting of Members\n\nLarkfield Cooperative Bank has called a special meeting of its members for Wednesday, October 8, at 6:30 p.m. in the Assembly Hall of its Elm Street headquarters. The sole item of business is a proposal to merge with Ridgeway Savings, which the board of directors recommends unanimously.\n\nOnly members whose accounts were open on September 1 may vote. The proposal will pass if two-thirds of the votes cast are in favor, provided that at least 500 members take part.\n\nMembers who cannot attend in person may return the enclosed mail-in ballot. It is essential that every ballot be signed; unsigned ballots will be set aside. Ballots must arrive at our headquarters by noon on Monday, October 6. Doors open at 5:45 p.m., and members are asked to bring their membership cards.\n\nBy when must a mail-in ballot arrive in order to be counted?",
       "options": [
-        "By 9:00 a.m. on May 20",
-        "By 10:00 a.m. on May 20",
-        "By 5:00 p.m. on May 16",
-        "By April 4"
+        "By 5:45 p.m. on October 8",
+        "By 6:30 p.m. on October 8",
+        "By noon on October 6",
+        "By September 1"
       ],
       "answer": 2,
-      "explain": "'no later than 5:00 p.m. on Friday, May 16'라고 했으므로 'By 5:00 p.m. on May 16'이 정답입니다. 'By 9:00 a.m. on May 20'은 접수 시작 시각, 'By 10:00 a.m. on May 20'은 회의 시작 시각이며, 'By April 4'는 의결권이 있는 주주를 가르는 기준일입니다. (Unit 01)"
+      "explain": "'Ballots must arrive at our headquarters by noon on Monday, October 6.'라고 했으므로 'By noon on October 6'이 정답입니다. 'By 5:45 p.m. on October 8'은 입장 시작 시각, 'By 6:30 p.m. on October 8'은 회의 시작 시각이며, 'By September 1'은 의결권을 가르는 계좌 개설 기준일입니다. (Unit 01)"
     },
     {
       "type": "reading",
-      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nNotice of Annual Meeting of Shareholders\n\nBrightwell Holdings will convene its annual meeting on Tuesday, May 20, at 10:00 a.m. at the Marlow Conference Center. Shareholders of record as of April 4 are entitled to vote. A quorum, defined in the bylaws as holders of a majority of the outstanding shares, must be present before any resolution can be considered.\n\nShareholders unable to attend may vote by proxy. It is essential that every proxy be received by the corporate secretary no later than 5:00 p.m. on Friday, May 16; proxies received after that time will not be counted. Attendees must present photo identification at registration, which opens at 9:00 a.m. Items on the agenda include the election of three directors and the ratification of the auditor.\n\nWho is entitled to vote at the meeting?",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nNotice of Special Meeting of Members\n\nLarkfield Cooperative Bank has called a special meeting of its members for Wednesday, October 8, at 6:30 p.m. in the Assembly Hall of its Elm Street headquarters. The sole item of business is a proposal to merge with Ridgeway Savings, which the board of directors recommends unanimously.\n\nOnly members whose accounts were open on September 1 may vote. The proposal will pass if two-thirds of the votes cast are in favor, provided that at least 500 members take part.\n\nMembers who cannot attend in person may return the enclosed mail-in ballot. It is essential that every ballot be signed; unsigned ballots will be set aside. Ballots must arrive at our headquarters by noon on Monday, October 6. Doors open at 5:45 p.m., and members are asked to bring their membership cards.\n\nWho is entitled to vote on the proposal?",
       "options": [
-        "People who owned shares on April 4",
-        "Anyone who registers at 9:00 a.m.",
-        "Only the three candidates for director",
-        "Only shareholders who submit a proxy"
+        "Members whose accounts were open on September 1",
+        "Anyone who arrives by 5:45 p.m.",
+        "Only the members of the board of directors",
+        "Only members who return a mail-in ballot"
       ],
       "answer": 0,
-      "explain": "'Shareholders of record as of April 4 are entitled to vote.'라고 했으므로 'People who owned shares on April 4'가 정답입니다. 'Anyone who registers at 9:00 a.m.'는 주주 자격과 무관하고, 후보자만 투표한다는 내용은 없으며, 'Only shareholders who submit a proxy'는 직접 참석해 투표하는 주주를 배제해 틀립니다. (Unit 10)"
+      "explain": "'Only members whose accounts were open on September 1 may vote.'라고 했으므로 'Members whose accounts were open on September 1'이 정답입니다. 'Anyone who arrives by 5:45 p.m.'는 입장 시각일 뿐 의결권 기준이 아니고, 이사회는 안건을 추천했을 뿐이며, 우편 투표는 직접 참석하지 못하는 회원을 위한 방법이므로 'Only members who return a mail-in ballot'은 틀립니다. (Unit 01)"
     },
     {
       "type": "reading",
-      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: Authorized distributors\nFrom: Marta Lindqvist, Counsel, Calder Medical\nSubject: Voluntary recall of CP-40 infusion pumps\n\nOn behalf of Calder Medical, I am writing to inform you of a voluntary recall of the CP-40 infusion pump. In light of internal test results indicating that the battery may overheat after prolonged use, we have decided to withdraw all units manufactured before March 1. No injuries have been reported.\n\nPending delivery of replacement batteries, distributors must stop selling affected units and keep them in their warehouses. Barring any unforeseen delays, replacement batteries will ship within thirty days. Please note that this recall does not supersede the terms of the existing warranty; customers remain fully covered. Please confirm the number of affected units in your stock by completing the enclosed form by June 6.\n\nWhy has Calder Medical issued the recall?",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: All Harrow Street staff\nFrom: Ines Moreau, Facilities Manager\nSubject: Office move postponed\n\nIn light of last week's fire safety inspection, which found that the sprinkler system on two floors of our new building needs further work, we have postponed the move to Bayview Tower. The move had been planned for the weekend of May 17.\n\nPending the inspector's final approval, all teams will continue to work at Harrow Street. Please do not pack your desks yet; the moving crates that were delivered on Monday will stay in the basement storage room. Barring further setbacks, the contractor expects to finish the repairs within three weeks, and we will announce a new moving date as soon as the inspector signs off.\n\nNotwithstanding the delay, the lease on our current offices will end as planned on June 30, so the move will take place before that date. Please direct any questions to the facilities desk at extension 4410.\n\nWhy has the move been postponed?",
       "options": [
-        "Several customers were injured.",
-        "A regulator ordered the withdrawal.",
-        "The warranty period has expired.",
-        "Tests suggested that a battery could overheat."
+        "The lease on the current offices was extended.",
+        "The moving company is unavailable that weekend.",
+        "Some employees asked to stay at Harrow Street.",
+        "An inspection found problems with a safety system."
       ],
       "answer": 3,
-      "explain": "'internal test results indicating that the battery may overheat'라고 했으므로 'Tests suggested that a battery could overheat.'가 정답입니다. 'No injuries have been reported.'라고 했으므로 'Several customers were injured.'는 틀리고, 자발적 회수(voluntary recall)이므로 규제 당국의 명령도 아니며, 보증은 계속 유효합니다. (Unit 07)"
+      "explain": "'In light of last week's fire safety inspection, which found that the sprinkler system ... needs further work'라고 했으므로 'An inspection found problems with a safety system.'이 정답입니다. 현재 사무실 임대는 예정대로 6월 30일에 끝나므로 'The lease on the current offices was extended.'는 틀리고, 이삿짐 업체 사정이나 직원들의 요청은 언급되지 않았습니다. (Unit 07)"
     },
     {
       "type": "reading",
-      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: Authorized distributors\nFrom: Marta Lindqvist, Counsel, Calder Medical\nSubject: Voluntary recall of CP-40 infusion pumps\n\nOn behalf of Calder Medical, I am writing to inform you of a voluntary recall of the CP-40 infusion pump. In light of internal test results indicating that the battery may overheat after prolonged use, we have decided to withdraw all units manufactured before March 1. No injuries have been reported.\n\nPending delivery of replacement batteries, distributors must stop selling affected units and keep them in their warehouses. Barring any unforeseen delays, replacement batteries will ship within thirty days. Please note that this recall does not supersede the terms of the existing warranty; customers remain fully covered. Please confirm the number of affected units in your stock by completing the enclosed form by June 6.\n\nWhat are distributors asked to do with the affected units in stock?",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: All Harrow Street staff\nFrom: Ines Moreau, Facilities Manager\nSubject: Office move postponed\n\nIn light of last week's fire safety inspection, which found that the sprinkler system on two floors of our new building needs further work, we have postponed the move to Bayview Tower. The move had been planned for the weekend of May 17.\n\nPending the inspector's final approval, all teams will continue to work at Harrow Street. Please do not pack your desks yet; the moving crates that were delivered on Monday will stay in the basement storage room. Barring further setbacks, the contractor expects to finish the repairs within three weeks, and we will announce a new moving date as soon as the inspector signs off.\n\nNotwithstanding the delay, the lease on our current offices will end as planned on June 30, so the move will take place before that date. Please direct any questions to the facilities desk at extension 4410.\n\nWhat are employees asked to do until the inspector approves the new building?",
       "options": [
-        "Return them to Calder Medical immediately",
-        "Keep them in storage until replacement batteries arrive",
-        "Sell them at a reduced price",
-        "Ship them to customers with a warning label"
+        "Pack their desks into the crates",
+        "Keep working at their current offices",
+        "Move their files to the basement",
+        "Visit Bayview Tower to choose desks"
       ],
       "answer": 1,
-      "explain": "'Pending delivery of replacement batteries, distributors must stop selling affected units and keep them in their warehouses.'라고 했으므로 'Keep them in storage until replacement batteries arrive'가 정답입니다. 즉시 반품, 할인 판매, 경고 라벨을 붙인 출하는 모두 판매 중지 지시와 어긋나거나 언급되지 않았습니다. (Unit 07)"
+      "explain": "'Pending the inspector's final approval, all teams will continue to work at Harrow Street.'라고 했으므로 'Keep working at their current offices'가 정답입니다. 아직 짐을 싸지 말라고 했으므로 'Pack their desks into the crates'는 틀리고, 지하실에 두는 것은 이삿짐 상자이며, 새 건물 방문은 언급되지 않았습니다. (Unit 07)"
     }
   ]
 }

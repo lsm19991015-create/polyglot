@@ -15,14 +15,14 @@
           "k": "3월 4일자 기사에 답하여, 지역 임대료에 대한 우려를 전하고자 합니다."
         },
         {
-          "t": "Your report says the project will cost $240 million, but it does not explain who will pay for the roads.",
+          "t": "Your report says the project will cost $240 million, but it says nothing about rents for the other 108 storefronts.",
           "p": "",
-          "k": "귀 기사는 이 사업에 2억 4천만 달러가 든다고 하지만, 도로 비용을 누가 부담하는지는 설명하지 않습니다."
+          "k": "귀 기사는 이 사업에 2억 4천만 달러가 든다고 하지만, 나머지 점포 108곳의 임대료에 대해서는 아무 말도 하지 않습니다."
         },
         {
-          "t": "The letter agrees with the article that the site has been empty for years, but it questions the benefits.",
+          "t": "The letter repeats the article's figure of 2 million visitors but doubts that many of them will reach Mill Street.",
           "p": "",
-          "k": "편지는 그 부지가 수년간 비어 있었다는 기사의 내용에는 동의하지만, 그 효과에는 의문을 제기합니다."
+          "k": "편지는 방문객 200만 명이라는 기사의 수치를 언급하지만, 그중 많은 사람이 밀 스트리트까지 올지는 의심합니다."
         },
         {
           "t": "Unlike the article, which focuses on the council vote, the letter focuses on small businesses.",
@@ -52,16 +52,16 @@
           "k": "새 복합 단지는 아마 쇼핑객을 오래된 거리에서 빼앗아 갈 것입니다."
         },
         {
-          "t": "Since 2022, the rent on Mill Street has risen 18 percent for many tenants.",
+          "t": "Since 2022, the rent on my café on Mill Street has risen 18 percent.",
           "p": "",
-          "k": "2022년 이후 밀 스트리트의 임대료는 많은 세입자에게 18퍼센트 올랐습니다."
+          "k": "2022년 이후 밀 스트리트에 있는 제 카페의 임대료는 18퍼센트 올랐습니다."
         }
       ]
     },
     {
       "pattern": "인용 화자 파악 (according to ~, said, argue)",
       "meaning": "누가 한 말인지 따라가며 인용문과 간접 인용에서 화자를 정확히 찾는 방법",
-      "explain": "기사는 사실과 의견이 섞여 있어서 누구의 말인지 밝히는 표현이 중요합니다. According to a city survey처럼 according to 뒤에는 사람, 기관, 자료 같은 출처가 오고, 그 뒤에 또 said를 붙이지 않습니다. 인용문은 \"...,\" said Ms. Nambiar처럼 화자가 뒤에 오기도 하고, 의견을 강하게 전할 때는 argue, claim, warn, note 같은 동사가 쓰입니다. Ms. Nambiar said (that) the plan will create jobs에서 said는 목적어로 that절을 바로 받지만, told는 She told reporters that처럼 듣는 사람이 반드시 필요합니다. 또한 according to her office의 화자는 her가 아니라 her office이므로 질문이 whose estimate를 물으면 기관 쪽을 골라야 합니다. 한국어 화자는 ×according to me처럼 자기 의견에도 according to를 쓰는데, 자기 생각은 in my view나 I think로 표현합니다.",
+      "explain": "기사는 사실과 의견이 섞여 있어서 누구의 말인지 밝히는 표현이 중요합니다. According to a city survey처럼 according to 뒤에는 사람, 기관, 자료 같은 출처가 오고, 그 뒤에 또 said를 붙이지 않습니다. 인용문은 \"...,\" said Ms. Nambiar처럼 화자가 뒤에 오기도 하고, 의견을 강하게 전할 때는 argue, claim, warn, note 같은 동사가 쓰입니다. Ms. Nambiar said (that) the plan will create jobs에서 said는 목적어로 that절을 바로 받지만, told는 She told reporters that처럼 듣는 사람이 반드시 필요합니다. 또한 according to her office의 화자는 her가 아니라 her office이므로 질문이 whose estimate를 물으면 기관 쪽을 골라야 합니다. 한국어 화자는 자기 의견에도 according to me를 쓰기 쉬운데, 이는 어색하게 들리므로 자기 생각은 in my view나 I think로 표현합니다.",
       "examples": [
         {
           "t": "According to a city survey, 14 storefronts on Mill Street are empty.",
@@ -270,7 +270,7 @@
         "The council voted six to three."
       ],
       "answer": 2,
-      "explain": "'When does construction begin?'은 착공 시기를 묻는 질문이므로 Groundbreaking is scheduled for September.가 알맞습니다. It will include 120 storefronts.는 점포 수에 대한 설명이라 시기를 말하지 않습니다.",
+      "explain": "'When will construction on Harborview Commons begin?'은 착공 시기를 묻는 질문이므로 Groundbreaking is scheduled for September.가 알맞습니다. It will include 120 storefronts.는 점포 수에 대한 설명이라 시기를 말하지 않습니다.",
       "script": [
         {
           "t": "When will construction on Harborview Commons begin?"
@@ -287,7 +287,7 @@
         "The apartments on the waterfront"
       ],
       "answer": 0,
-      "explain": "남자가 'The city will pay eighteen million dollars for road and utility work'라고 하므로 Road and utility work around the site가 정답입니다. Reduced rent for local shops는 개발업자가 제공하는 조건이고, 셔틀버스는 에레라 씨의 제안일 뿐 시가 부담한다는 말은 없습니다.",
+      "explain": "남자가 'the city will pay eighteen million dollars for road and utility work around the site'라고 하므로 Road and utility work around the site가 정답입니다. Reduced rent for local shops는 개발업자가 제공하는 조건이고, A shuttle bus to Mill Street는 에레라 씨의 제안일 뿐 시가 비용을 낸다는 말은 없습니다.",
       "script": [
         {
           "s": "Woman",
@@ -295,7 +295,7 @@
         },
         {
           "s": "Man",
-          "t": "I did. But I think his letter is his opinion. The article said the city will pay eighteen million dollars for road and utility work around the site."
+          "t": "I did, but that is just his opinion. The article itself says the city will pay eighteen million dollars for road and utility work around the site."
         },
         {
           "s": "Woman",
@@ -306,7 +306,7 @@
           "t": "I agree. It might help the older shops keep their customers."
         }
       ],
-      "k": "여자: 크로니클에 실린 토마스 에레라 씨의 편지 읽었어요? 10퍼센트 할당은 충분하지 않다고 하던데요.\n남자: 읽었어요. 하지만 그 편지는 그분의 의견이라고 생각해요. 기사에서는 시가 부지 주변의 도로와 상하수도 공사에 1,800만 달러를 낸다고 했어요.\n여자: 맞아요. 그래도 호숫가와 밀 스트리트를 잇는 셔틀버스라는 아이디어는 합리적으로 들려요.\n남자: 동의해요. 오래된 가게들이 손님을 지키는 데 도움이 될 수도 있겠네요."
+      "k": "여자: 크로니클에 실린 토마스 에레라 씨의 편지 읽었어요? 10퍼센트 할당은 충분하지 않다고 하던데요.\n남자: 읽었어요. 하지만 그건 그분의 의견일 뿐이에요. 기사 자체에는 시가 부지 주변의 도로와 상하수도 공사에 1,800만 달러를 낸다고 나와 있어요.\n여자: 맞아요. 그래도 호숫가와 밀 스트리트를 잇는 셔틀버스라는 아이디어는 합리적으로 들려요.\n남자: 동의해요. 오래된 가게들이 손님을 지키는 데 도움이 될 수도 있겠네요."
     },
     {
       "type": "listening-script",
@@ -318,11 +318,11 @@
         "Sign up at the clerk's office by noon Wednesday"
       ],
       "answer": 3,
-      "explain": "화자가 'Residents who wish to speak must sign up at the clerk's office by noon on Wednesday'라고 하므로 Sign up at the clerk's office by noon Wednesday가 정답입니다. 목요일은 공청회가 열리는 날이고 정오 마감은 수요일이라, 목요일 정오 전에 도착하라는 보기는 틀립니다.",
+      "explain": "화자가 'Residents who wish to speak must sign up at the clerk's office by noon on Wednesday'라고 하므로 Sign up at the clerk's office by noon Wednesday가 정답입니다. 정오 마감은 수요일이고 목요일은 공청회가 열리는 날이라 Arrive at Room 204 before noon on Thursday는 틀립니다. 편지를 시장에게 보내거나 수수료를 내라는 말은 없습니다.",
       "script": [
         {
           "s": "Speaker",
-          "t": "Good evening. The Lakeside City Council will hold a public hearing on the storefront set-aside requirement for Harborview Commons on Thursday, March 20, at 7 p.m. in Room 204 of City Hall. Residents who wish to speak must sign up at the clerk's office by noon on Wednesday. Each speaker will have three minutes. Written comments may also be sent to the council by e-mail."
+          "t": "Good evening. The Lakeside City Council will hold a public hearing on the storefront set-aside requirement for Harborview Commons on Thursday, March 20, at 7 p.m. in Room 204 of City Hall. Residents who wish to speak must sign up at the clerk's office by noon on Wednesday. Each speaker will have three minutes. Written comments may also be sent to the council by email."
         }
       ],
       "k": "안녕하세요. 레이크사이드 시 의회는 3월 20일 목요일 오후 7시에 시청 204호실에서 하버뷰 커먼스의 점포 할당 요건에 관한 공청회를 엽니다. 발언을 원하는 주민은 수요일 정오까지 서기실에서 신청해야 합니다. 발언자마다 3분이 주어집니다. 서면 의견은 이메일로 의회에 보내셔도 됩니다."
@@ -341,7 +341,7 @@
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Nambiar ------- the project will create about 900 jobs.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Nambiar ------- the project was the largest investment in the district in thirty years.",
       "options": [
         "said",
         "told",
@@ -377,7 +377,7 @@
     },
     {
       "type": "reading",
-      "q": "Part 7 · 기사와 독자 편지를 읽고 질문에 답하세요.\nWhich of the following statements in the letter is an opinion rather than a fact?",
+      "q": "Part 7 · 기사와 독자 편지를 읽고 질문에 답하세요.\nWhich of the following statements is an opinion rather than a fact?",
       "options": [
         "Mr. Herrera's rent has risen 18 percent since 2022.",
         "Mr. Herrera has run his café for 14 years.",
@@ -385,19 +385,19 @@
         "Ten percent of the storefronts will be set aside."
       ],
       "answer": 2,
-      "explain": "편지에서 'I believe that when Harborview opens, landlords will raise rents again'이라고 하듯 Landlords will raise rents again when Harborview opens.는 필자의 예측, 즉 의견입니다. Mr. Herrera's rent has risen 18 percent since 2022.는 필자가 겪은 일이라 사실이고, 10퍼센트 할당은 기사가 보도한 조례 내용입니다."
+      "explain": "편지에서 'I believe that when Harborview opens, landlords will raise rents again'이라고 하듯 Landlords will raise rents again when Harborview opens.는 필자의 예측, 즉 의견입니다. Mr. Herrera's rent has risen 18 percent since 2022.와 Mr. Herrera has run his café for 14 years.는 필자가 직접 겪은 사실이고, Ten percent of the storefronts will be set aside.는 기사가 보도한 조례 내용입니다."
     },
     {
       "type": "reading",
-      "q": "Part 7 · 기사와 독자 편지를 읽고 질문에 답하세요.\nAccording to the article, whose estimate is the number of new jobs?",
+      "q": "Part 7 · 기사와 독자 편지를 읽고 질문에 답하세요.\nAccording to the article, who provided the estimate of about 900 new jobs?",
       "options": [
-        "Mr. Herrera's",
-        "Brightline Partners'",
-        "Mr. Okafor's",
-        "The city's economic development office's"
+        "Mr. Herrera",
+        "Brightline Partners",
+        "Mr. Okafor",
+        "The city's economic development office"
       ],
       "answer": 3,
-      "explain": "기사는 'According to her office'라고 하며 시 경제개발국장 Priya Nambiar의 사무실이 일자리 약 900개를 예상한다고 밝힙니다. 에레라 씨는 이 수치를 쓰지 않았고, 오카포 의원은 인센티브만 비판했으며, 브라이트라인은 임대료에 대한 언급을 거절했습니다."
+      "explain": "기사는 'According to her office, the project will create about 900 jobs'라고 하며 시 경제개발국장 Priya Nambiar의 사무실을 출처로 밝히므로 The city's economic development office가 정답입니다. Mr. Herrera는 편지에서 이 수치를 쓰지 않았고, Mr. Okafor는 인센티브만 비판했으며, Brightline Partners는 임대료에 대한 언급을 거절했습니다."
     },
     {
       "type": "reading",
@@ -409,7 +409,7 @@
         "Setting aside a share of the storefronts"
       ],
       "answer": 0,
-      "explain": "편지는 'add a shuttle bus linking the waterfront with Mill Street'를 제안하지만 기사에는 셔틀버스 이야기가 없습니다. 5년 임대 계약, 주차 1,800면, 점포 할당은 모두 기사에 이미 나오고, 에레라 씨는 할당 비율만 더 높이자고 합니다."
+      "explain": "편지는 'add a shuttle bus linking the waterfront with Mill Street'를 제안하지만 기사에는 셔틀버스 이야기가 없으므로 A shuttle bus linking the waterfront and Mill Street가 정답입니다. A five-year lease for local tenants, Parking for 1,800 vehicles, Setting aside a share of the storefronts는 모두 기사에 이미 나오며, 에레라 씨는 할당 비율만 더 높이자고 합니다."
     }
   ]
 }

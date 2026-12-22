@@ -203,7 +203,7 @@
     "Yes, they are blue."
    ],
    "answer": 0,
-   "explain": "who로 담당자를 묻고 있으므로 'Ms. Gruber's department takes care of it.'(부서가 맡고 있습니다)이 정답입니다. 'At the front entrance.'는 장소이고, 'Yes, they are blue.'는 의문사 질문에 Yes로 답해 맞지 않으며, 할인 자격 이야기는 관련이 없습니다. (Unit 23)",
+   "explain": "who로 담당자를 묻고 있으므로 'Ms. Gruber's department takes care of it.'(그루버 씨의 부서가 맡고 있다)이 정답입니다. 'At the front entrance.'는 장소이고, 'Yes, they are blue.'는 의문사 질문에 Yes로 답해 맞지 않으며, 'It is eligible for a discount.'는 질문과 관련이 없습니다. (Unit 23)",
    "script": [
     {
      "t": "Who is responsible for ordering the new badges?"
@@ -214,16 +214,16 @@
    "type": "listening-script",
    "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
    "options": [
-    "Yes, orders have doubled since spring.",
+    "Yes, we can barely keep them in stock.",
     "In the main showroom.",
     "I demand a refund.",
     "Usually in the morning."
    ],
    "answer": 0,
-   "explain": "수요가 늘었는지 묻는 Yes/No 질문에 'Yes, orders have doubled since spring.'(봄 이후 주문이 두 배가 됐다)이 알맞습니다. 'In the main showroom.'은 장소, 'Usually in the morning.'은 시간대를 말하고, 'I demand a refund.'는 demand라는 단어만 반복한 함정입니다. (Unit 24)",
+   "explain": "소형 공기청정기에 대한 수요가 여전히 많은지 묻는 질문에 'Yes, we can barely keep them in stock.'(재고가 남아나지 않을 정도다)이 알맞습니다. 'In the main showroom.'은 장소, 'Usually in the morning.'은 시간대를 말하고, 'I demand a refund.'는 demand라는 단어만 반복한 함정입니다. (Unit 24)",
    "script": [
     {
-     "t": "Has demand for the electric scooters increased this year?"
+     "t": "Is there still strong demand for the compact air purifiers?"
     }
    ]
   },
@@ -234,10 +234,10 @@
     "Pay the fee by check",
     "Apply online today",
     "Postpone the fair",
-    "Call a supervisor"
+    "Hire more vendors"
    ],
    "answer": 1,
-   "explain": "여자가 마지막에 'please submit your application online today'라고 했으므로 'Apply online today'가 정답입니다. 수수료는 60달러라고만 했을 뿐 수표 결제는 언급되지 않았고, 축제 연기나 상사에게 전화하라는 말은 없었습니다. (Unit 27)",
+   "explain": "여자가 마지막에 'please submit your application online today'라고 했으므로 'Apply online today'가 정답입니다. 수수료는 45달러라고만 했을 뿐 수표 결제는 언급되지 않았고, 축제 연기나 판매업체를 더 구하라는 말은 없었습니다. (Unit 27)",
    "script": [
     {
      "s": "Woman",
@@ -245,22 +245,22 @@
     },
     {
      "s": "Man",
-     "t": "Hi, I am organizing a street fair next month, and I need a permit."
+     "t": "Hi, I'm organizing a street fair on Harlow Avenue, and I need a permit."
     },
     {
      "s": "Woman",
-     "t": "You will need to submit a site plan and proof of insurance. The fee is sixty dollars, and processing takes about ten days."
+     "t": "You'll need to submit a traffic plan and a list of vendors. The fee is forty-five dollars, and approval usually takes about three weeks."
     },
     {
      "s": "Man",
-     "t": "That is tight. The fair is in two weeks."
+     "t": "That's a problem. The fair is in two weeks."
     },
     {
      "s": "Woman",
-     "t": "Then please submit your application online today, and I will mark it as urgent."
+     "t": "Then please submit your application online today and request a rush review. I'll mark it as urgent."
     }
    ],
-   "k": "여자: 시청 허가 사무소입니다. 무엇을 도와드릴까요?\n남자: 안녕하세요, 다음 달에 거리 축제를 준비하고 있는데 허가증이 필요합니다.\n여자: 현장 배치도와 보험 가입 증명서를 제출하셔야 합니다. 수수료는 60달러이고 처리에는 약 10일이 걸립니다.\n남자: 빠듯하네요. 축제가 2주 뒤입니다.\n여자: 그럼 오늘 온라인으로 신청서를 제출해 주세요. 긴급으로 표시해 두겠습니다."
+   "k": "여자: 시청 허가 사무소입니다. 무엇을 도와드릴까요?\n남자: 안녕하세요, 할로 애비뉴에서 열리는 거리 축제를 준비하고 있는데 허가증이 필요합니다.\n여자: 교통 계획서와 판매업체 목록을 제출하셔야 합니다. 수수료는 45달러이고 승인에는 보통 3주 정도 걸립니다.\n남자: 그거 문제네요. 축제가 2주 뒤거든요.\n여자: 그럼 오늘 온라인으로 신청서를 제출하시면서 신속 심사를 요청해 주세요. 긴급 건으로 표시해 두겠습니다."
   },
   {
    "type": "listening-script",
@@ -272,7 +272,7 @@
     "It costs extra for suite guests."
    ],
    "answer": 2,
-   "explain": "남자가 'it is complimentary'라고 했으므로 'It is free of charge.'가 정답입니다. 조식은 6시부터 10시까지 식당에서 제공되므로 'It is served only in rooms.'와 'It starts at noon.'은 틀리고, 스위트 투숙객에게 추가 요금이 든다는 말은 없습니다. (Unit 25)",
+   "explain": "남자가 'it's complimentary'라고 했으므로 'It is free of charge.'가 정답입니다. 조식은 6시부터 10시까지 식당에서 제공되므로 'It is served only in rooms.'와 'It starts at noon.'은 틀리고, 스위트 투숙객에게 추가 요금이 든다는 말은 없습니다. (Unit 25)",
    "script": [
     {
      "s": "Woman",
@@ -280,15 +280,15 @@
     },
     {
      "s": "Man",
-     "t": "Welcome, Ms. Ortega. I am afraid the hotel is fully booked this weekend, so we have upgraded you to a suite at no extra charge."
+     "t": "Welcome, Ms. Ortega. I'm afraid the hotel is fully booked this weekend, so we've upgraded you to a suite at no extra charge."
     },
     {
      "s": "Woman",
-     "t": "That is very kind of you. Does it include breakfast?"
+     "t": "That's very kind of you. Does it include breakfast?"
     },
     {
      "s": "Man",
-     "t": "Yes, it is complimentary. It is served from six to ten in the dining room."
+     "t": "Yes, it's complimentary. It's served from six to ten in the dining room."
     }
    ],
    "k": "여자: 안녕하세요, 오르테가라는 이름으로 예약했어요.\n남자: 환영합니다, 오르테가 님. 죄송하게도 이번 주말에는 호텔이 만실이어서, 추가 요금 없이 스위트룸으로 업그레이드해 드렸습니다.\n여자: 정말 친절하시네요. 조식도 포함되어 있나요?\n남자: 네, 무료입니다. 6시부터 10시까지 식당에서 제공됩니다."
@@ -326,10 +326,10 @@
    "script": [
     {
      "s": "Speaker",
-     "t": "Hello, this is Ravi Menon from Corbin Supplies, calling on behalf of Mr. Lindqvist. The supply contract we signed last year expires on June 30. In accordance with its terms, either party must give written notice thirty days in advance if it wishes to terminate. We would prefer to renew, and we can give you five percent off for larger orders. Please call me back at extension 214."
+     "t": "Hello, Ms. Abara. This is Ravi Menon from Corbin Supplies, calling on behalf of our director, Mr. Lindqvist. The supply contract we signed with you last year expires on June 30. In accordance with its terms, either party must give written notice thirty days in advance if it wishes to terminate. We would prefer to renew, and we can give you five percent off for larger orders. Please call me back at 555-0187."
     }
    ],
-   "k": "안녕하세요, 코빈 서플라이의 라비 메논입니다. 린드크비스트 씨를 대신해 전화드렸습니다. 작년에 체결한 공급 계약이 6월 30일에 만료됩니다. 계약 조건에 따라, 해지를 원하는 쪽은 30일 전에 서면으로 통지해야 합니다. 저희는 갱신하기를 원하며, 대량 주문에 대해 5퍼센트 할인을 해 드릴 수 있습니다. 내선 214번으로 회신 부탁드립니다."
+   "k": "안녕하세요, 아바라 씨. 코빈 서플라이의 라비 메논입니다. 저희 린드크비스트 이사님을 대신해 전화드렸습니다. 작년에 귀사와 체결한 공급 계약이 6월 30일에 만료됩니다. 계약 조건에 따라, 해지를 원하는 쪽은 30일 전에 서면으로 통지해야 합니다. 저희는 갱신하기를 원하며, 대량 주문에 대해 5퍼센트 할인을 해 드릴 수 있습니다. 555-0187번으로 회신 부탁드립니다."
   },
   {
    "type": "vocab",
@@ -357,7 +357,7 @@
   },
   {
    "type": "vocab",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll contractors must ------- to the safety regulations posted at the site entrance.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEvery supplier is expected to ------- to the packaging standards described in Appendix B.",
    "options": [
     "obey",
     "follow",
@@ -365,7 +365,7 @@
     "adhere"
    ],
    "answer": 3,
-   "explain": "'adhere to'는 '~을 준수하다'라는 뜻이며 뒤에 전치사 to가 필요합니다. 'obey', 'follow', 'respect'는 타동사라 전치사 to 없이 목적어를 직접 취하므로 'to the safety regulations' 앞에 쓸 수 없습니다. (Unit 22)"
+   "explain": "'adhere to'는 '~을 준수하다'라는 뜻이며 뒤에 전치사 to가 필요합니다. 'obey', 'follow', 'respect'는 타동사라 전치사 to 없이 목적어를 직접 취하므로 'to the packaging standards' 앞에 쓸 수 없습니다. (Unit 22)"
   },
   {
    "type": "grammar",
@@ -393,7 +393,7 @@
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll fares are subject ------- change without notice.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe delivery dates listed on this page are subject ------- change in severe weather.",
    "options": [
     "for",
     "of",
@@ -441,7 +441,7 @@
   },
   {
    "type": "grammar",
-   "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDear Mr. Weiss,\nThank you for your interest in the Parkview Building. The lease on the third-floor office will ------- (1) on July 1 and runs for two years. The monthly rent is ------- (2) to an annual adjustment, and utilities are not included.\n\n(1)번 빈칸에 들어갈 말은?",
+   "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDear Mr. Weiss,\nThank you for your interest in the Parkview Building. The lease on the third-floor office will ------- (1) on July 1 and run for two years. The monthly rent is ------- (2) to an annual adjustment, and utilities are not included.\n\n(1)번 빈칸에 들어갈 말은?",
    "options": [
     "lie",
     "rise",
@@ -449,11 +449,11 @@
     "expire"
    ],
    "answer": 2,
-   "explain": "'on July 1 and runs for two years'로 보아 임대 기간이 7월 1일에 시작한다는 뜻이므로 'commence'가 정답입니다. 'expire'는 만료된다는 뜻이라 'runs for two years'와 맞지 않고, 'lie'와 'rise'는 문맥에 맞지 않습니다. (Unit 26)"
+   "explain": "'on July 1 and run for two years'로 보아 임대 기간이 7월 1일에 시작된다는 뜻이므로 'commence'가 정답입니다. 'expire'는 만료된다는 뜻이라 'run for two years'와 맞지 않고, 'lie'와 'rise'는 임대 기간에 쓰는 동사가 아닙니다. (Unit 26)"
   },
   {
    "type": "grammar",
-   "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDear Mr. Weiss,\nThank you for your interest in the Parkview Building. The lease on the third-floor office will ------- (1) on July 1 and runs for two years. The monthly rent is ------- (2) to an annual adjustment, and utilities are not included.\n\n(2)번 빈칸에 들어갈 말은?",
+   "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDear Mr. Weiss,\nThank you for your interest in the Parkview Building. The lease on the third-floor office will ------- (1) on July 1 and run for two years. The monthly rent is ------- (2) to an annual adjustment, and utilities are not included.\n\n(2)번 빈칸에 들어갈 말은?",
    "options": [
     "comparable",
     "equivalent",
@@ -465,51 +465,51 @@
   },
   {
    "type": "reading",
-   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: Sofia Marin\nFrom: City Permit Office\nSubject: Your application\n\nDear Ms. Marin,\nWe have received your application for a food-truck permit. Your application is incomplete: we did not receive proof of insurance, and the site plan you sent does not show the fire exits. Please send both documents no later than May 10. Applications that are not completed by that date will be returned, and the $75 fee is non-refundable. Once your file is complete, processing takes about five working days. Please be advised that every food truck must pass an inspection before the permit is issued.\n\nRaymond Cho, Clerk\n\nWhat is missing from Ms. Marin's application?",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: Sofia Marin\nFrom: City Permit Office\nSubject: Your application\n\nDear Ms. Marin,\nWe have received your application for a food-truck permit. Unfortunately, it is incomplete: we did not receive a copy of your vehicle registration, and the health certificate you sent expired in March. Please send both documents no later than May 10. If your file is still incomplete on that date, it will be closed, and you will need to start a new application. You will not get the $75 fee back. Once your file is complete, processing takes about five working days. Please be advised that every food truck must pass an inspection before the permit is issued.\n\nRaymond Cho, Clerk\n\nWhat is missing from Ms. Marin's application?",
    "options": [
-    "Proof of insurance",
+    "A copy of her vehicle registration",
     "The application fee",
     "A business license",
     "A signed waiver"
    ],
    "answer": 0,
-   "explain": "'we did not receive proof of insurance'라고 했으므로 'Proof of insurance'가 빠진 것입니다. 수수료 75달러는 언급되었지만 누락되었다는 말은 없고, 사업 면허와 서명된 면제 동의서는 언급되지 않았습니다. (Unit 27)"
+   "explain": "'we did not receive a copy of your vehicle registration'이라고 했으므로 'A copy of her vehicle registration'이 빠진 것입니다. 보건 증명서는 제출했지만 기한이 지난 것이고, 75달러 수수료는 이미 낸 것이며, 사업 면허와 서명된 면제 동의서는 언급되지 않았습니다. (Unit 27)"
   },
   {
    "type": "reading",
-   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: Sofia Marin\nFrom: City Permit Office\nSubject: Your application\n\nDear Ms. Marin,\nWe have received your application for a food-truck permit. Your application is incomplete: we did not receive proof of insurance, and the site plan you sent does not show the fire exits. Please send both documents no later than May 10. Applications that are not completed by that date will be returned, and the $75 fee is non-refundable. Once your file is complete, processing takes about five working days. Please be advised that every food truck must pass an inspection before the permit is issued.\n\nRaymond Cho, Clerk\n\nWhat will happen if the application is not completed by May 10?",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: Sofia Marin\nFrom: City Permit Office\nSubject: Your application\n\nDear Ms. Marin,\nWe have received your application for a food-truck permit. Unfortunately, it is incomplete: we did not receive a copy of your vehicle registration, and the health certificate you sent expired in March. Please send both documents no later than May 10. If your file is still incomplete on that date, it will be closed, and you will need to start a new application. You will not get the $75 fee back. Once your file is complete, processing takes about five working days. Please be advised that every food truck must pass an inspection before the permit is issued.\n\nRaymond Cho, Clerk\n\nWhat will happen if the application is still incomplete on May 10?",
    "options": [
-    "The fee will be refunded.",
-    "It will be returned.",
+    "She will receive a refund.",
+    "She will have to apply again.",
     "It will be processed in five days.",
     "The truck will be inspected."
    ],
    "answer": 1,
-   "explain": "'Applications that are not completed by that date will be returned'라고 했으므로 'It will be returned.'가 정답입니다. 수수료는 환불되지 않는다고 했고, 5일 처리와 점검은 서류가 완비된 이후의 절차입니다. (Unit 27)"
+   "explain": "'it will be closed, and you will need to start a new application'이라고 했으므로 'She will have to apply again.'이 정답입니다. 75달러 수수료는 돌려받을 수 없다고 했고, 5일 처리와 점검은 서류가 완비된 이후의 절차입니다. (Unit 27)"
   },
   {
    "type": "reading",
-   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nSkyline Rewards\n\nMembers earn two points for every dollar spent on flights booked directly with Skyline Air. Points expire 24 months after they are earned unless the account is used at least once a year. Members who reach 10,000 points in a calendar year become Silver members and are eligible for a complimentary seat upgrade. Award tickets depend on seat availability and may not be used on blackout dates. Points cannot be transferred or sold.\n\nWhat must members do to become Silver members?",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nBrightdesk Coworking: Membership Plans\n\nFlex members may use any open desk for up to ten days per month. Resident members receive a dedicated desk and 24-hour access to the building. Members who refer three new members in a calendar year are eligible for one free month of membership. Meeting rooms are subject to availability and must be booked at least 48 hours in advance. Memberships cannot be transferred to another person.\n\nHow can members receive a free month?",
    "options": [
-    "Book twenty flights in one year",
-    "Use their points on blackout dates",
-    "Reach 10,000 points in a calendar year",
-    "Transfer points to another member"
+    "By booking meeting rooms early",
+    "By upgrading to a Resident plan",
+    "By referring three new members in a year",
+    "By transferring their membership"
    ],
    "answer": 2,
-   "explain": "'Members who reach 10,000 points in a calendar year become Silver members'라고 했으므로 'Reach 10,000 points in a calendar year'가 정답입니다. 비행 횟수 기준은 없고, 블랙아웃 날짜에는 포상 항공권을 쓸 수 없으며, 포인트는 양도할 수 없습니다. (Unit 23)"
+   "explain": "'Members who refer three new members in a calendar year are eligible for one free month'라고 했으므로 'By referring three new members in a year'가 정답입니다. 회의실 예약과 Resident 플랜은 무료 이용 조건과 관계없고, 회원권은 양도할 수 없습니다. (Unit 23)"
   },
   {
    "type": "reading",
-   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nSkyline Rewards\n\nMembers earn two points for every dollar spent on flights booked directly with Skyline Air. Points expire 24 months after they are earned unless the account is used at least once a year. Members who reach 10,000 points in a calendar year become Silver members and are eligible for a complimentary seat upgrade. Award tickets depend on seat availability and may not be used on blackout dates. Points cannot be transferred or sold.\n\nWhat is stated about award tickets?",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nBrightdesk Coworking: Membership Plans\n\nFlex members may use any open desk for up to ten days per month. Resident members receive a dedicated desk and 24-hour access to the building. Members who refer three new members in a calendar year are eligible for one free month of membership. Meeting rooms are subject to availability and must be booked at least 48 hours in advance. Memberships cannot be transferred to another person.\n\nWhat is stated about meeting rooms?",
    "options": [
-    "They can be sold to others.",
-    "They are always available.",
-    "They expire after one year.",
-    "They cannot be used on blackout dates."
+    "They are open 24 hours a day.",
+    "They are free for Flex members.",
+    "They can be used by nonmembers.",
+    "They must be reserved at least two days ahead."
    ],
    "answer": 3,
-   "explain": "'Award tickets depend on seat availability and may not be used on blackout dates.'라고 했으므로 'They cannot be used on blackout dates.'가 정답입니다. 포인트는 팔 수 없다고 했고, 항공권은 좌석 상황에 따르므로 항상 이용 가능한 것은 아니며, 24개월 만료는 포인트에 대한 규정입니다. (Unit 23)"
+   "explain": "'Meeting rooms are subject to availability and must be booked at least 48 hours in advance.'라고 했으므로 48시간을 바꿔 말한 'They must be reserved at least two days ahead.'가 정답입니다. 24시간 이용은 Resident 회원의 건물 출입에 대한 내용이고, Flex 회원 무료 이용이나 비회원 이용은 언급되지 않았습니다. (Unit 23)"
   }
  ]
 }

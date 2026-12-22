@@ -37,9 +37,9 @@
       "explain": "지시어는 앞에 이미 나온 대상을 다시 가리키므로 삽입 문장에 This approach, These companies, Such systems 같은 표현이 있으면 바로 앞 문장에 그 대상이 있어야 합니다. 예를 들어 These companies가 있으면 앞에 복수의 회사가 언급된 곳을 찾고, The company처럼 정관사가 붙은 새 명사는 이미 소개된 대상을 전제합니다. 연결어는 논리 관계를 알려 줍니다. However, Still, Even so는 앞 문장과 대조되는 내용이 앞에 있어야 하고, As a result, Therefore는 원인이 앞에 있어야 하며, In addition, Also는 같은 방향의 내용이 이어질 때 씁니다. 연결어 단서는 문장 위치를 정하는 가장 강력한 단서이지만, however 하나만 보고 대조 내용이 있는 아무 곳이나 고르지 말고 뒤 문장과의 연결도 확인하세요. 한국어 화자는 접속부사를 접속사처럼 쓴 ×The platform is fast, however it is expensive처럼 문장 구조를 틀리는 경우가 있어, however 앞에는 마침표나 세미콜론이 필요합니다.",
       "examples": [
         {
-          "t": "Quantix tested Atlas with 40 customers. These companies reported faster reports and fewer errors.",
+          "t": "Quantix tested Atlas with 40 customers. These companies said that their reports ran faster and contained fewer errors.",
           "p": "",
-          "k": "퀀틱스는 고객 40곳과 아틀라스를 시험했습니다. 이 회사들은 더 빠른 보고서와 더 적은 오류를 보고했습니다."
+          "k": "퀀틱스는 고객 40곳과 아틀라스를 시험했습니다. 이 회사들은 보고서가 더 빨리 나오고 오류도 적었다고 말했습니다."
         },
         {
           "t": "The platform is secure. In addition, it is compatible with most major reporting tools.",
@@ -52,9 +52,9 @@
           "k": "가격은 월 4,500달러부터 시작합니다. 그 결과 소규모 회사들에는 아틀라스가 너무 비쌀 수 있습니다."
         },
         {
-          "t": "Customers can add servers within minutes. For this reason, the platform is called scalable.",
+          "t": "Customers can add servers within minutes. For this reason, the platform is described as scalable.",
           "p": "",
-          "k": "고객은 몇 분 안에 서버를 추가할 수 있습니다. 이런 이유로 이 플랫폼은 확장 가능하다고 불립니다."
+          "k": "고객은 몇 분 안에 서버를 추가할 수 있습니다. 이런 이유로 이 플랫폼은 확장 가능하다고 평가됩니다."
         }
       ]
     },
@@ -255,7 +255,7 @@
   },
   "reading": {
     "title": "기사: 퀀틱스, 새 데이터 플랫폼 '아틀라스' 공개",
-    "text": "TECHNOLOGY\nQuantix Unveils Atlas, a Platform Built for Speed\nBy Sana Qureshi | Wednesday, May 14\n\nDENVER — Quantix Systems introduced Atlas on Tuesday, May 13, a cloud platform that integrates data from sales, finance and logistics systems into one real-time dashboard. The company, which has its headquarters in Denver, says that 40 enterprise customers have tested Atlas since October and that general availability begins on Monday, August 18. Prices start at $4,500 a month.\n\nLatency, the delay between a request and a response, has long been the weak point of such platforms. [1] Atlas cuts the average latency from 800 milliseconds to 250 milliseconds. [2] Pilot customers say their weekly sales reports, which once took an hour to compile, now appear in under two minutes. [3] Quantix still advises customers with limited bandwidth to schedule large uploads overnight. [4]\n\nSecurity was the second priority. All data on Atlas is protected by encryption, both in storage and in transit, and a built-in firewall blocks unauthorized access. Liam O'Sullivan, Quantix's chief technology officer, said the platform was designed so that a single breach cannot spread from one customer's data to another's. \"We assumed that someone would eventually try to break in,\" he said. \"So we built each customer's environment to stand alone.\"\n\nThe platform is also scalable. Customers can add servers within minutes as demand grows, and an automation tool deploys software upgrades on weekends without causing an outage. A redesigned user interface lets managers build charts and run analytics without special training. Mr. O'Sullivan said a team of 85 engineers spent 22 months building Atlas, starting from a prototype that could handle only ten users at a time.\n\nAnalysts note that Atlas is compatible with most major reporting tools, which should make migration easier. Still, some customers may hesitate to move their data to a new vendor. Mr. O'Sullivan acknowledged the concern and said Quantix will assign a migration specialist to every account at no extra charge. A typical migration takes about two weeks.",
+    "text": "TECHNOLOGY\nQuantix Unveils Atlas, a Platform Built for Speed\nBy Sana Qureshi | Wednesday, May 14\n\nDENVER — On Tuesday, May 13, Quantix Systems introduced Atlas, a cloud platform that integrates data from sales, finance and logistics systems into one real-time dashboard. The company, which has its headquarters in Denver, says that 40 enterprise customers have tested Atlas since October and that general availability begins on Monday, August 18. Prices start at $4,500 a month.\n\nLatency, the delay between a request and a response, has long been the weak point of such platforms. [1] Atlas cuts the average latency from 800 milliseconds to 250 milliseconds. [2] Pilot customers say their weekly sales reports, which once took an hour to compile, now appear in under two minutes. [3] Quantix still advises customers with limited bandwidth to schedule large uploads overnight. [4]\n\nSecurity was the second priority. All data on Atlas is protected by encryption, both in storage and in transit, and a built-in firewall blocks unauthorized access. Liam O'Sullivan, Quantix's chief technology officer, said the platform was designed so that a single breach cannot spread from one customer's data to another's. \"We assumed that someone would eventually try to break in,\" he said. \"So we built each customer's environment to stand alone.\"\n\nThe platform is also scalable. Customers can add servers within minutes as demand grows, and an automation tool deploys software upgrades on weekends without causing an outage. A redesigned user interface lets managers build charts and run analytics without special training. Mr. O'Sullivan said a team of 85 engineers spent 22 months building Atlas, starting from a prototype that could handle only ten users at a time.\n\nAnalysts note that Atlas is compatible with most major reporting tools, which should make migration easier. Still, some customers may hesitate to move their data to a new vendor. Mr. O'Sullivan acknowledged the concern and said Quantix will assign a migration specialist to every account at no extra charge. A typical migration takes about two weeks.",
     "p": "",
     "k": "기술\n퀀틱스, 속도에 초점을 맞춘 플랫폼 '아틀라스' 공개\n사나 쿠레시 기자 | 5월 14일 수요일\n\n덴버 — 퀀틱스 시스템즈는 5월 13일 화요일에 영업, 재무, 물류 시스템의 데이터를 하나의 실시간 대시보드로 통합하는 클라우드 플랫폼 '아틀라스'를 공개했습니다. 본사가 덴버에 있는 이 회사는 기업 고객 40곳이 10월부터 아틀라스를 시험했으며 일반 판매는 8월 18일 월요일에 시작된다고 밝혔습니다. 가격은 월 4,500달러부터입니다.\n\n요청과 응답 사이의 지연인 지연 시간은 이런 플랫폼의 오랜 약점이었습니다. [1] 아틀라스는 평균 지연 시간을 800밀리초에서 250밀리초로 줄였습니다. [2] 시험 사용 고객들은 예전에 한 시간 걸리던 주간 영업 보고서가 이제 2분 안에 나온다고 말합니다. [3] 퀀틱스는 여전히 대역폭이 제한된 고객에게는 대용량 업로드를 밤에 하라고 권합니다. [4]\n\n보안이 두 번째 우선순위였습니다. 아틀라스의 모든 데이터는 저장 중에도 전송 중에도 암호화로 보호되며, 내장 방화벽이 무단 접근을 차단합니다. 퀀틱스의 최고기술책임자 리엄 오설리번은 한 고객의 데이터에서 발생한 침해가 다른 고객의 데이터로 번질 수 없도록 플랫폼을 설계했다고 말했습니다. \"누군가는 결국 침입을 시도할 것이라고 가정했습니다.\"라고 그는 말했습니다. \"그래서 고객마다 환경이 독립적으로 존재하도록 만들었습니다.\"\n\n이 플랫폼은 확장성도 갖췄습니다. 고객은 수요가 늘면 몇 분 안에 서버를 추가할 수 있고, 자동화 도구가 주말에 소프트웨어 업그레이드를 서비스 중단 없이 배포합니다. 새로 디자인된 사용자 인터페이스 덕분에 관리자들은 특별한 교육 없이 차트를 만들고 분석 기능을 쓸 수 있습니다. 오설리번 씨는 엔지니어 85명이 22개월 동안 아틀라스를 만들었으며, 동시에 사용자 10명만 처리할 수 있던 시제품에서 출발했다고 말했습니다.\n\n분석가들은 아틀라스가 대부분의 주요 보고 도구와 호환되어 이전이 쉬워질 것이라고 평가합니다. 그래도 일부 고객은 새 공급업체로 데이터를 옮기기를 주저할 수 있습니다. 오설리번 씨는 이런 우려를 인정하며 퀀틱스가 모든 계정에 이전 전문가를 추가 비용 없이 배정할 것이라고 말했습니다. 일반적인 이전에는 약 2주가 걸립니다."
   },
@@ -270,7 +270,7 @@
         "Tuesday, May 13."
       ],
       "answer": 1,
-      "explain": "'Has the platform been tested by customers yet?'는 시험 여부를 묻는 Yes/No 질문이므로 Yes, forty enterprise customers have used it since October.가 알맞습니다. It starts at $4,500 a month.는 가격을 말해 시험 여부에 답하지 않습니다.",
+      "explain": "'Has the Atlas platform been tested by customers yet?'는 시험 여부를 묻는 Yes/No 질문이므로 Yes, forty enterprise customers have used it since October.가 알맞습니다. It starts at $4,500 a month.는 가격을 말해 시험 여부에 답하지 않습니다.",
       "script": [
         {
           "t": "Has the Atlas platform been tested by customers yet?"
@@ -287,7 +287,7 @@
         "A one-year contract"
       ],
       "answer": 2,
-      "explain": "남자가 'we will assign a migration specialist to every account at no extra charge'라고 하므로 A migration specialist가 정답입니다. 서버와 업그레이드는 추가 비용에 대한 언급이 없고, 계약 기간은 대화에 나오지 않습니다.",
+      "explain": "남자가 'Quantix will assign a migration specialist to every account at no extra charge'라고 하므로 A migration specialist가 정답입니다. A second server와 A software upgrade는 대화에 나오지 않고, A one-year contract도 언급되지 않습니다.",
       "script": [
         {
           "s": "Woman",
@@ -318,7 +318,7 @@
         "On May 13"
       ],
       "answer": 0,
-      "explain": "화자가 'general availability begins on Monday, August 18'이라고 하므로 On August 18이 정답입니다. May 13은 출시일이며 일반 판매 시작일이 아니고, 나머지 날짜는 언급되지 않았습니다.",
+      "explain": "화자가 'general availability begins on Monday, August 18'이라고 하므로 On August 18이 정답입니다. On May 13은 출시일이지 일반 판매 시작일이 아니고, On October 1과 On June 30은 언급되지 않았습니다.",
       "script": [
         {
           "s": "Speaker",
@@ -343,13 +343,13 @@
       "type": "grammar",
       "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new platform is ------- with most major reporting tools.",
       "options": [
-        "compete",
+        "compatibly",
         "compatibility",
-        "competing",
+        "compete",
         "compatible"
       ],
       "answer": 3,
-      "explain": "be동사 뒤에서 with와 함께 '~와 호환되는'이라는 뜻을 이루는 형용사 compatible이 알맞습니다. compatibility는 명사라 보어 자리에서 의미가 맞지 않고, compete와 competing은 다른 어근의 단어입니다."
+      "explain": "be동사 뒤 보어 자리에서 with와 함께 '~와 호환되는'이라는 뜻을 이루는 형용사 compatible이 알맞습니다. compatibly는 부사라 보어가 될 수 없고, compatibility는 명사라 '플랫폼 = 호환성'이 되어 의미가 맞지 않으며, compete는 동사원형이라 is 뒤에 올 수 없습니다."
     },
     {
       "type": "vocab",
@@ -397,7 +397,7 @@
         "They can use Atlas only on weekends."
       ],
       "answer": 1,
-      "explain": "기사 마지막 단락에서 오설리번 씨는 'assign a migration specialist to every account at no extra charge'라고 말합니다. 서버 구매나 기존 시스템 중단은 언급되지 않았고, 2주는 일반적인 이전 소요 시간일 뿐입니다."
+      "explain": "기사 마지막 단락에서 오설리번 씨는 퀀틱스가 'assign a migration specialist to every account at no extra charge'할 것이라고 말하므로 They will get a migration specialist at no extra charge.가 정답입니다. They must buy new servers.와 They can use Atlas only on weekends.는 언급되지 않았고, 2주는 일반적인 이전 소요 시간일 뿐 They must stop using their old system for two weeks.라는 말은 없습니다."
     },
     {
       "type": "reading",

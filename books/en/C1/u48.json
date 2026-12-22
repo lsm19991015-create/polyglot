@@ -229,9 +229,9 @@
       },
       {
         "s": "Zodwa",
-        "t": "The urgent desk helped, too. Clients could still reach someone, so the managers stopped worrying, and every meeting now has an agenda.",
+        "t": "The urgent desk helped, too. Clients could still reach someone, so the managers stopped worrying. Requiring an agenda for every meeting made a difference as well.",
         "p": "",
-        "k": "긴급 데스크도 도움이 됐어요. 고객이 여전히 누군가와 연락할 수 있어서 관리자들이 걱정을 멈췄고, 이제 모든 회의에 안건이 있어요."
+        "k": "긴급 데스크도 도움이 됐어요. 고객이 여전히 누군가와 연락할 수 있어서 관리자들이 걱정을 멈췄어요. 모든 회의에 안건을 요구한 것도 효과가 있었고요."
       },
       {
         "s": "Daphne",
@@ -270,7 +270,7 @@
         "About eleven hours."
       ],
       "answer": 3,
-      "explain": "'How much meeting time did the analysts have each week at first?'는 시간의 양을 묻는 질문이므로 About eleven hours.가 알맞습니다. Two blocks every day.는 집중 시간 규칙을 말해 회의 시간의 양을 답하지 않습니다.",
+      "explain": "'How much meeting time did each analyst have per week before the program started?'는 시간의 양을 묻는 질문이므로 About eleven hours.가 알맞습니다. Two blocks every day.는 집중 시간 규칙을 말해 회의 시간의 양을 답하지 않고, On Monday, September 8.은 시기를 말합니다.",
       "script": [
         {
           "t": "How much meeting time did each analyst have per week before the program started?"
@@ -287,7 +287,7 @@
         "The call is blocked automatically."
       ],
       "answer": 0,
-      "explain": "남자가 'a rotating urgent desk staffed by two people at a time will take the call'이라고 하므로 A two-person urgent desk answers.가 정답입니다. The analyst stops the block to answer.는 방해를 없애려는 프로그램의 취지와 맞지 않고 대화에서도 언급되지 않습니다.",
+      "explain": "남자가 'A rotating urgent desk staffed by two people at a time will take the call'이라고 하므로 A two-person urgent desk answers.가 정답입니다. The analyst stops the block to answer.는 방해를 없애려는 프로그램의 취지와 맞지 않고 대화에서도 언급되지 않으며, The call is sent to voicemail until 3:00.과 The call is blocked automatically.도 나오지 않습니다.",
       "script": [
         {
           "s": "Woman",
@@ -318,7 +318,7 @@
         "At least ten participants"
       ],
       "answer": 1,
-      "explain": "화자가 'every meeting needs a written agenda and a fixed end time'이라고 하므로 A written agenda and a fixed end time이 정답입니다. 나머지 보기는 안내문에서 언급되지 않은 조건입니다.",
+      "explain": "화자가 'Every meeting now needs a written agenda and a fixed end time'이라고 하므로 A written agenda and a fixed end time이 정답입니다. A manager's signature, A room with a video screen, At least ten participants는 안내에서 언급되지 않은 조건입니다.",
       "script": [
         {
           "s": "Speaker",
@@ -385,7 +385,7 @@
         "To reduce the number of claims"
       ],
       "answer": 2,
-      "explain": "기사에서 모렐 씨는 'the goal was not to work longer but to remove distraction'이라고 말하므로 To remove distractions so analysts can concentrate가 정답입니다. To make analysts work longer hours는 그가 목표가 아니라고 직접 부정한 내용입니다."
+      "explain": "기사에서 모렐 씨는 'the goal was not to work longer but to remove distraction'이라고 말하므로 To remove distractions so analysts can concentrate가 정답입니다. To make analysts work longer hours는 모렐 씨가 목표가 아니라고 직접 부정한 내용이고, 회의 수를 늘리거나 청구 건수를 줄이는 것은 목표로 언급되지 않았습니다."
     },
     {
       "type": "reading",
@@ -397,7 +397,7 @@
         "By 530 claims"
       ],
       "answer": 3,
-      "explain": "밀린 청구 건이 1,450건에서 920건으로 줄었으므로 차이는 530건이며 By 530 claims가 정답입니다. By 14 percent는 분석가 1인당 성과의 증가율이고, 6일은 줄어든 뒤의 평균 처리 소요 시간입니다."
+      "explain": "밀린 청구 건이 1,450건에서 920건으로 줄었으므로 차이는 530건이며 By 530 claims가 정답입니다. By 14 percent는 분석가 1인당 성과의 증가율이고, By 6 days는 줄어든 뒤의 평균 처리 소요 시간(6일)을 이용한 함정이며, 회의 시간은 3시간이 아니라 5시간 줄었습니다."
     },
     {
       "type": "reading",

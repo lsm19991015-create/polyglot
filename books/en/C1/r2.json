@@ -188,16 +188,16 @@
       "type": "listening-script",
       "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
       "options": [
-        "Yes, it was a long request.",
+        "Yes, it was a long complaint.",
         "It's on the third shelf.",
-        "The vendor is based in Seoul.",
+        "The supplier is based in Seoul.",
         "Jorge said he would handle it."
       ],
       "answer": 3,
-      "explain": "후속 조치를 맡을 사람을 묻는 Who 질문이므로 사람을 말하는 'Jorge said he would handle it.'이 정답입니다. 'Yes, it was a long request.'는 Who 질문에 Yes로 답했고, 'It's on the third shelf.'는 위치, 'The vendor is based in Seoul.'은 업체의 소재지를 말해 질문에 답하지 않습니다. (Unit 19)",
+      "explain": "후속 조치를 맡을 사람을 묻는 Who 질문이므로 사람을 말하는 'Jorge said he would handle it.'이 정답입니다. 'Yes, it was a long complaint.'는 Who 질문에 Yes로 답했고, 'It's on the third shelf.'는 위치, 'The supplier is based in Seoul.'은 업체의 소재지를 말해 질문에 답하지 않습니다. (Unit 19)",
       "script": [
         {
-          "t": "Who is going to follow up on the vendor's request?"
+          "t": "Who is going to follow up on the supplier's complaint?"
         }
       ]
     },
@@ -223,14 +223,14 @@
         },
         {
           "s": "Woman",
-          "t": "Yes, through an endorsement. The premium would rise by about eight percent."
+          "t": "Yes, we can add it to the policy, but your annual premium would go up by roughly twelve percent."
         },
         {
           "s": "Man",
           "t": "That's acceptable. Please prepare it before the policy lapses on the thirtieth."
         }
       ],
-      "k": "여자: 두베 씨, 상업용 보험 증권을 검토했습니다. 공제액은 5천 달러이고, 홍수 피해는 보장 제외 항목으로 되어 있어요.\n남자: 홍수요? 저희 창고는 강 바로 옆인데요. 그 보장을 추가할 수 있나요?\n여자: 네, 특약으로 가능합니다. 보험료는 약 8퍼센트 오를 거예요.\n남자: 괜찮습니다. 30일에 보험이 만료되기 전에 준비해 주세요."
+      "k": "여자: 두베 씨, 상업용 보험 증권을 검토했습니다. 공제액은 5천 달러이고, 홍수 피해는 보장 제외 항목으로 되어 있어요.\n남자: 홍수요? 저희 창고는 강 바로 옆인데요. 그 보장을 추가할 수 있나요?\n여자: 네, 보험 증권에 추가할 수 있지만 연간 보험료가 12퍼센트 정도 오를 거예요.\n남자: 괜찮습니다. 30일에 보험이 만료되기 전에 준비해 주세요."
     },
     {
       "type": "listening-script",
@@ -242,7 +242,7 @@
         "The money comes from a contingency fund."
       ],
       "answer": 1,
-      "explain": "여자가 'any expenditure below five hundred dollars is at your discretion'이라고 했고 프린터는 약 400달러이므로 'The cost is below a set limit.'가 정답입니다. 재무팀 사전 승인, 고장 난 프린터 교체, 예비비 사용은 대화에서 언급되지 않았습니다. (Unit 14)",
+      "explain": "여자가 'team leaders like you can decide on purchases under five hundred dollars at their own discretion'이라고 했고 프린터는 약 400달러이므로 'The cost is below a set limit.'가 정답입니다. 재무팀 사전 승인, 고장 난 프린터 교체, 예비비 사용은 대화에서 언급되지 않았습니다. (Unit 14)",
       "script": [
         {
           "s": "Man",
@@ -250,14 +250,14 @@
         },
         {
           "s": "Woman",
-          "t": "Under the new guidelines, any expenditure below five hundred dollars is at your discretion, so you don't need authorization. Anything above that needs a written justification and sign-off from Finance."
+          "t": "Under the new guidelines, team leaders like you can decide on purchases under five hundred dollars at their own discretion. Bigger purchases still have to be approved by Finance."
         },
         {
           "s": "Man",
           "t": "Great. Then I'll order it today."
         }
       ],
-      "k": "남자: 오르티스 씨, 팀에서 쓸 프린터를 사도 될까요? 약 400달러예요.\n여자: 새 지침에 따라 500달러 미만의 지출은 재량에 맡겨져 있어서 승인이 필요 없어요. 그 이상이면 서면 사유서와 재무팀의 승인이 필요해요.\n남자: 잘됐네요. 그럼 오늘 주문할게요."
+      "k": "남자: 오르티스 씨, 팀에서 쓸 프린터를 사도 될까요? 약 400달러예요.\n여자: 새 지침에 따르면 500달러 미만의 구매는 당신 같은 팀장이 재량껏 결정할 수 있어요. 그보다 큰 구매는 여전히 재무팀의 승인을 받아야 하고요.\n남자: 잘됐네요. 그럼 오늘 주문할게요."
     },
     {
       "type": "listening-script",
@@ -294,20 +294,20 @@
       "type": "listening-script",
       "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is included in the resort fee?",
       "options": [
-        "Tickets for excursions",
+        "Tickets for boat trips",
         "A morning spa session",
         "Breakfast delivered to the suite",
         "Shuttle service to the village"
       ],
       "answer": 3,
-      "explain": "'the resort fee covers shuttle service to the village but not excursion tickets'라고 했으므로 'Shuttle service to the village'가 정답입니다. 'Tickets for excursions'는 포함되지 않는다고 했고, 조식은 라운지에서 제공되는 무료 혜택이며 'Breakfast delivered to the suite'는 아니고, 스파는 언급되지 않았습니다. (Unit 13)",
+      "explain": "'the nightly resort fee includes the shuttle into the village, but boat trip tickets are charged separately'라고 했으므로 'Shuttle service to the village'가 정답입니다. 'Tickets for boat trips'는 따로 요금을 받는다고 했고, 조식은 테라스 카페에서 제공되는 무료 뷔페이므로 'Breakfast delivered to the suite'는 틀리며, 스파는 언급되지 않았습니다. (Unit 13)",
       "script": [
         {
           "s": "Speaker",
-          "t": "Good evening, and welcome to Palm Cove Resort. As a guest of the Ocean Suite, you receive a complimentary breakfast in the Garden Lounge from seven to ten each morning. Our concierge can also arrange excursions to the scenic Blue Reef. Please note that the resort fee covers shuttle service to the village but not excursion tickets. Peak season bookings fill quickly, so please reserve tomorrow's excursion by eight tonight."
+          "t": "Good evening, and welcome to Palm Cove Resort. For guests staying in our Ocean Suites, the breakfast buffet at the Terrace Café is complimentary and is served from seven to ten each morning. Our concierge can also book boat trips to the scenic Blue Reef. Please note that the nightly resort fee includes the shuttle into the village, but boat trip tickets are charged separately. Trips sell out quickly in peak season, so please book tomorrow's trip by eight tonight."
         }
       ],
-      "k": "화자: 안녕하세요, 팜 코브 리조트에 오신 것을 환영합니다. 오션 스위트 투숙객께서는 매일 아침 7시부터 10시까지 가든 라운지에서 무료 조식을 드실 수 있습니다. 컨시어지가 경치 좋은 블루 리프 관광도 준비해 드립니다. 리조트 이용료에는 마을행 셔틀 서비스가 포함되지만 관광 입장권은 포함되지 않는 점 유의해 주십시오. 성수기에는 예약이 빨리 마감되니 내일 관광은 오늘 밤 8시까지 예약해 주십시오."
+      "k": "화자: 안녕하세요, 팜 코브 리조트에 오신 것을 환영합니다. 오션 스위트 투숙객께는 매일 아침 7시부터 10시까지 테라스 카페의 조식 뷔페가 무료로 제공됩니다. 컨시어지가 경치 좋은 블루 리프행 보트 투어도 예약해 드립니다. 1박당 리조트 이용료에는 마을행 셔틀이 포함되지만 보트 투어 승선권은 별도 요금이라는 점 유의해 주십시오. 성수기에는 투어가 빨리 매진되니 내일 투어는 오늘 밤 8시까지 예약해 주십시오."
     },
     {
       "type": "listening-script",
@@ -330,19 +330,19 @@
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe agent ------- the client that the policy would take effect on March 1.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBefore signing the lease, Mr. Haddad asked the landlord to ------- him that the heating system would be repaired before winter.",
       "options": [
-        "ensured",
-        "assured",
-        "insured",
-        "secured"
+        "ensure",
+        "assure",
+        "insure",
+        "secure"
       ],
       "answer": 1,
-      "explain": "assure는 '사람에게 ~라고 확신시키다'라는 뜻으로 'assured the client that ~' 구조를 취하므로 'assured'가 정답입니다. 'ensured'는 결과를 보장한다는 뜻이라 사람 목적어를 직접 받지 못하고, 'insured'는 보험에 든다는 뜻이며, 'secured'는 '확보하다'라 문맥에 맞지 않습니다. (Unit 11)"
+      "explain": "assure는 '사람에게 ~라고 확신시키다, 장담하다'라는 뜻으로 'assure + 사람 + that ~' 구조를 취하므로 'assure'가 정답입니다. 'ensure'는 '(결과를) 보장하다'라는 뜻이라 사람 목적어 뒤에 that절을 바로 받지 않고, 'insure'는 '보험에 들다', 'secure'는 '확보하다'라는 뜻이라 문맥에 맞지 않습니다. (Unit 11)"
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new lock system will prevent unauthorized visitors ------- entering the premises.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new password policy is meant to prevent former employees ------- accessing company files.",
       "options": [
         "to",
         "of",
@@ -350,11 +350,11 @@
         "from"
       ],
       "answer": 3,
-      "explain": "'prevent A from -ing'는 'A가 ~하지 못하게 막다'라는 구조이므로 'from'이 정답입니다. 'to', 'of', 'against'는 prevent 뒤에서 동명사를 이끌지 못합니다. (Unit 11)"
+      "explain": "'prevent A from -ing'는 'A가 ~하지 못하게 막다'라는 구조이므로 'from'이 정답입니다. 'to', 'of', 'against'는 prevent 뒤에서 'A + 전치사 + 동명사' 구조를 이루지 못합니다. (Unit 11)"
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe moderator will ------- the new voting procedure to the delegates before the session begins.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBefore the vote, the chair took ten minutes to ------- the revised bylaws to the newer board members.",
       "options": [
         "explain",
         "inform",
@@ -362,7 +362,7 @@
         "remind"
       ],
       "answer": 0,
-      "explain": "explain은 내용을 목적어로 하고 사람은 'to 사람'으로 나타내므로 'explain'이 정답입니다. 'inform', 'notify', 'remind'는 사람을 직접 목적어로 받는 동사라 'the procedure to the delegates' 구조에 쓸 수 없습니다. (Unit 12)"
+      "explain": "explain은 설명할 내용(the revised bylaws)을 목적어로 하고 사람은 'to + 사람'으로 나타내므로 'explain'이 정답입니다. 'inform', 'notify', 'remind'는 사람을 직접 목적어로 받는 동사라 '내용 + to 사람' 구조에 쓸 수 없습니다. (Unit 12)"
     },
     {
       "type": "grammar",
@@ -402,7 +402,7 @@
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe carrier agreed to ------- the handling fee because the shipment arrived two weeks late.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe airline agreed to ------- the change fee because the flight had been canceled.",
       "options": [
         "streamline",
         "waive",
@@ -410,11 +410,11 @@
         "draw"
       ],
       "answer": 1,
-      "explain": "'waive a fee'는 '수수료를 면제하다'라는 뜻으로 지연 배송에 대한 보상 문맥에 맞으므로 'waive'가 정답입니다. 'streamline'은 절차를 간소화하는 것이고, 'raise a fee'는 반대 의미이며, 'draw'는 fee와 짝을 이루지 않습니다. (Unit 16)"
+      "explain": "'waive a fee'는 '수수료를 면제하다'라는 뜻으로 항공편 취소에 대한 보상 문맥에 맞으므로 'waive'가 정답입니다. 'streamline'은 절차를 간소화하는 것이고, 'raise a fee'는 반대 의미이며, 'draw'는 fee와 짝을 이루지 않습니다. (Unit 16)"
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe company has enjoyed ------- growth in the past two years, with sales doubling in a single year.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThanks to its new mobile app, the airline saw ------- growth in online bookings this year, far beyond anything in its forty-year history.",
       "options": [
         "unprepared",
         "unrelated",
@@ -422,7 +422,7 @@
         "unoccupied"
       ],
       "answer": 2,
-      "explain": "매출이 1년에 두 배가 된 성장이므로 '전례 없는'이라는 뜻의 'unprecedented'가 정답입니다. 'unprepared', 'unrelated', 'unoccupied'는 growth를 수식하는 collocation이 아니고 뜻도 맞지 않습니다. (Unit 17)"
+      "explain": "40년 역사에서 한 번도 없었던 수준의 성장이므로 '전례 없는'이라는 뜻의 'unprecedented'가 정답입니다. 'unprepared'(준비되지 않은), 'unrelated'(관련 없는), 'unoccupied'(비어 있는)는 growth와 어울리는 collocation이 아니고 문맥에도 맞지 않습니다. (Unit 17)"
     },
     {
       "type": "grammar",
@@ -438,7 +438,7 @@
     },
     {
       "type": "grammar",
-      "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTo: All managers\nThird-quarter revenue rose by twelve percent. Analysts ------- the strong results to the company's new loyalty program.",
+      "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTo: All managers\nThird-quarter revenue rose by twelve percent. The finance department ------- most of the increase to higher online sales during the summer promotion.",
       "options": [
         "notify",
         "attribute",
@@ -446,11 +446,11 @@
         "remind"
       ],
       "answer": 1,
-      "explain": "'attribute A to B'는 'A를 B 덕분으로 보다'라는 뜻이므로 'attribute'가 정답입니다. 'notify'와 'remind'는 사람을 목적어로 받고, 'explain the results to the program'은 프로그램에게 설명한다는 어색한 뜻이 됩니다. (Unit 12)"
+      "explain": "'attribute A to B'는 'A를 B의 덕분(결과)으로 보다'라는 뜻이므로 'attribute'가 정답입니다. 'notify'와 'remind'는 사람을 목적어로 받는 동사이고, 'explain most of the increase to higher online sales'는 '온라인 매출에게 설명한다'는 어색한 뜻이 됩니다. (Unit 12)"
     },
     {
       "type": "reading",
-      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nDear Subscribers,\n\nWith the March issue, Harbor Trade Monthly welcomes a new managing editor. Ms. Adaeze Okafor, who has been our senior columnist for six years, will assume the role on March 1. She succeeds Mr. Tomas Verhoeven, who is retiring after twenty years as managing editor.\n\nThis issue features an interview with Ms. Okafor about her plans, including a quarterly supplement on port logistics and expanded coverage of shipping regulations. The magazine will also carry a new weekly column by guest contributors.\n\nSubscribers who have not yet renewed should do so by February 20 to avoid a gap in delivery. Please contact our circulation department if you have any questions.\n\nIn the notice, the word \"assume\" is closest in meaning to",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nDear Subscribers,\n\nWith the March issue, Harbor Trade Monthly welcomes a new managing editor. Ms. Priya Nair, who has been our senior columnist for six years, will assume the role on March 1. She succeeds Mr. Tomas Verhoeven, who is retiring after twenty years as managing editor.\n\nThis issue features an interview with Ms. Nair about her plans, including a quarterly supplement on port logistics and expanded coverage of shipping regulations. The magazine will also run a new monthly column written by guest contributors.\n\nSubscribers who have not yet renewed should do so by February 20 to avoid a gap in delivery. Please contact our circulation department if you have any questions.\n\nIn the notice, the word \"assume\" is closest in meaning to",
       "options": [
         "take on",
         "suppose",
@@ -462,7 +462,7 @@
     },
     {
       "type": "reading",
-      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nDear Subscribers,\n\nWith the March issue, Harbor Trade Monthly welcomes a new managing editor. Ms. Adaeze Okafor, who has been our senior columnist for six years, will assume the role on March 1. She succeeds Mr. Tomas Verhoeven, who is retiring after twenty years as managing editor.\n\nThis issue features an interview with Ms. Okafor about her plans, including a quarterly supplement on port logistics and expanded coverage of shipping regulations. The magazine will also carry a new weekly column by guest contributors.\n\nSubscribers who have not yet renewed should do so by February 20 to avoid a gap in delivery. Please contact our circulation department if you have any questions.\n\nWhat should subscribers do by February 20?",
+      "q": "Part 7 · 글을 읽고 질문에 답하세요.\nDear Subscribers,\n\nWith the March issue, Harbor Trade Monthly welcomes a new managing editor. Ms. Priya Nair, who has been our senior columnist for six years, will assume the role on March 1. She succeeds Mr. Tomas Verhoeven, who is retiring after twenty years as managing editor.\n\nThis issue features an interview with Ms. Nair about her plans, including a quarterly supplement on port logistics and expanded coverage of shipping regulations. The magazine will also run a new monthly column written by guest contributors.\n\nSubscribers who have not yet renewed should do so by February 20 to avoid a gap in delivery. Please contact our circulation department if you have any questions.\n\nWhat should subscribers do by February 20?",
       "options": [
         "Send questions to the managing editor",
         "Subscribe to the new supplement",
