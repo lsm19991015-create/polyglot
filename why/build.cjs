@@ -6,8 +6,10 @@
    why/<group>-<language>.js and the list of ready files in why.js. */
 const fs=require("fs"),path=require("path"),ROOT=path.join(__dirname,"..");
 globalThis.document={querySelector(){}};require("../why.js");
+/* `node why/build.cjs check ko-TOPIK3` only checks the sources whose names start so, and writes nothing. */
+const ONLY=process.argv[2]==="check"?process.argv[3]||"":null;
 const LANGS={ko:["en","ja","zh","ko"]},out={},bad=[];let n=0;
-for(const f of fs.readdirSync(path.join(__dirname,"src")).filter(f=>f.endsWith(".txt")).sort()){
+for(const f of fs.readdirSync(path.join(__dirname,"src")).filter(f=>f.endsWith(".txt")&&(ONLY==null||f.startsWith(ONLY))).sort()){
  const p=f.slice(0,-4).split("-"),lt=p[0]==="lt";if(lt)p.shift();const [lang,level,unit]=p,group=(lt?"lt/":"")+lang+"/"+level,langs=LANGS[lang]||["ko"];
  const d=JSON.parse(fs.readFileSync(path.join(ROOT,lt?"lt":"books",lang,level,unit+".json"),"utf8")),qs=d.sections?d.sections.flatMap(s=>s.exercises):d.exercises,seen=new Set();
  for(const line of fs.readFileSync(path.join(__dirname,"src",f),"utf8").split("\n")){if(!line.trim()||line[0]==="#")continue;
@@ -20,6 +22,7 @@ for(const f of fs.readdirSync(path.join(__dirname,"src")).filter(f=>f.endsWith("
  qs.forEach((x,i)=>x.options.forEach((_,j)=>{if(seen.size&&j!==x.answer&&!seen.has((i+1)+"."+(j+1)))console.log("missing",f,(i+1)+"."+(j+1));}));
 }
 if(bad.length){console.error(bad.join("\n"));process.exit(1);}
+if(ONLY!=null){console.log(n+" reasons checked");process.exit(0);}
 for(const f of fs.readdirSync(__dirname))if(f.endsWith(".js"))fs.unlinkSync(path.join(__dirname,f));
 const ready={};for(const [k,v] of Object.entries(out)){const i=k.lastIndexOf("/");(ready[k.slice(0,i)]??=[]).push(k.slice(i+1));fs.writeFileSync(path.join(__dirname,k.replace(/\//g,"-")+".js"),'"use strict";\n(globalThis.PolyglotWhyData??={})['+JSON.stringify(k)+"]="+JSON.stringify(v)+";\n");}
 const js=path.join(ROOT,"why.js"),s=fs.readFileSync(js,"utf8");fs.writeFileSync(js,s.replace(/const READY=\{.*?\};/,"const READY="+JSON.stringify(ready)+";"));
