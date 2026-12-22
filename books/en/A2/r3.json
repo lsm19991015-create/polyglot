@@ -97,8 +97,8 @@
     "(C)",
     "(D)"
    ],
-   "answer": 3,
-   "explain": "선반 위에 상자가 쌓여 있는 상태이므로 (D) 'Some boxes are stacked on a shelf.'가 정답입니다. 사진에 사람이 없으므로 'are being carried', 'are being painted', 'is being pushed'처럼 누군가 하고 있는 동작을 나타내는 진행 수동은 맞지 않습니다. (Unit 23)",
+   "answer": 2,
+   "explain": "선반 위에 상자가 쌓여 있는 상태이므로 (C) 'Some boxes are stacked on a shelf.'가 정답입니다. 사진에 사람이 없으므로 'are being carried', 'are being painted', 'is being pushed'처럼 누군가 하고 있는 동작을 나타내는 진행 수동은 맞지 않습니다. (Unit 23)",
    "script": [
     {
      "t": "(A) Some shelves are being painted."
@@ -123,8 +123,8 @@
     "(C)",
     "(D)"
    ],
-   "answer": 1,
-   "explain": "거울이 이미 벽에 걸려 있는 상태이므로 완료 수동 (B) 'A mirror has been hung on the wall.'이 정답입니다. 'is being hung'은 누군가 지금 거는 중일 때 쓰므로 사람이 없는 사진과 맞지 않고, 전등 수리나 서류로 덮인 탁자는 사진에 없습니다. (Unit 23)",
+   "answer": 0,
+   "explain": "거울이 이미 벽에 걸려 있는 상태이므로 완료 수동 (A) 'A mirror has been hung on the wall.'이 정답입니다. 'is being hung'은 누군가 지금 거는 중일 때 쓰므로 사람이 없는 사진과 맞지 않고, 전등 수리나 서류로 덮인 탁자는 사진에 없습니다. (Unit 23)",
    "script": [
     {
      "t": "(A) A mirror has been hung on the wall."
@@ -149,8 +149,8 @@
     "(C)",
     "(D)"
    ],
-   "answer": 2,
-   "explain": "점원이 진열대에 상품을 정리하는 중이므로 (C) 'A clerk is arranging merchandise on a rack.'이 정답입니다. 트럭에 싣는 것, 소포 무게 재기, 계산대에서 결제하는 손님은 사진과 맞지 않습니다. (Unit 23)",
+   "answer": 1,
+   "explain": "점원이 진열대에 상품을 정리하는 중이므로 (B) 'A clerk is arranging merchandise on a rack.'이 정답입니다. 트럭에 싣는 것, 소포 무게 재기, 계산대에서 결제하는 손님은 사진과 맞지 않습니다. (Unit 23)",
    "script": [
     {
      "t": "(A) A clerk is weighing a package."
@@ -189,11 +189,11 @@
    "options": [
     "Yes, he is a technician.",
     "On the production line.",
-    "Ms. Obi will show the procedure.",
+    "Ms. Obi will show him the procedure.",
     "Until six o'clock."
    ],
    "answer": 2,
-   "explain": "Who 질문에는 사람 이름으로 답하는 'Ms. Obi will show the procedure.'가 정답입니다. 'Yes, he is a technician.'은 Who 질문에 Yes로 답했고, 'On the production line.'은 장소를, 'Until six o'clock.'은 시간을 말합니다. (Unit 26)",
+   "explain": "Who 질문에는 사람 이름으로 답하는 'Ms. Obi will show him the procedure.'가 정답입니다. 'Yes, he is a technician.'은 Who 질문에 Yes로 답했고, 'On the production line.'은 장소를, 'Until six o'clock.'은 시간을 말합니다. (Unit 26)",
    "script": [
     {
      "t": "Who is going to help the new technician?"
@@ -223,11 +223,11 @@
    "options": [
     "Operate the packing machine",
     "Check finished products",
-    "Attend a safety training",
+    "Attend safety training",
     "Order safety glasses"
    ],
    "answer": 1,
-   "explain": "남자가 'Today, you will help check the finished products.'라고 했으므로 'Check finished products'가 정답입니다. 'Operate the packing machine'은 안전 교육을 마칠 때까지 허용되지 않고, 안전 교육은 목요일이며, 안경은 오늘 착용하는 것이지 주문하는 것이 아닙니다. (Unit 30)",
+   "explain": "남자가 'Today, you will help check the finished products.'라고 했으므로 'Check finished products'가 정답입니다. 'Operate the packing machine'은 안전 교육을 마칠 때까지 허용되지 않고, 'Attend safety training'은 목요일에 할 일이며, 보안경은 오늘 착용하라는 것이지 주문하라는 말은 없습니다. (Unit 30)",
    "script": [
     {
      "s": "Man",
@@ -261,8 +261,12 @@
    "explain": "남자가 'It will be delivered tomorrow morning.'이라고 했으므로 'Tomorrow morning'이 정답입니다. 'Today'는 원래 예정이던 날이고, 'This afternoon'과 'Next week'는 언급되지 않았습니다. (Unit 22)",
    "script": [
     {
+     "s": "Man",
+     "t": "Thank you for calling Kline Home. How can I help you?"
+    },
+    {
      "s": "Woman",
-     "t": "Hello, this is Rosa from Kline Home. My sofa was supposed to be delivered today, but nobody has come."
+     "t": "Hello, this is Rosa Diaz. My sofa was supposed to be delivered today, but nobody has come."
     },
     {
      "s": "Man",
@@ -270,14 +274,14 @@
     },
     {
      "s": "Woman",
-     "t": "Can someone call me before arriving?"
+     "t": "Could the driver call me before he arrives?"
     },
     {
      "s": "Man",
-     "t": "Yes, the driver will be asked to call you thirty minutes before."
+     "t": "Yes, the driver will be asked to call you thirty minutes in advance."
     }
    ],
-   "k": "여자: 안녕하세요, 클라인 홈의 로사입니다. 소파가 오늘 배송되기로 했는데 아무도 오지 않았어요.\n남자: 확인해 보겠습니다. 주문하신 상품은 발송되었는데, 심한 교통 체증으로 트럭이 지연되고 있습니다. 내일 오전에 배송될 겁니다.\n여자: 도착하기 전에 누가 전화해 줄 수 있나요?\n남자: 네, 기사님께 30분 전에 전화드리도록 요청하겠습니다."
+   "k": "남자: 클라인 홈에 전화해 주셔서 감사합니다. 무엇을 도와드릴까요?\n여자: 안녕하세요, 로사 디아스입니다. 소파가 오늘 배송되기로 했는데 아무도 오지 않았어요.\n남자: 확인해 보겠습니다. 주문하신 상품은 발송되었는데, 심한 교통 체증으로 트럭이 늦어지고 있습니다. 내일 오전에 배송될 겁니다.\n여자: 기사님이 도착하기 전에 전화해 주실 수 있나요?\n남자: 네, 기사님께 30분 전에 미리 전화드리라고 요청하겠습니다."
   },
   {
    "type": "listening-script",
@@ -289,14 +293,14 @@
     "The pallets are too heavy."
    ],
    "answer": 2,
-   "explain": "화자가 'The forklift at Dock 3 is being repaired'라고 이유를 밝혔으므로 정답입니다. 'Dock 3 is closed for the day.'는 도크가 닫혔다는 말이 아니고, 픽업 시간 변경이나 팰릿의 무게는 언급되지 않았습니다. (Unit 27)",
+   "explain": "화자가 3번 도크의 지게차가 수리 중이라서 4번 도크의 지게차를 쓰라고 했으므로 'The forklift at Dock 3 is being repaired.'가 정답입니다. 3번 도크가 하루 종일 닫힌다는 말은 없으므로 'Dock 3 is closed for the day.'는 오답이고, 픽업 시간 변경이나 팰릿의 무게는 언급되지 않았습니다. (Unit 27)",
    "script": [
     {
      "s": "Speaker",
-     "t": "Attention, drivers. Pickup for Route 5 is scheduled for two o'clock at Dock 3. All pallets must be checked before they are loaded. The forklift at Dock 3 is being repaired, so please use the forklift at Dock 4. Drivers must confirm the tracking number with the clerk before they depart."
+     "t": "Attention, drivers. Pickup for Route 5 is scheduled for two o'clock at Dock 3. Every pallet must be inspected before loading. The forklift at Dock 3 is being repaired, so please use the forklift at Dock 4. Drivers must confirm the tracking number with the clerk before they depart."
     }
    ],
-   "k": "기사 여러분께 알립니다. 5번 노선의 화물 수령은 3번 도크에서 2시로 예정되어 있습니다. 모든 팰릿은 싣기 전에 확인해야 합니다. 3번 도크의 지게차가 수리 중이므로 4번 도크의 지게차를 사용해 주세요. 기사님들은 출발하기 전에 직원과 송장 추적 번호를 확인해야 합니다."
+   "k": "기사 여러분께 알립니다. 5번 노선의 화물 수령은 3번 도크에서 2시로 예정되어 있습니다. 모든 팰릿은 싣기 전에 검사를 받아야 합니다. 3번 도크의 지게차가 수리 중이므로 4번 도크의 지게차를 사용해 주세요. 기사님들은 출발하기 전에 직원과 추적 번호를 확인해야 합니다."
   },
   {
    "type": "listening-script",
@@ -315,47 +319,47 @@
      "t": "Hello, this is Margaret from Human Resources. New employees are given a health checkup in the first month. You are asked to choose a date by the end of this week. Please call extension 210 or reply to my email. Also, you are advised to enroll in the pension plan before the end of your probation."
     }
    ],
-   "k": "안녕하세요, 인사팀의 마거릿입니다. 신입 사원은 첫 달에 건강 검진을 받게 됩니다. 이번 주말까지 날짜를 정해 주시기 바랍니다. 내선 210번으로 전화하시거나 제 이메일에 답장해 주세요. 또한 수습 기간이 끝나기 전에 연금 제도에 가입하시기를 권해 드립니다."
+   "k": "안녕하세요, 인사팀의 마거릿입니다. 신입 사원은 첫 달에 건강 검진을 받게 됩니다. 이번 주가 끝나기 전까지 날짜를 정해 주시기 바랍니다. 내선 210번으로 전화하시거나 제 이메일에 답장해 주세요. 또한 수습 기간이 끝나기 전에 연금 제도에 가입하시기를 권해 드립니다."
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe plastic parts ------- by this machine every day.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThousands of bottles ------- in this factory every day.",
    "options": [
-    "make",
-    "are making",
-    "are made",
-    "made"
+    "produce",
+    "are producing",
+    "are produced",
+    "produced"
    ],
    "answer": 2,
-   "explain": "주어 parts가 만들어지는 대상이고 목적어가 없으므로 수동태 'are made'가 정답입니다. 'make'와 'made'는 동사 없이 쓰이거나 목적어가 없는 능동이 되어 문장이 성립하지 않고, 'are making'은 진행형 능동이라 by this machine과 맞지 않습니다. (Unit 21)"
+   "explain": "주어 bottles는 생산되는 대상이고 뒤에 목적어가 없으므로 현재 수동태 'are produced'가 정답입니다. 'produce'와 'are producing'은 능동이라 '병이 생산한다'는 뜻이 되고 목적어도 없으며, 'produced'는 be동사 없이 과거 능동으로 읽혀 every day와도 맞지 않습니다. (Unit 21)"
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe inspectors ------- each batch at the end of the line.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTwo technicians ------- the machines every morning.",
    "options": [
-    "check",
-    "are checked",
-    "checking",
-    "to check"
+    "inspect",
+    "are inspected",
+    "inspecting",
+    "to inspect"
    ],
    "answer": 0,
-   "explain": "뒤에 목적어 each batch가 있으므로 능동태 'check'가 정답입니다. 'are checked'는 수동이라 목적어를 받을 수 없고, 'checking'과 'to check'는 정동사 없이 쓰여 문장이 성립하지 않습니다. (Unit 21)"
+   "explain": "뒤에 목적어 the machines가 있으므로 능동태 'inspect'가 정답입니다. 'are inspected'는 수동이라 목적어를 받을 수 없고, 'inspecting'과 'to inspect'는 동사 자리에 올 수 없어 문장이 성립하지 않습니다. (Unit 21)"
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nYour order ------- from our warehouse yesterday.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe parcels ------- to the customer last Friday.",
    "options": [
-    "will be dispatched",
-    "was dispatched",
-    "has dispatched",
-    "dispatches"
+    "will be sent",
+    "were sent",
+    "have sent",
+    "sends"
    ],
    "answer": 1,
-   "explain": "yesterday는 과거이고 order는 발송되는 대상이므로 과거 수동 'was dispatched'가 정답입니다. 'will be dispatched'는 미래, 'has dispatched'와 'dispatches'는 목적어가 없는 능동이라 맞지 않습니다. (Unit 22)"
+   "explain": "last Friday는 과거이고 parcels는 보내지는 대상이므로 과거 수동 'were sent'가 정답입니다. 'will be sent'는 미래라 last Friday와 맞지 않고, 'have sent'와 'sends'는 목적어가 없는 능동이며 'sends'는 복수 주어와 수도 맞지 않습니다. (Unit 22)"
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMany customers are interested ------- the new washing machine.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nSeveral clients are interested ------- our new delivery service.",
    "options": [
     "on",
     "with",
@@ -367,15 +371,15 @@
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll employees are required ------- safety glasses in the lab.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll visitors are required ------- in at the front desk.",
    "options": [
-    "wearing",
-    "wear",
-    "to wear",
-    "wore"
+    "signing",
+    "sign",
+    "to sign",
+    "signed"
    ],
    "answer": 2,
-   "explain": "'be required to + 동사원형'은 '~하도록 요구된다'는 표현이므로 'to wear'가 정답입니다. 'wearing', 'wear', 'wore'는 required 뒤에 to 없이 쓸 수 없습니다. (Unit 24)"
+   "explain": "'be required to + 동사원형'은 '~하도록 요구된다'는 표현이므로 'to sign'이 정답입니다. 'signing', 'sign', 'signed'는 required 뒤에 to 없이 쓸 수 없습니다. (Unit 24)"
   },
   {
    "type": "grammar",
@@ -391,7 +395,7 @@
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe finished boxes ------- be checked before they are loaded.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe shipping labels ------- be printed before noon.",
    "options": [
     "must",
     "are",
@@ -399,11 +403,11 @@
     "do"
    ],
    "answer": 0,
-   "explain": "조동사 뒤에 'be + p.p.'가 이어지는 수동 구조이므로 조동사 'must'가 정답입니다. 'are', 'have', 'do' 뒤에는 'be checked'를 이을 수 없습니다. (Unit 27)"
+   "explain": "조동사 뒤에 'be + p.p.'가 이어지는 수동 구조이므로 조동사 'must'가 정답입니다. 'are', 'have', 'do' 뒤에는 동사원형 be를 바로 이을 수 없습니다. (Unit 27)"
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe inspector was ------- with the new packaging.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe customers were ------- with the quick delivery.",
    "options": [
     "pleasing",
     "please",
@@ -411,7 +415,7 @@
     "pleased"
    ],
    "answer": 3,
-   "explain": "사람(inspector)이 느끼는 감정이므로 과거분사형 'pleased'가 정답입니다. 'pleasing'은 감정을 일으키는 대상을 꾸밀 때 쓰고, 'please'는 동사, 'pleasure'는 명사입니다. (Unit 28)"
+   "explain": "사람(customers)이 느끼는 감정이므로 과거분사형 'pleased'가 정답입니다. 'pleasing'은 감정을 일으키는 대상을 꾸밀 때 쓰고, 'please'는 동사, 'pleasure'는 명사입니다. (Unit 28)"
   },
   {
    "type": "grammar",
@@ -451,31 +455,31 @@
   },
   {
    "type": "reading",
-   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nSubject: Your order has been shipped\n\nDear Mr. Brooks,\n\nYour order #48215 was dispatched from our warehouse on Monday, and it is now being delivered by Rapid Freight. The estimated delivery date is Thursday. The package contains a desk lamp and two storage cabinets, and it is marked fragile. A signature is required at delivery. If you are not at home, the parcel can be picked up at the carrier's office on Dock Road. To track your order, please use tracking number RF-90417 on our website.\n\nThank you for shopping with Homeline.\n\nWhen is the package expected to arrive?",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nSubject: Shipping update for order #48215\n\nDear Mr. Brooks,\n\nYour order #48215 was dispatched from our warehouse on Monday, and it is now being delivered by Rapid Freight. The estimated delivery date is Thursday. The package contains a desk lamp and two storage cabinets, and it is marked fragile. A signature is required at delivery. If you are not at home, the parcel can be picked up at the carrier's office on Dock Road. To track your order, please use tracking number RF-90417 on our website.\n\nThank you for shopping with Homeline.\n\nWhich company is delivering the package?",
    "options": [
-    "On Thursday",
-    "On Monday",
-    "On Friday",
-    "On Saturday"
-   ],
-   "answer": 0,
-   "explain": "이메일에 'The estimated delivery date is Thursday.'라고 되어 있으므로 'On Thursday'가 정답입니다. 'On Monday'는 창고에서 발송된 날이고, 금요일과 토요일은 언급되지 않았습니다. (Unit 22)"
-  },
-  {
-   "type": "reading",
-   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nSubject: Your order has been shipped\n\nDear Mr. Brooks,\n\nYour order #48215 was dispatched from our warehouse on Monday, and it is now being delivered by Rapid Freight. The estimated delivery date is Thursday. The package contains a desk lamp and two storage cabinets, and it is marked fragile. A signature is required at delivery. If you are not at home, the parcel can be picked up at the carrier's office on Dock Road. To track your order, please use tracking number RF-90417 on our website.\n\nThank you for shopping with Homeline.\n\nWhat can Mr. Brooks do if he is not at home?",
-   "options": [
-    "Call the warehouse",
-    "Pick up the parcel at the carrier's office",
-    "Sign a form online",
-    "Ask for a refund"
+    "Homeline",
+    "Rapid Freight",
+    "Dock Road Express",
+    "Brooks Shipping"
    ],
    "answer": 1,
-   "explain": "'the parcel can be picked up at the carrier's office on Dock Road'라고 했으므로 정답은 'Pick up the parcel at the carrier's office'입니다. 창고에 전화하거나 온라인 서명, 환불에 대한 안내는 없습니다. (Unit 22)"
+   "explain": "이메일에 'it is now being delivered by Rapid Freight'라고 했으므로 'Rapid Freight'가 정답입니다. 'Homeline'은 상품을 판매한 회사(Thank you for shopping with Homeline)이고, 'Dock Road Express'는 운송사 사무실이 있는 도로 이름을 이용한 함정이며, 'Brooks Shipping'은 언급되지 않았습니다. (Unit 22)"
   },
   {
    "type": "reading",
-   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nSafety notice – Assembly Hall B\n\nAll workers must wear a helmet, goggles and gloves in Assembly Hall B. Workers are not allowed to wear loose clothing near the machines. The fire extinguisher is located next to the east exit. In an emergency, leave the hall immediately and gather in the parking lot. A safety briefing will be held every Monday at 7:45 a.m. Supervisors will help new workers learn the safety rules.\n\nWhere is the fire extinguisher?",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nSubject: Shipping update for order #48215\n\nDear Mr. Brooks,\n\nYour order #48215 was dispatched from our warehouse on Monday, and it is now being delivered by Rapid Freight. The estimated delivery date is Thursday. The package contains a desk lamp and two storage cabinets, and it is marked fragile. A signature is required at delivery. If you are not at home, the parcel can be picked up at the carrier's office on Dock Road. To track your order, please use tracking number RF-90417 on our website.\n\nThank you for shopping with Homeline.\n\nWhat is in the package?",
+   "options": [
+    "Two desk lamps and a cabinet",
+    "A desk and a lamp",
+    "A desk lamp and two storage cabinets",
+    "Two storage boxes"
+   ],
+   "answer": 2,
+   "explain": "이메일에 'The package contains a desk lamp and two storage cabinets'라고 했으므로 'A desk lamp and two storage cabinets'가 정답입니다. 'Two desk lamps and a cabinet'은 수량을 바꾼 함정이고, 책상이나 보관 상자는 들어 있지 않습니다. (Unit 22)"
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nSafety notice – Assembly Hall B\n\nAll workers must wear a helmet, goggles and gloves in Assembly Hall B. Loose clothing is not allowed near the machines. The fire extinguisher is located next to the east exit. In an emergency, leave the hall immediately and gather in the parking lot. A safety briefing will be held every Monday at 7:45 a.m. Supervisors will help new workers learn the safety rules.\n\nWhere is the fire extinguisher?",
    "options": [
     "In the parking lot",
     "In the supervisors' office",
@@ -487,7 +491,7 @@
   },
   {
    "type": "reading",
-   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nSafety notice – Assembly Hall B\n\nAll workers must wear a helmet, goggles and gloves in Assembly Hall B. Workers are not allowed to wear loose clothing near the machines. The fire extinguisher is located next to the east exit. In an emergency, leave the hall immediately and gather in the parking lot. A safety briefing will be held every Monday at 7:45 a.m. Supervisors will help new workers learn the safety rules.\n\nWhat are workers not allowed to wear near the machines?",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nSafety notice – Assembly Hall B\n\nAll workers must wear a helmet, goggles and gloves in Assembly Hall B. Loose clothing is not allowed near the machines. The fire extinguisher is located next to the east exit. In an emergency, leave the hall immediately and gather in the parking lot. A safety briefing will be held every Monday at 7:45 a.m. Supervisors will help new workers learn the safety rules.\n\nWhat are workers not allowed to wear near the machines?",
    "options": [
     "A helmet",
     "Goggles",
@@ -495,7 +499,7 @@
     "Loose clothing"
    ],
    "answer": 3,
-   "explain": "'Workers are not allowed to wear loose clothing near the machines.'라고 했으므로 'Loose clothing'이 정답입니다. 'A helmet', 'Goggles', 'Gloves'는 모든 작업자가 착용해야 하는 보호 장비입니다. (Unit 30)"
+   "explain": "'Loose clothing is not allowed near the machines.'라고 했으므로 'Loose clothing'이 정답입니다. 'A helmet', 'Goggles', 'Gloves'는 모든 작업자가 반드시 착용해야 하는 보호 장비입니다. (Unit 30)"
   }
  ]
 }

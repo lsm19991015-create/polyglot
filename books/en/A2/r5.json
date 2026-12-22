@@ -144,16 +144,16 @@
    "type": "listening-script",
    "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
    "options": [
-    "It is across the street from the station.",
+    "There is one across the street from the station.",
     "Yes, I opened an account.",
     "At nine thirty.",
     "I paid with a credit card."
    ],
    "answer": 0,
-   "explain": "위치를 묻는 간접의문문이므로 'It is across the street from the station.'이 알맞습니다. 'Yes, I opened an account.'와 'I paid with a credit card.'는 은행·결제 단어만 이용한 동문서답이고, 'At nine thirty.'는 시각을 말합니다. (Unit 49)",
+   "explain": "ATM이 어디 있는지 묻는 간접의문문이므로 위치를 알려 주는 'There is one across the street from the station.'이 알맞습니다. 'Yes, I opened an account.'와 'I paid with a credit card.'는 은행·결제 단어만 이용한 동문서답이고, 'At nine thirty.'는 시각을 말합니다. (Unit 49)",
    "script": [
     {
-     "t": "Do you know where the bank is?"
+     "t": "Do you know where I can find an ATM?"
     }
    ]
   },
@@ -167,7 +167,7 @@
     "Yes, it is."
    ],
    "answer": 2,
-   "explain": "부정문에 동의할 때는 'Neither do I.'를 씁니다. 'So do I.'와 'I do, too.'는 긍정문에 동의하는 표현이라 '나도 줄 서는 것을 좋아한다'는 뜻이 되어 맞지 않고, 'Yes, it is.'는 문장 구조가 맞지 않습니다. (Unit 49)",
+   "explain": "부정문에 동의할 때는 'Neither do I.'를 씁니다. 'So do I.'와 'I do, too.'는 긍정문에 동의하는 표현이라 부정문 뒤에 쓰면 어색하고, 'Yes, it is.'는 do로 받아야 할 문장을 is로 받아 맞지 않습니다. (Unit 49)",
    "script": [
     {
      "t": "I do not like waiting in line at the bank."
@@ -232,15 +232,15 @@
    "options": [
     "A full refund",
     "Store credit",
-    "A bigger jacket",
+    "A bigger sweater",
     "A discount coupon"
    ],
    "answer": 1,
-   "explain": "여자가 영수증이 없으면 'we can only give you store credit'이라고 했으므로 'Store credit'이 정답입니다. 'A full refund'는 영수증이 있을 때의 조건이고, 더 큰 재킷이나 할인 쿠폰은 언급되지 않았습니다. (Unit 45)",
+   "explain": "여자가 영수증이 없으면 'we can only give you store credit'이라고 했으므로 'Store credit'이 정답입니다. 'A full refund'는 영수증이 있을 때의 조건이고, 더 큰 스웨터이나 할인 쿠폰은 언급되지 않았습니다. (Unit 45)",
    "script": [
     {
      "s": "Man",
-     "t": "Hi, I would like to return this jacket. It is too small."
+     "t": "Hi, I would like to return this sweater. It is too small."
     },
     {
      "s": "Woman",
@@ -259,7 +259,7 @@
      "t": "That is fine. Thank you."
     }
    ],
-   "k": "남자: 안녕하세요, 이 재킷을 반품하고 싶어요. 너무 작아요.\n여자: 영수증 있으세요?\n남자: 아니요, 잃어버렸어요.\n여자: 영수증이 없으면 상점 적립금으로만 드릴 수 있어요. 택이 그대로 붙어 있으니 그렇게 처리해 드릴게요.\n남자: 괜찮아요. 감사합니다."
+   "k": "남자: 안녕하세요, 이 스웨터를 반품하고 싶어요. 너무 작아요.\n여자: 영수증 있으세요?\n남자: 아니요, 잃어버렸어요.\n여자: 영수증이 없으면 상점 적립금으로만 드릴 수 있어요. 택이 그대로 붙어 있으니 그렇게 처리해 드릴게요.\n남자: 괜찮아요. 감사합니다."
   },
   {
    "type": "listening-script",
@@ -337,19 +337,19 @@
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease call me as soon as you ------- at the hotel.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe driver will call you as soon as your flight -------.",
    "options": [
-    "will arrive",
-    "arrived",
-    "arriving",
-    "arrive"
+    "will land",
+    "landed",
+    "landing",
+    "lands"
    ],
    "answer": 3,
-   "explain": "시간 부사절(as soon as)에서는 미래의 일도 현재시제로 쓰므로 'arrive'가 정답입니다. 'will arrive'는 부사절에 쓸 수 없고, 'arrived'는 과거이며, 'arriving'은 동사 자리에 맞지 않습니다. (Unit 44)"
+   "explain": "시간 부사절(as soon as)에서는 미래의 일도 현재시제로 쓰므로 'lands'가 정답입니다. 'will land'는 시간 부사절에 쓸 수 없고, 'landed'는 과거이며, 'landing'은 동사 자리에 올 수 없습니다. (Unit 44)"
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe cannot refund the item ------- the tags are missing.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe cannot give you a refund ------- the item has been used.",
    "options": [
     "because",
     "because of",
@@ -357,11 +357,11 @@
     "unless"
    ],
    "answer": 0,
-   "explain": "뒤에 주어와 동사(the tags are missing)가 있고 이유를 나타내므로 'because'가 정답입니다. 'because of'는 명사(구) 앞에 쓰고, 'although'와 'unless'는 의미상 맞지 않습니다. (Unit 45)"
+   "explain": "뒤에 주어와 동사(the item has been used)가 있고 환불이 안 되는 이유를 나타내므로 'because'가 정답입니다. 'because of'는 명사(구) 앞에 쓰고, 'although'와 'unless'는 의미상 맞지 않습니다. (Unit 45)"
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- the flight was delayed, the staff stayed polite.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- the train was late, Ms. Diaz arrived at the meeting on time.",
    "options": [
     "Because",
     "Although",
@@ -369,7 +369,7 @@
     "So"
    ],
    "answer": 1,
-   "explain": "지연되었지만 직원은 공손했다는 양보 관계이므로 'Although'가 정답입니다. 'Because'는 이유라 의미가 어긋나고, 'Unless'는 조건이며, 'So'는 문장 맨 앞에서 접속사로 쓰이지 않습니다. (Unit 46)"
+   "explain": "기차가 늦었지만 회의에는 제시간에 도착했다는 양보 관계이므로 'Although'가 정답입니다. 'Because'는 이유라 의미가 어긋나고, 'Unless'는 조건이며, 'So'는 문장 맨 앞에서 이런 절을 이끌 수 없습니다. (Unit 46)"
   },
   {
    "type": "grammar",
@@ -385,7 +385,7 @@
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe lunch menu was so long ------- guests needed time to choose.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe restaurant was so busy ------- we waited thirty minutes for a table.",
    "options": [
     "which",
     "what",
@@ -397,19 +397,19 @@
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDo you know when the new app ------- available?",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDo you know where the client ------- right now?",
    "options": [
-    "will be",
-    "will it be",
-    "it will be",
-    "would it be"
+    "is",
+    "is she",
+    "she is",
+    "was she"
    ],
    "answer": 0,
-   "explain": "간접의문문에서는 의문사 뒤에 '주어 + 동사' 어순을 쓰므로 'will be'가 정답입니다. 'will it be'와 'would it be'는 의문문 어순이고, 'it will be'는 주어가 중복됩니다. (Unit 49)"
+   "explain": "간접의문문에서는 의문사 뒤에 '주어 + 동사' 어순을 쓰므로 the client 뒤에 동사 'is'가 오는 것이 정답입니다. 'is she'와 'was she'는 의문문 어순이고, 'she is'는 주어가 중복됩니다. (Unit 49)"
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe meeting was cancelled ------- the heavy rain.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe meeting was canceled ------- the heavy rain.",
    "options": [
     "because",
     "because of",
@@ -421,7 +421,7 @@
   },
   {
    "type": "grammar",
-   "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDear Mr. Torres,\nWe will send the menu today ------- you can choose a catering package.",
+   "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDear Mr. Torres,\nWe will call you tomorrow ------- you can confirm the number of guests.",
    "options": [
     "so as",
     "in order",
@@ -445,7 +445,7 @@
   },
   {
    "type": "reading",
-   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: Carla Mendes\nFrom: Ruth Adler, Travel Office\nSubject: Your trip to Lisbon\n\nDear Ms. Mendes,\n\nHere is your itinerary. Your flight leaves on Tuesday, May 6, at 8:15 a.m. from Terminal 2, and you will land in Lisbon at 11:30 a.m. local time. A driver will wait for you at the baggage claim. Please call the client's office as soon as you arrive. Your hotel is the Harbor Inn, and the reservation is for three nights. You must check out by noon on Friday. Please keep all receipts while you travel, and submit your expense report within one week after you return.\n\nBest regards,\nRuth Adler\n\nWhere will a driver meet Ms. Mendes?",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: Carla Mendes\nFrom: Paul Nguyen, Travel Office\nSubject: Your trip to Lisbon\n\nDear Ms. Mendes,\n\nHere is your itinerary. Your flight leaves on Tuesday, May 6, at 9:20 a.m. from Terminal 2, and you will land in Lisbon at 12:40 p.m. local time. A driver will wait for you at the baggage claim. Please call the client's office as soon as you arrive. Your hotel is the Harbor Inn, and the reservation is for three nights. You must check out by noon on Friday. Please keep all receipts while you travel, and submit your expense report within one week after you return.\n\nBest regards,\nPaul Nguyen\n\nWhere will a driver meet Ms. Mendes?",
    "options": [
     "At the baggage claim",
     "At the hotel",
@@ -457,7 +457,7 @@
   },
   {
    "type": "reading",
-   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: Carla Mendes\nFrom: Ruth Adler, Travel Office\nSubject: Your trip to Lisbon\n\nDear Ms. Mendes,\n\nHere is your itinerary. Your flight leaves on Tuesday, May 6, at 8:15 a.m. from Terminal 2, and you will land in Lisbon at 11:30 a.m. local time. A driver will wait for you at the baggage claim. Please call the client's office as soon as you arrive. Your hotel is the Harbor Inn, and the reservation is for three nights. You must check out by noon on Friday. Please keep all receipts while you travel, and submit your expense report within one week after you return.\n\nBest regards,\nRuth Adler\n\nWhat must Ms. Mendes do by noon on Friday?",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nTo: Carla Mendes\nFrom: Paul Nguyen, Travel Office\nSubject: Your trip to Lisbon\n\nDear Ms. Mendes,\n\nHere is your itinerary. Your flight leaves on Tuesday, May 6, at 9:20 a.m. from Terminal 2, and you will land in Lisbon at 12:40 p.m. local time. A driver will wait for you at the baggage claim. Please call the client's office as soon as you arrive. Your hotel is the Harbor Inn, and the reservation is for three nights. You must check out by noon on Friday. Please keep all receipts while you travel, and submit your expense report within one week after you return.\n\nBest regards,\nPaul Nguyen\n\nWhat must Ms. Mendes do by noon on Friday?",
    "options": [
     "Submit her expense report",
     "Check out of the hotel",
@@ -469,7 +469,7 @@
   },
   {
    "type": "reading",
-   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nDear Mr. Kim,\n\nThank you for your email about your flight on June 3. Although we tried to keep to the schedule, the flight left two hours late because of heavy fog. We apologize for the inconvenience. As a gesture, we are sending you a travel voucher worth $80. The voucher is valid for one year and cannot be exchanged for cash. If you would like a refund for your meal, please send us the receipt by June 30.\n\nSincerely,\nLena Ford\nCustomer Service, Skyline Air\n\nWhy was the flight late?",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nDear Mr. Kim,\n\nThank you for your email about your flight on June 3. Although we tried to keep to the schedule, the flight left two hours late because of heavy fog. We apologize for the inconvenience. As a gesture of apology, we are sending you a travel voucher worth $80. The voucher is valid for one year and cannot be exchanged for cash. If you would like a refund for your meal, please send us the receipt by June 30.\n\nSincerely,\nLena Ford\nCustomer Service, Skyline Air\n\nWhy was the flight late?",
    "options": [
     "Because of a technical problem",
     "Because of a crew shortage",
@@ -481,7 +481,7 @@
   },
   {
    "type": "reading",
-   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nDear Mr. Kim,\n\nThank you for your email about your flight on June 3. Although we tried to keep to the schedule, the flight left two hours late because of heavy fog. We apologize for the inconvenience. As a gesture, we are sending you a travel voucher worth $80. The voucher is valid for one year and cannot be exchanged for cash. If you would like a refund for your meal, please send us the receipt by June 30.\n\nSincerely,\nLena Ford\nCustomer Service, Skyline Air\n\nWhat must Mr. Kim do to get a refund for his meal?",
+   "q": "Part 7 · 글을 읽고 질문에 답하세요.\nDear Mr. Kim,\n\nThank you for your email about your flight on June 3. Although we tried to keep to the schedule, the flight left two hours late because of heavy fog. We apologize for the inconvenience. As a gesture of apology, we are sending you a travel voucher worth $80. The voucher is valid for one year and cannot be exchanged for cash. If you would like a refund for your meal, please send us the receipt by June 30.\n\nSincerely,\nLena Ford\nCustomer Service, Skyline Air\n\nWhat must Mr. Kim do to get a refund for his meal?",
    "options": [
     "Return the voucher",
     "Call customer service",

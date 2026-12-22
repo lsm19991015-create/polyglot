@@ -1,0 +1,415 @@
+{
+  "no": 46,
+  "title": "다중 지문 6: 기사와 편지",
+  "title_en": "Multiple Passages: Articles and Letters",
+  "goal": "기사와 독자 편지를 비교해 의견과 사실, 인용 화자를 구별할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "기사와 독자 편지 연계 (your article, in response to, the letter)",
+      "meaning": "기사(사실 보도)와 독자 편지(의견)가 한 세트로 나올 때, 편지가 어느 기사의 어떤 내용을 가리키는지 연결해 읽는 방법",
+      "explain": "다중 지문에서 뉴스 기사는 사건과 숫자를 전하고, 독자 편지는 그 기사에 반응하는 필자의 의견을 담습니다. 편지는 보통 In response to your article of March 4 / Your report says that ~처럼 어느 기사를 가리키는지 밝히며 시작하므로, 이 표현을 찾으면 두 지문이 어떻게 이어지는지 바로 알 수 있습니다. 편지에는 기사의 내용을 인용해 동의하는 부분(agree with)과 반박하는 부분(however, but, I doubt)이 함께 있고, 편지만 새로 제시하는 정보(제안, 개인 경험, 수치)도 있습니다. 연계 문제는 '편지에서 언급한 수치가 기사의 어떤 수치와 같은가', '편지가 기사에 없는 어떤 제안을 하는가'처럼 두 지문을 모두 확인해야 풀리므로, 한 지문만 보고 답하지 않도록 주의하세요. 한국어 화자는 편지 필자의 주장을 기사 필자의 보도로 착각하는 경우가 많으니, 질문이 the article을 묻는지 the letter를 묻는지 먼저 표시하세요.",
+      "examples": [
+        {
+          "t": "In response to your article of March 4, I would like to raise a concern about local rents.",
+          "p": "",
+          "k": "3월 4일자 기사에 답하여, 지역 임대료에 대한 우려를 전하고자 합니다."
+        },
+        {
+          "t": "Your report says the project will cost $240 million, but it does not explain who will pay for the roads.",
+          "p": "",
+          "k": "귀 기사는 이 사업에 2억 4천만 달러가 든다고 하지만, 도로 비용을 누가 부담하는지는 설명하지 않습니다."
+        },
+        {
+          "t": "The letter agrees with the article that the site has been empty for years, but it questions the benefits.",
+          "p": "",
+          "k": "편지는 그 부지가 수년간 비어 있었다는 기사의 내용에는 동의하지만, 그 효과에는 의문을 제기합니다."
+        },
+        {
+          "t": "Unlike the article, which focuses on the council vote, the letter focuses on small businesses.",
+          "p": "",
+          "k": "의회 표결에 초점을 맞춘 기사와 달리, 편지는 소규모 업체에 초점을 맞춥니다."
+        }
+      ]
+    },
+    {
+      "pattern": "의견 vs 사실 구별 (I believe, in my view / figures, dates)",
+      "meaning": "검증할 수 있는 사실(숫자·날짜·공식 발표)과 필자의 판단·예측·평가인 의견을 구별하는 방법",
+      "explain": "사실은 확인이 가능한 숫자, 날짜, 지난 사건, 공식 결정이며 The council voted 6 to 3 on March 3처럼 쓰입니다. 의견은 I believe, in my view, I doubt, it seems 같은 표지와 should, could, will probably 같은 조동사, not enough, too small, the best 같은 평가 표현에 나타납니다. 특히 미래를 예측하는 문장(Rents will rise)은 아직 확인할 수 없으므로 will이 있어도 사실이 아니라 의견이나 예상으로 취급합니다. 반대로 According to a city survey, 14 storefronts are empty처럼 출처가 있는 수치는 필자의 판단이 아니라 보고된 사실입니다. Part 7의 'Which statement is an opinion?' 유형에서는 보기 중 숫자가 없고 평가어와 예측이 들어 있는 문장이 답이 됩니다. 한국어 화자는 단정적으로 쓴 문장을 모두 사실로 읽기 쉬우니, 필자가 직접 겪은 일(my rent has risen)과 필자의 짐작(landlords will raise rents)을 나누어 읽으세요.",
+      "examples": [
+        {
+          "t": "The council voted 6 to 3 on Monday to approve the development.",
+          "p": "",
+          "k": "의회는 월요일에 6 대 3으로 그 개발 사업을 승인했습니다."
+        },
+        {
+          "t": "In my view, a ten percent set-aside does not go far enough.",
+          "p": "",
+          "k": "제 생각에 10퍼센트 할당은 충분하지 않습니다."
+        },
+        {
+          "t": "The new complex will probably draw shoppers away from the older streets.",
+          "p": "",
+          "k": "새 복합 단지는 아마 쇼핑객을 오래된 거리에서 빼앗아 갈 것입니다."
+        },
+        {
+          "t": "Since 2022, the rent on Mill Street has risen 18 percent for many tenants.",
+          "p": "",
+          "k": "2022년 이후 밀 스트리트의 임대료는 많은 세입자에게 18퍼센트 올랐습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "인용 화자 파악 (according to ~, said, argue)",
+      "meaning": "누가 한 말인지 따라가며 인용문과 간접 인용에서 화자를 정확히 찾는 방법",
+      "explain": "기사는 사실과 의견이 섞여 있어서 누구의 말인지 밝히는 표현이 중요합니다. According to a city survey처럼 according to 뒤에는 사람, 기관, 자료 같은 출처가 오고, 그 뒤에 또 said를 붙이지 않습니다. 인용문은 \"...,\" said Ms. Nambiar처럼 화자가 뒤에 오기도 하고, 의견을 강하게 전할 때는 argue, claim, warn, note 같은 동사가 쓰입니다. Ms. Nambiar said (that) the plan will create jobs에서 said는 목적어로 that절을 바로 받지만, told는 She told reporters that처럼 듣는 사람이 반드시 필요합니다. 또한 according to her office의 화자는 her가 아니라 her office이므로 질문이 whose estimate를 물으면 기관 쪽을 골라야 합니다. 한국어 화자는 ×according to me처럼 자기 의견에도 according to를 쓰는데, 자기 생각은 in my view나 I think로 표현합니다.",
+      "examples": [
+        {
+          "t": "According to a city survey, 14 storefronts on Mill Street are empty.",
+          "p": "",
+          "k": "시 조사에 따르면 밀 스트리트의 점포 14곳이 비어 있습니다."
+        },
+        {
+          "t": "\"This is the largest investment in thirty years,\" said Priya Nambiar, the city's economic development director.",
+          "p": "",
+          "k": "\"이는 30년 만에 가장 큰 투자입니다.\"라고 시 경제개발국장 프리야 남비아르가 말했습니다."
+        },
+        {
+          "t": "A spokesperson told reporters that more details would be released next month.",
+          "p": "",
+          "k": "대변인은 기자들에게 더 자세한 내용이 다음 달에 공개될 것이라고 말했습니다."
+        },
+        {
+          "t": "In his letter, Mr. Herrera argues that the set-aside should be doubled.",
+          "p": "",
+          "k": "편지에서 에레라 씨는 할당 비율을 두 배로 늘려야 한다고 주장합니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "zoning",
+      "r": "",
+      "k": "(명) 용도 지역 지정"
+    },
+    {
+      "w": "foot traffic",
+      "r": "",
+      "k": "(명) 유동 인구, 방문객 수"
+    },
+    {
+      "w": "revitalize",
+      "r": "",
+      "k": "(동) 활성화하다"
+    },
+    {
+      "w": "storefront",
+      "r": "",
+      "k": "(명) 점포, 상가 매장"
+    },
+    {
+      "w": "developer",
+      "r": "",
+      "k": "(명) 개발업자"
+    },
+    {
+      "w": "lease",
+      "r": "",
+      "k": "(명) 임대 계약"
+    },
+    {
+      "w": "ordinance",
+      "r": "",
+      "k": "(명) 조례"
+    },
+    {
+      "w": "displace",
+      "r": "",
+      "k": "(동) 쫓아내다, 밀어내다"
+    },
+    {
+      "w": "vacant",
+      "r": "",
+      "k": "(형) 비어 있는"
+    },
+    {
+      "w": "infrastructure",
+      "r": "",
+      "k": "(명) 기반 시설"
+    },
+    {
+      "w": "mixed-use",
+      "r": "",
+      "k": "(형) 복합 용도의"
+    },
+    {
+      "w": "permit",
+      "r": "",
+      "k": "(명) 허가증"
+    },
+    {
+      "w": "incentive",
+      "r": "",
+      "k": "(명) 우대 조치, 인센티브"
+    },
+    {
+      "w": "groundbreaking",
+      "r": "",
+      "k": "(명) 착공(식)"
+    },
+    {
+      "w": "commercial district",
+      "r": "",
+      "k": "(명) 상업 지구"
+    },
+    {
+      "w": "resident",
+      "r": "",
+      "k": "(명) 주민"
+    },
+    {
+      "w": "small business",
+      "r": "",
+      "k": "(명) 소규모 업체"
+    },
+    {
+      "w": "set aside",
+      "r": "",
+      "k": "(동) 따로 떼어 두다"
+    },
+    {
+      "w": "council",
+      "r": "",
+      "k": "(명) 의회"
+    },
+    {
+      "w": "rent",
+      "r": "",
+      "k": "(명) 임대료"
+    }
+  ],
+  "dialogue": {
+    "scene": "지역 신문 레이크사이드 크로니클(Lakeside Chronicle)의 기자 윌헬미나 그레이스(Wilhelmina Grace)가 새 쇼핑 지구 계획에 대해 카페 주인 토마스 에레라(Tomás Herrera)를 취재한다",
+    "lines": [
+      {
+        "s": "Wilhelmina",
+        "t": "Mr. Herrera, thanks for meeting me at Bean & Gate. Your letter in Friday's paper drew a lot of reaction.",
+        "p": "",
+        "k": "에레라 씨, 빈 앤드 게이트에서 만나 주셔서 감사합니다. 금요일 신문에 실린 편지가 큰 반응을 불러왔어요."
+      },
+      {
+        "s": "Tomás",
+        "t": "Thank you for coming, Ms. Grace. I wrote it because, according to the council's own figures, only twelve of the 120 storefronts will be set aside for local businesses.",
+        "p": "",
+        "k": "와 주셔서 감사합니다, 그레이스 씨. 의회 자체 수치에 따르면 120개 점포 중 12개만 지역 업체용으로 따로 떼어 두기 때문에 썼습니다."
+      },
+      {
+        "s": "Wilhelmina",
+        "t": "The city says the project will revitalize the lakefront and create about 900 jobs. Isn't that good news for residents?",
+        "p": "",
+        "k": "시는 이 사업이 호숫가를 활성화하고 일자리 약 900개를 만들 것이라고 합니다. 주민들에게 좋은 소식 아닌가요?"
+      },
+      {
+        "s": "Tomás",
+        "t": "Jobs matter, but that figure is the city's forecast, not a certainty. What I know for a fact is that my rent has risen 18 percent since 2022 and that I have run this café on Mill Street for 14 years.",
+        "p": "",
+        "k": "일자리는 중요하지만 그 수치는 시의 예측일 뿐 확실한 것은 아닙니다. 제가 사실로 아는 것은 2022년 이후 제 임대료가 18퍼센트 올랐고, 제가 밀 스트리트에서 이 카페를 14년째 운영한다는 점입니다."
+      },
+      {
+        "s": "Wilhelmina",
+        "t": "So you are worried that landlords will raise rents once the new complex opens?",
+        "p": "",
+        "k": "그러니까 새 단지가 문을 열면 건물주들이 임대료를 올릴 것이라고 걱정하시는 거군요?"
+      },
+      {
+        "s": "Tomás",
+        "t": "That is my opinion, yes. Foot traffic may shift to the waterfront, and a five-year lease only postpones the problem. Many small businesses could be displaced.",
+        "p": "",
+        "k": "네, 그건 제 의견입니다. 유동 인구가 호숫가로 옮겨 갈 수 있고, 5년짜리 임대 계약은 문제를 미룰 뿐이에요. 많은 소규모 업체가 쫓겨날 수 있습니다."
+      },
+      {
+        "s": "Wilhelmina",
+        "t": "The developer, Brightline Partners, declined to comment on rents. What would you like the council to do?",
+        "p": "",
+        "k": "개발업자인 브라이트라인 파트너스는 임대료에 대한 언급을 거절했습니다. 의회가 어떻게 하기를 바라시나요?"
+      },
+      {
+        "s": "Tomás",
+        "t": "Raise the set-aside to twenty percent and add a shuttle bus between the waterfront and Mill Street. Mill Street already has 14 empty storefronts, and we cannot afford more.",
+        "p": "",
+        "k": "할당을 20퍼센트로 올리고 호숫가와 밀 스트리트를 잇는 셔틀버스를 추가하는 것입니다. 밀 스트리트에는 이미 빈 점포가 14곳이라 더는 감당할 수 없어요."
+      },
+      {
+        "s": "Wilhelmina",
+        "t": "Council member Dennis Okafor said much the same thing, calling the incentive too weak. Will you speak if the council holds a hearing before the groundbreaking in September?",
+        "p": "",
+        "k": "의회 의원 데니스 오카포도 인센티브가 너무 약하다며 거의 같은 말을 했습니다. 9월 착공 전에 의회가 공청회를 열면 발언하시겠어요?"
+      },
+      {
+        "s": "Tomás",
+        "t": "Of course. I will bring my staff, because they are residents of this neighborhood too.",
+        "p": "",
+        "k": "물론이죠. 직원들도 이 동네 주민이니 함께 가겠습니다."
+      }
+    ]
+  },
+  "reading": {
+    "title": "기사와 독자 편지: 하버뷰 커먼스 개발 사업",
+    "text": "NEWS | Lakeside Chronicle\nCouncil Approves Harborview Commons\nBy Wilhelmina Grace | Tuesday, March 4\n\nThe Lakeside City Council voted 6 to 3 on Monday, March 3, to approve Harborview Commons, a mixed-use development that will revitalize the vacant Delmar warehouse site along the lake. The $240 million project, led by the developer Brightline Partners, will include 120 storefronts, 300 apartments and 1,800 parking spaces. The council also approved a zoning change for the site, and the city expects to issue building permits in June. Groundbreaking is scheduled for September, and the first stores are due to open in April 2028.\n\n\"This is the largest investment in our commercial district in thirty years,\" said Priya Nambiar, the city's economic development director. According to her office, the project will create about 900 jobs and bring 2 million additional visitors a year to the waterfront. The city will also pay $18 million for road and utility infrastructure around the site.\n\nUnder an ordinance passed with the project, the developer must set aside ten percent of the storefronts, or 12 units, for businesses already operating in Lakeside. Those tenants will receive a five-year lease at a reduced rent. Council member Dennis Okafor, who voted against the plan, said the incentive \"does not go far enough.\" Brightline Partners declined to comment on rents for the remaining storefronts.\n\nMill Street, the city's current retail center, has 14 empty storefronts, according to a city survey released in January.\n\nLETTERS TO THE EDITOR | Lakeside Chronicle | Friday, March 7\n\nTo the Editor:\n\nI have run Bean & Gate, a café on Mill Street, for 14 years, so I read your report on Harborview Commons with great interest. Your article says the project will bring 2 million visitors a year. I hope that is true, but I doubt that most of them will walk a mile to Mill Street. In my view, the new complex will pull shoppers away from the streets that built this city.\n\nTen percent is simply not enough. Twelve storefronts cannot protect the more than 200 independent businesses in the area, and a five-year lease only delays the problem. Since 2022, my own rent has risen 18 percent. I believe that when Harborview opens, landlords will raise rents again and many neighbors will be displaced.\n\nThe council should raise the set-aside to twenty percent and add a shuttle bus linking the waterfront with Mill Street. That would show that the city values its residents as much as its visitors.\n\nTomás Herrera\nOwner, Bean & Gate, Mill Street",
+    "p": "",
+    "k": "뉴스 | 레이크사이드 크로니클\n의회, 하버뷰 커먼스 승인\n윌헬미나 그레이스 기자 | 3월 4일 화요일\n\n레이크사이드 시 의회는 3월 3일 월요일에 6 대 3으로 하버뷰 커먼스를 승인했습니다. 호숫가의 비어 있는 델마 창고 부지를 활성화할 복합 용도 개발 사업입니다. 개발업자 브라이트라인 파트너스가 이끄는 2억 4천만 달러 규모의 이 사업에는 점포 120곳, 아파트 300가구, 주차 공간 1,800면이 포함됩니다. 의회는 이 부지의 용도 지역 변경도 승인했으며, 시는 6월에 건축 허가를 내줄 예정입니다. 착공은 9월로 예정되어 있고, 첫 매장은 2028년 4월에 문을 열 계획입니다.\n\n\"이는 30년 만에 우리 상업 지구에 이루어지는 가장 큰 투자입니다.\"라고 시 경제개발국장 프리야 남비아르가 말했습니다. 남비아르 국장실에 따르면 이 사업은 일자리 약 900개를 만들고 해마다 방문객 200만 명을 호숫가로 더 불러올 것입니다. 시는 또한 부지 주변의 도로와 상하수도 등 기반 시설에 1,800만 달러를 지출할 예정입니다.\n\n사업과 함께 통과된 조례에 따라 개발업자는 점포의 10퍼센트, 즉 12곳을 이미 레이크사이드에서 영업 중인 업체를 위해 따로 떼어 두어야 합니다. 이 세입자들은 할인된 임대료로 5년 임대 계약을 받게 됩니다. 계획에 반대표를 던진 의회 의원 데니스 오카포는 이 인센티브가 \"충분하지 않다\"고 말했습니다. 브라이트라인 파트너스는 나머지 점포의 임대료에 대한 언급을 거절했습니다.\n\n현재 시의 소매 중심지인 밀 스트리트에는 1월에 발표된 시 조사에 따르면 빈 점포가 14곳 있습니다.\n\n독자 편지 | 레이크사이드 크로니클 | 3월 7일 금요일\n\n편집자께:\n\n저는 밀 스트리트의 카페 빈 앤드 게이트를 14년째 운영하고 있어서 하버뷰 커먼스에 관한 귀사의 보도를 큰 관심을 가지고 읽었습니다. 기사는 이 사업이 해마다 방문객 200만 명을 불러올 것이라고 합니다. 그것이 사실이길 바라지만, 그중 대부분이 밀 스트리트까지 1마일을 걸어올지는 의심스럽습니다. 제 생각에 새 복합 단지는 이 도시를 일군 거리들에서 쇼핑객을 빼앗아 갈 것입니다.\n\n10퍼센트는 단연코 충분하지 않습니다. 점포 12곳으로는 이 지역의 독립 업체 200여 곳을 지킬 수 없고, 5년 임대 계약은 문제를 미룰 뿐입니다. 2022년 이후 제 임대료는 18퍼센트 올랐습니다. 하버뷰가 문을 열면 건물주들이 임대료를 다시 올리고 많은 이웃이 쫓겨날 것이라고 생각합니다.\n\n의회는 할당 비율을 20퍼센트로 올리고 호숫가와 밀 스트리트를 잇는 셔틀버스를 추가해야 합니다. 그렇게 하면 시가 방문객만큼 주민도 소중히 여긴다는 것을 보여 줄 수 있습니다.\n\n토마스 에레라\n빈 앤드 게이트 대표, 밀 스트리트"
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "I have run a café there for fourteen years.",
+        "It will include 120 storefronts.",
+        "Groundbreaking is scheduled for September.",
+        "The council voted six to three."
+      ],
+      "answer": 2,
+      "explain": "'When does construction begin?'은 착공 시기를 묻는 질문이므로 Groundbreaking is scheduled for September.가 알맞습니다. It will include 120 storefronts.는 점포 수에 대한 설명이라 시기를 말하지 않습니다.",
+      "script": [
+        {
+          "t": "When will construction on Harborview Commons begin?"
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nAccording to the man, what will the city pay for?",
+      "options": [
+        "Road and utility work around the site",
+        "Reduced rent for local shops",
+        "A shuttle bus to Mill Street",
+        "The apartments on the waterfront"
+      ],
+      "answer": 0,
+      "explain": "남자가 'The city will pay eighteen million dollars for road and utility work'라고 하므로 Road and utility work around the site가 정답입니다. Reduced rent for local shops는 개발업자가 제공하는 조건이고, 셔틀버스는 에레라 씨의 제안일 뿐 시가 부담한다는 말은 없습니다.",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "Did you read Tomás Herrera's letter in the Chronicle? He says a ten percent set-aside is not enough."
+        },
+        {
+          "s": "Man",
+          "t": "I did. But I think his letter is his opinion. The article said the city will pay eighteen million dollars for road and utility work around the site."
+        },
+        {
+          "s": "Woman",
+          "t": "True. Still, his idea of a shuttle bus between the waterfront and Mill Street sounds sensible."
+        },
+        {
+          "s": "Man",
+          "t": "I agree. It might help the older shops keep their customers."
+        }
+      ],
+      "k": "여자: 크로니클에 실린 토마스 에레라 씨의 편지 읽었어요? 10퍼센트 할당은 충분하지 않다고 하던데요.\n남자: 읽었어요. 하지만 그 편지는 그분의 의견이라고 생각해요. 기사에서는 시가 부지 주변의 도로와 상하수도 공사에 1,800만 달러를 낸다고 했어요.\n여자: 맞아요. 그래도 호숫가와 밀 스트리트를 잇는 셔틀버스라는 아이디어는 합리적으로 들려요.\n남자: 동의해요. 오래된 가게들이 손님을 지키는 데 도움이 될 수도 있겠네요."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat must residents do to speak at the hearing?",
+      "options": [
+        "Submit a written letter to the mayor",
+        "Pay a fee at the front desk",
+        "Arrive at Room 204 before noon on Thursday",
+        "Sign up at the clerk's office by noon Wednesday"
+      ],
+      "answer": 3,
+      "explain": "화자가 'Residents who wish to speak must sign up at the clerk's office by noon on Wednesday'라고 하므로 Sign up at the clerk's office by noon Wednesday가 정답입니다. 목요일은 공청회가 열리는 날이고 정오 마감은 수요일이라, 목요일 정오 전에 도착하라는 보기는 틀립니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Good evening. The Lakeside City Council will hold a public hearing on the storefront set-aside requirement for Harborview Commons on Thursday, March 20, at 7 p.m. in Room 204 of City Hall. Residents who wish to speak must sign up at the clerk's office by noon on Wednesday. Each speaker will have three minutes. Written comments may also be sent to the council by e-mail."
+        }
+      ],
+      "k": "안녕하세요. 레이크사이드 시 의회는 3월 20일 목요일 오후 7시에 시청 204호실에서 하버뷰 커먼스의 점포 할당 요건에 관한 공청회를 엽니다. 발언을 원하는 주민은 수요일 정오까지 서기실에서 신청해야 합니다. 발언자마다 3분이 주어집니다. 서면 의견은 이메일로 의회에 보내셔도 됩니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- to a city survey, Mill Street has 14 empty storefronts.",
+      "options": [
+        "Accordingly",
+        "According",
+        "Accorded",
+        "Accord"
+      ],
+      "answer": 1,
+      "explain": "'~에 따르면'은 According to라는 고정 표현이므로 According이 정답입니다. Accordingly는 '그에 따라'라는 부사라 뒤에 to를 취할 수 없고, Accorded와 Accord는 이 문장에서 문법적으로 맞지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Nambiar ------- the project will create about 900 jobs.",
+      "options": [
+        "said",
+        "told",
+        "spoke",
+        "talked"
+      ],
+      "answer": 0,
+      "explain": "said는 바로 that절(여기서는 that이 생략됨)을 목적어로 받을 수 있어 알맞습니다. told는 듣는 사람을 목적어로 요구하고(told reporters that ~), spoke와 talked는 자동사라 절을 직접 목적어로 취하지 못합니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe ordinance requires the developer to ------- ten percent of the storefronts for local businesses.",
+      "options": [
+        "set off",
+        "set back",
+        "set aside",
+        "set in"
+      ],
+      "answer": 2,
+      "explain": "'일부를 따로 떼어 두다'는 뜻의 set aside가 문맥에 맞습니다. set off는 '출발하다·터뜨리다', set back은 '지연시키다', set in은 '(나쁜 일이) 시작되다'라는 뜻이라 점포를 확보한다는 의미가 되지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe council approved a ------- change that allows shops and apartments on the former warehouse site.",
+      "options": [
+        "lease",
+        "tenant",
+        "resident",
+        "zoning"
+      ],
+      "answer": 3,
+      "explain": "shops와 apartments를 함께 허용하도록 바꾸는 것은 용도 지역 변경이므로 zoning change가 알맞습니다. lease change, tenant change, resident change는 부지의 용도를 허용한다는 뜻의 명사구가 될 수 없습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 기사와 독자 편지를 읽고 질문에 답하세요.\nWhich of the following statements in the letter is an opinion rather than a fact?",
+      "options": [
+        "Mr. Herrera's rent has risen 18 percent since 2022.",
+        "Mr. Herrera has run his café for 14 years.",
+        "Landlords will raise rents again when Harborview opens.",
+        "Ten percent of the storefronts will be set aside."
+      ],
+      "answer": 2,
+      "explain": "편지에서 'I believe that when Harborview opens, landlords will raise rents again'이라고 하듯 Landlords will raise rents again when Harborview opens.는 필자의 예측, 즉 의견입니다. Mr. Herrera's rent has risen 18 percent since 2022.는 필자가 겪은 일이라 사실이고, 10퍼센트 할당은 기사가 보도한 조례 내용입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 기사와 독자 편지를 읽고 질문에 답하세요.\nAccording to the article, whose estimate is the number of new jobs?",
+      "options": [
+        "Mr. Herrera's",
+        "Brightline Partners'",
+        "Mr. Okafor's",
+        "The city's economic development office's"
+      ],
+      "answer": 3,
+      "explain": "기사는 'According to her office'라고 하며 시 경제개발국장 Priya Nambiar의 사무실이 일자리 약 900개를 예상한다고 밝힙니다. 에레라 씨는 이 수치를 쓰지 않았고, 오카포 의원은 인센티브만 비판했으며, 브라이트라인은 임대료에 대한 언급을 거절했습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 기사와 독자 편지를 읽고 질문에 답하세요.\nWhat does Mr. Herrera suggest that the article does NOT mention?",
+      "options": [
+        "A shuttle bus linking the waterfront and Mill Street",
+        "A five-year lease for local tenants",
+        "Parking for 1,800 vehicles",
+        "Setting aside a share of the storefronts"
+      ],
+      "answer": 0,
+      "explain": "편지는 'add a shuttle bus linking the waterfront with Mill Street'를 제안하지만 기사에는 셔틀버스 이야기가 없습니다. 5년 임대 계약, 주차 1,800면, 점포 할당은 모두 기사에 이미 나오고, 에레라 씨는 할당 비율만 더 높이자고 합니다."
+    }
+  ]
+}

@@ -97,8 +97,8 @@
     "(C)",
     "(D)"
    ],
-   "answer": 2,
-   "explain": "가게 앞에서 전단지를 나누어 주는 모습이므로 (C) 'A woman is handing out flyers outside a store.'가 정답입니다. 계산대에서 돈을 세거나 트럭에서 짐을 내리거나 버스를 기다리는 모습은 사진과 맞지 않습니다. (Unit 32)",
+   "answer": 1,
+   "explain": "가게 앞에서 전단지를 나누어 주는 모습이므로 (B) 'A woman is handing out flyers outside a store.'가 정답입니다. 계산대에서 돈을 세거나 트럭에서 짐을 내리거나 버스를 기다리는 모습은 사진과 맞지 않습니다. (Unit 32)",
    "script": [
     {
      "t": "(A) A woman is unloading a delivery truck."
@@ -123,8 +123,8 @@
     "(C)",
     "(D)"
    ],
-   "answer": 2,
-   "explain": "화면의 그래프를 보는 모습이므로 (C) 'Some people are looking at a chart on a screen.'이 정답입니다. 비행기 탑승, 창문 청소, 점심 식사는 사진과 관련이 없습니다. (Unit 40)",
+   "answer": 1,
+   "explain": "화면의 그래프를 보는 모습이므로 (B) 'Some people are looking at a chart on a screen.'이 정답입니다. 비행기 탑승, 창문 청소, 점심 식사는 사진과 관련이 없습니다. (Unit 40)",
    "script": [
     {
      "t": "(A) Some people are cleaning a window."
@@ -144,16 +144,16 @@
    "type": "listening-script",
    "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
    "options": [
-    "Yes, please send one by Friday.",
+    "Yes, please do that this morning.",
     "In the returns department.",
-    "He asked me to call back.",
+    "She asked for a larger size.",
     "The warranty is one year."
    ],
    "answer": 0,
-   "explain": "'Would you like me to ~?'는 제안이므로 수락하는 'Yes, please send one by Friday.'가 자연스럽습니다. 'In the returns department.'는 장소를 말하고, 'He asked me to call back.'과 'The warranty is one year.'는 제안과 상관없는 말입니다. (Unit 35)",
+   "explain": "'Would you like me to ~?'는 상대에게 해 주겠다고 제안하는 말이므로 수락하는 'Yes, please do that this morning.'이 자연스럽습니다. 'In the returns department.'는 장소를 말하고, 'She asked for a larger size.'와 'The warranty is one year.'는 refund에서 연상되는 말일 뿐 제안에 대한 답이 아닙니다. (Unit 35)",
    "script": [
     {
-     "t": "Would you like me to send a replacement?"
+     "t": "Would you like me to email the customer about the refund?"
     }
    ]
   },
@@ -232,11 +232,15 @@
     "A new order form"
    ],
    "answer": 0,
-   "explain": "남자가 'We ask customers to send a photo of the problem first.'라고 했으므로 'A photo of the problem'이 정답입니다. 영수증은 보낼 주소가 적힌 곳일 뿐 보낼 물건이 아니고, 커피 머신이나 주문서를 보내라는 말은 없습니다. (Unit 35)",
+   "explain": "남자가 'We ask customers to send a photo of the problem first.'라고 했으므로 'A photo of the problem'이 정답입니다. 영수증은 이메일 주소가 적혀 있는 곳일 뿐 보낼 물건이 아니고, 커피 머신이나 주문서를 보내라는 말은 없습니다. (Unit 35)",
    "script": [
     {
+     "s": "Man",
+     "t": "Thank you for calling Brewmax customer service. How can I help you?"
+    },
+    {
      "s": "Woman",
-     "t": "Hello, I bought a coffee machine last week, but it is defective. I would like you to send a replacement."
+     "t": "Hello, I bought a coffee machine last week, but it is defective. I would like you to send me a new one."
     },
     {
      "s": "Man",
@@ -248,10 +252,10 @@
     },
     {
      "s": "Man",
-     "t": "Yes, please send it to the address on your receipt. We will reply within two days."
+     "t": "Yes, please send it to the email address on your receipt. We will reply within two days."
     }
    ],
-   "k": "여자: 안녕하세요, 지난주에 커피 머신을 샀는데 불량이에요. 교환품을 보내 주시면 좋겠습니다.\n남자: 불편을 드려 죄송합니다. 먼저 문제 부분의 사진을 보내 주시기를 부탁드리고 있어요.\n여자: 알겠습니다. 이메일로 보내면 되나요?\n남자: 네, 영수증에 적힌 주소로 보내 주세요. 이틀 안에 답변드리겠습니다."
+   "k": "남자: 브루맥스 고객 서비스에 전화해 주셔서 감사합니다. 무엇을 도와드릴까요?\n여자: 안녕하세요, 지난주에 커피 머신을 샀는데 불량이에요. 새 제품을 보내 주셨으면 해요.\n남자: 불편을 드려 죄송합니다. 고객님들께 먼저 문제 부분의 사진을 보내 달라고 부탁드리고 있어요.\n여자: 알겠습니다. 이메일로 보내면 되나요?\n남자: 네, 영수증에 적힌 이메일 주소로 보내 주세요. 이틀 안에 답변드리겠습니다."
   },
   {
    "type": "listening-script",
@@ -263,14 +267,14 @@
     "Arrive before opening time"
    ],
    "answer": 1,
-   "explain": "화자가 'To get the discount, show this coupon at the register.'라고 했으므로 'Show a coupon'이 정답입니다. 'Spend more than fifty dollars'는 무료 에코백을 받는 조건이고, 나머지는 언급되지 않았습니다. (Unit 32)",
+   "explain": "화자가 'To get the discount, show this coupon at the register.'라고 했으므로 'Show a coupon'이 정답입니다. 'Spend more than fifty dollars'는 무료 천 가방을 받는 조건이고, 나머지는 언급되지 않았습니다. (Unit 32)",
    "script": [
     {
      "s": "Speaker",
-     "t": "Welcome to Fairway Market's grand opening! This Saturday, we are offering a twenty-percent discount on all bakery items. To get the discount, show this coupon at the register. The coupon expires on Sunday. Customers who spend more than fifty dollars will also receive a free canvas bag. We look forward to seeing you!"
+     "t": "Fairway Market's grand opening is this Saturday! On that day, we are offering a twenty-percent discount on all bakery items. To get the discount, show this coupon at the register. The coupon expires on Sunday. Customers who spend more than fifty dollars will also receive a free canvas bag. We look forward to seeing you!"
     }
    ],
-   "k": "페어웨이 마켓의 개점을 환영합니다! 이번 토요일에 모든 베이커리 제품을 20퍼센트 할인해 드립니다. 할인을 받으시려면 계산대에서 이 쿠폰을 보여 주세요. 쿠폰은 일요일에 만료됩니다. 50달러 넘게 구매하시는 고객께는 무료 천 가방도 드립니다. 많이 찾아 주세요!"
+   "k": "이번 토요일은 페어웨이 마켓의 개점일입니다! 이날 모든 베이커리 제품을 20퍼센트 할인해 드립니다. 할인을 받으시려면 계산대에서 이 쿠폰을 보여 주세요. 쿠폰은 일요일에 만료됩니다. 50달러 넘게 구매하시는 고객께는 무료 천 가방도 드립니다. 많이 찾아 주세요!"
   },
   {
    "type": "listening-script",
@@ -282,7 +286,7 @@
     "They stayed the same."
    ],
    "answer": 0,
-   "explain": "화자가 'store sales fell slightly by two percent'라고 했으므로 'They fell slightly.'가 정답입니다. 'They rose by 8 percent.'는 전체 매출의 증가율이고, 두 배가 되었거나 변함없다는 말은 없습니다. (Unit 40)",
+   "explain": "화자가 'store sales fell slightly, by two percent'라고 했으므로 'They fell slightly.'가 정답입니다. 'They rose by 8 percent.'는 전체 매출의 증가율이고, 두 배가 되었거나 변함없다는 말은 없습니다. (Unit 40)",
    "script": [
     {
      "s": "Speaker",
@@ -313,7 +317,7 @@
     "so"
    ],
    "answer": 1,
-   "explain": "목적을 나타내려면 'in order to + 동사원형'을 쓰므로 정답입니다. 'in order'는 to가 빠졌고, 'because'는 접속사라 동사원형이 올 수 없으며, 'so' 뒤에는 'so that' 구조가 필요합니다. (Unit 32)"
+   "explain": "목적을 나타내려면 'in order to + 동사원형'을 쓰므로 'in order to'가 정답입니다. 'in order'는 to가 빠졌고, 'because'는 접속사라 동사원형이 올 수 없으며, 'so' 뒤에는 'so that' 구조가 필요합니다. (Unit 32)"
   },
   {
    "type": "grammar",
@@ -341,15 +345,15 @@
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe look forward to ------- you at the exhibition.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe team looks forward to ------- with your company again.",
    "options": [
-    "seeing",
-    "see",
-    "saw",
-    "seen"
+    "working",
+    "work",
+    "worked",
+    "works"
    ],
    "answer": 0,
-   "explain": "'look forward to'의 to는 전치사이므로 뒤에 -ing가 와야 합니다. 'seeing'이 정답이고, 'see', 'saw', 'seen'은 전치사 뒤에 올 수 없습니다. (Unit 34)"
+   "explain": "'look forward to'의 to는 전치사이므로 뒤에 -ing가 와야 합니다. 따라서 'working'이 정답이고, 'work', 'worked', 'works'는 전치사 뒤에 올 수 없습니다. (Unit 34)"
   },
   {
    "type": "grammar",
@@ -365,15 +369,15 @@
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new printer is as ------- as the old one.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new chair is as ------- as the old one.",
    "options": [
-    "faster",
-    "fastest",
-    "quickly",
-    "fast"
+    "more comfortable",
+    "most comfortable",
+    "comfortably",
+    "comfortable"
    ],
    "answer": 3,
-   "explain": "'as ~ as' 사이에는 형용사 원급이 오므로 'fast'가 정답입니다. 'faster'와 'fastest'는 비교급·최상급이라 as ~ as와 쓸 수 없고, 'quickly'는 부사라 is 뒤 보어 자리에 맞지 않습니다. (Unit 36)"
+   "explain": "'as ~ as' 사이에는 원급이 오고, be동사 is 뒤 보어 자리이므로 형용사 원급 'comfortable'이 정답입니다. 'more comfortable'과 'most comfortable'은 비교급·최상급이라 as ~ as와 쓸 수 없고, 'comfortably'는 부사라 보어 자리에 맞지 않습니다. (Unit 36)"
   },
   {
    "type": "grammar",
@@ -389,19 +393,19 @@
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThis is one of the ------- awards in our industry.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Diaz is one of the ------- designers in our company.",
    "options": [
-    "more important",
-    "importantest",
-    "most important",
-    "important"
+    "more creative",
+    "creativest",
+    "most creative",
+    "creative"
    ],
    "answer": 2,
-   "explain": "'one of the + 최상급 + 복수명사' 구조이므로 'most important'가 정답입니다. 'more important'는 비교급이고, 'importantest'는 없는 형태이며, 'important'는 원급이라 the 뒤 최상급 자리에 맞지 않습니다. (Unit 38)"
+   "explain": "'one of the + 최상급 + 복수명사' 구조이므로 'most creative'가 정답입니다. 'more creative'는 비교급이고, 'creativest'는 없는 형태이며, 'creative'는 원급이라 one of the 뒤 최상급 자리에 맞지 않습니다. (Unit 38)"
   },
   {
    "type": "grammar",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe questionnaire is too long ------- finish in ten minutes.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThis box is too heavy ------- carry alone.",
    "options": [
     "to",
     "for",
@@ -413,7 +417,7 @@
   },
   {
    "type": "grammar",
-   "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nSales report\nSales in the second quarter ------- by 12 percent compared with the first quarter.",
+   "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nSales report\nOnline orders in the second quarter ------- by 9 percent compared with the first quarter.",
    "options": [
     "raised",
     "rose",

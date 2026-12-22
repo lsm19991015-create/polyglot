@@ -1,0 +1,757 @@
+{
+ "n": 2,
+ "sections": [
+  {
+   "id": "lc",
+   "name": "Listening (LC)",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 길가에 있는 거치대에 자전거를 자물쇠로 잠그고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 2,
+     "explain": "여자가 거치대에 자전거를 잠그는 장면이므로 'A woman is securing a bicycle to a rack.'이 정답입니다. 'A bicycle is being repaired in a shop.'은 자전거가 등장하지만 수리하는 장면이 아닙니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) A bicycle is being repaired in a shop."
+      },
+      {
+       "s": "W",
+       "t": "(B) Some cyclists are racing down a hill."
+      },
+      {
+       "s": "M",
+       "t": "(C) A woman is securing a bicycle to a rack."
+      },
+      {
+       "s": "W",
+       "t": "(D) A rack is being loaded onto a truck."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자가 헤드셋을 쓰고 컴퓨터 모니터를 보며 앉아 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 0,
+     "explain": "헤드셋을 쓰고 모니터를 보는 장면이므로 'A man is wearing a headset while looking at a monitor.'가 정답입니다. 'A man is carrying a monitor down some stairs.'는 monitor가 나오지만 옮기는 동작은 사진에 없습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) A man is wearing a headset while looking at a monitor."
+      },
+      {
+       "s": "W",
+       "t": "(B) A man is adjusting a thermostat on the wall."
+      },
+      {
+       "s": "M",
+       "t": "(C) A man is carrying a monitor down some stairs."
+      },
+      {
+       "s": "W",
+       "t": "(D) A man is removing a headset from a box."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 야외 카페 테라스의 파라솔 아래 손님들이 앉아 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 0,
+     "explain": "손님들이 파라솔 아래 앉아 있으므로 'Some patrons are seated beneath umbrellas.'가 정답입니다. 'Some umbrellas are being folded up.'은 파라솔을 접는 동작이 사진에 없어 틀립니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) Some patrons are seated beneath umbrellas."
+      },
+      {
+       "s": "W",
+       "t": "(B) A waiter is wiping off a window."
+      },
+      {
+       "s": "M",
+       "t": "(C) Some umbrellas are being folded up."
+      },
+      {
+       "s": "W",
+       "t": "(D) Some tables have been pushed together indoors."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Four copies, please.",
+      "I was just about to go check.",
+      "The fixed-rate plan is cheaper.",
+      "Take the stairs on the left."
+     ],
+     "answer": 1,
+     "explain": "프린터가 수리됐는지 아느냐는 질문에 'I was just about to go check.'로 아직 모른다고 간접적으로 답했습니다. 'Four copies, please.'는 four와 관련된 숫자 함정으로 질문과 맞지 않습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Do you know if the printer on four has been fixed?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Yes, both of them are in the proposal.",
+      "On the submission page.",
+      "That seems fair, given how much you contributed.",
+      "I named the file yesterday."
+     ],
+     "answer": 2,
+     "explain": "Why don't you ~?는 제안이므로 'That seems fair, given how much you contributed.'로 동의하는 것이 알맞습니다. 'Yes, both of them are in the proposal.'은 both를 반복했을 뿐 제안에 대한 응답이 아닙니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Why don't you submit the proposal under both our names?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Store hours are posted at the entrance.",
+      "Yes, I'll credit him for the idea.",
+      "It goes back to whatever you paid with.",
+      "The card expires next month."
+     ],
+     "answer": 2,
+     "explain": "카드 환불인지 매장 포인트인지 묻는 선택 의문문에 'It goes back to whatever you paid with.'로 결제 수단으로 환불된다고 답했습니다. 'Store hours are posted at the entrance.'는 store를 반복했을 뿐 질문과 관련이 없습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Is the refund issued to the card, or do you only offer store credit?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "By shuttle bus from the main entrance.",
+      "Let's just say we'll need a different contractor.",
+      "At nine in the morning.",
+      "I'd love to visit sometime."
+     ],
+     "answer": 1,
+     "explain": "How ~ go?는 경과를 묻는 질문이므로 'Let's just say we'll need a different contractor.'로 좋지 않았음을 돌려 말한 응답이 알맞습니다. 'By shuttle bus from the main entrance.'는 방법(How)의 표면적 의미에 끌린 오답입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "How did the site visit go?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Yes, the conference center is large.",
+      "I attended last year's.",
+      "About three hundred people.",
+      "Just the keynote and one panel."
+     ],
+     "answer": 3,
+     "explain": "전체 참석은 아니겠죠 하는 확인에 'Just the keynote and one panel.'로 일부만 참석한다고 답했습니다. 'About three hundred people.'은 인원수(How many)에 대한 답이라 맞지 않습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "You're not planning to attend the entire conference, are you?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "They packed ninety boxes.",
+      "At the packing station.",
+      "Over time, I think so.",
+      "That would have to come from Ms. Duarte's office."
+     ],
+     "answer": 3,
+     "explain": "누가 승인했는지 묻는 질문에 'That would have to come from Ms. Duarte's office.'로 담당 부서를 알려 주었습니다. 'They packed ninety boxes.'는 packing team에서 연상한 오답입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Who approved the overtime for the packing team?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Please open the window, then.",
+      "It might be easier if I resend it as a PDF.",
+      "He's attending the meeting too.",
+      "The attachment is dark green."
+     ],
+     "answer": 1,
+     "explain": "첨부 파일이 열리지 않는다는 문제에 'It might be easier if I resend it as a PDF.'로 해결책을 제안했습니다. 'Please open the window, then.'은 open을 반복한 함정입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "I can't seem to open this attachment."
+      }
+     ]
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man imply when he says, \"I've been using it for three months at my previous job\"?",
+     "options": [
+      "He is unable to attend the training.",
+      "He dislikes the previous job.",
+      "He wants to buy different software.",
+      "He is already familiar with the software."
+     ],
+     "answer": 3,
+     "explain": "이전 직장에서 석 달 써 봤다는 말은 이미 소프트웨어에 익숙하다는 뜻이며 여자도 '직접 가르쳐도 되겠다'고 받았습니다. 'He is unable to attend the training.'은 남자가 그래도 참석하겠다고 해 틀립니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Are you going to Thursday's training on the new invoicing software?"
+      },
+      {
+       "s": "M",
+       "t": "I've been using it for three months at my previous job."
+      },
+      {
+       "s": "W",
+       "t": "Then you could probably teach it."
+      },
+      {
+       "s": "M",
+       "t": "I'll still show up. I want to hear what's different in our version."
+      },
+      {
+       "s": "W",
+       "t": "Good point. Some of the settings were customized for us."
+      }
+     ],
+     "k": "여자: 목요일에 새 청구서 소프트웨어 교육 가실 거예요?\n남자: 이전 직장에서 석 달 동안 써 봤어요.\n여자: 그럼 직접 가르치셔도 되겠네요.\n남자: 그래도 참석할 거예요. 우리 버전은 뭐가 다른지 듣고 싶어서요.\n여자: 좋은 생각이에요. 일부 설정은 우리에게 맞게 바뀌었거든요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the restaurant do for a month?",
+     "options": [
+      "Raise the salmon price to $24",
+      "Close for renovations",
+      "Serve trout instead of salmon",
+      "Change fish suppliers"
+     ],
+     "answer": 2,
+     "explain": "마지막에 'Let's try trout for a month'라고 했으므로 'Serve trout instead of salmon'이 정답입니다. 'Raise the salmon price to $24'는 남자의 첫 제안이었지만 여자의 반대로 채택되지 않았습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "The fish supplier raised its prices by twenty percent, so I think we should raise the salmon dish from twenty to twenty-four dollars."
+      },
+      {
+       "s": "W",
+       "t": "That might drive away our regulars. What if we replace the salmon with trout, which is cheaper?"
+      },
+      {
+       "s": "M2",
+       "t": "Customers have been asking for trout anyway. I'd keep the price at twenty and list it as a special."
+      },
+      {
+       "s": "M",
+       "t": "All right. Let's try trout for a month and see how it sells."
+      }
+     ],
+     "k": "남자1: 생선 공급업체가 가격을 20퍼센트 올려서, 연어 요리를 20달러에서 24달러로 올려야 할 것 같아요.\n여자: 그렇게 올리면 단골이 떨어질 수 있어요. 연어를 더 저렴한 송어로 바꾸면 어떨까요?\n남자2: 어차피 손님들이 송어를 찾으셨어요. 가격은 20달러로 유지하고 특선으로 올리겠어요.\n남자1: 좋아요. 한 달 동안 송어를 해 보고 반응을 봅시다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow much will the woman pay for her order?",
+     "options": [
+      "$162",
+      "$180",
+      "$174",
+      "$192"
+     ],
+     "answer": 0,
+     "explain": "5 x 18 + 2 x 45 = 180달러에서 10퍼센트 할인하면 162달러이고, 할인 후에도 150달러를 넘어 배송비는 무료입니다. '$192'는 할인 없이 배송비 12달러를 더한 값이라 틀립니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "I'd like five boxes of copy paper at eighteen dollars each, and two toner cartridges at forty-five dollars each."
+      },
+      {
+       "s": "M",
+       "t": "That comes to one hundred eighty dollars. Since this is your first order, you'll get ten percent off."
+      },
+      {
+       "s": "W",
+       "t": "Is there a shipping charge?"
+      },
+      {
+       "s": "M",
+       "t": "Shipping is twelve dollars, but it's free on orders over a hundred fifty dollars after discounts. You're all set."
+      }
+     ],
+     "k": "여자: 복사용지 다섯 상자는 상자당 18달러로, 토너 카트리지 두 개는 개당 45달러로 주문하고 싶어요.\n남자: 합계가 180달러입니다. 첫 주문이시니 10퍼센트 할인됩니다.\n여자: 배송비가 있나요?\n남자: 배송비는 12달러지만 할인 후 150달러가 넘으면 무료입니다. 해당되십니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man mean when he says, \"That's cutting it close\"?",
+     "options": [
+      "The sandwiches are too expensive.",
+      "There may not be enough time.",
+      "The caterer is located nearby.",
+      "The luncheon should start earlier."
+     ],
+     "answer": 1,
+     "explain": "'cutting it close'는 시간이 빠듯하다는 뜻이며, 11시 45분 배달과 정오 시작 사이의 여유가 적다는 의미입니다. 'The sandwiches are too expensive.'는 비용이 아니라 시간에 관한 표현이라 틀립니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "The caterer says it can deliver the sandwiches at eleven forty-five."
+      },
+      {
+       "s": "M",
+       "t": "The luncheon starts at noon. That's cutting it close."
+      },
+      {
+       "s": "W",
+       "t": "I could ask for eleven fifteen, but they'd charge fifty dollars extra."
+      },
+      {
+       "s": "M",
+       "t": "Pay it. We can't risk having the guests arrive before the food does."
+      }
+     ],
+     "k": "여자: 케이터링 업체가 샌드위치를 11시 45분에 배달할 수 있대요.\n남자: 오찬은 정오에 시작해요. 시간이 빠듯하네요.\n여자: 11시 15분으로 요청할 수 있지만 50달러를 더 받는대요.\n남자: 내세요. 음식보다 손님이 먼저 도착하는 위험은 질 수 없어요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the man arrange for one o'clock?",
+     "options": [
+      "A refund for one night",
+      "A tour of the courtyard",
+      "A repair to the heating system",
+      "Help with the woman's luggage"
+     ],
+     "answer": 3,
+     "explain": "남자가 'I'll send a porter to your room at one'이라고 했으므로 'Help with the woman's luggage'가 정답입니다. 'A tour of the courtyard'는 객실이 중정 쪽이라는 설명을 잘못 이용한 오답입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "I'm in Room 214, and the construction noise starts at seven every morning."
+      },
+      {
+       "s": "M",
+       "t": "I apologize for that. We do have a courtyard-facing room on the sixth floor, but it won't be ready until noon."
+      },
+      {
+       "s": "W",
+       "t": "I can wait. Could someone help me move my bags?"
+      },
+      {
+       "s": "M",
+       "t": "Of course. I'll send a porter to your room at one."
+      }
+     ],
+     "k": "여자: 214호인데 공사 소음이 매일 아침 7시에 시작해요.\n남자: 불편을 드려 죄송합니다. 6층에 중정 쪽 객실이 있는데 정오가 되어야 준비됩니다.\n여자: 기다릴 수 있어요. 짐 옮기는 걸 도와줄 분이 있을까요?\n남자: 물론입니다. 1시에 포터를 객실로 보내 드리겠습니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat problem does the man describe?",
+     "options": [
+      "An inventory count was canceled.",
+      "Two employees requested the same day off.",
+      "The scheduling system is broken.",
+      "An employee quit without notice."
+     ],
+     "answer": 1,
+     "explain": "샘과 리나가 같은 금요일 휴무를 요청했고 시스템이 둘 다 승인하지 못한다고 했으므로 'Two employees requested the same day off.'가 정답입니다. 'The scheduling system is broken.'은 시스템이 규칙대로 막는 것이지 고장난 것이 아닙니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Sam asked for next Friday off, and so did Lina."
+      },
+      {
+       "s": "W",
+       "t": "Both of them? We're already short that day because of the inventory count."
+      },
+      {
+       "s": "M",
+       "t": "Right, and the system won't let me approve both."
+      },
+      {
+       "s": "W",
+       "t": "Offer Lina the following Monday instead. She only needs one day."
+      }
+     ],
+     "k": "남자: 샘이 다음 주 금요일에 쉬겠다고 했는데, 리나도 그래요.\n여자: 두 사람 다요? 그날은 재고 조사 때문에 이미 인원이 부족한데요.\n남자: 맞아요, 시스템이 둘 다 승인하지 못하게 해요.\n여자: 리나에게 대신 그다음 월요일을 제안하세요. 하루만 필요하대요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat option is offered to foot passengers?",
+     "options": [
+      "Exchange tickets for a later sailing",
+      "Wait in their vehicles",
+      "Board a water taxi",
+      "Request a refund at Dock Two"
+     ],
+     "answer": 2,
+     "explain": "'Foot passengers may board a water taxi'라고 했으므로 'Board a water taxi'가 정답입니다. 'Wait in their vehicles'는 차량 승객에게 해당하는 안내입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Attention, passengers for the eight-thirty ferry to Corran Island. Because of dense fog, this sailing has been postponed until further notice."
+      },
+      {
+       "s": "W",
+       "t": "Passengers with vehicles should remain in line, and we will update you every thirty minutes."
+      },
+      {
+       "s": "W",
+       "t": "Foot passengers may board a water taxi from Dock Two beginning at nine-fifteen. Tickets will be honored on the water taxi at no extra charge."
+      }
+     ],
+     "k": "코랜 섬행 8시 30분 페리 승객 여러분께 알립니다. 짙은 안개로 이번 운항은 추후 공지가 있을 때까지 연기되었습니다.\n차량 승객께서는 줄을 유지해 주시면 30분마다 상황을 알려 드리겠습니다.\n도보 승객께서는 9시 15분부터 2번 부두에서 수상 택시에 탑승하실 수 있습니다. 승선권은 추가 요금 없이 수상 택시에서 사용하실 수 있습니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy are visitors asked to stay behind the yellow line?",
+     "options": [
+      "To avoid being burned",
+      "To keep the gallery quiet",
+      "To protect the cameras",
+      "To leave room for workers' tools"
+     ],
+     "answer": 0,
+     "explain": "용광로실 온도가 매우 높다고 설명한 직후 노란 선 뒤에 있으라고 했으므로 'To avoid being burned'가 합리적인 이유입니다. 'To protect the cameras'는 카메라 이야기가 전시관 부분에 나올 뿐 선과는 관련이 없습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Welcome to the Sandhill Glassworks. Our tour begins in the furnace room, where the temperature reaches nearly two thousand degrees."
+      },
+      {
+       "s": "M",
+       "t": "Please remain behind the yellow line at all times, and do not touch the tools on the benches."
+      },
+      {
+       "s": "M",
+       "t": "You're welcome to take photographs in the gallery afterward, but flash is not permitted anywhere inside the building."
+      }
+     ],
+     "k": "샌드힐 유리공방에 오신 것을 환영합니다. 견학은 온도가 2,000도 가까이 오르는 용광로실에서 시작합니다.\n항상 노란 선 뒤에 계시고 작업대 위의 도구는 만지지 마세요.\n나중에 전시관에서는 사진을 찍으셔도 좋지만 건물 안 어디에서도 플래시는 금지입니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is the listener asked to bring on the first day?",
+     "options": [
+      "A signed offer letter",
+      "A parking pass",
+      "A background check report",
+      "Two forms of identification"
+     ],
+     "answer": 3,
+     "explain": "'Please bring two forms of identification'이라고 했으므로 'Two forms of identification'이 정답입니다. 'A signed offer letter'는 이미 받았으니 가져오지 않아도 된다고 했습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Hello, Mr. Imai, this is Carla from Human Resources at Brightmoor Foods. Your background check has cleared, so your start date of Monday the ninth is confirmed."
+      },
+      {
+       "s": "W",
+       "t": "We already have your signed offer letter, so there's no need to bring that. Please bring two forms of identification so we can complete your employment paperwork."
+      },
+      {
+       "s": "W",
+       "t": "A parking pass will be waiting for you at the front desk. Call me at extension 330 with any questions."
+      }
+     ],
+     "k": "안녕하세요, 이마이 씨. 브라이트무어 푸즈 인사팀의 카를라입니다. 신원 조회가 통과되어 9일 월요일 입사일이 확정되었습니다.\n서명된 입사 제안서는 이미 받았으므로 가져오지 않으셔도 됩니다. 입사 서류를 완료할 수 있도록 신분증 두 가지를 가져와 주세요.\n주차권은 안내 데스크에 준비되어 있을 것입니다. 문의 사항은 내선 330번으로 전화 주세요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy did the company's shares fall?",
+     "options": [
+      "Investors expect higher costs to reduce profit.",
+      "Revenue fell below expectations.",
+      "The company announced layoffs.",
+      "A competitor lowered its prices."
+     ],
+     "answer": 0,
+     "explain": "매출은 기록적이었지만 면화 가격 상승으로 이익률이 압박될 것이라는 경고 때문에 주가가 내렸으므로 'Investors expect higher costs to reduce profit.'가 정답입니다. 'Revenue fell below expectations.'는 기록적인 매출과 모순됩니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Ostrander Textiles reported record revenue of four hundred twelve million dollars last quarter."
+      },
+      {
+       "s": "M",
+       "t": "Even so, its shares dropped eight percent in morning trading."
+      },
+      {
+       "s": "M",
+       "t": "Analysts pointed to the company's warning that cotton prices are expected to stay high all year, which could squeeze its profit margins."
+      }
+     ],
+     "k": "오스트랜더 섬유는 지난 분기에 4억 1,200만 달러라는 기록적인 매출을 발표했습니다.\n그럼에도 오전 거래에서 주가는 8퍼센트 하락했습니다.\n분석가들은 회사가 면화 가격이 올해 내내 높게 유지될 것이라고 경고한 점을 지적했으며, 이것이 이익률을 압박할 수 있다고 했습니다."
+    }
+   ]
+  },
+  {
+   "id": "rc",
+   "name": "Reading (RC)",
+   "group": "read",
+   "passages": [
+    {
+     "text": "Dear Members,\n\nThank you for supporting the Eastvale Community Orchestra. This season, we (1) ------- several changes to our ticketing. Beginning in October, all tickets will be digital. (2) -------. Members will find their tickets in our mobile app the day before each concert. (3) -------, those who prefer paper may print their tickets at home. Seating remains first come, first served, so please arrive (4) ------- thirty minutes early to find a good seat.\n\nWe look forward to seeing you at the hall.",
+     "k": "회원 여러분께,\n\n이스트베일 커뮤니티 오케스트라를 후원해 주셔서 감사합니다. 이번 시즌에 저희는 티켓 발매 방식에 몇 가지 변화를 도입합니다. 10월부터 모든 티켓은 디지털로 제공됩니다. 이는 더 이상 종이 티켓이 집으로 우편 발송되지 않는다는 뜻입니다. 회원은 각 공연 전날 모바일 앱에서 티켓을 확인하실 수 있습니다. 그러나 종이를 선호하시는 분은 집에서 티켓을 인쇄하실 수 있습니다. 좌석은 선착순이므로 좋은 자리를 찾으시려면 최소 30분 일찍 도착해 주세요.\n\n공연장에서 뵙기를 기대합니다."
+    },
+    {
+     "text": "WEXLEY OUTDOOR GEAR — Returns and Warranty\n\nChange of mind: Unused items in original packaging may be returned within 30 days of delivery for a full refund. Between 31 and 90 days, we offer store credit only. Customers pay for return shipping on change-of-mind returns.\nDefective items: Products with a manufacturing defect are covered for one year from delivery. We will repair or replace the item at no cost, including shipping both ways. Refunds on defective items are issued only if no replacement is available.\nFinal-sale items cannot be returned.\n\n--------------------\n\nFrom: Daniel Hollis\nTo: Wexley Customer Support\nDate: March 20\nSubject: Broken zipper on Ridgeback tent\n\nHello,\n\nI received the Ridgeback two-person tent on February 7. The first time I used it, the main zipper split open along the seam. I would like a full refund, since the tent is useless to me in this condition. I have kept the original box.\n\nThank you,\nDaniel Hollis",
+     "k": "웩슬리 아웃도어 기어 — 반품 및 보증\n\n단순 변심: 포장이 뜯기지 않은 미사용 제품은 배송일로부터 30일 이내에 반품하면 전액 환불됩니다. 31일에서 90일 사이에는 매장 적립금만 제공합니다. 단순 변심 반품의 반품 배송비는 고객이 부담합니다.\n결함 제품: 제조상 결함이 있는 제품은 배송일로부터 1년간 보증됩니다. 왕복 배송비를 포함해 무료로 수리 또는 교환해 드립니다. 결함 제품의 환불은 교환할 제품이 없는 경우에만 이루어집니다.\n최종 할인 품목은 반품할 수 없습니다.\n\n--------------------\n\n보내는 사람: 대니얼 홀리스\n받는 사람: 웩슬리 고객지원\n날짜: 3월 20일\n제목: 리지백 텐트 지퍼 고장\n\n안녕하세요,\n\n2월 7일에 리지백 2인용 텐트를 받았습니다. 처음 사용했을 때 메인 지퍼가 이음새를 따라 벌어졌습니다. 이 상태로는 쓸모가 없으니 전액 환불을 원합니다. 원래 상자는 보관하고 있습니다.\n\n감사합니다.\n대니얼 홀리스"
+    },
+    {
+     "text": "LAKESIDE LEARNING CENTER — Saturday Data Workshop\n\nSession 1: Spreadsheet Essentials, 9:00–10:30\nSession 2: Data Visualization, 10:45–12:15\nLunch: 12:15–1:15 (provided to full-day pass holders only)\nSession 3: Introduction to Databases, 1:15–2:45\nSession 4: Reporting for Managers, 3:00–4:30\n\nFees: Single session, $40. Full-day pass (all four sessions plus lunch), $130. Center members receive 15 percent off the full-day pass only.\n\n--------------------\n\nFrom: Nadia Petrovic\nTo: Lakeside Learning Center\nDate: June 2\nSubject: Question about the workshop\n\nHello,\n\nI am a member of the center. My manager has asked me to attend the sessions on data visualization and databases, and nothing else. I also have to catch a 3:30 train home that day. Would the full-day pass be cheaper for me, given my member discount?\n\nThank you,\nNadia Petrovic",
+     "k": "레이크사이드 러닝 센터 — 토요일 데이터 워크숍\n\n1회차: 스프레드시트 필수 기능, 9:00~10:30\n2회차: 데이터 시각화, 10:45~12:15\n점심: 12:15~1:15 (종일권 소지자에게만 제공)\n3회차: 데이터베이스 입문, 1:15~2:45\n4회차: 관리자를 위한 보고서 작성, 3:00~4:30\n\n요금: 단일 회차 40달러. 종일권(4회차 전체 및 점심) 130달러. 센터 회원은 종일권에 한해 15퍼센트 할인을 받습니다.\n\n--------------------\n\n보내는 사람: 나디아 페트로비치\n받는 사람: 레이크사이드 러닝 센터\n날짜: 6월 2일\n제목: 워크숍 관련 문의\n\n안녕하세요,\n\n저는 센터 회원입니다. 제 상사가 데이터 시각화와 데이터베이스 회차에만 참석하라고 했습니다. 그날 3시 30분 기차로 집에 가야 하기도 합니다. 회원 할인을 고려하면 종일권이 더 저렴할까요?\n\n감사합니다.\n나디아 페트로비치"
+    }
+   ],
+   "exercises": [
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nRarely ------- such a detailed proposal been submitted by a first-time vendor.",
+     "options": [
+      "have",
+      "has",
+      "did",
+      "is"
+     ],
+     "answer": 1,
+     "explain": "Rarely 같은 부정어가 문두에 오면 도치되며, 주어 proposal이 단수이고 현재완료 수동 'been submitted'가 이어지므로 'has'가 정답입니다. 'have'는 단수 주어와 수가 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nIf the shipment ------- on time, we would not have lost the contract.",
+     "options": [
+      "had arrived",
+      "would arrive",
+      "has arrived",
+      "arrived"
+     ],
+     "answer": 0,
+     "explain": "주절이 would not have lost(가정법 과거완료)이므로 if절은 'had arrived'가 정답입니다. 'arrived'는 가정법 과거라 과거 사실의 반대를 나타내지 못합니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe sharp rise in demand ------- the company to hire fifty more workers.",
+     "options": [
+      "promoted",
+      "prompted",
+      "proposed",
+      "pretended"
+     ],
+     "answer": 1,
+     "explain": "'prompt A to do'는 'A가 ~하도록 촉구하다/계기가 되다'이므로 'prompted'가 정답입니다. 'promoted'는 '승진시키다·홍보하다'로 철자만 비슷한 함정입니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMr. Faulkner's ------- to detail made him an excellent auditor.",
+     "options": [
+      "attentive",
+      "attentively",
+      "attend",
+      "attention"
+     ],
+     "answer": 3,
+     "explain": "소유격 뒤 명사 자리이고 'attention to detail'은 '세부 사항에 대한 주의'라는 표현이므로 'attention'이 정답입니다. 'attentive'는 형용사라 명사 자리에 올 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- the trial period ends, subscribers will be charged the full monthly fee.",
+     "options": [
+      "Instead of",
+      "Despite",
+      "Once",
+      "Owing to"
+     ],
+     "answer": 2,
+     "explain": "빈칸 뒤에 주어와 동사(the trial period ends)가 있는 절이 오므로 접속사 'Once'가 정답입니다. 'Despite'는 전치사라 절을 이끌 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- by the heavy traffic, the courier arrived an hour late.",
+     "options": [
+      "Delaying",
+      "Having delayed",
+      "To delay",
+      "Delayed"
+     ],
+     "answer": 3,
+     "explain": "주어 the courier가 '지연된' 수동 관계이므로 과거분사 'Delayed'가 정답입니다. 'Delaying'은 능동 의미라 택배 기사가 무언가를 지연시킨 것이 되어 틀립니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNeither the director ------- the managers were informed of the change.",
+     "options": [
+      "or",
+      "nor",
+      "and",
+      "but"
+     ],
+     "answer": 1,
+     "explain": "'Neither A nor B' 상관 구문이므로 'nor'가 정답입니다. 'or'는 either와 짝을 이루는 접속사라 neither와 쓰이지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe contract includes a clause that ------- the company from any liability for shipping delays.",
+     "options": [
+      "resolves",
+      "absolves",
+      "dissolves",
+      "solves"
+     ],
+     "answer": 1,
+     "explain": "'absolve A from B'는 'A의 B 책임을 면제해 주다'이므로 'absolves'가 정답입니다. 'resolves'는 '해결하다'로 from과 함께 쓰이지 않으며 철자가 비슷한 함정입니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Okafor ------- the budget report by the time the board meeting began.",
+     "options": [
+      "has finished",
+      "finishes",
+      "will finish",
+      "had finished"
+     ],
+     "answer": 3,
+     "explain": "'by the time + 과거형'은 과거 기준 시점보다 먼저 일어난 일을 나타내므로 과거완료 'had finished'가 정답입니다. 'has finished'는 과거 시점 기준과 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe more carefully the data is reviewed, ------- errors are likely to be found.",
+     "options": [
+      "the fewer",
+      "fewer",
+      "the fewest",
+      "less"
+     ],
+     "answer": 0,
+     "explain": "'the + 비교급, the + 비교급' 구문이므로 앞뒤 모두 the가 필요하고, errors는 셀 수 있으므로 'the fewer'가 정답입니다. 'less'는 셀 수 없는 명사에 쓰이는 데다 the가 없어 틀립니다."
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "were introducing",
+      "had introduced",
+      "are introducing",
+      "introduced"
+     ],
+     "answer": 2,
+     "explain": "이번 시즌에 10월부터 시행될 변화를 소개하는 현재 진행의 확정된 계획이므로 'are introducing'이 정답입니다. 'introduced'는 이미 끝난 과거 사실이라 'Beginning in October'와 맞지 않습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (2)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "The orchestra was founded in 1987 by a group of local teachers.",
+      "Parking near the hall is limited on weekend evenings.",
+      "This means that paper tickets will no longer be mailed to your home.",
+      "Tickets for the spring tour go on sale in March."
+     ],
+     "answer": 2,
+     "explain": "모든 티켓이 디지털이라는 앞 문장을 풀어 쓰고 뒤의 '앱에서 티켓 확인'으로 이어지는 것은 'This means that paper tickets will no longer be mailed to your home.'입니다. 'The orchestra was founded in 1987 ...'는 티켓 방식과 관련이 없습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (3)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "Therefore",
+      "Likewise",
+      "Accordingly",
+      "However"
+     ],
+     "answer": 3,
+     "explain": "앞 문장은 앱으로 제공한다는 원칙이고 뒤는 종이를 원하는 예외이므로 대조의 'However'가 정답입니다. 'Therefore'는 앞 내용의 결과를 나타내므로 맞지 않습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (4)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "at least",
+      "at most",
+      "at last",
+      "at best"
+     ],
+     "answer": 0,
+     "explain": "좋은 자리를 찾으려면 '최소한' 30분 일찍 도착하라는 의미이므로 'at least'가 정답입니다. 'at last'는 '마침내'라는 뜻이라 수량 표현 앞에 쓰지 않습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhy is Mr. Hollis unlikely to receive a full refund?",
+     "options": [
+      "He has lost the original box.",
+      "He bought a final-sale item.",
+      "He waited more than a year to complain.",
+      "Defective items are replaced before they are refunded."
+     ],
+     "answer": 3,
+     "explain": "결함 제품은 보증 규정에 따라 수리 또는 교환이 우선이며 환불은 교환품이 없을 때만 가능하므로 'Defective items are replaced before they are refunded.'가 정답입니다. 'He waited more than a year to complain.'은 2월 7일 수령 후 약 6주만 지난 상태라 틀립니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is Wexley most likely to offer Mr. Hollis?",
+     "options": [
+      "A free replacement tent",
+      "Store credit toward a future purchase",
+      "A refund minus return shipping",
+      "A discount on a larger tent"
+     ],
+     "answer": 0,
+     "explain": "결함 제품은 1년 보증 기간 내 무료 수리 또는 교환이 원칙이므로 'A free replacement tent'가 가장 알맞습니다. 'Store credit toward a future purchase'는 31~90일 단순 변심 반품에 해당하는 조건입니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow much will Mr. Hollis probably pay for shipping the tent back?",
+     "options": [
+      "The full cost",
+      "Nothing",
+      "Half of the cost",
+      "Only the cost of the original delivery"
+     ],
+     "answer": 1,
+     "explain": "결함 제품은 왕복 배송비를 포함해 무료로 처리한다고 했으므로 'Nothing'이 정답입니다. 'The full cost'는 단순 변심 반품에만 적용되는 조건입니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is the least expensive way for Ms. Petrovic to attend the sessions she needs?",
+     "options": [
+      "Register for the two single sessions",
+      "Buy the full-day pass with her member discount",
+      "Buy a single session and a full-day pass",
+      "Attend all four sessions as a guest"
+     ],
+     "answer": 0,
+     "explain": "필요한 두 회차를 단일 등록하면 40달러 x 2 = 80달러이고, 종일권은 130달러에서 15퍼센트 할인해도 110.50달러입니다. 따라서 'Register for the two single sessions'가 가장 저렴합니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is implied about Ms. Petrovic's lunch?",
+     "options": [
+      "It will be served at the center.",
+      "It costs an extra $22.",
+      "She will need to arrange it herself.",
+      "It will be eaten on the train."
+     ],
+     "answer": 2,
+     "explain": "점심은 종일권 소지자에게만 제공되는데 가장 저렴한 방법은 단일 등록이므로 점심은 본인이 해결해야 합니다. 'It will be served at the center.'는 종일권을 사지 않을 때는 해당하지 않습니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhich session will Ms. Petrovic attend before lunch?",
+     "options": [
+      "Spreadsheet Essentials",
+      "Introduction to Databases",
+      "Data Visualization",
+      "Reporting for Managers"
+     ],
+     "answer": 2,
+     "explain": "상사가 지정한 회차는 데이터 시각화와 데이터베이스이고, 점심(12:15) 전에 끝나는 것은 10:45~12:15의 'Data Visualization'입니다. 'Introduction to Databases'는 점심 후 1:15에 시작합니다.",
+     "passage": 2
+    }
+   ]
+  }
+ ]
+}

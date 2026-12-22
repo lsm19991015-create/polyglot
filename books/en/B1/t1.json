@@ -1,0 +1,812 @@
+{
+ "no": "t1",
+ "title": "모의고사 1",
+ "title_en": "Mock Test 1",
+ "minutes": 75,
+ "sections": [
+  {
+   "name": "Listening (LC)",
+   "exercises": [
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 컴퓨터 앞에서 헤드셋을 쓰고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 0,
+     "explain": "여자가 헤드셋을 쓰고 있으므로 (A) 'A woman is wearing a headset.'가 정답입니다. (B) 'A woman is repairing a computer.'는 컴퓨터가 나오지만 수리하는 동작은 사진에 없습니다.",
+     "script": [
+      {
+       "t": "(A) A woman is wearing a headset."
+      },
+      {
+       "t": "(B) A woman is repairing a computer."
+      },
+      {
+       "t": "(C) Some people are waiting in line."
+      },
+      {
+       "t": "(D) A monitor is being carried out of the room."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 식당 야외 테라스에 파라솔 아래로 탁자들이 놓여 있고 손님은 없다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 2,
+     "explain": "파라솔이 탁자를 가리고 있으므로 (C) 'Some tables are shaded by umbrellas.'가 정답입니다. (A) 'Customers are ordering food.'는 식당 배경은 맞지만 사진에 손님이 없습니다.",
+     "script": [
+      {
+       "t": "(A) Customers are ordering food."
+      },
+      {
+       "t": "(B) A waiter is wiping a counter."
+      },
+      {
+       "t": "(C) Some tables are shaded by umbrellas."
+      },
+      {
+       "t": "(D) Some chairs are being stacked inside."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 두 남자가 트럭 짐칸에서 상자를 내리고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 1,
+     "explain": "상자를 트럭에서 내리는 중이므로 (B) 'Some boxes are being unloaded from a truck.'이 정답입니다. (C) 'Some men are driving along a highway.'는 트럭이 나오지만 운전 중인 장면이 아닙니다.",
+     "script": [
+      {
+       "t": "(A) A man is locking a door."
+      },
+      {
+       "t": "(B) Some boxes are being unloaded from a truck."
+      },
+      {
+       "t": "(C) Some men are driving along a highway."
+      },
+      {
+       "t": "(D) A van is parked inside a garage."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 도서관 서가 앞에서 한 남자가 책을 꺼내려고 손을 뻗고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 3,
+     "explain": "남자가 선반의 책에 손을 뻗고 있으므로 (D) 'A man is reaching for a book on a shelf.'가 정답입니다. (C) 'Some people are reading at tables.'는 도서관 배경에 어울리지만 책을 읽는 사람들은 사진에 없습니다.",
+     "script": [
+      {
+       "t": "(A) A man is returning a book at a desk."
+      },
+      {
+       "t": "(B) Some shelves are being painted."
+      },
+      {
+       "t": "(C) Some people are reading at tables."
+      },
+      {
+       "t": "(D) A man is reaching for a book on a shelf."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Next month, I think.",
+      "Ms. Alvarez in Human Resources.",
+      "At the main entrance.",
+      "Yes, it was a long interview."
+     ],
+     "answer": 1,
+     "explain": "Who 질문에는 사람을 말해야 하므로 'Ms. Alvarez in Human Resources.'가 정답입니다. 'Next month, I think.'는 시간을 말해 When 질문의 답입니다.",
+     "script": [
+      {
+       "t": "Who is in charge of the new hiring policy?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "In the warehouse near the port.",
+      "It arrived at the wrong address.",
+      "Two boxes of printer paper.",
+      "The tracking page says Wednesday afternoon."
+     ],
+     "answer": 3,
+     "explain": "도착 시점을 묻는 질문이므로 'The tracking page says Wednesday afternoon.'이 정답입니다. 'It arrived at the wrong address.'는 과거의 일을 말해 앞으로의 도착 시점을 묻는 질문에 맞지 않습니다.",
+     "script": [
+      {
+       "t": "Do you know when the shipment will arrive?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "I only have cash with me today.",
+      "Yes, the receipt is in the bag.",
+      "At the front counter.",
+      "It costs thirty dollars."
+     ],
+     "answer": 0,
+     "explain": "A or B 질문에는 하나를 골라 답해야 하므로 'I only have cash with me today.'가 정답입니다. 'Yes, the receipt is in the bag.'은 or 질문에 Yes로 답했고 내용도 관련이 없습니다.",
+     "script": [
+      {
+       "t": "Would you like to pay by credit card or in cash?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "On the second floor.",
+      "She is the finance director.",
+      "Not yet. I'm still waiting for the sales figures.",
+      "Two copies, please."
+     ],
+     "answer": 2,
+     "explain": "부정 의문문에 아직이라고 답하며 이유를 덧붙이는 'Not yet. I'm still waiting for the sales figures.'가 정답입니다. 'She is the finance director.'는 사람을 소개할 뿐 질문에 답하지 않습니다.",
+     "script": [
+      {
+       "t": "Haven't you finished the budget report yet?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Because the train was late.",
+      "It was held in Room 4.",
+      "Yes, I did, last Thursday.",
+      "That works better for me, too."
+     ],
+     "answer": 3,
+     "explain": "Why don't we ~?는 제안이므로 수락하는 'That works better for me, too.'가 정답입니다. 'Because the train was late.'는 이유를 말하는 형태이지만 제안에 대한 응답이 아닙니다.",
+     "script": [
+      {
+       "t": "Why don't we move the meeting to Thursday?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "It's on the table next to the window.",
+      "I'll ask someone from IT to look at it.",
+      "They are working on the third floor.",
+      "He presented it at the conference."
+     ],
+     "answer": 1,
+     "explain": "문제를 알리는 말에는 해결책을 말하는 'I'll ask someone from IT to look at it.'이 자연스럽습니다. 'They are working on the third floor.'는 working 소리만 겹칠 뿐 내용이 맞지 않습니다.",
+     "script": [
+      {
+       "t": "I'm afraid the projector isn't working."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the man do tomorrow morning?",
+     "options": [
+      "Register for the conference",
+      "Cancel the lunch order",
+      "Send a guest list to the caterer",
+      "Call the guests"
+     ],
+     "answer": 2,
+     "explain": "남자가 'I'll send them the final guest list tomorrow morning.'이라고 했으므로 'Send a guest list to the caterer'가 정답입니다. 'Cancel the lunch order'는 인원이 늘었을 뿐 취소 이야기는 없습니다.",
+     "script": [
+      {
+       "s": "Woman",
+       "t": "Hi, Raj. I've just confirmed the caterer for Friday's conference. We'll need lunch for sixty guests."
+      },
+      {
+       "s": "Man",
+       "t": "Sixty? Last week's list only had fifty-five names."
+      },
+      {
+       "s": "Woman",
+       "t": "Five more people registered yesterday. It's fine. The caterer accepts changes until Wednesday at noon."
+      },
+      {
+       "s": "Man",
+       "t": "Good. I'll send them the final guest list tomorrow morning."
+      }
+     ],
+     "k": "여자: 안녕하세요, 라지. 방금 금요일 콘퍼런스의 출장 뷔페 업체를 확정했어요. 손님 60명분 점심이 필요해요.\n남자: 60명이요? 지난주 명단에는 55명뿐이었는데요.\n여자: 어제 다섯 명이 더 등록했어요. 괜찮아요. 업체가 수요일 정오까지는 변경을 받아 주거든요.\n남자: 좋아요. 내일 아침에 최종 명단을 업체에 보낼게요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat problem does the man report?",
+     "options": [
+      "His reservation shows the wrong number of nights",
+      "His room is too noisy",
+      "His credit card was refused",
+      "His room key does not work"
+     ],
+     "answer": 0,
+     "explain": "남자가 예약이 이틀인데 확인 메일에는 사흘로 되어 있다고 했으므로 'His reservation shows the wrong number of nights'가 정답입니다. 'His credit card was refused'는 결제 문제인데 대화에 나오지 않습니다.",
+     "script": [
+      {
+       "s": "Man",
+       "t": "Hello. I'm checking in. The name is Okoye. I reserved a room for two nights, but my confirmation email says three."
+      },
+      {
+       "s": "Woman",
+       "t": "Let me look at that, Mr. Okoye. You're right. The system shows three nights, Monday to Thursday. Your request said Monday to Wednesday."
+      },
+      {
+       "s": "Man",
+       "t": "Yes, I'm leaving on Wednesday morning."
+      },
+      {
+       "s": "Woman",
+       "t": "I'm sorry about that. I'll fix the booking right now, so you'll be charged for two nights only."
+      }
+     ],
+     "k": "남자: 안녕하세요. 체크인하려고요. 성은 오코예입니다. 이틀 밤으로 예약했는데 확인 이메일에는 사흘로 나와 있어요.\n여자: 확인해 보겠습니다, 오코예 님. 맞습니다. 시스템에는 월요일부터 목요일까지 사흘로 되어 있네요. 요청하신 것은 월요일부터 수요일까지였고요.\n남자: 네, 수요일 아침에 떠납니다.\n여자: 죄송합니다. 지금 바로 예약을 고쳐 드릴 테니 이틀 밤 요금만 청구됩니다."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow much will the company pay for the sensor, including shipping?",
+     "options": [
+      "$40",
+      "$180",
+      "$260",
+      "$220"
+     ],
+     "answer": 3,
+     "explain": "센서가 180달러, 배송비가 40달러이므로 합계 '$220'이 정답입니다. '$180'은 배송비를 뺀 센서 가격입니다.",
+     "script": [
+      {
+       "s": "Man",
+       "t": "The packaging machine on line two keeps stopping. The technician says it needs a new sensor."
+      },
+      {
+       "s": "Woman",
+       "t": "How much is it?"
+      },
+      {
+       "s": "Man",
+       "t": "The sensor is $180, and shipping is another $40."
+      },
+      {
+       "s": "Woman",
+       "t": "Okay. Please order it today. We can't leave line two idle for long."
+      }
+     ],
+     "k": "남자: 2호 라인의 포장 기계가 계속 멈춰요. 기술자 말로는 새 센서가 필요하답니다.\n여자: 얼마인가요?\n남자: 센서가 180달러이고 배송비가 40달러 더 들어요.\n여자: 알겠어요. 오늘 주문해 주세요. 2호 라인을 오래 놀릴 수는 없어요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the woman do?",
+     "options": [
+      "Lower the prices of all products",
+      "Ask the website team to make a change",
+      "Send a survey to customers",
+      "Write to customers about refunds"
+     ],
+     "answer": 1,
+     "explain": "여자가 'I'll ask the website team to update the checkout page by Friday.'라고 했으므로 'Ask the website team to make a change'가 정답입니다. 'Lower the prices of all products'는 배송비 정책을 바꾸자는 대화와 맞지 않습니다.",
+     "script": [
+      {
+       "s": "Man",
+       "t": "Our online orders dropped about ten percent this month. Any ideas?"
+      },
+      {
+       "s": "Woman",
+       "t": "Customers may be leaving at checkout because the shipping fee is $9. A few of them wrote to us about it."
+      },
+      {
+       "s": "Man",
+       "t": "Then let's offer free shipping on orders over $50."
+      },
+      {
+       "s": "Woman",
+       "t": "Good idea. I'll ask the website team to update the checkout page by Friday."
+      }
+     ],
+     "k": "남자: 이번 달 온라인 주문이 10퍼센트쯤 줄었어요. 좋은 생각 있나요?\n여자: 배송비가 9달러라서 고객들이 결제 단계에서 나가 버리는 것 같아요. 몇몇 분은 그 문제로 연락도 주셨고요.\n남자: 그럼 50달러가 넘는 주문은 무료 배송으로 해 봅시다.\n여자: 좋은 생각이에요. 금요일까지 웹사이트 팀에 결제 페이지를 수정해 달라고 요청할게요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy is the woman calling?",
+     "options": [
+      "To change her class schedule",
+      "To report a lost card",
+      "To pay a late fee",
+      "To cancel her membership"
+     ],
+     "answer": 3,
+     "explain": "여자가 'I'd like to cancel my membership.'이라고 했으므로 'To cancel her membership'이 정답입니다. 'To report a lost card'는 회원 번호를 말하는 부분과 혼동하기 쉽지만 분실 이야기는 없습니다.",
+     "script": [
+      {
+       "s": "Man",
+       "t": "Harbor Fitness, Member Services. How can I help you?"
+      },
+      {
+       "s": "Woman",
+       "t": "Hello. I'd like to cancel my membership. I'm moving to another city at the end of next month."
+      },
+      {
+       "s": "Man",
+       "t": "I'm sorry to hear that. I'll need your member number to process the cancellation."
+      },
+      {
+       "s": "Woman",
+       "t": "It's four, five, zero, two."
+      },
+      {
+       "s": "Man",
+       "t": "Thank you. You'll receive a confirmation email shortly."
+      }
+     ],
+     "k": "남자: 하버 피트니스 회원 서비스입니다. 무엇을 도와드릴까요?\n여자: 안녕하세요. 회원권을 해지하고 싶어요. 다음 달 말에 다른 도시로 이사하거든요.\n남자: 안타깝네요. 해지를 처리하려면 회원 번호가 필요합니다.\n여자: 4502예요.\n남자: 감사합니다. 곧 확인 이메일을 받으실 거예요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat time will the speakers leave the hotel?",
+     "options": [
+      "6:45 a.m.",
+      "7:00 a.m.",
+      "7:40 a.m.",
+      "9:40 a.m."
+     ],
+     "answer": 0,
+     "explain": "공항에 7시 40분까지 가야 하고 택시로 40분이 걸리므로 7시에 출발해야 하지만, 15분 일찍 떠나기로 했으므로 '6:45 a.m.'이 정답입니다. '7:00 a.m.'은 여유 시간 15분을 빼지 않은 시각입니다.",
+     "script": [
+      {
+       "s": "Woman",
+       "t": "Our flight to Singapore departs at 9:40 tomorrow morning, and the airline wants us at the airport two hours early."
+      },
+      {
+       "s": "Man",
+       "t": "So that's 7:40. The taxi ride from the hotel takes about forty minutes, doesn't it?"
+      },
+      {
+       "s": "Woman",
+       "t": "Yes. Let's leave fifteen minutes earlier than we need to, in case there's traffic."
+      },
+      {
+       "s": "Man",
+       "t": "Good idea. I'll tell the front desk."
+      }
+     ],
+     "k": "여자: 내일 아침 싱가포르행 비행기가 9시 40분에 출발하고, 항공사는 두 시간 일찍 공항에 오라고 해요.\n남자: 그럼 7시 40분이네요. 호텔에서 공항까지 택시로 40분쯤 걸리죠?\n여자: 네. 교통 체증에 대비해서 필요한 시간보다 15분 더 일찍 나가요.\n남자: 좋은 생각이에요. 프런트에 말해 둘게요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is being offered for the next two hours?",
+     "options": [
+      "Free bakery items",
+      "A discount on fresh fruit",
+      "A free reusable bag",
+      "Free home delivery"
+     ],
+     "answer": 1,
+     "explain": "'For the next two hours only, all fresh fruit in aisle five is twenty percent off.'라고 했으므로 'A discount on fresh fruit'이 정답입니다. 'A free reusable bag'은 40달러 넘게 산 손님에게 주는 것으로 두 시간 한정이 아닙니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Attention, shoppers. Thank you for visiting Brightway Market. For the next two hours only, all fresh fruit in aisle five is twenty percent off. Customers who spend more than forty dollars will also receive a free reusable bag at the checkout. Please note that the bakery will close at six o'clock today for cleaning. Thank you for shopping with us."
+      }
+     ],
+     "k": "쇼핑 중이신 고객 여러분께 안내드립니다. 브라이트웨이 마켓을 찾아 주셔서 감사합니다. 앞으로 두 시간 동안만 5번 통로의 모든 신선 과일을 20퍼센트 할인합니다. 40달러 넘게 구매하신 고객께는 계산대에서 재사용 가방도 무료로 드립니다. 오늘 제과점은 청소를 위해 6시에 문을 닫으니 참고해 주세요. 이용해 주셔서 감사합니다."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker say about the order?",
+     "options": [
+      "It will be reprinted at no cost",
+      "It was sent to the wrong address",
+      "The price has increased",
+      "It will be ready tomorrow"
+     ],
+     "answer": 0,
+     "explain": "'We will reprint the cards at no charge'라고 했으므로 'It will be reprinted at no cost'가 정답입니다. 'It will be ready tomorrow'는 새 명함이 목요일에야 준비된다는 내용과 맞지 않습니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Hello, this is Marta Silva from Clearview Printing, calling about your order of five hundred business cards. When we checked the proofs this morning, we noticed that the phone number is missing one digit. We will reprint the cards at no charge, but the new cards won't be ready until Thursday. Please call me back at extension 12 to confirm the number before we begin."
+      }
+     ],
+     "k": "안녕하세요, 클리어뷰 인쇄소의 마르타 실바입니다. 명함 500장 주문 건으로 전화드립니다. 오늘 아침 교정쇄를 확인하다가 전화번호에서 숫자 하나가 빠진 것을 발견했습니다. 명함은 무료로 다시 인쇄해 드리지만, 새 명함은 목요일이나 되어야 준비됩니다. 작업을 시작하기 전에 내선 12번으로 전화 주셔서 번호를 확인해 주세요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat should employees do to receive the payment?",
+     "options": [
+      "Register at the garage",
+      "Ask their manager for a permit",
+      "Use the shuttle bus",
+      "Give their receipts to the accounting office"
+     ],
+     "answer": 3,
+     "explain": "'please give your parking receipts to the accounting office by June 20'이라고 했으므로 'Give their receipts to the accounting office'가 정답입니다. 'Ask their manager for a permit'은 허가증 이야기가 나오지 않습니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Good morning, everyone. As you know, the parking lot behind our building will be closed for repaving from June 3 to June 14. During those two weeks, employees may park in the Elm Street garage, which is a five-minute walk away. The company will pay half of the daily fee, which is eight dollars. To receive the payment, please give your parking receipts to the accounting office by June 20."
+      }
+     ],
+     "k": "안녕하세요, 여러분. 아시다시피 우리 건물 뒤 주차장이 6월 3일부터 14일까지 재포장 공사로 폐쇄됩니다. 그 2주 동안은 걸어서 5분 거리인 엘름가 주차장을 이용하셔도 됩니다. 회사가 하루 요금 8달러의 절반을 부담합니다. 비용을 받으시려면 6월 20일까지 주차 영수증을 경리부에 제출해 주세요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nAt what time will the train leave?",
+     "options": [
+      "10:15",
+      "10:30",
+      "10:45",
+      "11:15"
+     ],
+     "answer": 2,
+     "explain": "10시 15분 열차가 30분 지연되었으므로 '10:45'가 정답입니다. '10:15'는 원래 출발 시각입니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Attention, passengers on the 10:15 train to Northbridge. Due to a signal problem, this train has been delayed by thirty minutes. It will now depart from Platform 4 instead of Platform 2. Passengers with connecting trains should speak to a staff member at the information desk. We apologize for the inconvenience."
+      }
+     ],
+     "k": "노스브리지행 10시 15분 열차 승객 여러분께 안내드립니다. 신호 문제로 이 열차는 30분 지연되었습니다. 열차는 2번 승강장이 아닌 4번 승강장에서 출발합니다. 환승 열차가 있으신 승객께서는 안내 데스크의 직원에게 문의해 주세요. 불편을 드려 죄송합니다."
+    }
+   ]
+  },
+  {
+   "name": "Reading (RC)",
+   "passages": [
+    {
+     "text": "To: All employees\nFrom: Facilities Department\nSubject: New recycling program\n\nStarting on Monday, April 7, our office will [1] ------- a new recycling program. Blue bins for paper and plastic will be placed on every floor, and the old trash cans next to the desks will be removed.\n\n[2] -------. Employees [3] ------- are unsure which bin to use should check the pictures on the labels or ask the Facilities team. Food waste should still go into the containers in the kitchen.\n\nWe hope to cut our office waste by a third. We will report the results to all staff [4] ------- the end of June.\n\nThank you for your cooperation.",
+     "p": "",
+     "k": "받는 사람: 전 직원\n보내는 사람: 시설관리부\n제목: 새 재활용 프로그램\n\n4월 7일 월요일부터 우리 사무실은 새로운 재활용 프로그램을 시작합니다. 종이와 플라스틱용 파란색 수거함이 모든 층에 놓이고, 책상 옆의 기존 쓰레기통은 치워집니다.\n\n그날부터는 쓰레기를 각 층에 있는 수거함으로 가져가 주세요. 어떤 수거함을 써야 할지 잘 모르는 직원은 라벨의 그림을 확인하거나 시설관리팀에 문의하세요. 음식물 쓰레기는 지금처럼 주방의 용기에 버리면 됩니다.\n\n우리는 사무실 쓰레기를 3분의 1 줄이기를 바랍니다. 결과는 6월 말까지 전 직원에게 알려 드리겠습니다.\n\n협조해 주셔서 감사합니다."
+    },
+    {
+     "text": "JOIN OUR TEAM – Events Coordinator\n\nRedwood Community Library is looking for a full-time Events Coordinator to plan activities for readers of all ages, including author talks, children's workshops and the annual book fair.\n\nResponsibilities:\n• Plan and promote at least six events each month\n• Manage a yearly events budget of $24,000\n• Work with local schools and businesses\n\nRequirements:\n• Two years of experience in event planning\n• Excellent communication skills\n• Ability to work some weekends\n\nA degree in marketing or a related field is helpful but not required. The position pays $38,000 to $42,000 per year, depending on experience, and includes health insurance and 20 days of paid vacation.\n\nTo apply, send your résumé and a letter describing an event you organized to the library's personnel office by March 15. Interviews will be held the week of March 22.",
+     "p": "",
+     "k": "함께하실 분을 모십니다 – 행사 코디네이터\n\n레드우드 지역 도서관에서 모든 연령의 독자를 위한 활동(작가 강연, 어린이 워크숍, 연례 도서 박람회 등)을 기획할 정규직 행사 코디네이터를 찾고 있습니다.\n\n담당 업무:\n• 매달 6건 이상의 행사 기획 및 홍보\n• 연간 행사 예산 24,000달러 관리\n• 지역 학교 및 업체와의 협업\n\n자격 요건:\n• 행사 기획 경력 2년\n• 뛰어난 의사소통 능력\n• 일부 주말 근무 가능\n\n마케팅 또는 관련 분야 학위는 있으면 좋지만 필수는 아닙니다. 연봉은 경력에 따라 38,000~42,000달러이며 건강보험과 유급휴가 20일이 포함됩니다.\n\n지원하려면 이력서와, 직접 기획한 행사를 설명하는 편지를 3월 15일까지 도서관 인사과로 보내 주세요. 면접은 3월 22일이 있는 주에 진행됩니다."
+    },
+    {
+     "text": "From: Hana Kobayashi\nTo: Customer Service, Oakline Furniture\nDate: October 8\nSubject: Order #4471\n\nDear Customer Service,\n\nI ordered a desk and an office chair on October 1. The desk came on October 5 and looks great, but the chair has not arrived. The website said both items would arrive within five business days. I need the chair soon because I start working from home next week. Could you tell me when it will arrive? Also, the desk has a small scratch on one side. Would it be possible to get a discount for this?\n\nHana Kobayashi\n\n------------------------------\n\nFrom: Customer Service, Oakline Furniture\nTo: Hana Kobayashi\nDate: October 9\nSubject: RE: Order #4471\n\nDear Ms. Kobayashi,\n\nThank you for your message, and we apologize for the inconvenience. The chair was delayed because a part was out of stock. It will be shipped tomorrow and should reach you by October 14. Because of the scratch, we are happy to give you a 15 percent refund on the desk, which cost $320. The refund will appear on your card within five business days. Please send us a photo of the scratch by reply so that we can complete the refund.\n\nSincerely,\nFelipe Moreno\nCustomer Service",
+     "p": "",
+     "k": "보내는 사람: 하나 고바야시\n받는 사람: 오크라인 가구 고객 서비스\n날짜: 10월 8일\n제목: 주문 #4471\n\n고객 서비스 담당자께,\n\n10월 1일에 책상과 사무용 의자를 주문했습니다. 책상은 10월 5일에 도착했고 마음에 들지만, 의자는 아직 오지 않았습니다. 웹사이트에는 두 상품 모두 영업일 기준 5일 이내에 도착한다고 되어 있었습니다. 다음 주부터 재택근무를 시작하기 때문에 의자가 곧 필요합니다. 언제 도착하는지 알려 주시겠어요? 또한 책상 한쪽에 작은 흠집이 있습니다. 이에 대해 할인을 받을 수 있을까요?\n\n하나 고바야시\n\n------------------------------\n\n보내는 사람: 오크라인 가구 고객 서비스\n받는 사람: 하나 고바야시\n날짜: 10월 9일\n제목: RE: 주문 #4471\n\n고바야시 님께,\n\n연락 주셔서 감사드리며 불편을 드려 죄송합니다. 의자는 부품 재고가 없어 지연되었습니다. 내일 발송될 예정이며 10월 14일까지는 받으시게 됩니다. 흠집에 대해서는 320달러였던 책상 가격의 15퍼센트를 기꺼이 환불해 드리겠습니다. 환불금은 영업일 기준 5일 이내에 카드에 반영됩니다. 환불을 마무리할 수 있도록 회신으로 흠집 사진을 보내 주세요.\n\n고객 서비스팀\n펠리페 모레노 드림"
+    },
+    {
+     "text": "Nadia (9:02 a.m.): Good morning, team. The client moved our presentation from 2:00 p.m. to 11:00 a.m. tomorrow.\nOleg (9:04 a.m.): Tomorrow at 11? I haven't finished the sales slides.\nNadia (9:05 a.m.): How much is left?\nOleg (9:07 a.m.): The charts for the last two quarters. I can finish by this evening if I get the data.\nBruno (9:09 a.m.): The finance report has the data. They said it would be ready by noon.\nNadia (9:10 a.m.): Okay. Bruno, please forward the report to Oleg as soon as you get it. Oleg, send me the slides by 6 p.m. and I'll check them tonight.\nOleg (9:11 a.m.): Will do.\nBruno (9:12 a.m.): Should I reserve a meeting room for a practice session?\nNadia (9:13 a.m.): Yes, please. Tomorrow at 9:30, so we have time to practice before we leave.",
+     "p": "",
+     "k": "나디아 (오전 9:02): 좋은 아침이에요, 여러분. 고객이 우리 발표를 내일 오후 2시에서 오전 11시로 옮겼어요.\n올레그 (오전 9:04): 내일 11시요? 저는 영업 슬라이드를 아직 못 끝냈는데요.\n나디아 (오전 9:05): 얼마나 남았어요?\n올레그 (오전 9:07): 지난 두 분기 차트요. 데이터를 받으면 오늘 저녁까지 끝낼 수 있어요.\n브루노 (오전 9:09): 데이터는 재무 보고서에 있어요. 정오까지는 준비된다고 했어요.\n나디아 (오전 9:10): 좋아요. 브루노, 보고서를 받는 대로 올레그에게 전달해 주세요. 올레그, 슬라이드는 오후 6시까지 보내 주면 제가 오늘 밤에 확인할게요.\n올레그 (오전 9:11): 그렇게 할게요.\n브루노 (오전 9:12): 연습 시간을 위해 회의실을 예약할까요?\n나디아 (오전 9:13): 네, 부탁해요. 내일 9시 30분으로요. 출발하기 전에 연습할 시간이 있도록요."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe manager asked all employees ------- their expense reports by Friday.",
+     "options": [
+      "submit",
+      "submitting",
+      "to submit",
+      "submitted"
+     ],
+     "answer": 2,
+     "explain": "ask + 목적어 + to부정사 구조이므로 'to submit'이 정답입니다. 'submit'은 동사 원형이라 asked 뒤에서 목적어 다음에 바로 쓸 수 없습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- the heavy rain, the outdoor concert went on as planned.",
+     "options": [
+      "Although",
+      "Despite",
+      "Because",
+      "However"
+     ],
+     "answer": 1,
+     "explain": "뒤에 명사구(the heavy rain)가 오므로 전치사 'Despite'가 정답입니다. 'Although'는 접속사라 뒤에 주어와 동사가 있는 절이 와야 합니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe candidate ------- we interviewed yesterday has ten years of experience.",
+     "options": [
+      "whose",
+      "which",
+      "what",
+      "who"
+     ],
+     "answer": 3,
+     "explain": "선행사 The candidate가 사람이고 뒤 절의 목적어가 빠져 있으므로 'who'가 정답입니다. 'which'는 사물 선행사에 쓰는 관계대명사입니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll packages ------- before noon will be delivered the same day.",
+     "options": [
+      "received",
+      "receive",
+      "receiving",
+      "to receive"
+     ],
+     "answer": 0,
+     "explain": "packages는 '받아지는' 대상이므로 수동의 뜻을 가진 과거분사 'received'가 명사를 꾸밉니다. 'receiving'은 능동의 뜻이라 packages와 맞지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nIf the printer ------- again, please call the IT help desk.",
+     "options": [
+      "breaks down",
+      "will break down",
+      "would break down",
+      "breaking down"
+     ],
+     "answer": 0,
+     "explain": "조건절에서는 미래의 일도 현재형을 쓰므로 'breaks down'이 정답입니다. 'will break down'은 if절에 쓸 수 없습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Tanaka is ------- for the position than Mr. Lee.",
+     "options": [
+      "most qualified",
+      "as qualified",
+      "more qualified",
+      "qualifying"
+     ],
+     "answer": 2,
+     "explain": "than이 있으므로 비교급 'more qualified'가 정답입니다. 'most qualified'는 최상급이라 than과 함께 쓸 수 없습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new software has made the ordering process much -------.",
+     "options": [
+      "easily",
+      "ease",
+      "easiest",
+      "easier"
+     ],
+     "answer": 3,
+     "explain": "make + 목적어 + 형용사 구조이고 much가 비교급을 강조하므로 'easier'가 정답입니다. 'easily'는 부사라 목적어를 보충 설명하는 보어 자리에 쓸 수 없습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe warehouse will stay open late ------- the holiday rush ends.",
+     "options": [
+      "during",
+      "unless",
+      "until",
+      "within"
+     ],
+     "answer": 2,
+     "explain": "'~할 때까지'라는 뜻으로 절을 이끄는 접속사 'until'이 정답입니다. 'during'은 전치사라 뒤에 절이 올 수 없습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe are pleased to ------- that your application has been approved.",
+     "options": [
+      "announcement",
+      "announce",
+      "announced",
+      "announcing"
+     ],
+     "answer": 1,
+     "explain": "be pleased to 뒤에는 동사 원형이 오므로 'announce'가 정답입니다. 'announcement'는 명사라 to 뒤에 쓸 수 없습니다."
+    },
+    {
+     "type": "vocab",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe hotel offers a ------- discount to guests who book online.",
+     "options": [
+      "substance",
+      "substantial",
+      "substantially",
+      "substantiate"
+     ],
+     "answer": 1,
+     "explain": "명사 discount를 꾸미는 형용사 자리이므로 'substantial'이 정답입니다. 'substantially'는 부사라 명사를 직접 꾸밀 수 없습니다."
+    },
+    {
+     "type": "vocab",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nCustomers who ------- the survey will receive a coupon.",
+     "options": [
+      "attend",
+      "extend",
+      "reach",
+      "complete"
+     ],
+     "answer": 3,
+     "explain": "설문을 '작성해 끝내다'라는 뜻이므로 'complete'가 정답입니다. 'attend'는 행사나 수업에 참석한다는 뜻이라 survey와 어울리지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe seminar on tax law will take place ------- 9 a.m. and noon on Saturday.",
+     "options": [
+      "between",
+      "during",
+      "among",
+      "until"
+     ],
+     "answer": 0,
+     "explain": "두 시각 사이를 나타내는 'between ... and ...' 구문이므로 'between'이 정답입니다. 'among'은 셋 이상의 대상에 쓰며 and와 짝을 이루지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n(1) Starting on Monday, April 7, our office will ------- a new recycling program.",
+     "options": [
+      "introduces",
+      "introduce",
+      "introducing",
+      "introduced"
+     ],
+     "answer": 1,
+     "explain": "조동사 will 뒤에는 동사 원형이 오므로 'introduce'가 정답입니다. 'introduces'는 3인칭 단수 현재형이라 will 뒤에 쓸 수 없습니다.",
+     "passage": 0
+    },
+    {
+     "type": "grammar",
+     "q": "Part 6 · 글의 빈칸 [2]에 들어갈 가장 알맞은 문장을 고르세요.\n(2) -------",
+     "options": [
+      "The new building will open next spring.",
+      "Last year's sales were higher than expected.",
+      "Please call the front desk to reserve a parking space.",
+      "From that day on, please take your waste to the bins on your floor."
+     ],
+     "answer": 3,
+     "explain": "앞 문단에서 층마다 수거함이 놓이고 기존 쓰레기통이 치워진다고 했으므로 'From that day on, please take your waste to the bins on your floor.'가 자연스럽게 이어집니다. 'The new building will open next spring.'은 재활용 프로그램과 관련이 없습니다.",
+     "passage": 0
+    },
+    {
+     "type": "grammar",
+     "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n(3) Employees ------- are unsure which bin to use should check the pictures on the labels.",
+     "options": [
+      "who",
+      "whose",
+      "which",
+      "whom"
+     ],
+     "answer": 0,
+     "explain": "사람 선행사 Employees를 꾸미고 뒤에 동사 are가 바로 이어지므로 주격 관계대명사 'who'가 정답입니다. 'whom'은 목적격이라 뒤에 동사가 바로 올 수 없습니다.",
+     "passage": 0
+    },
+    {
+     "type": "grammar",
+     "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n(4) We will report the results to all staff ------- the end of June.",
+     "options": [
+      "until",
+      "during",
+      "by",
+      "since"
+     ],
+     "answer": 2,
+     "explain": "'늦어도 ~까지'라는 완료 시점의 기한은 'by'로 나타냅니다. 'until'은 어떤 상태가 계속되는 시점까지를 뜻해 한 번 알리는 일에는 맞지 않습니다.",
+     "passage": 0
+    },
+    {
+     "type": "reading",
+     "passage": 1,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat is the main purpose of the notice?",
+     "options": [
+      "To announce a book fair",
+      "To recruit a new staff member",
+      "To advertise a children's workshop",
+      "To report a budget change"
+     ],
+     "answer": 1,
+     "explain": "도서관이 정규직 행사 코디네이터를 구한다는 공고이므로 'To recruit a new staff member'가 정답입니다. 'To announce a book fair'는 담당할 행사 중 하나로 언급될 뿐입니다."
+    },
+    {
+     "type": "reading",
+     "passage": 1,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat is NOT listed as a requirement?",
+     "options": [
+      "Experience in event planning",
+      "Good communication skills",
+      "A degree in marketing",
+      "Availability on some weekends"
+     ],
+     "answer": 2,
+     "explain": "학위는 'helpful but not required'라고 했으므로 'A degree in marketing'이 필수 요건이 아닙니다. 'Experience in event planning'은 2년 경력이 요건으로 명시되어 있습니다."
+    },
+    {
+     "type": "reading",
+     "passage": 1,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat should applicants include with their résumé?",
+     "options": [
+      "A letter about an event they organized",
+      "Two letters of reference",
+      "A copy of their degree",
+      "A plan for next year's budget"
+     ],
+     "answer": 0,
+     "explain": "'send your résumé and a letter describing an event you organized'라고 했으므로 'A letter about an event they organized'가 정답입니다. 'A plan for next year's budget'는 예산 관리가 업무일 뿐 제출 서류가 아닙니다."
+    },
+    {
+     "type": "reading",
+     "passage": 2,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat problem does Ms. Kobayashi report about the chair?",
+     "options": [
+      "It was damaged during delivery.",
+      "It was the wrong color.",
+      "It was more expensive than advertised.",
+      "It has not arrived yet."
+     ],
+     "answer": 3,
+     "explain": "'the chair has not arrived'라고 했으므로 'It has not arrived yet.'이 정답입니다. 'It was damaged during delivery.'는 흠집이 난 것이 책상이므로 틀립니다."
+    },
+    {
+     "type": "reading",
+     "passage": 2,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat does Mr. Moreno ask Ms. Kobayashi to do?",
+     "options": [
+      "Send a photo of the scratch",
+      "Return the desk to the warehouse",
+      "Call the customer service line",
+      "Pay a shipping fee"
+     ],
+     "answer": 0,
+     "explain": "'Please send us a photo of the scratch by reply'라고 했으므로 'Send a photo of the scratch'가 정답입니다. 'Return the desk to the warehouse'는 환불 조건으로 요구되지 않았습니다."
+    },
+    {
+     "type": "reading",
+     "passage": 2,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat will Ms. Kobayashi receive for the scratch on the desk?",
+     "options": [
+      "A replacement desk",
+      "A free office chair",
+      "A discount coupon for $15",
+      "A refund of $48"
+     ],
+     "answer": 3,
+     "explain": "320달러의 15퍼센트인 48달러를 환불해 준다고 했으므로 'A refund of $48'이 정답입니다. 'A discount coupon for $15'는 15퍼센트와 15달러를 혼동한 오답입니다."
+    },
+    {
+     "type": "reading",
+     "passage": 3,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat does Oleg need in order to finish his work?",
+     "options": [
+      "More time from the client",
+      "The finance report",
+      "A larger meeting room",
+      "Approval from Nadia"
+     ],
+     "answer": 1,
+     "explain": "올레그는 데이터를 받으면 끝낼 수 있다고 했고 브루노가 그 데이터는 재무 보고서에 있다고 했으므로 'The finance report'가 정답입니다. 'More time from the client'는 오히려 고객이 발표를 앞당긴 상황입니다."
+    },
+    {
+     "type": "reading",
+     "passage": 3,
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat will Nadia do tonight?",
+     "options": [
+      "Finish the charts",
+      "Reserve a meeting room",
+      "Check Oleg's slides",
+      "Call the client"
+     ],
+     "answer": 2,
+     "explain": "나디아가 'I'll check them tonight'이라고 했으므로 'Check Oleg's slides'가 정답입니다. 'Reserve a meeting room'은 브루노가 할 일입니다."
+    }
+   ]
+  }
+ ]
+}

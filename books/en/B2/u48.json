@@ -1,0 +1,440 @@
+{
+ "no": 48,
+ "title": "삼중 지문",
+ "title_en": "Triple Passages",
+ "goal": "웹페이지·주문서·후기 세 지문을 교차 확인해 답을 찾을 수 있다.",
+ "grammar": [
+  {
+   "pattern": "세 지문 교차 확인",
+   "meaning": "세 지문의 정보를 연결해 답 찾기",
+   "explain": "삼중 지문(triple passage)은 보통 웹페이지·광고 같은 규정 지문, 양식·이메일 같은 개인 상황 지문, 후기·답장 같은 결과 지문으로 이루어지며 5문항이 출제됩니다. 대부분의 문항은 한 지문에서 풀리지만, 1~2문항은 두 개 또는 세 개의 지문을 연결해야 답이 나옵니다. 예를 들어 웹페이지의 가격표와 주문서의 수량을 곱한 뒤, 후기에서 문제가 있었는지 확인하는 식입니다. 질문에 'on the order form', 'in the review'처럼 지문 이름이 나오면 그 지문부터 읽고, 이름이 없으면 연결 문제로 의심하세요. 한국 학습자는 첫 번째 지문에서 답을 찾으면 멈추는 경향이 있는데, 마지막 지문에 조건을 바꾸는 정보가 나올 수 있으므로 끝까지 확인해야 합니다.",
+   "examples": [
+    {
+     "t": "The web page gives the price. The order form gives the quantity. → Multiply to get the total.",
+     "p": "",
+     "k": "웹페이지는 가격을, 주문서는 수량을 알려 준다. → 곱하면 총액이 나온다."
+    },
+    {
+     "t": "The order form gives the promised time. The review gives the actual time. → The difference is the delay.",
+     "p": "",
+     "k": "주문서는 약속한 시간을, 후기는 실제 시간을 알려 준다. → 그 차이가 지연 시간이다."
+    },
+    {
+     "t": "Question: What was the problem? → Compare the form with the review.",
+     "p": "",
+     "k": "질문: 무엇이 문제였나? → 양식과 후기를 비교한다."
+    },
+    {
+     "t": "The last text may add new information, so read all three before choosing.",
+     "p": "",
+     "k": "마지막 지문에 새 정보가 나올 수 있으니 세 지문을 모두 읽고 고른다."
+    }
+   ]
+  },
+  {
+   "pattern": "웹페이지·양식·후기 연계",
+   "meaning": "문서 종류별 정보 위치 알기",
+   "explain": "웹페이지는 가격·최소 주문량·마감·환불 규정 같은 규칙을 담고, 주문서나 신청 양식은 날짜·수량·주소·요청 사항 같은 개인 정보를 담으며, 후기는 실제 경험과 문제점을 담습니다. 따라서 'What is the total cost?'는 웹페이지와 주문서, 'What was the problem?'은 주문서와 후기, 'Is the customer eligible for ~?'는 웹페이지와 주문서에서 답을 찾습니다. 규칙이 지켜졌는지 묻는 문제에서는 규칙(웹페이지) 숫자와 실제(주문서) 숫자를 비교하세요. 무료 배송 기준, 보증금 비율, 최소 인원 같은 조건은 문제로 자주 출제됩니다. 한국 학습자는 조건의 숫자 기준(over $300은 300달러 초과)을 잘못 읽는 실수를 자주 합니다.",
+   "examples": [
+    {
+     "t": "Web page: free delivery on orders over $300. Order form: $480 → no delivery fee.",
+     "p": "",
+     "k": "웹페이지: 300달러 초과 주문은 무료 배송. 주문서: 480달러 → 배송비 없음."
+    },
+    {
+     "t": "Web page: a 20% deposit is required over $500. Order form: $520 → $104 is due.",
+     "p": "",
+     "k": "웹페이지: 500달러 초과 시 20% 보증금 필요. 주문서: 520달러 → 104달러를 내야 함."
+    },
+    {
+     "t": "Web page: minimum of 15 for the buffet. Order form: 18 → the order qualifies.",
+     "p": "",
+     "k": "웹페이지: 뷔페는 최소 15인. 주문서: 18인 → 주문이 조건을 충족한다."
+    },
+    {
+     "t": "Review: it arrived at 11:50. Order form: 11:30 → it was late.",
+     "p": "",
+     "k": "후기: 11시 50분에 도착. 주문서: 11시 30분 → 늦었다."
+    }
+   ]
+  },
+  {
+   "pattern": "시간 관리 (질문 먼저 읽기)",
+   "meaning": "질문을 먼저 읽고 필요한 부분만 찾기",
+   "explain": "Part 7에는 54문항이 있고 지문 읽기에 쓸 수 있는 시간이 한정되어 있어서 모든 문장을 처음부터 끝까지 읽으면 시간이 부족합니다. 먼저 질문 5개를 훑어 읽고 무엇을 찾아야 하는지 표시한 다음, 지문에서 해당 정보가 있는 부분만 정밀하게 읽으세요. 삼중 지문은 문항당 평균 1분 이내, 한 세트에 5~6분 정도를 목표로 합니다. 연결 문제는 쉬운 문제를 먼저 푼 뒤 마지막에 푸는 것이 효율적입니다. 한 문제에 2분 이상 걸리면 가장 가능성이 높은 보기를 표시하고 넘어가세요. 한국 학습자는 해석에 집중하다가 시간을 잃는 경우가 많으므로, 숫자·날짜·고유명사를 찾는 스캐닝 연습이 필요합니다.",
+   "examples": [
+    {
+     "t": "Read the five questions first, then scan the passages.",
+     "p": "",
+     "k": "질문 다섯 개를 먼저 읽고 지문을 훑어본다."
+    },
+    {
+     "t": "Mark numbers, dates and names while you read.",
+     "p": "",
+     "k": "읽으면서 숫자, 날짜, 이름에 표시한다."
+    },
+    {
+     "t": "Solve single-passage questions first and linked questions last.",
+     "p": "",
+     "k": "한 지문 문제를 먼저 풀고 연결 문제는 마지막에 푼다."
+    },
+    {
+     "t": "If one question takes more than two minutes, mark a guess and move on.",
+     "p": "",
+     "k": "한 문제에 2분 넘게 걸리면 추측해서 표시하고 넘어간다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "catering",
+   "r": "",
+   "k": "(명) 출장 음식 서비스"
+  },
+  {
+   "w": "buffet",
+   "r": "",
+   "k": "(명) 뷔페"
+  },
+  {
+   "w": "menu",
+   "r": "",
+   "k": "(명) 메뉴"
+  },
+  {
+   "w": "platter",
+   "r": "",
+   "k": "(명) 큰 접시에 담은 모둠 요리"
+  },
+  {
+   "w": "portion",
+   "r": "",
+   "k": "(명) 1인분, 분량"
+  },
+  {
+   "w": "beverage",
+   "r": "",
+   "k": "(명) 음료"
+  },
+  {
+   "w": "refreshments",
+   "r": "",
+   "k": "(명) 다과"
+  },
+  {
+   "w": "vegetarian",
+   "r": "",
+   "k": "(형) 채식의"
+  },
+  {
+   "w": "gluten-free",
+   "r": "",
+   "k": "(형) 글루텐이 없는"
+  },
+  {
+   "w": "allergy",
+   "r": "",
+   "k": "(명) 알레르기"
+  },
+  {
+   "w": "dietary restriction",
+   "r": "",
+   "k": "(명) 식이 제한"
+  },
+  {
+   "w": "headcount",
+   "r": "",
+   "k": "(명) 참석 인원수"
+  },
+  {
+   "w": "minimum order",
+   "r": "",
+   "k": "(명) 최소 주문량"
+  },
+  {
+   "w": "delivery fee",
+   "r": "",
+   "k": "(명) 배송비"
+  },
+  {
+   "w": "setup",
+   "r": "",
+   "k": "(명) 설치, 세팅"
+  },
+  {
+   "w": "deposit",
+   "r": "",
+   "k": "(명) 보증금, 계약금"
+  },
+  {
+   "w": "confirmation",
+   "r": "",
+   "k": "(명) 확인(서)"
+  },
+  {
+   "w": "invoice",
+   "r": "",
+   "k": "(명) 청구서"
+  },
+  {
+   "w": "substitute",
+   "r": "",
+   "k": "(동) 대체하다"
+  },
+  {
+   "w": "leftovers",
+   "r": "",
+   "k": "(명) 남은 음식"
+  }
+ ],
+ "dialogue": {
+  "scene": "Gourmet Gather의 케이터링 매니저 Ottavio Bassi가 사무실 매니저 Nia Robinson의 전화를 받아 교육일 점심 주문을 정리하고 있다",
+  "lines": [
+   {
+    "s": "Ottavio",
+    "t": "Gourmet Gather Catering, Ottavio Bassi speaking.",
+    "p": "",
+    "k": "Gourmet Gather Catering입니다, 오타비오 바시입니다."
+   },
+   {
+    "s": "Nia",
+    "t": "Hello, this is Nia Robinson, the office manager at Brightfield Logistics. I'd like to order lunch for our staff training day on Wednesday, May 21.",
+    "p": "",
+    "k": "안녕하세요, Brightfield Logistics 사무실 매니저 니아 로빈슨입니다. 5월 21일 수요일 직원 교육일 점심을 주문하고 싶어요."
+   },
+   {
+    "s": "Ottavio",
+    "t": "Certainly. What is your headcount, and which menu would you like?",
+    "p": "",
+    "k": "물론이죠. 참석 인원이 몇 명이고 어떤 메뉴를 원하시나요?"
+   },
+   {
+    "s": "Nia",
+    "t": "We expect 24 people. I'd like the Hot Buffet for 18, and six vegetarian sandwich platters for the others.",
+    "p": "",
+    "k": "24명이 올 예정이에요. 18명은 핫 뷔페로, 나머지는 채식 샌드위치 플래터 6개로 하고 싶어요."
+   },
+   {
+    "s": "Ottavio",
+    "t": "The Hot Buffet has a minimum order of 15 people, so that works. Does anyone have an allergy or other dietary restriction?",
+    "p": "",
+    "k": "핫 뷔페는 최소 주문량이 15인이라 가능합니다. 알레르기나 다른 식이 제한이 있는 분이 있나요?"
+   },
+   {
+    "s": "Nia",
+    "t": "One guest has a nut allergy. Please label every dish.",
+    "p": "",
+    "k": "한 분이 견과류 알레르기가 있어요. 모든 음식에 이름표를 붙여 주세요."
+   },
+   {
+    "s": "Ottavio",
+    "t": "No problem. The buffet comes to $396 and the platters to $84, so the subtotal is $480. Delivery is free because the order is over $300, but setup costs $40.",
+    "p": "",
+    "k": "문제없습니다. 뷔페는 396달러, 플래터는 84달러라서 소계는 480달러입니다. 주문이 300달러를 넘어 배송비는 무료지만 세팅비는 40달러입니다."
+   },
+   {
+    "s": "Nia",
+    "t": "So the total is $520. Do you need a deposit?",
+    "p": "",
+    "k": "그럼 총액이 520달러네요. 보증금이 필요한가요?"
+   },
+   {
+    "s": "Ottavio",
+    "t": "Yes, because the order is over $500, a 20 percent deposit of $104 is required. We'll send the confirmation by email, and the balance will come on an invoice.",
+    "p": "",
+    "k": "네, 주문이 500달러를 넘어 20퍼센트인 104달러의 보증금이 필요합니다. 확인서는 이메일로 보내 드리고 잔액은 청구서로 보내겠습니다."
+   },
+   {
+    "s": "Nia",
+    "t": "Please deliver at 11:30 a.m. to 88 Mill Street, 4th floor. If a dish is unavailable, can you substitute something similar?",
+    "p": "",
+    "k": "오전 11시 30분에 Mill Street 88번지 4층으로 배달해 주세요. 어떤 요리가 없으면 비슷한 것으로 대체해 주실 수 있나요?"
+   },
+   {
+    "s": "Ottavio",
+    "t": "Of course. We'll substitute an item of equal value and let you know.",
+    "p": "",
+    "k": "물론입니다. 같은 가치의 품목으로 대체하고 알려 드리겠습니다."
+   }
+  ]
+ },
+ "reading": {
+  "title": "웹페이지·주문서·후기: Gourmet Gather 케이터링",
+  "text": "GOURMET GATHER CATERING | Menu and Policies\nLunch packages (price per person):\nSandwich Platter: $14 (assorted sandwiches, fruit and a beverage)\nHot Buffet: $22 (two main dishes, a side, vegetables and dessert; minimum order of 15 people)\nSoup and Salad: $12\nVegetarian, gluten-free and nut-allergy meals are available at no extra charge if requested 48 hours in advance. Orders must be placed at least three business days ahead. If an item is unavailable, we will substitute one of equal value. Delivery fee: $25, free for orders over $300. Setup (tables, serving utensils and cleanup): $40. A 20% deposit is required for orders over $500. Coffee and tea refreshments can be added for $3 per person.\n\nORDER FORM\nCustomer: Nia Robinson, Office Manager, Brightfield Logistics\nOrder date: Monday, May 12\nEvent: Staff training day | Wednesday, May 21 | Delivery time: 11:30 a.m.\nAddress: 88 Mill Street, 4th floor | Headcount: 24\nHot Buffet x 18 at $22 = $396\nSandwich Platter (vegetarian) x 6 at $14 = $84\nSubtotal: $480 | Delivery fee: $0 | Setup: $40\nTotal: $520 | Deposit due (20%): $104\nNotes: one guest has a nut allergy. Please label all dishes.\n\nCUSTOMER REVIEW\nNia Robinson | May 22 | 4 out of 5 stars\nWe used Gourmet Gather for our training day on May 21 and were pleased with the food. The buffet was fresh, the portions were generous, and we even had leftovers for the afternoon. Every dish was labeled, so our guest with a nut allergy felt safe. One dessert was replaced, but the new one was just as good. The only problem was the delivery: the food arrived at 11:50, twenty minutes after the agreed time, so the session began late. Ottavio Bassi, the catering manager, called that afternoon, apologized and offered 10% off our next order. I would order again.",
+  "p": "",
+  "k": "GOURMET GATHER CATERING | 메뉴 및 정책\n점심 패키지(1인당 가격):\n샌드위치 플래터: 14달러(모둠 샌드위치, 과일, 음료)\n핫 뷔페: 22달러(메인 요리 두 가지, 곁들임 요리, 채소, 디저트, 최소 주문 15인)\n수프와 샐러드: 12달러\n채식, 글루텐 프리, 견과류 알레르기 식사는 48시간 전에 요청하면 추가 요금 없이 제공됩니다. 주문은 최소 영업일 3일 전에 해야 합니다. 품목이 없으면 같은 가치의 다른 품목으로 대체합니다. 배송비: 25달러, 300달러 초과 주문은 무료. 세팅(테이블, 서빙 도구, 정리): 40달러. 500달러를 초과하는 주문에는 20% 보증금이 필요합니다. 커피와 차 다과는 1인당 3달러에 추가할 수 있습니다.\n\n주문서\n고객: Nia Robinson, 사무실 매니저, Brightfield Logistics\n주문일: 5월 12일 월요일\n행사: 직원 교육일 | 5월 21일 수요일 | 배송 시간: 오전 11시 30분\n주소: Mill Street 88번지 4층 | 참석 인원: 24명\n핫 뷔페 18명 x 22달러 = 396달러\n샌드위치 플래터(채식) 6개 x 14달러 = 84달러\n소계: 480달러 | 배송비: 0달러 | 세팅비: 40달러\n총액: 520달러 | 납부할 보증금(20%): 104달러\n비고: 견과류 알레르기가 있는 손님이 한 분 있습니다. 모든 요리에 이름표를 붙여 주세요.\n\n고객 후기\nNia Robinson | 5월 22일 | 별 5개 중 4개\n저희는 5월 21일 교육일에 Gourmet Gather를 이용했고 음식에 만족했습니다. 뷔페는 신선했고 양도 넉넉해서 오후에 먹을 남은 음식도 있었습니다. 모든 요리에 이름표가 붙어 있어서 견과류 알레르기가 있는 손님도 안심했습니다. 디저트 하나가 바뀌었지만 새 디저트도 똑같이 훌륭했습니다. 유일한 문제는 배송이었습니다. 음식이 약속한 시간보다 20분 늦은 11시 50분에 도착해서 교육이 늦게 시작되었습니다. 케이터링 매니저 Ottavio Bassi가 그날 오후에 전화해 사과하고 다음 주문에서 10% 할인을 제안했습니다. 다시 주문할 것입니다."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 회의실의 긴 탁자 위에 음식 접시와 음료가 차려져 있고 사람은 보이지 않는다.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "(A) A chef is chopping vegetables."
+    },
+    {
+     "s": "Man",
+     "t": "(B) Guests are paying at a cash register."
+    },
+    {
+     "s": "Man",
+     "t": "(C) Food has been arranged on a table."
+    },
+    {
+     "s": "Man",
+     "t": "(D) Plates are being washed in a sink."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 2,
+   "explain": "탁자 위에 음식이 차려져 있는 모습이므로 'Food has been arranged on a table.'이 정답입니다. 'A chef is chopping vegetables.'와 'Plates are being washed in a sink.'는 사진에 없는 동작이고, 'Guests are paying at a cash register.'도 사람이 없는 사진과 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Does the hot buffet have a minimum order?"
+    }
+   ],
+   "options": [
+    "Yes, at least 15 people.",
+    "On Wednesday at noon.",
+    "I'd prefer coffee, please.",
+    "It was delivered yesterday."
+   ],
+   "answer": 0,
+   "explain": "최소 주문량이 있는지 묻는 질문에 'Yes, at least 15 people.'이 정보를 덧붙여 알맞게 답합니다. 'On Wednesday at noon.'은 시점이고 'I'd prefer coffee, please.'는 음료 선호, 'It was delivered yesterday.'는 배달 시점이라 모두 질문과 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat does the man say about the change?",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Gourmet Gather Catering, Ottavio speaking."
+    },
+    {
+     "s": "Woman",
+     "t": "Hello, this is Nia Robinson. I ordered lunch for our May 21 training day, and I'd like to change one meal to gluten-free. Is that possible?"
+    },
+    {
+     "s": "Man",
+     "t": "Yes, but dietary changes are due 48 hours before the event, so please tell us by Monday morning."
+    },
+    {
+     "s": "Woman",
+     "t": "I'll send you an email this afternoon."
+    }
+   ],
+   "options": [
+    "It will cost an extra $25.",
+    "It is not possible.",
+    "The deposit must be paid today.",
+    "It must be requested 48 hours before the event."
+   ],
+   "answer": 3,
+   "explain": "남자가 'dietary changes are due 48 hours before the event'라고 했으므로 'It must be requested 48 hours before the event.'가 정답입니다. 'It is not possible.'은 'Yes'라고 답한 것과 반대이고, 'It will cost an extra $25.'와 'The deposit must be paid today.'는 언급되지 않았습니다.",
+   "k": "남자: Gourmet Gather Catering입니다, 오타비오입니다.\n여자: 안녕하세요, 니아 로빈슨입니다. 5월 21일 교육일 점심을 주문했는데, 식사 하나를 글루텐 프리로 바꾸고 싶어요. 가능한가요?\n남자: 네, 하지만 식이 관련 변경은 행사 48시간 전까지 해야 하니 월요일 아침까지 알려 주세요.\n여자: 오늘 오후에 이메일을 보낼게요."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat is the purpose of the message?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Hello, Nia Robinson. This is Ottavio Bassi from Gourmet Gather. I'm calling to confirm your delivery for Wednesday, May 21, at 11:30 a.m. Our driver and setup team will arrive together at 88 Mill Street, so please ask someone to meet them in the lobby. Your total is $520, and we have received your deposit of $104. Please call us if anything changes. Thank you."
+    }
+   ],
+   "options": [
+    "To apologize for a late delivery",
+    "To confirm a delivery time",
+    "To change a menu item",
+    "To request a deposit"
+   ],
+   "answer": 1,
+   "explain": "화자가 'I'm calling to confirm your delivery for Wednesday, May 21, at 11:30 a.m.'라고 했으므로 'To confirm a delivery time'이 정답입니다. 'To request a deposit'은 보증금을 이미 받았다고 했으므로 틀리고, 'To apologize for a late delivery'와 'To change a menu item'은 언급되지 않았습니다.",
+   "k": "안녕하세요, 니아 로빈슨 님. Gourmet Gather의 오타비오 바시입니다. 5월 21일 수요일 오전 11시 30분 배송을 확인하려고 전화드렸습니다. 운전 기사와 세팅 팀이 함께 Mill Street 88번지에 도착하니 로비에서 맞이할 사람을 정해 주세요. 총액은 520달러이고 보증금 104달러는 받았습니다. 변경 사항이 있으면 전화해 주세요. 감사합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOrders must be placed ------- three business days in advance.",
+   "options": [
+    "at least",
+    "at last",
+    "at all",
+    "at once"
+   ],
+   "answer": 0,
+   "explain": "'~ 이상, 적어도'를 뜻하는 'at least'가 '3영업일 전'과 어울리므로 정답입니다. 'at last'(마침내), 'at all'(전혀), 'at once'(즉시)는 숫자 앞에서 최소 기간을 나타낼 수 없습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nGuests with a nut ------- should tell the caterer in advance.",
+   "options": [
+    "allergic",
+    "allergically",
+    "allergy",
+    "allergies"
+   ],
+   "answer": 2,
+   "explain": "관사 a 뒤의 'nut ------- '는 복합 명사 'nut allergy(견과류 알레르기)'가 되어야 하므로 단수 명사 'allergy'가 정답입니다. 'allergic'은 형용사, 'allergically'는 부사이고, 'allergies'는 복수형이라 단수 관사 a와 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe caterer will ------- an item of equal value if a dish is unavailable.",
+   "options": [
+    "substituting",
+    "substitute",
+    "substitution",
+    "substituted"
+   ],
+   "answer": 1,
+   "explain": "조동사 will 뒤에는 동사원형이 오므로 'substitute'가 정답입니다. 'substituting'은 현재분사, 'substitution'은 명사, 'substituted'는 과거형이라 will 뒤에 올 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 이메일의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.\nDear Nia Robinson,\nThank you for your order. This email is your (1) ------- for the staff training lunch on Wednesday, May 21. The total is $520, and a deposit of $104 is due.",
+   "options": [
+    "confirm",
+    "confirmed",
+    "confirming",
+    "confirmation"
+   ],
+   "answer": 3,
+   "explain": "소유격 your 뒤에는 명사가 필요하고 '주문 확인서'라는 뜻이므로 'confirmation'이 정답입니다. 'confirm'과 'confirming'은 동사 형태이고 'confirmed'는 과거분사라 명사 자리에 쓸 수 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 세 지문을 읽고 질문에 답하세요.\nHow much deposit was due on Nia Robinson's order?",
+   "options": [
+    "$104",
+    "$80",
+    "$520",
+    "$396"
+   ],
+   "answer": 0,
+   "explain": "웹페이지에서 500달러를 넘는 주문에는 20% 보증금이 필요하다고 했고, 주문서의 총액이 520달러이므로 '$104'가 맞습니다. '$520'은 총액이고, '$396'은 핫 뷔페 금액이며, '$80'은 어느 지문에서도 근거가 없는 금액입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 세 지문을 읽고 질문에 답하세요.\nWhat did Gourmet Gather fail to do on May 21?",
+   "options": [
+    "Provide vegetarian meals",
+    "Label the dishes",
+    "Deliver at the time listed on the order form",
+    "Send a confirmation email"
+   ],
+   "answer": 2,
+   "explain": "주문서의 배송 시간은 오전 11시 30분인데 후기에서는 11시 50분에 도착했다고 했으므로 'Deliver at the time listed on the order form'이 정답입니다. 'Provide vegetarian meals'와 'Label the dishes'는 후기에서 잘 이행되었다고 했고, 'Send a confirmation email'은 후기에서 문제로 언급되지 않았습니다."
+  }
+ ]
+}

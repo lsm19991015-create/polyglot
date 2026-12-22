@@ -7,7 +7,7 @@
     {
       "pattern": "주제 일관성 (주제에서 벗어난 오답 제거)",
       "meaning": "빈칸 문장은 글 전체의 주제와 맞아야 한다",
-      "explain": "Part 6에서 문장을 고르는 문제는 먼저 글 전체의 주제와 목적을 파악하는 것에서 시작합니다. 보기 네 개 중 두세 개는 문법적으로 완벽해도 주제에서 벗어난 내용이어서, 행사 안내문에 주차장 공사나 새 프린터 소식이 나오면 바로 지울 수 있습니다. 주제 안에 있더라도 시점이 맞지 않는 보기가 있는데, 앞으로 열릴 행사를 안내하는 글에 'The banquet was a great success last week.'를 넣으면 ×시간 흐름이 어긋납니다. 한국 학습자는 단어가 겹치는 보기(banquet, October 같은 반복어)에 끌려 고르는 실수를 자주 하므로 단어 일치가 아니라 내용 일치를 보세요. 순서는 '글의 주제 확인 → 빈칸 앞뒤 문장의 역할 확인 → 주제 밖·시점 오류 보기 제거 → 남은 보기를 앞뒤에 넣어 읽기'가 가장 안전합니다.",
+      "explain": "Part 6에서 문장을 고르는 문제는 먼저 글 전체의 주제와 목적을 파악하는 것에서 시작합니다. 보기 네 개 중 두세 개는 문법적으로 완벽해도 주제에서 벗어난 내용이어서, 행사 안내문에 주차장 공사나 새 프린터 소식이 나오면 바로 지울 수 있습니다. 주제 안에 있더라도 시점이 맞지 않는 보기가 있는데, 앞으로 열릴 행사를 안내하는 글에 'The banquet was a great success last week.'를 넣으면 문장 자체는 맞아도 시간 흐름이 어긋납니다. 한국 학습자는 단어가 겹치는 보기(banquet, October 같은 반복어)에 끌려 고르는 실수를 자주 하므로 단어 일치가 아니라 내용 일치를 보세요. 순서는 '글의 주제 확인 → 빈칸 앞뒤 문장의 역할 확인 → 주제 밖·시점 오류 보기 제거 → 남은 보기를 앞뒤에 넣어 읽기'가 가장 안전합니다.",
       "examples": [
         {
           "t": "Our 25th anniversary banquet will be held on Friday, October 16. It will begin at 6:00 p.m. at Harbor View Hall.",
@@ -20,7 +20,7 @@
           "k": "기조연설은 오후 6시 45분에 시작됩니다. 저녁 식사는 오후 7시 30분에 이어집니다."
         },
         {
-          "t": "Please register on the intranet by October 2. Late registrations cannot be guaranteed a meal.",
+          "t": "Please register on the intranet by October 2. We cannot guarantee a meal for late registrations.",
           "p": "",
           "k": "10월 2일까지 사내 인트라넷에서 등록해 주십시오. 늦은 등록에는 식사를 보장할 수 없습니다."
         },
@@ -34,12 +34,12 @@
     {
       "pattern": "연결어 + 대명사 단서",
       "meaning": "빈칸 뒤의 It/They/However/Also가 가리키는 내용을 찾는다",
-      "explain": "빈칸 뒤 문장이 It, They, This, However, Also 같은 말로 시작하면 그 말이 가리키는 내용이 빈칸 문장 안에 있다는 신호입니다. 대명사는 수와 성격이 일치해야 하므로, 뒤 문장이 'It will last about twenty minutes.'라면 빈칸에는 단수 명사(a keynote speech 등)가 들어간 문장이 와야 하고, 복수 명사만 있는 보기는 ×틀립니다. However, In addition, Therefore 같은 연결어는 앞 문장과의 관계(대조, 추가, 결과)를 알려 주므로 'However' 앞에는 뒤 내용과 반대되는 말이 와야 합니다. 같은 이유로 'No guests are allowed.' 뒤에 'However, a guest must also be registered.'가 이어지는 식의 모순은 정답이 될 수 없습니다. 보기 문장의 첫 부분이 아니라 빈칸 바로 뒤 문장의 첫 단어를 먼저 읽는 습관을 들이면 후보를 빠르게 줄일 수 있습니다.",
+      "explain": "빈칸 뒤 문장이 It, They, This, However, Also 같은 말로 시작하면 그 말이 가리키는 내용이 빈칸 문장 안에 있다는 신호입니다. 대명사는 수와 성격이 일치해야 하므로, 뒤 문장이 'It will last about twenty minutes.'라면 빈칸에는 단수 명사(a keynote speech 등)가 들어간 문장이 와야 하고, 단수 명사 없이 복수 명사만 있는 보기는 오답입니다. However, In addition, Therefore 같은 연결어는 앞 문장과의 관계(대조, 추가, 결과)를 알려 주므로 'However' 앞에는 뒤 내용과 반대되는 말이 와야 합니다. 같은 이유로 'No guests are allowed.' 뒤에 'However, a guest must also be registered.'가 이어지는 식의 모순은 정답이 될 수 없습니다. 보기 문장의 첫 부분이 아니라 빈칸 바로 뒤 문장의 첫 단어를 먼저 읽는 습관을 들이면 후보를 빠르게 줄일 수 있습니다.",
       "examples": [
         {
-          "t": "Ms. Vale will open the evening with a keynote speech. It will last about twenty minutes.",
+          "t": "After the reception, Ms. Vale will give a keynote speech. It will last about twenty minutes.",
           "p": "",
-          "k": "Vale 님이 기조연설로 저녁 행사를 엽니다. 연설은 약 20분간 이어집니다."
+          "k": "리셉션이 끝나면 Vale 님이 기조연설을 합니다. 연설은 약 20분간 이어집니다."
         },
         {
           "t": "Many employees have asked about guests. Each employee may bring one guest to the banquet.",
@@ -61,7 +61,7 @@
     {
       "pattern": "앞뒤 문장 내용 연결",
       "meaning": "빈칸 문장이 앞 문장의 흐름을 이어 뒤 문장으로 넘겨준다",
-      "explain": "정답 문장은 앞 문장에서 나온 정보를 받아 뒤 문장으로 이어 주는 다리 역할을 합니다. 예를 들어 앞 문장이 행사에 참석한 사람들을 감사하는 내용이라면 빈칸에는 행사에서 있었던 일(수상자 표창 등)이 오고, 뒤 문장의 'We hope to see you again'으로 자연스럽게 연결됩니다. 이미 끝난 행사에 대한 감사 이메일에 ×'Please register by October 2.' 같은 앞으로의 안내를 넣으면 시점이 맞지 않아 오답입니다. 또 앞 문장이 일정 안내이면 다음에는 장소·등록·문의처처럼 독자가 다음에 알고 싶어 할 정보가 오는 것이 자연스럽습니다. 정답을 고른 뒤에는 앞 문장 - 빈칸 - 뒤 문장을 소리 내어 이어 읽어 사건의 순서, 시제, 지시어가 모두 맞는지 마지막으로 확인하세요.",
+      "explain": "정답 문장은 앞 문장에서 나온 정보를 받아 뒤 문장으로 이어 주는 다리 역할을 합니다. 예를 들어 앞 문장이 행사에 참석한 사람들을 감사하는 내용이라면 빈칸에는 행사에서 있었던 일(수상자 표창 등)이 오고, 뒤 문장의 'We hope to see you again'으로 자연스럽게 연결됩니다. 이미 끝난 행사에 대한 감사 이메일에 'Please register by October 2.' 같은 앞으로의 안내를 넣으면 시점이 맞지 않아 오답입니다. 또 앞 문장이 일정 안내이면 다음에는 장소·등록·문의처처럼 독자가 다음에 알고 싶어 할 정보가 오는 것이 자연스럽습니다. 정답을 고른 뒤에는 앞 문장 - 빈칸 - 뒤 문장을 소리 내어 이어 읽어 사건의 순서, 시제, 지시어가 모두 맞는지 마지막으로 확인하세요.",
       "examples": [
         {
           "t": "Thank you to everyone who attended. We were especially glad to honor the 58 employees who have worked here for ten years or more.",
@@ -79,7 +79,7 @@
           "k": "저희는 Harbor View Hall을 예약했습니다. 그 홀의 수용 인원은 500명입니다."
         },
         {
-          "t": "Please send your questions to Kelechi Uba. She will reply within one business day.",
+          "t": "Please send your questions to Kelechi Uba. He will reply within one business day.",
           "p": "",
           "k": "질문은 Kelechi Uba에게 보내 주십시오. 한 영업일 이내에 답변할 것입니다."
         }
@@ -358,15 +358,15 @@
     },
     {
       "type": "grammar",
-      "q": "Part 6 · 다음 글의 빈칸 (1)에 들어갈 가장 알맞은 문장을 고르세요.\nThe evening program has three parts. (1) ------- It will last about twenty minutes, and then dinner will be served.",
+      "q": "Part 6 · 다음 글의 빈칸 (1)에 들어갈 가장 알맞은 문장을 고르세요.\nThe evening will begin with a reception at 6:00 p.m. (1) ------- It will last about twenty minutes, and then dinner will be served.",
       "options": [
-        "Ms. Vale will open the evening with a keynote speech.",
-        "The managers will open the evening with short speeches.",
-        "Dinner and awards will follow the reception.",
+        "After the reception, Ms. Vale will give a keynote speech.",
+        "The managers will give short speeches after the reception.",
+        "Awards will be presented to long-serving employees.",
         "The shuttle buses will leave the main office at 5:15 p.m."
       ],
       "answer": 0,
-      "explain": "빈칸 뒤의 'It'은 단수 명사를 가리키므로 'a keynote speech'가 있는 'Ms. Vale will open the evening with a keynote speech.'가 정답입니다. 'The managers will open the evening with short speeches.'와 'Dinner and awards will follow the reception.'은 복수 명사라 'It'이 받을 수 없고, 셔틀버스 문장은 연설 이야기와 이어지지 않습니다."
+      "explain": "빈칸 뒤의 'It will last about twenty minutes'의 'It'은 20분 동안 이어지는 단수 명사를 가리키므로 'a keynote speech'가 있는 'After the reception, Ms. Vale will give a keynote speech.'가 정답입니다. 'The managers will give short speeches after the reception.'의 speeches와 'Awards will be presented to long-serving employees.'의 Awards는 복수 명사라 'It'이 받을 수 없고, 셔틀버스 문장은 연설 이야기와 이어지지 않습니다."
     },
     {
       "type": "grammar",

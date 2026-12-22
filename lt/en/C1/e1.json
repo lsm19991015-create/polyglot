@@ -1,0 +1,769 @@
+{
+ "n": 1,
+ "sections": [
+  {
+   "id": "lc",
+   "name": "Listening (LC)",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자와 한 여자가 탁자 옆에 서서 탁자 위에 펼쳐진 도면을 내려다보고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 0,
+     "explain": "탁자 위에 도면이 펼쳐져 있는 장면이므로 'Some drawings have been spread out on a table.'이 정답입니다. 'A woman is rolling up a map.'은 지도를 마는 동작이 사진에 없어 틀립니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) Some drawings have been spread out on a table."
+      },
+      {
+       "s": "W",
+       "t": "(B) A woman is rolling up a map."
+      },
+      {
+       "s": "M",
+       "t": "(C) A man is handing a blueprint to a courier."
+      },
+      {
+       "s": "W",
+       "t": "(D) Some people are seated across from each other."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 부두에서 기중기 한 대가 쌓여 있는 컨테이너 더미에서 컨테이너 하나를 들어 올리고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 3,
+     "explain": "기중기가 컨테이너를 들어 올리는 장면이므로 'A crane is lifting a container off a stack.'이 정답입니다. 'Some containers are being loaded onto a train.'은 컨테이너가 등장하지만 기차는 사진에 없습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) Some containers are being loaded onto a train."
+      },
+      {
+       "s": "W",
+       "t": "(B) Workers are painting the side of a ship."
+      },
+      {
+       "s": "M",
+       "t": "(C) A truck is being unloaded by hand."
+      },
+      {
+       "s": "W",
+       "t": "(D) A crane is lifting a container off a stack."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 계산대 뒤의 점원이 손님에게 영수증을 건네고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 1,
+     "explain": "점원이 손님에게 영수증을 건네는 장면이므로 'A cashier is handing a receipt to a customer.'가 정답입니다. 'A customer is signing a contract.'는 손님이 등장하지만 계약서에 서명하는 동작은 없습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) A customer is signing a contract."
+      },
+      {
+       "s": "W",
+       "t": "(B) A cashier is handing a receipt to a customer."
+      },
+      {
+       "s": "M",
+       "t": "(C) Merchandise is being weighed on a scale."
+      },
+      {
+       "s": "W",
+       "t": "(D) A cashier is stacking boxes behind the counter."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "I haven't heard anything from the broker yet.",
+      "At the harbor office near the pier.",
+      "About forty crates in total.",
+      "Yes, the customer is waiting."
+     ],
+     "answer": 0,
+     "explain": "아침에 통관되지 않았느냐는 부정 의문문에 'I haven't heard anything from the broker yet.'으로 아직 소식이 없다고 간접적으로 답한 것이 자연스럽습니다. 'At the harbor office near the pier.'는 장소를 말해 질문과 맞지 않습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Didn't the shipment clear customs this morning?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "At the end of the hall.",
+      "Yes, the interview room is free.",
+      "I interviewed with them last spring.",
+      "Whoever is available on Monday."
+     ],
+     "answer": 3,
+     "explain": "어느 지원자를 먼저 면접할지 묻는 질문에 'Whoever is available on Monday.'로 일정이 되는 사람이라고 기준을 말했습니다. 'Yes, the interview room is free.'는 Which 질문에 Yes로 답하고 interview만 반복한 오답입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Which candidate do you think we should interview first?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "The quarter starts in January.",
+      "Let's hold off on celebrating until the auditors have signed off.",
+      "He expects the figures tomorrow.",
+      "I'd like a calculator, please."
+     ],
+     "answer": 1,
+     "explain": "수치가 기대보다 좋다는 말에 'Let's hold off on celebrating until the auditors have signed off.'로 감사 승인 전까지 기뻐하기는 이르다고 응수한 것이 알맞습니다. 'He expects the figures tomorrow.'는 expected와 비슷한 expects를 이용한 함정이며 대화 흐름과 맞지 않습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "The quarterly figures look better than we expected."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "The lobby is on the first floor.",
+      "Yes, it started last year.",
+      "I renovated my kitchen in May.",
+      "The permit is still pending."
+     ],
+     "answer": 3,
+     "explain": "Why 질문에는 이유를 말해야 하므로 'The permit is still pending.'이 정답입니다. 'Yes, it started last year.'는 Why 질문에 Yes로 답했고 내용도 질문과 모순됩니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Why hasn't the lobby renovation started?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "The conference starts at nine.",
+      "Kim isn't going after all.",
+      "At the front entrance.",
+      "I'd like a desk by the window."
+     ],
+     "answer": 1,
+     "explain": "누가 대신 안내 데스크를 맡느냐는 질문에 'Kim isn't going after all.'로 전제 자체가 바뀌었음을 알리는 간접 응답입니다. 'The conference starts at nine.'은 conference를 반복했을 뿐 누가 맡는지 말하지 않습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Who's covering the front desk while Kim is at the conference?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Only for the design team.",
+      "The extension number is 5512.",
+      "Yes, the line was very long.",
+      "I'd rather not take the stairs."
+     ],
+     "answer": 0,
+     "explain": "마감이 연장된 줄 알았다는 말에 'Only for the design team.'으로 일부 팀에만 해당한다고 바로잡았습니다. 'The extension number is 5512.'는 extended와 비슷한 extension을 이용한 함정입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "I thought the deadline had been extended."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "They processed my application in May.",
+      "Not unless we upgrade the software.",
+      "It takes about forty minutes by train.",
+      "Some are in the box on the left."
+     ],
+     "answer": 1,
+     "explain": "더 빠른 방법이 없느냐는 질문에 'Not unless we upgrade the software.'로 조건부로 없다고 답했습니다. 'They processed my application in May.'는 process의 과거형을 이용한 함정이며 질문과 관련이 없습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Isn't there a faster way to process these refunds?"
+      }
+     ]
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman imply when she says, \"I've been waiting on the cost estimates from Procurement since Monday\"?",
+     "options": [
+      "She is unhappy with Procurement's prices.",
+      "She forgot to schedule the call.",
+      "She cannot finish her preparation yet.",
+      "She wants to hire a different supplier."
+     ],
+     "answer": 2,
+     "explain": "견적서를 월요일부터 기다리고 있다는 말은 준비를 끝낼 수 없다는 뜻이며, 뒤에서 통화를 미루자고 한 것과 이어집니다. 'She is unhappy with Procurement's prices.'는 가격에 대한 불만이 아니라 견적서가 아직 오지 않았다는 이야기라 틀립니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Are you ready for the two o'clock call with Calloway Metals?"
+      },
+      {
+       "s": "W",
+       "t": "Not quite. I've been waiting on the cost estimates from Procurement since Monday."
+      },
+      {
+       "s": "M",
+       "t": "Hmm. Can't you just use last quarter's figures?"
+      },
+      {
+       "s": "W",
+       "t": "Those are out of date. Steel prices alone have changed by almost ten percent. I'd rather ask the client to move the call to Thursday."
+      },
+      {
+       "s": "M",
+       "t": "Fair enough. I'll let their assistant know."
+      }
+     ],
+     "k": "남자: 두 시에 칼로웨이 메탈스와 통화할 준비 되셨어요?\n여자: 아직 덜 됐어요. 월요일부터 구매부의 비용 견적서를 기다리고 있거든요.\n남자: 음. 지난 분기 수치를 쓰면 안 되나요?\n여자: 그건 오래된 거예요. 철강 가격만 해도 10퍼센트 가까이 바뀌었어요. 고객에게 통화를 목요일로 미뤄 달라고 요청하는 게 낫겠어요.\n남자: 알겠어요. 그쪽 비서에게 알리겠습니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man say about the banquet?",
+     "options": [
+      "The keynote speaker has canceled.",
+      "The lodge has not confirmed the dates.",
+      "The sponsors have asked for a larger room.",
+      "The hall cannot seat everyone who has registered."
+     ],
+     "answer": 3,
+     "explain": "남자는 연회장이 60명만 수용하는데 확정 인원이 72명이라고 했으므로 'The hall cannot seat everyone who has registered.'가 정답입니다. 'The sponsors have asked for a larger room.'은 후원사가 요청한 것이 아니라 여자2가 옆방을 제안한 것이라 틀립니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Thanks for joining, both of you. I'd like to settle the seating plan for the sales retreat."
+      },
+      {
+       "s": "M",
+       "t": "The lodge's banquet hall holds only sixty guests, and we've confirmed seventy-two people."
+      },
+      {
+       "s": "W2",
+       "t": "Twelve of those are sponsors' guests, though. Could they eat in the adjoining room?"
+      },
+      {
+       "s": "W",
+       "t": "It's smaller, but it has a projector, so we could stream the keynote there."
+      },
+      {
+       "s": "M",
+       "t": "Good idea. I'll ask the lodge manager whether they can set that up."
+      }
+     ],
+     "k": "여자1: 두 분 모두 와 주셔서 감사합니다. 영업 연수회 좌석 배치를 정하고 싶어요.\n남자: 로지의 연회장은 60명만 수용하는데, 확정된 인원은 72명이에요.\n여자2: 그중 12명은 후원사 손님이에요. 옆방에서 식사하시면 어떨까요?\n여자1: 더 작지만 프로젝터가 있으니 기조연설을 거기에 중계할 수 있어요.\n남자: 좋은 생각이에요. 로지 관리자에게 설치가 가능한지 물어볼게요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow much will the woman save by choosing the annual plan?",
+     "options": [
+      "$60",
+      "$45",
+      "$120",
+      "$480"
+     ],
+     "answer": 0,
+     "explain": "월 45달러 x 12개월 = 540달러이고 연간 요금은 480달러이므로 60달러를 절약합니다. '$45'는 월 요금, '$480'은 연간 요금 자체라 절약액이 아닙니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Hi, I'm thinking of renewing my membership at the Larkspur Fitness Club. Is it cheaper to pay yearly?"
+      },
+      {
+       "s": "M",
+       "t": "It is. Monthly billing is forty-five dollars, but if you pay for the whole year up front, it's four hundred eighty."
+      },
+      {
+       "s": "W",
+       "t": "And if I need to cancel early?"
+      },
+      {
+       "s": "M",
+       "t": "The annual fee is nonrefundable, I'm afraid. But you can freeze your membership for up to two months."
+      },
+      {
+       "s": "W",
+       "t": "Then I'll go with the annual plan. Could you email me the paperwork?"
+      }
+     ],
+     "k": "여자: 안녕하세요, 라크스퍼 피트니스 클럽 회원권을 갱신하려는데요. 연간 결제가 더 저렴한가요?\n남자: 그렇습니다. 월 결제는 45달러인데, 1년치를 미리 내시면 480달러입니다.\n여자: 일찍 해지해야 하면요?\n남자: 죄송하지만 연회비는 환불되지 않습니다. 대신 최대 두 달간 회원권을 정지하실 수 있어요.\n여자: 그럼 연간 요금제로 할게요. 서류를 이메일로 보내 주시겠어요?"
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man mean when he says, \"I wouldn't hold my breath\"?",
+     "options": [
+      "He doubts the repair will happen on time.",
+      "He is feeling unwell.",
+      "He wants to hold a meeting about it.",
+      "He is too busy to help."
+     ],
+     "answer": 0,
+     "explain": "'I wouldn't hold my breath'는 기대하지 않는다는 관용 표현이고, 이어서 10월에도 약속이 지켜지지 않았다고 했으므로 수리가 제때 이뤄지지 않을 것이라고 의심하는 것입니다. 'He is feeling unwell.'은 표현을 문자 그대로 해석한 오답입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "The heating in our wing is off again. Has the landlord said when it'll be fixed?"
+      },
+      {
+       "s": "M",
+       "t": "His assistant promised someone would come by Friday."
+      },
+      {
+       "s": "W",
+       "t": "Do you think that's realistic?"
+      },
+      {
+       "s": "M",
+       "t": "I wouldn't hold my breath. She promised the same thing in October, and nobody showed up until December."
+      },
+      {
+       "s": "W",
+       "t": "Then maybe we should ask to work from home until it's sorted out."
+      }
+     ],
+     "k": "여자: 우리 구역 난방이 또 꺼졌어요. 집주인이 언제 고친다고 말했나요?\n남자: 집주인의 비서가 금요일까지 누군가 올 거라고 약속했어요.\n여자: 그게 현실적일까요?\n남자: 기대하지 않는 게 좋아요. 10월에도 같은 약속을 했는데 12월이 되어서야 사람이 왔거든요.\n여자: 그럼 해결될 때까지 재택근무를 요청해 보는 게 좋겠어요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman ask the man to update?",
+     "options": [
+      "A safety manual",
+      "A shift schedule",
+      "A posted floor plan",
+      "An inspection form"
+     ],
+     "answer": 2,
+     "explain": "여자는 하역장 옆에 붙은 평면도가 예전 배치라며 'update the floor plan'을 요청했으므로 'A posted floor plan'이 정답입니다. 'A shift schedule'은 남자가 근무가 6시에 끝난다고 언급했을 뿐 수정 대상이 아닙니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Before the city inspector arrives on the fourteenth, we need to move the pallets away from the emergency exits."
+      },
+      {
+       "s": "M",
+       "t": "Understood. Would it be all right if my team did that Wednesday evening? Our shift ends at six."
+      },
+      {
+       "s": "W",
+       "t": "That works. But please also update the floor plan posted by the loading dock. It still shows the old layout."
+      },
+      {
+       "s": "M",
+       "t": "Oh, I hadn't noticed. I'll print a new copy and replace it first thing tomorrow."
+      }
+     ],
+     "k": "여자: 14일에 시 검사관이 오기 전에 비상구 앞의 팔레트를 치워야 해요.\n남자: 알겠습니다. 저희 팀이 수요일 저녁에 하면 괜찮을까요? 근무가 6시에 끝나서요.\n여자: 좋아요. 그런데 하역장 옆에 붙어 있는 평면도도 새로 고쳐 주세요. 아직 예전 배치로 되어 있어요.\n남자: 아, 몰랐네요. 새로 인쇄해서 내일 아침 제일 먼저 교체하겠습니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy will the product launch be delayed?",
+     "options": [
+      "A supplier has gone out of business.",
+      "The bottle design must be changed.",
+      "Some packaging claims are inaccurate.",
+      "Legal approval is still pending."
+     ],
+     "answer": 2,
+     "explain": "법무팀이 'fully recyclable'이라는 문구가 사실과 다르다고 지적해 라벨을 다시 인쇄해야 하므로 'Some packaging claims are inaccurate.'가 정답입니다. 'The bottle design must be changed.'는 병 디자인이 아니라 라벨 문구가 문제입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Is the launch still set for March third?"
+      },
+      {
+       "s": "M",
+       "t": "Not anymore. Legal flagged a problem with the packaging. It says \"fully recyclable,\" but only the bottle is."
+      },
+      {
+       "s": "W",
+       "t": "So we have to reprint the labels."
+      },
+      {
+       "s": "M",
+       "t": "Exactly, and the printer needs three weeks, so we're looking at the end of the month."
+      }
+     ],
+     "k": "여자: 출시는 아직 3월 3일인가요?\n남자: 아니에요. 법무팀이 포장에 문제가 있다고 지적했어요. '완전 재활용 가능'이라고 적혀 있는데 병만 그렇거든요.\n여자: 그럼 라벨을 다시 인쇄해야겠네요.\n남자: 맞아요, 인쇄소에서 3주가 필요해서 월말쯤이 될 것 같아요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are listeners asked to do if they expect a delivery?",
+     "options": [
+      "Use the side entrance every morning",
+      "Carry packages to the loading dock",
+      "Notify the greeter ahead of time",
+      "Wait in the lobby for the courier"
+     ],
+     "answer": 2,
+     "explain": "배송을 기다린다면 'let her know in advance'라고 했으므로 'Notify the greeter ahead of time'이 정답입니다. 'Carry packages to the loading dock'은 하역장에 갈 수 없다는 내용과 맞지 않습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Good morning, everyone. Before we begin, a quick word about the reception area."
+      },
+      {
+       "s": "M",
+       "t": "Starting Monday, the front lobby will be closed while the floor is resurfaced. Visitors should be directed to the side entrance on Mill Street, where Priya will greet them."
+      },
+      {
+       "s": "M",
+       "t": "If you are expecting a delivery, please let her know in advance, because the loading dock can't be reached from there. Thank you for your patience."
+      }
+     ],
+     "k": "안녕하세요, 여러분. 시작하기 전에 접수 구역에 관해 잠깐 말씀드리겠습니다.\n월요일부터 바닥 재시공 때문에 정문 로비가 폐쇄됩니다. 방문객은 밀 스트리트 쪽 옆문으로 안내해 주세요. 그곳에서 프리야가 맞이할 것입니다.\n배송을 기다리고 있다면 미리 프리야에게 알려 주세요. 그쪽에서는 하역장으로 갈 수 없기 때문입니다. 양해해 주셔서 감사합니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nHow much would a customer pay for three trees during the sale?",
+     "options": [
+      "$45",
+      "$150",
+      "$180",
+      "$135"
+     ],
+     "answer": 3,
+     "explain": "60달러 x 3 = 180달러에서 25퍼센트를 할인하면 135달러입니다. '$180'은 할인 전 금액이고 '$45'는 한 그루당 할인액이 아니라 총 할인액(180달러의 25퍼센트)이라 틀립니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Spring is here at Thornfield Garden Center! Our young fruit trees are sixty dollars each."
+      },
+      {
+       "s": "W",
+       "t": "And this weekend only, when you buy three or more trees, you'll take twenty-five percent off your entire tree purchase."
+      },
+      {
+       "s": "W",
+       "t": "The sale runs through Sunday at six p.m. Come see us on Route 9, just past the old mill."
+      }
+     ],
+     "k": "봄이 왔습니다, 쏜필드 가든 센터에서 만나 보세요! 어린 과실수는 한 그루에 60달러입니다.\n그리고 이번 주말에만 세 그루 이상 구입하시면 나무 구입 전체 금액에서 25퍼센트를 할인해 드립니다.\n세일은 일요일 오후 6시까지입니다. 낡은 방앗간 바로 지나 9번 도로에 있는 저희 매장으로 오세요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker offer to do?",
+     "options": [
+      "Refund the entire order",
+      "Pay for faster shipping",
+      "Replace the cardboard with another material",
+      "Deliver the boxes in person"
+     ],
+     "answer": 1,
+     "explain": "'we'd like to cover the express shipping fee'는 속달 배송비를 부담하겠다는 뜻이므로 'Pay for faster shipping'이 정답입니다. 'Refund the entire order'는 취소를 원하면 전화하라고 했을 뿐 환불을 제안한 것이 아닙니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Hello, Mr. Alden, this is Joanna from Pelham Packaging, calling about your order of mailer boxes."
+      },
+      {
+       "s": "W",
+       "t": "I'm afraid the cardboard we use is on back order, so your boxes won't ship until the twelfth instead of the fifth."
+      },
+      {
+       "s": "W",
+       "t": "I know this is the second delay, so we'd like to cover the express shipping fee for you. If you'd rather cancel, just call me back at extension 214 by Friday."
+      }
+     ],
+     "k": "안녕하세요, 앨던 씨. 펠럼 패키징의 조애나입니다. 주문하신 우편 발송용 상자 건으로 전화드렸습니다.\n죄송하지만 저희가 쓰는 골판지가 입고 대기 중이라 상자가 5일이 아니라 12일에야 출고됩니다.\n두 번째 지연인 것을 알고 있으므로 속달 배송비는 저희가 부담해 드리고자 합니다. 취소를 원하시면 금요일까지 내선 214번으로 전화 주세요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat decision does the speaker announce?",
+     "options": [
+      "To allow remote work all week",
+      "To end the Friday policy",
+      "To test a new schedule in one department",
+      "To survey employees a second time"
+     ],
+     "answer": 2,
+     "explain": "'pilot a hybrid schedule in the design department'라고 했으므로 'To test a new schedule in one department'가 정답입니다. 'To allow remote work all week'는 오히려 전사적 확대 대신이라고 밝혔으므로 틀립니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "I know many of you hoped we'd extend our Friday remote-work policy to the whole week."
+      },
+      {
+       "s": "M",
+       "t": "In the survey, sixty-two percent said they feel more productive at home, but seventy percent said they miss spontaneous conversations with colleagues."
+      },
+      {
+       "s": "M",
+       "t": "So rather than a company-wide change, we'll pilot a hybrid schedule in the design department for three months. After that, we'll decide whether to expand it."
+      }
+     ],
+     "k": "많은 분이 금요일 재택근무 방침을 주 전체로 확대하길 바랐다는 것을 압니다.\n설문에서 62퍼센트는 집에서 더 생산적이라고 했지만, 70퍼센트는 동료와의 즉흥적인 대화가 그립다고 했습니다.\n그래서 전사적 변경 대신 디자인 부서에서 3개월간 혼합 근무제를 시범 운영하겠습니다. 그 후 확대 여부를 결정하겠습니다."
+    }
+   ]
+  },
+  {
+   "id": "rc",
+   "name": "Reading (RC)",
+   "group": "read",
+   "passages": [
+    {
+     "text": "To: All Regional Managers\nFrom: Elena Marsh, Director of Customer Care\nSubject: Revised complaint-handling procedure\n\nEffective March 1, all customer complaints (1) ------- through the new online case system rather than by email. This change is intended to ensure that no complaint goes unanswered. (2) -------. Each case will be assigned a number, and the customer will receive an automatic confirmation containing it. (3) -------, managers will be able to view the status of every open case from their dashboards. We (4) ------- you to attend one of the training sessions listed on the intranet before the system goes live.",
+     "k": "받는 사람: 전 지역 매니저\n보내는 사람: 엘레나 마시, 고객관리 이사\n제목: 불만 처리 절차 개정\n\n3월 1일부터 모든 고객 불만은 이메일이 아니라 새 온라인 사례 시스템을 통해 기록됩니다. 이 변경은 답변되지 않은 불만이 없도록 하기 위한 것입니다. 모든 불만은 접수부터 해결까지 추적될 것입니다. 각 사례에는 번호가 부여되고 고객은 그 번호가 담긴 자동 확인 메시지를 받게 됩니다. 또한 매니저는 자신의 대시보드에서 모든 진행 중인 사례의 상태를 볼 수 있습니다. 시스템이 가동되기 전에 인트라넷에 안내된 교육 중 한 번에 참석하시기를 권합니다."
+    },
+    {
+     "text": "HARBORLIGHT CONFERENCE CENTER — Room Rental Rates\n\nRates are per day and include basic setup.\nOak Room (up to 40 guests): $300\nCedar Room (up to 80 guests): $520\nPine Hall (up to 150 guests): $890\n\nAdd-ons: Projector and screen, $60 per day. Wireless microphone, $25 per day each. Lunch buffet, $22 per person.\n\nPolicies: A 20 percent deposit is required to reserve a room and is refundable up to 14 days before the event. Cancellations made later forfeit the deposit. A 10 percent discount applies to room rates (not add-ons) for bookings of two or more consecutive days.\n\n--------------------\n\nFrom: Gwen Taylor\nTo: Harborlight Reservations\nDate: April 28\nSubject: Request for May 14–15\n\nHello,\n\nI would like to reserve a room for our staff training on May 14 and 15. We expect seventy participants. We will need a projector on both days and one wireless microphone on both days. We would also like the lunch buffet for everyone on the second day only.\n\nOne concern: our budget committee will not make its final decision until May 6. If our funding is denied, we would have to cancel. Please let me know how to proceed.\n\nThank you,\nGwen Taylor",
+     "k": "하버라이트 컨퍼런스 센터 — 객실 대관 요금\n\n요금은 1일 기준이며 기본 세팅이 포함됩니다.\n오크 룸(최대 40명): 300달러\n시더 룸(최대 80명): 520달러\n파인 홀(최대 150명): 890달러\n\n추가 항목: 프로젝터와 스크린 1일 60달러. 무선 마이크 1일 개당 25달러. 점심 뷔페 1인당 22달러.\n\n정책: 객실 예약에는 20퍼센트의 예약금이 필요하며 행사 14일 전까지는 환불됩니다. 그 이후 취소하면 예약금은 몰수됩니다. 이틀 이상 연속 예약에는 객실 요금(추가 항목 제외)에 10퍼센트 할인이 적용됩니다.\n\n--------------------\n\n보내는 사람: 궨 테일러\n받는 사람: 하버라이트 예약 담당\n날짜: 4월 28일\n제목: 5월 14~15일 요청\n\n안녕하세요,\n\n5월 14일과 15일에 직원 교육을 위해 객실을 예약하고 싶습니다. 참가자는 70명으로 예상합니다. 이틀 모두 프로젝터와 무선 마이크 한 개가 필요합니다. 또한 둘째 날에만 전원이 먹을 점심 뷔페를 원합니다.\n\n우려되는 점이 하나 있습니다. 저희 예산위원회가 5월 6일에야 최종 결정을 내립니다. 자금이 거절되면 취소해야 할 수도 있습니다. 어떻게 진행해야 할지 알려 주세요.\n\n감사합니다.\n궨 테일러"
+    },
+    {
+     "text": "From: Odette Fontaine, Facilities\nTo: All Design Staff\nDate: September 12\nSubject: Move to the third floor\n\nAs you know, our lease on the Dalrymple Street office ends on September 30, and we will relocate to the third floor of Whitcombe Tower. Movers will carry the contents of your desk drawers only if the boxes are labeled with your name. Personal items, such as plants and framed pictures, must be carried by their owners.\n\nBoxes will be delivered to your desks on Monday, September 15. All packed boxes must be in the hallway by 6 p.m. on Thursday, September 25. Because the elevators at Whitcombe Tower are shared with other tenants, the moving crew will work on Saturday, September 27 only. We will resume work at the new office on Monday, September 29.\n\n--------------------\n\nFrom: Tobias Wren\nTo: Odette Fontaine\nDate: September 16\nSubject: Re: Move to the third floor\n\nOdette, I will be on leave from September 22 until October 3, so I won't be here on the 25th to put my boxes in the hallway. Could I pack them before I leave? I also have a standing desk, a monitor arm and a large fern. I assume the movers can take the desk, but I'm not sure about the fern.\n\nFrom: Odette Fontaine\nTo: Tobias Wren\nDate: September 16\n\nTobias, yes, please pack and label your boxes by Friday, September 19, and leave them with the front desk. The movers can carry your standing desk and monitor arm only if they carry a tag from my office, so please stop by for tags. As for the fern, the movers do not handle plants. You will need to ask a colleague to bring it over after the move.",
+     "k": "보내는 사람: 오데트 퐁텐, 시설관리팀\n받는 사람: 전 디자인팀 직원\n날짜: 9월 12일\n제목: 3층으로의 이전\n\n아시다시피 달림플 스트리트 사무실의 임대 계약이 9월 30일에 끝나며, 저희는 휘트콤 타워 3층으로 이전합니다. 이삿짐센터는 상자에 이름이 표시되어 있는 경우에만 책상 서랍 속 물건을 옮겨 줍니다. 화분이나 액자 같은 개인 물품은 각자 직접 옮겨야 합니다.\n\n상자는 9월 15일 월요일에 각자의 책상으로 배달됩니다. 포장된 상자는 모두 9월 25일 목요일 오후 6시까지 복도에 내놓아야 합니다. 휘트콤 타워의 엘리베이터는 다른 입주자와 함께 쓰기 때문에 이삿짐 작업팀은 9월 27일 토요일에만 작업합니다. 새 사무실에서는 9월 29일 월요일부터 근무를 재개합니다.\n\n--------------------\n\n보내는 사람: 토바이어스 렌\n받는 사람: 오데트 퐁텐\n날짜: 9월 16일\n제목: Re: 3층으로의 이전\n\n오데트, 저는 9월 22일부터 10월 3일까지 휴가라서 25일에 상자를 복도에 내놓을 수 없습니다. 떠나기 전에 미리 포장해도 될까요? 또 스탠딩 책상, 모니터 암, 큰 양치식물 화분이 있습니다. 책상은 이삿짐센터가 가져갈 수 있을 것 같지만 화분은 잘 모르겠습니다.\n\n보내는 사람: 오데트 퐁텐\n받는 사람: 토바이어스 렌\n날짜: 9월 16일\n\n토바이어스, 네, 9월 19일 금요일까지 상자를 포장하고 이름을 적어서 안내 데스크에 맡겨 주세요. 스탠딩 책상과 모니터 암은 제 사무실에서 받은 태그가 붙어 있어야만 이삿짐센터가 옮길 수 있으니 태그를 받으러 들러 주세요. 화분은 이삿짐센터가 식물을 다루지 않으므로, 이전 후에 동료에게 부탁해 가져오도록 해야 합니다."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNot until the audit was completed ------- the board release the quarterly figures.",
+     "options": [
+      "was",
+      "had",
+      "did",
+      "has"
+     ],
+     "answer": 2,
+     "explain": "Not until ~ 부정어구가 문두에 오면 주절은 도치되어 '조동사 + 주어 + 동사원형'이 되므로 'did'가 정답입니다. 'was'는 뒤에 동사원형 release가 올 수 없어 틀립니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe committee recommended that the vendor ------- its invoices in the new format.",
+     "options": [
+      "submits",
+      "submitted",
+      "would submit",
+      "submit"
+     ],
+     "answer": 3,
+     "explain": "recommend 뒤 that절에는 가정법 현재(동사원형)를 쓰므로 'submit'이 정답입니다. 'submits'는 주어가 3인칭 단수라도 s를 붙이지 않으므로 틀립니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new regulations will ------- effect on January 1.",
+     "options": [
+      "make",
+      "do",
+      "turn",
+      "take"
+     ],
+     "answer": 3,
+     "explain": "'take effect'는 '발효되다'라는 고정 표현이므로 'take'가 정답입니다. 'make'는 'make an effect'처럼 쓰지 않아 어색합니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Reyes is widely ------- as the most innovative designer in the region.",
+     "options": [
+      "regarded",
+      "regarding",
+      "regards",
+      "regard"
+     ],
+     "answer": 0,
+     "explain": "be regarded as는 '~로 여겨지다'라는 수동 표현이므로 과거분사 'regarded'가 정답입니다. 'regarding'은 능동의 분사라 수동 의미에 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- the unexpected surge in orders, the warehouse extended its hours through the weekend.",
+     "options": [
+      "Because",
+      "Owing to",
+      "Although",
+      "Whereas"
+     ],
+     "answer": 1,
+     "explain": "빈칸 뒤에 명사구(the unexpected surge)가 오므로 전치사구 'Owing to'가 정답입니다. 'Because'는 접속사라 뒤에 절이 와야 합니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe firm hired three consultants, ------- has experience in logistics.",
+     "options": [
+      "each of whom",
+      "each of them",
+      "which each",
+      "whomever"
+     ],
+     "answer": 0,
+     "explain": "콤마 뒤에 접속사 없이 절을 이을 수 없으므로 '대명사 + 관계대명사' 구조인 'each of whom'이 정답입니다. 'each of them'은 접속 기능이 없어 콤마 스플라이스가 됩니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe response to the survey was ------- poor that the committee decided to repeat it.",
+     "options": [
+      "such",
+      "very",
+      "so",
+      "too"
+     ],
+     "answer": 2,
+     "explain": "'so + 형용사 + that' 구문이므로 'so'가 정답입니다. 'such'는 뒤에 명사가 와야 하는 구문(such a poor response)에 쓰입니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe merger is contingent ------- approval by the regulators.",
+     "options": [
+      "with",
+      "upon",
+      "from",
+      "by"
+     ],
+     "answer": 1,
+     "explain": "'contingent upon(on)'은 '~에 달려 있다'는 고정 표현이므로 'upon'이 정답입니다. 'by'는 approval by the regulators의 by와 혼동하게 하는 함정입니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBecause the supplier failed to ------- with the safety standards, the shipment was rejected.",
+     "options": [
+      "complete",
+      "complement",
+      "comply",
+      "compliment"
+     ],
+     "answer": 2,
+     "explain": "'comply with'는 '(규정을) 준수하다'이므로 'comply'가 정답입니다. 'complement'는 '보완하다'로 with와 함께 쓰이지 않으며 철자만 비슷한 함정입니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBy the time the new wing opens in June, the construction crew ------- on the project for nearly two years.",
+     "options": [
+      "has been working",
+      "will work",
+      "will have been working",
+      "had worked"
+     ],
+     "answer": 2,
+     "explain": "'By the time + 현재형'은 미래 기준 시점이고 기간(for nearly two years)이 강조되므로 미래완료진행 'will have been working'이 정답입니다. 'has been working'은 현재까지의 기간만 나타내 6월 시점과 맞지 않습니다."
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "will have logged",
+      "will be logged",
+      "are logging",
+      "to be logging"
+     ],
+     "answer": 1,
+     "explain": "불만이 '기록되는' 수동 관계이고 3월 1일부터라는 미래 시점이므로 'will be logged'가 정답입니다. 'are logging'은 불만이 기록하는 주체가 되는 능동 의미라 틀립니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (2)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "Customers who prefer to write by email may continue to do so indefinitely.",
+      "Every complaint will therefore be tracked from receipt to resolution.",
+      "Our annual customer-satisfaction survey will be mailed in April.",
+      "Several managers have asked for a longer holiday this year."
+     ],
+     "answer": 1,
+     "explain": "앞 문장의 '답변되지 않는 불만이 없도록'과 뒤의 '각 사례에 번호 부여'를 이어 주는 것은 'Every complaint will therefore be tracked from receipt to resolution.'입니다. 'Customers who prefer to write by email ...'는 이메일 대신 시스템을 쓴다는 첫 문장과 모순됩니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (3)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "Nevertheless",
+      "Instead",
+      "In contrast",
+      "In addition"
+     ],
+     "answer": 3,
+     "explain": "고객 확인 메시지에 더해 매니저도 상태를 볼 수 있다는 추가 내용이므로 'In addition'이 정답입니다. 'Nevertheless'는 앞 내용과 대조되는 문장에 쓰므로 맞지 않습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (4)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "encourage",
+      "suggest",
+      "propose",
+      "demand"
+     ],
+     "answer": 0,
+     "explain": "'encourage + 목적어 + to부정사' 구문이므로 'encourage'가 정답입니다. 'suggest'와 'propose'는 'you to attend'의 형태를 취하지 못하고, 'demand'도 목적어 + to부정사 구조에 쓸 수 없습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhich is the least expensive room that can hold Ms. Taylor's group?",
+     "options": [
+      "Oak Room",
+      "Pine Hall",
+      "Cedar Room",
+      "Cedar Room and Oak Room together"
+     ],
+     "answer": 2,
+     "explain": "참가자가 70명이므로 40명까지인 오크 룸은 부족하고, 80명까지 수용하는 'Cedar Room'이 가장 저렴한 적합한 객실입니다. 'Pine Hall'도 수용은 되지만 더 비쌉니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow much will Ms. Taylor pay for the room itself, not including add-ons?",
+     "options": [
+      "$936",
+      "$1,040",
+      "$520",
+      "$1,008"
+     ],
+     "answer": 0,
+     "explain": "시더 룸 520달러 x 2일 = 1,040달러에서 이틀 연속 예약 10퍼센트 할인을 받으면 936달러입니다. '$1,040'은 할인 전 금액입니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is suggested about Ms. Taylor's deposit?",
+     "options": [
+      "It will be refunded in any circumstances.",
+      "It was already paid on April 28.",
+      "It covers only the add-ons.",
+      "She could lose it if funding is denied on May 6."
+     ],
+     "answer": 3,
+     "explain": "예약금은 행사 14일 전(4월 30일)까지만 환불되는데 예산 결정은 5월 6일이므로, 그때 자금이 거절되어 취소하면 예약금을 잃을 수 있습니다. 'It will be refunded in any circumstances.'는 환불 기한 정책과 모순됩니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nBy when must employees who are in the office put their packed boxes in the hallway?",
+     "options": [
+      "6 p.m. on September 15",
+      "6 p.m. on September 25",
+      "On the morning of September 27",
+      "By September 29"
+     ],
+     "answer": 1,
+     "explain": "첫 이메일에서 포장된 상자는 9월 25일 목요일 오후 6시까지 복도에 내놓아야 한다고 했습니다. '6 p.m. on September 15'는 상자가 배달되는 날짜(15일)와 혼동하게 하는 함정입니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat must Mr. Wren do so that his standing desk will be moved?",
+     "options": [
+      "Label it with his name",
+      "Carry it to the hallway himself",
+      "Hire a separate moving company",
+      "Get tags from Ms. Fontaine's office"
+     ],
+     "answer": 3,
+     "explain": "답장에서 책상은 퐁텐 씨 사무실의 태그가 붙어 있어야 옮겨 준다고 했으므로 'Get tags from Ms. Fontaine's office'가 정답입니다. 'Label it with his name'은 서랍 속 물건 상자에 해당하는 규칙입니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is suggested about Mr. Wren's fern?",
+     "options": [
+      "Someone other than the movers must transport it.",
+      "It will be moved on September 27.",
+      "It was given to the front desk.",
+      "It cannot be brought to the new office."
+     ],
+     "answer": 0,
+     "explain": "첫 이메일은 식물은 소유자가 직접 옮겨야 한다고 했고 답장은 이삿짐센터가 식물을 다루지 않으므로 동료에게 부탁하라고 했으므로, 이삿짐센터 외의 누군가가 옮겨야 합니다. 'It cannot be brought to the new office.'는 옮길 수 없다는 뜻이 아니라 방법이 다르다는 것이라 틀립니다.",
+     "passage": 2
+    }
+   ]
+  }
+ ]
+}

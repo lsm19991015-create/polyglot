@@ -1,0 +1,415 @@
+{
+  "no": 49,
+  "title": "오답 분석",
+  "title_en": "Learning From Mistakes",
+  "goal": "자주 틀리는 Part 5·7 유형을 분석하고 복습 방법을 세울 수 있다.",
+  "grammar": [
+    {
+      "pattern": "자주 틀리는 Part 5 유형 (품사·수 일치·어휘)",
+      "meaning": "Part 5에서 오답이 가장 많이 나오는 품사 판별, 주어와 동사의 수 일치, 철자·의미가 비슷한 어휘를 구별하는 방법",
+      "explain": "Part 5 오답의 대부분은 세 가지로 나뉩니다. 첫째 품사 문제는 빈칸의 앞뒤를 보고 수식 대상을 정하는 것으로, 동사를 꾸미면 부사(increased significantly), 명사를 꾸미면 형용사(a significant increase)를 씁니다. 둘째 수 일치 문제에서는 The number of stores ~ is(단수)와 A number of stores ~ are(복수)처럼 핵심 명사를 먼저 찾고, 사이에 끼어 있는 전치사구와 관계절은 건너뛰어야 합니다. 셋째 어휘 문제는 exceed(~을 넘다, 타동사), rise(자동사), raise(타동사)처럼 뜻과 품사가 비슷한 단어의 쓰임을 구별해야 하며, 뒤에 목적어가 있는지를 먼저 확인합니다. 한국어 화자는 의미가 통하는 보기를 고르다가 문법적 조건을 놓치기 쉬우니, 해석하기 전에 빈칸이 요구하는 품사부터 정하세요. ×Revenue exceeded than the target처럼 exceed 뒤에 than을 붙이는 실수도 자주 나옵니다.",
+      "examples": [
+        {
+          "t": "Online revenue increased significantly in October, exceeding the target by 5 percent.",
+          "p": "",
+          "k": "10월 온라인 매출은 크게 증가해 목표를 5퍼센트 초과했습니다."
+        },
+        {
+          "t": "The number of stores that missed their targets is small.",
+          "p": "",
+          "k": "목표를 달성하지 못한 매장의 수는 적습니다."
+        },
+        {
+          "t": "A number of stores have been renovated since January.",
+          "p": "",
+          "k": "여러 매장이 1월 이후 개조되었습니다."
+        },
+        {
+          "t": "Revenue exceeded the target, while the conversion rate fell short of it.",
+          "p": "",
+          "k": "매출은 목표를 넘었지만 전환율은 목표에 못 미쳤습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "Part 7 오답 유형 (과잉 추론·부분 일치)",
+      "meaning": "지문에 없는 내용을 상상하는 과잉 추론과 보기의 일부만 맞는 부분 일치 함정을 알아보고 피하는 방법",
+      "explain": "Part 7 오답은 크게 과잉 추론, 부분 일치, 사실 왜곡 세 가지입니다. 과잉 추론은 지문의 사실에서 원인이나 결과를 상상한 보기로, 예를 들어 보고서가 'revenue grew 9 percent'만 말했는데 'because of the sale'이라는 이유를 덧붙이면 틀립니다. 부분 일치는 보기의 앞부분은 지문과 맞지만 뒷부분이 틀리거나 지문에 없는 경우로, 'both A and B' 형태의 보기에서 특히 자주 나옵니다. 사실 왜곡은 forecast(예측)를 result(결과)로, 목표(target)를 실적(actual)으로 바꾸는 식입니다. 정답은 지문의 한 문장 또는 두 문장에서 직접 확인할 수 있어야 하므로, 근거로 삼을 문장이 없으면 그 보기는 답이 아닙니다. 한국어 화자는 그럴듯한 상식을 근거로 삼는 경향이 있으니, 모든 보기를 지문의 문장에 하나씩 대조하세요.",
+      "examples": [
+        {
+          "t": "Revenue exceeded the target by 5 percent, but the report does not say whether the company earned a profit.",
+          "p": "",
+          "k": "매출은 목표를 5퍼센트 초과했지만, 보고서는 회사가 이익을 냈는지는 말하지 않습니다."
+        },
+        {
+          "t": "The conversion rate fell short of its target, while the average order value rose.",
+          "p": "",
+          "k": "전환율은 목표에 못 미쳤지만 평균 주문 금액은 올랐습니다."
+        },
+        {
+          "t": "The team forecasts $4.6 million for November; that figure is an estimate, not a result.",
+          "p": "",
+          "k": "팀은 11월에 460만 달러를 예상하는데, 그 수치는 결과가 아니라 추정치입니다."
+        },
+        {
+          "t": "Store 14 closed for three days for renovation, which explains its low October sales.",
+          "p": "",
+          "k": "14번 매장은 개조를 위해 사흘간 문을 닫았고, 이것이 10월 매출이 낮은 이유입니다."
+        }
+      ]
+    },
+    {
+      "pattern": "오답 노트 작성법",
+      "meaning": "틀린 문제의 원인을 유형별로 분류해 기록하고 같은 실수를 되풀이하지 않도록 복습하는 방법",
+      "explain": "오답 노트는 정답을 베끼는 것이 아니라 왜 틀렸는지를 한 줄로 적는 것이 핵심입니다. 문제 번호, 내가 고른 답과 정답, 오류 유형(품사, 수 일치, 어휘, 과잉 추론, 부분 일치, 시간 부족), 근거 문장을 한 줄씩 적으면 약점이 어디에 몰려 있는지 한눈에 보입니다. 같은 유형이 3번 이상 나오면 그 유형만 따로 모아 다음 날과 일주일 뒤에 다시 풀어 보세요. 어휘 오답은 단어, 뜻, 예문 한 개를 카드로 만들어 반복하는 것이 효과적입니다. 또한 정답이었지만 찍은 문제도 별도 표시를 해서 함께 복습하세요. 한국어 화자는 해설을 읽고 이해했다고 넘어가기 쉬운데, 이해했다고 느끼는 것과 시험에서 같은 실수를 피하는 것은 다르므로 다음 모의고사에서 같은 유형이 줄었는지 확인해야 합니다.",
+      "examples": [
+        {
+          "t": "Record the question number, your answer and the correct answer in one line.",
+          "p": "",
+          "k": "문제 번호, 내 답, 정답을 한 줄에 기록하세요."
+        },
+        {
+          "t": "Label each mistake by type, such as part of speech, agreement or over-inference.",
+          "p": "",
+          "k": "각 실수에 품사, 수 일치, 과잉 추론 같은 유형을 붙이세요."
+        },
+        {
+          "t": "If the same error appears three times, review that type again the next day.",
+          "p": "",
+          "k": "같은 오류가 세 번 나오면 다음 날 그 유형을 다시 복습하세요."
+        },
+        {
+          "t": "Mark the questions you guessed correctly, because they still need review.",
+          "p": "",
+          "k": "찍어서 맞힌 문제도 복습이 필요하므로 표시해 두세요."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "key performance indicator",
+      "r": "",
+      "k": "(명) 핵심 성과 지표(KPI)"
+    },
+    {
+      "w": "benchmark",
+      "r": "",
+      "k": "(명) 기준, 비교 기준"
+    },
+    {
+      "w": "conversion rate",
+      "r": "",
+      "k": "(명) 전환율"
+    },
+    {
+      "w": "year over year",
+      "r": "",
+      "k": "(부) 전년 대비"
+    },
+    {
+      "w": "variance",
+      "r": "",
+      "k": "(명) 편차, 차이"
+    },
+    {
+      "w": "target",
+      "r": "",
+      "k": "(명) 목표"
+    },
+    {
+      "w": "trend",
+      "r": "",
+      "k": "(명) 추세"
+    },
+    {
+      "w": "margin",
+      "r": "",
+      "k": "(명) 이익률"
+    },
+    {
+      "w": "churn",
+      "r": "",
+      "k": "(명) 고객 이탈"
+    },
+    {
+      "w": "retention",
+      "r": "",
+      "k": "(명) 유지율"
+    },
+    {
+      "w": "metric",
+      "r": "",
+      "k": "(명) 측정 지표"
+    },
+    {
+      "w": "forecast",
+      "r": "",
+      "k": "(명) 예측"
+    },
+    {
+      "w": "baseline",
+      "r": "",
+      "k": "(명) 기준선"
+    },
+    {
+      "w": "outlier",
+      "r": "",
+      "k": "(명) 이상치"
+    },
+    {
+      "w": "fluctuate",
+      "r": "",
+      "k": "(동) 변동하다"
+    },
+    {
+      "w": "shortfall",
+      "r": "",
+      "k": "(명) 부족분"
+    },
+    {
+      "w": "exceed",
+      "r": "",
+      "k": "(동) 초과하다"
+    },
+    {
+      "w": "dashboard",
+      "r": "",
+      "k": "(명) 대시보드"
+    },
+    {
+      "w": "quarter",
+      "r": "",
+      "k": "(명) 분기"
+    },
+    {
+      "w": "average order value",
+      "r": "",
+      "k": "(명) 평균 주문 금액"
+    }
+  ],
+  "dialogue": {
+    "scene": "데이터팀 리더 루어리 도일(Ruairí Doyle)과 분석가 유진 황(Yoo-jin Hwang)이 스펙트라 리테일(Spectra Retail)의 10월 월간 성과 대시보드를 11월 3일 월요일에 검토한다",
+    "lines": [
+      {
+        "s": "Ruairí",
+        "t": "Morning, Yoo-jin. Let's go through the October dashboard before we issue it this afternoon. What is the headline?",
+        "p": "",
+        "k": "좋은 아침이에요, 유진. 오늘 오후에 배포하기 전에 10월 대시보드를 같이 살펴봐요. 핵심 내용이 뭔가요?"
+      },
+      {
+        "s": "Yoo-jin",
+        "t": "Revenue reached $4.2 million, which exceeds the $4.0 million target by 5 percent and is up 9 percent year over year.",
+        "p": "",
+        "k": "매출이 420만 달러로 400만 달러 목표를 5퍼센트 넘었고 전년 대비 9퍼센트 늘었습니다."
+      },
+      {
+        "s": "Ruairí",
+        "t": "Good. What drove it?",
+        "p": "",
+        "k": "좋아요. 무엇이 이끌었나요?"
+      },
+      {
+        "s": "Yoo-jin",
+        "t": "Mostly a higher average order value. It rose from $64 in September to $68. I would not say the Fall Sale caused it, though, because the data does not show that.",
+        "p": "",
+        "k": "대부분 평균 주문 금액이 높아진 덕분이에요. 9월 64달러에서 68달러로 올랐습니다. 다만 가을 세일이 원인이라고 말하지는 않겠습니다. 데이터가 그것을 보여 주지 않으니까요."
+      },
+      {
+        "s": "Ruairí",
+        "t": "Exactly. We report what happened, not what we imagine. How did the conversion rate do?",
+        "p": "",
+        "k": "맞아요. 우리는 상상이 아니라 일어난 일을 보고합니다. 전환율은 어땠나요?"
+      },
+      {
+        "s": "Yoo-jin",
+        "t": "3.1 percent against a target of 3.5, so there is a shortfall of 0.4 percentage points. I nearly wrote 0.4 percent, which would have been wrong.",
+        "p": "",
+        "k": "목표 3.5퍼센트 대비 3.1퍼센트여서 0.4퍼센트포인트 부족합니다. 하마터면 0.4퍼센트라고 쓸 뻔했는데, 그러면 틀렸을 거예요."
+      },
+      {
+        "s": "Ruairí",
+        "t": "Good catch. And customer churn and retention?",
+        "p": "",
+        "k": "잘 잡았어요. 고객 이탈과 유지율은요?"
+      },
+      {
+        "s": "Yoo-jin",
+        "t": "Churn is 6.2 percent, above the 5.0 percent benchmark, but retention is 81 percent, one point above its benchmark. Gross margin is 38.5 percent, up from the 37.0 percent baseline in January.",
+        "p": "",
+        "k": "이탈률은 6.2퍼센트로 기준인 5.0퍼센트보다 높지만, 유지율은 81퍼센트로 기준보다 1포인트 높아요. 총이익률은 38.5퍼센트로 1월 기준선 37.0퍼센트에서 올랐습니다."
+      },
+      {
+        "s": "Ruairí",
+        "t": "What about Store 14 in Portland? Its sales were 31 percent below forecast.",
+        "p": "",
+        "k": "포틀랜드의 14번 매장은요? 매출이 예측보다 31퍼센트 낮았잖아요."
+      },
+      {
+        "s": "Yoo-jin",
+        "t": "It closed from October 20 to 22 for a renovation, so I treated it as an outlier and left it out of the quarter trend. For November, we forecast $4.6 million, but a forecast is only an estimate.",
+        "p": "",
+        "k": "10월 20일부터 22일까지 개조 공사로 문을 닫았기 때문에 이상치로 보고 분기 추세에서 뺐습니다. 11월에는 460만 달러를 예상하지만, 예측은 추정치일 뿐이에요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "보고서: 10월 월간 성과 대시보드",
+    "text": "SPECTRA RETAIL | MONTHLY PERFORMANCE DASHBOARD\nOctober Report | Prepared by the Data Team (Ruairí Doyle, Team Lead) | Issued Monday, November 3\n\n1. Summary\nOnline and in-store revenue for October reached $4.2 million, exceeding the monthly target of $4.0 million by 5 percent. Revenue grew 9 percent year over year. The result was driven mainly by a higher average order value, which rose from $64 in September to $68 in October. The report does not attempt to explain why the order value rose.\n\n2. Key performance indicators\nConversion rate (online): 3.1 percent. Target: 3.5 percent. Shortfall: 0.4 percentage points.\nCustomer churn: 6.2 percent. Benchmark: 5.0 percent.\nLoyalty-program retention: 81 percent. Benchmark: 80 percent.\nGross margin: 38.5 percent, up from the 37.0 percent baseline set in January.\nRevenue variance against target: plus 5 percent.\n\n3. Regional results\nAmong the four regions, the West led with $1.4 million, followed by the East with $1.2 million, the South with $0.9 million and the Midwest with $0.7 million. Together they account for the $4.2 million total.\n\n4. Outlier\nStore 14 in Portland recorded sales 31 percent below forecast because it closed from October 20 to 22 for a floor renovation. Store 14 is part of the West region. Because the closure was planned, the team has treated the store as an outlier and excluded it from the fourth-quarter trend.\n\n5. Trend and forecast\nDaily sales fluctuated sharply during the last week of October, mostly because of the Fall Sale, which ran from October 24 to 26. The team forecasts November revenue of $4.6 million. A forecast is an estimate, not a result, and should be read with caution. To improve the conversion rate, the marketing team will test a simplified checkout page in November, and the loyalty team will contact customers who have not bought anything in 90 days to reduce churn.\n\n6. Notes for readers\nPercentages and percentage points are different measures. The conversion rate fell short of its target by 0.4 percentage points, not by 0.4 percent. The dashboard shows what happened, not why. Managers should confirm causes with store teams before making decisions, and questions about any metric can be sent to the Data Team by Friday, November 7.",
+    "p": "",
+    "k": "스펙트라 리테일 | 월간 성과 대시보드\n10월 보고서 | 데이터팀(팀 리더 루어리 도일) 작성 | 11월 3일 월요일 발행\n\n1. 요약\n10월의 온라인 및 오프라인 매출은 420만 달러로 월간 목표 400만 달러를 5퍼센트 초과했습니다. 매출은 전년 대비 9퍼센트 성장했습니다. 이 결과는 주로 평균 주문 금액이 9월의 64달러에서 10월의 68달러로 오른 데서 비롯되었습니다. 이 보고서는 주문 금액이 왜 올랐는지를 설명하려 하지 않습니다.\n\n2. 핵심 성과 지표\n전환율(온라인): 3.1퍼센트. 목표: 3.5퍼센트. 부족분: 0.4퍼센트포인트.\n고객 이탈률: 6.2퍼센트. 기준: 5.0퍼센트.\n로열티 프로그램 유지율: 81퍼센트. 기준: 80퍼센트.\n총이익률: 38.5퍼센트로 1월에 설정한 기준선 37.0퍼센트에서 올랐습니다.\n목표 대비 매출 편차: 플러스 5퍼센트.\n\n3. 지역별 결과\n네 개 지역 중에서는 서부가 140만 달러로 선두였고, 동부가 120만 달러, 남부가 90만 달러, 중서부가 70만 달러로 뒤를 이었습니다. 이를 합하면 총 420만 달러입니다.\n\n4. 이상치\n포틀랜드의 14번 매장은 10월 20일부터 22일까지 바닥 공사로 문을 닫아 매출이 예측보다 31퍼센트 낮았습니다. 14번 매장은 서부 지역에 속합니다. 폐쇄가 계획된 것이었으므로 팀은 이 매장을 이상치로 보고 4분기 추세에서 제외했습니다.\n\n5. 추세와 예측\n10월 마지막 주에는 10월 24일부터 26일까지 열린 가을 세일의 영향이 커서 일일 매출이 크게 변동했습니다. 팀은 11월 매출을 460만 달러로 예상합니다. 예측은 결과가 아니라 추정치이므로 신중하게 읽어야 합니다. 전환율을 높이기 위해 마케팅팀은 11월에 간소화한 결제 페이지를 시험하고, 로열티팀은 이탈을 줄이기 위해 90일 동안 아무것도 구매하지 않은 고객에게 연락할 예정입니다.\n\n6. 독자 참고 사항\n퍼센트와 퍼센트포인트는 서로 다른 측정 방식입니다. 전환율은 목표에 0.4퍼센트가 아니라 0.4퍼센트포인트 못 미쳤습니다. 대시보드는 무슨 일이 일어났는지를 보여 줄 뿐 왜 일어났는지는 보여 주지 않습니다. 관리자는 결정을 내리기 전에 매장 팀과 원인을 확인해야 하며, 어떤 지표에 대한 질문이든 11월 7일 금요일까지 데이터팀에 보낼 수 있습니다."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "It was a Monday.",
+        "Mostly online customers.",
+        "3.1 percent, below the target.",
+        "By the Data Team."
+      ],
+      "answer": 2,
+      "explain": "'What was the online conversion rate in October?'는 수치를 묻는 질문이므로 3.1 percent, below the target.이 알맞습니다. By the Data Team.은 누가 작성했는지에 대한 답이라 질문과 맞지 않습니다.",
+      "script": [
+        {
+          "t": "What was the online conversion rate in October?"
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy was Store 14 left out of the quarter trend?",
+      "options": [
+        "It closed for a renovation for three days.",
+        "It has too few customers.",
+        "Its manager asked to be excluded.",
+        "It opened in October."
+      ],
+      "answer": 0,
+      "explain": "남자가 'It closed from October 20 to 22 for a renovation'이라고 하므로 It closed for a renovation for three days.가 정답입니다. 나머지 이유는 대화에 언급되지 않았습니다.",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "Store 14 in Portland shows sales 31 percent below forecast. Is that a problem?"
+        },
+        {
+          "s": "Man",
+          "t": "Not really. It closed from October 20 to 22 for a renovation, so we treated it as an outlier."
+        },
+        {
+          "s": "Woman",
+          "t": "So you left it out of the quarter trend?"
+        },
+        {
+          "s": "Man",
+          "t": "Yes. Including it would make the trend look worse than it is."
+        }
+      ],
+      "k": "여자: 포틀랜드 14번 매장은 매출이 예측보다 31퍼센트 낮게 나왔네요. 문제인가요?\n남자: 그렇지 않아요. 10월 20일부터 22일까지 개조 공사로 문을 닫아서 이상치로 처리했어요.\n여자: 그래서 분기 추세에서 뺀 거군요?\n남자: 네. 포함하면 추세가 실제보다 나빠 보일 거예요."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat revenue does the team forecast for November?",
+      "options": [
+        "$4.0 million",
+        "$4.2 million",
+        "$5.0 million",
+        "$4.6 million"
+      ],
+      "answer": 3,
+      "explain": "화자가 'we forecast revenue of $4.6 million for November'라고 하므로 $4.6 million이 정답입니다. $4.2 million은 10월 실제 매출이고 $4.0 million은 10월 목표입니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Thanks for joining the review. October revenue was $4.2 million, above our $4.0 million target. For November, we forecast revenue of $4.6 million, but please remember that a forecast is an estimate, not a result. The next dashboard will be issued on Monday, December 1, and questions about any metric can be sent to the Data Team before then."
+        }
+      ],
+      "k": "검토 회의에 참석해 주셔서 감사합니다. 10월 매출은 420만 달러로 목표 400만 달러를 넘었습니다. 11월에는 매출을 460만 달러로 예상하지만, 예측은 결과가 아니라 추정치라는 점을 기억해 주세요. 다음 대시보드는 12월 1일 월요일에 발행되며, 어떤 지표에 관한 질문이든 그 전에 데이터팀으로 보내 주세요."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOnline revenue increased ------- in October, exceeding the monthly target.",
+      "options": [
+        "significant",
+        "significantly",
+        "signify",
+        "significance"
+      ],
+      "answer": 1,
+      "explain": "동사 increased를 꾸미는 자리이므로 부사 significantly가 알맞습니다. significant는 형용사, significance는 명사, signify는 동사라 이 자리에 들어갈 수 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe number of stores that missed their targets ------- small.",
+      "options": [
+        "were",
+        "are",
+        "is",
+        "have been"
+      ],
+      "answer": 2,
+      "explain": "주어의 핵심은 단수인 The number이므로 단수 동사 is가 알맞습니다. were, are, have been은 복수 주어에 쓰이며, stores나 targets에 일치시키는 것이 함정입니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDaily sales ------- sharply during the last week of October because of the Fall Sale.",
+      "options": [
+        "exceeded",
+        "forecast",
+        "fluctuated",
+        "benchmarked"
+      ],
+      "answer": 2,
+      "explain": "매출이 '오르내렸다'는 뜻의 자동사 fluctuated가 알맞습니다. exceeded는 목적어가 필요하고 sharply와 어울리지 않으며, forecast와 benchmarked도 이 문장에서 자연스러운 서술어가 되지 못합니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nCustomer ------- measures the share of customers who stop buying from a company.",
+      "options": [
+        "churn",
+        "margin",
+        "baseline",
+        "outlier"
+      ],
+      "answer": 0,
+      "explain": "구매를 중단하는 고객의 비율을 뜻하는 말은 churn(고객 이탈)입니다. margin은 이익률, baseline은 기준선, outlier는 다른 값과 크게 떨어진 이상치라 설명과 맞지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 보고서를 읽고 질문에 답하세요.\nWhat can be concluded from the report?",
+      "options": [
+        "The Fall Sale caused the higher order value.",
+        "Revenue in October was higher than the target.",
+        "Store 14 will close permanently.",
+        "The conversion rate met its target."
+      ],
+      "answer": 1,
+      "explain": "보고서는 'exceeding the monthly target of $4.0 million by 5 percent'라고 하므로 Revenue in October was higher than the target.이 정답입니다. The Fall Sale caused the higher order value.는 보고서가 원인을 설명하지 않는다고 밝힌 내용을 상상한 과잉 추론입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 보고서를 읽고 질문에 답하세요.\nWhich indicator fell short of its target?",
+      "options": [
+        "Conversion rate",
+        "Loyalty-program retention",
+        "Gross margin",
+        "Average order value"
+      ],
+      "answer": 0,
+      "explain": "전환율은 목표 3.5퍼센트에 못 미친 3.1퍼센트이므로 Conversion rate가 정답입니다. 유지율은 기준을 1포인트 웃돌고, 총이익률과 평균 주문 금액은 모두 올랐습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 보고서를 읽고 질문에 답하세요.\nWhy was Store 14 treated as an outlier?",
+      "options": [
+        "Its customers moved to a competitor.",
+        "It had the highest sales in October.",
+        "It was closed for three days for a renovation.",
+        "It stopped selling online."
+      ],
+      "answer": 2,
+      "explain": "보고서는 매장이 'October 20 to 22 for a floor renovation' 문을 닫아 매출이 낮았다고 설명하므로 It was closed for three days for a renovation.이 정답입니다. 나머지 보기는 보고서에 나오지 않는 내용이며, 오히려 매출은 예측보다 31퍼센트 낮았습니다."
+    }
+  ]
+}

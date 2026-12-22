@@ -1,0 +1,757 @@
+{
+ "n": 3,
+ "sections": [
+  {
+   "id": "lc",
+   "name": "Listening (LC)",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자가 사다리 위에 올라가 천장의 조명 기구를 교체하고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 3,
+     "explain": "남자가 사다리 위에서 천장 조명을 교체하는 장면이므로 'A man on a ladder is replacing a ceiling light.'가 정답입니다. 'Some lights are being carried upstairs.'는 조명이 등장하지만 옮기는 동작은 사진에 없습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) A man is sweeping the floor beneath a ladder."
+      },
+      {
+       "s": "W",
+       "t": "(B) Some lights are being carried upstairs."
+      },
+      {
+       "s": "M",
+       "t": "(C) A ladder is leaning against a delivery truck."
+      },
+      {
+       "s": "W",
+       "t": "(D) A man on a ladder is replacing a ceiling light."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 두 여자가 도서관 서가 사이에 서서 꽂힌 책들을 살펴보고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 0,
+     "explain": "여자들이 서가의 책을 살펴보는 장면이므로 'Some women are browsing the shelves.'가 정답입니다. 'Some people are reading at a table.'은 책을 읽는 장면이지만 탁자에 앉아 있지는 않아 틀립니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) Some women are browsing the shelves."
+      },
+      {
+       "s": "W",
+       "t": "(B) A librarian is stamping a book."
+      },
+      {
+       "s": "M",
+       "t": "(C) Books are being loaded onto a cart."
+      },
+      {
+       "s": "W",
+       "t": "(D) Some people are reading at a table."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 주방에서 요리사가 접시 위에 음식을 보기 좋게 담고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 1,
+     "explain": "요리사가 접시에 음식을 담는 장면이므로 'A chef is arranging food on a plate.'가 정답입니다. 'Some pots are being washed in a sink.'는 주방 장면에 어울리지만 설거지하는 동작은 사진에 없습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) A server is clearing a table."
+      },
+      {
+       "s": "W",
+       "t": "(B) A chef is arranging food on a plate."
+      },
+      {
+       "s": "M",
+       "t": "(C) Some pots are being washed in a sink."
+      },
+      {
+       "s": "W",
+       "t": "(D) A customer is paying a bill."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Yes, they named the baby after him.",
+      "On the table by the entrance.",
+      "Only the first batch came in this morning.",
+      "I'll take the early train."
+     ],
+     "answer": 2,
+     "explain": "명찰이 아직 안 왔느냐는 질문에 'Only the first batch came in this morning.'으로 일부만 도착했다고 답했습니다. 'Yes, they named the baby after him.'은 name에서 연상한 오답이며 문맥과 맞지 않습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Haven't the new name badges arrived yet?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "About six hours.",
+      "Yes, it's a direct flight.",
+      "The window is open.",
+      "I'll be working the whole flight, so the aisle is easier."
+     ],
+     "answer": 3,
+     "explain": "복도석과 창가석 중 선택을 묻는 질문에 'I'll be working the whole flight, so the aisle is easier.'로 이유와 함께 복도석을 골랐습니다. 'About six hours.'는 소요 시간에 대한 답이라 선택 의문문과 맞지 않습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Would you prefer the aisle or the window seat?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Let's see how many people confirm first.",
+      "It's ten dollars an hour.",
+      "Yes, I've read the whole book.",
+      "On the fifth floor."
+     ],
+     "answer": 0,
+     "explain": "더 큰 회의실을 예약할지 묻는 제안에 'Let's see how many people confirm first.'로 확정 인원을 본 뒤에 결정하자고 답했습니다. 'Yes, I've read the whole book.'은 book(예약하다)을 '책'으로 오해하게 하는 함정입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Shall I book the larger conference room?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "I took the elevator.",
+      "She's checking every unit in the building.",
+      "He's a licensed inspector.",
+      "At about two o'clock."
+     ],
+     "answer": 1,
+     "explain": "검사관이 왜 이렇게 오래 걸리느냐는 질문에 'She's checking every unit in the building.'으로 이유를 설명했습니다. 'He's a licensed inspector.'는 inspector를 반복했을 뿐 이유가 아니며 대명사 성별도 맞지 않습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "What's taking the inspector so long?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "It's six blocks away.",
+      "Leave the key on the desk.",
+      "Yes, it was a long meeting.",
+      "Our manager will need to approve that."
+     ],
+     "answer": 3,
+     "explain": "임대 연장을 요청하는 말에 'Our manager will need to approve that.'으로 절차를 안내한 것이 알맞습니다. 'It's six blocks away.'는 six를 반복했을 뿐 요청과 관련이 없습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "I'd like to extend my lease by six months."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "You'd better ask Ms. Venter.",
+      "To the account manager.",
+      "It's an interesting account.",
+      "Yes, I know where it is."
+     ],
+     "answer": 0,
+     "explain": "계정이 재배정된 이유를 아느냐는 질문에 'You'd better ask Ms. Venter.'로 아는 사람을 알려 주는 간접 응답입니다. 'To the account manager.'는 Why 질문에 To로 답한 오답입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Do you know why the Hartley account was reassigned?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "I tried the dessert yesterday.",
+      "That could win more customers, but it would cost us in the short run.",
+      "A twenty percent discount.",
+      "Yes, the trial is on Tuesday."
+     ],
+     "answer": 1,
+     "explain": "제안에 대해 'That could win more customers, but it would cost us in the short run.'으로 장단점을 함께 말한 응답이 자연스럽습니다. 'A twenty percent discount.'는 discount를 반복했을 뿐 제안에 대한 의견이 아닙니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Why don't we offer a free trial instead of a discount?"
+      }
+     ]
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman imply when she says, \"My daughter's recital is that evening\"?",
+     "options": [
+      "She wants to attend a training session.",
+      "She dislikes the evening shift.",
+      "She is unavailable on Tuesday evening.",
+      "She will ask her daughter for help."
+     ],
+     "answer": 2,
+     "explain": "딸의 발표회가 그날 저녁이라는 말은 화요일 저녁에 근무할 수 없다는 뜻이며, 이어서 다른 사람을 추천한 것과도 이어집니다. 'She dislikes the evening shift.'는 근무를 싫어한다는 언급이 없고 오히려 돕고 싶다고 했습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Could you cover the Tuesday evening shift? Two people called in sick."
+      },
+      {
+       "s": "W",
+       "t": "I'd love to help, but my daughter's recital is that evening."
+      },
+      {
+       "s": "M",
+       "t": "Oh, I understand. Do you know anyone who might be free?"
+      },
+      {
+       "s": "W",
+       "t": "Try Hamid. He mentioned wanting extra hours this month."
+      }
+     ],
+     "k": "남자: 화요일 저녁 근무를 대신 맡아 주실 수 있나요? 두 명이 아파서 결근해요.\n여자: 돕고 싶지만 그날 저녁에 딸의 발표회가 있어요.\n남자: 아, 이해해요. 시간이 될 만한 사람을 아세요?\n여자: 하미드에게 물어보세요. 이번 달에 추가 근무를 하고 싶다고 했어요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man say about the climate-controlled room?",
+     "options": [
+      "It is being repaired.",
+      "It is too far from the gallery.",
+      "It has no space available.",
+      "It is reserved for the contractor."
+     ],
+     "answer": 2,
+     "explain": "남자가 항온항습실이 기증품으로 가득 차 있다고 했으므로 'It has no space available.'이 정답입니다. 'It is reserved for the contractor.'는 시공업체가 아니라 기증품 때문에 찼다는 내용과 맞지 않습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "The painting arrives Monday, but the gallery floor won't be ready."
+      },
+      {
+       "s": "M",
+       "t": "The flooring contractor says Wednesday at the earliest."
+      },
+      {
+       "s": "W2",
+       "t": "Could we store the painting in the climate-controlled room until then?"
+      },
+      {
+       "s": "M",
+       "t": "It's full of the donor items for the gala."
+      },
+      {
+       "s": "W",
+       "t": "Then we'll have to move some of those out first."
+      }
+     ],
+     "k": "여자1: 그림은 월요일에 도착하는데 전시실 바닥은 준비되지 않을 거예요.\n남자: 바닥 시공업체는 빨라야 수요일이라고 해요.\n여자2: 그때까지 항온항습실에 그림을 보관하면 어떨까요?\n남자: 거기엔 기금 만찬용 기증품이 가득 차 있어요.\n여자1: 그럼 먼저 그중 일부를 옮겨야겠네요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow much will the man pay for the tickets?",
+     "options": [
+      "$204",
+      "$210",
+      "$240",
+      "$246"
+     ],
+     "answer": 1,
+     "explain": "20달러 x 12 = 240달러에서 15퍼센트 할인하면 204달러이고, 주문당 수수료 6달러를 더하면 210달러입니다. '$204'는 수수료를 빠뜨린 금액입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "I'd like to buy tickets for twelve people to the Saturday matinee."
+      },
+      {
+       "s": "W",
+       "t": "Tickets are twenty dollars each, but groups of ten or more get fifteen percent off."
+      },
+      {
+       "s": "M",
+       "t": "Great. Are there any other charges?"
+      },
+      {
+       "s": "W",
+       "t": "There's a six-dollar processing fee per order, not per ticket."
+      }
+     ],
+     "k": "남자: 토요일 낮 공연 표를 열두 명분 사고 싶습니다.\n여자: 표는 한 장에 20달러인데, 열 명 이상 단체는 15퍼센트 할인됩니다.\n남자: 좋네요. 다른 요금이 있나요?\n여자: 주문 한 건당 6달러의 처리 수수료가 있고, 표마다 붙는 것은 아닙니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman mean when she says, \"They had a few thoughts\"?",
+     "options": [
+      "The client wants many changes.",
+      "The client approved the design.",
+      "The client has not yet replied.",
+      "The client wants to cancel the project."
+     ],
+     "answer": 0,
+     "explain": "'a few thoughts'가 열한 쪽 분량이라는 반어적 표현으로, 고객이 많은 수정을 원한다는 뜻입니다. 'The client has not yet replied.'는 고객이 이미 의견을 보냈으므로 틀립니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Did the client approve the redesign you sent on Monday?"
+      },
+      {
+       "s": "W",
+       "t": "Let's just say they had a few thoughts. Eleven pages of them."
+      },
+      {
+       "s": "M",
+       "t": "So it's not approved."
+      },
+      {
+       "s": "W",
+       "t": "Not yet. I'm meeting them Friday to go through the comments."
+      }
+     ],
+     "k": "남자: 월요일에 보낸 재디자인안을 고객이 승인했나요?\n여자: 생각이 좀 있으셨다고만 해 둘게요. 열한 쪽이나요.\n남자: 그럼 승인 안 됐군요.\n여자: 아직요. 금요일에 만나서 의견을 하나씩 검토할 거예요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the man do?",
+     "options": [
+      "Cancel two licenses",
+      "Refund the full payment",
+      "Send a corrected invoice",
+      "Schedule a software upgrade"
+     ],
+     "answer": 2,
+     "explain": "남자가 'I'll email a corrected invoice within the hour.'라고 했으므로 'Send a corrected invoice'가 정답입니다. 'Cancel two licenses'는 라이선스가 두 개 빠진 것이지 취소가 아닙니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Hello, I'm calling about invoice 3305. It lists three software licenses, but we have five."
+      },
+      {
+       "s": "M",
+       "t": "Let me check. You're right, two were left off when we processed the upgrade."
+      },
+      {
+       "s": "W",
+       "t": "Our accounting department needs the correct invoice by Friday."
+      },
+      {
+       "s": "M",
+       "t": "I'll email a corrected invoice within the hour."
+      }
+     ],
+     "k": "여자: 안녕하세요, 청구서 3305번 건으로 전화드렸어요. 소프트웨어 라이선스가 세 개로 되어 있는데 저희는 다섯 개예요.\n남자: 확인해 보겠습니다. 맞네요, 업그레이드를 처리할 때 두 개가 빠졌습니다.\n여자: 저희 경리부는 금요일까지 정정된 청구서가 필요해요.\n남자: 한 시간 안에 정정된 청구서를 이메일로 보내 드리겠습니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the woman object to the proposed time?",
+     "options": [
+      "The system is not ready yet.",
+      "The upgrade takes too long.",
+      "Sunday is a company holiday.",
+      "An overseas team would be working."
+     ],
+     "answer": 3,
+     "explain": "여자는 마닐라 팀이 그 시각에 일요일 저녁 근무를 시작한다고 했으므로 'An overseas team would be working.'이 정답입니다. 'The upgrade takes too long.'은 네 시간이라는 길이를 문제 삼은 것이 아닙니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "The system upgrade will need four hours of downtime. When should we schedule it?"
+      },
+      {
+       "s": "M",
+       "t": "Sunday at two a.m. Our traffic is lowest then."
+      },
+      {
+       "s": "W",
+       "t": "I'm not sure that works. The Manila team starts its Sunday evening shift at that hour, our time."
+      },
+      {
+       "s": "M",
+       "t": "Then let's check the logs for the next-lowest period."
+      }
+     ],
+     "k": "여자: 시스템 업그레이드에 네 시간의 중단 시간이 필요해요. 언제로 잡을까요?\n남자: 일요일 새벽 2시요. 그때 트래픽이 가장 낮아요.\n여자: 그게 괜찮을지 모르겠어요. 마닐라 팀이 그 시각, 우리 시간으로 일요일 저녁 근무를 시작하거든요.\n남자: 그럼 그다음으로 낮은 시간대를 로그에서 확인해 봅시다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat must customers do to receive the credit?",
+     "options": [
+      "Trade in an old phone",
+      "Spend at least seventy-five dollars",
+      "Sign up for a service plan",
+      "Visit the store before noon"
+     ],
+     "answer": 0,
+     "explain": "'Bring in any working phone'이라고 했으므로 'Trade in an old phone'이 정답입니다. 'Spend at least seventy-five dollars'는 75달러가 받는 크레딧 금액이지 구매 조건이 아닙니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "This month at Delmark Electronics, we're making it easy to upgrade your phone."
+      },
+      {
+       "s": "W",
+       "t": "Bring in any working phone less than five years old, and we'll give you seventy-five dollars in store credit toward any new model."
+      },
+      {
+       "s": "W",
+       "t": "The offer ends September thirtieth, so visit us at the Westfield Mall before it's too late."
+      }
+     ],
+     "k": "이번 달 델마크 전자에서 휴대전화 업그레이드를 쉽게 해 드립니다.\n5년이 안 된 작동하는 휴대전화를 가져오시면 어떤 신형 모델이든 75달러의 매장 크레딧을 드립니다.\n행사는 9월 30일에 끝나니 늦기 전에 웨스트필드 몰의 저희 매장을 방문하세요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are passengers connecting to the Airport Line advised to do?",
+     "options": [
+      "Take a shuttle to the airport",
+      "Buy tickets in advance",
+      "Avoid traveling on Saturday",
+      "Allow additional time for the trip"
+     ],
+     "answer": 3,
+     "explain": "공항선으로 환승하는 승객에게 'please allow extra travel time'이라고 했으므로 'Allow additional time for the trip'이 정답입니다. 'Take a shuttle to the airport'는 셔틀이 엘리스와 던모어 사이에서 열차를 대신한다는 내용과 다릅니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Attention, riders. This Saturday between ten a.m. and five p.m., trains will run every forty minutes instead of every twenty, because crews are replacing track near Ellis Junction."
+      },
+      {
+       "s": "M",
+       "t": "Shuttle buses will replace trains between Ellis and Dunmore."
+      },
+      {
+       "s": "M",
+       "t": "If you are connecting to the Airport Line, please allow extra travel time."
+      }
+     ],
+     "k": "승객 여러분께 알립니다. 이번 토요일 오전 10시부터 오후 5시까지는 엘리스 분기점 부근에서 선로를 교체하기 때문에 열차가 20분이 아니라 40분 간격으로 운행됩니다.\n엘리스와 던모어 사이에는 열차 대신 셔틀버스가 운행됩니다.\n공항선으로 환승하실 승객께서는 여유 있게 이동 시간을 잡아 주세요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is the purpose of the message?",
+     "options": [
+      "To confirm an appointment",
+      "To reschedule an appointment",
+      "To ask for a payment",
+      "To introduce a new dentist"
+     ],
+     "answer": 1,
+     "explain": "의사가 자리를 비워 3시 예약을 옮겨야 한다며 대안 시간을 제시했으므로 'To reschedule an appointment'가 정답입니다. 'To confirm an appointment'는 예약을 확인하는 것이 아니라 변경하는 내용이라 틀립니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Hello, Mr. Okonkwo, this is Daphne at Bayshore Dental. Dr. Mensah had to leave for an emergency this afternoon, so I'm afraid we need to move your three o'clock appointment."
+      },
+      {
+       "s": "W",
+       "t": "We could see you tomorrow at nine, or later today at four-fifteen with Dr. Lund."
+      },
+      {
+       "s": "W",
+       "t": "Please call us back by noon to let us know which you prefer."
+      }
+     ],
+     "k": "안녕하세요, 오콩쿼 씨. 베이쇼어 치과의 대프니입니다. 멘사 선생님께서 오늘 오후 급한 일로 자리를 비우셔서 3시 예약을 옮겨야 할 것 같습니다.\n내일 9시에 진료하시거나, 오늘 4시 15분에 룬드 선생님께 진료받으실 수 있습니다.\n어느 쪽이 좋으신지 정오까지 전화로 알려 주세요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will the company do next quarter?",
+     "options": [
+      "Open a new regional office",
+      "Offer discounts to new customers",
+      "Hire more delivery drivers",
+      "Reduce its product line"
+     ],
+     "answer": 2,
+     "explain": "마지막에 'we'll hire six additional drivers'라고 했으므로 'Hire more delivery drivers'가 정답입니다. 'Offer discounts to new customers'는 신규 고객 유치에서 기존 고객 만족으로 초점을 옮긴다는 내용과 반대입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Good afternoon, everyone. Our western region grew twelve percent this quarter, while the eastern region stayed flat."
+      },
+      {
+       "s": "W",
+       "t": "However, complaints about late deliveries have doubled."
+      },
+      {
+       "s": "W",
+       "t": "So next quarter, we'll shift our focus from winning new accounts to keeping existing customers happy, and we'll hire six additional drivers."
+      }
+     ],
+     "k": "안녕하세요, 여러분. 이번 분기에 서부 지역은 12퍼센트 성장했고 동부 지역은 정체였습니다.\n하지만 배송 지연에 대한 불만은 두 배로 늘었습니다.\n그래서 다음 분기에는 신규 고객 유치에서 기존 고객 만족으로 초점을 옮기고 운전기사를 여섯 명 더 채용하겠습니다."
+    }
+   ]
+  },
+  {
+   "id": "rc",
+   "name": "Reading (RC)",
+   "group": "read",
+   "passages": [
+    {
+     "text": "Marlow Transit to Introduce Contactless Fares\n\nMarlow Transit announced on Tuesday that riders (1) ------- pay fares by tapping a card or phone starting in November. The change is expected to speed up boarding by reducing the time spent counting coins. (2) -------. Riders holding paper tickets will be able to exchange them for free at any customer center until the end of the year.\n\n(3) ------- the agency has not announced a final price, officials said that the cost of a single ride will remain unchanged for the first six months. Transit spokesperson Hana Ruiz said the agency is (4) ------- to making travel as simple as possible.",
+     "k": "말로 트랜짓, 비접촉 요금 결제 도입\n\n말로 트랜짓은 화요일에 11월부터 승객이 카드나 휴대전화를 태그하여 요금을 낼 수 있게 된다고 발표했습니다. 이 변화로 동전을 세는 데 드는 시간이 줄어 승차 속도가 빨라질 것으로 기대됩니다. 현금은 계속 받지만 승객은 거스름돈 없이 정확한 금액을 내야 합니다. 종이 승차권을 가진 승객은 연말까지 어느 고객센터에서든 무료로 교환할 수 있습니다.\n\n기관은 최종 요금을 발표하지 않았지만, 관계자들은 1회 승차 요금이 처음 6개월간 변동이 없을 것이라고 밝혔습니다. 교통국 대변인 하나 루이스는 기관이 여행을 가능한 한 간편하게 만드는 데 전념하고 있다고 말했습니다."
+    },
+    {
+     "text": "MEMO — Vehicle Reimbursement Policy\n\nEmployees who drive a personal vehicle on company business are reimbursed $0.60 per mile. Trips of fewer than 10 miles round-trip are not reimbursable. Parking fees and tolls are reimbursed in full when receipts are attached. Claims must be submitted within 30 days of the trip and approved by the employee's direct supervisor.\n\n--------------------\n\nFrom: Ines Calder\nTo: Paul Whitaker\nDate: October 20\nSubject: Mileage claim\n\nPaul,\n\nPlease approve my claim for two trips. On October 3, I drove to the Brentwood client site, a 48-mile round trip. I paid $14 for parking and $6.50 in tolls, and I have attached both receipts. On October 9, I drove to the supplier's office, an 8-mile round trip.\n\nThanks,\nInes",
+     "k": "메모 — 차량 비용 환급 정책\n\n개인 차량을 업무로 운전한 직원은 마일당 0.60달러를 환급받습니다. 왕복 10마일 미만의 이동은 환급되지 않습니다. 주차비와 통행료는 영수증을 첨부하면 전액 환급됩니다. 청구는 이동일로부터 30일 이내에 제출해야 하며 직속 상사의 승인을 받아야 합니다.\n\n--------------------\n\n보내는 사람: 아이네스 칼더\n받는 사람: 폴 휘태커\n날짜: 10월 20일\n제목: 주행 거리 청구\n\n폴,\n\n두 번의 이동에 대한 제 청구를 승인해 주세요. 10월 3일에는 브렌트우드 고객사까지 왕복 48마일을 운전했습니다. 주차비 14달러와 통행료 6.50달러를 냈고 영수증 두 장을 모두 첨부했습니다. 10월 9일에는 공급업체 사무실까지 왕복 8마일을 운전했습니다.\n\n감사합니다.\n아이네스"
+    },
+    {
+     "text": "From: Marguerite Adeyemi, Program Chair\nTo: All Presenters, Technology Forum\nDate: October 1\nSubject: New dates\n\nBecause of flooding at the Riverside Convention Hall, the Technology Forum will now take place October 28–30 instead of October 21–23. All session times remain unchanged. Registration fees already paid will carry over to the new dates, and refunds are available until October 12.\n\nPlease confirm your availability using the online form by October 10. Presenters who cannot attend may send a colleague in their place.\n\n--------------------\n\nRina Vega [4:12 p.m.]: Did you see the email about the forum? New dates.\nDev Sandhu [4:13 p.m.]: Yes, and I'm away on a client trip October 29 through 31.\nRina Vega [4:15 p.m.]: Ouch. My talk is still Thursday at 2 p.m., so I'm fine.\nDev Sandhu [4:16 p.m.]: I'll ask Hye to present my session. She knows the material.\nRina Vega [4:17 p.m.]: Good plan. Just get the form in by the tenth.",
+     "k": "보내는 사람: 마르게리트 아데예미, 프로그램 위원장\n받는 사람: 기술 포럼 발표자 전원\n날짜: 10월 1일\n제목: 새로운 날짜\n\n리버사이드 컨벤션 홀의 침수로 인해 기술 포럼은 10월 21~23일이 아니라 10월 28~30일에 열립니다. 모든 세션 시간은 변경되지 않습니다. 이미 납부한 등록비는 새 날짜로 이월되며 10월 12일까지 환불이 가능합니다.\n\n10월 10일까지 온라인 양식으로 참석 가능 여부를 확인해 주세요. 참석할 수 없는 발표자는 동료를 대신 보낼 수 있습니다.\n\n--------------------\n\n리나 베가 [오후 4:12]: 포럼 이메일 보셨어요? 날짜가 바뀌었어요.\n데브 산두 [오후 4:13]: 네, 저는 10월 29일부터 31일까지 고객사 출장이에요.\n리나 베가 [오후 4:15]: 저런. 제 발표는 여전히 목요일 오후 2시라서 저는 괜찮아요.\n데브 산두 [오후 4:16]: 혜에게 제 세션을 발표해 달라고 부탁할게요. 내용을 잘 알아요.\n리나 베가 [오후 4:17]: 좋은 계획이에요. 양식은 10일까지 꼭 제출하세요."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nHardly had the presentation begun ------- the projector stopped working.",
+     "options": [
+      "than",
+      "when",
+      "as",
+      "until"
+     ],
+     "answer": 1,
+     "explain": "'Hardly had + 주어 + p.p. ~ when ...'은 '~하자마자 ...했다'는 구문이므로 'when'이 정답입니다. 'than'은 no sooner와 짝을 이루는 접속사라 hardly와 쓰지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nIt is imperative that the report ------- reviewed by legal counsel before publication.",
+     "options": [
+      "be",
+      "is",
+      "was",
+      "being"
+     ],
+     "answer": 0,
+     "explain": "imperative 뒤 that절에는 가정법 현재(동사원형)를 쓰므로 수동태 'be reviewed'의 'be'가 정답입니다. 'is'는 사실을 서술하는 직설법이라 요구·당위 표현 뒤에 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nApplicants will be judged on their ------- to work independently.",
+     "options": [
+      "able",
+      "ably",
+      "ability",
+      "enable"
+     ],
+     "answer": 2,
+     "explain": "소유격 their 뒤의 명사 자리이며 'ability to work'가 자연스러우므로 'ability'가 정답입니다. 'able'은 형용사라 명사 자리에 올 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe CEO ------- the audience's attention to the chart on the screen.",
+     "options": [
+      "pulled",
+      "took",
+      "put",
+      "drew"
+     ],
+     "answer": 3,
+     "explain": "'draw attention to'는 '~에 주의를 끌다'는 고정 표현이므로 'drew'가 정답입니다. 'pulled'는 pull attention처럼 쓰이지 않아 어색합니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe project will proceed as planned ------- the permits arrive by Friday.",
+     "options": [
+      "although",
+      "unless",
+      "provided",
+      "whereas"
+     ],
+     "answer": 2,
+     "explain": "'provided (that)'은 '~라는 조건이면'이라는 뜻이므로 'provided'가 정답입니다. 'unless'는 '~하지 않는 한'이라 허가서가 오지 않는 경우에만 진행한다는 반대 의미가 됩니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe warehouse is located ------- walking distance of the train station.",
+     "options": [
+      "in",
+      "at",
+      "by",
+      "within"
+     ],
+     "answer": 3,
+     "explain": "'within walking distance of'는 '걸어서 갈 수 있는 거리 안에'라는 고정 표현이므로 'within'이 정답입니다. 'in'은 이 표현에 쓰이지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nCustomers ------- orders were delayed will receive a ten-dollar voucher.",
+     "options": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+     ],
+     "answer": 2,
+     "explain": "빈칸 뒤에 명사 orders가 오고 '그들의 주문'이라는 소유 관계이므로 'whose'가 정답입니다. 'who'는 주격이라 뒤에 동사가 와야 합니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOur firm has a ------- reputation for delivering projects ahead of schedule.",
+     "options": [
+      "lengthy",
+      "prolonged",
+      "extended",
+      "longstanding"
+     ],
+     "answer": 3,
+     "explain": "'a longstanding reputation'은 '오랜 평판'이라는 자연스러운 연어이므로 'longstanding'이 정답입니다. 'lengthy'는 글이나 과정이 긴 경우에 쓰며 reputation과는 어울리지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe manager suggested ------- the meeting until the auditors arrived.",
+     "options": [
+      "to postpone",
+      "postpone",
+      "postponed",
+      "postponing"
+     ],
+     "answer": 3,
+     "explain": "suggest는 동명사를 목적어로 취하므로 'postponing'이 정답입니다. 'to postpone'은 suggest 뒤에 to부정사를 쓸 수 없어 틀립니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe error ------- avoided if the data had been double-checked.",
+     "options": [
+      "could be",
+      "could have been",
+      "can have been",
+      "could have"
+     ],
+     "answer": 1,
+     "explain": "if절이 had been double-checked(가정법 과거완료)이므로 주절은 'could have been + p.p.'가 정답입니다. 'could be'는 현재 사실과 반대되는 가정에 쓰이므로 시제가 맞지 않습니다."
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "will be able to",
+      "have been able to",
+      "were able to",
+      "being able to"
+     ],
+     "answer": 0,
+     "explain": "11월부터라는 미래 시점의 변화이므로 'will be able to'가 정답입니다. 'were able to'는 과거 사실이라 'starting in November'와 맞지 않습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (2)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "Cash will still be accepted, although riders will need exact change.",
+      "Marlow Transit was established in the early 1960s.",
+      "Drivers' uniforms will be updated in the spring.",
+      "Traffic on Fifth Street has increased by nine percent."
+     ],
+     "answer": 0,
+     "explain": "카드·휴대전화 결제 도입 뒤 종이 승차권 교환 설명으로 이어지므로 현금 이용 가능 여부를 언급하는 'Cash will still be accepted, although riders will need exact change.'가 자연스럽습니다. 'Marlow Transit was established ...'는 요금 결제 변경과 무관합니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (3)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "Because",
+      "Unless",
+      "Although",
+      "Once"
+     ],
+     "answer": 2,
+     "explain": "최종 요금이 발표되지 않았다는 사실과 요금이 변하지 않는다는 내용이 대조되므로 양보의 'Although'가 정답입니다. 'Because'는 앞뒤가 원인과 결과가 되어 의미가 맞지 않습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (4)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "committed",
+      "commit",
+      "committing",
+      "commitment"
+     ],
+     "answer": 0,
+     "explain": "'be committed to + 명사/동명사'는 '~에 전념하다'이므로 과거분사 'committed'가 정답입니다. 'commitment'는 is 뒤에서 주어 agency와 동격이 되어 어색합니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow much is Ms. Calder eligible to be reimbursed?",
+     "options": [
+      "$33.60",
+      "$28.80",
+      "$49.30",
+      "$54.10"
+     ],
+     "answer": 2,
+     "explain": "10월 3일 48마일 x 0.60 = 28.80달러에 주차비 14달러와 통행료 6.50달러를 더하면 49.30달러이고, 8마일 이동은 제외됩니다. '$54.10'은 8마일 x 0.60 = 4.80달러를 더한 값이라 틀립니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhy is the October 9 trip excluded?",
+     "options": [
+      "The receipts were missing.",
+      "It was shorter than 10 miles round-trip.",
+      "It was submitted too late.",
+      "The supplier is not a client."
+     ],
+     "answer": 1,
+     "explain": "정책상 왕복 10마일 미만 이동은 환급되지 않는데 10월 9일은 왕복 8마일이므로 'It was shorter than 10 miles round-trip.'이 정답입니다. 'It was submitted too late.'는 10월 20일에 청구해 30일 이내이므로 틀립니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat can be concluded about Ms. Calder's claim for October 3?",
+     "options": [
+      "It must be approved by Mr. Whitaker's supervisor.",
+      "It was submitted within the allowed period.",
+      "It includes an unreceipted toll.",
+      "It exceeds the 30-mile limit."
+     ],
+     "answer": 1,
+     "explain": "10월 3일 이동을 10월 20일에 청구했으므로 30일 기한 이내입니다. 'It includes an unreceipted toll.'은 영수증 두 장을 모두 첨부했다고 했으므로 틀립니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhy was the forum rescheduled?",
+     "options": [
+      "A speaker was ill.",
+      "Too few people registered.",
+      "A fee was not paid.",
+      "A venue was flooded."
+     ],
+     "answer": 3,
+     "explain": "첫 이메일에서 리버사이드 컨벤션 홀의 침수 때문이라고 했으므로 'A venue was flooded.'가 정답입니다. 'Too few people registered.'는 등록 인원에 관한 언급이 없습니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat does Dev Sandhu plan to do?",
+     "options": [
+      "Have a colleague deliver the presentation",
+      "Cancel the registration",
+      "Move the session to October 21",
+      "Present remotely from the trip"
+     ],
+     "answer": 0,
+     "explain": "데브는 'I'll ask Hye to present my session'이라고 했고 공지도 동료를 대신 보내는 것을 허용하므로 'Have a colleague deliver the presentation'이 정답입니다. 'Cancel the registration'은 환불 가능 안내만 있을 뿐 데브가 취소하겠다고 하지 않았습니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhen will Ms. Vega give her presentation?",
+     "options": [
+      "October 23 at 2 p.m.",
+      "October 30 at 2 p.m.",
+      "October 28 at 2 p.m.",
+      "October 31 at 2 p.m."
+     ],
+     "answer": 1,
+     "explain": "세션 시간은 그대로이고 발표는 목요일 오후 2시인데, 새 일정 10월 28~30일의 목요일은 10월 30일입니다. 'October 23 at 2 p.m.'은 변경 전 날짜라 틀립니다.",
+     "passage": 2
+    }
+   ]
+  }
+ ]
+}

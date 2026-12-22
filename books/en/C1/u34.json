@@ -34,7 +34,7 @@
     {
       "pattern": "화자 직업 추론 (단서 어휘)",
       "meaning": "화자가 직접 직업을 말하지 않아도 자주 쓰는 업무 어휘와 청자 호칭에서 직업·직책을 추론한다",
-      "explain": "'Who is the speaker?' 유형은 직업이 대놓고 나오지 않고 단서 어휘로 추론하게 합니다. 'my loan officers', 'our branches', 'I report to the board'처럼 부하나 상사에 대한 언급, 'As your regional director'처럼 청자와의 관계, 'delinquency', 'portfolio', 'mortgage'처럼 업종의 전문 어휘가 단서입니다. 같은 은행 직원이라도 'our customers'를 말하면 창구 직원이나 매니저, 'the figures for this quarter'를 말하면 재무 담당자나 지점장일 가능성이 큽니다. 한 단어만으로 판단하지 말고 말투(지시하는지, 보고하는지)와 청자(managers, customers, colleagues)를 함께 보세요. 오답은 대화에 나온 단어에서 연상되는 직업이지만 화자의 역할과 맞지 않는 경우가 많습니다. 예를 들어 audit가 나왔다고 곧바로 auditor를 고르면 audit을 받는 쪽일 수도 있어 틀립니다.",
+      "explain": "'Who is the speaker?' 유형은 직업이 대놓고 나오지 않고 단서 어휘로 추론하게 합니다. 'my loan officers', 'our branches', 'I report to the board'처럼 부하나 상사에 대한 언급, 'As your regional director'처럼 청자와의 관계, 'delinquency', 'portfolio', 'mortgage'처럼 업종의 전문 어휘가 단서입니다. 같은 은행 직원이라도 'our customers'를 말하면 창구 직원이나 매니저, 'the figures for this quarter'를 말하면 재무 담당자나 지점장일 가능성이 큽니다. 한 단어만으로 판단하지 말고 말투(지시하는지, 보고하는지)와 청자(managers, customers, colleagues)를 함께 보세요. 오답은 대화에 나온 단어에서 연상되는 직업이지만 화자의 역할과 맞지 않는 경우가 많습니다. 예를 들어 audit이 나왔다고 곧바로 auditor를 고르면 audit을 받는 쪽일 수도 있어 틀립니다.",
       "examples": [
         {
           "t": "As your regional director, I want to thank every branch for its hard work.",
@@ -193,15 +193,9 @@
     "lines": [
       {
         "s": "Bernard",
-        "t": "Good morning, everyone. The purpose of this meeting is to review our third-quarter results and plan for the final quarter.",
+        "t": "Good morning, everyone. The purpose of this meeting is to review our third-quarter results and plan for the final quarter. Revenue reached $48.2 million, up 6 percent year-over-year, and net income was $9.1 million, which beat our target of $8.7 million.",
         "p": "",
-        "k": "좋은 아침입니다, 여러분. 이 회의의 목적은 3분기 실적을 검토하고 마지막 분기를 계획하는 것입니다."
-      },
-      {
-        "s": "Bernard",
-        "t": "Revenue reached $48.2 million, up 6 percent year-over-year, and net income was $9.1 million, which beat our target of $8.7 million.",
-        "p": "",
-        "k": "매출은 4,820만 달러로 전년 대비 6% 늘었고, 순이익은 910만 달러로 목표인 870만 달러를 넘었습니다."
+        "k": "좋은 아침입니다, 여러분. 이 회의의 목적은 3분기 실적을 검토하고 마지막 분기를 계획하는 것입니다. 매출은 4,820만 달러로 전년 대비 6% 늘었고, 순이익은 910만 달러로 목표인 870만 달러를 넘었습니다."
       },
       {
         "s": "Aiyana",
@@ -223,15 +217,9 @@
       },
       {
         "s": "Bernard",
-        "t": "That's our shortfall. Retention was 91 percent against a benchmark of 93 percent, and overhead also rose 3 percent.",
+        "t": "That's our shortfall. Retention was 91 percent against a benchmark of 93 percent, and overhead also rose 3 percent. I'd like you all to submit a written retention plan by Friday, October 31.",
         "p": "",
-        "k": "그게 우리의 미달 부분입니다. 유지율은 기준인 93%에 못 미치는 91%였고 간접비도 3% 올랐습니다."
-      },
-      {
-        "s": "Bernard",
-        "t": "I'd like you all to submit a written retention plan by Friday, October 31.",
-        "p": "",
-        "k": "여러분 모두 10월 31일 금요일까지 고객 유지 계획서를 서면으로 제출해 주시길 바랍니다."
+        "k": "그게 우리의 미달 부분입니다. 유지율은 기준인 93%에 못 미치는 91%였고 간접비도 3% 올랐습니다. 여러분 모두 10월 31일 금요일까지 고객 유지 계획서를 서면으로 제출해 주시길 바랍니다."
       },
       {
         "s": "Aiyana",
@@ -362,7 +350,7 @@
           "t": "Good morning, everyone. I'd like to go over our results for the third fiscal quarter. Revenue was $48.2 million, up 6 percent year-over-year, and net income exceeded our target. Retention fell short of the benchmark, so we will need a plan for improving it. After the presentation, I'll hand out the schedule for the internal audit."
         }
       ],
-      "k": "좋은 아침입니다, 여러분. 3회계 분기 실적을 살펴보고자 합니다. 매출은 4,820만 달러로 전년 대비 6% 늘었고, 순이익은 목표를 넘었습니다. 유지율은 기준에 미치지 못했으므로 이를 개선할 계획이 필요합니다. 발표 후에 내부 감사 일정을 나눠 드리겠습니다."
+      "k": "좋은 아침입니다, 여러분. 제3회계 분기 실적을 살펴보고자 합니다. 매출은 4,820만 달러로 전년 대비 6% 늘었고, 순이익은 목표를 넘었습니다. 유지율은 기준에 미치지 못했으므로 이를 개선할 계획이 필요합니다. 발표 후에 내부 감사 일정을 나눠 드리겠습니다."
     },
     {
       "type": "grammar",
