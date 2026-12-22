@@ -1,0 +1,416 @@
+{
+  "no": 41,
+  "title": "Part 6 문맥 시제",
+  "title_en": "Tenses Across a Notice",
+  "goal": "Part 6 지문의 앞뒤 단서로 시제를 판단할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "앞뒤 문장의 시제 단서 (Part 6)",
+      "meaning": "빈칸 앞뒤의 시간 표현을 보고 시제를 정한다",
+      "explain": "Part 6은 빈칸이 있는 문장 하나만 봐서는 시제를 정할 수 없고, 앞뒤 문장에 나오는 시간 단서를 함께 읽어야 합니다. last month, two weeks ago, yesterday가 있으면 과거, next Monday, on March 17, by Friday가 있으면 미래, since, so far, recently가 있으면 현재완료가 자연스럽습니다. 예를 들어 앞 문장이 'The work will begin on March 17.'이면 다음 문장의 빈칸은 'Elevator 2 will close first.'처럼 미래여야 하고, ×Elevator 2 closed first.는 흐름이 맞지 않습니다. 한국어는 시제 표시가 약해서 '엘리베이터가 먼저 닫습니다'만 보고 현재형을 고르기 쉬운데, 영어는 시간 단서와 반드시 호응해야 합니다. 보기에 will close, closed, has closed, is closing이 함께 나오면 가장 가까운 시간 표현부터 찾으세요. 단서가 두 문장 앞에 있는 경우도 많으므로 빈칸 문장만 읽고 답하지 않는 습관이 중요합니다.",
+      "examples": [
+        {
+          "t": "Last month, the city inspected both elevators and found several safety problems.",
+          "p": "",
+          "k": "지난달 시에서 두 엘리베이터를 점검했고 여러 안전 문제를 발견했다."
+        },
+        {
+          "t": "The contractor will start work on Monday, so please use the stairs after that.",
+          "p": "",
+          "k": "시공업체가 월요일에 작업을 시작할 예정이니 그 이후에는 계단을 이용해 주십시오."
+        },
+        {
+          "t": "Since the inspection, the office has received more than thirty calls from tenants.",
+          "p": "",
+          "k": "점검 이후 관리 사무소는 세입자들로부터 30건이 넘는 전화를 받았다."
+        },
+        {
+          "t": "The lobby was repainted two weeks ago, and the new lighting will be installed next week.",
+          "p": "",
+          "k": "로비는 2주 전에 다시 칠해졌고 새 조명은 다음 주에 설치될 것이다."
+        }
+      ]
+    },
+    {
+      "pattern": "미래완료·현재완료 문맥 판단",
+      "meaning": "will have p.p. (미래 시점까지 완료) / has p.p. (현재와 연결)",
+      "explain": "미래완료 will have + p.p.는 '미래의 어느 시점까지 이미 끝나 있을 일'을 나타내며 by March 28, by the end of the month, by the time ~ 같은 표현과 함께 나옵니다. 현재완료 has/have + p.p.는 since, so far, already, yet, recently, for + 기간처럼 과거에서 지금까지 이어지거나 지금 영향을 주는 일에 씁니다. 따라서 'By March 28, the crew ------- the old machinery.'에서는 will have removed가 맞고, ×has removed는 아직 오지 않은 날짜와 어울리지 않습니다. by the time 뒤의 절은 미래의 일이라도 현재시제를 쓰므로 ×By the time the work will end가 아니라 By the time the work ends라고 해야 합니다. Part 6에서는 공지 날짜가 3월 3일이고 빈칸 문장이 '3월 28일까지'를 말하면 공지 시점에서 아직 미래이므로 미래완료를 고릅니다. 시험에서는 will have p.p.와 현재완료, 과거, 단순미래를 한 문제의 보기로 나란히 놓아 날짜 단서를 읽는지 확인합니다.",
+      "examples": [
+        {
+          "t": "By March 28, the crew will have removed the old machinery.",
+          "p": "",
+          "k": "3월 28일까지 작업자들이 오래된 기계 장치를 철거해 놓을 것이다."
+        },
+        {
+          "t": "The management has already notified the fire department about the project.",
+          "p": "",
+          "k": "관리 사무소는 이 공사에 대해 이미 소방서에 통보했다."
+        },
+        {
+          "t": "By the time the project ends, tenants will have lived with the changes for nearly eight weeks.",
+          "p": "",
+          "k": "공사가 끝날 때쯤이면 세입자들은 거의 8주 동안 변화 속에서 지낸 셈이 될 것이다."
+        },
+        {
+          "t": "The owner has approved the budget, but the contractor has not yet confirmed the final schedule.",
+          "p": "",
+          "k": "소유주는 예산을 승인했지만 시공업체는 아직 최종 일정을 확정하지 않았다."
+        }
+      ]
+    },
+    {
+      "pattern": "공지 시점 vs 사건 시점",
+      "meaning": "공지 날짜를 기준으로 사건이 과거인지 미래인지 판단한다",
+      "explain": "공지나 이메일에는 작성 날짜가 있고, 그 날짜가 모든 시제를 판단하는 기준입니다. 공지 날짜보다 앞선 일(last month, yesterday)은 과거나 현재완료로, 날짜보다 뒤의 일(on April 14, next week)은 will 또는 확정된 일정의 현재시제로 씁니다. 예를 들어 3월 3일자 공지에서 'Elevator 2 reopens on April 14.'처럼 확정된 일정을 현재시제로 쓰는 것도 자연스럽고, 'will reopen'과 같은 뜻입니다. 독자가 공지를 읽는 시점이 아니라 글이 쓰인 시점을 기준으로 삼아야 하며, ×The inspection will take place last month처럼 시간 부사와 시제가 어긋나는 문장은 오답입니다. Part 6에서는 문서 맨 위의 날짜 'Date: March 3'을 먼저 확인한 뒤 빈칸 문장의 사건 날짜와 비교하는 것이 가장 빠른 방법입니다. 같은 날짜라도 공지 전에 끝난 일이면 과거, 공지 후에 일어날 일이면 미래라는 점을 기억하세요.",
+      "examples": [
+        {
+          "t": "As announced on March 3, the work will begin on March 17.",
+          "p": "",
+          "k": "3월 3일에 공지한 대로 공사는 3월 17일에 시작된다."
+        },
+        {
+          "t": "The inspection took place last month, but the report arrived only yesterday.",
+          "p": "",
+          "k": "점검은 지난달에 있었지만 보고서는 어제서야 도착했다."
+        },
+        {
+          "t": "The notice was posted on Monday, and the meeting it mentions takes place on Thursday.",
+          "p": "",
+          "k": "공지는 월요일에 게시되었고, 거기에 언급된 회의는 목요일에 열린다."
+        },
+        {
+          "t": "If you saw our earlier notice, you already know that the elevators will close in turn.",
+          "p": "",
+          "k": "앞선 공지를 보셨다면 엘리베이터가 차례로 운행을 중단한다는 것을 이미 알고 계실 것이다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "tenant",
+      "r": "",
+      "k": "(명) 세입자, 입주자"
+    },
+    {
+      "w": "maintenance",
+      "r": "",
+      "k": "(명) 유지·보수"
+    },
+    {
+      "w": "inspection",
+      "r": "",
+      "k": "(명) 점검, 검사"
+    },
+    {
+      "w": "contractor",
+      "r": "",
+      "k": "(명) 시공업체, 계약업자"
+    },
+    {
+      "w": "replacement",
+      "r": "",
+      "k": "(명) 교체"
+    },
+    {
+      "w": "inconvenience",
+      "r": "",
+      "k": "(명) 불편"
+    },
+    {
+      "w": "lease",
+      "r": "",
+      "k": "(명) 임대차 계약"
+    },
+    {
+      "w": "premises",
+      "r": "",
+      "k": "(명) 구내, 건물 부지"
+    },
+    {
+      "w": "utilities",
+      "r": "",
+      "k": "(명) 공공요금, 공익 설비"
+    },
+    {
+      "w": "notify",
+      "r": "",
+      "k": "(동) 통지하다, 알리다"
+    },
+    {
+      "w": "disruption",
+      "r": "",
+      "k": "(명) 지장, 중단"
+    },
+    {
+      "w": "renovation",
+      "r": "",
+      "k": "(명) 개조, 보수 공사"
+    },
+    {
+      "w": "compliance",
+      "r": "",
+      "k": "(명) (규정) 준수"
+    },
+    {
+      "w": "hazard",
+      "r": "",
+      "k": "(명) 위험 요소"
+    },
+    {
+      "w": "facility",
+      "r": "",
+      "k": "(명) 시설"
+    },
+    {
+      "w": "lobby",
+      "r": "",
+      "k": "(명) 로비"
+    },
+    {
+      "w": "freight",
+      "r": "",
+      "k": "(명) 화물"
+    },
+    {
+      "w": "temporary",
+      "r": "",
+      "k": "(형) 임시의"
+    },
+    {
+      "w": "resume",
+      "r": "",
+      "k": "(동) 재개되다, 다시 시작하다"
+    },
+    {
+      "w": "access",
+      "r": "",
+      "k": "(명) 접근, 출입"
+    }
+  ],
+  "dialogue": {
+    "scene": "Harbor Point Towers의 건물 관리자 Desmond Clarke와 세입자 Akosua Frimpong이 엘리베이터 교체 공사에 대해 이야기하고 있다",
+    "lines": [
+      {
+        "s": "Akosua",
+        "t": "Good morning, Mr. Clarke. I read your notice dated March 3 about the elevators. Has the owner already approved the replacement?",
+        "p": "",
+        "k": "안녕하세요, 클라크 님. 3월 3일자 엘리베이터 공지를 읽었습니다. 소유주가 교체를 이미 승인했나요?"
+      },
+      {
+        "s": "Desmond",
+        "t": "Yes, the owner has approved it. The contractor, Tallis Lift Systems, will begin work on Monday, March 17.",
+        "p": "",
+        "k": "네, 소유주가 승인했습니다. 시공업체인 Tallis Lift Systems가 3월 17일 월요일에 작업을 시작합니다."
+      },
+      {
+        "s": "Akosua",
+        "t": "My office is on the 15th floor, and my lease runs until 2028. How long will the inconvenience last?",
+        "p": "",
+        "k": "제 사무실은 15층에 있고 임대차 계약은 2028년까지입니다. 불편은 얼마나 계속되나요?"
+      },
+      {
+        "s": "Desmond",
+        "t": "Elevator 2 closes first. By March 28, the crew will have removed the old machinery, and Elevator 2 reopens on April 14. Then Elevator 1 closes, and the whole project will be finished by May 9.",
+        "p": "",
+        "k": "2호기가 먼저 닫습니다. 3월 28일까지 작업자들이 오래된 기계 장치를 철거해 놓을 것이고, 2호기는 4월 14일에 다시 문을 엽니다. 그다음 1호기가 닫히고 전체 공사는 5월 9일까지 끝납니다."
+      },
+      {
+        "s": "Akosua",
+        "t": "So one passenger elevator will always be working. What about deliveries? We receive boxes of files every Tuesday.",
+        "p": "",
+        "k": "그러면 승객용 엘리베이터 한 대는 항상 운행하겠네요. 배송은 어떻게 하나요? 저희는 매주 화요일에 서류 상자를 받습니다."
+      },
+      {
+        "s": "Desmond",
+        "t": "Our facility team will keep the freight elevator open between 8:00 a.m. and 6:00 p.m. Please notify the management office at least 24 hours before each delivery.",
+        "p": "",
+        "k": "저희 시설팀이 화물 엘리베이터를 오전 8시부터 오후 6시까지 열어 둘 겁니다. 배송마다 최소 24시간 전에 관리 사무소에 알려 주세요."
+      },
+      {
+        "s": "Akosua",
+        "t": "Understood. And the noise? I meet clients all day.",
+        "p": "",
+        "k": "알겠습니다. 소음은요? 저는 하루 종일 고객을 만나거든요."
+      },
+      {
+        "s": "Desmond",
+        "t": "Noise is expected on weekdays between 9:00 a.m. and 4:00 p.m. Utilities won't be affected, though, so there should be no disruption to your power or internet.",
+        "p": "",
+        "k": "평일 오전 9시부터 오후 4시 사이에 소음이 예상됩니다. 다만 공공요금과 설비는 영향을 받지 않아서 전기나 인터넷이 끊기는 일은 없을 겁니다."
+      },
+      {
+        "s": "Akosua",
+        "t": "That's a relief. Could you send me updates as the work progresses?",
+        "p": "",
+        "k": "다행이네요. 공사가 진행되는 동안 소식을 보내 주시겠어요?"
+      },
+      {
+        "s": "Desmond",
+        "t": "Of course. I'll email a progress report to all tenants every Friday, and I'll tell you at once if the schedule changes.",
+        "p": "",
+        "k": "물론이죠. 매주 금요일에 모든 세입자에게 진행 보고서를 이메일로 보내고, 일정이 바뀌면 바로 알려 드리겠습니다."
+      }
+    ]
+  },
+  "reading": {
+    "title": "공지: 엘리베이터 교체 공사 안내",
+    "text": "NOTICE TO ALL TENANTS\nHarbor Point Towers Management Office\nDate: March 3\nSubject: Replacement of the Passenger Elevators\n\nDear Tenants,\n\nLast month, the city carried out an inspection of our building and found that both passenger elevators are nearing the end of their service life. To ensure compliance with the city's safety code, the owner has approved a full replacement of Elevators 1 and 2. The contractor, Tallis Lift Systems, will begin work on Monday, March 17.\n\nElevator 2 will close first. By March 28, the crew will have removed the old machinery, and the new equipment will be installed during the following two weeks. Elevator 2 will reopen on April 14. Elevator 1 will then close, and the entire project is scheduled to be finished by May 9. By the time the work ends, tenants will have lived with the changes for nearly eight weeks.\n\nPlease note the following:\n- One passenger elevator will remain in service at all times.\n- The freight elevator will be open to tenants between 8:00 a.m. and 6:00 p.m. Please notify the management office at least 24 hours before any delivery.\n- Noise is expected on weekdays between 9:00 a.m. and 4:00 p.m. Utilities will not be affected, and we will do our best to limit disruption.\n- The contractor needs access to the machine rooms, so please keep all corridors and the lobby clear. Anything left on the premises may be moved.\n\nWe know that this work will cause inconvenience, and we thank you for your patience. Since the inspection, our maintenance staff has placed temporary signs at the stairwells and removed every safety hazard we could find. A lobby renovation will begin only after the elevator project is finished, and normal service will resume by May 9. I will send a progress update every Friday.\n\nDesmond Clarke\nBuilding Manager",
+    "p": "",
+    "k": "전 세입자 공지\nHarbor Point Towers 관리 사무소\n날짜: 3월 3일\n제목: 승객용 엘리베이터 교체\n\n세입자 여러분께,\n\n지난달 시에서 우리 건물을 점검했고, 승객용 엘리베이터 두 대가 모두 수명이 다해 가고 있음을 확인했습니다. 시의 안전 규정을 준수하기 위해 소유주는 1호기와 2호기의 전면 교체를 승인했습니다. 시공업체인 Tallis Lift Systems는 3월 17일 월요일에 작업을 시작합니다.\n\n2호기가 먼저 운행을 중단합니다. 3월 28일까지 작업자들이 오래된 기계 장치를 철거해 놓을 것이며, 새 장비는 그다음 2주 동안 설치됩니다. 2호기는 4월 14일에 다시 운행합니다. 그 후 1호기가 운행을 중단하고, 전체 공사는 5월 9일까지 끝날 예정입니다. 공사가 끝날 때쯤이면 세입자 여러분은 거의 8주 동안 변화 속에서 지낸 셈이 될 것입니다.\n\n다음 사항을 유의해 주십시오.\n- 승객용 엘리베이터 한 대는 항상 운행합니다.\n- 화물 엘리베이터는 오전 8시부터 오후 6시까지 세입자에게 개방됩니다. 배송이 있으면 최소 24시간 전에 관리 사무소에 알려 주십시오.\n- 평일 오전 9시부터 오후 4시 사이에 소음이 예상됩니다. 공공요금과 설비는 영향을 받지 않으며, 지장을 최소화하도록 최선을 다하겠습니다.\n- 시공업체가 기계실에 출입해야 하므로 모든 복도와 로비를 비워 두시기 바랍니다. 건물 부지 내에 방치된 물건은 옮겨질 수 있습니다.\n\n이 공사로 불편을 드리게 될 것을 알고 있으며, 양해해 주셔서 감사드립니다. 점검 이후 우리 유지·보수 직원들이 계단에 임시 표지판을 설치했고 찾을 수 있는 모든 안전 위험 요소를 제거했습니다. 로비 보수 공사는 엘리베이터 공사가 끝난 뒤에야 시작되며, 정상 운행은 5월 9일까지 재개됩니다. 매주 금요일 진행 상황을 보내 드리겠습니다.\n\nDesmond Clarke\n건물 관리자"
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+      "script": [
+        {
+          "s": "Man",
+          "t": "When will Elevator 2 reopen?"
+        }
+      ],
+      "options": [
+        "Yes, I took the stairs this morning.",
+        "According to the notice, it reopens on April 14.",
+        "The contractor is on the 15th floor.",
+        "I replaced the lights yesterday."
+      ],
+      "answer": 1,
+      "explain": "Elevator 2가 언제 다시 운행하는지 묻는 질문에 날짜로 답한 'According to the notice, it reopens on April 14.'가 정답입니다. 'Yes, I took the stairs this morning.'은 Yes/No로 답할 수 없는 When 의문문에 맞지 않고, 나머지 보기는 질문과 관련 없는 내용입니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat does the man ask the woman to do before a delivery?",
+      "script": [
+        {
+          "s": "Man",
+          "t": "Harbor Point Towers management office. How can I help you?"
+        },
+        {
+          "s": "Woman",
+          "t": "Hello, I'm a tenant on the 15th floor. I'm expecting a delivery of office chairs on Thursday morning. Is that a problem with the elevator work?"
+        },
+        {
+          "s": "Man",
+          "t": "Not at all, but please notify us at least 24 hours in advance. The freight elevator is open from 8:00 a.m. to 6:00 p.m."
+        },
+        {
+          "s": "Woman",
+          "t": "Thanks. I'll send you an email on Wednesday morning."
+        }
+      ],
+      "k": "남자: Harbor Point Towers 관리 사무소입니다. 무엇을 도와드릴까요?\n여자: 안녕하세요, 15층 세입자입니다. 목요일 아침에 사무용 의자 배송이 올 예정인데요. 엘리베이터 공사 때문에 문제가 되나요?\n남자: 전혀 아닙니다. 다만 최소 24시간 전에 저희에게 알려 주세요. 화물 엘리베이터는 오전 8시부터 오후 6시까지 열려 있습니다.\n여자: 감사합니다. 수요일 아침에 이메일을 보내겠습니다.",
+      "options": [
+        "Pay a deposit",
+        "Sign a new lease",
+        "Move her office to another floor",
+        "Notify the office 24 hours in advance"
+      ],
+      "answer": 3,
+      "explain": "남자가 'please notify us at least 24 hours in advance'라고 했으므로 'Notify the office 24 hours in advance'가 정답입니다. 'Sign a new lease'는 대화에 나오지 않았고 보증금 납부나 사무실 이전도 언급되지 않았습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 가장 알맞은 답을 고르세요.\nAccording to the message, when will the whole project be finished?",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "You have reached the Harbor Point Towers management office. Work on the passenger elevators begins on Monday, March 17. Elevator 2 closes first and reopens on April 14. Then Elevator 1 closes, and the whole project will be finished by May 9. To schedule a delivery, please press one."
+        }
+      ],
+      "k": "Harbor Point Towers 관리 사무소입니다. 승객용 엘리베이터 공사는 3월 17일 월요일에 시작됩니다. 2호기가 먼저 운행을 중단하고 4월 14일에 다시 운행합니다. 그다음 1호기가 운행을 중단하며 전체 공사는 5월 9일까지 끝납니다. 배송을 예약하시려면 1번을 눌러 주십시오.",
+      "options": [
+        "On March 17",
+        "On March 28",
+        "By May 9",
+        "On April 14"
+      ],
+      "answer": 2,
+      "explain": "화자가 'the whole project will be finished by May 9'라고 했으므로 'By May 9'가 정답입니다. 'On April 14'는 2호기가 다시 운행하는 날짜이고, 'On March 17'은 공사가 시작되는 날짜라서 오답입니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe project has not started yet, but by the end of April the contractor ------- both elevators.",
+      "options": [
+        "will have replaced",
+        "replaced",
+        "has been replacing",
+        "was replacing"
+      ],
+      "answer": 0,
+      "explain": "아직 시작되지 않은 공사이고 'by the end of April'라는 미래 시점까지 끝나 있을 일이므로 미래완료 'will have replaced'가 정답입니다. 'replaced'와 'was replacing'은 과거, 'has been replacing'은 이미 진행 중인 일을 뜻해서 첫 문장의 'has not started yet'과 충돌합니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nSince the inspection last month, the management office ------- more than thirty calls from tenants.",
+      "options": [
+        "will receive",
+        "is received",
+        "has received",
+        "to receive"
+      ],
+      "answer": 2,
+      "explain": "'Since ~ last month'는 과거에서 지금까지 이어지는 기간을 나타내므로 현재완료 'has received'가 맞습니다. 'will receive'는 미래, 'is received'는 수동태라 주어(office)가 전화를 '받는' 능동 의미와 맞지 않으며, 'to receive'는 동사 자리에 올 수 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTenants will be notified as soon as the contractor ------- the final schedule.",
+      "options": [
+        "will confirm",
+        "confirms",
+        "confirmed",
+        "confirming"
+      ],
+      "answer": 1,
+      "explain": "'as soon as'가 이끄는 시간 부사절은 미래의 일이어도 현재시제를 쓰므로 'confirms'가 정답입니다. 'will confirm'은 시간 부사절에 쓸 수 없고, 'confirmed'는 주절의 will be notified와 시제가 어긋나며, 'confirming'은 동사 자리에 올 수 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 다음 글의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.\nMemo dated March 10\nLast week, our maintenance team (1) ------- the lights in every stairwell. Please use the stairs with care during the elevator work, and report any damage to the management office.",
+      "options": [
+        "will replace",
+        "is replacing",
+        "replaces",
+        "replaced"
+      ],
+      "answer": 3,
+      "explain": "문서 날짜가 3월 10일이고 빈칸 앞의 'Last week'가 지난주를 가리키므로 과거 'replaced'가 맞습니다. 'will replace'는 미래, 'is replacing'은 진행 중인 일, 'replaces'는 일반적인 습관을 뜻해서 모두 'Last week'와 어울리지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 다음 글의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.\nEmail dated April 11\nDear Tenants, Elevator 2 (1) ------- on Monday, April 14, as scheduled. Elevator 1 will close the same evening, so please plan your deliveries now.",
+      "options": [
+        "will reopen",
+        "reopened",
+        "has reopened",
+        "had reopened"
+      ],
+      "answer": 0,
+      "explain": "이메일이 4월 11일에 쓰였고 4월 14일은 아직 오지 않은 날이므로 미래 'will reopen'이 정답입니다. 'reopened'와 'has reopened'는 이미 일어난 일이고, 'had reopened'는 과거의 어느 시점보다 앞선 일을 뜻해서 미래 일정과 맞지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat will the crew have done by March 28?",
+      "options": [
+        "Finished the entire project",
+        "Removed the old machinery",
+        "Opened the freight elevator",
+        "Started the lobby renovation"
+      ],
+      "answer": 1,
+      "explain": "공지에 'By March 28, the crew will have removed the old machinery'라고 되어 있으므로 'Removed the old machinery'가 정답입니다. 'Finished the entire project'는 5월 9일까지라는 완료 시점과 혼동하기 쉬운 오답이고, 로비 보수는 공사가 끝난 뒤에 시작됩니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhy have the passenger elevators been scheduled for replacement?",
+      "options": [
+        "Tenants complained about the noise.",
+        "The owner plans to sell the building.",
+        "A city inspection found they are nearing the end of their service life.",
+        "The contractor offered a lower price."
+      ],
+      "answer": 2,
+      "explain": "공지 첫 단락에서 시의 점검 결과 두 엘리베이터가 수명이 다해 간다고 했으므로 'A city inspection found they are nearing the end of their service life.'가 정답입니다. 'Tenants complained about the noise.'는 공사 중 예상되는 소음과 혼동한 오답이고, 건물 매각이나 시공 가격 이야기는 없습니다."
+    }
+  ]
+}

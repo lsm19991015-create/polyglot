@@ -1,0 +1,422 @@
+{
+ "no": 40,
+ "title": "보안 교육",
+ "title_en": "IT Security Training",
+ "goal": "의무·금지·부정 표현의 패러프레이즈를 이해하고 보안 공지를 정확히 읽을 수 있다.",
+ "grammar": [
+  {
+   "pattern": "be required to → must / be not permitted to → cannot",
+   "meaning": "의무·금지 표현의 바꿔 쓰기",
+   "explain": "공지문에서는 의무와 금지가 must, cannot 대신 격식 있는 표현으로 쓰이고, Part 7 질문에서는 이를 단순한 조동사로 바꿔 묻습니다. be required to, be obliged to, be expected to는 모두 must와 같은 뜻으로, All staff are required to attend는 Staff must attend와 같습니다. 반대로 be not permitted to, be not allowed to, be prohibited from은 cannot 또는 must not과 같아서, Employees are not permitted to share passwords는 Employees cannot share passwords로 바뀝니다. 뒤에는 to + 동사원형이 오지만 prohibited는 from + 동명사를 씁니다. Part 5에서는 ×are require to처럼 수동 형태를 틀린 보기와 ×be permitted for share처럼 전치사를 바꾼 보기가 함정입니다. 한국어로 '~해야 한다'만 외우면 required의 수동 형태를 놓치기 쉬우니 be required to를 한 덩어리로 기억하세요.",
+   "examples": [
+    {
+     "t": "All employees are required to change their passwords every 90 days.",
+     "p": "",
+     "k": "모든 직원은 90일마다 비밀번호를 바꿔야 한다."
+    },
+    {
+     "t": "Visitors are not permitted to use personal devices on the company network.",
+     "p": "",
+     "k": "방문객은 회사 네트워크에서 개인 기기를 사용할 수 없다."
+    },
+    {
+     "t": "Staff are prohibited from installing unapproved software.",
+     "p": "",
+     "k": "직원은 승인되지 않은 소프트웨어를 설치할 수 없다."
+    },
+    {
+     "t": "Managers are expected to complete the security course by the end of the month.",
+     "p": "",
+     "k": "관리자는 이번 달 말까지 보안 교육을 마쳐야 한다."
+    }
+   ]
+  },
+  {
+   "pattern": "fail to/no longer/by no means (부정 표현)",
+   "meaning": "부정의 뜻을 가진 표현",
+   "explain": "fail to + 동사원형은 '~하지 못하다, ~하지 않다'는 뜻으로 겉모습은 긍정문이지만 의미는 부정입니다. Employees who fail to report an email will be warned는 보고하지 않은 직원에 대한 경고라는 뜻입니다. no longer는 '더 이상 ~않다'로, 일반동사 앞이나 be동사·조동사 뒤에 놓여 Staff may no longer reuse old passwords처럼 쓰입니다. by no means는 '결코 ~가 아니다'로 not at all과 같은 강한 부정이며, 문장 앞에 놓이면 By no means is public Wi-Fi safe처럼 주어와 동사가 도치됩니다. 이런 표현이 있는 문장에 또 not이 있으면 이중 부정이 되므로, 부정어는 한 번만 쓰는 것이 원칙입니다. Part 5에서는 ×not longer, ×no more long처럼 순서를 바꾼 보기와 ×fail for completing처럼 형태를 틀린 보기가 함정입니다.",
+   "examples": [
+    {
+     "t": "Employees who fail to complete the training will lose network access.",
+     "p": "",
+     "k": "교육을 마치지 못하는 직원은 네트워크 접근 권한을 잃는다."
+    },
+    {
+     "t": "The old system no longer meets our security standards.",
+     "p": "",
+     "k": "기존 시스템은 더 이상 우리 보안 기준을 충족하지 않는다."
+    },
+    {
+     "t": "Public Wi-Fi is by no means a safe connection for company work.",
+     "p": "",
+     "k": "공용 와이파이는 업무용으로는 결코 안전한 연결이 아니다."
+    },
+    {
+     "t": "The firm failed to update its software, and the system was attacked.",
+     "p": "",
+     "k": "그 회사는 소프트웨어를 업데이트하지 않았고 시스템이 공격당했다."
+    }
+   ]
+  },
+  {
+   "pattern": "추론 종합 (보안 공지)",
+   "meaning": "공지문에서 직접 쓰이지 않은 내용을 추론하기",
+   "explain": "추론 문제는 본문에 직접 쓰이지 않았지만 글에서 논리적으로 이어지는 내용을 고르는 유형입니다. 의무 표현(required, must), 금지 표현(not permitted), 조건(Employees who fail to ~ will ~)이 나오면 그 결과나 이유를 정리해 보세요. 예를 들어 'Staff may no longer reuse any of their last five passwords'는 이전에는 재사용이 가능했고 최근 비밀번호는 쓸 수 없다는 것을 알려 줍니다. '더 이상 ~않다'는 과거와의 비교를, 'fail to'는 조건 미충족 시 불이익이 있음을 암시합니다. 정답은 본문 근거 두 곳을 합치면 나오고, 오답은 본문에 없는 정보를 덧붙이거나(과잉 추론) 반대로 말하는 경우가 많습니다. 보기를 고를 때는 근거가 된 문장을 반드시 짚어 보세요.",
+   "examples": [
+    {
+     "t": "Passwords must be changed every 90 days.",
+     "p": "",
+     "k": "비밀번호는 90일마다 변경해야 한다."
+    },
+    {
+     "t": "Employees may no longer reuse any of their last five passwords.",
+     "p": "",
+     "k": "직원은 더 이상 최근 비밀번호 다섯 개를 재사용할 수 없다."
+    },
+    {
+     "t": "Anyone who fails to attend the session will lose network access.",
+     "p": "",
+     "k": "교육에 참석하지 못하는 사람은 네트워크 접근 권한을 잃는다."
+    },
+    {
+     "t": "Attachments from unknown senders should never be opened.",
+     "p": "",
+     "k": "모르는 발신자의 첨부 파일은 절대 열면 안 된다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "password",
+   "r": "",
+   "k": "(명) 비밀번호"
+  },
+  {
+   "w": "phishing",
+   "r": "",
+   "k": "(명) 피싱"
+  },
+  {
+   "w": "malware",
+   "r": "",
+   "k": "(명) 악성 소프트웨어"
+  },
+  {
+   "w": "firewall",
+   "r": "",
+   "k": "(명) 방화벽"
+  },
+  {
+   "w": "encryption",
+   "r": "",
+   "k": "(명) 암호화"
+  },
+  {
+   "w": "authentication",
+   "r": "",
+   "k": "(명) 인증"
+  },
+  {
+   "w": "breach",
+   "r": "",
+   "k": "(명) 침해, 위반 (동) 위반하다"
+  },
+  {
+   "w": "vulnerability",
+   "r": "",
+   "k": "(명) 취약점"
+  },
+  {
+   "w": "credentials",
+   "r": "",
+   "k": "(명) 로그인 정보, 자격 증명"
+  },
+  {
+   "w": "ransomware",
+   "r": "",
+   "k": "(명) 랜섬웨어"
+  },
+  {
+   "w": "suspicious",
+   "r": "",
+   "k": "(형) 수상한"
+  },
+  {
+   "w": "unauthorized",
+   "r": "",
+   "k": "(형) 허가받지 않은"
+  },
+  {
+   "w": "patch",
+   "r": "",
+   "k": "(명) 보안 패치 (동) 패치하다"
+  },
+  {
+   "w": "backup",
+   "r": "",
+   "k": "(명) 백업, 예비"
+  },
+  {
+   "w": "compliance",
+   "r": "",
+   "k": "(명) 규정 준수"
+  },
+  {
+   "w": "attachment",
+   "r": "",
+   "k": "(명) 첨부 파일"
+  },
+  {
+   "w": "VPN",
+   "r": "",
+   "k": "(명) 가상 사설망"
+  },
+  {
+   "w": "network",
+   "r": "",
+   "k": "(명) 네트워크"
+  },
+  {
+   "w": "safeguard",
+   "r": "",
+   "k": "(동) 보호하다 (명) 보호 장치"
+  },
+  {
+   "w": "mandatory",
+   "r": "",
+   "k": "(형) 의무적인"
+  }
+ ],
+ "dialogue": {
+  "scene": "IT 보안 책임자 Aleksander Nowicki가 Ironclad Insurance 직원 Mariam Saeed와 Jack Dempsey에게 보안 교육을 하고 있다",
+  "lines": [
+   {
+    "s": "Aleksander",
+    "t": "Welcome, both of you. This session covers the new password rules that start on Monday, April 20. Every employee is required to use a password of at least 14 characters.",
+    "p": "",
+    "k": "두 분 환영합니다. 이번 교육은 4월 20일 월요일에 시작되는 새 비밀번호 규칙에 관한 것입니다. 모든 직원은 14자 이상의 비밀번호를 사용해야 합니다."
+   },
+   {
+    "s": "Mariam",
+    "t": "Fourteen? My password has only ten. Do I have to change it right away?",
+    "p": "",
+    "k": "14자요? 제 비밀번호는 10자뿐인데요. 지금 바로 바꿔야 하나요?"
+   },
+   {
+    "s": "Aleksander",
+    "t": "You must change it before the twentieth, and again every 90 days. You are not permitted to share it with anyone, even IT staff, and you may no longer reuse any of your last five passwords.",
+    "p": "",
+    "k": "20일 전까지 바꾸고, 그 뒤로 90일마다 바꿔야 합니다. IT 직원을 포함해 누구와도 공유하면 안 되고, 최근 비밀번호 다섯 개는 더 이상 재사용할 수 없습니다."
+   },
+   {
+    "s": "Jack",
+    "t": "What if I forget it? Can't I just write it on a sticky note?",
+    "p": "",
+    "k": "잊어버리면요? 그냥 메모지에 적어 두면 안 되나요?"
+   },
+   {
+    "s": "Aleksander",
+    "t": "By no means. Never write it down. The help desk can reset it, and your credentials stay protected by encryption.",
+    "p": "",
+    "k": "절대 안 됩니다. 절대 적지 마세요. 헬프 데스크에서 재설정해 줄 수 있고, 로그인 정보는 암호화로 보호됩니다."
+   },
+   {
+    "s": "Mariam",
+    "t": "When I work from home, do I still need the VPN?",
+    "p": "",
+    "k": "재택근무할 때도 VPN이 필요한가요?"
+   },
+   {
+    "s": "Aleksander",
+    "t": "Yes, plus multi-factor authentication. Public Wi-Fi is by no means safe, so use the VPN in cafés, airports and hotels. Our firewall can't protect a connection outside our network.",
+    "p": "",
+    "k": "네, 다단계 인증도 필요합니다. 공용 와이파이는 결코 안전하지 않으니 카페, 공항, 호텔에서는 VPN을 쓰세요. 방화벽은 우리 네트워크 밖의 연결은 보호하지 못합니다."
+   },
+   {
+    "s": "Jack",
+    "t": "Last week I got an email with an attachment from an unknown sender. It looked suspicious, so I didn't open it.",
+    "p": "",
+    "k": "지난주에 모르는 발신자에게서 첨부 파일이 있는 이메일을 받았어요. 수상해 보여서 열지 않았어요."
+   },
+   {
+    "s": "Aleksander",
+    "t": "Good. Unexpected attachments are how malware and ransomware get in, so don't open them. Just press the Report Phishing button within one hour.",
+    "p": "",
+    "k": "잘하셨어요. 악성 소프트웨어와 랜섬웨어는 예상하지 못한 첨부 파일로 들어오니 열지 마세요. 대신 한 시간 안에 피싱 신고 버튼을 누르세요."
+   },
+   {
+    "s": "Mariam",
+    "t": "What happens if we fail to finish the training?",
+    "p": "",
+    "k": "교육을 마치지 못하면 어떻게 되나요?"
+   },
+   {
+    "s": "Aleksander",
+    "t": "Attendance is mandatory. Anyone who fails to complete a session by Friday, April 17 will lose network access until they do. If you miss today's session, join the online one tomorrow at 3:00 p.m.",
+    "p": "",
+    "k": "참석은 의무입니다. 4월 17일 금요일까지 교육을 마치지 못한 사람은 마칠 때까지 네트워크 접근 권한을 잃습니다. 오늘 교육을 놓치면 내일 오후 3시 온라인 교육에 참여하세요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "공지: 비밀번호 및 피싱 규칙 안내",
+  "text": "Ironclad Insurance | IT Security Office\nNOTICE: New Password and Phishing Rules\nEffective Monday, April 20\nTo: All employees\nFrom: Aleksander Nowicki, IT Security Officer\n\nAfter a rise in phishing attempts last quarter, the company is introducing stricter security rules. Please read this notice carefully.\n\nPasswords. All employees are required to use a password of at least 14 characters, including a number and a symbol. Passwords must be changed every 90 days, and staff may no longer reuse any of their last five passwords. Employees are not permitted to share their passwords with anyone, including IT staff. Our firewall and encryption tools protect company data, but they cannot protect stolen credentials.\n\nRemote work. Anyone working from home must sign in with multi-factor authentication. Public Wi-Fi is by no means a safe connection, so staff must use the company VPN in cafés, airports and hotels. Unauthorized access to company files is a serious breach of our compliance rules.\n\nPhishing. Never click a link or open an attachment in an email you do not expect. Report suspicious messages with the \"Report Phishing\" button within one hour. Please also install each software patch as soon as it is released, because every missed patch leaves a vulnerability that criminals can use. Keep a backup of your important files on the company drive.\n\nTraining. Attendance is mandatory. A 45-minute session will be held on Wednesday, April 8 at 10:00 a.m. in Room 3A. A second session will take place online on Thursday, April 9 at 3:00 p.m. Employees who fail to complete the training by Friday, April 17 will lose network access until they do. Staff who wish to safeguard their own accounts are encouraged to attend early.\n\nQuestions? Contact the security desk at extension 4455.",
+  "p": "",
+  "k": "Ironclad Insurance | IT 보안 부서\n공지: 새 비밀번호 및 피싱 규칙\n시행일: 4월 20일 월요일\n수신: 전 직원\n발신: Aleksander Nowicki, IT 보안 책임자\n\n지난 분기 피싱 시도가 늘어남에 따라 회사는 더 엄격한 보안 규칙을 도입합니다. 이 공지를 주의 깊게 읽어 주십시오.\n\n비밀번호. 모든 직원은 숫자와 기호를 포함해 14자 이상의 비밀번호를 사용해야 합니다. 비밀번호는 90일마다 변경해야 하며, 직원은 더 이상 최근 비밀번호 다섯 개를 재사용할 수 없습니다. 직원은 IT 직원을 포함해 누구와도 비밀번호를 공유할 수 없습니다. 방화벽과 암호화 도구는 회사 데이터를 보호하지만 도난당한 로그인 정보까지 보호할 수는 없습니다.\n\n원격 근무. 재택근무자는 다단계 인증으로 로그인해야 합니다. 공용 와이파이는 결코 안전한 연결이 아니므로 카페, 공항, 호텔에서는 반드시 회사 VPN을 사용해야 합니다. 회사 파일에 대한 무단 접근은 준법 규정을 심각하게 위반하는 일입니다.\n\n피싱. 예상하지 못한 이메일의 링크를 클릭하거나 첨부 파일을 열지 마십시오. 수상한 메시지는 \"Report Phishing\" 버튼으로 한 시간 안에 신고하십시오. 또한 놓친 패치 하나하나가 범죄자가 이용할 수 있는 취약점이 되므로 소프트웨어 패치가 나오는 즉시 설치하십시오. 중요한 파일은 회사 드라이브에 백업해 두십시오.\n\n교육. 참석은 의무입니다. 45분짜리 교육이 4월 8일 수요일 오전 10시에 3A호실에서 열립니다. 두 번째 교육은 4월 9일 목요일 오후 3시에 온라인으로 진행됩니다. 4월 17일 금요일까지 교육을 마치지 못한 직원은 마칠 때까지 네트워크 접근 권한을 잃습니다. 자신의 계정을 보호하려는 직원은 일찍 참석하기를 권장합니다.\n\n문의는 내선 4455번 보안 데스크로 하십시오."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Are we allowed to share our passwords with coworkers?"
+    }
+   ],
+   "options": [
+    "Yes, I changed it last month.",
+    "It has fourteen characters.",
+    "No, employees are not permitted to do that.",
+    "At the security desk."
+   ],
+   "answer": 2,
+   "explain": "비밀번호를 동료와 공유해도 되는지 묻는 질문에 'No, employees are not permitted to do that.'가 금지를 분명히 답합니다. 'Yes, I changed it last month.'는 질문과 맞지 않는 Yes 응답이고, 'It has fourteen characters.'는 비밀번호라는 단어에서 연상한 오답입니다. 'At the security desk.'는 장소를 말해 어긋납니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat will happen if Ben does not install the patch?",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "IT help desk, Sophie speaking."
+    },
+    {
+     "s": "Man",
+     "t": "Hi Sophie, it's Ben in accounting. A message says I have to install a security patch, but I'm in the middle of a report."
+    },
+    {
+     "s": "Woman",
+     "t": "You are required to install it by the end of the day, Ben. It takes about twenty minutes. If you fail to install it, your laptop will be locked tomorrow morning."
+    },
+    {
+     "s": "Man",
+     "t": "Okay, I'll do it before I leave."
+    }
+   ],
+   "k": "여자: IT 헬프 데스크의 소피입니다.\n남자: 안녕하세요 소피, 경리팀의 벤입니다. 보안 패치를 설치하라는 메시지가 뜨는데 제가 보고서를 쓰는 중이에요.\n여자: 벤, 오늘 퇴근 전까지 설치하셔야 합니다. 20분 정도 걸려요. 설치하지 않으면 내일 아침 노트북이 잠깁니다.\n남자: 알겠어요, 퇴근 전에 할게요.",
+   "options": [
+    "His laptop will be locked.",
+    "His report will be deleted.",
+    "He will receive a new password.",
+    "He must visit the help desk."
+   ],
+   "answer": 0,
+   "explain": "여자가 'If you fail to install it, your laptop will be locked tomorrow morning'이라고 했으므로 'His laptop will be locked.'가 정답입니다. 'His report will be deleted.'는 report라는 단어를 이용한 함정이고, 새 비밀번호와 헬프 데스크 방문은 언급되지 않았습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat are listeners told not to do?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good morning. This is a reminder from the IT Security Office. A phishing email pretending to be from payroll has been sent to several employees. It asks you to enter your login credentials on a website. Do not click the link. Employees are not permitted to enter company passwords on any outside site. Please delete the message and report it using the Report Phishing button."
+    }
+   ],
+   "k": "안녕하세요. IT 보안 부서에서 알려 드립니다. 급여 팀을 사칭한 피싱 이메일이 여러 직원에게 발송되었습니다. 이 이메일은 웹사이트에 로그인 정보를 입력하라고 요구합니다. 링크를 클릭하지 마십시오. 직원은 회사 비밀번호를 외부 사이트에 입력할 수 없습니다. 메시지를 삭제하고 피싱 신고 버튼으로 신고해 주십시오.",
+   "options": [
+    "Delete the message",
+    "Open the link in the email",
+    "Report the email",
+    "Call payroll"
+   ],
+   "answer": 1,
+   "explain": "화자가 'Do not click the link'라고 했으므로 'Open the link in the email'이 하지 말아야 할 일입니다. 'Delete the message'와 'Report the email'은 오히려 화자가 하라고 한 일이고, 급여 팀에 전화하라는 말은 없었습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll employees are ------- to use a password of at least 14 characters.",
+   "options": [
+    "required",
+    "requiring",
+    "requirement",
+    "require"
+   ],
+   "answer": 0,
+   "explain": "'be required to + 동사원형'은 '~해야 한다'는 뜻이므로 과거분사 'required'가 정답입니다. 'requiring'은 현재분사, 'requirement'는 명사, 'require'는 원형이라 be동사 뒤에서 수동의 의미를 만들지 못합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEmployees who ------- to complete the training will lose network access.",
+   "options": [
+    "fails",
+    "fail",
+    "failing",
+    "failure"
+   ],
+   "answer": 1,
+   "explain": "선행사 Employees가 복수이므로 관계대명사절의 동사는 복수형 'fail'이고, 'fail to + 동사원형' 형태가 됩니다. 'fails'는 단수 동사라 수가 맞지 않고, 'failing'은 동사 역할을 못 하며, 'failure'는 명사입니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOpening an unknown attachment may infect the computer with -------.",
+   "options": [
+    "hardware",
+    "stationery",
+    "warehouse",
+    "malware"
+   ],
+   "answer": 3,
+   "explain": "첨부 파일을 열면 컴퓨터에 감염되는 것은 'malware(악성 소프트웨어)'입니다. 'hardware'는 장치 자체를 뜻하는 말이고 감염되는 대상이 아니며, 'stationery'(문구류)와 'warehouse'(창고)는 의미가 전혀 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nStaff may ------- reuse any of their last five passwords.",
+   "options": [
+    "not longer",
+    "longer no",
+    "no longer",
+    "none longer"
+   ],
+   "answer": 2,
+   "explain": "'더 이상 ~않다'는 'no longer'이며 일반동사 reuse 앞에 놓입니다. 'not longer'는 '(길이가) 더 길지 않은'이라는 뜻이 되어 '더 이상 ~않다'를 나타내지 못하고, 'longer no'와 'none longer'는 어순과 형태가 틀립니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 안내문의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.\nDear all,\nPlease remember that public Wi-Fi is by no means (1) ------- for company work. Use the company VPN whenever you are outside the office.\nIT Security Office",
+   "options": [
+    "safe",
+    "safely",
+    "safety",
+    "save"
+   ],
+   "answer": 0,
+   "explain": "'by no means' 뒤에는 be동사의 보어 역할을 하는 형용사가 필요하므로 'safe'가 정답입니다. 'safely'는 부사라 is의 보어가 될 수 없고, 'safety'는 명사이며 for company work와 의미가 이어지지 않습니다. 'save'는 동사입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat will happen to employees who do not complete the training by Friday, April 17?",
+   "options": [
+    "They must pay a fee.",
+    "They will lose their jobs.",
+    "They will change rooms.",
+    "They will lose network access."
+   ],
+   "answer": 3,
+   "explain": "마지막 단락에서 'Employees who fail to complete the training by Friday, April 17 will lose network access until they do'라고 했으므로 'They will lose network access.'가 정답입니다. 'They will lose their jobs.'는 본문보다 과장된 과잉 추론입니다. 비용 납부나 방 이동은 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat can be inferred about passwords at Ironclad Insurance?",
+   "options": [
+    "Employees cannot choose a password they used recently.",
+    "IT staff can ask employees for their passwords.",
+    "Passwords never need to be changed.",
+    "Short passwords will be accepted after April 20."
+   ],
+   "answer": 0,
+   "explain": "'staff may no longer reuse any of their last five passwords'에서 최근에 쓴 비밀번호는 다시 고를 수 없다는 것이 추론되므로 'Employees cannot choose a password they used recently.'가 정답입니다. 'IT staff can ask employees for their passwords.'는 'including IT staff'에게도 공유할 수 없다는 내용과 반대입니다. 'Passwords never need to be changed.'와 'Short passwords will be accepted after April 20.'도 본문과 어긋납니다."
+  }
+ ]
+}

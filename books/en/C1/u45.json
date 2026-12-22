@@ -1,0 +1,415 @@
+{
+  "no": 45,
+  "title": "다중 지문 5: 출장",
+  "title_en": "Multiple Passages: Corporate Travel",
+  "goal": "일정표·요금표·후기를 연결해 시간대와 비용을 계산할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "일정표·요금표·후기 연계",
+      "meaning": "여행 일정표의 계획, 요금표의 조건과 금액, 여행자 후기의 실제 경험을 연결해 읽는 방법",
+      "explain": "출장 세트는 보통 일정표, 요금표, 여행자 후기로 이루어지며, 일정표는 시각과 경로를, 요금표는 금액과 포함 서비스를, 후기는 실제 경험과 평가를 담고 있습니다. 질문이 비용을 묻는지, 시각을 묻는지, 평가를 묻는지에 따라 먼저 볼 지문을 정하세요. 요금표의 조건(non-refundable, free changes, corporate rate)은 일정표에서 선택한 좌석 등급과 연결해 읽어야 하며, 후기의 불만이나 칭찬은 요금표의 포함 서비스와 짝을 이루는 경우가 많습니다. 예를 들어 후기의 'missed the lounge'는 요금표에서 프리미엄 이코노미에는 라운지가 없고 비즈니스에만 있다는 사실과 이어집니다. 보기에는 선택하지 않은 등급의 가격이나 서비스를 섞은 오답이 많으므로 어떤 등급을 예약했는지 일정표에서 확인하세요. 한국어 화자는 ×요금표의 모든 등급 정보를 읽고 실제로 예약한 등급을 놓치는 실수를 자주 합니다.",
+      "examples": [
+        {
+          "t": "The itinerary shows that the executives booked Premium Economy for flight MA 204.",
+          "p": "",
+          "k": "일정표는 임원들이 MA 204편에 프리미엄 이코노미를 예약했음을 보여 줍니다."
+        },
+        {
+          "t": "The fare chart lists what each fare class includes.",
+          "p": "",
+          "k": "요금표는 각 요금 등급에 무엇이 포함되는지 나열합니다."
+        },
+        {
+          "t": "The review confirms that the traveler missed a lounge that only Business passengers receive.",
+          "p": "",
+          "k": "후기는 여행자가 비즈니스 승객만 이용하는 라운지를 아쉬워했음을 확인해 줍니다."
+        },
+        {
+          "t": "The corporate rate applies to Premium Economy and Business fares, but not to Economy fares.",
+          "p": "",
+          "k": "기업 요금은 프리미엄 이코노미와 비즈니스 요금에 적용되며 이코노미 요금에는 적용되지 않습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "시간대·환승 계산",
+      "meaning": "출발·도착 시각이 현지 시간으로 표시될 때 시차를 반영해 실제 비행 시간과 환승 대기 시간을 계산하는 방법",
+      "explain": "항공 일정표의 출발·도착 시각은 각 도시의 현지 시간이므로 실제 소요 시간은 시차를 반영해서 계산해야 합니다. 뉴욕 오후 9:15 출발, 런던 다음 날 오전 9:20 도착이면 시계상으로는 12시간 5분이지만 런던이 5시간 빠르므로 실제 비행 시간은 7시간 5분입니다. 도착 도시가 더 빠르면 시차를 빼고, 더 느리면 더합니다. 환승 대기 시간은 같은 도시에서 도착 시각과 다음 출발 시각의 차이이므로 시차가 필요 없습니다(오전 11:00 도착, 오후 1:10 출발이면 2시간 10분). 요일이 바뀌는 야간 비행에서는 도착 날짜를 반드시 확인하세요. 한국어 화자는 ×도착 시각에서 출발 시각을 그대로 빼서 시차를 무시하는 실수를 자주 합니다.",
+      "examples": [
+        {
+          "t": "London is five hours ahead of New York.",
+          "p": "",
+          "k": "런던은 뉴욕보다 5시간 빠릅니다."
+        },
+        {
+          "t": "Flight MA 204 leaves at 9:15 p.m. and lands at 9:20 a.m. local time, so it takes seven hours and five minutes.",
+          "p": "",
+          "k": "MA 204편은 오후 9시 15분에 출발해 현지 시간 오전 9시 20분에 도착하므로 7시간 5분이 걸립니다."
+        },
+        {
+          "t": "The layover in Amsterdam lasts 2 hours and 10 minutes, from 11:00 a.m. to 1:10 p.m.",
+          "p": "",
+          "k": "암스테르담 경유 대기 시간은 오전 11시부터 오후 1시 10분까지 2시간 10분입니다."
+        },
+        {
+          "t": "The train leaves London at 8:00 a.m. and reaches Paris at 11:20 a.m. local time.",
+          "p": "",
+          "k": "열차는 오전 8시에 런던을 출발해 현지 시간 오전 11시 20분에 파리에 도착합니다."
+        }
+      ]
+    },
+    {
+      "pattern": "NOT 문제 (세 지문 확인)",
+      "meaning": "'What is NOT ~?' 문제에서 보기를 하나씩 세 지문과 대조해 지문에서 확인되지 않거나 반대되는 하나를 고르는 방법",
+      "explain": "NOT 문제는 보기 네 개 중 셋은 지문에서 확인되고 하나만 틀리거나 언급되지 않는 유형입니다. 따라서 정답을 바로 찾으려 하지 말고, 보기를 하나씩 지문과 대조해 확인되는 것을 지워 가는 소거법을 쓰세요. 세 지문이 주어진 경우 한 보기를 확인하는 근거가 다른 지문에 있을 수 있으므로 세 지문을 모두 훑어야 합니다. 질문의 NOT, EXCEPT, not mentioned, not included는 신호어이므로 밑줄을 긋고, 지워 낸 보기에는 근거가 있는 지문의 이름을 짧게 적어 두면 편합니다. 주의할 점은 '언급되지 않은 것'과 '반대로 언급된 것'이 모두 정답이 될 수 있다는 것입니다. 한국어 화자는 ×NOT을 놓치고 지문에 있는 내용을 정답으로 고르는 실수를 자주 하니 질문을 끝까지 읽으세요.",
+      "examples": [
+        {
+          "t": "What is NOT included in the Premium Economy fare?",
+          "p": "",
+          "k": "프리미엄 이코노미 요금에 포함되지 않은 것은 무엇입니까?"
+        },
+        {
+          "t": "Which of the following is NOT mentioned in the traveler review?",
+          "p": "",
+          "k": "다음 중 여행자 후기에서 언급되지 않은 것은 무엇입니까?"
+        },
+        {
+          "t": "All of the following are stated in the itinerary EXCEPT the per diem amount.",
+          "p": "",
+          "k": "일일 출장비 금액을 제외한 다음 모든 것이 일정표에 명시되어 있습니다."
+        },
+        {
+          "t": "Eliminate the options that you can confirm in at least one of the three texts.",
+          "p": "",
+          "k": "세 지문 중 하나 이상에서 확인되는 보기를 제거하세요."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "itinerary",
+      "r": "",
+      "k": "(명) 여행 일정표"
+    },
+    {
+      "w": "layover",
+      "r": "",
+      "k": "(명) 경유 대기 시간"
+    },
+    {
+      "w": "connecting flight",
+      "r": "",
+      "k": "(명) 연결 항공편"
+    },
+    {
+      "w": "fare",
+      "r": "",
+      "k": "(명) 운임, 요금"
+    },
+    {
+      "w": "boarding pass",
+      "r": "",
+      "k": "(명) 탑승권"
+    },
+    {
+      "w": "per diem",
+      "r": "",
+      "k": "(명) 일일 출장비"
+    },
+    {
+      "w": "reimburse",
+      "r": "",
+      "k": "(동) 비용을 환급하다"
+    },
+    {
+      "w": "upgrade",
+      "r": "",
+      "k": "(명) 상위 등급 변경"
+    },
+    {
+      "w": "carry-on",
+      "r": "",
+      "k": "(명) 기내 반입 수하물"
+    },
+    {
+      "w": "time zone",
+      "r": "",
+      "k": "(명) 시간대"
+    },
+    {
+      "w": "jet lag",
+      "r": "",
+      "k": "(명) 시차로 인한 피로"
+    },
+    {
+      "w": "red-eye",
+      "r": "",
+      "k": "(명) 야간 비행"
+    },
+    {
+      "w": "round-trip",
+      "r": "",
+      "k": "(형) 왕복의"
+    },
+    {
+      "w": "non-refundable",
+      "r": "",
+      "k": "(형) 환불 불가의"
+    },
+    {
+      "w": "booking",
+      "r": "",
+      "k": "(명) 예약"
+    },
+    {
+      "w": "destination",
+      "r": "",
+      "k": "(명) 목적지"
+    },
+    {
+      "w": "departure",
+      "r": "",
+      "k": "(명) 출발"
+    },
+    {
+      "w": "baggage allowance",
+      "r": "",
+      "k": "(명) 수하물 허용량"
+    },
+    {
+      "w": "corporate rate",
+      "r": "",
+      "k": "(명) 기업 요금"
+    },
+    {
+      "w": "check in",
+      "r": "",
+      "k": "(동) 탑승 수속을 하다"
+    }
+  ],
+  "dialogue": {
+    "scene": "여행 관리자 페트라 호르바트(Petra Horváth)와 컨설턴트 켄지 우에다(Kenji Ueda)가 솔렌 코스메틱스(Solenne Cosmetics) 임원 4명의 뉴욕·런던·파리 출장 일정을 확인한다",
+    "lines": [
+      {
+        "s": "Petra",
+        "t": "Kenji, the itinerary for the four executives is ready. It is a multi-city booking rather than a round-trip. They fly out of New York on Monday, May 12, on the red-eye, Meridian Air MA 204, at 9:15 p.m.",
+        "p": "",
+        "k": "켄지, 임원 네 분의 일정표가 준비됐어요. 단순 왕복이 아니라 여러 도시를 도는 예약이에요. 5월 12일 월요일 오후 9시 15분에 야간 비행인 메리디언 항공 MA 204편으로 뉴욕을 떠납니다."
+      },
+      {
+        "s": "Kenji",
+        "t": "That lands in London at 9:20 the next morning, right? With London five hours ahead, that is only about seven hours in the air.",
+        "p": "",
+        "k": "다음 날 오전 9시 20분에 런던에 도착하죠? 런던이 5시간 빠르니 실제 비행은 7시간 정도겠네요."
+      },
+      {
+        "s": "Petra",
+        "t": "Seven hours and five minutes. Then they take the train to Paris on Wednesday, May 14, at 8:00 a.m. It arrives at 11:20 because Paris is one hour ahead of London.",
+        "p": "",
+        "k": "7시간 5분이에요. 그다음 5월 14일 수요일 오전 8시에 열차로 파리로 갑니다. 파리가 런던보다 1시간 빨라서 11시 20분에 도착해요."
+      },
+      {
+        "s": "Kenji",
+        "t": "And the way home? I see a connecting flight through Amsterdam on Friday.",
+        "p": "",
+        "k": "귀국편은요? 금요일에 암스테르담을 거치는 연결 항공편이 보이네요."
+      },
+      {
+        "s": "Petra",
+        "t": "Yes. They leave Paris at 9:40, reach Amsterdam at 11:00, and have a layover of two hours and ten minutes before MA 442 departs at 1:10 p.m. It reaches New York at 3:25.",
+        "p": "",
+        "k": "네. 9시 40분에 파리를 떠나 11시에 암스테르담에 도착하고, 2시간 10분 대기한 뒤 MA 442편이 오후 1시 10분에 출발해요. 뉴욕에는 3시 25분에 도착합니다."
+      },
+      {
+        "s": "Kenji",
+        "t": "Which fare did you book for MA 204? The chart shows Premium Economy at $1,240.",
+        "p": "",
+        "k": "MA 204편은 어떤 요금으로 예약했나요? 요금표에는 프리미엄 이코노미가 1,240달러로 나와 있던데요."
+      },
+      {
+        "s": "Petra",
+        "t": "With our corporate rate of ten percent off, it comes to $1,116 each, so $4,464 for the four. I avoided the Economy Saver fare because it is non-refundable.",
+        "p": "",
+        "k": "기업 요금으로 10퍼센트 할인되어 1인당 1,116달러, 네 명에 4,464달러예요. 이코노미 세이버 요금은 환불이 안 돼서 피했습니다."
+      },
+      {
+        "s": "Kenji",
+        "t": "Hana Berg asked about an upgrade to Business for the red-eye. The lounge and the lie-flat seat sound tempting.",
+        "p": "",
+        "k": "하나 베리 씨가 야간 비행에 비즈니스로 업그레이드할 수 있는지 물었어요. 라운지와 완전히 눕는 좌석이 매력적이긴 하죠."
+      },
+      {
+        "s": "Petra",
+        "t": "Business is $3,150 before the discount, and our policy limits executives to Premium Economy for flights under eight hours. They can still bring two checked bags each, which is the baggage allowance for that fare.",
+        "p": "",
+        "k": "비즈니스는 할인 전 3,150달러이고, 우리 규정상 8시간 미만 비행은 임원도 프리미엄 이코노미까지입니다. 그래도 그 요금의 수하물 허용량대로 각자 두 개까지는 부칠 수 있어요."
+      },
+      {
+        "s": "Kenji",
+        "t": "Understood. I will remind them to check in online, keep their boarding passes handy and file expense reports within thirty days, since the per diem is $85 a day. I would also keep Tuesday light because of jet lag.",
+        "p": "",
+        "k": "알겠습니다. 온라인으로 탑승 수속을 하고 탑승권을 챙기며, 일일 출장비가 하루 85달러이니 30일 이내에 경비 보고서를 내야 한다고 알려 둘게요. 시차 피로 때문에 화요일 일정은 가볍게 잡겠습니다."
+      }
+    ]
+  },
+  "reading": {
+    "title": "복합 지문: 여행 일정표, 요금표, 여행자 후기",
+    "text": "TRAVEL ITINERARY\nSolenne Cosmetics | Four executives, led by Hana Berg, Vice President of Sales\nDestinations: London and Paris\nPrepared by Petra Horváth, Travel Manager\n\nMonday, May 12: Meridian Air MA 204, New York (JFK) to London (LHR). Departs 9:15 p.m.; arrives Tuesday, May 13, at 9:20 a.m. (red-eye, Premium Economy)\nWednesday, May 14: Train, London to Paris. Departs 8:00 a.m.; arrives 11:20 a.m.\nFriday, May 16: Meridian Air MA 618, Paris (CDG) to Amsterdam (AMS). Departs 9:40 a.m.; arrives 11:00 a.m.\nLayover in Amsterdam: 2 hours 10 minutes\nFriday, May 16: Meridian Air MA 442, Amsterdam to New York (JFK). Departs 1:10 p.m.; arrives 3:25 p.m.\nTime zones: London is 5 hours ahead of New York. Paris is 1 hour ahead of London.\nHotels: Kensington Court Hotel, London (May 13 to 14); Hôtel Lumière, Paris (May 14 to 16)\nCheck-in: complete online 24 hours before each flight.\nPer diem: $85 per day. Expense reports must be submitted within 30 days for reimbursement.\n\n---\n\nFARE CHART\nMeridian Air MA 204, New York to London (one way, per traveler)\n\nEconomy Saver: $640. One carry-on only. Non-refundable; no changes.\nEconomy Flex: $780. One checked bag. Changes for $75.\nPremium Economy: $1,240. Two checked bags, free changes, wider seat, priority boarding.\nBusiness: $3,150. Two checked bags, free changes, lie-flat seat, lounge access.\nCorporate rate: Solenne Cosmetics receives 10% off Premium Economy and Business fares.\nThe baggage allowance applies to each traveler.\n\n---\n\nTRAVELER REVIEW\nMeridian Air MA 204, Premium Economy | Hana Berg | Posted May 20 | Rating: 4 out of 5\n\nCheck-in was quick, and the wider seat made the red-eye bearable. We landed on time, but jet lag still hit hard on Tuesday, so I would not schedule meetings before noon after an overnight flight. Both checked bags were allowed, which mattered because we carried product samples. I did miss the lounge while waiting at JFK, so for a long trip I would pay for an upgrade next time. The 2 hours 10 minutes in Amsterdam on the way home was just right: enough time to change gates without rushing.",
+    "p": "",
+    "k": "여행 일정표\n솔렌 코스메틱스 | 영업 부사장 하나 베리가 이끄는 임원 4명\n목적지: 런던과 파리\n작성: 여행 관리자 페트라 호르바트\n\n5월 12일 월요일: 메리디언 항공 MA 204편, 뉴욕(JFK)발 런던(LHR)행. 오후 9:15 출발, 5월 13일 화요일 오전 9:20 도착(야간 비행, 프리미엄 이코노미)\n5월 14일 수요일: 열차, 런던발 파리행. 오전 8:00 출발, 오전 11:20 도착\n5월 16일 금요일: 메리디언 항공 MA 618편, 파리(CDG)발 암스테르담(AMS)행. 오전 9:40 출발, 오전 11:00 도착\n암스테르담 경유 대기 시간: 2시간 10분\n5월 16일 금요일: 메리디언 항공 MA 442편, 암스테르담발 뉴욕(JFK)행. 오후 1:10 출발, 오후 3:25 도착\n시간대: 런던은 뉴욕보다 5시간 빠릅니다. 파리는 런던보다 1시간 빠릅니다.\n호텔: 켄싱턴 코트 호텔, 런던(5월 13~14일); 호텔 뤼미에르, 파리(5월 14~16일)\n탑승 수속: 각 항공편 24시간 전에 온라인으로 완료.\n일일 출장비: 하루 85달러. 비용 환급을 받으려면 30일 이내에 경비 보고서를 제출해야 합니다.\n\n---\n\n요금표\n메리디언 항공 MA 204편, 뉴욕발 런던행 (편도, 1인당)\n\n이코노미 세이버: 640달러. 기내 반입 가방 1개만 가능. 환불 불가, 변경 불가.\n이코노미 플렉스: 780달러. 수하물 1개. 변경 시 75달러.\n프리미엄 이코노미: 1,240달러. 수하물 2개, 무료 변경, 더 넓은 좌석, 우선 탑승.\n비즈니스: 3,150달러. 수하물 2개, 무료 변경, 완전히 눕는 좌석, 라운지 이용.\n기업 요금: 솔렌 코스메틱스는 프리미엄 이코노미와 비즈니스 요금에서 10% 할인을 받습니다.\n수하물 허용량은 여행자 각자에게 적용됩니다.\n\n---\n\n여행자 후기\n메리디언 항공 MA 204편, 프리미엄 이코노미 | 하나 베리 | 5월 20일 게시 | 평점: 5점 만점에 4점\n\n체크인이 빨랐고, 더 넓은 좌석 덕분에 야간 비행을 견딜 만했습니다. 정시에 도착했지만 화요일에는 시차증이 심했기 때문에, 밤샘 비행 후에는 정오 이전에 회의를 잡지 않겠습니다. 수하물 2개가 허용되어 제품 샘플을 가져갈 수 있었던 점이 중요했습니다. JFK에서 기다리는 동안 라운지가 아쉬웠으므로 장거리 여행이라면 다음에는 비용을 내고 업그레이드하겠습니다. 귀국길 암스테르담에서의 2시간 10분은 딱 알맞았습니다. 서두르지 않고 탑승구를 옮길 만큼 충분한 시간이었습니다."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "In the first-class carriage.",
+        "The fare chart is attached.",
+        "At 8:00 a.m. on Wednesday.",
+        "Yes, a window seat."
+      ],
+      "answer": 2,
+      "explain": "'When'으로 출발 시각을 묻고 있으므로 시각을 답한 At 8:00 a.m. on Wednesday.가 알맞습니다. In the first-class carriage.는 장소나 좌석을 말하므로 시각을 묻는 질문과 맞지 않습니다.",
+      "script": [
+        {
+          "t": "When does the train to Paris depart?"
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat must travelers do to be reimbursed?",
+      "options": [
+        "Return their boarding passes",
+        "File an expense report within thirty days",
+        "Pay for meals in advance",
+        "Book hotels through the airline"
+      ],
+      "answer": 1,
+      "explain": "남자가 'they must file an expense report within thirty days to be reimbursed'라고 하므로 File an expense report within thirty days가 정답입니다. 탑승권 반납이나 식사 선결제, 항공사를 통한 호텔 예약은 언급되지 않았습니다.",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "I am checking the per diem for the Paris trip. How much do the travelers get each day?"
+        },
+        {
+          "s": "Man",
+          "t": "Eighty-five dollars, and they must file an expense report within thirty days to be reimbursed."
+        },
+        {
+          "s": "Woman",
+          "t": "Even for meals on the train?"
+        },
+        {
+          "s": "Man",
+          "t": "Yes, as long as they keep the receipts."
+        }
+      ],
+      "k": "여자: 파리 출장의 일일 출장비를 확인하고 있어요. 출장자들은 하루에 얼마를 받나요?\n남자: 85달러이고, 환급받으려면 30일 이내에 경비 보고서를 제출해야 해요.\n여자: 열차에서 먹는 식사도 포함인가요?\n남자: 네, 영수증을 보관하기만 하면요."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhen will boarding begin?",
+      "options": [
+        "At 11:00 a.m.",
+        "At 12:40 p.m.",
+        "At 1:10 p.m.",
+        "At 3:25 p.m."
+      ],
+      "answer": 1,
+      "explain": "화자는 'Boarding will begin at 12:40 p.m. at Gate D14'라고 하므로 At 12:40 p.m.이 정답입니다. 1시 10분은 출발 시각이고, 3시 25분은 도착 예정 시각이며, 11시는 언급되지 않았습니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Attention, passengers on Meridian Air flight 442 to New York. Boarding will begin at 12:40 p.m. at Gate D14, and the departure is scheduled for 1:10 p.m. We expect to arrive at 3:25 p.m. Eastern time. Please have your boarding pass and passport ready, and remember that each passenger is limited to one carry-on bag."
+        }
+      ],
+      "k": "메리디언 항공 뉴욕행 442편 승객 여러분께 알려 드립니다. 탑승은 오후 12시 40분에 D14 탑승구에서 시작되며 출발은 오후 1시 10분으로 예정되어 있습니다. 동부 시간 오후 3시 25분에 도착할 예정입니다. 탑승권과 여권을 준비해 주시고, 승객 한 분당 기내 반입 가방은 1개로 제한된다는 점을 기억해 주세요."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- is traveling to Paris must carry a valid passport.",
+      "options": [
+        "Whomever",
+        "Whichever",
+        "Whatever",
+        "Whoever"
+      ],
+      "answer": 3,
+      "explain": "빈칸은 뒤의 동사 is traveling의 주어를 겸하는 복합관계대명사 자리이며 사람을 가리키므로 Whoever가 알맞습니다. Whomever는 목적격, Whichever는 선택의 범위가 있을 때, Whatever는 사물을 가리킵니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nA ------- of two hours between flights gives travelers time to change terminals.",
+      "options": [
+        "layover",
+        "itinerary",
+        "reimbursement",
+        "vacancy"
+      ],
+      "answer": 0,
+      "explain": "비행편 사이의 대기 시간이므로 layover가 알맞습니다. itinerary는 여행 일정표, reimbursement는 환급, vacancy는 결원이라 'a ~ of two hours'와 어울리지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe company will ------- employees for meals up to $85 per day.",
+      "options": [
+        "depart",
+        "upgrade",
+        "reimburse",
+        "confirm"
+      ],
+      "answer": 2,
+      "explain": "'직원들에게 식비를 환급하다'는 뜻이므로 reimburse가 알맞습니다. depart는 자동사로 목적어를 취하지 않고, upgrade는 좌석 등급을 올린다는 뜻이며, confirm은 사람이 아니라 사실을 확인한다는 뜻이라 for meals와 어울리지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEconomy Saver fares are -------, so a canceled ticket cannot be refunded.",
+      "options": [
+        "non-refundable",
+        "nonstop",
+        "overbooked",
+        "complimentary"
+      ],
+      "answer": 0,
+      "explain": "취소해도 환불할 수 없다는 내용이므로 non-refundable이 알맞습니다. nonstop은 직항, overbooked는 정원 초과 예약, complimentary는 무료라는 뜻이라 환불 불가의 이유가 될 수 없습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 일정표, 요금표, 후기를 읽고 질문에 답하세요.\nWhat is NOT included in the Premium Economy fare?",
+      "options": [
+        "Two checked bags",
+        "Free changes",
+        "A wider seat",
+        "Lounge access"
+      ],
+      "answer": 3,
+      "explain": "요금표에서 프리미엄 이코노미는 'Two checked bags, free changes, wider seat, priority boarding'을 포함하고, 라운지 이용은 비즈니스에만 있습니다. 후기에서도 베리 씨가 라운지를 이용하지 못해 아쉬워했으므로 Lounge access가 정답입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 일정표, 요금표, 후기를 읽고 질문에 답하세요.\nHow much will Solenne Cosmetics pay in total for four Premium Economy seats on flight MA 204?",
+      "options": [
+        "$4,960",
+        "$4,464",
+        "$3,120",
+        "$2,560"
+      ],
+      "answer": 1,
+      "explain": "일정표는 프리미엄 이코노미를 예약했다고 하고, 요금표에서 1,240달러에 10% 기업 할인을 적용하면 1인당 1,116달러이므로 네 명은 4,464달러입니다. $4,960은 할인을 적용하지 않은 금액이고, $3,120과 $2,560은 다른 등급의 요금으로 계산한 값입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 일정표, 요금표, 후기를 읽고 질문에 답하세요.\nHow long is the flight from New York to London?",
+      "options": [
+        "12 hours and 5 minutes",
+        "5 hours and 5 minutes",
+        "7 hours and 5 minutes",
+        "9 hours and 20 minutes"
+      ],
+      "answer": 2,
+      "explain": "오후 9:15 출발, 다음 날 오전 9:20 도착은 시계상 12시간 5분이지만, 일정표에서 런던이 뉴욕보다 5시간 빠르다고 하므로 5시간을 빼면 7시간 5분입니다. 12 hours and 5 minutes는 시차를 무시한 값입니다."
+    }
+  ]
+}

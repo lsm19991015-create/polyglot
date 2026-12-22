@@ -267,25 +267,25 @@
       },
       {
        "s": "M",
-       "t": "The stairs are fine, I think."
+       "t": "We can always take the stairs."
       }
      ],
-     "k": "여자: 우리 부서가 5층으로 옮긴다는 얘기 들었어요?\n남자: 네, 다음 주 월요일이요. 새 층에는 더 큰 책상이 있대요.\n여자: 좋지만 엘리베이터가 자주 느려요.\n남자: 계단은 괜찮을 것 같아요."
+     "k": "여자: 우리 부서가 5층으로 옮긴다는 얘기 들었어요?\n남자: 네, 다음 주 월요일이요. 새 층에는 더 큰 책상이 있대요.\n여자: 좋지만 엘리베이터가 자주 느려요.\n남자: 계단으로 다니면 되죠."
     },
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the man do?",
      "options": [
-      "Call the printer",
+      "Call the print shop",
       "Pay for the order",
       "Take some brochures to a trade show",
       "Visit the hotel"
      ],
      "answer": 2,
-     "explain": "남자가 'I'll take these five hundred to the trade show'라고 했으므로 'Take some brochures to a trade show'가 정답입니다. 'Call the printer'는 티나가 하겠다고 한 일입니다.",
+     "explain": "남자가 'I'll take these five hundred to the trade show'라고 했으므로 'Take some brochures to a trade show'가 정답입니다. 'Call the print shop'는 티나가 하겠다고 한 일입니다.",
      "script": [
       {
        "s": "W1",
-       "t": "Tina, the printer delivered the brochures, but there are only five hundred. We ordered a thousand."
+       "t": "Tina, the print shop delivered the brochures, but there are only five hundred. We ordered a thousand."
       },
       {
        "s": "W2",
@@ -433,22 +433,22 @@
      "k": "안녕하세요, 여러분. 여러분의 노력 덕분에 이번 분기 매출이 15퍼센트 올랐다는 기쁜 소식을 전합니다. 축하하기 위해 회사는 금요일 저녁 가든 호텔에서 만찬을 엽니다. 직원은 손님 한 명을 동반할 수 있습니다. 참석할 계획이면 수요일까지 오르티스 씨에게 알려 주세요."
     },
     {
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are listeners asked to do before cooking?",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are listeners asked to do before they begin?",
      "options": [
-      "Bring vegetables from home",
-      "Wash their hands",
-      "Prepare a salad",
-      "Turn on the stove"
+      "Bring paints from home",
+      "Put on an apron",
+      "Take a short break",
+      "Wash the brushes"
      ],
      "answer": 1,
-     "explain": "시작하기 전에 손을 씻고 앞치마를 입으라고 했으므로 'Wash their hands'가 정답입니다. 'Prepare a salad'는 수프를 끓이는 40분 동안 할 일로 요리 시작 전 준비가 아닙니다.",
+     "explain": "시작하기 전에 앞치마를 입어 달라고 했으므로 'Put on an apron'이 정답입니다. 'Take a short break'는 40분 동안 그림을 그린 뒤에 할 일입니다.",
      "script": [
       {
        "s": "Speaker",
-       "t": "Welcome to today's cooking class. We will make vegetable soup. Before we begin, please wash your hands and put on an apron from the hooks by the door. Each group has its own stove. The soup takes about forty minutes, so we will use that time to prepare a salad."
+       "t": "Welcome to today's painting class at the Riverside Art Center. Before we begin, please put on an apron. You can find them on the hooks by the door. Each table has paints and brushes for four people. We will paint for about forty minutes, and then we will take a short break for tea."
       }
      ],
-     "k": "오늘 요리 수업에 오신 것을 환영합니다. 오늘은 채소 수프를 만들겠습니다. 시작하기 전에 손을 씻고 문 옆 고리에 걸린 앞치마를 입어 주세요. 각 조에는 각자의 가스레인지가 있습니다. 수프는 약 40분 걸리므로 그 시간에 샐러드를 준비하겠습니다."
+     "k": "오늘 리버사이드 아트 센터 그림 수업에 오신 것을 환영합니다. 시작하기 전에 앞치마를 입어 주세요. 앞치마는 문 옆 고리에 걸려 있습니다. 테이블마다 네 명이 쓸 물감과 붓이 있습니다. 약 40분 동안 그림을 그린 뒤 잠시 차를 마시며 쉬겠습니다."
     },
     {
      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker recommend?",
@@ -459,7 +459,7 @@
       "Driving on Highway Nine"
      ],
      "answer": 2,
-     "explain": "하이웨이 9는 매우 붐비므로 파크 애비뉴가 더 빠르다고 했으므로 'Driving on Park Avenue'가 정답입니다. 'Driving on Highway Nine'은 대체 도로로 언급됐지만 붐빈다고 했습니다.",
+     "explain": "9번 고속도로는 매우 붐비므로 파크 애비뉴가 더 빠르다고 했으므로 'Driving on Park Avenue'가 정답입니다. 'Driving on Highway Nine'은 대체 도로로 언급됐지만 붐빈다고 했습니다.",
      "script": [
       {
        "s": "Speaker",
@@ -477,15 +477,15 @@
    "passages": [
     {
      "text": "To: Ms. Alvarez\nFrom: Rosa's Kitchen\nSubject: Your catering order\n\nDear Ms. Alvarez,\n\nThank you for choosing Rosa's Kitchen for your company event on October 8. We (1) ------- your order for fifty lunch boxes yesterday and will deliver them to your office at 11:30 a.m. Each box includes a sandwich, a salad, and a drink.\n\n(2) ------- you need vegetarian lunch boxes, please let us know by October 4. Our staff will also bring plates and napkins, so you do not need to (3) ------- anything. The total price is $450. Payment is due (4) ------- delivery.\n\nWe look forward to serving you.\nRosa Medina",
-     "k": "받는 사람: 알바레스 님\n보내는 사람: 로사스 키친\n제목: 케이터링 주문\n\n알바레스 님께,\n\n10월 8일 회사 행사에 로사스 키친을 선택해 주셔서 감사합니다. 어제 도시락 50개 주문을 받았으며 오전 11시 30분에 사무실로 배달해 드리겠습니다. 각 도시락에는 샌드위치, 샐러드, 음료가 들어 있습니다.\n\n채식 도시락이 필요하시면 10월 4일까지 알려 주세요. 직원이 접시와 냅킨도 가져가므로 따로 가져오실 필요는 없습니다. 총 금액은 450달러입니다. 대금은 배달 시 지불해 주세요.\n\n서비스를 제공할 날을 기대하겠습니다.\n로사 메디나"
+     "k": "받는 사람: 알바레스 님\n보내는 사람: 로사스 키친\n제목: 케이터링 주문\n\n알바레스 님께,\n\n10월 8일 회사 행사에 로사스 키친을 선택해 주셔서 감사합니다. 어제 도시락 50개 주문을 받았으며 오전 11시 30분에 사무실로 배달해 드리겠습니다. 각 도시락에는 샌드위치, 샐러드, 음료가 들어 있습니다.\n\n채식 도시락이 필요하시면 10월 4일까지 알려 주세요. 직원이 접시와 냅킨도 가져가므로 따로 가져오실 필요는 없습니다. 총 금액은 450달러입니다. 대금은 배달 시 지불해 주세요.\n\n행사에 함께할 날을 기다리겠습니다.\n로사 메디나"
     },
     {
      "text": "OAKRIDGE PUBLIC LIBRARY\nSummer Reading Program: June 1 – August 15\n\nChildren aged 6 to 12 can join our free reading program. Read ten books during the summer and receive a certificate and a free ticket to Oakridge Zoo.\n\nTo join, fill out a form at the Children's Desk. Each child will get a reading log. Parents must sign the log every week, and children should bring it each time they visit.\n\nSpecial events:\n• Story Time every Wednesday at 11 a.m.\n• Author visit on July 12 at 2 p.m. with children's writer Dan Hollis\n• Closing party on August 15 – all participants are welcome\n\nThe library will be closed on July 4.",
      "k": "오크리지 공공도서관\n여름 독서 프로그램: 6월 1일 – 8월 15일\n\n6세에서 12세 어린이는 무료 독서 프로그램에 참여할 수 있습니다. 여름 동안 책 10권을 읽으면 수료증과 오크리지 동물원 무료 입장권을 받습니다.\n\n참여하려면 어린이 데스크에서 양식을 작성하세요. 어린이마다 독서 기록장을 받습니다. 부모는 매주 기록장에 서명해야 하며, 어린이는 방문할 때마다 이를 가져와야 합니다.\n\n특별 행사:\n• 매주 수요일 오전 11시 동화 시간\n• 7월 12일 오후 2시 동화 작가 댄 홀리스 방문\n• 8월 15일 폐막 파티 – 모든 참가자 환영\n\n도서관은 7월 4일에 쉽니다."
     },
     {
-     "text": "To: Ms. Brenda Ford\nFrom: Kevin Shaw, Atlas Logistics\nSubject: Interview on September 9\n\nDear Ms. Ford,\n\nThank you for applying for the Customer Service Assistant position. We would like to invite you to an interview on Tuesday, September 9, at 10:30 a.m. at our head office, 88 River Road, third floor. The interview will take about forty-five minutes. You will meet with me and the team leader, Ms. Tran.\n\nPlease bring a copy of your résumé and two work references. Visitors cannot park in our lot, but there is a public garage across the street. If the time is not convenient, please reply by Friday and we will find another time.\n\nSincerely,\nKevin Shaw",
-     "k": "받는 사람: 브렌다 포드 님\n보내는 사람: 케빈 쇼, 아틀라스 물류\n제목: 9월 9일 면접\n\n포드 님께,\n\n고객 서비스 보조 직책에 지원해 주셔서 감사합니다. 9월 9일 화요일 오전 10시 30분에 리버 로드 88번지 본사 3층에서 면접을 보시기를 청합니다. 면접은 약 45분 걸리며, 저와 팀장인 트란 씨를 만나게 됩니다.\n\n이력서 사본과 업무 추천인 두 명의 정보를 가져오세요. 방문객은 저희 주차장을 이용할 수 없지만 길 건너에 공영 주차장이 있습니다. 시간이 맞지 않으시면 금요일까지 회신해 주시면 다른 시간을 찾아 보겠습니다.\n\n케빈 쇼 드림"
+     "text": "To: Ms. Brenda Ford\nFrom: Kevin Shaw, Atlas Logistics\nSubject: Your first day on September 9\n\nDear Ms. Ford,\n\nWelcome to Atlas Logistics! We are glad that you accepted the Customer Service Assistant position. Your first day will be Tuesday, September 9. Please come to our head office at 88 River Road at 8:45 a.m. and go to the third floor.\n\nIn the morning, you will attend an orientation with three other new employees. After lunch, you will meet your team leader, Ms. Tran, and she will show you your desk. Please bring a photo ID and your bank information so that we can complete your paperwork.\n\nNew employees cannot park in our lot until they receive a parking card, but there is a public garage across the street. If you have any questions before your first day, please reply to this email.\n\nSincerely,\nKevin Shaw",
+     "k": "받는 사람: 브렌다 포드 님\n보내는 사람: 케빈 쇼, 아틀라스 물류\n제목: 9월 9일 첫 출근 안내\n\n포드 님께,\n\n아틀라스 물류에 오신 것을 환영합니다! 고객 서비스 보조 직책을 수락해 주셔서 기쁩니다. 첫 출근일은 9월 9일 화요일입니다. 오전 8시 45분에 리버 로드 88번지 본사로 오셔서 3층으로 올라오세요.\n\n오전에는 다른 신입 사원 세 명과 함께 오리엔테이션에 참석하시게 됩니다. 점심 후에는 팀장인 트란 씨를 만나시며, 트란 씨가 자리를 안내해 드릴 것입니다. 서류 작업을 마칠 수 있도록 사진이 있는 신분증과 은행 계좌 정보를 가져오세요.\n\n신입 사원은 주차 카드를 받기 전까지 회사 주차장을 이용할 수 없지만, 길 건너에 공영 주차장이 있습니다. 첫 출근 전에 궁금한 점이 있으면 이 이메일로 회신해 주세요.\n\n케빈 쇼 드림"
     },
     {
      "text": "Ben Stone: Hi Sara, I'm at the supplier's warehouse. They have the blue chairs, but only eighteen. We need twenty-four.\nSara Lee: Can they send the other six later?\nBen Stone: They can ship them next Tuesday.\nSara Lee: The restaurant opens on Monday. Could we use gray chairs for the extra six until then?\nBen Stone: Good idea. We have gray chairs in storage. I'll take the eighteen blue ones with me now.\nSara Lee: Great. I'll ask Dave to bring the gray ones to the dining room.",
@@ -678,25 +678,25 @@
     {
      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is the purpose of the email?",
      "options": [
-      "To offer Ms. Ford a job",
-      "To ask Ms. Ford for a résumé",
+      "To offer Ms. Ford a different position",
       "To invite Ms. Ford to an interview",
-      "To change an interview time"
+      "To give Ms. Ford information about her first day",
+      "To ask Ms. Ford to change her start date"
      ],
      "answer": 2,
-     "explain": "이메일은 면접 일정을 알리며 초대하는 내용이므로 'To invite Ms. Ford to an interview'가 정답입니다. 'To offer Ms. Ford a job'은 면접을 보러 오라는 단계이지 채용 제안이 아닙니다.",
+     "explain": "첫 출근일의 시간, 장소, 일정, 준비물을 안내하는 이메일이므로 'To give Ms. Ford information about her first day'가 정답입니다. 'To invite Ms. Ford to an interview'는 포드 씨가 이미 직책을 수락한 뒤라 맞지 않습니다.",
      "passage": 2
     },
     {
-     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat should Ms. Ford do if the time is not convenient?",
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat will Ms. Ford do after lunch on her first day?",
      "options": [
-      "Reply by Friday",
-      "Come on Friday",
-      "Park in the garage",
-      "Call Ms. Tran"
+      "Meet her team leader",
+      "Attend an orientation",
+      "Get a parking card",
+      "Fill out a job application"
      ],
      "answer": 0,
-     "explain": "시간이 맞지 않으면 금요일까지 회신하라고 했으므로 'Reply by Friday'가 정답입니다. 'Park in the garage'는 방문 시 주차 안내이며 시간 조정과 관련이 없습니다.",
+     "explain": "'After lunch, you will meet your team leader, Ms. Tran'이라고 했으므로 'Meet her team leader'가 정답입니다. 'Attend an orientation'은 점심 전, 오전에 하는 일정입니다.",
      "passage": 2
     },
     {

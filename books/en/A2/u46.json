@@ -34,7 +34,7 @@
   {
    "pattern": "while/whereas (대조, 기초)",
    "meaning": "while과 whereas는 두 가지를 비교해 '~인 반면에'라는 대조를 나타낸다",
-   "explain": "while과 whereas는 서로 다른 두 사실을 나란히 놓고 대조할 때 쓰는 접속사로, 뒤에 '주어 + 동사'가 온다: Our old app was slow, whereas the new one is fast. while은 '~하는 동안'이라는 시간의 뜻도 있으므로 문맥으로 구별해야 하고, whereas는 대조의 뜻으로만 쓴다. 문장 중간에 쓸 때는 보통 앞에 쉼표를 찍는다. Part 5에서는 대조 관계의 빈칸에 because나 so 같은 원인·결과 접속사를 고르게 하는 오답이 나오므로 문장의 의미 관계를 먼저 확인해야 한다. 한국인 학습자는 '~인 반면' 뒤에 그대로 but을 덧붙여 ×While the first class is full, but the second class is open처럼 쓰기 쉬운데, 접속사 하나만 쓰면 된다. 또 whereas와 while은 뜻이 같아도 의미가 '정반대'인 내용을 비교할 때 가장 자연스럽다.",
+   "explain": "while과 whereas는 서로 다른 두 사실을 나란히 놓고 대조할 때 쓰는 접속사로, 뒤에 '주어 + 동사'가 온다: Our old app was slow, whereas the new one is fast. while은 '~하는 동안'이라는 시간의 뜻도 있으므로 문맥으로 구별해야 하고, whereas는 대조의 뜻으로만 쓴다. 문장 중간에 쓸 때는 보통 앞에 쉼표를 찍는다. Part 5에서는 대조 관계의 빈칸에 because나 so 같은 원인·결과 접속사를 고르게 하는 오답이 나오므로 문장의 의미 관계를 먼저 확인해야 한다. 한국인 학습자는 '~인 반면' 뒤에 그대로 but을 덧붙여 ×While the first class is full, but the second class is open처럼 쓰기 쉬운데, 접속사 하나만 쓰면 된다. 또 whereas와 while은 서로 정반대인 두 내용을 비교할 때 가장 자연스럽다.",
    "examples": [
     {
      "t": "The morning flight is full, while the evening flight has many seats.",
@@ -60,26 +60,106 @@
   }
  ],
  "vocab": [
-  { "w": "complaint", "r": "", "k": "(명) 불만, 항의" },
-  { "w": "delay", "r": "", "k": "(명) 지연 (동) 지연시키다" },
-  { "w": "apologize", "r": "", "k": "(동) 사과하다" },
-  { "w": "inconvenience", "r": "", "k": "(명) 불편" },
-  { "w": "compensation", "r": "", "k": "(명) 보상(금)" },
-  { "w": "refund", "r": "", "k": "(명) 환불 (동) 환불하다" },
-  { "w": "voucher", "r": "", "k": "(명) 쿠폰, 상품권" },
-  { "w": "passenger", "r": "", "k": "(명) 승객" },
-  { "w": "luggage", "r": "", "k": "(명) 수하물, 짐" },
-  { "w": "rebook", "r": "", "k": "(동) 다시 예약하다" },
-  { "w": "response", "r": "", "k": "(명) 응답, 회신" },
-  { "w": "resolve", "r": "", "k": "(동) 해결하다" },
-  { "w": "policy", "r": "", "k": "(명) 정책, 방침" },
-  { "w": "cancel", "r": "", "k": "(동) 취소하다" },
-  { "w": "boarding", "r": "", "k": "(명) 탑승" },
-  { "w": "announcement", "r": "", "k": "(명) 안내 방송, 발표" },
-  { "w": "confirm", "r": "", "k": "(동) 확인하다, 확정하다" },
-  { "w": "valid", "r": "", "k": "(형) 유효한" },
-  { "w": "serious", "r": "", "k": "(형) 심각한" },
-  { "w": "appreciate", "r": "", "k": "(동) 고마워하다, 감사하다" }
+  {
+   "w": "complaint",
+   "r": "",
+   "k": "(명) 불만, 항의"
+  },
+  {
+   "w": "delay",
+   "r": "",
+   "k": "(명) 지연 (동) 지연시키다"
+  },
+  {
+   "w": "apologize",
+   "r": "",
+   "k": "(동) 사과하다"
+  },
+  {
+   "w": "inconvenience",
+   "r": "",
+   "k": "(명) 불편"
+  },
+  {
+   "w": "compensation",
+   "r": "",
+   "k": "(명) 보상(금)"
+  },
+  {
+   "w": "refund",
+   "r": "",
+   "k": "(명) 환불 (동) 환불하다"
+  },
+  {
+   "w": "voucher",
+   "r": "",
+   "k": "(명) 쿠폰, 상품권"
+  },
+  {
+   "w": "passenger",
+   "r": "",
+   "k": "(명) 승객"
+  },
+  {
+   "w": "luggage",
+   "r": "",
+   "k": "(명) 수하물, 짐"
+  },
+  {
+   "w": "rebook",
+   "r": "",
+   "k": "(동) 다시 예약하다"
+  },
+  {
+   "w": "response",
+   "r": "",
+   "k": "(명) 응답, 회신"
+  },
+  {
+   "w": "resolve",
+   "r": "",
+   "k": "(동) 해결하다"
+  },
+  {
+   "w": "policy",
+   "r": "",
+   "k": "(명) 정책, 방침"
+  },
+  {
+   "w": "cancel",
+   "r": "",
+   "k": "(동) 취소하다"
+  },
+  {
+   "w": "boarding",
+   "r": "",
+   "k": "(명) 탑승"
+  },
+  {
+   "w": "announcement",
+   "r": "",
+   "k": "(명) 안내 방송, 발표"
+  },
+  {
+   "w": "confirm",
+   "r": "",
+   "k": "(동) 확인하다, 확정하다"
+  },
+  {
+   "w": "valid",
+   "r": "",
+   "k": "(형) 유효한"
+  },
+  {
+   "w": "serious",
+   "r": "",
+   "k": "(형) 심각한"
+  },
+  {
+   "w": "appreciate",
+   "r": "",
+   "k": "(동) 고마워하다, 감사하다"
+  }
  ],
  "dialogue": {
   "scene": "스위프트제트 항공 고객 서비스 팀의 감독자 가브리엘라 소우자와 상담원 레온 호프만이 한 승객의 불만 이메일에 어떻게 답할지 의논하고 있다.",
@@ -88,13 +168,13 @@
     "s": "Leon",
     "t": "Gabriela, we received a complaint from Ms. Berg about Flight SJ210. It left three hours late.",
     "p": "",
-    "k": "가브리엘라, 버그 씨가 SJ210 항공편에 대해 불만을 접수했어요. 3시간 늦게 출발했거든요."
+    "k": "가브리엘라, 버그 씨에게서 SJ210 항공편에 관한 불만이 들어왔어요. 3시간 늦게 출발했거든요."
    },
    {
     "s": "Gabriela",
-    "t": "Although bad weather caused the delay, passengers should hear an announcement. Did our staff make one?",
+    "t": "Although bad weather caused the delay, passengers need regular announcements. Did our staff make any?",
     "p": "",
-    "k": "날씨가 지연의 원인이었지만, 승객들은 안내 방송을 들었어야 해요. 우리 직원이 방송을 했나요?"
+    "k": "날씨가 지연의 원인이었지만, 승객들에게는 정기적인 안내 방송이 필요해요. 우리 직원이 방송을 했나요?"
    },
    {
     "s": "Leon",
@@ -149,20 +229,33 @@
  "reading": {
   "title": "이메일: 항공편 불만과 회신",
   "p": "",
-  "text": "Subject: Complaint about Flight SJ210\n\nDear Swiftjet Team,\n\nI am writing to complain about Flight SJ210 from Chicago to Denver on June 5. Although it was scheduled to leave at 9:00 a.m., it left at noon. The passengers waited for three hours, and there was no announcement. My luggage also arrived a day late. I would like a refund of my $35 baggage fee and some compensation.\n\nHana Berg\n\n---\n\nSubject: Re: Complaint about Flight SJ210\n\nDear Ms. Berg,\n\nWe apologize for the inconvenience. Although bad weather caused the delay, we should have given our passengers more information. Our policy is to make an announcement every 30 minutes, whereas our staff made only one that day. We will refund your $35 baggage fee and send you a $100 voucher, which is valid for one year. We hope this will resolve the problem. Thank you for your patience.\n\nGabriela Souza\nCustomer Service Supervisor, Swiftjet Airlines",
-  "k": "제목: SJ210 항공편 관련 불만\n\n스위프트제트 팀 귀하,\n\n6월 5일 시카고발 덴버행 SJ210 항공편에 대해 불만을 말씀드리려고 이메일을 보냅니다. 항공편은 오전 9시에 출발할 예정이었지만 정오에 출발했습니다. 승객들은 3시간 동안 기다렸는데 안내 방송이 없었습니다. 제 수하물도 하루 늦게 도착했습니다. 수하물 요금 35달러의 환불과 약간의 보상을 요청합니다.\n\n하나 버그\n\n---\n\n제목: 회신: SJ210 항공편 관련 불만\n\n버그 님께,\n\n불편을 끼쳐 드려 사과드립니다. 악천후가 지연의 원인이었지만, 저희는 승객들에게 더 많은 정보를 드렸어야 했습니다. 저희 방침은 30분마다 안내 방송을 하는 것이지만, 그날 직원은 한 번만 방송했습니다. 수하물 요금 35달러를 환불해 드리고, 유효 기간이 1년인 100달러 쿠폰을 보내 드리겠습니다. 이 조치로 문제가 해결되기를 바랍니다. 기다려 주셔서 감사합니다.\n\n가브리엘라 소우자\n스위프트제트 항공 고객 서비스 감독자"
+  "text": "Subject: Complaint about Flight SJ210\n\nDear Swiftjet Team,\n\nI am writing to complain about Flight SJ210 from Chicago to Denver on June 5. Although it was scheduled to leave at 9:00 a.m., it left at noon. The passengers waited for three hours, and there was only one announcement. My luggage also arrived a day late. I would like a refund of my $35 baggage fee and some compensation.\n\nHana Berg\n\n---\n\nSubject: Re: Complaint about Flight SJ210\n\nDear Ms. Berg,\n\nWe apologize for the inconvenience. Although bad weather caused the delay, we should have given our passengers more information. Our policy is to make an announcement every 30 minutes, whereas our staff made only one that day. We will refund your $35 baggage fee and send you a $100 voucher, which is valid for one year. We hope this will resolve the problem. Thank you for your patience.\n\nGabriela Souza\nCustomer Service Supervisor, Swiftjet Airlines",
+  "k": "제목: SJ210 항공편 관련 불만\n\n스위프트제트 팀 귀하,\n\n6월 5일 시카고발 덴버행 SJ210 항공편에 대해 불만을 말씀드리려고 이메일을 보냅니다. 항공편은 오전 9시에 출발할 예정이었지만 정오에 출발했습니다. 승객들은 3시간 동안 기다렸는데 안내 방송은 한 번뿐이었습니다. 제 수하물도 하루 늦게 도착했습니다. 수하물 요금 35달러의 환불과 약간의 보상을 요청합니다.\n\n하나 버그\n\n---\n\n제목: 회신: SJ210 항공편 관련 불만\n\n버그 님께,\n\n불편을 끼쳐 드려 사과드립니다. 악천후가 지연의 원인이었지만, 저희는 승객들에게 더 많은 정보를 드렸어야 했습니다. 저희 방침은 30분마다 안내 방송을 하는 것이지만, 그날 직원은 한 번만 방송했습니다. 수하물 요금 35달러를 환불해 드리고, 유효 기간이 1년인 100달러 쿠폰을 보내 드리겠습니다. 이 조치로 문제가 해결되기를 바랍니다. 기다려 주셔서 감사합니다.\n\n가브리엘라 소우자\n스위프트제트 항공 고객 서비스 감독자"
  },
  "exercises": [
   {
    "type": "listening-script",
    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 공항 탑승 게이트 앞에 승객들이 짐을 들고 줄을 서 있다.",
    "script": [
-    { "t": "(A) Some passengers are waiting in line with their luggage." },
-    { "t": "(B) A pilot is cleaning an airplane window." },
-    { "t": "(C) Some people are eating at a restaurant." },
-    { "t": "(D) A woman is buying a ticket from a machine." }
+    {
+     "t": "(A) Some passengers are waiting in line with their luggage."
+    },
+    {
+     "t": "(B) A pilot is cleaning an airplane window."
+    },
+    {
+     "t": "(C) Some people are eating at a restaurant."
+    },
+    {
+     "t": "(D) A woman is buying a ticket from a machine."
+    }
    ],
-   "options": ["(A)", "(B)", "(C)", "(D)"],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
    "answer": 0,
    "explain": "승객들이 짐을 들고 줄을 서 있는 장면이므로 (A) Some passengers are waiting in line with their luggage.가 맞습니다. (D)는 공항이라는 배경 때문에 헷갈릴 수 있지만 표를 사는 사람은 사진에 없고, (B)와 (C)도 사진에 없는 내용입니다."
   },
@@ -170,7 +263,9 @@
    "type": "listening-script",
    "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
    "script": [
-    { "t": "Has Ms. Berg received her refund yet?" }
+    {
+     "t": "Has Ms. Berg received her refund yet?"
+    }
    ],
    "options": [
     "At gate twelve.",
@@ -185,13 +280,30 @@
    "type": "listening-script",
    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow much is the voucher for Ms. Berg?",
    "script": [
-    { "s": "Man", "t": "Ms. Berg's flight left three hours late, and her luggage was a day late, too." },
-    { "s": "Woman", "t": "Although weather caused the delay, we should refund her $35 baggage fee." },
-    { "s": "Man", "t": "Should we offer anything else?" },
-    { "s": "Woman", "t": "Yes. Let's also send her a $100 voucher." }
+    {
+     "s": "Man",
+     "t": "Ms. Berg's flight left three hours late, and her luggage was a day late, too."
+    },
+    {
+     "s": "Woman",
+     "t": "Although weather caused the delay, we should refund her $35 baggage fee."
+    },
+    {
+     "s": "Man",
+     "t": "Should we offer anything else?"
+    },
+    {
+     "s": "Woman",
+     "t": "Yes. Let's also send her a $100 voucher."
+    }
    ],
    "k": "남: 버그 씨의 항공편이 3시간 늦게 출발했고, 수하물도 하루 늦게 도착했어요.\n여: 날씨가 지연의 원인이었지만 수하물 요금 35달러는 환불해야 해요.\n남: 다른 것도 제공해야 할까요?\n여: 네. 100달러짜리 쿠폰도 보내 드립시다.",
-   "options": ["$35", "$100", "$130", "$200"],
+   "options": [
+    "$35",
+    "$100",
+    "$130",
+    "$200"
+   ],
    "answer": 1,
    "explain": "여자가 'send her a $100 voucher'라고 했으므로 '$100'이 정답입니다. '$35'는 수하물 요금 환불 금액이라서 헷갈리지만 쿠폰의 금액이 아니고, '$130'은 두 금액을 더한 값으로 대화에 나오지 않았습니다."
   },
@@ -199,7 +311,10 @@
    "type": "listening-script",
    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat should passengers do to get a meal voucher?",
    "script": [
-    { "s": "Speaker", "t": "This is an announcement for passengers on Flight SJ210 to Denver. Although the flight was scheduled to leave at 9:00 a.m., it will now leave at noon. We apologize for the delay. While you wait, please show your boarding pass at the service desk to receive a meal voucher." }
+    {
+     "s": "Speaker",
+     "t": "This is an announcement for passengers on Flight SJ210 to Denver. Although the flight was scheduled to leave at 9:00 a.m., it will now leave at noon. We apologize for the delay. While you wait, please show your boarding pass at the service desk to receive a meal voucher."
+    }
    ],
    "k": "덴버행 SJ210 항공편 승객 여러분께 안내 말씀드립니다. 이 항공편은 오전 9시에 출발할 예정이었으나 이제 정오에 출발합니다. 지연되어 사과드립니다. 기다리시는 동안 서비스 창구에서 탑승권을 보여 주시면 식사 쿠폰을 드립니다.",
    "options": [
@@ -214,35 +329,60 @@
   {
    "type": "grammar",
    "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- the flight was delayed, all passengers arrived in time for the meeting.",
-   "options": ["Although", "Because", "Despite", "But"],
+   "options": [
+    "Although",
+    "Because",
+    "Despite",
+    "But"
+   ],
    "answer": 0,
-   "explain": "'비행기가 지연되었지만 제시간에 도착했다'는 양보의 뜻이므로 접속사 'Although'가 정답입니다. 'Because'는 이유를 나타내서 의미가 맞지 않고, 'Despite'는 전치사라서 뒤에 절이 올 수 없으며, 'But'은 문장 맨 앞에서 절을 이끄는 접속사로 쓸 수 없습니다."
+   "explain": "'비행기가 지연되었지만 제시간에 도착했다'는 양보의 뜻이므로 접속사 'Although'가 정답입니다. 'Because'는 이유를 나타내서 의미가 맞지 않고, 'Despite'는 전치사라서 뒤에 절이 올 수 없으며, 'But'은 두 절 사이에 오는 접속사라서 'But + 절, 절' 구조를 만들 수 없습니다."
   },
   {
    "type": "grammar",
    "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new app is easy to use, ------- the old one was very difficult.",
-   "options": ["because", "so", "whereas", "unless"],
+   "options": [
+    "because",
+    "so",
+    "whereas",
+    "unless"
+   ],
    "answer": 2,
    "explain": "새 앱은 쉽고 옛 앱은 어려웠다는 대조 관계이므로 'whereas'가 정답입니다. 'because'와 'so'는 원인과 결과를 나타내므로 두 내용의 관계에 맞지 않고, 'unless'는 '~하지 않는 한'이라는 조건이라 의미가 통하지 않습니다."
   },
   {
    "type": "vocab",
    "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease ------- your seat by replying to this email before Friday.",
-   "options": ["refund", "apologize", "resolve", "confirm"],
+   "options": [
+    "refund",
+    "apologize",
+    "resolve",
+    "confirm"
+   ],
    "answer": 3,
    "explain": "이메일에 답장해서 좌석을 '확정하다'라는 뜻이므로 'confirm'이 정답입니다. 'refund'는 돈을 돌려주는 것이라서 좌석과 어울리지 않고, 'apologize'와 'resolve'도 목적어로 seat를 취하기 어색합니다."
   },
   {
    "type": "grammar",
    "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDear Ms. Berg, Thank you for your email. ------- we cannot change the weather, we can improve our announcements.",
-   "options": ["Despite", "Even though", "In spite", "Because of"],
+   "options": [
+    "Despite",
+    "Even though",
+    "In spite",
+    "Because of"
+   ],
    "answer": 1,
    "explain": "'날씨는 바꿀 수 없지만 방송은 개선할 수 있다'는 양보의 뜻이고 뒤에 절이 오므로 'Even though'가 정답입니다. 'Despite'와 'Because of'는 전치사라서 뒤에 절을 쓸 수 없고, 'In spite'는 of 없이는 쓸 수 없는 불완전한 표현입니다."
   },
   {
    "type": "reading",
    "q": "Part 7 · 이메일을 읽고 질문에 답하세요.\nHow long did the passengers wait for Flight SJ210?",
-   "options": ["30 minutes", "One day", "Three hours", "One year"],
+   "options": [
+    "30 minutes",
+    "One day",
+    "Three hours",
+    "One year"
+   ],
    "answer": 2,
    "explain": "이메일에 'The passengers waited for three hours'라고 되어 있으므로 'Three hours'가 정답입니다. 'One day'는 수하물이 하루 늦게 도착했다는 내용 때문에 헷갈리지만 승객들이 기다린 시간이 아니고, 'One year'는 쿠폰의 유효 기간입니다."
   },

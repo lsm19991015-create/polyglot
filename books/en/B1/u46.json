@@ -1,0 +1,419 @@
+{
+  "no": 46,
+  "title": "문자 메시지 대화",
+  "title_en": "Text-Message Chains",
+  "goal": "문자 메시지 대화에서 구어 표현의 의도와 생략을 이해할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "I'm on it / That works / Will do (의도 파악)",
+      "meaning": "문자나 대화에서 짧은 구어 표현이 ‘알겠다, 맡겠다, 괜찮다’ 같은 의도를 나타낸다",
+      "explain": "문자 메시지 지문에서는 I'm on it(제가 맡아서 하고 있어요), That works(그렇게 하면 좋아요), Will do(그렇게 할게요), Sounds good(좋아요), Got it(알겠어요) 같은 짧은 표현이 자주 나옵니다. I'm on it은 ‘지금 그 일을 시작했거나 바로 처리하겠다’는 뜻이고, That works (for me)는 제안된 시간이나 방법에 동의한다는 뜻입니다. Will do는 I will do it을 줄인 말로 부탁이나 지시를 받아들일 때 씁니다. Part 7의 의도 파악 문제는 ‘글쓴이가 이 문장으로 무엇을 의미하는가?’를 묻는데, 문자 그대로의 뜻이 아니라 앞 메시지의 요청에 대한 반응으로 해석해야 합니다. 예를 들어 ‘I’m on it’을 ‘나는 그것 위에 있다’로 옮기면 틀리고, ‘That works’는 ‘작동한다’가 아니라 ‘그 일정이 괜찮다’입니다. 문자에서는 주어와 be동사가 자주 생략되므로(Running late. = I’m running late.) 앞뒤 메시지로 빠진 부분을 채워 읽으세요.",
+      "examples": [
+        {
+          "t": "A: Can you send the file by noon? B: I'm on it.",
+          "p": "",
+          "k": "A: 정오까지 파일을 보내 줄 수 있나요? B: 지금 처리하고 있어요."
+        },
+        {
+          "t": "A: How about meeting at 3:00 P.M.? B: That works for me.",
+          "p": "",
+          "k": "A: 오후 3시에 만나는 건 어때요? B: 저는 좋아요."
+        },
+        {
+          "t": "A: Please call the client this afternoon. B: Will do.",
+          "p": "",
+          "k": "A: 오늘 오후에 고객에게 전화해 주세요. B: 그렇게 할게요."
+        },
+        {
+          "t": "Thanks for the reminder. I'm on it, and I'll send the report today.",
+          "p": "",
+          "k": "알려 줘서 고마워요. 제가 맡아서 오늘 보고서를 보낼게요."
+        }
+      ]
+    },
+    {
+      "pattern": "so / not / do so (대용 표현)",
+      "meaning": "I think so, I hope not, I'm afraid so처럼 앞 문장을 so나 not으로 대신 받는다",
+      "explain": "think, hope, believe, expect, suppose, be afraid 뒤에서는 앞에 나온 절을 반복하지 않고 so(긍정)나 not(부정)으로 대신합니다: A: Will the client approve it? B: I think so. / I hope so. 부정 대답은 보통 I hope not, I'm afraid not처럼 not을 쓰고, think와 believe는 I don't think so가 일반적입니다(I think not도 가능하지만 격식체입니다). 같은 동사구를 반복하지 않을 때는 do so를 쓰기도 합니다: Anyone who wants to join the project may do so by Friday. (do so = join the project) Part 5에서는 ×I hope it, ×I think yes, ×I'm afraid no처럼 so/not이 와야 할 자리에 it, yes, no를 넣은 선택지가 오답으로 나옵니다. 한국어의 ‘그렇게 생각해요’를 그대로 옮겨 ×I think that so라고 쓰는 실수도 많으니 ‘I think so’를 한 덩어리로 외워 두세요.",
+      "examples": [
+        {
+          "t": "A: Is the layout on track? B: I think so.",
+          "p": "",
+          "k": "A: 레이아웃은 순조롭게 진행되고 있나요? B: 그렇게 생각해요."
+        },
+        {
+          "t": "A: Will the printer charge extra? B: I hope not.",
+          "p": "",
+          "k": "A: 인쇄소가 추가 요금을 받을까요? B: 안 받았으면 좋겠어요."
+        },
+        {
+          "t": "A: Can we still make the deadline? B: I'm afraid not.",
+          "p": "",
+          "k": "A: 아직 마감일을 맞출 수 있을까요? B: 유감스럽지만 어려울 것 같아요."
+        },
+        {
+          "t": "Any team member who wants to help with the event may do so by signing up today.",
+          "p": "",
+          "k": "행사를 돕고 싶은 팀원은 누구든 오늘 신청해서 그렇게 할 수 있습니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "deadline",
+      "r": "",
+      "k": "(명) 마감일, 기한"
+    },
+    {
+      "w": "update",
+      "r": "",
+      "k": "(명) 최신 소식, 업데이트 (동) 갱신하다, 알려 주다"
+    },
+    {
+      "w": "deliver",
+      "r": "",
+      "k": "(동) 전달하다, 납품하다"
+    },
+    {
+      "w": "client",
+      "r": "",
+      "k": "(명) 고객, 의뢰인"
+    },
+    {
+      "w": "assign",
+      "r": "",
+      "k": "(동) 맡기다, 배정하다"
+    },
+    {
+      "w": "reschedule",
+      "r": "",
+      "k": "(동) 일정을 변경하다"
+    },
+    {
+      "w": "urgent",
+      "r": "",
+      "k": "(형) 긴급한"
+    },
+    {
+      "w": "draft",
+      "r": "",
+      "k": "(명) 초안"
+    },
+    {
+      "w": "approve",
+      "r": "",
+      "k": "(동) 승인하다"
+    },
+    {
+      "w": "handle",
+      "r": "",
+      "k": "(동) 처리하다, 맡다"
+    },
+    {
+      "w": "available",
+      "r": "",
+      "k": "(형) 시간이 되는, 이용 가능한"
+    },
+    {
+      "w": "follow up",
+      "r": "",
+      "k": "(동) 후속 조치를 하다"
+    },
+    {
+      "w": "on track",
+      "r": "",
+      "k": "(형) 순조롭게 진행되는"
+    },
+    {
+      "w": "workload",
+      "r": "",
+      "k": "(명) 업무량"
+    },
+    {
+      "w": "proofread",
+      "r": "",
+      "k": "(동) 교정을 보다"
+    },
+    {
+      "w": "last-minute",
+      "r": "",
+      "k": "(형) 막판의, 급작스러운"
+    },
+    {
+      "w": "backup",
+      "r": "",
+      "k": "(명) 백업, 예비본"
+    },
+    {
+      "w": "check in",
+      "r": "",
+      "k": "(동) 연락해 확인하다"
+    },
+    {
+      "w": "sign off",
+      "r": "",
+      "k": "(동) 최종 승인하다"
+    },
+    {
+      "w": "revise",
+      "r": "",
+      "k": "(동) 수정하다, 개정하다"
+    }
+  ],
+  "dialogue": {
+    "scene": "화요일 오전, 디자인 회사 페이블웍스 스튜디오(Fableworks Studio)의 프로젝트 매니저 자이납 라왈(Zainab Lawal), 디자이너 미카엘 스트란드(Mikael Strand), 카피라이터 리나 고바야시(Rina Kobayashi)가 고객사 일정 변경 때문에 짧게 회의하는 자리",
+    "lines": [
+      {
+        "s": "Zainab",
+        "t": "Okay, team, we have an urgent problem. Our client, Delmar Travel, moved the deadline for the brochure from Friday, June 6, to Thursday, June 5, at noon.",
+        "p": "",
+        "k": "자, 여러분, 긴급한 문제가 생겼어요. 고객사인 델마 트래블이 브로슈어 마감일을 6월 6일 금요일에서 6월 5일 목요일 정오로 옮겼어요."
+      },
+      {
+        "s": "Mikael",
+        "t": "That's a last-minute change! Can we still deliver on time?",
+        "p": "",
+        "k": "정말 막판에 바뀌었네요! 그래도 제시간에 전달할 수 있을까요?"
+      },
+      {
+        "s": "Zainab",
+        "t": "I think so. Mikael, is the layout on track?",
+        "p": "",
+        "k": "그렇게 생각해요. 미카엘, 레이아웃은 순조롭게 진행되고 있나요?"
+      },
+      {
+        "s": "Mikael",
+        "t": "Yes. Nine of the twelve pages are finished. I need until Wednesday at 4:00 P.M. for the last three.",
+        "p": "",
+        "k": "네. 12페이지 중 9페이지는 끝났어요. 마지막 3페이지에 수요일 오후 4시까지 필요해요."
+      },
+      {
+        "s": "Rina",
+        "t": "I'm on it. My draft of the text for pages 10 to 12 is almost done, and I can revise it by 1:00 P.M. today.",
+        "p": "",
+        "k": "제가 맡아서 하고 있어요. 10~12페이지 글 초안이 거의 끝났고, 오늘 오후 1시까지 수정할 수 있어요."
+      },
+      {
+        "s": "Zainab",
+        "t": "Thanks, Rina. I know your workload is heavy. Should I assign the proofreading to someone else, or can you do it on Wednesday evening?",
+        "p": "",
+        "k": "고마워요, 리나. 업무량이 많은 거 알아요. 교정은 다른 사람에게 맡길까요, 아니면 수요일 저녁에 해 줄 수 있어요?"
+      },
+      {
+        "s": "Rina",
+        "t": "Wednesday evening works for me. I'm available until 7:00 P.M., so I'll proofread everything then.",
+        "p": "",
+        "k": "수요일 저녁이면 저는 괜찮아요. 오후 7시까지 시간이 되니까 그때 전부 교정을 볼게요."
+      },
+      {
+        "s": "Zainab",
+        "t": "Perfect. I'll reschedule the review call with Ms. Okafor for Thursday at 9:00 A.M. Do you think she will sign off on the cover today?",
+        "p": "",
+        "k": "좋아요. 오카포 씨와의 검토 통화는 목요일 오전 9시로 변경할게요. 오카포 씨가 오늘 표지를 최종 승인해 줄 것 같나요?"
+      },
+      {
+        "s": "Mikael",
+        "t": "I hope so. If she approves it this afternoon, I can finish the rest faster.",
+        "p": "",
+        "k": "그러길 바라요. 오늘 오후에 승인해 주면 나머지를 더 빨리 끝낼 수 있어요."
+      },
+      {
+        "s": "Zainab",
+        "t": "I'll check in with her at 3:00 P.M. and follow up by email. Mikael, please save a backup of all the files.",
+        "p": "",
+        "k": "오후 3시에 연락해서 확인하고 이메일로 후속 조치를 할게요. 미카엘, 모든 파일의 백업을 저장해 주세요."
+      },
+      {
+        "s": "Mikael",
+        "t": "Will do. Who will handle the final upload on Thursday?",
+        "p": "",
+        "k": "그렇게 할게요. 목요일 최종 업로드는 누가 맡나요?"
+      },
+      {
+        "s": "Zainab",
+        "t": "I will. Let's update each other by text if anything changes.",
+        "p": "",
+        "k": "제가 할게요. 변동이 있으면 문자로 서로 알려 줍시다."
+      }
+    ]
+  },
+  "reading": {
+    "title": "문자 메시지: 막판 일정 변경",
+    "text": "Fableworks Studio · Team chat · Tuesday, June 3\nZainab Lawal (9:05 A.M.): Urgent update: our client, Delmar Travel, just moved the deadline for the 12-page brochure from Friday, June 6, to Thursday, June 5, at noon. Can we still deliver on time?\nMikael Strand (9:08 A.M.): I think so. Nine of the twelve pages are finished, so the layout is on track. I need until Wednesday at 4:00 P.M. for the last three.\nRina Kobayashi (9:10 A.M.): I'm on it. My draft of the text for pages 10 to 12 is almost done. I can revise it by 1:00 P.M. today.\nZainab Lawal (9:14 A.M.): Thanks, Rina. I know your workload is heavy. Should I assign the proofreading to someone else, or can you do it on Wednesday evening?\nRina Kobayashi (9:16 A.M.): Wednesday evening works for me. I'm available until 7:00 P.M., so I'll proofread everything then.\nZainab Lawal (9:20 A.M.): Great. I'll reschedule the review call with Ms. Okafor for Thursday at 9:00 A.M. Do you think she will sign off on the cover today?\nMikael Strand (9:22 A.M.): I hope so. If she approves it this afternoon, I can finish the rest faster. But what if she asks for more changes?\nZainab Lawal (9:25 A.M.): I hope not! I'll check in with her at 3:00 P.M. and follow up by email. Mikael, please save a backup of all the files.\nMikael Strand (9:26 A.M.): Will do.\nRina Kobayashi (9:27 A.M.): Who will handle the final upload on Thursday?\nZainab Lawal (9:28 A.M.): I will. Let's update each other by text if anything changes.",
+    "p": "",
+    "k": "페이블웍스 스튜디오 · 팀 채팅 · 6월 3일 화요일\n자이납 라왈 (오전 9:05): 긴급 소식이에요. 고객사인 델마 트래블이 12페이지 브로슈어의 마감일을 6월 6일 금요일에서 6월 5일 목요일 정오로 방금 옮겼어요. 그래도 제시간에 전달할 수 있을까요?\n미카엘 스트란드 (오전 9:08): 그렇게 생각해요. 12페이지 중 9페이지가 끝나서 레이아웃은 순조로워요. 마지막 3페이지에 수요일 오후 4시까지 필요해요.\n리나 고바야시 (오전 9:10): 제가 맡아서 하고 있어요. 10~12페이지 글 초안이 거의 끝났어요. 오늘 오후 1시까지 수정할 수 있어요.\n자이납 라왈 (오전 9:14): 고마워요, 리나. 업무량이 많은 거 알아요. 교정은 다른 사람에게 맡길까요, 아니면 수요일 저녁에 해 줄 수 있어요?\n리나 고바야시 (오전 9:16): 수요일 저녁이면 저는 괜찮아요. 오후 7시까지 시간이 되니까 그때 전부 교정을 볼게요.\n자이납 라왈 (오전 9:20): 좋아요. 오카포 씨와의 검토 통화는 목요일 오전 9시로 변경할게요. 오카포 씨가 오늘 표지를 최종 승인해 줄 것 같나요?\n미카엘 스트란드 (오전 9:22): 그러길 바라요. 오늘 오후에 승인해 주면 나머지를 더 빨리 끝낼 수 있어요. 그런데 더 고쳐 달라고 하면 어쩌죠?\n자이납 라왈 (오전 9:25): 그렇지 않기를 바라요! 오후 3시에 연락해서 확인하고 이메일로 후속 조치를 할게요. 미카엘, 모든 파일의 백업을 저장해 주세요.\n미카엘 스트란드 (오전 9:26): 그렇게 할게요.\n리나 고바야시 (오전 9:27): 목요일 최종 업로드는 누가 맡나요?\n자이납 라왈 (오전 9:28): 제가 할게요. 변동이 있으면 문자로 서로 알려 줍시다."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nA: Will the client approve the cover today?\nB: I hope -------.",
+      "options": [
+        "it",
+        "yes",
+        "so",
+        "too"
+      ],
+      "answer": 2,
+      "explain": "‘오늘 승인해 줄까요?’라는 질문에 ‘그러길 바란다’고 답하는 것이므로, hope 뒤에서 앞 절을 대신하는 so가 맞습니다(I hope so). it, yes, too는 hope 뒤에 이런 식으로 쓸 수 없어 ×I hope yes처럼 어색한 문장이 됩니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nA: Can we finish the brochure before noon today?\nB: I'm afraid -------.",
+      "options": [
+        "not",
+        "no",
+        "never",
+        "none"
+      ],
+      "answer": 0,
+      "explain": "‘정오 전에 끝낼 수 있나요?’에 부정으로 답할 때는 ‘I’m afraid not’처럼 not이 앞 절을 대신합니다. no, never, none은 I’m afraid 뒤에 이어 쓸 수 없는 형태입니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease send me the first ------- of the brochure text so that I can proofread it.",
+      "options": [
+        "deadline",
+        "workload",
+        "backup",
+        "draft"
+      ],
+      "answer": 3,
+      "explain": "교정을 보려면 글의 첫 번째 초안이 필요하므로 ‘the first draft of the brochure text’의 draft가 맞습니다. deadline은 ‘마감일’, workload는 ‘업무량’이라 ‘first ~ of the text’와 어울리지 않고, backup(백업본)은 first와 함께 쓰는 말이 아닙니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 다음 메시지의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDelmar Travel moved the brochure deadline from Friday to Thursday. -------, the team must finish the layout one day earlier than planned.",
+      "options": [
+        "However",
+        "As a result",
+        "For example",
+        "Otherwise"
+      ],
+      "answer": 1,
+      "explain": "마감일이 금요일에서 목요일로 앞당겨진 것이 원인이고 ‘레이아웃을 계획보다 하루 일찍 끝내야 한다’는 것이 그 결과이므로 ‘As a result’가 맞습니다. However는 앞 내용과 반대되는 내용을 이을 때 쓰므로 뜻이 맞지 않고, Otherwise는 ‘그렇지 않으면’이라는 조건의 결과를 말할 때 쓰는 연결어입니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 두 동료가 책상에 앉아 노트북 화면을 함께 보고 있고, 한 사람이 화면을 손가락으로 가리키고 있다.",
+      "script": [
+        {
+          "t": "(A) Two colleagues are looking at a laptop screen."
+        },
+        {
+          "t": "(B) A man is giving a talk to a large audience."
+        },
+        {
+          "t": "(C) A woman is carrying a box down the hall."
+        },
+        {
+          "t": "(D) Some people are painting a wall."
+        }
+      ],
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 0,
+      "explain": "두 동료가 노트북 화면을 함께 보고 있으므로 ‘Two colleagues are looking at a laptop screen.’이 맞습니다. 큰 청중 앞에서 발표하거나 복도에서 상자를 나르거나 벽을 칠하는 모습은 사진에 없습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "Who is going to proofread the brochure?"
+        }
+      ],
+      "options": [
+        "On Thursday at noon.",
+        "Twelve pages in total.",
+        "In the meeting room.",
+        "Rina will do it on Wednesday evening."
+      ],
+      "answer": 3,
+      "explain": "‘누가 교정을 볼 건가요?’라는 질문에는 사람을 말한 ‘Rina will do it on Wednesday evening.’이 자연스럽습니다. ‘On Thursday at noon.’은 시간을 묻는 질문에 맞는 대답이고, ‘Twelve pages in total.’은 분량, ‘In the meeting room.’은 장소를 말해 질문과 맞지 않습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat does the man say he needs until Wednesday at 4:00 P.M. to do?",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "Mikael, did you see Zainab's message? Delmar Travel moved the deadline to Thursday at noon."
+        },
+        {
+          "s": "Man",
+          "t": "Yes. It's a last-minute change, but I think we can make it. Nine of the twelve pages are finished."
+        },
+        {
+          "s": "Woman",
+          "t": "Is the layout still on track?"
+        },
+        {
+          "s": "Man",
+          "t": "Yes. I need until Wednesday at 4:00 P.M. for the last three pages."
+        },
+        {
+          "s": "Woman",
+          "t": "Okay. I'll proofread everything on Wednesday evening."
+        }
+      ],
+      "options": [
+        "Write the text for the brochure",
+        "Call the client",
+        "Finish the last three pages",
+        "Proofread the brochure"
+      ],
+      "answer": 2,
+      "explain": "남자가 ‘I need until Wednesday at 4:00 P.M. for the last three pages.’라고 했으므로 마지막 3페이지를 끝내는 일이 정답입니다. 교정은 여자가 수요일 저녁에 하겠다고 한 일이고, 글 작성과 고객 전화는 언급되지 않았습니다.",
+      "k": "여자: 미카엘, 자이납의 메시지 봤어요? 델마 트래블이 마감일을 목요일 정오로 옮겼어요.\n남자: 네. 막판 변경이지만 맞출 수 있을 것 같아요. 12페이지 중 9페이지는 끝났어요.\n여자: 레이아웃은 여전히 순조로운가요?\n남자: 네. 마지막 3페이지에 수요일 오후 4시까지 필요해요.\n여자: 알겠어요. 수요일 저녁에 제가 전부 교정을 볼게요."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhen will the speaker talk to Ms. Okafor today?",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Hi, everyone. This is Zainab Lawal from Fableworks Studio with a quick update about the Delmar Travel brochure. The new deadline is Thursday, June 5, at noon. Rina, please send your revised text for pages 10 to 12 by 1:00 P.M. I'll check in with Ms. Okafor at 3:00 P.M. about the cover design and follow up with a short email. Mikael, please save a backup of all the files."
+        }
+      ],
+      "options": [
+        "1:00 P.M.",
+        "3:00 P.M.",
+        "4:00 P.M.",
+        "7:00 P.M."
+      ],
+      "answer": 1,
+      "explain": "화자가 ‘I’ll check in with Ms. Okafor at 3:00 P.M.’이라고 했으므로 3:00 P.M.이 정답입니다. 1:00 P.M.은 리나가 수정한 글을 보내야 하는 시각이고, 4:00 P.M.은 말하지 않았으며 7:00 P.M.도 언급되지 않았습니다.",
+      "k": "안녕하세요, 여러분. 델마 트래블 브로슈어에 관한 짧은 소식을 전하는 페이블웍스 스튜디오의 자이납 라왈입니다. 새 마감일은 6월 5일 목요일 정오입니다. 리나, 10~12페이지의 수정한 글을 오후 1시까지 보내 주세요. 저는 오후 3시에 오카포 씨에게 연락해 표지 디자인을 확인하고 짧은 이메일로 후속 조치를 하겠습니다. 미카엘, 모든 파일의 백업을 저장해 주세요."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nAt 9:10 A.M., what does Rina Kobayashi mean when she writes, \"I'm on it\"?",
+      "options": [
+        "She disagrees with the new deadline.",
+        "She needs help from another writer.",
+        "She is already working on the task.",
+        "She will be away from the office."
+      ],
+      "answer": 2,
+      "explain": "‘I’m on it’은 ‘제가 맡아서 하고 있어요’라는 뜻으로, 이어서 ‘My draft … is almost done’이라고 말하므로 이미 그 일을 하고 있다는 의미입니다. 새 마감일에 반대하거나 다른 작가의 도움을 요청하는 내용은 없고, 사무실을 비운다는 말도 하지 않았습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhen will the review call with Ms. Okafor take place?",
+      "options": [
+        "Tuesday at 3:00 P.M.",
+        "Thursday at 9:00 A.M.",
+        "Friday at noon",
+        "Wednesday at 7:00 P.M."
+      ],
+      "answer": 1,
+      "explain": "자이납이 ‘I’ll reschedule the review call with Ms. Okafor for Thursday at 9:00 A.M.’이라고 했으므로 목요일 오전 9시가 정답입니다. 화요일 오후 3시는 자이납이 오카포 씨에게 연락해 확인하는 시각이고, 수요일 오후 7시는 리나가 교정할 수 있는 마지막 시각이며, 금요일 정오는 언급되지 않았습니다."
+    }
+  ]
+}

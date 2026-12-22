@@ -1,0 +1,427 @@
+{
+  "no": 44,
+  "title": "다중 지문 4: 부동산",
+  "title_en": "Multiple Passages: Commercial Property",
+  "goal": "매물 광고·문의 이메일·임대 계약을 연결해 조건을 비교할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "광고·이메일·계약 연계",
+      "meaning": "매물 광고(조건 제시), 문의 이메일(요구 사항), 임대 계약서(최종 조건)를 차례로 연결해 읽는 방법",
+      "explain": "부동산 세트는 보통 매물 광고, 임대 희망자의 문의 이메일, 임대 계약 조건으로 이루어져 광고에서 요구가, 계약에서 합의 내용이 확인됩니다. 질문이 계약서의 조건을 묻는지, 이메일의 요청을 묻는지에 따라 읽을 지문이 달라지므로 질문의 'according to the lease', 'in the e-mail'을 먼저 확인하세요. 이메일의 질문(allowance, sublease, renewal option)은 계약 조건 항목이 그에 대한 답이 되는 경우가 많아 두 지문을 연결하면 정답이 나옵니다. 광고의 숫자와 계약서의 숫자가 다르면 계약서가 최종 조건이며, 이 차이가 문제로 자주 출제됩니다. draft는 아직 확정되지 않은 초안이라는 신호이므로 확정된 합의로 단정하는 보기는 조심해야 합니다. 한국어 화자는 ×광고의 조건과 계약의 조건을 구분하지 않고 같은 것으로 여겨 오답을 고르는 경우가 많습니다.",
+      "examples": [
+        {
+          "t": "The listing describes the suite, and the draft lease states the final conditions.",
+          "p": "",
+          "k": "광고는 사무실을 설명하고, 계약서 초안은 최종 조건을 명시합니다."
+        },
+        {
+          "t": "Dr. Siddiqui asks about an allowance, and the lease answers with $46,250.",
+          "p": "",
+          "k": "시디키 박사는 지원금에 관해 묻고, 계약서는 46,250달러로 답합니다."
+        },
+        {
+          "t": "According to the lease terms, base rent begins one month after the lease commences.",
+          "p": "",
+          "k": "계약 조건에 따르면 기본 임대료는 임대차가 시작되고 한 달 후에 시작됩니다."
+        },
+        {
+          "t": "The terms are still a draft, so they may change before signing.",
+          "p": "",
+          "k": "조건은 아직 초안이라 서명 전에 바뀔 수 있습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "조건 매칭 (면적·임대료·입주일)",
+      "meaning": "요구 조건(최소 면적, 예산, 입주 시기)을 매물과 계약 조건의 숫자에 하나씩 대조해 충족 여부를 판단하는 방법",
+      "explain": "조건 매칭 문제는 임차인의 요구를 항목별로 표시한 뒤 매물의 숫자와 비교하는 방식으로 풉니다. at least 1,800 square feet은 1,800 이상이어야 한다는 뜻이므로 1,850제곱피트는 충족하고, 예산이 $5,600이면 월 $5,550은 범위 안입니다. 연 제곱피트당 임대료는 면적을 곱한 뒤 12로 나누어야 월 임대료가 되며, 1,850 × 36 ÷ 12 = 5,550입니다. 입주 가능일, 임대 시작일, 임대료 부과 시작일은 서로 다를 수 있으므로 질문이 어느 날짜를 묻는지 구별하세요. up to, no more than, at least, within은 범위를 알려 주는 표현입니다. 한국어 화자는 ×연 임대료와 월 임대료를 혼동하는 실수를 자주 합니다.",
+      "examples": [
+        {
+          "t": "The suite's 1,850 square feet meets the clinic's minimum of 1,800.",
+          "p": "",
+          "k": "그 사무실의 1,850제곱피트는 의원의 최소 요구인 1,800제곱피트를 충족합니다."
+        },
+        {
+          "t": "A monthly rent of $5,550 falls within a budget of $5,600.",
+          "p": "",
+          "k": "월 임대료 5,550달러는 5,600달러의 예산 범위 안에 있습니다."
+        },
+        {
+          "t": "At $36 per square foot per year, the annual rent for 1,850 square feet is $66,600.",
+          "p": "",
+          "k": "연 제곱피트당 36달러이면 1,850제곱피트의 연 임대료는 66,600달러입니다."
+        },
+        {
+          "t": "The tenant may take occupancy on June 1, but rent does not begin until July 1.",
+          "p": "",
+          "k": "임차인은 6월 1일에 입주할 수 있지만 임대료는 7월 1일부터 시작됩니다."
+        }
+      ]
+    },
+    {
+      "pattern": "동의어 문제 (다중 지문)",
+      "meaning": "'closest in meaning to' 문제에서 문맥에 맞는 의미를 다른 지문의 정보까지 참고해 고르는 방법",
+      "explain": "동의어 문제는 'The word X in the listing is closest in meaning to'처럼 단어의 문맥상 의미를 묻습니다. 사전의 첫 번째 뜻이 아니라 해당 문장에서 쓰인 뜻을 골라야 하며, 보기에는 같은 단어의 다른 뜻이 함정으로 들어 있습니다. 다중 지문에서는 다른 지문이 그 단어를 풀어 쓴 문장이 힌트가 되기도 합니다. 예를 들어 광고의 vacant는 '비어 있는'이고, 계약서의 commence는 begin, consent는 permission과 같은 뜻입니다. 정답 후보를 문장의 해당 자리에 넣어 읽고 자연스러운지 확인하세요. 한국어 화자는 ×단어의 가장 익숙한 뜻만 보고 고르는 실수를 자주 하니 반드시 문맥을 확인하세요.",
+      "examples": [
+        {
+          "t": "In the listing, the word \"vacant\" is closest in meaning to \"empty.\"",
+          "p": "",
+          "k": "광고에서 'vacant'는 'empty'(비어 있는)와 가장 가까운 의미입니다."
+        },
+        {
+          "t": "In the lease terms, the word \"commences\" is closest in meaning to \"begins.\"",
+          "p": "",
+          "k": "계약 조건에서 'commences'는 'begins'(시작되다)와 가장 가까운 의미입니다."
+        },
+        {
+          "t": "In the lease terms, the word \"consent\" is closest in meaning to \"permission.\"",
+          "p": "",
+          "k": "계약 조건에서 'consent'는 'permission'(허락)과 가장 가까운 의미입니다."
+        },
+        {
+          "t": "In the e-mail, the word \"allowance\" refers to money the landlord provides toward improvements.",
+          "p": "",
+          "k": "이메일에서 'allowance'는 임대인이 개선 공사를 위해 제공하는 돈을 가리킵니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "lease",
+      "r": "",
+      "k": "(명) 임대차 계약"
+    },
+    {
+      "w": "tenant",
+      "r": "",
+      "k": "(명) 임차인"
+    },
+    {
+      "w": "landlord",
+      "r": "",
+      "k": "(명) 임대인"
+    },
+    {
+      "w": "square footage",
+      "r": "",
+      "k": "(명) 면적(제곱피트)"
+    },
+    {
+      "w": "base rent",
+      "r": "",
+      "k": "(명) 기본 임대료"
+    },
+    {
+      "w": "security deposit",
+      "r": "",
+      "k": "(명) 보증금"
+    },
+    {
+      "w": "escalation",
+      "r": "",
+      "k": "(명) 인상 조항"
+    },
+    {
+      "w": "build-out",
+      "r": "",
+      "k": "(명) 내부 공사"
+    },
+    {
+      "w": "zoning",
+      "r": "",
+      "k": "(명) 용도 지역 지정"
+    },
+    {
+      "w": "occupancy",
+      "r": "",
+      "k": "(명) 입주, 점유"
+    },
+    {
+      "w": "vacant",
+      "r": "",
+      "k": "(형) 비어 있는"
+    },
+    {
+      "w": "sublease",
+      "r": "",
+      "k": "(명) 전대, 재임대"
+    },
+    {
+      "w": "renewal option",
+      "r": "",
+      "k": "(명) 갱신 옵션"
+    },
+    {
+      "w": "commence",
+      "r": "",
+      "k": "(동) 시작되다"
+    },
+    {
+      "w": "amenities",
+      "r": "",
+      "k": "(명) 편의 시설"
+    },
+    {
+      "w": "common areas",
+      "r": "",
+      "k": "(명) 공용 구역"
+    },
+    {
+      "w": "utilities",
+      "r": "",
+      "k": "(명) 공과금"
+    },
+    {
+      "w": "broker",
+      "r": "",
+      "k": "(명) 중개인"
+    },
+    {
+      "w": "term",
+      "r": "",
+      "k": "(명) 기간"
+    },
+    {
+      "w": "allowance",
+      "r": "",
+      "k": "(명) 지원금, 수당"
+    }
+  ],
+  "dialogue": {
+    "scene": "임대 중개인 오귀스탱 르로이(Augustin Leroy)가 새 의원 공간을 찾는 시디키 박사(Dr. Farah Siddiqui)의 전화를 받아 임대 조건을 협의한다",
+    "lines": [
+      {
+        "s": "Augustin",
+        "t": "Leroy Commercial Realty, Augustin Leroy speaking.",
+        "p": "",
+        "k": "르로이 상업 부동산, 오귀스탱 르로이입니다."
+      },
+      {
+        "s": "Farah",
+        "t": "Good morning, Mr. Leroy. This is Dr. Farah Siddiqui. I e-mailed you on April 8 about Suite 104 at Riverside Medical Plaza.",
+        "p": "",
+        "k": "안녕하세요, 르로이 님. 파라 시디키 박사입니다. 4월 8일에 리버사이드 메디컬 플라자 104호 건으로 이메일을 드렸어요."
+      },
+      {
+        "s": "Augustin",
+        "t": "Dr. Siddiqui, yes. The landlord has reviewed your inquiry and sent a draft lease. The suite is vacant, and its square footage is 1,850, so it meets your minimum of 1,800.",
+        "p": "",
+        "k": "시디키 박사님, 네. 임대인이 문의를 검토하고 계약서 초안을 보냈습니다. 사무실은 비어 있고 면적이 1,850제곱피트라 요구하신 최소 1,800제곱피트를 충족해요."
+      },
+      {
+        "s": "Farah",
+        "t": "Wonderful. The listing says $36 per square foot per year. What does that come to each month?",
+        "p": "",
+        "k": "좋네요. 광고에는 연 제곱피트당 36달러라고 되어 있는데, 월로는 얼마인가요?"
+      },
+      {
+        "s": "Augustin",
+        "t": "Base rent is $5,550 per month, which is within your budget of $5,600, with a 3 percent escalation each year.",
+        "p": "",
+        "k": "기본 임대료는 월 5,550달러로 말씀하신 예산 5,600달러 안에 들고, 매년 3퍼센트씩 인상됩니다."
+      },
+      {
+        "s": "Farah",
+        "t": "I would need access in June for the build-out. Is that possible?",
+        "p": "",
+        "k": "내부 공사를 위해 6월에 들어갈 수 있어야 하는데, 가능한가요?"
+      },
+      {
+        "s": "Augustin",
+        "t": "Yes. The lease commences on June 1 and you can take occupancy then, but base rent does not begin until July 1. The landlord also offers an allowance of $25 per square foot, or $46,250, toward the improvements.",
+        "p": "",
+        "k": "네. 임대차는 6월 1일에 시작되고 그때 입주하실 수 있지만 기본 임대료는 7월 1일부터 부과됩니다. 임대인이 제곱피트당 25달러, 즉 46,250달러의 개선 지원금도 제공합니다."
+      },
+      {
+        "s": "Farah",
+        "t": "That is generous. Is the zoning suitable for a pediatric clinic? And may we sublease space to another practice later?",
+        "p": "",
+        "k": "후하네요. 용도 지역이 소아과 의원에 적합한가요? 그리고 나중에 다른 의원에 공간을 전대해도 되나요?"
+      },
+      {
+        "s": "Augustin",
+        "t": "The zoning permits medical use. A sublease is allowed, but only with the landlord's written consent.",
+        "p": "",
+        "k": "용도 지역은 의료 용도를 허용합니다. 전대는 가능하지만 임대인의 서면 동의가 있어야 해요."
+      },
+      {
+        "s": "Farah",
+        "t": "What about the security deposit and a renewal option?",
+        "p": "",
+        "k": "보증금과 갱신 옵션은 어떻게 되나요?"
+      },
+      {
+        "s": "Augustin",
+        "t": "The deposit is two months' rent, $11,100, and there is one renewal option of three years with 180 days' notice. The tenant pays the utilities, while the landlord maintains the common areas.",
+        "p": "",
+        "k": "보증금은 임대료 2개월분인 11,100달러이고, 180일 전 통지로 3년짜리 갱신 옵션이 한 번 있습니다. 공과금은 임차인이 내고 공용 구역은 임대인이 관리합니다."
+      },
+      {
+        "s": "Farah",
+        "t": "Thank you. I will review the lease terms with my attorney and call you back by Friday.",
+        "p": "",
+        "k": "감사합니다. 변호사와 계약 조건을 검토한 뒤 금요일까지 다시 전화드릴게요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "복합 지문: 매물 광고, 문의 이메일, 임대 계약 조건",
+    "text": "PROPERTY LISTING\nLeroy Commercial Realty\nSuite 104, Riverside Medical Plaza, 220 Maple Court, Denver\n\nVacant ground-floor suite of 1,850 square feet, well suited to a medical or dental practice. Zoned for medical and professional office use. Plumbing is already installed for three exam rooms. Wheelchair accessible, with 12 reserved parking spaces. Amenities include a shared waiting lounge in the lobby and landscaped common areas maintained by the landlord. A pharmacy and a medical laboratory already operate on the second floor, and the building is open from 7:00 a.m. to 9:00 p.m. Available June 1. Asking base rent: $36 per square foot per year. Contact: Augustin Leroy, Leasing Broker.\n\n---\n\nFrom: Dr. Farah Siddiqui\nTo: Augustin Leroy\nDate: April 8\nSubject: Inquiry about Suite 104\n\nDear Mr. Leroy,\n\nI have practiced pediatric medicine in Denver for eleven years and am looking for a new home for my clinic, and your listing for Suite 104 caught my attention. We need at least 1,800 square feet, three exam rooms and accessible entrances. Our budget for base rent is $5,600 per month. We hope to open to patients on July 1, which means we would need access to the space in June to complete the build-out.\n\nCould you tell me whether the landlord offers an allowance toward improvements, and whether a sublease would be permitted if we later share the space with another practice? I would also like a renewal option.\n\nSincerely,\nFarah Siddiqui, MD\n\n---\n\nDRAFT LEASE TERMS\nPremises: Suite 104, 1,850 square feet\nTerm: five years. The lease commences on June 1, when the tenant may take occupancy to begin the build-out. Base rent begins on July 1.\nBase rent: $5,550 per month, with a 3% escalation each year.\nSecurity deposit: two months' rent ($11,100).\nTenant improvement allowance: $25 per square foot ($46,250) toward the build-out.\nRenewal option: one additional term of three years, with 180 days' written notice.\nSublease: permitted only with the landlord's written consent.\nUtilities: paid by the tenant.\nPermitted use: pediatric medical clinic.",
+    "p": "",
+    "k": "매물 광고\n르로이 상업 부동산\n덴버 메이플 코트 220번지 리버사이드 메디컬 플라자 104호\n\n1,850제곱피트 규모의 공실 1층 사무실로, 병원이나 치과에 적합합니다. 의료 및 전문 사무용으로 용도가 지정되어 있습니다. 진료실 세 곳에 쓸 배관이 이미 설치되어 있습니다. 휠체어 접근이 가능하고 전용 주차 공간이 12면 있습니다. 편의 시설로는 로비의 공용 대기 라운지와 임대인이 관리하는 조경된 공용 구역이 있습니다. 2층에는 이미 약국과 임상 검사실이 운영 중이며, 건물은 오전 7시부터 오후 9시까지 이용할 수 있습니다. 6월 1일부터 입주 가능합니다. 희망 기본 임대료: 연 제곱피트당 36달러. 문의: 오귀스탱 르로이, 임대 중개인.\n\n---\n\n보낸 사람: 파라 시디키 박사\n받는 사람: 오귀스탱 르로이\n날짜: 4월 8일\n제목: 104호 문의\n\n르로이 님께,\n\n저는 덴버에서 11년간 소아과 진료를 해 왔으며 의원을 옮길 새 장소를 찾고 있는데, 104호 매물 광고가 눈에 띄었습니다. 저희는 최소 1,800제곱피트, 진료실 세 개, 접근이 쉬운 출입구가 필요합니다. 기본 임대료 예산은 월 5,600달러입니다. 7월 1일에 환자를 받기 시작하고자 하며, 이를 위해 내부 공사를 마치려면 6월에 공간을 사용할 수 있어야 합니다.\n\n임대인이 개선 공사를 위한 지원금을 제공하는지, 나중에 다른 의원과 공간을 나누어 쓰는 경우 전대(재임대)가 허용되는지 알려 주시겠습니까? 갱신 옵션도 원합니다.\n\n감사합니다.\n파라 시디키, 의학박사\n\n---\n\n임대 계약 조건(초안)\n임대 공간: 104호, 1,850제곱피트\n기간: 5년. 임대차는 6월 1일에 시작되며, 이때 임차인은 입주하여 내부 공사를 시작할 수 있습니다. 기본 임대료는 7월 1일부터 부과됩니다.\n기본 임대료: 월 5,550달러, 매년 3% 인상.\n보증금: 임대료 2개월분(11,100달러).\n임차인 개선 지원금: 제곱피트당 25달러(46,250달러), 내부 공사용.\n갱신 옵션: 3년의 추가 기간 1회, 180일 전 서면 통지 필요.\n전대: 임대인의 서면 동의가 있을 때만 허용.\n공과금: 임차인 부담.\n허용 용도: 소아과 의원."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "Yes, it is on the ground floor.",
+        "Five years, with one renewal.",
+        "About a mile from downtown.",
+        "Twelve reserved spaces."
+      ],
+      "answer": 3,
+      "explain": "'How many'로 주차 공간의 수를 묻고 있으므로 수를 답한 Twelve reserved spaces.가 알맞습니다. Five years, with one renewal.은 임대 기간에 관한 답이라 질문과 맞지 않습니다.",
+      "script": [
+        {
+          "t": "How many parking spaces come with the suite?"
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat is required for Dr. Siddiqui to sublease part of the suite?",
+      "options": [
+        "The landlord's written permission",
+        "A larger security deposit",
+        "A new zoning permit",
+        "One year of advance notice"
+      ],
+      "answer": 0,
+      "explain": "남자가 'only with the landlord's written consent'라고 하므로 The landlord's written permission이 정답입니다. 보증금은 임대료 2개월분이라고만 했고, 용도 지역 허가나 1년 전 통지는 언급되지 않았습니다.",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "Does the draft lease let Dr. Siddiqui sublease part of the suite?"
+        },
+        {
+          "s": "Man",
+          "t": "Yes, but only with the landlord's written consent."
+        },
+        {
+          "s": "Woman",
+          "t": "That seems reasonable. And what about the deposit?"
+        },
+        {
+          "s": "Man",
+          "t": "It is two months' rent, which comes to $11,100."
+        }
+      ],
+      "k": "여자: 계약서 초안은 시디키 박사가 사무실 일부를 전대하는 것을 허용하나요?\n남자: 네, 하지만 임대인의 서면 동의가 있어야만 합니다.\n여자: 합리적이네요. 보증금은 어떻게 되나요?\n남자: 임대료 2개월분이라 11,100달러입니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nAccording to the speaker, who maintains the common areas?",
+      "options": [
+        "The tenants",
+        "The broker",
+        "The landlord",
+        "A cleaning company hired by each tenant"
+      ],
+      "answer": 2,
+      "explain": "화자는 'The landscaped common areas outside are maintained by the landlord'라고 하므로 The landlord가 정답입니다. 입주자는 직접 관리할 필요가 없다고 했고, 중개인이나 입주자가 고용한 청소 회사는 언급되지 않았습니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Welcome to Riverside Medical Plaza. As we walk through the lobby, you will see the shared waiting lounge, one of the building's amenities. The landscaped common areas outside are maintained by the landlord, so tenants do not need to arrange their own upkeep. Suite 104 is on the ground floor and is wheelchair accessible. Twelve reserved parking spaces come with the suite."
+        }
+      ],
+      "k": "리버사이드 메디컬 플라자에 오신 것을 환영합니다. 로비를 지나면서 건물의 편의 시설 중 하나인 공용 대기 라운지를 보실 수 있습니다. 바깥의 조경된 공용 구역은 임대인이 관리하므로 입주자가 따로 관리를 마련할 필요가 없습니다. 104호는 1층에 있으며 휠체어 접근이 가능합니다. 전용 주차 공간 12면이 사무실에 포함됩니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe lease will ------- on June 1, although base rent begins on July 1.",
+      "options": [
+        "commences",
+        "commence",
+        "commencing",
+        "commenced"
+      ],
+      "answer": 1,
+      "explain": "조동사 will 뒤에는 동사원형이 오므로 commence가 알맞습니다. commences는 3인칭 단수 현재형, commencing은 -ing형, commenced는 과거형이라 will 뒤에 쓸 수 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nSubleasing is permitted ------- the landlord has given written consent.",
+      "options": [
+        "provided that",
+        "even if",
+        "so that",
+        "in case of"
+      ],
+      "answer": 0,
+      "explain": "'임대인이 서면 동의를 해 준 경우에만'이라는 조건을 나타내므로 provided that이 알맞습니다. even if는 양보, so that은 목적, in case of는 뒤에 명사가 와야 하는 표현이라 의미나 구조가 맞지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe tenant must pay a security ------- equal to two months' rent.",
+      "options": [
+        "invoice",
+        "itinerary",
+        "deposit",
+        "vacancy"
+      ],
+      "answer": 2,
+      "explain": "임대료 2개월분의 '보증금'이므로 security deposit이라는 연어가 완성되는 deposit이 알맞습니다. invoice는 송장, itinerary는 여행 일정, vacancy는 결원이라 security와 결합하지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe ------- allows the clinic to extend its stay for another three years.",
+      "options": [
+        "base rent",
+        "renewal option",
+        "utilities",
+        "amenities"
+      ],
+      "answer": 1,
+      "explain": "임대 기간을 3년 더 연장할 수 있게 해 주는 조건이므로 renewal option이 알맞습니다. base rent는 임대료, utilities는 공과금, amenities는 편의 시설이라 기간 연장과 관련이 없습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAn ------- of 3 percent will raise the rent each year.",
+      "options": [
+        "escalation",
+        "occupancy",
+        "allowance",
+        "sublease"
+      ],
+      "answer": 0,
+      "explain": "매년 임대료를 올리는 3퍼센트의 인상 조항이므로 escalation이 알맞습니다. occupancy는 입주, allowance는 지원금, sublease는 전대라 임대료를 해마다 올리는 조항이 될 수 없습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 매물 광고, 이메일, 계약 조건을 읽고 질문에 답하세요.\nThe word \"vacant\" in the property listing is closest in meaning to",
+      "options": [
+        "inexpensive",
+        "spacious",
+        "modern",
+        "empty"
+      ],
+      "answer": 3,
+      "explain": "광고의 'Vacant ground-floor suite'는 임차인이 없어 비어 있다는 뜻이므로 empty와 의미가 가장 가깝습니다. inexpensive는 값이 싸다, spacious는 넓다, modern은 현대적이라는 뜻이라 문맥에 맞지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 매물 광고, 이메일, 계약 조건을 읽고 질문에 답하세요.\nHow does the draft lease respond to Dr. Siddiqui's question about improvements?",
+      "options": [
+        "It provides the first year of rent free.",
+        "It offers an allowance of $46,250 for the build-out.",
+        "It requires the landlord to build the exam rooms.",
+        "It lowers the security deposit by half."
+      ],
+      "answer": 1,
+      "explain": "이메일에서 박사는 개선 공사를 위한 지원금이 있는지 물었고, 계약 조건은 'Tenant improvement allowance: $25 per square foot ($46,250)'를 제시하므로 It offers an allowance of $46,250 for the build-out.이 정답입니다. 임대료 면제는 6월 한 달뿐이며, 진료실 시공이나 보증금 감액은 언급되지 않았습니다."
+    }
+  ]
+}

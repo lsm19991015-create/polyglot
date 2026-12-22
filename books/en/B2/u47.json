@@ -1,0 +1,444 @@
+{
+ "no": 47,
+ "title": "이중 지문",
+ "title_en": "Double Passages",
+ "goal": "두 지문의 정보를 연결해 조건 불일치와 날짜·가격을 확인할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "두 지문 정보 연결 (연계 문제)",
+   "meaning": "두 지문의 정보를 합쳐 답 찾기",
+   "explain": "이중 지문(double passage)에서는 5문항 중 1~2문항이 두 지문의 정보를 모두 써야 풀리는 연계 문제입니다. 보통 한 지문(광고·공지)에는 규칙과 가격이, 다른 지문(이메일·양식)에는 개인의 상황이 나오므로 '규칙 + 상황 = 정답'으로 연결합니다. 예를 들어 광고에 '9월 5일까지 등록하면 450달러'라고 나와 있고 이메일에 '9월 8일에 등록했다'고 나와 있으면 정가가 적용된다는 결론이 나옵니다. 질문을 먼저 읽고 어느 지문에서 어떤 정보를 찾을지 표시한 뒤 읽으면 시간이 절약됩니다. 한국 학습자는 한 지문만 읽고 답을 고르다가 다른 지문에 있는 조건을 놓치는 실수를 자주 하므로, 두 번째 지문의 날짜·숫자에 특히 주의하세요.",
+   "examples": [
+    {
+     "t": "The ad gives the fee. The email gives the date of registration. → Together they show which rate applies.",
+     "p": "",
+     "k": "광고는 요금을, 이메일은 등록 날짜를 알려 준다. → 둘을 합치면 어떤 요금이 적용되는지 알 수 있다."
+    },
+    {
+     "t": "The notice lists a rule. The form shows the applicant's situation. → The answer comes from both.",
+     "p": "",
+     "k": "공지는 규칙을 알려 주고 양식은 신청자의 상황을 보여 준다. → 답은 두 지문에서 나온다."
+    },
+    {
+     "t": "Question: Which rate applies to the group? → Check the ad for rates and the email for dates.",
+     "p": "",
+     "k": "질문: 이 단체에는 어떤 요금이 적용되는가? → 요금은 광고에서, 날짜는 이메일에서 확인한다."
+    },
+    {
+     "t": "The second text often changes or corrects a detail in the first.",
+     "p": "",
+     "k": "두 번째 지문은 첫 번째 지문의 세부 사항을 바꾸거나 바로잡는 경우가 많다."
+    }
+   ]
+  },
+  {
+   "pattern": "조건 불일치 찾기",
+   "meaning": "지문 사이의 서로 다른 점 알아내기",
+   "explain": "이중 지문 문제에서는 광고의 조건과 이메일의 내용이 일부러 어긋나게 출제됩니다. 흔한 불일치는 마감일 착각, 할인 적용 누락, 금액 계산 오류, 포함 항목에 대한 오해입니다. 'What is the problem with ~?', 'Why was ~ not applied?', 'What is NOT correct about ~?' 같은 질문이 이런 불일치를 묻습니다. 풀이는 이메일에서 쓴 사람이 믿고 있는 내용을 표시하고, 그것을 광고의 실제 조건과 하나씩 대조하는 것입니다. 한국 학습자는 이메일 필자의 주장을 사실로 받아들이기 쉬운데, 필자의 말과 광고가 다르면 광고가 기준이라는 점을 기억하세요. 조건에 'cannot be combined with', 'only if', 'until' 같은 표현이 있는지도 꼭 확인해야 합니다.",
+   "examples": [
+    {
+     "t": "The email says the deadline was September 10. The ad says September 5.",
+     "p": "",
+     "k": "이메일에는 마감이 9월 10일이라고 쓰여 있다. 광고에는 9월 5일이라고 쓰여 있다."
+    },
+    {
+     "t": "The ad promises a 10 percent group discount, but the invoice shows none.",
+     "p": "",
+     "k": "광고는 단체 10퍼센트 할인을 약속하지만 청구서에는 할인이 없다."
+    },
+    {
+     "t": "The writer expected a lower fee. The ad says the early-bird rate had ended.",
+     "p": "",
+     "k": "필자는 더 낮은 요금을 기대했다. 광고에는 조기 등록 요금이 끝났다고 나온다."
+    },
+    {
+     "t": "Which statement does NOT match the ad? Check each number and date.",
+     "p": "",
+     "k": "광고와 맞지 않는 진술은 무엇인가? 숫자와 날짜를 하나씩 확인한다."
+    }
+   ]
+  },
+  {
+   "pattern": "날짜·가격 정보 연계",
+   "meaning": "날짜 범위와 가격표 연결해 계산하기",
+   "explain": "가격표에 날짜 범위가 붙어 있으면 'by September 5'(9월 5일까지, 5일 포함), 'before September 5'(5일 이전), 'from September 6'(6일부터)처럼 전치사가 포함 여부를 결정합니다. 먼저 등록 날짜가 어느 구간에 속하는지 찾고, 그 구간의 단가에 인원수를 곱한 다음 할인율을 적용합니다. 예를 들어 정가 600달러 3명에 10퍼센트 할인이면 1,800달러에서 180달러를 뺀 1,620달러입니다. 오답 보기에는 계산 순서를 잘못했거나 적용할 수 없는 요금을 쓴 금액이 들어 있으므로 함정에 주의하세요. 한국 학습자는 날짜 전치사(by/before/until)의 차이를 놓치는 경우가 많고, 'per person'과 총액을 혼동하는 실수도 자주 합니다.",
+   "examples": [
+    {
+     "t": "Register by September 5 → September 5 is still included.",
+     "p": "",
+     "k": "9월 5일까지 등록 → 9월 5일은 포함된다."
+    },
+    {
+     "t": "Register before September 5 → September 5 is NOT included.",
+     "p": "",
+     "k": "9월 5일 이전에 등록 → 9월 5일은 포함되지 않는다."
+    },
+    {
+     "t": "3 people × $600 = $1,800; 10 percent off = $1,620.",
+     "p": "",
+     "k": "3명 × 600달러 = 1,800달러, 10퍼센트 할인하면 1,620달러."
+    },
+    {
+     "t": "$450 is per person, so 2 people pay $900.",
+     "p": "",
+     "k": "450달러는 1인당 요금이므로 2명은 900달러를 낸다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "registration fee",
+   "r": "",
+   "k": "(명) 등록비"
+  },
+  {
+   "w": "early-bird",
+   "r": "",
+   "k": "(형) 조기 등록의"
+  },
+  {
+   "w": "attendee",
+   "r": "",
+   "k": "(명) 참석자"
+  },
+  {
+   "w": "registrant",
+   "r": "",
+   "k": "(명) 등록자"
+  },
+  {
+   "w": "keynote",
+   "r": "",
+   "k": "(명) 기조연설"
+  },
+  {
+   "w": "session",
+   "r": "",
+   "k": "(명) 분과 세션"
+  },
+  {
+   "w": "workshop",
+   "r": "",
+   "k": "(명) 워크숍"
+  },
+  {
+   "w": "venue",
+   "r": "",
+   "k": "(명) 행사장"
+  },
+  {
+   "w": "agenda",
+   "r": "",
+   "k": "(명) 일정표, 안건"
+  },
+  {
+   "w": "badge",
+   "r": "",
+   "k": "(명) 명찰"
+  },
+  {
+   "w": "refund",
+   "r": "",
+   "k": "(명) 환불"
+  },
+  {
+   "w": "deadline",
+   "r": "",
+   "k": "(명) 마감일"
+  },
+  {
+   "w": "discount",
+   "r": "",
+   "k": "(명) 할인"
+  },
+  {
+   "w": "sponsor",
+   "r": "",
+   "k": "(명) 후원사"
+  },
+  {
+   "w": "exhibitor",
+   "r": "",
+   "k": "(명) 전시 업체"
+  },
+  {
+   "w": "accommodation",
+   "r": "",
+   "k": "(명) 숙소"
+  },
+  {
+   "w": "cancellation",
+   "r": "",
+   "k": "(명) 취소"
+  },
+  {
+   "w": "on-site",
+   "r": "",
+   "k": "(형) 현장의"
+  },
+  {
+   "w": "networking",
+   "r": "",
+   "k": "(명) 인맥 쌓기, 교류"
+  },
+  {
+   "w": "complimentary",
+   "r": "",
+   "k": "(형) 무료의"
+  }
+ ],
+ "dialogue": {
+  "scene": "Future of Retail Conference의 주최자 Henrietta Blum이 참석자 Rajiv Malhotra의 전화를 받아 등록비 문제를 해결하고 있다",
+  "lines": [
+   {
+    "s": "Henrietta",
+    "t": "Registration office, Henrietta Blum speaking.",
+    "p": "",
+    "k": "등록 사무실입니다, 헨리에타 블룸입니다."
+   },
+   {
+    "s": "Rajiv",
+    "t": "Hello, this is Rajiv Malhotra from Kestrel Home Goods. I sent you an email on September 12 about our registration fee.",
+    "p": "",
+    "k": "안녕하세요, Kestrel Home Goods의 라지브 말호트라입니다. 9월 12일에 등록비 관련으로 이메일을 보냈어요."
+   },
+   {
+    "s": "Henrietta",
+    "t": "Yes, I have it here. You registered three attendees on September 8 and were charged $1,800.",
+    "p": "",
+    "k": "네, 여기 있어요. 9월 8일에 참석자 3명을 등록하셨고 1,800달러가 청구되었네요."
+   },
+   {
+    "s": "Rajiv",
+    "t": "That's right. I thought the early-bird rate was still available, because I believed the deadline was September 10.",
+    "p": "",
+    "k": "맞아요. 마감이 9월 10일인 줄 알아서 조기 등록 요금이 아직 적용되는 줄 알았어요."
+   },
+   {
+    "s": "Henrietta",
+    "t": "I'm sorry, but the early-bird deadline was September 5, so the regular rate of $600 per person applies. However, you're right about the group discount.",
+    "p": "",
+    "k": "죄송하지만 조기 등록 마감은 9월 5일이어서 1인당 정가 600달러가 적용됩니다. 하지만 단체 할인에 대해서는 말씀하신 대로입니다."
+   },
+   {
+    "s": "Rajiv",
+    "t": "So we should have saved 10 percent?",
+    "p": "",
+    "k": "그러면 10퍼센트를 절약했어야 하는 거죠?"
+   },
+   {
+    "s": "Henrietta",
+    "t": "Yes. Ten percent of $1,800 is $180, so I'll refund that amount. The final registration fee is $1,620, and the refund will reach your card within five business days.",
+    "p": "",
+    "k": "네. 1,800달러의 10퍼센트는 180달러이니 그 금액을 환불해 드리겠습니다. 최종 등록비는 1,620달러이고, 환불은 영업일 5일 이내에 카드로 들어갑니다."
+   },
+   {
+    "s": "Rajiv",
+    "t": "Thank you. Will our badges be ready at the venue, or do we pick them up on-site?",
+    "p": "",
+    "k": "감사합니다. 명찰은 행사장에 준비되어 있나요, 아니면 현장에서 받아야 하나요?"
+   },
+   {
+    "s": "Henrietta",
+    "t": "Please pick them up at the on-site desk. Lunch is complimentary on all three days, and the keynote begins at 9 A.M. on Tuesday, October 14.",
+    "p": "",
+    "k": "현장 데스크에서 받아 가세요. 점심은 3일 내내 무료이고, 기조연설은 10월 14일 화요일 오전 9시에 시작합니다."
+   },
+   {
+    "s": "Rajiv",
+    "t": "Great. I'd also like to book accommodation at Hotel Marlow. Is the conference rate still available?",
+    "p": "",
+    "k": "좋네요. Hotel Marlow에 숙소도 예약하고 싶은데, 학회 요금이 아직 가능한가요?"
+   },
+   {
+    "s": "Henrietta",
+    "t": "Yes, it is. The deadline for that rate is September 19, so please book before then.",
+    "p": "",
+    "k": "네, 가능합니다. 그 요금의 마감일은 9월 19일이니 그 전에 예약해 주세요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "광고와 이메일: 컨퍼런스 등록비 문의",
+  "text": "FUTURE OF RETAIL CONFERENCE\nTuesday, October 14 – Thursday, October 16 | Harborview Convention Center, Portland\n\nJoin more than 1,200 attendees for three days of keynote speeches, sessions and hands-on workshops. The opening keynote will be delivered by Dr. Camila Reyes of Nordvik Stores at 9 A.M. on Tuesday. Over 40 exhibitors will present new store technology, and our sponsors will host networking breaks each afternoon.\n\nREGISTRATION FEES (per person)\nEarly-bird rate: $450 (register by September 5)\nRegular rate: $600 (September 6 – October 3)\nOn-site rate: $700\nGroups of three or more who register together save 10% on the regular rate. The early-bird rate cannot be combined with any other discount.\n\nYour fee includes the printed agenda, your badge, workshop access and complimentary lunch on all three days. The gala dinner on Wednesday is $80 extra.\n\nCancellation: Cancel before September 30 for a full refund. After that date, no refunds are given, but a registration may be transferred to a colleague.\n\nAccommodation: Hotel Marlow offers a conference rate of $140 per night. Book by September 19.\n\n---\n\nTo: Henrietta Blum, Registration Manager\nFrom: Rajiv Malhotra\nDate: September 12\nSubject: Registration fee for three attendees\n\nDear Henrietta Blum,\n\nOn September 8, I registered three attendees from Kestrel Home Goods: myself and two colleagues. Our credit card was charged $1,800, which is $600 per person. I have two concerns.\n\nFirst, I understood that the early-bird rate was available until September 10. Second, your advertisement says that groups of three or more save 10%, but no discount appears on our invoice. Please check the amount and tell me whether we are eligible for a refund.\n\nI would also like to keep the conference rate at Hotel Marlow. Is it still available? Please send the booking details by email.\n\nBest regards,\nRajiv Malhotra\nKestrel Home Goods",
+  "p": "",
+  "k": "미래 리테일 컨퍼런스(FUTURE OF RETAIL CONFERENCE)\n10월 14일 화요일 – 10월 16일 목요일 | 포틀랜드 Harborview Convention Center\n\n1,200명이 넘는 참석자와 함께 사흘 동안 기조연설, 세션, 실습 워크숍에 참여하세요. 개막 기조연설은 화요일 오전 9시에 Nordvik Stores의 Camila Reyes 박사가 맡습니다. 40곳이 넘는 전시 업체가 새로운 매장 기술을 선보이고, 후원사들은 매일 오후 교류 시간을 마련합니다.\n\n등록비(1인당)\n조기 등록 요금: 450달러(9월 5일까지 등록)\n정가: 600달러(9월 6일 – 10월 3일)\n현장 등록 요금: 700달러\n세 명 이상이 함께 등록하는 단체는 정가에서 10% 할인받습니다. 조기 등록 요금은 다른 어떤 할인과도 함께 적용할 수 없습니다.\n\n등록비에는 인쇄된 일정표, 명찰, 워크숍 이용, 사흘간의 무료 점심이 포함됩니다. 수요일 갈라 만찬은 80달러가 추가됩니다.\n\n취소: 9월 30일 이전에 취소하면 전액 환불됩니다. 그 이후에는 환불되지 않지만 등록을 동료에게 양도할 수 있습니다.\n\n숙소: Hotel Marlow가 1박 140달러의 학회 요금을 제공합니다. 9월 19일까지 예약하세요.\n\n---\n\n받는 사람: Henrietta Blum, 등록 담당 매니저\n보낸 사람: Rajiv Malhotra\n날짜: 9월 12일\n제목: 참석자 3명 등록비 문의\n\nHenrietta Blum 님께,\n\n9월 8일에 Kestrel Home Goods의 참석자 3명, 즉 저와 동료 두 명을 등록했습니다. 저희 신용카드로 1,800달러, 즉 1인당 600달러가 청구되었습니다. 두 가지 우려가 있습니다.\n\n첫째, 저는 조기 등록 요금이 9월 10일까지 적용되는 것으로 이해했습니다. 둘째, 광고에는 세 명 이상 단체가 10% 할인을 받는다고 되어 있는데 저희 청구서에는 할인이 보이지 않습니다. 금액을 확인하시고 저희가 환불받을 수 있는지 알려 주십시오.\n\n또한 Hotel Marlow의 학회 요금을 유지하고 싶습니다. 아직 가능한가요? 예약 세부 정보를 이메일로 보내 주십시오.\n\n감사합니다.\nRajiv Malhotra\nKestrel Home Goods"
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 컨벤션 센터 로비에서 명찰을 건 사람들이 등록 데스크 앞에 줄을 서 있다.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "(A) Some exhibitors are loading boxes onto a truck."
+    },
+    {
+     "s": "Woman",
+     "t": "(B) Attendees are waiting in line at a registration desk."
+    },
+    {
+     "s": "Woman",
+     "t": "(C) A speaker is writing on a whiteboard."
+    },
+    {
+     "s": "Woman",
+     "t": "(D) Chairs are being stacked in a corner."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 1,
+   "explain": "등록 데스크 앞에 줄을 선 참석자들을 묘사한 'Attendees are waiting in line at a registration desk.'가 정답입니다. 'Some exhibitors are loading boxes onto a truck.'은 트럭과 상자가 보이지 않고, 'A speaker is writing on a whiteboard.'와 'Chairs are being stacked in a corner.'도 사진에 없는 동작입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "When is the deadline for the early-bird rate?"
+    }
+   ],
+   "options": [
+    "In the main hall.",
+    "It's $450 per person.",
+    "Yes, I'll register online.",
+    "By September 5."
+   ],
+   "answer": 3,
+   "explain": "마감일을 묻는 When 질문에 'By September 5.'가 날짜로 답합니다. 'It's $450 per person.'은 금액이라 시점을 묻는 질문과 어긋나고, 'In the main hall.'은 장소이며, 'Yes, I'll register online.'은 의문사 의문문에 Yes로 답한 오답입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 가장 알맞은 답을 고르세요.\nHow much will the woman refund?",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Registration office, Henrietta Blum speaking."
+    },
+    {
+     "s": "Man",
+     "t": "Hello, this is Rajiv Malhotra. Our group of three paid $1,800 on September 8, but I believe we should have received a group discount."
+    },
+    {
+     "s": "Woman",
+     "t": "You're right. Groups of three or more save 10 percent on the regular rate, so I'll refund $180."
+    },
+    {
+     "s": "Man",
+     "t": "Thank you. Then our final fee is $1,620?"
+    },
+    {
+     "s": "Woman",
+     "t": "Exactly. The money will reach your card within five business days."
+    }
+   ],
+   "options": [
+    "$180",
+    "$450",
+    "$600",
+    "$1,620"
+   ],
+   "answer": 0,
+   "explain": "여자가 'I'll refund $180.'이라고 했으므로 '$180'이 정답입니다. '$1,620'은 환불 후의 최종 등록비이고, '$450'은 조기 등록 요금, '$600'은 정가 1인당 금액으로 환불액이 아닙니다.",
+   "k": "여자: 등록 사무실입니다, 헨리에타 블룸입니다.\n남자: 안녕하세요, 라지브 말호트라입니다. 저희 3인 단체가 9월 8일에 1,800달러를 냈는데, 단체 할인을 받았어야 한다고 생각해요.\n여자: 맞습니다. 세 명 이상 단체는 정가에서 10퍼센트 할인되니 180달러를 환불해 드릴게요.\n남자: 감사합니다. 그러면 최종 요금은 1,620달러인가요?\n여자: 맞습니다. 환불금은 영업일 5일 이내에 카드로 들어갑니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat is complimentary for attendees?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Welcome to the Future of Retail Conference. This is Henrietta Blum, the organizer. Please pick up your badge at the on-site registration desk in Hall A. The keynote begins at 9 A.M. Tuesday in the main hall, and workshops start at 1 P.M. Lunch is complimentary on all three days, but the gala dinner on Wednesday costs $80 extra. Enjoy the conference."
+    }
+   ],
+   "options": [
+    "The gala dinner",
+    "Hotel accommodation",
+    "Lunch on all three days",
+    "Parking at the venue"
+   ],
+   "answer": 2,
+   "explain": "화자가 'Lunch is complimentary on all three days'라고 했으므로 'Lunch on all three days'가 정답입니다. 'The gala dinner'는 80달러가 추가된다고 했고, 'Hotel accommodation'과 'Parking at the venue'는 언급되지 않았습니다.",
+   "k": "Future of Retail Conference에 오신 것을 환영합니다. 주최자 헨리에타 블룸입니다. 명찰은 A홀의 현장 등록 데스크에서 받아 가세요. 기조연설은 화요일 오전 9시에 대강당에서 시작하고 워크숍은 오후 1시에 시작합니다. 점심은 사흘 내내 무료이지만 수요일 갈라 만찬은 80달러가 추가됩니다. 즐거운 컨퍼런스 되세요."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAttendees who register ------- September 5 will receive the early-bird rate.",
+   "options": [
+    "since",
+    "by",
+    "between",
+    "while"
+   ],
+   "answer": 1,
+   "explain": "마감일 '9월 5일까지'를 나타내는 전치사는 'by'이므로 정답입니다. 'since'는 과거의 시작 시점, 'between'은 and와 함께 쓰는 범위 표현, 'while'은 접속사라 날짜 앞에 올 수 없습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe ------- fee covers the printed agenda, a badge and lunch on all three days.",
+   "options": [
+    "registered",
+    "registers",
+    "registering",
+    "registration"
+   ],
+   "answer": 3,
+   "explain": "'fee'와 함께 복합 명사 'registration fee(등록비)'를 이루므로 'registration'이 정답입니다. 'registered', 'registers', 'registering'은 이 자리에서 'fee'를 자연스럽게 수식하지 못합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nIf a registrant ------- before September 30, the registration fee will be refunded in full.",
+   "options": [
+    "will cancel",
+    "cancelled",
+    "cancels",
+    "canceling"
+   ],
+   "answer": 2,
+   "explain": "조건을 나타내는 if절에서는 미래의 일도 현재 시제로 쓰므로 3인칭 단수 현재형 'cancels'가 정답입니다. 'will cancel'은 if절에 쓸 수 없고, 'cancelled'는 과거형이라 주절의 will be refunded와 맞지 않으며, 'canceling'은 동사 형태가 아닙니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 이메일의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.\nDear Rajiv Malhotra,\nThank you for contacting us. We have reviewed your invoice and will (1) ------- the group discount today. A refund of $180 will appear on your card within five business days.",
+   "options": [
+    "apply",
+    "attend",
+    "exhibit",
+    "sponsor"
+   ],
+   "answer": 0,
+   "explain": "'the group discount'를 목적어로 취해 '할인을 적용하다'라는 뜻이 되는 동사는 'apply'입니다. 'attend'(참석하다), 'exhibit'(전시하다), 'sponsor'(후원하다)는 모두 할인을 목적어로 받는 의미가 아니므로 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 두 지문을 읽고 질문에 답하세요.\nHow much should Kestrel Home Goods have paid for its three registrations?",
+   "options": [
+    "$1,350",
+    "$1,620",
+    "$1,800",
+    "$1,215"
+   ],
+   "answer": 1,
+   "explain": "이메일에서 등록일은 9월 8일이므로 광고의 정가 600달러가 적용되고, 3명이므로 1,800달러에서 10% 할인을 받아 '$1,620'이 맞습니다. '$1,800'은 실제로 청구된 금액이고, '$1,350'은 3명이 조기 등록 요금 450달러를 낸 경우이며, '$1,215'는 조기 등록 요금에 할인을 겹친 금액으로 광고의 'cannot be combined'와 어긋납니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 두 지문을 읽고 질문에 답하세요.\nWhy was the early-bird rate NOT available to Kestrel Home Goods?",
+   "options": [
+    "The group had fewer than three people.",
+    "The registration was canceled.",
+    "The ad did not mention the rate.",
+    "The registration was made after September 5."
+   ],
+   "answer": 3,
+   "explain": "광고에서 조기 등록 요금은 9월 5일까지이고 이메일에서 등록일은 9월 8일이므로 'The registration was made after September 5.'가 정답입니다. 'The group had fewer than three people.'은 3명 등록과 어긋나고, 'The registration was canceled.'는 언급이 없으며, 'The ad did not mention the rate.'는 광고에 요금이 명시되어 있으므로 틀립니다."
+  }
+ ]
+}

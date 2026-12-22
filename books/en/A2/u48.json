@@ -60,26 +60,106 @@
   }
  ],
  "vocab": [
-  { "w": "catering", "r": "", "k": "(명) 출장 음식 제공, 케이터링" },
-  { "w": "menu", "r": "", "k": "(명) 메뉴, 차림표" },
-  { "w": "appetizer", "r": "", "k": "(명) 전채 요리" },
-  { "w": "beverage", "r": "", "k": "(명) 음료" },
-  { "w": "dessert", "r": "", "k": "(명) 후식" },
-  { "w": "vegetarian", "r": "", "k": "(형) 채식의 (명) 채식주의자" },
-  { "w": "allergy", "r": "", "k": "(명) 알레르기" },
-  { "w": "ingredient", "r": "", "k": "(명) 재료" },
-  { "w": "portion", "r": "", "k": "(명) 1인분, 몫" },
-  { "w": "serve", "r": "", "k": "(동) (음식을) 제공하다" },
-  { "w": "guest", "r": "", "k": "(명) 손님" },
-  { "w": "deposit", "r": "", "k": "(명) 보증금, 계약금" },
-  { "w": "deadline", "r": "", "k": "(명) 마감 시한" },
-  { "w": "deliver", "r": "", "k": "(동) 배달하다" },
-  { "w": "order", "r": "", "k": "(명) 주문 (동) 주문하다" },
-  { "w": "fresh", "r": "", "k": "(형) 신선한" },
-  { "w": "per person", "r": "", "k": "1인당" },
-  { "w": "chef", "r": "", "k": "(명) 주방장, 요리사" },
-  { "w": "buffet", "r": "", "k": "(명) 뷔페" },
-  { "w": "prepare", "r": "", "k": "(동) 준비하다, 조리하다" }
+  {
+   "w": "catering",
+   "r": "",
+   "k": "(명) 출장 음식 제공, 케이터링"
+  },
+  {
+   "w": "menu",
+   "r": "",
+   "k": "(명) 메뉴, 차림표"
+  },
+  {
+   "w": "appetizer",
+   "r": "",
+   "k": "(명) 전채 요리"
+  },
+  {
+   "w": "beverage",
+   "r": "",
+   "k": "(명) 음료"
+  },
+  {
+   "w": "dessert",
+   "r": "",
+   "k": "(명) 후식"
+  },
+  {
+   "w": "vegetarian",
+   "r": "",
+   "k": "(형) 채식의 (명) 채식주의자"
+  },
+  {
+   "w": "allergy",
+   "r": "",
+   "k": "(명) 알레르기"
+  },
+  {
+   "w": "ingredient",
+   "r": "",
+   "k": "(명) 재료"
+  },
+  {
+   "w": "portion",
+   "r": "",
+   "k": "(명) 1인분, 몫"
+  },
+  {
+   "w": "serve",
+   "r": "",
+   "k": "(동) (음식을) 제공하다"
+  },
+  {
+   "w": "guest",
+   "r": "",
+   "k": "(명) 손님"
+  },
+  {
+   "w": "deposit",
+   "r": "",
+   "k": "(명) 보증금, 계약금"
+  },
+  {
+   "w": "deadline",
+   "r": "",
+   "k": "(명) 마감 시한"
+  },
+  {
+   "w": "deliver",
+   "r": "",
+   "k": "(동) 배달하다"
+  },
+  {
+   "w": "order",
+   "r": "",
+   "k": "(명) 주문 (동) 주문하다"
+  },
+  {
+   "w": "fresh",
+   "r": "",
+   "k": "(형) 신선한"
+  },
+  {
+   "w": "per person",
+   "r": "",
+   "k": "(구) 1인당"
+  },
+  {
+   "w": "chef",
+   "r": "",
+   "k": "(명) 주방장, 요리사"
+  },
+  {
+   "w": "buffet",
+   "r": "",
+   "k": "(명) 뷔페"
+  },
+  {
+   "w": "prepare",
+   "r": "",
+   "k": "(동) 준비하다, 조리하다"
+  }
  ],
  "dialogue": {
   "scene": "올리브 앤 타임 레스토랑의 매니저 줄리아 콘티와 주방장 바바지데 올라가 회사 점심 케이터링 주문을 준비하고 있다.",
@@ -157,12 +237,25 @@
    "type": "listening-script",
    "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 직원이 뷔페 테이블에 접시를 놓고 있다.",
    "script": [
-    { "t": "(A) A worker is putting dishes on a buffet table." },
-    { "t": "(B) A man is driving a truck." },
-    { "t": "(C) Some people are reading newspapers." },
-    { "t": "(D) A woman is typing on a computer." }
+    {
+     "t": "(A) A worker is putting dishes on a buffet table."
+    },
+    {
+     "t": "(B) A man is driving a truck."
+    },
+    {
+     "t": "(C) Some people are reading newspapers."
+    },
+    {
+     "t": "(D) A woman is typing on a computer."
+    }
    ],
-   "options": ["(A)", "(B)", "(C)", "(D)"],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
    "answer": 0,
    "explain": "직원이 뷔페 테이블에 접시를 놓는 장면이므로 (A) A worker is putting dishes on a buffet table.이 맞습니다. (B)는 케이터링에 차량이 쓰일 수 있어 헷갈리지만 운전하는 사람은 없고, (C)와 (D)는 사진에 없는 내용입니다."
   },
@@ -170,7 +263,9 @@
    "type": "listening-script",
    "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
    "script": [
-    { "t": "How many guests are coming to the lunch?" }
+    {
+     "t": "How many guests are coming to the lunch?"
+    }
    ],
    "options": [
     "On Friday at noon.",
@@ -185,26 +280,41 @@
    "type": "listening-script",
    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the woman want to start cooking early?",
    "script": [
-    { "s": "Man", "t": "Our biggest catering order is so large that we need two vans." },
-    { "s": "Woman", "t": "Then let's start cooking early so that the food is fresh when it arrives." },
-    { "s": "Man", "t": "Good idea. I'll tell the kitchen staff." },
-    { "s": "Woman", "t": "Thanks. I'll call the client to confirm the delivery time." }
+    {
+     "s": "Man",
+     "t": "This catering order is so large that we need two vans."
+    },
+    {
+     "s": "Woman",
+     "t": "Then let's start cooking early so that the food is ready on time."
+    },
+    {
+     "s": "Man",
+     "t": "Good idea. I'll tell the kitchen staff."
+    },
+    {
+     "s": "Woman",
+     "t": "Thanks. I'll call the client to confirm the delivery time."
+    }
    ],
-   "k": "남: 이번이 우리 최대 규모의 케이터링 주문이라 밴이 두 대 필요해요.\n여: 그러면 음식이 도착할 때 신선하도록 일찍 조리를 시작합시다.\n남: 좋은 생각이에요. 주방 직원들에게 말할게요.\n여: 고마워요. 저는 고객에게 전화해서 배달 시간을 확정할게요.",
+   "k": "남: 이번 케이터링 주문은 양이 너무 많아서 밴이 두 대 필요해요.\n여: 그러면 음식이 제시간에 준비되도록 일찍 조리를 시작합시다.\n남: 좋은 생각이에요. 주방 직원들에게 말할게요.\n여: 고마워요. 저는 고객에게 전화해서 배달 시간을 확정할게요.",
    "options": [
     "The kitchen closes soon.",
-    "The food will be fresh.",
+    "The food will be ready on time.",
     "The chef is on vacation.",
     "The price will be lower."
    ],
    "answer": 1,
-   "explain": "여자가 'start cooking early so that the food is fresh when it arrives'라고 했으므로 'The food will be fresh.'가 정답입니다. 'The price will be lower.'는 주문 규모가 크다는 말 때문에 헷갈리지만 가격에 대한 언급은 없었습니다."
+   "explain": "여자가 'start cooking early so that the food is ready on time'이라고 했으므로 'The food will be ready on time.'이 정답입니다. 'The price will be lower.'는 주문 규모가 크다는 말 때문에 헷갈리지만 가격에 대한 언급은 없었습니다."
   },
   {
    "type": "listening-script",
    "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker ask callers to do?",
    "script": [
-    { "s": "Speaker", "t": "Thank you for calling Olive & Thyme. Our catering office is so busy this week that we cannot answer every call. Please send your order by email so that we can reply quickly. Every order needs a 20 percent deposit, and the deadline is 48 hours before your event." }
+    {
+     "s": "Speaker",
+     "t": "Thank you for calling Olive & Thyme. Our catering office is so busy this week that we cannot answer every call. Please send your order by email so that we can reply quickly. Every order needs a 20 percent deposit, and the deadline is 48 hours before your event."
+    }
    ],
    "k": "올리브 앤 타임에 전화 주셔서 감사합니다. 이번 주에는 케이터링 사무실이 너무 바빠서 모든 전화를 받을 수 없습니다. 저희가 빠르게 회신할 수 있도록 주문을 이메일로 보내 주십시오. 모든 주문에는 20퍼센트의 계약금이 필요하며, 마감은 행사 48시간 전입니다.",
    "options": [
@@ -219,35 +329,60 @@
   {
    "type": "grammar",
    "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe lunch menu was ------- long that the guests needed time to choose.",
-   "options": ["so", "such", "too", "very"],
+   "options": [
+    "so",
+    "such",
+    "too",
+    "very"
+   ],
    "answer": 0,
    "explain": "'so + 형용사 + that'(너무 ~해서 …하다) 구문이므로 'so'가 정답입니다. 'such'는 뒤에 명사가 와야 하고, 'too'는 to부정사와 함께 쓰며, 'very'는 that절과 짝을 이루지 않습니다."
   },
   {
    "type": "grammar",
    "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nIt was ------- a busy day that the chef needed extra help.",
-   "options": ["so", "such", "too", "very"],
+   "options": [
+    "so",
+    "such",
+    "too",
+    "very"
+   ],
    "answer": 1,
    "explain": "a busy day처럼 'a + 형용사 + 명사'가 뒤따를 때는 'such a ... that' 구문을 쓰므로 'such'가 정답입니다. 'so'는 뒤에 형용사나 부사만 오고, 'too'와 'very'는 that절과 짝을 이루지 않습니다."
   },
   {
    "type": "vocab",
    "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease tell us about any food ------- before you place your order.",
-   "options": ["deposit", "deadline", "portion", "allergy"],
+   "options": [
+    "deposit",
+    "deadline",
+    "portion",
+    "allergy"
+   ],
    "answer": 3,
    "explain": "주문 전에 음식 '알레르기'를 알려 달라는 뜻이므로 'allergy'가 정답입니다. 'deposit'(계약금)과 'deadline'(마감)은 주문과 관련이 있어 헷갈리지만 food 뒤에 쓰면 의미가 통하지 않고, 'portion'은 1인분이라서 맞지 않습니다."
   },
   {
    "type": "grammar",
    "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDear Ms. Rossi, Your order is confirmed. Our staff will arrive at 11:30 a.m. ------- we can set up the buffet before noon.",
-   "options": ["so as", "because of", "so that", "in order"],
+   "options": [
+    "so as",
+    "because of",
+    "so that",
+    "in order"
+   ],
    "answer": 2,
    "explain": "'차릴 수 있도록'이라는 목적을 나타내고 뒤에 '주어 + can' 절이 이어지므로 'so that'이 정답입니다. 'so as'와 'in order'는 뒤에 to부정사가 와야 하고, 'because of'는 전치사라서 절을 이끌 수 없습니다."
   },
   {
    "type": "reading",
    "q": "Part 7 · 케이터링 메뉴와 주문서를 읽고 질문에 답하세요.\nHow much is Package B per person?",
-   "options": ["$18", "$24", "$3", "$20"],
+   "options": [
+    "$18",
+    "$24",
+    "$3",
+    "$20"
+   ],
    "answer": 1,
    "explain": "메뉴에 'Package B, Chef's Lunch: $24 per person.'이라고 되어 있으므로 '$24'가 정답입니다. '$18'은 패키지 A의 가격이고, '$3'은 음료의 1인당 가격입니다."
   },

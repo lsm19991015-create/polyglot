@@ -7,7 +7,7 @@
    "group": "listen",
    "exercises": [
     {
-     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자가 사다리 위에 올라서 있다.",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자가 창고에서 지게차를 운전하고 있다.",
      "options": [
       "(A)",
       "(B)",
@@ -15,7 +15,7 @@
       "(D)"
      ],
      "answer": 2,
-     "explain": "남자가 사다리 위에 서 있는 사진이므로 'A man is standing on a ladder.'가 정답입니다. 'A man is pushing a cart down the aisle.'은 남자가 등장하지만 카트를 미는 동작은 사진에 없습니다.",
+     "explain": "남자가 창고에서 지게차를 운전하는 사진이므로 'A man is operating a forklift in a warehouse.'가 정답입니다. 'A man is pushing a cart down the aisle.'은 남자가 등장하지만 카트를 미는 동작은 사진에 없습니다.",
      "script": [
       {
        "s": "M",
@@ -27,7 +27,7 @@
       },
       {
        "s": "M",
-       "t": "(C) A man is standing on a ladder."
+       "t": "(C) A man is operating a forklift in a warehouse."
       },
       {
        "s": "W",
@@ -36,7 +36,7 @@
      ]
     },
     {
-     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 화면에 띄운 도표를 가리키고 있고, 동료들이 탁자에 둘러앉아 있다.",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 회의실 화이트보드에 글씨를 쓰고 있고, 동료들이 탁자에 앉아 지켜보고 있다.",
      "options": [
       "(A)",
       "(B)",
@@ -44,11 +44,11 @@
       "(D)"
      ],
      "answer": 0,
-     "explain": "여자가 화면의 도표를 가리키는 장면이므로 'A woman is pointing at a chart on a screen.'이 정답입니다. 'Some people are leaving the conference room.'은 사람들이 앉아 있는 사진과 맞지 않습니다.",
+     "explain": "여자가 화이트보드에 글씨를 쓰는 장면이므로 'A woman is writing on a whiteboard.'가 정답입니다. 'Some people are leaving the conference room.'은 동료들이 앉아 있는 사진과 맞지 않습니다.",
      "script": [
       {
        "s": "M",
-       "t": "(A) A woman is pointing at a chart on a screen."
+       "t": "(A) A woman is writing on a whiteboard."
       },
       {
        "s": "W",
@@ -60,12 +60,12 @@
       },
       {
        "s": "W",
-       "t": "(D) The chairs are stacked against the wall."
+       "t": "(D) Some chairs are stacked in a corner."
       }
      ]
     },
     {
-     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 종업원이 야외 테이블 위에 음료를 내려놓고 있다.",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자가 주유소에서 자동차에 기름을 넣고 있다.",
      "options": [
       "(A)",
       "(B)",
@@ -73,7 +73,7 @@
       "(D)"
      ],
      "answer": 3,
-     "explain": "종업원이 야외 테이블에 음료를 놓는 장면이므로 'A server is setting drinks on an outdoor table.'이 정답입니다. 'Customers are waiting in a long line.'은 줄 서 있는 손님이 사진에 없어 틀립니다.",
+     "explain": "남자가 주유소에서 차에 기름을 넣는 장면이므로 'A man is pumping gas into a car.'가 정답입니다. 'A car is being washed.'는 자동차가 등장하지만 세차하는 장면은 사진에 없습니다.",
      "script": [
       {
        "s": "M",
@@ -81,15 +81,15 @@
       },
       {
        "s": "W",
-       "t": "(B) Umbrellas are being folded."
+       "t": "(B) A car is being washed."
       },
       {
        "s": "M",
-       "t": "(C) A menu is being printed."
+       "t": "(C) A tire is being changed."
       },
       {
        "s": "W",
-       "t": "(D) A server is setting drinks on an outdoor table."
+       "t": "(D) A man is pumping gas into a car."
       }
      ]
     },
@@ -130,17 +130,17 @@
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
      "options": [
-      "Almost — I just need the final figures.",
-      "Last month's budget was higher.",
+      "The director is still reviewing it.",
+      "Last year's budget was smaller.",
       "At the end of the hallway.",
-      "No, the printer is on the left."
+      "Yes, the market opens at nine."
      ],
      "answer": 0,
-     "explain": "보고서를 아직 안 끝냈느냐는 질문에 'Almost — I just need the final figures.'로 진행 상황을 답하는 것이 자연스럽습니다. 'Last month's budget was higher.'는 budget만 반복했을 뿐 질문에 답하지 않습니다.",
+     "explain": "예산이 아직 승인되지 않았느냐는 질문에 'The director is still reviewing it.'으로 아직 검토 중이라고 알려 주는 것이 자연스럽습니다. 'Yes, the market opens at nine.'은 marketing과 발음이 비슷한 market을 이용한 함정입니다.",
      "script": [
       {
        "s": "M",
-       "t": "Haven't you finished the budget report yet?"
+       "t": "Hasn't the marketing budget been approved yet?"
       }
      ]
     },
@@ -181,13 +181,13 @@
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
      "options": [
-      "It's a new system.",
+      "Yes, the system is very fast.",
       "Let me reset your password.",
       "Take the elevator to the sixth floor.",
       "Yes, I took notes."
      ],
      "answer": 1,
-     "explain": "로그인 문제를 말했으므로 'Let me reset your password.'처럼 해결책을 제시하는 응답이 알맞습니다. 'It's a new system.'은 system을 반복했지만 문제 해결과 관련이 없습니다.",
+     "explain": "로그인 문제를 말했으므로 'Let me reset your password.'처럼 해결책을 제시하는 응답이 알맞습니다. 'Yes, the system is very fast.'는 system을 반복했지만 문제 해결과 관련이 없습니다.",
      "script": [
       {
        "s": "W",
@@ -204,11 +204,11 @@
       "Contracts are due in May."
      ],
      "answer": 2,
-     "explain": "장소를 묻는 선택형 질문에 'Leave them with the receptionist, please.'로 직접 답했습니다. 'The mail arrives at noon.'은 mail을 반복했지만 계약서를 어디에 둘지 알려 주지 않습니다.",
+     "explain": "여기에 두고 갈지 우편으로 보낼지 묻는 선택 의문문에 'Leave them with the receptionist, please.'로 직접 맡기는 쪽을 골라 답했습니다. 'The mail arrives at noon.'은 mail을 반복했지만 계약서를 어떻게 할지 알려 주지 않습니다.",
      "script": [
       {
        "s": "M",
-       "t": "Where should I leave the signed contracts, or should I just mail them?"
+       "t": "Should I leave the signed contracts here, or mail them to you?"
       }
      ]
     },
@@ -245,62 +245,62 @@
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man say about the replacement?",
      "options": [
-      "It will arrive next Wednesday",
-      "It needs the original box",
-      "It costs extra",
+      "It requires a new contract",
+      "It will be installed next Wednesday",
+      "It will cost extra",
       "It is available today"
      ],
      "answer": 1,
-     "explain": "남자가 'It will arrive next Wednesday.'라고 했으므로 'It will arrive next Wednesday'가 정답입니다. 'It needs the original box'는 보통은 상자가 필요하지만 보증 기간이라 새것을 주문해 주겠다고 했으므로 틀립니다.",
+     "explain": "남자가 'Our technician can install it next Wednesday'라고 했으므로 'It will be installed next Wednesday'가 정답입니다. 'It requires a new contract'는 기존 서비스 계약 기간이라 교체해 준다고 했으므로 틀립니다.",
      "script": [
       {
        "s": "W",
-       "t": "Hi, I bought this printer here two weeks ago, but it keeps jamming."
+       "t": "Hi, the copier you leased us keeps jamming, and this is the third time this month."
       },
       {
        "s": "M",
-       "t": "I'm sorry to hear that. Do you have your receipt?"
+       "t": "I'm sorry about that. Since it's still under your service contract, we'll replace the machine instead of repairing it again."
       },
       {
        "s": "W",
-       "t": "I do, but I threw away the box. Can I still get a replacement?"
+       "t": "That's great. When can you bring the new one?"
       },
       {
        "s": "M",
-       "t": "Normally we need the box, but it's still under warranty, so I can order a new one. It will arrive next Wednesday."
+       "t": "Our technician can install it next Wednesday and take the old one away at the same time."
       }
      ],
-     "k": "여자: 안녕하세요, 2주 전에 여기서 이 프린터를 샀는데 계속 용지가 걸려요.\n남자: 불편을 드려 죄송합니다. 영수증 가지고 계신가요?\n여자: 네, 그런데 상자는 버렸어요. 그래도 교환받을 수 있을까요?\n남자: 보통은 상자가 필요하지만 아직 보증 기간이라 새 제품을 주문해 드릴 수 있습니다. 다음 주 수요일에 도착할 겁니다."
+     "k": "여자: 안녕하세요, 임대해 주신 복사기가 계속 용지가 걸리는데, 이번 달에만 세 번째예요.\n남자: 불편을 드려 죄송합니다. 아직 서비스 계약 기간이니 또 수리하는 대신 기계를 교체해 드리겠습니다.\n여자: 잘됐네요. 새 기계는 언제 가져다주실 수 있나요?\n남자: 다음 주 수요일에 기술자가 설치하면서 기존 기계도 함께 가져갈 수 있습니다."
     },
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the woman do after lunch?",
      "options": [
-      "Count the sign-ups again",
-      "Reserve a larger restaurant",
-      "Call the parks office",
-      "Cancel the restaurant booking"
+      "Call the repair shop",
+      "Order a new coffee machine",
+      "Email the facilities manager",
+      "Clean the break room"
      ],
-     "answer": 3,
-     "explain": "여자가 점심 직후 전화하겠다고 했고 남자가 부탁한 것은 'Would you call the parks office today?'이므로 'Call the parks office'가 정답입니다. 'Cancel the restaurant booking'은 대화에서 언급되지 않았습니다.",
+     "answer": 2,
+     "explain": "시설 관리자에게 승인을 받아 달라는 부탁에 여자가 'I'll email her right after lunch.'라고 했으므로 'Email the facilities manager'가 정답입니다. 'Order a new coffee machine'은 먼저 승인을 받아야 하므로 점심 후에 할 일이 아닙니다.",
      "script": [
       {
        "s": "M",
-       "t": "We have a hundred and twenty people signed up for the picnic, but the restaurant we booked only holds eighty."
+       "t": "The coffee machine in the break room broke down again. The repair shop wants three hundred dollars to fix it."
       },
       {
        "s": "W",
-       "t": "Then why don't we move it to Lakeside Park? It has a pavilion, and reserving it costs much less."
+       "t": "A new one costs only about four hundred, and newer models use less electricity. Why don't we just replace it?"
       },
       {
        "s": "M",
-       "t": "Good idea. Would you call the parks office today?"
+       "t": "Good point. Could you get approval from the facilities manager today?"
       },
       {
        "s": "W",
-       "t": "Sure. I'll do it right after lunch."
+       "t": "Sure. I'll email her right after lunch."
       }
      ],
-     "k": "남자: 야유회에 120명이 신청했는데, 우리가 예약한 식당은 80명만 수용해요.\n여자: 그럼 레이크사이드 공원으로 옮기면 어때요? 정자도 있고 예약비도 훨씬 싸요.\n남자: 좋은 생각이에요. 오늘 공원 관리 사무소에 전화해 주실 수 있어요?\n여자: 그럼요. 점심 먹고 바로 할게요."
+     "k": "남자: 휴게실 커피 머신이 또 고장 났어요. 수리점에서는 고치는 데 300달러를 달래요.\n여자: 새것은 400달러 정도밖에 안 하고, 신형은 전기도 덜 써요. 그냥 교체하면 어때요?\n남자: 좋은 지적이에요. 오늘 시설 관리자에게 승인을 받아 줄 수 있어요?\n여자: 그럼요. 점심 먹고 바로 이메일 보낼게요."
     },
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does Grace ask Eva to do?",
@@ -344,122 +344,122 @@
       "It is required on Fridays",
       "It is possible after three months"
      ],
-     "answer": 1,
-     "explain": "여자가 'only after your first three months'라고 했으므로 'It is possible after three months'가 정답입니다. 'It is not allowed'는 처음 3개월 이후에는 가능하다고 했으므로 틀립니다.",
+     "answer": 3,
+     "explain": "여자가 'only after an employee's first three months'라고 했으므로 'It is possible after three months'가 정답입니다. 'It is not allowed'는 3개월이 지나면 가능하다고 했으므로 틀립니다.",
      "script": [
       {
-       "s": "W",
-       "t": "You would be working with our accounts team, mostly handling invoices."
-      },
-      {
        "s": "M",
-       "t": "That sounds good. Is it possible to work from home a couple of days a week?"
+       "t": "Since I moved to Fairview, my commute takes almost an hour and a half. Would it be possible to work from home a couple of days a week?"
       },
       {
        "s": "W",
-       "t": "Yes, but only after your first three months. During that time you would work in the office."
+       "t": "Our policy allows it, but only after an employee's first three months."
       },
       {
        "s": "M",
-       "t": "That's fine. When can I expect to hear back from you?"
+       "t": "I started in June, so I'll reach three months next month."
+      },
+      {
+       "s": "W",
+       "t": "Then send me a request at that time, and I'll approve it."
       }
      ],
-     "k": "여자: 회계팀과 함께 일하시게 되고, 주로 송장을 처리하시게 됩니다.\n남자: 좋네요. 일주일에 이틀 정도 재택근무가 가능한가요?\n여자: 네, 하지만 처음 석 달이 지난 뒤에만 가능합니다. 그 기간에는 사무실에서 근무하셔야 해요.\n남자: 괜찮습니다. 언제쯤 연락을 받을 수 있을까요?"
+     "k": "남자: 페어뷰로 이사한 뒤로 출퇴근에 거의 한 시간 반이 걸려요. 일주일에 이틀 정도 재택근무를 할 수 있을까요?\n여자: 회사 규정상 가능하지만, 입사 후 처음 석 달이 지나야 해요.\n남자: 저는 6월에 입사했으니 다음 달이면 석 달이 돼요.\n여자: 그럼 그때 신청서를 보내 주세요. 승인해 드릴게요."
     },
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the man do next?",
      "options": [
       "Process a refund",
-      "Call another gym",
-      "Freeze the membership",
-      "Print a cancellation form"
-     ],
-     "answer": 2,
-     "explain": "여자가 취소 양식을 작성하겠다고 하자 남자가 'I'll print one for you.'라고 했으므로 'Print a cancellation form'이 정답입니다. 'Freeze the membership'은 남자가 제안했지만 여자가 영영 떠난다며 거절했습니다.",
-     "script": [
-      {
-       "s": "W",
-       "t": "Hi, I'd like to cancel my membership. I'm moving to another city next month."
-      },
-      {
-       "s": "M",
-       "t": "I'm sorry to hear that. Cancellations need thirty days' written notice. But if you're only away for a while, we can freeze your membership for free for up to six months."
-      },
-      {
-       "s": "W",
-       "t": "I'll be gone for good, so I'll fill out the cancellation form."
-      },
-      {
-       "s": "M",
-       "t": "All right. I'll print one for you."
-      }
-     ],
-     "k": "여자: 안녕하세요, 회원권을 취소하고 싶어요. 다음 달에 다른 도시로 이사해요.\n남자: 안타깝네요. 취소는 30일 전 서면 통지가 필요합니다. 잠시만 떠나 계신다면 최대 6개월까지 무료로 회원권을 정지해 드릴 수 있어요.\n여자: 아주 떠나는 거라서 취소 신청서를 작성할게요.\n남자: 알겠습니다. 한 장 출력해 드릴게요."
-    },
-    {
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat should Mr. Tanaka do if the new time is not convenient?",
-     "options": [
-      "Call the office before Wednesday",
-      "Visit Dr. Weiss at the conference",
-      "Send an email on Monday",
-      "Come in on Thursday anyway"
+      "Deliver a final box",
+      "Pause the deliveries",
+      "Email a cancellation form"
      ],
      "answer": 3,
-     "explain": "'please call us at 555-0142 before Wednesday'라고 했으므로 'Call the office before Wednesday'가 정답입니다. 'Come in on Thursday anyway'는 의사가 학회에 가므로 원래 목요일 예약이 취소됩니다.",
+     "explain": "남자가 'I'll email you the cancellation form right now.'라고 했으므로 'Email a cancellation form'이 정답입니다. 'Pause the deliveries'는 남자가 제안했지만 여자가 아예 이사한다며 거절했습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Hi, I'd like to cancel my meal-kit subscription. I'm moving abroad next month."
+      },
+      {
+       "s": "M",
+       "t": "I'm sorry to hear that. If you're only going away for a while, we can pause your deliveries for up to six months at no charge."
+      },
+      {
+       "s": "W",
+       "t": "Thanks, but I'm moving for good, so I'd rather cancel."
+      },
+      {
+       "s": "M",
+       "t": "All right. I'll email you the cancellation form right now."
+      }
+     ],
+     "k": "여자: 안녕하세요, 밀키트 정기 구독을 취소하고 싶어요. 다음 달에 해외로 이사하거든요.\n남자: 아쉽네요. 잠시만 떠나 계시는 거라면 최대 6개월까지 무료로 배송을 중지해 드릴 수 있어요.\n여자: 감사하지만 아예 이사하는 거라 취소하고 싶어요.\n남자: 알겠습니다. 지금 바로 취소 신청서를 이메일로 보내 드릴게요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat should Mr. Okoye do if the new time is not convenient?",
+     "options": [
+      "Call the organizer before Wednesday",
+      "Give the talk in Room 3",
+      "Send an email on Thursday",
+      "Register for the conference"
+     ],
+     "answer": 0,
+     "explain": "'please call me at 555-0142 before Wednesday'라고 했으므로 'Call the organizer before Wednesday'가 정답입니다. 'Give the talk in Room 3'은 발표 장소가 3번 방에서 메인 홀로 바뀌었으므로 틀립니다.",
      "script": [
       {
        "s": "Speaker",
-       "t": "Hello, this is Karen from Brightsmile Dental calling for Mr. Tanaka. Dr. Weiss has been asked to speak at a medical conference, so we need to move your Thursday appointment to the following Monday at ten a.m. If that time doesn't work for you, please call us at 555-0142 before Wednesday, and we'll find another one."
+       "t": "Hello, Mr. Okoye. This is Karen Lim from the Northfield Marketing Conference. Because more people have registered than we expected, your talk on Thursday has been moved from Room 3 to the main hall, and it will now start at two instead of one thirty. If the new time doesn't work for you, please call me at 555-0142 before Wednesday so that we can make other arrangements."
       }
      ],
-     "k": "안녕하세요, 브라이트스마일 치과의 캐런입니다. 다나카 씨께 전화드렸습니다. 와이스 선생님께서 의학 학회에서 발표하시게 되어, 목요일 예약을 그다음 주 월요일 오전 10시로 옮겨야 합니다. 이 시간이 어려우시면 수요일 전에 555-0142로 전화 주세요. 다른 시간을 찾아 드리겠습니다."
+     "k": "안녕하세요, 오코예 씨. 노스필드 마케팅 콘퍼런스의 캐런 림입니다. 예상보다 많은 분이 등록하셔서 목요일 발표 장소가 3번 방에서 메인 홀로 바뀌었고, 시작 시간도 1시 30분이 아니라 2시로 변경되었습니다. 새 시간이 어려우시면 다른 방법을 마련할 수 있도록 수요일 전에 555-0142로 전화 주세요."
     },
     {
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are visitors asked to do before the tour?",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are passengers asked to do before the boat leaves?",
      "options": [
-      "Put their backpacks in lockers",
-      "Buy tickets at the gift shop",
-      "Turn off their cameras",
-      "Look at the antique maps"
+      "Buy snacks on the lower deck",
+      "Put large bags in the storage area",
+      "Put on their life jackets",
+      "Take photos of the lighthouse"
      ],
      "answer": 1,
-     "explain": "'Backpacks must be left in the lockers by the entrance before the tour begins.'라고 했으므로 'Put their backpacks in lockers'가 정답입니다. 'Turn off their cameras'는 사진은 환영하고 플래시만 쓰지 말라고 했으므로 틀립니다.",
+     "explain": "'Before we leave the dock, please put any large bags in the storage area'라고 했으므로 'Put large bags in the storage area'가 정답입니다. 'Put on their life jackets'는 구명조끼가 좌석 아래에 있다고만 했을 뿐 착용하라고 하지는 않았습니다.",
      "script": [
       {
        "s": "Speaker",
-       "t": "Welcome to the Harbor Maritime Museum. Your guided tour will begin in the main hall in five minutes and will last about ninety minutes. Photos are welcome, but please do not use a flash near the antique maps. Backpacks must be left in the lockers by the entrance before the tour begins. After the tour, the gift shop is open until six."
+       "t": "Welcome aboard the Seabright harbor cruise. Our trip will last about ninety minutes, and we'll pass the old lighthouse and the city's shipyards. Life jackets are under every seat, and please stay seated while the boat is moving. Before we leave the dock, please put any large bags in the storage area at the back of the boat. Snacks and drinks are sold on the lower deck."
       }
      ],
-     "k": "하버 해양 박물관에 오신 것을 환영합니다. 가이드 투어는 5분 후 중앙 홀에서 시작하며 약 90분간 진행됩니다. 사진 촬영은 환영하지만 고지도 근처에서는 플래시를 사용하지 마세요. 배낭은 투어가 시작되기 전에 입구 옆 보관함에 넣어 두셔야 합니다. 투어 후 기념품 가게는 6시까지 문을 엽니다."
+     "k": "시브라이트 항구 유람선에 탑승하신 것을 환영합니다. 운항은 약 90분간 이어지며 옛 등대와 시의 조선소를 지나갑니다. 구명조끼는 모든 좌석 아래에 있으며, 배가 움직이는 동안에는 자리에 앉아 계셔 주세요. 부두를 떠나기 전에 큰 가방은 배 뒤쪽 보관 구역에 넣어 주세요. 간식과 음료는 아래층 갑판에서 판매합니다."
     },
     {
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will customers receive if they buy a bicycle this weekend?",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will customers receive if they sign up for the newsletter this weekend?",
      "options": [
-      "A free helmet",
-      "A free bicycle bag",
-      "A discount coupon",
+      "A free safety check",
+      "A voucher for a bike lock",
+      "A discount on a new bicycle",
       "A year of free repairs"
      ],
-     "answer": 2,
-     "explain": "'every customer who buys a bicycle will receive a free helmet'이라고 했으므로 'A free helmet'이 정답입니다. 'A year of free repairs'는 수리점이 늦게까지 연다고만 했을 뿐 무료 수리 이야기는 없습니다.",
+     "answer": 1,
+     "explain": "'Anyone who signs up for our newsletter that weekend will also receive a voucher for a free bike lock'이라고 했으므로 'A voucher for a bike lock'이 정답입니다. 'A free safety check'는 자전거를 가져오는 모든 고객이 받는 서비스이지 뉴스레터 신청 혜택이 아닙니다.",
      "script": [
       {
        "s": "Speaker",
-       "t": "Attention cyclists! Greenwheel Cycles is holding its spring sale this Saturday and Sunday. All mountain bikes are twenty percent off, and every customer who buys a bicycle will receive a free helmet. Our repair shop will also stay open late. Visit us on Maple Street, right next to the post office."
+       "t": "Attention, cyclists! Greenwheel Cycles is celebrating the opening of its second shop on Maple Street, right next to the post office. Bring your bicycle in this Saturday or Sunday, and our mechanics will give it a free safety check. Anyone who signs up for our newsletter that weekend will also receive a voucher for a free bike lock. We look forward to seeing you!"
       }
      ],
-     "k": "자전거 애호가 여러분께 알립니다! 그린휠 사이클스가 이번 토요일과 일요일에 봄 세일을 합니다. 모든 산악자전거는 20퍼센트 할인되며, 자전거를 구매하시는 모든 고객께 헬멧을 무료로 드립니다. 수리점도 늦게까지 영업합니다. 우체국 바로 옆 메이플 가로 오세요."
+     "k": "자전거 애호가 여러분께 알립니다! 그린휠 사이클스가 우체국 바로 옆 메이플 가에 2호점을 열었습니다. 이번 토요일이나 일요일에 자전거를 가져오시면 정비사가 무료로 안전 점검을 해 드립니다. 그 주말에 뉴스레터를 신청하시는 분께는 무료 자전거 자물쇠 교환권도 드립니다. 많은 방문 바랍니다!"
     },
     {
      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will change next month?",
      "options": [
       "Expense reports will be submitted online",
-      "Training will be held on paper",
+      "Training sessions will be held every week",
       "The Finance Office will move to Room 204",
       "Employees will be paid twice a month"
      ],
      "answer": 0,
-     "explain": "'all expense reports must be submitted through the Finance Portal instead of on paper'라고 했으므로 'Expense reports will be submitted online'이 정답입니다. 'Training will be held on paper'는 종이로 하던 제출 방식이 바뀌는 것이지 교육 방식이 아닙니다.",
+     "explain": "'all expense reports must be submitted through the Finance Portal instead of on paper'라고 했으므로 'Expense reports will be submitted online'이 정답입니다. 'Training sessions will be held every week'는 교육이 화요일과 수요일에 열린다고만 했을 뿐 매주 열린다는 말은 없습니다.",
      "script": [
       {
        "s": "Speaker",
@@ -476,16 +476,16 @@
    "group": "read",
    "passages": [
     {
-     "text": "To: All employees\nFrom: Facilities Office\nSubject: New visitor sign-in procedure\n\nBeginning on Monday, October 6, all visitors to the Harlow Building (1) ------- at the reception desk on the ground floor using a tablet. Visitors will type their own name and the name of the person they are visiting. (2) -------, the system will send a message to that employee's phone to announce the visitor's arrival. (3) -------, please do not allow visitors to ride the elevators without a printed badge. Employees who regularly host guests may request a special account by (4) ------- the Facilities Office.",
-     "k": "받는 사람: 전 직원\n보내는 사람: 시설 관리실\n제목: 새 방문객 등록 절차\n\n10월 6일 월요일부터 할로 빌딩의 모든 방문객은 1층 안내 데스크에서 태블릿으로 등록하게 됩니다. 방문객은 자신의 이름과 방문할 직원의 이름을 입력합니다. 그러면 시스템이 해당 직원의 휴대전화로 방문객 도착을 알리는 메시지를 보냅니다. 보안을 위해 인쇄된 출입증이 없는 방문객은 엘리베이터를 타지 못하게 해 주세요. 손님을 자주 맞는 직원은 시설 관리실에 연락하여 특별 계정을 신청할 수 있습니다."
+     "text": "To: All employees\nFrom: Facilities Office\nSubject: New visitor sign-in procedure\n\nBeginning on Monday, October 6, all visitors to the Harlow Building (1) ------- at the reception desk on the ground floor using a tablet. Visitors will type their own name and the name of the person they are visiting. (2) -------, the system will send a message to that employee's phone and print a visitor badge. (3) -------, please do not allow visitors to ride the elevators without a printed badge. Employees who regularly host guests may request a special account by (4) ------- the Facilities Office.",
+     "k": "받는 사람: 전 직원\n보내는 사람: 시설 관리실\n제목: 새 방문객 등록 절차\n\n10월 6일 월요일부터 할로 빌딩의 모든 방문객은 1층 안내 데스크에서 태블릿으로 등록하게 됩니다. 방문객은 자신의 이름과 방문할 직원의 이름을 입력합니다. 그러면 시스템이 해당 직원의 휴대전화로 방문객 도착을 알리는 메시지를 보내고 방문객 출입증을 인쇄합니다. 보안을 위해 인쇄된 출입증이 없는 방문객은 엘리베이터를 타지 못하게 해 주세요. 손님을 자주 맞는 직원은 시설 관리실에 연락하여 특별 계정을 신청할 수 있습니다."
     },
     {
-     "text": "To: All Staff\nFrom: Dana Whitfield, Human Resources\nDate: June 3\nSubject: Wellness Reimbursement Program\n\nDear colleagues,\n\nI am pleased to announce that Crestline Industries will once again offer its Wellness Reimbursement Program this year. Employees who have worked here for at least six months may receive up to $300 toward the cost of a gym membership, a fitness class, or a sports league fee.\n\nTo apply, please complete the online form on the HR portal and attach a copy of your receipt. Requests must be submitted within 30 days of payment. Reimbursements are added to your paycheck at the end of the month after your request is approved. Please note that equipment such as running shoes or bicycles is not covered, because the program is intended only for memberships and registration fees.\n\nLast year, more than 150 employees took part, and many said they felt more energetic at work. We hope even more of you will join this year. If you have any questions, call me at extension 4471.\n\nBest regards,\nDana Whitfield",
+     "text": "To: All Staff\nFrom: Dana Whitfield, Human Resources\nDate: June 3\nSubject: Wellness Reimbursement Program\n\nDear colleagues,\n\nI am pleased to announce that Crestline Industries will once again offer its Wellness Reimbursement Program this year. Employees with at least six months of service may receive up to $300 toward the cost of a gym membership, a fitness class, or a sports league fee.\n\nTo apply, please complete the online form on the HR portal and attach a copy of your receipt. Requests must be submitted within 30 days of payment. Reimbursements are added to your paycheck at the end of the month after your request is approved. Please note that equipment such as running shoes or bicycles is not covered, because the program is intended only for memberships and registration fees.\n\nLast year, more than 150 employees took part, and many said they felt more energetic at work. We hope even more of you will join this year. Please call me at extension 4471 with any questions.\n\nBest regards,\nDana Whitfield",
      "k": "받는 사람: 전 직원\n보내는 사람: 데이나 휘트필드, 인사팀\n날짜: 6월 3일\n제목: 건강 증진 비용 환급 프로그램\n\n동료 여러분,\n\n크레스트라인 인더스트리는 올해도 건강 증진 비용 환급 프로그램을 운영하게 되어 기쁘게 알려 드립니다. 근무한 지 6개월 이상 된 직원은 헬스장 회원권, 운동 강좌 또는 스포츠 리그 참가비로 최대 300달러까지 환급받을 수 있습니다.\n\n신청하려면 인사 포털에서 온라인 양식을 작성하고 영수증 사본을 첨부해 주세요. 신청은 결제일로부터 30일 이내에 해야 합니다. 환급금은 신청이 승인된 달의 말에 급여에 더해져 지급됩니다. 이 프로그램은 회원권과 등록비만을 위한 것이므로 운동화나 자전거 같은 장비는 환급되지 않으니 유의해 주세요.\n\n지난해에는 150명이 넘는 직원이 참여했으며 많은 분이 직장에서 더 활기차게 느꼈다고 말했습니다. 올해는 더 많은 분이 참여하시기를 바랍니다. 질문이 있으면 내선 4471로 전화 주세요.\n\n감사합니다.\n데이나 휘트필드"
     },
     {
-     "text": "Mina Park [10:02]: Good morning. The banners for Saturday's trade fair haven't arrived. The courier says they're stuck at the Dalton depot.\nLuis Ortega [10:04]: Oh no. Can we print new ones locally?\nMina Park [10:05]: Maybe. Copy Express on Third Avenue can do them for about $180. They need one day, and they must receive our order by noon today.\nHannah Berg [10:07]: The original order cost $240, and the supplier says it will refund the shipping fee if the banners are late. I'd rather wait until noon in case the truck arrives.\nLuis Ortega [10:08]: That's risky. If we order after noon, Copy Express can't finish before the fair.\nHannah Berg [10:09]: Right. Let's decide at noon, then. Mina, please ask the courier to call you as soon as the truck is out for delivery.\nMina Park [10:10]: Will do.",
-     "k": "미나 박 [10:02]: 좋은 아침이에요. 토요일 무역 박람회용 배너가 아직 도착하지 않았어요. 택배사 말로는 돌턴 물류 창고에 묶여 있대요.\n루이스 오르테가 [10:04]: 이런. 새로 현지에서 인쇄할 수 있을까요?\n미나 박 [10:05]: 아마도요. 3번가의 카피 익스프레스에서 약 180달러에 해 줄 수 있어요. 하루가 걸리고, 오늘 정오까지 주문이 들어가야 해요.\n한나 베르크 [10:07]: 원래 주문은 240달러였고, 공급업체가 배너가 늦으면 배송비를 환불해 주겠다고 했어요. 트럭이 올 수도 있으니 정오까지 기다리는 쪽이 좋겠어요.\n루이스 오르테가 [10:08]: 위험해요. 정오 이후에 주문하면 카피 익스프레스가 박람회 전에 끝낼 수 없어요.\n한나 베르크 [10:09]: 맞아요. 그럼 정오에 결정하죠. 미나, 택배사에 트럭이 배송 나가는 즉시 전화해 달라고 요청해 주세요.\n미나 박 [10:10]: 그렇게 할게요."
+     "text": "Mina Seo [10:02]: Good morning. The banners for Saturday's trade fair haven't arrived. The courier says they're stuck at the Dalton depot.\nLuis Ortega [10:04]: Oh no. Can we print new ones locally?\nMina Seo [10:05]: Maybe. Copy Express on Third Avenue can do them for about $180. They need one day, and they must receive our order by noon today.\nHannah Voss [10:07]: The original order cost $240, and the supplier says it will refund the shipping fee if the banners are late. I'd rather wait until noon in case the truck arrives.\nLuis Ortega [10:08]: That's risky. If we order after noon, Copy Express can't finish before the fair.\nHannah Voss [10:09]: Right. Let's decide at noon, then. Mina, please ask the courier to call you as soon as the truck is out for delivery.\nMina Seo [10:10]: Will do.",
+     "k": "미나 서 [10:02]: 좋은 아침이에요. 토요일 무역 박람회용 배너가 아직 도착하지 않았어요. 택배사 말로는 돌턴 물류 창고에 묶여 있대요.\n루이스 오르테가 [10:04]: 이런. 새로 현지에서 인쇄할 수 있을까요?\n미나 서 [10:05]: 아마도요. 3번가의 카피 익스프레스에서 약 180달러에 해 줄 수 있어요. 하루가 걸리고, 오늘 정오까지 주문이 들어가야 해요.\n한나 보스 [10:07]: 원래 주문은 240달러였고, 공급업체가 배너가 늦으면 배송비를 환불해 주겠다고 했어요. 트럭이 올 수도 있으니 정오까지 기다리는 쪽이 좋겠어요.\n루이스 오르테가 [10:08]: 위험해요. 정오 이후에 주문하면 카피 익스프레스가 박람회 전에 끝낼 수 없어요.\n한나 보스 [10:09]: 맞아요. 그럼 정오에 결정하죠. 미나, 택배사에 트럭이 배송 나가는 즉시 전화해 달라고 요청해 주세요.\n미나 서 [10:10]: 그렇게 할게요."
     }
    ],
    "exercises": [
@@ -656,7 +656,7 @@
       "Only people in the HR department"
      ],
      "answer": 1,
-     "explain": "'Employees who have worked here for at least six months'라고 했으므로 'Employees who have worked there for six months or more'가 정답입니다. 'Employees who took part last year'는 작년 참여 여부가 조건이 아닙니다.",
+     "explain": "'Employees with at least six months of service'라고 했으므로 'Employees who have worked there for six months or more'가 정답입니다. 'Employees who took part last year'는 작년 참여 여부가 조건이 아닙니다.",
      "passage": 1
     },
     {
@@ -679,7 +679,7 @@
       "By a check mailed to their home",
       "By a bank transfer within 30 days"
      ],
-     "answer": 2,
+     "answer": 1,
      "explain": "'Reimbursements are added to your paycheck'라고 했으므로 'Through their paycheck'가 정답입니다. 'By a bank transfer within 30 days'의 30일은 신청 기한이지 환급 시점이 아닙니다.",
      "passage": 1
     },
@@ -696,7 +696,7 @@
      "passage": 2
     },
     {
-     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nAt 10:07, what does Hannah Berg mean when she writes, \"I'd rather wait until noon\"?",
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nAt 10:07, what does Hannah Voss mean when she writes, \"I'd rather wait until noon\"?",
      "options": [
       "She wants to order new banners now.",
       "She plans to call the supplier at noon.",
@@ -715,7 +715,7 @@
       "It is when the supplier will refund the order.",
       "It is when the courier opens."
      ],
-     "answer": 3,
+     "answer": 0,
      "explain": "카피 익스프레스가 정오까지 주문을 받아야 박람회 전에 끝낼 수 있다고 했으므로 'It is the deadline for ordering new banners locally.'가 정답입니다. 'It is when the trade fair starts.'는 박람회가 토요일이라는 것만 나와 있습니다.",
      "passage": 2
     }

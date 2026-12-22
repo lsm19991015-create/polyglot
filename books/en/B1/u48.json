@@ -1,0 +1,419 @@
+{
+  "no": 48,
+  "title": "비즈니스 기사",
+  "title_en": "Reading Business Articles",
+  "goal": "관계사와 분사가 섞인 긴 문장과 동격 표현을 분석할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "동격 콤마 (Ms. Ortiz, the CEO of ~)",
+      "meaning": "명사 바로 뒤에 콤마로 끊어 그 명사를 설명하는 다른 명사구를 덧붙인다",
+      "explain": "동격은 명사 뒤에 콤마를 찍고 같은 대상을 다른 말로 설명하는 명사구를 놓는 구조입니다: Ms. Ortiz, the CEO of Brightfield Foods, announced the plan. 이때 the CEO of Brightfield Foods는 Ms. Ortiz가 누구인지 알려 주는 부가 정보이며, 앞뒤 콤마를 빼도 문장은 완전합니다. 비즈니스 기사에서는 인물의 직책, 회사의 소개, 장소의 설명을 이렇게 덧붙이는 경우가 매우 많아 Part 7에서 ‘누가 누구인가’를 정확히 가려내는 근거가 됩니다. 동격 자리에는 명사(구)만 오고 ×she is the CEO처럼 절이 오면 접속사가 없어 틀립니다. 동격 명사구에는 보통 the CEO, a consultant처럼 관사를 붙이지만, 기사에서는 Ms. Ortiz, CEO of Brightfield Foods처럼 하나뿐인 직책 앞의 관사를 생략하기도 합니다. 한국어의 ‘CEO인 오르티스 씨’와 어순이 반대이니 ‘사람, 직책’의 순서로 읽는 연습을 하세요.",
+      "examples": [
+        {
+          "t": "Ms. Ortiz, the CEO of Brightfield Foods, announced a new plant.",
+          "p": "",
+          "k": "브라이트필드 푸즈의 최고경영자인 오르티스 씨가 새 공장을 발표했습니다."
+        },
+        {
+          "t": "The festival will be held at Lakeside Park, a popular venue near the harbor.",
+          "p": "",
+          "k": "축제는 항구 근처의 인기 있는 장소인 레이크사이드 공원에서 열립니다."
+        },
+        {
+          "t": "We met with Mr. Chen, a consultant from Delta Partners.",
+          "p": "",
+          "k": "저희는 델타 파트너스의 컨설턴트인 천 씨를 만났습니다."
+        },
+        {
+          "t": "Her first book, a guide to small-business accounting, sold ten thousand copies.",
+          "p": "",
+          "k": "소규모 사업 회계 안내서인 그녀의 첫 책은 1만 부가 팔렸습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "긴 문장 분석 (관계사·분사구문 결합)",
+      "meaning": "한 문장에 관계절, 분사구, 접속사가 겹쳐도 주어와 동사를 먼저 찾아 뼈대를 파악한다",
+      "explain": "기사의 긴 문장은 ‘뼈대(주어 + 동사 + 목적어)’를 먼저 찾고 나머지를 꾸미는 말로 보면 쉽게 읽힙니다. The bakery, which opened in 2018, plans to hire twelve people this fall. 에서 주어는 The bakery, 동사는 plans이고 which opened in 2018은 콤마로 끊긴 관계절(부가 설명)입니다. 주격 관계대명사 which 뒤에는 동사가 바로 오며, 사물이 선행사이면 who가 아니라 which/that을 씁니다. 분사는 명사를 뒤에서 꾸밉니다: The store located on Harlan Road will open soon. (located = which is located) 한 문장에 이 요소들이 함께 나오면 콤마와 관계사, -ed/-ing 분사를 괄호로 묶어 보세요. Part 5에서는 빈칸 앞뒤의 구조를 보고 관계사(which)인지 분사(located)인지를 가려내는 문제가 자주 나오며, ×The bakery, which opened in 2018, it plans처럼 주어를 대명사로 한 번 더 쓰거나 ×The bakery, which opened in 2018, planning to hire처럼 주절 동사가 없으면 틀린 문장입니다. 한국 학습자는 관계사 뒤의 동사를 주절 동사로 착각해 해석이 어긋나므로 동사가 몇 개인지 먼저 세어 보세요.",
+      "examples": [
+        {
+          "t": "The bakery, which opened in 2018, plans to hire twelve more people.",
+          "p": "",
+          "k": "2018년에 문을 연 그 빵집은 열두 명을 더 채용할 계획입니다."
+        },
+        {
+          "t": "The store located on Harlan Road was a hardware store until this summer.",
+          "p": "",
+          "k": "할란 로드에 있는 그 매장은 올여름까지 철물점이었습니다."
+        },
+        {
+          "t": "Customers who wait in line on weekends often buy more than one loaf.",
+          "p": "",
+          "k": "주말에 줄을 서는 손님들은 빵을 한 개 이상 사는 경우가 많습니다."
+        },
+        {
+          "t": "Ms. Inoue, who founded the bakery, signed a lease for the new space, hoping to serve more customers.",
+          "p": "",
+          "k": "빵집을 창업한 이노우에 씨는 더 많은 고객을 맞이하고자 새 공간의 임대 계약을 했습니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "expand",
+      "r": "",
+      "k": "(동) 확장하다, 사업을 넓히다"
+    },
+    {
+      "w": "grand opening",
+      "r": "",
+      "k": "(명) 개업식, 개점 행사"
+    },
+    {
+      "w": "storefront",
+      "r": "",
+      "k": "(명) 점포, 매장 앞면"
+    },
+    {
+      "w": "entrepreneur",
+      "r": "",
+      "k": "(명) 기업가, 창업가"
+    },
+    {
+      "w": "locally sourced",
+      "r": "",
+      "k": "(형) 지역에서 조달한"
+    },
+    {
+      "w": "loyal customer",
+      "r": "",
+      "k": "(명) 단골 고객"
+    },
+    {
+      "w": "revenue",
+      "r": "",
+      "k": "(명) 매출, 수익"
+    },
+    {
+      "w": "invest",
+      "r": "",
+      "k": "(동) 투자하다"
+    },
+    {
+      "w": "launch",
+      "r": "",
+      "k": "(동) 시작하다, 출시하다"
+    },
+    {
+      "w": "neighborhood",
+      "r": "",
+      "k": "(명) 동네, 인근 지역"
+    },
+    {
+      "w": "lease",
+      "r": "",
+      "k": "(명) 임대 계약"
+    },
+    {
+      "w": "demand",
+      "r": "",
+      "k": "(명) 수요"
+    },
+    {
+      "w": "profit",
+      "r": "",
+      "k": "(명) 이익"
+    },
+    {
+      "w": "competitor",
+      "r": "",
+      "k": "(명) 경쟁업체"
+    },
+    {
+      "w": "reputation",
+      "r": "",
+      "k": "(명) 평판"
+    },
+    {
+      "w": "community",
+      "r": "",
+      "k": "(명) 지역 사회"
+    },
+    {
+      "w": "award",
+      "r": "",
+      "k": "(명) 상"
+    },
+    {
+      "w": "hire",
+      "r": "",
+      "k": "(동) 고용하다"
+    },
+    {
+      "w": "ingredient",
+      "r": "",
+      "k": "(명) 재료"
+    },
+    {
+      "w": "staff",
+      "r": "",
+      "k": "(명) 직원들"
+    }
+  ],
+  "dialogue": {
+    "scene": "지역 신문 이스트사이드 가제트(Eastside Gazette)의 기자 캘럼 리드(Callum Reid)가 제과점 주인 사쿠라 이노우에(Sakura Inoue)에게 두 번째 매장 개업에 대해 인터뷰하는 자리",
+    "lines": [
+      {
+        "s": "Callum",
+        "t": "Thank you for meeting me, Ms. Inoue. I'm Callum Reid from the Eastside Gazette. Congratulations on your second store!",
+        "p": "",
+        "k": "만나 주셔서 감사합니다, 이노우에 씨. 이스트사이드 가제트의 캘럼 리드입니다. 두 번째 매장 개업을 축하드립니다!"
+      },
+      {
+        "s": "Sakura",
+        "t": "Thank you, Callum. We're so excited. The grand opening is on Saturday, October 11.",
+        "p": "",
+        "k": "고마워요, 캘럼. 정말 기대돼요. 개업식은 10월 11일 토요일이에요."
+      },
+      {
+        "s": "Callum",
+        "t": "The new storefront at 220 Harlan Road was a hardware store, wasn't it? Why did you decide to expand?",
+        "p": "",
+        "k": "새 매장이 있는 할란 로드 220번지는 철물점이었죠? 왜 확장하기로 하셨나요?"
+      },
+      {
+        "s": "Sakura",
+        "t": "Demand. On weekends, our loyal customers often waited in line for more than thirty minutes here on Maple Street.",
+        "p": "",
+        "k": "수요 때문이에요. 주말마다 이곳 메이플 가에서 단골 고객들이 30분 넘게 줄을 서는 일이 잦았어요."
+      },
+      {
+        "s": "Callum",
+        "t": "That's a good problem to have. How much did you invest?",
+        "p": "",
+        "k": "행복한 고민이네요. 투자는 얼마나 하셨나요?"
+      },
+      {
+        "s": "Sakura",
+        "t": "We signed a five-year lease in August and invested $180,000 in ovens and new displays. Our first store has made a profit since its second year, and revenue rose 15 percent last year to $1.2 million, so we felt ready.",
+        "p": "",
+        "k": "8월에 5년 임대 계약을 했고 오븐과 새 진열대에 18만 달러를 투자했어요. 첫 매장은 2년째부터 이익을 냈고, 작년 매출이 15퍼센트 올라 120만 달러가 되어서 준비가 됐다고 느꼈어요."
+      },
+      {
+        "s": "Callum",
+        "t": "And your staff? Will you hire more people?",
+        "p": "",
+        "k": "직원은요? 더 채용하시나요?"
+      },
+      {
+        "s": "Sakura",
+        "t": "We have 13 people now, and we will hire 12 more this fall.",
+        "p": "",
+        "k": "지금 13명이 있고, 올가을에 12명을 더 채용할 거예요."
+      },
+      {
+        "s": "Callum",
+        "t": "Your bakery, which won the \"Best Local Bakery\" award last spring, has a great reputation. What makes it special?",
+        "p": "",
+        "k": "작년 봄에 “최고의 지역 빵집” 상을 받은 이곳은 평판이 아주 좋은데요. 무엇이 특별한가요?"
+      },
+      {
+        "s": "Sakura",
+        "t": "I think it's our locally sourced ingredients. Our flour comes from Dunmore Mills, a flour mill only 40 miles away.",
+        "p": "",
+        "k": "지역에서 조달한 재료라고 생각해요. 밀가루는 겨우 40마일 떨어진 제분소인 던모어 밀스에서 와요."
+      },
+      {
+        "s": "Callum",
+        "t": "Aren't you worried about competitors like Crown Loaf, a national chain with a store two blocks from Harlan Road?",
+        "p": "",
+        "k": "크라운 로프처럼 할란 로드에서 두 블록 거리에 매장이 있는 전국 체인 같은 경쟁업체는 걱정되지 않으세요?"
+      },
+      {
+        "s": "Sakura",
+        "t": "Not really. We'll launch home delivery in November to serve the whole neighborhood. And every Friday, we give unsold bread to the Eastside Food Pantry. It's part of being a good member of the community.",
+        "p": "",
+        "k": "별로요. 동네 전체를 위해 11월에 가정 배달을 시작할 거예요. 그리고 매주 금요일에는 팔리지 않은 빵을 이스트사이드 푸드 팬트리에 기부해요. 지역 사회의 좋은 일원이 되는 일의 일부죠."
+      }
+    ]
+  },
+  "reading": {
+    "title": "기사: 성장하는 동네 빵집",
+    "text": "Eastside Gazette | Business\nLocal Bakery Expands to a Second Store\nBy Callum Reid\nInoue Bakehouse, a family-run bakery on Maple Street, will hold the grand opening of its second store on Saturday, October 11. The new storefront, located at 220 Harlan Road, was a hardware store until this summer.\nSakura Inoue, the entrepreneur who founded the bakery in 2018, said the decision followed strong demand. \"On weekends, our loyal customers often waited in line for more than thirty minutes,\" she said. \"A second store lets us serve the neighborhood better.\"\nMs. Inoue signed a five-year lease in August and invested $180,000 in ovens and new displays. The bakery, which employs 13 people, will hire 12 more staff members this fall. Revenue rose 15 percent last year to $1.2 million, and the first store has made a profit since its second year.\nLast spring, the Eastside Business Association gave the bakery its \"Best Local Bakery\" award, a recognition that Ms. Inoue says has helped its reputation. The bakery uses locally sourced ingredients, including flour from Dunmore Mills, a flour mill 40 miles away.\nCrown Loaf, a national chain with a store two blocks from Harlan Road, will be a new competitor. Ms. Inoue is not worried. \"Our customers know our bread,\" she said. The bakery will launch a home delivery service in November. Every Friday, it also gives unsold bread to the Eastside Food Pantry, a practice that Ms. Inoue calls part of being a good member of the community.",
+    "p": "",
+    "k": "이스트사이드 가제트 | 비즈니스\n동네 빵집, 두 번째 매장으로 확장\n캘럼 리드 기자\n메이플 가에 있는 가족 운영 빵집 이노우에 베이크하우스가 10월 11일 토요일 두 번째 매장의 개업식을 엽니다. 할란 로드 220번지에 있는 새 매장은 올여름까지 철물점이었습니다.\n2018년 이 빵집을 창업한 기업가 사쿠라 이노우에 씨는 강한 수요에 따른 결정이라고 말했습니다. “주말마다 단골 고객들이 30분 넘게 줄을 서는 일이 잦았어요,”라고 그는 말했습니다. “두 번째 매장 덕분에 동네를 더 잘 챙길 수 있습니다.”\n이노우에 씨는 8월에 5년 임대 계약을 맺었고 오븐과 새 진열대에 18만 달러를 투자했습니다. 현재 13명을 고용한 이 빵집은 올가을 직원 12명을 더 채용할 예정입니다. 작년 매출은 15퍼센트 올라 120만 달러가 되었고, 첫 매장은 2년째부터 이익을 내 왔습니다.\n지난봄 이스트사이드 상공회가 이 빵집에 “최고의 지역 빵집” 상을 주었는데, 이노우에 씨는 이 상이 평판에 도움이 되었다고 말합니다. 빵집은 40마일 떨어진 제분소 던모어 밀스의 밀가루를 포함해 지역에서 조달한 재료를 사용합니다.\n할란 로드에서 두 블록 거리에 매장이 있는 전국 체인 크라운 로프가 새 경쟁업체가 될 것입니다. 이노우에 씨는 걱정하지 않습니다. “우리 고객들은 우리 빵을 잘 알아요,”라고 그는 말했습니다. 빵집은 11월에 가정 배달 서비스를 시작합니다. 또 매주 금요일 팔리지 않은 빵을 이스트사이드 푸드 팬트리에 기부하며, 이노우에 씨는 이를 지역 사회의 좋은 일원이 되는 일의 일부라고 말합니다."
+  },
+  "exercises": [
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Inoue, ------- of Inoue Bakehouse, will open a second store in October.",
+      "options": [
+        "owns",
+        "the owner",
+        "she owns",
+        "owned"
+      ],
+      "answer": 1,
+      "explain": "콤마 사이에서 Ms. Inoue를 설명하는 동격 명사구가 필요하므로 ‘the owner’가 맞습니다. ‘owns’와 ‘owned’는 동사형이고 ‘she owns’는 주어와 동사를 갖춘 절이라 동격 자리에 올 수 없으며, 뒤의 of Inoue Bakehouse와도 이어지지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe bakery, ------- opened in 2018, plans to hire twelve more people this fall.",
+      "options": [
+        "which",
+        "who",
+        "what",
+        "where"
+      ],
+      "answer": 0,
+      "explain": "빈칸 뒤에 동사 opened가 바로 오고 선행사 The bakery가 사물이므로 주격 관계대명사 which가 맞습니다. who는 사람을 가리킬 때 쓰고, what은 선행사를 취하지 않으며, where는 뒤에 완전한 절이 와야 합니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe bakery signed a five-year ------- for the new storefront in August.",
+      "options": [
+        "award",
+        "profit",
+        "revenue",
+        "lease"
+      ],
+      "answer": 3,
+      "explain": "가게 공간을 5년간 쓰기 위해 서명하는 것은 임대 계약이므로 lease가 맞습니다. award(상), profit(이익), revenue(매출)는 서명하는 대상이 아니며 ‘five-year’와도 어울리지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 다음 기사의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe first store has made a profit since its second year. -------, Ms. Inoue felt ready to open a second one.",
+      "options": [
+        "In contrast",
+        "Meanwhile",
+        "As a result",
+        "For example"
+      ],
+      "answer": 2,
+      "explain": "첫 매장이 이익을 내 왔다는 것이 원인이고 두 번째 매장을 열 준비가 되었다고 느낀 것이 결과이므로 ‘As a result’가 맞습니다. In contrast는 대조, Meanwhile은 동시에 일어나는 다른 일, For example은 예시를 이끄는 말이라 문맥에 맞지 않습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 빵집 카운터 뒤에서 한 여성이 선반에 빵을 진열하고 있고, 앞에는 손님 몇 명이 줄을 서 있다.",
+      "script": [
+        {
+          "t": "(A) A man is sweeping the street outside."
+        },
+        {
+          "t": "(B) A woman is arranging bread on shelves behind a counter."
+        },
+        {
+          "t": "(C) Some customers are boarding a bus."
+        },
+        {
+          "t": "(D) A baker is washing the front window."
+        }
+      ],
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 1,
+      "explain": "카운터 뒤에서 여성이 선반에 빵을 진열하고 있으므로 ‘A woman is arranging bread on shelves behind a counter.’가 맞습니다. 거리를 쓰는 남자, 버스에 타는 손님, 창문을 닦는 제빵사는 사진에 없습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "script": [
+        {
+          "s": "Man",
+          "t": "Why is Ms. Inoue opening a second store?"
+        }
+      ],
+      "options": [
+        "Because there was strong demand.",
+        "It opens on Saturday.",
+        "At 220 Harlan Road.",
+        "She will hire twelve people."
+      ],
+      "answer": 0,
+      "explain": "‘왜 두 번째 매장을 여나요?’라는 이유 질문에는 ‘Because there was strong demand.’가 자연스럽습니다. ‘It opens on Saturday.’는 시기, ‘At 220 Harlan Road.’는 장소에 대한 대답이고, ‘She will hire twelve people.’은 이유가 아니라 계획된 채용 내용을 말합니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nHow many new staff members will the bakery hire?",
+      "script": [
+        {
+          "s": "Man",
+          "t": "Did you read the article about Inoue Bakehouse? The bakery is expanding."
+        },
+        {
+          "s": "Woman",
+          "t": "Yes. The grand opening of the second store is on Saturday, October 11, at 220 Harlan Road."
+        },
+        {
+          "s": "Man",
+          "t": "I heard they will hire more staff, too."
+        },
+        {
+          "s": "Woman",
+          "t": "Right, twelve more this fall. They also plan to launch home delivery in November."
+        },
+        {
+          "s": "Man",
+          "t": "That's great news for the neighborhood."
+        }
+      ],
+      "options": [
+        "Three",
+        "Twelve",
+        "Thirteen",
+        "Fifteen"
+      ],
+      "answer": 1,
+      "explain": "여자가 ‘twelve more this fall’이라고 했으므로 새 직원은 12명입니다. Thirteen은 현재 직원 수이고, Three와 Fifteen은 언급되지 않았습니다.",
+      "k": "남자: 이노우에 베이크하우스에 대한 기사 읽었어요? 빵집이 확장한대요.\n여자: 네. 두 번째 매장 개업식이 10월 11일 토요일 할란 로드 220번지에서 열려요.\n남자: 직원도 더 채용한다고 들었어요.\n여자: 맞아요, 올가을에 열두 명을 더요. 11월에는 가정 배달도 시작할 계획이래요.\n남자: 동네에 좋은 소식이네요."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat will the bakery launch in November?",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "This is your Eastside business update. Inoue Bakehouse, a family-run bakery founded in 2018, will hold the grand opening of its second store on Saturday, October 11, at 220 Harlan Road. The owner, Sakura Inoue, says strong demand led to the expansion. The bakery will also launch a home delivery service in November. That's all for now. Stay tuned for more local news."
+        }
+      ],
+      "options": [
+        "A baking school",
+        "A coffee shop",
+        "A home delivery service",
+        "An online cooking video"
+      ],
+      "answer": 2,
+      "explain": "‘The bakery will also launch a home delivery service in November.’라고 했으므로 가정 배달 서비스가 정답입니다. 베이킹 학교, 커피숍, 요리 영상은 언급되지 않았습니다.",
+      "k": "이스트사이드 비즈니스 소식입니다. 2018년에 창업한 가족 운영 빵집 이노우에 베이크하우스가 10월 11일 토요일 할란 로드 220번지에서 두 번째 매장의 개업식을 엽니다. 주인인 사쿠라 이노우에 씨는 강한 수요가 확장의 이유라고 말합니다. 이 빵집은 11월에 가정 배달 서비스도 시작합니다. 지금까지였습니다. 더 많은 지역 소식을 기대해 주세요."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat was the new storefront before it became a bakery?",
+      "options": [
+        "A flower shop",
+        "A bank",
+        "A coffee shop",
+        "A hardware store"
+      ],
+      "answer": 3,
+      "explain": "첫 문단에 ‘was a hardware store until this summer’라고 되어 있으므로 철물점이 정답입니다. 꽃집, 은행, 커피숍은 기사에 나오지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow much did Ms. Inoue invest in ovens and new displays?",
+      "options": [
+        "$1.2 million",
+        "$60,000",
+        "$180,000",
+        "$40,000"
+      ],
+      "answer": 2,
+      "explain": "‘invested $180,000 in ovens and new displays’라고 했으므로 18만 달러가 정답입니다. $1.2 million은 작년 매출이고, $60,000과 $40,000은 기사에 나오지 않는 금액입니다(40은 제분소까지의 거리인 40마일과 혼동하지 마세요)."
+    }
+  ]
+}

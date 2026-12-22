@@ -287,8 +287,12 @@
    "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman ask the man to do?",
    "script": [
     {
+     "s": "Man",
+     "t": "Hello, this is Kenta Shimizu."
+    },
+    {
      "s": "Woman",
-     "t": "Hi, Kenta. Did you land safely?"
+     "t": "Hi, Kenta. It's Ruth. Did you land safely?"
     },
     {
      "s": "Man",
@@ -296,7 +300,7 @@
     },
     {
      "s": "Woman",
-     "t": "Good. Please call the hotel as soon as you arrive. They would like to know your arrival time."
+     "t": "Good. Please call the hotel as soon as you get the car. They would like to know your arrival time."
     },
     {
      "s": "Man",
@@ -307,7 +311,7 @@
      "t": "Yes, at Rocky Plains Manufacturing."
     }
    ],
-   "k": "여: 안녕하세요, 켄타. 무사히 착륙했나요?\n남: 네. 지금 수하물 찾는 곳에 있어요. 짐을 찾은 후에 렌터카를 받을 거예요.\n여: 좋아요. 도착하는 대로 호텔에 전화해 주세요. 호텔에서 도착 시각을 알고 싶어 해요.\n남: 알겠어요. 그리고 회의는 두 시죠?\n여: 네, 로키 플레인스 제조에서요.",
+   "k": "남: 여보세요, 켄타 시미즈입니다.\n여: 안녕하세요, 켄타. 루스예요. 무사히 착륙했나요?\n남: 네. 지금 수하물 찾는 곳에 있어요. 짐을 찾은 후에 렌터카를 받을 거예요.\n여: 좋아요. 차를 받는 대로 호텔에 전화해 주세요. 호텔에서 도착 시각을 알고 싶어 해요.\n남: 알겠어요. 그리고 회의는 두 시죠?\n여: 네, 로키 플레인스 제조에서요.",
    "options": [
     "Return the rental car",
     "Call the hotel",
@@ -315,7 +319,7 @@
     "Go to the plant"
    ],
    "answer": 1,
-   "explain": "여자가 'Please call the hotel as soon as you arrive.'라고 했으므로 'Call the hotel'이 정답입니다. 'Return the rental car'는 남자가 이제 렌터카를 받으려는 단계라 맞지 않습니다."
+   "explain": "여자가 'Please call the hotel as soon as you get the car.'라고 했으므로 'Call the hotel'이 정답입니다. 'Return the rental car'는 남자가 이제 렌터카를 받으려는 단계라 맞지 않습니다."
   },
   {
    "type": "listening-script",

@@ -1,0 +1,421 @@
+{
+  "no": 41,
+  "title": "다중 지문 1: 채용",
+  "title_en": "Multiple Passages: Hiring",
+  "goal": "채용 광고·지원 이메일·면접 일정을 연결해 질문에 답할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "질문 먼저 읽고 지문 유형 파악 (question-first reading)",
+      "meaning": "지문을 읽기 전에 질문과 보기를 훑어 찾아야 할 정보와 단서가 있을 지문 유형(광고·이메일·일정표)을 먼저 정하는 전략",
+      "explain": "다중 지문 문제는 지문을 읽기 전에 질문부터 훑어 무엇을 찾아야 하는지 정하는 것이 효율적입니다. 질문에 According to the job posting, In the e-mail처럼 지문 이름이 들어 있으면 그 지문에서만 답을 찾고, 지문 이름이 없으면 여러 지문을 대조해야 합니다. 채용 세트는 대개 구인 광고, 지원 이메일, 면접 일정표로 이루어지며, 광고에는 자격 요건과 마감일, 이메일에는 지원자의 경력과 요청 사항, 일정표에는 시간과 담당자가 나옵니다. 질문의 핵심어(requirement, deadline, notice period 등)에 표시해 두고 그 정보가 있을 만한 지문으로 바로 가세요. TOEIC에서는 지문의 단어를 그대로 쓴 보기가 오히려 오답인 경우가 많으므로 같은 단어가 보인다고 바로 고르면 안 됩니다. 한국어 화자는 ×지문 전체를 해석한 뒤에야 문제를 읽다가 시간이 모자라는 경우가 많으니, 질문 먼저 읽는 습관을 들이세요.",
+      "examples": [
+        {
+          "t": "According to the job posting, what is required of all applicants?",
+          "p": "",
+          "k": "구인 공고에 따르면 모든 지원자에게 요구되는 것은 무엇입니까?"
+        },
+        {
+          "t": "In the e-mail, what does Ms. Bensalem ask Mr. Dahl to arrange?",
+          "p": "",
+          "k": "이메일에서 벤살렘 씨는 달 씨에게 무엇을 마련해 달라고 요청합니까?"
+        },
+        {
+          "t": "What is indicated about the Senior Data Engineer position?",
+          "p": "",
+          "k": "시니어 데이터 엔지니어 직책에 대해 명시된 것은 무엇입니까?"
+        },
+        {
+          "t": "What is suggested about Northwind Analytics?",
+          "p": "",
+          "k": "노스윈드 애널리틱스에 대해 암시되는 것은 무엇입니까?"
+        }
+      ]
+    },
+    {
+      "pattern": "연계 문제 (두 지문 이상 확인)",
+      "meaning": "한 지문만으로는 풀 수 없어 두 개 이상의 지문에서 얻은 정보를 결합해야 답이 나오는 문제 유형",
+      "explain": "연계 문제는 한 지문의 정보만으로는 답이 나오지 않고 두 지문의 단서를 합쳐야 풀립니다. 예를 들어 광고에 at least six years, 이메일에 seven years가 있다면 '지원자가 경력 요건을 충족한다'는 결론을 낼 수 있습니다. 질문에 What is suggested about, What can be inferred, Which requirement처럼 추론을 묻는 표현이 나오면 연계 문제일 가능성이 큽니다. 각 지문에서 찾은 단서를 짧게 메모하고 숫자와 날짜를 직접 비교하세요. 한 지문에서만 맞는 보기는 오답이며, 두 지문에서 모두 뒷받침되는 보기가 정답입니다. 한국어 화자는 ×첫 지문에서 그럴듯한 보기를 발견하면 나머지 지문을 확인하지 않고 고르는 실수를 자주 합니다.",
+      "examples": [
+        {
+          "t": "Ms. Bensalem has more experience than the job posting requires.",
+          "p": "",
+          "k": "벤살렘 씨는 구인 공고가 요구하는 것보다 더 많은 경력을 갖고 있습니다."
+        },
+        {
+          "t": "Because she lives in Montreal, her first round is scheduled as a video call.",
+          "p": "",
+          "k": "몬트리올에 살기 때문에 1차 면접은 화상 통화로 잡혀 있습니다."
+        },
+        {
+          "t": "The reference checks mentioned in the posting will take place between the two rounds.",
+          "p": "",
+          "k": "공고에 언급된 추천인 확인은 두 단계 사이에 이루어집니다."
+        },
+        {
+          "t": "She expects a salary near the top of the range shown in the posting.",
+          "p": "",
+          "k": "그는 공고에 제시된 범위의 상단에 가까운 급여를 기대합니다."
+        }
+      ]
+    },
+    {
+      "pattern": "고유명사·직책 추적 (이름·직책 대응)",
+      "meaning": "같은 사람이 지문마다 이름, 호칭, 직책으로 다르게 불리는 것을 연결해 누구를 가리키는지 추적하는 방법",
+      "explain": "다중 지문에서는 같은 사람이 Henrik Dahl, Mr. Dahl, the talent acquisition lead, the sender처럼 지문마다 다르게 불립니다. 질문이 직책으로 물으면 이름이 나오는 지문에서 직책을 찾아 연결해야 하고, 이름으로 물으면 그 반대로 합니다. 읽으면서 '이름 = 직책 = 맡은 일'을 간단히 메모해 두면 보기에 직책만 나와 있어도 바로 알아볼 수 있습니다. 보기에 등장한 이름이 지문에 있더라도 역할이 다르면 오답이므로, 예컨대 면접을 진행하는 사람과 면접을 받는 사람을 혼동하지 마세요. Mr.와 Ms.는 성별을 알려 주므로 대명사 he와 she가 누구를 가리키는지 판단하는 단서가 됩니다. 한국어 화자는 ×이름이 낯설다는 이유로 같은 사람을 서로 다른 인물로 여기는 경우가 많습니다.",
+      "examples": [
+        {
+          "t": "Henrik Dahl, the talent acquisition lead, will meet Ms. Bensalem at 10:00 a.m.",
+          "p": "",
+          "k": "인재 채용 팀장인 헨릭 달 씨가 오전 10시에 벤살렘 씨를 만납니다."
+        },
+        {
+          "t": "Olga Petrov, the engineering manager, will lead the technical assessment.",
+          "p": "",
+          "k": "엔지니어링 매니저인 올가 페트로프 씨가 기술 평가를 진행합니다."
+        },
+        {
+          "t": "Samuel Obi, the director of analytics, joins the panel interview on March 25.",
+          "p": "",
+          "k": "분석 이사인 사무엘 오비 씨가 3월 25일 패널 면접에 참여합니다."
+        },
+        {
+          "t": "Ms. Bensalem, the applicant, heard about the vacancy through a referral.",
+          "p": "",
+          "k": "지원자인 벤살렘 씨는 추천을 통해 결원 소식을 들었습니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "vacancy",
+      "r": "",
+      "k": "(명) 결원, 공석"
+    },
+    {
+      "w": "applicant",
+      "r": "",
+      "k": "(명) 지원자"
+    },
+    {
+      "w": "résumé",
+      "r": "",
+      "k": "(명) 이력서"
+    },
+    {
+      "w": "shortlist",
+      "r": "",
+      "k": "(동) 최종 후보에 올리다"
+    },
+    {
+      "w": "reference",
+      "r": "",
+      "k": "(명) 추천인, 추천서"
+    },
+    {
+      "w": "requirement",
+      "r": "",
+      "k": "(명) 자격 요건"
+    },
+    {
+      "w": "proficiency",
+      "r": "",
+      "k": "(명) 숙련도"
+    },
+    {
+      "w": "screening",
+      "r": "",
+      "k": "(명) 사전 심사, 선별"
+    },
+    {
+      "w": "assessment",
+      "r": "",
+      "k": "(명) 평가"
+    },
+    {
+      "w": "referral",
+      "r": "",
+      "k": "(명) 추천, 소개"
+    },
+    {
+      "w": "notice period",
+      "r": "",
+      "k": "(명) 퇴직 예고 기간"
+    },
+    {
+      "w": "salary range",
+      "r": "",
+      "k": "(명) 급여 범위"
+    },
+    {
+      "w": "panel interview",
+      "r": "",
+      "k": "(명) 패널 면접"
+    },
+    {
+      "w": "job posting",
+      "r": "",
+      "k": "(명) 구인 공고"
+    },
+    {
+      "w": "qualification",
+      "r": "",
+      "k": "(명) 자격, 자질"
+    },
+    {
+      "w": "candidate",
+      "r": "",
+      "k": "(명) 후보자"
+    },
+    {
+      "w": "deadline",
+      "r": "",
+      "k": "(명) 마감일"
+    },
+    {
+      "w": "recruit",
+      "r": "",
+      "k": "(동) 채용하다"
+    },
+    {
+      "w": "onboarding",
+      "r": "",
+      "k": "(명) 신규 입사자 적응 교육"
+    },
+    {
+      "w": "relevant",
+      "r": "",
+      "k": "(형) 관련 있는"
+    }
+  ],
+  "dialogue": {
+    "scene": "인재 채용 팀장 헨릭 달(Henrik Dahl)이 노스윈드 애널리틱스(Northwind Analytics)의 시니어 데이터 엔지니어 직책에 지원한 아미라 벤살렘(Amira Bensalem)의 전화를 받아 면접 일정과 조건을 확인한다",
+    "lines": [
+      {
+        "s": "Henrik",
+        "t": "Northwind Analytics, Henrik Dahl speaking.",
+        "p": "",
+        "k": "노스윈드 애널리틱스, 헨릭 달입니다."
+      },
+      {
+        "s": "Amira",
+        "t": "Hello, Mr. Dahl. This is Amira Bensalem. I applied for the Senior Data Engineer vacancy on March 9.",
+        "p": "",
+        "k": "안녕하세요, 달 님. 아미라 벤살렘입니다. 3월 9일에 시니어 데이터 엔지니어 결원에 지원했습니다."
+      },
+      {
+        "s": "Henrik",
+        "t": "Ms. Bensalem, yes, I have your résumé in front of me. Your seven years of experience comfortably meet the requirement of six, and Priya Raman's referral carried weight with the team.",
+        "p": "",
+        "k": "벤살렘 씨, 네, 이력서를 지금 보고 있습니다. 7년의 경력은 요건인 6년을 충분히 넘고, 프리야 라만 씨의 추천도 팀에서 비중 있게 받아들여졌어요."
+      },
+      {
+        "s": "Amira",
+        "t": "Thank you. I wanted to confirm that the first round can be held by video, since I live in Montreal.",
+        "p": "",
+        "k": "감사합니다. 제가 몬트리올에 살고 있어서 1차를 화상으로 진행할 수 있는지 확인하고 싶었어요."
+      },
+      {
+        "s": "Henrik",
+        "t": "It can. We have scheduled it for Tuesday, March 18, with a screening conversation with me at 10:00 a.m. and a technical assessment with Olga Petrov at 11:00.",
+        "p": "",
+        "k": "가능합니다. 3월 18일 화요일로 잡았고, 오전 10시에 저와 사전 면담, 11시에 올가 페트로프 씨와 기술 평가가 있습니다."
+      },
+      {
+        "s": "Amira",
+        "t": "How long is the assessment?",
+        "p": "",
+        "k": "평가는 시간이 얼마나 걸리나요?"
+      },
+      {
+        "s": "Henrik",
+        "t": "Ninety minutes. If you are shortlisted, the panel interview takes place on site in Toronto on March 25, with Ms. Petrov, Samuel Obi and me.",
+        "p": "",
+        "k": "90분입니다. 최종 후보에 오르시면 3월 25일에 토론토 현장에서 페트로프 씨, 사무엘 오비 씨, 그리고 저와 패널 면접을 하게 됩니다."
+      },
+      {
+        "s": "Amira",
+        "t": "Will you contact my references before then?",
+        "p": "",
+        "k": "그 전에 제 추천인들에게 연락하시나요?"
+      },
+      {
+        "s": "Henrik",
+        "t": "Yes, we will call Mr. Cho and Ms. Tanaka between the two rounds. What is your notice period, by the way?",
+        "p": "",
+        "k": "네, 두 단계 사이에 조 님과 타나카 님께 전화할 겁니다. 그런데 퇴직 예고 기간은 어떻게 되나요?"
+      },
+      {
+        "s": "Amira",
+        "t": "Four weeks. And the salary range in the job posting, $98,000 to $115,000, still applies, correct?",
+        "p": "",
+        "k": "4주입니다. 그리고 구인 공고의 급여 범위인 98,000달러에서 115,000달러는 아직 유효한 거죠?"
+      },
+      {
+        "s": "Henrik",
+        "t": "That is right, depending on qualifications. You will hear our decision within five business days of the panel interview.",
+        "p": "",
+        "k": "맞습니다, 자격에 따라 달라지고요. 패널 면접 후 영업일 기준 5일 이내에 결정을 알려 드리겠습니다."
+      }
+    ]
+  },
+  "reading": {
+    "title": "복합 지문: 채용 공고, 지원 이메일, 면접 일정",
+    "text": "JOB POSTING\nNorthwind Analytics, Toronto\nSenior Data Engineer (Reference NA-2207)\n\nNorthwind Analytics, a Toronto firm that helps retailers understand customer behavior, is looking to fill a vacancy on its twelve-person platform team.\n\nRequirements: at least six years of relevant experience; advanced proficiency in SQL and Python; a track record of building cloud data pipelines. Experience with retail data is an advantage.\nSalary range: $98,000 to $115,000, depending on qualifications. The successful candidate will begin with a two-week onboarding program and receive an annual learning budget.\nTo apply, e-mail your résumé and the names of two references to hiring@northwind-analytics.example by March 14. Referrals from current employees are welcome. Only shortlisted applicants will be contacted.\n\n---\n\nFrom: Amira Bensalem\nTo: Henrik Dahl, Talent Acquisition Lead\nDate: March 9\nSubject: Application for Senior Data Engineer (NA-2207)\n\nDear Mr. Dahl,\n\nI am writing to apply for the Senior Data Engineer position in your job posting. I have seven years of experience: five as a data engineer at Corvale Freight in Montreal, where I redesigned the company's shipment-tracking pipelines, and two at Lumio Health. Priya Raman, who worked with me at Corvale and now sits on your platform team, encouraged me to apply. My résumé is attached, and my references are Daniel Cho and Mei Tanaka.\n\nBecause I live in Montreal, I would appreciate a video call for the first round. My notice period is four weeks. I would expect a salary near the top of the advertised range.\n\nSincerely,\nAmira Bensalem\n\n---\n\nINTERVIEW SCHEDULE\nSenior Data Engineer (NA-2207)\nCandidate: Amira Bensalem\n\nRound 1 (video call): Tuesday, March 18\n10:00 to 10:45 a.m. Screening conversation with Henrik Dahl, talent acquisition lead\n11:00 a.m. to 12:30 p.m. Technical assessment with Olga Petrov, engineering manager\n\nRound 2 (on site, Toronto headquarters): Tuesday, March 25, for shortlisted candidates only\n9:30 a.m. Panel interview with Ms. Petrov, Samuel Obi (director of analytics) and Mr. Dahl\n\nReference checks will take place between the two rounds. Mr. Dahl will communicate the hiring decision within five business days of the panel interview.",
+    "p": "",
+    "k": "채용 공고\n노스윈드 애널리틱스, 토론토\n시니어 데이터 엔지니어 (참조 번호 NA-2207)\n\n고객 행동을 이해하도록 소매업체를 돕는 토론토의 기업 노스윈드 애널리틱스가 12명으로 구성된 플랫폼 팀의 결원을 채울 사람을 찾고 있습니다.\n\n자격 요건: 관련 경력 6년 이상, SQL과 Python에 대한 고급 숙련도, 클라우드 데이터 파이프라인 구축 실적. 소매 데이터 경험이 있으면 유리합니다.\n급여 범위: 자격에 따라 98,000달러에서 115,000달러. 최종 합격자는 2주간의 신규 입사자 적응 교육으로 시작하며 연간 학습 예산을 받습니다.\n지원하려면 이력서와 추천인 두 명의 이름을 3월 14일까지 hiring@northwind-analytics.example로 이메일로 보내 주세요. 현직 직원의 추천을 환영합니다. 최종 후보에 오른 지원자에게만 연락드립니다.\n\n---\n\n보낸 사람: 아미라 벤살렘\n받는 사람: 헨릭 달, 인재 채용 팀장\n날짜: 3월 9일\n제목: 시니어 데이터 엔지니어(NA-2207) 지원\n\n달 님께,\n\n채용 공고에 올라온 시니어 데이터 엔지니어 직책에 지원하고자 이 글을 씁니다. 저는 7년의 경력이 있습니다. 몬트리올의 코르발 프레이트에서 5년간 데이터 엔지니어로 일하며 회사의 화물 추적 파이프라인을 재설계했고, 루미오 헬스에서 2년간 일했습니다. 코르발에서 저와 함께 일했고 지금은 귀사의 플랫폼 팀에 있는 프리야 라만 씨가 지원을 권했습니다. 이력서를 첨부했으며, 추천인은 대니얼 조 씨와 메이 타나카 씨입니다.\n\n저는 몬트리올에 살고 있어 첫 번째 단계는 화상 통화로 진행해 주시면 감사하겠습니다. 제 퇴직 예고 기간은 4주입니다. 공고된 범위의 상단에 가까운 급여를 기대합니다.\n\n감사합니다.\n아미라 벤살렘\n\n---\n\n면접 일정\n시니어 데이터 엔지니어(NA-2207)\n지원자: 아미라 벤살렘\n\n1차 (화상 통화): 3월 18일 화요일\n오전 10:00~10:45 인재 채용 팀장 헨릭 달과의 사전 면담\n오전 11:00~오후 12:30 엔지니어링 매니저 올가 페트로프와의 기술 평가\n\n2차 (현장, 토론토 본사): 3월 25일 화요일, 최종 후보자에 한함\n오전 9:30 페트로프 씨, 사무엘 오비(분석 이사), 달 씨와의 패널 면접\n\n추천인 확인은 두 단계 사이에 이루어집니다. 달 씨는 패널 면접 후 영업일 기준 5일 이내에 채용 결정을 알려 드립니다."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "By March 14.",
+        "Through the company's website.",
+        "About seven years.",
+        "Mr. Dahl will contact you."
+      ],
+      "answer": 0,
+      "explain": "'When'으로 시기를 묻고 있으므로 마감일을 알려 주는 By March 14.가 알맞습니다. Through the company's website.는 방법을 말하는 응답이라 시기를 묻는 질문과 맞지 않습니다.",
+      "script": [
+        {
+          "t": "When is the deadline for sending in applications?"
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man say he will do today?",
+      "options": [
+        "Post the job again",
+        "Send the interview schedule to the candidates",
+        "Call the references",
+        "Extend the application deadline"
+      ],
+      "answer": 1,
+      "explain": "남자가 'I will send the interview schedule to the candidates today'라고 하므로 Send the interview schedule to the candidates가 정답입니다. Call the references는 언급되지 않았고, 이미 후보를 추렸으므로 Post the job again도 맞지 않습니다.",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "How many applicants did we get for the data engineer vacancy?"
+        },
+        {
+          "s": "Man",
+          "t": "Forty-two, but only six meet the requirements, so I have shortlisted three."
+        },
+        {
+          "s": "Woman",
+          "t": "Can we run the screening calls next Tuesday?"
+        },
+        {
+          "s": "Man",
+          "t": "Yes, March 18 works for me. I will send the interview schedule to the candidates today."
+        }
+      ],
+      "k": "여자: 데이터 엔지니어 결원에 지원자가 몇 명이나 왔나요?\n남자: 42명인데 요건을 충족하는 사람은 6명뿐이라 3명을 최종 후보로 추렸어요.\n여자: 다음 주 화요일에 사전 면담 통화를 진행할 수 있을까요?\n남자: 네, 3월 18일이면 괜찮아요. 오늘 후보자들에게 면접 일정을 보내겠습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is the listener asked to do before the interview?",
+      "options": [
+        "Send additional references",
+        "Test her screen-sharing software",
+        "Travel to Toronto",
+        "Complete an online form"
+      ],
+      "answer": 1,
+      "explain": "화자는 'Please test your screen-sharing software beforehand'라고 요청하므로 Test her screen-sharing software가 정답입니다. Travel to Toronto는 3월 25일의 현장 면접에 해당하는 내용이고, 추가 추천인이나 온라인 양식은 언급되지 않았습니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Hello, Ms. Bensalem. This is Henrik Dahl at Northwind Analytics, calling to confirm your video interview on Tuesday, March 18. It begins at 10:00 a.m. with a screening conversation, followed at 11:00 by a technical assessment with Olga Petrov. Please test your screen-sharing software beforehand. If you need to reschedule, call me before Friday."
+        }
+      ],
+      "k": "안녕하세요, 벤살렘 씨. 노스윈드 애널리틱스의 헨릭 달입니다. 3월 18일 화요일 화상 면접을 확인하려고 전화드렸습니다. 오전 10시에 사전 면담으로 시작해 11시에 올가 페트로프 씨와 기술 평가가 이어집니다. 미리 화면 공유 소프트웨어를 점검해 주세요. 일정을 변경해야 하면 금요일 전에 제게 전화해 주세요."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAmira Bensalem, ------- application arrived on March 9, has seven years of experience.",
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "answer": 2,
+      "explain": "빈칸 뒤의 명사 application을 꾸미는 소유격 관계대명사가 필요하므로 whose가 알맞습니다. who와 whom은 뒤에 명사가 아니라 동사나 주어가 와야 하고, which는 사람을 선행사로 받을 수 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nCandidates ------- to attend the on-site interview should confirm by e-mail.",
+      "options": [
+        "wished",
+        "to wish",
+        "wish",
+        "wishing"
+      ],
+      "answer": 3,
+      "explain": "빈칸은 Candidates를 뒤에서 꾸미는 현재분사 자리이므로 능동의 의미를 가진 wishing이 알맞습니다. wish는 이미 본동사 should confirm이 있어 동사를 하나 더 둘 수 없고, wished는 과거 동사나 수동 분사가 되어 의미가 맞지 않으며, to wish는 명사를 꾸미는 형태로 어색합니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe company hopes to ------- three new engineers before June.",
+      "options": [
+        "recruit",
+        "resign",
+        "rehearse",
+        "refund"
+      ],
+      "answer": 0,
+      "explain": "'세 명의 새 엔지니어를 채용하다'는 의미이므로 recruit가 알맞습니다. resign은 자동사로 목적어를 취하지 않고, rehearse는 연습하다, refund는 환불하다라는 뜻이라 engineers와 어울리지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nA ------- from a current employee can help an application stand out.",
+      "options": [
+        "premises",
+        "invoice",
+        "referral",
+        "itinerary"
+      ],
+      "answer": 2,
+      "explain": "현직 직원이 지원자를 소개해 주는 '추천'이므로 referral이 알맞습니다. premises는 건물 구내, invoice는 송장, itinerary는 여행 일정이라 application을 돋보이게 한다는 문맥과 맞지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 구인 공고, 이메일, 면접 일정을 읽고 질문에 답하세요.\nWhich job requirement does Ms. Bensalem's experience exceed?",
+      "options": [
+        "The number of years of relevant experience",
+        "The advertised salary range",
+        "The length of the notice period",
+        "The amount of retail data experience"
+      ],
+      "answer": 0,
+      "explain": "공고는 'at least six years of relevant experience'를 요구하고, 이메일에서 벤살렘 씨는 'seven years of experience'를 밝혀 경력 요건을 넘깁니다. The advertised salary range는 요건이 아니며, 소매 데이터 경험은 이메일에 언급되지 않았습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 구인 공고, 이메일, 면접 일정을 읽고 질문에 답하세요.\nHow does the interview schedule respond to Ms. Bensalem's request?",
+      "options": [
+        "It moves the panel interview to Montreal.",
+        "It arranges the first round as a video call.",
+        "It cancels the technical assessment.",
+        "It lets her skip the reference checks."
+      ],
+      "answer": 1,
+      "explain": "이메일에서 'a video call for the first round'를 요청했고, 일정표는 1차를 'Round 1 (video call)'로 잡았으므로 It arranges the first round as a video call.이 정답입니다. 현장 면접은 토론토 본사에서 열리고, 기술 평가는 그대로 진행되며, 추천인 확인은 두 단계 사이에 이루어집니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 구인 공고, 이메일, 면접 일정을 읽고 질문에 답하세요.\nWho will take part in the panel interview on March 25?",
+      "options": [
+        "Priya Raman and Daniel Cho",
+        "Mei Tanaka and Mr. Dahl only",
+        "The engineering manager and the director of analytics",
+        "The platform team's twelve members"
+      ],
+      "answer": 2,
+      "explain": "일정표는 'Panel interview with Ms. Petrov, Samuel Obi (director of analytics) and Mr. Dahl'이라고 하며, 페트로프 씨의 직책은 같은 일정표의 1차 항목에서 engineering manager로 확인됩니다. Priya Raman은 지원을 권한 사람이고 Daniel Cho와 Mei Tanaka는 추천인입니다."
+    }
+  ]
+}

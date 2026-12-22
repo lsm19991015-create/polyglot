@@ -1,0 +1,420 @@
+{
+  "no": 42,
+  "title": "Part 6 문장 고르기",
+  "title_en": "Choosing the Missing Sentence",
+  "goal": "Part 6 빈칸에 들어갈 문장을 주제와 연결 단서로 고를 수 있다.",
+  "grammar": [
+    {
+      "pattern": "주제 일관성 (주제에서 벗어난 오답 제거)",
+      "meaning": "빈칸 문장은 글 전체의 주제와 맞아야 한다",
+      "explain": "Part 6에서 문장을 고르는 문제는 먼저 글 전체의 주제와 목적을 파악하는 것에서 시작합니다. 보기 네 개 중 두세 개는 문법적으로 완벽해도 주제에서 벗어난 내용이어서, 행사 안내문에 주차장 공사나 새 프린터 소식이 나오면 바로 지울 수 있습니다. 주제 안에 있더라도 시점이 맞지 않는 보기가 있는데, 앞으로 열릴 행사를 안내하는 글에 'The banquet was a great success last week.'를 넣으면 ×시간 흐름이 어긋납니다. 한국 학습자는 단어가 겹치는 보기(banquet, October 같은 반복어)에 끌려 고르는 실수를 자주 하므로 단어 일치가 아니라 내용 일치를 보세요. 순서는 '글의 주제 확인 → 빈칸 앞뒤 문장의 역할 확인 → 주제 밖·시점 오류 보기 제거 → 남은 보기를 앞뒤에 넣어 읽기'가 가장 안전합니다.",
+      "examples": [
+        {
+          "t": "Our 25th anniversary banquet will be held on Friday, October 16. It will begin at 6:00 p.m. at Harbor View Hall.",
+          "p": "",
+          "k": "저희 창립 25주년 기념 연회는 10월 16일 금요일에 열립니다. 연회는 오후 6시에 Harbor View Hall에서 시작됩니다."
+        },
+        {
+          "t": "The keynote speech will start at 6:45 p.m. Dinner will follow at 7:30 p.m.",
+          "p": "",
+          "k": "기조연설은 오후 6시 45분에 시작됩니다. 저녁 식사는 오후 7시 30분에 이어집니다."
+        },
+        {
+          "t": "Please register on the intranet by October 2. Late registrations cannot be guaranteed a meal.",
+          "p": "",
+          "k": "10월 2일까지 사내 인트라넷에서 등록해 주십시오. 늦은 등록에는 식사를 보장할 수 없습니다."
+        },
+        {
+          "t": "The hall holds up to 500 people. There is room for every employee and one guest.",
+          "p": "",
+          "k": "그 홀은 최대 500명을 수용합니다. 모든 직원과 동반 1인이 들어갈 자리가 있습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "연결어 + 대명사 단서",
+      "meaning": "빈칸 뒤의 It/They/However/Also가 가리키는 내용을 찾는다",
+      "explain": "빈칸 뒤 문장이 It, They, This, However, Also 같은 말로 시작하면 그 말이 가리키는 내용이 빈칸 문장 안에 있다는 신호입니다. 대명사는 수와 성격이 일치해야 하므로, 뒤 문장이 'It will last about twenty minutes.'라면 빈칸에는 단수 명사(a keynote speech 등)가 들어간 문장이 와야 하고, 복수 명사만 있는 보기는 ×틀립니다. However, In addition, Therefore 같은 연결어는 앞 문장과의 관계(대조, 추가, 결과)를 알려 주므로 'However' 앞에는 뒤 내용과 반대되는 말이 와야 합니다. 같은 이유로 'No guests are allowed.' 뒤에 'However, a guest must also be registered.'가 이어지는 식의 모순은 정답이 될 수 없습니다. 보기 문장의 첫 부분이 아니라 빈칸 바로 뒤 문장의 첫 단어를 먼저 읽는 습관을 들이면 후보를 빠르게 줄일 수 있습니다.",
+      "examples": [
+        {
+          "t": "Ms. Vale will open the evening with a keynote speech. It will last about twenty minutes.",
+          "p": "",
+          "k": "Vale 님이 기조연설로 저녁 행사를 엽니다. 연설은 약 20분간 이어집니다."
+        },
+        {
+          "t": "Many employees have asked about guests. Each employee may bring one guest to the banquet.",
+          "p": "",
+          "k": "많은 직원이 동반인에 대해 문의했습니다. 직원은 연회에 동반 1인을 데려올 수 있습니다."
+        },
+        {
+          "t": "The caterer needs final numbers. Therefore, we must close registration on October 2.",
+          "p": "",
+          "k": "케이터링 업체에 최종 인원이 필요합니다. 따라서 10월 2일에 등록을 마감해야 합니다."
+        },
+        {
+          "t": "Shuttle buses will leave at 5:15 p.m. They will return at 9:45 p.m.",
+          "p": "",
+          "k": "셔틀버스는 오후 5시 15분에 출발합니다. 버스는 오후 9시 45분에 돌아옵니다."
+        }
+      ]
+    },
+    {
+      "pattern": "앞뒤 문장 내용 연결",
+      "meaning": "빈칸 문장이 앞 문장의 흐름을 이어 뒤 문장으로 넘겨준다",
+      "explain": "정답 문장은 앞 문장에서 나온 정보를 받아 뒤 문장으로 이어 주는 다리 역할을 합니다. 예를 들어 앞 문장이 행사에 참석한 사람들을 감사하는 내용이라면 빈칸에는 행사에서 있었던 일(수상자 표창 등)이 오고, 뒤 문장의 'We hope to see you again'으로 자연스럽게 연결됩니다. 이미 끝난 행사에 대한 감사 이메일에 ×'Please register by October 2.' 같은 앞으로의 안내를 넣으면 시점이 맞지 않아 오답입니다. 또 앞 문장이 일정 안내이면 다음에는 장소·등록·문의처처럼 독자가 다음에 알고 싶어 할 정보가 오는 것이 자연스럽습니다. 정답을 고른 뒤에는 앞 문장 - 빈칸 - 뒤 문장을 소리 내어 이어 읽어 사건의 순서, 시제, 지시어가 모두 맞는지 마지막으로 확인하세요.",
+      "examples": [
+        {
+          "t": "Thank you to everyone who attended. We were especially glad to honor the 58 employees who have worked here for ten years or more.",
+          "p": "",
+          "k": "참석해 주신 모든 분께 감사드립니다. 특히 10년 이상 근무한 직원 58명을 표창하게 되어 기뻤습니다."
+        },
+        {
+          "t": "The reception begins at 6:00 p.m. After that, our CEO will give the keynote speech.",
+          "p": "",
+          "k": "환영 리셉션은 오후 6시에 시작됩니다. 그 후에 대표이사가 기조연설을 합니다."
+        },
+        {
+          "t": "We have booked Harbor View Hall. The hall has a capacity of 500.",
+          "p": "",
+          "k": "저희는 Harbor View Hall을 예약했습니다. 그 홀의 수용 인원은 500명입니다."
+        },
+        {
+          "t": "Please send your questions to Kelechi Uba. She will reply within one business day.",
+          "p": "",
+          "k": "질문은 Kelechi Uba에게 보내 주십시오. 한 영업일 이내에 답변할 것입니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "anniversary",
+      "r": "",
+      "k": "(명) 기념일, 주년"
+    },
+    {
+      "w": "celebration",
+      "r": "",
+      "k": "(명) 축하 행사, 기념"
+    },
+    {
+      "w": "banquet",
+      "r": "",
+      "k": "(명) 연회, 만찬"
+    },
+    {
+      "w": "venue",
+      "r": "",
+      "k": "(명) 행사 장소"
+    },
+    {
+      "w": "RSVP",
+      "r": "",
+      "k": "(동) 참석 여부를 알리다 (명) 참석 회신"
+    },
+    {
+      "w": "keynote",
+      "r": "",
+      "k": "(명) 기조연설"
+    },
+    {
+      "w": "catering",
+      "r": "",
+      "k": "(명) 음식 공급, 케이터링"
+    },
+    {
+      "w": "agenda",
+      "r": "",
+      "k": "(명) 안건, 일정표"
+    },
+    {
+      "w": "attendee",
+      "r": "",
+      "k": "(명) 참석자"
+    },
+    {
+      "w": "guest speaker",
+      "r": "",
+      "k": "(명) 초청 연사"
+    },
+    {
+      "w": "registration",
+      "r": "",
+      "k": "(명) 등록"
+    },
+    {
+      "w": "reception",
+      "r": "",
+      "k": "(명) 환영 리셉션, 접대 행사"
+    },
+    {
+      "w": "sponsor",
+      "r": "",
+      "k": "(명) 후원자, 후원 업체"
+    },
+    {
+      "w": "ceremony",
+      "r": "",
+      "k": "(명) 기념식, 시상식"
+    },
+    {
+      "w": "honor",
+      "r": "",
+      "k": "(동) 표창하다, 예우하다"
+    },
+    {
+      "w": "invitation",
+      "r": "",
+      "k": "(명) 초대, 초대장"
+    },
+    {
+      "w": "budget",
+      "r": "",
+      "k": "(명) 예산"
+    },
+    {
+      "w": "rehearsal",
+      "r": "",
+      "k": "(명) 예행연습, 리허설"
+    },
+    {
+      "w": "capacity",
+      "r": "",
+      "k": "(명) 수용 인원, 용량"
+    },
+    {
+      "w": "commemorate",
+      "r": "",
+      "k": "(동) 기념하다"
+    }
+  ],
+  "dialogue": {
+    "scene": "Brightstar Media의 행사 매니저 Francesca Moretti와 인턴 Kelechi Uba가 창립 기념 행사 공지문을 쓰고 있다",
+    "lines": [
+      {
+        "s": "Francesca",
+        "t": "Kelechi, let's finish the anniversary announcement today. The celebration is on Friday, October 16, at Harbor View Hall.",
+        "p": "",
+        "k": "켈레치, 오늘 창립 기념 공지문을 끝냅시다. 기념 행사는 10월 16일 금요일 Harbor View Hall에서 열려요."
+      },
+      {
+        "s": "Kelechi",
+        "t": "Okay. Should the first paragraph mention that Brightstar was founded in 2001?",
+        "p": "",
+        "k": "네. 첫 단락에 Brightstar가 2001년에 설립되었다는 내용을 넣을까요?"
+      },
+      {
+        "s": "Francesca",
+        "t": "Yes, and keep every sentence on the anniversary. Leave out the news about the new office; it's a different topic.",
+        "p": "",
+        "k": "네, 그리고 모든 문장을 기념일 이야기로 유지하세요. 새 사무실 소식은 다른 주제이니 빼고요."
+      },
+      {
+        "s": "Kelechi",
+        "t": "Understood. For the agenda, I'll write that the reception starts at 6:00 p.m., and the CEO gives the keynote at 6:45. After that, Olive & Ash Catering serves dinner.",
+        "p": "",
+        "k": "알겠습니다. 일정표에는 리셉션이 오후 6시에 시작되고 대표이사가 6시 45분에 기조연설을 한다고 쓰겠습니다. 그다음에 Olive & Ash Catering이 저녁을 제공하고요."
+      },
+      {
+        "s": "Francesca",
+        "t": "Good. Use connecting words like 'after that' so the order is clear. Then add the awards ceremony at 8:30. It will honor 58 employees who have worked here for ten years or more.",
+        "p": "",
+        "k": "좋아요. 순서가 분명하도록 'after that' 같은 연결어를 쓰세요. 그다음 8시 30분 시상식을 추가하세요. 10년 이상 근무한 직원 58명을 표창합니다."
+      },
+      {
+        "s": "Kelechi",
+        "t": "How many attendees should we expect? The venue has a capacity of 500.",
+        "p": "",
+        "k": "참석자는 몇 명쯤 예상하나요? 행사장 수용 인원은 500명인데요."
+      },
+      {
+        "s": "Francesca",
+        "t": "About 400, so there's enough room. We also need a firm RSVP date. Please set it for October 2.",
+        "p": "",
+        "k": "약 400명이니 자리는 충분합니다. 참석 회신 마감일도 정해야 하니 10월 2일로 하세요."
+      },
+      {
+        "s": "Kelechi",
+        "t": "Got it. Will the CEO rehearse her keynote before the event?",
+        "p": "",
+        "k": "알겠습니다. 대표님이 행사 전에 기조연설 리허설을 하시나요?"
+      },
+      {
+        "s": "Francesca",
+        "t": "Yes, there's a rehearsal on Thursday afternoon, October 15. And please thank our sponsor, Delmar Printing, in the last paragraph. They covered part of the budget.",
+        "p": "",
+        "k": "네, 10월 15일 목요일 오후에 리허설이 있어요. 그리고 마지막 단락에서 후원사인 Delmar Printing에 감사의 말을 전해 주세요. 예산 일부를 지원해 주셨거든요."
+      },
+      {
+        "s": "Kelechi",
+        "t": "Will do. I'll send you the full draft this afternoon.",
+        "p": "",
+        "k": "그렇게 하겠습니다. 오늘 오후에 전체 초안을 보내 드리겠습니다."
+      }
+    ]
+  },
+  "reading": {
+    "title": "공지: 창립 25주년 기념 행사 안내",
+    "text": "ANNOUNCEMENT\nTo: All Brightstar Media Employees\nFrom: Francesca Moretti, Events Manager\nDate: September 14\nSubject: Join Us to Celebrate Our 25th Anniversary\n\nThis October, Brightstar Media will mark its 25th anniversary. The company was founded in 2001 by two friends who shared a rented office and a team of four. Today it has employees in six cities and is one of the region's leading media companies. To commemorate this milestone, we invite you and one guest to an anniversary banquet on Friday, October 16, from 6:00 p.m. to 9:30 p.m. at Harbor View Hall. This announcement is your official invitation.\n\nThe evening will begin with a reception at 6:00 p.m. At 6:45, our CEO, Marguerite Vale, will give the keynote speech. Dinner, prepared by Olive & Ash Catering, will be served at 7:30. An awards ceremony at 8:30 will honor 58 employees who have worked at Brightstar for ten years or more. Our guest speaker, journalist Tomas Reyes, will close the program with a short talk at 9:00.\n\nShuttle buses will leave the main office at 5:15 p.m. and 5:30 p.m. and will bring guests back at 9:45 p.m. Business casual dress is requested. The hall has a capacity of 500, which is enough for all 240 employees at our Harbor City headquarters and their guests. Colleagues in other cities will watch the keynote online.\n\nPlease complete your registration on the intranet by October 2. We need final numbers for the caterer, and we cannot guarantee a meal for late registrations. If you have a dietary restriction, please note it on the form. We thank our sponsor, Delmar Printing, for helping to cover the cost of the evening.\n\nQuestions? Contact Kelechi Uba, events intern, at extension 318.",
+    "p": "",
+    "k": "공지\n수신: Brightstar Media 전 직원\n발신: Francesca Moretti, 행사 매니저\n날짜: 9월 14일\n제목: 창립 25주년을 함께 축하해 주세요\n\n올해 10월 Brightstar Media는 창립 25주년을 맞습니다. 이 회사는 2001년에 임대 사무실 하나를 함께 쓰던 친구 두 명과 직원 네 명으로 시작했습니다. 지금은 여섯 개 도시에 직원이 있는 지역의 대표적인 미디어 기업 중 하나입니다. 이 뜻깊은 이정표를 기념하기 위해 10월 16일 금요일 오후 6시부터 9시 30분까지 Harbor View Hall에서 열리는 창립 기념 연회에 여러분과 동반 1인을 초대합니다. 이 공지가 공식 초대장입니다.\n\n저녁은 오후 6시 리셉션으로 시작됩니다. 6시 45분에 대표이사 Marguerite Vale이 기조연설을 합니다. Olive & Ash Catering이 준비한 저녁 식사는 7시 30분에 제공됩니다. 8시 30분 시상식에서는 Brightstar에서 10년 이상 근무한 직원 58명을 표창합니다. 초청 연사인 기자 Tomas Reyes가 9시에 짧은 강연으로 프로그램을 마무리합니다.\n\n셔틀버스는 오후 5시 15분과 5시 30분에 본사에서 출발하며 오후 9시 45분에 참석자들을 다시 데려다줍니다. 복장은 비즈니스 캐주얼을 권장합니다. 홀의 수용 인원은 500명으로 Harbor City 본사의 직원 240명 전원과 그 동반인을 수용하기에 충분합니다. 다른 도시의 동료들은 기조연설을 온라인으로 시청합니다.\n\n10월 2일까지 사내 인트라넷에서 등록을 마쳐 주십시오. 케이터링 업체에 최종 인원을 알려야 하므로 늦은 등록에는 식사를 보장할 수 없습니다. 식이 제한이 있으면 양식에 적어 주십시오. 이날 저녁의 비용 일부를 지원해 준 후원사 Delmar Printing에 감사드립니다.\n\n문의: 행사 인턴 Kelechi Uba, 내선 318."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "Who is giving the keynote speech at the banquet?"
+        }
+      ],
+      "options": [
+        "At Harbor View Hall.",
+        "By October 2.",
+        "Our CEO, Marguerite Vale.",
+        "About two hours."
+      ],
+      "answer": 2,
+      "explain": "기조연설을 누가 하는지 묻는 Who 의문문이므로 사람을 답한 'Our CEO, Marguerite Vale.'가 정답입니다. 'At Harbor View Hall.'은 장소, 'By October 2.'는 기한, 'About two hours.'는 소요 시간을 묻는 질문의 답입니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat does the man ask the woman to do by October 2?",
+      "script": [
+        {
+          "s": "Man",
+          "t": "Events office, Kelechi Uba speaking."
+        },
+        {
+          "s": "Woman",
+          "t": "Hi, this is Dana from accounting. I'm calling about the anniversary banquet. Can I bring a guest?"
+        },
+        {
+          "s": "Man",
+          "t": "Yes, each employee may bring one guest. Please register both names on the intranet by October 2."
+        },
+        {
+          "s": "Woman",
+          "t": "Great. Is there a vegetarian option?"
+        },
+        {
+          "s": "Man",
+          "t": "Yes. There's a box on the form for dietary needs."
+        }
+      ],
+      "k": "남자: 행사 사무실, Kelechi Uba입니다.\n여자: 안녕하세요, 회계팀 Dana입니다. 창립 기념 연회 때문에 전화드렸어요. 동반인을 데려가도 되나요?\n남자: 네, 직원마다 동반 1인을 데려올 수 있습니다. 10월 2일까지 사내 인트라넷에 두 분 이름을 모두 등록해 주세요.\n여자: 좋아요. 채식 메뉴도 있나요?\n남자: 네. 양식에 식이 요구 사항을 적는 칸이 있습니다.",
+      "options": [
+        "Register her name and her guest's name online",
+        "Send a payment for the dinner",
+        "Choose a seat at the hall",
+        "Submit a speech for the ceremony"
+      ],
+      "answer": 0,
+      "explain": "남자가 'Please register both names on the intranet by October 2'라고 했으므로 'Register her name and her guest's name online'이 정답입니다. 'Send a payment for the dinner'는 대화에 나오지 않았고, 좌석 선택이나 연설 제출도 언급되지 않았습니다."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 가장 알맞은 답을 고르세요.\nWhat time will the shuttle buses bring guests back?",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Attention, Brightstar employees. This is Francesca Moretti with a reminder about Friday's anniversary banquet at Harbor View Hall. The shuttle buses will leave the main office at 5:15 p.m. and 5:30 p.m. They will bring everyone back at 9:45 p.m. If you plan to ride, please sign up at the front desk today. Thank you."
+        }
+      ],
+      "k": "Brightstar 직원 여러분께 알립니다. Francesca Moretti입니다. 금요일 Harbor View Hall에서 열리는 창립 기념 연회에 대해 다시 알려 드립니다. 셔틀버스는 오후 5시 15분과 5시 30분에 본사에서 출발합니다. 버스는 오후 9시 45분에 모두를 다시 데려다줍니다. 탑승하실 분은 오늘 프런트 데스크에서 신청해 주십시오. 감사합니다.",
+      "options": [
+        "5:30 p.m.",
+        "9:00 p.m.",
+        "9:30 p.m.",
+        "9:45 p.m."
+      ],
+      "answer": 3,
+      "explain": "화자가 버스가 'bring everyone back at 9:45 p.m.'라고 했으므로 '9:45 p.m.'이 정답입니다. '5:30 p.m.'은 두 번째 출발 시각이고, '9:30 p.m.'은 연회가 끝나는 시각이라 혼동하기 쉬운 오답입니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe company will ------- its 25th anniversary with a banquet at Harbor View Hall.",
+      "options": [
+        "refund",
+        "commemorate",
+        "depart",
+        "install"
+      ],
+      "answer": 1,
+      "explain": "'its 25th anniversary'를 목적어로 취해 '기념하다'라는 뜻이 되는 'commemorate'가 정답입니다. 'refund'(환불하다), 'depart'(출발하다), 'install'(설치하다)은 기념일과 어울리지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 다음 글의 빈칸 (1)에 들어갈 가장 알맞은 문장을 고르세요.\nDear Staff,\nOur 25th anniversary banquet will be held on Friday, October 16. (1) ------- Please register on the intranet by October 2 so that we can order enough food.",
+      "options": [
+        "Our new printer is available on the third floor.",
+        "The parking garage will be closed for repairs next week.",
+        "The banquet was a great success last week.",
+        "The evening will begin at 6:00 p.m. at Harbor View Hall."
+      ],
+      "answer": 3,
+      "explain": "행사 일정을 안내하는 글이므로 시작 시각과 장소를 알려 주는 'The evening will begin at 6:00 p.m. at Harbor View Hall.'이 흐름에 맞습니다. 'The banquet was a great success last week.'는 banquet이라는 단어는 같지만 아직 열리지 않은 행사를 이미 끝난 것처럼 말해 시점이 맞지 않고, 프린터와 주차장 이야기는 주제에서 벗어납니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 다음 글의 빈칸 (1)에 들어갈 가장 알맞은 문장을 고르세요.\nThe evening program has three parts. (1) ------- It will last about twenty minutes, and then dinner will be served.",
+      "options": [
+        "Ms. Vale will open the evening with a keynote speech.",
+        "The managers will open the evening with short speeches.",
+        "Dinner and awards will follow the reception.",
+        "The shuttle buses will leave the main office at 5:15 p.m."
+      ],
+      "answer": 0,
+      "explain": "빈칸 뒤의 'It'은 단수 명사를 가리키므로 'a keynote speech'가 있는 'Ms. Vale will open the evening with a keynote speech.'가 정답입니다. 'The managers will open the evening with short speeches.'와 'Dinner and awards will follow the reception.'은 복수 명사라 'It'이 받을 수 없고, 셔틀버스 문장은 연설 이야기와 이어지지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 다음 글의 빈칸 (1)에 들어갈 가장 알맞은 문장을 고르세요.\nMany employees have asked whether guests may attend the banquet. (1) ------- However, a guest must also be registered on the intranet by October 2.",
+      "options": [
+        "No guests are allowed at the banquet.",
+        "The caterer will serve dinner at 7:30 p.m.",
+        "Each employee may bring one guest.",
+        "The banquet will be held at Harbor View Hall."
+      ],
+      "answer": 2,
+      "explain": "직원이 동반인을 데려와도 되는지 묻는 질문에 대한 답이며, 'However' 뒤의 '동반인도 등록해야 한다'는 조건과 이어지는 'Each employee may bring one guest.'가 정답입니다. 'No guests are allowed at the banquet.'는 뒤의 문장과 모순되고, 식사 시각과 장소를 알리는 문장은 질문에 대한 답이 아닙니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 다음 글의 빈칸 (1)에 들어갈 가장 알맞은 문장을 고르세요.\nThank you to everyone who joined our anniversary banquet on October 16. Hundreds of colleagues and guests enjoyed the dinner, the music and the speeches. (1) ------- We hope to see you again at next year's company picnic.",
+      "options": [
+        "Please register on the intranet by October 2.",
+        "We were especially glad to honor the 58 employees who have worked here for ten years or more.",
+        "The shuttle buses will leave the main office at 5:15 p.m.",
+        "Tickets for next year's banquet go on sale tomorrow."
+      ],
+      "answer": 1,
+      "explain": "이미 끝난 행사에 대한 감사 이메일이므로 행사에서 있었던 일을 돌아보는 'We were especially glad to honor the 58 employees who have worked here for ten years or more.'가 흐름에 맞습니다. 'Please register on the intranet by October 2.'와 셔틀 출발 안내는 행사 전의 안내여서 시점이 맞지 않고, 내년 연회 티켓 판매는 뒤의 company picnic 이야기와 연결되지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is the purpose of the announcement?",
+      "options": [
+        "To announce a new company policy",
+        "To invite employees to an anniversary banquet",
+        "To ask employees to work on Friday",
+        "To report the results of an awards ceremony"
+      ],
+      "answer": 1,
+      "explain": "공지의 첫 단락에서 'we invite you and one guest to an anniversary banquet'라고 했으므로 'To invite employees to an anniversary banquet'가 정답입니다. 'To report the results of an awards ceremony'는 시상식 일정이 나오기 때문에 혼동하기 쉽지만 아직 열리지 않은 행사의 안내입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWho will receive an award at the ceremony?",
+      "options": [
+        "The employees in other cities",
+        "Everyone who registers by October 2",
+        "Employees who have worked at Brightstar for ten years or more",
+        "The company's sponsors"
+      ],
+      "answer": 2,
+      "explain": "공지에서 시상식은 'honor 58 employees who have worked at Brightstar for ten years or more'라고 했으므로 'Employees who have worked at Brightstar for ten years or more'가 정답입니다. 'Everyone who registers by October 2'는 등록 마감일과 혼동한 오답이고, 후원사는 감사의 대상일 뿐 시상 대상이 아닙니다."
+    }
+  ]
+}

@@ -115,7 +115,7 @@
      "options": [
       "Sure, I'll email it this afternoon.",
       "The bus schedule is on the wall.",
-      "It's in the second drawer.",
+      "Seven days a week.",
       "I updated my phone yesterday."
      ],
      "answer": 0,
@@ -147,17 +147,17 @@
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
      "options": [
-      "It was printed in color.",
-      "The one near the stairs.",
-      "Yes, I need more paper.",
+      "They'll arrive on Monday.",
+      "The one in Oakdale. It was the cheapest.",
+      "Yes, I chose blue.",
       "On the second shelf."
      ],
      "answer": 1,
-     "explain": "Which 질문에는 특정 대상을 가리키는 'The one near the stairs.'가 알맞습니다. 'Yes, I need more paper.'는 의문사 의문문에 Yes로 답해 어긋납니다.",
+     "explain": "Which 질문에 특정 업체를 가리키는 'The one in Oakdale. It was the cheapest.'가 알맞습니다. 'Yes, I chose blue.'는 의문사 의문문에 Yes로 답했고 choose만 반복한 함정입니다.",
      "script": [
       {
        "s": "W",
-       "t": "Which printer is out of paper?"
+       "t": "Which supplier did you choose for the new uniforms?"
       }
      ]
     },
@@ -181,34 +181,34 @@
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
      "options": [
-      "The slide is under the door.",
-      "It's on slide fourteen.",
+      "The slides were printed in color.",
+      "He arrived at the airport yesterday.",
       "I took the earlier flight.",
-      "Good idea, I could use some coffee."
+      "Good idea. I'll bring my laptop."
      ],
      "answer": 3,
-     "explain": "휴식 제안에 동의하는 'Good idea, I could use some coffee.'가 정답입니다. 'It's on slide fourteen.'은 slide를 반복했지만 제안에 대한 응답이 아닙니다.",
+     "explain": "고객이 오기 전에 슬라이드를 한 번 더 검토하자는 제안에 'Good idea. I'll bring my laptop.'으로 동의하는 것이 알맞습니다. 'He arrived at the airport yesterday.'는 arrive를 반복했지만 제안에 대한 응답이 아닙니다.",
      "script": [
       {
        "s": "W",
-       "t": "Let's take a break after this slide."
+       "t": "Let's go over the slides once more before the client arrives."
       }
      ]
     },
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
      "options": [
-      "By ten o'clock tomorrow.",
-      "It depends on the weight.",
-      "Yes, the ship leaves soon.",
-      "It's two miles from here."
+      "At the Grand Hotel.",
+      "It depends on the number of guests.",
+      "Yes, it's a large hall.",
+      "Next Saturday evening."
      ],
      "answer": 1,
-     "explain": "비용을 묻는 질문에 'It depends on the weight.'로 비용 결정 요소를 말하는 것이 자연스럽습니다. 'By ten o'clock tomorrow.'는 시한을 말해 How much 질문에 맞지 않습니다.",
+     "explain": "비용을 묻는 질문에 'It depends on the number of guests.'로 비용을 결정하는 요소를 말하는 것이 자연스럽습니다. 'At the Grand Hotel.'은 장소를 말해 How much 질문에 맞지 않습니다.",
      "script": [
       {
        "s": "M",
-       "t": "How much does it cost to ship these overseas?"
+       "t": "How much would it cost to rent the banquet hall?"
       }
      ]
     },
@@ -220,7 +220,7 @@
       "Refund the room charge",
       "Upgrade the woman to a suite"
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": "남자가 'I'll bring the new key card to you in a few minutes.'라고 했으므로 'Bring a new key card'가 정답입니다. 'Send maintenance to Room 512'는 남자가 제안했지만 여자가 다른 방을 택했습니다.",
      "script": [
       {
@@ -229,7 +229,7 @@
       },
       {
        "s": "M",
-       "t": "I'm very sorry. I can send maintenance up, but it may take an hour. Or I can move you to Room 618, which is already ready."
+       "t": "I'm very sorry. I can send maintenance up, but it may take an hour. Or I can move you to Room 618, which is ready now."
       },
       {
        "s": "W",
@@ -240,7 +240,7 @@
        "t": "Certainly. I'll bring the new key card to you in a few minutes."
       }
      ],
-     "k": "여자: 여보세요, 512호 투숙객입니다. 에어컨이 전혀 시원하지 않아요.\n남자: 정말 죄송합니다. 정비 직원을 보낼 수 있지만 한 시간쯤 걸릴 수 있어요. 아니면 이미 준비된 618호로 옮겨 드릴 수 있습니다.\n여자: 긴 비행 끝에 막 돌아와서, 다른 방으로 할게요.\n남자: 알겠습니다. 몇 분 안에 새 카드키를 가져다 드리겠습니다."
+     "k": "여자: 여보세요, 512호 투숙객입니다. 에어컨이 전혀 시원하지 않아요.\n남자: 정말 죄송합니다. 정비 직원을 보낼 수 있지만 한 시간쯤 걸릴 수 있어요. 아니면 지금 바로 들어가실 수 있는 618호로 옮겨 드릴 수 있습니다.\n여자: 긴 비행 끝에 막 돌아와서, 다른 방으로 할게요.\n남자: 알겠습니다. 몇 분 안에 새 카드키를 가져다 드리겠습니다."
     },
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman need to do first?",
@@ -250,12 +250,12 @@
       "Choose a password",
       "Visit the sales department"
      ],
-     "answer": 2,
+     "answer": 0,
      "explain": "남자가 'I need you to sign the equipment form first.'라고 했으므로 'Sign an equipment form'이 정답입니다. 'Choose a password'는 대화에 나오지 않습니다.",
      "script": [
       {
        "s": "W",
-       "t": "Hi, I start today in the sales department, and I don't have a laptop yet."
+       "t": "Hi, I start in the sales department today, and I don't have a laptop yet."
       },
       {
        "s": "M",
@@ -263,14 +263,14 @@
       },
       {
        "s": "W",
-       "t": "Can I sign here?"
+       "t": "Sure. Where is the form?"
       },
       {
        "s": "M",
-       "t": "Yes, the form is on the clipboard on the desk."
+       "t": "It's on the clipboard on the desk."
       }
      ],
-     "k": "여자: 안녕하세요, 오늘 영업부에서 일을 시작했는데 아직 노트북이 없어요.\n남자: 환영합니다. 노트북은 준비되어 있는데, 먼저 장비 양식에 서명해 주셔야 해요. 그다음에 설정해 드릴게요.\n여자: 여기서 서명해도 될까요?\n남자: 네, 양식은 책상 위 클립보드에 있어요."
+     "k": "여자: 안녕하세요, 오늘부터 영업부에서 일하는데 아직 노트북이 없어요.\n남자: 환영합니다. 노트북은 준비되어 있는데, 먼저 장비 양식에 서명해 주셔야 해요. 그다음에 설정해 드릴게요.\n여자: 그럼요. 양식은 어디 있나요?\n남자: 책상 위 클립보드에 있어요."
     },
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does Kofi worry about?",
@@ -280,7 +280,7 @@
       "The cost of hiring a driver",
       "Buying a new delivery van"
      ],
-     "answer": 1,
+     "answer": 2,
      "explain": "코피가 'we would have to hire a driver, and that's expensive'라고 했으므로 'The cost of hiring a driver'가 정답입니다. 'Buying a new delivery van'은 차량 구입에 대한 언급이 없습니다.",
      "script": [
       {
@@ -307,34 +307,34 @@
      "k": "프리야: 손님들이 계속 배달하느냐고 물어요. 다음 달부터 시작해야 할 것 같아요.\n코피: 좋은 생각이지만 운전기사를 고용해야 하고, 그건 비싸요.\n리나: 지역 배달 앱과 제휴하면 어때요? 주문당 수수료만 받아요.\n프리야: 그게 더 현실적이네요. 리나, 요금을 알아봐 줄래요?\n리나: 오늘 오후에 전화해 볼게요."
     },
     {
-     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman say about paying for the bus?",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman suggest the man do?",
      "options": [
-      "Tickets are sold at the station",
-      "A card can be used",
-      "The fare is free",
-      "Exact change is required"
+      "Pay in cash",
+      "Call the number on the card",
+      "Visit another branch",
+      "Buy a new gift card"
      ],
-     "answer": 3,
-     "explain": "여자가 'you can just tap a card when you get on'이라고 했으므로 'A card can be used'가 정답입니다. 'Exact change is required'는 남자의 질문에 여자가 'No'라고 답했으므로 틀립니다.",
+     "answer": 1,
+     "explain": "여자가 'If you call the number on the back, they can usually move the balance to a new card.'라고 했으므로 'Call the number on the card'가 정답입니다. 'Buy a new gift card'는 잔액을 새 카드로 옮겨 준다는 말을 이용한 함정으로, 새 카드를 사라는 뜻이 아닙니다.",
      "script": [
       {
        "s": "M",
-       "t": "Excuse me, does this bus go to the airport?"
+       "t": "Hi, I'd like to buy these two books. Can I use this gift card?"
       },
       {
        "s": "W",
-       "t": "No, you need Route 40. It leaves from the other side of the station."
+       "t": "Let me check. I'm sorry, but this card expired last month."
       },
       {
        "s": "M",
-       "t": "Thanks. Do I need exact change?"
+       "t": "Oh, no. I didn't know it had an expiration date."
       },
       {
        "s": "W",
-       "t": "No, you can just tap a card when you get on."
+       "t": "If you call the number on the back, they can usually move the balance to a new card."
       }
      ],
-     "k": "남자: 실례합니다, 이 버스가 공항으로 가나요?\n여자: 아니요, 40번 버스를 타셔야 해요. 역 반대편에서 출발합니다.\n남자: 감사합니다. 정확한 잔돈이 필요한가요?\n여자: 아니요, 탈 때 카드를 대시기만 하면 돼요."
+     "k": "남자: 안녕하세요, 이 책 두 권을 사려고 하는데요. 이 상품권 카드를 쓸 수 있나요?\n여자: 확인해 볼게요. 죄송하지만 이 카드는 지난달에 유효 기간이 끝났어요.\n남자: 이런. 유효 기간이 있는 줄 몰랐어요.\n여자: 카드 뒷면의 번호로 전화하시면 보통 잔액을 새 카드로 옮겨 줘요."
     },
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat do the engineers need?",
@@ -344,7 +344,7 @@
       "A later deadline",
       "A battery from another supplier"
      ],
-     "answer": 0,
+     "answer": 3,
      "explain": "여자가 'they need a battery from another supplier'라고 했으므로 'A battery from another supplier'가 정답입니다. 'A later deadline'은 공급업체 배터리가 12일에 도착하면 15일에 맞출 수 있다고 보므로 필요하지 않습니다.",
      "script": [
       {
@@ -371,48 +371,48 @@
      "options": [
       "The order is very large",
       "The man is a regular customer",
-      "It was requested early enough",
-      "The caterer made a mistake"
+      "Printing has not started yet",
+      "The shop made a mistake"
      ],
-     "answer": 3,
-     "explain": "여자가 '48시간 전에 받으면 무료'라며 'you're just in time'이라고 했으므로 'It was requested early enough'가 정답입니다. 'The order is very large'는 주문 규모와 무료 변경은 관련이 없습니다.",
+     "answer": 2,
+     "explain": "여자가 'We haven't started printing your order yet, so there's no charge for changes.'라고 했으므로 'Printing has not started yet'이 정답입니다. 'The shop made a mistake'는 남자가 직접 직함을 잘못 입력했다고 했으므로 틀립니다.",
      "script": [
       {
        "s": "M",
-       "t": "Hello, I ordered lunch for Friday's seminar, and the number of attendees dropped from fifty to forty."
+       "t": "Hi, I ordered three hundred business cards yesterday, but I typed my job title wrong. Can I still change it?"
       },
       {
        "s": "W",
-       "t": "No problem. Changes are free if we receive them forty-eight hours in advance, so you're just in time."
+       "t": "Yes. We haven't started printing your order yet, so there's no charge for changes."
       },
       {
        "s": "M",
-       "t": "Great. Also, two of the guests are vegetarian."
+       "t": "Great. It should say 'Senior Designer,' not 'Designer.'"
       },
       {
        "s": "W",
-       "t": "I'll add two vegetable lasagnas. Would you like me to confirm by email?"
+       "t": "I'll update it now and email you a new proof within an hour."
       }
      ],
-     "k": "남자: 안녕하세요, 금요일 세미나 점심을 주문했는데 참석 인원이 50명에서 40명으로 줄었어요.\n여자: 문제없습니다. 48시간 전까지 변경 요청을 받으면 무료이니 딱 시간에 맞추셨네요.\n남자: 좋네요. 그리고 손님 두 분이 채식주의자예요.\n여자: 채소 라자냐 두 개를 추가하겠습니다. 이메일로 확인해 드릴까요?"
+     "k": "남자: 안녕하세요, 어제 명함 300장을 주문했는데 직함을 잘못 입력했어요. 아직 바꿀 수 있나요?\n여자: 네. 아직 주문하신 명함을 인쇄하기 전이라 변경 비용은 없습니다.\n남자: 잘됐네요. 'Designer'가 아니라 'Senior Designer'로 해 주세요.\n여자: 지금 수정해서 한 시간 안에 새 시안을 이메일로 보내 드릴게요."
     },
     {
-     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy will the mall close early?",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are shoppers who parked in Lot C advised to do?",
      "options": [
-      "Some stores are changing owners",
-      "A storm is coming",
-      "An electrical inspection will be held",
-      "A holiday is starting"
+      "Move their cars before eight",
+      "Enter through the north entrance",
+      "Use the walkway on the second level",
+      "Park in a different lot"
      ],
-     "answer": 3,
-     "explain": "'because of an electrical inspection'이라고 했으므로 'An electrical inspection will be held'가 정답입니다. 'A holiday is starting'은 내일은 평소처럼 연다고 했으므로 맞지 않습니다.",
+     "answer": 2,
+     "explain": "'If you parked in Lot C, the quickest way into the mall is the walkway on the second level'이라고 했으므로 'Use the walkway on the second level'이 정답입니다. 'Move their cars before eight'는 8시는 북쪽 출입구 폐쇄가 끝나는 시각일 뿐 차를 옮기라는 말은 없습니다.",
      "script": [
       {
        "s": "Speaker",
-       "t": "Attention, shoppers. Westgate Mall will close at six o'clock this evening instead of nine because of an electrical inspection. Anyone parked in Lot C is asked to move their vehicle to Lot B before five thirty. The mall will open as usual at ten tomorrow morning. We apologize for the inconvenience."
+       "t": "Attention, Westgate Mall shoppers. The north entrance will be closed until eight o'clock tonight while the floor is being replaced. Please use the east or south entrance instead. If you parked in Lot C, the quickest way into the mall is the walkway on the second level of the parking garage. We apologize for the inconvenience."
       }
      ],
-     "k": "쇼핑객 여러분께 알립니다. 웨스트게이트 몰은 전기 점검 때문에 오늘 저녁 9시 대신 6시에 문을 닫습니다. C 구역에 주차하신 분은 5시 30분 전에 B 구역으로 차량을 옮겨 주시기 바랍니다. 내일은 평소처럼 오전 10시에 문을 엽니다. 불편을 드려 죄송합니다."
+     "k": "웨스트게이트 몰 쇼핑객 여러분께 알립니다. 바닥 교체 공사로 북쪽 출입구가 오늘 밤 8시까지 폐쇄됩니다. 동쪽이나 남쪽 출입구를 이용해 주세요. C 구역에 주차하신 분은 주차 건물 2층의 연결 통로로 들어오시는 것이 가장 빠릅니다. 불편을 드려 죄송합니다."
     },
     {
      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhy is the speaker calling?",
@@ -435,12 +435,12 @@
     {
      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat must people wear on the production floor?",
      "options": [
-      "Safety glasses",
+      "Closed shoes",
       "Work gloves",
       "A name badge",
-      "Closed shoes"
+      "Safety glasses"
      ],
-     "answer": 1,
+     "answer": 3,
      "explain": "'Everyone entering the production floor must wear safety glasses'라고 했으므로 'Safety glasses'가 정답입니다. 'A name badge'는 담화에서 언급되지 않았습니다.",
      "script": [
       {
@@ -458,7 +458,7 @@
       "Its old factory was damaged",
       "It was bought by a larger company"
      ],
-     "answer": 2,
+     "answer": 1,
      "explain": "'demand for electric scooters has doubled'라고 했으므로 'Demand for its products has grown'이 정답입니다. 'Rent is cheaper in Danville'은 임대료에 대한 언급이 없습니다.",
      "script": [
       {
@@ -480,12 +480,12 @@
      "k": "오세이 씨께,\n\n지난 3년간 서밋 인터넷의 소중한 고객이 되어 주셔서 감사합니다. 현재 요금제가 11월 30일에 만료됨을 알려 드립니다. 서비스가 중단되지 않도록 온라인 또는 전화로 갱신하실 수 있습니다. 11월 15일 전에 갱신하시면 공유기를 무료로 업그레이드해 드립니다. 전화로 갱신하시는 고객께서는 매달 청구서에 인쇄된 계정 번호를 알려 주셔야 합니다. 질문이 있으시면 저희 직원이 기꺼이 도와 드리겠습니다.\n\n패트릭 로우\n고객 관리 매니저 드림"
     },
     {
-     "text": "IMPORTANT SAFETY NOTICE\nVoluntary Recall of Delmar Electric Kettles, Model DK-20\n\nDelmar Home Products is recalling about 12,000 DK-20 electric kettles sold between March and August. In rare cases, the plastic handle can overheat and become loose, which may cause hot water to spill. Although no serious injuries have been reported, we are acting to protect our customers.\n\nCustomers who own a DK-20 should stop using it immediately. The model number is printed on the bottom of the kettle. To receive a free replacement, visit www.delmarhome.com/recall and enter the serial number, or call 555-0163 on weekdays from 8 a.m. to 8 p.m. Replacement kettles will be shipped within ten days at no cost. Customers who prefer a refund may return the kettle to the store where they bought it, along with the receipt. Kettles bought after September 1 are not affected and are safe to use.\n\nWe sincerely apologize for the inconvenience.",
-     "k": "중요 안전 공지\n델마 전기 주전자 DK-20 모델 자발적 리콜\n\n델마 홈 프로덕츠는 3월부터 8월 사이에 판매된 DK-20 전기 주전자 약 12,000개를 리콜합니다. 드문 경우 플라스틱 손잡이가 과열되어 느슨해질 수 있으며, 이로 인해 뜨거운 물이 쏟아질 수 있습니다. 심각한 부상은 보고되지 않았지만 고객 보호를 위해 조치를 취합니다.\n\nDK-20을 가지고 계신 고객께서는 즉시 사용을 중단해 주세요. 모델 번호는 주전자 바닥에 인쇄되어 있습니다. 무료 교체품을 받으시려면 www.delmarhome.com/recall에 방문하여 일련번호를 입력하시거나 평일 오전 8시부터 오후 8시까지 555-0163으로 전화해 주세요. 교체 주전자는 10일 이내에 무료로 발송됩니다. 환불을 원하시는 고객은 영수증과 함께 구매한 매장에 주전자를 반품하시면 됩니다. 9월 1일 이후에 구입한 주전자는 해당되지 않으며 안전하게 사용할 수 있습니다.\n\n불편을 끼쳐 드린 점 진심으로 사과드립니다."
+     "text": "IMPORTANT SAFETY NOTICE\nVoluntary Recall of Delmar Electric Kettles, Model DK-20\n\nDelmar Home Products is recalling about 12,000 DK-20 electric kettles sold between March and August. In rare cases, the plastic handle can overheat and become loose, which may cause hot water to spill. Although no serious injuries have been reported, we are acting to protect our customers.\n\nCustomers who own a DK-20 should stop using it immediately. The model and serial numbers are printed on the bottom of the kettle. To receive a free replacement, visit www.delmarhome.com/recall and enter the serial number, or call 555-0163 on weekdays from 8 a.m. to 8 p.m. Replacement kettles will be shipped within ten days at no cost. Customers who prefer a refund may return the kettle to the store where they bought it, along with the receipt. Kettles bought after September 1 are not affected and are safe to use.\n\nWe sincerely apologize for the inconvenience.",
+     "k": "중요 안전 공지\n델마 전기 주전자 DK-20 모델 자발적 리콜\n\n델마 홈 프로덕츠는 3월부터 8월 사이에 판매된 DK-20 전기 주전자 약 12,000개를 리콜합니다. 드문 경우 플라스틱 손잡이가 과열되어 느슨해질 수 있으며, 이로 인해 뜨거운 물이 쏟아질 수 있습니다. 심각한 부상은 보고되지 않았지만 고객 보호를 위해 조치를 취합니다.\n\nDK-20을 가지고 계신 고객께서는 즉시 사용을 중단해 주세요. 모델 번호와 일련번호는 주전자 바닥에 인쇄되어 있습니다. 무료 교체품을 받으시려면 www.delmarhome.com/recall에 방문하여 일련번호를 입력하시거나 평일 오전 8시부터 오후 8시까지 555-0163으로 전화해 주세요. 교체 주전자는 10일 이내에 무료로 발송됩니다. 환불을 원하시는 고객은 영수증과 함께 구매한 매장에 주전자를 반품하시면 됩니다. 9월 1일 이후에 구입한 주전자는 해당되지 않으며 안전하게 사용할 수 있습니다.\n\n불편을 끼쳐 드린 점 진심으로 사과드립니다."
     },
     {
-     "text": "EASTGATE LEARNING CENTER\nSpring Evening Courses\n\nClasses start on April 7 and meet once a week for six weeks. All classes run from 6:30 to 8:30 p.m. at 48 Orchard Road.\n\nSpreadsheet Skills (Mondays) – $180\nBusiness Writing (Wednesdays) – $160\nPublic Speaking (Thursdays) – $150\n\nRegister by March 20 and save 15 percent on any course. Students who register for two or more courses receive an additional $20 off the discounted total. Payment is accepted online or at the front office. Refunds are not available after the second class. All course materials are included in the price, and parking is free behind the building.\n\nTo register, visit eastgatelearning.com or call 555-0117.",
-     "k": "이스트게이트 러닝 센터\n봄 저녁 강좌\n\n수업은 4월 7일에 시작하며 6주 동안 주 1회 진행됩니다. 모든 수업은 오리처드 로 48번지에서 오후 6시 30분부터 8시 30분까지 열립니다.\n\n스프레드시트 활용 (월요일) – 180달러\n비즈니스 글쓰기 (수요일) – 160달러\n스피치 (목요일) – 150달러\n\n3월 20일까지 등록하시면 모든 강좌에서 15퍼센트를 할인해 드립니다. 두 개 이상의 강좌에 등록하는 수강생께는 할인된 합계에서 20달러를 추가로 깎아 드립니다. 결제는 온라인 또는 안내 사무실에서 가능합니다. 두 번째 수업 이후에는 환불되지 않습니다. 교재는 모두 수강료에 포함되어 있으며, 건물 뒤 주차는 무료입니다.\n\n등록하시려면 eastgatelearning.com을 방문하시거나 555-0117로 전화해 주세요."
+     "text": "HARBORVIEW COWORKING\nFlexible workspace in the heart of downtown – 48 Orchard Road\n\nMonthly membership plans:\nHot Desk (any open seat, weekdays 8 a.m.–8 p.m.) – $180\nFixed Desk (your own desk with a locked drawer, 24-hour access) – $260\nMeeting Room Pass (10 hours of meeting room use) – $150\n\nSign up by March 20 and save 15 percent on your first month. Members who choose two or more plans receive an additional $20 off the discounted total. Payment is accepted online or at the front desk. Memberships can be canceled with 30 days' notice. Coffee, high-speed Internet, and up to 100 printed pages a month are included in every plan. All members may also use the shared kitchen and the rooftop lounge, and bicycle parking behind the building is free.\n\nTo book a tour, visit harborviewwork.com or call 555-0117.",
+     "k": "하버뷰 코워킹\n도심 한가운데의 유연한 업무 공간 – 오처드 로 48번지\n\n월 회원 요금제:\n핫 데스크(비어 있는 좌석 자유 이용, 평일 오전 8시–오후 8시) – 180달러\n고정 데스크(잠금 서랍이 있는 전용 책상, 24시간 이용) – 260달러\n회의실 이용권(회의실 10시간 이용) – 150달러\n\n3월 20일까지 가입하시면 첫 달 요금을 15퍼센트 할인해 드립니다. 두 개 이상의 요금제를 선택하는 회원께는 할인된 합계에서 20달러를 추가로 깎아 드립니다. 결제는 온라인 또는 안내 데스크에서 가능합니다. 회원권은 30일 전에 알리면 해지할 수 있습니다. 모든 요금제에 커피, 초고속 인터넷, 월 최대 100장 인쇄가 포함되어 있습니다. 모든 회원은 공용 주방과 옥상 라운지도 이용할 수 있으며, 건물 뒤 자전거 주차는 무료입니다.\n\n견학을 예약하시려면 harborviewwork.com을 방문하시거나 555-0117로 전화해 주세요."
     }
    ],
    "exercises": [
@@ -501,7 +501,7 @@
      "explain": "'~까지'라는 기한을 나타내는 전치사 'by'가 정답입니다. 'during'은 기간 명사 앞에서 '~ 동안'을 뜻해 마감 기한 표현으로 쓸 수 없습니다."
     },
     {
-     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Ruiz is ------- for organizing the annual sales conference.",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Okafor is ------- for organizing the annual sales conference.",
      "options": [
       "responsible",
       "responsibly",
@@ -550,10 +550,10 @@
       "for",
       "with",
       "on",
-      "over"
+      "to"
      ],
      "answer": 0,
-     "explain": "'apologize for ~'는 '~에 대해 사과하다'라는 정해진 짝이므로 'for'가 정답입니다. 'with'는 apologize와 함께 쓰지 않아 틀립니다."
+     "explain": "'apologize for ~'는 '~에 대해 사과하다'라는 정해진 짝이므로 'for'가 정답입니다. 'to'는 apologize to 뒤에 사과받는 사람이 와야 하므로 the inconvenience 앞에는 쓸 수 없습니다."
     },
     {
      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nSales representatives are required to submit ------- weekly reports by Friday noon.",
@@ -578,7 +578,7 @@
      "explain": "취소된 항공편에 대해 승객에게 제공하는 것이므로 '환불'을 뜻하는 'refund'가 정답입니다. 'deposit'은 '보증금'이라 취소 보상으로는 어색합니다."
     },
     {
-     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMr. Kim ------- at the company for ten years when he was promoted.",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMr. Brandt ------- at the company for ten years when he was promoted.",
      "options": [
       "has worked",
       "works",
@@ -589,7 +589,7 @@
      "explain": "승진한 과거 시점보다 앞선 10년의 근무이므로 과거완료 'had worked'가 정답입니다. 'has worked'는 현재완료라 과거 시점 when he was promoted와 맞지 않습니다."
     },
     {
-     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThis printer is ------- than the old model, but it costs less.",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new supplier is ------- than our previous one, and its prices are also lower.",
      "options": [
       "more reliable",
       "most reliable",
@@ -607,7 +607,7 @@
       "expiring",
       "to expire"
      ],
-     "answer": 1,
+     "answer": 0,
      "explain": "11월 30일이라는 확정된 일정을 현재형으로 나타내므로 3인칭 단수 'expires'가 정답입니다. 'expire'는 단수 주어 plan과 수가 맞지 않습니다.",
      "passage": 0
     },
@@ -619,7 +619,7 @@
       "If",
       "Unless"
      ],
-     "answer": 3,
+     "answer": 2,
      "explain": "11월 15일 전에 갱신하면 혜택을 준다는 조건이므로 'If'가 정답입니다. 'Unless'는 '~하지 않는 한'이라 의미가 반대가 됩니다.",
      "passage": 0
     },
@@ -643,7 +643,7 @@
       "assistance",
       "assisted"
      ],
-     "answer": 2,
+     "answer": 1,
      "explain": "'be happy to' 뒤에는 동사원형이 오고 you가 목적어이므로 'assist'가 정답입니다. 'assistance'는 명사라 목적어 you를 바로 받을 수 없습니다.",
      "passage": 0
     },
@@ -655,7 +655,7 @@
       "The handle may overheat and come loose.",
       "The kettle may not turn on."
      ],
-     "answer": 3,
+     "answer": 2,
      "explain": "'the plastic handle can overheat and become loose'라고 했으므로 'The handle may overheat and come loose.'가 정답입니다. 'The cord can break.'는 지문에 나오지 않습니다.",
      "passage": 1
     },
@@ -667,7 +667,7 @@
       "By visiting the store with a receipt",
       "By waiting for an email from Delmar"
      ],
-     "answer": 2,
+     "answer": 1,
      "explain": "웹사이트에 일련번호를 입력하거나 전화하면 무료 교체품을 받는다고 했으므로 'By entering the serial number online or calling'이 정답입니다. 'By visiting the store with a receipt'는 환불 방법입니다.",
      "passage": 1
     },
@@ -684,39 +684,39 @@
      "passage": 1
     },
     {
-     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow much will a student pay for Spreadsheet Skills and Public Speaking if the student registers on March 15?",
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow much will a new member pay for the first month of a Hot Desk and a Meeting Room Pass if the member signs up on March 15?",
      "options": [
-      "$260.50",
+      "$310.00",
       "$330.00",
       "$280.50",
-      "$310.00"
-     ],
-     "answer": 1,
-     "explain": "두 강좌 합계 330달러에서 15퍼센트를 깎으면 280.50달러이고, 여기서 추가로 20달러를 빼면 '$260.50'입니다. '$280.50'은 두 개 이상 등록 시의 추가 할인 20달러를 빠뜨린 값입니다.",
-     "passage": 2
-    },
-    {
-     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is stated about refunds?",
-     "options": [
-      "They are paid in cash only.",
-      "They are not available after the second class.",
-      "They require a letter from a manager.",
-      "They are available at any time."
+      "$260.50"
      ],
      "answer": 3,
-     "explain": "'Refunds are not available after the second class.'라고 했으므로 해당 선택지가 정답입니다. 'They are available at any time.'은 지문과 어긋납니다.",
+     "explain": "두 요금제 합계 330달러(180+150)에서 15퍼센트를 깎으면 280.50달러이고, 두 개 이상 선택했으므로 20달러를 더 빼면 '$260.50'입니다. '$280.50'은 추가 할인 20달러를 빠뜨린 값이고, '$310.00'은 15퍼센트 할인을 빠뜨린 값입니다.",
      "passage": 2
     },
     {
-     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat must students do to receive the 15 percent discount?",
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is stated about canceling a membership?",
      "options": [
-      "Pay at the front office",
-      "Register for two courses",
-      "Take a Monday class",
-      "Register by March 20"
+      "It costs a $20 fee.",
+      "It requires 30 days' notice.",
+      "It must be done in person.",
+      "It is not allowed in the first year."
      ],
      "answer": 1,
-     "explain": "'Register by March 20 and save 15 percent'라고 했으므로 'Register by March 20'이 정답입니다. 'Register for two courses'는 15퍼센트가 아니라 추가 20달러 할인의 조건입니다.",
+     "explain": "'Memberships can be canceled with 30 days' notice.'라고 했으므로 'It requires 30 days' notice.'가 정답입니다. 'It costs a $20 fee.'의 20달러는 해지 수수료가 아니라 두 개 이상의 요금제를 선택할 때 받는 추가 할인 금액입니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat must new members do to receive the 15 percent discount?",
+     "options": [
+      "Pay at the front desk",
+      "Choose two or more plans",
+      "Book a tour first",
+      "Sign up by March 20"
+     ],
+     "answer": 3,
+     "explain": "'Sign up by March 20 and save 15 percent'라고 했으므로 'Sign up by March 20'이 정답입니다. 'Choose two or more plans'는 15퍼센트가 아니라 추가 20달러 할인의 조건입니다.",
      "passage": 2
     }
    ]

@@ -131,16 +131,16 @@
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
      "options": [
       "On the second floor.",
-      "Almost. I need one more table.",
+      "Almost. I just need to add one more chart.",
       "Because it's sunny.",
-      "Yes, she reports to the director."
+      "Yes, the presentation was great."
      ],
      "answer": 1,
-     "explain": "아직 끝내지 못했냐는 질문에 거의 끝났다고 답하는 'Almost. I need one more table.'이 자연스럽습니다. 'Yes, she reports to the director.'는 report를 이용한 함정이며 주어도 she로 맞지 않습니다.",
+     "explain": "아직 못 끝냈냐는 질문에 거의 끝났다며 남은 일을 말한 'Almost. I just need to add one more chart.'가 자연스럽습니다. 'Yes, the presentation was great.'는 presentation을 반복한 함정으로, 발표는 내일이라 지난 일처럼 말하는 응답은 맞지 않습니다.",
      "script": [
       {
        "s": "W",
-       "t": "Haven't you finished the budget report yet?"
+       "t": "Haven't you finished the slides for tomorrow's presentation yet?"
       }
      ]
     },
@@ -181,17 +181,17 @@
     {
      "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
      "options": [
-      "The window is very clean.",
-      "I'll close the store at nine.",
-      "Not at all. It is a bit cold.",
+      "The door is made of glass.",
+      "I'll hold the meeting at nine.",
+      "Not at all. Go ahead.",
       "A large cup, please."
      ],
      "answer": 2,
-     "explain": "부탁에 'Not at all.'로 흔쾌히 수락하는 응답이 정답입니다. 'I'll close the store at nine.'은 closing을 이용한 함정으로 부탁과 관련 없는 내용입니다.",
+     "explain": "Would you mind ~? 부탁에 '괜찮아요(전혀 꺼리지 않아요)'라고 수락한 'Not at all. Go ahead.'가 정답입니다. 'I'll hold the meeting at nine.'은 같은 동사 hold를 이용한 함정으로 부탁과 관련 없는 내용입니다.",
      "script": [
       {
        "s": "M",
-       "t": "Would you mind closing the window?"
+       "t": "Would you mind holding the door for me?"
       }
      ]
     },
@@ -217,11 +217,11 @@
      "options": [
       "Finish the sales chart",
       "Give the presentation",
-      "Send an email to Ms. Evans",
+      "Send an email to Ms. Shapiro",
       "Print the April numbers"
      ],
      "answer": 2,
-     "explain": "여자가 'I'll send her an email'이라고 했으므로 'Send an email to Ms. Evans'가 정답입니다. 'Finish the sales chart'는 남자가 직접 해야 하는 일입니다.",
+     "explain": "여자가 'I'll send her an email'이라고 했으므로 'Send an email to Ms. Shapiro'가 정답입니다. 'Finish the sales chart'는 남자가 직접 해야 하는 일입니다.",
      "script": [
       {
        "s": "W",
@@ -233,108 +233,108 @@
       },
       {
        "s": "W",
-       "t": "Ms. Evans has them. I'll send her an email."
+       "t": "Ms. Shapiro has them. I'll send her an email."
       },
       {
        "s": "M",
        "t": "Thanks. I need them by this afternoon because the presentation is tomorrow."
       }
      ],
-     "k": "여자: 안녕하세요, 마크. 판매 차트는 끝냈어요?\n남자: 아직요. 4월 수치가 없어요.\n여자: 에번스 씨가 갖고 있어요. 제가 이메일을 보낼게요.\n남자: 고마워요. 내일이 발표라서 오늘 오후까지 필요해요."
+     "k": "여자: 안녕하세요, 마크. 판매 차트는 끝냈어요?\n남자: 아직요. 4월 수치가 없어요.\n여자: 샤피로 씨가 갖고 있어요. 제가 이메일을 보낼게요.\n남자: 고마워요. 내일이 발표라서 오늘 오후까지 필요해요."
     },
     {
-     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow much will the woman probably pay each month?",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow much will the woman probably pay?",
      "options": [
-      "$40",
-      "$90",
+      "$30",
       "$50",
-      "$130"
+      "$80",
+      "$200"
      ],
      "answer": 0,
-     "explain": "여자는 헬스장만 필요하다고 했고 헬스장만 이용하는 요금은 40달러이므로 '$40'이 정답입니다. '$90'은 수영장까지 이용하는 요금입니다.",
+     "explain": "여자가 200장이면 충분하다고 했고 200장은 30달러이므로 '$30'이 정답입니다. '$50'은 500장을 주문할 때의 가격입니다.",
      "script": [
       {
        "s": "M",
-       "t": "Good afternoon, Fit Zone."
+       "t": "Quick Print. How can I help you?"
       },
       {
        "s": "W",
-       "t": "Hi, I'd like to join the gym. How much is a monthly membership?"
+       "t": "Hi. I need business cards for our new manager. How much do they cost?"
       },
       {
        "s": "M",
-       "t": "It's forty dollars, or ninety if you also want to use the pool."
+       "t": "It's thirty dollars for two hundred cards, or fifty dollars for five hundred."
       },
       {
        "s": "W",
-       "t": "I only need the gym."
+       "t": "Two hundred will be enough for now."
       },
       {
        "s": "M",
-       "t": "Then I can sign you up today if you bring a photo ID."
+       "t": "All right. They'll be ready on Thursday."
       }
      ],
-     "k": "남자: 안녕하세요, 핏 존입니다.\n여자: 안녕하세요, 헬스장에 등록하려고요. 월 회원권은 얼마인가요?\n남자: 40달러이고, 수영장까지 쓰시면 90달러입니다.\n여자: 헬스장만 필요해요.\n남자: 그럼 신분증을 가져오시면 오늘 등록해 드릴 수 있어요."
+     "k": "남자: 퀵 프린트입니다. 무엇을 도와드릴까요?\n여자: 안녕하세요. 새로 온 매니저의 명함이 필요해요. 얼마인가요?\n남자: 200장에 30달러, 500장에 50달러입니다.\n여자: 지금은 200장이면 충분해요.\n남자: 알겠습니다. 목요일에 준비됩니다."
     },
     {
-     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhere will Julia take Peter?",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does Julia agree to do?",
      "options": [
-      "To the accounting department",
-      "To the cafeteria",
-      "To the marketing office",
-      "To the parking lot"
+      "Attend a wedding",
+      "Work on Saturday",
+      "Come in early on Friday",
+      "Change the date of the sale"
      ],
      "answer": 1,
-     "explain": "줄리아가 'I'll show you the cafeteria'라고 했으므로 'To the cafeteria'가 정답입니다. 'To the marketing office'는 나중에 여자1이 피터와 함께 갈 곳입니다.",
+     "explain": "줄리아가 'Sure, I can work on Saturday.'라고 했으므로 'Work on Saturday'가 정답입니다. 'Come in early on Friday'는 여자1이 피터에게 부탁한 일입니다.",
      "script": [
       {
        "s": "W1",
-       "t": "Peter, welcome. This is Julia from the accounting department."
+       "t": "Peter, the store will be very busy on Saturday because of the sale. Can you work that day?"
       },
       {
        "s": "M",
-       "t": "Nice to meet you, Julia."
+       "t": "Sorry, I'm going to my cousin's wedding. Maybe Julia can do it."
       },
       {
        "s": "W2",
-       "t": "Nice to meet you too. I'll show you the cafeteria. It's on the first floor."
+       "t": "Sure, I can work on Saturday. But I need to leave by four."
       },
       {
        "s": "W1",
-       "t": "Good idea. I'll wait here, and then we'll go to the marketing office together."
+       "t": "That's fine, Julia. Peter, could you come in early on Friday to help set up for the sale?"
       }
      ],
-     "k": "여자1: 피터, 환영해요. 이쪽은 회계부의 줄리아예요.\n남자: 만나서 반갑습니다, 줄리아.\n여자2: 저도 반가워요. 구내식당을 보여 드릴게요. 1층에 있어요.\n여자1: 좋은 생각이에요. 저는 여기서 기다렸다가 같이 마케팅 사무실로 갈게요."
+     "k": "여자1: 피터, 토요일에 세일 때문에 매장이 아주 바쁠 거예요. 그날 일할 수 있어요?\n남자: 죄송해요, 사촌 결혼식에 가요. 줄리아가 할 수 있을지도 몰라요.\n여자2: 네, 토요일에 일할 수 있어요. 그런데 4시까지는 가야 해요.\n여자1: 괜찮아요, 줄리아. 피터, 금요일에 일찍 와서 세일 준비를 도와줄 수 있어요?"
     },
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat is the woman's problem?",
      "options": [
-      "The bookshelf is damaged",
-      "She received the wrong item",
+      "Her room is too noisy",
+      "She lost her room key",
       "The price has changed",
-      "Part of her order has not arrived"
+      "The air conditioner is not working"
      ],
      "answer": 3,
-     "explain": "여자는 두 상자 중 하나만 받았다고 했으므로 'Part of her order has not arrived'가 정답입니다. 'The bookshelf is damaged'는 파손에 대한 언급이 없습니다.",
+     "explain": "여자가 'The air conditioner in my room isn't working.'이라고 했으므로 'The air conditioner is not working'이 정답입니다. 'Her room is too noisy'는 소음에 대한 언급이 없어 틀립니다.",
      "script": [
       {
        "s": "W",
-       "t": "Hello, I ordered a bookshelf, but I only received one of the two boxes."
+       "t": "Hello, this is Room 512. The air conditioner in my room isn't working."
       },
       {
        "s": "M",
-       "t": "Let me check your order. Yes, the second box is still at the warehouse."
+       "t": "I'm sorry about that. I'll send someone from maintenance right away."
       },
       {
        "s": "W",
-       "t": "Can you send it sooner?"
+       "t": "Thank you. I'm going out for lunch at noon. Can someone come before then?"
       },
       {
        "s": "M",
-       "t": "I'm sorry. It will ship on Wednesday and arrive by Friday."
+       "t": "Of course. Someone will be there in about twenty minutes."
       }
      ],
-     "k": "여자: 안녕하세요, 책장을 주문했는데 상자 두 개 중 하나만 받았어요.\n남자: 주문을 확인해 보겠습니다. 네, 두 번째 상자는 아직 창고에 있습니다.\n여자: 더 빨리 보내 주실 수 있나요?\n남자: 죄송합니다. 수요일에 발송되어 금요일까지 도착합니다."
+     "k": "여자: 여보세요, 512호입니다. 방 에어컨이 작동하지 않아요.\n남자: 죄송합니다. 바로 시설 관리 직원을 보내 드리겠습니다.\n여자: 고맙습니다. 정오에 점심 먹으러 나가는데 그 전에 와 주실 수 있나요?\n남자: 물론이죠. 20분쯤 후에 도착할 겁니다."
     },
     {
      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman suggest?",
@@ -438,17 +438,17 @@
       "The customer will have to pay a fee",
       "The tables will be free",
       "The tables will be returned to the factory",
-      "Mark will call the customer"
+      "Greg will call the customer"
      ],
      "answer": 0,
-     "explain": "아무도 없으면 다시 와야 하고 50달러가 부과된다고 했으므로 'The customer will have to pay a fee'가 정답입니다. 'Mark will call the customer'는 언급되지 않았습니다. 시간을 바꾸려면 고객이 전화해야 합니다.",
+     "explain": "아무도 없으면 다시 와야 하고 50달러가 부과된다고 했으므로 'The customer will have to pay a fee'가 정답입니다. 'Greg will call the customer'는 언급되지 않았습니다. 시간을 바꾸려면 고객이 전화해야 합니다.",
      "script": [
       {
        "s": "Speaker",
-       "t": "This is Mark from Ace Furniture calling about your table order. The tables will arrive on Tuesday morning between nine and eleven. Someone must be at the office to sign for them. If nobody is there, we will have to come back, and there is a fifty-dollar charge. Please call 555-0198 to change the time."
+       "t": "This is Greg from Ace Furniture calling about your table order. The tables will arrive on Tuesday morning between nine and eleven. Someone must be at the office to sign for them. If nobody is there, we will have to come back, and there is a fifty-dollar charge. Please call 555-0198 to change the time."
       }
      ],
-     "k": "에이스 가구의 마크입니다. 주문하신 테이블 건으로 전화드립니다. 테이블은 화요일 오전 9시에서 11시 사이에 도착합니다. 수령 서명을 위해 사무실에 누군가 있어야 합니다. 아무도 없으면 다시 와야 하며 50달러가 부과됩니다. 시간을 바꾸시려면 555-0198로 전화 주세요."
+     "k": "에이스 가구의 그레그입니다. 주문하신 테이블 건으로 전화드립니다. 테이블은 화요일 오전 9시에서 11시 사이에 도착합니다. 수령 서명을 위해 사무실에 누군가 있어야 합니다. 아무도 없으면 다시 와야 하며 50달러가 부과됩니다. 시간을 바꾸시려면 555-0198로 전화 주세요."
     },
     {
      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat should passengers do?",
@@ -480,12 +480,12 @@
      "k": "고객 안내 – 힐사이드 서점\n\n저희 서점이 6월에 리모델링한다는 소식을 기쁘게 알려 드립니다. 공사는 6월 3일에 시작하여 약 2주 걸립니다. 이 기간에 매장은 문을 닫지만 웹사이트에서 책을 주문하실 수 있습니다. 모든 주문은 무료로 댁까지 배송됩니다.\n\n6월 17일에 더 넓어진 어린이 코너와 새 카페와 함께 다시 문을 엽니다. 그날 방문하는 고객께는 무료 책갈피를 드립니다. 불편을 드려 죄송하며 기다려 주셔서 감사합니다. 문의는 555-0173으로 전화해 주세요."
     },
     {
-     "text": "LAKEVIEW FITNESS CLUB\nNow open at 250 Pine Street!\n\nJoin before July 31 and get your first two months at half price.\n\n• Modern gym open 24 hours a day\n• Swimming pool open 6 a.m. to 10 p.m.\n• Yoga and dance classes, free for Premium members\n• Childcare room open weekdays 9 a.m. to 1 p.m. ($5 per hour for all members)\n\nMembership: Basic $35 per month (gym only) | Premium $55 per month (gym, pool, and classes)\n\nBring this ad to the front desk and receive a free water bottle. Tours are given every day at 4 p.m.",
-     "k": "레이크뷰 피트니스 클럽\n파인 스트리트 250번지에 문을 열었습니다!\n\n7월 31일 전에 가입하시면 첫 두 달을 반값에 이용하실 수 있습니다.\n\n• 24시간 운영하는 최신식 헬스장\n• 오전 6시부터 오후 10시까지 운영하는 수영장\n• 요가 및 댄스 수업, 프리미엄 회원은 무료\n• 평일 오전 9시~오후 1시 운영하는 어린이 돌봄실(전 회원 시간당 5달러)\n\n회원권: 베이직 월 35달러(헬스장만) | 프리미엄 월 55달러(헬스장, 수영장, 수업)\n\n이 광고를 프런트 데스크에 가져오시면 무료 물병을 드립니다. 견학은 매일 오후 4시에 진행됩니다."
+     "text": "PINE STREET WORKSPACE\nNow open at 250 Pine Street!\n\nNeed a quiet place to work outside your home? Join before July 31 and get your first two months at half price.\n\n• Shared desks open 24 hours a day\n• Meeting rooms open 8 a.m. to 10 p.m.\n• Free printing and coffee for Premium members\n• We receive packages for you on weekdays, 9 a.m. to 1 p.m. ($5 per package for all members)\n\nMembership: Basic $135 per month (shared desk only) | Premium $205 per month (desk, meeting rooms, printing, and coffee)\n\nBring this ad to the front desk and receive a free coffee mug. Tours are given every day at 4 p.m.",
+     "k": "파인 스트리트 워크스페이스\n파인 스트리트 250번지에 문을 열었습니다!\n\n집 밖에서 조용히 일할 곳이 필요하신가요? 7월 31일 전에 가입하시면 첫 두 달을 반값에 이용하실 수 있습니다.\n\n• 24시간 이용 가능한 공용 책상\n• 오전 8시부터 오후 10시까지 이용 가능한 회의실\n• 프리미엄 회원은 인쇄와 커피 무료\n• 평일 오전 9시~오후 1시 택배 대리 수령(전 회원 소포당 5달러)\n\n회원권: 베이직 월 135달러(공용 책상만) | 프리미엄 월 205달러(책상, 회의실, 인쇄, 커피)\n\n이 광고를 프런트 데스크에 가져오시면 무료 커피 머그잔을 드립니다. 견학은 매일 오후 4시에 진행됩니다."
     },
     {
      "text": "To: Ms. Janet Wu\nFrom: Carlos Ibarra\nSubject: Training course on August 14\n\nDear Ms. Wu,\n\nI am writing about the software training course on August 14. I work in the warehouse, and my usual hours are 7 a.m. to 3 p.m. The course runs from 1 p.m. to 5 p.m. at the training center on Ridge Road, which is about thirty minutes from the warehouse.\n\nMay I leave work at noon that day? I will finish my loading work earlier, and Hank has agreed to cover my duties until 3 p.m. If you agree, please sign the attached form and return it to me by Friday.\n\nThank you for your help.\n\nCarlos Ibarra",
-     "k": "받는 사람: 재닛 우 님\n보내는 사람: 카를로스 이바라\n제목: 8월 14일 교육 과정\n\n우 님께,\n\n8월 14일 소프트웨어 교육 과정과 관련해 글을 씁니다. 저는 창고에서 일하며 평소 근무 시간은 오전 7시부터 오후 3시까지입니다. 교육은 오후 1시부터 5시까지 리지 로드에 있는 교육 센터에서 진행되며, 창고에서 약 30분 거리입니다.\n\n그날 정오에 퇴근해도 될까요? 적재 작업은 더 일찍 끝낼 것이며, 행크가 오후 3시까지 제 업무를 대신 맡기로 했습니다. 허락해 주시면 첨부한 양식에 서명하여 금요일까지 제게 돌려 주세요.\n\n도와 주셔서 감사합니다.\n\n카를로스 이바라"
+     "k": "받는 사람: 재닛 우 님\n보내는 사람: 카를로스 이바라\n제목: 8월 14일 교육 과정\n\n우 님께,\n\n8월 14일 소프트웨어 교육 과정과 관련해 글을 씁니다. 저는 창고에서 일하며 평소 근무 시간은 오전 7시부터 오후 3시까지입니다. 교육은 오후 1시부터 5시까지 리지 로드에 있는 교육 센터에서 진행되며, 창고에서 약 30분 거리입니다.\n\n그날 정오에 퇴근해도 될까요? 적재 작업은 더 일찍 끝낼 것이며, 행크가 오후 3시까지 제 업무를 대신 맡기로 했습니다. 허락해 주시면 첨부한 양식에 서명하여 금요일까지 제게 돌려주세요.\n\n도와주셔서 감사합니다.\n\n카를로스 이바라"
     },
     {
      "text": "Leo Kim: Erin, did you reserve a room for Monday's client meeting?\nErin Diaz: Yes. Room B is ours from 10 to 12. But it only seats eight.\nLeo Kim: We'll have eleven people, including the clients.\nErin Diaz: Then let's use the larger Room A. I'll check if it's free.\nLeo Kim: Thanks. Please also arrange sandwiches for lunch.\nErin Diaz: Room A is free all morning, so I changed the booking. I'll call the caterer about sandwiches for eleven now.",
@@ -549,7 +549,7 @@
      "explain": "the와 in our department가 있어 부서 안에서 가장 경험 많다는 최상급 'most experienced'가 알맞습니다. 'more experienced'는 비교급이라 the와 함께 최상급 의미로 쓸 수 없습니다."
     },
     {
-     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease turn off all lights ------- you leave the office.",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease check the address carefully ------- you send the package.",
      "options": [
       "during",
       "but",
@@ -557,7 +557,7 @@
       "before"
      ],
      "answer": 3,
-     "explain": "'before'는 '~하기 전에'라는 접속사로 퇴근하기 전에 불을 끄라는 뜻에 맞습니다. 'during'은 전치사라 뒤에 주어와 동사(you leave)가 오는 절을 이끌 수 없습니다."
+     "explain": "'before'는 '~하기 전에'라는 접속사로 소포를 보내기 전에 주소를 확인하라는 뜻에 맞습니다. 'during'은 전치사라 뒤에 주어와 동사(you send)가 오는 절을 이끌 수 없습니다."
     },
     {
      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Jones is interested ------- working for our company.",
@@ -655,24 +655,24 @@
      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is the benefit of joining before July 31?",
      "options": [
       "The first two months cost half the usual price",
-      "The gym is open 24 hours",
-      "Childcare is free",
-      "Classes are free for all members"
+      "The desks are open 24 hours",
+      "Package service is free",
+      "Printing is free for all members"
      ],
      "answer": 0,
-     "explain": "'Join before July 31 and get your first two months at half price.'라고 했으므로 'The first two months cost half the usual price'가 정답입니다. 'Childcare is free'는 모든 회원이 시간당 5달러를 내므로 틀립니다.",
+     "explain": "'Join before July 31 and get your first two months at half price.'라고 했으므로 'The first two months cost half the usual price'가 정답입니다. 'Package service is free'는 모든 회원이 소포당 5달러를 내야 하므로 틀립니다.",
      "passage": 1
     },
     {
      "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat do Premium members get that Basic members do not?",
      "options": [
-      "Use of the gym",
-      "A free water bottle",
-      "Use of the pool and classes",
-      "Childcare for $5 per hour"
+      "Use of a shared desk",
+      "A free coffee mug",
+      "Use of meeting rooms and free printing",
+      "Package service for $5"
      ],
      "answer": 2,
-     "explain": "Premium은 헬스장, 수영장, 수업을 포함하고 Basic은 헬스장만 이용하므로 'Use of the pool and classes'가 정답입니다. 'A free water bottle'은 광고를 가져오는 누구에게나 주는 선물입니다.",
+     "explain": "Premium은 책상, 회의실, 인쇄, 커피를 포함하고 Basic은 공용 책상만 이용하므로 'Use of meeting rooms and free printing'이 정답입니다. 'A free coffee mug'는 광고를 가져오는 누구에게나 주는 선물입니다.",
      "passage": 1
     },
     {
