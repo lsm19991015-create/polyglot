@@ -1,0 +1,902 @@
+{
+ "n": 3,
+ "sections": [
+  {
+   "id": "listen",
+   "name": "듣기",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "자막은 읽을 시간이 짧으므로 대사를 되도록 간결하게 줄여야 한다.",
+      "원문에 없는 말을 넣을 때에는 그 까닭을 따로 밝혀 두어야 한다.",
+      "단어가 달라져도 장면의 효과를 살려 옮겨야 한다.",
+      "말장난은 옮길 수 없는 것이므로 원문의 표현을 그대로 두어야 한다."
+     ],
+     "answer": 2,
+     "explain": "The man says that if the scene was meant to make people laugh, 「단어가 달라지더라도 같은 자리에서 웃음이 터지게 해야지요」. He mentions how little time viewers have only to reject the added explanation, not to ask for shorter lines.",
+     "explain_ja": "男性は「단어가 달라지더라도 같은 자리에서 웃음이 터지게 해야지요」と言い、場面の効果を生かすことを重視しています。読む時間がないという話は説明を付ける案に反対する理由であり、台詞を短くせよという意味ではありません。",
+     "explain_zh": "男子说「단어가 달라지더라도 같은 자리에서 웃음이 터지게 해야지요」，认为应当保住场面的效果。他提到观众没时间看，是为了反对加注解释，并不是要求缩短台词。",
+     "explain_ko": "남자는 「단어가 달라지더라도 같은 자리에서 웃음이 터지게 해야지요」라고 말합니다. 읽을 틈이 없다는 말은 설명을 다는 데 반대하는 이유이지, 대사를 줄이자는 뜻이 아닙니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "선배님, 이 대사는 말장난이라 도저히 그대로 옮겨지지가 않아요. 뜻만 정확히 적고 밑에 설명을 달까 해요."
+      },
+      {
+       "s": "남",
+       "t": "영화 자막은 책이 아니잖아요. 관객은 설명을 읽을 틈도 없고, 설명을 듣고 웃는 사람도 없어요."
+      },
+      {
+       "s": "여",
+       "t": "그래도 원문에 없는 말을 지어내면 번역이 아니라 창작이 되는 것 같아서요."
+      },
+      {
+       "s": "남",
+       "t": "그 장면이 하려던 일이 뭔지를 보세요. 관객을 웃기는 거였다면, 단어가 달라지더라도 같은 자리에서 웃음이 터지게 해야지요. 글자를 지키느라 장면을 죽이면 그게 더 큰 왜곡 아닐까요?"
+      }
+     ],
+     "k": "W: This line is a pun, so I just can't carry it over as it is. I think I'll write down the exact meaning and add an explanation below. M: Film subtitles aren't a book. The audience has no time to read an explanation, and no one laughs after being told why. W: Still, if I make up words that aren't in the original, it feels like creation rather than translation. M: Look at what that scene was trying to do. If it was to make the audience laugh, then even if the words change, the laugh has to come at the same spot. Isn't killing the scene to keep the letters the bigger distortion?"
+    },
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "반대가 없다고 해서 모두 동의한다고 여겨서는 안 된다.",
+      "의견이 갈릴 만한 안건은 회의 전에 미리 조율해 두어야 한다.",
+      "일정이 빠듯하면 생산 부서의 사정에 맞추어 늦추어야 한다.",
+      "회의에서 정한 일정에는 나중에 반대하지 말아야 한다."
+     ],
+     "answer": 0,
+     "explain": "The woman says 「조용하다고 다 동의는 아니에요」 and wants a setting where objections can be voiced safely. She recalls that production found the schedule tight, but she does not ask for it to be postponed.",
+     "explain_ja": "女性は「조용하다고 다 동의는 아니에요」と言い、反対意見を安心して出せる場が必要だと考えています。生産側が日程が厳しいと言っていたことには触れますが、延期を求めてはいません。",
+     "explain_zh": "女子说「조용하다고 다 동의는 아니에요」，认为需要有能够安全提出反对意见的场合。她提到生产部门曾说日程紧，但并没有要求推迟。",
+     "explain_ko": "여자는 「조용하다고 다 동의는 아니에요」라고 말하며 반대 의견이 안전하게 나올 자리가 필요하다고 봅니다. 생산 쪽 사정을 떠올리기는 했지만 일정을 늦추자고 하지는 않았습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "팀장님, 오늘 회의는 정말 깔끔했어요. 신제품 일정에 반대하는 사람이 하나도 없었잖아요. 팀이 한마음이 된 것 같아요."
+      },
+      {
+       "s": "여",
+       "t": "저는 그래서 오히려 마음에 걸려요. 지난주만 해도 생산 쪽에서 일정이 빠듯하다고 했거든요."
+      },
+      {
+       "s": "남",
+       "t": "생각이 바뀌었을 수도 있지요."
+      },
+      {
+       "s": "여",
+       "t": "그럴 수도 있지만, 말해 봐야 소용없다고 여겨서 입을 닫은 것일 수도 있어요. 조용하다고 다 동의는 아니에요. 반대 의견이 안전하게 나올 자리를 만들지 않으면 문제는 일이 터진 뒤에야 드러나요."
+      }
+     ],
+     "k": "M: Team leader, today's meeting was really clean. Not one person opposed the new product schedule. It seems the team is of one mind. W: That's exactly why it bothers me. Only last week, the production side said the schedule was tight. M: They may have changed their minds. W: Possibly, but they may also have shut their mouths because they felt speaking up was useless. Silence is not the same as agreement. If we don't make a place where objections can come out safely, problems surface only after things have blown up."
+    },
+    {
+     "q": "다음을 듣고 남자의 의도로 알맞은 것을 고르십시오.",
+     "options": [
+      "효과가 입증될 때까지 연구 참여를 미루도록 설득하려고",
+      "서명하기 전에 연구 내용을 꼼꼼히 확인하도록 권하려고",
+      "치료를 받다가 부작용이 생겼을 때의 대처법을 알려 주려고",
+      "설명서를 더 짧고 쉽게 고쳐 달라고 요구하게 하려고"
+     ],
+     "answer": 1,
+     "explain": "The man tells her to check side effects, placebo use and withdrawal, and says asking 「서명하기 전에 물어봐도」 is not rude. He says the effect is still unknown, but he never tells her to put off taking part.",
+     "explain_ja": "男性は副作用や偽薬の可能性、途中でやめられるかを確認し、「서명하기 전에 물어봐도」失礼ではないと勧めています。効果がまだ分からないとは言いますが、参加を先に延ばせとは言っていません。",
+     "explain_zh": "男子让她确认副作用、是否可能拿到假药、能否中途退出，并说「서명하기 전에 물어봐도」完全不失礼。他说效果尚不清楚，但并没有劝她推迟参加。",
+     "explain_ko": "남자는 부작용과 가짜 약 가능성, 중단할 수 있는지를 확인하라며 「서명하기 전에 물어봐도」 실례가 아니라고 말합니다. 아직 효과를 모른다고는 했지만 참여를 미루라고 하지는 않았습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "병원에서 새 치료법 연구에 참여해 보겠느냐고 하더라고요. 담당 선생님이 권하시는 거니까 그냥 서명하려고요."
+      },
+      {
+       "s": "남",
+       "t": "설명서는 다 읽어 봤어요?"
+      },
+      {
+       "s": "여",
+       "t": "열 장이나 돼서 앞부분만 훑었어요. 좋은 거니까 하자고 하셨겠지요."
+      },
+      {
+       "s": "남",
+       "t": "아직 효과를 모르니까 연구를 하는 거예요. 어떤 부작용이 예상되는지, 가짜 약을 받을 수도 있는지, 중간에 그만둘 수 있는지는 꼭 확인해야 해요. 궁금한 건 서명하기 전에 물어봐도 전혀 실례가 아니고요."
+      }
+     ],
+     "k": "W: The hospital asked whether I'd like to take part in a study of a new treatment. My doctor is recommending it, so I'm just going to sign. M: Have you read the whole information sheet? W: It's ten pages, so I only skimmed the beginning. They must have suggested it because it's good. M: They're doing the study because they don't yet know whether it works. You have to check what side effects are expected, whether you might get a fake drug, and whether you can quit partway. And it isn't rude at all to ask questions before you sign."
+    },
+    {
+     "q": "다음을 듣고 여자의 태도로 알맞은 것을 고르십시오.",
+     "options": [
+      "자료가 많이 모이면 오차는 해결되리라고 낙관하고 있다.",
+      "개인이 모은 자료를 관측에 쓰는 것을 전면 반대하고 있다.",
+      "관측소를 늘리는 대신 측정기의 성능을 높이자고 제안하고 있다.",
+      "장점을 인정하면서도 한계를 분명히 지적하고 있다."
+     ],
+     "answer": 3,
+     "explain": "The woman calls the dense coverage an advantage (「분명히 장점이에요」) but says errors leaning one way do not disappear. It is the man who expects them to cancel out, and she still finds the data usable as support.",
+     "explain_ja": "女性は「분명히 장점이에요」と利点を認めつつ、一方に偏った誤差は消えないと指摘しています。誤差が相殺されると期待しているのは男性で、女性は補助資料としては使えると見ています。",
+     "explain_zh": "女子先说「분명히 장점이에요」肯定其优点，又指出偏向一边的误差不会消失。认为误差会自动抵消的是男子，而女子仍认为这些数据可作辅助资料。",
+     "explain_ko": "여자는 「분명히 장점이에요」라고 장점을 인정한 뒤, 치우친 오차는 없어지지 않는다고 지적합니다. 오차가 상쇄되리라고 기대하는 사람은 남자이며, 여자는 보조 자료로는 쓸 만하다고 봅니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "요즘은 집집마다 작은 기상 측정기를 달아서 자료를 모은대요. 그러면 비싼 관측소를 늘릴 필요가 없겠어요."
+      },
+      {
+       "s": "여",
+       "t": "동네마다 다른 날씨를 촘촘히 알 수 있다는 건 분명히 장점이에요. 그런데 어떤 기계는 햇볕이 드는 벽에 붙어 있고, 어떤 건 에어컨 바람이 닿는 데 있다면요?"
+      },
+      {
+       "s": "남",
+       "t": "수가 많으면 그런 오차는 저절로 상쇄되지 않을까요?"
+      },
+      {
+       "s": "여",
+       "t": "한쪽으로 치우친 오차는 아무리 모아도 없어지지 않아요. 보조 자료로는 쓸 만하지만, 기준이 되는 관측소를 대신하긴 어렵다고 봐요."
+      }
+     ],
+     "k": "M: I hear these days households put up small weather sensors and the data is collected. Then there'd be no need to add expensive observation stations. W: Being able to know in fine detail how the weather differs from one neighborhood to another is certainly an advantage. But what if one device is on a sunny wall and another is where the air conditioner blows on it? M: With large numbers, wouldn't such errors cancel out by themselves? W: Errors that lean one way don't disappear however many you gather. They're useful as supplementary data, but I think it's hard for them to replace the reference stations."
+    },
+    {
+     "q": "다음을 듣고 남자의 태도로 알맞은 것을 고르십시오.",
+     "options": [
+      "이론이 자주 바뀌는 만큼 과학에 기대는 것을 경계하고 있다.",
+      "과학이 고쳐질 수 있다는 점을 오히려 장점으로 옹호하고 있다.",
+      "충분히 검증된 이론은 더 고칠 필요가 없다고 확신하고 있다.",
+      "과학의 불확실성을 대중에게 알리지 않는다고 비판하고 있다."
+     ],
+     "answer": 1,
+     "explain": "The man says 「고쳐 나갈 수 있다는 게 과학의 약점이 아니라 힘이에요」. He trusts well-tested explanations more than guesses, but he does not say they no longer need correcting.",
+     "explain_ja": "男性は「고쳐 나갈 수 있다는 게 과학의 약점이 아니라 힘이에요」と述べ、修正できることを擁護しています。検証に耐えた説明は推測より重みがあるとは言いますが、もう直す必要がないとは言っていません。",
+     "explain_zh": "男子说「고쳐 나갈 수 있다는 게 과학의 약점이 아니라 힘이에요」，为科学可以修正这一点辩护。他认为经得起检验的解释比猜测更有分量，但没有说它们不必再修正。",
+     "explain_ko": "남자는 「고쳐 나갈 수 있다는 게 과학의 약점이 아니라 힘이에요」라고 말합니다. 검증을 견딘 설명이 추측보다 믿을 만하다고 했을 뿐, 더 고칠 필요가 없다고 하지는 않았습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "과학책을 읽다 보면 허탈해요. 예전에 정설이라던 게 뒤집히고, 지금 이론도 언젠가 틀렸다고 하겠지요. 그럼 굳이 믿을 이유가 있을까요?"
+      },
+      {
+       "s": "남",
+       "t": "뒤집혔다는 건 누군가 따져 보고 고칠 수 있었다는 뜻이에요. 절대로 안 바뀌는 주장이 오히려 수상하지요."
+      },
+      {
+       "s": "여",
+       "t": "그래도 틀릴 수 있는 걸 근거로 결정을 내리는 건 불안하잖아요."
+      },
+      {
+       "s": "남",
+       "t": "틀릴 수 있다고 해서 다 똑같이 믿을 만한 건 아니에요. 수많은 검증을 견딘 설명과 아무렇게나 던진 추측은 무게가 전혀 달라요. 고쳐 나갈 수 있다는 게 과학의 약점이 아니라 힘이에요."
+      }
+     ],
+     "k": "W: Reading science books leaves me feeling empty. What used to be the established theory gets overturned, and someday today's theories will be called wrong too. So is there any reason to believe them? M: That something was overturned means someone was able to examine it and fix it. A claim that never changes is the suspicious one. W: Still, it's unsettling to make decisions based on something that may be wrong. M: Just because things can be wrong doesn't make them all equally believable. An explanation that has withstood countless tests and a guess thrown out at random carry completely different weight. Being able to correct itself is not science's weakness but its strength."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "잔디는 관측 장비를 충격에서 보호하려고 심은 것이다.",
+      "온도계는 바람이 닿지 않도록 상자 안에 넣어 두었다.",
+      "주변에 높은 건물이 들어서서 관측 기록이 달라졌다.",
+      "일부 항목은 지금도 사람이 직접 눈으로 확인한다."
+     ],
+     "answer": 3,
+     "explain": "The speaker says 「직원이 눈으로 확인하는 항목도 아직 있습니다」. The box blocks sunlight but lets wind through, and tall buildings are mentioned only as something that would cause trouble.",
+     "explain_ja": "「직원이 눈으로 확인하는 항목도 아직 있습니다」と言っています。箱は日光を遮りますが風は通し、高い建物は「建てばこうなる」という仮定の話です。",
+     "explain_zh": "说话人说「직원이 눈으로 확인하는 항목도 아직 있습니다」。箱子挡住阳光但能通风，高楼只是假设会带来的问题。",
+     "explain_ko": "「직원이 눈으로 확인하는 항목도 아직 있습니다」라고 했습니다. 상자는 햇빛을 막되 바람은 통하게 만들었고, 높은 건물 이야기는 들어설 경우를 가정한 것입니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "여러분이 지금 보시는 곳이 저희 관측소의 관측 마당입니다. 바닥에 잔디를 심은 것은 보기 좋으라고 한 일이 아닙니다. 아스팔트나 흙바닥은 햇볕에 쉽게 달아올라 공기의 온도에 영향을 주기 때문입니다. 온도계는 저 흰 상자 안에 있는데, 햇빛은 막고 바람은 통하도록 만들었습니다. 이곳에서는 대부분의 값을 기계가 자동으로 기록합니다만, 구름의 모양처럼 직원이 눈으로 확인하는 항목도 아직 있습니다. 주변에 높은 건물이 들어서면 바람의 흐름이 바뀌어 예전 기록과 비교하기 어려워지므로, 관측 환경을 지키는 일도 저희의 중요한 업무입니다."
+      }
+     ],
+     "k": "W: What you see now is our station's observation field. We didn't plant grass on the ground to make it look nice. Asphalt or bare soil heats up easily in the sun and affects the air temperature. The thermometer is inside that white box, which is made to block sunlight and let the wind through. Here machines record most values automatically, but there are still some items, such as the shapes of clouds, that staff check by eye. If tall buildings go up nearby, the flow of wind changes and it becomes hard to compare with old records, so protecting the observation environment is also an important part of our work."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "원고를 심사할 때는 번역자가 누구인지 가린다.",
+      "이미 외국에서 출간된 작품도 다시 옮기면 지원한다.",
+      "선정되면 원고를 모두 낸 뒤에 번역비를 한꺼번에 준다.",
+      "출간 의향서를 내지 못하면 심사 대상에서 빠진다."
+     ],
+     "answer": 0,
+     "explain": "The notice says 「원고 심사는 번역자의 이름을 가린 채 진행됩니다」. Half the fee is paid in advance, and a letter of intent is only taken into account, not required.",
+     "explain_ja": "「원고 심사는 번역자의 이름을 가린 채 진행됩니다」とあります。翻訳料の半分は先に支払われ、出版意向書は参考にするだけで必須ではありません。",
+     "explain_zh": "通知说「원고 심사는 번역자의 이름을 가린 채 진행됩니다」。翻译费先付一半，出版意向书只作参考，并非必须提交。",
+     "explain_ko": "「원고 심사는 번역자의 이름을 가린 채 진행됩니다」라고 안내합니다. 번역비의 절반은 먼저 주고, 출간 의향서는 참고할 뿐 꼭 내야 하는 것은 아닙니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "여울글문화재단에서 올해의 번역 지원 대상을 모집합니다. 지원 분야는 외국에 아직 소개되지 않은 한국의 소설과 시, 그리고 올해부터 새로 포함된 아동 문학입니다. 신청자는 작품의 일부를 옮긴 원고와 번역 계획서를 내야 하며, 원고 심사는 번역자의 이름을 가린 채 진행됩니다. 경력이 없는 신인도 지원할 수 있습니다. 선정되면 번역비의 절반을 먼저 드리고, 나머지는 원고를 모두 제출한 뒤에 드립니다. 해외 출판사를 반드시 미리 정할 필요는 없으나, 출간 의향서가 있으면 심사에서 참고합니다."
+      }
+     ],
+     "k": "M: The Yeoulgeul Cultural Foundation is recruiting this year's recipients of translation grants. The fields are Korean novels and poetry not yet introduced abroad, and, newly included from this year, children's literature. Applicants must submit a manuscript translating part of the work and a translation plan, and the manuscripts are judged with the translators' names hidden. Newcomers with no experience may also apply. If selected, you receive half the translation fee first and the rest after submitting the whole manuscript. You don't need to have a foreign publisher decided in advance, but a letter of intent to publish will be taken into account."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "연구팀은 참가자들의 낮잠 시간을 조절하며 혈압을 비교했다.",
+      "낮잠을 한 시간 이내로 줄이면 혈압이 내려가는 것으로 나타났다.",
+      "연구팀은 긴 낮잠이 고혈압의 원인인지 아직 단정하지 않았다.",
+      "고혈압이 있는 사람은 밤잠이 부족하다는 사실이 확인되었다."
+     ],
+     "answer": 2,
+     "explain": "The team warns against reading it as long naps causing the disease and says 「추가 연구가 필요하다」. Poor sleep at night is only a possible explanation, and the team followed people without setting their naps.",
+     "explain_ja": "研究チームは長い昼寝が病気を引き起こすという意味に取ってはいけないとし、「추가 연구가 필요하다」と述べています。夜の睡眠不足は可能性として挙げただけで、昼寝の時間を調節したわけでもありません。",
+     "explain_zh": "研究团队提醒不能理解为长时间午睡导致疾病，并表示「추가 연구가 필요하다」。夜间睡眠不好只是一种可能的解释，团队也没有调整受访者的午睡时间。",
+     "explain_ko": "연구팀은 긴 낮잠이 병을 일으킨다는 뜻이 아니라며 「추가 연구가 필요하다」고 밝혔습니다. 밤잠을 못 잤으리라는 것은 가능성일 뿐이고, 낮잠 시간을 조절한 실험도 아니었습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "다음 소식입니다. 새봄대학교 연구팀이 낮잠과 혈압의 관계를 살펴본 결과를 내놓았습니다. 성인 삼천여 명을 오 년 동안 추적했더니, 낮잠을 한 시간 넘게 자는 사람들에게서 고혈압이 더 많이 나타났습니다. 다만 연구팀은 이 결과를 긴 낮잠이 병을 일으킨다는 뜻으로 받아들여서는 안 된다고 강조했습니다. 밤에 잠을 제대로 못 자거나 이미 건강이 나빠진 사람이 낮잠을 오래 잤을 수도 있기 때문입니다. 원인과 결과를 가리려면 추가 연구가 필요하다고 연구팀은 밝혔습니다."
+      }
+     ],
+     "k": "W: In other news, a research team at Saebom University has released the results of a study on napping and blood pressure. Following more than three thousand adults for five years, they found that high blood pressure appeared more often among those who napped for over an hour. However, the team stressed that this result should not be taken to mean that long naps cause the disease. People who sleep poorly at night or whose health has already worsened may have been the ones napping longer. The team said further research is needed to sort out cause and effect."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "신청하려면 옮겨 갈 부서의 책임자에게 먼저 허락을 받아야 한다.",
+      "신청할 때 지금 부서장에게 허락을 받지 않아도 된다.",
+      "다른 부서에서 일하고 오면 평가에서 더 좋은 점수를 받는다.",
+      "본인이 원하기만 하면 일 년 뒤에도 옮긴 부서에 남을 수 있다."
+     ],
+     "answer": 1,
+     "explain": "The announcement says 「현재 부서장의 허락은 필요하지 않습니다」. Staying on needs both departments' consent as well, and only the absence of a penalty for not applying is mentioned.",
+     "explain_ja": "「현재 부서장의 허락은 필요하지 않습니다」と案内しています。残るには本人だけでなく両部署の同意が必要で、評価については申請しなくても不利益がないと言っているだけです。",
+     "explain_zh": "通知说「현재 부서장의 허락은 필요하지 않습니다」。要留在新部门还需两个部门都同意；关于考核，只说不申请不会吃亏。",
+     "explain_ko": "「현재 부서장의 허락은 필요하지 않습니다」라고 안내합니다. 옮긴 곳에 남으려면 양쪽 부서도 동의해야 하고, 평가에 대해서는 신청하지 않아도 불이익이 없다고만 했습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "직원 여러분, 내년부터 시행하는 직무 순환 제도를 안내해 드립니다. 입사한 지 삼 년이 지난 직원은 희망하면 다른 부서에서 일 년 동안 근무할 수 있습니다. 의무가 아니므로 신청하지 않았다고 해서 평가에 불이익은 없습니다. 신청할 때는 가고 싶은 부서를 두 곳까지 적을 수 있고, 현재 부서장의 허락은 필요하지 않습니다. 다만 인원이 갑자기 비지 않도록 발령은 결정 후 석 달 뒤에 이루어집니다. 일 년이 지나면 원래 부서로 돌아오는 것이 원칙이며, 본인과 양쪽 부서가 모두 동의하면 옮긴 곳에 남을 수 있습니다."
+      }
+     ],
+     "k": "M: Dear employees, here is information on the job rotation system that starts next year. Employees who have been with the company for three years may, if they wish, work in another department for one year. It is not compulsory, so not applying will not count against you in evaluations. When applying you may list up to two departments you'd like to go to, and you don't need your current department head's permission. However, so that positions aren't suddenly left empty, the transfer takes place three months after the decision. In principle you return to your original department after a year, but you may stay where you moved if you and both departments agree."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "반대 사례가 하나만 있어도 ‘모두’를 말하는 주장은 거짓이 된다.",
+      "관찰한 사례가 만 건을 넘으면 이론은 참으로 증명된 것이다.",
+      "예외까지 빠짐없이 설명하는 이론일수록 알려 주는 것이 많다.",
+      "그 철학자는 한 번도 틀린 적이 없는 이론만 과학이라고 보았다."
+     ],
+     "answer": 0,
+     "explain": "The lecturer says a single non-black crow makes 「모든 까마귀는 검다」 false. The philosopher asked that a theory state when it would be wrong, not that it had never been wrong.",
+     "explain_ja": "黒くないカラスが一羽でもいれば「모든 까마귀는 검다」は偽になると述べています。その哲学者が求めたのは、どんな場合に誤りと分かるかを言えることで、一度も間違ったことがないことではありません。",
+     "explain_zh": "讲者说只要发现一只不是黑色的乌鸦，「모든 까마귀는 검다」就是假的。那位哲学家要求理论能说明在什么情况下算错，而不是从未出过错。",
+     "explain_ko": "검지 않은 까마귀가 한 마리만 있어도 「모든 까마귀는 검다」는 거짓이 된다고 했습니다. 그 철학자가 요구한 것은 어떤 경우에 틀리는지 말할 수 있어야 한다는 것이지, 틀린 적이 없어야 한다는 것이 아닙니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "오늘은 귀납의 문제를 이야기해 보겠습니다. 지금까지 본 까마귀가 모두 검었다고 합시다. 천 마리, 만 마리를 보았어도 다음에 볼 까마귀가 검으리라는 보장은 논리적으로 나오지 않습니다. 반면에 검지 않은 까마귀를 한 마리만 발견해도 ‘모든 까마귀는 검다’는 말은 거짓이 됩니다. 어떤 철학자는 이 차이에 주목해서, 과학 이론이라면 어떤 경우에 틀린 것으로 드러날지를 말할 수 있어야 한다고 했습니다. 무슨 일이 일어나도 다 설명해 버리는 이론은 강해 보이지만, 실은 세상에 대해 알려 주는 것이 별로 없다는 것입니다."
+      }
+     ],
+     "k": "W: Today let's talk about the problem of induction. Suppose every crow we have seen so far was black. Even if we have seen a thousand or ten thousand, there is no logical guarantee that the next crow will be black. On the other hand, finding just one crow that is not black makes the statement 'all crows are black' false. One philosopher paid attention to this difference and said that a scientific theory should be able to say in what cases it would turn out to be wrong. A theory that explains away whatever happens looks strong, but in fact tells us very little about the world."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "약의 효과는 통증이 가장 심할 때 시험해야 정확히 알 수 있다.",
+      "약에 대한 환자의 기대감을 치료에 적극적으로 활용해야 한다.",
+      "의사는 시험에 참여한 환자에게 어떤 약인지 알려 주어야 한다.",
+      "약의 효과는 비교 집단을 두어야 제대로 가려낼 수 있다."
+     ],
+     "answer": 3,
+     "explain": "The talk argues that improvement can come from other causes, so two groups must be compared: 「두 집단의 차이만큼이 비로소 약의 몫」. Patients' expectations are named as something to rule out, not to make use of.",
+     "explain_ja": "改善には他の原因もあるため二つの集団を比べる必要があり、「두 집단의 차이만큼이 비로소 약의 몫」だと述べています。患者の期待は活用すべきものではなく、取り除いて考えるべき要因として挙げています。",
+     "explain_zh": "好转可能另有原因，所以要比较两组，「두 집단의 차이만큼이 비로소 약의 몫」。患者的期待是需要排除的因素，而不是要加以利用的东西。",
+     "explain_ko": "좋아진 데에는 다른 이유도 있을 수 있어 비교해야 하며, 「두 집단의 차이만큼이 비로소 약의 몫」이라고 말합니다. 환자의 기대는 활용할 것이 아니라 가려내야 할 요인으로 든 것입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "새 진통제를 먹은 환자 백 명 가운데 일흔 명이 덜 아프다고 했다면, 이 약은 효과가 있는 걸까요? 그렇게 말하기에는 이릅니다. 통증은 시간이 지나면 저절로 가라앉기도 하고, 약을 먹었다는 기대만으로도 덜 느껴질 수 있습니다. 게다가 사람은 가장 아플 때 병원을 찾는 일이 많아서, 그 뒤에는 무엇을 하든 나아진 것처럼 보이기 쉽습니다. 그래서 연구자들은 환자를 제비뽑기하듯 두 집단으로 나누어 한쪽에는 진짜 약을, 다른 쪽에는 겉모양이 똑같은 가짜 약을 줍니다. 누가 어느 쪽인지는 환자도 의사도 모르게 합니다. 의사의 표정이나 말투가 결과에 스며들 수 있기 때문입니다. 두 집단의 차이만큼이 비로소 약의 몫입니다."
+      }
+     ],
+     "k": "M: If seventy out of a hundred patients who took a new painkiller said it hurt less, does the drug work? It is too early to say so. Pain sometimes subsides by itself over time, and merely expecting that one has taken medicine can make it felt less. Moreover, people often go to hospital when the pain is at its worst, so afterwards they easily seem to improve whatever is done. So researchers divide patients into two groups as if by drawing lots, giving one the real drug and the other a fake one that looks identical. Neither patients nor doctors know who is in which group, because a doctor's expression or tone can seep into the results. Only the difference between the two groups can be credited to the drug."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "가짜 약을 먹은 환자는 통증이 줄었다고 느끼지 않는다.",
+      "어느 환자가 진짜 약을 받는지는 의사에게도 알리지 않는다.",
+      "통증이 심한 환자일수록 진짜 약을 받는 쪽에 들어간다.",
+      "병원에 다녀온 뒤 통증이 줄었다면 치료가 잘된 것이다."
+     ],
+     "answer": 1,
+     "explain": "The speaker says 「누가 어느 쪽인지는 환자도 의사도 모르게 합니다」. Merely expecting relief can lessen pain, and groups are split as if by lot, not by how severe the pain is.",
+     "explain_ja": "「누가 어느 쪽인지는 환자도 의사도 모르게 합니다」と述べています。薬を飲んだという期待だけでも痛みは和らぐことがあり、組分けは痛みの程度ではなくくじ引きのように行います。",
+     "explain_zh": "讲者说「누가 어느 쪽인지는 환자도 의사도 모르게 합니다」。仅凭吃了药的期待也可能减轻疼痛，分组如同抽签，不看疼痛轻重。",
+     "explain_ko": "「누가 어느 쪽인지는 환자도 의사도 모르게 합니다」라고 했습니다. 약을 먹었다는 기대만으로도 덜 아플 수 있고, 집단은 통증의 정도가 아니라 제비뽑기하듯 나눕니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "새 진통제를 먹은 환자 백 명 가운데 일흔 명이 덜 아프다고 했다면, 이 약은 효과가 있는 걸까요? 그렇게 말하기에는 이릅니다. 통증은 시간이 지나면 저절로 가라앉기도 하고, 약을 먹었다는 기대만으로도 덜 느껴질 수 있습니다. 게다가 사람은 가장 아플 때 병원을 찾는 일이 많아서, 그 뒤에는 무엇을 하든 나아진 것처럼 보이기 쉽습니다. 그래서 연구자들은 환자를 제비뽑기하듯 두 집단으로 나누어 한쪽에는 진짜 약을, 다른 쪽에는 겉모양이 똑같은 가짜 약을 줍니다. 누가 어느 쪽인지는 환자도 의사도 모르게 합니다. 의사의 표정이나 말투가 결과에 스며들 수 있기 때문입니다. 두 집단의 차이만큼이 비로소 약의 몫입니다."
+      }
+     ],
+     "k": "M: If seventy out of a hundred patients who took a new painkiller said it hurt less, does the drug work? It is too early to say so. Pain sometimes subsides by itself over time, and merely expecting that one has taken medicine can make it felt less. Moreover, people often go to hospital when the pain is at its worst, so afterwards they easily seem to improve whatever is done. So researchers divide patients into two groups as if by drawing lots, giving one the real drug and the other a fake one that looks identical. Neither patients nor doctors know who is in which group, because a doctor's expression or tone can seep into the results. Only the difference between the two groups can be credited to the drug."
+    },
+    {
+     "q": "여자가 가장 중요하게 여기는 것으로 알맞은 것을 고르십시오.",
+     "options": [
+      "앞서 나온 번역에서 잘못 옮긴 부분을 바로잡는 것",
+      "원작이 쓰인 시대의 말투를 살려 옛 분위기를 전하는 것",
+      "지금의 독자가 작품을 생생하게 느낄 수 있게 옮기는 것",
+      "시간이 지나도 낡지 않을 번역본을 완성하는 것"
+     ],
+     "answer": 2,
+     "explain": "The woman says that whether today's reader can approach the original vividness is what matters most (「저는 그게 제일 중요해요」). She does not call the earlier translation wrong.",
+     "explain_ja": "女性は今の読者が当時の生き生きとした感じに近づけるかを「저는 그게 제일 중요해요」と述べています。以前の翻訳が誤りだとは言っていません。",
+     "explain_zh": "女子认为让当下读者接近当时读者感受到的鲜活最重要，说「저는 그게 제일 중요해요」。她并没有说旧译本有错。",
+     "explain_ko": "여자는 지금 읽는 사람이 당대의 생생함에 가까이 갈 수 있느냐를 두고 「저는 그게 제일 중요해요」라고 말합니다. 앞선 번역이 틀렸다고 한 것은 아닙니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "선생님, 이미 좋은 번역본이 있는 고전을 다시 옮기셨는데요. 굳이 새 번역이 필요한가 하는 말도 있습니다."
+      },
+      {
+       "s": "여",
+       "t": "먼저 나온 번역이 잘못됐다는 뜻은 아니에요. 저도 그 책으로 작품을 처음 만났고, 작업하면서 큰 도움을 받았어요."
+      },
+      {
+       "s": "남",
+       "t": "그럼 무엇 때문에 다시 하신 건가요?"
+      },
+      {
+       "s": "여",
+       "t": "원작은 그대로인데 우리말이 달라졌거든요. 당시에는 자연스러웠던 말투가 지금 독자에게는 인물을 실제보다 훨씬 나이 들고 딱딱한 사람으로 느끼게 해요. 스무 살짜리 주인공이 스무 살처럼 들려야 하잖아요. 지금 읽는 사람이 당대 독자가 느낀 생생함에 가까이 갈 수 있느냐, 저는 그게 제일 중요해요."
+      },
+      {
+       "s": "남",
+       "t": "그렇다면 선생님의 번역도 언젠가는 낡겠네요."
+      },
+      {
+       "s": "여",
+       "t": "그럼요. 그때는 누군가 또 새로 옮기면 돼요. 번역본이 여럿이라는 건 작품이 아직 살아 있다는 증거니까요."
+      }
+     ],
+     "k": "M: You retranslated a classic that already has a good translation. Some people ask whether a new one is really needed. W: It doesn't mean the earlier translation was wrong. I first met the work through that book myself, and it helped me greatly while working. M: Then why did you do it again? W: The original is the same, but our language has changed. A way of speaking that sounded natural back then makes today's readers feel the character is much older and stiffer than they really are. A twenty-year-old protagonist should sound twenty. Whether today's reader can get close to the vividness that readers of the time felt — that matters most to me. M: Then your translation will grow old someday too. W: Of course. Then someone can translate it anew. Having several translations is proof that the work is still alive."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 작업할 때 앞선 번역본의 도움을 받았다.",
+      "여자는 앞선 번역의 말투가 나올 당시에도 어색했다고 본다.",
+      "여자는 앞선 번역본에서 주인공이 너무 어리게 느껴진다고 한다.",
+      "여자는 번역본이 여럿이면 독자가 혼란스러워진다고 걱정한다."
+     ],
+     "answer": 0,
+     "explain": "She says 「작업하면서 큰 도움을 받았어요」. The old wording was natural in its day but now makes characters seem older, and she welcomes having several translations.",
+     "explain_ja": "「작업하면서 큰 도움을 받았어요」と言っています。以前の話し方は当時は自然でしたが今は人物を老けて感じさせると述べ、訳本が複数あることは歓迎しています。",
+     "explain_zh": "她说「작업하면서 큰 도움을 받았어요」。旧译的语气在当时很自然，如今却让人物显得老成；她也乐见有多种译本。",
+     "explain_ko": "여자는 「작업하면서 큰 도움을 받았어요」라고 했습니다. 앞선 말투는 당시에는 자연스러웠으나 지금은 인물이 나이 들어 보이게 한다고 했고, 번역본이 여럿인 것은 반깁니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "선생님, 이미 좋은 번역본이 있는 고전을 다시 옮기셨는데요. 굳이 새 번역이 필요한가 하는 말도 있습니다."
+      },
+      {
+       "s": "여",
+       "t": "먼저 나온 번역이 잘못됐다는 뜻은 아니에요. 저도 그 책으로 작품을 처음 만났고, 작업하면서 큰 도움을 받았어요."
+      },
+      {
+       "s": "남",
+       "t": "그럼 무엇 때문에 다시 하신 건가요?"
+      },
+      {
+       "s": "여",
+       "t": "원작은 그대로인데 우리말이 달라졌거든요. 당시에는 자연스러웠던 말투가 지금 독자에게는 인물을 실제보다 훨씬 나이 들고 딱딱한 사람으로 느끼게 해요. 스무 살짜리 주인공이 스무 살처럼 들려야 하잖아요. 지금 읽는 사람이 당대 독자가 느낀 생생함에 가까이 갈 수 있느냐, 저는 그게 제일 중요해요."
+      },
+      {
+       "s": "남",
+       "t": "그렇다면 선생님의 번역도 언젠가는 낡겠네요."
+      },
+      {
+       "s": "여",
+       "t": "그럼요. 그때는 누군가 또 새로 옮기면 돼요. 번역본이 여럿이라는 건 작품이 아직 살아 있다는 증거니까요."
+      }
+     ],
+     "k": "M: You retranslated a classic that already has a good translation. Some people ask whether a new one is really needed. W: It doesn't mean the earlier translation was wrong. I first met the work through that book myself, and it helped me greatly while working. M: Then why did you do it again? W: The original is the same, but our language has changed. A way of speaking that sounded natural back then makes today's readers feel the character is much older and stiffer than they really are. A twenty-year-old protagonist should sound twenty. Whether today's reader can get close to the vividness that readers of the time felt — that matters most to me. M: Then your translation will grow old someday too. W: Of course. Then someone can translate it anew. Having several translations is proof that the work is still alive."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "제품의 맛을 지키려면 설명서에 조건을 더 자세히 적어야 한다.",
+      "숙련된 기술자의 퇴직을 늦추어 지식이 사라지는 것을 막아야 한다.",
+      "사람의 감각에 기대지 않도록 작업 과정을 자동화해야 한다.",
+      "글로 옮기기 어려운 지식은 함께 일하며 미리 전수해야 한다."
+     ],
+     "answer": 3,
+     "explain": "The speaker says more detailed documents alone are not enough and that time spent working beside experts must begin early: 「훨씬 전부터 시작되어야 합니다」. Delaying retirement is never suggested.",
+     "explain_ja": "文書を詳しくするだけでは足りず、熟練者のそばで学ぶ時間は「훨씬 전부터 시작되어야 합니다」と述べています。退職を遅らせようとは言っていません。",
+     "explain_zh": "讲者认为只把文件写得更细还不够，跟熟练者一起工作的时间「훨씬 전부터 시작되어야 합니다」。讲者并没有提议推迟退休。",
+     "explain_ko": "문서를 자세히 만드는 것만으로는 부족하며, 숙련자 곁에서 배우는 시간이 「훨씬 전부터 시작되어야 합니다」라고 강조합니다. 퇴직을 늦추자고 하지는 않았습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "한 식품 회사에서 오래 일한 기술자가 퇴직하고 나자 같은 설명서대로 만든 제품의 맛이 조금씩 달라졌습니다. 설명서에는 온도와 시간이 정확히 적혀 있었는데도 말이지요. 그 기술자는 반죽의 윤기를 보고 기계 소리를 들으며 그날그날 조건을 미세하게 조정하고 있었던 겁니다. 본인도 그것을 특별한 일이라고 생각하지 않아 적어 두지 않았습니다. 조직에는 이렇게 말이나 글로 옮기기 어려운 지식이 생각보다 많습니다. 흔히 문서를 더 꼼꼼히 만들면 해결된다고들 하지만, 그것만으로는 부족합니다. 숙련자 곁에서 함께 일하며 보고 묻고 따라 해 보는 시간을 마련해야 합니다. 그리고 그 시간은 퇴직을 한 달 앞두고가 아니라 훨씬 전부터 시작되어야 합니다."
+      }
+     ],
+     "k": "W: After a technician who had worked long at a food company retired, the taste of products made by the same manual began to change little by little, even though the manual stated temperature and time precisely. The technician had been finely adjusting the conditions each day by looking at the sheen of the dough and listening to the machine. They did not think of this as anything special, so they never wrote it down. Organizations have far more knowledge of this kind, hard to put into speech or writing, than we think. People often say making the documents more detailed will solve it, but that alone is not enough. Time must be set aside for working beside the skilled person, watching, asking and trying it out. And that time should begin long before, not a month ahead of retirement."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "설명서에 적힌 온도와 시간에 틀린 부분이 있었다.",
+      "그 기술자는 비법을 적어 달라는 회사의 부탁을 거절했다.",
+      "그 기술자는 상황에 따라 조건을 조금씩 바꾸었다.",
+      "후배들은 퇴직 한 달 전부터 그 기술자의 일을 배웠다."
+     ],
+     "answer": 2,
+     "explain": "The technician was 「그날그날 조건을 미세하게 조정」, i.e. adjusting conditions day by day. The manual was precise, and the know-how went unwritten because the technician did not think it special, not because of a refusal.",
+     "explain_ja": "技術者は「그날그날 조건을 미세하게 조정」していました。説明書の数値は正確で、書き残さなかったのは断ったからではなく、特別なことだと思っていなかったからです。",
+     "explain_zh": "那位技术员一直在「그날그날 조건을 미세하게 조정」。说明书写得很准确；没有记下来是因为不觉得特别，而不是拒绝。",
+     "explain_ko": "그 기술자는 「그날그날 조건을 미세하게 조정」하고 있었습니다. 설명서는 정확했고, 적어 두지 않은 것은 부탁을 거절해서가 아니라 특별한 일이라고 여기지 않아서입니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "한 식품 회사에서 오래 일한 기술자가 퇴직하고 나자 같은 설명서대로 만든 제품의 맛이 조금씩 달라졌습니다. 설명서에는 온도와 시간이 정확히 적혀 있었는데도 말이지요. 그 기술자는 반죽의 윤기를 보고 기계 소리를 들으며 그날그날 조건을 미세하게 조정하고 있었던 겁니다. 본인도 그것을 특별한 일이라고 생각하지 않아 적어 두지 않았습니다. 조직에는 이렇게 말이나 글로 옮기기 어려운 지식이 생각보다 많습니다. 흔히 문서를 더 꼼꼼히 만들면 해결된다고들 하지만, 그것만으로는 부족합니다. 숙련자 곁에서 함께 일하며 보고 묻고 따라 해 보는 시간을 마련해야 합니다. 그리고 그 시간은 퇴직을 한 달 앞두고가 아니라 훨씬 전부터 시작되어야 합니다."
+      }
+     ],
+     "k": "W: After a technician who had worked long at a food company retired, the taste of products made by the same manual began to change little by little, even though the manual stated temperature and time precisely. The technician had been finely adjusting the conditions each day by looking at the sheen of the dough and listening to the machine. They did not think of this as anything special, so they never wrote it down. Organizations have far more knowledge of this kind, hard to put into speech or writing, than we think. People often say making the documents more detailed will solve it, but that alone is not enough. Time must be set aside for working beside the skilled person, watching, asking and trying it out. And that time should begin long before, not a month ahead of retirement."
+    },
+    {
+     "q": "남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "관찰에는 이론이 끼어들기 마련이므로 이를 의식하고 검토받아야 한다.",
+      "객관적으로 관찰하려면 배운 이론을 잠시 잊고 바라보아야 한다.",
+      "관찰에는 전문 지식이 필요하므로 전문가의 판단을 따라야 한다.",
+      "예상과 다른 관찰 결과가 나오면 먼저 자신의 이론부터 버려야 한다."
+     ],
+     "answer": 0,
+     "explain": "The man says we cannot look without theory, so what matters is being aware of 「내가 어떤 안경을 쓰고 있는지」 and having others review it. He says not to ignore the unexpected, but not to throw the theory away.",
+     "explain_ja": "理論を捨てて見ることはできないので、「내가 어떤 안경을 쓰고 있는지」を意識し、他者の検討を受けるべきだと述べています。予想外のものを無視するなとは言いますが、理論を捨てよとは言っていません。",
+     "explain_zh": "男子认为无法抛开理论去看，因此重要的是意识到「내가 어떤 안경을 쓰고 있는지」，并接受他人审视。他说不能忽视意外的现象，但没有说要抛弃理论。",
+     "explain_ko": "남자는 이론을 버리고 볼 수는 없으므로 「내가 어떤 안경을 쓰고 있는지」를 의식하고 다른 사람의 검토를 받아야 한다고 말합니다. 예상에 어긋난 것을 무시하지 말라고 했을 뿐 이론을 버리라고 하지는 않았습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "과학은 선입견 없이 있는 그대로 관찰하는 데서 출발한다고 배웠는데, 선생님은 다르게 말씀하셨지요."
+      },
+      {
+       "s": "남",
+       "t": "아무 생각 없이 바라보면 무엇을 적어야 할지조차 알 수 없어요. 현미경을 처음 들여다본 학생에게는 얼룩만 보이지만, 생물학을 배운 사람은 거기서 세포의 구조를 봅니다."
+      },
+      {
+       "s": "여",
+       "t": "그럼 보고 싶은 것만 보게 되는 것 아닌가요?"
+      },
+      {
+       "s": "남",
+       "t": "그럴 위험이 있지요. 그렇다고 이론을 버리고 볼 수는 없어요. 안경을 벗으면 더 정확히 보이는 게 아니라 아예 흐려지는 것처럼요. 중요한 건 내가 어떤 안경을 쓰고 있는지를 의식하는 겁니다. 그래서 다른 관점을 가진 사람의 검토가 필요하고, 예상에 어긋나는 것이 보였을 때 무시하지 않는 태도가 필요해요."
+      },
+      {
+       "s": "여",
+       "t": "객관성은 혼자서 얻는 게 아니라는 말씀이군요."
+      }
+     ],
+     "k": "W: I learned that science starts from observing things as they are, without preconceptions, but you said something different. M: If you look without any idea at all, you don't even know what to write down. A student looking into a microscope for the first time sees only blotches, but someone who has studied biology sees the structure of cells there. W: Then don't we end up seeing only what we want to see? M: There is that danger. But that doesn't mean we can see with theory thrown away. It's like how taking off your glasses doesn't make things more accurate but simply blurry. What matters is being aware of which glasses you are wearing. That is why we need review by people with other viewpoints, and an attitude of not ignoring what turns out against expectations. W: So you're saying objectivity is not something one gets alone."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 관찰하기 전에 이론부터 익혀야 한다고 배웠다.",
+      "남자는 지식이 쌓이면 보고 싶은 것만 볼 위험이 사라진다고 한다.",
+      "남자는 처음 보는 학생의 눈이 전문가보다 정확하다고 한다.",
+      "남자는 배운 것에 따라 같은 것도 다르게 보인다고 말한다."
+     ],
+     "answer": 3,
+     "explain": "In the microscope example a beginner sees only 「얼룩」 while a trained person sees cell structure. The woman had learned to observe without preconceptions, and the man admits the risk of seeing what one wants.",
+     "explain_ja": "顕微鏡の例で、初心者には「얼룩」しか見えず、学んだ人には細胞の構造が見えると述べています。女性が習ったのは先入観なしに観察することで、男性は見たいものだけを見る危険も認めています。",
+     "explain_zh": "他用显微镜举例：初学者只看到「얼룩」，学过生物的人能看出细胞结构。女子学到的是不带成见地观察，男子也承认有只看到想看之物的危险。",
+     "explain_ko": "처음 보는 학생에게는 「얼룩」만 보이지만 배운 사람은 세포의 구조를 본다고 했습니다. 여자가 배운 것은 선입견 없이 관찰하라는 것이었고, 남자는 보고 싶은 것만 볼 위험도 인정합니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "과학은 선입견 없이 있는 그대로 관찰하는 데서 출발한다고 배웠는데, 선생님은 다르게 말씀하셨지요."
+      },
+      {
+       "s": "남",
+       "t": "아무 생각 없이 바라보면 무엇을 적어야 할지조차 알 수 없어요. 현미경을 처음 들여다본 학생에게는 얼룩만 보이지만, 생물학을 배운 사람은 거기서 세포의 구조를 봅니다."
+      },
+      {
+       "s": "여",
+       "t": "그럼 보고 싶은 것만 보게 되는 것 아닌가요?"
+      },
+      {
+       "s": "남",
+       "t": "그럴 위험이 있지요. 그렇다고 이론을 버리고 볼 수는 없어요. 안경을 벗으면 더 정확히 보이는 게 아니라 아예 흐려지는 것처럼요. 중요한 건 내가 어떤 안경을 쓰고 있는지를 의식하는 겁니다. 그래서 다른 관점을 가진 사람의 검토가 필요하고, 예상에 어긋나는 것이 보였을 때 무시하지 않는 태도가 필요해요."
+      },
+      {
+       "s": "여",
+       "t": "객관성은 혼자서 얻는 게 아니라는 말씀이군요."
+      }
+     ],
+     "k": "W: I learned that science starts from observing things as they are, without preconceptions, but you said something different. M: If you look without any idea at all, you don't even know what to write down. A student looking into a microscope for the first time sees only blotches, but someone who has studied biology sees the structure of cells there. W: Then don't we end up seeing only what we want to see? M: There is that danger. But that doesn't mean we can see with theory thrown away. It's like how taking off your glasses doesn't make things more accurate but simply blurry. What matters is being aware of which glasses you are wearing. That is why we need review by people with other viewpoints, and an attitude of not ignoring what turns out against expectations. W: So you're saying objectivity is not something one gets alone."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "강수 확률이 낮은 날에도 비에 대비하는 습관을 들여야 한다.",
+      "강수 확률은 예보의 불확실한 정도까지 알려 주는 정보이다.",
+      "예보를 더 정확히 하려면 관측할 때 생기는 오차부터 줄여야 한다.",
+      "예보관은 비가 올지 안 올지를 더 분명하게 말해 주어야 한다."
+     ],
+     "answer": 1,
+     "explain": "The talk calls probability 「얼마나 모르는지까지 알려 주는 정직한 정보」. It leaves the umbrella to each listener and says a probability is not vague wording that needs replacing.",
+     "explain_ja": "確率は「얼마나 모르는지까지 알려 주는 정직한 정보」だと述べています。傘を持つかどうかは聞く人に任せており、確率を曖昧な言い方だとも考えていません。",
+     "explain_zh": "讲座称概率是「얼마나 모르는지까지 알려 주는 정직한 정보」。带不带伞由听众自己决定，讲者也不认为概率是含糊其辞。",
+     "explain_ko": "강연자는 확률이 「얼마나 모르는지까지 알려 주는 정직한 정보」라고 말합니다. 우산을 챙길지는 듣는 사람에게 맡겼고, 확률이 애매한 말이라고 보지도 않습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "일기 예보에서 비가 올 확률이 삼십 퍼센트라고 했는데 비를 맞으면 사람들은 예보가 틀렸다고 말합니다. 하지만 삼십 퍼센트는 비가 안 온다는 뜻이 아닙니다. 비슷한 조건이 열 번 있으면 세 번쯤은 비가 온다는 말이지요. 대기는 아주 작은 차이가 시간이 갈수록 크게 벌어지는 성질이 있습니다. 관측값에는 언제나 약간의 오차가 있기 때문에, 예보관은 출발 조건을 조금씩 바꾼 계산을 여러 번 해서 결과가 얼마나 갈라지는지를 살핍니다. 대부분이 비슷하게 나오면 자신 있게 말할 수 있고, 제각각이면 그렇지 못합니다. 확률은 책임을 피하려는 애매한 말이 아닙니다. 얼마나 모르는지까지 알려 주는 정직한 정보입니다. 우산을 챙길지는 듣는 사람이 자기 사정에 맞게 정하면 됩니다."
+      }
+     ],
+     "k": "M: When the forecast said a thirty percent chance of rain and people get rained on, they say the forecast was wrong. But thirty percent does not mean it will not rain. It means that in ten cases of similar conditions, rain falls about three times. The atmosphere has the property that very small differences grow wide as time passes. Because observed values always carry some error, forecasters run the calculation many times with slightly changed starting conditions and see how far the results spread. If most come out alike, they can speak with confidence; if they differ widely, they cannot. A probability is not vague wording to dodge responsibility. It is honest information that even tells you how much is unknown. Whether to take an umbrella is for listeners to decide according to their own circumstances."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "출발 조건을 조금 바꾸어도 계산 결과는 거의 달라지지 않는다.",
+      "예보관은 관측값의 오차를 모두 없앤 다음에 계산을 시작한다.",
+      "계산 결과들이 서로 비슷하면 예보에 더 자신을 가질 수 있다.",
+      "삼십 퍼센트는 하루의 삼십 퍼센트 동안 비가 온다는 뜻이다."
+     ],
+     "answer": 2,
+     "explain": "If most results come out alike, forecasters can speak with confidence (「자신 있게 말할 수 있고」). Small differences grow over time, and 30% means about three out of ten similar cases, not a share of the day.",
+     "explain_ja": "結果の大部分が似ていれば「자신 있게 말할 수 있고」と述べています。小さな違いは時間とともに大きくなり、30%は一日の割合ではなく、似た条件十回のうち約三回という意味です。",
+     "explain_zh": "讲者说多数结果相近时就「자신 있게 말할 수 있고」。细小差异会随时间扩大；30%不是指一天中的时间比例，而是类似情况十次中约三次。",
+     "explain_ko": "대부분이 비슷하게 나오면 「자신 있게 말할 수 있고」 제각각이면 그렇지 못하다고 했습니다. 작은 차이는 갈수록 벌어지며, 삼십 퍼센트는 하루의 비율이 아니라 비슷한 조건 열 번 중 세 번쯤이라는 뜻입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "일기 예보에서 비가 올 확률이 삼십 퍼센트라고 했는데 비를 맞으면 사람들은 예보가 틀렸다고 말합니다. 하지만 삼십 퍼센트는 비가 안 온다는 뜻이 아닙니다. 비슷한 조건이 열 번 있으면 세 번쯤은 비가 온다는 말이지요. 대기는 아주 작은 차이가 시간이 갈수록 크게 벌어지는 성질이 있습니다. 관측값에는 언제나 약간의 오차가 있기 때문에, 예보관은 출발 조건을 조금씩 바꾼 계산을 여러 번 해서 결과가 얼마나 갈라지는지를 살핍니다. 대부분이 비슷하게 나오면 자신 있게 말할 수 있고, 제각각이면 그렇지 못합니다. 확률은 책임을 피하려는 애매한 말이 아닙니다. 얼마나 모르는지까지 알려 주는 정직한 정보입니다. 우산을 챙길지는 듣는 사람이 자기 사정에 맞게 정하면 됩니다."
+      }
+     ],
+     "k": "M: When the forecast said a thirty percent chance of rain and people get rained on, they say the forecast was wrong. But thirty percent does not mean it will not rain. It means that in ten cases of similar conditions, rain falls about three times. The atmosphere has the property that very small differences grow wide as time passes. Because observed values always carry some error, forecasters run the calculation many times with slightly changed starting conditions and see how far the results spread. If most come out alike, they can speak with confidence; if they differ widely, they cannot. A probability is not vague wording to dodge responsibility. It is honest information that even tells you how much is unknown. Whether to take an umbrella is for listeners to decide according to their own circumstances."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "읽기",
+   "group": "read",
+   "passages": [
+    {
+     "text": "번역 기계가 눈에 띄게 발전하면서 외국어로 된 안내문이나 사용 설명서는 순식간에 옮길 수 있게 되었다. 그렇다고 사람이 할 일이 사라진 것은 아니다. 예를 들어 ‘식사하셨어요?’라는 인사는 상대가 정말 밥을 먹었는지 알고 싶어서 건네는 말이 아닌 경우가 많다. 이를 낱말 그대로 옮기면 받는 사람은 식사에 초대하려는 것인지 어리둥절해할 수 있다. 말에는 사전에 적힌 뜻만이 아니라 말하는 이의 의도와 두 사람의 관계, 그 말이 오가는 상황이 함께 실려 있기 때문이다. 결국 좋은 번역은 낱말을 바꾸는 일이 아니라 (　　) 일이다. 그러자면 두 언어를 아는 것은 물론 두 사회에서 사람들이 어떻게 관계를 맺는지도 알아야 한다.",
+     "k": "As translation machines have advanced noticeably, notices and manuals in foreign languages can be rendered in an instant. That does not mean there is nothing left for people to do. For example, the greeting 'Have you eaten?' is often not said because one wants to know whether the other has had a meal. Translate it word for word and the listener may wonder whether they are being invited to eat. Words carry not only dictionary meanings but the speaker's intention, the relationship between the two and the situation. In the end, good translation is not changing words but (　　). To do that, one must know not only both languages but how people form relationships in both societies."
+    },
+    {
+     "text": "희귀한 병을 앓는 환자는 수가 적어 치료제를 연구하기가 무척 어렵다. 한 병원이 모을 수 있는 환자는 몇 명에 지나지 않고, 그 정도로는 약의 효과를 판단하기 힘들다. 게다가 같은 병이라도 증상과 진행 속도가 사람마다 달라서 적은 사례만으로는 우연과 효과를 가리기 어렵다. 그래서 여러 나라의 병원들이 환자 정보를 한데 모으는 방식이 늘고 있다. 이때 중요한 것은 기록하는 기준을 맞추는 일이다. 어떤 곳은 증상이 처음 나타난 날을 적고 어떤 곳은 진단받은 날을 적는다면, 자료를 아무리 많이 모아도 (　　). 숫자를 늘리기에 앞서 같은 것을 같은 이름으로 부르자는 약속이 필요한 것이다. 물론 환자가 알아볼 수 있는 말로 동의를 구하고 개인 정보를 보호하는 일도 빠뜨릴 수 없다.",
+     "k": "Research on treatments for rare diseases is very hard because there are few patients. A single hospital can gather no more than a handful, too few to judge a drug's effect. Moreover, even with the same disease, symptoms and rate of progression differ from person to person, so with few cases it is hard to tell chance from effect. So it is increasingly common for hospitals in several countries to pool patient information. What matters then is aligning the standards of recording. If some places write the day symptoms first appeared and others the day of diagnosis, then however much data is collected, (　　). Before increasing the numbers, there needs to be an agreement to call the same thing by the same name. Of course, seeking consent in words patients can understand and protecting personal information cannot be left out."
+    },
+    {
+     "text": "19세기 천문학자들은 천왕성의 움직임이 계산과 어긋난다는 것을 알아챘다. 당시의 물리 법칙이 틀렸다고 선언할 수도 있었지만, 몇몇 학자는 아직 보이지 않는 행성이 천왕성을 끌어당기고 있으리라고 가정했다. 그리고 계산이 가리킨 자리 가까이에서 해왕성이 발견되었다. 그런데 수성의 궤도에서도 비슷한 어긋남이 나타났을 때는 사정이 달랐다. 같은 방법으로 새 행성을 찾았으나 끝내 발견하지 못했고, 문제는 새로운 중력 이론이 나온 뒤에야 풀렸다. 이 두 사례는 예측이 빗나갔을 때 (　　) 보여 준다. 겉으로 드러난 어긋남은 비슷해도 하나는 계산에 넣지 못한 조건 때문이었고 다른 하나는 이론 자체의 한계 때문이었다. 어느 쪽인지는 새로운 관측을 끈질기게 쌓아 가는 동안에야 드러난다.",
+     "k": "Nineteenth-century astronomers noticed that the motion of Uranus did not agree with calculation. They could have declared the physical laws of the time wrong, but some scholars assumed that an as yet unseen planet was pulling on Uranus. Neptune was then discovered close to where the calculation pointed. But when a similar discrepancy appeared in Mercury's orbit, things were different. They looked for a new planet by the same method but never found it, and the problem was solved only after a new theory of gravity appeared. The two cases show (　　) when a prediction misses. The visible discrepancies were alike, yet one was due to a condition left out of the calculation and the other to the limits of the theory itself. Which it is comes out only while new observations are patiently accumulated."
+    },
+    {
+     "text": "많은 회사가 부서마다 목표를 정하고 그 달성 정도로 성과를 평가한다. 각자 맡은 일이 분명해지고 노력의 결과가 드러난다는 점에서 유용한 방식이다. 그런데 목표가 부서의 울타리 안에만 머물면 뜻밖의 일이 벌어진다. 판매 부서는 주문을 늘리려고 무리한 납기를 약속하고, 생산 부서는 원가를 낮추려고 재고를 줄인다. 고객 상담 부서는 통화 시간을 줄이라는 목표에 맞추느라 문제가 풀리기도 전에 전화를 끊는다. 모두가 자기 숫자를 채웠는데 회사 전체는 손님을 잃는 것이다. 성과 지표를 만들 때 (　　) 함께 물어야 하는 까닭이 여기에 있다. 부서를 넘어 손님이 겪는 처음부터 끝까지의 과정을 재는 지표를 하나쯤 함께 두는 것도 방법이다.",
+     "k": "Many companies set targets for each department and evaluate performance by how far they are met. It is a useful method in that everyone's job becomes clear and the results of effort show. But if targets stay within the fence of each department, unexpected things happen. Sales promises unreasonable delivery dates to raise orders, and production cuts inventory to lower costs. Customer service, to meet the target of shortening calls, hangs up before the problem is solved. Everyone has filled their own numbers, yet the company as a whole loses customers. This is why, when making performance indicators, one must also ask (　　). Keeping at least one shared indicator that measures the customer's experience from start to finish, across departments, is also a way."
+    },
+    {
+     "text": "백 년 전의 기온 기록은 오늘의 기후를 이해하는 귀중한 자료이다. (㉠) 그렇다고 옛 숫자를 요즘 숫자와 그대로 견주어서는 곤란하다. 그 사이에 관측 장비가 바뀌었고, 관측소가 자리를 옮기기도 했으며, 주변의 논밭이 아파트 단지로 변하기도 했다. (㉡) 그래서 연구자들은 옛 관측 일지와 지도를 뒤져 언제 무엇이 달라졌는지를 확인한다. 장비를 바꿀 때 새것과 옛것으로 한동안 함께 잰 기록이 남아 있으면, 둘의 차이를 계산해 그만큼 옛 수치를 조정하기도 한다. (㉢) 이렇게 손질을 거친 뒤에야 기온이 실제로 얼마나 올랐는지를 따져 볼 수 있다. (㉣) 오래된 기록의 가치는 숫자 그 자체보다 그 숫자가 어떤 조건에서 나왔는지를 함께 알 때 살아난다.",
+     "k": "Temperature records from a hundred years ago are precious material for understanding today's climate. (㉠) Even so, it will not do to compare the old numbers directly with recent ones. In the meantime observation equipment has changed, stations have moved, and the surrounding fields have turned into apartment complexes. (㉡) So researchers search old observation logs and maps to confirm what changed and when. If there are records from a period when old and new instruments were used side by side, they calculate the difference and adjust the old figures by that much. (㉢) Only after such adjustment can we examine how much temperatures have actually risen. (㉣) The value of an old record comes alive less from the number itself than from also knowing the conditions under which it was produced."
+    },
+    {
+     "text": "같은 현상을 두고 여러 설명이 맞설 때가 있다. 이렇게 과학 이론을 고를 때 학자들은 흔히 더 단순한 쪽을 선호한다. (㉠) 같은 현상을 똑같이 잘 설명한다면 가정이 적은 설명이 낫다는 것이다. (㉡) 가정이 하나 늘 때마다 그것이 틀릴 가능성도 함께 따라오기 때문이다. 마당의 나뭇가지가 부러진 까닭으로 간밤의 강풍을 드는 것과, 아무도 보지 못한 누군가가 몰래 다녀갔다고 하는 것을 견주어 보면 알기 쉽다. (㉢) 자료를 충분히 설명하지 못하는 이론은 아무리 간결해도 선택받을 수 없다. (㉣) 단순함은 설명하는 힘이 같은 후보들 사이에서 쓰는 마지막 잣대에 가깝다. 새로운 자료가 쌓여 더 복잡한 설명만이 그것을 감당하게 된다면, 학자들은 미련 없이 그쪽을 택해야 한다.",
+     "k": "Sometimes several explanations compete over the same phenomenon. When choosing scientific theories in such cases, scholars often prefer the simpler one. (㉠) If two explain the same phenomena equally well, the explanation with fewer assumptions is better. (㉡) This is because every added assumption brings with it another chance of being wrong. It is easy to see if you compare blaming last night's strong wind for a broken branch in the yard with saying that someone nobody saw came by in secret. (㉢) A theory that does not explain the data sufficiently cannot be chosen, however concise. (㉣) Simplicity is closer to a last yardstick used among candidates of equal explanatory power. If new data pile up and only a more complex explanation can handle them, scholars should choose it without regret."
+    },
+    {
+     "text": "병을 일찍 찾아내면 오래 산다는 말은 당연하게 들린다. 실제로 증상이 없을 때 검사로 발견된 환자는 증상이 나타난 뒤에 발견된 환자보다 진단 후 생존 기간이 긴 경우가 많다. 그러나 이 숫자만으로 조기 검사가 목숨을 늘렸다고 말할 수는 없다. 똑같이 일흔 살에 세상을 떠난 두 사람이 있다고 하자. 한 사람은 예순여덟에 증상이 나타나 병을 알았고, 다른 사람은 예순다섯에 검사로 알았다. 진단 뒤에 산 기간은 이 년과 오 년으로 크게 다르지만, 늘어난 것은 수명이 아니라 병을 알고 지낸 시간이다. 그래서 연구자들은 생존 기간만 보지 않고, 검사를 받게 한 집단과 그러지 않은 집단에서 그 병으로 숨진 사람의 비율을 견준다. 이렇게 따져 효과가 확인된 검사도 있고 그렇지 못한 검사도 있다. 조기 검사가 쓸모없다는 이야기가 아니다. 무엇을 재어 얻은 숫자인지를 묻지 않으면 좋은 검사와 좋아 보이기만 하는 검사를 가려낼 수 없다는 이야기이다.",
+     "k": "That finding a disease early makes you live longer sounds obvious. In fact, patients found through screening while they have no symptoms often survive longer after diagnosis than those found after symptoms appear. But this figure alone does not allow us to say that early screening has lengthened life. Suppose two people both died at seventy. One learned of the disease at sixty-eight when symptoms appeared; the other learned at sixty-five through screening. The time lived after diagnosis differs greatly, two years against five, but what has grown is not the life span but the time spent knowing about the disease. So researchers do not look only at survival time; they compare the proportion of people who died of the disease in a group that was offered screening and a group that was not. Judged this way, some tests have been confirmed to work and others have not. This is not to say that early screening is useless. It is to say that unless we ask what was measured to get a figure, we cannot tell good tests from tests that merely look good."
+    },
+    {
+     "text": "처음 맡은 번역 원고를 넘기던 날, 나는 은근히 칭찬을 기대했다. 사전을 수십 번 뒤져 가며 한 문장도 빠뜨리지 않고 옮겼으니 말이다. 일주일 뒤 편집자가 돌려준 원고에는 연필 자국이 빽빽했다. 그중 내 눈을 붙든 것은 주인공의 어머니가 하는 말 옆에 적힌 짧은 물음이었다. “우리 어머니들이 정말 이렇게 말씀하시나요?” 나는 얼굴이 화끈거려 원고를 덮어 버렸다. 낱말은 다 맞는데 무엇이 문제란 말인가. 그날 밤 그 대목을 소리 내어 읽어 보았다. 아픈 아들에게 어머니는 교과서를 읽듯 또박또박 설명하고 있었다. 원문 속의 그 여인은 분명 말끝을 흐리며 이불을 여며 주었을 텐데. 나는 사전을 덮고, 어릴 적 열이 나던 밤에 어머니가 뭐라고 하셨는지를 오래 떠올렸다.",
+     "k": "The day I handed over my first translation manuscript, I secretly expected praise. After all, I had rendered every sentence without omission, looking things up in the dictionary dozens of times. The manuscript the editor returned a week later was thick with pencil marks. What caught my eye was a short question written beside something the protagonist's mother says: 'Do our mothers really talk like this?' My face burned and I shut the manuscript. All the words were right, so what was the problem? That night I read the passage aloud. To her sick son the mother was explaining things distinctly, as if reading a textbook. The woman in the original would surely have let her words trail off as she tucked in the blanket. I closed the dictionary and spent a long while recalling what my mother had said on the nights I had a fever as a child."
+    },
+    {
+     "text": "마을 강수량 관측에 참여해 주시는 주민 여러분께 알립니다. 지난 석 달 동안 보내 주신 자료를 정리해 보니, 같은 날 가까운 두 지점의 값이 크게 다른 사례가 여러 건 있었습니다. 확인한 결과 일부 측정통이 처마 밑이나 나무 가까이에 놓여 있었고, 빗물을 비우는 시각도 집마다 달랐습니다. 이에 다음과 같이 부탁드립니다. 측정통은 주변 건물이나 나무에서 그 높이의 두 배 이상 떨어진 평평한 곳에 두어 주십시오. 눈금은 매일 아침 아홉 시에 읽고 통을 비워 주시면 됩니다. 그 시각에 확인하지 못한 날은 어림한 값을 적지 마시고 빈칸으로 남긴 뒤, 다음에 읽은 값이 며칠 치인지 함께 적어 주십시오. 이미 보내신 자료는 버리지 않고 참고용으로 따로 표시해 보관하겠습니다. 여러분의 기록이 모여야 골짜기마다 다른 비의 모습을 알 수 있습니다.",
+     "k": "A notice to residents taking part in village rainfall observation. Sorting through the data you sent over the past three months, we found several cases where values at two nearby points on the same day differed greatly. On checking, some gauges had been placed under eaves or near trees, and the time of emptying rainwater differed from house to house. We therefore ask the following. Please place the gauge on level ground, away from surrounding buildings or trees by at least twice their height. Read the scale and empty the gauge at nine every morning. On days you cannot check at that time, do not write an estimate; leave it blank and note how many days' worth the next reading covers. Data already sent will not be thrown away but marked separately and kept for reference. Only when your records come together can we know how differently rain falls in each valley."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n번역가는 원문의 뜻을 충실히 (　　) 읽는 이에게 어색하게 들리지 않도록 해야 한다.",
+     "options": [
+      "전하건만",
+      "전하되",
+      "전하노라니",
+      "전하매"
+     ],
+     "answer": 1,
+     "explain": "「-되」 states something and then adds a condition to it: convey the meaning, but keep it from sounding awkward. 「-건만」 introduces a result against expectation, 「-노라니」 means 'as I was doing', and 「-(으)매」 gives a reason.",
+     "explain_ja": "「-되」は前の事柄を認めたうえで条件を付け加える形で、「意味は伝えるが、不自然に聞こえないように」という文になります。「-건만」は期待に反する結果、「-노라니」は「〜していると」、「-(으)매」は理由です。",
+     "explain_zh": "「-되」表示先肯定前项，再附加条件：要传达原意，但不能让读者觉得别扭。「-건만」引出与期待相反的结果，「-노라니」意为“正……着”，「-(으)매」表原因。",
+     "explain_ko": "「-되」는 앞의 일을 하면서 지켜야 할 조건을 덧붙일 때 씁니다. 「-건만」은 기대에 어긋난 결과, 「-노라니」는 '하고 있으니', 「-(으)매」는 이유를 나타내므로 맞지 않습니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n이번에 개발된 검사법은 정확도도 (　　) 비용이 적게 든다는 점에서 주목을 받고 있다.",
+     "options": [
+      "높을지언정",
+      "높을세라",
+      "높았던들",
+      "높거니와"
+     ],
+     "answer": 3,
+     "explain": "「-거니와」 adds a second merit: high accuracy and also low cost. 「-(으)ㄹ지언정」 is concessive, 「-(으)ㄹ세라」 means 'lest', and 「-았던들」 is a counterfactual condition.",
+     "explain_ja": "「-거니와」は「〜うえに」と長所を加える形で、正確さに加え費用の安さを述べています。「-(으)ㄹ지언정」は譲歩、「-(으)ㄹ세라」は「〜しないかと」、「-았던들」は反実仮想です。",
+     "explain_zh": "「-거니와」表示递进补充：准确度高，而且费用低。「-(으)ㄹ지언정」表让步，「-(으)ㄹ세라」表“唯恐”，「-았던들」表与事实相反的假设。",
+     "explain_ko": "「-거니와」는 앞의 장점에 다른 장점을 덧붙일 때 씁니다. 「-(으)ㄹ지언정」은 양보, 「-(으)ㄹ세라」는 걱정, 「-았던들」은 사실과 반대되는 가정이라 어울리지 않습니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n신입 사원 민지 씨는 선배들의 일하는 방식을 하나라도 (　　) 점심시간에도 자리를 뜨지 않았다.",
+     "options": [
+      "더 배울 양으로",
+      "더 배운 나머지",
+      "더 배우는 바람에",
+      "더 배우기가 무섭게"
+     ],
+     "answer": 0,
+     "explain": "「-(으)ㄹ 양으로」 means 'with the intention of', giving the purpose for staying at her desk. 「-(으)ㄴ 나머지」 and 「-는 바람에」 state causes of a result, and 「-기가 무섭게」 means 'as soon as'.",
+     "explain_ja": "「-(으)ㄹ 양으로」は「〜するつもりで」の意で、席を離れない目的を表します。「-(으)ㄴ 나머지」「-는 바람에」は原因、「-기가 무섭게」は「〜するやいなや」です。",
+     "explain_zh": "「-(으)ㄹ 양으로」表示“打算……”，说明不离开座位的目的。「-(으)ㄴ 나머지」「-는 바람에」表原因，「-기가 무섭게」表“一……就”。",
+     "explain_ko": "「-(으)ㄹ 양으로」는 '그럴 생각으로'라는 뜻이어서 자리를 지킨 목적을 나타냅니다. 「-(으)ㄴ 나머지」와 「-는 바람에」는 원인, 「-기가 무섭게」는 '하자마자'의 뜻입니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n편집장은 출간이 【늦어지는 한이 있더라도】 번역을 처음부터 다시 검토하겠다고 했다.",
+     "options": [
+      "늦어지지 않는 한",
+      "늦어질까 봐서",
+      "늦어지게 될지라도",
+      "늦어진 셈 치고"
+     ],
+     "answer": 2,
+     "explain": "「-는 한이 있더라도」 means 'even if it comes to …', the same as 「-게 될지라도」. 「늦어지지 않는 한」 means 'as long as it is not delayed', and 「늦어진 셈 치고」 'treating it as already delayed'.",
+     "explain_ja": "「-는 한이 있더라도」は「たとえ〜ことになっても」で、「-게 될지라도」と同じです。「늦어지지 않는 한」は「遅れない限り」、「늦어진 셈 치고」は「遅れたものと思って」です。",
+     "explain_zh": "「-는 한이 있더라도」表示“哪怕会……”，与「-게 될지라도」相同。「늦어지지 않는 한」是“只要不推迟”，「늦어진 셈 치고」是“就当已经推迟”。",
+     "explain_ko": "「-는 한이 있더라도」는 그런 일까지 생기더라도 하겠다는 뜻이어서 「-게 될지라도」와 같습니다. 「늦어지지 않는 한」은 조건, 「늦어진 셈 치고」는 이미 늦어졌다고 여긴다는 뜻입니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n오늘날 우리가 아는 기후의 역사는 날마다 날씨를 적어 온 이름 없는 이들의 기록에 【힘입은 바가 크다】.",
+     "options": [
+      "빚진 것이 많다",
+      "미치지 못한다",
+      "맞먹을 만하다",
+      "걸맞지 않다"
+     ],
+     "answer": 0,
+     "explain": "「N에 힘입은 바가 크다」 means 'owes much to N', the same as 「빚진 것이 많다」. 「미치지 못한다」 'falls short of', 「맞먹을 만하다」 'is equal to' and 「걸맞지 않다」 'does not befit' all compare the two instead.",
+     "explain_ja": "「N에 힘입은 바가 크다」は「〜に負うところが大きい」で、「빚진 것이 많다」と同じです。「미치지 못한다」は「及ばない」、「맞먹을 만하다」は「匹敵する」、「걸맞지 않다」は「ふさわしくない」で、いずれも比較の表現です。",
+     "explain_zh": "「N에 힘입은 바가 크다」意为“在很大程度上得益于……”，与「빚진 것이 많다」相同。「미치지 못한다」是“不及”，「맞먹을 만하다」是“相当于”，「걸맞지 않다」是“不相称”，都是作比较。",
+     "explain_ko": "「힘입은 바가 크다」는 그 덕을 많이 보았다는 뜻이어서 「빚진 것이 많다」와 같습니다. 「미치지 못한다」, 「맞먹을 만하다」, 「걸맞지 않다」는 두 대상을 견주는 말입니다."
+    },
+    {
+     "q": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.\n‘보고를 위한 보고’ 걷어 냈더니… 퇴근 시계 빨라졌다",
+     "options": [
+      "직원들이 급한 보고를 다음 날로 미루고 일찍 퇴근하고 있다.",
+      "보고를 없앤 뒤 업무 시간에 퇴근을 준비하는 직원이 늘었다.",
+      "퇴근 시간을 앞당기자 직원들이 보고를 짧게 하게 되었다.",
+      "불필요한 보고를 줄이자 직원들의 퇴근 시간이 앞당겨졌다."
+     ],
+     "answer": 3,
+     "explain": "「걷어 냈더니」 means the needless 'reports for reporting's sake' were removed, and 「퇴근 시계 빨라졌다」 is the result: people leave earlier. The change in reports came first, not the earlier finishing time.",
+     "explain_ja": "「걷어 냈더니」は形だけの報告を取り除いたこと、「퇴근 시계 빨라졌다」はその結果、退勤が早くなったことを表します。先に変わったのは報告で、退勤時間ではありません。",
+     "explain_zh": "「걷어 냈더니」指去掉了为汇报而汇报的环节，「퇴근 시계 빨라졌다」是其结果，即下班时间提前了。先变的是汇报，而不是下班时间。",
+     "explain_ko": "「걷어 냈더니」는 형식뿐인 보고를 없앴다는 뜻이고 「퇴근 시계 빨라졌다」는 그 결과 퇴근이 빨라졌다는 뜻입니다. 퇴근 시간을 먼저 앞당긴 것이 아닙니다."
+    },
+    {
+     "q": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.\n기대 모은 치료 후보 물질, 동물 실험 넘었지만 ‘사람의 벽’에 막혀",
+     "options": [
+      "동물 실험에서 부작용이 나타나 사람 대상 시험을 포기했다.",
+      "동물에게 보인 효과가 사람 대상 시험에서는 확인되지 않았다.",
+      "동물 실험에 반대하는 여론에 부딪혀 연구가 중단되었다.",
+      "사람에게 쓰던 치료제가 동물의 병에도 듣는 것으로 밝혀졌다."
+     ],
+     "answer": 1,
+     "explain": "「동물 실험 넘었지만」 means it passed animal tests, and 「‘사람의 벽’에 막혀」 means it failed at the human stage. The wall is the human trial itself, not public opposition.",
+     "explain_ja": "「동물 실험 넘었지만」は動物実験は通過したこと、「‘사람의 벽’에 막혀」は人での段階でつまずいたことを表します。壁とは人を対象とした試験のことで、世論の反対ではありません。",
+     "explain_zh": "「동물 실험 넘었지만」表示通过了动物实验，「‘사람의 벽’에 막혀」指在人体阶段受阻。这里的“墙”是人体试验本身，而不是舆论反对。",
+     "explain_ko": "「동물 실험 넘었지만」은 동물 실험은 통과했다는 뜻이고 「‘사람의 벽’에 막혀」는 사람 대상 단계에서 실패했다는 뜻입니다. 여기서 벽은 사람 대상 시험이지 반대 여론이 아닙니다."
+    },
+    {
+     "passage": 0,
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "원문의 낱말과 어순을 되도록 그대로 지켜 내는",
+      "사전에 적힌 뜻 가운데 가장 정확한 것을 골라내는",
+      "그 말로 하려던 바를 다른 언어에서 다시 이루는",
+      "말에 담긴 문화를 자세한 설명으로 덧붙여 주는"
+     ],
+     "answer": 2,
+     "explain": "The greeting example shows that intention and situation must be conveyed, so translation means achieving again what the words set out to do. Picking the most exact dictionary meaning is not enough, since the text says words carry more than 「사전에 적힌 뜻」.",
+     "explain_ja": "挨拶の例は、意図や状況まで伝える必要を示しているので「その言葉でしようとしたことを別の言語で実現する」が合います。言葉には「사전에 적힌 뜻」以外のものも載っているとあるので、最も正確な辞書の意味を選ぶだけでは足りません。",
+     "explain_zh": "问候语的例子说明要传达意图和情境，所以应为“在另一种语言中重新实现这句话想做的事”。文中说话语承载的不只是「사전에 적힌 뜻」，因此挑选最准确的词典义还不够。",
+     "explain_ko": "「식사하셨어요?」의 예처럼 의도와 상황까지 전해야 하므로, 말로 하려던 바를 다시 이룬다는 내용이 맞습니다. 말에는 「사전에 적힌 뜻」만 있는 것이 아니라고 했으므로 정확한 뜻을 고르는 것만으로는 부족합니다."
+    },
+    {
+     "passage": 1,
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "서로 견주어 볼 수가 없다",
+      "환자의 동의를 얻기가 어렵다",
+      "개인 정보를 지키기가 어렵다",
+      "환자의 수가 여전히 모자란다"
+     ],
+     "answer": 0,
+     "explain": "If one place records the onset date and another the diagnosis date, the numbers mean different things and cannot be compared. The next sentence asks to call the same thing by the same name.",
+     "explain_ja": "発症日と診断日が混在すれば意味が異なるため比較できません。次の文の「같은 것을 같은 이름으로」が根拠です。",
+     "explain_zh": "有的记发病日、有的记确诊日，含义不同，无法相互比较。后一句「같은 것을 같은 이름으로」即为依据。",
+     "explain_ko": "기준이 다르면 자료를 「서로 견주어」 볼 수 없습니다. 뒤 문장의 「같은 것을 같은 이름으로」 부르자는 말이 근거입니다."
+    },
+    {
+     "passage": 2,
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "이론보다 관측 기록을 먼저 의심해야 함을",
+      "보이지 않는 천체를 찾는 것이 해결책임을",
+      "낡은 이론부터 새 이론으로 바꾸어야 함을",
+      "무엇을 고쳐야 할지 섣불리 단정할 수 없음을"
+     ],
+     "answer": 3,
+     "explain": "Similar mismatches had different causes: a missing condition for Uranus, the theory itself for Mercury. So one cannot rashly decide what to fix. Looking for a hidden planet worked only once, and changing the theory was needed only once.",
+     "explain_ja": "似たずれでも、天王星は計算に入れていない条件、水星は理論そのものが原因でした。だから何を直すべきか安易に決めつけられません。見えない惑星を探す方法も、理論を変えることも、片方の例でしか通用しませんでした。",
+     "explain_zh": "偏差相似，原因却不同：天王星是因为漏算了条件，水星则是理论本身的局限。因此不能轻率断定该修正什么。寻找未知行星和更换理论都只在其中一例中奏效。",
+     "explain_ko": "어긋남은 비슷했지만 천왕성은 「계산에 넣지 못한 조건」 때문이었고 수성은 「이론 자체의 한계」 때문이었으므로, 무엇을 고칠지 섣불리 정할 수 없습니다. 새 행성을 찾는 방법도, 이론을 바꾸는 방법도 한쪽에서만 통했습니다."
+    },
+    {
+     "passage": 3,
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "직원들이 그 목표를 얼마나 버겁게 여기는지",
+      "한 부서의 성과가 다른 곳에 어떤 부담을 주는지",
+      "지난해의 목표보다 얼마나 높아졌는지",
+      "부서마다 목표를 스스로 정할 수 있는지"
+     ],
+     "answer": 1,
+     "explain": "Each department met its own numbers, yet the company lost customers, so one must ask what burden one department's results put elsewhere. The examples are about effects across departments, not about how hard the targets are.",
+     "explain_ja": "各部署が自分の数字を達成したのに会社全体は客を失ったので、ある部署の成果が他にどんな負担を与えるかを問うべきです。例は部署間の影響についてで、目標の厳しさの話ではありません。",
+     "explain_zh": "各部门都完成了自己的数字，公司整体却失去了顾客，因此要问一个部门的成绩给其他环节带来什么负担。例子讲的是部门之间的影响，而不是目标有多难。",
+     "explain_ko": "「모두가 자기 숫자를 채웠는데 회사 전체는 손님을 잃는」 상황이므로 한 부서의 성과가 다른 곳에 주는 부담을 물어야 합니다. 글의 예는 부서 사이의 영향에 관한 것이지 목표가 얼마나 힘든지에 관한 것이 아닙니다."
+    },
+    {
+     "passage": 4,
+     "q": "다음 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.\n이런 변화는 날씨와 상관없이 측정값을 높이거나 낮출 수 있다.",
+     "options": [
+      "㉠",
+      "㉡",
+      "㉢",
+      "㉣"
+     ],
+     "answer": 1,
+     "explain": "「이런 변화」 refers to the changed equipment, moved stations and new apartment complexes, so the sentence follows that list, at ㉡.",
+     "explain_ja": "「이런 변화」は機器の交換、観測所の移転、団地化を指すので、その列挙の後の㉡に入ります。",
+     "explain_zh": "「이런 변화」指设备更换、观测站迁移和周边变成住宅区，应放在这些列举之后的㉡处。",
+     "explain_ko": "「이런 변화」는 장비 교체, 관측소 이전, 주변의 아파트 단지화를 가리키므로 그 내용 바로 뒤인 ㉡이 알맞습니다."
+    },
+    {
+     "passage": 5,
+     "q": "다음 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.\n그러나 단순하다고 해서 무조건 옳은 것은 아니다.",
+     "options": [
+      "㉠",
+      "㉡",
+      "㉢",
+      "㉣"
+     ],
+     "answer": 2,
+     "explain": "The sentence turns from reasons for preferring simplicity to its limit; the next sentence gives that limit (a theory that fails to explain the data is rejected), so ㉢.",
+     "explain_ja": "単純さを好む理由から限界へ話を転じる文で、直後に「データを説明できない理論は選ばれない」と続くので㉢です。",
+     "explain_zh": "该句从偏好简单的理由转向其局限，后面紧接“解释不了资料的理论不能入选”，故为㉢。",
+     "explain_ko": "「그러나」는 단순함을 좋아하는 이유에서 그 한계로 넘어가는 말입니다. 뒤에 「아무리 간결해도 선택받을 수 없다」가 이어지므로 ㉢이 알맞습니다."
+    },
+    {
+     "passage": 6,
+     "q": "이 글의 주제로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "조기 검사의 효과는 알맞은 잣대로 따져야 바르게 알 수 있다.",
+      "증상이 없더라도 검사를 자주 받아야 오래 살 수 있다.",
+      "병을 너무 일찍 알게 되면 환자의 삶이 오히려 힘들어진다.",
+      "검사 기술이 발전하면서 환자의 수명이 크게 늘어났다."
+     ],
+     "answer": 0,
+     "explain": "The writer shows that longer survival after diagnosis can mislead and says that unless we ask 「무엇을 재어 얻은 숫자인지」 we cannot tell good tests from bad ones. The passage neither urges frequent screening nor discusses the burden of knowing.",
+     "explain_ja": "診断後の生存期間は誤解を招きうることを示し、「무엇을 재어 얻은 숫자인지」を問わなければ良い検査を見分けられないと述べています。頻繁な検査を勧めたり、病気を知る負担を論じたりする文章ではありません。",
+     "explain_zh": "文章说明诊断后的生存期可能造成误解，并指出不问「무엇을 재어 얻은 숫자인지」就分不清检查的好坏。文章既没有劝人多做检查，也没有讨论知道病情的负担。",
+     "explain_ko": "진단 후 생존 기간이 오해를 부를 수 있음을 보이고, 「무엇을 재어 얻은 숫자인지」를 묻지 않으면 좋은 검사를 가려낼 수 없다고 합니다. 검사를 자주 받으라고 권하거나 병을 아는 부담을 다룬 글이 아닙니다."
+    },
+    {
+     "passage": 6,
+     "q": "이 글을 쓴 사람의 태도로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "조기 검사가 별다른 도움이 되지 않는다며 회의적으로 보고 있다.",
+      "생존 기간이 늘어난 것을 의학의 성과로 높이 평가하고 있다.",
+      "조기 검사의 가치를 부정하지 않으면서 숫자를 신중히 읽자고 한다.",
+      "연구자들이 검사의 효과를 일부러 부풀린다고 비판하고 있다."
+     ],
+     "answer": 2,
+     "explain": "The writer states 「조기 검사가 쓸모없다는 이야기가 아니다」 but warns that 「이 숫자만으로」 we cannot say life was lengthened. Researchers are described as comparing death rates properly, not as exaggerating.",
+     "explain_ja": "筆者は「조기 검사가 쓸모없다는 이야기가 아니다」と断りつつ、「이 숫자만으로」寿命が延びたとは言えないと注意しています。研究者は死亡率をきちんと比べる人として描かれ、誇張しているとは書かれていません。",
+     "explain_zh": "作者说明「조기 검사가 쓸모없다는 이야기가 아니다」，同时提醒「이 숫자만으로」不能断言延长了寿命。文中的研究者是在认真比较死亡比例，并没有夸大效果。",
+     "explain_ko": "글쓴이는 「조기 검사가 쓸모없다는 이야기가 아니다」라고 하면서도 「이 숫자만으로」 목숨을 늘렸다고 할 수 없다고 주의를 줍니다. 연구자들은 사망 비율을 제대로 견주는 사람들로 나올 뿐 효과를 부풀린다고 하지 않았습니다."
+    },
+    {
+     "passage": 6,
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "예로 든 두 사람은 병을 안 시기가 비슷했지만 수명이 달랐다.",
+      "증상이 나타난 뒤에 발견된 환자가 진단 후 더 오래 사는 편이다.",
+      "사망 비율을 견주어 보면 어느 조기 검사나 효과가 확인된다.",
+      "진단 후 생존 기간이 길어도 더 오래 산 것은 아닐 수 있다."
+     ],
+     "answer": 3,
+     "explain": "In the example both people died at seventy, and 「늘어난 것은 수명이 아니라 병을 알고 지낸 시간이다」. Some screening tests have been confirmed to work, but not all.",
+     "explain_ja": "例の二人はどちらも七十歳で亡くなり、「늘어난 것은 수명이 아니라 병을 알고 지낸 시간이다」とあります。効果が確認された検査もありますが、すべてではありません。",
+     "explain_zh": "例子中的两人都在七十岁去世，「늘어난 것은 수명이 아니라 병을 알고 지낸 시간이다」。有些检查的效果得到了证实，但并非全部。",
+     "explain_ko": "예로 든 두 사람은 모두 일흔 살에 세상을 떠났으며 「늘어난 것은 수명이 아니라 병을 알고 지낸 시간이다」라고 했습니다. 효과가 확인된 검사도 있지만 모두 그런 것은 아닙니다."
+    },
+    {
+     "passage": 7,
+     "q": "원고를 덮어 버릴 때 ‘나’의 심정으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "당황스러우면서도 편집자가 고맙게 느껴진다",
+      "부끄러우면서도 선뜻 받아들이기 어렵다",
+      "홀가분하면서도 왠지 서운하다",
+      "허탈하면서도 다시 해 볼 의욕이 생긴다"
+     ],
+     "answer": 1,
+     "explain": "「얼굴이 화끈거려」 shows shame, and 「무엇이 문제란 말인가」 shows the narrator cannot yet accept the criticism.",
+     "explain_ja": "「얼굴이 화끈거려」は恥ずかしさ、「무엇이 문제란 말인가」はまだ納得できない気持ちを表します。",
+     "explain_zh": "「얼굴이 화끈거려」表现羞愧，「무엇이 문제란 말인가」表现一时难以接受。",
+     "explain_ko": "「얼굴이 화끈거려」에서 부끄러움이, 「무엇이 문제란 말인가」에서 받아들이기 어려운 마음이 드러납니다."
+    },
+    {
+     "passage": 7,
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "‘나’는 자신의 기억에서 어머니다운 말투를 찾으려 했다.",
+      "편집자는 뜻을 잘못 옮긴 낱말이 많다고 지적했다.",
+      "‘나’는 편집자의 물음을 보고 곧바로 잘못을 깨달았다.",
+      "원문의 어머니는 아들에게 교과서를 읽듯 말하고 있었다."
+     ],
+     "answer": 0,
+     "explain": "The narrator closed the dictionary and recalled 「어릴 적 열이 나던 밤에 어머니가 뭐라고 하셨는지」. It was the translated mother, not the original one, who sounded like a textbook, and the words themselves were right.",
+     "explain_ja": "「나」は辞書を閉じて「어릴 적 열이 나던 밤에 어머니가 뭐라고 하셨는지」を思い起こしました。教科書を読むように話していたのは原文ではなく訳文の母親で、単語自体は合っていました。",
+     "explain_zh": "“我”合上词典，回想「어릴 적 열이 나던 밤에 어머니가 뭐라고 하셨는지」。像念课本一样说话的是译文中的母亲，不是原文中的；词语本身也没有译错。",
+     "explain_ko": "‘나’는 사전을 덮고 「어릴 적 열이 나던 밤에 어머니가 뭐라고 하셨는지」를 떠올렸습니다. 교과서를 읽듯 말한 것은 원문이 아니라 번역문 속 어머니이며, 낱말 자체는 틀리지 않았습니다."
+    },
+    {
+     "passage": 8,
+     "q": "이 글을 쓴 목적으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "관측에 새로 참여할 주민을 모집하고 방법을 가르치려고",
+      "지난 석 달의 강수량을 지점별로 비교해 발표하려고",
+      "관측 방법을 통일해 달라고 요청하려고",
+      "잘못 놓인 측정통을 새것으로 바꾸어 준다고 알리려고"
+     ],
+     "answer": 2,
+     "explain": "The notice explains why the values differed and then asks everyone to place and read the gauges in one way (「다음과 같이 부탁드립니다」). The three months of data are the reason for the request, not an announcement of results.",
+     "explain_ja": "値が大きく違った原因を述べたあと、「다음과 같이 부탁드립니다」と設置と読み取りの方法をそろえるよう求めています。三か月分の資料はお願いの理由であり、結果の発表ではありません。",
+     "explain_zh": "通知说明数据不一致的原因后，以「다음과 같이 부탁드립니다」请求统一放置和读数方法。三个月的数据是提出请求的理由，并非公布结果。",
+     "explain_ko": "값이 크게 다른 원인을 밝힌 뒤 「다음과 같이 부탁드립니다」라며 관측 방법을 맞춰 달라고 요청하는 글입니다. 석 달 치 자료는 부탁하는 까닭이지 발표하려는 내용이 아닙니다."
+    },
+    {
+     "passage": 8,
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "측정통은 주변의 나무보다 두 배 높은 곳에 두어야 한다.",
+      "아침에 읽지 못한 날은 저녁에 읽은 값을 대신 적는다.",
+      "지난 석 달의 자료는 새 자료와 구별하지 않고 함께 쓴다.",
+      "읽지 못한 날의 값은 어림해서 적지 않는다."
+     ],
+     "answer": 3,
+     "explain": "The notice says 「어림한 값을 적지 마시고」 and asks for a blank on days not read. The gauge goes at a distance of twice the height, not at twice the height, and earlier data are marked separately.",
+     "explain_ja": "「어림한 값을 적지 마시고」とあり、読めなかった日は空欄にします。二倍というのは高さではなく離す距離のことで、以前の資料は別に印を付けて保管します。",
+     "explain_zh": "通知要求「어림한 값을 적지 마시고」，没读数的日子留空。“两倍”指的是间隔距离，而不是放置高度；以前的数据会另作标记保存。",
+     "explain_ko": "읽지 못한 날은 「어림한 값을 적지 마시고」 빈칸으로 남기라고 했습니다. 두 배라는 것은 놓는 높이가 아니라 떨어진 거리이며, 이미 보낸 자료는 따로 표시해 보관합니다."
+    }
+   ]
+  }
+ ]
+}

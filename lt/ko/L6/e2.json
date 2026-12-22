@@ -1,0 +1,878 @@
+{
+ "n": 2,
+ "sections": [
+  {
+   "id": "listen",
+   "name": "듣기",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "낡은 가게를 새 가게로 바꿔야 동네가 살아난다.",
+      "원래 있던 사람들이 남을 수 있는 재생이어야 한다.",
+      "도시 재생은 건물의 겉모습부터 고쳐야 한다.",
+      "찾아오는 손님이 늘어난 것만으로도 재생은 성공한 것이다."
+     ],
+     "answer": 1,
+     "explain": "She asks 「누구한테 좋아졌느냐」 and says plans for the original residents and shopkeepers to stay should come first. She admits there are more people but does not call that success.",
+     "explain_ja": "女性は「누구한테 좋아졌느냐」と問い、元いた人が残れる方法が先だと述べています。人が増えたことは認めつつ、成功とは見ていません。",
+     "explain_zh": "女子追问「누구한테 좋아졌느냐」，认为应先让原来的人能留下。她承认人多了，但不认为这就是成功。",
+     "explain_ko": "여자는 「누구한테 좋아졌느냐」가 문제라고 하며 원래 있던 사람들이 머물 방법이 먼저라고 말합니다. 사람이 늘었다는 것은 인정하지만 그것을 성공으로 보지는 않습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "저 골목이 요즘 완전히 살아났더라. 낡은 가게들이 있던 자리에 카페랑 소품 가게가 줄줄이 들어섰어. 도시 재생이 이런 거구나 싶었어."
+      },
+      {
+       "s": "여",
+       "t": "사람이 많아진 건 맞는데, 나는 좀 씁쓸하던데. 거기서 삼십 년 넘게 수선집을 하던 분은 임대료를 못 이기고 나가셨거든."
+      },
+      {
+       "s": "남",
+       "t": "그래도 동네 전체로 보면 좋아진 거 아니야?"
+      },
+      {
+       "s": "여",
+       "t": "누구한테 좋아졌느냐가 문제지. 골목의 분위기를 만든 게 바로 그런 분들이잖아. 그분들이 밀려나면 겉모습만 남는 거야. 건물을 고치는 데 돈을 쓰기 전에, 원래 있던 사람들이 계속 머물 방법부터 마련했어야 한다고 봐. 안 그러면 몇 년 뒤에는 어디에나 있는 거리가 되고 말 거야."
+      }
+     ],
+     "k": "M: That alley has completely come alive lately. Cafes and gift shops have lined up where the old stores were. I thought, so this is urban regeneration. W: It's true there are more people, but I found it a bit bitter. The person who ran a mending shop there for over 30 years couldn't bear the rent and left. M: Still, for the neighborhood as a whole, isn't it better? W: The question is better for whom. It was people like that who made the alley's atmosphere. If they're pushed out, only the appearance remains. I think before spending money fixing buildings, ways for the original people to stay should have been arranged. Otherwise in a few years it will just become a street like anywhere else."
+    },
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "정확도가 높으니 프로그램의 결과를 그대로 따라야 한다.",
+      "시간이 더 걸리는 판독 프로그램은 쓰지 말아야 한다.",
+      "프로그램 결과를 먼저 보아야 실수를 줄일 수 있다.",
+      "프로그램은 참고하되 판단은 사람이 먼저 해야 한다."
+     ],
+     "answer": 3,
+     "explain": "He records his own judgment first and calls the program 「두 번째 의견이지 결정하는 사람이 아니에요」. He welcomes its help but warns against seeing its result first.",
+     "explain_ja": "男性はまず自分の判断を書き、プログラムは「두 번째 의견이지 결정하는 사람이 아니에요」と述べています。助けは認めつつ、結果を先に見ることを戒めています。",
+     "explain_zh": "男子先写下自己的判断，称程序是「두 번째 의견이지 결정하는 사람이 아니에요」。他认可其帮助，但反对先看结果。",
+     "explain_ko": "남자는 먼저 스스로 판단하고 프로그램은 「두 번째 의견이지 결정하는 사람이 아니에요」라고 말합니다. 프로그램을 쓰지 말자거나 그대로 따르자는 것이 아닙니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "선생님, 이번에 들여온 판독 프로그램은 정확도가 아주 높다던데요. 이제 엑스레이 사진은 그 결과대로 판단하면 되지 않을까요?"
+      },
+      {
+       "s": "남",
+       "t": "도움이 되는 건 분명해요. 피곤할 때 놓칠 만한 작은 그늘도 잘 집어내니까요. 그래도 나는 먼저 내 눈으로 보고 판단을 적어 둔 다음에 프로그램 결과를 열어요."
+      },
+      {
+       "s": "여",
+       "t": "순서가 그렇게 중요한가요? 시간이 더 걸리잖아요."
+      },
+      {
+       "s": "남",
+       "t": "결과를 먼저 보면 거기에 눈이 끌려서 다른 곳은 대충 보게 되거든요. 둘이 어긋날 때 왜 다른지 따져 보는 데서 실수가 걸러져요. 프로그램은 두 번째 의견이지 결정하는 사람이 아니에요. 환자에게 설명하고 책임지는 건 결국 우리니까요. 편해졌다고 눈을 쉬게 하면 안 돼요."
+      }
+     ],
+     "k": "W: Doctor, they say the new reading program is very accurate. Can't we now just judge X-rays according to its results? M: It certainly helps. It picks out small shadows we might miss when tired. Still, I first look with my own eyes and write down my judgment, then open the program's result. W: Does the order matter that much? It takes longer. M: If you see the result first, your eyes are drawn there and you skim the rest. Mistakes are filtered out when the two disagree and you work out why. The program is a second opinion, not the one who decides. In the end we are the ones who explain to patients and take responsibility. We mustn't rest our eyes just because things got easier."
+    },
+    {
+     "q": "다음을 듣고 남자의 의도로 알맞은 것을 고르십시오.",
+     "options": [
+      "감상을 뒷받침할 구체적인 근거를 넣게 하려고",
+      "매끄러운 문장을 칭찬하며 그대로 싣게 하려고",
+      "원고 마감을 모레에서 뒤로 미뤄 주려고",
+      "다른 전시를 골라 새로 취재하게 하려고"
+     ],
+     "answer": 0,
+     "explain": "He says the draft must show size, brushwork and color so readers understand 「왜 압도적인지」, and suggests revisiting. He is not asking for a different exhibition.",
+     "explain_ja": "男性は大きさや筆遣いや色を示して「왜 압도적인지」が分かるようにすべきだと言い、再訪を勧めています。別の展覧会に変えるのではありません。",
+     "explain_zh": "男子要求写出尺寸、笔触和色彩，让读者明白「왜 압도적인지」，并建议再去一次。并不是让她换展览。",
+     "explain_ko": "남자는 크기, 붓 자국, 색을 보여 주어 「왜 압도적인지」 알 수 있게 하라고 말합니다. 같은 전시장에 다시 가라고 한 것이므로 다른 전시를 취재하라는 뜻은 아닙니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "부장님, 이번 전시 평 원고 보냈는데 읽어 보셨어요?"
+      },
+      {
+       "s": "남",
+       "t": "읽었어. 문장은 매끄럽던데, ‘압도적이다’, ‘깊은 울림을 준다’는 말이 여러 번 나오더라."
+      },
+      {
+       "s": "여",
+       "t": "실제로 그렇게 느꼈거든요."
+      },
+      {
+       "s": "남",
+       "t": "느낌을 쓰는 건 좋아. 그런데 독자는 그 자리에 없었잖아. 그림이 얼마나 큰지, 붓 자국이 어떤지, 어떤 색 옆에 어떤 색을 놓았는지를 보여 줘야 왜 압도적인지 고개를 끄덕이지. 평가는 그런 근거 위에 올려놓아야 힘이 생기는 거야. 지금 원고는 다른 전시 제목을 갖다 붙여도 그대로 읽힐 것 같아. 마감이 모레니까 전시장에 한 번 더 다녀오는 게 어때?"
+      }
+     ],
+     "k": "W: Manager, I sent the draft of the exhibition review. Have you read it? M: I did. The sentences are smooth, but 'overwhelming' and 'gives a deep resonance' come up several times. W: I really felt that way. M: Writing your feelings is fine. But readers weren't there. You have to show how large the painting is, what the brush strokes are like, which color is placed next to which, so they nod at why it's overwhelming. An evaluation gains force only when placed on such grounds. As it is, the draft would read the same with another exhibition's title attached. The deadline is the day after tomorrow, so how about visiting the gallery once more?"
+    },
+    {
+     "q": "다음을 듣고 여자의 태도로 알맞은 것을 고르십시오.",
+     "options": [
+      "말로 하는 약속은 모두 없애야 한다고 주장한다.",
+      "계약서를 쓰면 정이 사라진다고 안타까워한다.",
+      "관행의 가치를 인정하면서 문서로 보완하자고 한다.",
+      "새로 들어온 상인에게 관행을 그대로 따르라고 한다."
+     ],
+     "answer": 2,
+     "explain": "She calls the trust precious but says 「글로 옮겨 누구나 확인할 수 있게 하자」. She explicitly says she is not proposing to abolish the custom.",
+     "explain_ja": "女性は信頼を大切だとしつつ、「글로 옮겨 누구나 확인할 수 있게 하자」と提案しています。慣行をなくそうとは言っていません。",
+     "explain_zh": "女子认为这种信任可贵，但主张「글로 옮겨 누구나 확인할 수 있게 하자」。她明确表示并非要废除惯例。",
+     "explain_ko": "여자는 믿음이 귀하다고 인정하면서 「글로 옮겨 누구나 확인할 수 있게 하자」고 말합니다. 관행을 없애자는 것이 아니라고 분명히 밝혔습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "우리 동네 시장은 오십 년 동안 말로만 약속해도 아무 문제 없었대. 가게 자리를 넘길 때도 악수 한 번이면 끝이고. 요즘처럼 뭐든 계약서를 쓰자는 건 정 없는 일 아니야?"
+      },
+      {
+       "s": "여",
+       "t": "서로 오래 알고 지낼 때는 그게 잘 돌아갔을 거야. 그런 믿음은 나도 귀하다고 생각해."
+      },
+      {
+       "s": "남",
+       "t": "그렇지?"
+      },
+      {
+       "s": "여",
+       "t": "그런데 지금은 새로 들어오는 상인도 많잖아. 관행을 모르는 사람은 말뜻을 다르게 알아들을 수 있고, 다툼이 나면 약한 쪽이 당하기 쉬워. 오랜 관행을 없애자는 게 아니라, 그 내용을 글로 옮겨 누구나 확인할 수 있게 하자는 거지. 그게 오히려 믿음을 지키는 길일 수도 있어. 어르신들이 기억하시는 내용을 지금 적어 두지 않으면 나중에는 물어볼 데도 없잖아."
+      }
+     ],
+     "k": "M: They say in our neighborhood market, verbal promises caused no problem for fifty years. Handing over a stall took just one handshake. Isn't insisting on written contracts for everything these days cold-hearted? W: When people knew each other long, it probably worked well. I also think that kind of trust is precious. M: Right? W: But now there are many new merchants too. Someone who doesn't know the custom may understand the words differently, and if a dispute arises the weaker side easily suffers. I'm not saying abolish the old custom, but write it down so anyone can check it. That may actually be a way to protect trust. If we don't write down now what the elders remember, later there will be no one to ask."
+    },
+    {
+     "q": "다음을 듣고 남자의 태도로 알맞은 것을 고르십시오.",
+     "options": [
+      "새 장치로 문제가 모두 풀렸다고 기뻐하고 있다.",
+      "장치가 쓸모없으니 당장 중단해야 한다고 본다.",
+      "덜 버리는 일보다 바다에서 건지는 일이 급하다고 본다.",
+      "시도는 반기지만 그것만으로는 부족하다고 본다."
+     ],
+     "answer": 3,
+     "explain": "He calls it 「반가운 시도」 but lists what it cannot collect and says reducing waste must go along. He neither rejects the device nor considers the problem solved.",
+     "explain_ja": "男性は「반가운 시도」としながら限界を挙げ、ごみを減らすことも必要だと述べています。装置を否定も、解決済みともしていません。",
+     "explain_zh": "男子称之为「반가운 시도」，同时指出其局限，认为还须减少丢弃。他既不否定装置，也不认为问题已解决。",
+     "explain_ko": "남자는 「반가운 시도」라고 하면서도 장치의 한계를 들고 덜 버려야 한다고 말합니다. 장치를 반대하는 것도, 문제가 해결되었다고 보는 것도 아닙니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "바다에 띄워서 플라스틱 쓰레기를 거둬들이는 장치가 나왔대요. 이제 바다 쓰레기 문제는 해결된 거나 다름없겠어요."
+      },
+      {
+       "s": "남",
+       "t": "반가운 시도이긴 해요. 그런데 그런 장치는 주로 물 위에 뜬 비교적 큰 조각을 모으잖아요. 가라앉았거나 아주 잘게 부서진 것은 거의 손대기 어렵고요."
+      },
+      {
+       "s": "여",
+       "t": "그래도 아무것도 안 하는 것보다는 낫잖아요."
+      },
+      {
+       "s": "남",
+       "t": "그럼요. 다만 장치에 작은 생물이 함께 걸려들지 않는지도 살펴야 하고, 무엇보다 강에서 쓰레기가 계속 흘러드는데 바다에서만 건지면 끝이 없어요. 수도꼭지를 틀어 놓고 바닥을 닦는 격이 되지 않으려면 덜 버리는 일이 함께 가야 해요. 장치 하나만 믿고 마음을 놓을까 봐 그게 걱정이에요."
+      }
+     ],
+     "k": "W: They've made a device that floats on the sea and collects plastic trash. Now the marine litter problem is as good as solved. M: It's a welcome attempt. But such devices mainly gather relatively large pieces floating on the surface. What has sunk or broken into very fine bits can hardly be handled. W: Still, better than doing nothing. M: Of course. But we also need to check whether small creatures get caught, and above all, trash keeps flowing in from rivers, so scooping only at sea is endless. To avoid mopping the floor with the tap left running, throwing away less has to go along with it. I worry people will relax, trusting a single device."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "공장에서 일했던 사람들이 전시실에서 해설을 한다.",
+      "낡은 공장 건물을 헐고 새 건물을 지었다.",
+      "이 층은 창업자에게 무료로 내준다.",
+      "젊은 창업자들은 일 층에 있는 작업장을 사용한다."
+     ],
+     "answer": 0,
+     "explain": "The former workers guide the exhibition: 「해설은 그분들이 직접 맡습니다」. The building was kept, and entrepreneurs rent the second floor cheaply, not for free; the first-floor workshop is for residents.",
+     "explain_ja": "「해설은 그분들이 직접 맡습니다」とあり、元従業員が解説します。建物は残され、起業家は二階を無料ではなく安く借ります。一階の作業場は住民用です。",
+     "explain_zh": "「해설은 그분들이 직접 맡습니다」，即由当年的工人讲解。建筑得以保留，创业者低价而非免费租用二楼，一楼的工作间供居民使用。",
+     "explain_ko": "「해설은 그분들이 직접 맡습니다」라고 했습니다. 건물은 헐지 않았고, 창업자는 이 층을 무료가 아니라 싼 값에 빌리며, 일 층 작업장은 주민을 위한 곳입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "다음 소식입니다. 십 년 넘게 비어 있던 물빛구의 옛 방직 공장이 문화 공간으로 다시 문을 엽니다. 구청은 건물을 헐지 않고 붉은 벽돌 외벽과 높은 천장을 그대로 살렸습니다. 일 층에는 주민 작업장과 작은 공연장이 들어서고, 이 층은 젊은 창업자들에게 시세보다 싼 값에 빌려줍니다. 공장에서 일했던 어르신들의 이야기를 모은 전시실도 마련했는데, 이곳의 해설은 그분들이 직접 맡습니다. 개관은 다음 달 첫째 토요일이며, 주차장이 좁아 구청은 대중교통을 이용해 달라고 당부했습니다."
+      }
+     ],
+     "k": "M: Next news. The old textile mill in Mulbit District, empty for over ten years, is reopening as a cultural space. The district office did not demolish the building but preserved its red brick walls and high ceilings. The first floor will have a residents' workshop and a small performance hall, and the second floor will be rented to young entrepreneurs below market price. There's also an exhibition room gathering the stories of the elderly who worked at the mill, and they themselves will guide it. It opens the first Saturday of next month, and as parking is limited, the office asks visitors to use public transport."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "합격자는 분석 프로그램이 최종적으로 결정한다.",
+      "분석을 원하지 않으면 심사 위원이 서류를 읽지 않는다.",
+      "인공지능 분석을 거부해도 불리해지지 않는다.",
+      "지원자의 사진은 분석 자료에 포함된다."
+     ],
+     "answer": 2,
+     "explain": "Opting out has no penalty: 「이를 선택해도 불이익은 없습니다」. The program does not decide, two reviewers read every application, and photos are excluded.",
+     "explain_ja": "「이를 선택해도 불이익은 없습니다」とあります。合否はプログラムが決めず、審査員二人が全て読み、写真は使いません。",
+     "explain_zh": "「이를 선택해도 불이익은 없습니다」，即拒绝分析不会吃亏。程序不决定录取，两名评委阅读全部材料，照片不用于分析。",
+     "explain_ko": "「이를 선택해도 불이익은 없습니다」라고 안내합니다. 합격 여부는 프로그램이 정하지 않고, 모든 서류는 심사 위원이 읽으며, 사진은 쓰지 않습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "지원자 여러분께 안내드립니다. 저희 해든결소프트은 올해부터 서류 심사에 인공지능 분석을 보조 도구로 활용합니다. 분석 프로그램은 지원서 내용을 항목별로 정리해 줄 뿐, 합격 여부를 정하지 않습니다. 모든 지원서는 심사 위원 두 명이 처음부터 끝까지 직접 읽습니다. 지원자의 이름과 나이, 사진은 분석에 사용하지 않습니다. 인공지능 분석을 원하지 않는 분은 지원서의 해당 칸에 표시해 주시면 되며, 이를 선택해도 불이익은 없습니다. 결과에 궁금한 점이 있는 분은 발표 후 이 주 안에 설명을 요청하실 수 있습니다."
+      }
+     ],
+     "k": "W: Notice to applicants. Starting this year, Haedeun-gyeol Soft uses AI analysis as an auxiliary tool in document screening. The program only organizes application contents by category and does not decide whether you pass. Every application is read from start to finish by two reviewers. Applicants' names, ages and photos are not used in the analysis. Those who do not want AI analysis can mark the box on the application, and choosing this carries no disadvantage. Those with questions about the result can request an explanation within two weeks after the announcement."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "해설사가 작품의 제목과 작가를 먼저 알려 주고 시작한다.",
+      "관람객이 먼저 본 것을 말한 뒤에 배경 설명을 듣는다.",
+      "작품 한 점을 사십오 분 동안 감상한다.",
+      "설명문을 충분히 읽고 와야 참여할 수 있다."
+     ],
+     "answer": 1,
+     "explain": "Visitors speak first, and the artist and background come 「마지막 오 분에」. Titles are withheld at the start, and only three works are covered in 45 minutes.",
+     "explain_ja": "観客が先に話し、作家や背景は「마지막 오 분에」聞きます。題名は最初に言わず、45分で三点だけを扱います。",
+     "explain_zh": "观众先说，作者和背景放在「마지막 오 분에」。开始时不告知标题，45分钟只看三件作品。",
+     "explain_ko": "관람객이 먼저 말하고 작가와 배경 이야기는 「마지막 오 분에」 듣습니다. 제목은 먼저 알려 주지 않으며, 사십오 분 동안 세 점을 봅니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "관람객 여러분, 오늘 ‘천천히 보기’ 해설에 오신 것을 환영합니다. 이 해설은 여느 해설과 조금 다릅니다. 저는 작품의 제목이나 작가를 먼저 말씀드리지 않습니다. 한 작품 앞에서 십 분 동안 머물며, 눈에 보이는 것을 여러분이 먼저 말씀해 주시면 됩니다. 정답은 없습니다. 설명문을 읽고 나면 대개 거기 적힌 대로만 보게 되기 때문에, 순서를 바꿔 본 것입니다. 작가와 배경에 관한 이야기는 마지막 오 분에 들려드리겠습니다. 다루는 작품은 세 점이고, 전체 시간은 사십오 분입니다. 의자가 필요하신 분은 지금 말씀해 주십시오."
+      }
+     ],
+     "k": "M: Visitors, welcome to today's 'slow looking' tour. This tour differs a bit from usual ones. I won't tell you the title or artist first. We stay ten minutes before one work, and you first say what you see. There is no right answer. Once you read the wall text you usually see only as written there, so we've reversed the order. I'll tell you about the artist and background in the last five minutes. We'll cover three works, and the total time is forty-five minutes. If you need a chair, please tell me now."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "오래 반복된 일이라도 모두 관습법이 되는 것은 아니다.",
+      "적용할 법 조문이 없는 사건은 판사가 재판하지 않아도 된다.",
+      "관습법은 법률보다 먼저 적용된다.",
+      "사회 질서에 어긋나도 오래되면 법으로 인정된다."
+     ],
+     "answer": 0,
+     "explain": "Long repetition is not enough; people must regard it as law, and 「사회의 기본 질서에 어긋나는 관습」 is excluded. Statutes apply before customary law.",
+     "explain_ja": "長く繰り返されるだけでは不十分で、法と信じられる必要があり、「사회의 기본 질서에 어긋나는 관습」は認められません。法律が慣習法より先です。",
+     "explain_zh": "仅长期重复并不够，还须被视为法律，「사회의 기본 질서에 어긋나는 관습」不予承认。制定法优先于习惯法。",
+     "explain_ko": "오래 되풀이된 것만으로는 부족하고 법이라는 믿음이 있어야 하며, 「사회의 기본 질서에 어긋나는 관습」은 인정되지 않습니다. 관습법은 법률에 규정이 없을 때 적용됩니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "법에 적혀 있지 않은 문제가 다툼이 되면 재판은 어떻게 될까요? 적용할 조문이 없다고 판사가 재판을 거절할 수는 없습니다. 우리 민법 제일 조는 민사에 관해 법률에 규정이 없으면 관습법에 의하고, 관습법이 없으면 조리, 곧 사물의 이치에 의한다고 정하고 있습니다. 여기서 관습법은 단순한 버릇과 다릅니다. 오랫동안 되풀이되었을 뿐 아니라, 사람들이 그것을 지켜야 할 법이라고 믿게 되어야 합니다. 또 사회의 기본 질서에 어긋나는 관습은 아무리 오래되어도 법으로 인정받지 못합니다. 그러니 ‘늘 그래 왔다’는 말만으로는 부족한 셈이지요."
+      }
+     ],
+     "k": "W: If a matter not written in law becomes a dispute, what happens to the trial? A judge cannot refuse to try it because there is no provision to apply. Article 1 of our Civil Act provides that in civil matters, if there is no provision in statute, customary law applies, and if there is no customary law, sound reason, that is, the logic of things, applies. Customary law here differs from mere habit. It must not only have been repeated for a long time; people must have come to believe it is law to be obeyed. Also, customs contrary to the basic order of society are not recognized as law however old. So merely saying 'it has always been so' is not enough."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "물속에서는 소리보다 빛이 더 멀리 간다.",
+      "고래는 시끄러운 곳에서 소리를 거의 내지 않는다.",
+      "바닷속 소음은 없애는 데 오랜 세월이 걸린다.",
+      "배가 천천히 다니면 바닷속 소음을 줄일 수 있다."
+     ],
+     "answer": 3,
+     "explain": "Noise can be cut at once by 「배의 속도를 늦추는 것」. Sound travels farther than light underwater, and whales call louder in busy waters.",
+     "explain_ja": "「배의 속도를 늦추는 것」で騒音はすぐ減らせます。水中では光より音が遠くまで届き、クジラは混雑した海でより大きく鳴きます。",
+     "explain_zh": "只要「배의 속도를 늦추는 것」就能立刻降噪。水中声音比光传得远，鲸在繁忙海域叫得更响。",
+     "explain_ko": "「배의 속도를 늦추는 것」만으로도 소음을 곧바로 줄일 수 있다고 했습니다. 물속에서는 소리가 멀리 가고, 고래는 시끄러운 바다에서 더 크게 소리를 냅니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "바닷속은 고요할 것 같지만 사실은 온갖 소리로 가득합니다. 물속에서는 빛이 멀리 가지 못하는 대신 소리가 공기 중에서보다 네 배 넘게 빠르게, 그리고 아주 멀리까지 전해집니다. 그래서 고래 같은 동물은 눈보다 귀에 의지해 먹이를 찾고 동료를 부릅니다. 문제는 배의 엔진 소리입니다. 배가 많이 다니는 바다에서는 고래가 더 크게, 더 오래 소리를 내는 모습이 관찰됩니다. 시끄러운 식당에서 목소리를 높이는 것과 비슷하지요. 다행히 소음은 다른 오염과 달리, 배의 속도를 늦추는 것만으로도 곧바로 줄일 수 있습니다."
+      }
+     ],
+     "k": "M: The sea may seem quiet, but it is actually full of all kinds of sound. Underwater, light doesn't travel far, but sound travels more than four times faster than in air, and very far. So animals like whales rely on hearing rather than sight to find food and call companions. The problem is ship engine noise. In seas with heavy ship traffic, whales are observed calling louder and longer, much like raising your voice in a noisy restaurant. Fortunately, unlike other pollution, noise can be reduced immediately just by slowing ships down."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "길 안내 장치는 정확도를 더 높여야 한다.",
+      "사람의 확인이 형식에 그치지 않게 여건을 갖춰야 한다.",
+      "사람에게 중요한 결정에는 자동화 장치를 써서는 안 된다.",
+      "마지막 결정을 사람이 하면 편향은 생기지 않는다."
+     ],
+     "answer": 1,
+     "explain": "The talk warns that a decision may be 「이름만 사람의 것」 and ends with how to make people really check. It does not call for banning the devices.",
+     "explain_ja": "講演は決定が「이름만 사람의 것」になりうると警告し、実際に確認させる方法を示しています。装置の禁止は主張していません。",
+     "explain_zh": "讲座警告决定可能「이름만 사람의 것」，并提出让人真正核查的办法。并没有主张禁用设备。",
+     "explain_ko": "결정이 「이름만 사람의 것」이 될 수 있다고 경고하며 실제로 살펴보게 할 방법을 말합니다. 장치를 쓰지 말자는 내용은 아닙니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "자동차 길 안내를 따라가다가 막다른 길에 들어선 경험이 있으신가요? 눈앞에 길이 끊긴 것이 보이는데도 ‘기계가 맞겠지’ 하고 조금 더 가 보게 됩니다. 이렇게 자동화된 장치의 판단을 지나치게 믿는 경향을 자동화 편향이라고 합니다. 여기에는 두 가지 실수가 있습니다. 하나는 장치가 틀린 지시를 해도 따르는 것이고, 다른 하나는 장치가 알려 주지 않으면 이상이 있어도 눈치채지 못하는 것입니다. 흔히 “마지막 결정은 사람이 하니까 괜찮다”고 합니다. 그러나 사람이 화면에 뜬 결과에 확인 단추만 누르고 있다면, 그 결정은 이름만 사람의 것입니다. 사람이 실제로 살펴보게 하려면 근거를 함께 보여 주고, 반대 의견을 낼 시간과 권한을 주어야 합니다."
+      }
+     ],
+     "k": "W: Have you ever followed car navigation into a dead end? Even seeing the road cut off before your eyes, you go a bit further thinking 'the machine must be right'. This tendency to over-trust the judgment of automated devices is called automation bias. It involves two mistakes: following the device even when it gives a wrong instruction, and failing to notice a problem if the device doesn't flag it. People often say 'it's fine because a human makes the final decision'. But if a person only presses the confirm button on the result shown on screen, that decision is human in name only. To make people actually examine it, show the grounds together and give them time and authority to disagree."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "눈앞에 문제가 뻔히 보이면 사람은 누구나 곧바로 기계를 의심한다.",
+      "확인 단추를 누르는 것만으로 충분한 검토가 된다.",
+      "장치가 알려 주지 않는 이상을 놓치는 것도 자동화 편향이다.",
+      "근거를 보여 주면 반대할 권한은 필요 없다."
+     ],
+     "answer": 2,
+     "explain": "One of the two mistakes is that 「장치가 알려 주지 않으면 이상이 있어도 눈치채지 못하는 것」. People may keep going even when they see the problem.",
+     "explain_ja": "二つの失敗の一つが「장치가 알려 주지 않으면 이상이 있어도 눈치채지 못하는 것」です。問題が見えても進んでしまうことがあります。",
+     "explain_zh": "两种错误之一是「장치가 알려 주지 않으면 이상이 있어도 눈치채지 못하는 것」。即使看到问题，人们也可能继续前进。",
+     "explain_ko": "「장치가 알려 주지 않으면 이상이 있어도 눈치채지 못하는 것」을 두 가지 실수 중 하나로 들었습니다. 근거뿐 아니라 반대할 시간과 권한도 필요하다고 했습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "자동차 길 안내를 따라가다가 막다른 길에 들어선 경험이 있으신가요? 눈앞에 길이 끊긴 것이 보이는데도 ‘기계가 맞겠지’ 하고 조금 더 가 보게 됩니다. 이렇게 자동화된 장치의 판단을 지나치게 믿는 경향을 자동화 편향이라고 합니다. 여기에는 두 가지 실수가 있습니다. 하나는 장치가 틀린 지시를 해도 따르는 것이고, 다른 하나는 장치가 알려 주지 않으면 이상이 있어도 눈치채지 못하는 것입니다. 흔히 “마지막 결정은 사람이 하니까 괜찮다”고 합니다. 그러나 사람이 화면에 뜬 결과에 확인 단추만 누르고 있다면, 그 결정은 이름만 사람의 것입니다. 사람이 실제로 살펴보게 하려면 근거를 함께 보여 주고, 반대 의견을 낼 시간과 권한을 주어야 합니다."
+      }
+     ],
+     "k": "W: Have you ever followed car navigation into a dead end? Even seeing the road cut off before your eyes, you go a bit further thinking 'the machine must be right'. This tendency to over-trust the judgment of automated devices is called automation bias. It involves two mistakes: following the device even when it gives a wrong instruction, and failing to notice a problem if the device doesn't flag it. People often say 'it's fine because a human makes the final decision'. But if a person only presses the confirm button on the result shown on screen, that decision is human in name only. To make people actually examine it, show the grounds together and give them time and authority to disagree."
+    },
+    {
+     "q": "여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "우주 탐사보다 깊은 바다 탐사에 돈을 더 써야 한다.",
+      "무인 잠수정이 있으니 광물을 캐도 문제가 없다.",
+      "사람이 직접 내려가야 심해를 제대로 조사할 수 있다.",
+      "심해를 충분히 알기 전에 개발하는 것은 위험하다."
+     ],
+     "answer": 3,
+     "explain": "She says 「저는 걱정이 앞섭니다」 about mining before we know what lives there. She does not compare budgets for space and sea.",
+     "explain_ja": "女性は何が住むか分からないまま採掘することに「저는 걱정이 앞섭니다」と述べています。宇宙と海の予算は比較していません。",
+     "explain_zh": "女子对在不了解生物状况时采矿表示「저는 걱정이 앞섭니다」。她并未比较太空与海洋的经费。",
+     "explain_ko": "여자는 무엇이 사는지 모르는 상태에서 바다 밑을 파헤치는 것에 「저는 걱정이 앞섭니다」라고 말합니다. 우주와 바다의 예산을 비교한 것은 아닙니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "박사님, 우주에도 탐사선을 보내는 시대인데 깊은 바다는 왜 아직 모르는 곳이 많습니까?"
+      },
+      {
+       "s": "여",
+       "t": "물의 압력 때문입니다. 십 미터 내려갈 때마다 대기압만큼씩 늘어나니까 수천 미터 아래에서는 웬만한 장비가 찌그러집니다. 게다가 전파가 물속에서는 멀리 가지 못해서 원격으로 조종하기도 까다롭고요."
+      },
+      {
+       "s": "남",
+       "t": "그래서 요즘은 무인 잠수정을 많이 쓴다고 들었습니다."
+      },
+      {
+       "s": "여",
+       "t": "네, 사람이 타지 않으니 더 오래, 더 위험한 곳까지 살필 수 있습니다. 그런데 한 번 내려가서 볼 수 있는 범위는 손전등 하나로 밤중의 큰 산을 더듬는 정도예요. 최근에는 바다 밑의 광물을 캐자는 논의가 활발한데, 저는 걱정이 앞섭니다. 거기 무엇이 사는지도 다 모르는 상태에서 땅을 파헤치면, 잃은 것이 무엇인지조차 알 수 없게 될 테니까요."
+      }
+     ],
+     "k": "M: Doctor, we live in an age of sending probes into space, so why is so much of the deep sea still unknown? W: Because of water pressure. It increases by about one atmosphere every ten meters, so thousands of meters down most equipment gets crushed. Also radio waves don't travel far in water, so remote control is tricky. M: So I hear unmanned submersibles are widely used these days. W: Yes, with no one aboard they can examine longer and more dangerous places. But the area seen in one dive is like groping a big mountain at night with a single flashlight. Lately there's much discussion about mining the seabed, but I'm worried. If we dig up the ground without even knowing all that lives there, we won't even know what we've lost."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "수압은 백 미터 내려갈 때마다 대기압만큼 커진다.",
+      "물속에서는 전파로 장비를 조종하기가 쉽지 않다.",
+      "무인 잠수정 덕분에 심해 조사가 거의 마무리되었다.",
+      "바다 밑 광물을 캐는 작업이 이미 활발히 진행되고 있다."
+     ],
+     "answer": 1,
+     "explain": "She says radio waves do not travel far in water, so 「원격으로 조종하기도 까다롭고요」. Pressure rises by about one atmosphere every ten meters, one dive covers little, and mining is still only being discussed.",
+     "explain_ja": "電波が水中で遠くまで届かないため「원격으로 조종하기도 까다롭고요」と述べています。水圧は十メートルごとに一気圧ほど増し、一度で見える範囲は狭く、採掘はまだ議論の段階です。",
+     "explain_zh": "电波在水中传不远，因此「원격으로 조종하기도 까다롭고요」。水压每下潜十米就增加约一个大气压，一次下潜所见有限，采矿也还只在讨论阶段。",
+     "explain_ko": "전파가 물속에서 멀리 가지 못해 「원격으로 조종하기도 까다롭고요」라고 했습니다. 수압은 십 미터마다 대기압만큼 커지고, 한 번에 볼 수 있는 범위는 좁으며, 광물을 캐는 일은 아직 논의 단계입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "박사님, 우주에도 탐사선을 보내는 시대인데 깊은 바다는 왜 아직 모르는 곳이 많습니까?"
+      },
+      {
+       "s": "여",
+       "t": "물의 압력 때문입니다. 십 미터 내려갈 때마다 대기압만큼씩 늘어나니까 수천 미터 아래에서는 웬만한 장비가 찌그러집니다. 게다가 전파가 물속에서는 멀리 가지 못해서 원격으로 조종하기도 까다롭고요."
+      },
+      {
+       "s": "남",
+       "t": "그래서 요즘은 무인 잠수정을 많이 쓴다고 들었습니다."
+      },
+      {
+       "s": "여",
+       "t": "네, 사람이 타지 않으니 더 오래, 더 위험한 곳까지 살필 수 있습니다. 그런데 한 번 내려가서 볼 수 있는 범위는 손전등 하나로 밤중의 큰 산을 더듬는 정도예요. 최근에는 바다 밑의 광물을 캐자는 논의가 활발한데, 저는 걱정이 앞섭니다. 거기 무엇이 사는지도 다 모르는 상태에서 땅을 파헤치면, 잃은 것이 무엇인지조차 알 수 없게 될 테니까요."
+      }
+     ],
+     "k": "M: Doctor, we live in an age of sending probes into space, so why is so much of the deep sea still unknown? W: Because of water pressure. It increases by about one atmosphere every ten meters, so thousands of meters down most equipment gets crushed. Also radio waves don't travel far in water, so remote control is tricky. M: So I hear unmanned submersibles are widely used these days. W: Yes, with no one aboard they can examine longer and more dangerous places. But the area seen in one dive is like groping a big mountain at night with a single flashlight. Lately there's much discussion about mining the seabed, but I'm worried. If we dig up the ground without even knowing all that lives there, we won't even know what we've lost."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "비평은 작품을 더 깊이 보도록 돕는 일이다.",
+      "비평가는 작품의 우열을 분명히 가려 주어야 한다.",
+      "감상은 개인의 취향이므로 비평은 필요 없다.",
+      "독자가 비평가의 결론에 동의해야 좋은 비평이다."
+     ],
+     "answer": 0,
+     "explain": "Good criticism makes readers return and see what they had missed, 「전에는 지나쳤던 것을 보게 만드는 글」. Ranking and agreement are explicitly not the point.",
+     "explain_ja": "良い批評とは「전에는 지나쳤던 것을 보게 만드는 글」だと述べています。優劣の判定や同意は目的ではありません。",
+     "explain_zh": "好的评论是「전에는 지나쳤던 것을 보게 만드는 글」。评定优劣和让读者认同并非目的。",
+     "explain_ko": "좋은 비평은 「전에는 지나쳤던 것을 보게 만드는 글」이라고 합니다. 점수를 매기거나 같은 결론에 이르게 하는 것이 목적이 아닙니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "미술 비평이라고 하면 작품에 점수를 매기는 일이라고 생각하는 분이 많습니다. 좋다, 나쁘다를 판정하는 심판처럼 말이지요. 하지만 비평의 일은 훨씬 넓습니다. 첫째는 묘사입니다. 무엇이 어떻게 놓여 있는지를 꼼꼼히 말로 옮기는 것입니다. 둘째는 해석으로, 그렇게 놓인 것들이 어떤 뜻을 만드는지 읽어 내는 일입니다. 평가는 그다음에 옵니다. 앞의 두 과정 없이 내린 평가는 취향을 큰 목소리로 말하는 것과 다르지 않습니다. 좋은 비평은 독자를 설득해 같은 결론에 이르게 하는 글이 아닙니다. 오히려 읽은 사람이 작품 앞으로 다시 가서, 전에는 지나쳤던 것을 보게 만드는 글입니다. 비평가와 생각이 달라도 괜찮습니다. 다르게 생각할 거리를 얻었다면 그 비평은 제 몫을 한 것입니다."
+      }
+     ],
+     "k": "W: Many people think of art criticism as grading works, like a referee ruling good or bad. But the work of criticism is much broader. First is description: carefully putting into words what is placed how. Second is interpretation: reading what meaning the things so placed create. Evaluation comes after. An evaluation made without the two earlier processes is no different from voicing one's taste loudly. Good criticism is not writing that persuades readers to reach the same conclusion. Rather it is writing that makes the reader go back to the work and see what they had passed over. It's fine to disagree with the critic. If you gained something to think differently about, that criticism has done its job."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "비평에서는 평가를 먼저 한 뒤에 작품을 묘사한다.",
+      "해석은 작품에 무엇이 어떻게 놓여 있는지를 그대로 적는 일이다.",
+      "묘사와 해석을 거치지 않은 평가는 취향의 표현에 가깝다.",
+      "비평가와 생각이 다르면 그 비평은 실패한 것이다."
+     ],
+     "answer": 2,
+     "explain": "Evaluation without the two steps is 「취향을 큰 목소리로 말하는 것과 다르지 않습니다」. Writing down what is there is description, not interpretation.",
+     "explain_ja": "二つの過程のない評価は「취향을 큰 목소리로 말하는 것과 다르지 않습니다」とあります。あるものを書き写すのは解釈ではなく描写です。",
+     "explain_zh": "缺少前两步的评价「취향을 큰 목소리로 말하는 것과 다르지 않습니다」。如实记述画面内容是描述而非解释。",
+     "explain_ko": "두 과정 없이 내린 평가는 「취향을 큰 목소리로 말하는 것과 다르지 않습니다」라고 했습니다. 무엇이 있는지 말로 옮기는 것은 해석이 아니라 묘사입니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "미술 비평이라고 하면 작품에 점수를 매기는 일이라고 생각하는 분이 많습니다. 좋다, 나쁘다를 판정하는 심판처럼 말이지요. 하지만 비평의 일은 훨씬 넓습니다. 첫째는 묘사입니다. 무엇이 어떻게 놓여 있는지를 꼼꼼히 말로 옮기는 것입니다. 둘째는 해석으로, 그렇게 놓인 것들이 어떤 뜻을 만드는지 읽어 내는 일입니다. 평가는 그다음에 옵니다. 앞의 두 과정 없이 내린 평가는 취향을 큰 목소리로 말하는 것과 다르지 않습니다. 좋은 비평은 독자를 설득해 같은 결론에 이르게 하는 글이 아닙니다. 오히려 읽은 사람이 작품 앞으로 다시 가서, 전에는 지나쳤던 것을 보게 만드는 글입니다. 비평가와 생각이 달라도 괜찮습니다. 다르게 생각할 거리를 얻었다면 그 비평은 제 몫을 한 것입니다."
+      }
+     ],
+     "k": "W: Many people think of art criticism as grading works, like a referee ruling good or bad. But the work of criticism is much broader. First is description: carefully putting into words what is placed how. Second is interpretation: reading what meaning the things so placed create. Evaluation comes after. An evaluation made without the two earlier processes is no different from voicing one's taste loudly. Good criticism is not writing that persuades readers to reach the same conclusion. Rather it is writing that makes the reader go back to the work and see what they had passed over. It's fine to disagree with the critic. If you gained something to think differently about, that criticism has done its job."
+    },
+    {
+     "q": "여자의 태도로 알맞은 것을 고르십시오.",
+     "options": [
+      "상인들의 걱정은 근거가 없다고 무시한다.",
+      "모든 거리에서 자동차를 즉시 없애야 한다고 주장한다.",
+      "걷는 거리는 효과가 없다고 회의적으로 본다.",
+      "장점을 확신하면서도 조건에 맞춰 신중히 하자고 한다."
+     ],
+     "answer": 3,
+     "explain": "She takes the merchants' worry seriously, proposes trials, and says it 「모든 거리에 통하는 건 아닙니다」. She still supports walkable streets.",
+     "explain_ja": "女性は商人の心配を重く見て試験実施を提案し、「모든 거리에 통하는 건 아닙니다」と述べています。歩ける街自体は支持しています。",
+     "explain_zh": "女子重视商户的担忧，建议先试行，并指出「모든 거리에 통하는 건 아닙니다」。她仍支持步行街。",
+     "explain_ko": "여자는 상인들의 걱정을 가볍게 보지 않고 시험해 보자고 하며 「모든 거리에 통하는 건 아닙니다」라고 말합니다. 걷는 거리의 효과는 여전히 인정합니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "교수님께서는 걷기 좋은 거리가 도시를 살린다고 주장해 오셨는데요. 상인들은 차가 못 다니면 손님이 끊긴다고 걱정합니다."
+      },
+      {
+       "s": "여",
+       "t": "그 걱정은 가볍게 넘길 게 아닙니다. 짐을 실어 나르는 가게도 있고, 걷기가 불편한 손님도 있으니까요. 그래서 하루 종일 막기보다 시간대를 나누거나, 주말에만 먼저 해 보는 식이 좋다고 봅니다."
+      },
+      {
+       "s": "남",
+       "t": "해 보고 나면 달라지나요?"
+      },
+      {
+       "s": "여",
+       "t": "여러 도시에서 처음엔 반대하던 가게들이 나중에 유지해 달라고 하는 일이 있었습니다. 차로 지나치던 사람은 가게를 못 보지만 걷는 사람은 멈추거든요. 다만 모든 거리에 통하는 건 아닙니다. 대중교통이 닿지 않는 외곽에서 차부터 막으면 거리가 텅 빌 수 있어요. 그 거리에 누가 어떻게 오는지를 먼저 조사해야 합니다."
+      }
+     ],
+     "k": "M: Professor, you have argued that walkable streets revive cities. Merchants worry they'll lose customers if cars can't pass. W: That worry shouldn't be brushed off lightly. Some shops have to carry loads, and some customers have difficulty walking. So rather than closing all day, I think it's better to divide by time slots or try it only on weekends first. M: Does it change once tried? W: In several cities, shops that opposed at first later asked to keep it. People passing by car don't see the shops, but walkers stop. But it doesn't work on every street. If you block cars first in outskirts unreached by public transport, the street may become empty. You must first survey who comes to that street and how."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "반대하던 가게가 나중에 찬성으로 돌아선 사례가 있다.",
+      "차를 막는 것은 반드시 하루 종일 해야 한다.",
+      "차를 타고 지나는 사람이 걷는 사람보다 가게에 잘 들른다.",
+      "대중교통이 없는 곳일수록 먼저 차를 막아야 한다."
+     ],
+     "answer": 0,
+     "explain": "In several cities shops that first opposed later asked to 「유지해 달라고」. She recommends time slots or weekends and warns about outskirts without transit.",
+     "explain_ja": "反対していた店が後で「유지해 달라고」した例があります。時間帯や週末の実施を勧め、交通の不便な郊外には注意を促しています。",
+     "explain_zh": "多个城市中原本反对的商户后来要求「유지해 달라고」。她建议分时段或周末试行，并提醒公交不达的郊区须谨慎。",
+     "explain_ko": "처음에 반대하던 가게들이 나중에 「유지해 달라고」 한 일이 있었다고 했습니다. 하루 종일 막기보다 시간을 나누자고 했습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "교수님께서는 걷기 좋은 거리가 도시를 살린다고 주장해 오셨는데요. 상인들은 차가 못 다니면 손님이 끊긴다고 걱정합니다."
+      },
+      {
+       "s": "여",
+       "t": "그 걱정은 가볍게 넘길 게 아닙니다. 짐을 실어 나르는 가게도 있고, 걷기가 불편한 손님도 있으니까요. 그래서 하루 종일 막기보다 시간대를 나누거나, 주말에만 먼저 해 보는 식이 좋다고 봅니다."
+      },
+      {
+       "s": "남",
+       "t": "해 보고 나면 달라지나요?"
+      },
+      {
+       "s": "여",
+       "t": "여러 도시에서 처음엔 반대하던 가게들이 나중에 유지해 달라고 하는 일이 있었습니다. 차로 지나치던 사람은 가게를 못 보지만 걷는 사람은 멈추거든요. 다만 모든 거리에 통하는 건 아닙니다. 대중교통이 닿지 않는 외곽에서 차부터 막으면 거리가 텅 빌 수 있어요. 그 거리에 누가 어떻게 오는지를 먼저 조사해야 합니다."
+      }
+     ],
+     "k": "M: Professor, you have argued that walkable streets revive cities. Merchants worry they'll lose customers if cars can't pass. W: That worry shouldn't be brushed off lightly. Some shops have to carry loads, and some customers have difficulty walking. So rather than closing all day, I think it's better to divide by time slots or try it only on weekends first. M: Does it change once tried? W: In several cities, shops that opposed at first later asked to keep it. People passing by car don't see the shops, but walkers stop. But it doesn't work on every street. If you block cars first in outskirts unreached by public transport, the street may become empty. You must first survey who comes to that street and how."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "관습은 뒤떨어진 것이므로 법으로 바꾸어야 한다.",
+      "마을의 일에는 법이 끼어들지 말아야 한다.",
+      "관습과 법은 서로의 부족한 점을 보완해야 한다.",
+      "벌금이 없는 약속은 지켜지기 어렵다."
+     ],
+     "answer": 2,
+     "explain": "The speaker concludes that good institutions let the two 「서로의 빈틈을 메우게」. Neither side is presented as superior.",
+     "explain_ja": "話し手は良い制度は両者が「서로의 빈틈을 메우게」することから生まれると結論づけています。どちらが優れているとはしていません。",
+     "explain_zh": "讲话人结论是好的制度让二者「서로의 빈틈을 메우게」。并没有认为哪一方更优。",
+     "explain_ko": "좋은 제도는 둘이 「서로의 빈틈을 메우게」 하는 데서 나온다고 결론을 내립니다. 어느 한쪽이 더 낫다고 하지 않았습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "어느 바닷가 마을에는 미역이 나는 바위를 해마다 제비뽑기로 나누는 오랜 관습이 있다고 합시다. 좋은 바위를 한 집이 계속 차지하지 못하게 하려는 것이지요. 법전 어디에도 없는 약속이지만 사람들은 어김없이 지킵니다. 어기면 벌금이 없어도 마을에서 얼굴을 들기 어렵기 때문입니다. 그런데 새로 이사 온 사람도 끼워 줄 것인지를 두고 다툼이 생기면 관습만으로는 답이 나오지 않기도 합니다. 그때 법이 나섭니다. 이렇게 보면 관습과 법은 앞선 것과 뒤처진 것의 관계가 아닙니다. 관습은 현장의 사정을 세밀하게 담아내지만 바깥사람에게 닫히기 쉽고, 법은 누구에게나 같은 잣대를 대지만 현장을 놓치기 쉽습니다. 좋은 제도는 한쪽을 지우는 것이 아니라 둘이 서로의 빈틈을 메우게 하는 데서 나옵니다."
+      }
+     ],
+     "k": "M: Suppose a seaside village has a long custom of dividing the rocks where seaweed grows by drawing lots every year, to keep one household from always holding the good rocks. It is a promise found in no legal code, but people keep it without fail, because even without a fine it's hard to show your face in the village if you break it. But when a dispute arises over whether to include a newcomer, custom alone may not give an answer. Then law steps in. Seen this way, custom and law are not a relation of advanced and backward. Custom captures local circumstances in detail but easily closes to outsiders; law applies the same yardstick to everyone but easily misses the local scene. Good institutions come not from erasing one side but from letting the two fill each other's gaps."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "좋은 바위는 한 집이 대를 이어 차지한다.",
+      "마을 사람들은 벌금이 없어도 약속을 지킨다.",
+      "새로 온 사람의 문제는 언제나 관습으로 해결된다.",
+      "법은 현장의 사정을 관습보다 세밀하게 담는다."
+     ],
+     "answer": 1,
+     "explain": "People keep the promise because breaking it makes it hard to 「마을에서 얼굴을 들기」, even without fines. Rocks are redrawn yearly.",
+     "explain_ja": "罰金がなくても、破れば「마을에서 얼굴을 들기」が難しいため守ります。岩は毎年くじで分け直します。",
+     "explain_zh": "即使没有罚款，违约也难以「마을에서 얼굴을 들기」，所以大家遵守。岩石每年抽签重分。",
+     "explain_ko": "벌금이 없어도 어기면 「마을에서 얼굴을 들기」 어려워 지킵니다. 바위는 해마다 제비뽑기로 다시 나눕니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "어느 바닷가 마을에는 미역이 나는 바위를 해마다 제비뽑기로 나누는 오랜 관습이 있다고 합시다. 좋은 바위를 한 집이 계속 차지하지 못하게 하려는 것이지요. 법전 어디에도 없는 약속이지만 사람들은 어김없이 지킵니다. 어기면 벌금이 없어도 마을에서 얼굴을 들기 어렵기 때문입니다. 그런데 새로 이사 온 사람도 끼워 줄 것인지를 두고 다툼이 생기면 관습만으로는 답이 나오지 않기도 합니다. 그때 법이 나섭니다. 이렇게 보면 관습과 법은 앞선 것과 뒤처진 것의 관계가 아닙니다. 관습은 현장의 사정을 세밀하게 담아내지만 바깥사람에게 닫히기 쉽고, 법은 누구에게나 같은 잣대를 대지만 현장을 놓치기 쉽습니다. 좋은 제도는 한쪽을 지우는 것이 아니라 둘이 서로의 빈틈을 메우게 하는 데서 나옵니다."
+      }
+     ],
+     "k": "M: Suppose a seaside village has a long custom of dividing the rocks where seaweed grows by drawing lots every year, to keep one household from always holding the good rocks. It is a promise found in no legal code, but people keep it without fail, because even without a fine it's hard to show your face in the village if you break it. But when a dispute arises over whether to include a newcomer, custom alone may not give an answer. Then law steps in. Seen this way, custom and law are not a relation of advanced and backward. Custom captures local circumstances in detail but easily closes to outsiders; law applies the same yardstick to everyone but easily misses the local scene. Good institutions come not from erasing one side but from letting the two fill each other's gaps."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "읽기",
+   "group": "read",
+   "passages": [
+    {
+     "text": "기후 변화를 늦추려면 숲을 가꾸어야 한다는 말은 익숙하다. 그런데 바다 밑에도 숲 못지않게 중요한 곳이 있다. 잘피 같은 바다풀이 자라는 얕은 바다가 그것이다. 바다풀은 광합성을 하며 이산화탄소를 빨아들이고, 죽은 뒤에는 뿌리와 잎이 산소가 적은 바닥의 진흙 속에 묻힌다. 산소가 적으면 잘 썩지 않기 때문에 그 속의 탄소는 오랫동안 갇혀 있게 된다. 게다가 바다풀 밭은 어린 물고기가 몸을 숨기고 자라는 보금자리이기도 하다. 면적은 좁아도 같은 넓이의 숲보다 훨씬 많은 탄소를 저장한다는 평가가 나오는 까닭이다. 문제는 연안 개발로 바닥이 파헤쳐지면 바다풀이 사라지는 데 그치지 않는다는 점이다. 갇혀 있던 탄소까지 (　　) 수 있다.",
+     "k": "The saying that we must tend forests to slow climate change is familiar. But under the sea there are places no less important: shallow waters where seagrasses such as eelgrass grow. Seagrass absorbs carbon dioxide through photosynthesis, and after it dies, its roots and leaves are buried in oxygen-poor mud on the bottom. Because things don't decay well with little oxygen, the carbon there stays locked for a long time. Seagrass beds are also a nursery where young fish hide and grow. That is why it is said to store far more carbon than a forest of the same area despite its small extent. The problem is that when coastal development digs up the bottom, it does not end with the seagrass disappearing. Even the locked carbon may (　　)."
+    },
+    {
+     "text": "사람들은 머뭇거리는 조언보다 단호한 조언을 더 믿는 경향이 있다. “아마 그럴 겁니다”라고 말하는 의사보다 “틀림없습니다”라고 말하는 의사가 실력 있어 보인다. 대화형 인공지능의 말투는 대체로 매끄럽고 자신에 차 있다. 문제는 맞을 때나 틀릴 때나 그 말투가 크게 다르지 않다는 데 있다. 사람은 상대의 표정이나 말끝을 보고 얼마나 확신하는지 가늠하는데, 화면의 글에는 그런 단서가 없다. 그럴듯한 문장을 읽다 보면 확인해 볼 마음마저 사라지기 쉽다. 그래서 최근에는 답과 함께 확실한 정도를 알려 주거나, 근거가 부족하면 모른다고 답하게 하려는 시도가 이어지고 있다. 덜 똑똑해 보일 수는 있다. 그러나 믿을 만한 조력자란 언제나 답을 내놓는 쪽이 아니라 (　　) 쪽이다.",
+     "k": "People tend to trust firm advice more than hesitant advice. A doctor who says 'it is certain' seems more skilled than one who says 'it's probably so'. Conversational AI generally speaks smoothly and confidently. The problem is that the tone differs little whether it is right or wrong. People gauge how sure someone is by their face or the ends of their sentences, but text on a screen has no such cues. Reading plausible sentences, one easily loses even the will to check. So lately there are attempts to have it state how certain it is along with the answer, or answer that it doesn't know when grounds are lacking. It may look less smart. But a trustworthy helper is not one that always produces an answer but one that (　　)."
+    },
+    {
+     "text": "전시장에서 “나는 이 그림이 싫어”라고 말하는 데에는 아무 자격도 필요 없다. 좋고 싫음은 내 안에서 일어나는 일이어서 남이 틀렸다고 할 수 없다. 하지만 “이 그림은 구성이 산만하다”라고 말하면 사정이 달라진다. 이 말은 나에 관한 말이 아니라 그림에 관한 말이기 때문이다. 상대는 어느 부분이 왜 산만한지 물을 수 있고, 나는 화면의 어딘가를 가리키며 대답해야 한다. 상대가 내가 놓친 질서를 보여 주면 생각을 바꿔야 할 수도 있다. 거꾸로 내 설명을 들은 상대가 그림을 새롭게 보게 되기도 한다. 어느 쪽이든 두 사람은 같은 화면을 함께 들여다보게 된다. 비평이 취향과 갈라지는 곳이 바로 여기다. 비평의 판단은 반드시 옳아서가 아니라 (　　) 점에서 대화의 대상이 된다.",
+     "k": "At an exhibition, no qualification is needed to say 'I don't like this painting'. Liking and disliking happen inside me, so no one can call them wrong. But if I say 'this painting's composition is scattered', things change, because it is a statement about the painting, not about me. The other person can ask which part is scattered and why, and I must answer by pointing somewhere on the canvas. If they show me an order I missed, I may have to change my mind. Conversely, the other person may come to see the painting anew after hearing my explanation. Either way, the two end up looking into the same canvas together. This is where criticism parts from taste. A critical judgment becomes a subject of dialogue not because it is necessarily right but in that (　　)."
+    },
+    {
+     "text": "법전에는 지금은 아무도 지키지 않고 단속하지도 않는 조항이 남아 있을 때가 있다. 만들 때에는 그럴 만한 사정이 있었겠지만 생활이 바뀌면서 잊힌 것이다. 지키는 사람이 없으니 해가 없다고 여길지 모른다. 그러나 잠든 조항은 사라진 것이 아니다. 누군가 마음에 들지 않는 사람을 곤란하게 만들 목적으로 어느 날 갑자기 꺼내 들 수 있다. 모두가 어기던 일을 한 사람에게만 따진다면, 그것은 법의 이름을 빌린 차별이 된다. 게다가 지키지 않아도 되는 법이 많아지면 다른 법까지 가볍게 여기게 된다. 법전은 옛일을 모아 두는 창고가 아니다. 지금을 사는 사람들이 읽고 따를 수 있어야 살아 있는 법이다. 따라서 생활에서 멀어진 조항은 (　　) 마땅하다.",
+     "k": "Legal codes sometimes retain provisions that no one now obeys or enforces. There were reasons when they were made, but they were forgotten as life changed. One might think they do no harm since no one observes them. But a sleeping provision has not disappeared. Someone may suddenly pull it out one day to trouble a person they dislike. If only one person is held to account for what everyone was violating, that becomes discrimination in the name of law. Moreover, as laws one need not obey increase, people take other laws lightly too. A legal code is not a warehouse for storing past affairs. A law is alive only if people living now can read and follow it. Therefore provisions that have drifted from life ought to (　　)."
+    },
+    {
+     "text": "햇빛은 바닷속으로 내려갈수록 약해져 어느 깊이부터는 거의 남지 않는다. 그런 깊은 바다는 완전한 어둠일 것 같지만, 곳곳에서 푸른 빛이 깜박인다. (㉠) 이곳에 사는 생물 상당수가 스스로 빛을 만들기 때문이다. (㉡) 어떤 물고기는 머리 앞에 빛나는 미끼를 매달아 먹잇감을 꾄다. (㉢) 어떤 오징어는 먹물 대신 빛나는 액체를 뿜어 천적의 눈을 어지럽히고 달아난다. (㉣) 배 쪽에서 은은한 빛을 내는 것도 있는데, 아래에서 올려다보는 포식자에게 자기 그림자가 드러나지 않게 하려는 것이다. 빛이 곧 몸을 감추는 옷이 되는 셈이다. 말하자면 어둠 속의 빛은 먹고 먹히는 관계가 빚어낸 말 없는 언어라 할 만하다.",
+     "k": "Sunlight weakens the deeper it goes into the sea and hardly remains below a certain depth. Such a deep sea might seem total darkness, but blue lights blink here and there. (㉠) This is because many creatures living there make their own light. (㉡) Some fish dangle a glowing bait in front of their heads to lure prey. (㉢) Some squid squirt a glowing liquid instead of ink to dazzle predators and escape. (㉣) Some give off a soft light from their bellies, so that their shadow does not show to predators looking up from below. Light becomes, in effect, a garment that hides the body. Light in the dark could be called a wordless language shaped by the relations of eating and being eaten."
+    },
+    {
+     "text": "오래된 주택가를 살리겠다며 벽화를 그리는 사업이 한때 유행처럼 번졌다. (㉠) 칙칙하던 담이 환해지자 사진을 찍으러 오는 사람이 늘었다. 방송에까지 소개되자 다른 지역에서도 앞다투어 붓을 들었다. (㉡) 주민들도 처음에는 동네에 활기가 돈다며 반겼다. (㉢) 게다가 몇 해가 지나 칠이 벗겨져도 다시 칠할 예산이 없어 전보다 흉해진 곳도 있다. 정작 주민들이 바라던 것은 비가 새지 않는 지붕과 밤길을 밝힐 등이었다. 겉을 꾸미는 일이 속을 고치는 일을 뒤로 밀어낸 셈이다. (㉣) 이에 한 마을은 그림을 지우고 그 비용으로 하수관과 가로등부터 고쳤다. 동네는 구경거리이기 전에 누군가의 집이라는 사실을 되새긴 것이다.",
+     "k": "Projects painting murals to revive old residential areas once spread like a fad. (㉠) When dull walls brightened, more people came to take photos. After it was even featured on TV, other regions rushed to take up brushes too. (㉡) Residents at first welcomed it, saying the neighborhood was lively. (㉢) Moreover, in some places the paint peeled after a few years and there was no budget to repaint, leaving them uglier than before. What residents had actually wanted was roofs that did not leak and lamps to light the streets at night. Decorating the surface had, in effect, pushed back fixing what was inside. (㉣) So one village erased the pictures and used the money to fix sewer pipes and streetlights first, recalling that a neighborhood is someone's home before it is a sight to see."
+    },
+    {
+     "text": "인공지능이 추천한 대로 결정했다가 손해가 났다면 누구의 책임일까. 프로그램을 만든 회사는 참고 자료를 제공했을 뿐이라 하고, 사용한 담당자는 회사의 지침에 따랐다고 한다. 지침을 만든 이는 높은 정확도를 믿었다고 말한다. 모두가 조금씩 관여했기에 아무도 책임지지 않는 빈자리가 생긴다. 이를 메우려고 마지막에 승인 단추를 누른 사람에게 모든 것을 지우는 것은 손쉽지만 공정하지 않다. 그에게 결과를 검토할 시간도, 거부할 권한도 없었다면 책임만 떠안은 셈이다. 책임은 바꿀 수 있는 힘이 있는 곳에 두어야 한다. 도입하기 전에 누가 무엇을 확인하고, 잘못이 드러나면 누가 멈출 수 있는지를 정해 두어야 하는 이유다. 사고가 난 뒤에 책임자를 찾는 것보다 사고 전에 자리를 정하는 편이 훨씬 낫다. 기계는 사과할 수 없으므로 그 자리는 끝내 사람이 채워야 한다.",
+     "k": "If you decide as AI recommends and suffer a loss, whose responsibility is it? The company that made the program says it only provided reference material, the staff member who used it says they followed company guidelines, and whoever made the guidelines says they trusted the high accuracy. Because everyone was involved a little, a gap arises where no one is responsible. Filling it by loading everything on the person who finally pressed the approve button is easy but unfair. If they had neither time to review the result nor authority to refuse, they only shouldered the responsibility. Responsibility should be placed where there is power to change things. That is why, before adoption, it should be settled who checks what, and who can stop it when a fault appears. It is far better to set the positions before an accident than to look for the responsible person afterwards. Since a machine cannot apologize, that seat must in the end be filled by a person."
+    },
+    {
+     "text": "다음 달이면 우리 골목이 헐린다. 이삿짐을 거의 다 싼 저녁, 나는 괜히 골목을 끝에서 끝까지 걸었다. 비만 오면 물이 고이던 세 번째 계단, 밤마다 투덜대며 피해 다니던 그 웅덩이 자리에 한참을 서 있었다. 떠나게 되면 속이 시원할 줄 알았다. 겨울이면 수도가 얼고, 옆집 텔레비전 소리가 벽을 넘어오던 집이었다. 새 아파트의 열쇠를 받던 날에는 분명 콧노래까지 나왔다. 그런데 불 꺼진 세탁소 앞을 지나는데 “학생, 옷 찾아가야지” 하던 목소리가 들리는 것만 같았다. 새집에는 엘리베이터가 있고 물이 고이는 계단은 없을 것이다. 누가 내 옷이 맡겨진 지 오래됐다고 불러 세우는 일도 없을 것이다. 나는 주머니 속 새 열쇠를 만지작거리다가, 사진기를 꺼내 그 못난 계단을 찍었다.",
+     "k": "Next month our alley will be demolished. On the evening when most of the moving boxes were packed, I walked the alley from end to end for no reason. I stood long at the third step where water pooled whenever it rained, the spot of the puddle I grumbled about and avoided every night. I thought leaving would be a relief. It was a house where the tap froze in winter and the neighbor's TV came through the wall. The day I received the key to the new apartment I certainly even hummed. But passing the dark laundry shop, I seemed to hear the voice saying 'Student, you should pick up your clothes'. The new home will have an elevator and no steps that pool water. Nor will anyone call out to tell me my clothes have been left a long time. I fiddled with the new key in my pocket, then took out my camera and photographed that ugly step."
+    },
+    {
+     "text": "온담미술관에서 제1회 ‘시민 비평’ 원고를 모집합니다. 전시를 본 뒤 “좋았다”, “어려웠다”에서 멈추었던 분들이 한 걸음 더 나아가 보시기를 바라는 마음으로 마련한 자리입니다. 현재 열리고 있는 ‘바다를 그리다’ 전의 작품 가운데 한 점 이상을 골라, 무엇을 보았고 어떻게 읽었는지를 2,000자 안팎으로 써 주시면 됩니다. 미술을 전공하지 않은 분도 환영하며, 전공자와 같은 기준으로 심사합니다. 어려운 이론을 얼마나 많이 인용했는지는 평가하지 않습니다. 선정된 글 다섯 편은 다음 전시의 안내 책자에 싣고, 필자에게는 일 년 무료 관람권을 드립니다. 접수는 다음 달 말일까지 미술관 누리집에서만 받습니다. 다른 곳에 이미 발표한 글은 낼 수 없습니다.",
+     "k": "Ondam Museum of Art is calling for manuscripts for the first 'Citizen Criticism'. We prepared this hoping those who stopped at 'it was good' or 'it was difficult' after viewing an exhibition will go one step further. Choose at least one work from the current 'Painting the Sea' exhibition and write about 2,000 characters on what you saw and how you read it. Those who did not major in art are welcome and judged by the same standards as majors. How much difficult theory you cite is not evaluated. Five selected pieces will be printed in the next exhibition's booklet, and the writers receive a one-year free pass. Submissions are accepted only on the museum website until the last day of next month. Writing already published elsewhere cannot be submitted."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n아무리 정교한 인공지능인들 현장에 가 본 적 없는 처지에 그 마을의 사정을 다 (　　).",
+     "options": [
+      "헤아리고도 남으리라",
+      "헤아린 바 있다",
+      "헤아릴 수 있으랴",
+      "헤아리기 그지없다"
+     ],
+     "answer": 2,
+     "explain": "「-(으)ㄴ들 … -(으)랴」 is a rhetorical question meaning 'even if …, how could it'. 「남으리라」 says the opposite of what 「처지에」 and 「-ㄴ들」 lead to.",
+     "explain_ja": "「-(으)ㄴ들 … -(으)랴」は「たとえ〜でもどうして〜できようか」という反語です。「남으리라」は「-ㄴ들」の流れと逆になります。",
+     "explain_zh": "「-(으)ㄴ들 … -(으)랴」是反问，意为“即使……又怎能……”。「남으리라」与「-ㄴ들」的逻辑相反。",
+     "explain_ko": "「-(으)ㄴ들」 뒤에는 「-(으)랴」와 같은 반문이 와서 그렇게 할 수 없다는 뜻을 나타냅니다. 「남으리라」는 충분히 할 수 있다는 말이라 앞과 어긋납니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n태풍이 오기 전에 관측 장비를 (　　) 하마터면 삼 년 치 자료를 모두 잃을 뻔했다.",
+     "options": [
+      "거둬들였기에 망정이지",
+      "거둬들였기로서니",
+      "거둬들인다손 치더라도",
+      "거둬들이기가 무섭게"
+     ],
+     "answer": 0,
+     "explain": "「-았/었기에 망정이지」 means 'it is lucky that …, otherwise'. It matches 「하마터면 … 뻔했다」. 「-기로서니」 is a concession and does not fit.",
+     "explain_ja": "「-았/었기에 망정이지」は「〜したからよかったものの」で、「하마터면 … 뻔했다」と呼応します。「-기로서니」は譲歩なので合いません。",
+     "explain_zh": "「-았/었기에 망정이지」意为“幸亏……，否则”，与「하마터면 … 뻔했다」呼应。「-기로서니」表示让步，不适用。",
+     "explain_ko": "「-았/었기에 망정이지」는 그렇게 해서 다행이라는 뜻으로 「하마터면 … 뻔했다」와 어울립니다. 「-기로서니」는 양보의 뜻이라 맞지 않습니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n전문가조차 판단을 망설이거늘 사진 한 장만 보고 진품이라고 (　　).",
+     "options": [
+      "단정할 따름이다",
+      "단정하기 마련이다",
+      "단정한 것이나 다름없다",
+      "단정해서야 되겠는가"
+     ],
+     "answer": 3,
+     "explain": "「-거늘」 is followed by a rhetorical rebuke: 'when even experts hesitate, how can one conclude'. The other endings merely state or accept the act.",
+     "explain_ja": "「-거늘」の後には反語的な戒めが来て、「専門家でも迷うのに断定してよいのか」となります。他は行為を述べるだけです。",
+     "explain_zh": "「-거늘」后接反问式的责备：“专家尚且犹豫，怎能断定”。其他选项只是陈述该行为。",
+     "explain_ko": "「-거늘」 뒤에는 「-아/어서야 되겠는가」처럼 따져 묻는 말이 자연스럽습니다. 전문가도 망설이는데 함부로 단정하면 안 된다는 뜻입니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n수십 년 만에 옛 골목이 제 모습을 되찾으니 주민들은 【반갑기 그지없었다】.",
+     "options": [
+      "반가울 것까지는 없었다",
+      "더할 수 없이 반가웠다",
+      "반가운 척할 뿐이었다",
+      "반갑기는커녕 덤덤했다"
+     ],
+     "answer": 1,
+     "explain": "「-기 그지없다」 means 'extremely', the same as 「더할 수 없이」. 「그지없다」 does not negate the feeling.",
+     "explain_ja": "「-기 그지없다」は「この上なく〜だ」という意味で、「더할 수 없이」と同じです。否定の意味はありません。",
+     "explain_zh": "「-기 그지없다」意为“极其”，等同于「더할 수 없이」。它并不否定这种感受。",
+     "explain_ko": "「-기 그지없다」는 정도가 끝이 없을 만큼 크다는 뜻이라 「더할 수 없이」와 같습니다. 반가움을 부정하는 말이 아닙니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n바다를 지키는 일이 우리 모두의 몫이라는 것은 【두말할 나위가 없다】.",
+     "options": [
+      "두 번 말할 가치도 없이 틀렸다",
+      "아직 말하기에는 이르다",
+      "말로는 다 설명하기 어렵다",
+      "말할 것도 없이 당연하다"
+     ],
+     "answer": 3,
+     "explain": "「두말할 나위가 없다」 means something is so obvious that nothing more needs saying. It does not mean it is wrong or hard to explain.",
+     "explain_ja": "「두말할 나위가 없다」は言うまでもなく当然だという意味です。間違いだ、説明しにくいという意味ではありません。",
+     "explain_zh": "「두말할 나위가 없다」意为不言而喻。并非指其错误或难以说明。",
+     "explain_ko": "「두말할 나위가 없다」는 더 말할 필요가 없을 만큼 분명하다는 뜻입니다. 틀렸다거나 설명하기 어렵다는 뜻이 아닙니다."
+    },
+    {
+     "q": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.\n간판 걷어 낸 구도심, 사람 냄새도 걷혔다",
+     "options": [
+      "옛 도심을 정비한 뒤 거리의 활기와 정겨움이 사라졌다.",
+      "옛 도심의 낡은 간판을 없애자 냄새 문제가 해결되었다.",
+      "옛 도심에 간판이 늘면서 방문객이 크게 줄었다.",
+      "옛 도심의 주민들이 간판을 지키기 위해 모여들었다."
+     ],
+     "answer": 0,
+     "explain": "「사람 냄새」 is a figure for warmth and liveliness, and 「걷혔다」 says it disappeared along with the signs. It is not about odors.",
+     "explain_ja": "「사람 냄새」は人の温かみや活気の比喩で、看板とともに「걷혔다」つまり消えたという意味です。においの話ではありません。",
+     "explain_zh": "「사람 냄새」比喻人情味与生气，「걷혔다」指它随招牌一起消失。与气味无关。",
+     "explain_ko": "「사람 냄새」는 정겨움과 활기를 뜻하며, 간판을 없애자 그것도 함께 「걷혔다」, 곧 사라졌다는 말입니다. 실제 냄새 이야기가 아닙니다."
+    },
+    {
+     "q": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.\nAI 상담원 “모릅니다” 못 해… 그럴듯한 오답에 이용자 골탕",
+     "options": [
+      "AI 상담원이 모른다는 말만 반복해 이용자의 불만이 크다.",
+      "일부 이용자들이 AI 상담원에게 틀린 정보를 일부러 알려 주어 엉뚱한 답이 나오고 있다.",
+      "AI 상담원이 모르는 것도 아는 듯이 틀리게 답해 이용자가 피해를 보고 있다.",
+      "AI 상담원의 답이 정확해지면서 사람 상담원이 곤란해졌다."
+     ],
+     "answer": 2,
+     "explain": "「“모릅니다” 못 해」 means it cannot admit ignorance, so it gives plausible wrong answers, and 「골탕」 means users suffer for it.",
+     "explain_ja": "「“모릅니다” 못 해」は知らないと言えないという意味で、もっともらしい誤答を出し、利用者が「골탕」つまり迷惑を被っています。",
+     "explain_zh": "「“모릅니다” 못 해」指不会承认不知道，于是给出看似可信的错误答案，使用户「골탕」即吃了亏。",
+     "explain_ko": "「“모릅니다” 못 해」는 모른다고 말하지 못한다는 뜻입니다. 그래서 그럴듯하지만 틀린 답을 하고 이용자가 「골탕」을 먹는다는 제목입니다."
+    },
+    {
+     "passage": 0,
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "더 깊은 곳에 묻힐",
+      "다시 밖으로 빠져나올",
+      "새 바다풀의 양분이 될",
+      "가까운 숲으로 옮겨질"
+     ],
+     "answer": 1,
+     "explain": "Digging up the bottom exposes buried matter to oxygen, so the carbon that was 「갇혀 있던」 can be released. 「까지」 shows an additional harm, so being buried deeper does not fit.",
+     "explain_ja": "底を掘り返すと「갇혀 있던」炭素が放出されかねません。「까지」は追加の害を示すので、より深く埋まるのは合いません。",
+     "explain_zh": "挖开海底后原本「갇혀 있던」碳可能释放出来。「까지」表示额外的危害，因此“埋得更深”不成立。",
+     "explain_ko": "바닥이 파헤쳐지면 「갇혀 있던」 탄소가 밖으로 나올 수 있습니다. 「까지」는 피해가 더해진다는 뜻이므로 더 깊이 묻힌다는 말은 맞지 않습니다."
+    },
+    {
+     "passage": 1,
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "자기가 어디까지 아는지를 드러내는",
+      "어떤 질문에도 망설임 없이 답하는",
+      "상대가 듣고 싶은 말을 골라 주는",
+      "더 매끄럽고 긴 문장으로 설명하는"
+     ],
+     "answer": 0,
+     "explain": "The passage praises stating certainty and saying 「모른다고」 when grounds are lacking, so a reliable helper shows the limits of its knowledge. Always answering is rejected.",
+     "explain_ja": "確信の度合いを示し根拠がなければ「모른다고」答える試みを評価しているので、知識の限界を示す側が信頼できます。常に答える側は否定されています。",
+     "explain_zh": "文章肯定告知确信程度、依据不足时回答「모른다고」，因此可靠的助手会表明自己知识的边界。总是给出答案是被否定的。",
+     "explain_ko": "근거가 부족하면 「모른다고」 답하게 하려는 시도를 긍정적으로 보고 있으므로, 믿을 만한 조력자는 아는 범위를 드러내는 쪽입니다. 늘 답하는 것은 글에서 부정합니다."
+    },
+    {
+     "passage": 2,
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "누구도 반박할 수 없다는",
+      "오로지 개인의 느낌에서 나온다는",
+      "전문가만 말할 수 있다는",
+      "근거를 들어 따져 볼 수 있다는"
+     ],
+     "answer": 3,
+     "explain": "A judgment about the painting can be questioned and answered by pointing to it, and may be revised. So it is open to examination with reasons; being irrefutable is the opposite.",
+     "explain_ja": "絵についての判断は問い返せて、画面を指して答え、考えを改めることもあります。根拠を挙げて検討できるという意味で、反論できないのは逆です。",
+     "explain_zh": "对画作的判断可以被追问、指着画面回答，也可能修正。即可以用理由加以检验；“无法反驳”正好相反。",
+     "explain_ko": "그림에 대한 판단은 왜 그런지 물을 수 있고 근거를 가리켜 대답해야 합니다. 생각이 바뀔 수도 있으므로 누구도 반박할 수 없다는 것은 반대입니다."
+    },
+    {
+     "passage": 3,
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "더 엄격하게 단속해 되살리는 것이",
+      "그대로 두고 잊어버리는 것이",
+      "때맞추어 고치거나 없애는 것이",
+      "필요한 사람만 골라 적용하는 것이"
+     ],
+     "answer": 2,
+     "explain": "The passage shows that sleeping provisions can be abused and weaken respect for law, so they should be revised or removed. Leaving them is the view it rejects.",
+     "explain_ja": "眠った条項は悪用され法の軽視を招くので、改正か廃止が望ましいという流れです。放置するのは本文が否定する考えです。",
+     "explain_zh": "沉睡条款可能被滥用并削弱对法律的尊重，因此应修改或废除。置之不理正是文章反对的看法。",
+     "explain_ko": "잠든 조항은 「차별」에 악용될 수 있고 다른 법까지 가볍게 여기게 하므로 고치거나 없애야 합니다. 그대로 두자는 것은 글이 반박하는 생각입니다."
+    },
+    {
+     "passage": 4,
+     "q": "다음 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.\n그런데 이 빛의 쓰임새는 생물마다 제각각이다.",
+     "options": [
+      "㉠",
+      "㉡",
+      "㉢",
+      "㉣"
+     ],
+     "answer": 1,
+     "explain": "「쓰임새는 생물마다 제각각」 introduces the list of uses that begins with 「어떤 물고기는」, so it goes right before that, at ㉡, after the sentence saying creatures make light.",
+     "explain_ja": "「쓰임새는 생물마다 제각각」は「어떤 물고기는」から始まる用途の列挙を導くので、生物が光を作るという文の後の㉡に入ります。",
+     "explain_zh": "「쓰임새는 생물마다 제각각」引出从「어떤 물고기는」开始的用途列举，应放在说明生物自行发光之后的㉡。",
+     "explain_ko": "「쓰임새는 생물마다 제각각」이라는 말은 「어떤 물고기는」부터 이어지는 여러 예를 이끕니다. 그러므로 생물이 빛을 만든다는 말 뒤인 ㉡에 들어갑니다."
+    },
+    {
+     "passage": 5,
+     "q": "다음 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.\n하지만 늦은 밤까지 이어지는 말소리와 대문 앞에 버려진 쓰레기에 곧 지쳐 갔다.",
+     "options": [
+      "㉠",
+      "㉡",
+      "㉢",
+      "㉣"
+     ],
+     "answer": 2,
+     "explain": "「하지만 … 곧 지쳐 갔다」 reverses 「처음에는 … 반겼다」, so it comes at ㉢. The following 「게다가」 adds another problem, which needs a problem to have been stated first.",
+     "explain_ja": "「하지만 … 곧 지쳐 갔다」は「처음에는 … 반겼다」と逆接になるので㉢に入ります。続く「게다가」は先に問題点が述べられていることを前提とします。",
+     "explain_zh": "「하지만 … 곧 지쳐 갔다」与「처음에는 … 반겼다」形成转折，应在㉢。其后的「게다가」要求前面已提出一个问题。",
+     "explain_ko": "「처음에는 … 반겼다」와 반대되는 「하지만 … 곧 지쳐 갔다」가 ㉢에 와야 합니다. 그래야 뒤의 「게다가」로 다른 문제가 덧붙는 흐름이 됩니다."
+    },
+    {
+     "passage": 6,
+     "q": "이 글의 주제로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "마지막에 승인한 사람이 모든 책임을 져야 한다.",
+      "권한에 맞게 책임의 자리를 미리 정해 두어야 한다.",
+      "정확도가 높은 인공지능은 책임 문제가 없다.",
+      "손해가 나지 않도록 중요한 일에는 인공지능을 금해야 한다."
+     ],
+     "answer": 1,
+     "explain": "The writer says responsibility belongs 「바꿀 수 있는 힘이 있는 곳」 and should be set before adoption. Blaming only the final approver is called unfair.",
+     "explain_ja": "筆者は責任は「바꿀 수 있는 힘이 있는 곳」に置き、導入前に決めるべきだと述べています。最終承認者だけに負わせるのは不公正だとしています。",
+     "explain_zh": "作者认为责任应放在「바꿀 수 있는 힘이 있는 곳」，并在引入前确定。只追究最后批准者被认为不公平。",
+     "explain_ko": "책임은 「바꿀 수 있는 힘이 있는 곳」에 두고 도입 전에 정해야 한다는 것이 주제입니다. 마지막 승인자에게만 지우는 것은 공정하지 않다고 했습니다."
+    },
+    {
+     "passage": 6,
+     "q": "이 글을 쓴 사람의 태도로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "기술을 만든 회사의 입장을 옹호하고 있다.",
+      "책임 문제는 해결할 수 없다며 체념하고 있다.",
+      "여러 쪽의 주장을 소개할 뿐 자기 판단은 미루고 있다.",
+      "손쉬운 책임 전가를 비판하며 대안을 제시하고 있다."
+     ],
+     "answer": 3,
+     "explain": "The writer calls loading all on one person 「공정하지 않다」 and proposes settling roles beforehand. This is criticism with an alternative, not neutral listing.",
+     "explain_ja": "一人にすべて負わせることを「공정하지 않다」とし、事前に役割を決める案を示しています。中立的な紹介ではありません。",
+     "explain_zh": "作者认为把一切推给一个人「공정하지 않다」，并提出事先分工的方案。并非中立罗列。",
+     "explain_ko": "필자는 한 사람에게 모두 지우는 것이 「공정하지 않다」고 비판하고, 미리 역할을 정하자는 대안을 냅니다. 판단을 미루는 태도가 아닙니다."
+    },
+    {
+     "passage": 6,
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "승인한 사람에게 거부할 권한이 없었다면 그에게만 책임을 묻기 어렵다.",
+      "인공지능 때문에 손해가 나면 프로그램을 만든 회사가 모든 책임을 인정한다.",
+      "책임자는 사고가 난 뒤에 정하는 것이 가장 좋다.",
+      "지침을 만든 사람은 프로그램의 정확도를 처음부터 의심했다."
+     ],
+     "answer": 0,
+     "explain": "Without time or authority, the approver 「책임만 떠안은 셈」, so blaming that person alone is unfair. Setting roles beforehand is better.",
+     "explain_ja": "時間も権限もなければ承認者は「책임만 떠안은 셈」なので、その人だけを責めるのは難しいです。事前に決める方がよいとされています。",
+     "explain_zh": "若无时间和权限，批准者只是「책임만 떠안은 셈」，不能只追究他。事先确定职责更好。",
+     "explain_ko": "검토할 시간과 거부할 권한이 없었다면 「책임만 떠안은 셈」이라고 했습니다. 책임의 자리는 사고 전에 정하는 편이 낫다고 했습니다."
+    },
+    {
+     "passage": 7,
+     "q": "계단을 사진으로 찍는 ‘나’의 심정으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "마음이 후련하고 홀가분하다",
+      "새집이 마음에 안 들어 화가 난다",
+      "떠나는 것이 못내 아쉽다",
+      "골목이 낯설어 불안하다"
+     ],
+     "answer": 2,
+     "explain": "Though the narrator expected relief, the memories return and they photograph even the ugly step they once avoided. This shows lingering regret at leaving, not relief.",
+     "explain_ja": "せいせいすると思っていたのに思い出がよみがえり、嫌っていた階段まで撮っています。去りがたい名残惜しさです。",
+     "explain_zh": "本以为离开会很痛快，却因回忆涌来，连曾经嫌弃的台阶也拍了下来。这是依依不舍。",
+     "explain_ko": "「속이 시원할 줄 알았다」는 예상과 달리, 싫어하던 계단까지 사진에 담습니다. 떠나는 것이 아쉽고 섭섭한 마음입니다."
+    },
+    {
+     "passage": 7,
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "‘나’는 이사가 정해진 때부터 줄곧 떠나기를 아쉬워했다.",
+      "세탁소 주인은 그날 저녁에 옷을 찾아가라며 ‘나’를 불러 세웠다.",
+      "새로 이사할 곳에도 물이 고이는 계단이 있다.",
+      "‘나’는 새 아파트 열쇠를 받던 날에는 즐거워했다."
+     ],
+     "answer": 3,
+     "explain": "On receiving the key 「콧노래까지 나왔다」. So the narrator was not sad about moving from the start, and the voice at the laundry is only remembered, since the shop was dark.",
+     "explain_ja": "鍵をもらった日は「콧노래까지 나왔다」とあります。最初から引っ越しを惜しんでいたわけではなく、クリーニング店の声は記憶の中のものです。",
+     "explain_zh": "拿到钥匙那天「콧노래까지 나왔다」，可见并非一开始就舍不得搬走。洗衣店的声音只是记忆中的。",
+     "explain_ko": "열쇠를 받던 날에는 「콧노래까지 나왔다」고 했으므로 처음부터 아쉬워한 것은 아닙니다. 불 꺼진 세탁소의 목소리는 실제가 아니라 떠오른 것입니다."
+    },
+    {
+     "passage": 8,
+     "q": "이 글을 쓴 목적으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "미술 전공자를 위한 이론 강좌를 알리려고",
+      "시민들에게 전시 비평문을 써서 내도록 권하려고",
+      "다음 전시에 걸 시민들의 그림을 공모하려고",
+      "무료 관람권의 사용 방법을 안내하려고"
+     ],
+     "answer": 1,
+     "explain": "The notice opens with 「원고를 모집합니다」 and explains what to write and how to submit. The free pass is only the prize.",
+     "explain_ja": "冒頭で「원고를 모집합니다」と述べ、書く内容と応募方法を説明しています。無料観覧券は賞品にすぎません。",
+     "explain_zh": "开头写明「원고를 모집합니다」，并说明写作内容和投稿方式。免费观展券只是奖励。",
+     "explain_ko": "「원고를 모집합니다」라고 하며 무엇을 어떻게 써서 내는지 설명합니다. 무료 관람권은 선정자에게 주는 혜택일 뿐입니다."
+    },
+    {
+     "passage": 8,
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "선정되면 글이 책자에 실리고 관람 혜택도 받는다.",
+      "미술 전공자는 응모할 수 없다.",
+      "이론을 많이 인용할수록 높은 점수를 받는다.",
+      "원고는 우편으로도 접수할 수 있다."
+     ],
+     "answer": 0,
+     "explain": "Selected pieces are printed in the booklet and the writers get 「일 년 무료 관람권」. Majors may also apply, theory citation is not scored, and only website submission is accepted.",
+     "explain_ja": "選ばれた文章は案内冊子に載り、筆者には「일 년 무료 관람권」が贈られます。専攻者も応募でき、理論の引用は評価せず、受付はウェブサイトのみです。",
+     "explain_zh": "入选文章会刊登在展览手册上，作者还可获得「일 년 무료 관람권」。专业者也可投稿，引用理论不计分，仅限网站受理。",
+     "explain_ko": "선정된 글은 안내 책자에 실리고 필자는 「일 년 무료 관람권」을 받습니다. 전공자도 낼 수 있고, 이론 인용은 평가하지 않으며, 누리집에서만 접수합니다."
+    }
+   ]
+  }
+ ]
+}

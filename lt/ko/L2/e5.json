@@ -1,0 +1,814 @@
+{
+ "n": 5,
+ "sections": [
+  {
+   "id": "listen",
+   "name": "듣기",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "카드로 계산할게요.",
+      "신분증만 있으면 돼요.",
+      "어제 벌써 만들었나 봐요.",
+      "신분증은 제가 만들었어요."
+     ],
+     "answer": 1,
+     "explain": "He asks what he needs for a new check card (「뭐가 필요해요?」), so the answer names it: 「신분증만 있으면 돼요」.",
+     "explain_ja": "カードを作るのに「뭐가 필요해요?」と聞いているので、「신분증만 있으면 돼요」と必要な物を答えます。",
+     "explain_zh": "他问办卡「뭐가 필요해요?」(需要什么),回答「신분증만 있으면 돼요」(只要身份证)。",
+     "explain_ko": "「뭐가 필요해요?」라고 물었으므로 필요한 것을 말하는 「신분증만 있으면 돼요」가 알맞습니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "어서 오세요. 무엇을 도와 드릴까요?"
+      },
+      {
+       "s": "남자",
+       "t": "체크 카드를 새로 만들고 싶은데요. 뭐가 필요해요?"
+      }
+     ],
+     "k": "F: Welcome. How can I help you? M: I'd like to get a new debit card. What do I need?"
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "그럼 동아리를 벌써 그만뒀어요?",
+      "네, 어제 공연이 정말 좋았어요.",
+      "괜찮아요. 같이 연습하면 금방 늘 거예요.",
+      "아니요, 저는 동아리에 안 들었어요."
+     ],
+     "answer": 2,
+     "explain": "She worries because she cannot sing well (「노래를 잘 못해서 걱정이에요」), so telling her that she will improve with practice fits. She has not joined yet.",
+     "explain_ja": "「노래를 잘 못해서 걱정이에요」と心配しているので、一緒に練習すればすぐ上手になると励ますのが自然です。まだサークルには入っていません。",
+     "explain_zh": "她说「노래를 잘 못해서 걱정이에요」(唱得不好,很担心),所以鼓励她一起练习很快就会进步最合适。她还没有加入社团。",
+     "explain_ko": "「노래를 잘 못해서 걱정이에요」라고 했으므로 「같이 연습하면 금방 늘 거예요」라고 안심시키는 말이 알맞습니다. 여자는 아직 동아리에 들지 않았습니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "우리 합창 동아리에 들어오는 게 어때요?"
+      },
+      {
+       "s": "여자",
+       "t": "저도 들고 싶은데 노래를 잘 못해서 걱정이에요."
+      }
+     ],
+     "k": "M: Why don't you join our choir club? F: I'd like to, but I'm worried because I can't sing well."
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "아니요, 잡채는 아직 안 만들었어요.",
+      "네, 제가 잡채를 더 만들어 드릴게요.",
+      "그럼요. 다음 주에 이사할 거예요.",
+      "네, 그럼 조금만 더 먹을게요."
+     ],
+     "answer": 3,
+     "explain": "The host offers more food (「좀 더 드세요」), so the guest accepts: 「조금만 더 먹을게요」. Making the food is the host's job, not hers.",
+     "explain_ja": "招待した人が「좀 더 드세요」と勧めているので、客は「조금만 더 먹을게요」と答えます。料理を作るのは客ではありません。",
+     "explain_zh": "主人劝她「좀 더 드세요」(再多吃点),客人回答「조금만 더 먹을게요」(那我再吃一点)最合适。做菜的是主人,不是她。",
+     "explain_ko": "집주인이 「좀 더 드세요」라고 권했으므로 「조금만 더 먹을게요」라고 대답하는 것이 알맞습니다. 음식을 만든 사람은 여자가 아니라 남자입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "집들이에 초대해 줘서 고마워요. 음식이 다 맛있네요."
+      },
+      {
+       "s": "남자",
+       "t": "입에 맞아서 다행이에요. 이 잡채도 좀 더 드세요."
+      }
+     ],
+     "k": "F: Thank you for inviting me to your housewarming. All the food is delicious. M: I'm glad you like it. Have some more of this japchae too."
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "사흘이요. 혹시 저 대신 돌봐 줄 수 있어요?",
+      "고향에 벌써 잘 다녀왔어요.",
+      "고양이는 올해 세 살이 됐어요.",
+      "네, 고양이도 고향을 좋아해요."
+     ],
+     "answer": 0,
+     "explain": "She asks how many days (「며칠 동안」), so he answers 「사흘이요」 and asks her to look after the cat. He has not gone yet.",
+     "explain_ja": "「며칠 동안」と日数を聞いているので、「사흘이요」と答えて猫の世話を頼むのが自然です。まだ出かけていません。",
+     "explain_zh": "她问「며칠 동안」(去几天),所以回答「사흘이요」(三天)并请她帮忙照顾猫最合适。他还没有出发。",
+     "explain_ko": "「며칠 동안 다녀올 거예요?」라고 물었으므로 「사흘이요」라고 대답하고 고양이를 부탁하는 말이 알맞습니다. 아직 고향에 가기 전입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "이번 연휴에 고향에 다녀와야 하는데 고양이를 맡길 곳이 없어요."
+      },
+      {
+       "s": "여자",
+       "t": "그래요? 며칠 동안 다녀올 거예요?"
+      }
+     ],
+     "k": "M: I have to go to my hometown this holiday, but I have nowhere to leave my cat. F: Really? How many days will you be away?"
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "네, 내년에 한국에 갈 계획이에요.",
+      "그래서 새 병을 하나 더 샀어요.",
+      "그럼 쓰레기를 안 버려도 되겠네요.",
+      "맞아요. 저도 처음에는 잘 몰랐어요."
+     ],
+     "answer": 3,
+     "explain": "She says sorting the trash was hard at first, so agreeing that he did not know it well either (「저도 처음에는 잘 몰랐어요」) fits.",
+     "explain_ja": "最初はごみの分別が大変だったという話なので、「저도 처음에는 잘 몰랐어요」と共感する返事が自然です。",
+     "explain_zh": "她说刚开始觉得垃圾分类很难,所以表示同感的「저도 처음에는 잘 몰랐어요」(我一开始也不太懂)最合适。",
+     "explain_ko": "쓰레기를 따로 버리는 것이 처음에 힘들었다고 했으므로 「저도 처음에는 잘 몰랐어요」라고 함께 느끼는 말이 알맞습니다. 쓰레기를 안 버려도 된다는 말은 아닙니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "에밀리 씨는 한국에서 살면서 뭐가 제일 힘들었어요?"
+      },
+      {
+       "s": "여자",
+       "t": "처음에는 쓰레기를 버리는 게 힘들었어요. 종이하고 병을 따로 버려야 하잖아요."
+      }
+     ],
+     "k": "M: Emily, what has been the hardest thing about living in Korea? F: At first, throwing out the trash was hard. You have to separate paper and bottles, you know."
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "도서관",
+      "은행",
+      "시청",
+      "회사"
+     ],
+     "answer": 1,
+     "explain": "A numbered ticket is called and he wants to open an account (「통장을 만들려고」) for his salary: a bank.",
+     "explain_ja": "番号札で呼ばれ、給料の「통장」を作ろうとしているので銀行です。",
+     "explain_zh": "叫号之后他说要办领工资用的「통장」(存折账户),所以是银行。",
+     "explain_ko": "「통장을 만들려고」 한다고 했으므로 은행입니다. 월급 이야기가 있지만 회사는 아닙니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "삼십칠 번 손님, 이쪽으로 오세요."
+      },
+      {
+       "s": "남자",
+       "t": "월급을 받을 통장을 만들려고 하는데요."
+      }
+     ],
+     "k": "F: Customer number 37, this way please. M: I'd like to open an account to receive my salary."
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "동물원",
+      "약국",
+      "동물 병원",
+      "백화점"
+     ],
+     "answer": 2,
+     "explain": "A cat's vaccination (「예방 주사」) and weighing it happen at an animal hospital.",
+     "explain_ja": "猫の「예방 주사」と体重測定をするのは動物病院です。",
+     "explain_zh": "给猫打「예방 주사」(预防针)、称体重,是在宠物医院。",
+     "explain_ko": "고양이에게 「예방 주사」를 맞히러 왔고 몸무게를 잰다고 하므로 동물 병원입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "우리 고양이 예방 주사를 맞히러 왔어요."
+      },
+      {
+       "s": "여자",
+       "t": "네, 이쪽으로 오세요. 먼저 몸무게를 잴게요."
+      }
+     ],
+     "k": "M: I've brought my cat for a vaccination. F: This way, please. I'll weigh it first."
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "대사관",
+      "여행사",
+      "공항",
+      "출입국 사무소"
+     ],
+     "answer": 3,
+     "explain": "Applying for a foreigner registration card (「외국인 등록증」) is done at the immigration office, not at an embassy.",
+     "explain_ja": "「외국인 등록증」の申請は出入国事務所で行います。大使館ではありません。",
+     "explain_zh": "申请「외국인 등록증」(外国人登录证)要去出入境事务所,不是大使馆。",
+     "explain_ko": "「외국인 등록증」을 신청하는 곳은 출입국 사무소입니다. 대사관은 자기 나라의 일을 보는 곳입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "외국인 등록증을 신청하러 왔는데요."
+      },
+      {
+       "s": "남자",
+       "t": "여권하고 사진은 가져오셨어요? 이 신청서도 써 주세요."
+      }
+     ],
+     "k": "F: I've come to apply for an alien registration card. M: Did you bring your passport and photo? Please fill out this form too."
+    },
+    {
+     "q": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "동아리",
+      "아르바이트",
+      "수업",
+      "회사"
+     ],
+     "answer": 0,
+     "explain": "A gathering of people who like theatre that accepts new members (「신입 회원」) is a club.",
+     "explain_ja": "演劇好きの集まりで「신입 회원」を受け付けるのはサークルです。授業ではありません。",
+     "explain_zh": "由喜欢话剧的人组成、欢迎「신입 회원」(新会员)的聚会是社团,不是课程。",
+     "explain_ko": "연극을 좋아하는 사람들의 모임이고 「신입 회원」을 받으므로 동아리 이야기입니다. 연습을 하지만 수업은 아닙니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "우리는 연극을 좋아하는 사람들의 모임이에요. 수요일마다 연습하고 신입 회원은 언제든지 받아요."
+      }
+     ],
+     "k": "We're a group of people who like theatre. We rehearse every Wednesday and welcome new members any time."
+    },
+    {
+     "q": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "반려동물",
+      "아기",
+      "운동",
+      "이웃"
+     ],
+     "answer": 0,
+     "explain": "Food pellets (「사료」) and a wagging tail (「꼬리」) show he is talking about a pet.",
+     "explain_ja": "「사료」(えさ)と「꼬리」(しっぽ)から、ペットの話だと分かります。",
+     "explain_zh": "由「사료」(饲料)和摇「꼬리」(尾巴)可知说的是宠物。",
+     "explain_ko": "「사료」를 주고 「꼬리」를 흔든다고 했으므로 반려동물 이야기입니다. 산책은 함께 하는 일일 뿐입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "아침마다 같이 산책하고 사료를 줘요. 제가 퇴근하고 집에 오면 꼬리를 흔들면서 뛰어와요."
+      }
+     ],
+     "k": "Every morning we take a walk and I give it food. When I come home from work it runs up to me wagging its tail."
+    },
+    {
+     "q": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "쇼핑",
+      "환전",
+      "여행",
+      "저축"
+     ],
+     "answer": 3,
+     "explain": "Putting money aside into an account every payday is saving.",
+     "explain_ja": "給料をもらうたびに口座にお金をためるのは貯金です。",
+     "explain_zh": "每次发工资都先把钱单独存进账户,说的是储蓄。",
+     "explain_ko": "월급을 받으면 돈을 따로 넣어 「통장에 돈이 모이는」 것은 저축입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "월급을 받으면 먼저 삼십만 원을 따로 넣어요. 통장에 돈이 모이는 걸 보면 기분이 좋아요."
+      }
+     ],
+     "k": "When I get paid I first put 300,000 won aside. It feels good to see money piling up in my account."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 비밀번호를 새로 만들었습니다.",
+      "남자는 지금 신분증이 없습니다.",
+      "남자는 내일 다시 올 겁니다.",
+      "남자는 지갑을 잃어버렸습니다."
+     ],
+     "answer": 1,
+     "explain": "He left his wallet at home (「지갑을 집에 두고 왔어요」), so he has no ID now. He will come again this afternoon; he did not lose the wallet.",
+     "explain_ja": "「지갑을 집에 두고 왔어요」なので今は身分証がありません。午後にまた来ます。なくしたのではありません。",
+     "explain_zh": "他说「지갑을 집에 두고 왔어요」(钱包忘在家里),所以现在没有身份证。他下午再来,钱包并没有丢。",
+     "explain_ko": "남자는 「지갑을 집에 두고 왔어요」라고 했으므로 지금은 신분증이 없습니다. 지갑을 잃어버린 것이 아니고 오후에 다시 오겠다고 했습니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "인터넷 뱅킹 비밀번호를 잊어버렸어요."
+      },
+      {
+       "s": "여자",
+       "t": "신분증을 주시면 여기에서 새로 만드실 수 있어요."
+      },
+      {
+       "s": "남자",
+       "t": "아, 지갑을 집에 두고 왔어요. 오후에 다시 올게요."
+      }
+     ],
+     "k": "M: I've forgotten my internet banking password. F: If you give me your ID, you can set a new one here. M: Oh, I left my wallet at home. I'll come back this afternoon."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "이번 주말 모임은 취소되었습니다.",
+      "동아리 사람들은 이번 주말에 산에 가지 않습니다.",
+      "모임은 다음 주로 바뀌었습니다.",
+      "동아리 사람들은 산에서 점심을 먹을 겁니다."
+     ],
+     "answer": 1,
+     "explain": "He says 「이번에는 산에 안 가기로 했어요」: they will have lunch in front of the school instead. The meeting itself is not cancelled.",
+     "explain_ja": "「이번에는 산에 안 가기로 했어요」と言っています。学校の前で昼食を食べるので、集まり自体は中止ではありません。",
+     "explain_zh": "他说「이번에는 산에 안 가기로 했어요」(这次决定不去爬山),改在学校门前一起吃午饭。聚会并没有取消。",
+     "explain_ko": "「이번에는 산에 안 가기로 했어요」라고 했으므로 산에는 가지 않습니다. 학교 앞에서 점심을 먹으니까 모임이 없어진 것은 아닙니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "이번 주말에 등산 동아리 모임이 있지요?"
+      },
+      {
+       "s": "남자",
+       "t": "네, 그런데 이번에는 산에 안 가기로 했어요. 새로 들어온 회원이 많아서 학교 앞에서 같이 점심을 먹으려고 해요."
+      }
+     ],
+     "k": "F: The hiking club meets this weekend, right? M: Yes, but this time we decided not to go to the mountain. There are many new members, so we're going to have lunch together in front of the school."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 수아 씨 집들이에 갔습니다.",
+      "수아 씨 집은 회사에서 아주 멉니다.",
+      "수아 씨는 집들이 음식을 직접 만들었습니다.",
+      "여자는 음식을 만들어서 가져갔습니다."
+     ],
+     "answer": 2,
+     "explain": "The woman says Sua made the food herself (「음식을 직접 만들어서」). The woman, not the man, went.",
+     "explain_ja": "「수아 씨가 음식을 직접 만들어서」と言っています。行ったのは男性ではなく女性です。",
+     "explain_zh": "女子说「수아 씨가 음식을 직접 만들어서」(秀雅亲自做了菜)。去参加的是女子,不是男子。",
+     "explain_ko": "여자가 「수아 씨가 음식을 직접 만들어서 더 좋았어요」라고 했습니다. 집들이에 다녀온 사람은 여자이고, 집은 회사에서 가깝습니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "수아 씨 집들이에 갔다 왔지요? 어땠어요?"
+      },
+      {
+       "s": "여자",
+       "t": "집이 회사에서 가깝고 아주 깨끗했어요. 수아 씨가 음식을 직접 만들어서 더 좋았어요."
+      }
+     ],
+     "k": "M: You went to Sua's housewarming, right? How was it? F: Her place is close to the office and very clean. It was even better because Sua cooked the food herself."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 출근하기 전에만 산책을 시킵니다.",
+      "남자의 개는 전혀 짖지 않습니다.",
+      "남자의 개는 산책을 하고 나면 조용해집니다.",
+      "남자는 아파트에서 개를 키우지 않습니다."
+     ],
+     "answer": 2,
+     "explain": "He walks the dog as soon as he gets off work, and after the walk it becomes quiet (「산책을 하고 나면 조용해져요」).",
+     "explain_ja": "退勤してすぐ散歩させ、「산책을 하고 나면 조용해져요」と言っています。",
+     "explain_zh": "他下班马上遛狗,并说「산책을 하고 나면 조용해져요」(遛完就安静了)。",
+     "explain_ko": "남자는 「산책을 하고 나면 조용해져요」라고 말합니다. 개가 짖을 때 걱정된다고 했으므로 전혀 안 짖는 것은 아닙니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "아파트에서 개를 키우면 힘들지 않아요?"
+      },
+      {
+       "s": "남자",
+       "t": "짖을 때는 좀 걱정돼요. 그래서 퇴근하자마자 산책을 시켜요. 산책을 하고 나면 조용해져요."
+      }
+     ],
+     "k": "F: Isn't it hard to keep a dog in an apartment? M: I worry a bit when it barks. So I walk it as soon as I get off work. After a walk it gets quiet."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "수업을 들으려면 이번 달 안에 신청해야 합니다.",
+      "수업은 평일 저녁에 있습니다.",
+      "수업료를 내야 들을 수 있습니다.",
+      "수업은 이번 달부터 시작합니다."
+     ],
+     "answer": 0,
+     "explain": "Applications close on the 30th of this month (「이번 달 30일까지」). The free class is on Saturday mornings from next month.",
+     "explain_ja": "申し込みは「이번 달 30일까지」です。無料の授業で、来月から土曜の午前にあります。",
+     "explain_zh": "报名截止到本月30日(「이번 달 30일까지」)。课程免费,下个月起每周六上午上课。",
+     "explain_ko": "「이번 달 30일까지 신청하시면 됩니다」라고 했으므로 이번 달 안에 신청해야 합니다. 수업은 무료이고 다음 달 토요일 오전에 합니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "외국인 주민 여러분께 알립니다. 시청에서 다음 달부터 무료 한국어 수업을 시작합니다. 수업은 토요일 오전이고, 이번 달 30일까지 신청하시면 됩니다."
+      }
+     ],
+     "k": "A notice for foreign residents. City Hall will start free Korean classes next month. They are on Saturday mornings; apply by the 30th of this month."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 이제 김치를 아주 좋아합니다.",
+      "남자는 아직 매운 음식을 못 먹습니다.",
+      "남자는 처음부터 김치를 잘 먹었습니다.",
+      "여자는 김치를 먹지 못합니다."
+     ],
+     "answer": 0,
+     "explain": "At first it was too spicy, but now he cannot eat a meal without kimchi (「김치가 없으면 밥을 못 먹어요」), so he likes it very much.",
+     "explain_ja": "最初は辛くて食べられませんでしたが、今は「김치가 없으면 밥을 못 먹어요」と言うほどキムチが好きです。",
+     "explain_zh": "起初太辣吃不了,现在「김치가 없으면 밥을 못 먹어요」(没有泡菜就吃不下饭),可见非常喜欢。",
+     "explain_ko": "남자는 처음에는 못 먹었지만 지금은 「김치가 없으면 밥을 못 먹어요」라고 했으므로 김치를 아주 좋아합니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "한국 생활은 어때요? 음식은 입에 맞아요?"
+      },
+      {
+       "s": "남자",
+       "t": "처음에는 김치가 매워서 못 먹었어요. 그런데 지금은 김치가 없으면 밥을 못 먹어요."
+      }
+     ],
+     "k": "F: How is life in Korea? Does the food suit you? M: At first kimchi was too spicy to eat. But now I can't eat a meal without it."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 저금통을 새로 사려고 합니다.",
+      "남자는 동전을 세어 가지고 왔습니다.",
+      "남자는 동전을 종이돈으로 바꾸려고 합니다.",
+      "남자는 통장이 없어서 만들어야 합니다."
+     ],
+     "answer": 2,
+     "explain": "He wants to change the coins from his piggy bank into bills (「지폐로 바꾸고 싶은데요」). He has not counted them.",
+     "explain_ja": "貯金箱の小銭を「지폐로 바꾸고 싶은데요」と言っています。まだ数えていません。",
+     "explain_zh": "他想把存钱罐里的硬币换成纸币(「지폐로 바꾸고 싶은데요」)。硬币还没有数过。",
+     "explain_ko": "남자는 모은 동전을 「지폐로 바꾸고 싶은데요」라고 말합니다. 얼마인지 몰라서 기계로 세어 주겠다고 했습니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "저금통에 모은 동전을 지폐로 바꾸고 싶은데요."
+      },
+      {
+       "s": "여자",
+       "t": "얼마인지 세어 보셨어요?"
+      },
+      {
+       "s": "남자",
+       "t": "아니요, 안 세어 봤어요."
+      },
+      {
+       "s": "여자",
+       "t": "그럼 기계로 세어 드릴게요."
+      }
+     ],
+     "k": "M: I'd like to change the coins from my piggy bank into bills. F: Have you counted them? M: No, I haven't. F: Then I'll count them with the machine."
+    },
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "강아지는 귀여워서 키우기 쉽습니다.",
+      "동물을 키우기 전에 잘 생각해야 합니다.",
+      "강아지보다 고양이를 키우는 것이 좋습니다.",
+      "강아지는 가게에서 사지 말아야 합니다."
+     ],
+     "answer": 1,
+     "explain": "She tells him not to decide right away (「잘 생각해 보세요」) because a dog needs walks and money.",
+     "explain_ja": "「바로 정하지 말고 잘 생각해 보세요」と言っています。散歩も必要で、お金もかかるからです。",
+     "explain_zh": "她劝他「바로 정하지 말고 잘 생각해 보세요」(不要马上决定,好好考虑),因为要遛狗,花钱也不少。",
+     "explain_ko": "여자는 「바로 정하지 말고 잘 생각해 보세요」라고 합니다. 고양이나 강아지를 사는 곳 이야기는 하지 않았습니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "강아지를 한 마리 키우려고 해요. 귀여워서 매일 보고 싶어요."
+      },
+      {
+       "s": "여자",
+       "t": "바로 정하지 말고 잘 생각해 보세요. 산책도 시켜야 하고 돈도 꽤 들거든요."
+      }
+     ],
+     "k": "M: I'm going to get a puppy. They're so cute I want to see one every day. F: Don't decide right away; think carefully. You have to walk it, and it costs quite a lot."
+    },
+    {
+     "q": "여자가 요즘 밴드 동아리에 안 나오는 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "연습이 너무 어렵기 때문입니다.",
+      "손을 다쳤기 때문입니다.",
+      "동아리 사람들과 싸웠기 때문입니다.",
+      "아르바이트 시간과 겹치기 때문입니다."
+     ],
+     "answer": 3,
+     "explain": "She started a part-time job in the evenings and the times overlap (「연습하는 시간하고 겹쳐서」).",
+     "explain_ja": "夜のアルバイトを始めて「연습하는 시간하고 겹쳐서」行けませんでした。",
+     "explain_zh": "她开始在晚上打工,「연습하는 시간하고 겹쳐서」(时间冲突)去不了。",
+     "explain_ko": "여자는 저녁에 아르바이트를 시작해서 「연습하는 시간하고 겹쳐서」 못 나갔다고 했습니다. 다치거나 싸웠다는 말은 없습니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "수빈 씨, 요즘 왜 밴드 동아리에 안 나와요?"
+      },
+      {
+       "s": "여자",
+       "t": "저녁에 아르바이트를 시작했거든요. 연습하는 시간하고 겹쳐서 못 나갔어요."
+      }
+     ],
+     "k": "M: Subin, why haven't you been coming to the band club lately? F: I started an evening part-time job. It overlaps with practice time, so I couldn't go."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "읽기",
+   "group": "read",
+   "passages": [
+    {
+     "text": "[가온은행 외국인 창구 안내]\n· 시간: 매주 일요일 오전 10시 ~ 오후 3시\n· 장소: 새터역 지점 2층\n· 하는 일: 통장 만들기, 해외 송금, 환전\n· 영어와 베트남어로 상담할 수 있습니다.\n· 여권과 외국인 등록증을 가져오세요.",
+     "k": "[Gaon Bank Counter for Foreigners]\n· Time: every Sunday, 10 a.m.-3 p.m.\n· Place: Saeteo Station branch, 2nd floor\n· Services: opening accounts, overseas remittance, currency exchange\n· Consultation available in English and Vietnamese.\n· Bring your passport and alien registration card."
+    },
+    {
+     "text": "[문자]\n하준 씨, 저 민서예요. 토요일 집들이는 6시에 시작해요. 우리 집은 햇빛아파트 3동 502호예요. 음식은 제가 준비하니까 그냥 오세요. 주차장이 좁으니까 버스를 타고 오는 게 좋겠어요.",
+     "k": "[Text message]\nHajun, it's Minseo. The housewarming on Saturday starts at 6. My place is Haetbit Apartment, building 3, unit 502. I'll prepare the food, so just come. The parking lot is small, so you'd better come by bus."
+    },
+    {
+     "text": "처음 한국에 왔을 때는 친구가 없어서 주말마다 방에만 있었습니다. 그러다가 학교 풍물 동아리에 들어갔습니다. 매주 한국의 전통 북을 함께 치면서 사람들과 (　). 지금은 한국말도 많이 늘었고 주말이 기다려집니다. 다음 달에는 학교 축제에서 공연을 할 예정입니다.",
+     "k": "When I first came to Korea I had no friends, so I stayed in my room every weekend. Then I joined the school's traditional percussion club. Playing Korean drums together every week, I (　) with people. Now my Korean has improved a lot and I look forward to weekends. Next month we are going to perform at the school festival."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n카드를 넣고 비밀번호를 누르십시오. 돈을 찾은 후에는 카드를 꼭 가져가십시오.",
+     "options": [
+      "공중전화",
+      "도서 대출",
+      "현금 인출기",
+      "표 예매"
+     ],
+     "answer": 2,
+     "explain": "Inserting a card, entering a PIN and withdrawing money describe a cash machine.",
+     "explain_ja": "カードを入れ、暗証番号を押してお金を下ろすのはATMです。",
+     "explain_zh": "插卡、输密码、取钱,说的是自动取款机。",
+     "explain_ko": "카드를 넣고 비밀번호를 눌러서 돈을 찾는 방법이므로 현금 인출기에 대한 안내입니다."
+    },
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n새로 이사한 집에 친구들을 초대했습니다. 친구들이 휴지와 세제를 가지고 왔습니다.",
+     "options": [
+      "생일",
+      "집들이",
+      "졸업",
+      "결혼"
+     ],
+     "answer": 1,
+     "explain": "Inviting friends to a new home, who bring tissue and detergent, is a housewarming.",
+     "explain_ja": "引っ越した家に友だちを招き、ティッシュや洗剤をもらうのは引っ越し祝いです。",
+     "explain_zh": "搬家后请朋友来,朋友带卫生纸和洗衣液,这是乔迁宴。",
+     "explain_ko": "「새로 이사한 집」에 초대했고 휴지와 세제를 가져왔으므로 집들이입니다."
+    },
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n밥과 물을 잊지 말고 챙겨 주세요. 털을 자주 빗겨 주고, 아프면 바로 병원에 데려가야 합니다.",
+     "options": [
+      "식물 키우기",
+      "병원 예약",
+      "머리 손질",
+      "동물 돌보기"
+     ],
+     "answer": 3,
+     "explain": "Feeding, brushing fur (「털」) and taking to the vet are about caring for an animal.",
+     "explain_ja": "えさや水をやり、「털」をとかし、病院へ連れて行くのは動物の世話です。",
+     "explain_zh": "喂食喂水、梳「털」(毛)、生病带去医院,说的是照顾动物。",
+     "explain_ko": "「털을 자주 빗겨 주고」 아프면 데려간다는 것은 동물을 돌보는 방법입니다. 식물에는 털을 빗겨 주지 않습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n외국인 등록증을 신청했는데 삼 주 (　) 나왔습니다.",
+     "options": [
+      "끼리",
+      "만에",
+      "대로",
+      "처럼"
+     ],
+     "answer": 1,
+     "explain": "「만에」 after a length of time says how long it took until something happened: the card came out after three weeks.",
+     "explain_ja": "期間の後の「만에」は、あることが起こるまでにかかった時間を表します。3週間で登録証が出ました。",
+     "explain_zh": "时间段后面用「만에」,表示过了多久某事才发生:三周后登录证办好了。",
+     "explain_ko": "어떤 일이 이루어질 때까지 걸린 시간은 「만에」로 말합니다. 신청하고 삼 주가 지나서 등록증이 나왔다는 뜻입니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n운동도 하고 친구도 (　) 등산 동아리에 들었습니다.",
+     "options": [
+      "사귀자마자",
+      "사귈수록",
+      "사귀어도",
+      "사귈 겸"
+     ],
+     "answer": 3,
+     "explain": "「-(으)ㄹ 겸」 gives two purposes for one action: to exercise and to make friends.",
+     "explain_ja": "「-(으)ㄹ 겸」は一つの行動に二つの目的があることを表します。運動と友だち作りの両方のためです。",
+     "explain_zh": "「-(으)ㄹ 겸」表示做一件事有两个目的:既为了运动,也为了交朋友。",
+     "explain_ko": "동아리에 든 목적이 운동과 친구 사귀기 두 가지이므로 「사귈 겸」이 알맞습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n집들이에 조금 늦게 갔는데 현관문이 (　).",
+     "options": [
+      "열려 있었습니다",
+      "열고 있었습니다",
+      "열어 주었습니다",
+      "열기로 했습니다"
+     ],
+     "answer": 0,
+     "explain": "The door (「현관문이」) is the subject and was in an open state, so the passive 「열리다」 with 「-아/어 있다」 is used.",
+     "explain_ja": "主語が「현관문이」で、開いた状態だったので、受身の「열리다」に「-아/어 있다」を付けます。",
+     "explain_zh": "主语是「현관문이」(大门),表示门开着的状态,所以用被动词「열리다」加「-아/어 있다」。",
+     "explain_ko": "「현관문이」 뒤에는 「열리다」를 쓰고, 문이 열린 상태가 계속되므로 「열려 있었습니다」라고 합니다. 「열다」를 쓰려면 「현관문을」이 되어야 합니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n은행에 낼 신청서는 제가 벌써 다 썼어요. 그러니까 다시 (　).",
+     "options": [
+      "쓰지 않아도 돼요",
+      "쓰게 됐어요",
+      "써야 해요",
+      "쓸까 해요"
+     ],
+     "answer": 0,
+     "explain": "The form is already filled out, so there is no need to write it again: 「-지 않아도 되다」.",
+     "explain_ja": "申込書はもう書いてあるので、また書く必要はありません。「-지 않아도 되다」を使います。",
+     "explain_zh": "申请表已经写好了,所以不用再写:「-지 않아도 되다」。",
+     "explain_ko": "신청서를 「벌써 다 썼어요」라고 했으므로 다시 쓸 필요가 없습니다. 이럴 때 「쓰지 않아도 돼요」라고 합니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n매달 조금씩 돈을 (　) 내년에 노트북을 살 겁니다.",
+     "options": [
+      "잊어서",
+      "닫아서",
+      "고쳐서",
+      "모아서"
+     ],
+     "answer": 3,
+     "explain": "To buy a laptop next year one saves money little by little: 「모아서」.",
+     "explain_ja": "来年ノートパソコンを買うために少しずつお金を「모아서」(ためて)です。",
+     "explain_zh": "为了明年买笔记本电脑,每月一点一点「모아서」(攒钱)。",
+     "explain_ko": "조금씩 돈을 「모아서」 노트북을 산다는 뜻입니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n저는 아침에 일찍 일어나는 (　)입니다.",
+     "options": [
+      "적",
+      "줄",
+      "편",
+      "지"
+     ],
+     "answer": 2,
+     "explain": "A tendency is expressed with 「-는 편이다」.",
+     "explain_ja": "傾向は「-는 편이다」で表します。",
+     "explain_zh": "表示倾向用「-는 편이다」(算是……的)。",
+     "explain_ko": "어떤 쪽에 가까운지 말할 때는 「일어나는 편입니다」라고 합니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n저는 라디오를 (　) 강아지를 목욕시켰습니다.",
+     "options": [
+      "들으려면",
+      "들을수록",
+      "들어야",
+      "들으면서"
+     ],
+     "answer": 3,
+     "explain": "Two actions at the same time are linked with 「-(으)면서」.",
+     "explain_ja": "二つの動作を同時にするときは「-(으)면서」です。",
+     "explain_zh": "两个动作同时进行用「-(으)면서」。",
+     "explain_ko": "라디오를 듣는 일과 목욕시키는 일을 함께 했으므로 「들으면서」가 알맞습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n저는 아침마다 아픈 고양이에게 약을 (　).",
+     "options": [
+      "먹입니다",
+      "먹습니다",
+      "먹힙니다",
+      "먹고 있습니다"
+     ],
+     "answer": 0,
+     "explain": "The cat takes the medicine and the speaker makes it do so, so the causative 「먹이다」 is right.",
+     "explain_ja": "薬を飲むのは猫で、飲ませるのは話し手なので、使役の「먹이다」を使います。",
+     "explain_zh": "吃药的是猫,“我”喂它吃,所以用使动词「먹이다」(喂)。",
+     "explain_ko": "약을 먹는 것은 고양이이고 「저는」 고양이가 약을 먹게 하는 사람이므로 「먹입니다」가 알맞습니다."
+    },
+    {
+     "q": "다음 글의 내용과 맞지 않는 것을 고르십시오.",
+     "options": [
+      "일요일 오후 두 시에 이용할 수 있습니다.",
+      "다른 나라로 돈을 보낼 수 있습니다.",
+      "평일에도 이 창구를 이용할 수 있습니다.",
+      "여권을 가지고 가야 합니다."
+     ],
+     "answer": 2,
+     "explain": "This counter for foreigners opens 「매주 일요일」 only, so it cannot be used on weekdays.",
+     "explain_ja": "この窓口は「매주 일요일」だけなので、平日は利用できません。",
+     "explain_zh": "这个窗口只在「매주 일요일」开放,平日不能使用。",
+     "explain_ko": "시간이 「매주 일요일」이라고 했으므로 평일에는 이 창구를 이용할 수 없습니다.",
+     "passage": 0
+    },
+    {
+     "q": "다음 글의 내용과 맞지 않는 것을 고르십시오.",
+     "options": [
+      "집들이는 토요일 저녁에 있습니다.",
+      "민서 씨가 음식을 준비할 겁니다.",
+      "하준 씨는 음식을 가지고 가야 합니다.",
+      "차를 가져가면 불편할 수 있습니다."
+     ],
+     "answer": 2,
+     "explain": "Minseo will prepare the food and says 「그냥 오세요」, so Hajun need not bring any.",
+     "explain_ja": "ミンソが料理を用意し「그냥 오세요」と言っているので、持って行く必要はありません。",
+     "explain_zh": "敏书说自己准备饭菜,让他「그냥 오세요」(直接来就行),不用带吃的。",
+     "explain_ko": "「음식은 제가 준비하니까 그냥 오세요」라고 했으므로 음식을 가져갈 필요가 없습니다.",
+     "passage": 1
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n우리 동아리는 한 달에 두 번 주인 없는 개들을 돌보러 갑니다. 개들을 씻기고 산책도 시킵니다. 처음에는 개를 씻기는 것이 어려웠는데 지금은 혼자서도 잘할 수 있습니다.",
+     "options": [
+      "저는 이제 혼자 개를 씻길 수 있습니다.",
+      "저는 매주 개들을 돌보러 갑니다.",
+      "우리 동아리는 개를 팔고 있습니다.",
+      "저는 처음부터 개를 잘 씻겼습니다."
+     ],
+     "answer": 0,
+     "explain": "「지금은 혼자서도 잘할 수 있습니다」 shows the writer can now wash a dog alone. The visits are twice a month.",
+     "explain_ja": "「지금은 혼자서도 잘할 수 있습니다」なので、今は一人で犬を洗えます。行くのは月2回です。",
+     "explain_zh": "「지금은 혼자서도 잘할 수 있습니다」说明作者现在一个人也能给狗洗澡。每月去两次。",
+     "explain_ko": "개를 씻기는 것이 처음에는 어려웠지만 「지금은 혼자서도 잘할 수 있습니다」라고 했습니다. 개들을 돌보러 가는 것은 한 달에 두 번입니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n한국에 처음 왔을 때 저는 신발을 신고 친구 집에 들어갔습니다. 친구가 깜짝 놀라서 저도 부끄러웠습니다. 지금은 습관이 돼서 고향 집에서도 문 앞에서 신발을 벗습니다.",
+     "options": [
+      "친구는 집 안에서 신발을 신습니다.",
+      "저는 한국에 오기 전부터 집에서 신발을 벗었습니다.",
+      "저는 이제 고향 집에서도 신발을 벗고 들어갑니다.",
+      "저는 아직 한국 친구 집에 가 본 적이 없습니다."
+     ],
+     "answer": 2,
+     "explain": "「고향 집에서도 문 앞에서 신발을 벗습니다」: the writer now takes shoes off even at home in the home country. At first the writer went in with shoes on.",
+     "explain_ja": "「고향 집에서도 문 앞에서 신발을 벗습니다」と書かれています。最初は靴のまま友だちの家に入りました。",
+     "explain_zh": "文中说「고향 집에서도 문 앞에서 신발을 벗습니다」(在老家也在门口脱鞋)。刚来时作者是穿着鞋进朋友家的。",
+     "explain_ko": "「고향 집에서도 문 앞에서 신발을 벗습니다」가 근거입니다. 처음에는 신발을 신고 친구 집에 들어갔습니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n어제 은행 앱으로 친구에게 돈을 보냈습니다. 그런데 번호를 잘못 눌러서 모르는 사람에게 가 버렸습니다. 저는 바로 은행에 전화해서 도움을 부탁했습니다.",
+     "options": [
+      "저는 친구에게서 돈을 받았습니다.",
+      "돈이 친구가 아닌 사람에게 갔습니다.",
+      "저는 은행에 직접 가서 돈을 보냈습니다.",
+      "모르는 사람이 저에게 전화를 했습니다."
+     ],
+     "answer": 1,
+     "explain": "A wrong number sent the money to a stranger (「모르는 사람에게 가 버렸습니다」).",
+     "explain_ja": "番号を間違えて「모르는 사람에게 가 버렸습니다」。",
+     "explain_zh": "因为按错号码,钱「모르는 사람에게 가 버렸습니다」(转给了陌生人)。",
+     "explain_ko": "「모르는 사람에게 가 버렸습니다」가 근거입니다. 돈은 앱으로 보냈고, 전화는 글쓴이가 은행에 했습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "친해지게 되었습니다",
+      "싸우게 되었습니다",
+      "헤어진 적이 있습니다",
+      "말을 안 하기로 했습니다"
+     ],
+     "answer": 0,
+     "explain": "The writer had no friends but now looks forward to weekends, so they became close: 「친해지게 되었습니다」.",
+     "explain_ja": "友だちがいなかったのに今は週末が楽しみなので「친해지게 되었습니다」です。",
+     "explain_zh": "原来没有朋友,现在却盼着周末,可见是「친해지게 되었습니다」(变得亲近了)。",
+     "explain_ko": "친구가 없던 사람이 지금은 주말을 기다리므로 사람들과 「친해지게 되었습니다」가 알맞습니다.",
+     "passage": 2
+    },
+    {
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "저는 처음부터 한국에 친구가 많았습니다.",
+      "저는 다음 달에 축제에서 북을 칠 겁니다.",
+      "저는 동아리에서 한국말을 가르칩니다.",
+      "저는 학교 축제 공연을 벌써 마쳤습니다."
+     ],
+     "answer": 1,
+     "explain": "The festival performance is planned for next month (「공연을 할 예정」) and the club plays drums.",
+     "explain_ja": "「다음 달에는 학교 축제에서 공연을 할 예정」で、サークルでは太鼓をたたいています。",
+     "explain_zh": "「다음 달에는 학교 축제에서 공연을 할 예정」,社团练的是打鼓。",
+     "explain_ko": "북을 치는 동아리에서 「다음 달에는 학교 축제에서 공연을 할 예정」이라고 했습니다.",
+     "passage": 2
+    },
+    {
+     "q": "이 사람이 처음에 주말마다 방에만 있었던 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "날씨가 추웠기 때문입니다.",
+      "숙제가 많았기 때문입니다.",
+      "몸이 자주 아팠기 때문입니다.",
+      "친구가 없었기 때문입니다."
+     ],
+     "answer": 3,
+     "explain": "The text says 「친구가 없어서 주말마다 방에만 있었습니다」.",
+     "explain_ja": "本文に「친구가 없어서 주말마다 방에만 있었습니다」とあります。",
+     "explain_zh": "文中说「친구가 없어서 주말마다 방에만 있었습니다」(因为没有朋友,周末总待在房间里)。",
+     "explain_ko": "「친구가 없어서 주말마다 방에만 있었습니다」라고 했습니다. 날씨나 건강 이야기는 없습니다.",
+     "passage": 2
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 고양이는 배가 고파서 계속 울었습니다.\n(나) 그 고양이는 그날부터 우리 가족이 되었습니다.\n(다) 지난겨울에 집 앞에서 작은 고양이 한 마리를 봤습니다.\n(라) 그래서 먹을 것을 주고 집 안으로 데려왔습니다.",
+     "options": [
+      "(가)-(다)-(라)-(나)",
+      "(다)-(가)-(라)-(나)",
+      "(다)-(라)-(나)-(가)",
+      "(라)-(나)-(다)-(가)"
+     ],
+     "answer": 1,
+     "explain": "The cat is first seen (다), it keeps crying from hunger (가), so it is fed and taken in (라), and it joins the family (나).",
+     "explain_ja": "まず猫を見て(다)、空腹で鳴き(가)、そこでえさをやって家に入れ(라)、家族になった(나)という順です。",
+     "explain_zh": "先看到小猫(다),它饿得一直叫(가),于是给它吃的并带回家(라),从此成为家人(나)。",
+     "explain_ko": "고양이를 보고(다), 고양이가 울어서(가), 「그래서」 먹을 것을 주고 데려오고(라), 가족이 된(나) 순서입니다."
+    }
+   ]
+  }
+ ]
+}

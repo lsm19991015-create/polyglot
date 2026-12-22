@@ -15,18 +15,22 @@ const LT=()=>globalThis.PolyglotLT,B=()=>globalThis.PolyglotBook;
 const name=(lang,i)=>B()?B().label(lang,LEVELS[lang][i]):LEVELS[lang][i];
 /* The level test that judges level i, and whether that test was passed at level i. */
 /* Korean: the one-grade test L1–L6 once it is published, else TOPIK I or II. Either one opens the next level. */
-const topik=i=>i<2?"I":"II",gradeTest=i=>"L"+(i+1);
+const topik=i=>i<2?"I":"II",gradeTest=i=>"L"+(i+1),TOEIC=[300,450,600,750,900];
 const testFor=(lang,i)=>lang!=="ko"?LEVELS[lang][i]:(LT()?.tests("ko")||[]).some(t=>t.id===gradeTest(i))?gradeTest(i):topik(i);
 function passed(lang,i,st){
  const res=id=>LT()?.results(lang,id,st)||[];
- return lang==="ko"?res(topik(i)).some(r=>(r.grade||0)>=i+1)||res(gradeTest(i)).some(r=>r.pass):res(LEVELS[lang][i]).some(r=>r.pass);
+ return lang==="ko"?res(topik(i)).some(r=>(r.grade||0)>=i+1)||res(gradeTest(i)).some(r=>r.pass)
+  :res(LEVELS[lang][i]).some(r=>r.pass)||(lang==="en"&&res("F").some(r=>(r.grade||0)>=TOEIC[i]));
 }
+/* Mock tests needed to finish a textbook, for books that got more tests later: the number they had before, so a level
+   that a learner opened by finishing the book does not lock again. Other books need all their tests. */
+const NEED={"ja/N3":2,"ja/N2":2,"ja/N1":2,"ja/N4":4,"ko/TOPIK1":2,"ko/TOPIK2":2,"ko/TOPIK4":2,"ko/TOPIK5":2,"ko/TOPIK6":2,"en/A1":2,"en/A2":2,"en/B1":2,"en/B2":2,"en/C1":2};
 /* Textbook progress of level i: units, reviews and mock tests finished. Null when the book is not published. */
 function book(lang,i,st){
  const info=(globalThis.PolyglotBookIndex||{})[lang+"/"+LEVELS[lang][i]];if(!info)return null;
  const pre=lang+"/"+LEVELS[lang][i]+"/",keys=Object.keys((st||state).book||{}).filter(k=>k.startsWith(pre));
  const cnt=re=>keys.filter(k=>re.test(k.slice(pre.length))).length;
- return {units:cnt(/^\d+$/),unitsTotal:info.units,reviews:cnt(/^r\d+$/),reviewsTotal:info.reviews,tests:cnt(/^t\d+$/),testsTotal:info.tests};
+ return {units:cnt(/^\d+$/),unitsTotal:info.units,reviews:cnt(/^r\d+$/),reviewsTotal:info.reviews,tests:cnt(/^t\d+$/),testsTotal:Math.min(info.tests,NEED[lang+"/"+LEVELS[lang][i]]??info.tests)};
 }
 const bookDone=b=>!!b&&b.units>=b.unitsTotal&&b.reviews>=b.reviewsTotal&&b.tests>=b.testsTotal;
 /* Level course progress of level i, used when the level has no published textbook. Null when there is none (yet). */
@@ -85,7 +89,7 @@ function page(lang,i){
  return '<header class="page-head"><div><h1>'+S(name(lang,i))+' '+S("레벨은 아직 잠겨 있습니다")+'</h1><p>'+S("지금 열린 레벨")+': '+S(name(lang,o))+'</p></div></header>'+
   '<section class="panel lk-panel"><h2>'+LOCK_ICON+S(name(lang,o+1))+' '+S("레벨을 여는 방법")+'</h2><ol class="lk-ways">'+
   '<li><b>'+S(name(lang,o))+' '+S("레벨 테스트 합격")+'</b><p>'+S("실제 시험의 합격 기준으로 채점합니다.")+'</p>'+(hasTest?'<a class="btn primary" href="#lt/'+lang+'/'+testId+'">'+S("레벨 테스트 보기")+'</a>':'<p class="muted">'+S("이 레벨의 레벨 테스트는 준비 중입니다.")+'</p>')+'</li>'+
-  (b?'<li><b>'+S(name(lang,o))+' '+S("교재 학습 모두 마치기")+'</b><p>'+S("모든 단원과 복습을 풀고, 교재 모의고사를 모두 끝까지 응시하면 자동으로 열립니다.")+'</p>'+prog+'<a class="btn" href="#book/'+lang+'/'+LEVELS[lang][o]+'">'+S("교재 이어서 공부하기")+'</a></li>'
+  (b?'<li><b>'+S(name(lang,o))+' '+S("교재 학습 모두 마치기")+'</b><p>'+S("모든 단원과 복습을 풀고, 교재 모의고사를 끝까지 응시하면 자동으로 열립니다.")+'</p>'+prog+'<a class="btn" href="#book/'+lang+'/'+LEVELS[lang][o]+'">'+S("교재 이어서 공부하기")+'</a></li>'
   :'<li><b>'+S(name(lang,o))+' '+S("코스 학습 모두 마치기")+'</b><p>'+S("이 레벨 코스의 레슨을 모두 완료하면 자동으로 열립니다.")+'</p>'+(c?'<ul class="lk-prog"><li>'+S("레슨")+' <b>'+c.done+' / '+c.total+'</b></li></ul>':'')+(courseHref?'<a class="btn" href="'+attr(courseHref)+'">'+S("코스 이어서 학습하기")+'</a>':'')+'</li>')+'</ol>'+
   (manual(lang,viewer?.levels)!=null?'<p class="muted lk-note">'+S("관리자가 열린 레벨을 지정했습니다. 레벨 조정은 관리자에게 문의하세요.")+'</p>':'')+'</section>';
 }

@@ -1,0 +1,782 @@
+{
+ "n": 2,
+ "sections": [
+  {
+   "id": "listen",
+   "name": "듣기",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "다음을 듣고 알맞은 대답을 고르십시오.",
+     "options": [
+      "누나는 학생이에요.",
+      "누나는 스무 살이에요.",
+      "누나가 한 명 있어요.",
+      "한 시간 걸려요."
+     ],
+     "answer": 2,
+     "explain": "「형제가 몇 명이에요?」 asks how many brothers and sisters there are, so the answer gives a number: 「누나가 한 명」. The age or job of a sister does not answer 「몇 명」.",
+     "explain_ja": "「형제가 몇 명이에요?」は兄弟の人数を聞いているので、「누나가 한 명」と数を答えます。年齢や職業では答えになりません。",
+     "explain_zh": "「형제가 몇 명이에요?」问有几个兄弟姐妹,要回答人数「누나가 한 명」。年龄或职业没有回答「몇 명」。",
+     "explain_ko": "「형제가 몇 명이에요?」는 형제의 수를 묻는 말이므로 「누나가 한 명 있어요」처럼 수를 말해야 합니다. 누나의 나이나 직업은 「몇 명」에 대한 대답이 아닙니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "형제가 몇 명이에요?"
+      }
+     ],
+     "k": "How many brothers and sisters do you have?"
+    },
+    {
+     "q": "다음을 듣고 알맞은 대답을 고르십시오.",
+     "options": [
+      "지하철 사 호선을 타세요.",
+      "삼십 분 전에 왔어요.",
+      "서울역은 아주 커요.",
+      "네, 서울역에 갔어요."
+     ],
+     "answer": 0,
+     "explain": "She asks the way with 「어떻게 가요?」, so the reply tells which transport to take: 「사 호선을 타세요」.",
+     "explain_ja": "「어떻게 가요?」は行き方を聞いているので、「사 호선을 타세요」と乗り物を教えます。",
+     "explain_zh": "「어떻게 가요?」是问怎么去,所以告诉对方坐什么:「사 호선을 타세요」。",
+     "explain_ko": "「어떻게 가요?」는 가는 방법을 묻는 말이므로 무엇을 타는지 알려 주는 「지하철 사 호선을 타세요」가 알맞습니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "서울역까지 어떻게 가요?"
+      }
+     ],
+     "k": "How do I get to Seoul Station?"
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "네, 선생님께 갈게요.",
+      "네, 맞아요. 누구세요?",
+      "아니요, 저는 전화했어요.",
+      "네, 집이 아주 커요."
+     ],
+     "answer": 1,
+     "explain": "The caller checks whether this is Teacher Kim's home (「댁이지요?」). The person who answers confirms it and asks who is calling: 「네, 맞아요. 누구세요?」.",
+     "explain_ja": "「댁이지요?」とキム先生のお宅かどうかを確認しているので、「네, 맞아요. 누구세요?」とそうだと答えて相手を尋ねます。",
+     "explain_zh": "来电者用「댁이지요?」确认是不是金老师家,接电话的人回答「네, 맞아요. 누구세요?」(对,您是哪位?)。",
+     "explain_ko": "「댁이지요?」라고 집이 맞는지 확인하고 있으므로 맞다고 하고 누구인지 묻는 「네, 맞아요. 누구세요?」가 알맞습니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "여보세요? 거기 김 선생님 댁이지요?"
+      }
+     ],
+     "k": "Hello? Is this Teacher Kim's home?"
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "네, 두 시간 걸렸어요.",
+      "아니요, 시계가 없어요.",
+      "지난 토요일에 만났어요.",
+      "네, 있어요. 왜요?"
+     ],
+     "answer": 3,
+     "explain": "「시간 있어요?」 asks whether he is free. 「네, 있어요. 왜요?」 answers and asks why. 「시간」 here does not mean a clock or a duration.",
+     "explain_ja": "「시간 있어요?」は暇かどうかを聞いています。「네, 있어요. 왜요?」が自然で、時計や所要時間の話ではありません。",
+     "explain_zh": "「시간 있어요?」是问有没有空,回答「네, 있어요. 왜요?」。这里的「시간」不是指钟表或花费的时间。",
+     "explain_ko": "「시간 있어요?」는 약속할 수 있는지 묻는 말이므로 「네, 있어요. 왜요?」가 알맞습니다. 시계가 있는지나 걸린 시간을 묻는 것이 아닙니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "이번 토요일에 시간 있어요?"
+      }
+     ],
+     "k": "Are you free this Saturday?"
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "네, 안녕히 다녀오세요.",
+      "그럼 내일은 꼭 가져오세요.",
+      "숙제를 벌써 다 냈어요?",
+      "그럼 지금 집에 가세요?"
+     ],
+     "answer": 1,
+     "explain": "He apologizes because he did not bring his homework (「안 가져왔어요」), so the teacher asks him to bring it tomorrow. 「벌써 다 냈어요?」 contradicts what he just said.",
+     "explain_ja": "「숙제를 안 가져왔어요」と謝っているので、「내일은 꼭 가져오세요」が自然です。「벌써 다 냈어요?」は話と矛盾します。",
+     "explain_zh": "他因为「안 가져왔어요」(没带作业)道歉,所以老师说「내일은 꼭 가져오세요」。「벌써 다 냈어요?」与他说的话矛盾。",
+     "explain_ko": "숙제를 「안 가져왔어요」라고 사과했으므로 「내일은 꼭 가져오세요」라고 말하는 것이 알맞습니다. 「벌써 다 냈어요?」는 앞의 말과 맞지 않습니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "선생님, 죄송해요. 숙제를 안 가져왔어요."
+      }
+     ],
+     "k": "Teacher, I'm sorry. I didn't bring my homework."
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "기차역",
+      "공항",
+      "극장",
+      "병원"
+     ],
+     "answer": 0,
+     "explain": "Buying 「기차표」 for Busan and choosing a train time shows this is a train station.",
+     "explain_ja": "釜山行きの「기차표」を買い、列車の時間を選んでいるので駅です。",
+     "explain_zh": "购买去釜山的「기차표」(火车票)并选车次时间,说明在火车站。",
+     "explain_ko": "부산에 가는 「기차표」를 사고 기차 시간을 정하므로 기차역입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "부산 가는 기차표 두 장 주세요."
+      },
+      {
+       "s": "여자",
+       "t": "몇 시 기차로 드릴까요?"
+      }
+     ],
+     "k": "M: Two train tickets to Busan, please. F: For which train time?"
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "비행기 안",
+      "교실",
+      "택시 안",
+      "식당"
+     ],
+     "answer": 2,
+     "explain": "「손님, 어디로 가세요?」 and 「가 주세요」 are what a taxi driver and passenger say.",
+     "explain_ja": "「어디로 가세요?」「가 주세요」は運転手と客の会話なので、タクシーの中です。",
+     "explain_zh": "「손님, 어디로 가세요?」和「가 주세요」是出租车司机与乘客的对话。",
+     "explain_ko": "「손님, 어디로 가세요?」라고 묻고 「가 주세요」라고 하는 것은 택시 기사와 손님의 대화입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "손님, 어디로 가세요?"
+      },
+      {
+       "s": "여자",
+       "t": "한국대학교로 가 주세요."
+      }
+     ],
+     "k": "M: Where to, ma'am? F: To Hanguk University, please."
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "사진관",
+      "우체국",
+      "시장",
+      "학교 사무실"
+     ],
+     "answer": 3,
+     "explain": "She wants a student ID (「학생증」) made, which a school office does. He asks for a photo, but the photo is not taken there.",
+     "explain_ja": "「학생증」を作るのは学校の事務室です。写真を出すよう言っているだけで、写真館ではありません。",
+     "explain_zh": "办「학생증」(学生证)是在学校办公室。对方只是让她交照片,并不是在照相馆。",
+     "explain_ko": "「학생증」을 만드는 곳은 학교 사무실입니다. 사진을 내라고 할 뿐 사진을 찍는 곳은 아닙니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "학생증을 만들고 싶어요."
+      },
+      {
+       "s": "남자",
+       "t": "사진 한 장 주세요. 금요일에 찾으러 오세요."
+      }
+     ],
+     "k": "F: I'd like to get a student ID. M: Give me one photo. Come to pick it up on Friday."
+    },
+    {
+     "q": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "나이",
+      "직업",
+      "취미",
+      "날씨"
+     ],
+     "answer": 1,
+     "explain": "「가수」 (singer) and 「요리사」 (cook) are jobs.",
+     "explain_ja": "「가수」(歌手)と「요리사」(料理人)は職業です。",
+     "explain_zh": "「가수」(歌手)和「요리사」(厨师)都是职业。",
+     "explain_ko": "「가수」와 「요리사」는 하는 일, 곧 직업입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "우리 삼촌은 가수예요. 이모는 요리사예요."
+      }
+     ],
+     "k": "My uncle is a singer. My aunt is a cook."
+    },
+    {
+     "q": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "교통",
+      "운동",
+      "쇼핑",
+      "여행"
+     ],
+     "answer": 0,
+     "explain": "Both sentences say how they get to school (「버스」, 「자전거」), so the topic is transport.",
+     "explain_ja": "「버스」と「자전거」で学校へ行く話なので、交通がテーマです。",
+     "explain_zh": "两句都在说用什么上学(「버스」「자전거」),话题是交通。",
+     "explain_ko": "학교에 갈 때 「버스」와 「자전거」를 탄다고 했으므로 교통에 대한 이야기입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "저는 버스를 타고 학교에 가요. 동생은 자전거를 타고 가요."
+      }
+     ],
+     "k": "I go to school by bus. My younger sibling goes by bicycle."
+    },
+    {
+     "q": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "지난 방학",
+      "날씨",
+      "직업",
+      "주말 계획"
+     ],
+     "answer": 3,
+     "explain": "She says what she will do on Saturday and Sunday (「할 거예요」, 「볼 거예요」): weekend plans, not a past vacation.",
+     "explain_ja": "土曜と日曜にすること(「할 거예요」「볼 거예요」)を話しているので週末の予定です。過去の休みではありません。",
+     "explain_zh": "她说的是周六周日将要做的事(「할 거예요」「볼 거예요」),是周末计划,不是过去的假期。",
+     "explain_ko": "토요일과 일요일에 「할 거예요」, 「볼 거예요」라고 앞으로 할 일을 말하고 있으므로 주말 계획입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "토요일에는 등산을 할 거예요. 일요일에는 영화를 볼 거예요."
+      }
+     ],
+     "k": "On Saturday I'm going hiking. On Sunday I'm going to watch a movie."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 지금 미국에서 공부하고 있습니다.",
+      "사진 속의 사람은 여자의 여동생입니다.",
+      "남자의 여동생은 지금 미국에 있습니다.",
+      "남자의 여동생은 지금 회사에 다닙니다."
+     ],
+     "answer": 2,
+     "explain": "He says it is his younger sister and 「지금 미국에서 공부해요」, so she is in the United States now.",
+     "explain_ja": "男性の妹で、「지금 미국에서 공부해요」と言っているので、今アメリカにいます。",
+     "explain_zh": "他说那是他妹妹,「지금 미국에서 공부해요」,所以她现在在美国。",
+     "explain_ko": "남자가 자기 여동생이라고 하면서 「지금 미국에서 공부해요」라고 했으므로 여동생은 지금 미국에 있습니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "사진에서 이 사람은 누구예요?"
+      },
+      {
+       "s": "남자",
+       "t": "제 여동생이에요. 지금 미국에서 공부해요."
+      }
+     ],
+     "k": "F: Who is this in the photo? M: My younger sister. She's studying in the US now."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 요즘 지하철을 타고 회사에 갑니다.",
+      "회사까지 버스가 지하철보다 빠릅니다.",
+      "회사까지 지하철로 한 시간쯤 걸립니다.",
+      "여자는 요즘 회사까지 걸어서 갑니다."
+     ],
+     "answer": 0,
+     "explain": "She says 「그래서 요즘은 지하철을 타요」. The bus takes about an hour and the subway forty minutes.",
+     "explain_ja": "「그래서 요즘은 지하철을 타요」と言っています。バスは約1時間、地下鉄は40分です。",
+     "explain_zh": "她说「그래서 요즘은 지하철을 타요」。公交约一小时,地铁四十分钟。",
+     "explain_ko": "여자는 「그래서 요즘은 지하철을 타요」라고 말합니다. 버스는 한 시간쯤, 지하철은 사십 분 걸리므로 지하철이 더 빠릅니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "회사까지 얼마나 걸려요?"
+      },
+      {
+       "s": "여자",
+       "t": "버스로 한 시간쯤 걸리고 지하철로 사십 분 걸려요. 그래서 요즘은 지하철을 타요."
+      }
+     ],
+     "k": "M: How long does it take to get to work? F: About an hour by bus and forty minutes by subway. So these days I take the subway."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "수진 씨는 지금 씻고 있습니다.",
+      "준호 씨는 지금 전화를 못 받습니다.",
+      "남자의 이름은 준호입니다.",
+      "수진 씨는 다시 전화하지 않을 겁니다."
+     ],
+     "answer": 1,
+     "explain": "The man says Junho is washing now (「지금 씻고 있어요」), so he cannot take the call. Sujin says she will call again.",
+     "explain_ja": "「지금 씻고 있어요」なので、ジュンホは今電話に出られません。スジンは後でまたかけると言っています。",
+     "explain_zh": "男子说俊浩「지금 씻고 있어요」(正在洗漱),所以现在接不了电话。秀珍说稍后再打。",
+     "explain_ko": "남자가 준호 씨는 「지금 씻고 있어요」라고 했으므로 지금은 전화를 못 받습니다. 수진 씨는 나중에 다시 걸겠다고 했습니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "여보세요, 준호 씨 있어요?"
+      },
+      {
+       "s": "남자",
+       "t": "지금 씻고 있어요."
+      },
+      {
+       "s": "여자",
+       "t": "저는 수진이에요. 나중에 다시 할게요."
+      }
+     ],
+     "k": "F: Hello, is Junho there? M: He's washing up right now. F: This is Sujin. I'll call again later."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 주말에 부모님 댁에 갑니다.",
+      "여자는 남자하고 궁을 구경할 겁니다.",
+      "여자의 부모님은 서울에 사십니다.",
+      "여자는 주말에 부모님을 만납니다."
+     ],
+     "answer": 3,
+     "explain": "「부모님이 서울에 오세요」: her parents come to Seoul, so she meets them. She does not go to their home.",
+     "explain_ja": "「부모님이 서울에 오세요」なので、両親がソウルに来て会います。実家へ行くのではありません。",
+     "explain_zh": "「부모님이 서울에 오세요」说明父母来首尔,她会见到他们。不是她回父母家。",
+     "explain_ko": "「부모님이 서울에 오세요」라고 했으므로 여자는 주말에 서울에서 부모님을 만납니다. 여자가 부모님 댁에 가는 것이 아니라 부모님이 다른 곳에서 서울로 오십니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "주말에 뭐 할 거예요?"
+      },
+      {
+       "s": "여자",
+       "t": "부모님이 서울에 오세요. 같이 궁을 구경할 거예요."
+      }
+     ],
+     "k": "M: What are you doing this weekend? F: My parents are coming to Seoul. We're going to see a palace together."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "운동회는 교실에서 합니다.",
+      "학생들은 열 시까지 와야 합니다.",
+      "학생들은 학교에서 점심을 먹습니다.",
+      "운동회는 오늘 있습니다."
+     ],
+     "answer": 2,
+     "explain": "「점심은 학교에서 드립니다」 means the school provides lunch, so students eat at school. The sports day is tomorrow, and students must be at the field by nine.",
+     "explain_ja": "「점심은 학교에서 드립니다」は学校が昼食を出すという意味なので、生徒は学校で昼食を食べます。運動会は明日で、9時までに運動場へ行きます。",
+     "explain_zh": "「점심은 학교에서 드립니다」表示学校提供午饭,所以学生在学校吃午饭。运动会在明天,九点之前要到操场。",
+     "explain_ko": "「점심은 학교에서 드립니다」라고 했으므로 학생들은 학교에서 점심을 먹습니다. 운동회는 내일이고 아홉 시까지 운동장으로 와야 합니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "학생 여러분, 내일은 운동회가 있습니다. 아침 아홉 시까지 운동장으로 오세요. 점심은 학교에서 드립니다."
+      }
+     ],
+     "k": "Students, tomorrow is sports day. Come to the field by 9 a.m. The school will provide lunch."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 언니하고 선물을 사러 갈 겁니다.",
+      "여자는 벌써 선물을 샀습니다.",
+      "여자는 남자와 선물을 살 겁니다.",
+      "오늘은 언니의 생일입니다."
+     ],
+     "answer": 0,
+     "explain": "She says 「아직 안 샀어요. 오후에 언니하고 사러 갈 거예요」. The present is for her grandmother's birthday.",
+     "explain_ja": "「아직 안 샀어요. 오후에 언니하고 사러 갈 거예요」と言っています。プレゼントは祖母の誕生日のためです。",
+     "explain_zh": "她说「아직 안 샀어요. 오후에 언니하고 사러 갈 거예요」。礼物是给奶奶过生日用的。",
+     "explain_ko": "여자는 「아직 안 샀어요. 오후에 언니하고 사러 갈 거예요」라고 말합니다. 선물은 할머니 생신 선물입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "할머니 생신 선물을 샀어요?"
+      },
+      {
+       "s": "여자",
+       "t": "아직 안 샀어요. 오후에 언니하고 사러 갈 거예요."
+      }
+     ],
+     "k": "M: Did you buy a birthday present for your grandmother? F: Not yet. I'm going to buy one with my older sister this afternoon."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 지하철을 타고 있습니다.",
+      "남자는 약속 시간에 늦을 겁니다.",
+      "여자는 버스 안에 있습니다.",
+      "남자는 벌써 도착했습니다."
+     ],
+     "answer": 1,
+     "explain": "He says he is on the bus, traffic is heavy and 「이십 분쯤 늦을 거예요」.",
+     "explain_ja": "バスの中で道が混んでいて「이십 분쯤 늦을 거예요」と言っています。",
+     "explain_zh": "他说自己在公交车上,堵车,「이십 분쯤 늦을 거예요」(大约迟到二十分钟)。",
+     "explain_ko": "남자가 「이십 분쯤 늦을 거예요」라고 했으므로 약속에 늦습니다. 버스를 타고 있는 사람은 남자입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "여보세요? 지금 어디예요?"
+      },
+      {
+       "s": "남자",
+       "t": "버스 안이에요. 길이 많이 막혀요. 이십 분쯤 늦을 거예요."
+      }
+     ],
+     "k": "F: Hello? Where are you now? M: On the bus. The traffic is really bad. I'll be about twenty minutes late."
+    },
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "택시를 타면 편합니다.",
+      "학교까지 걸어가야 합니다.",
+      "택시보다 지하철이 좋습니다.",
+      "조금 후에 출발해야 합니다."
+     ],
+     "answer": 2,
+     "explain": "He suggests a taxi, but she answers that there are too many cars and 「지하철이 더 빨라요」.",
+     "explain_ja": "男性はタクシーを提案しますが、女性は車が多いので「지하철이 더 빨라요」と言っています。",
+     "explain_zh": "男子提议打车,她说这个时间车太多,「지하철이 더 빨라요」(地铁更快)。",
+     "explain_ko": "남자가 택시를 타자고 하자 여자는 차가 많으니 「지하철이 더 빨라요」라고 합니다. 지하철을 타자는 생각입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "학교까지 택시를 탈까요?"
+      },
+      {
+       "s": "여자",
+       "t": "이 시간에는 차가 너무 많아요. 지하철이 더 빨라요."
+      }
+     ],
+     "k": "M: Shall we take a taxi to school? F: There are too many cars at this hour. The subway is faster."
+    },
+    {
+     "q": "여자가 주말마다 할아버지께 전화하는 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "할아버지께서 많이 편찮으십니다.",
+      "할아버지께 한국어를 배웁니다.",
+      "여자는 주말에 일이 없습니다.",
+      "할아버지께서 전화를 기다리십니다."
+     ],
+     "answer": 3,
+     "explain": "She says her grandfather lives alone and 「제 전화를 기다리세요」. Illness is not mentioned.",
+     "explain_ja": "祖父は一人暮らしで「제 전화를 기다리세요」と言っています。病気の話は出ていません。",
+     "explain_zh": "她说爷爷一个人住,「제 전화를 기다리세요」(在等我的电话)。没有提到生病。",
+     "explain_ko": "여자는 할아버지께서 혼자 사시고 「제 전화를 기다리세요」라고 말합니다. 편찮으시다는 말은 없습니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "저는 주말마다 할아버지께 전화해요. 할아버지께서는 혼자 사세요. 그래서 제 전화를 기다리세요."
+      }
+     ],
+     "k": "I call my grandfather every weekend. He lives alone, so he waits for my call."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "읽기",
+   "group": "read",
+   "passages": [
+    {
+     "text": "[푸른 한국어 학교 토요 교실]\n· 시간: 토요일 오전 10시 ~ 12시\n· 장소: 2층 203호\n· 수업료는 없고 책값만 5,000원입니다.\n· 금요일까지 전화로 신청하세요.",
+     "k": "[Pureun Korean School Saturday Class]\n· Time: Saturday 10 a.m.-12 noon\n· Place: Room 203, 2nd floor\n· No tuition; only 5,000 won for the book.\n· Apply by phone by Friday."
+    },
+    {
+     "text": "엄마, 저 지금 지연이 집에 있어요. 여기에서 같이 숙제하고 저녁도 먹을 거예요. 아홉 시까지 집에 갈게요. 걱정하지 마세요. - 소라",
+     "k": "Mom, I'm at Jiyeon's home now. We'll do homework together here and have dinner too. I'll be home by nine. Don't worry. - Sora"
+    },
+    {
+     "text": "제 친구 하루카는 일본 사람입니다. 우리는 같은 반입니다. 하루카는 한국어를 아주 잘합니다. (　) 저는 모르는 것이 있으면 하루카에게 물어봅니다. 이번 토요일에는 하루카의 집에서 같이 공부할 겁니다.",
+     "k": "My friend Haruka is Japanese. We are in the same class. Haruka speaks Korean very well. (　) when there is something I don't know, I ask Haruka about it. This Saturday we are going to study together at Haruka's home."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n저는 할머니, 부모님, 오빠하고 같이 삽니다.",
+     "options": [
+      "계획",
+      "가족",
+      "교통",
+      "계절"
+     ],
+     "answer": 1,
+     "explain": "「할머니」, 「부모님」 and 「오빠」 are family members.",
+     "explain_ja": "「할머니」「부모님」「오빠」は家族です。",
+     "explain_zh": "「할머니」「부모님」「오빠」都是家人。",
+     "explain_ko": "「할머니」, 「부모님」, 「오빠」는 가족입니다."
+    },
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n월요일에 한국어 시험이 있습니다. 교실은 삼 층입니다.",
+     "options": [
+      "날씨",
+      "가족",
+      "쇼핑",
+      "학교"
+     ],
+     "answer": 3,
+     "explain": "An exam (「시험」) and a classroom (「교실」) belong to school.",
+     "explain_ja": "「시험」と「교실」は学校の話です。",
+     "explain_zh": "「시험」(考试)和「교실」(教室)都和学校有关。",
+     "explain_ko": "「시험」과 「교실」은 학교에 대한 말입니다."
+    },
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n이것은 제 휴대 전화 번호입니다. 밤에는 전화하지 마세요. 문자를 보내 주세요.",
+     "options": [
+      "연락",
+      "여행",
+      "음식",
+      "운동"
+     ],
+     "answer": 0,
+     "explain": "A number, calls (「전화」) and text messages (「문자」) are about how to contact someone.",
+     "explain_ja": "番号、「전화」「문자」は連絡方法の話です。",
+     "explain_zh": "号码、「전화」和「문자」(短信)说的是联系方式。",
+     "explain_ko": "번호, 「전화」, 「문자」는 연락하는 방법에 대한 말입니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n저는 어제 어머니(　) 전화를 했습니다.",
+     "options": [
+      "를",
+      "에서",
+      "께",
+      "보다"
+     ],
+     "answer": 2,
+     "explain": "The person you call takes 께 (honorific of 에게): 「어머니께 전화를 했습니다」.",
+     "explain_ja": "電話をかける相手には「께」(「에게」の敬語)を使います。",
+     "explain_zh": "打电话的对象用「께」(「에게」的敬语):「어머니께 전화를 했습니다」。",
+     "explain_ko": "전화를 받는 사람 뒤에는 「에게」를 쓰고, 높임말은 「께」입니다. 「어머니께 전화를 했습니다」가 맞습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n집(　) 학교까지 삼십 분 걸립니다.",
+     "options": [
+      "에서",
+      "에게",
+      "을",
+      "하고"
+     ],
+     "answer": 0,
+     "explain": "「N에서 N까지」 marks the start and end of a journey: 「집에서 학교까지」.",
+     "explain_ja": "「N에서 N까지」は出発点と到着点を表します。",
+     "explain_zh": "「N에서 N까지」表示从哪里到哪里。",
+     "explain_ko": "출발하는 곳과 도착하는 곳을 말할 때 「에서 …까지」를 씁니다. 「집에서 학교까지」가 맞습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n저는 공항에 지하철(　) 갑니다.",
+     "options": [
+      "을",
+      "로",
+      "에",
+      "이"
+     ],
+     "answer": 1,
+     "explain": "The means of transport takes (으)로. After the final ㄹ of 「지하철」 it is 「로」.",
+     "explain_ja": "交通手段は「(으)로」で表します。「지하철」はㄹで終わるので「로」です。",
+     "explain_zh": "交通工具用「(으)로」。「지하철」以ㄹ收尾,所以用「로」。",
+     "explain_ko": "이용하는 교통수단 뒤에는 「(으)로」를 씁니다. 「지하철」은 ㄹ 받침으로 끝나므로 「지하철로」가 됩니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n할머니께서는 어제 많이 피곤하셨습니다. 그래서 일찍 (　).",
+     "options": [
+      "입으셨습니다",
+      "쓰셨습니다",
+      "파셨습니다",
+      "주무셨습니다"
+     ],
+     "answer": 3,
+     "explain": "Grandmother was very tired (「피곤하셨습니다」), so she went to bed early. 「주무시다」 is the honorific of 「자다」.",
+     "explain_ja": "「피곤하셨습니다」(お疲れでした)とあるので、早く寝たという内容です。「주무시다」は「자다」の尊敬語です。",
+     "explain_zh": "因为奶奶「피곤하셨습니다」(很累),所以早早睡了。「주무시다」是「자다」的敬语。",
+     "explain_ko": "할머니께서 많이 「피곤하셨습니다」. 그래서 일찍 주무셨다는 말이 자연스럽게 이어집니다. 「주무시다」는 「자다」의 높임말입니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n수업 시간에는 전화를 (　) 마세요.",
+     "options": [
+      "받고",
+      "받아",
+      "받지",
+      "받게"
+     ],
+     "answer": 2,
+     "explain": "A prohibition is 「-지 마세요」: 「받지 마세요」.",
+     "explain_ja": "禁止は「-지 마세요」なので「받지」です。",
+     "explain_zh": "禁止用「-지 마세요」,所以是「받지」。",
+     "explain_ko": "어떤 행동을 하지 말라고 할 때 「-지 마세요」를 씁니다. 「받지 마세요」가 맞습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n이번 주말에 비가 (　) 집에서 쉴 거예요.",
+     "options": [
+      "오면",
+      "오러",
+      "오려고",
+      "오지"
+     ],
+     "answer": 0,
+     "explain": "A condition is expressed with 「-(으)면」: if it rains, I will rest at home.",
+     "explain_ja": "条件は「-(으)면」で表します。雨が降れば家で休むという意味です。",
+     "explain_zh": "条件用「-(으)면」:如果下雨,就在家休息。",
+     "explain_ko": "「비가 오는 경우에」라는 조건은 「-(으)면」으로 말하므로 「오면」이 맞습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n제 동생은 아직 자전거를 (　) 못합니다.",
+     "options": [
+      "타고",
+      "타서",
+      "타면",
+      "타지"
+     ],
+     "answer": 3,
+     "explain": "The long negation of ability is 「-지 못하다」: 「타지 못합니다」.",
+     "explain_ja": "不可能は「-지 못하다」で表すので「타지 못합니다」です。",
+     "explain_zh": "表示不会用「-지 못하다」:「타지 못합니다」。",
+     "explain_ko": "할 수 없다는 말은 「-지 못하다」로 하므로 「타지 못합니다」가 맞습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n다음 주부터 학교에 안 갑니다. (　)입니다.",
+     "options": [
+      "숙제",
+      "방학",
+      "시험",
+      "수업"
+     ],
+     "answer": 1,
+     "explain": "Not going to school for a period from next week means vacation: 「방학」. With an exam or classes one goes to school.",
+     "explain_ja": "来週から学校に行かないので「방학」(学校の休み)です。試験や授業なら学校へ行きます。",
+     "explain_zh": "下周起不去学校,说明是「방학」(放假)。考试或上课都要去学校。",
+     "explain_ko": "학교에 가지 않는 기간은 「방학」입니다. 시험이나 수업이 있으면 학교에 갑니다."
+    },
+    {
+     "q": "다음 글의 내용과 맞지 않는 것을 고르십시오.",
+     "options": [
+      "수업은 오후에 시작합니다.",
+      "교실은 2층에 있습니다.",
+      "책값을 내야 합니다.",
+      "신청은 전화로 합니다."
+     ],
+     "answer": 0,
+     "explain": "The class runs 「토요일 오전 10시 ~ 12시」, so it starts in the morning, not the afternoon.",
+     "explain_ja": "「토요일 오전 10시 ~ 12시」なので、授業は午後ではなく午前に始まります。",
+     "explain_zh": "时间是「토요일 오전 10시 ~ 12시」,课在上午开始,不是下午。",
+     "explain_ko": "「토요일 오전 10시 ~ 12시」라고 했으므로 수업은 오전에 시작합니다.",
+     "passage": 0
+    },
+    {
+     "q": "다음 글의 내용과 맞지 않는 것을 고르십시오.",
+     "options": [
+      "소라는 지금 친구 집에 있습니다.",
+      "소라는 지연이와 숙제를 할 겁니다.",
+      "소라는 엄마하고 저녁을 먹을 겁니다.",
+      "소라는 아홉 시까지 집에 갈 겁니다."
+     ],
+     "answer": 2,
+     "explain": "「여기에서 같이 숙제하고 저녁도 먹을 거예요」: Sora will have dinner with Jiyeon at Jiyeon's home, not with her mother.",
+     "explain_ja": "「여기에서 같이 숙제하고 저녁도 먹을 거예요」なので、夕食はお母さんとではなく、ジヨンの家でジヨンと食べます。",
+     "explain_zh": "「여기에서 같이 숙제하고 저녁도 먹을 거예요」说明她在智妍家和智妍一起吃晚饭,不是和妈妈一起吃。",
+     "explain_ko": "「여기에서 같이 숙제하고 저녁도 먹을 거예요」라고 했으므로 저녁은 엄마가 아니라 지연이와 지연이 집에서 먹습니다.",
+     "passage": 1
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n우리 언니는 은행에서 일합니다. 아침 일찍 나가고 밤늦게 옵니다. 그래서 저는 주말에만 언니하고 이야기합니다.",
+     "options": [
+      "저는 은행에서 일합니다.",
+      "언니는 집에 늦게 옵니다.",
+      "언니는 아침 늦게 나갑니다.",
+      "저는 언니와 매일 저녁 이야기합니다."
+     ],
+     "answer": 1,
+     "explain": "「밤늦게 옵니다」 means she comes home late. She leaves early, so they talk only at weekends.",
+     "explain_ja": "「밤늦게 옵니다」なので遅く帰ります。朝は早く出て、話すのは週末だけです。",
+     "explain_zh": "「밤늦게 옵니다」表示很晚回家。她一早出门,所以只有周末才能聊天。",
+     "explain_ko": "「밤늦게 옵니다」라고 했으므로 언니는 늦게 집에 옵니다. 일찍 나가서 두 사람은 주말에만 이야기합니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n이번 방학에 저는 기차로 여행을 하려고 합니다. 먼저 경주에 가고 그다음에 부산에 갈 겁니다.",
+     "options": [
+      "버스를 타고 여행할 겁니다.",
+      "부산에 먼저 갈 겁니다.",
+      "지난 방학에 경주에 갔습니다.",
+      "경주를 구경한 후에 부산에 갈 겁니다."
+     ],
+     "answer": 3,
+     "explain": "「먼저 경주에 가고 그다음에 부산」: Gyeongju first, then Busan. It is a plan for this vacation, by train.",
+     "explain_ja": "「먼저 경주에 가고 그다음에 부산」なので慶州が先です。今度の休みに列車で行く計画です。",
+     "explain_zh": "「먼저 경주에 가고 그다음에 부산」说明先去庆州再去釜山。是这个假期坐火车旅行的计划。",
+     "explain_ko": "「먼저 경주에 가고 그다음에 부산에 갈 겁니다」라고 했으므로 경주가 먼저입니다. 이번 방학의 계획이고 기차를 탑니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n우리 학교 앞에는 버스 정류장이 있습니다. 지하철역은 조금 멉니다. 그래서 학생들은 버스를 많이 탑니다.",
+     "options": [
+      "버스 정류장은 학교에서 멉니다.",
+      "학생들은 지하철을 더 많이 탑니다.",
+      "지하철역은 학교에서 가깝지 않습니다.",
+      "학교 바로 앞에 지하철역이 있습니다."
+     ],
+     "answer": 2,
+     "explain": "「지하철역은 조금 멉니다」 means the station is not close. What is in front of the school is the bus stop.",
+     "explain_ja": "「지하철역은 조금 멉니다」なので駅は近くありません。学校の前にあるのはバス停です。",
+     "explain_zh": "「지하철역은 조금 멉니다」表示地铁站不近。学校门前的是公交站。",
+     "explain_ko": "「지하철역은 조금 멉니다」라고 했으므로 지하철역은 학교에서 가깝지 않습니다. 학교 앞에 있는 것은 버스 정류장입니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "그래서",
+      "하지만",
+      "왜냐하면",
+      "아니면"
+     ],
+     "answer": 0,
+     "explain": "Haruka speaks Korean well, and as a result the writer asks Haruka questions: 「그래서」.",
+     "explain_ja": "ハルカは韓国語が上手なので、その結果として質問します。「그래서」が合います。",
+     "explain_zh": "因为Haruka韩语很好,所以作者向其请教,用「그래서」。",
+     "explain_ko": "하루카가 한국어를 잘하는 것이 원인이고 모르는 것을 물어보는 것이 결과이므로 「그래서」가 알맞습니다.",
+     "passage": 2
+    },
+    {
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "하루카는 저와 같은 한국 사람입니다.",
+      "두 사람은 서로 다른 반에서 공부합니다.",
+      "하루카는 모르는 것을 저에게 물어봅니다.",
+      "두 사람은 토요일에 함께 공부할 겁니다."
+     ],
+     "answer": 3,
+     "explain": "「이번 토요일에는 하루카의 집에서 같이 공부할 겁니다」. It is the writer who asks Haruka, not the other way round.",
+     "explain_ja": "「이번 토요일에는 하루카의 집에서 같이 공부할 겁니다」とあります。質問するのは筆者で、ハルカではありません。",
+     "explain_zh": "文中说「이번 토요일에는 하루카의 집에서 같이 공부할 겁니다」。提问的是作者,不是Haruka。",
+     "explain_ko": "「이번 토요일에는 하루카의 집에서 같이 공부할 겁니다」라고 했습니다. 모르는 것을 물어보는 사람은 하루카가 아니라 글쓴이입니다.",
+     "passage": 2
+    },
+    {
+     "q": "이 글을 쓴 사람이 하루카에게 물어보는 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "하루카의 집이 가깝습니다.",
+      "선생님이 아주 바쁩니다.",
+      "하루카가 한국어를 잘합니다.",
+      "하루카가 일본어를 가르칩니다."
+     ],
+     "answer": 2,
+     "explain": "The reason comes just before the blank: 「하루카는 한국어를 아주 잘합니다」.",
+     "explain_ja": "空欄の直前の「하루카는 한국어를 아주 잘합니다」が理由です。",
+     "explain_zh": "原因就在空格前面:「하루카는 한국어를 아주 잘합니다」。",
+     "explain_ko": "빈칸 앞의 「하루카는 한국어를 아주 잘합니다」가 이유입니다. 집이 가깝다거나 선생님이 바쁘다는 말은 없습니다.",
+     "passage": 2
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 그런데 아무도 전화를 받지 않았습니다.\n(나) 어제 저녁에 고향의 부모님께 전화를 했습니다.\n(다) 그래서 한 시간 후에 다시 걸었습니다.",
+     "options": [
+      "(가)-(나)-(다)",
+      "(나)-(가)-(다)",
+      "(나)-(다)-(가)",
+      "(다)-(가)-(나)"
+     ],
+     "answer": 1,
+     "explain": "The call comes first (나), 「그런데」 says nobody answered (가), and 「그래서」 leads to calling again (다).",
+     "explain_ja": "まず電話し(나)、「그런데」で誰も出ず(가)、「그래서」もう一度かけた(다)という順です。",
+     "explain_zh": "先打电话(나),「그런데」说明没人接(가),「그래서」过了一小时再打(다)。",
+     "explain_ko": "부모님께 전화를 하고(나), 「그런데」 아무도 받지 않아서(가), 「그래서」 다시 건(다) 순서입니다."
+    }
+   ]
+  }
+ ]
+}

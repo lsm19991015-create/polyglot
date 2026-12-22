@@ -1,0 +1,988 @@
+{
+ "n": 2,
+ "sections": [
+  {
+   "id": "listen",
+   "name": "듣기",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "아니요, 새 휴대폰은 아직 안 나왔어요.",
+      "지난번에 충전기를 빌려주셔서 정말 감사합니다.",
+      "그럼 저도 그 가게에서 살 걸 그랬어요.",
+      "네, 내일 오전에 가져오시면 바로 봐 드릴게요."
+     ],
+     "answer": 3,
+     "explain": "The man says the phone battery drains quickly and asks when he can have it checked, so telling him to bring it tomorrow morning fits. 「언제 가면 될까요」 asks about a time, not about a new phone.",
+     "explain_ja": "男性はバッテリーがすぐ減るのでいつ行けばいいか尋ねています。明日の午前に持ってくれば見るという返事が自然です。「언제 가면 될까요」は時間を聞いていて、新型の話ではありません。",
+     "explain_zh": "男子说电池耗得快，问什么时候可以去检查，所以回答明早带来最合适。「언제 가면 될까요」问的是时间，与新手机无关。",
+     "explain_ko": "남자가 「언제 가면 될까요?」라고 방문 시간을 물었으므로 내일 오전에 가져오라는 대답이 알맞습니다. 새 휴대폰이 나왔는지는 묻지 않았습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "네, 온누리 휴대폰 수리점입니다. 무엇을 도와드릴까요?"
+      },
+      {
+       "s": "남",
+       "t": "산 지 이 년쯤 된 휴대폰인데 충전을 해도 배터리가 금방 닳아서요."
+      },
+      {
+       "s": "여",
+       "t": "배터리를 바꿔야 할 수도 있겠네요. 직접 한번 봐야 알 것 같아요."
+      },
+      {
+       "s": "남",
+       "t": "오늘은 회사에 있어서 못 가는데 그럼 언제 가면 될까요?"
+      }
+     ],
+     "k": "W: Onnuri Phone Repair. How can I help? M: My phone is about two years old, and the battery runs out quickly even after charging. W: It may need a new battery. I'd have to see it in person. M: I'm at work today and can't come; when should I come then?"
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "네, 저도 어제 그 사진을 지웠어요.",
+      "좋지요. 초보자도 환영하니까 한번 구경하러 오세요.",
+      "아니요, 카메라는 고장 난 적이 없어요.",
+      "그럼 동호회를 그만두는 게 낫겠네요."
+     ],
+     "answer": 1,
+     "explain": "The woman asks whether someone who knows little about cameras may join, so saying beginners are welcome fits. 「저 같은 초보도 들어갈 수 있어요?」 is the question to answer.",
+     "explain_ja": "女性はカメラをよく知らない自分でも入れるかと尋ねているので、初心者も歓迎だという返事が自然です。「저 같은 초보도 들어갈 수 있어요?」に答える必要があります。",
+     "explain_zh": "女子问不太懂相机的自己能否加入，所以回答欢迎新手最合适。要回答的是「저 같은 초보도 들어갈 수 있어요?」。",
+     "explain_ko": "여자가 「저 같은 초보도 들어갈 수 있어요?」라고 물었으므로 초보자도 환영한다는 대답이 알맞습니다. 사진을 지웠다는 말은 질문과 관계가 없습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "영호 씨, 사진 동호회 활동을 한다면서요?"
+      },
+      {
+       "s": "남",
+       "t": "네, 한 달에 두 번 회원들과 같이 여기저기 사진을 찍으러 다녀요."
+      },
+      {
+       "s": "여",
+       "t": "재미있겠네요. 저도 해 보고 싶기는 한데 카메라를 잘 모르거든요."
+      },
+      {
+       "s": "남",
+       "t": "우리 모임에는 처음 시작한 사람도 많아요."
+      },
+      {
+       "s": "여",
+       "t": "정말요? 그럼 저 같은 초보도 들어갈 수 있어요?"
+      }
+     ],
+     "k": "W: Youngho, I hear you're in a photography club? M: Yes, twice a month I go around taking photos with the members. W: Sounds fun. I'd like to try, but I don't know much about cameras. M: Many in our group are just starting. W: Really? Then can a beginner like me join?"
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "그럼 물을 더 붓고 두부를 넣어 볼게요.",
+      "맞아요, 저녁은 벌써 밖에서 먹었어요.",
+      "그러면 냉장고를 새로 사야겠네요.",
+      "아니요, 저는 설거지를 좋아해요."
+     ],
+     "answer": 0,
+     "explain": "The man says the stew is a bit salty and suggests adding water or tofu, so agreeing to pour in water and add tofu fits. 「좀 짠데」 is a problem with the taste to fix now.",
+     "explain_ja": "男性はチゲがしょっぱいので水や豆腐を足すといいと言っています。水を足して豆腐を入れるという返事が自然です。「좀 짠데」は今直すべき味の問題です。",
+     "explain_zh": "男子说泡菜汤有点咸，建议加水或豆腐，所以回答加水放豆腐最合适。「좀 짠데」是需要当场解决的味道问题。",
+     "explain_ko": "남자가 「좀 짠데」라고 하며 물이나 두부를 더 넣으라고 했으므로 물을 붓고 두부를 넣겠다는 대답이 알맞습니다. 저녁을 밖에서 먹었다는 말은 상황에 맞지 않습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "제가 처음으로 끓여 본 김치찌개인데 맛 좀 봐 주세요."
+      },
+      {
+       "s": "남",
+       "t": "음, 김치 맛이 잘 나서 맛있기는 한데 좀 짠데요."
+      },
+      {
+       "s": "여",
+       "t": "어떡하지요? 곧 친구들이 올 텐데 간을 잘못 맞췄나 봐요."
+      },
+      {
+       "s": "남",
+       "t": "걱정하지 마세요. 물을 더 넣거나 두부 같은 걸 넣으면 덜 짤 거예요."
+      }
+     ],
+     "k": "W: This is the first kimchi stew I've ever made; please taste it. M: Hmm, the kimchi flavor comes through and it's good, but it's a bit salty. W: What should I do? My friends will be here soon, and I must have seasoned it wrong. M: Don't worry. If you add water or something like tofu, it'll be less salty."
+    },
+    {
+     "q": "다음을 듣고 남자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "렌터카를 빌리러 간다.",
+      "비행기 표를 다시 예약한다.",
+      "숙소에 전화해서 도착 시간을 알린다.",
+      "여행 가방을 싼다."
+     ],
+     "answer": 2,
+     "explain": "The woman says they should tell the lodging they will arrive late, and the man says he will call now. 「제가 지금 전화해 볼게요」 is his next action; she will take care of the rental car.",
+     "explain_ja": "女性は遅く着くことを宿に知らせる必要があると言い、男性は今電話すると答えます。レンタカーは女性が担当します。根拠は「제가 지금 전화해 볼게요」です。",
+     "explain_zh": "女子说要告诉住处会晚到，男子说现在就打电话。租车由女子负责。依据是「제가 지금 전화해 볼게요」。",
+     "explain_ko": "남자가 숙소에 「제가 지금 전화해 볼게요」라고 했습니다. 렌터카 회사에는 여자가 연락하기로 했습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "어떡해요? 안내 방송을 들으니까 비행기가 두 시간이나 늦어진대요."
+      },
+      {
+       "s": "남",
+       "t": "그럼 제주에 밤 열한 시가 다 돼서 도착하겠네요."
+      },
+      {
+       "s": "여",
+       "t": "숙소에 늦게 간다고 알려야 하지 않을까요? 저는 렌터카 회사에 연락해서 시간을 바꿀게요."
+      },
+      {
+       "s": "남",
+       "t": "그래요. 숙소에는 제가 지금 전화해 볼게요."
+      }
+     ],
+     "k": "W: Oh no. According to the announcement, the flight is delayed two whole hours. M: Then we'll arrive in Jeju at almost 11 p.m. W: Shouldn't we tell the lodging we'll be late? I'll contact the rental car company and change the time. M: Okay. I'll call the lodging now."
+    },
+    {
+     "q": "다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "친구에게 먼저 문자를 보낸다.",
+      "친구의 집에 찾아간다.",
+      "친구에게 줄 선물을 사러 간다.",
+      "남자에게 친구의 전화번호를 알려 준다."
+     ],
+     "answer": 0,
+     "explain": "The man suggests sending a short message first, and the woman says she will do it right now. 「지금 바로 보내 볼게요」 shows her next action; visiting is what she finds too much.",
+     "explain_ja": "男性はまず短いメッセージを送ることを勧め、女性は今すぐ送ると言います。根拠は「지금 바로 보내 볼게요」で、訪ねるのは負担だと言っています。",
+     "explain_zh": "男子建议先发一条简短消息，女子说现在就发。依据是「지금 바로 보내 볼게요」，直接上门她觉得有负担。",
+     "explain_ko": "남자가 먼저 문자를 보내 보라고 했고 여자가 「지금 바로 보내 볼게요」라고 했습니다. 직접 찾아가는 것은 부담스럽다고 했습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "친구하고 다툰 지 일주일이 지났는데 아직 연락을 못 했어요."
+      },
+      {
+       "s": "남",
+       "t": "그렇게 기다리기만 하면 사이가 더 어색해질 수도 있어요."
+      },
+      {
+       "s": "여",
+       "t": "그렇다고 갑자기 집으로 찾아가는 건 좀 부담스럽고요."
+      },
+      {
+       "s": "남",
+       "t": "그럼 짧게라도 문자를 먼저 보내 보세요."
+      },
+      {
+       "s": "여",
+       "t": "그게 좋겠네요. 더 늦기 전에 지금 바로 보내 볼게요."
+      }
+     ],
+     "k": "W: It's been a week since I argued with my friend, and I still haven't contacted them. M: If you just wait like that, things might get more awkward. W: But showing up at their home suddenly feels a bit much. M: Then try sending a short message first. W: That sounds good. I'll send it right now before it gets any later."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "세탁기는 산 지 오 년이 넘었다.",
+      "세탁기 수리 기사는 내일 오후에 온다.",
+      "세탁기에서 물이 새고 있다.",
+      "여자는 수리비를 반드시 내야 한다."
+     ],
+     "answer": 1,
+     "explain": "The man says a technician can visit tomorrow afternoon. The machine is eight months old and will not spin, and the repair is free within a year: 「일 년 안에는 무료」.",
+     "explain_ja": "男性は明日の午後に訪問できると言います。洗濯機は購入から8か月で、脱水できない症状です。「일 년 안에는 무료」です。",
+     "explain_zh": "男子说明天下午可以上门。洗衣机才用八个月，故障是无法脱水，「일 년 안에는 무료」。",
+     "explain_ko": "남자가 「내일 오후에 수리 기사가 방문하도록 하겠습니다」라고 했습니다. 산 지 여덟 달밖에 안 되어서 무료이고, 물이 새는 것이 아니라 탈수가 안 됩니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "여보세요, 세탁기가 어제부터 갑자기 탈수가 안 돼서요. 산 지 여덟 달밖에 안 됐는데요."
+      },
+      {
+       "s": "남",
+       "t": "불편하셨겠습니다. 내일 오후에 수리 기사가 방문하도록 하겠습니다."
+      },
+      {
+       "s": "여",
+       "t": "빨리 와 주셔서 다행이네요. 혹시 수리비가 나오나요?"
+      },
+      {
+       "s": "남",
+       "t": "아닙니다. 사신 지 일 년 안에는 무료입니다."
+      }
+     ],
+     "k": "W: Hello, since yesterday my washing machine suddenly won't spin-dry. I bought it only eight months ago. M: That must be inconvenient. We'll have a technician visit tomorrow afternoon. W: I'm glad you can come quickly. Is there a repair fee? M: No. It's free within a year of purchase."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "이 모임은 토요일마다 산에 올라간다.",
+      "참가자는 점심을 준비할 필요가 없다.",
+      "이번에는 아주 높은 산에 올라간다.",
+      "등산하는 날 비가 오면 그다음 주에 간다."
+     ],
+     "answer": 3,
+     "explain": "The woman says that if it rains they will postpone to the following week. They meet once a month, everyone brings lunch, and the mountain is low: 「낮아서 처음 오는 분도」.",
+     "explain_ja": "雨なら次の週に延期すると言っています。集まりは月1回で、昼食は各自持参、山は低いです。",
+     "explain_zh": "女子说下雨就推迟到下一周。聚会每月一次，午饭自带，山也不高。",
+     "explain_ko": "여자가 「비가 오면 그다음 주로 미룰게요」라고 했습니다. 모임은 한 달에 한 번이고 점심은 각자 준비하며 산은 낮습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "회장님, 이번 달 등산 모임은 어느 산으로 가요?"
+      },
+      {
+       "s": "여",
+       "t": "셋째 주 토요일에 푸른산에 가기로 했어요. 산이 낮아서 처음 오는 분도 괜찮아요."
+      },
+      {
+       "s": "남",
+       "t": "점심은 어떻게 해요?"
+      },
+      {
+       "s": "여",
+       "t": "각자 싸 오시면 돼요. 그리고 그날 비가 오면 그다음 주로 미룰게요."
+      },
+      {
+       "s": "남",
+       "t": "한 달에 한 번이라 그런지 많이 기다려지네요."
+      }
+     ],
+     "k": "M: President, which mountain is this month's hiking outing to? W: We're set to go to Mt. Pureun on the third Saturday. It's low, so even first-timers are fine. M: What about lunch? W: Everyone brings their own. And if it rains that day, we'll postpone to the following week. M: Maybe because it's only once a month, I really look forward to it."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 혼자서 요리책을 보고 연습했다.",
+      "여자가 배운 음식은 만들기가 아주 어려웠다.",
+      "여자는 시장에서 재료를 사서 요리를 배웠다.",
+      "남자는 그 요리 수업을 들은 적이 있다."
+     ],
+     "answer": 2,
+     "explain": "The woman says that in the class she bought ingredients at a market first and then cooked. She says it was easier than expected, and the man has not attended: 「저도 한번 가 보고 싶네요」.",
+     "explain_ja": "女性は授業でまず市場で材料を買ってから料理したと言います。思ったより簡単で、男性は「저도 한번 가 보고 싶네요」なのでまだ受けていません。",
+     "explain_zh": "女子说课上先去市场买食材再做菜。她觉得比想象的简单，男子说「저도 한번 가 보고 싶네요」，说明还没上过。",
+     "explain_ko": "여자는 수업에서 「먼저 시장에 가서 재료를 고르고」 음식을 만들었다고 했습니다. 생각보다 어렵지 않았다고 했고 남자는 아직 가 보지 않았습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "지난 주말에 요리 수업에 갔다면서요? 어땠어요?"
+      },
+      {
+       "s": "여",
+       "t": "선생님하고 먼저 시장에 가서 재료를 고르고, 돌아와서 갈비찜을 만들었어요."
+      },
+      {
+       "s": "남",
+       "t": "갈비찜은 시간도 오래 걸리고 어렵지 않아요?"
+      },
+      {
+       "s": "여",
+       "t": "저도 걱정했는데 직접 해 보니까 생각보다 간단하더라고요."
+      },
+      {
+       "s": "남",
+       "t": "그래요? 저도 한번 가 보고 싶네요."
+      }
+     ],
+     "k": "M: I hear you went to a cooking class last weekend. How was it? W: First we went to the market with the teacher and chose ingredients, then came back and made braised short ribs. M: Don't braised short ribs take a long time, and aren't they hard to make? W: I worried too, but once I did it myself it was simpler than I expected. M: Really? I'd like to go too."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 버스를 타고 경주를 구경했다.",
+      "남자는 경주에서 자전거를 타고 다녔다.",
+      "남자는 여행하는 동안 계속 비를 맞았다.",
+      "여자는 지난달에 경주에 다녀왔다."
+     ],
+     "answer": 1,
+     "explain": "The man says he got around by bicycle. It rained only on the last day, and the woman has not been since school: 「수학여행으로 가 보고 한 번도 못 갔어요」.",
+     "explain_ja": "男性は自転車で回ったと言います。雨は最終日だけで、女性は「수학여행으로 가 보고 한 번도 못 갔어요」です。",
+     "explain_zh": "男子说他骑自行车游览。只有最后一天下雨，女子「수학여행으로 가 보고 한 번도 못 갔어요」。",
+     "explain_ko": "남자가 「자전거를 빌려서 타고 다녔는데」라고 했습니다. 비는 마지막 날에만 왔고 여자는 수학여행 이후로 경주에 가지 못했습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "지난주에 경주 여행은 잘 다녀왔어요?"
+      },
+      {
+       "s": "남",
+       "t": "네, 역 앞에서 자전거를 빌려서 타고 다녔는데 정말 좋았어요. 마지막 날에 비가 온 것만 빼고요."
+      },
+      {
+       "s": "여",
+       "t": "부럽네요. 저는 고등학교 때 수학여행으로 가 보고 한 번도 못 갔어요."
+      },
+      {
+       "s": "남",
+       "t": "밤에 보는 연못 경치가 특히 멋있으니까 꼭 다시 가 보세요."
+      }
+     ],
+     "k": "W: Did you have a good trip to Gyeongju last week? M: Yes, I rented a bicycle in front of the station to get around and it was really great, except for rain on the last day. W: I envy you. I haven't been once since my high school trip. M: The pond view at night is especially beautiful, so do go again."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "수리점은 예전보다 늦게까지 문을 연다.",
+      "수리점은 이번 달부터 일요일에도 영업한다.",
+      "자전거 점검은 항상 무료이다.",
+      "수리점은 다른 곳으로 이사했다."
+     ],
+     "answer": 0,
+     "explain": "The notice says closing time moves from seven to nine from this month, so the shop is open later. It stays closed on Sundays, and the free check is for April only: 「사월 한 달 동안」.",
+     "explain_ja": "今月から閉店が7時から9時になるので、以前より遅くまで開いています。日曜は休みで、無料点検は「사월 한 달 동안」だけです。",
+     "explain_zh": "通知说本月起关门时间从七点改为九点，营业更晚了。周日仍休息，免费检查仅限「사월 한 달 동안」。",
+     "explain_ko": "「이번 달부터 저녁 일곱 시가 아니라 아홉 시까지」 영업한다고 했습니다. 일요일은 쉬고 무료 점검은 사월에만 합니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "안녕하세요, 두바퀴 자전거 수리점입니다. 퇴근 후에 오시는 손님들을 위해 이번 달부터 저녁 일곱 시가 아니라 아홉 시까지 문을 엽니다. 일요일은 전과 같이 쉽니다. 또한 사월 한 달 동안은 브레이크와 타이어를 무료로 점검해 드리니 많이 이용해 주시기 바랍니다."
+      }
+     ],
+     "k": "M: Hello, this is Two Wheels Bicycle Repair. For customers coming after work, from this month we're open until 9 p.m. instead of 7. We're closed on Sundays as before. Also, during April we'll check brakes and tires for free, so please make use of it."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "합창 동호회는 주말마다 모인다.",
+      "이 동호회에 들어가려면 노래 시험을 먼저 봐야 한다.",
+      "동호회는 올해 처음 만들어졌다.",
+      "합창 동호회는 악보를 못 읽어도 들어갈 수 있다."
+     ],
+     "answer": 3,
+     "explain": "The announcement says you may join even if you cannot read music. They meet on Wednesday evenings, there is no audition, and the club has existed for five years: 「생긴 지 오 년」.",
+     "explain_ja": "楽譜が読めなくても入れると言っています。集まりは水曜の夜で、試験はなく、できて「오 년」です。",
+     "explain_zh": "广播说不识谱也可以加入。活动在周三晚上，没有考试，社团已成立「오 년」。",
+     "explain_ko": "「악보를 못 읽어도 괜찮습니다」라고 했습니다. 모임은 수요일 저녁이고 시험은 없으며 동호회는 생긴 지 오 년이 됐습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "직원 여러분, 합창 동호회에서 새 회원을 모집합니다. 생긴 지 오 년이 된 저희 동호회는 매주 수요일 저녁에 모여 연습합니다. 악보를 못 읽어도 괜찮습니다. 선배 회원들이 천천히 가르쳐 드립니다. 시험은 없으니 노래를 좋아하는 분이라면 누구든지 연습실로 오세요."
+      }
+     ],
+     "k": "W: Colleagues, the choir club is recruiting new members. Our club, founded five years ago, meets to practice every Wednesday evening. It's fine if you can't read music; senior members will teach you slowly. There's no audition, so anyone who loves singing, come to the practice room."
+    },
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "고장 난 물건은 빨리 새것으로 바꿔야 한다.",
+      "물건을 살 때에는 가격이 가장 중요하다.",
+      "고장 난 물건은 고쳐서 오래 쓰는 것이 좋다.",
+      "의자는 직접 만들어서 쓰는 것이 좋다."
+     ],
+     "answer": 2,
+     "explain": "The woman says she wants to fix the chair leg because a repaired item can be used for years and less is thrown away. 「고쳐 쓰면」 is her view; buying new is the man's suggestion.",
+     "explain_ja": "女性は直せば何年も使えてごみも減るので、椅子の脚を直そうと言います。「고쳐 쓰면」が女性の考えで、新品を買うのは男性の提案です。",
+     "explain_zh": "女子认为修好还能用几年，垃圾也少，所以要修椅子腿。「고쳐 쓰면」是她的观点，买新的是男子的建议。",
+     "explain_ko": "여자는 「고쳐 쓰면 몇 년은 더 쓸 수 있고 쓰레기도 줄일 수 있잖아요」라고 말합니다. 새로 사자는 것은 남자의 생각입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "의자 다리가 또 흔들리네요. 오래되기도 했는데 이번 기회에 새로 사는 게 어때요?"
+      },
+      {
+       "s": "여",
+       "t": "다리만 다시 조이면 되는데 왜 버려요?"
+      },
+      {
+       "s": "남",
+       "t": "수리를 맡기면 돈도 들고 가져가기도 귀찮잖아요."
+      },
+      {
+       "s": "여",
+       "t": "그래도 고쳐 쓰면 몇 년은 더 쓸 수 있고 쓰레기도 줄일 수 있잖아요."
+      }
+     ],
+     "k": "M: The chair leg is wobbling again. It's old too; how about buying a new one this time? W: We only need to tighten the leg again; why throw it out? M: Getting it repaired costs money and taking it in is a hassle. W: Still, if we fix it we can use it for a few more years and cut down on trash."
+    },
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "여행을 가기 전에는 시간표를 자세히 짜야 한다.",
+      "여행 계획은 너무 꽉 차게 세우지 않는 것이 좋다.",
+      "유명한 장소는 모두 가 보아야 한다.",
+      "여행은 친구와 함께 가야 즐겁다."
+     ],
+     "answer": 1,
+     "explain": "The man says that with a tight plan you only rush around, and leaving free time lets you enjoy unexpected places. 「여유가 있어야」 is his point.",
+     "explain_ja": "男性は予定を詰め込むと急ぐだけになり、空き時間があってこそ思いがけない場所を楽しめると言います。要点は「여유가 있어야」です。",
+     "explain_zh": "男子认为行程排太满只会赶路，留有余地才能享受意外发现的地方。重点是「여유가 있어야」。",
+     "explain_ko": "남자는 「여유가 있어야」 우연히 발견한 곳도 즐길 수 있다고 말합니다. 시간표를 자세히 짜자는 것은 여자의 생각입니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "여수 여행 계획을 한 시간 단위로 짜 봤어요."
+      },
+      {
+       "s": "남",
+       "t": "하루에 일곱 군데나 가요? 그러면 구경보다 이동만 하게 될 텐데요."
+      },
+      {
+       "s": "여",
+       "t": "멀리까지 갔는데 하나라도 더 봐야지요."
+      },
+      {
+       "s": "남",
+       "t": "여유가 있어야 우연히 발견한 골목이나 식당도 즐길 수 있어요. 저는 그게 진짜 여행 같아요."
+      }
+     ],
+     "k": "W: I planned the Yeosu trip hour by hour. M: Seven places in one day? You'll spend the time moving rather than sightseeing. W: Going all that way, we should see as much as we can. M: Only with some slack can you enjoy an alley or restaurant you come across. That feels like real travel to me."
+    },
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "친한 친구에게는 좋은 말만 해야 한다.",
+      "친구와 다툰 후에는 시간이 지나기를 기다려야 한다.",
+      "친구가 많을수록 좋은 것은 아니다.",
+      "친한 사이일수록 서운한 것은 솔직하게 말해야 한다."
+     ],
+     "answer": 3,
+     "explain": "The woman says that hiding hurt feelings lets them pile up, and that the closer the friend, the more you should say so calmly. 「친할수록」 carries her point.",
+     "explain_ja": "女性は不満を我慢すると積もっていくので、親しいほど落ち着いて話すべきだと言います。「친할수록」が要点です。",
+     "explain_zh": "女子认为委屈憋着会越积越多，越亲近越应该心平气和地说出来。重点是「친할수록」。",
+     "explain_ko": "여자는 「친할수록」 참지 말고 차분하게 말해야 한다고 합니다. 그냥 참으면 서운한 마음만 쌓인다고 했으므로 기다리라는 뜻이 아닙니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "친한 친구가 약속 시간에 자꾸 늦는데 말하기가 좀 그래요. 사이가 나빠질까 봐요."
+      },
+      {
+       "s": "여",
+       "t": "계속 참다가는 서운한 마음만 쌓일 거예요."
+      },
+      {
+       "s": "남",
+       "t": "친한 사이인데 그런 것까지 꼭 말해야 할까요?"
+      },
+      {
+       "s": "여",
+       "t": "친할수록 차분하게 솔직히 말해야 나중에 오해가 안 생겨요."
+      }
+     ],
+     "k": "M: My close friend keeps being late, but it's awkward to say anything. I'm afraid we'll fall out. W: If you keep holding it in, the hurt will just build up. M: We're close; do I really need to say even that? W: The closer you are, the more you should say it calmly and honestly, so misunderstandings don't arise later."
+    },
+    {
+     "q": "남자가 수리점에 간 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "노트북 화면에 문제가 생겨서",
+      "새 노트북을 고르려고",
+      "커피 얼룩이 묻은 가방을 맡기려고",
+      "지운 파일을 다시 찾으려고"
+     ],
+     "answer": 0,
+     "explain": "The man says his laptop screen sometimes turns black. The coffee spill is a possible cause, and the files are still there: 「먼저 옮겨도 될까요」.",
+     "explain_ja": "男性はノートパソコンの画面が時々黒くなると言います。コーヒーをこぼしたことは原因の可能性にすぎず、ファイルは残っていて「먼저 옮겨도 될까요」と尋ねています。",
+     "explain_zh": "男子说笔记本屏幕时常变黑。洒咖啡是可能的原因，文件还在，所以问「먼저 옮겨도 될까요」。",
+     "explain_ko": "남자가 「노트북 화면이 가끔 까맣게 변해요」라고 했습니다. 파일은 지워진 것이 아니라 맡기기 전에 옮기려는 것입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "사장님, 노트북 화면이 가끔 까맣게 변해요."
+      },
+      {
+       "s": "여",
+       "t": "언제부터 그랬어요? 혹시 떨어뜨린 적이 있나요?"
+      },
+      {
+       "s": "남",
+       "t": "떨어뜨리지는 않았고 지난주에 커피를 조금 쏟았어요. 바로 닦았는데요."
+      },
+      {
+       "s": "여",
+       "t": "그러면 안쪽에 커피가 들어갔을 수 있어요. 열어 봐야 하니까 이틀 정도 맡겨 주세요."
+      },
+      {
+       "s": "남",
+       "t": "그 안에 중요한 파일이 있는데 먼저 옮겨도 될까요?"
+      },
+      {
+       "s": "여",
+       "t": "네, 그렇게 하세요."
+      }
+     ],
+     "k": "M: Excuse me, my laptop screen sometimes goes black. W: Since when? Did you drop it? M: I didn't drop it, but last week I spilled a little coffee. I wiped it right away. W: Then coffee may have got inside. I have to open it, so please leave it for about two days. M: There are important files on it; may I move them first? W: Yes, go ahead."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 노트북을 떨어뜨렸다.",
+      "여자는 그 자리에서 바로 수리해 주었다.",
+      "남자는 노트북에 커피를 쏟은 적이 있다.",
+      "남자는 파일을 옮기지 않고 맡겨야 한다."
+     ],
+     "answer": 2,
+     "explain": "The man says he spilled a little coffee last week. He did not drop it, it needs about two days, and he may move the files: 「그렇게 하세요」.",
+     "explain_ja": "男性は先週コーヒーを少しこぼしたと言います。落としてはおらず、2日ほど預ける必要があり、ファイル移動は「그렇게 하세요」と認められました。",
+     "explain_zh": "男子说上周洒了点咖啡。没有摔过，需要寄放两天左右，转移文件也得到了「그렇게 하세요」的允许。",
+     "explain_ko": "남자가 「지난주에 커피를 조금 쏟았어요」라고 했습니다. 떨어뜨리지는 않았고 이틀 정도 맡겨야 하며 파일은 먼저 옮겨도 됩니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "사장님, 노트북 화면이 가끔 까맣게 변해요."
+      },
+      {
+       "s": "여",
+       "t": "언제부터 그랬어요? 혹시 떨어뜨린 적이 있나요?"
+      },
+      {
+       "s": "남",
+       "t": "떨어뜨리지는 않았고 지난주에 커피를 조금 쏟았어요. 바로 닦았는데요."
+      },
+      {
+       "s": "여",
+       "t": "그러면 안쪽에 커피가 들어갔을 수 있어요. 열어 봐야 하니까 이틀 정도 맡겨 주세요."
+      },
+      {
+       "s": "남",
+       "t": "그 안에 중요한 파일이 있는데 먼저 옮겨도 될까요?"
+      },
+      {
+       "s": "여",
+       "t": "네, 그렇게 하세요."
+      }
+     ],
+     "k": "M: Excuse me, my laptop screen sometimes goes black. W: Since when? Did you drop it? M: I didn't drop it, but last week I spilled a little coffee. I wiped it right away. W: Then coffee may have got inside. I have to open it, so please leave it for about two days. M: There are important files on it; may I move them first? W: Yes, go ahead."
+    },
+    {
+     "q": "남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "부모님 생신에는 음식을 직접 만드는 것보다 사 드리는 것이 낫다.",
+      "요리는 당일에 해야 가장 맛있다.",
+      "미역국은 누구나 쉽게 끓일 수 있다.",
+      "요리는 중요한 날 전에 미리 연습해 보는 것이 좋다."
+     ],
+     "answer": 3,
+     "explain": "The man says trying it for the first time on the day could fail and proposes practicing this weekend. 「미리 한번 만들어 보자」 states his idea.",
+     "explain_ja": "男性は当日初めて作ると失敗するかもしれないので、今週末に練習しようと言います。「미리 한번 만들어 보자」が考えを表しています。",
+     "explain_zh": "男子认为当天第一次做可能失败，提议本周末先练。「미리 한번 만들어 보자」就是他的想法。",
+     "explain_ko": "남자는 그날 갑자기 하면 실패할 수 있으니 「미리 한번 만들어 보자」고 합니다. 음식을 사자는 말은 하지 않았습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "오빠, 다음 달 엄마 생신에 미역국을 직접 끓여 드리고 싶은데 잘할 수 있을까?"
+      },
+      {
+       "s": "남",
+       "t": "한 번도 안 해 봤잖아. 그날 갑자기 하다가는 실패할 수도 있어."
+      },
+      {
+       "s": "여",
+       "t": "그럼 어떻게 하지?"
+      },
+      {
+       "s": "남",
+       "t": "이번 주말에 나랑 미리 한번 만들어 보자. 내가 가르쳐 줄게."
+      }
+     ],
+     "k": "W: I want to cook seaweed soup myself for Mom's birthday next month; can I manage it? M: You've never made it. If you suddenly try on the day, you might fail. W: Then what should I do? M: Let's practice making it together this weekend. I'll teach you."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "어머니의 생신은 이번 주말이다.",
+      "여자는 미역국을 끓여 본 적이 없다.",
+      "남자는 미역국을 끓일 줄 모른다.",
+      "여자는 어머니께 요리를 배우기로 했다."
+     ],
+     "answer": 1,
+     "explain": "The man says 「한 번도 안 해 봤잖아」, so she has never made it. The birthday is next month, and it is the man who will teach her.",
+     "explain_ja": "男性が「한 번도 안 해 봤잖아」と言うので、女性は作ったことがありません。誕生日は来月で、教えるのは男性です。",
+     "explain_zh": "男子说「한 번도 안 해 봤잖아」，可见女子没做过。生日在下个月，教她的是男子。",
+     "explain_ko": "남자가 「한 번도 안 해 봤잖아」라고 했습니다. 생신은 다음 달이고 요리는 남자가 가르쳐 주기로 했습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "오빠, 다음 달 엄마 생신에 미역국을 직접 끓여 드리고 싶은데 잘할 수 있을까?"
+      },
+      {
+       "s": "남",
+       "t": "한 번도 안 해 봤잖아. 그날 갑자기 하다가는 실패할 수도 있어."
+      },
+      {
+       "s": "여",
+       "t": "그럼 어떻게 하지?"
+      },
+      {
+       "s": "남",
+       "t": "이번 주말에 나랑 미리 한번 만들어 보자. 내가 가르쳐 줄게."
+      }
+     ],
+     "k": "W: I want to cook seaweed soup myself for Mom's birthday next month; can I manage it? M: You've never made it. If you suddenly try on the day, you might fail. W: Then what should I do? M: Let's practice making it together this weekend. I'll teach you."
+    },
+    {
+     "q": "여자가 말하는 걷는 여행의 좋은 점으로 알맞은 것을 고르십시오.",
+     "options": [
+      "짧은 시간에 많은 곳에 갈 수 있다.",
+      "돈이 하나도 들지 않는다.",
+      "지나치기 쉬운 것을 보고 사람들과 만날 수 있다.",
+      "몸이 전혀 힘들지 않다."
+     ],
+     "answer": 2,
+     "explain": "She says walking lets you see things you would pass by in a car and talk with people along the road. 「지나치기 쉬운 것들이 보여요」 is the clue.",
+     "explain_ja": "車だと通り過ぎがちなものが見え、道沿いの人と話せると言います。根拠は「지나치기 쉬운 것들이 보여요」です。",
+     "explain_zh": "她说步行能看到坐车容易错过的东西，还能和路上的人交谈。依据是「지나치기 쉬운 것들이 보여요」。",
+     "explain_ko": "여자는 「차를 타면 지나치기 쉬운 것들이 보여요」라고 했고 동네 어르신들과 이야기도 나누게 된다고 했습니다. 빨리 갈 수 있다는 말은 없습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "오늘은 걸어서 전국을 여행한 작가 한소라 씨를 모셨습니다. 걷는 여행의 좋은 점이 뭘까요?"
+      },
+      {
+       "s": "여",
+       "t": "차를 타면 지나치기 쉬운 것들이 보여요. 길가의 작은 가게에도 들르게 되고 동네 어르신들과 이야기도 나누게 되지요."
+      },
+      {
+       "s": "남",
+       "t": "힘들 때는 없었나요?"
+      },
+      {
+       "s": "여",
+       "t": "발에 물집이 생겨서 포기하고 싶었어요. 그런데 한 할머니께서 밥을 차려 주시며 응원해 주셔서 다시 걸을 수 있었어요."
+      }
+     ],
+     "k": "M: Today we have writer Han Sora, who traveled the whole country on foot. What's good about traveling on foot? W: You see things you'd easily pass by in a car. You end up stopping at little roadside shops and chatting with elderly locals. M: Weren't there hard times? W: I got blisters on my feet and wanted to give up. But an elderly woman cooked me a meal and cheered me on, so I could walk again."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 할머니의 응원을 받고 계속 걸었다.",
+      "여자는 발이 아파서 여행을 그만두었다.",
+      "여자는 자동차로 전국을 여행했다.",
+      "남자는 여자와 함께 걸어서 여행했다."
+     ],
+     "answer": 0,
+     "explain": "She wanted to give up because of blisters, but a grandmother's meal and encouragement got her walking again. 「다시 걸을 수 있었어요」 shows she did not quit.",
+     "explain_ja": "まめができてやめたかったが、おばあさんの食事と応援でまた歩けました。「다시 걸을 수 있었어요」からやめていないと分かります。",
+     "explain_zh": "她因起水泡想放弃，但一位奶奶做饭鼓励她，让她又能走了。「다시 걸을 수 있었어요」说明没有放弃。",
+     "explain_ko": "할머니께서 밥을 차려 주시며 응원해 주셔서 「다시 걸을 수 있었어요」라고 했습니다. 포기하고 싶었지만 포기하지는 않았습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "오늘은 걸어서 전국을 여행한 작가 한소라 씨를 모셨습니다. 걷는 여행의 좋은 점이 뭘까요?"
+      },
+      {
+       "s": "여",
+       "t": "차를 타면 지나치기 쉬운 것들이 보여요. 길가의 작은 가게에도 들르게 되고 동네 어르신들과 이야기도 나누게 되지요."
+      },
+      {
+       "s": "남",
+       "t": "힘들 때는 없었나요?"
+      },
+      {
+       "s": "여",
+       "t": "발에 물집이 생겨서 포기하고 싶었어요. 그런데 한 할머니께서 밥을 차려 주시며 응원해 주셔서 다시 걸을 수 있었어요."
+      }
+     ],
+     "k": "M: Today we have writer Han Sora, who traveled the whole country on foot. What's good about traveling on foot? W: You see things you'd easily pass by in a car. You end up stopping at little roadside shops and chatting with elderly locals. M: Weren't there hard times? W: I got blisters on my feet and wanted to give up. But an elderly woman cooked me a meal and cheered me on, so I could walk again."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "읽기",
+   "group": "read",
+   "passages": [
+    {
+     "text": "우리 배드민턴 동호회는 처음에 동네 친구 다섯 명이 시작했다. 아침 일찍 모여 운동하다 보니 지나가던 사람들이 관심을 보였고 지금은 회원이 서른 명이 넘는다. 사람이 늘어나면서 실력 차이 때문에 초보 회원이 눈치를 보는 일도 생겼다. (　　) 우리는 한 달에 두 번 경험이 많은 회원과 초보 회원이 짝을 이루어 연습하는 날을 만들었다.",
+     "k": "Our badminton club was started by five neighborhood friends. As we met early in the morning to exercise, passers-by showed interest, and now there are more than thirty members. As numbers grew, beginners sometimes felt self-conscious because of skill gaps. (　　) we made a day, twice a month, when experienced members and beginners pair up to practice."
+    },
+    {
+     "text": "작년 겨울에 혼자 강릉으로 여행을 갔다. 바다를 보고 돌아오는 길에 지갑을 잃어버린 것을 알았다. 기차 시간은 다가오는데 돈도 신분증도 없어서 눈앞이 캄캄했다. 그때 점심을 먹었던 식당에서 전화가 왔다. 사장님이 내 지갑에 있던 명함을 보고 연락하신 것이었다. 지갑을 돌려받으면서 나는 몇 번이나 고개를 숙여 (　　).",
+     "k": "Last winter I traveled alone to Gangneung. On the way back after seeing the sea, I realized I had lost my wallet. Train time was nearing, and with no money or ID, everything went dark before my eyes. Just then a call came from the restaurant where I had eaten lunch. The owner had contacted me after seeing the business card in my wallet. As I got the wallet back, I bowed my head again and again (　　)."
+    },
+    {
+     "text": "친구의 고민을 들으면 우리는 흔히 해결 방법부터 말해 준다. 도와주고 싶은 마음 때문이다. 그러나 상대방은 답을 몰라서가 아니라 자신의 마음을 알아주기를 바라서 이야기를 꺼내는 경우가 많다. 이럴 때 \"그럴 게 아니라 이렇게 해\"라고 하면 상대는 혼난 것처럼 느낄 수 있다. 먼저 \"많이 속상했겠다\" 하고 충분히 들어 주는 것이 좋다. 조언은 상대가 원할 때 해도 늦지 않다.",
+     "k": "When we hear a friend's worry, we often tell them a solution first, because we want to help. But often the person brings it up not because they don't know the answer but because they want their feelings understood. If you then say \"Don't do that, do this,\" they may feel scolded. It is better first to say \"You must have been really upset\" and listen fully. Advice is not too late when they want it."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n가방을 버스에 (　　) 그냥 내려서 버스 회사에 급하게 전화했어요.",
+     "options": [
+      "둘까 봐",
+      "두려면",
+      "둔 채로",
+      "둘 만큼"
+     ],
+     "answer": 2,
+     "explain": "「-(으)ㄴ 채로」 means that one state stays as it is while something else is done: the bag was still on the bus when the speaker got off. 「둘까 봐」 would express worry about leaving it, which does not fit.",
+     "explain_ja": "「-(으)ㄴ 채로」は、ある状態のまま別のことをするという意味で、かばんをバスに置いたまま降りたことを表します。「둘까 봐」は「置くのではないかと心配して」という意味なので合いません。",
+     "explain_zh": "「-(으)ㄴ 채로」表示保持某种状态的同时做另一件事，这里是包还留在车上人就下了车。「둘까 봐」表示担心会放下，放在这里不通。",
+     "explain_ko": "앞의 상태가 그대로 있는데 다른 일을 할 때 「-(으)ㄴ 채로」를 씁니다. 가방이 버스에 그대로 있는데 내렸다는 뜻입니다. 「둘까 봐」는 그렇게 될 것을 걱정한다는 말이라 맞지 않습니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n이 라디오는 너무 오래돼서 아무리 (　　) 소리가 잘 안 나요.",
+     "options": [
+      "고쳐도",
+      "고치면",
+      "고치려고",
+      "고치자마자"
+     ],
+     "answer": 0,
+     "explain": "「아무리」 goes with 「-아/어도」: no matter how much it is repaired, the sound is still bad. 「고치면」 gives a condition and does not go with 「아무리」.",
+     "explain_ja": "「아무리」は「-아/어도」と一緒に使い、いくら直しても音がよく出ないという意味です。「고치면」は条件を表し、「아무리」とは合いません。",
+     "explain_zh": "「아무리」与「-아/어도」搭配，表示不管怎么修，声音还是不好。「고치면」表示条件，不能与「아무리」搭配。",
+     "explain_ko": "「아무리」는 「-아/어도」와 함께 써서 여러 번 고쳤지만 소용이 없다는 뜻을 나타냅니다. 「고치면」은 조건을 말하므로 「아무리」와 어울리지 않습니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n요리를 할 때마다 어머니 생각이 (　　).",
+     "options": [
+      "날 뻔해요",
+      "나기로 해요",
+      "나야 해요",
+      "나곤 해요"
+     ],
+     "answer": 3,
+     "explain": "「-곤 하다」 describes something that happens repeatedly, matching 「할 때마다」. 「-(으)ㄹ 뻔하다」 means something almost happened.",
+     "explain_ja": "「-곤 하다」は繰り返し起こることを表し、「할 때마다」と合います。「-(으)ㄹ 뻔하다」はもう少しで起こるところだったという意味です。",
+     "explain_zh": "「-곤 하다」表示反复发生，与「할 때마다」呼应。「-(으)ㄹ 뻔하다」是差一点发生。",
+     "explain_ko": "「할 때마다」처럼 되풀이되는 일에는 「-곤 하다」를 씁니다. 「날 뻔하다」는 거의 그렇게 될 상황이었지만 그렇게 되지 않았다는 뜻입니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n모임 장소가 바뀌었는데 민수가 아직 (　　) 걱정이에요.",
+     "options": [
+      "모르는 대신에",
+      "모를까 봐",
+      "모를 만큼",
+      "모르고 나니"
+     ],
+     "answer": 1,
+     "explain": "「-(으)ㄹ까 봐」 expresses worry that something may be the case and pairs with 「걱정이에요」. 「-고 나니」 is for after finishing an action.",
+     "explain_ja": "「-(으)ㄹ까 봐」は心配を表し、「걱정이에요」と合います。「-고 나니」は何かをした後の表現です。",
+     "explain_zh": "「-(으)ㄹ까 봐」表示担心，与「걱정이에요」搭配。「-고 나니」用于做完某事之后。",
+     "explain_ko": "어떤 일이 있을까 걱정할 때 「-(으)ㄹ까 봐」를 씁니다. 「-는 대신에」는 다른 것으로 바꿀 때, 「-고 나니」는 일을 마친 뒤에 쓰는 말입니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n버튼을 【누르기만 하면】 커피가 나와요.",
+     "options": [
+      "누르는 동안에만",
+      "누르면 바로",
+      "누른 후에도",
+      "누를수록 더"
+     ],
+     "answer": 1,
+     "explain": "「-기만 하면」 means that pressing alone is enough and the result follows. 「누르면 바로」 keeps that meaning; 「누르는 동안에만」 would require holding it.",
+     "explain_ja": "「-기만 하면」は押すだけで結果が出るという意味で、「누르면 바로」が同じです。「누르는 동안에만」は押し続ける必要があります。",
+     "explain_zh": "「-기만 하면」表示只要一按就行，与「누르면 바로」一致。「누르는 동안에만」则要一直按着。",
+     "explain_ko": "「누르기만 하면」은 누르는 것 하나로 충분하다는 뜻이어서 「누르면 바로」와 비슷합니다. 「누르는 동안에만」은 계속 누르고 있어야 한다는 말입니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n주말에 비가 와서 캠핑을 【취소할 수밖에 없었어요】.",
+     "options": [
+      "취소할 뻔했어요",
+      "취소할까 말까 했어요",
+      "취소하는 척했어요",
+      "취소해야만 했어요"
+     ],
+     "answer": 3,
+     "explain": "「-(으)ㄹ 수밖에 없다」 means there was no other choice, like 「-아/어야만 하다」. 「취소할 뻔했어요」 means it was not cancelled.",
+     "explain_ja": "「-(으)ㄹ 수밖에 없다」はほかに方法がないという意味で、「-아/어야만 하다」と同じです。「취소할 뻔했어요」は取り消していません。",
+     "explain_zh": "「-(으)ㄹ 수밖에 없다」表示别无选择，相当于「-아/어야만 하다」。「취소할 뻔했어요」则是没取消。",
+     "explain_ko": "「취소할 수밖에 없었어요」는 다른 방법이 없어서 취소했다는 뜻입니다. 「취소할 뻔했어요」는 실제로는 취소하지 않았다는 말입니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n선배는 회사 일이 【바쁜데도】 동호회 일을 열심히 도와줘요.",
+     "options": [
+      "바쁘지만",
+      "바쁠까 봐",
+      "바쁠수록",
+      "바쁘기만 하면"
+     ],
+     "answer": 0,
+     "explain": "「-(으)ㄴ데도」 means that something happens in spite of the situation: the senior is busy but still helps, so 「바쁘지만」 is closest. 「바쁠수록」 would mean the busier, the more they help.",
+     "explain_ja": "「-(으)ㄴ데도」は「それなのに」という意味で、忙しいけれど手伝ってくれるということなので、「바쁘지만」が最も近いです。「바쁠수록」は「忙しければ忙しいほど」という意味です。",
+     "explain_zh": "「-(으)ㄴ데도」表示尽管如此，前辈虽然忙但还是帮忙，所以「바쁘지만」最接近。「바쁠수록」是“越忙越……”的意思。",
+     "explain_ko": "「바쁜데도」는 바쁘지만 그래도 도와준다는 뜻이므로 「바쁘지만」과 비슷합니다. 「바쁠수록」은 더 바쁠 때 더 많이 도와준다는 말이 되어 뜻이 다릅니다."
+    },
+    {
+     "q": "다음은 무엇에 대한 글입니까? 알맞은 것을 고르십시오.\n흔들리는 식탁, 잘 안 닫히는 옷장 문, 버리지 마세요!\n경력 20년의 기사가 집으로 찾아가 튼튼하게 고쳐 드립니다.",
+     "options": [
+      "새 가구 할인 판매",
+      "이삿짐 옮기기",
+      "가구 수리 서비스",
+      "집 청소 대신 해 주기"
+     ],
+     "answer": 2,
+     "explain": "A wobbly table and a wardrobe door that will not close are to be fixed at your home, not thrown away. 「고쳐 드립니다」 shows it advertises a repair service.",
+     "explain_ja": "ぐらつく食卓や閉まりにくいたんすの扉を、捨てずに家に来て直すという内容です。「고쳐 드립니다」から修理サービスの広告です。",
+     "explain_zh": "摇晃的餐桌、关不好的衣柜门不要扔，师傅上门修。「고쳐 드립니다」说明是维修服务广告。",
+     "explain_ko": "흔들리는 식탁과 옷장 문을 버리지 말라고 하며 「고쳐 드립니다」라고 했으므로 가구 수리 광고입니다. 새 가구를 판다는 말은 없습니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n[요리 교실 안내]\n'한 냄비 저녁' 만들기\n• 일시: 매주 화요일 저녁 7시~9시 (4주 과정)\n• 대상: 혼자 사는 직장인 12명\n• 재료비: 4만 원 (수업료 없음)\n• 앞치마와 음식 담을 통은 직접 준비",
+     "options": [
+      "수업료로 사만 원을 내야 한다.",
+      "직장인이면 누구나 인원 제한 없이 들을 수 있다.",
+      "만든 음식을 담아 갈 통을 가져가야 한다.",
+      "수업은 한 번만 한다."
+     ],
+     "answer": 2,
+     "explain": "Participants bring their own apron and food container. The 40,000 won is for ingredients and there is no tuition: 「수업료 없음」.",
+     "explain_ja": "エプロンと料理を入れる容器は自分で用意します。4万ウォンは材料費で「수업료 없음」です。",
+     "explain_zh": "围裙和装食物的盒子需自备。四万韩元是材料费，「수업료 없음」。",
+     "explain_ko": "「앞치마와 음식 담을 통은 직접 준비」라고 되어 있습니다. 4만 원은 재료비이고 수업은 4주 과정이며 12명만 들을 수 있습니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n[동호회 게시판]\n이번 주 토요일 독서 모임은 늘 만나던 카페가 공사 중이어서 구립 도서관 2층 모임방에서 합니다. 시간은 그대로 오후 3시입니다. 모임방에서는 음식을 먹을 수 없으니 음료는 뚜껑이 있는 것만 가져오세요.",
+     "options": [
+      "모임 시간이 한 시간 늦어졌다.",
+      "이번 모임은 장소만 바뀌었다.",
+      "모임방에서 간식을 먹을 수 있다.",
+      "카페 공사는 이미 끝났다."
+     ],
+     "answer": 1,
+     "explain": "The café is under construction, so this meeting moves to the library while the time stays 3 p.m. 「시간은 그대로」 shows only the place changes.",
+     "explain_ja": "カフェが工事中なので場所は図書館に変わりますが、時間は午後3時のままです。「시간은 그대로」です。",
+     "explain_zh": "咖啡馆施工，这次改到图书馆，时间仍是下午三点：「시간은 그대로」。",
+     "explain_ko": "장소는 도서관 모임방으로 바뀌었지만 「시간은 그대로」라고 했습니다. 모임방에서는 음식을 먹을 수 없습니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n냉장고에 넣어 둔 채소가 금방 시들어서 버린 적이 있을 것이다. 대파는 씻어서 물기를 없앤 다음 잘라서 얼려 두면 한 달 가까이 쓸 수 있다. 다만 한 번 녹인 것을 다시 얼리면 맛이 떨어지니까 한 번 쓸 만큼씩 나누어 담는 것이 좋다.",
+     "options": [
+      "대파는 씻지 않고 얼려야 한다.",
+      "얼린 대파는 일주일만 쓸 수 있다.",
+      "한 번 녹인 대파를 다시 얼리면 맛이 더 좋아진다.",
+      "대파는 한 번 쓸 양으로 나누어 얼리는 것이 좋다."
+     ],
+     "answer": 3,
+     "explain": "It advises dividing green onions into single-use portions, because refreezing lowers the taste. They keep almost a month: 「한 달 가까이」.",
+     "explain_ja": "再冷凍すると味が落ちるので、1回分ずつ分けて入れるよう勧めています。「한 달 가까이」使えます。",
+     "explain_zh": "建议按一次用量分装，因为反复冷冻味道会变差。可以用「한 달 가까이」。",
+     "explain_ko": "「한 번 쓸 만큼씩 나누어 담는 것이 좋다」고 했습니다. 대파는 씻어서 얼리고 한 달 가까이 쓸 수 있습니다."
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 확인해 보니 어이없게도 전원 선이 빠져 있었다.\n(나) 아침에 일어났는데 전기밥솥이 켜지지 않았다.\n(다) 하마터면 멀쩡한 밥솥을 버릴 뻔했다.\n(라) 고장이 난 줄 알고 새로 살 생각까지 했다.",
+     "options": [
+      "(나)-(라)-(가)-(다)",
+      "(나)-(다)-(가)-(라)",
+      "(라)-(나)-(다)-(가)",
+      "(가)-(나)-(라)-(다)"
+     ],
+     "answer": 0,
+     "explain": "(나) is the event, (라) the mistaken judgment, (가) the discovery, and (다) the reflection on what almost happened.",
+     "explain_ja": "(나)が出来事、(라)が勘違い、(가)が確認して分かったこと、(다)が「捨てるところだった」という感想です。",
+     "explain_zh": "(나)是事件，(라)是误判，(가)是查明原因，(다)是“差点扔掉”的感想。",
+     "explain_ko": "밥솥이 켜지지 않은 (나) 다음에 고장으로 생각한 (라)가 옵니다. 그 뒤에 확인한 (가)가 오고, 버릴 뻔했다는 (다)가 마지막입니다."
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 그런데 같이 이야기를 나눠 보니 내가 오해한 것이었다.\n(나) 동료가 며칠 동안 나에게 인사를 하지 않았다.\n(다) 나에게 화가 난 것 같아서 용기를 내어 차를 마시자고 했다.\n(라) 동료는 안경을 안 써서 나를 못 알아봤다고 하면서 웃었다.",
+     "options": [
+      "(다)-(나)-(라)-(가)",
+      "(나)-(가)-(라)-(다)",
+      "(나)-(다)-(가)-(라)",
+      "(라)-(나)-(다)-(가)"
+     ],
+     "answer": 2,
+     "explain": "(나) states the problem, (다) the writer's reaction, (가) reveals a misunderstanding with 「같이 이야기를 나눠 보니」, and (라) explains it.",
+     "explain_ja": "(나)が問題、(다)が対応、(가)は「같이 이야기를 나눠 보니」で誤解だと分かり、(라)がその中身を説明します。",
+     "explain_zh": "(나)提出问题，(다)是应对，(가)用「같이 이야기를 나눠 보니」指出是误会，(라)说明原因。",
+     "explain_ko": "동료가 인사를 안 한 (나) 다음에 차를 마시자고 한 (다)가 옵니다. 「같이 이야기를 나눠 보니」의 (가)에서 오해임이 드러나고 (라)가 그 까닭을 말합니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "하지만",
+      "그래서",
+      "왜냐하면",
+      "그렇지 않으면"
+     ],
+     "answer": 1,
+     "explain": "The problem of beginners feeling awkward is the reason for creating the pair practice day, so a cause-result word is needed. 「왜냐하면」 would introduce a reason, not a result.",
+     "explain_ja": "初心者が気まずいという問題が、ペア練習の日を作った理由なので「그래서」です。「왜냐하면」は後に理由が来る時に使います。",
+     "explain_zh": "新手不自在的问题是设立结对练习日的原因，应用「그래서」。「왜냐하면」后面接的是原因而非结果。",
+     "explain_ko": "앞의 문제가 원인이고 뒤의 일이 그 결과이므로 「그래서」가 알맞습니다. 「왜냐하면」은 뒤에 이유가 올 때 씁니다.",
+     "passage": 0
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "이 동호회는 회원이 처음보다 많이 늘었다.",
+      "이 동호회는 일이 끝난 저녁 시간에 모여 운동한다.",
+      "초보 회원은 받지 않는다.",
+      "짝 연습은 매일 한다."
+     ],
+     "answer": 0,
+     "explain": "It started with five and now has over thirty. They meet early in the morning, and pair practice is twice a month: 「한 달에 두 번」.",
+     "explain_ja": "5人で始まり、今は30人を超えます。活動は朝早くで、ペア練習は「한 달에 두 번」です。",
+     "explain_zh": "起初五人，现在超过三十人。活动在清晨，结对练习「한 달에 두 번」。",
+     "explain_ko": "처음 다섯 명이었는데 「지금은 회원이 서른 명이 넘는다」고 했습니다. 아침 일찍 모이고 짝 연습은 한 달에 두 번입니다.",
+     "passage": 0
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "사과를 받아 냈다",
+      "길을 물어보았다",
+      "음식값을 깎았다",
+      "감사 인사를 드렸다"
+     ],
+     "answer": 3,
+     "explain": "The writer got the lost wallet back and bowed many times, which is how thanks are given. Nothing was done that calls for an apology from the owner.",
+     "explain_ja": "財布を返してもらって何度も頭を下げたので、お礼を言ったのです。店主が謝ることは何もありません。",
+     "explain_zh": "拿回钱包后多次低头鞠躬，是在道谢。店主没有做需要道歉的事。",
+     "explain_ko": "지갑을 돌려받으며 「몇 번이나 고개를 숙여」 한 말은 감사 인사입니다. 사장님은 도움을 주었으므로 사과를 받을 일이 아닙니다.",
+     "passage": 1
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "글쓴이는 친구와 함께 강릉에 갔다.",
+      "식당 사장이 명함을 보고 글쓴이에게 연락했다.",
+      "글쓴이는 지갑을 바다에서 잃어버려 찾지 못했다.",
+      "글쓴이는 경찰서에서 지갑을 받았다."
+     ],
+     "answer": 1,
+     "explain": "The owner of the restaurant saw the business card in the wallet and called. The writer traveled alone: 「혼자」.",
+     "explain_ja": "食堂の店主が財布の中の名刺を見て連絡しました。筆者は「혼자」旅行しました。",
+     "explain_zh": "餐馆老板看到钱包里的名片后联系了作者。作者是「혼자」去的。",
+     "explain_ko": "「사장님이 내 지갑에 있던 명함을 보고 연락하신 것」이라고 했습니다. 글쓴이는 혼자 여행했고 지갑을 돌려받았습니다.",
+     "passage": 1
+    },
+    {
+     "q": "이 글의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "친구가 고민을 말하면 되도록 빨리 해결 방법을 알려 주어야 한다.",
+      "고민은 혼자서 해결하는 것이 가장 좋다.",
+      "고민을 들을 때는 조언보다 먼저 마음을 알아주어야 한다.",
+      "친구에게는 어떤 조언도 해서는 안 된다."
+     ],
+     "answer": 2,
+     "explain": "The text says to listen fully and acknowledge feelings first, and that advice can come when wanted. 「먼저」 gives the order; it does not forbid advice.",
+     "explain_ja": "まず十分に聞いて気持ちを理解し、助言は望まれた時でよいという内容です。「먼저」は順序を示し、助言を禁じてはいません。",
+     "explain_zh": "文章主张先充分倾听、理解对方的心情，建议等对方需要时再给。「먼저」说的是顺序，并非禁止建议。",
+     "explain_ko": "「먼저」 충분히 들어 주고 조언은 상대가 원할 때 하라고 했습니다. 조언을 절대 하지 말라는 뜻은 아닙니다.",
+     "passage": 2
+    },
+    {
+     "q": "사람들이 해결 방법부터 말하는 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "친구를 혼내고 싶어서",
+      "이야기를 빨리 끝내고 싶어서",
+      "친구가 답을 달라고 부탁해서",
+      "친구를 도와주고 싶어서"
+     ],
+     "answer": 3,
+     "explain": "The second sentence gives the reason directly: 「도와주고 싶은 마음 때문이다」. Feeling scolded is a result the listener may experience, not the intention.",
+     "explain_ja": "2文目に「도와주고 싶은 마음 때문이다」と理由があります。叱られたように感じるのは相手の受け取り方で、意図ではありません。",
+     "explain_zh": "第二句直接说明原因：「도와주고 싶은 마음 때문이다」。“像挨训”是对方可能的感受，不是本意。",
+     "explain_ko": "글에서 「도와주고 싶은 마음 때문이다」라고 했습니다. 혼난 것처럼 느끼는 것은 상대의 느낌일 뿐 말하는 사람의 목적이 아닙니다.",
+     "passage": 2
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "답을 몰라서가 아니라 마음을 알아주기를 바라서 고민을 말하는 경우가 많다.",
+      "고민을 말하는 사람은 항상 조언을 기다린다.",
+      "조언은 상대의 이야기를 다 듣기도 전에 바로 해 주어야 효과가 있다.",
+      "\"많이 속상했겠다\"라는 말은 상대를 혼내는 말이다."
+     ],
+     "answer": 0,
+     "explain": "The text says people often speak up because they want their feelings understood, not because they lack the answer: 「마음을 알아주기를 바라서」.",
+     "explain_ja": "相手は答えを知らないからではなく「마음을 알아주기를 바라서」話すことが多いとあります。",
+     "explain_zh": "文中说对方开口往往不是不知道答案，而是「마음을 알아주기를 바라서」。",
+     "explain_ko": "글에 「자신의 마음을 알아주기를 바라서」 이야기를 꺼내는 경우가 많다고 나옵니다. 「많이 속상했겠다」는 마음을 알아주는 말입니다.",
+     "passage": 2
+    }
+   ]
+  }
+ ]
+}

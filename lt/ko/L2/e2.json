@@ -1,0 +1,834 @@
+{
+ "n": 2,
+ "sections": [
+  {
+   "id": "listen",
+   "name": "듣기",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "그럼 벌써 이사를 끝냈어요.",
+      "그럼 직접 한번 보러 갈게요.",
+      "그럼 방을 보지 말고 가세요.",
+      "그럼 제가 방을 팔게요."
+     ],
+     "answer": 1,
+     "explain": "The agent says there is a bright room near the school, so wanting to go and see it fits. She has not moved yet.",
+     "explain_ja": "学校の近くに明るい部屋があると言われたので、見に行くと答えるのが自然です。まだ引っ越していません。",
+     "explain_zh": "对方说学校附近有间亮堂的房子,回答要亲自去看看最自然。她还没搬家。",
+     "explain_ko": "학교 근처에 밝은 방이 있다고 했으므로 보러 가겠다는 말이 알맞습니다. 아직 이사를 하지 않았습니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "안녕하세요. 학교 근처에서 혼자 살 방을 구하고 있어요."
+      },
+      {
+       "s": "남자",
+       "t": "잘 오셨어요. 마침 햇빛이 잘 들고 조용한 방이 하나 있어요."
+      }
+     ],
+     "k": "F: Hello. I'm looking for a room near the school to live in alone. M: You've come at the right time. As it happens, there's a sunny, quiet room."
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "빠른 걸로 받았어요.",
+      "네, 편지를 읽었어요.",
+      "아니요, 주소를 몰랐군요.",
+      "빠른 걸로 보내 주세요."
+     ],
+     "answer": 3,
+     "explain": "The clerk asks which service to use, so choosing the fast one fits. She is sending, not receiving.",
+     "explain_ja": "普通か速達かを聞かれたので、速いほうで送ってほしいと答えます。受け取るのではなく送る場面です。",
+     "explain_zh": "对方问寄普通还是快件,所以回答寄快的。她是在寄东西,不是收东西。",
+     "explain_ko": "보통과 빠른 것 중에서 고르라고 했으므로 「빠른 걸로 보내 주세요」가 알맞습니다. 지금은 받는 것이 아니라 보내는 상황입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "이 서류를 부산에 보내려고 해요. 내일까지 꼭 도착해야 해요."
+      },
+      {
+       "s": "남자",
+       "t": "보통으로 보내시겠어요, 빠른 걸로 보내시겠어요?"
+      }
+     ],
+     "k": "F: I'd like to send these documents to Busan. They really have to arrive by tomorrow. M: Will you send them by regular or express?"
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "미안해요. 생일을 잊어버렸어요.",
+      "축하해요. 선물이 마음에 드세요?",
+      "고마워요. 이런 목도리를 갖고 싶었어요.",
+      "괜찮아요. 제가 늦게 왔어요."
+     ],
+     "answer": 2,
+     "explain": "She is receiving a birthday present, so thanking him fits. 「축하해요」 is what the giver says.",
+     "explain_ja": "誕生日プレゼントをもらう場面なので、お礼を言うのが自然です。「축하해요」は贈る側の言葉です。",
+     "explain_zh": "她在收生日礼物,所以应道谢。「축하해요」是送礼的人说的话。",
+     "explain_ko": "생일 선물을 받는 상황이므로 고맙다는 말이 알맞습니다. 「축하해요」는 선물을 주는 사람이 하는 말입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "이 상자는 뭐예요?"
+      },
+      {
+       "s": "남자",
+       "t": "유나 씨 생일 선물이에요. 축하해요. 따뜻한 목도리니까 추울 때 하세요."
+      }
+     ],
+     "k": "F: What's this box? M: It's your birthday present, Yuna. Happy birthday! It's a warm scarf, so wear it when it's cold."
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "좋아요. 저도 요즘 운동이 필요했어요.",
+      "좋아요. 어제 같이 뛰었군요.",
+      "아니요, 아침을 벌써 먹었어요.",
+      "그래요. 공원이 문을 닫았으면 좋겠어요."
+     ],
+     "answer": 0,
+     "explain": "He invites her to jog from tomorrow, so agreeing fits. They have not run together yet.",
+     "explain_ja": "明日から一緒に走ろうと誘われたので、賛成するのが自然です。まだ一緒に走っていません。",
+     "explain_zh": "男子邀请她明天起一起跑步,所以同意最自然。两人还没一起跑过。",
+     "explain_ko": "남자가 내일부터 같이 뛰자고 했으므로 좋다고 하는 대답이 알맞습니다. 아직 같이 뛴 적은 없습니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "내일 아침에 뭐 할 거예요?"
+      },
+      {
+       "s": "남자",
+       "t": "공원에서 뛰려고 해요. 건강을 위해서 내일부터 아침마다 뛸 거예요. 혼자 하면 재미없을 것 같은데 같이 할래요?"
+      }
+     ],
+     "k": "F: What are you doing tomorrow morning? M: I'm going to run in the park. For my health, I'll run every morning from tomorrow. It may be boring alone, so will you join me?"
+    },
+    {
+     "q": "다음을 듣고 이어지는 말로 알맞은 것을 고르십시오.",
+     "options": [
+      "감사합니다. 왼쪽으로 가면 되는군요.",
+      "미안합니다. 길을 가르쳐 드릴게요.",
+      "아니요, 지하철을 만든 적이 없어요.",
+      "그렇군요. 오른쪽으로만 가겠습니다."
+     ],
+     "answer": 0,
+     "explain": "She is told to cross and then go left, so confirming 「왼쪽」 with thanks fits. Going only right contradicts the directions.",
+     "explain_ja": "横断歩道を渡って左へ行くと教わったので、お礼を言って確認します。「오른쪽」は案内と反対です。",
+     "explain_zh": "对方说过马路后往左走,所以道谢并确认往左。「오른쪽」与指路内容相反。",
+     "explain_ko": "횡단보도를 건너서 왼쪽으로 가라고 했으므로 고맙다고 하며 확인하는 말이 알맞습니다. 「오른쪽」은 안내와 반대입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "저기요, 말씀 좀 묻겠습니다. 지하철역이 어디에 있어요?"
+      },
+      {
+       "s": "남자",
+       "t": "저 앞에 있는 횡단보도를 건너서 왼쪽으로 쭉 가세요."
+      }
+     ],
+     "k": "F: Excuse me, may I ask you something? Where is the subway station? M: Cross the crosswalk up ahead and go straight along to the left."
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "편의점",
+      "공항",
+      "우체국",
+      "도서관"
+     ],
+     "answer": 2,
+     "explain": "They weigh a parcel going to Canada and mention 「국제 우편」 (international mail), so this is a post office.",
+     "explain_ja": "小包の重さを量り、「국제 우편」と言っているので郵便局です。",
+     "explain_zh": "称包裹重量,还提到「국제 우편」(国际邮件),所以是邮局。",
+     "explain_ko": "소포의 무게를 재고 「국제 우편」 요금을 말하므로 우체국입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "안녕하세요. 캐나다에 이 소포를 보내려고 해요."
+      },
+      {
+       "s": "남자",
+       "t": "여기에 올려 주세요. 3킬로그램이네요. 국제 우편 요금은 사만 원입니다."
+      }
+     ],
+     "k": "F: Hello. I'd like to send this parcel to Canada. M: Put it here, please. It's 3 kg. The international mail charge is 40,000 won."
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "가구점",
+      "부동산",
+      "호텔",
+      "관리실"
+     ],
+     "answer": 1,
+     "explain": "Deposit and monthly rent for a one-room apartment are discussed at a real estate agency. A 「관리실」 manages a building and does not offer rooms.",
+     "explain_ja": "ワンルームの保証金と家賃を相談しているので不動産屋です。「관리실」は建物を管理する所で、部屋を紹介しません。",
+     "explain_zh": "在谈单间的押金和月租,所以是房产中介。「관리실」是管理楼房的地方,不介绍房子。",
+     "explain_ko": "원룸의 보증금과 월세를 묻고 방을 소개하므로 부동산입니다. 「관리실」은 건물을 관리하는 곳이라 방을 소개하지 않습니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "혼자 살 원룸을 찾는데 월세가 오십만 원 정도면 좋겠어요."
+      },
+      {
+       "s": "여자",
+       "t": "보증금 오백만 원에 월세 사십팔만 원짜리 방이 있어요."
+      }
+     ],
+     "k": "M: I'm looking for a studio apartment for myself; about 500,000 won a month would be good. F: There's one with a 5 million won deposit and 480,000 won monthly rent."
+    },
+    {
+     "q": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "병원",
+      "수영장",
+      "신발 가게",
+      "헬스장"
+     ],
+     "answer": 3,
+     "explain": "A membership, a trainer and treadmills point to a gym (헬스장).",
+     "explain_ja": "会員登録、トレーナー、ランニングマシンからジムだとわかります。",
+     "explain_zh": "会员、教练、跑步机说明这里是健身房。",
+     "explain_ko": "「석 달 회원」으로 등록하고 「러닝 머신」을 쓰므로 헬스장입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "석 달 회원으로 등록하고 싶어요."
+      },
+      {
+       "s": "남자",
+       "t": "네. 러닝 머신은 저쪽에 있고, 처음 오신 날에는 선생님이 기계 쓰는 법을 알려 드려요."
+      }
+     ],
+     "k": "F: I'd like to sign up for a three-month membership. M: Sure. The treadmills are over there, and on your first day a trainer shows you how to use the equipment."
+    },
+    {
+     "q": "다음은 무엇에 대해 말하고 있습니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "세탁",
+      "전화번호",
+      "음식 값",
+      "택배"
+     ],
+     "answer": 3,
+     "explain": "A delivery is due today and will be left at the door: the topic is a parcel delivery.",
+     "explain_ja": "今日届く荷物を玄関の前に置いてもらう話なので、宅配の話です。",
+     "explain_zh": "今天要送到的东西放在门口,话题是快递。",
+     "explain_ko": "오늘 오는 물건을 문 앞에 놓아 달라고 부탁하는 이야기이므로 택배에 대한 이야기입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "오늘 인터넷에서 산 물건이 오는데 집에 아무도 없어요."
+      },
+      {
+       "s": "여자",
+       "t": "그럼 기사님께 부탁하면 돼요. 문 앞에 놓아 주실 거예요."
+      }
+     ],
+     "k": "M: Something I bought online is coming today, but nobody is home. F: Then just ask the driver. They'll leave it at the door for you."
+    },
+    {
+     "q": "다음은 무엇에 대해 말하고 있습니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "선물",
+      "날씨",
+      "숙제",
+      "교통"
+     ],
+     "answer": 0,
+     "explain": "They discuss what to give a friend who likes reading: a present.",
+     "explain_ja": "本の好きな友達に何を贈るかを話しているので、プレゼントの話です。",
+     "explain_zh": "在商量送什么给喜欢看书的朋友,话题是礼物。",
+     "explain_ko": "책을 좋아하는 친구에게 무엇을 줄지 말하므로 선물에 대한 이야기입니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "다음 주 태호 씨 생일에 뭘 주면 좋을까요?"
+      },
+      {
+       "s": "남자",
+       "t": "책 읽는 걸 좋아하니까 작은 스탠드가 어때요?"
+      }
+     ],
+     "k": "F: What should we give Taeho for his birthday next week? M: He likes reading, so how about a small desk lamp?"
+    },
+    {
+     "q": "다음은 무엇에 대해 말하고 있습니까? 알맞은 것을 고르십시오.",
+     "options": [
+      "값",
+      "나이",
+      "길",
+      "계절"
+     ],
+     "answer": 2,
+     "explain": "They talk about which way and which bus stop to use to reach the museum: directions.",
+     "explain_ja": "博物館への行き方と降りる停留所の話なので、道の話です。",
+     "explain_zh": "在说怎么去博物馆、在哪一站下车,话题是路线。",
+     "explain_ko": "박물관에 어떻게 가는지와 어디에서 내리는지를 말하므로 길에 대한 이야기입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "시립 박물관에 가려면 여기에서 어떻게 가야 해요?"
+      },
+      {
+       "s": "여자",
+       "t": "7번 버스를 타고 시장 앞에서 내린 다음에 똑바로 걸어가세요."
+      }
+     ],
+     "k": "M: How do I get to the city museum from here? F: Take bus 7, get off in front of the market and walk straight."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 다음 달에 이사할 겁니다.",
+      "남자의 새집은 회사에서 가깝습니다.",
+      "새집의 방은 전보다 큽니다.",
+      "남자는 걸어서 한 시간이 걸립니다."
+     ],
+     "answer": 1,
+     "explain": "He moved last week; the new room is smaller but he can now walk to work in ten minutes.",
+     "explain_ja": "先週引っ越しました。部屋は狭くなりましたが、会社まで歩いて10分になりました。",
+     "explain_zh": "他上周搬了家,房间变小了,但走十分钟就能到公司。",
+     "explain_ko": "남자는 지난주에 이사했고, 방은 작아졌지만 회사까지 걸어서 십 분이 걸린다고 했습니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "지난주에 이사했지요? 새집은 어때요?"
+      },
+      {
+       "s": "남자",
+       "t": "방은 전보다 작아요. 그래도 회사까지 걸어서 십 분밖에 안 걸려서 좋아요."
+      }
+     ],
+     "k": "F: You moved last week, right? How's the new place? M: The room is smaller than before, but it's only a ten-minute walk to work, so I like it."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 택배를 이미 받았습니다.",
+      "남자는 택배를 보내려고 합니다.",
+      "택배는 내일 도착할 겁니다.",
+      "여자의 택배는 경비실에 있습니다."
+     ],
+     "answer": 3,
+     "explain": "The driver says he left it at the security office since no one was home; she will collect it on the way home.",
+     "explain_ja": "留守だったので「경비실에 맡겼어요」と言っています。女性は帰りに受け取ります。",
+     "explain_zh": "快递员说家里没人,放在了门卫室,女子下班回来时去取。",
+     "explain_ko": "남자가 집에 아무도 없어서 「경비실에 맡겼어요」라고 했습니다. 여자는 집에 가는 길에 찾을 것입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "택배 기사인데요. 댁에 안 계셔서 상자를 경비실에 맡겼어요."
+      },
+      {
+       "s": "여자",
+       "t": "아, 감사합니다. 퇴근하고 가는 길에 찾을게요."
+      }
+     ],
+     "k": "M: This is the delivery driver. You weren't home, so I left the box at the security office. F: Oh, thank you. I'll pick it up on my way home from work."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "오늘은 어머니의 생신입니다.",
+      "여자는 케이크를 직접 만들었습니다.",
+      "남자는 선물을 벌써 샀습니다.",
+      "두 사람은 식당에서 저녁을 먹습니다."
+     ],
+     "answer": 0,
+     "explain": "He says 「오늘이 어머니 생신」. He has no present yet and will cook dinner at home; she suggests buying a cake.",
+     "explain_ja": "「오늘이 어머니 생신」と言っています。プレゼントはまだで、夕食は家で作ります。",
+     "explain_zh": "男子说「오늘이 어머니 생신」。礼物还没买,晚饭打算在家做。",
+     "explain_ko": "남자가 「오늘이 어머니 생신」이라고 했습니다. 선물은 아직 못 샀고, 저녁은 집에서 만들 것입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "오늘이 어머니 생신인데 아직 선물을 못 샀어요."
+      },
+      {
+       "s": "여자",
+       "t": "저녁은 어떻게 할 거예요?"
+      },
+      {
+       "s": "남자",
+       "t": "제가 집에서 만들려고요."
+      },
+      {
+       "s": "여자",
+       "t": "그럼 가는 길에 케이크를 사 가세요."
+      }
+     ],
+     "k": "M: Today is my mother's birthday, and I haven't bought a present yet. F: What about dinner? M: I'm going to cook at home. F: Then buy a cake on the way."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 매일 아침에 뜁니다.",
+      "여자는 자전거를 팔았습니다.",
+      "남자는 무릎 때문에 뛰지 않으려고 합니다.",
+      "두 사람은 주말마다 등산합니다."
+     ],
+     "answer": 2,
+     "explain": "He says his knee hurts, so he plans to walk instead of running. The woman rides a bicycle.",
+     "explain_ja": "膝が痛いので、走らずに歩くつもりだと言っています。女性は自転車に乗っています。",
+     "explain_zh": "男子说膝盖疼,打算不跑步,改成走路。女子骑自行车。",
+     "explain_ko": "남자는 「무릎이 아파서」 뛰지 않고 걸으려고 한다고 했습니다. 여자는 자전거를 탑니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "요즘도 아침마다 뛰어요?"
+      },
+      {
+       "s": "남자",
+       "t": "아니요. 무릎이 아파서 뛰지 말고 걸으려고 해요."
+      },
+      {
+       "s": "여자",
+       "t": "저는 요즘 자전거를 타는데 무릎에 괜찮은 것 같아요."
+      }
+     ],
+     "k": "F: Do you still run every morning? M: No. My knee hurts, so I'm going to walk instead of running. F: I've been cycling, and it seems fine for the knees."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 지하철을 타려고 합니다.",
+      "여자는 반대쪽에서 버스를 타야 합니다.",
+      "이 버스는 곧 시청에 도착합니다.",
+      "남자는 버스를 운전하고 있습니다."
+     ],
+     "answer": 1,
+     "explain": "The man says this bus goes the other way, so she must cross the road and take it there.",
+     "explain_ja": "この方向では市役所に行かないので、道を渡って反対側で乗るように言っています。",
+     "explain_zh": "男子说这边的车不去市政府,要过马路到对面坐。",
+     "explain_ko": "남자가 이쪽 버스는 시청에 안 가니까 「길을 건너서」 타라고 했습니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "실례합니다. 여기에서 3번 버스를 타면 시청에 가요?"
+      },
+      {
+       "s": "남자",
+       "t": "아니요. 이쪽은 반대 방향이에요. 길을 건너서 타세요."
+      }
+     ],
+     "k": "F: Excuse me. If I take bus 3 here, will it go to City Hall? M: No. This side goes the opposite way. Cross the road and take it there."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "여자는 침대를 버리려고 합니다.",
+      "남자는 침대를 사려고 합니다.",
+      "여자는 책상을 새로 샀습니다.",
+      "두 사람은 오늘 이사를 합니다."
+     ],
+     "answer": 0,
+     "explain": "She says she will throw the bed away because it is old, and take the desk with her.",
+     "explain_ja": "ベッドは古いので捨て、机は持っていくと言っています。引っ越しは今日ではなく土曜日です。",
+     "explain_zh": "女子说床旧了要扔掉,书桌带走。搬家是周六,不是今天。",
+     "explain_ko": "여자는 침대가 낡아서 「버리고 가려고요」라고 했고 책상은 가져갑니다. 이사는 오늘이 아니라 토요일입니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "토요일에 이사하지요? 이 침대도 가져가요?"
+      },
+      {
+       "s": "여자",
+       "t": "아니요. 오래돼서 버리고 가려고요. 책상만 가져갈 거예요."
+      }
+     ],
+     "k": "M: You're moving on Saturday, right? Are you taking this bed too? F: No. It's old, so I'm going to throw it out. I'm only taking the desk."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "남자는 가방을 직접 샀습니다.",
+      "남자는 누나에게 가방을 줬습니다.",
+      "여자는 가방이 마음에 안 듭니다.",
+      "남자는 누나에게서 가방을 받았습니다."
+     ],
+     "answer": 3,
+     "explain": "He says his older sister bought it for him on his birthday (「누나가 사 줬어요」). The woman likes it.",
+     "explain_ja": "誕生日に「누나가 사 줬어요」と言っています。女性はかばんをほめています。",
+     "explain_zh": "男子说是生日时姐姐给买的(「누나가 사 줬어요」)。女子觉得包很好看。",
+     "explain_ko": "남자가 생일에 「누나가 사 줬어요」라고 했습니다. 여자는 가방이 멋있다고 했습니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "가방이 멋있네요. 새로 샀어요?"
+      },
+      {
+       "s": "남자",
+       "t": "아니요. 지난 생일에 누나가 사 줬어요."
+      },
+      {
+       "s": "여자",
+       "t": "색깔이 참 예뻐요. 누나가 잘 골랐네요."
+      }
+     ],
+     "k": "F: That's a nice bag. Did you just buy it? M: No. My sister bought it for me on my last birthday. F: The color is really pretty. She chose well."
+    },
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "운동은 주말에 오래 하는 것이 좋습니다.",
+      "운동은 짧게라도 매일 하는 것이 좋습니다.",
+      "비싼 운동 기구가 있어야 합니다.",
+      "바쁜 사람은 운동을 쉬어야 합니다."
+     ],
+     "answer": 1,
+     "explain": "He says ten minutes every day is better than a long session once a week.",
+     "explain_ja": "週に一度長くするより、毎日10分でもしたほうがいいと言っています。",
+     "explain_zh": "男子认为与其一周长时间运动一次,不如每天运动十分钟。",
+     "explain_ko": "남자는 일주일에 한 번 오래 하는 것보다 「매일 십 분」이 낫다고 말합니다.",
+     "script": [
+      {
+       "s": "여자",
+       "t": "저는 바빠서 일요일에만 세 시간씩 운동해요."
+      },
+      {
+       "s": "남자",
+       "t": "그것보다 매일 십 분이라도 하는 게 더 좋아요. 가끔 오래 하면 다치기 쉽거든요."
+      }
+     ],
+     "k": "F: I'm busy, so I only exercise for three hours on Sundays. M: Doing even ten minutes daily is better than that. Long sessions now and then make it easy to get hurt."
+    },
+    {
+     "q": "다음을 듣고 여자가 선물로 화분을 고른 이유로 알맞은 것을 고르십시오.",
+     "options": [
+      "값이 가장 싼 선물이어서",
+      "친구가 화분을 좋아해서",
+      "새집의 공기에 좋을 것 같아서",
+      "꽃집이 집에서 가까워서"
+     ],
+     "answer": 2,
+     "explain": "She says new homes smell a little and she thought a plant would make the air better (「공기가 좋아질 것 같아서」).",
+     "explain_ja": "新しい家は少しにおいがするので、植木鉢があれば空気がよくなると思って選びました。",
+     "explain_zh": "女子觉得新房子有点味道,放一盆植物空气会变好。",
+     "explain_ko": "여자는 화분이 있으면 「공기가 좋아질 것 같아서」 골랐다고 말합니다.",
+     "script": [
+      {
+       "s": "남자",
+       "t": "집들이 선물로 화분을 샀어요?"
+      },
+      {
+       "s": "여자",
+       "t": "네. 새집에서는 냄새가 좀 나잖아요. 화분이 있으면 공기가 좋아질 것 같아서요."
+      }
+     ],
+     "k": "M: You bought a potted plant as a housewarming present? F: Yes. New homes have a bit of a smell, you know. I thought a plant would make the air better."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "읽기",
+   "group": "read",
+   "passages": [
+    {
+     "text": "[우체국 알림]\n· 창구 업무: 평일 오전 9시 ~ 오후 6시\n· 토요일과 일요일은 창구를 열지 않습니다.\n· 상자는 창구에서 팝니다.\n· 음식은 금요일에 보내지 마세요.\n· 무인 접수기는 24시간 쓸 수 있습니다.",
+     "k": "[Post office notice]\n· Counter hours: weekdays 9 a.m.-6 p.m.\n· The counter is closed on Saturdays and Sundays.\n· Boxes are sold at the counter.\n· Please do not send food on a Friday.\n· The self-service kiosk can be used 24 hours a day."
+    },
+    {
+     "text": "[방 있습니다]\n· 위치: 한빛대학교 정문에서 걸어서 5분\n· 보증금 300만 원, 월세 40만 원\n· 침대와 냉장고가 있습니다.\n· 세탁기는 1층에서 같이 씁니다.\n· 고양이나 개는 키울 수 없습니다.",
+     "k": "[Room for rent]\n· Location: 5 minutes on foot from the main gate of Hanbit University\n· Deposit 3 million won, rent 400,000 won a month\n· Comes with a bed and a refrigerator.\n· The washing machine on the ground floor is shared.\n· No cats or dogs."
+    },
+    {
+     "text": "저는 길을 잘 못 찾는 편입니다. 어제도 친구 집에 가다가 길을 잃었습니다. 그때 한 아주머니께서 같은 방향이라고 하시면서 집 앞까지 (　). 참 고마웠습니다. 저도 길을 모르는 사람을 만나면 친절하게 도와주려고 합니다.",
+     "k": "I tend to be bad at finding my way. Yesterday too, I got lost on the way to a friend's house. Then a woman said she was going the same way and (　) right to the house. I was truly grateful. I also intend to help kindly when I meet someone who doesn't know the way."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n엽서를 쓰고 우표를 붙였습니다. 이제 부치러 갑니다.",
+     "options": [
+      "요리",
+      "청소",
+      "운동",
+      "우편"
+     ],
+     "answer": 3,
+     "explain": "A postcard, a stamp and sending it off are about mail.",
+     "explain_ja": "はがき、切手、投函は郵便の話です。",
+     "explain_zh": "明信片、邮票、寄出,说的是邮寄。",
+     "explain_ko": "엽서에 우표를 붙여서 부치는 것은 우편에 대한 내용입니다."
+    },
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n짐을 상자에 넣었습니다. 내일 큰 차가 와서 새집으로 옮길 겁니다.",
+     "options": [
+      "이사",
+      "여행",
+      "쇼핑",
+      "공부"
+     ],
+     "answer": 0,
+     "explain": "Boxing up belongings and taking them to a new home is moving.",
+     "explain_ja": "荷物を箱に詰めて新しい家へ運ぶのは引っ越しです。",
+     "explain_zh": "把行李装箱运到新家,是搬家。",
+     "explain_ko": "짐을 싸서 새집으로 옮기는 것은 이사입니다."
+    },
+    {
+     "q": "다음은 무엇에 대한 내용입니까?\n이번 역에서 내려서 2번 출구로 나오세요. 그리고 100미터쯤 걸어오세요.",
+     "options": [
+      "가족 소개",
+      "날씨 안내",
+      "길 안내",
+      "음식 주문"
+     ],
+     "answer": 2,
+     "explain": "Telling someone which station, exit and distance is giving directions.",
+     "explain_ja": "降りる駅、出口、距離を教えているので道案内です。",
+     "explain_zh": "告诉下车站、出口和距离,是指路。",
+     "explain_ko": "내릴 곳과 출구, 걸어올 거리를 알려 주는 것은 길 안내입니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n비싼 선물은 못 사지만 작은 카드(　) 써서 주려고 합니다.",
+     "options": [
+      "끼리",
+      "라도",
+      "에게",
+      "에서"
+     ],
+     "answer": 1,
+     "explain": "「(이)라도」 marks something that is not the best choice but will do: at least a small card. 「에게」 is used for a person who receives something.",
+     "explain_ja": "一番良いものではなくても、せめてそれを、という意味の「(이)라도」です。「에게」は受け取る人に使います。",
+     "explain_zh": "「(이)라도」表示虽不是最好的,但至少可以这样:至少写张小卡片。「에게」用于接受东西的人。",
+     "explain_ko": "가장 좋은 것은 아니지만 그것도 괜찮다는 뜻일 때 「(이)라도」를 씁니다. 「에게」는 무엇을 받는 사람 뒤에 씁니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n우체국에 가는 (　) 빵도 좀 사다 주세요.",
+     "options": [
+      "후에",
+      "길에",
+      "만에",
+      "때문"
+     ],
+     "answer": 1,
+     "explain": "「-는 길에」 means 'on the way to'.",
+     "explain_ja": "「-는 길에」は「行くついでに、途中で」という意味です。",
+     "explain_zh": "「-는 길에」表示“去……的路上顺便”。",
+     "explain_ko": "「-는 길에」는 가면서 함께 다른 일도 한다는 뜻입니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n이사할 집이 (　) 먼저 가서 보려고 합니다.",
+     "options": [
+      "어떤데",
+      "어떠면",
+      "어떠니까",
+      "어떤지"
+     ],
+     "answer": 3,
+     "explain": "An embedded question uses 「-(으)ㄴ지」: 어떤지 보다 (see what it is like).",
+     "explain_ja": "間接疑問は「-(으)ㄴ지」です。「どんな家か見る」となります。",
+     "explain_zh": "间接疑问用「-(으)ㄴ지」:看看房子怎么样。",
+     "explain_ko": "「-(으)ㄴ지」는 물어보는 내용을 문장 속에 넣을 때 씁니다. 집이 어떤지 봅니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n지하철역에 (　) 이 길로 쭉 걸어가면 됩니다.",
+     "options": [
+      "가거나",
+      "가지만",
+      "가려면",
+      "가면서"
+     ],
+     "answer": 2,
+     "explain": "「-(으)려면」 means \"if you want to\": to get to the station, walk straight along this road. 「-(으)면서」 is for two actions done at the same time.",
+     "explain_ja": "「-(으)려면」は「~しようと思うなら」という意味で、駅に行く方法を教えています。「-(으)면서」は二つの動作を同時にするときに使います。",
+     "explain_zh": "「-(으)려면」表示“如果想……”:想去地铁站,沿这条路一直走就行。「-(으)면서」用于同时做两件事。",
+     "explain_ko": "지하철역에 가고 싶은 사람에게 방법을 알려 주므로 「-(으)려면」을 씁니다. 「-(으)면서」는 두 가지 일을 같이 할 때 씁니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n이사하기 전에 책을 미리 상자에 넣어 (　).",
+     "options": [
+      "놓았습니다",
+      "되었습니다",
+      "싶었습니다",
+      "같았습니다"
+     ],
+     "answer": 0,
+     "explain": "「-아/어 놓다」 means doing something in advance and leaving it ready, which fits 「미리」. The other words cannot follow 「넣어」.",
+     "explain_ja": "「-아/어 놓다」は「前もって~しておく」という意味で、「미리」と合います。ほかの言葉は「넣어」の後に使えません。",
+     "explain_zh": "「-아/어 놓다」表示事先做好,和「미리」搭配。其他词不能接在「넣어」后面。",
+     "explain_ko": "「-아/어 놓다」는 어떤 일을 먼저 해서 준비해 둔다는 뜻이므로 「미리」와 잘 어울립니다. 다른 말은 「넣어」 뒤에 올 수 없습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n밖이 (　) 저는 하루도 쉬지 않고 운동하러 나갑니다.",
+     "options": [
+      "추워도",
+      "추우려고",
+      "춥거나",
+      "춥자마자"
+     ],
+     "answer": 0,
+     "explain": "「-아/어도」 means \"even if\": the cold does not stop the writer from exercising. 「-거나」 only joins choices.",
+     "explain_ja": "「-아/어도」は「~ても」という意味です。寒くても休まず運動に出かけます。「-거나」は「~か、または」と選択を表します。",
+     "explain_zh": "「-아/어도」表示“即使……也”:即使外面冷,也每天出去运动。「-거나」表示选择。",
+     "explain_ko": "추운 것과 관계없이 운동하러 나가므로 「-아/어도」를 씁니다. 「-거나」는 둘 중 하나를 고를 때 씁니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n새로 이사한 집은 창문이 커서 아주 (　).",
+     "options": [
+      "좁습니다",
+      "무겁습니다",
+      "어둡습니다",
+      "밝습니다"
+     ],
+     "answer": 3,
+     "explain": "A big window makes a house bright.",
+     "explain_ja": "窓が大きいので「明るい」です。",
+     "explain_zh": "窗户大,所以很亮堂。",
+     "explain_ko": "창문이 크면 햇빛이 많이 들어오므로 「밝습니다」가 알맞습니다."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n저는 할아버지께 생신 선물을 (　).",
+     "options": [
+      "주셨습니다",
+      "드렸습니다",
+      "받으셨습니다",
+      "계셨습니다"
+     ],
+     "answer": 1,
+     "explain": "Giving to a grandparent uses the humble 드리다. 「주셨습니다」 would make the grandfather the giver.",
+     "explain_ja": "目上の人に贈るときは謙譲語の「드리다」です。",
+     "explain_zh": "给长辈东西用谦语「드리다」。「주셨습니다」则成了爷爷给别人。",
+     "explain_ko": "윗사람에게 무엇을 줄 때는 「드리다」를 씁니다. 「주셨습니다」는 할아버지가 주는 사람이 될 때 씁니다."
+    },
+    {
+     "q": "다음 글의 내용과 맞지 않는 것을 고르십시오.",
+     "options": [
+      "토요일 오전에는 창구에서 소포를 보낼 수 있습니다.",
+      "상자가 없으면 창구에서 살 수 있습니다.",
+      "금요일에는 음식을 보내지 않는 것이 좋습니다.",
+      "무인 접수기는 밤에도 쓸 수 있습니다."
+     ],
+     "answer": 0,
+     "explain": "The counter does not open on Saturdays or Sundays.",
+     "explain_ja": "土曜と日曜は窓口が開きません。",
+     "explain_zh": "周六周日窗口不营业。",
+     "explain_ko": "「토요일과 일요일은 창구를 열지 않습니다」라고 쓰여 있습니다.",
+     "passage": 0
+    },
+    {
+     "q": "다음 글의 내용과 맞지 않는 것을 고르십시오.",
+     "options": [
+      "학교 정문까지 걸어갈 수 있습니다.",
+      "한 달에 사십만 원을 냅니다.",
+      "방 안에 세탁기가 있습니다.",
+      "개를 키우는 사람은 살 수 없습니다."
+     ],
+     "answer": 2,
+     "explain": "The washing machine is shared on the ground floor, not inside the room.",
+     "explain_ja": "洗濯機は部屋の中ではなく1階で共同で使います。",
+     "explain_zh": "洗衣机在一楼公用,不在房间里。",
+     "explain_ko": "세탁기는 방 안이 아니라 「1층에서 같이 씁니다」라고 쓰여 있습니다.",
+     "passage": 1
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n저는 친구 생일에 주려고 장갑을 짰습니다. 처음 해 봐서 한 달이나 걸렸습니다. 친구가 장갑을 끼고 아주 좋아해서 저도 기뻤습니다.",
+     "options": [
+      "장갑을 가게에서 샀습니다.",
+      "저는 전에도 장갑을 짠 적이 많습니다.",
+      "친구는 선물을 좋아하지 않았습니다.",
+      "저는 선물을 직접 만들었습니다."
+     ],
+     "answer": 3,
+     "explain": "The writer knitted the gloves, for the first time, and the friend liked them.",
+     "explain_ja": "手袋を自分で編みました。初めてで1か月かかり、友達は喜びました。",
+     "explain_zh": "作者亲手织了手套,第一次织,朋友很喜欢。",
+     "explain_ko": "「장갑을 짰습니다」라고 했으므로 선물을 직접 만든 것입니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n우리 아파트 앞에는 작은 운동장이 있습니다. 저녁을 먹은 후에 거기에서 줄넘기를 합니다. 비가 오는 날에는 집에서 가벼운 체조를 합니다.",
+     "options": [
+      "저는 아침을 먹기 전에 줄넘기를 합니다.",
+      "비가 오면 집 안에서 운동합니다.",
+      "운동장은 회사 앞에 있습니다.",
+      "비가 오는 날에는 운동을 쉽니다."
+     ],
+     "answer": 1,
+     "explain": "On rainy days the writer does light exercises at home.",
+     "explain_ja": "雨の日は家で軽い体操をします。",
+     "explain_zh": "下雨天在家做轻松的体操。",
+     "explain_ko": "「비가 오는 날에는 집에서 가벼운 체조를 합니다」라고 했습니다."
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.\n길에서 외국인이 저에게 영화관이 어디에 있는지 물었습니다. 말로 설명하기 어려워서 휴대 전화로 지도를 보여 주었습니다.",
+     "options": [
+      "저는 지도를 보여 주면서 길을 알려 주었습니다.",
+      "저는 영화관 앞까지 같이 갔습니다.",
+      "저는 외국인에게 길을 물었습니다.",
+      "저는 종이에 지도를 그렸습니다."
+     ],
+     "answer": 0,
+     "explain": "Explaining in words was hard, so the writer showed a map on the phone.",
+     "explain_ja": "言葉で説明しにくかったので、携帯電話の地図を見せました。",
+     "explain_zh": "用语言难以说明,所以给对方看手机地图。",
+     "explain_ko": "말로 설명하기 어려워서 「휴대 전화로 지도를 보여 주었습니다」라고 했습니다."
+    },
+    {
+     "q": "다음을 순서에 맞게 배열한 것을 고르십시오.\n(가) 그런데 상자를 열어 보니 컵이 깨져 있었습니다.\n(나) 인터넷으로 컵을 주문했습니다.\n(다) 그래서 가게에 전화해서 새것으로 바꿨습니다.\n(라) 이틀 후에 택배가 왔습니다.",
+     "options": [
+      "(나)-(가)-(라)-(다)",
+      "(라)-(가)-(나)-(다)",
+      "(가)-(다)-(나)-(라)",
+      "(나)-(라)-(가)-(다)"
+     ],
+     "answer": 3,
+     "explain": "Ordering (나), delivery two days later (라), finding it broken (가), then calling the shop and exchanging it (다).",
+     "explain_ja": "注文(나)→2日後に到着(라)→開けると割れていた(가)→店に電話して交換(다)の順です。",
+     "explain_zh": "下单(나)、两天后送到(라)、打开发现碎了(가)、打电话换了新的(다)。",
+     "explain_ko": "컵을 주문했고(나) 택배가 와서(라) 열어 보니 깨져 있었고(가) 가게에 전화해서 새것으로 바꿨습니다(다)."
+    },
+    {
+     "q": "(　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "편지를 보내셨습니다",
+      "물어보셨습니다",
+      "데려다주셨습니다",
+      "기다리게 하셨습니다"
+     ],
+     "answer": 2,
+     "explain": "She was going the same way and the writer was grateful, so she took the writer to the house: 데려다주다.",
+     "explain_ja": "同じ方向だと言って家の前まで「連れて行ってくれた」という流れです。",
+     "explain_zh": "她说顺路,把作者送到了家门口:데려다주다。",
+     "explain_ko": "같은 방향이라고 하며 집 앞까지 함께 가 주었으므로 「데려다주셨습니다」가 알맞습니다.",
+     "passage": 2
+    },
+    {
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "저는 어제 친구를 집에 초대했습니다.",
+      "저는 아주머니의 길을 찾아 주었습니다.",
+      "저는 원래 길을 찾는 것을 어려워합니다.",
+      "저는 친구 집을 혼자서 금방 찾았습니다."
+     ],
+     "answer": 2,
+     "explain": "「길을 잘 못 찾는 편입니다」 means finding the way is usually hard for the writer.",
+     "explain_ja": "「길을 잘 못 찾는 편입니다」とあります。",
+     "explain_zh": "文中说「길을 잘 못 찾는 편입니다」。",
+     "explain_ko": "「저는 길을 잘 못 찾는 편입니다」라고 했습니다.",
+     "passage": 2
+    },
+    {
+     "q": "이 사람이 앞으로 하려는 일로 알맞은 것을 고르십시오.",
+     "options": [
+      "아주머니 댁에 인사하러 가는 것",
+      "길을 모르는 사람을 도와주는 것",
+      "지도 보는 법을 배우는 것",
+      "친구와 같은 동네로 이사하는 것"
+     ],
+     "answer": 1,
+     "explain": "The last sentence says the writer intends to kindly help people who do not know the way.",
+     "explain_ja": "最後に道がわからない人を親切に助けたいと言っています。",
+     "explain_zh": "最后一句说想热心帮助不认识路的人。",
+     "explain_ko": "마지막에 길을 모르는 사람을 만나면 「친절하게 도와주려고 합니다」라고 했습니다.",
+     "passage": 2
+    }
+   ]
+  }
+ ]
+}

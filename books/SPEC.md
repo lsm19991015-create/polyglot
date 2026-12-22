@@ -1,10 +1,10 @@
 # Polyglot textbooks: content spec
 
 Each exam level (JLPT N5–N1, TOPIK 1–6급, CEFR A1–C1, HSK 1–6) has one textbook. Folders: `books/ja/N5`…`N1`, `books/ko/TOPIK1`…`TOPIK6`, `books/en/A1`…`C1`, `books/zh/HSK1`…`HSK6`. Each has:
-50 study units, a review unit after every 10 units (5 reviews) and 2 mock tests.
+50 study units, a review unit after every 10 units (5 reviews) and 5 mock tests.
 
 Files: `books/<lang>/<level>/syllabus.json`, `books/<lang>/<level>/u01.json` … `u50.json`,
-`r1.json` … `r5.json` (reviews), `t1.json`, `t2.json` (mock tests).
+`r1.json` … `r5.json` (reviews), `t1.json` … `t5.json` (mock tests).
 `node books/build.cjs` checks every file and writes `book-<lang>-<level>.js` for the site.
 
 All files are UTF-8 JSON. No comments, no trailing commas.

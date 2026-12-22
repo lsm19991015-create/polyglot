@@ -13,26 +13,29 @@ const JLPT=(pass,three,minutes)=>({minutes,pass,groups:three
 const TESTS={
  ja:[["N5","JLPT N5",JLPT(80,false,90)],["N4","JLPT N4",JLPT(90,false,115)],["N3","JLPT N3",JLPT(95,true,140)],["N2","JLPT N2",JLPT(90,true,155)],["N1","JLPT N1",JLPT(100,true,165)]],
  /* HSK 1·2: listening and reading, 100 points each, 120 of 200 to pass (no section minimum).
-    HSK 3–5: with writing (word order and word use as multiple choice), 180 of 300. */
+    HSK 3–6: with writing (word order and word use as multiple choice), 180 of 300. */
  zh:[["HSK1","HSK 1급",{minutes:40,pass:120,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0}]}],
      ["HSK2","HSK 2급",{minutes:55,pass:120,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0}]}],
      ["HSK3","HSK 3급",{minutes:90,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}],
      ["HSK4","HSK 4급",{minutes:105,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}],
-     ["HSK5","HSK 5급",{minutes:125,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}]],
-/* TOEIC (English): one test per target score; LC and RC 100 points each, 120 of 200 (60%) to reach the level.
+     ["HSK5","HSK 5급",{minutes:125,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}],
+     ["HSK6","HSK 6급",{minutes:140,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}]],
+/* TOEIC (English): F is the full test (100 + 100 questions; each half scaled to 5–495 in steps of 5, an estimate of the
+   official conversion). The others: one test per target score; LC and RC 100 points each, 120 of 200 (60%) to reach the level.
    The ids are the CEFR codes the English books and the level lock use (A1 = TOEIC 300 … C1 = TOEIC 900). */
- en:[["A1","TOEIC 300",{minutes:40,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
+ en:[["F","TOEIC 실전 모의시험",{full:true,minutes:120,step:5,groups:[{g:"listen",name:"Listening (LC)",max:495},{g:"read",name:"Reading (RC)",max:495}],grades:[300,450,600,750,900].map(s=>[s,s])}],
+     ["A1","TOEIC 300",{minutes:40,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
      ["A2","TOEIC 450",{minutes:45,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
      ["B1","TOEIC 600",{minutes:50,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
      ["B2","TOEIC 750",{minutes:55,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
      ["C1","TOEIC 900",{minutes:60,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}]],
- ko:[["I","TOPIK I",{minutes:100,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[1,80],[2,140]]}],
-     ["II","TOPIK II",{minutes:130,scale:1.5,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[3,120],[4,150],[5,190],[6,230]]}],
+ ko:[["I","TOPIK I",{full:true,minutes:100,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[1,80],[2,140]]}],
+     ["II","TOPIK II",{full:true,minutes:130,scale:1.5,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[3,120],[4,150],[5,190],[6,230]]}],
      /* One-grade practice tests (not a real TOPIK form): L<grade>, listening and reading, 120 of 200 to pass. */
      ...[30,35,40,45,50,55].map((minutes,i)=>["L"+(i+1),"한국어 "+(i+1)+"급",{grade:i+1,minutes,pass:120,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"읽기",max:100,min:0}]}])]
 };
-/* A one-grade test shows up once it has rounds. */
-const shown=lang=>(TESTS[lang]||[]).filter(([id,,t])=>!t.grade||rounds(lang,id));
+/* A test shows up once it has rounds. */
+const shown=lang=>(TESTS[lang]||[]).filter(([id])=>rounds(lang,id));
 const ATTR={ja:"ja",ko:"ko",en:"en",zh:"zh-CN"},VOICE={ja:"ja-JP",ko:"ko-KR",en:"en-US",zh:"zh-CN"};
 const testOf=(lang,id)=>{const t=(TESTS[lang]||[]).find(x=>x[0]===id);return t?{id:t[0],name:t[1],...t[2]}:null;};
 const rounds=(lang,id)=>(globalThis.PolyglotLTIndex||{})[lang+"/"+id]||0;
@@ -63,6 +66,7 @@ function nextRound(lang,id){
 const fmt=r=>r?r.total+" / "+r.max:"-";
 function verdict(t,r){
  if(!r)return "";
+ if(t.step)return r.grade?'<b class="lt-pass">TOEIC '+r.grade+' 수준</b>':'<b class="lt-fail">300점 미만</b>';
  if(t.grades){const g=r.grade;return g?'<b class="lt-pass">'+g+'급</b>':'<b class="lt-fail">급 미달</b>';}
  return r.pass?'<b class="lt-pass">합격</b>':'<b class="lt-fail">불합격</b>';
 }
@@ -70,15 +74,15 @@ function verdict(t,r){
 function table(lang,st,link=true){
  if(!has(lang))return "";
  const rows=shown(lang).map(([id])=>{
-  const t=testOf(lang,id),res=results(lang,id,st),last=res[res.length-1],best=res.slice().sort((a,b)=>b.total-a.total)[0],n=rounds(lang,id);
-  return '<tr><th scope="row">'+(link?'<a href="#lt/'+lang+'/'+id+'">'+esc(t.name)+'</a>':esc(t.name))+'</th><td>'+(n?res.length+'회':'<span class="muted">준비 중</span>')+'</td><td>'+fmt(last)+'</td><td>'+fmt(best)+'</td><td>'+(t.grades?verdict(t,best):(res.some(r=>r.pass)?'<b class="lt-pass">합격</b>':res.length?'<b class="lt-fail">불합격</b>':'-'))+'</td></tr>';
+  const t=testOf(lang,id),res=results(lang,id,st),last=res[res.length-1],best=res.slice().sort((a,b)=>b.total-a.total)[0];
+  return '<tr><th scope="row">'+(link?'<a href="#lt/'+lang+'/'+id+'">'+esc(t.name)+'</a>':esc(t.name))+'</th><td>'+res.length+'회</td><td>'+fmt(last)+'</td><td>'+fmt(best)+'</td><td>'+(t.grades?verdict(t,best):(res.some(r=>r.pass)?'<b class="lt-pass">합격</b>':res.length?'<b class="lt-fail">불합격</b>':'-'))+'</td></tr>';
  }).join("");
  return '<div class="lt-table-wrap"><table class="lt-table"><thead><tr><th>레벨</th><th>응시</th><th>최근 점수</th><th>최고 점수</th><th>판정</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="lt-est">'+estimate(lang,st)+'</p>';
 }
 function estimate(lang,st){
  const list=TESTS[lang]||[];
  if(lang==="ko"){let g=0;for(const [id] of list)for(const r of results(lang,id,st))g=Math.max(g,r.grade||(r.pass&&testOf(lang,id).grade)||0);return S(g?"추정 레벨: TOPIK "+g+"급":"추정 레벨: 아직 판정 전");}
- let lv="";for(const [id,name] of list)if(results(lang,id,st).some(r=>r.pass))lv=name;
+ let lv="";for(const [id,name,t] of list)if(!t.full&&(results(lang,id,st).some(r=>r.pass)||(lang==="en"&&results(lang,"F",st).some(r=>"TOEIC "+r.grade===name||r.grade>Number(name.slice(6))))))lv=name;
  return S(lv?"추정 레벨: "+lv+" 합격 수준":"추정 레벨: 아직 판정 전");
 }
 function section(lang){
@@ -88,18 +92,22 @@ function section(lang){
 }
 
 /* ---------- pages ---------- */
+/* Languages with both the whole real exam and tests of one level: title and note of each list. */
+const SPLIT={
+ ko:["TOPIK 모의시험","실제 TOPIK과 같은 문항 수로 풀고, 점수에 따라 급을 판정합니다.","급별 시험","한 급수의 문제만 모은 연습 시험입니다. 실제 TOPIK에는 없는 형식입니다."],
+ en:["TOEIC 실전 모의시험","실제 TOEIC과 같은 200문항을 120분 동안 풀고, 점수로 수준을 판정합니다.","목표 점수별 시험","목표 점수 하나에 맞춘 짧은 시험입니다. 60% 이상 맞히면 합격입니다."]
+};
 function home(lang){
- const row=([id])=>{const t=testOf(lang,id),n=rounds(lang,id),res=results(lang,id),inRun=n&&runs()[lang+"/"+id+"/"+nextRound(lang,id)];
-  return n?'<a class="lv-row" href="#lt/'+lang+'/'+id+'"><span class="lv-row-icon">'+ic("clock",18)+'</span><span class="grow"><b>'+esc(t.name)+'</b><small><span>'+t.minutes+'분</span> · <span>'+n+'회분</span>'+(res.length?' · <span>응시 '+res.length+'회</span>':'')+'</small></span>'+(inRun?'<em>이어 풀기</em>':'')+ic("chev",15)+'</a>'
-  :'<div class="lv-row soon" aria-disabled="true"><span class="lv-row-icon">'+ic("clock",18)+'</span><span class="grow"><b>'+esc(t.name)+'</b><small>준비 중입니다</small></span></div>';};
- const all=shown(lang),graded=all.filter(([,,t])=>t.grade),box=(title,note,l)=>'<section class="panel lt-panel"><h2>'+title+'</h2>'+(note?'<p class="muted lt-note">'+note+'</p>':'')+'<div class="lv-list">'+l.map(row).join("")+'</div>';
+ const row=([id])=>{const t=testOf(lang,id),n=rounds(lang,id),res=results(lang,id),inRun=runs()[lang+"/"+id+"/"+nextRound(lang,id)];
+  return '<a class="lv-row" href="#lt/'+lang+'/'+id+'"><span class="lv-row-icon">'+ic("clock",18)+'</span><span class="grow"><b>'+esc(t.name)+'</b><small><span>'+t.minutes+'분</span> · <span>'+n+'회분</span>'+(res.length?' · <span>응시 '+res.length+'회</span>':'')+'</small></span>'+(inRun?'<em>이어 풀기</em>':'')+ic("chev",15)+'</a>';};
+ const all=shown(lang),full=all.filter(([,,t])=>t.full),single=all.filter(([,,t])=>!t.full),[ft,fn,st,sn]=SPLIT[lang]||[],box=(title,note,l)=>'<section class="panel lt-panel"><h2>'+title+'</h2>'+(note?'<p class="muted lt-note">'+note+'</p>':'')+'<div class="lv-list">'+l.map(row).join("")+'</div>';
  const again='<p class="muted lt-note">같은 레벨을 다시 보면 아직 풀지 않은 회차가 나옵니다. 정답과 해설은 제출한 뒤 결과 화면에서만 볼 수 있습니다.</p></section>';
  return H(S(LMETA[lang].name)+" "+S("레벨 테스트"),S("실제 시험과 같은 영역·문항 수·제한 시간으로 지금 내 레벨을 확인합니다."))+
   '<section class="panel lt-panel"><h2>'+ic("target",18)+'내 레벨</h2>'+(table(lang)||'<p class="muted">아직 준비된 레벨 테스트가 없습니다.</p>')+'</section>'+
-  (graded.length?box("TOPIK 모의시험","실제 TOPIK과 같은 문항 수로 풀고, 점수에 따라 급을 판정합니다.",all.filter(([,,t])=>!t.grade))+'</section>'+
-   box("급별 시험","한 급수의 문제만 모은 연습 시험입니다. 실제 TOPIK에는 없는 형식입니다.",graded):box("레벨 테스트","",all))+again;
+  (full.length&&single.length?box(ft,fn,full)+'</section>'+box(st,sn,single):box("레벨 테스트","",all))+again;
 }
 function rules(t){
+ if(t.step)return S("듣기와 독해를 각각 495점 만점으로 환산한 어림 점수입니다. 실제 시험의 환산표와는 조금 다를 수 있습니다.");
  if(t.grades)return (t.scale?S("쓰기를 제외한 듣기·읽기 점수를 300점 만점으로 환산")+" · ":"")+t.grades.map(([g,s])=>S(g+"급 "+s+"점 이상")).join(" · ");
  if(t.groups.every(g=>!g.min))return S("합격 기준")+": "+S("총점 "+t.groups.reduce((n,g)=>n+g.max,0)+"점 중 "+t.pass+"점 이상");
  return S("합격 기준")+": "+S("총점 "+t.groups.reduce((n,g)=>n+g.max,0)+"점 중 "+t.pass+"점 이상")+" · "+S("영역별 기준점 이상")+" ("+t.groups.map(g=>S(g.name)+" "+S(g.min+"점")).join(" · ")+")";
@@ -184,7 +192,7 @@ function submit(key){
  const [lang,id,ns]=key.split("/"),n=Number(ns),t=testOf(lang,id),ex=data(lang,id)?.[n-1],run=runs()[key];if(!t||!ex||!run)return;
  const tally={};
  ex.sections.forEach((s,si)=>s.exercises.forEach((x,qi)=>{const g=tally[s.group]||(tally[s.group]={c:0,n:0});g.n++;if(run.a[si+"-"+qi]===x.answer)g.c++;}));
- const groups=t.groups.map(g=>{const c=tally[g.g]||{c:0,n:0};return {name:g.name,s:c.n?Math.round(c.c/c.n*g.max):0,max:g.max,min:g.min};});
+ const groups=t.groups.map(g=>{const c=tally[g.g]||{c:0,n:0};return {name:g.name,s:!c.n?0:t.step?Math.max(t.step,Math.round(c.c/c.n*g.max/t.step)*t.step):Math.round(c.c/c.n*g.max),max:g.max,min:g.min};});
  let total=groups.reduce((a,g)=>a+g.s,0),max=groups.reduce((a,g)=>a+g.max,0);
  if(t.scale){total=Math.round(total*t.scale);max=Math.round(max*t.scale);}
  const rec={n,d:todayKey(),t:Date.now(),total,max,groups,a:run.a};

@@ -1,0 +1,930 @@
+{
+ "n": 1,
+ "sections": [
+  {
+   "id": "listen",
+   "name": "듣기",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "월요일 회의는 시간만 빼앗으므로 아예 없애는 것이 좋다.",
+      "회의는 보고보다 문제를 함께 푸는 자리가 되어야 한다.",
+      "진행 상황은 말로 자세히 보고해야 한다.",
+      "회의 자료를 더 꼼꼼히 준비해야 한다."
+     ],
+     "answer": 1,
+     "explain": "The man says 「도움이 필요한 문제만 가지고 모이면 어떨까요」: keep the meeting, but use it to solve problems instead of reporting. Removing it altogether is what others proposed, not his view.",
+     "explain_ja": "男性は「도움이 필요한 문제만 가지고 모이면 어떨까요」と言い、会議は残して報告ではなく問題解決の場にしようと考えています。会議をなくすのは社員たちの意見で、男性の考えではありません。",
+     "explain_zh": "男子说「도움이 필요한 문제만 가지고 모이면 어떨까요」，主张保留会议，但用来解决问题而不是汇报。取消会议是其他人的意见，并非他的想法。",
+     "explain_ko": "남자는 「도움이 필요한 문제만 가지고 모이면 어떨까요」라고 하며, 회의를 남기되 보고 대신 문제를 해결하는 데 쓰자고 합니다. 회의를 없애자는 것은 직원들의 의견입니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "팀장님, 이번 주부터 월요일 회의를 없애자는 의견이 많아요. 다들 보고 자료 만드느라 오전을 다 써 버린다고요."
+      },
+      {
+       "s": "남",
+       "t": "불만이 나올 법하네요. 그런데 회의를 아예 없애면 다른 사람이 무슨 일을 하는지 알기 어려워지지 않을까요?"
+      },
+      {
+       "s": "여",
+       "t": "진행 상황은 공유 문서에 적으면 되잖아요."
+      },
+      {
+       "s": "남",
+       "t": "적는 것만으로도 도움이 되기는 하지요. 다만 일이 막혔을 때 같이 풀어 보는 자리는 필요하다고 봐요. 보고 자료는 만들지 말고, 도움이 필요한 문제만 가지고 모이면 어떨까요?"
+      },
+      {
+       "s": "여",
+       "t": "그러면 삼십 분이면 충분하겠네요."
+      }
+     ],
+     "k": "W: Team leader, many people want to get rid of the Monday meeting. They say they spend the whole morning preparing report materials. M: I can see why they'd complain. But if we drop the meeting entirely, won't it be hard to know what others are doing? W: We can write progress in a shared document. M: Writing it down does help. Still, I think we need a place to solve problems together when work gets stuck. How about we stop making report materials and meet only with problems we need help on? W: Then thirty minutes would be enough."
+    },
+    {
+     "q": "다음을 듣고 여자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "잘못을 했으면 되도록 빨리 사과하는 것이 가장 중요하다.",
+      "늦은 이유를 자세히 설명해야 상대의 오해가 풀린다.",
+      "서운한 일이 있어도 상대의 사정을 먼저 이해해야 한다.",
+      "사과할 때는 상대의 마음부터 헤아리는 것이 좋다."
+     ],
+     "answer": 3,
+     "explain": "The woman says 「상대의 마음부터 알아주는 게 먼저」, before explaining one's own circumstances. The man did apologize quickly and give his reasons, and it did not work, so speed or detailed reasons are not her point.",
+     "explain_ja": "女性は、事情を説明する前に「상대의 마음부터 알아주는 게 먼저」だと言っています。男性はすぐに謝り、理由も説明しましたが、相手の気持ちは晴れませんでした。早さや詳しい説明が大切だという話ではありません。",
+     "explain_zh": "女子说在解释自己的情况之前，「상대의 마음부터 알아주는 게 먼저」。男子马上道了歉，也说明了理由，对方却仍然不快，可见她强调的不是道歉要快或解释要详细。",
+     "explain_ko": "여자는 사정을 설명하기 전에 「상대의 마음부터 알아주는 게 먼저」라고 합니다. 남자는 바로 사과하고 이유도 설명했지만 후배의 마음이 풀리지 않았으므로, 빠른 사과나 자세한 설명이 중요하다는 말이 아닙니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "후배가 저한테 아직도 서운한가 봐요. 약속에 늦은 걸 바로 사과했는데도요."
+      },
+      {
+       "s": "여",
+       "t": "뭐라고 하셨는데요?"
+      },
+      {
+       "s": "남",
+       "t": "미안하다고 했지요. 그런데 길이 워낙 막혔고 전날 야근까지 해서 어쩔 수 없었다고도 했고요."
+      },
+      {
+       "s": "여",
+       "t": "그러면 듣는 사람은 사과가 아니라 변명을 들었다고 느끼기 십상이에요. 사정을 설명하기 전에 기다리느라 힘들었겠다고 상대의 마음부터 알아주는 게 먼저인 것 같아요. 늦은 이유는 물어볼 때 말해도 괜찮거든요."
+      },
+      {
+       "s": "남",
+       "t": "듣고 보니 제 사정만 늘어놓은 셈이네요."
+      }
+     ],
+     "k": "M: My junior colleague still seems hurt, even though I apologized right away for being late. W: What did you say? M: I said I was sorry. But I also said the traffic was terrible and I'd worked late the night before, so it couldn't be helped. W: Then the listener is very likely to feel they heard an excuse, not an apology. I think acknowledging the other person's feelings, saying it must have been hard to wait, comes before explaining your circumstances. You can give the reason for being late when they ask. M: Now that you say it, I suppose I just went on about my own situation."
+    },
+    {
+     "q": "다음을 듣고 남자의 의도로 알맞은 것을 고르십시오.",
+     "options": [
+      "정류장 지붕의 햇빛 문제를 고쳐 달라고 요청하려고",
+      "새로 바꾼 정류장의 디자인이 깔끔하다고 칭찬하려고",
+      "정류장을 가게 옆으로 옮겨 달라고 하려고",
+      "정류장 공사가 언제 끝나는지 물어보려고"
+     ],
+     "answer": 0,
+     "explain": "He praises the look first, but his point is the request 「햇빛을 막는 필름을 붙이거나 … 검토해 주셨으면 합니다」. The praise only introduces the complaint.",
+     "explain_ja": "見た目を褒めたあと、「햇빛을 막는 필름을 붙이거나 … 검토해 주셨으면 합니다」と改善を求めています。デザインを褒めるのは前置きにすぎません。",
+     "explain_zh": "他先称赞外观，但重点是请求「햇빛을 막는 필름을 붙이거나 … 검토해 주셨으면 합니다」。称赞只是开场白。",
+     "explain_ko": "남자는 모양을 칭찬한 뒤 「필름을 붙이거나 … 검토해 주셨으면 합니다」라고 개선을 요청합니다. 칭찬은 불편을 말하기 위한 앞부분일 뿐입니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "구청 담당자시지요? 저는 시장 앞 버스 정류장을 날마다 이용하는 주민입니다."
+      },
+      {
+       "s": "여",
+       "t": "네, 말씀하세요. 지난달에 새로 바꾼 정류장 말씀이신가요?"
+      },
+      {
+       "s": "남",
+       "t": "맞아요. 지붕이 투명하고 모양이 깔끔해서 보기에는 참 좋습니다. 그런데 한낮에는 햇빛이 그대로 들어와서 안에 서 있기가 힘들 정도예요. 어르신들은 아예 옆 가게 그늘에서 기다리시고요."
+      },
+      {
+       "s": "여",
+       "t": "아, 그 부분은 미처 생각하지 못했네요."
+      },
+      {
+       "s": "남",
+       "t": "지붕에 햇빛을 막는 필름을 붙이거나 색을 조금 넣을 수는 없을까요? 여름이 오기 전에 꼭 검토해 주셨으면 합니다."
+      },
+      {
+       "s": "여",
+       "t": "현장에 나가 보고 다시 연락드리겠습니다."
+      }
+     ],
+     "k": "M: Are you the district office staff member? I use the bus stop in front of the market every day. W: Yes, go ahead. Do you mean the stop replaced last month? M: Right. The roof is transparent and the shape is neat, so it looks great. But at midday the sun comes straight in and it's almost unbearable inside. Older people just wait in the shade of the shop next door. W: Ah, we hadn't thought of that. M: Could you put sun-blocking film on the roof or tint it a little? Please look into it before summer. W: I'll visit the site and contact you again."
+    },
+    {
+     "q": "다음을 듣고 여자의 태도로 알맞은 것을 고르십시오.",
+     "options": [
+      "상대의 제안에 처음부터 끝까지 반대하며 자기 의견만 내세우고 있다.",
+      "모임의 문제를 인정하지 않고 화를 내고 있다.",
+      "상대의 불만에 공감하면서 덜 엄격한 방법을 제안하고 있다.",
+      "상대에게 결정을 맡기고 의견을 피하고 있다."
+     ],
+     "answer": 2,
+     "explain": "She first says 「답답하셨을 만도 해요」 and then offers a milder alternative, finally accepting a half-read standard, so she is not flatly opposed.",
+     "explain_ja": "「답답하셨을 만도 해요」と共感してから、より緩やかな方法を提案しています。最後は「半分は読む」という基準を受け入れるので、全面反対ではありません。",
+     "explain_zh": "她先说「답답하셨을 만도 해요」表示理解，再提出较宽松的办法，最后接受「至少读一半」的标准，并非一味反对。",
+     "explain_ko": "여자는 「답답하셨을 만도 해요」라고 공감한 뒤 더 부드러운 방법을 제안합니다. 마지막에 절반 기준을 받아들이므로 끝까지 반대한 것은 아닙니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "우리 독서 모임도 이제 책을 다 읽지 않은 사람은 못 오게 하는 게 어때요? 안 읽고 와서 듣기만 하면 이야기가 깊어지질 않잖아요."
+      },
+      {
+       "s": "여",
+       "t": "답답하셨을 만도 해요. 저도 준비해 온 질문에 아무도 대답을 못 하면 힘이 빠지더라고요."
+      },
+      {
+       "s": "남",
+       "t": "그렇죠? 그러니까 규칙을 정해야 해요."
+      },
+      {
+       "s": "여",
+       "t": "그런데 바쁜 달에 한 번 빠지기 시작하면 아예 안 나오게 되기 십상이에요. 다 못 읽은 사람은 읽은 데까지만 이야기하게 하면 어떨까요? 그 사람 질문이 오히려 새로운 얘기를 끌어낼 수도 있고요."
+      },
+      {
+       "s": "남",
+       "t": "글쎄요, 그래도 최소한 절반은 읽어 와야 하지 않을까요?"
+      },
+      {
+       "s": "여",
+       "t": "그 정도 기준이라면 저도 좋아요."
+      }
+     ],
+     "k": "M: How about our book club stops letting in people who haven't finished the book? If they come without reading and only listen, the discussion never gets deep. W: I can understand your frustration. I also lose energy when nobody can answer the questions I prepared. M: Right? So we need a rule. W: But if someone misses once in a busy month, they're likely to stop coming altogether. What if people who didn't finish talk only about the part they read? Their questions might even open new topics. M: Well, shouldn't they at least read half? W: With a standard like that, I'm fine."
+    },
+    {
+     "q": "다음을 듣고 남자의 중심 생각으로 알맞은 것을 고르십시오.",
+     "options": [
+      "외래종 잡기 행사는 효과가 없으므로 그만해야 한다.",
+      "외래종을 줄이려면 하천 환경도 함께 되살려야 한다.",
+      "행사를 자주 열면 외래종 문제는 곧 해결된다.",
+      "토종 물고기를 새로 사서 하천에 풀어야 한다."
+     ],
+     "answer": 1,
+     "explain": "He says 「물길을 되살리는 일이 같이 가야」. He calls the catching event better than nothing, so he does not want it stopped.",
+     "explain_ja": "「물길을 되살리는 일이 같이 가야」効果が続くと言っています。捕獲行事はやらないよりよいと言うので、中止を主張してはいません。",
+     "explain_zh": "他说「물길을 되살리는 일이 같이 가야」效果才能持久。他认为捕捞活动总比不办好，并没有主张停办。",
+     "explain_ko": "남자는 「물길을 되살리는 일이 같이 가야」 효과가 오래간다고 합니다. 잡는 행사는 안 하는 것보다 낫다고 했으므로 그만두자는 것은 아닙니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "하천에 외래 물고기가 너무 늘었대요. 이번 주말에 잡아 없애는 행사를 크게 연다던데 잘된 일이지요?"
+      },
+      {
+       "s": "남",
+       "t": "안 하는 것보다는 낫겠지만 한 번 잡는 것으로 끝날 일은 아니라고 봐요. 남은 물고기가 알을 낳으면 금세 다시 늘어나거든요."
+      },
+      {
+       "s": "여",
+       "t": "그럼 행사를 여러 번 하면 되지 않을까요?"
+      },
+      {
+       "s": "남",
+       "t": "횟수도 중요하지요. 그런데 왜 그 물고기만 살기 좋아졌는지를 먼저 따져 봐야 해요. 물이 막혀 따뜻해지면 토종 물고기는 떠나고 외래종만 남기 마련이에요. 물길을 되살리는 일이 같이 가야 효과가 오래가지요."
+      },
+      {
+       "s": "여",
+       "t": "잡는 것만으로는 부족하다는 말씀이군요."
+      }
+     ],
+     "k": "W: They say non-native fish have increased too much in the stream. There's a big event to catch and remove them this weekend. That's good, isn't it? M: Better than nothing, but I don't think it ends with catching them once. If the remaining fish spawn, numbers quickly rise again. W: Then can't we hold the event several times? M: Frequency matters too. But we should first ask why only those fish now thrive. When water is blocked and warms, native fish leave and only non-natives remain. The effect lasts only if we also restore the flow. W: So catching alone isn't enough."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "처음에는 사장이 먼저 자신의 실패를 이야기했다.",
+      "이 회사는 매달 한 번씩 실패 보고회를 연다.",
+      "실패를 발표한 직원은 가벼운 벌점을 받는다.",
+      "처음부터 발표하겠다는 직원이 아주 많았다."
+     ],
+     "answer": 0,
+     "explain": "The report says the boss began with 「자신의 실패담부터」. The sessions are once every three months, there are no penalty points, and at first hardly anyone volunteered.",
+     "explain_ja": "社長が「자신의 실패담부터」打ち明けたとあります。開催は3か月に1回で、減点はなく、最初は申し出る社員がほとんどいませんでした。",
+     "explain_zh": "报道说老板先从「자신의 실패담부터」讲起。报告会三个月一次，不扣分，起初几乎没人主动发言。",
+     "explain_ko": "처음에 사장이 「자신의 실패담부터」 털어놓았다고 합니다. 보고회는 석 달에 한 번이고 벌점은 없으며, 처음에는 나서는 직원이 거의 없었습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "다음 소식입니다. 직원이 스무 명인 한 식품 회사가 올해부터 '실패 보고회'를 열고 있어 화제입니다. 석 달에 한 번 모여, 잘 안 된 일을 직접 발표하고 원인을 함께 따져 보는 자리인데요. 발표한 사람에게는 벌점을 주지 않을 뿐 아니라 작은 선물까지 줍니다. 처음에는 나서는 직원이 거의 없어 사장이 자신의 실패담부터 털어놓았다고 합니다. 지금은 발표 신청이 밀릴 만큼 참여가 늘었고, 같은 실수가 반복되는 일도 눈에 띄게 줄었다고 회사 측은 밝혔습니다."
+      }
+     ],
+     "k": "W: Next news. A food company with twenty employees has drawn attention for holding a 'failure report session' since this year. Once every three months, people present things that went wrong and examine the causes together. Presenters receive no penalty points and even get a small gift. At first almost no one volunteered, so the boss began by confessing their own failures. Now so many want to present that there's a waiting list, and the company says repeated mistakes have noticeably decreased."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "공사하는 동안에는 낮 시간에도 지하철이 다니지 않는다.",
+      "새 표지의 글자 크기는 지금과 거의 같다.",
+      "통로 어디에서나 기둥에 적힌 출구 번호를 볼 수 있게 된다.",
+      "엘리베이터 위치는 그림 없이 글자로만 알려 준다."
+     ],
+     "answer": 2,
+     "explain": "「출구 번호를 기둥마다 적어 통로 어디에서나 보이게」 matches. Work is only at night, letters nearly double in size, and elevators are also shown with pictures.",
+     "explain_ja": "「출구 번호를 기둥마다 적어 통로 어디에서나 보이게」と一致します。工事は夜間のみで、文字は約2倍になり、エレベーターは絵でも表示されます。",
+     "explain_zh": "与「출구 번호를 기둥마다 적어 통로 어디에서나 보이게」一致。施工只在夜间，字号增大到近两倍，电梯位置也会用图标标示。",
+     "explain_ko": "「출구 번호를 기둥마다 적어 통로 어디에서나 보이게」 했다고 합니다. 공사는 밤에만 하고 글자는 두 배 가까이 커지며, 엘리베이터는 그림으로도 표시합니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "시민 여러분께 알려 드립니다. 중앙역 지하 통로의 안내 표지가 다음 달 일 일부터 새롭게 바뀝니다. 그동안 출구 번호를 찾기 어렵다는 의견이 많았던 만큼, 벽 위쪽에만 있던 출구 번호를 기둥마다 적어 통로 어디에서나 보이게 했습니다. 글자 크기는 지금의 두 배 가까이 키우고, 엘리베이터 위치는 그림으로도 함께 표시합니다. 공사는 열차 운행이 끝난 밤 시간에만 진행되므로 지하철은 평소처럼 이용하실 수 있습니다. 공사 기간에는 임시 안내판을 확인해 주시기 바랍니다."
+      }
+     ],
+     "k": "M: Attention, citizens. The signs in the Central Station underground passage will change from the first of next month. Since many said exit numbers were hard to find, exit numbers, until now only high on the walls, will be written on every pillar so they can be seen from anywhere in the passage. Letters will be nearly twice the current size, and elevator locations will also be shown with pictures. Work takes place only at night after trains stop, so you can use the subway as usual. Please check the temporary signs during the work."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "이 실험은 평일 낮에만 참여할 수 있다.",
+      "심리학을 전공하는 학생만 신청할 수 있다.",
+      "비슷한 실험을 해 본 사람을 먼저 뽑는다.",
+      "두 번 다 참여해야 참가비를 받을 수 있다."
+     ],
+     "answer": 3,
+     "explain": "The fee is given 「두 번을 모두 마치신 분께」. Evenings and Saturday mornings are offered, any major is fine, and previous participants cannot apply.",
+     "explain_ja": "参加費は「두 번을 모두 마치신 분께」支払われます。平日の夜や土曜午前も選べ、専攻は問わず、類似実験の経験者は申し込めません。",
+     "explain_zh": "参加费付给「두 번을 모두 마치신 분께」。可选工作日晚上或周六上午，专业不限，参加过类似实验者不能报名。",
+     "explain_ko": "참가비는 「두 번을 모두 마치신 분께」 준다고 합니다. 평일 저녁이나 토요일 오전도 가능하고 전공은 상관없으며, 비슷한 실험 경험자는 신청할 수 없습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "심리학과에서 참가자를 모집한다는 공고 보고 전화드렸는데요. 어떤 실험인가요?"
+      },
+      {
+       "s": "남",
+       "t": "화면에 나오는 단어를 기억하는 실험입니다. 음악이 있을 때와 없을 때를 비교하려고 해서 두 번 나오셔야 해요."
+      },
+      {
+       "s": "여",
+       "t": "시간은 얼마나 걸리나요? 제가 평일 낮에는 수업이 있어서요."
+      },
+      {
+       "s": "남",
+       "t": "한 번에 사십 분 정도 걸리고, 평일 저녁이나 토요일 오전 중에 고르실 수 있습니다. 참가비는 두 번을 모두 마치신 분께 한꺼번에 드리고요."
+      },
+      {
+       "s": "여",
+       "t": "혹시 심리학과 학생이 아니어도 되나요?"
+      },
+      {
+       "s": "남",
+       "t": "전공은 상관없지만 비슷한 기억 실험에 참여한 적이 있는 분은 신청하실 수 없습니다."
+      }
+     ],
+     "k": "W: I'm calling about the psychology department's notice recruiting participants. What kind of experiment is it? M: You memorize words shown on a screen. We're comparing with and without music, so you need to come twice. W: How long does it take? I have classes during the day on weekdays. M: About forty minutes each time, and you can choose weekday evenings or Saturday mornings. The fee is paid all at once to those who complete both. W: Do I need to be a psychology student? M: Your major doesn't matter, but people who have taken part in a similar memory experiment can't apply."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "지렁이는 눈이 있어서 빛을 잘 볼 수 있다.",
+      "지렁이가 만든 길로 공기와 빗물이 흙 속에 스며든다.",
+      "지렁이는 몸이 말라도 오랫동안 살 수 있다.",
+      "지렁이가 내놓은 흙은 식물이 자라는 데 해롭다."
+     ],
+     "answer": 1,
+     "explain": "「이 길로 공기와 빗물이 스며들어」 matches. Earthworms have no eyes, cannot survive drying out, and their casts are rich in nutrients.",
+     "explain_ja": "「이 길로 공기와 빗물이 스며들어」と一致します。ミミズには目がなく、乾くと生きられず、排出する土は養分が豊富です。",
+     "explain_zh": "与「이 길로 공기와 빗물이 스며들어」一致。蚯蚓没有眼睛，身体干燥就无法存活，排出的土富含养分。",
+     "explain_ko": "지렁이가 만든 「길로 공기와 빗물이 스며」듭니다. 지렁이는 눈이 없고 몸이 마르면 살 수 없으며, 내놓은 흙에는 양분이 풍부합니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "오늘은 흙 속의 일꾼, 지렁이에 대해 말씀드리겠습니다. 징그럽다고 피하는 분이 많지만 지렁이는 흙을 살리는 동물입니다. 지렁이가 흙 속을 이리저리 다니면 작은 길이 생기는데, 이 길로 공기와 빗물이 스며들어 식물의 뿌리가 숨을 쉴 수 있습니다. 또 낙엽 같은 것을 먹고 내놓은 흙에는 식물에게 필요한 양분이 풍부합니다. 눈이 없는 대신 피부로 빛을 느끼고, 피부로 숨을 쉬기 때문에 몸이 마르면 살 수 없습니다. 비 온 뒤 길에 나온 지렁이를 보면 축축한 흙으로 옮겨 주시기 바랍니다."
+      }
+     ],
+     "k": "M: Today I'll talk about the worker in the soil, the earthworm. Many avoid it as unpleasant, but it is an animal that revives soil. As earthworms move through soil they make small passages, through which air and rainwater seep so plant roots can breathe. The soil they excrete after eating things like fallen leaves is rich in nutrients plants need. Instead of eyes they sense light with their skin, and since they breathe through the skin they cannot live if their bodies dry out. If you see an earthworm on the path after rain, please move it to damp soil."
+    },
+    {
+     "q": "다음을 듣고 들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "이 코너의 책은 겉에 제목과 저자가 적혀 있어 고르기 쉽다.",
+      "준비하는 책의 수를 처음보다 줄였다.",
+      "책을 바꾸러 오는 손님이 아주 많다.",
+      "읽지 않은 책은 일주일 안에 다른 책으로 바꿀 수 있다."
+     ],
+     "answer": 3,
+     "explain": "The manager says unread books can be exchanged 「일주일 안에」. Title and author are hidden, stock grew from thirty to a hundred, and few come to exchange.",
+     "explain_ja": "未読なら「일주일 안에」交換できます。題名と著者は隠され、冊数は30から100に増え、交換に来る客はほとんどいません。",
+     "explain_zh": "未读的书可在「일주일 안에」更换。书名和作者被遮住，数量从三十本增到一百本，几乎没人来换。",
+     "explain_ko": "안 읽은 책은 「일주일 안에」 바꿔 줍니다. 제목과 저자는 가려져 있고 책은 서른 권에서 백 권으로 늘었으며, 바꾸러 오는 손님은 거의 없습니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "점장님, 이번에 연 '제목 없는 책' 코너 반응이 생각보다 좋다면서요?"
+      },
+      {
+       "s": "남",
+       "t": "네, 책을 종이로 싸서 제목과 저자를 가리고 문장 한 줄만 적어 놓았는데, 그게 궁금증을 자극했나 봐요. 처음에는 서른 권만 준비했다가 지금은 백 권씩 채우고 있습니다."
+      },
+      {
+       "s": "여",
+       "t": "고른 책이 마음에 안 든다는 손님은 없었어요?"
+      },
+      {
+       "s": "남",
+       "t": "왜 없겠어요. 그래서 안 읽은 상태라면 일주일 안에 다른 책으로 바꿔 드려요. 그런데 실제로 바꾸러 오시는 분은 거의 없더라고요. 평소라면 안 샀을 분야를 읽게 됐다고 좋아하시는 분이 많아요."
+      }
+     ],
+     "k": "W: Manager, I hear the 'books without titles' corner you opened is doing better than expected? M: Yes, we wrap books in paper, hiding the title and author, and write just one sentence; it seems to have sparked curiosity. We started with only thirty and now keep a hundred stocked. W: No customers unhappy with what they picked? M: Of course there are. So if unread, we exchange it within a week. But hardly anyone actually comes to exchange. Many are happy that they ended up reading a genre they wouldn't normally buy."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "불만을 자주 말하는 고객은 상대하지 않는 편이 낫다.",
+      "불만 접수 건수를 줄이는 것이 경영의 가장 큰 목표이다.",
+      "고객의 불만은 회사를 고칠 수 있는 중요한 정보이다.",
+      "고객을 붙잡으려면 상품 가격을 먼저 낮춰야 한다."
+     ],
+     "answer": 2,
+     "explain": "The speaker says an angry caller is 「어디가 문제인지 공짜로 알려 주는 셈」, so complaints are valuable information. Merely lowering the complaint count is what he warns against.",
+     "explain_ja": "怒って電話する客は「어디가 문제인지 공짜로 알려 주는 셈」なので、苦情は大切な情報だという内容です。件数を減らすことだけを目標にするのは戒めています。",
+     "explain_zh": "打电话发火的顾客「어디가 문제인지 공짜로 알려 주는 셈」，可见投诉是宝贵信息。只追求减少投诉数量正是讲者所告诫的。",
+     "explain_ko": "화내며 전화하는 고객은 「어디가 문제인지 공짜로 알려 주는 셈」이라고 하므로 불만은 중요한 정보입니다. 건수 줄이기만 좇는 것은 오히려 경계하라고 합니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "많은 경영자가 고객의 불만을 줄이는 데에만 신경을 씁니다. 그런데 정말 무서운 것은 불만을 말하는 고객이 아니라 아무 말 없이 떠나는 고객입니다. 화를 내며 전화하는 사람은 그래도 우리 회사에 기대가 남아 있는 겁니다. 어디가 문제인지 공짜로 알려 주는 셈이지요. 그러니 불만 접수 건수가 줄었다고 마냥 좋아해서는 안 됩니다. 접수 방법이 너무 복잡해서 포기했을 수도 있으니까요. 불만 건수와 함께 다시 구매한 고객의 비율을 반드시 같이 살펴봐야 합니다. 그리고 불만을 쉽게 말할 수 있는 창구를 만들고, 말해 준 고객에게 어떻게 고쳤는지 꼭 알려 주십시오."
+      }
+     ],
+     "k": "M: Many managers care only about reducing customer complaints. But what is truly frightening is not the customer who complains but the one who leaves without a word. Someone who phones angrily still has expectations of our company; they are telling us the problem for free. So don't simply rejoice when complaints fall: people may have given up because filing was too complicated. You must also look at the rate of repeat purchases along with the number of complaints. And create an easy channel for complaints, and be sure to tell the customer how you fixed it."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "접수 절차가 복잡하면 고객이 불만을 말하지 않을 수도 있다.",
+      "불만 건수가 줄면 다시 구매하는 고객이 늘었다는 뜻이다.",
+      "말없이 떠나는 고객은 회사에 거는 기대가 여전히 크다.",
+      "고친 내용은 고객에게 따로 알릴 필요가 없다."
+     ],
+     "answer": 0,
+     "explain": "「접수 방법이 너무 복잡해서 포기했을 수도」 matches. Fewer complaints do not prove repeat buying, the angry callers (not silent leavers) still have expectations, and fixes should be reported back.",
+     "explain_ja": "「접수 방법이 너무 복잡해서 포기했을 수도」と一致します。期待が残っているのは黙って去る客ではなく苦情を言う客で、改善内容は必ず知らせるべきだと言っています。",
+     "explain_zh": "与「접수 방법이 너무 복잡해서 포기했을 수도」一致。仍抱期待的是投诉的顾客而非默默离开的人，改进结果也一定要告知顾客。",
+     "explain_ko": "「접수 방법이 너무 복잡해서 포기했을 수도」 있다고 합니다. 기대가 남은 것은 불만을 말하는 고객이고, 고친 내용은 꼭 알려 주라고 했습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "많은 경영자가 고객의 불만을 줄이는 데에만 신경을 씁니다. 그런데 정말 무서운 것은 불만을 말하는 고객이 아니라 아무 말 없이 떠나는 고객입니다. 화를 내며 전화하는 사람은 그래도 우리 회사에 기대가 남아 있는 겁니다. 어디가 문제인지 공짜로 알려 주는 셈이지요. 그러니 불만 접수 건수가 줄었다고 마냥 좋아해서는 안 됩니다. 접수 방법이 너무 복잡해서 포기했을 수도 있으니까요. 불만 건수와 함께 다시 구매한 고객의 비율을 반드시 같이 살펴봐야 합니다. 그리고 불만을 쉽게 말할 수 있는 창구를 만들고, 말해 준 고객에게 어떻게 고쳤는지 꼭 알려 주십시오."
+      }
+     ],
+     "k": "M: Many managers care only about reducing customer complaints. But what is truly frightening is not the customer who complains but the one who leaves without a word. Someone who phones angrily still has expectations of our company; they are telling us the problem for free. So don't simply rejoice when complaints fall: people may have given up because filing was too complicated. You must also look at the rate of repeat purchases along with the number of complaints. And create an easy channel for complaints, and be sure to tell the customer how you fixed it."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "고객이 누구인지에 상관없이 선택지는 언제나 적을수록 좋다.",
+      "시식 행사는 상품을 파는 데 별 효과가 없다.",
+      "사람은 원하는 것을 스스로 알기가 거의 불가능하다.",
+      "선택지가 많다고 늘 좋은 것은 아니며 대상에 따라 다르다."
+     ],
+     "answer": 3,
+     "explain": "Fewer jams sold better, but she adds 「언제나 그런 것은 아닙니다」 and 「고객이 누구인지에 따라」. 'Always fewer' overstates it.",
+     "explain_ja": "種類が少ないほうがよく売れたものの、「언제나 그런 것은 아닙니다」「고객이 누구인지에 따라」と述べています。「常に少ないほどよい」は言い過ぎです。",
+     "explain_zh": "种类少的一方卖得更好，但她又说「언제나 그런 것은 아닙니다」，要看「고객이 누구인지」。「任何情况下越少越好」说过头了。",
+     "explain_ko": "적은 쪽이 더 잘 팔렸지만 「언제나 그런 것은 아닙니다」, 「고객이 누구인지에 따라」 다르다고 덧붙입니다. 무조건 적을수록 좋다는 것은 지나칩니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "사람은 선택할 것이 많을수록 만족할까요? 한 연구팀이 시식 행사를 열어 비교해 봤습니다. 한쪽에는 잼 대여섯 가지를, 다른 쪽에는 스무 가지가 넘는 잼을 놓았지요. 발길을 멈춘 사람은 종류가 많은 쪽이 더 많았습니다. 하지만 실제로 잼을 산 비율은 종류가 적은 쪽이 훨씬 높았습니다. 고를 것이 지나치게 많으면 비교하다 지친 나머지 결정을 미루게 되는 겁니다. 물론 언제나 그런 것은 아닙니다. 자기가 무엇을 원하는지 분명히 아는 사람에게는 선택지가 많은 것이 오히려 도움이 됩니다. 그러니 무조건 줄이는 것이 답은 아니고, 고객이 누구인지에 따라 달라져야 하겠지요."
+      }
+     ],
+     "k": "W: Are people more satisfied the more choices they have? A research team compared this with a tasting event. On one side they set out five or six jams, on the other more than twenty. More people stopped at the side with more kinds. But the rate of actually buying jam was far higher on the side with fewer. With too many to choose from, people get so tired of comparing that they put off deciding. Of course it's not always so. For people who clearly know what they want, many options actually help. So simply cutting down isn't the answer; it should depend on who the customer is."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "잼의 종류가 많은 쪽에서 잼을 산 비율이 더 높았다.",
+      "잼의 종류가 많은 쪽에 걸음을 멈춘 사람이 더 많았다.",
+      "연구팀은 양쪽에 같은 수의 잼을 놓고 비교했다.",
+      "원하는 것이 분명한 사람은 선택지가 많으면 지친다."
+     ],
+     "answer": 1,
+     "explain": "「발길을 멈춘 사람은 종류가 많은 쪽이 더 많았습니다」 matches. Purchases were higher on the side with fewer jams, and people who know what they want benefit from many options.",
+     "explain_ja": "「발길을 멈춘 사람은 종류가 많은 쪽이 더 많았습니다」と一致します。購入率は少ないほうが高く、望みが明確な人には選択肢の多さが役立ちます。",
+     "explain_zh": "与「발길을 멈춘 사람은 종류가 많은 쪽이 더 많았습니다」一致。购买率是种类少的一方高，目标明确的人反而受益于多选项。",
+     "explain_ko": "「발길을 멈춘 사람은 종류가 많은 쪽」이 더 많았습니다. 구매 비율은 적은 쪽이 높았고, 원하는 것이 분명한 사람에게는 선택지가 많은 것이 도움이 됩니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "사람은 선택할 것이 많을수록 만족할까요? 한 연구팀이 시식 행사를 열어 비교해 봤습니다. 한쪽에는 잼 대여섯 가지를, 다른 쪽에는 스무 가지가 넘는 잼을 놓았지요. 발길을 멈춘 사람은 종류가 많은 쪽이 더 많았습니다. 하지만 실제로 잼을 산 비율은 종류가 적은 쪽이 훨씬 높았습니다. 고를 것이 지나치게 많으면 비교하다 지친 나머지 결정을 미루게 되는 겁니다. 물론 언제나 그런 것은 아닙니다. 자기가 무엇을 원하는지 분명히 아는 사람에게는 선택지가 많은 것이 오히려 도움이 됩니다. 그러니 무조건 줄이는 것이 답은 아니고, 고객이 누구인지에 따라 달라져야 하겠지요."
+      }
+     ],
+     "k": "W: Are people more satisfied the more choices they have? A research team compared this with a tasting event. On one side they set out five or six jams, on the other more than twenty. More people stopped at the side with more kinds. But the rate of actually buying jam was far higher on the side with fewer. With too many to choose from, people get so tired of comparing that they put off deciding. Of course it's not always so. For people who clearly know what they want, many options actually help. So simply cutting down isn't the answer; it should depend on who the customer is."
+    },
+    {
+     "q": "여자의 의견으로 알맞은 것을 고르십시오.",
+     "options": [
+      "도시의 벌을 지키려면 알을 낳을 공간을 남겨 두어야 한다.",
+      "도시의 벌을 지키려면 옥상마다 커다란 벌집을 설치해야 한다.",
+      "벌은 도시에서 살기 어려우므로 시골로 옮겨야 한다.",
+      "화단은 마른 가지 없이 깨끗하게 관리해야 한다."
+     ],
+     "answer": 0,
+     "explain": "She says 「문제는 먹이보다 집」 and asks people to leave bare soil and dry twigs for egg-laying. Most of the bees she means are solitary, so installing large hives is not her point.",
+     "explain_ja": "「문제는 먹이보다 집」だとして、産卵できる土や枯れ枝を残すよう勧めています。多くは単独で暮らす蜂なので、大きな巣箱を置く話ではありません。",
+     "explain_zh": "她说「문제는 먹이보다 집」，建议留下裸土和枯枝供产卵。多数蜂是独居的，并非主张多设蜂箱。",
+     "explain_ko": "여자는 「문제는 먹이보다 집」이라며 알을 낳을 흙과 마른 가지를 남기자고 합니다. 대부분 혼자 사는 벌이므로 벌집을 많이 설치하자는 말은 아닙니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "박사님은 도시에서 벌을 조사하고 계시지요? 도시에 벌이 살 수 있다는 게 좀 뜻밖인데요."
+      },
+      {
+       "s": "여",
+       "t": "그렇게들 생각하시는데요, 공원이나 옥상 정원처럼 꽃이 있는 곳이면 꽤 다양한 벌이 삽니다. 문제는 먹이보다 집이에요. 벌이라고 하면 커다란 벌집을 떠올리지만, 혼자 사는 벌이 훨씬 많거든요. 이런 벌은 맨땅이나 마른 나뭇가지 속에 알을 낳는데, 도시는 바닥이 대부분 포장돼 있고 마른 가지는 바로 치워 버리지요."
+      },
+      {
+       "s": "남",
+       "t": "그럼 시민들이 할 수 있는 일이 있을까요?"
+      },
+      {
+       "s": "여",
+       "t": "화단 한쪽은 흙이 드러난 채로 두고, 마른 가지를 조금 남겨 두는 것만으로도 도움이 됩니다. 지저분해 보여도 누군가에게는 집이니까요."
+      }
+     ],
+     "k": "M: Doctor, you study bees in the city, right? It's rather surprising that bees can live in cities. W: People think so, but where there are flowers, like parks or rooftop gardens, quite a variety of bees live. The problem is homes more than food. People picture a big hive, but solitary bees are far more numerous. They lay eggs in bare soil or inside dry twigs, yet most city ground is paved and dry twigs are cleared away at once. M: Is there anything citizens can do? W: Just leaving part of a flower bed with exposed soil and keeping a few dry twigs helps. It may look messy, but to someone it's a home."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "도시에는 꽃이 없어서 벌을 거의 볼 수 없다.",
+      "혼자 사는 벌은 주로 높은 건물 벽에 알을 낳는다.",
+      "혼자 사는 벌이 큰 벌집을 짓는 벌보다 훨씬 많다.",
+      "도시에서는 마른 가지를 그대로 두는 경우가 많다."
+     ],
+     "answer": 2,
+     "explain": "「혼자 사는 벌이 훨씬 많거든요」 matches. Flowers in parks support many bees, solitary bees lay eggs in soil or twigs, and dry twigs are cleared away.",
+     "explain_ja": "「혼자 사는 벌이 훨씬 많거든요」と一致します。公園などには花があり、単独の蜂は土や枝に産卵し、枯れ枝はすぐ片づけられます。",
+     "explain_zh": "与「혼자 사는 벌이 훨씬 많거든요」一致。公园等处有花，独居蜂在泥土或枯枝中产卵，枯枝通常很快被清走。",
+     "explain_ko": "「혼자 사는 벌이 훨씬 많」다고 합니다. 공원 등에는 벌이 살고, 혼자 사는 벌은 흙이나 가지에 알을 낳으며, 마른 가지는 바로 치워집니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "박사님은 도시에서 벌을 조사하고 계시지요? 도시에 벌이 살 수 있다는 게 좀 뜻밖인데요."
+      },
+      {
+       "s": "여",
+       "t": "그렇게들 생각하시는데요, 공원이나 옥상 정원처럼 꽃이 있는 곳이면 꽤 다양한 벌이 삽니다. 문제는 먹이보다 집이에요. 벌이라고 하면 커다란 벌집을 떠올리지만, 혼자 사는 벌이 훨씬 많거든요. 이런 벌은 맨땅이나 마른 나뭇가지 속에 알을 낳는데, 도시는 바닥이 대부분 포장돼 있고 마른 가지는 바로 치워 버리지요."
+      },
+      {
+       "s": "남",
+       "t": "그럼 시민들이 할 수 있는 일이 있을까요?"
+      },
+      {
+       "s": "여",
+       "t": "화단 한쪽은 흙이 드러난 채로 두고, 마른 가지를 조금 남겨 두는 것만으로도 도움이 됩니다. 지저분해 보여도 누군가에게는 집이니까요."
+      }
+     ],
+     "k": "M: Doctor, you study bees in the city, right? It's rather surprising that bees can live in cities. W: People think so, but where there are flowers, like parks or rooftop gardens, quite a variety of bees live. The problem is homes more than food. People picture a big hive, but solitary bees are far more numerous. They lay eggs in bare soil or inside dry twigs, yet most city ground is paved and dry twigs are cleared away at once. M: Is there anything citizens can do? W: Just leaving part of a flower bed with exposed soil and keeping a few dry twigs helps. It may look messy, but to someone it's a home."
+    },
+    {
+     "q": "이 강연의 중심 내용으로 알맞은 것을 고르십시오.",
+     "options": [
+      "공공 디자인은 무엇보다 모양이 아름다워야 한다.",
+      "공공 디자인은 누구나 쉽게 쓸 수 있게 만들어져야 한다.",
+      "외국인이나 어르신을 위한 시설은 처음부터 따로 마련해야 한다.",
+      "병원 안내문에는 설명을 자세히 적어야 한다."
+     ],
+     "answer": 1,
+     "explain": "She defines her design as 「처음부터 누구나 쓰기 편하게 만드는 것」 and explicitly rejects separate facilities for particular groups.",
+     "explain_ja": "「처음부터 누구나 쓰기 편하게 만드는 것」が語り手の言うデザインです。特定の人向けに別の施設を作ることは否定しています。",
+     "explain_zh": "她把设计定义为「처음부터 누구나 쓰기 편하게 만드는 것」，并明确反对为特定人群另设设施。",
+     "explain_ko": "여자가 말하는 디자인은 「처음부터 누구나 쓰기 편하게 만드는 것」입니다. 특정한 사람을 위한 별도 시설은 아니라고 분명히 말합니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "좋은 디자인이라고 하면 흔히 예쁜 모양을 떠올립니다. 하지만 공공시설에서는 처음 온 사람이 설명을 읽지 않고도 쓸 수 있어야 합니다. 병원 복도를 예로 들어 볼까요? 어떤 병원은 진료과 이름을 길게 써 붙이는 대신 바닥에 색 띠를 그렸습니다. 접수하는 직원은 '파란 선을 따라가세요'라고만 말하면 됩니다. 눈이 나쁜 어르신도, 한국어가 서툰 외국인도 쉽게 찾아갈 수 있게 됐지요. 특정한 사람을 위해 따로 시설을 만드는 것이 아니라, 처음부터 누구나 쓰기 편하게 만드는 것, 그것이 제가 말하고 싶은 디자인입니다. 그러려면 만들기 전에 실제로 쓸 사람들의 움직임을 오래 지켜봐야 합니다."
+      }
+     ],
+     "k": "W: When we speak of good design we often think of pretty shapes. But in public facilities, first-time visitors must be able to use them without reading explanations. Take a hospital corridor. One hospital, instead of posting long department names, painted colored strips on the floor. Reception staff only need to say 'follow the blue line'. Elderly people with poor eyesight and foreigners not fluent in Korean can find their way easily. Not building separate facilities for particular people but making things convenient for everyone from the start: that is the design I mean. To do that, you must watch how actual users move for a long time before building."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "색 띠를 그린 병원은 진료과 이름을 더 길게 써 붙였다.",
+      "색 띠는 눈이 좋은 사람만 알아볼 수 있다.",
+      "접수 직원이 환자를 진료실까지 데려다주어야 한다.",
+      "만들기 전에 사용자의 움직임을 관찰하는 과정이 필요하다."
+     ],
+     "answer": 3,
+     "explain": "「만들기 전에 실제로 쓸 사람들의 움직임을 오래 지켜봐야」 matches. Color strips replaced long names, help people with poor eyesight, and staff only need to name the line.",
+     "explain_ja": "「만들기 전에 실제로 쓸 사람들의 움직임을 오래 지켜봐야」と一致します。色の帯は長い表示の代わりで、目の悪い人にも役立ち、職員は線の色を言うだけで済みます。",
+     "explain_zh": "与「만들기 전에 실제로 쓸 사람들의 움직임을 오래 지켜봐야」一致。色带代替了长名称，视力差的人也能用，职员只需说线的颜色。",
+     "explain_ko": "「만들기 전에 실제로 쓸 사람들의 움직임을 오래 지켜봐야」 한다고 합니다. 색 띠는 긴 이름 대신 그린 것이고 눈이 나쁜 사람에게도 도움이 되며, 직원은 선 색만 말하면 됩니다.",
+     "script": [
+      {
+       "s": "여",
+       "t": "좋은 디자인이라고 하면 흔히 예쁜 모양을 떠올립니다. 하지만 공공시설에서는 처음 온 사람이 설명을 읽지 않고도 쓸 수 있어야 합니다. 병원 복도를 예로 들어 볼까요? 어떤 병원은 진료과 이름을 길게 써 붙이는 대신 바닥에 색 띠를 그렸습니다. 접수하는 직원은 '파란 선을 따라가세요'라고만 말하면 됩니다. 눈이 나쁜 어르신도, 한국어가 서툰 외국인도 쉽게 찾아갈 수 있게 됐지요. 특정한 사람을 위해 따로 시설을 만드는 것이 아니라, 처음부터 누구나 쓰기 편하게 만드는 것, 그것이 제가 말하고 싶은 디자인입니다. 그러려면 만들기 전에 실제로 쓸 사람들의 움직임을 오래 지켜봐야 합니다."
+      }
+     ],
+     "k": "W: When we speak of good design we often think of pretty shapes. But in public facilities, first-time visitors must be able to use them without reading explanations. Take a hospital corridor. One hospital, instead of posting long department names, painted colored strips on the floor. Reception staff only need to say 'follow the blue line'. Elderly people with poor eyesight and foreigners not fluent in Korean can find their way easily. Not building separate facilities for particular people but making things convenient for everyone from the start: that is the design I mean. To do that, you must watch how actual users move for a long time before building."
+    },
+    {
+     "q": "낭독에 대한 여자의 태도로 알맞은 것을 고르십시오.",
+     "options": [
+      "낭독이 시대에 뒤떨어졌다는 말에 동의하고 있다.",
+      "낭독 모임이 곧 사라질 것이라며 걱정하고 있다.",
+      "낭독의 가치를 구체적인 이유를 들어 긍정하고 있다.",
+      "눈으로 빨리 읽는 독서는 아무 의미가 없다고 비판하고 있다."
+     ],
+     "answer": 2,
+     "explain": "She gives reasons (「건너뛸 수가 없어요」, shared time) to value reading aloud. She does not dismiss silent reading altogether; she only says faster is not always better.",
+     "explain_ja": "「건너뛸 수가 없어요」や共有の時間になるといった理由を挙げて朗読を肯定しています。黙読を無意味だと言うのではなく、速さが常によいわけではないと述べています。",
+     "explain_zh": "她以「건너뛸 수가 없어요」、能变成共处时光等理由肯定朗读。她并未否定默读，只是说读得快未必总是好事。",
+     "explain_ko": "여자는 「건너뛸 수가 없어요」라는 점과 함께하는 시간이 된다는 점을 들어 낭독을 긍정합니다. 눈으로 읽기가 무의미하다고 한 것은 아닙니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "작가님은 소리 내어 읽는 모임을 오랫동안 이끌어 오셨지요? 요즘 같은 때에 낭독이라니, 시대에 뒤떨어진 것 아니냐는 말도 들으실 것 같아요."
+      },
+      {
+       "s": "여",
+       "t": "그런 말씀 자주 듣습니다. 눈으로 읽으면 훨씬 빠른데 왜 굳이 소리를 내냐고요. 그런데 빨리 읽는 게 늘 좋은 건 아니잖아요. 소리 내어 읽으면 건너뛸 수가 없어요. 문장 하나하나를 입에 담다 보면 평소에 놓쳤던 표현이 귀에 들어옵니다. 게다가 다른 사람의 목소리로 들으면 같은 글이 전혀 다르게 느껴지기도 하지요. 저는 낭독이 옛날 방식이 아니라, 혼자 하던 독서를 함께하는 시간으로 바꿔 주는 방법이라고 생각합니다."
+      },
+      {
+       "s": "남",
+       "t": "말씀을 들으니 저도 한번 해 보고 싶어지네요."
+      }
+     ],
+     "k": "M: You've led a read-aloud group for a long time, haven't you? Reading aloud these days, you must hear people say it's behind the times. W: I hear that often: why bother making sound when reading with your eyes is far faster? But reading fast isn't always good. When you read aloud you can't skip. As you put each sentence in your mouth, expressions you usually miss reach your ears. And heard in another person's voice, the same text can feel entirely different. I don't see reading aloud as an old way but as a way to turn solitary reading into time spent together. M: Hearing you, I want to try it too."
+    },
+    {
+     "q": "들은 내용과 같은 것을 고르십시오.",
+     "options": [
+      "다른 사람의 목소리로 들으면 글의 느낌이 달라지기도 한다.",
+      "낭독을 하면 눈으로 읽을 때보다 훨씬 빨리 읽게 된다.",
+      "여자는 낭독 모임을 이번에 처음 시작했다.",
+      "남자는 이미 오랫동안 낭독을 해 왔다."
+     ],
+     "answer": 0,
+     "explain": "「다른 사람의 목소리로 들으면 같은 글이 전혀 다르게 느껴지기도」 matches. Silent reading is faster, she has led the group for a long time, and the man has yet to try it.",
+     "explain_ja": "「다른 사람의 목소리로 들으면 같은 글이 전혀 다르게 느껴지기도」と一致します。速いのは黙読で、女性は長く会を率いており、男性はこれからやってみたいと言っています。",
+     "explain_zh": "与「다른 사람의 목소리로 들으면 같은 글이 전혀 다르게 느껴지기도」一致。默读才更快，她带领朗读会已久，男子则还想尝试。",
+     "explain_ko": "「다른 사람의 목소리로 들으면」 같은 글이 다르게 느껴지기도 한다고 합니다. 더 빠른 것은 눈으로 읽기이고, 여자는 오래 모임을 이끌었으며 남자는 아직 해 보지 않았습니다.",
+     "script": [
+      {
+       "s": "남",
+       "t": "작가님은 소리 내어 읽는 모임을 오랫동안 이끌어 오셨지요? 요즘 같은 때에 낭독이라니, 시대에 뒤떨어진 것 아니냐는 말도 들으실 것 같아요."
+      },
+      {
+       "s": "여",
+       "t": "그런 말씀 자주 듣습니다. 눈으로 읽으면 훨씬 빠른데 왜 굳이 소리를 내냐고요. 그런데 빨리 읽는 게 늘 좋은 건 아니잖아요. 소리 내어 읽으면 건너뛸 수가 없어요. 문장 하나하나를 입에 담다 보면 평소에 놓쳤던 표현이 귀에 들어옵니다. 게다가 다른 사람의 목소리로 들으면 같은 글이 전혀 다르게 느껴지기도 하지요. 저는 낭독이 옛날 방식이 아니라, 혼자 하던 독서를 함께하는 시간으로 바꿔 주는 방법이라고 생각합니다."
+      },
+      {
+       "s": "남",
+       "t": "말씀을 들으니 저도 한번 해 보고 싶어지네요."
+      }
+     ],
+     "k": "M: You've led a read-aloud group for a long time, haven't you? Reading aloud these days, you must hear people say it's behind the times. W: I hear that often: why bother making sound when reading with your eyes is far faster? But reading fast isn't always good. When you read aloud you can't skip. As you put each sentence in your mouth, expressions you usually miss reach your ears. And heard in another person's voice, the same text can feel entirely different. I don't see reading aloud as an old way but as a way to turn solitary reading into time spent together. M: Hearing you, I want to try it too."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "name": "읽기",
+   "group": "read",
+   "passages": [
+    {
+     "text": "회사에서 회의를 하다 보면 처음에 나온 의견 쪽으로 분위기가 기우는 일이 흔하다. 특히 직급이 높은 사람이 먼저 입을 열면 나머지 사람들은 다른 생각이 있어도 말을 아끼게 된다. 그 결과 회의는 여러 사람이 모였는데도 한 사람이 결정한 것과 다를 바가 없어진다. 이를 막기 위해 어떤 회사는 회의를 시작하기 전에 각자 자기 생각을 종이에 적게 한다. 적은 내용을 모은 뒤에 토론을 하면 (　　) 때문이다. 방법은 간단하지만 전에는 들을 수 없었던 반대 의견이 자연스럽게 나오게 되었다고 한다.",
+     "k": "In company meetings the mood often tilts toward the first opinion voiced. Especially when a senior person speaks first, others hold back even if they think differently. As a result, although many people gathered, it is no different from one person deciding. To prevent this, one company has everyone write down their thoughts before the meeting starts. That is because if discussion follows after collecting what was written, (　　). The method is simple, but they say opposing views never heard before now come out naturally."
+    },
+    {
+     "text": "같은 금액이라도 사람은 얻는 기쁨보다 잃는 아픔을 더 크게 느낀다고 한다. 한 실험에서 참가자들에게 동전을 던져 앞면이 나오면 만 오천 원을 받고 뒷면이 나오면 만 원을 내는 내기를 제안했다. 계산상으로는 분명히 참가자에게 유리한 내기인데도 상당수가 거절했다. 만 오천 원을 벌 수 있다는 기대보다 (　　) 컸기 때문이다. 이런 성향은 일상에서도 쉽게 찾아볼 수 있다. 값이 떨어진 주식을 팔지 못하고 오래 붙들고 있거나, 쓰지 않는 물건을 아까워서 버리지 못하는 것이 그 예이다.",
+     "k": "People are said to feel the pain of losing more than the joy of gaining the same amount. In one experiment participants were offered a coin-toss bet: heads they receive 15,000 won, tails they pay 10,000 won. Although arithmetically clearly favorable, many refused, because (　　) was greater than the expectation of earning 15,000 won. This tendency is easy to find in daily life too: holding on to stocks that have fallen, or being unable to throw away unused things because it seems a waste."
+    },
+    {
+     "text": "숲에 큰 나무가 쓰러지면 보기 흉하다고 여겨 바로 치우는 경우가 많다. 그러나 죽은 나무는 (　　). 썩어 가는 줄기 속에는 수많은 곤충과 버섯이 자리를 잡고, 이를 먹으러 새와 작은 동물들이 찾아온다. 줄기가 완전히 분해되면 그 양분은 다시 흙으로 돌아가 어린 나무를 키운다. 그래서 일부 숲에서는 사람이 다니는 길을 막거나 병이 퍼질 염려가 있는 경우가 아니면 쓰러진 나무를 그대로 두고 있다. 사람의 눈에 어수선해 보이는 풍경이 숲에는 꼭 필요한 모습일 수 있다.",
+     "k": "When a big tree falls in a forest, it is often removed at once as unsightly. However, a dead tree (　　). Countless insects and mushrooms settle in the rotting trunk, and birds and small animals come to eat them. Once the trunk fully decomposes, its nutrients return to the soil and raise young trees. So some forests leave fallen trees as they are unless they block paths or risk spreading disease. Scenery that looks untidy to people may be just what a forest needs."
+    },
+    {
+     "text": "공원의 긴 의자 가운데에 팔걸이를 단 것을 본 적이 있을 것이다. 언뜻 보면 앉는 사람을 배려한 장치 같지만, 누워서 쉬지 못하게 하려는 목적으로 설치되는 경우도 있다. 물론 한 사람이 의자를 오래 차지하면 다른 시민이 불편해지는 것은 사실이다. 그렇다고 해서 특정한 사람을 밀어내는 방식으로 문제를 풀어서는 곤란하다. 공공 디자인은 (　　) 해야 한다. 누군가를 쫓아내기 위해 만든 시설은 결국 몸이 아파 잠시 누워야 하는 사람에게도 불편을 주게 된다.",
+     "k": "You may have seen park benches with an armrest in the middle. At first glance it looks like consideration for sitters, but it is sometimes installed to stop people lying down to rest. It is true that if one person occupies a bench for long, other citizens are inconvenienced. Even so, solving the problem by pushing out particular people is troubling. Public design should (　　). Facilities made to drive someone away end up inconveniencing also a person who is ill and needs to lie down for a moment."
+    },
+    {
+     "text": "늑대가 사라진 지 수십 년이 지난 한 국립공원에 늑대를 다시 풀어놓자 뜻밖의 변화가 나타났다. ( ㉠ ) 늑대가 없는 동안 사슴은 크게 늘어 강가의 어린 나무까지 남김없이 먹어 치우고 있었다. ( ㉡ ) 그런데 늑대가 돌아오자 사슴은 눈에 잘 띄는 강가에 오래 머무르지 않게 되었다. ( ㉢ ) 나무가 살아나니 새들이 돌아왔고, 비버도 다시 둑을 쌓기 시작했다. ( ㉣ ) 다만 이 변화가 모두 늑대 덕분인지에 대해서는 학자들 사이에 의견이 갈린다.",
+     "k": "When wolves were released again into a national park decades after they disappeared, unexpected changes appeared. ( ㉠ ) While wolves were gone, deer had increased greatly and were eating even the young trees by the river, leaving none. ( ㉡ ) But when the wolves returned, deer no longer stayed long on the exposed riverbanks. ( ㉢ ) As the trees revived, birds returned and beavers began building dams again. ( ㉣ ) Scholars disagree, however, on whether all this change is thanks to the wolves."
+    },
+    {
+     "text": "요즘 책을 끝까지 읽지 않아도 된다는 말을 자주 듣는다. ( ㉠ ) 재미없는 책을 억지로 붙들고 있다가 독서 자체가 싫어지느니 덮는 편이 낫다는 것이다. ( ㉡ ) 세상에는 읽을 책이 많고 시간은 한정되어 있으니, 읽다 만 책이 쌓여도 죄책감을 느낄 필요는 없다. ( ㉢ ) 그러나 조금만 어려워도 바로 책을 덮는 버릇이 들면 곤란하다. ( ㉣ ) 그러므로 덮기 전에 내가 지루한 것인지, 아니면 아직 이해하지 못한 것인지 한 번쯤 따져 볼 일이다.",
+     "k": "These days we often hear that you needn't finish a book. ( ㉠ ) The idea is that closing it is better than clinging to a dull book and coming to dislike reading itself. ( ㉡ ) With so many books and limited time, you needn't feel guilty even if half-read books pile up. ( ㉢ ) But it is a problem to form a habit of shutting a book the moment it gets a little difficult. ( ㉣ ) So before closing it, it is worth asking once whether I am bored or simply do not yet understand."
+    },
+    {
+     "text": "지난봄, 창밖 받침대에 놓아둔 빈 화분에 새 한 쌍이 마른 풀을 물어 나르기 시작했다. 며칠 뒤 들여다보니 작은 알이 네 개나 놓여 있었다. 나는 그날부터 그쪽 창문을 열지 않았고, 창가에 널던 빨래도 작은방으로 옮겼다. 알에서 깬 새끼들은 하루가 다르게 자랐고, 아침마다 그 소리에 잠을 깨는 것도 싫지 않았다. 그런데 출장을 다녀온 날, 여느 때처럼 창가부터 살폈더니 화분은 텅 비어 있었다. 무사히 날아갔으니 잘된 일이라고 생각하면서도 나는 한동안 그 앞을 떠나지 못했다. 그날 저녁에는 집 안이 유난히 조용했다. 이제 창문을 활짝 열어도 되는데, 나는 화분을 치우지 않고 그대로 두었다.",
+     "k": "Last spring a pair of birds began carrying dry grass to an empty flowerpot I had left on the ledge outside my window. A few days later I looked in and found as many as four small eggs. From that day I stopped opening that window and moved the laundry I used to hang there to the small room. The chicks that hatched grew bigger every day, and I did not even mind being woken by their sound each morning. Then, on the day I came back from a business trip, I checked the window first as usual, and the pot was completely empty. I thought it was a good thing that they had flown off safely, yet for a while I could not leave the spot. That evening the house was unusually quiet. I could now open the window wide, but I left the flowerpot where it was."
+    },
+    {
+     "text": "해가 바뀔 때마다 '올해는 책 백 권 읽기' 같은 목표를 세우는 사람이 있다. 숫자로 된 목표는 책을 펴게 만드는 힘이 분명히 있다. 그러나 권수를 채우는 데 마음이 급해지면 얇고 쉬운 책만 고르게 되기도 한다. 두꺼운 책 한 권을 붙들고 한 달을 보내면 실패한 것처럼 느껴지기 때문이다. 나는 몇 해 전부터 권수를 세는 대신 책을 덮을 때마다 기억에 남은 생각 하나를 적고 있다. 일 년이 지나 공책을 펼치면 읽은 책은 많지 않아도 그동안 내가 무엇을 고민했는지가 고스란히 보인다. 독서의 흔적은 책장이 아니라 읽은 사람에게 남아야 하지 않을까.",
+     "k": "Every new year some people set goals like 'read a hundred books this year'. A numerical goal certainly has the power to make you open a book. But if you rush to fill the count, you may choose only thin, easy books, because spending a month on one thick book feels like failure. For some years now, instead of counting, I write down one thought that stayed with me each time I close a book. When I open the notebook after a year, even if I haven't read many books, what I was wrestling with is all visible. Shouldn't the traces of reading remain in the reader rather than on the bookshelf?"
+    },
+    {
+     "text": "옷에 작은 얼룩이 묻은 채 발표를 한 날, 사람들이 모두 그것만 쳐다본 것 같아 내내 신경이 쓰인 적이 있을 것이다. 그러나 발표를 들은 사람에게 물어보면 얼룩이 있었는지조차 모르는 경우가 대부분이다. 이처럼 다른 사람이 자신을 (　　) 생각하는 경향을 '조명 효과'라고 한다. 무대에서 혼자 빛을 받는다고 느끼는 것과 같다. 이런 착각이 생기는 까닭은 자기 눈에 크게 보이는 것은 남의 눈에도 크게 보일 것이라고 여기기 때문이다. 하지만 사람들은 저마다 자기 일을 챙기느라 남의 작은 실수까지 눈여겨볼 여유가 별로 없다. 이 사실을 알고 있으면 실수한 뒤에 지나치게 움츠러들지 않아도 된다. 다만 남이 신경 쓰지 않는다고 해서 아무렇게나 행동해도 된다는 뜻은 아니다. 필요 이상의 걱정을 내려놓자는 것이다.",
+     "k": "On a day you gave a presentation with a small stain on your clothes, you may have kept worrying that everyone was staring only at it. Yet if you ask the listeners, most did not even know there was a stain. This tendency to think that others (　　) oneself is called the 'spotlight effect'. It is like feeling you alone are lit on a stage. The illusion arises because we assume what looks big to our own eyes looks big to others too. But people are busy with their own affairs and have little room to notice others' small mistakes. Knowing this, you need not shrink excessively after a mistake. This does not mean you may behave any way you like because others don't care; it means letting go of unnecessary worry."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n아무리 튼튼한 다리라도 오랫동안 손보지 않으면 (　　).",
+     "options": [
+      "약해질 턱이 없다",
+      "약해질 리가 없다",
+      "약해지기 마련이다",
+      "약해질 뻔했다"
+     ],
+     "answer": 2,
+     "explain": "The sentence states a general truth, so 「-기 마련이다」 (bound to) fits. 「-(으)ㄹ 턱이 없다」 and 「-(으)ㄹ 리가 없다」 deny that it weakens and contradict the condition; 「-(으)ㄹ 뻔했다」 means something nearly happened in the past but did not.",
+     "explain_ja": "一般的にそうなるという文なので「-기 마련이다」が合います。「-(으)ㄹ 턱이 없다」「-(으)ㄹ 리가 없다」は弱くなることを否定して文意に反し、「-(으)ㄹ 뻔했다」は過去に起こりかけて起こらなかったことを表します。",
+     "explain_zh": "句子陈述的是一般规律，应用「-기 마련이다」。「-(으)ㄹ 턱이 없다」「-(으)ㄹ 리가 없다」否认会变脆弱，与句意相反；「-(으)ㄹ 뻔했다」表示过去差点发生却没有发生。",
+     "explain_ko": "당연히 그렇게 된다는 일반적인 사실을 말하므로 「-기 마련이다」가 맞습니다. 「-(으)ㄹ 턱이 없다」와 「-(으)ㄹ 리가 없다」는 약해지는 것을 부정해 뜻이 반대가 되고, 「-(으)ㄹ 뻔했다」는 지난날 일어날 듯했지만 일어나지 않은 일에 씁니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n회사의 대표를 맡기로 (　　) 어려운 결정도 피하지 않겠습니다.",
+     "options": [
+      "한 이상",
+      "한 나머지",
+      "하기가 무섭게",
+      "하는 둥 마는 둥"
+     ],
+     "answer": 0,
+     "explain": "A firm resolve based on a fact already settled takes 「-(으)ㄴ 이상」. 「-(으)ㄴ 나머지」 gives an unwanted result and cannot precede a pledge; 「-기가 무섭게」 means 'as soon as'.",
+     "explain_ja": "確定した事実を前提に決意を述べるには「-(으)ㄴ 이상」を使います。「-(으)ㄴ 나머지」は好ましくない結果を導き、誓いの前には使えません。「-기가 무섭게」は「〜するやいなや」です。",
+     "explain_zh": "以既定事实为前提表决心用「-(으)ㄴ 이상」。「-(으)ㄴ 나머지」引出不如意的结果，不能接誓言；「-기가 무섭게」意为「一……就」。",
+     "explain_ko": "이미 정한 사실을 바탕으로 다짐할 때는 「-(으)ㄴ 이상」을 씁니다. 「-(으)ㄴ 나머지」는 좋지 않은 결과가 뒤따르며 다짐에는 쓸 수 없고, 「-기가 무섭게」는 '하자마자'라는 뜻입니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.\n이번 조사는 참여자가 오십 명(　　) 않아 그 결과를 모든 시민의 생각으로 보기는 어렵다.",
+     "options": [
+      "에 달려 있지",
+      "만 못하지",
+      "이 모자라지",
+      "에 지나지"
+     ],
+     "answer": 3,
+     "explain": "「오십 명에 지나지 않아」 means 'being only fifty', which explains why the result cannot be generalized. 「이 모자라지 않아」 would mean that fifty is not too few, the opposite; 「에 달려 있다」 (depend on) and 「만 못하다」 (be inferior to) do not describe a small number.",
+     "explain_ja": "「오십 명에 지나지 않아」は「わずか50人で」の意味で、一般化できない理由になります。「이 모자라지 않아」は50人が不足していないという反対の意味で、「에 달려 있다」（〜次第だ）と「만 못하다」（〜に及ばない）は人数の少なさを表しません。",
+     "explain_zh": "「오십 명에 지나지 않아」意为“只有五十人”，说明结果为何不能推广。「이 모자라지 않아」是说五十人并不缺，意思相反；「에 달려 있다」（取决于）和「만 못하다」（不如）都不表示人数少。",
+     "explain_ko": "「오십 명에 지나지 않아」는 '오십 명뿐이어서'라는 뜻으로 일반화하기 어려운 까닭이 됩니다. 「이 모자라지 않아」는 오십 명이 부족하지 않다는 반대의 뜻이고, 「에 달려 있다」와 「만 못하다」는 수가 적다는 뜻을 나타내지 않습니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n하천 주변을 지금처럼 방치하면 토종 식물이 【사라질 우려가 있다】.",
+     "options": [
+      "사라질 턱이 없다",
+      "사라질지도 몰라 걱정된다",
+      "사라진 것이나 다름없다",
+      "사라지고 말았다"
+     ],
+     "answer": 1,
+     "explain": "「-(으)ㄹ 우려가 있다」 expresses worry about something that may happen. 「사라진 것이나 다름없다」 says it has practically already happened, which is stronger.",
+     "explain_ja": "「-(으)ㄹ 우려가 있다」は起こるかもしれないことへの心配を表します。「사라진 것이나 다름없다」はもう消えたも同然という意味で、強すぎます。",
+     "explain_zh": "「-(으)ㄹ 우려가 있다」表示担心某事可能发生。「사라진 것이나 다름없다」是说等于已经消失，语义过强。",
+     "explain_ko": "「-(으)ㄹ 우려가 있다」는 앞으로 생길 수 있는 일을 걱정하는 표현입니다. 「사라진 것이나 다름없다」는 이미 없어진 것과 같다는 뜻이어서 다릅니다."
+    },
+    {
+     "q": "【 】 안의 부분과 의미가 가장 비슷한 것을 고르십시오.\n요즘 책을 읽을 시간이 없다지만 결국은 【마음먹기 나름이다】.",
+     "options": [
+      "마음먹기 마련이다",
+      "마음먹은 셈이다",
+      "마음먹으나 마나이다",
+      "마음먹기에 달려 있다"
+     ],
+     "answer": 3,
+     "explain": "「N 나름이다」 means 'depends on N', the same as 「N에 달려 있다」. 「마음먹으나 마나」 says deciding makes no difference, the opposite.",
+     "explain_ja": "「나름이다」は「〜次第だ」で「-에 달려 있다」と同じ意味です。「마음먹으나 마나」は決心しても無駄という反対の意味です。",
+     "explain_zh": "「나름이다」意为「取决于」，与「-에 달려 있다」相同。「마음먹으나 마나」是说下不下决心都一样，意思相反。",
+     "explain_ko": "「-기 나름이다」는 「-에 달려 있다」와 같은 뜻입니다. 「마음먹으나 마나이다」는 마음먹어도 소용없다는 뜻이어서 반대입니다."
+    },
+    {
+     "q": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.\n동네 서점 '북적'… 작가 만남이 발길 붙잡아",
+     "options": [
+      "작가와 만나는 행사 덕분에 동네 서점을 찾는 사람이 많아졌다.",
+      "동네 서점이 붐벼서 작가 만남 행사가 취소되었다.",
+      "작가들이 동네 서점을 직접 열어 손님을 모으고 있다.",
+      "동네 서점에 손님이 끊겨 작가들이 걱정하고 있다."
+     ],
+     "answer": 0,
+     "explain": "「북적」 means crowded and 「발길 붙잡아」 means drawing visitors; the cause is the meet-the-author events.",
+     "explain_ja": "「북적」は人で賑わう様子、「발길 붙잡아」は客を引き寄せることです。その理由が作家との交流イベントです。",
+     "explain_zh": "「북적」指人多热闹，「발길 붙잡아」指吸引顾客，原因是作家见面会。",
+     "explain_ko": "「북적」은 사람이 많은 모습이고 「발길 붙잡아」는 사람들을 끌어들인다는 뜻입니다. 그 까닭은 작가와의 만남 행사입니다."
+    },
+    {
+     "q": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.\n중소기업 매출은 '제자리', 인건비 부담은 '눈덩이'",
+     "options": [
+      "중소기업의 매출이 늘어나면서 직원의 월급도 함께 올랐다.",
+      "중소기업의 매출은 그대로인데 인건비 부담은 크게 늘었다.",
+      "중소기업이 인건비를 줄인 덕분에 매출이 제자리를 찾았다.",
+      "중소기업의 매출과 인건비 부담이 모두 크게 줄어들었다."
+     ],
+     "answer": 1,
+     "explain": "「제자리」 means no change, and 「눈덩이」 means something growing fast like a snowball.",
+     "explain_ja": "「제자리」は変化がないこと、「눈덩이」は雪だるま式に膨らむことを表します。",
+     "explain_zh": "「제자리」表示原地不动，「눈덩이」比喻像滚雪球一样迅速增大。",
+     "explain_ko": "「제자리」는 변화가 없다는 뜻이고 「눈덩이」는 눈덩이처럼 빠르게 커진다는 뜻입니다."
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "직급이 높은 사람의 의견을 따르기 쉬워지기",
+      "회의에 참석하는 사람의 수를 줄일 수 있기",
+      "남의 말에 영향을 받기 전의 생각이 드러나기",
+      "토론을 하지 않고도 결정을 내릴 수 있기"
+     ],
+     "answer": 2,
+     "explain": "Writing first captures each view before the first speaker sways it; that is why 「반대 의견이 자연스럽게」 emerge. Following the senior person is the problem to be prevented.",
+     "explain_ja": "先に書けば、最初の発言に影響される前の考えが表に出るため、「반대 의견이 자연스럽게」出るようになります。上司に従いやすくなるのは防ぎたい問題です。",
+     "explain_zh": "先写下来，想法还未受他人影响就能呈现，因此「반대 의견이 자연스럽게」出现。附和上级正是要防止的问题。",
+     "explain_ko": "먼저 적으면 남의 말에 휩쓸리기 전의 생각이 나오므로 「반대 의견이 자연스럽게」 나옵니다. 윗사람을 따르게 되는 것은 막으려는 문제입니다.",
+     "passage": 0
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "만 원을 잃을지 모른다는 두려움이",
+      "동전의 앞면이 나오리라는 믿음이",
+      "더 많은 돈을 받고 싶은 욕심이",
+      "내기를 제안한 사람에 대한 고마움이"
+     ],
+     "answer": 0,
+     "explain": "The first sentence says losses hurt more than gains please, so what outweighed the hope of 15,000 won is the fear of losing 10,000 won.",
+     "explain_ja": "冒頭で「失う痛みのほうが大きい」と述べているので、1万5千ウォンの期待より大きいのは1万ウォンを失う恐れです。",
+     "explain_zh": "首句说失去的痛苦大于得到的快乐，所以盖过赚一万五千韩元期待的是害怕输掉一万韩元。",
+     "explain_ko": "첫 문장에서 「잃는 아픔을 더 크게 느낀다」고 했으므로 기대보다 큰 것은 만 원을 잃을까 하는 두려움입니다.",
+     "passage": 1
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "숲의 병을 퍼뜨리는 가장 큰 원인이 된다",
+      "어린 나무가 자라는 것을 가로막는 장애물이 된다",
+      "사람이 치우지 않으면 끝내 분해되지 않는다",
+      "또 다른 생명이 살아가는 터전이 된다"
+     ],
+     "answer": 3,
+     "explain": "The sentences that follow describe insects, mushrooms, birds and young trees living off the dead tree. Disease is mentioned only as an exception.",
+     "explain_ja": "続く文で、昆虫・きのこ・鳥・若木が枯れ木を頼りに生きる様子が述べられます。病気は例外として触れられるだけです。",
+     "explain_zh": "后文描述昆虫、蘑菇、鸟类和幼树依靠枯木生存。疾病只是作为例外提到。",
+     "explain_ko": "뒤에서 곤충, 버섯, 새, 어린 나무가 죽은 나무에 기대어 산다고 설명합니다. 병은 예외적인 경우로만 언급됩니다.",
+     "passage": 2
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "되도록 적은 비용으로 튼튼한 시설을 만들도록",
+      "사람을 가려내기보다 더 많은 사람을 품을 수 있도록",
+      "한 사람이 편하게 오래 쉬는 것을 가장 먼저 생각하도록",
+      "시민보다 관리하는 쪽의 편리함을 앞세우도록"
+     ],
+     "answer": 1,
+     "explain": "The writer objects to 「특정한 사람을 밀어내는 방식」, so design should include more people instead of screening them out. Cost and managers' convenience are not discussed.",
+     "explain_ja": "筆者は「특정한 사람을 밀어내는 방식」に反対しているので、人を選別せず多くの人を受け入れる方向が合います。費用や管理者の便利さは話題にしていません。",
+     "explain_zh": "作者反对「특정한 사람을 밀어내는 방식」，因此设计应包容更多人而非筛选人。文中未讨论成本或管理方便。",
+     "explain_ko": "글쓴이는 「특정한 사람을 밀어내는 방식」에 반대하므로 더 많은 사람을 품어야 한다는 말이 맞습니다. 비용이나 관리의 편리함은 다루지 않습니다.",
+     "passage": 3
+    },
+    {
+     "q": "다음 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.\n덕분에 강가에는 버드나무가 다시 자라기 시작했다.",
+     "options": [
+      "㉠",
+      "㉡",
+      "㉢",
+      "㉣"
+     ],
+     "answer": 2,
+     "explain": "「덕분에」 refers to the deer no longer lingering on the riverbank, and the next sentence 「나무가 살아나니」 continues from the regrowing willows.",
+     "explain_ja": "「덕분에」は鹿が川辺に長くとどまらなくなったことを受け、次の「나무가 살아나니」は再び育った柳につながります。",
+     "explain_zh": "「덕분에」承接鹿不再长时间停留河边，下一句「나무가 살아나니」接着重新生长的柳树。",
+     "explain_ko": "「덕분에」는 사슴이 강가에 오래 머물지 않게 된 것을 가리키고, 뒤의 「나무가 살아나니」는 다시 자란 버드나무를 이어받습니다.",
+     "passage": 4
+    },
+    {
+     "q": "다음 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.\n어떤 책은 앞부분의 고비를 넘겨야 비로소 참맛을 알 수 있기 때문이다.",
+     "options": [
+      "㉠",
+      "㉡",
+      "㉢",
+      "㉣"
+     ],
+     "answer": 3,
+     "explain": "The sentence gives the reason (「때문이다」) why quitting at the first difficulty is a problem, so it follows 「곤란하다」; 「그러므로」 then draws the conclusion.",
+     "explain_ja": "「때문이다」は難しいとすぐ閉じる癖が「곤란하다」理由なので、その直後に入ります。続く「그러므로」が結論です。",
+     "explain_zh": "该句用「때문이다」说明一难就合书为何「곤란하다」，应紧接其后，再由「그러므로」得出结论。",
+     "explain_ko": "「때문이다」로 조금 어려우면 덮는 버릇이 「곤란하다」는 까닭을 대므로 그 뒤에 들어갑니다. 이어서 「그러므로」로 결론을 냅니다.",
+     "passage": 5
+    },
+    {
+     "q": "빈 화분을 보았을 때 '나'의 심정으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "허전하다",
+      "후련하다",
+      "억울하다",
+      "두렵다"
+     ],
+     "answer": 0,
+     "explain": "「한동안 그 앞을 떠나지 못했다」 and the unusually quiet house show a feeling of emptiness. The writer is glad the birds left safely but does not feel rid of a burden, so 「후련하다」 does not fit.",
+     "explain_ja": "「한동안 그 앞을 떠나지 못했다」と、家の中がいつになく静かだったという部分から、ぽっかり穴が開いたような寂しさが分かります。無事に巣立ったことは喜んでいますが、厄介事が片づいてすっきりした（후련하다）わけではありません。",
+     "explain_zh": "从「한동안 그 앞을 떠나지 못했다」和家里格外安静可以看出空落落的心情。“我”虽然庆幸小鸟平安飞走，但并不是摆脱负担后的轻松（후련하다）。",
+     "explain_ko": "「한동안 그 앞을 떠나지 못했다」는 말과 집 안이 유난히 조용했다는 말에서 허전한 마음이 드러납니다. 새들이 무사히 떠난 것을 다행으로 여기지만, 짐을 던 듯 후련해하는 것은 아닙니다.",
+     "passage": 6
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "새들이 떠나자마자 빈 화분을 치웠다.",
+      "'나'는 새들을 위해 빨래를 너는 곳을 바꾸었다.",
+      "'나'는 새끼들이 날아가는 모습을 직접 지켜보았다.",
+      "'나'는 아침마다 들리는 새소리 때문에 몹시 괴로웠다."
+     ],
+     "answer": 1,
+     "explain": "「창가에 널던 빨래도 작은방으로 옮겼다」 matches. The pot was left in place, the chicks flew off during the business trip, and the writer did not mind waking to their sound.",
+     "explain_ja": "「창가에 널던 빨래도 작은방으로 옮겼다」と一致します。鉢はそのままにしてあり、ひなは出張中に巣立ち、鳴き声で目が覚めるのも嫌ではありませんでした。",
+     "explain_zh": "与「창가에 널던 빨래도 작은방으로 옮겼다」一致。花盆原样留着，幼鸟是在“我”出差期间飞走的，每天被鸟叫声唤醒也并不讨厌。",
+     "explain_ko": "「창가에 널던 빨래도 작은방으로 옮겼다」고 합니다. 화분은 그대로 두었고, 새끼들은 출장 간 사이에 날아갔으며, 새소리에 잠을 깨는 것도 싫지 않았다고 합니다.",
+     "passage": 6
+    },
+    {
+     "q": "이 글의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "책을 많이 읽으려면 숫자로 된 목표를 꼭 세워야 한다.",
+      "어려운 책보다 얇고 쉬운 책을 여러 권 읽는 것이 낫다.",
+      "읽은 권수보다 읽고 남은 생각을 중요하게 여길 필요가 있다.",
+      "읽은 책은 버리지 말고 책장에 잘 모아 두어야 한다."
+     ],
+     "answer": 2,
+     "explain": "The final question 「흔적은 책장이 아니라 읽은 사람에게 남아야」 states the point: what stays in the reader matters more than the count.",
+     "explain_ja": "最後の「흔적은 책장이 아니라 읽은 사람에게 남아야」が主張で、冊数より読んで残る考えが大切だということです。",
+     "explain_zh": "末句「흔적은 책장이 아니라 읽은 사람에게 남아야」点明主旨：读后留下的思考比本数更重要。",
+     "explain_ko": "마지막의 「읽은 사람에게 남아야 하지 않을까」가 중심 생각으로, 권수보다 남는 생각이 중요하다는 뜻입니다.",
+     "passage": 7
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "숫자로 된 목표는 책을 읽는 데 아무 도움이 안 된다.",
+      "글쓴이는 올해 책 백 권을 읽겠다는 목표를 세웠다.",
+      "글쓴이는 책을 펴기 전에 생각을 하나씩 적는다.",
+      "권수를 목표로 하면 쉬운 책만 고르게 될 수 있다."
+     ],
+     "answer": 3,
+     "explain": "「얇고 쉬운 책만 고르게 되기도 한다」 matches. Number goals do help open books, the writer stopped counting, and notes are written after closing a book.",
+     "explain_ja": "「얇고 쉬운 책만 고르게 되기도 한다」と一致します。数の目標にも本を開かせる力があり、筆者は冊数を数えるのをやめ、本を閉じた後に書きます。",
+     "explain_zh": "与「얇고 쉬운 책만 고르게 되기도 한다」一致。数字目标确有促读作用，作者已不再数本数，是在合上书后记录。",
+     "explain_ko": "「얇고 쉬운 책만 고르게 되기도」 한다고 합니다. 숫자 목표는 책을 펴게 하는 힘이 있고, 글쓴이는 권수를 세지 않으며 책을 덮은 뒤에 적습니다.",
+     "passage": 7
+    },
+    {
+     "q": "(　　)에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "전혀 알아보지 못한다고",
+      "실제보다 훨씬 더 주목한다고",
+      "언제나 좋게 평가한다고",
+      "일부러 모르는 척한다고"
+     ],
+     "answer": 1,
+     "explain": "Others mostly did not even notice the stain, yet the speaker felt everyone was looking: we overestimate how much others notice us.",
+     "explain_ja": "周りはしみに気づきもしないのに本人は皆が見ていると感じるので、「実際よりずっと注目している」と思う傾向です。",
+     "explain_zh": "别人多半根本没注意到污渍，本人却觉得大家都在看，即高估了他人对自己的关注。",
+     "explain_ko": "듣는 사람은 얼룩을 모르는데 본인은 모두 본다고 느꼈으므로, 남이 실제보다 더 주목한다고 여기는 경향입니다.",
+     "passage": 8
+    },
+    {
+     "q": "이 글의 주제로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      "남의 시선을 지나치게 크게 느끼는 착각",
+      "발표를 할 때 옷을 단정히 입어야 하는 이유",
+      "남의 실수를 눈여겨보고 알려 주는 방법",
+      "무대에서 조명을 효과적으로 쓰는 기술"
+     ],
+     "answer": 0,
+     "explain": "The text explains the 「조명 효과」, the illusion that others watch us closely, and advises dropping excess worry. 「조명」 is only a metaphor here.",
+     "explain_ja": "他人がよく見ていると感じる錯覚「조명 효과」を説明し、余計な心配を手放そうと述べています。「조명」は比喩です。",
+     "explain_zh": "文章解释以为别人紧盯自己的错觉「조명 효과」，并劝人放下多余担心。「조명」只是比喻。",
+     "explain_ko": "남이 자신을 유심히 본다고 느끼는 「조명 효과」라는 착각을 설명하는 글입니다. 「조명」은 비유일 뿐입니다.",
+     "passage": 8
+    },
+    {
+     "q": "다음 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "발표를 들은 사람은 대부분 옷의 얼룩을 기억한다.",
+      "자기 눈에 크게 보이는 것은 남에게도 똑같이 크게 보인다.",
+      "사람들은 대개 남의 작은 실수를 자세히 살필 여유가 없다.",
+      "남은 신경 쓰지 않으므로 아무렇게나 행동해도 된다."
+     ],
+     "answer": 2,
+     "explain": "「남의 작은 실수까지 눈여겨볼 여유가 별로 없다」 matches. Most listeners miss the stain, assuming others see as we do is the illusion, and the writer rejects careless behavior.",
+     "explain_ja": "「남의 작은 실수까지 눈여겨볼 여유가 별로 없다」と一致します。多くの聞き手はしみに気づかず、同じように見えるという考えは錯覚で、勝手な行動は勧めていません。",
+     "explain_zh": "与「남의 작은 실수까지 눈여겨볼 여유가 별로 없다」一致。多数听者没注意到污渍，以为别人看法相同是错觉，作者也不主张随意行事。",
+     "explain_ko": "「남의 작은 실수까지 눈여겨볼 여유가 별로 없다」고 합니다. 대부분은 얼룩을 모르고, 남에게도 크게 보인다는 것은 착각이며, 아무렇게나 해도 된다는 뜻은 아닙니다.",
+     "passage": 8
+    }
+   ]
+  }
+ ]
+}
