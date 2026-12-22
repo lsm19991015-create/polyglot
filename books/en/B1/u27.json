@@ -1,0 +1,403 @@
+{
+ "no": 27,
+ "title": "however vs but",
+ "title_en": "However, the Date Has Changed",
+ "goal": "접속부사와 접속사를 구별해 문장을 연결할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "however/therefore/moreover (접속부사, 문장과 문장 연결)",
+   "meaning": "앞뒤 문장의 관계(대조·결과·추가)를 나타내는 부사로, 접속사처럼 두 절을 직접 이어 주지는 못한다",
+   "explain": "however(그러나), therefore(그러므로), moreover(게다가)는 접속사가 아니라 부사이므로 두 문장을 연결하되 문법적으로는 독립된 문장을 만듭니다. 마침표나 세미콜론 뒤에 쓰고 바로 뒤에 쉼표를 붙입니다: The terrace is closed. Therefore, the dinner will be held indoors. 접속부사는 문장 중간이나 끝에도 올 수 있어서 The dinner, however, will start at 7:00처럼 쓸 수 있습니다. Part 5에서는 빈칸 앞이 마침표이고 뒤에 쉼표가 있으면 접속사(but, because)가 아니라 However, Therefore, Moreover 중에서 뜻으로 고릅니다. 대조는 however, 결과는 therefore, 추가는 moreover입니다. ×The room is large, however it is full처럼 쉼표만으로 두 절을 잇는 것은 오답입니다.",
+   "examples": [
+    {
+     "t": "The terrace is beautiful. However, it will be closed in June.",
+     "p": "",
+     "k": "테라스는 아름답습니다. 하지만 6월에는 폐쇄됩니다."
+    },
+    {
+     "t": "The date has changed. Therefore, we have sent new invitations.",
+     "p": "",
+     "k": "날짜가 바뀌었습니다. 그래서 새 초대장을 보냈습니다."
+    },
+    {
+     "t": "The ballroom is larger; moreover, it has a better stage.",
+     "p": "",
+     "k": "연회장이 더 넓고, 게다가 무대도 더 좋습니다."
+    },
+    {
+     "t": "The menu, however, will stay the same.",
+     "p": "",
+     "k": "하지만 메뉴는 그대로입니다."
+    }
+   ]
+  },
+  {
+   "pattern": "접속사 vs 접속부사 (구두점·문장 구조)",
+   "meaning": "접속사는 문장 안에서 두 절을 직접 잇고, 접속부사는 두 개의 문장 사이에서 의미를 연결한다",
+   "explain": "but, so, although, because는 접속사로서 한 문장 안에서 두 절을 직접 연결하며 앞에 쉼표를 쓰기도 합니다: The date changed, but the price did not. 반면 however, therefore, moreover는 부사라서 두 절을 이으려면 마침표나 세미콜론이 필요합니다: The date changed; however, the price did not. 구별하는 요령은 위치입니다. but과 so는 항상 두 절 사이에 오고, although와 because는 문장 맨 앞에 올 수 있지만 그 절은 반드시 다른 절에 붙어 있어야 합니다. 반면 접속부사는 문장 안에서 위치를 옮길 수 있고 뒤에 쉼표가 옵니다. 또한 and, but, so는 같은 뜻의 접속부사와 함께 겹쳐 쓰지 않습니다. ×The date changed, but however the price did not. Part 5에서 빈칸 앞에 마침표가 있으면 접속사를 고르지 마세요. 한국 학습자는 ‘그러나’를 모두 however로 옮겨 쉼표 연결 오류를 자주 냅니다.",
+   "examples": [
+    {
+     "t": "The dinner starts at 7:30, but guests may arrive at 6:30.",
+     "p": "",
+     "k": "저녁 식사는 7시 30분에 시작하지만 손님은 6시 30분에 도착해도 됩니다."
+    },
+    {
+     "t": "The dinner starts at 7:30; however, guests may arrive at 6:30.",
+     "p": "",
+     "k": "저녁 식사는 7시 30분에 시작합니다. 하지만 손님은 6시 30분에 도착해도 됩니다."
+    },
+    {
+     "t": "The menu is fixed. However, we can adjust it for dietary restrictions.",
+     "p": "",
+     "k": "메뉴는 정해져 있습니다. 하지만 식이 제한이 있는 분들을 위해 조정할 수 있습니다."
+    },
+    {
+     "t": "The ballroom is large, so it can hold all the guests.",
+     "p": "",
+     "k": "연회장이 넓어서 모든 손님을 수용할 수 있습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "guest list",
+   "r": "",
+   "k": "(명) 참석자 명단"
+  },
+  {
+   "w": "seating chart",
+   "r": "",
+   "k": "(명) 좌석 배치도"
+  },
+  {
+   "w": "centerpiece",
+   "r": "",
+   "k": "(명) 테이블 중앙 장식물"
+  },
+  {
+   "w": "caterer",
+   "r": "",
+   "k": "(명) 출장 요리 업체"
+  },
+  {
+   "w": "dietary restriction",
+   "r": "",
+   "k": "(명) 식이 제한"
+  },
+  {
+   "w": "plated dinner",
+   "r": "",
+   "k": "(명) 코스로 제공되는 정찬"
+  },
+  {
+   "w": "emcee",
+   "r": "",
+   "k": "(명) 사회자"
+  },
+  {
+   "w": "rehearsal",
+   "r": "",
+   "k": "(명) 예행연습"
+  },
+  {
+   "w": "florist",
+   "r": "",
+   "k": "(명) 꽃집 주인, 플로리스트"
+  },
+  {
+   "w": "decorations",
+   "r": "",
+   "k": "(명) 장식"
+  },
+  {
+   "w": "budget",
+   "r": "",
+   "k": "(명) 예산"
+  },
+  {
+   "w": "dress code",
+   "r": "",
+   "k": "(명) 복장 규정"
+  },
+  {
+   "w": "entertainment",
+   "r": "",
+   "k": "(명) 여흥, 공연"
+  },
+  {
+   "w": "microphone",
+   "r": "",
+   "k": "(명) 마이크"
+  },
+  {
+   "w": "event planner",
+   "r": "",
+   "k": "(명) 행사 기획자"
+  },
+  {
+   "w": "last-minute",
+   "r": "",
+   "k": "(형) 막판의"
+  },
+  {
+   "w": "reconfirm",
+   "r": "",
+   "k": "(동) 재확인하다"
+  },
+  {
+   "w": "table setting",
+   "r": "",
+   "k": "(명) 상차림, 식탁 세팅"
+  },
+  {
+   "w": "sold out",
+   "r": "",
+   "k": "(형) 매진된, 예약이 다 찬"
+  },
+  {
+   "w": "time slot",
+   "r": "",
+   "k": "(명) 시간대"
+  }
+ ],
+ "dialogue": {
+  "scene": "행사 매니저 레베카 손턴(Rebecca Thornton)과 보조 직원 겐지 아라이(Kenji Arai)가 프레스티지 이벤트(Prestige Events)에서 고객 만찬의 변경된 세부 사항을 정리하는 자리",
+  "lines": [
+   {
+    "s": "Rebecca",
+    "t": "Kenji, I have bad news. The Garden Terrace will be closed for repairs, so the Friday dinner can't be held there.",
+    "p": "",
+    "k": "겐지, 나쁜 소식이 있어요. 가든 테라스가 수리로 폐쇄되어서 금요일 만찬을 거기서 열 수 없어요."
+   },
+   {
+    "s": "Kenji",
+    "t": "That's a problem. I checked the Crown Ballroom: it is sold out on Friday. However, it has an open time slot on Saturday, June 15.",
+    "p": "",
+    "k": "문제네요. 크라운 연회장을 확인해 봤는데 금요일은 예약이 다 찼어요. 하지만 6월 15일 토요일에는 시간대가 비어 있어요."
+   },
+   {
+    "s": "Rebecca",
+    "t": "Good. We can't use the terrace; therefore, we'll move the dinner to Saturday. Doors will open at 6:30, and the plated dinner will start at 7:30.",
+    "p": "",
+    "k": "좋아요. 테라스를 쓸 수 없으니 만찬을 토요일로 옮기죠. 문은 6시 30분에 열고 정찬은 7시 30분에 시작해요."
+   },
+   {
+    "s": "Kenji",
+    "t": "The guest list has 120 names, and the ballroom seats 150, so it is big enough for everyone. However, there may be some last-minute cancellations because of the new date.",
+    "p": "",
+    "k": "참석자 명단에 120명이 있고 연회장은 150석이라 모두 들어갈 만큼 넓어요. 하지만 날짜가 바뀌어서 막판 취소가 좀 있을 수도 있어요."
+   },
+   {
+    "s": "Rebecca",
+    "t": "Does the new room change our budget?",
+    "p": "",
+    "k": "새 연회장 때문에 예산이 달라지나요?"
+   },
+   {
+    "s": "Kenji",
+    "t": "The room costs more, but the florist agreed to keep the same centerpieces and decorations, so we are still within the budget.",
+    "p": "",
+    "k": "연회장 비용은 더 들지만 플로리스트가 같은 중앙 장식물과 장식을 쓰기로 해서 예산 안에 있어요."
+   },
+   {
+    "s": "Rebecca",
+    "t": "Moreover, our caterer, Bellini Kitchen, can still handle dietary restrictions if guests tell us by June 7.",
+    "p": "",
+    "k": "게다가 우리 출장 요리 업체 벨리니 키친이 6월 7일까지 알려 주시면 식이 제한도 계속 맞춰 줄 수 있어요."
+   },
+   {
+    "s": "Kenji",
+    "t": "Good. I'll update the seating chart and the table settings, and I'll email everyone to reconfirm their attendance.",
+    "p": "",
+    "k": "좋아요. 좌석 배치도와 상차림을 수정하고, 모두에게 참석 재확인을 요청하는 이메일을 보낼게요."
+   },
+   {
+    "s": "Rebecca",
+    "t": "Please also ask Lucas Webb, the emcee, to come on Saturday at 4:00 P.M. for a rehearsal with the microphone. As the event planner, I will speak with the hotel manager about the dress code and the entertainment.",
+    "p": "",
+    "k": "사회자 루카스 웹 씨에게도 토요일 오후 4시에 마이크 예행연습을 하러 와 달라고 요청해 주세요. 저는 행사 기획자로서 호텔 매니저와 복장 규정과 공연에 대해 이야기할게요."
+   },
+   {
+    "s": "Kenji",
+    "t": "Will do. A free shuttle from Central Station is already arranged, so guests should have no trouble getting there.",
+    "p": "",
+    "k": "알겠습니다. 센트럴 역에서 오는 무료 셔틀은 이미 준비되어 있어서 손님들이 오시는 데 문제없을 거예요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "이메일: 만찬 변경 안내",
+  "text": "Subject: Update to the Halvorsen Group Client Appreciation Dinner\nDear Guests,\nThank you for accepting our invitation. Our team at Prestige Events has an important update. The dinner was planned for Friday, June 14, on the Garden Terrace. However, the terrace will be closed for repairs that week. Therefore, the dinner will now be held on Saturday, June 15, in the Crown Ballroom of the Lakeside Hotel.\nHere are the new details:\n• Doors open at 6:30 P.M., and the plated dinner begins at 7:30 P.M.\n• The dress code is still business formal.\n• Our emcee, Lucas Webb, will welcome you, and a live trio will provide entertainment after dinner.\n• Your table number is printed on your place card, and the seating chart will be posted at the entrance.\nThe menu has not changed. However, our caterer, Bellini Kitchen, can still prepare meals for guests with dietary restrictions if you tell us by June 7. Moreover, the florist will use the same centerpieces and decorations, so the room will look just as planned.\nA free shuttle will run from Central Station between 5:45 and 6:30 P.M., and return shuttles leave every thirty minutes until 10:30 P.M. Because the date has changed, please reconfirm your attendance by June 7 at events@prestigeevents.example. We apologize for the inconvenience and look forward to seeing you.\nRebecca Thornton, Event Manager, Prestige Events",
+  "p": "",
+  "k": "제목: 할보르센 그룹 고객 감사 만찬 변경 안내\n손님 여러분께,\n초대에 응해 주셔서 감사합니다. 프레스티지 이벤트 팀에서 중요한 변경 사항을 알려 드립니다. 만찬은 6월 14일 금요일 가든 테라스에서 열릴 예정이었습니다. 그러나 그 주에 테라스가 수리로 폐쇄됩니다. 따라서 만찬은 6월 15일 토요일 레이크사이드 호텔의 크라운 연회장에서 열립니다.\n새로운 세부 사항은 다음과 같습니다:\n• 오후 6시 30분에 입장이 시작되고, 코스 정찬은 오후 7시 30분에 시작됩니다.\n• 복장 규정은 이전과 같은 비즈니스 정장입니다.\n• 사회자 루카스 웹이 여러분을 맞이하고, 식사 후에는 라이브 트리오 공연이 이어집니다.\n• 테이블 번호는 자리 카드에 인쇄되어 있으며, 좌석 배치도는 입구에 게시됩니다.\n메뉴는 바뀌지 않았습니다. 그러나 6월 7일까지 알려 주시면 출장 요리 업체 벨리니 키친이 식이 제한이 있는 손님을 위한 식사를 계속 준비해 드립니다. 게다가 플로리스트가 같은 중앙 장식물과 장식을 사용하므로 연회장은 계획했던 모습 그대로일 것입니다.\n센트럴 역에서 오후 5시 45분부터 6시 30분까지 무료 셔틀이 운행되며, 돌아가는 셔틀은 오후 10시 30분까지 30분마다 출발합니다. 날짜가 바뀌었으므로 6월 7일까지 events@prestigeevents.example로 참석을 재확인해 주십시오. 불편을 드려 죄송하며 뵙기를 기대합니다.\n레베카 손턴, 행사 매니저, 프레스티지 이벤트"
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 직원들이 연회장에서 둥근 식탁 위에 접시와 꽃 장식을 놓고 있다.",
+   "script": [
+    {
+     "t": "(A) A woman is giving a speech into a microphone."
+    },
+    {
+     "t": "(B) Guests are dancing on a stage."
+    },
+    {
+     "t": "(C) Staff members are setting tables in a ballroom."
+    },
+    {
+     "t": "(D) Some people are carrying chairs outdoors."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 2,
+   "explain": "직원들이 연회장에서 식탁을 차리고 있으므로 ‘Staff members are setting tables in a ballroom.’이 맞습니다. 마이크로 연설하는 사람이나 무대 위에서 춤추는 손님은 없고, 의자를 야외로 옮기는 장면도 아니라서 나머지는 틀립니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Why was the dinner moved to Saturday?"
+    }
+   ],
+   "options": [
+    "Because the terrace is closed for repairs.",
+    "At the Crown Ballroom.",
+    "It starts at 6:30.",
+    "No, I prefer chicken."
+   ],
+   "answer": 0,
+   "explain": "‘왜 토요일로 옮겼나요?’라는 질문에는 이유를 말한 ‘Because the terrace is closed for repairs.’가 맞습니다. ‘At the Crown Ballroom.’은 장소를 답하는 말이라 Why 질문에 맞지 않고, ‘It starts at 6:30.’은 시간을 답합니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhy is the woman speaking with the caterer?",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Is the seating chart ready for the Halvorsen dinner?"
+    },
+    {
+     "s": "Woman",
+     "t": "Almost. However, three guests have dietary restrictions, so I'm checking with the caterer."
+    },
+    {
+     "s": "Man",
+     "t": "Moreover, the emcee asked for a microphone rehearsal on Saturday at 4 P.M."
+    },
+    {
+     "s": "Woman",
+     "t": "I'll add it to the schedule. Therefore, the setup crew should arrive by 3."
+    }
+   ],
+   "k": "남자: 할보르센 만찬 좌석 배치도는 준비됐나요?\n여자: 거의요. 다만 손님 세 분이 식이 제한이 있어서 출장 요리 업체에 확인하고 있어요.\n남자: 게다가 사회자가 토요일 오후 4시에 마이크 예행연습을 요청했어요.\n여자: 일정에 넣을게요. 그러니 설치 팀은 3시까지 도착해야 해요.",
+   "options": [
+    "To lower the budget",
+    "To handle guests' dietary needs",
+    "To change the dinner date",
+    "To order more centerpieces"
+   ],
+   "answer": 1,
+   "explain": "여자가 ‘three guests have dietary restrictions, so I'm checking with the caterer’라고 했으므로 To handle guests' dietary needs가 정답입니다. 예산, 날짜 변경, 중앙 장식물 추가 주문은 대화에 나오지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhen does the last shuttle leave?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good evening, everyone, and welcome. The plated dinner will be served at 7:30 P.M. Moreover, our live trio will perform at 8:30. However, the last return shuttle leaves at 10:30 P.M., so please plan your evening accordingly. Thank you."
+    }
+   ],
+   "k": "안녕하세요, 여러분, 환영합니다. 코스 정찬은 오후 7시 30분에 제공됩니다. 게다가 8시 30분에는 라이브 트리오가 공연합니다. 다만 마지막 돌아가는 셔틀이 오후 10시 30분에 출발하니 저녁 일정을 그에 맞춰 계획해 주십시오. 감사합니다.",
+   "options": [
+    "7:30 P.M.",
+    "8:30 P.M.",
+    "9:30 P.M.",
+    "10:30 P.M."
+   ],
+   "answer": 3,
+   "explain": "화자가 ‘the last return shuttle leaves at 10:30 P.M.’이라고 했으므로 10:30 P.M.이 정답입니다. 7:30 P.M.은 정찬 시작, 8:30은 공연 시작 시각입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe terrace is closed for repairs. -------, the dinner will be held in the ballroom.",
+   "options": [
+    "Although",
+    "Therefore",
+    "Since",
+    "Unless"
+   ],
+   "answer": 1,
+   "explain": "앞 문장이 마침표로 끝나고 ‘테라스가 폐쇄되었으므로 연회장에서 열린다’는 결과를 나타내므로 접속부사 Therefore가 맞습니다. Although, Since, Unless는 접속사라 마침표 뒤에서 문장을 이어 주지 못하고, 뒤에 쉼표와 주절이 오는 구조에도 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe menu is fixed. -------, we can adjust it for guests with dietary restrictions.",
+   "options": [
+    "However",
+    "Although",
+    "Despite",
+    "Because"
+   ],
+   "answer": 0,
+   "explain": "앞 문장과 대조되는 내용이 이어지고 마침표 뒤에 쓰므로 접속부사 However가 맞습니다. Although와 Because는 접속사라 절 하나를 더 필요로 하며 쉼표 뒤 주절과 짝이 안 맞고, Despite는 전치사라 명사만 받습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe date has changed, ------- the price has not.",
+   "options": [
+    "however",
+    "moreover",
+    "therefore",
+    "but"
+   ],
+   "answer": 3,
+   "explain": "쉼표 하나로 두 절을 잇고 있으므로 접속사 but이 맞습니다. however, moreover, therefore는 접속부사라 쉼표만으로는 두 절을 연결할 수 없어 오답이며, 특히 however는 뜻은 비슷하지만 문장 구조가 맞지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease tell the ------- about any dietary restrictions before June 7.",
+   "options": [
+    "emcee",
+    "florist",
+    "caterer",
+    "budget"
+   ],
+   "answer": 2,
+   "explain": "식이 제한을 알려야 할 대상은 식사를 준비하는 업체이므로 caterer가 맞습니다. emcee는 사회자, florist는 꽃집 주인, budget은 예산이라서 식이 제한을 전달할 상대로 자연스럽지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhere will the dinner be held now?",
+   "options": [
+    "In the Crown Ballroom",
+    "On the Garden Terrace",
+    "At Central Station",
+    "At Bellini Kitchen"
+   ],
+   "answer": 0,
+   "explain": "첫 문단에 ‘the dinner will now be held on Saturday, June 15, in the Crown Ballroom’이라고 나와 있으므로 In the Crown Ballroom이 정답입니다. Garden Terrace는 원래 장소이고, Central Station은 셔틀 출발지, Bellini Kitchen은 요리 업체입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat are guests asked to do by June 7?",
+   "options": [
+    "Pay for the shuttle",
+    "Bring a place card",
+    "Change the dress code",
+    "Reconfirm their attendance"
+   ],
+   "answer": 3,
+   "explain": "‘please reconfirm your attendance by June 7’이라고 했으므로 Reconfirm their attendance가 정답입니다. 셔틀은 무료이고, 자리 카드는 행사 측에서 인쇄해 두며, 복장 규정은 그대로 유지됩니다."
+  }
+ ]
+}

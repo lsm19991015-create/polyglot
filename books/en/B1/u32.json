@@ -1,0 +1,409 @@
+{
+ "no": 32,
+ "title": "whether/if 명사절",
+ "title_en": "Whether the Budget Will Be Approved",
+ "goal": "whether와 if가 이끄는 명사절을 구별해 쓸 수 있다.",
+ "grammar": [
+  {
+   "pattern": "whether/if (~인지 아닌지)",
+   "meaning": "whether와 if가 이끄는 명사절로, ‘~인지 아닌지’라는 불확실한 내용을 나타내며 ask, know, wonder, check, decide 같은 동사 뒤에 쓰인다",
+   "explain": "whether절과 if절은 Yes/No로 답할 수 있는 질문을 문장 속에 넣을 때 씁니다. 목적어 자리에서는 둘 다 가능합니다: I don't know whether the budget was approved. / I don't know if the budget was approved. 하지만 whether만 쓸 수 있는 자리가 있는데, 주어 자리(Whether the budget is approved depends on the manager.), be동사 뒤의 보어, 전치사 뒤(We talked about whether the plan is realistic.)입니다. 이때 ×If the budget is approved depends...처럼 if를 쓰면 틀립니다. 어순은 평서문(whether + 주어 + 동사)이고, ×whether is the budget approved처럼 의문문 어순으로 쓰면 오답입니다. Part 5에서는 whether, that, what, if 중에서 고르는 문제가 많은데, ‘~인지’로 해석되면 whether를 먼저 떠올리세요. 한국 학습자는 ‘~인지’를 모두 if로 옮겨 주어 자리까지 if를 쓰는 실수를 자주 합니다.",
+   "examples": [
+    {
+     "t": "I am not sure whether the budget can cover the cost.",
+     "p": "",
+     "k": "예산으로 그 비용을 감당할 수 있는지 잘 모르겠습니다."
+    },
+    {
+     "t": "Please let me know if you need any other documents.",
+     "p": "",
+     "k": "다른 서류가 필요한지 알려 주세요."
+    },
+    {
+     "t": "Whether the request is approved depends on the contingency fund.",
+     "p": "",
+     "k": "요청이 승인될지는 예비비에 달려 있습니다."
+    },
+    {
+     "t": "The manager will check whether the quote includes delivery.",
+     "p": "",
+     "k": "관리자는 견적에 배송이 포함되어 있는지 확인할 것입니다."
+    }
+   ]
+  },
+  {
+   "pattern": "whether or not / whether + to부정사 (if 불가)",
+   "meaning": "whether or not으로 ‘~이든 아니든’을 강조하고, whether + to부정사로 ‘~할지 말지’를 나타내는 표현으로 이 경우 if는 쓸 수 없다",
+   "explain": "whether는 바로 뒤나 절 끝에 or not을 붙일 수 있습니다: We don't know whether or not the plan will work. / We don't know whether the plan will work or not. 반면 if는 or not을 절 끝에만 붙일 수 있고, ×if or not처럼 바로 뒤에 붙이는 것은 어색합니다. 또 whether는 to부정사와 함께 ‘~할지 말지’라는 뜻의 덩어리를 만듭니다: The team is deciding whether to buy a new freezer. 이 자리의 if는 불가능하므로 ×decide if to buy는 오답입니다. 같은 이유로 전치사 뒤에도 whether만 가능합니다: There is a debate about whether to hire more staff. Part 5에서는 ‘decide ------- to approve’ 같은 문장에서 whether 대신 if, that, which를 오답으로 넣습니다. 한국 학습자는 whether to ~를 ‘~할지 어떨지’로 통째로 외워 두면 편합니다.",
+   "examples": [
+    {
+     "t": "We have not decided whether to buy a new freezer.",
+     "p": "",
+     "k": "우리는 새 냉동고를 살지 말지 아직 정하지 않았습니다."
+    },
+    {
+     "t": "Whether or not we receive extra funding, we must finish by October 31.",
+     "p": "",
+     "k": "추가 자금을 받든 못 받든 우리는 10월 31일까지 끝내야 합니다."
+    },
+    {
+     "t": "Raúl asked Anja whether to send the purchase order now.",
+     "p": "",
+     "k": "라울은 안자에게 구매 주문서를 지금 보낼지 물었습니다."
+    },
+    {
+     "t": "The board will decide whether the project continues or not.",
+     "p": "",
+     "k": "이사회는 그 프로젝트를 계속할지 말지 결정할 것입니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "budget",
+   "r": "",
+   "k": "(명) 예산"
+  },
+  {
+   "w": "request",
+   "r": "",
+   "k": "(명·동) 요청(하다)"
+  },
+  {
+   "w": "approval",
+   "r": "",
+   "k": "(명) 승인"
+  },
+  {
+   "w": "allocate",
+   "r": "",
+   "k": "(동) 배정하다"
+  },
+  {
+   "w": "expense",
+   "r": "",
+   "k": "(명) 비용, 경비"
+  },
+  {
+   "w": "estimate",
+   "r": "",
+   "k": "(명) 견적, 추정치"
+  },
+  {
+   "w": "quote",
+   "r": "",
+   "k": "(명) 견적서"
+  },
+  {
+   "w": "funding",
+   "r": "",
+   "k": "(명) 자금 지원"
+  },
+  {
+   "w": "reimburse",
+   "r": "",
+   "k": "(동) 변상하다, 환급하다"
+  },
+  {
+   "w": "fiscal year",
+   "r": "",
+   "k": "(명) 회계 연도"
+  },
+  {
+   "w": "forecast",
+   "r": "",
+   "k": "(명) 예측"
+  },
+  {
+   "w": "justify",
+   "r": "",
+   "k": "(동) 정당화하다, 타당함을 보이다"
+  },
+  {
+   "w": "deadline",
+   "r": "",
+   "k": "(명) 마감 기한"
+  },
+  {
+   "w": "sign off",
+   "r": "",
+   "k": "(동) 최종 승인하다"
+  },
+  {
+   "w": "overspend",
+   "r": "",
+   "k": "(동) 예산을 초과해 쓰다"
+  },
+  {
+   "w": "invoice",
+   "r": "",
+   "k": "(명) 청구서"
+  },
+  {
+   "w": "authorize",
+   "r": "",
+   "k": "(동) 승인하다, 권한을 주다"
+  },
+  {
+   "w": "revise",
+   "r": "",
+   "k": "(동) 수정하다"
+  },
+  {
+   "w": "purchase order",
+   "r": "",
+   "k": "(명) 구매 주문서"
+  },
+  {
+   "w": "cost",
+   "r": "",
+   "k": "(명·동) 비용(이 들다)"
+  }
+ ],
+ "dialogue": {
+  "scene": "부서장 라울 페르난데스(Raúl Fernández)와 재무 관리자 안자 코흐(Anja Koch)가 블루워터 랩스(Bluewater Labs)에서 예산 요청을 논의하는 자리",
+  "lines": [
+   {
+    "s": "Anja",
+    "t": "Raúl, I read your email about the freezer. I'm not sure whether the budget can cover it.",
+    "p": "",
+    "k": "라울, 냉동고 관련 이메일 읽었어요. 예산으로 감당할 수 있는지 잘 모르겠어요."
+   },
+   {
+    "s": "Raúl",
+    "t": "I understand. The quote from ColdStar is $24,500, and I'm asking if you can allocate some extra funding.",
+    "p": "",
+    "k": "이해해요. 콜드스타의 견적서는 2만 4,500달러이고, 추가 자금을 배정해 주실 수 있는지 문의드리는 거예요."
+   },
+   {
+    "s": "Anja",
+    "t": "Your equipment budget is $60,000, and you've spent $41,000, so $19,000 is left. You need $5,500 more.",
+    "p": "",
+    "k": "장비 예산이 6만 달러인데 4만 1,000달러를 쓰셨으니 1만 9,000달러가 남았어요. 5,500달러가 더 필요하네요."
+   },
+   {
+    "s": "Raúl",
+    "t": "Exactly. I don't want to overspend without approval, so I'm asking whether we can use the contingency fund.",
+    "p": "",
+    "k": "맞아요. 승인 없이 예산을 초과해 쓰고 싶지 않아서 예비비를 쓸 수 있는지 여쭙는 거예요."
+   },
+   {
+    "s": "Anja",
+    "t": "I'll check whether the fund has enough. Do you know if the quote includes delivery?",
+    "p": "",
+    "k": "예비비가 충분한지 확인해 볼게요. 견적에 배송이 포함되어 있는지 아세요?"
+   },
+   {
+    "s": "Raúl",
+    "t": "I'm not sure. I'll ask ColdStar whether the price includes delivery, and I'll request a revised estimate if necessary.",
+    "p": "",
+    "k": "잘 모르겠어요. 콜드스타에 가격에 배송이 포함되는지 물어보고, 필요하면 수정된 견적을 요청할게요."
+   },
+   {
+    "s": "Anja",
+    "t": "Good. I also need to know whether to pay the invoice in one payment or two.",
+    "p": "",
+    "k": "좋아요. 청구서를 한 번에 낼지 두 번에 나눠 낼지도 알아야 해요."
+   },
+   {
+    "s": "Raúl",
+    "t": "I'll find out whether or not they accept two payments. The quote is valid until October 31, so the deadline is close.",
+    "p": "",
+    "k": "두 번에 나눠 내는 것을 받아 주는지 알아볼게요. 견적은 10월 31일까지 유효해서 마감이 가까워요."
+   },
+   {
+    "s": "Anja",
+    "t": "I'll tell you by October 24 whether I can sign off. If I approve it, you can send the purchase order right away.",
+    "p": "",
+    "k": "제가 최종 승인할 수 있는지는 10월 24일까지 알려 드릴게요. 승인하면 바로 구매 주문서를 보내셔도 돼요."
+   },
+   {
+    "s": "Raúl",
+    "t": "That works for me. Thanks, Anja.",
+    "p": "",
+    "k": "좋아요. 고마워요, 안자."
+   },
+   {
+    "s": "Anja",
+    "t": "Also, keep the receipts for any supplies you pay for yourself. We will reimburse you next month.",
+    "p": "",
+    "k": "그리고 직접 결제한 소모품의 영수증은 보관해 두세요. 다음 달에 변상해 드릴게요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "이메일: 예산 승인 요청",
+  "text": "From: Raúl Fernández, Head of Research\nTo: Anja Koch, Finance Manager\nSubject: Budget request for a new laboratory freezer\nDate: October 14\n\nDear Anja,\n\nI am writing to request approval for a new ultra-low freezer for the Research Department. Our current freezer is failing, and I am not sure whether it can last until the end of the fiscal year.\n\nColdStar Supply has sent a quote of $24,500, which is valid until October 31. Our equipment budget for this fiscal year is $60,000, and we have already spent $41,000. That leaves $19,000, so I would like to ask whether you can allocate an additional $5,500 from the contingency fund.\n\nTo justify the expense, I have attached the quote and a forecast of our sample storage needs. Please let me know if you need any other documents. I would also like to know whether to send the purchase order to ColdStar before you sign off, or to wait for your authorization.\n\nBecause delivery takes three weeks, I hope you can decide whether or not the request is approved by October 24. We can discuss the details at our meeting on Thursday.\n\nBest regards,\nRaúl Fernández",
+  "p": "",
+  "k": "보낸 사람: 라울 페르난데스, 연구부장\n받는 사람: 안자 코흐, 재무 관리자\n제목: 새 실험실 냉동고 예산 요청\n날짜: 10월 14일\n\n안자 님께,\n\n연구부에 필요한 새 초저온 냉동고의 승인을 요청드리려고 이메일을 드립니다. 현재 냉동고는 고장 나 가고 있고, 회계 연도 말까지 버틸 수 있을지 확신하지 못하겠습니다.\n\n콜드스타 서플라이에서 2만 4,500달러짜리 견적서를 보내왔고, 10월 31일까지 유효합니다. 올해 장비 예산은 6만 달러인데 이미 4만 1,000달러를 썼습니다. 1만 9,000달러가 남으므로 예비비에서 5,500달러를 추가로 배정해 주실 수 있는지 문의드립니다.\n\n비용의 타당성을 보여 드리기 위해 견적서와 시료 보관 수요 예측을 첨부했습니다. 다른 서류가 필요하면 알려 주세요. 또한 최종 승인 전에 콜드스타에 구매 주문서를 보내야 할지, 승인을 기다려야 할지도 알고 싶습니다.\n\n배송에 3주가 걸리므로 10월 24일까지 요청이 승인될지 여부를 결정해 주시면 좋겠습니다. 자세한 내용은 목요일 회의에서 논의할 수 있습니다.\n\n감사합니다.\n라울 페르난데스"
+ },
+ "exercises": [
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe manager is deciding ------- to approve the request.",
+   "options": [
+    "that",
+    "if",
+    "whether",
+    "which"
+   ],
+   "answer": 2,
+   "explain": "뒤에 to부정사가 이어지는 ‘~할지 말지’는 whether to가 맞습니다. if는 to부정사 앞에 쓸 수 없어서 그럴듯하지만 틀리고, that과 which도 ‘to approve’와 이어지지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe have not decided ------- or not to buy the new freezer.",
+   "options": [
+    "whether",
+    "if",
+    "that",
+    "what"
+   ],
+   "answer": 0,
+   "explain": "‘or not’을 바로 뒤에 붙일 수 있는 것은 whether뿐이므로 whether or not to buy가 맞습니다. if는 ‘if or not’ 형태가 되지 않아 오답이고, that과 what은 ‘~인지 아닌지’의 뜻이 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice to Staff\nMs. Koch will contact you to ask ------- your expense report needs a revision. Please answer by October 31.",
+   "options": [
+    "so",
+    "which",
+    "what",
+    "whether"
+   ],
+   "answer": 3,
+   "explain": "‘~인지 아닌지’를 나타내는 명사절이 필요하므로 whether가 맞습니다. which와 what 뒤에는 명사가 빠진 절이나 명사가 와야 하는데 your expense report needs a revision은 완전한 절이고, so는 접속의 뜻이 맞지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe finance team will ------- employees for travel costs they paid themselves.",
+   "options": [
+    "justify",
+    "reimburse",
+    "allocate",
+    "authorize"
+   ],
+   "answer": 1,
+   "explain": "직원이 먼저 낸 출장비를 돌려주는 것이므로 reimburse가 맞습니다. justify는 ‘타당함을 보이다’, allocate는 ‘배정하다’라 사람(employees)을 목적어로 하는 이 문맥에 맞지 않고, authorize는 ‘권한을 주다’라 비용을 돌려준다는 뜻이 아닙니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여성이 책상에 앉아 계산기를 두드리고 있다.",
+   "script": [
+    {
+     "t": "(A) A man is pouring water into a glass."
+    },
+    {
+     "t": "(B) Some people are boarding a bus."
+    },
+    {
+     "t": "(C) A woman is using a calculator at a desk."
+    },
+    {
+     "t": "(D) A woman is painting a wall."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 2,
+   "explain": "여성이 책상에서 계산기를 쓰고 있으므로 ‘A woman is using a calculator at a desk.’가 맞습니다. 다른 보기는 물을 따르는 남자, 버스 승차, 벽을 칠하는 여성이라 사진과 다릅니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Do you know whether the budget request was approved?"
+    }
+   ],
+   "options": [
+    "Yes, I requested it last week.",
+    "Not yet. Ms. Koch will decide by October 24.",
+    "The finance office is downstairs.",
+    "It costs twenty-four thousand dollars."
+   ],
+   "answer": 1,
+   "explain": "승인되었는지 아는지 묻는 질문에는 ‘Not yet. Ms. Koch will decide by October 24.’가 자연스럽습니다. ‘Yes, I requested it last week.’는 request라는 단어를 따라 한 함정이고 승인 여부에 답하지 않으며, 나머지 둘은 장소와 가격이라 질문과 무관합니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat is the man waiting for?",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Have you decided whether to buy the new freezer or repair the old one?"
+    },
+    {
+     "s": "Man",
+     "t": "Repairing it would cost $9,000, and it might fail again. The new freezer is $24,500."
+    },
+    {
+     "s": "Woman",
+     "t": "That's a big difference. Did the finance manager say whether the budget can cover it?"
+    },
+    {
+     "s": "Man",
+     "t": "Not yet. The finance manager is still checking, and I should get an answer by October 24."
+    }
+   ],
+   "k": "여자: 새 냉동고를 살지 기존 것을 수리할지 정하셨어요?\n남자: 수리하면 9,000달러가 들고 또 고장 날 수도 있어요. 새 냉동고는 2만 4,500달러예요.\n여자: 차이가 크네요. 재무 관리자가 예산으로 감당할 수 있는지 말해 줬나요?\n남자: 아직요. 재무 관리자가 확인 중이고, 10월 24일까지는 답을 받을 거예요.",
+   "options": [
+    "A decision from the finance manager",
+    "A quote from a supplier",
+    "An invoice from ColdStar",
+    "A repair estimate"
+   ],
+   "answer": 0,
+   "explain": "남자는 ‘The finance manager is still checking, and I should get an answer by October 24.’라고 했으므로 A decision from the finance manager가 정답입니다. 수리비 9,000달러는 이미 알고 있으므로 A repair estimate는 틀리고, 견적서와 청구서는 기다리는 대상으로 언급되지 않았습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat should employees do if they are unsure whether an expense is allowed?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good morning, department heads. This is a reminder about the budget process. The new fiscal year begins on January 1. Please send your budget requests to the finance office by November 15. If you are not sure whether an expense is allowed, ask before you buy. Requests over $10,000 need a quote and a written justification. Late requests will not be considered."
+    }
+   ],
+   "k": "안녕하세요, 부서장 여러분. 예산 절차에 대한 안내입니다. 새 회계 연도는 1월 1일에 시작합니다. 예산 요청서는 11월 15일까지 재무팀에 보내 주세요. 어떤 비용이 허용되는지 확실하지 않으면 구매하기 전에 문의하세요. 1만 달러가 넘는 요청에는 견적서와 서면 타당성 설명이 필요합니다. 늦은 요청은 검토하지 않습니다.",
+   "options": [
+    "Pay and ask for reimbursement",
+    "Wait until January 1",
+    "Send a revised budget",
+    "Ask before buying"
+   ],
+   "answer": 3,
+   "explain": "‘If you are not sure whether an expense is allowed, ask before you buy.’라고 했으므로 Ask before buying이 정답입니다. 먼저 결제하고 환급을 요청하라는 말은 없어서 Pay and ask for reimbursement는 틀리고, 1월 1일은 새 회계 연도의 시작일이며 수정 예산 제출은 언급되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhy does Raúl Fernández ask for an additional $5,500?",
+   "options": [
+    "The old freezer needs repairs",
+    "Delivery costs extra",
+    "The fiscal year has ended",
+    "The quote is higher than the remaining equipment budget"
+   ],
+   "answer": 3,
+   "explain": "장비 예산 6만 달러 중 4만 1,000달러를 써서 1만 9,000달러가 남았고 견적이 2만 4,500달러이므로, The quote is higher than the remaining equipment budget이 정답입니다. 수리나 배송비, 회계 연도 종료는 지문에 나오지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat does Raúl Fernández want to know about the purchase order?",
+   "options": [
+    "Whether to send it before approval",
+    "Who should sign it",
+    "How much it will cost",
+    "When ColdStar will deliver"
+   ],
+   "answer": 0,
+   "explain": "‘I would also like to know whether to send the purchase order to ColdStar before you sign off, or to wait’라고 했으므로 Whether to send it before approval이 정답입니다. 배송에 3주가 걸린다는 것은 이미 알고 있고, 서명자나 금액을 묻지는 않았습니다."
+  }
+ ]
+}

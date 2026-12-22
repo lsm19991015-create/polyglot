@@ -1,0 +1,729 @@
+{
+ "n": 3,
+ "sections": [
+  {
+   "id": "lc",
+   "name": "Listening (LC)",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남자가 책장에서 책을 꺼내고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 3,
+     "explain": "남자가 책장에서 책을 꺼내는 모습이므로 (D) 'A man is taking a book from a shelf.'가 정답입니다. 'A book is under the table.'은 책이 나오지만 탁자 아래에 있는 모습이 아닙니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) A book is under the table."
+      },
+      {
+       "s": "W",
+       "t": "(B) A man is closing a shop."
+      },
+      {
+       "s": "M",
+       "t": "(C) Two women are buying tickets."
+      },
+      {
+       "s": "W",
+       "t": "(D) A man is taking a book from a shelf."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 컵에 커피를 따르고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 0,
+     "explain": "여자가 컵에 커피를 따르는 모습이므로 (A) 'A woman is pouring coffee into a cup.'이 정답입니다. 'A woman is drinking water from a bottle.'은 마시는 동작이라 따르는 동작과 다릅니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) A woman is pouring coffee into a cup."
+      },
+      {
+       "s": "W",
+       "t": "(B) Two men are making tea."
+      },
+      {
+       "s": "M",
+       "t": "(C) A woman is washing a window."
+      },
+      {
+       "s": "W",
+       "t": "(D) A woman is drinking water from a bottle."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 사람들이 역에서 기차에 타고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 1,
+     "explain": "사람들이 기차에 타는 모습이므로 (B) 'People are getting on a train.'이 정답입니다. 'A train is going under a bridge.'는 기차는 같지만 사람들이 타는 장면이 아닙니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) A man is repairing a car."
+      },
+      {
+       "s": "W",
+       "t": "(B) People are getting on a train."
+      },
+      {
+       "s": "M",
+       "t": "(C) A train is going under a bridge."
+      },
+      {
+       "s": "W",
+       "t": "(D) People are leaving a theater."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Because it's late.",
+      "Yes, I did.",
+      "They're in my bag.",
+      "At three o'clock."
+     ],
+     "answer": 2,
+     "explain": "Where는 장소를 묻는 질문이므로 'They're in my bag.'이 정답입니다. 'Yes, I did.'는 did가 들려 어울릴 것 같지만 Where 의문문에 Yes로 답할 수 없습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Where did you put the keys?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "No, I don't.",
+      "Every Saturday.",
+      "At the concert hall.",
+      "I like jazz."
+     ],
+     "answer": 3,
+     "explain": "음악 종류를 묻는 질문이므로 'I like jazz.'가 정답입니다. 'At the concert hall.'은 music과 관련 있어 보이지만 장소를 말합니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "What kind of music do you like?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Yes, here you are.",
+      "Last year.",
+      "I use it at work.",
+      "Blue is nice."
+     ],
+     "answer": 0,
+     "explain": "빌려 달라는 질문에 'Yes, here you are.'가 알맞습니다. 'I use it at work.'는 use를 반복했지만 빌려줄 수 있는지 답하지 않습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Do you have a pen I can use?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "By train.",
+      "It was great.",
+      "Two days.",
+      "Yes, I was."
+     ],
+     "answer": 1,
+     "explain": "How was ~?는 어땠는지 감상을 묻는 질문이므로 'It was great.'가 정답입니다. 'By train.'은 교통수단을 말하므로 How did you go?에 맞는 답입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "How was your trip?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "The break room is full.",
+      "Yes, it broke yesterday.",
+      "At ten past two.",
+      "Good idea. I need some water."
+     ],
+     "answer": 3,
+     "explain": "제안하는 말에는 동의하는 'Good idea. I need some water.'가 알맞습니다. 'Yes, it broke yesterday.'는 break와 비슷한 소리를 이용한 오답입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Let's take a break."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "It's Ms. Nam's.",
+      "Under the desk.",
+      "It's raining.",
+      "Yes, it is."
+     ],
+     "answer": 0,
+     "explain": "Whose는 누구의 것인지 묻는 질문이므로 'It's Ms. Nam's.'가 정답입니다. 'It's raining.'은 umbrella와 관련 있지만 소유자를 말하지 않습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Whose umbrella is this?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "For two people.",
+      "In ten minutes.",
+      "It is very fast.",
+      "From Platform 3."
+     ],
+     "answer": 1,
+     "explain": "When은 시간을 묻는 질문이므로 'In ten minutes.'가 정답입니다. 'From Platform 3.'은 출발 장소를 말하므로 Where에 맞는 답입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "When does the next train leave?"
+      }
+     ]
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhen is the man's appointment?",
+     "options": [
+      "Wednesday at ten",
+      "Tuesday at ten",
+      "Wednesday at eleven",
+      "Tuesday at eleven"
+     ],
+     "answer": 2,
+     "explain": "남자가 화요일이 안 된다고 했고 여자가 'Wednesday at eleven'을 제안했으므로 이것이 정답입니다. 'Tuesday at ten'은 남자가 거절한 시간입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Dr. Silva's office. How can I help you?"
+      },
+      {
+       "s": "M",
+       "t": "I need an appointment for next week."
+      },
+      {
+       "s": "W",
+       "t": "Is Tuesday at ten OK?"
+      },
+      {
+       "s": "M",
+       "t": "I work on Tuesday. Do you have Wednesday?"
+      },
+      {
+       "s": "W",
+       "t": "Yes. Wednesday at eleven."
+      }
+     ],
+     "k": "여자: 실바 박사 진료실입니다. 무엇을 도와드릴까요?\n남자: 다음 주에 예약하고 싶어요.\n여자: 화요일 10시 괜찮으세요?\n남자: 화요일에는 일해요. 수요일 있나요?\n여자: 네. 수요일 11시요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhere is the rice?",
+     "options": [
+      "In the back",
+      "Next to the door",
+      "In Aisle 4",
+      "Near the cold drinks"
+     ],
+     "answer": 2,
+     "explain": "여자가 'It is in Aisle 4'라고 했으므로 'In Aisle 4'가 정답입니다. 'Near the cold drinks'는 우유가 있는 곳입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Excuse me. Where can I find rice?"
+      },
+      {
+       "s": "W",
+       "t": "It is in Aisle 4, next to the noodles."
+      },
+      {
+       "s": "M",
+       "t": "Thank you. And where is the milk?"
+      },
+      {
+       "s": "W",
+       "t": "In the back, near the cold drinks."
+      }
+     ],
+     "k": "남자: 실례합니다. 쌀은 어디에 있나요?\n여자: 4번 통로, 국수 옆에 있어요.\n남자: 감사합니다. 우유는 어디에 있나요?\n여자: 뒤쪽 차가운 음료 근처에 있어요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does Ms. Ruiz have for the team?",
+     "options": [
+      "A price list",
+      "A gift",
+      "Some tea",
+      "A new phone"
+     ],
+     "answer": 1,
+     "explain": "루이즈 씨가 'I have a gift for your team.'이라고 했으므로 'A gift'가 정답입니다. 'Some tea'는 박 씨가 루이즈 씨에게 권한 것입니다.",
+     "script": [
+      {
+       "s": "W1",
+       "t": "Mr. Park, this is Ms. Ruiz from Delta Foods."
+      },
+      {
+       "s": "M",
+       "t": "Nice to meet you, Ms. Ruiz."
+      },
+      {
+       "s": "W2",
+       "t": "Nice to meet you too. I have a gift for your team."
+      },
+      {
+       "s": "M",
+       "t": "That is kind. Please sit down. Would you like some tea?"
+      }
+     ],
+     "k": "여자1: 박 씨, 이쪽은 델타 푸즈의 루이즈 씨입니다.\n남자: 만나서 반갑습니다, 루이즈 씨.\n여자2: 저도 반갑습니다. 팀에 드릴 선물이 있어요.\n남자: 친절하시네요. 앉으세요. 차 한잔 드릴까요?"
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat is the man's message?",
+     "options": [
+      "The delivery will come at three.",
+      "He needs a new phone.",
+      "He wants to cancel the meeting.",
+      "He will visit tomorrow."
+     ],
+     "answer": 0,
+     "explain": "남자가 'the delivery will come at three'라고 전해 달라고 했으므로 이것이 정답입니다. 'He wants to cancel the meeting.'은 회의는 존스 씨가 참석 중인 일일 뿐입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Hello. I would like to speak to Ms. Jones."
+      },
+      {
+       "s": "W",
+       "t": "She is in a meeting now. Can I take a message?"
+      },
+      {
+       "s": "M",
+       "t": "Yes. Please tell her that the delivery will come at three."
+      },
+      {
+       "s": "W",
+       "t": "OK. I will tell her."
+      }
+     ],
+     "k": "남자: 안녕하세요. 존스 씨와 통화하고 싶어요.\n여자: 지금 회의 중입니다. 메시지를 전해 드릴까요?\n남자: 네. 배송이 3시에 올 거라고 전해 주세요.\n여자: 알겠습니다. 전하겠습니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat was the man's job at the hotel?",
+     "options": [
+      "Manager",
+      "Driver",
+      "Receptionist",
+      "Cook"
+     ],
+     "answer": 2,
+     "explain": "남자가 'I was a receptionist.'라고 했으므로 'Receptionist'가 정답입니다. 'Manager'는 손님을 돕는 일과 관련 있어 보이지만 언급되지 않았습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Do you have any work experience?"
+      },
+      {
+       "s": "M",
+       "t": "Yes. I worked at a hotel for two years."
+      },
+      {
+       "s": "W",
+       "t": "What did you do there?"
+      },
+      {
+       "s": "M",
+       "t": "I was a receptionist. I helped guests every day."
+      }
+     ],
+     "k": "여자: 일한 경험이 있으세요?\n남자: 네. 호텔에서 2년 일했어요.\n여자: 거기서 무슨 일을 하셨나요?\n남자: 접수 담당이었어요. 매일 손님을 도왔어요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman ask the man to do?",
+     "options": [
+      "Call Mr. Hale",
+      "Drive to the office",
+      "Move the meeting to nine",
+      "Make ten copies"
+     ],
+     "answer": 3,
+     "explain": "여자가 'Please make ten copies.'라고 했으므로 'Make ten copies'가 정답입니다. 'Call Mr. Hale'은 헤일 씨가 길이 막혀 있다고만 했고 전화하라는 말은 없습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Is the 9:00 meeting still on?"
+      },
+      {
+       "s": "W",
+       "t": "It moved to 10:00 because Mr. Hale is stuck in traffic."
+      },
+      {
+       "s": "M",
+       "t": "Then I have time to print these."
+      },
+      {
+       "s": "W",
+       "t": "Good idea. Please make ten copies."
+      }
+     ],
+     "k": "남자: 9시 회의 아직 그대로인가요?\n여자: 10시로 옮겨졌어요. 헤일 씨가 길이 막혀 있어서요.\n남자: 그럼 이걸 출력할 시간이 있겠네요.\n여자: 좋아요. 열 부 만들어 주세요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhere should staff print today?",
+     "options": [
+      "On the second floor",
+      "In the technician's office",
+      "At home",
+      "On the third floor"
+     ],
+     "answer": 0,
+     "explain": "'Please use the printer on the second floor today.'라고 했으므로 'On the second floor'가 정답입니다. 'On the third floor'는 고장 난 프린터가 있는 곳입니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Good morning. This is a message for all staff. The printer on the third floor is broken. Please use the printer on the second floor today. A technician will fix it tomorrow morning. Thank you."
+      }
+     ],
+     "k": "좋은 아침입니다. 전 직원에게 알립니다. 3층 프린터가 고장 났습니다. 오늘은 2층 프린터를 사용해 주세요. 기술자가 내일 오전에 고칠 것입니다. 감사합니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat do customers get for free?",
+     "options": [
+      "A charger",
+      "A phone card",
+      "A map",
+      "A case"
+     ],
+     "answer": 3,
+     "explain": "'get a case for free'라고 했으므로 'A case'가 정답입니다. 'A charger'는 담화에 언급되지 않았습니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Are you tired of your old phone? Come to Mobile World this month. Buy any new phone and get a case for free. Phones start at only ninety dollars. Our store is open every day from ten to eight, at the corner of Maple and Fifth."
+      }
+     ],
+     "k": "오래된 휴대폰이 지겨우신가요? 이번 달 모바일 월드로 오세요. 새 휴대폰을 사시면 케이스를 무료로 드립니다. 휴대폰은 90달러부터 시작합니다. 매일 10시부터 8시까지 메이플 거리와 5번가 모퉁이에서 영업합니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nHow much is a child's ticket?",
+     "options": [
+      "Eight dollars",
+      "Five dollars",
+      "Four dollars",
+      "Seven dollars"
+     ],
+     "answer": 1,
+     "explain": "'five dollars for children'이라고 했으므로 'Five dollars'가 정답입니다. 'Eight dollars'는 성인 요금입니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Thank you for calling Sky Cinema. Today's movies start at one, four and seven o'clock. Tickets are eight dollars for adults and five dollars for children. To buy tickets, please visit our website or come to the box office."
+      }
+     ],
+     "k": "스카이 극장에 전화해 주셔서 감사합니다. 오늘 영화는 1시, 4시, 7시에 시작합니다. 표는 성인 8달러, 어린이 5달러입니다. 표를 사시려면 웹사이트를 방문하거나 매표소로 오세요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will the listeners do first?",
+     "options": [
+      "Practice",
+      "Take a break",
+      "Watch a video",
+      "Have lunch"
+     ],
+     "answer": 2,
+     "explain": "'First, we will watch a short video.'라고 했으므로 'Watch a video'가 정답입니다. 'Practice'는 영상을 본 'After that'에 하는 일입니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Welcome to the first day of training. My name is Carla. Today we will learn about the new computer system. First, we will watch a short video. After that, you will practice. There will be a break at eleven. Lunch is at noon in the cafeteria."
+      }
+     ],
+     "k": "교육 첫날에 오신 것을 환영합니다. 제 이름은 카를라입니다. 오늘은 새 컴퓨터 시스템에 대해 배울 것입니다. 먼저 짧은 영상을 보겠습니다. 그다음에 연습을 하겠습니다. 11시에 휴식 시간이 있습니다. 점심은 정오에 구내식당에서 먹습니다."
+    }
+   ]
+  },
+  {
+   "id": "rc",
+   "name": "Reading (RC)",
+   "group": "read",
+   "passages": [
+    {
+     "text": "To: Hana Berg\nFrom: Joe Fox, Sunrise Hotel\nSubject: Job interview\n\nDear Ms. Berg,\n\nThank you (1) ------- your application. We would like to meet you. The interview is (2) ------- Thursday at 9:30 a.m. It (3) ------- about thirty minutes. Please come to the front desk. If you cannot come, please (4) ------- me by Tuesday.\n\nJoe Fox",
+     "k": "받는 사람: 하나 베르크\n보내는 사람: 조 폭스, 선라이즈 호텔\n제목: 면접\n\n베르크 님께,\n\n지원해 주셔서 감사합니다. 저희는 당신을 만나고 싶습니다. 면접은 목요일 오전 9시 30분입니다. 약 30분 걸릴 것입니다. 안내 데스크로 오세요. 오실 수 없으면 화요일까지 저에게 연락해 주세요.\n\n조 폭스"
+    },
+    {
+     "text": "To: All drivers\nFrom: Wendy Stone\nSubject: New delivery times\n\nHello team,\n\nStarting next Monday, the first truck will leave at 7:00 a.m., not 8:00 a.m. The second truck will leave at 1:00 p.m. Please check your route on the new map. It is on the wall in the warehouse. Each driver must wash the truck on Friday.\n\nIf you have a question, come to my office.\nWendy",
+     "k": "받는 사람: 전체 운전기사\n보내는 사람: 웬디 스톤\n제목: 새 배송 시간\n\n팀 여러분,\n\n다음 주 월요일부터 첫 번째 트럭은 오전 8시가 아니라 오전 7시에 출발합니다. 두 번째 트럭은 오후 1시에 출발합니다. 새 지도에서 각자의 경로를 확인하세요. 지도는 창고 벽에 있습니다. 기사는 금요일에 각자 트럭을 세차해야 합니다.\n\n질문이 있으면 제 사무실로 오세요.\n웬디"
+    },
+    {
+     "text": "CAFE HELPER WANTED\n\nMaple Cafe needs a helper. You will make coffee, clean tables and talk to customers.\n\nHours: 20 hours a week, mostly weekends\nPay: $12 an hour\nYou do not need experience. We will teach you.\n\nTo apply, come to Maple Cafe, 15 Lake Street, and ask for Ms. Doyle. Please bring a short letter about yourself.",
+     "k": "카페 도우미 구함\n\n메이플 카페에서 도우미를 구합니다. 커피를 만들고, 테이블을 치우고, 손님과 이야기하게 됩니다.\n\n근무: 주 20시간, 주로 주말\n급여: 시간당 12달러\n경력은 필요 없습니다. 가르쳐 드립니다.\n\n지원하려면 레이크 거리 15번지 메이플 카페에 와서 도일 씨를 찾으세요. 본인에 대한 짧은 글을 가져오세요."
+    },
+    {
+     "text": "Ivan: Hi Sue. I am at the station, but the 5:30 train is canceled.\nSue: Oh no. Is there another train?\nIvan: Yes, the next one is at 6:10. It will arrive at 7:00.\nSue: OK. I will pick you up at the station at seven.\nIvan: Thanks. Can we eat dinner after that?\nSue: Sure. I will make pasta.",
+     "k": "이반: 안녕 수. 역에 있는데 5시 30분 기차가 취소됐어.\n수: 어머, 어떡해. 다른 기차 있어?\n이반: 응, 다음 기차는 6시 10분이야. 7시에 도착해.\n수: 알았어. 7시에 역으로 데리러 갈게.\n이반: 고마워. 그 후에 저녁 먹을 수 있을까?\n수: 물론이지. 파스타 만들게."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMy sister ------- in a hospital.",
+     "options": [
+      "work",
+      "to work",
+      "works",
+      "working"
+     ],
+     "answer": 2,
+     "explain": "주어 My sister는 3인칭 단수이므로 현재형 'works'가 알맞습니다. 'work'는 -s가 빠져 틀립니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease wait ------- the lobby.",
+     "options": [
+      "in",
+      "to",
+      "for",
+      "of"
+     ],
+     "answer": 0,
+     "explain": "로비 안에서 기다리라는 뜻이므로 장소 전치사 'in'이 알맞습니다. 'to'는 방향을 나타내므로 wait 뒤에 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe will visit the factory ------- July.",
+     "options": [
+      "on",
+      "to",
+      "at",
+      "in"
+     ],
+     "answer": 3,
+     "explain": "달 이름 앞에는 전치사 'in'을 씁니다. 'on'은 요일이나 날짜 앞에 쓰므로 월에는 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- you like some coffee?",
+     "options": [
+      "Are",
+      "Does",
+      "Would",
+      "Is"
+     ],
+     "answer": 2,
+     "explain": "정중하게 권하는 표현은 'Would you like ~?'입니다. 'Does'는 you와 같이 쓰면 문법에 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe clerk gave ------- a receipt.",
+     "options": [
+      "my",
+      "me",
+      "mine",
+      "I"
+     ],
+     "answer": 1,
+     "explain": "동사 gave 뒤의 목적어 자리에는 목적격 'me'를 씁니다. 'I'는 주격이라 목적어 자리에 올 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOur new manager is very -------.",
+     "options": [
+      "kinds",
+      "kindness",
+      "kindly",
+      "kind"
+     ],
+     "answer": 3,
+     "explain": "be동사 is 뒤에서 주어를 설명하는 말은 형용사 'kind'입니다. 'kindly'는 부사라 보어 자리에 쓰지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMs. Cruz ------- not drive to work. She takes the subway.",
+     "options": [
+      "does",
+      "do",
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "explain": "주어 Ms. Cruz는 3인칭 단수이므로 일반동사 부정에는 'does not'을 씁니다. 'do'는 I, you, we, they에 쓰는 형태입니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nI have ------- questions about the schedule.",
+     "options": [
+      "a",
+      "some",
+      "any",
+      "much"
+     ],
+     "answer": 1,
+     "explain": "긍정문에서 복수 명사 questions 앞에는 'some'을 씁니다. 'any'는 보통 부정문이나 의문문에 쓰므로 이 문장에서는 어색합니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe train was late, ------- we missed the meeting.",
+     "options": [
+      "so",
+      "but",
+      "if",
+      "or"
+     ],
+     "answer": 0,
+     "explain": "기차가 늦은 것이 원인이고 회의를 놓친 것이 결과이므로 'so'가 알맞습니다. 'but'은 반대 내용을 이을 때 쓰므로 의미가 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease turn off the lights before ------- the office.",
+     "options": [
+      "left",
+      "leaves",
+      "leaving",
+      "leave"
+     ],
+     "answer": 2,
+     "explain": "전치사 before 뒤에는 동명사 'leaving'이 옵니다. 'leave'는 동사원형이라 전치사 뒤에 쓸 수 없습니다."
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "of",
+      "at",
+      "for",
+      "by"
+     ],
+     "answer": 2,
+     "explain": "'Thank you for ~'는 '~에 대해 감사합니다'라는 고정 표현이므로 'for'가 정답입니다. 'of'는 이 표현에 쓰지 않습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (2)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "in",
+      "on",
+      "of",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "요일 앞에는 전치사 'on'을 씁니다. 'in'은 달이나 연도 앞에 쓰므로 Thursday와 맞지 않습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (3)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "took",
+      "to take",
+      "taking",
+      "will take"
+     ],
+     "answer": 3,
+     "explain": "면접은 앞으로 있을 일이므로 'will take'가 알맞습니다. 'took'은 과거형이라 앞으로 있을 면접과 맞지 않습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (4)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "call",
+      "calls",
+      "called",
+      "calling"
+     ],
+     "answer": 0,
+     "explain": "Please 뒤에는 동사원형 'call'이 옵니다. 'called'는 과거형이라 명령문에 쓸 수 없습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhen will the first truck leave from next Monday?",
+     "options": [
+      "At 8:00 a.m.",
+      "At 1:00 p.m.",
+      "At 7:00 a.m.",
+      "On Friday"
+     ],
+     "answer": 2,
+     "explain": "'the first truck will leave at 7:00 a.m., not 8:00 a.m.'라고 했으므로 'At 7:00 a.m.'이 정답입니다. 'At 8:00 a.m.'은 이전 출발 시간입니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat must drivers do on Friday?",
+     "options": [
+      "Leave at 1:00 p.m.",
+      "Check the new map",
+      "Meet Wendy",
+      "Wash their trucks"
+     ],
+     "answer": 3,
+     "explain": "'Each driver must wash the truck on Friday.'라고 했으므로 'Wash their trucks'가 정답입니다. 'Check the new map'은 금요일이 아니라 새 일정에 맞춰 확인하라는 일입니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat will the helper do?",
+     "options": [
+      "Make coffee and clean tables",
+      "Cook dinner",
+      "Teach English",
+      "Drive a truck"
+     ],
+     "answer": 0,
+     "explain": "'You will make coffee, clean tables'라고 했으므로 'Make coffee and clean tables'가 정답입니다. 'Cook dinner'는 광고에 나오지 않습니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat should applicants bring?",
+     "options": [
+      "A cake",
+      "A work permit",
+      "Some photos",
+      "A short letter"
+     ],
+     "answer": 3,
+     "explain": "'Please bring a short letter about yourself.'라고 했으므로 'A short letter'가 정답입니다. 'A work permit'은 경력이 필요 없다고 했을 뿐 요구 사항에 없습니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhy is Ivan waiting at the station?",
+     "options": [
+      "The station is closed.",
+      "The train was canceled.",
+      "Sue is late.",
+      "The bag is lost."
+     ],
+     "answer": 1,
+     "explain": "이반이 'the 5:30 train is canceled'라고 했으므로 'The train was canceled.'가 정답입니다. 'Sue is late.'는 수가 늦는다는 말이 없습니다.",
+     "passage": 3
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat will Sue do at seven o'clock?",
+     "options": [
+      "Take a train",
+      "Pick Ivan up",
+      "Cook pasta",
+      "Buy a ticket"
+     ],
+     "answer": 1,
+     "explain": "수가 'I will pick you up at the station at seven.'이라고 했으므로 'Pick Ivan up'이 정답입니다. 'Cook pasta'는 데리러 간 뒤 저녁에 할 일입니다.",
+     "passage": 3
+    }
+   ]
+  }
+ ]
+}

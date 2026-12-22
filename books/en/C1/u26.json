@@ -1,0 +1,421 @@
+{
+  "no": 26,
+  "title": "담화 표지 심화",
+  "title_en": "That Said",
+  "goal": "고급 담화 표지로 문장 간 논리 관계를 정확히 판단할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "that said/even so/by contrast (양보·대조)",
+      "meaning": "that said·even so(그렇긴 하지만: 양보)와 by contrast(반면에: 대조)는 앞 문장과 뒤 문장의 관계를 보여 주는 문장 연결 표지이다",
+      "explain": "that said와 even so는 앞 내용을 인정하면서도 기대와 다른 결과나 제한을 덧붙일 때 쓰는 양보 표지로, '그렇긴 하지만, 그런데도'로 옮깁니다. 보통 문장 앞에 오고 뒤에 쉼표를 찍습니다. by contrast는 두 대상의 차이를 나란히 보여 주는 대조 표지로 '반면에'에 해당하며, 앞 문장에서 A를 말하고 뒤 문장에서 반대되는 B를 말할 때 씁니다. Part 6에서는 빈칸 앞뒤 내용이 '인정 → 제한'이면 that said·even so, '한쪽 → 정반대'이면 by contrast를 고르세요. 두 표지 모두 접속사가 아니라 부사 표현이라 ×Even so it rained, the event went ahead처럼 한 문장 안에서 절을 직접 이을 수 없고, 쉼표 없이 두 절을 붙이면 안 됩니다. likewise나 in turn 같은 표지는 방향이 달라 틀리므로 문장 사이 논리(양보인가, 대조인가, 유사인가)를 먼저 판단하는 것이 핵심입니다.",
+      "examples": [
+        {
+          "t": "The new vessel is much faster. That said, it uses considerably more fuel.",
+          "p": "",
+          "k": "새 선박은 훨씬 빠릅니다. 그렇긴 하지만 연료를 상당히 더 많이 씁니다."
+        },
+        {
+          "t": "Ticket sales fell in January. Even so, the company kept its prices unchanged.",
+          "p": "",
+          "k": "1월에 승선권 판매가 줄었습니다. 그런데도 회사는 가격을 그대로 유지했습니다."
+        },
+        {
+          "t": "Island routes ran on time 96 percent of the time. By contrast, mainland routes ran late more often.",
+          "p": "",
+          "k": "섬 노선은 96퍼센트 정시 운항했습니다. 반면 본토 노선은 지연이 더 잦았습니다."
+        },
+        {
+          "t": "Mr. Okafor admitted the mistake. That said, he rejected claims that the company had hidden it.",
+          "p": "",
+          "k": "오카포 씨는 실수를 인정했습니다. 그렇긴 하지만 회사가 이를 숨겼다는 주장은 일축했습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "to that end/in turn/likewise (목적·연쇄·유사)",
+      "meaning": "to that end(이를 위해)는 목적, in turn(그 결과 다시, 차례로)은 연쇄, likewise(마찬가지로)는 유사를 나타내는 연결 표지이다",
+      "explain": "to that end는 앞 문장에서 밝힌 목표를 이루기 위한 수단을 소개할 때 쓰며 '이를 위해서'라는 뜻입니다. in turn은 A가 B를 일으키고 B가 다시 C를 일으키는 연쇄를 나타내어 '그 결과 다시, 차례로'로 옮기고, 문장 앞뿐 아니라 will, in turn, review처럼 문장 중간에도 들어갑니다. likewise는 앞의 내용과 같은 방식·같은 성격의 일이 이어질 때 쓰는 '마찬가지로'로, similarly와 바꿔 쓸 수 있습니다. 한국어로는 셋 다 '그래서, 또한'처럼 흐릿하게 번역되기 쉬워 Part 6에서 헷갈립니다. 빈칸 앞이 '목표 제시'이고 뒤가 '구체적 조치'면 to that end, 앞 결과가 뒤 결과의 원인이면 in turn, 앞 사례와 뒤 사례가 같은 종류면 likewise입니다. 또 to that end 뒤에는 주절이 완전하게 이어져야 하므로 ×To that end of improving trust처럼 of 구문을 붙이지 않도록 주의하세요.",
+      "examples": [
+        {
+          "t": "We want to rebuild passenger trust. To that end, we will publish every inspection summary online.",
+          "p": "",
+          "k": "우리는 승객의 신뢰를 되찾고자 합니다. 이를 위해 모든 점검 요약서를 온라인에 공개하겠습니다."
+        },
+        {
+          "t": "Clear alerts reduce confusion, which will, in turn, lower the number of complaints.",
+          "p": "",
+          "k": "명확한 알림은 혼란을 줄이고, 그것이 다시 불만 건수를 낮출 것입니다."
+        },
+        {
+          "t": "The marketing team will review the draft. Likewise, the legal team must approve it before release.",
+          "p": "",
+          "k": "마케팅 팀이 초안을 검토합니다. 마찬가지로 법무 팀도 배포 전에 승인해야 합니다."
+        },
+        {
+          "t": "Fewer delays build customer confidence and, in turn, protect the company's brand image.",
+          "p": "",
+          "k": "지연이 줄면 고객의 신뢰가 쌓이고, 그것이 다시 회사의 브랜드 이미지를 지켜 줍니다."
+        }
+      ]
+    },
+    {
+      "pattern": "문장 간 논리 관계 판단 (Part 6)",
+      "meaning": "Part 6 연결 표지 문제는 단어의 뜻보다 앞뒤 문장의 논리 관계(추가·대조·양보·결과·목적·예시)를 먼저 판단해 푼다",
+      "explain": "Part 6의 접속부사 문제는 빈칸 문장 하나만 보면 풀 수 없고 바로 앞 문장과 뒤 문장의 내용을 함께 읽어야 합니다. 먼저 두 문장이 같은 방향인지(추가: in addition, likewise), 반대 방향인지(대조: by contrast, however), 인정 후 제한인지(양보: that said, even so), 원인과 결과인지(결과: as a result, therefore, in turn), 앞이 목표이고 뒤가 수단인지(목적: to that end)를 판단하세요. 그다음 선택지 중 그 관계를 나타내는 표지만 남기고 나머지를 소거합니다. 문장의 의미가 자연스러워 보여도 관계가 다르면 오답이므로, 빈칸을 '그리고/하지만/그래서/예를 들어' 중 무엇으로 바꿀 수 있는지 한국어로 먼저 정해 두면 빠릅니다. 마지막으로 for example은 뒤에 구체 사례가, in other words는 같은 내용의 재진술이 와야 한다는 점도 확인하세요.",
+      "examples": [
+        {
+          "t": "The ferry was delayed. As a result, several passengers missed their connecting buses.",
+          "p": "",
+          "k": "페리가 지연되었습니다. 그 결과 여러 승객이 환승 버스를 놓쳤습니다."
+        },
+        {
+          "t": "We value feedback. For example, last month's survey led us to add evening sailings.",
+          "p": "",
+          "k": "저희는 의견을 소중히 여깁니다. 예를 들어 지난달 설문 덕분에 저녁 운항을 추가했습니다."
+        },
+        {
+          "t": "The first figure was inaccurate. In other words, the delay lasted longer than we reported.",
+          "p": "",
+          "k": "첫 수치는 정확하지 않았습니다. 다시 말해 지연은 우리가 발표한 것보다 길었습니다."
+        },
+        {
+          "t": "Our refund policy is generous. However, claims must be filed within 30 days.",
+          "p": "",
+          "k": "환불 정책은 후한 편입니다. 하지만 청구는 30일 이내에 해야 합니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "press release",
+      "r": "",
+      "k": "(명) 보도 자료"
+    },
+    {
+      "w": "spokesperson",
+      "r": "",
+      "k": "(명) 대변인"
+    },
+    {
+      "w": "reputation",
+      "r": "",
+      "k": "(명) 평판"
+    },
+    {
+      "w": "transparency",
+      "r": "",
+      "k": "(명) 투명성"
+    },
+    {
+      "w": "stakeholder",
+      "r": "",
+      "k": "(명) 이해관계자"
+    },
+    {
+      "w": "media coverage",
+      "r": "",
+      "k": "(명) 언론 보도"
+    },
+    {
+      "w": "damage control",
+      "r": "",
+      "k": "(명) 사태 수습, 피해 최소화"
+    },
+    {
+      "w": "apologize",
+      "r": "",
+      "k": "(동) 사과하다"
+    },
+    {
+      "w": "disclose",
+      "r": "",
+      "k": "(동) 공개하다"
+    },
+    {
+      "w": "accountability",
+      "r": "",
+      "k": "(명) 책임, 설명 책임"
+    },
+    {
+      "w": "inquiry",
+      "r": "",
+      "k": "(명) 문의"
+    },
+    {
+      "w": "brand image",
+      "r": "",
+      "k": "(명) 브랜드 이미지"
+    },
+    {
+      "w": "outreach",
+      "r": "",
+      "k": "(명) 대외 소통 활동"
+    },
+    {
+      "w": "crisis communication",
+      "r": "",
+      "k": "(명) 위기 커뮤니케이션"
+    },
+    {
+      "w": "clarify",
+      "r": "",
+      "k": "(동) 명확히 밝히다, 바로잡다"
+    },
+    {
+      "w": "retract",
+      "r": "",
+      "k": "(동) 철회하다"
+    },
+    {
+      "w": "goodwill",
+      "r": "",
+      "k": "(명) 호의, 신뢰"
+    },
+    {
+      "w": "backlash",
+      "r": "",
+      "k": "(명) 반발"
+    },
+    {
+      "w": "embargo",
+      "r": "",
+      "k": "(명) 보도 유예(해제 시점 전 보도 금지)"
+    },
+    {
+      "w": "public statement",
+      "r": "",
+      "k": "(명) 공식 성명"
+    }
+  ],
+  "dialogue": {
+    "scene": "홍보 이사 엘로디 마르샹(Elodie Marchand)과 대변인 은남디 오카포(Nnamdi Okafor)가 브라이트 하버 페리의 공식 성명을 준비한다",
+    "lines": [
+      {
+        "s": "Elodie",
+        "t": "Nnamdi, thanks for coming. Our first press release this morning gave the March 3 delay as 60 minutes, but it was 95. We need to retract that figure and clarify the facts tonight.",
+        "p": "",
+        "k": "은남디, 와 줘서 고마워요. 오늘 아침 첫 보도 자료에서 3월 3일 지연을 60분으로 썼는데 실제로는 95분이었어요. 오늘 밤 안에 그 수치를 철회하고 사실을 바로잡아야 해요."
+      },
+      {
+        "s": "Nnamdi",
+        "t": "Agreed. Media coverage is already critical, and there is some backlash online. Should we focus on damage control?",
+        "p": "",
+        "k": "동의해요. 언론 보도가 이미 비판적이고 온라인에서도 반발이 있어요. 사태 수습에 집중해야 할까요?"
+      },
+      {
+        "s": "Elodie",
+        "t": "That alone won't rebuild goodwill. We need real transparency about what happened. That said, we shouldn't speculate beyond what the inspector confirmed.",
+        "p": "",
+        "k": "그것만으로는 신뢰를 되찾을 수 없어요. 무슨 일이 있었는지 정말 투명하게 밝혀야 해요. 그렇긴 하지만 점검관이 확인한 범위를 넘어 추측해서는 안 돼요."
+      },
+      {
+        "s": "Nnamdi",
+        "t": "Right. The engine fault was found before departure, and the Coastal Safety Authority approved a temporary repair. Even so, some people still call the ferry unsafe.",
+        "p": "",
+        "k": "맞아요. 엔진 결함은 출항 전에 발견되었고 연안안전청이 임시 수리를 승인했어요. 그런데도 어떤 사람들은 여전히 페리가 안전하지 않다고 말해요."
+      },
+      {
+        "s": "Elodie",
+        "t": "Then we will disclose the full inspection summary by March 12. To that end, I'm adding a line to the public statement.",
+        "p": "",
+        "k": "그렇다면 3월 12일까지 점검 요약서 전문을 공개하겠습니다. 이를 위해 공식 성명에 한 줄을 추가할게요."
+      },
+      {
+        "s": "Nnamdi",
+        "t": "Good. And the apology should come first, since 212 passengers were affected. We must apologize clearly and accept accountability for the slow announcements.",
+        "p": "",
+        "k": "좋아요. 그리고 승객 212명이 영향을 받았으니 사과가 맨 앞에 와야 해요. 명확히 사과하고 늦은 안내 방송에 대한 책임을 인정해야 합니다."
+      },
+      {
+        "s": "Elodie",
+        "t": "Yes, and every passenger on that sailing will receive a full refund within 10 business days. Our stakeholders will want more than that, though.",
+        "p": "",
+        "k": "네, 그 운항편의 모든 승객은 영업일 10일 이내에 전액 환불을 받게 돼요. 하지만 이해관계자들은 그 이상을 원할 거예요."
+      },
+      {
+        "s": "Nnamdi",
+        "t": "The island council and the commuter groups have already sent inquiries. Our outreach to them should start tomorrow.",
+        "p": "",
+        "k": "섬 의회와 통근자 단체가 이미 문의를 보내왔어요. 그들에 대한 소통 활동은 내일 시작해야 해요."
+      },
+      {
+        "s": "Elodie",
+        "t": "I'm inviting each group to nominate a member of a passenger panel, which will, in turn, review every new measure and publish its findings in June. Good crisis communication starts with listening.",
+        "p": "",
+        "k": "각 단체에 승객 위원회 위원 추천을 요청하고 있어요. 위원회는 새 조치를 모두 검토한 뒤 6월에 결과를 공개할 거예요. 좋은 위기 커뮤니케이션은 경청에서 시작해요."
+      },
+      {
+        "s": "Nnamdi",
+        "t": "Understood. I'll be the spokesperson at the briefing on March 5. Will the statement be under embargo until then?",
+        "p": "",
+        "k": "알겠어요. 3월 5일 브리핑에서 제가 대변인을 맡을게요. 성명은 그때까지 보도 유예인가요?"
+      },
+      {
+        "s": "Elodie",
+        "t": "Yes, until 10:00 a.m. Let's protect our brand image by being accurate rather than fast, because our reputation depends on it.",
+        "p": "",
+        "k": "네, 오전 10시까지요. 빠르기보다 정확하게 해서 브랜드 이미지를 지킵시다. 우리 평판이 거기에 달려 있으니까요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "보도 자료: 페리 운항 지연에 관한 성명",
+    "text": "BRIGHT HARBOR FERRIES\nPublic Statement | For release: March 5, 10:00 a.m.\nMedia contact: Nnamdi Okafor, Spokesperson\n\nStatement on the March 3 Sailing Delay\n\nOn Monday, March 3, the 7:45 a.m. sailing from Port Selby to Fenwick Island departed 95 minutes late after a fault was found in one of the ferry's two engines. The vessel carried 212 passengers and 38 vehicles. No one was injured, and the ferry arrived safely at 10:50 a.m.\n\nWe apologize to every passenger affected. Many people missed connecting buses and appointments, and several said that they received no information while they waited. Those complaints are fair: announcements on board were slow and unclear, and our website was not updated until the ferry finally left at 9:20 a.m. We have also retracted our press release of March 4, which gave the length of the delay as 60 minutes. That figure was wrong, and we should have clarified it sooner.\n\nSome online reports have claimed that the vessel was unsafe to sail. That is not correct. The fault was detected by the ship's monitoring system before departure, and the ferry sailed only after an inspector from the Coastal Safety Authority approved a temporary repair. That said, we understand that assurances mean little without evidence, so we will disclose the full inspection summary on our website by March 12.\n\nTo that end, we are taking three steps. First, every passenger on the March 3 sailing will receive a full refund, paid automatically within 10 business days. Second, text alerts will be sent within 15 minutes of any delay longer than 20 minutes. Third, a dedicated inquiry line will open on March 10 and operate from 6:00 a.m. to 9:00 p.m. daily. Each measure will, in turn, be reviewed by a panel of passenger representatives, which will publish its findings in June.\n\nThis week our online channels saw considerable backlash, and media coverage has been critical. Even so, we believe the most useful response is not a defense of our reputation but a clear record of what happened and what will change. Accountability begins with accurate information. By contrast, the on-time rate on our other routes stayed at 96 percent this quarter, but we do not intend to use that figure to excuse this delay.\n\nIsland businesses, commuter groups and the Fenwick Island council are our most important stakeholders in this process, and we have invited each of them to nominate a panel member. Likewise, we ask every passenger to tell us what would have helped most on March 3. Rebuilding goodwill will take time, and we are grateful for the patience of those who have already written to us.",
+    "p": "",
+    "k": "브라이트 하버 페리\n공식 성명 | 공개 시점: 3월 5일 오전 10시\n언론 문의: 대변인 은남디 오카포\n\n3월 3일 운항 지연에 관한 성명\n\n3월 3일 월요일, 포트 셀비에서 펜윅 섬으로 가는 오전 7시 45분 운항편은 페리의 엔진 두 개 중 하나에서 결함이 발견되어 95분 늦게 출발했습니다. 선박에는 승객 212명과 차량 38대가 타고 있었습니다. 부상자는 없었고 페리는 오전 10시 50분에 안전하게 도착했습니다.\n\n영향을 받은 모든 승객께 사과드립니다. 많은 분이 환승 버스와 약속을 놓쳤고, 여러 분이 기다리는 동안 아무 안내도 받지 못했다고 말씀하셨습니다. 그 불만은 정당합니다. 선내 방송은 늦고 불분명했으며, 웹사이트도 페리가 마침내 출발한 오전 9시 20분에야 갱신되었습니다. 또한 지연 시간을 60분이라고 밝힌 3월 4일의 보도 자료를 철회했습니다. 그 수치는 틀렸으며, 더 일찍 바로잡았어야 했습니다.\n\n일부 온라인 보도는 선박이 운항하기에 안전하지 않았다고 주장했습니다. 이는 사실이 아닙니다. 결함은 출항 전에 선박의 감시 시스템이 감지했고, 페리는 연안안전청 점검관이 임시 수리를 승인한 뒤에야 운항했습니다. 그렇긴 하지만 증거 없는 안심의 말은 의미가 적다는 점을 이해하므로, 3월 12일까지 점검 요약서 전문을 웹사이트에 공개하겠습니다.\n\n이를 위해 세 가지 조치를 취합니다. 첫째, 3월 3일 운항편의 모든 승객은 전액 환불을 받으며 영업일 10일 이내에 자동으로 지급됩니다. 둘째, 20분보다 길게 지연되면 15분 이내에 문자 알림을 보냅니다. 셋째, 전담 문의 전화가 3월 10일에 열리며 매일 오전 6시부터 오후 9시까지 운영됩니다. 각 조치는 다시 승객 대표 위원회의 검토를 받으며, 위원회는 6월에 결과를 공개할 것입니다.\n\n이번 주 우리 온라인 채널에서는 상당한 반발이 있었고 언론 보도도 비판적이었습니다. 그런데도 우리는 가장 유용한 대응이 우리 평판을 변호하는 것이 아니라 무슨 일이 있었고 무엇이 달라질지 분명히 기록하는 것이라고 믿습니다. 책임은 정확한 정보에서 시작합니다. 반면 이번 분기 다른 노선의 정시 운항률은 96퍼센트를 유지했지만, 우리는 그 수치를 이번 지연의 변명으로 쓸 생각이 없습니다.\n\n섬 상인, 통근자 단체, 펜윅 섬 의회는 이 과정에서 우리의 가장 중요한 이해관계자이며, 우리는 각각에 위원 추천을 요청했습니다. 마찬가지로 모든 승객께 3월 3일에 무엇이 가장 도움이 되었을지 알려 주시기를 부탁드립니다. 신뢰를 회복하는 데는 시간이 걸리며, 이미 의견을 보내 주신 분들의 인내에 감사드립니다."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "At the Port Selby ticket office.",
+        "A fault was found in one of its engines.",
+        "About 212 passengers.",
+        "Yes, it arrived at 10:50 a.m."
+      ],
+      "answer": 1,
+      "explain": "출항이 늦은 이유를 묻는 Why 질문에는 원인을 말한 'A fault was found in one of its engines.'가 알맞습니다. 'About 212 passengers.'는 How many 질문의 응답이고, 'Yes, it arrived at 10:50 a.m.'은 Why 질문에 Yes로 답해 어색합니다.",
+      "script": [
+        {
+          "t": "Why did the ferry leave so late on March 3?"
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the man do this afternoon?",
+      "options": [
+        "Process the passenger refunds",
+        "Call the safety inspector",
+        "Write a notice for the website",
+        "Update the sailing schedule"
+      ],
+      "answer": 2,
+      "explain": "남자는 'I'll draft it this afternoon'이라고 하며 앞에서 말한 웹사이트 공지(notice)를 쓰겠다고 합니다. Process the passenger refunds는 환불이 자동으로 지급된다고 했으므로 남자가 할 일이 아닙니다.",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "Have the refunds for the March 3 sailing been processed yet?"
+        },
+        {
+          "s": "Man",
+          "t": "They will be paid automatically within 10 business days, so passengers don't need to file a claim."
+        },
+        {
+          "s": "Woman",
+          "t": "Good. Even so, we should post a notice on the website explaining the timeline."
+        },
+        {
+          "s": "Man",
+          "t": "I'll draft it this afternoon and send it to you for approval."
+        }
+      ],
+      "k": "여자: 3월 3일 운항편의 환불은 이미 처리되었나요?\n남자: 영업일 10일 이내에 자동으로 지급되므로 승객이 청구할 필요는 없어요.\n여자: 좋아요. 그래도 웹사이트에 일정을 설명하는 공지를 올려야 해요.\n남자: 오늘 오후에 초안을 써서 승인받도록 보내 드릴게요."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nAccording to the speaker, who should call the new inquiry line?",
+      "options": [
+        "Passengers who want a refund",
+        "Anyone with questions about the delay",
+        "Only the island business owners",
+        "Passengers who missed a connecting bus"
+      ],
+      "answer": 1,
+      "explain": "화자는 환불 때문에 전화할 필요는 없지만 'anyone with questions about the delay or the inspection summary is welcome to call'이라고 합니다. Passengers who want a refund는 환불이 자동 지급되므로 전화할 필요가 없다고 했으므로 틀립니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Good morning. This is Nnamdi Okafor, spokesperson for Bright Harbor Ferries. Starting March 10, a dedicated inquiry line will be open daily from 6:00 a.m. to 9:00 p.m. Passengers on the March 3 sailing do not need to call about refunds, since those will be paid automatically. By contrast, anyone with questions about the delay or the inspection summary is welcome to call."
+        }
+      ],
+      "k": "안녕하세요. 브라이트 하버 페리의 대변인 은남디 오카포입니다. 3월 10일부터 전담 문의 전화가 매일 오전 6시부터 오후 9시까지 운영됩니다. 3월 3일 운항편 승객은 환불이 자동으로 지급되므로 환불 때문에 전화하실 필요가 없습니다. 반면 지연이나 점검 요약서에 대한 질문이 있는 분은 누구나 전화해 주십시오."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe Coastal Safety Authority approved a temporary repair. -------, some passengers still doubted that the ferry was safe.",
+      "options": [
+        "Even so",
+        "In turn",
+        "Likewise",
+        "To that end"
+      ],
+      "answer": 0,
+      "explain": "수리가 승인되었다는 앞 내용을 인정하면서도 일부 승객이 의심했다는 양보 관계이므로 'Even so'가 정답입니다. 'To that end'는 목적을 이어 주는 표현이라 맞지 않고, 'Likewise'는 같은 성격의 내용이 이어질 때 씁니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPunctuality on the island routes improved this quarter. -------, mainland routes were late more often than before.",
+      "options": [
+        "Likewise",
+        "In turn",
+        "To that end",
+        "By contrast"
+      ],
+      "answer": 3,
+      "explain": "섬 노선은 나아지고 본토 노선은 나빠졌다는 정반대의 대조이므로 'By contrast'가 알맞습니다. 'Likewise'는 마찬가지로 개선되었다는 내용이 와야 하므로 문맥과 반대입니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe want to rebuild passenger trust. -------, we will publish every inspection summary online.",
+      "options": [
+        "That said",
+        "By contrast",
+        "To that end",
+        "Even so"
+      ],
+      "answer": 2,
+      "explain": "앞 문장이 목표이고 뒤 문장이 그 목표를 위한 조치이므로 'To that end'(이를 위해)가 정답입니다. 'That said'는 앞 내용을 인정한 뒤 제한을 덧붙이는 표현이라 목적 관계를 나타내지 못합니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nA panel of passenger representatives will examine every new measure. Its report will be sent to the board, which will, ------- , respond to the panel within 30 days.",
+      "options": [
+        "by contrast",
+        "in turn",
+        "even so",
+        "that said"
+      ],
+      "answer": 1,
+      "explain": "위원회의 보고서가 이사회에 전달되고 이사회가 다시 위원회에 답한다는 연쇄 관계이므로 'in turn'이 정답입니다. 'by contrast'는 두 대상을 대비할 때 쓰므로 맞지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe company decided to ------- its first press release after discovering that the delay figure was wrong.",
+      "options": [
+        "retract",
+        "disclose",
+        "embargo",
+        "endorse"
+      ],
+      "answer": 0,
+      "explain": "잘못된 수치가 발견되어 보도 자료를 거두어들인다는 뜻이므로 retract(철회하다)가 정답입니다. disclose는 감춰진 정보를 공개한다는 뜻이라 잘못된 자료를 거두는 문맥과 맞지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 성명을 읽고 질문에 답하세요.\nAccording to the statement, why was the March 3 sailing delayed?",
+      "options": [
+        "Bad weather near Fenwick Island",
+        "A late inspection by the Coastal Safety Authority",
+        "A shortage of crew members",
+        "A fault in one of the ferry's engines"
+      ],
+      "answer": 3,
+      "explain": "성명은 'a fault was found in one of the ferry's two engines'라고 밝힙니다. A late inspection by the Coastal Safety Authority는 점검관이 임시 수리를 승인한 뒤 출항했다는 내용에서 나온 오해이며 지연의 원인으로 언급되지 않았습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 성명을 읽고 질문에 답하세요.\nWhen will the panel of passenger representatives publish its findings?",
+      "options": [
+        "On March 12",
+        "In June",
+        "On March 10",
+        "Within 10 business days"
+      ],
+      "answer": 1,
+      "explain": "성명은 위원회가 'will publish its findings in June'이라고 합니다. On March 12는 점검 요약서를 공개하는 날짜이고, Within 10 business days는 환불 지급 기한입니다."
+    }
+  ]
+}

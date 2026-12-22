@@ -1,0 +1,403 @@
+{
+ "no": 30,
+ "title": "행사 마무리",
+ "title_en": "After the Event",
+ "goal": "시간 접속사와 부사절 축약으로 행사 후 정리를 설명할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "once/as soon as/by the time (시간 접속사)",
+   "meaning": "once(~하면, ~하자마자), as soon as(~하자마자), by the time(~할 때쯤이면)은 시간 부사절을 이끈다",
+   "explain": "once와 as soon as는 ‘~하자마자, 일단 ~하면’, by the time은 ‘~할 때쯤에는, ~할 무렵이면’이라는 뜻의 접속사로 뒤에 ‘주어 + 동사’ 절이 옵니다. 미래의 일을 말하더라도 시간 부사절 안에서는 현재시제를 씁니다: As soon as the photo gallery is ready, I will send the link. ×As soon as the gallery will be ready는 오답입니다. by the time 절이 현재이면 주절에는 will have p.p.(미래완료)를, 과거이면 과거 또는 과거완료를 흔히 씁니다: By the time guests arrive, the crew will have set up the booths. Part 5에서는 Once, During, Because of처럼 접속사와 전치사를 섞어 놓고 빈칸 뒤가 절인지 명사구인지로 구별하게 합니다. 한국 학습자는 ‘~하면’을 모두 if로 옮기거나 시간절에 will을 넣는 실수를 자주 합니다.",
+   "examples": [
+    {
+     "t": "Once the evaluation forms arrive, we will review them.",
+     "p": "",
+     "k": "평가서가 도착하면 검토하겠습니다."
+    },
+    {
+     "t": "As soon as the photo gallery is ready, I will send the link.",
+     "p": "",
+     "k": "사진 갤러리가 준비되자마자 링크를 보내겠습니다."
+    },
+    {
+     "t": "By the time the guests arrive, the crew will have set up the booths.",
+     "p": "",
+     "k": "손님들이 도착할 때쯤이면 직원들이 부스 설치를 마쳤을 것입니다."
+    },
+    {
+     "t": "By the time we finished the teardown, it was midnight.",
+     "p": "",
+     "k": "철거를 마쳤을 때는 이미 자정이었습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "부사절 축약 when asked/as requested",
+   "meaning": "주절의 주어와 같은 주어와 be동사를 생략해 부사절을 줄인 형태",
+   "explain": "시간·조건·양보를 나타내는 부사절에서 주어가 주절의 주어와 같고 동사가 be동사이면 ‘주어 + be’를 생략할 수 있습니다. When they were asked about the fair, ... 는 When asked about the fair, ... 로 줄이고, as it was requested는 as requested로 줄입니다. 이런 축약은 If necessary, Unless otherwise noted, As scheduled, While setting up처럼 격식 있는 글에 자주 나옵니다. 뒤에 오는 분사의 형태가 중요한데, 의미상 주어가 ‘당하는’ 쪽이면 과거분사(when asked, as requested), ‘하는’ 쪽이면 -ing(while setting up)입니다. Part 5에서는 When asking인지 When asked인지, As requesting인지 As requested인지를 고르게 하며 ×As requesting는 오답입니다. 한국 학습자는 축약된 절의 의미상 주어를 놓쳐 수동과 능동을 바꿔 쓰는 실수를 자주 합니다.",
+   "examples": [
+    {
+     "t": "When asked about the fair, most visitors said they were pleased.",
+     "p": "",
+     "k": "박람회에 대해 질문을 받자 대부분의 방문객이 만족한다고 말했습니다."
+    },
+    {
+     "t": "As requested, the presentation slides are attached.",
+     "p": "",
+     "k": "요청하신 대로 발표 자료를 첨부했습니다."
+    },
+    {
+     "t": "If necessary, we can add a second session next year.",
+     "p": "",
+     "k": "필요하다면 내년에는 두 번째 세션을 추가할 수 있습니다."
+    },
+    {
+     "t": "While setting up the booth, the team found a damaged display.",
+     "p": "",
+     "k": "부스를 설치하던 중 팀은 손상된 전시물을 발견했습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "booth",
+   "r": "",
+   "k": "(명) 부스, 전시 공간"
+  },
+  {
+   "w": "exhibitor",
+   "r": "",
+   "k": "(명) 전시 업체"
+  },
+  {
+   "w": "turnout",
+   "r": "",
+   "k": "(명) 참가자 수, 참석률"
+  },
+  {
+   "w": "debrief",
+   "r": "",
+   "k": "(명) 사후 보고 회의"
+  },
+  {
+   "w": "recap",
+   "r": "",
+   "k": "(명) 요약"
+  },
+  {
+   "w": "takeaway",
+   "r": "",
+   "k": "(명) 핵심 시사점"
+  },
+  {
+   "w": "lead",
+   "r": "",
+   "k": "(명) 영업 잠재 고객"
+  },
+  {
+   "w": "giveaway",
+   "r": "",
+   "k": "(명) 경품, 증정품"
+  },
+  {
+   "w": "sponsor",
+   "r": "",
+   "k": "(명) 후원사"
+  },
+  {
+   "w": "evaluation form",
+   "r": "",
+   "k": "(명) 평가서"
+  },
+  {
+   "w": "testimonial",
+   "r": "",
+   "k": "(명) 추천 후기"
+  },
+  {
+   "w": "teardown",
+   "r": "",
+   "k": "(명) 철거"
+  },
+  {
+   "w": "invoice",
+   "r": "",
+   "k": "(명) 청구서"
+  },
+  {
+   "w": "business card",
+   "r": "",
+   "k": "(명) 명함"
+  },
+  {
+   "w": "post-event",
+   "r": "",
+   "k": "(형) 행사 후의"
+  },
+  {
+   "w": "wrap up",
+   "r": "",
+   "k": "(동) 마무리하다"
+  },
+  {
+   "w": "lessons learned",
+   "r": "",
+   "k": "(명) 교훈"
+  },
+  {
+   "w": "photo gallery",
+   "r": "",
+   "k": "(명) 사진 갤러리"
+  },
+  {
+   "w": "contact information",
+   "r": "",
+   "k": "(명) 연락처"
+  },
+  {
+   "w": "thank-you note",
+   "r": "",
+   "k": "(명) 감사 편지"
+  }
+ ],
+ "dialogue": {
+  "scene": "행사 코디네이터 수니타 라오(Sunita Rao)와 매니저 에드워드 블랙우드(Edward Blackwood)가 노바링크(Novalink)의 제품 박람회가 끝난 후 참가자 의견을 검토하는 자리",
+  "lines": [
+   {
+    "s": "Edward",
+    "t": "Good morning, Sunita. As soon as you finish the numbers, I'd like a recap for the debrief. How was the turnout at the product fair?",
+    "p": "",
+    "k": "좋은 아침이에요, 수니타. 숫자 정리가 끝나는 대로 사후 보고 회의용 요약을 받고 싶어요. 제품 박람회 참가자 수는 어땠나요?"
+   },
+   {
+    "s": "Sunita",
+    "t": "It was our biggest ever: more than 1,450 visitors and 62 exhibitors on June 12 and 13.",
+    "p": "",
+    "k": "역대 최대였어요. 6월 12일과 13일에 방문객 1,450명이 넘고 전시 업체가 62곳이었어요."
+   },
+   {
+    "s": "Edward",
+    "t": "Impressive. What do the evaluation forms say?",
+    "p": "",
+    "k": "대단하네요. 평가서에는 뭐라고 나와 있나요?"
+   },
+   {
+    "s": "Sunita",
+    "t": "We have 310 so far, and 88 percent rated the fair good or excellent. By the time the form closes on June 27, we should have even more.",
+    "p": "",
+    "k": "지금까지 310장이 들어왔고 88퍼센트가 좋음 또는 매우 좋음으로 평가했어요. 6월 27일에 평가서 접수가 마감될 때쯤이면 더 늘 거예요."
+   },
+   {
+    "s": "Edward",
+    "t": "Any takeaways or lessons learned?",
+    "p": "",
+    "k": "핵심 시사점이나 교훈이 있나요?"
+   },
+   {
+    "s": "Sunita",
+    "t": "When asked what to improve, many visitors mentioned the lunch lines and the parking. Next year we should add a second food stand.",
+    "p": "",
+    "k": "무엇을 개선해야 하냐는 질문에 많은 방문객이 점심 줄과 주차를 꼽았어요. 내년에는 음식 판매대를 하나 더 추가해야 해요."
+   },
+   {
+    "s": "Edward",
+    "t": "Good idea. How did our booth do?",
+    "p": "",
+    "k": "좋은 생각이에요. 우리 부스는 어땠나요?"
+   },
+   {
+    "s": "Sunita",
+    "t": "The sales team collected 240 leads and a lot of business cards. Once I enter the contact information into the system, I'll send you the post-event report.",
+    "p": "",
+    "k": "영업팀이 잠재 고객 240명과 많은 명함을 받았어요. 제가 연락처를 시스템에 입력하는 대로 행사 후 보고서를 보내 드릴게요."
+   },
+   {
+    "s": "Edward",
+    "t": "Perfect. Our sponsor asked for photos, didn't they?",
+    "p": "",
+    "k": "좋아요. 후원사가 사진을 요청했죠?"
+   },
+   {
+    "s": "Sunita",
+    "t": "Yes. As requested, I'll email the link as soon as the photo gallery is ready, by June 20. We should also send a thank-you note with a prize giveaway to everyone who completes the form. Then we can wrap up the project.",
+    "p": "",
+    "k": "네. 요청대로 사진 갤러리가 준비되는 대로, 6월 20일까지 링크를 이메일로 보낼게요. 평가서를 작성한 모든 분께 경품 추첨 안내가 담긴 감사 편지도 보내야 해요. 그러면 프로젝트를 마무리할 수 있어요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "이메일: 참가자 감사 인사",
+  "text": "Subject: Thank you for joining the Novalink Product Fair\nDear participants,\nThank you for visiting the Novalink Product Fair at the Riverside Convention Center on June 12 and 13. The turnout was our best ever: more than 1,450 visitors and 62 exhibitors. We also thank our sponsor, BrightPath Logistics, for its generous support.\nHere is what happens next:\n• Photos: We will email a link to the photo gallery by June 20.\n• Slides: As requested by several exhibitors, the presentation slides will be posted on our website.\n• Invoices: Exhibitors will receive a final invoice as soon as the booth teardown is confirmed, by June 19.\n• Evaluation form: Please complete our short evaluation form by June 27. Once we receive your answers, you will get a 15 percent discount coupon that is valid until August 31. Everyone who completes the form will also enter a giveaway for a free booth at next year's fair.\nBy the time you read this email, our team will have started the post-event review, but your opinion still matters. When asked what you liked most, many of you named the live demonstrations, and we plan to add more of them. If you would like to share a short testimonial about your experience, simply reply to this email.\nNext year's fair will take place on May 14 and 15 at the same location. We hope to see you again.\nSincerely,\nSunita Rao, Event Coordinator, Novalink",
+  "p": "",
+  "k": "제목: 노바링크 제품 박람회에 함께해 주셔서 감사합니다\n참가자 여러분께,\n6월 12일과 13일 리버사이드 컨벤션 센터에서 열린 노바링크 제품 박람회를 찾아 주셔서 감사합니다. 방문객 1,450명이 넘고 전시 업체 62곳이 참여해 역대 최대 규모였습니다. 아낌없이 후원해 주신 후원사 브라이트패스 로지스틱스에도 감사드립니다.\n앞으로의 일정은 다음과 같습니다:\n• 사진: 6월 20일까지 사진 갤러리 링크를 이메일로 보내 드립니다.\n• 발표 자료: 여러 전시 업체의 요청에 따라 발표 자료를 저희 웹사이트에 게시합니다.\n• 청구서: 전시 업체는 부스 철거가 확인되는 대로, 6월 19일까지 최종 청구서를 받게 됩니다.\n• 평가서: 6월 27일까지 간단한 평가서를 작성해 주십시오. 답변을 받으면 8월 31일까지 유효한 15퍼센트 할인 쿠폰을 드립니다. 평가서를 작성한 모든 분은 내년 박람회 무료 부스 경품 추첨에도 참여하게 됩니다.\n이 이메일을 읽으실 때쯤이면 저희 팀은 행사 후 검토를 시작했겠지만 여러분의 의견은 여전히 중요합니다. 가장 마음에 들었던 것이 무엇이냐는 질문에 많은 분이 라이브 시연을 꼽으셨고, 저희는 이를 더 늘릴 계획입니다. 경험에 대한 짧은 추천 후기를 공유하고 싶으시면 이 이메일에 회신해 주십시오.\n내년 박람회는 5월 14일과 15일 같은 장소에서 열립니다. 다시 뵙기를 바랍니다.\n감사합니다.\n수니타 라오, 행사 코디네이터, 노바링크"
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 직원들이 전시장에서 설치된 전시 부스의 칸막이를 분해하고 있다.",
+   "script": [
+    {
+     "t": "(A) Some workers are taking down a display booth."
+    },
+    {
+     "t": "(B) A speaker is presenting on a stage."
+    },
+    {
+     "t": "(C) Visitors are lining up to register."
+    },
+    {
+     "t": "(D) A woman is reading a name badge."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 0,
+   "explain": "직원들이 전시 부스를 분해하고 있으므로 ‘Some workers are taking down a display booth.’가 맞습니다. 무대 발표, 등록 줄, 이름표 읽기는 사진에 나타나지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Man",
+     "t": "When will the photo gallery be ready?"
+    }
+   ],
+   "options": [
+    "At the Riverside Convention Center.",
+    "About 1,450 visitors.",
+    "As soon as the editing is finished.",
+    "Yes, I saw the pictures."
+   ],
+   "answer": 2,
+   "explain": "‘언제 준비되나요?’라는 질문에는 시점을 답한 ‘As soon as the editing is finished.’가 맞습니다. ‘At the Riverside Convention Center.’는 장소, ‘About 1,450 visitors.’는 인원수를 답하고, ‘Yes, I saw the pictures.’는 When 질문에 Yes로 답해 어긋납니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat will the woman send after the teardown is confirmed?",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Have all the exhibitors packed up?"
+    },
+    {
+     "s": "Woman",
+     "t": "Almost. Once the teardown is confirmed, I'll send each exhibitor an invoice."
+    },
+    {
+     "s": "Man",
+     "t": "And the thank-you notes?"
+    },
+    {
+     "s": "Woman",
+     "t": "They go out as soon as you approve the draft."
+    }
+   ],
+   "k": "남자: 전시 업체들이 모두 짐을 쌌나요?\n여자: 거의요. 철거가 확인되는 대로 각 전시 업체에 청구서를 보낼 거예요.\n남자: 감사 편지는요?\n여자: 초안을 승인해 주시는 대로 나가요.",
+   "options": [
+    "A thank-you note",
+    "A photo gallery link",
+    "A prize",
+    "An invoice"
+   ],
+   "answer": 3,
+   "explain": "여자가 ‘Once the teardown is confirmed, I'll send each exhibitor an invoice.’라고 했으므로 An invoice가 정답입니다. 감사 편지는 남자가 초안을 승인한 후에 보내고, 사진 링크와 경품은 언급되지 않았습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat will participants receive after completing the evaluation form?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Hello, everyone. Thank you for making the Novalink Product Fair a success. As requested, we are posting the presentation slides on our website today. Once you complete the evaluation form, you will receive a coupon for fifteen percent off. The form closes on June 27."
+    }
+   ],
+   "k": "안녕하세요, 여러분. 노바링크 제품 박람회를 성공으로 이끌어 주셔서 감사합니다. 요청하신 대로 오늘 발표 자료를 웹사이트에 게시합니다. 평가서를 작성하시면 15퍼센트 할인 쿠폰을 받으실 수 있습니다. 평가서는 6월 27일에 마감됩니다.",
+   "options": [
+    "A free booth",
+    "A discount coupon",
+    "A product sample",
+    "A photo book"
+   ],
+   "answer": 1,
+   "explain": "화자가 ‘Once you complete the evaluation form, you will receive a coupon for fifteen percent off.’라고 했으므로 A discount coupon이 정답입니다. 무료 부스는 담화에 나오지 않았고, 발표 자료는 웹사이트에 게시될 뿐이며, 제품 견본이나 사진집은 언급되지 않았습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- the survey closes on June 27, we will analyze all the responses.",
+   "options": [
+    "During",
+    "Despite",
+    "Once",
+    "Because of"
+   ],
+   "answer": 2,
+   "explain": "빈칸 뒤에 ‘the survey closes’라는 절이 오므로 시간 접속사 Once가 맞습니다. During, Despite, Because of는 전치사라 명사(구)만 받을 수 있어 절 앞에는 쓸 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBy the time the visitors arrive, the crew ------- the booths.",
+   "options": [
+    "will have set up",
+    "has set up",
+    "sets up",
+    "set up"
+   ],
+   "answer": 0,
+   "explain": "by the time 절이 현재시제로 미래를 나타내고 ‘그때쯤이면 설치를 마쳤을 것’이라는 완료의 의미이므로 미래완료 will have set up이 맞습니다. has set up은 미래 시점에 맞지 않고, sets up과 set up은 완료의 뜻을 나타내지 못합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- asked about the fair, most exhibitors said they would return next year.",
+   "options": [
+    "Then",
+    "When",
+    "Because",
+    "Although"
+   ],
+   "answer": 1,
+   "explain": "‘질문을 받았을 때’라는 뜻의 축약 부사절이므로 When asked가 맞습니다. Then은 부사라 절을 이끌지 못하고, Because와 Although는 질문받은 것과 ‘다시 오겠다’는 말 사이의 이유나 양보 관계가 아니라서 뜻이 어색합니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOur sales team collected over 240 ------- at the booth.",
+   "options": [
+    "invoices",
+    "teardowns",
+    "giveaways",
+    "leads"
+   ],
+   "answer": 3,
+   "explain": "부스에서 모은 ‘영업 잠재 고객’이므로 leads가 맞습니다. invoice는 청구서, teardown은 철거, giveaway는 경품이라서 부스에서 ‘수집한’ 대상으로 자연스럽지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nBy what date should participants complete the evaluation form?",
+   "options": [
+    "June 19",
+    "June 27",
+    "June 20",
+    "August 31"
+   ],
+   "answer": 1,
+   "explain": "이메일에 ‘Please complete our short evaluation form by June 27.’이라고 나와 있으므로 June 27이 정답입니다. June 19는 청구서, June 20은 사진 갤러리 링크, August 31은 쿠폰 유효 기간입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat will exhibitors receive by June 19?",
+   "options": [
+    "A final invoice",
+    "A discount coupon",
+    "A photo gallery link",
+    "A testimonial"
+   ],
+   "answer": 0,
+   "explain": "‘Exhibitors will receive a final invoice as soon as the booth teardown is confirmed, by June 19.’라고 했으므로 A final invoice가 정답입니다. 할인 쿠폰은 평가서 제출 후, 사진 링크는 6월 20일까지이며, 추천 후기는 참가자가 보내는 것입니다."
+  }
+ ]
+}

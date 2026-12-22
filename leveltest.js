@@ -18,11 +18,11 @@ const TESTS={
      ["HSK3","HSK 3급",{minutes:90,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}]],
 /* TOEIC (English): one test per target score; LC and RC 100 points each, 120 of 200 (60%) to reach the level.
    The ids are the CEFR codes the English books and the level lock use (A1 = TOEIC 300 … C1 = TOEIC 900). */
- en:[["A1","TOEIC 300",{minutes:45,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
-     ["A2","TOEIC 450",{minutes:50,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
-     ["B1","TOEIC 600",{minutes:60,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
-     ["B2","TOEIC 750",{minutes:70,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
-     ["C1","TOEIC 900",{minutes:75,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}]],
+ en:[["A1","TOEIC 300",{minutes:40,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
+     ["A2","TOEIC 450",{minutes:45,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
+     ["B1","TOEIC 600",{minutes:50,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
+     ["B2","TOEIC 750",{minutes:55,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
+     ["C1","TOEIC 900",{minutes:60,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}]],
  ko:[["I","TOPIK I",{minutes:100,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[1,80],[2,140]]}],
      ["II","TOPIK II",{minutes:130,scale:1.5,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[3,120],[4,150],[5,190],[6,230]]}]]
 };

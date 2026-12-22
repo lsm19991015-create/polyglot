@@ -1,0 +1,415 @@
+{
+  "no": 25,
+  "title": "동격과 삽입",
+  "title_en": "Ms. Ito, Who Joined Last Year",
+  "goal": "동격·삽입 구조가 들어간 긴 주어를 분석할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "동격 콤마·of 동격 (the city of Lyon, the role of director)",
+      "meaning": "명사 뒤에 콤마로 같은 대상을 다시 설명하는 명사구를 두거나, of·that으로 명사의 내용을 풀어 주는 동격 구조",
+      "explain": "동격은 앞 명사와 같은 대상을 가리키는 명사(구)를 바로 뒤에 두는 구조입니다. Haruka Ito, the company's chief operating officer, will become chief executive처럼 콤마 사이에 넣으면 동사 앞의 긴 주어가 되지만, 주어는 여전히 Haruka Ito이므로 동사 will become이 이를 받습니다. the city of Auckland, the role of director, the position of chief executive처럼 'A of B'에서 B가 A의 구체적 이름이나 내용을 나타내는 of 동격도 자주 나옵니다. 또 the news that she was chosen, the fact that sales rose처럼 that절이 명사 news, fact, idea, decision, claim, belief 뒤에서 내용을 설명하는 동격절도 있습니다. 관계대명사 that절과 달리 동격 that절은 that 뒤에 완전한 문장이 오고, that을 what이나 which로 바꿀 수 없습니다. 한국어 화자는 콤마 사이의 삽입 명사구를 주어로 착각해 ×Ms. Ito, the CEO, were appointed처럼 수일치를 틀리는 경우가 많습니다.",
+      "examples": [
+        {
+          "t": "Haruka Ito, the company's chief operating officer, will become chief executive on 1 July.",
+          "p": "",
+          "k": "회사의 최고운영책임자인 하루카 이토 씨가 7월 1일에 최고경영자가 됩니다."
+        },
+        {
+          "t": "The role of chief executive carries responsibility for 6,200 employees.",
+          "p": "",
+          "k": "최고경영자의 직책은 직원 6,200명에 대한 책임을 수반합니다."
+        },
+        {
+          "t": "Silverfern was founded in the city of Auckland, where its headquarters remain.",
+          "p": "",
+          "k": "실버펀은 오클랜드시에서 설립되었으며, 본사는 지금도 그곳에 있습니다."
+        },
+        {
+          "t": "The news that Ms. Ito had been chosen pleased the staff.",
+          "p": "",
+          "k": "이토 씨가 선정되었다는 소식은 직원들을 기쁘게 했습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "삽입 분사구·관계절 (분석 연습)",
+      "meaning": "주어와 동사 사이에 콤마로 삽입된 분사구나 비제한적 관계절을 건너뛰고 문장의 뼈대를 파악한다",
+      "explain": "격식 있는 글에서는 주어와 동사 사이에 who joined in 2012, having led the expansion, announced last week 같은 수식어구가 콤마와 함께 삽입됩니다. 이런 삽입 부분은 문장의 필수 요소가 아니므로 먼저 지워 보고 '주어 + 동사'만 찾으면 됩니다. 콤마 뒤의 관계절에는 that을 쓸 수 없고 who, which를 써야 하며, 사람이면 who, 사물이면 which입니다. Ms. Ito, who joined the company in 2012, will become CEO에서 who는 주격 관계대명사이므로 뒤에 동사가 바로 오고, 소유 관계는 whose, 목적격은 whom을 씁니다. 분사구문은 주어와의 능동·수동 관계로 -ing와 -ed를 가립니다(Having led the expansion, she ~ / The decision, announced last week, ~). TOEIC에서는 삽입구 때문에 수일치와 시제를 놓치게 하는 문제가 자주 나오니, 삽입구를 괄호로 묶고 주어와 동사의 수를 맞추세요. 한국어 화자는 ×Ms. Ito, that joined처럼 콤마 뒤에 that을 쓰는 실수를 자주 합니다.",
+      "examples": [
+        {
+          "t": "Ms. Ito, who joined the company as a planner in 2012, spearheaded the regional expansion.",
+          "p": "",
+          "k": "2012년에 기획자로 입사한 이토 씨는 지역 확장을 주도했습니다."
+        },
+        {
+          "t": "The board, having reviewed all the candidates, chose an internal leader.",
+          "p": "",
+          "k": "이사회는 모든 후보를 검토한 뒤 내부 인사를 선택했습니다."
+        },
+        {
+          "t": "Mr. Ellery, whose tenure lasted eleven years, will stay on as an adviser.",
+          "p": "",
+          "k": "재임 기간이 11년이었던 엘러리 씨는 고문으로 남을 것입니다."
+        },
+        {
+          "t": "The decision, announced last week, reassured the company's major customers.",
+          "p": "",
+          "k": "지난주에 발표된 그 결정은 회사의 주요 고객들을 안심시켰습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "긴 주어 분석 (주어 + 수식어 + 동사 찾기)",
+      "meaning": "수식어가 길게 붙은 주어에서 핵심 명사를 찾고, 그 명사에 맞는 본동사를 찾아 문장 구조를 파악한다",
+      "explain": "긴 주어를 읽을 때는 ① 문장의 첫 명사 덩어리를 찾고, ② 전치사구·분사구·관계절·삽입구를 괄호로 묶어 건너뛰고, ③ 그 뒤에 처음 나오는 정동사를 본동사로 확정합니다. 예를 들어 The decision to appoint Ms. Ito, announced after a unanimous vote of the board, was welcomed에서 핵심 주어는 The decision이고 to appoint와 announced 구는 수식어이며, 본동사는 was welcomed입니다. 수일치는 가까운 명사가 아니라 핵심 명사에 맞추므로 The managers who led the expansion have been promoted에서 expansion이 아닌 managers에 맞춰 복수 동사를 씁니다. Part 5에서는 빈칸이 본동사 자리인지, 수일치인지, 분사 자리인지 먼저 판단하고 being, having, to be 같은 준동사 보기를 소거하세요. Part 7에서도 긴 주어가 나오는 문장이 질문의 근거가 되는 경우가 많아 구조 분석 능력이 필요합니다. 한국어 화자는 수식어 안의 명사를 주어로 착각해 ×The plan to replace the fleet are처럼 수일치를 틀리기 쉽습니다.",
+      "examples": [
+        {
+          "t": "The decision to appoint Ms. Ito, announced after a unanimous board vote, was welcomed by staff.",
+          "p": "",
+          "k": "이토 씨를 임명하기로 한 결정은 이사회의 만장일치 표결 후 발표되어 직원들의 환영을 받았습니다."
+        },
+        {
+          "t": "The managers who led the regional expansion between 2016 and 2020 have been promoted.",
+          "p": "",
+          "k": "2016년부터 2020년까지 지역 확장을 이끈 관리자들이 승진했습니다."
+        },
+        {
+          "t": "A plan to replace forty percent of the fleet with electric vehicles by 2030 is the new priority.",
+          "p": "",
+          "k": "2030년까지 차량의 40퍼센트를 전기차로 교체하는 계획이 새로운 최우선 과제입니다."
+        },
+        {
+          "t": "The report on the company's performance over the past five years, which was published in May, shows steady growth.",
+          "p": "",
+          "k": "5월에 발표된 지난 5년간 회사 실적에 관한 보고서는 꾸준한 성장을 보여 줍니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "appoint",
+      "r": "",
+      "k": "(동) 임명하다"
+    },
+    {
+      "w": "succeed",
+      "r": "",
+      "k": "(동) ~의 뒤를 잇다"
+    },
+    {
+      "w": "tenure",
+      "r": "",
+      "k": "(명) 재임 기간"
+    },
+    {
+      "w": "predecessor",
+      "r": "",
+      "k": "(명) 전임자"
+    },
+    {
+      "w": "track record",
+      "r": "",
+      "k": "(명) 실적, 이력"
+    },
+    {
+      "w": "oversee",
+      "r": "",
+      "k": "(동) 감독하다"
+    },
+    {
+      "w": "spearhead",
+      "r": "",
+      "k": "(동) 주도하다"
+    },
+    {
+      "w": "board of directors",
+      "r": "",
+      "k": "(명) 이사회"
+    },
+    {
+      "w": "stakeholder",
+      "r": "",
+      "k": "(명) 이해관계자"
+    },
+    {
+      "w": "vision",
+      "r": "",
+      "k": "(명) 비전, 구상"
+    },
+    {
+      "w": "rise through the ranks",
+      "r": "",
+      "k": "승진을 거듭하다"
+    },
+    {
+      "w": "mentor",
+      "r": "",
+      "k": "(명) 멘토"
+    },
+    {
+      "w": "restructure",
+      "r": "",
+      "k": "(동) 구조 조정하다"
+    },
+    {
+      "w": "step down",
+      "r": "",
+      "k": "(동) 물러나다, 사임하다"
+    },
+    {
+      "w": "headquarters",
+      "r": "",
+      "k": "(명) 본사"
+    },
+    {
+      "w": "chief executive",
+      "r": "",
+      "k": "(명) 최고경영자"
+    },
+    {
+      "w": "seasoned",
+      "r": "",
+      "k": "(형) 경험이 풍부한"
+    },
+    {
+      "w": "background",
+      "r": "",
+      "k": "(명) 경력, 배경"
+    },
+    {
+      "w": "steer",
+      "r": "",
+      "k": "(동) 이끌다, 조종하다"
+    },
+    {
+      "w": "transition",
+      "r": "",
+      "k": "(명) 전환, 인수인계"
+    }
+  ],
+  "dialogue": {
+    "scene": "비즈니스 칼럼니스트 클라라 뉘스트룀(Clara Nyström)이 물류 회사 실버펀 로지스틱스(Silverfern Logistics)의 새 최고경영자로 임명된 하루카 이토(Haruka Ito)를 인터뷰한다",
+    "lines": [
+      {
+        "s": "Clara",
+        "t": "Ms. Ito, congratulations. You, until now the chief operating officer, will become chief executive on 1 July.",
+        "p": "",
+        "k": "이토 씨, 축하드립니다. 지금까지 최고운영책임자였던 분이 7월 1일에 최고경영자가 되시네요."
+      },
+      {
+        "s": "Haruka",
+        "t": "Thank you. It is an honor to succeed Martin Ellery, whose tenure of eleven years will be hard to match.",
+        "p": "",
+        "k": "감사합니다. 11년이라는 재임 기간을 따라가기 어려운 마틴 엘러리 씨의 뒤를 잇게 되어 영광입니다."
+      },
+      {
+        "s": "Clara",
+        "t": "Your career is a story of rising through the ranks. You joined in 2012 as a network planner, didn't you?",
+        "p": "",
+        "k": "경력이 승진을 거듭해 온 이야기네요. 2012년에 네트워크 기획자로 입사하셨죠?"
+      },
+      {
+        "s": "Haruka",
+        "t": "Yes. The role of planner taught me how a network works, and later I spearheaded new hubs in five Southeast Asian countries.",
+        "p": "",
+        "k": "네. 기획자라는 역할 덕분에 네트워크가 어떻게 돌아가는지 배웠고, 이후 동남아 다섯 나라의 새 허브를 주도했습니다."
+      },
+      {
+        "s": "Clara",
+        "t": "Was there someone who mentored you along the way?",
+        "p": "",
+        "k": "그 과정에서 멘토가 되어 주신 분이 있나요?"
+      },
+      {
+        "s": "Haruka",
+        "t": "Dr. Agnes Whitlock, who chaired the board then, taught me to listen to every stakeholder.",
+        "p": "",
+        "k": "당시 이사회 의장이던 애그니스 휘틀록 박사님이 모든 이해관계자의 말을 들으라고 가르쳐 주셨어요."
+      },
+      {
+        "s": "Clara",
+        "t": "What is your vision for Silverfern's next five years?",
+        "p": "",
+        "k": "앞으로 5년간 실버펀에 대한 구상은 무엇인가요?"
+      },
+      {
+        "s": "Haruka",
+        "t": "There are three parts: a larger cold-chain network, digital tracking for every shipment, and a plan to replace 40 percent of our fleet with electric vehicles by 2030.",
+        "p": "",
+        "k": "세 가지입니다. 더 큰 냉장 물류망, 모든 화물의 디지털 추적, 그리고 2030년까지 차량의 40퍼센트를 전기차로 바꾸는 계획이에요."
+      },
+      {
+        "s": "Clara",
+        "t": "Will restructuring the regional offices involve job cuts? And how will the transition work with Mr. Ellery stepping down?",
+        "p": "",
+        "k": "지역 사무소 구조 조정에 감원이 따르나요? 그리고 엘러리 씨가 물러나는 상황에서 인수인계는 어떻게 되나요?"
+      },
+      {
+        "s": "Haruka",
+        "t": "No job cuts. Mr. Ellery, a seasoned adviser, will stay until December, so we can steer the company together from our Auckland headquarters.",
+        "p": "",
+        "k": "감원은 없습니다. 노련한 고문인 엘러리 씨가 12월까지 남아 주시니, 오클랜드 본사에서 함께 회사를 이끌 수 있습니다."
+      }
+    ]
+  },
+  "reading": {
+    "title": "기사: 신임 CEO 인물 소개",
+    "text": "BUSINESS PROFILE\nThe New Face of Silverfern Logistics\nBy Clara Nyström\n\nHaruka Ito, who joined Silverfern Logistics as a network planner in 2012, will become its chief executive on 1 July. The 47-year-old, currently the company's chief operating officer, succeeds Martin Ellery, whose tenure of eleven years saw Silverfern grow from a regional carrier into a business with 6,200 employees in 18 countries. The board of directors, announcing its decision after a unanimous vote, praised Ms. Ito's track record and her ability to steer a large organization through change.\n\nMs. Ito's rise through the ranks began in Osaka, where she studied engineering before joining a shipping firm in Kobe. The role of planner at Silverfern, then a modest business based in the city of Auckland, offered a chance to apply that training on a larger scale. Between 2016 and 2020 she spearheaded the opening of new hubs in five Southeast Asian countries, a project that doubled the company's revenue in the region. In 2021 she was promoted to chief operating officer, a position in which she oversaw daily operations worldwide.\n\n\"I owe a great deal to my mentor, Dr. Agnes Whitlock, the former board chair, who taught me that a good plan means little without the trust of the people carrying it out,\" Ms. Ito said at the company's headquarters. \"Our drivers, planners and customers are all stakeholders in what we do.\"\n\nHer vision for the next five years has three parts. The first is to expand the cold-chain network that carries medicines and fresh food. The second is to introduce digital tracking for every shipment. The third, which she calls the most urgent, is a plan to replace 40 percent of the delivery fleet with electric vehicles by 2030. To fund the changes, the company will restructure its regional offices, a process that Ms. Ito says will not involve job cuts.\n\nMr. Ellery, who is stepping down after eleven years, will remain as an adviser until December to ensure a smooth transition. Industry observers describe him as a seasoned leader who leaves the company in strong shape, and many believe Ms. Ito's background in operations is the right fit for the next stage.\n\nAsked how she will measure success, Ms. Ito answered simply: \"If our customers stop noticing us because every shipment arrives on time, we will have done our job.\"\n\nClara Nyström writes about business and logistics.",
+    "p": "",
+    "k": "기업 인물 소개\n실버펀 로지스틱스의 새로운 얼굴\n클라라 뉘스트룀 기자\n\n2012년에 네트워크 기획자로 실버펀 로지스틱스에 입사한 하루카 이토 씨가 7월 1일에 최고경영자가 됩니다. 현재 최고운영책임자인 47세의 이토 씨는 마틴 엘러리 씨의 뒤를 잇습니다. 엘러리 씨의 11년 재임 동안 실버펀은 지역 운송사에서 18개국에 직원 6,200명을 둔 기업으로 성장했습니다. 이사회는 만장일치 표결 후 결정을 발표하며 이토 씨의 실적과 큰 조직을 변화 속에서 이끄는 능력을 높이 평가했습니다.\n\n이토 씨의 승진 여정은 공학을 공부하고 고베의 해운 회사에 입사한 오사카에서 시작되었습니다. 당시 오클랜드시에 기반을 둔 소규모 기업이던 실버펀의 기획자라는 역할은 그 훈련을 더 큰 규모로 적용할 기회를 주었습니다. 2016년부터 2020년까지 이토 씨는 동남아시아 다섯 나라에 새 허브를 여는 일을 주도했고, 이 프로젝트로 해당 지역의 매출이 두 배가 되었습니다. 2021년에는 최고운영책임자로 승진해 전 세계 일상 운영을 총괄했습니다.\n\n\"저는 멘토이신 전 이사회 의장 애그니스 휘틀록 박사님께 많은 빚을 졌습니다. 좋은 계획도 그것을 실행하는 사람들의 신뢰가 없으면 의미가 적다는 것을 가르쳐 주셨어요.\"라고 이토 씨는 본사에서 말했습니다. \"우리 기사, 기획자, 고객 모두가 우리가 하는 일의 이해관계자입니다.\"\n\n앞으로 5년에 대한 이토 씨의 구상은 세 부분으로 이루어집니다. 첫째는 의약품과 신선 식품을 운송하는 냉장 물류망의 확대입니다. 둘째는 모든 화물에 대한 디지털 추적의 도입입니다. 이토 씨가 가장 시급하다고 말하는 셋째는 2030년까지 배송 차량의 40퍼센트를 전기차로 교체하는 계획입니다. 이 변화에 필요한 자금을 마련하기 위해 회사는 지역 사무소를 구조 조정할 것이며, 이토 씨는 이 과정에서 감원은 없을 것이라고 말합니다.\n\n11년 만에 물러나는 엘러리 씨는 원활한 인수인계를 위해 12월까지 고문으로 남을 예정입니다. 업계 관계자들은 그를 회사를 탄탄한 상태로 남겨 두고 떠나는 경험 많은 리더로 평가하며, 많은 이들이 운영 분야에서 쌓은 이토 씨의 경력이 다음 단계에 알맞다고 봅니다.\n\n성공을 어떻게 측정할 것이냐는 질문에 이토 씨는 간단히 답했습니다. \"모든 화물이 제시간에 도착해서 고객이 우리를 의식하지 않게 된다면, 우리는 할 일을 한 것입니다.\"\n\n클라라 뉘스트룀은 기업과 물류에 관한 기사를 씁니다."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "Haruka Ito, currently the chief operating officer.",
+        "Next July, I think.",
+        "He worked there for eleven years.",
+        "At the headquarters in Auckland."
+      ],
+      "answer": 0,
+      "explain": "'Who will succeed Martin Ellery?'는 사람을 묻는 질문이므로 Haruka Ito, currently the chief operating officer.가 알맞습니다. He worked there for eleven years.는 Ellery의 재임 기간을 말해 질문의 핵심인 후임자를 답하지 않습니다.",
+      "script": [
+        {
+          "t": "Who will succeed Martin Ellery as chief executive?"
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will Mr. Ellery do after stepping down?",
+      "options": [
+        "Join another company",
+        "Become the board chair",
+        "Retire immediately",
+        "Stay on as an adviser"
+      ],
+      "answer": 3,
+      "explain": "여자가 'He will remain as an adviser until December'라고 하므로 Stay on as an adviser가 정답입니다. Retire immediately는 곧바로 물러난다는 뜻이라 12월까지 남는다는 내용과 어긋납니다.",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "I read that Mr. Ellery is stepping down after eleven years. Is he leaving the company right away?"
+        },
+        {
+          "s": "Man",
+          "t": "No. He will remain as an adviser until December to help with the transition."
+        },
+        {
+          "s": "Woman",
+          "t": "That should reassure the board and the major customers."
+        },
+        {
+          "s": "Man",
+          "t": "I think so. Ms. Ito has said she values his experience."
+        }
+      ],
+      "k": "여자: 엘러리 씨가 11년 만에 물러난다고 읽었어요. 바로 회사를 떠나나요?\n남자: 아니요. 인수인계를 돕기 위해 12월까지 고문으로 남을 거예요.\n여자: 그러면 이사회와 주요 고객들이 안심하겠네요.\n남자: 그럴 거예요. 이토 씨도 그의 경험을 소중하게 여긴다고 말했어요."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is the company's goal for 2030?",
+      "options": [
+        "To open hubs in five new countries",
+        "To replace forty percent of its delivery fleet with electric vehicles",
+        "To double the number of employees",
+        "To move its headquarters to Singapore"
+      ],
+      "answer": 1,
+      "explain": "화자는 'a plan to replace forty percent of our delivery fleet with electric vehicles by 2030'라고 밝히므로 두 번째 선택지가 정답입니다. 다섯 나라의 허브는 이미 2016~2020년에 연 것이고, 직원 수 증가나 본사 이전은 언급되지 않았습니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Good morning, everyone. As you know, Ms. Ito becomes our chief executive on 1 July. Her three priorities are a larger cold-chain network, digital tracking for every shipment, and a plan to replace forty percent of our delivery fleet with electric vehicles by 2030. She has also confirmed that restructuring our regional offices will not involve job cuts."
+        }
+      ],
+      "k": "안녕하세요, 여러분. 아시다시피 이토 씨가 7월 1일에 최고경영자가 됩니다. 이토 씨의 세 가지 우선순위는 더 큰 냉장 물류망, 모든 화물의 디지털 추적, 그리고 2030년까지 배송 차량의 40퍼센트를 전기차로 교체하는 계획입니다. 또한 지역 사무소 구조 조정에 감원이 없을 것임을 확인했습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nHaruka Ito, ------- joined the company in 2012, will become chief executive on 1 July.",
+      "options": [
+        "whom",
+        "whose",
+        "who",
+        "that"
+      ],
+      "answer": 2,
+      "explain": "콤마 뒤 관계절의 주어이자 사람을 가리키는 주격 관계대명사 who가 알맞습니다. 콤마 뒤에서는 that을 쓸 수 없고, whom은 목적격, whose는 소유격이라 바로 뒤의 동사 joined와 연결되지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe news ------- Ms. Ito had been chosen pleased the entire staff.",
+      "options": [
+        "that",
+        "what",
+        "which",
+        "whom"
+      ],
+      "answer": 0,
+      "explain": "news의 내용을 설명하는 동격절은 that이 이끌며 뒤에 완전한 문장이 옵니다. what은 명사 뒤에서 동격절을 이끌 수 없고, which와 whom은 관계대명사라 뒤에 불완전한 절이 와야 합니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe plan to replace forty percent of the fleet with electric vehicles by 2030 ------- the company's top priority.",
+      "options": [
+        "are",
+        "being",
+        "have been",
+        "is"
+      ],
+      "answer": 3,
+      "explain": "핵심 주어는 The plan(단수)이고 to replace ~ by 2030은 수식어이므로 단수 본동사 is가 알맞습니다. are와 have been은 복수 주어에 쓰이는 동사이며, being은 본동사가 될 수 없는 분사입니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAs chief operating officer, Ms. Ito will ------- daily operations in all 18 countries.",
+      "options": [
+        "appoint",
+        "oversee",
+        "succeed",
+        "retire"
+      ],
+      "answer": 1,
+      "explain": "일상 운영을 '총괄하다'는 뜻이므로 oversee가 알맞습니다. appoint와 succeed는 사람을 목적어로 취하는 동사이고, retire는 자동사라 operations를 목적어로 쓸 수 없습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDuring his ------- as chief executive, the company expanded to 18 countries.",
+      "options": [
+        "vision",
+        "predecessor",
+        "tenure",
+        "transition"
+      ],
+      "answer": 2,
+      "explain": "'그의 재임 기간 동안'이라는 의미이므로 tenure가 정답입니다. vision은 구상, predecessor는 전임자, transition은 전환이라 During his ~ as chief executive와 의미가 맞지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 기사를 읽고 질문에 답하세요.\nWhat did Ms. Ito do between 2016 and 2020?",
+      "options": [
+        "She studied engineering in Osaka.",
+        "She led the opening of hubs in five countries.",
+        "She served as chief operating officer.",
+        "She chaired the board of directors."
+      ],
+      "answer": 1,
+      "explain": "기사는 'Between 2016 and 2020 she spearheaded the opening of new hubs in five Southeast Asian countries'라고 밝힙니다. 공학 공부는 입사 이전이고, 최고운영책임자 승진은 2021년이며, 이사회 의장은 휘틀록 박사였습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 기사를 읽고 질문에 답하세요.\nAccording to the article, what does Ms. Ito consider her most urgent priority?",
+      "options": [
+        "Expanding the cold-chain network",
+        "Introducing digital tracking",
+        "Recruiting a new board of directors",
+        "Replacing part of the delivery fleet with electric vehicles"
+      ],
+      "answer": 3,
+      "explain": "기사에서 'The third, which she calls the most urgent, is a plan to replace 40 percent of the delivery fleet with electric vehicles'라고 말합니다. 냉장 물류망 확대와 디지털 추적은 각각 첫째, 둘째 구상이고 이사회 교체는 언급되지 않았습니다."
+    }
+  ]
+}

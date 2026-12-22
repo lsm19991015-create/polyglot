@@ -166,15 +166,15 @@
   "lines": [
    {
     "s": "Sophie",
-    "t": "Jamal, did you remember to confirm the appointment with Mr. Ortiz?",
+    "t": "Jamal, did you remember to call Mr. Ortiz about the appointment?",
     "p": "",
-    "k": "자말, 오르티스 씨와의 약속을 확인하는 것을 잊지 않았죠?"
+    "k": "자말, 약속 건으로 오르티스 씨에게 전화하는 것을 잊지 않았죠?"
    },
    {
     "s": "Jamal",
-    "t": "Yes, I sent him an email this morning. He mentioned that two colleagues will attend with him.",
+    "t": "Yes, I called him this morning. He mentioned that two colleagues will attend with him.",
     "p": "",
-    "k": "네, 오늘 아침에 이메일을 보냈어요. 동료 두 분과 함께 참석한다고 말씀하셨어요."
+    "k": "네, 오늘 아침에 전화드렸어요. 동료 두 분과 함께 참석한다고 말씀하셨어요."
    },
    {
     "s": "Sophie",
@@ -202,9 +202,9 @@
    },
    {
     "s": "Sophie",
-    "t": "Yes, please send them in advance. I stopped to read his feedback last night, and I decided to revise the second design.",
+    "t": "Yes, please send them in advance. Last night I stopped working to read his feedback, and I decided to revise the second design.",
     "p": "",
-    "k": "네, 미리 보내 주세요. 어젯밤에 그분의 의견을 읽으려고 멈췄고, 두 번째 디자인을 수정하기로 했어요."
+    "k": "네, 미리 보내 주세요. 어젯밤에 그분의 의견을 읽으려고 하던 일을 멈췄는데, 두 번째 디자인을 수정하기로 했어요."
    },
    {
     "s": "Jamal",
@@ -282,7 +282,7 @@
    "script": [
     {
      "s": "Woman",
-     "t": "Mr. Ortiz called. He asks if we can reschedule tomorrow's meeting."
+     "t": "Ms. Kwan called. She asked if we can reschedule tomorrow's meeting."
     },
     {
      "s": "Man",
@@ -297,7 +297,7 @@
      "t": "That works. I'll send him a confirmation email this afternoon."
     }
    ],
-   "k": "여: 오르티스 씨가 전화했어요. 내일 회의의 일정을 변경할 수 있는지 물어요.\n남: 안타깝게도 금요일에는 회의실이 하루 종일 예약되어 있어요.\n여: 그럼 월요일 2시는 어때요?\n남: 좋아요. 오늘 오후에 그분께 확인 이메일을 보낼게요.",
+   "k": "여: 콴 씨가 전화했어요. 내일 회의 일정을 변경할 수 있는지 물었어요.\n남: 안타깝게도 금요일에는 회의실이 하루 종일 예약되어 있어요.\n여: 그럼 월요일 2시는 어때요?\n남: 좋아요. 오늘 오후에 그분께 확인 이메일을 보낼게요.",
    "options": [
     "The client has no time",
     "The agenda is missing",
@@ -309,7 +309,7 @@
   },
   {
    "type": "listening-script",
-   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are visitors asked to do?",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is the listener asked to do?",
    "script": [
     {
      "s": "Speaker",

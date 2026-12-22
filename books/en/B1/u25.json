@@ -162,13 +162,19 @@
   }
  ],
  "dialogue": {
-  "scene": "사무 코디네이터 베티나 그라프(Bettina Graf)가 시브리즈 리조트(Seabreeze Resorts)의 호텔 담당자 겐지 와타나베(Kenji Watanabe)와 팀 야유회 객실을 예약하는 자리",
+  "scene": "사무 코디네이터 베티나 그라프(Bettina Graf)가 시브리즈 리조트(Seabreeze Resorts)의 호텔 담당자 겐지 와타나베(Kenji Watanabe)와 전화로 팀 야유회 객실을 예약하는 자리",
   "lines": [
    {
-    "s": "Bettina",
-    "t": "Hello, Mr. Watanabe. I'm calling about our team retreat in May. I'd like to confirm the booking for sixteen guests.",
+    "s": "Kenji",
+    "t": "Seabreeze Resorts, Group Sales. This is Kenji Watanabe speaking.",
     "p": "",
-    "k": "안녕하세요, 와타나베 님. 5월 팀 야유회 건으로 전화드렸어요. 열여섯 명 예약을 확정하고 싶습니다."
+    "k": "시브리즈 리조트 단체 영업부입니다. 저는 겐지 와타나베입니다."
+   },
+   {
+    "s": "Bettina",
+    "t": "Hello, Mr. Watanabe. This is Bettina Graf. I'm calling about our team retreat in May. I'd like to confirm the booking for sixteen guests.",
+    "p": "",
+    "k": "안녕하세요, 와타나베 님. 베티나 그라프입니다. 5월 팀 야유회 건으로 전화드렸어요. 열여섯 명 예약을 확정하고 싶습니다."
    },
    {
     "s": "Kenji",
@@ -250,12 +256,12 @@
    "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe hotel offers a free shuttle ------- guests can reach the airport easily.",
    "options": [
     "such",
-    "so",
+    "too",
     "in order",
     "so that"
    ],
    "answer": 3,
-   "explain": "빈칸 뒤에 ‘guests can reach the airport’라는 절이 이어지고 ‘투숙객이 공항에 쉽게 갈 수 있도록’이라는 목적의 뜻이므로 so that이 맞습니다. so와 such는 결과를 나타내는 구문에서 형용사나 명사 앞에 쓰고, in order는 뒤에 that이나 to가 있어야 합니다."
+   "explain": "빈칸 뒤에 ‘guests can reach the airport’라는 절이 이어지고 ‘투숙객이 공항에 쉽게 갈 수 있도록’이라는 목적의 뜻이므로 so that이 맞습니다. such는 결과를 나타내는 구문에서 ‘(a/an +) 형용사 + 명사’ 앞에 쓰고, too는 형용사나 부사 앞에 쓰는 부사라 절을 이끌 수 없으며, in order는 뒤에 that이나 to가 있어야 합니다."
   },
   {
    "type": "grammar",
@@ -342,6 +348,10 @@
    "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat does the man ask the woman to send?",
    "script": [
     {
+     "s": "Man",
+     "t": "Seabreeze Resorts, Group Sales. How may I help you?"
+    },
+    {
      "s": "Woman",
      "t": "I'm calling about our group booking. We need the rooms to be close together so that the team can meet easily."
     },
@@ -358,7 +368,7 @@
      "t": "Early check-in from 11:00 A.M. is possible. Just send me the final headcount by April 28."
     }
    ],
-   "k": "여자: 단체 예약 건으로 전화드렸어요. 팀원들이 쉽게 모일 수 있도록 객실이 서로 가까웠으면 해요.\n남자: 문제없습니다. 같은 층에 바다 전망 트윈룸 여덟 개를 단체용으로 확보해 두었습니다.\n여자: 팀이 일찍 체크인할 수 있을까요? 워크숍이 정오에 시작해요.\n남자: 오전 11시부터 이른 체크인이 가능합니다. 4월 28일까지 최종 인원수만 보내 주세요.",
+   "k": "남자: 시브리즈 리조트 단체 영업부입니다. 무엇을 도와 드릴까요?\n여자: 단체 예약 건으로 전화드렸어요. 팀원들이 쉽게 모일 수 있도록 객실이 서로 가까웠으면 해요.\n남자: 문제없습니다. 같은 층에 바다 전망 트윈룸 여덟 개를 단체용으로 확보해 두었습니다.\n여자: 팀이 일찍 체크인할 수 있을까요? 워크숍이 정오에 시작해요.\n남자: 오전 11시부터 이른 체크인이 가능합니다. 4월 28일까지 최종 인원수만 보내 주세요.",
    "options": [
     "A deposit",
     "A confirmation number",
@@ -397,7 +407,7 @@
     "$4,440"
    ],
    "answer": 2,
-   "explain": "‘Total: $3,360’이라고 되어 있고, 객실 8개 × 140달러 × 3박 = 3,360달러가 맞습니다. $1,120은 한 박의 객실 8개 요금이고, $2,240은 두 박의 요금이며, $4,440은 계산에 맞지 않습니다."
+   "explain": "‘Total: $3,360’이라고 되어 있고, 객실 8개 × 140달러 × 3박 = 3,360달러가 맞습니다. $1,120은 한 박의 객실 8개 요금이고, $2,240은 두 박의 요금이며, $4,440은 일반 성수기 요금인 185달러로 계산한 금액입니다."
   },
   {
    "type": "reading",

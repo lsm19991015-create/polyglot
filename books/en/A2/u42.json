@@ -1,0 +1,408 @@
+{
+ "no": 42,
+ "title": "장소·방향 전치사",
+ "title_en": "Getting Around the Venue",
+ "goal": "장소와 방향을 나타내는 전치사로 위치와 이동을 설명할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "across/along/through/throughout (방향·범위)",
+   "meaning": "across는 가로질러, along은 ~을 따라, through는 ~을 통과해서, throughout은 ~ 전체에 걸쳐라는 뜻이다",
+   "explain": "across는 길이나 방 같은 넓은 면을 가로질러 가는 것(walk across the lobby), along은 길이나 강을 따라 가는 것(drive along Lake Street), through는 입구나 터널처럼 어떤 공간을 안으로 통과하는 것(enter through the main entrance)을 나타낸다. throughout은 장소 전체 또는 기간 내내를 뜻한다: Wi-Fi is available throughout the building. 길 안내문과 행사 안내문에서 자주 나오므로 동사(walk, drive, enter, be available)와 함께 의미를 판단하자. 한국인 학습자는 모두 '~을 지나서'로 뭉뚱그려 이해하다가 ×walk through the lobby와 walk across the lobby의 차이를 놓치기 쉽다. throughout 뒤에는 the building, the year처럼 범위가 있는 명사가 오고 도착 지점 하나만 가리키는 명사는 오지 않는다.",
+   "examples": [
+    {
+     "t": "Please walk across the lobby to the registration desk.",
+     "p": "",
+     "k": "로비를 가로질러 등록 데스크까지 걸어가 주세요."
+    },
+    {
+     "t": "Drive along Lake Street for two blocks.",
+     "p": "",
+     "k": "레이크 가를 따라 두 블록 운전하세요."
+    },
+    {
+     "t": "Visitors enter through the main entrance.",
+     "p": "",
+     "k": "방문객은 정문을 통해 들어갑니다."
+    },
+    {
+     "t": "Free Wi-Fi is available throughout the building.",
+     "p": "",
+     "k": "무료 와이파이는 건물 전체에서 이용할 수 있습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "between (둘 사이) vs among (셋 이상 사이)",
+   "meaning": "between은 둘 사이를, among은 셋 이상의 여럿 사이를 나타낸다",
+   "explain": "between은 두 개(또는 뚜렷이 구분되는 둘 이상의 대상) 사이에 쓰며 보통 between A and B 형태가 된다: The desk is between the door and the escalator. among은 셋 이상이 무리를 이루고 있을 때 그 속이나 사이를 나타낸다: The speaker walked among the booths. 시간에도 쓰여서 between 9 a.m. and 5 p.m.처럼 두 시각 사이를 말할 수 있다. Part 5에서는 빈칸 뒤에 and로 이어진 두 대상이 있으면 between, the + 복수명사처럼 여럿이면 among을 고른다. 한국어로는 둘 다 '~ 사이에'라서 ×among Hall A and Hall B, ×between the five managers 같은 오답을 고르기 쉽다. 또한 between 뒤에는 and가 오고 ×between A to B는 틀린다는 점도 기억하자.",
+   "examples": [
+    {
+     "t": "The exhibit area is between Hall A and Hall B.",
+     "p": "",
+     "k": "전시 구역은 A홀과 B홀 사이에 있습니다."
+    },
+    {
+     "t": "The registration desk is between the entrance and the escalator.",
+     "p": "",
+     "k": "등록 데스크는 입구와 에스컬레이터 사이에 있습니다."
+    },
+    {
+     "t": "Our booth is among the largest ones in the hall.",
+     "p": "",
+     "k": "저희 부스는 홀에서 가장 큰 부스들 중 하나입니다."
+    },
+    {
+     "t": "The new schedule was shared among all the speakers.",
+     "p": "",
+     "k": "새 일정은 모든 발표자에게 공유되었습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "venue",
+   "r": "",
+   "k": "(명) 행사장, 개최지"
+  },
+  {
+   "w": "conference",
+   "r": "",
+   "k": "(명) 회의, 학회"
+  },
+  {
+   "w": "registration",
+   "r": "",
+   "k": "(명) 등록"
+  },
+  {
+   "w": "entrance",
+   "r": "",
+   "k": "(명) 입구"
+  },
+  {
+   "w": "lobby",
+   "r": "",
+   "k": "(명) 로비"
+  },
+  {
+   "w": "shuttle",
+   "r": "",
+   "k": "(명) 셔틀버스"
+  },
+  {
+   "w": "directions",
+   "r": "",
+   "k": "(명) 길 안내, 찾아가는 방법"
+  },
+  {
+   "w": "map",
+   "r": "",
+   "k": "(명) 지도, 안내도"
+  },
+  {
+   "w": "badge",
+   "r": "",
+   "k": "(명) 명찰, 출입증"
+  },
+  {
+   "w": "session",
+   "r": "",
+   "k": "(명) 발표 시간, 분과 세션"
+  },
+  {
+   "w": "booth",
+   "r": "",
+   "k": "(명) 부스, 전시 공간"
+  },
+  {
+   "w": "exhibit",
+   "r": "",
+   "k": "(명) 전시(물)"
+  },
+  {
+   "w": "hall",
+   "r": "",
+   "k": "(명) 홀, 큰 방"
+  },
+  {
+   "w": "floor",
+   "r": "",
+   "k": "(명) 층"
+  },
+  {
+   "w": "escalator",
+   "r": "",
+   "k": "(명) 에스컬레이터"
+  },
+  {
+   "w": "located",
+   "r": "",
+   "k": "(형) ~에 위치한"
+  },
+  {
+   "w": "nearby",
+   "r": "",
+   "k": "(형) 가까운, 근처의"
+  },
+  {
+   "w": "accommodation",
+   "r": "",
+   "k": "(명) 숙소"
+  },
+  {
+   "w": "luggage",
+   "r": "",
+   "k": "(명) 짐, 수하물"
+  },
+  {
+   "w": "parking",
+   "r": "",
+   "k": "(명) 주차"
+  }
+ ],
+ "dialogue": {
+  "scene": "레이크쇼어 엑스포 센터의 행사 직원 놈불라 들라미니가 초청 발표자 프랭크 뮐러에게 행사장 안을 안내하고 있다.",
+  "lines": [
+   {
+    "s": "Nomvula",
+    "t": "Welcome to the Lakeshore Expo Center, Mr. Mueller. Did you take the shuttle from the airport?",
+    "p": "",
+    "k": "레이크쇼어 엑스포 센터에 오신 것을 환영합니다, 뮐러 씨. 공항에서 셔틀버스를 타고 오셨나요?"
+   },
+   {
+    "s": "Frank",
+    "t": "Yes, Shuttle 5. The ride took 30 minutes. Where can I get my badge?",
+    "p": "",
+    "k": "네, 5번 셔틀이요. 30분 걸렸어요. 명찰은 어디서 받을 수 있나요?"
+   },
+   {
+    "s": "Nomvula",
+    "t": "At the registration desk in the lobby. It is between the main entrance and the escalator.",
+    "p": "",
+    "k": "로비에 있는 등록 데스크에서요. 정문과 에스컬레이터 사이에 있어요."
+   },
+   {
+    "s": "Frank",
+    "t": "Thank you. And where is my session?",
+    "p": "",
+    "k": "고맙습니다. 그리고 제 발표는 어디에서 하나요?"
+   },
+   {
+    "s": "Nomvula",
+    "t": "In Hall B on the second floor. Walk across the lobby and take the escalator. Your session starts at 10 a.m.",
+    "p": "",
+    "k": "2층 B홀입니다. 로비를 가로질러 걸어가서 에스컬레이터를 타세요. 발표는 오전 10시에 시작합니다."
+   },
+   {
+    "s": "Frank",
+    "t": "Great. Can I leave my luggage somewhere?",
+    "p": "",
+    "k": "좋아요. 짐을 어디에 맡길 수 있을까요?"
+   },
+   {
+    "s": "Nomvula",
+    "t": "Yes, at the registration desk. Also, our parking lot is behind the building if you drive tomorrow.",
+    "p": "",
+    "k": "네, 등록 데스크에요. 그리고 내일 운전해서 오시면 주차장은 건물 뒤에 있어요."
+   },
+   {
+    "s": "Frank",
+    "t": "I will take the shuttle again. Is my hotel far from the venue?",
+    "p": "",
+    "k": "저는 또 셔틀을 탈게요. 제 호텔은 행사장에서 먼가요?"
+   },
+   {
+    "s": "Nomvula",
+    "t": "No, the Bayview Hotel is nearby. It is a five-minute walk along Lake Street.",
+    "p": "",
+    "k": "아니요, 베이뷰 호텔은 가까워요. 레이크 가를 따라 걸어서 5분이에요."
+   },
+   {
+    "s": "Frank",
+    "t": "Perfect. I would like to see the exhibit, too.",
+    "p": "",
+    "k": "완벽하네요. 전시도 보고 싶어요."
+   },
+   {
+    "s": "Nomvula",
+    "t": "The exhibit area is between Hall A and Hall B, and you can find our information booth in the lobby if you need a map.",
+    "p": "",
+    "k": "전시 구역은 A홀과 B홀 사이에 있고, 지도가 필요하시면 로비에 있는 안내 부스에서 받으실 수 있어요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "이메일: 행사장 찾아오는 길 안내",
+  "p": "",
+  "text": "Subject: Directions to the Lakeshore Expo Center\nTo: Frank Mueller\nFrom: Nomvula Dlamini, Event Staff\n\nDear Mr. Mueller,\n\nThank you for speaking at the Harbor Business Conference on June 19. Here are the directions to the venue.\n\nFrom the airport, take Shuttle 5. It runs every 20 minutes, and the ride takes 30 minutes. The Lakeshore Expo Center is located on Lake Street, near the bridge. If you drive, go along Lake Street. The parking lot is behind the building.\n\nPlease enter through the main entrance and go to the registration desk in the lobby. You will get your badge there. The desk is between the entrance and the escalator. Your session is in Hall B on the second floor and starts at 10 a.m. Walk across the lobby and take the escalator.\n\nWi-Fi is available throughout the building, and you can leave your luggage at the desk. Your accommodation, the Bayview Hotel, is nearby. It is a five-minute walk along Lake Street.\n\nBest regards,\nNomvula",
+  "k": "제목: 레이크쇼어 엑스포 센터 찾아오는 길\n받는 사람: 프랭크 뮐러\n보낸 사람: 놈불라 들라미니, 행사 직원\n\n뮐러 님께,\n\n6월 19일 하버 비즈니스 컨퍼런스에서 발표해 주셔서 감사합니다. 행사장으로 오시는 길을 안내해 드립니다.\n\n공항에서 5번 셔틀을 타세요. 셔틀은 20분마다 운행하며 이동에 30분이 걸립니다. 레이크쇼어 엑스포 센터는 다리 근처 레이크 가에 있습니다. 운전해서 오시면 레이크 가를 따라 오세요. 주차장은 건물 뒤에 있습니다.\n\n정문으로 들어와서 로비에 있는 등록 데스크로 가세요. 그곳에서 명찰을 받으실 겁니다. 데스크는 입구와 에스컬레이터 사이에 있습니다. 발표는 2층 B홀에서 오전 10시에 시작합니다. 로비를 가로질러 걸어가서 에스컬레이터를 타세요.\n\n와이파이는 건물 전체에서 이용할 수 있고, 짐은 데스크에 맡기실 수 있습니다. 숙소인 베이뷰 호텔은 가까이에 있습니다. 레이크 가를 따라 걸어서 5분 거리입니다.\n\n감사합니다.\n놈불라"
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 몇 사람이 넓은 로비를 걸어가고 있다.",
+   "script": [
+    {
+     "t": "(A) Some people are walking across a lobby."
+    },
+    {
+     "t": "(B) A woman is parking a car."
+    },
+    {
+     "t": "(C) Some people are standing in a line outside."
+    },
+    {
+     "t": "(D) A man is carrying a ladder."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 0,
+   "explain": "사람들이 로비를 걸어가는 사진이므로 'Some people are walking across a lobby.'가 정답입니다. 'A woman is parking a car.'는 차나 주차 장면이 없어서 틀리고, 'Some people are standing in a line outside.'는 실내 로비라서 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "t": "How do I get to Hall B?"
+    }
+   ],
+   "options": [
+    "Yes, it starts at ten.",
+    "It was a great session.",
+    "I came here by shuttle.",
+    "Take the escalator to the second floor."
+   ],
+   "answer": 3,
+   "explain": "B홀에 가는 방법을 묻는 질문이므로 길을 안내한 'Take the escalator to the second floor.'가 정답입니다. 'I came here by shuttle.'은 how 질문이라 고르기 쉽지만 어떻게 왔는지를 말하므로 질문과 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhere is the registration desk?",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Excuse me, where can I pick up my badge?"
+    },
+    {
+     "s": "Woman",
+     "t": "At the registration desk. It is between the main entrance and the escalator."
+    },
+    {
+     "s": "Man",
+     "t": "Thanks. And where is the exhibit area?"
+    },
+    {
+     "s": "Woman",
+     "t": "It is between Hall A and Hall B."
+    }
+   ],
+   "k": "남: 실례합니다, 명찰은 어디서 받을 수 있나요?\n여: 등록 데스크에서요. 정문과 에스컬레이터 사이에 있어요.\n남: 감사합니다. 그리고 전시 구역은 어디인가요?\n여: A홀과 B홀 사이에 있어요.",
+   "options": [
+    "Next to the parking lot",
+    "In Hall B",
+    "Between the entrance and the escalator",
+    "On the second floor"
+   ],
+   "answer": 2,
+   "explain": "여자가 등록 데스크는 'between the main entrance and the escalator'에 있다고 했으므로 'Between the entrance and the escalator'가 정답입니다. 'In Hall B'는 대화에 나온 홀 이름이지만 전시 구역의 위치를 말할 때 쓰였습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat can the listeners get at the registration desk?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Good morning, everyone, and welcome to the Harbor Business Conference. Registration is open in the lobby. Please pick up your badge and a map there. Wi-Fi is available throughout the building. The first sessions start at 9 a.m. on the second floor."
+    }
+   ],
+   "k": "화자: 안녕하세요, 여러분. 하버 비즈니스 컨퍼런스에 오신 것을 환영합니다. 로비에서 등록을 받고 있습니다. 그곳에서 명찰과 지도를 받아 가세요. 와이파이는 건물 전체에서 이용할 수 있습니다. 첫 세션은 2층에서 오전 9시에 시작합니다.",
+   "options": [
+    "A shuttle ticket",
+    "A badge and a map",
+    "A hotel room",
+    "A parking permit"
+   ],
+   "answer": 1,
+   "explain": "화자가 'Please pick up your badge and a map there.'라고 했으므로 'A badge and a map'이 정답입니다. 'A shuttle ticket'은 셔틀이 언급되지 않았고, 'A hotel room'도 안내에 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nFree Wi-Fi is available ------- the venue.",
+   "options": [
+    "between",
+    "along",
+    "throughout",
+    "among"
+   ],
+   "answer": 2,
+   "explain": "건물 전체에서 이용할 수 있다는 뜻이므로 범위를 나타내는 throughout이 정답입니다. along은 길이나 선을 따라가는 것이고, between과 among은 단수 명사 the venue 앞에 쓸 수 없습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe exhibit area is ------- Hall A and Hall B.",
+   "options": [
+    "among",
+    "between",
+    "through",
+    "along"
+   ],
+   "answer": 1,
+   "explain": "뒤에 and로 연결된 두 개의 홀이 있으므로 between이 정답입니다. among은 셋 이상의 여럿 사이에 쓰므로 둘 사이에는 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice: Please walk ------- the lobby and take the escalator to the second floor.",
+   "options": [
+    "across",
+    "among",
+    "between",
+    "during"
+   ],
+   "answer": 0,
+   "explain": "넓은 로비를 가로질러 걷는 동작이므로 across가 정답입니다. among과 between은 사이를 나타내서 하나의 로비를 걷는 문맥과 맞지 않고, during은 기간을 나타냅니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe Lakeshore Expo Center is ------- on Lake Street.",
+   "options": [
+    "reserved",
+    "arrived",
+    "directed",
+    "located"
+   ],
+   "answer": 3,
+   "explain": "'레이크 가에 위치해 있다'는 뜻이므로 located가 정답입니다. reserved(예약된)는 장소의 위치를 나타내지 않고, arrived와 directed는 be 동사 뒤에서 이 의미를 만들 수 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 이메일을 읽고 질문에 답하세요.\nWhat is the purpose of the email?",
+   "options": [
+    "To explain how to get to a venue",
+    "To invite a speaker to a conference",
+    "To announce a new hotel",
+    "To change the time of a session"
+   ],
+   "answer": 0,
+   "explain": "이메일은 공항에서 행사장으로 가는 방법과 건물 안 위치를 설명하므로 'To explain how to get to a venue'가 정답입니다. 'To invite a speaker to a conference'는 이미 발표가 정해진 사람에게 감사 인사를 하는 글이라 맞지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 이메일을 읽고 질문에 답하세요.\nWhere is Mr. Mueller's session?",
+   "options": [
+    "In the lobby",
+    "In Hall A on the first floor",
+    "Near the parking lot",
+    "In Hall B on the second floor"
+   ],
+   "answer": 3,
+   "explain": "'Your session is in Hall B on the second floor'라고 했으므로 'In Hall B on the second floor'가 정답입니다. 'In the lobby'는 등록 데스크가 있는 곳이고, 'In Hall A on the first floor'는 B홀 대신 A홀을 말해 틀립니다."
+  }
+ ]
+}

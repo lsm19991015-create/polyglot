@@ -1,0 +1,406 @@
+{
+ "no": 43,
+ "title": "기타 전치사",
+ "title_en": "Regarding Your Invoice",
+ "goal": "주제·동반·제외를 나타내는 전치사로 청구서 내용을 설명할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "about/regarding/concerning (~에 관하여)",
+   "meaning": "about, regarding, concerning은 모두 '~에 관하여'라는 뜻으로, 편지나 문의에서 주제를 밝힐 때 쓴다",
+   "explain": "about은 가장 일반적인 표현으로 말과 글 모두에 쓰인다: I have a question about my invoice. regarding과 concerning은 좀 더 격식 있는 표현으로 이메일, 공지, 안내문에서 자주 쓴다: Questions regarding this invoice should be sent to the billing office. 세 단어 모두 뒤에 명사(구)가 오며, 같은 뜻의 about을 쓸 자리에 regarding이나 concerning을 넣어도 된다. Part 5에서는 선택지에 about, regarding, concerning 중 하나만 있는 경우가 많으니 '관하여'라는 뜻이 필요한 자리인지 먼저 파악하자. 한국인 학습자는 ×a question of my invoice, ×a question for my invoice처럼 of나 for를 쓰기 쉽다. 또한 regard(동사)와 regarding(전치사)을 혼동해 ×regard this invoice로 쓰는 실수도 있다.",
+   "examples": [
+    {
+     "t": "I have a question about my invoice.",
+     "p": "",
+     "k": "제 송장에 관해 질문이 있습니다."
+    },
+    {
+     "t": "Questions regarding this bill should go to our billing office.",
+     "p": "",
+     "k": "이 청구서에 관한 문의는 저희 청구 부서로 보내 주세요."
+    },
+    {
+     "t": "Ms. Gómez called us concerning the late fee.",
+     "p": "",
+     "k": "고메스 씨는 연체료에 관해 저희에게 전화했습니다."
+    },
+    {
+     "t": "Please send me more information about the payment terms.",
+     "p": "",
+     "k": "지급 조건에 관한 정보를 더 보내 주세요."
+    }
+   ]
+  },
+  {
+   "pattern": "with/without/except (for) (동반·제외)",
+   "meaning": "with는 '~와 함께, ~이 있는', without은 '~ 없이', except (for)는 '~을 제외하고'라는 뜻이다",
+   "explain": "with는 함께하거나 갖추고 있음을 나타낸다: Please pay with a credit card. without은 그 반대로 없는 상태를 나타낸다: We cannot settle your account without an invoice number. except나 except for는 앞에서 말한 전체에서 일부를 빼는 표현이다: Tax applies to every item except the domain renewal. except는 all, every, no 같은 말 뒤에서 자주 쓰고, except for는 문장 앞에 쓸 수도 있다: Except for the deposit, all charges are listed. Part 5에서는 빈칸 앞뒤의 의미가 '함께', '없이', '제외' 중 무엇인지 판단하면 된다. 한국인 학습자는 except를 '제외하고'로만 외워서 ×Everyone is invited besides me처럼 전치사를 헷갈리거나 with와 without을 반대로 고르는 실수를 한다.",
+   "examples": [
+    {
+     "t": "You can pay with a credit card or by bank transfer.",
+     "p": "",
+     "k": "신용카드로 또는 은행 송금으로 결제할 수 있습니다."
+    },
+    {
+     "t": "We cannot process your payment without the invoice number.",
+     "p": "",
+     "k": "송장 번호 없이는 결제를 처리할 수 없습니다."
+    },
+    {
+     "t": "All items are taxable except the domain renewal.",
+     "p": "",
+     "k": "도메인 갱신을 제외한 모든 항목에 세금이 부과됩니다."
+    },
+    {
+     "t": "Except for the deposit, the full amount is still outstanding.",
+     "p": "",
+     "k": "보증금을 제외하고는 전체 금액이 아직 미납입니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "payment",
+   "r": "",
+   "k": "(명) 지불, 결제"
+  },
+  {
+   "w": "amount",
+   "r": "",
+   "k": "(명) 금액"
+  },
+  {
+   "w": "charge",
+   "r": "",
+   "k": "(명) 요금, 청구 항목"
+  },
+  {
+   "w": "total",
+   "r": "",
+   "k": "(명) 합계"
+  },
+  {
+   "w": "subtotal",
+   "r": "",
+   "k": "(명) 소계"
+  },
+  {
+   "w": "tax",
+   "r": "",
+   "k": "(명) 세금"
+  },
+  {
+   "w": "discount",
+   "r": "",
+   "k": "(명) 할인"
+  },
+  {
+   "w": "due date",
+   "r": "",
+   "k": "(명) 지급 기일, 마감일"
+  },
+  {
+   "w": "terms",
+   "r": "",
+   "k": "(명) 조건, 약관"
+  },
+  {
+   "w": "bank transfer",
+   "r": "",
+   "k": "(명) 은행 송금, 계좌 이체"
+  },
+  {
+   "w": "credit card",
+   "r": "",
+   "k": "(명) 신용카드"
+  },
+  {
+   "w": "billing",
+   "r": "",
+   "k": "(명) 청구 (업무)"
+  },
+  {
+   "w": "itemized",
+   "r": "",
+   "k": "(형) 항목별로 나뉜"
+  },
+  {
+   "w": "outstanding",
+   "r": "",
+   "k": "(형) 미납된, 남아 있는"
+  },
+  {
+   "w": "settle",
+   "r": "",
+   "k": "(동) (대금을) 정산하다, 지불하다"
+  },
+  {
+   "w": "pay in full",
+   "r": "",
+   "k": "(구) 전액 지불하다"
+  },
+  {
+   "w": "installment",
+   "r": "",
+   "k": "(명) 할부(금), 분할 납부"
+  },
+  {
+   "w": "deposit",
+   "r": "",
+   "k": "(명) 보증금, 예치금"
+  },
+  {
+   "w": "statement",
+   "r": "",
+   "k": "(명) 거래 내역서, 명세서"
+  },
+  {
+   "w": "method",
+   "r": "",
+   "k": "(명) 방법, 방식"
+  }
+ ],
+ "dialogue": {
+  "scene": "루미나 웹 서비스의 청구 담당자 테레사 고메스가 고객 이언 맥켄지의 송장 관련 질문에 답하고 있다.",
+  "lines": [
+   {
+    "s": "Ian",
+    "t": "Hi, Teresa. I have a question about invoice 2087. The total is $416, but I already paid a deposit.",
+    "p": "",
+    "k": "안녕하세요, 테레사. 송장 2087에 관해 질문이 있어요. 합계가 416달러인데, 저는 이미 보증금을 냈어요."
+   },
+   {
+    "s": "Teresa",
+    "t": "Yes, you paid $100 on April 20, so the outstanding amount is $316.",
+    "p": "",
+    "k": "네, 4월 20일에 100달러를 내셨으니 남은 금액은 316달러입니다."
+   },
+   {
+    "s": "Ian",
+    "t": "I see. Why is there tax? My subtotal is only $380.",
+    "p": "",
+    "k": "알겠어요. 세금은 왜 붙었나요? 소계는 380달러뿐인데요."
+   },
+   {
+    "s": "Teresa",
+    "t": "Tax applies to every item except for the domain renewal. It is 10 percent, or $36.",
+    "p": "",
+    "k": "도메인 갱신을 제외한 모든 항목에 세금이 붙어요. 10퍼센트로 36달러입니다."
+   },
+   {
+    "s": "Ian",
+    "t": "OK. Can I pay without a credit card?",
+    "p": "",
+    "k": "알겠습니다. 신용카드 없이도 결제할 수 있나요?"
+   },
+   {
+    "s": "Teresa",
+    "t": "Yes. Bank transfer is another payment method. Please write the invoice number on it, because we cannot settle your account without it.",
+    "p": "",
+    "k": "네. 은행 송금도 또 다른 결제 방법이에요. 송장 번호를 꼭 적어 주세요. 그게 없으면 정산할 수 없거든요."
+   },
+   {
+    "s": "Ian",
+    "t": "Is there a discount for early payment?",
+    "p": "",
+    "k": "일찍 결제하면 할인이 있나요?"
+   },
+   {
+    "s": "Teresa",
+    "t": "Yes. If you pay in full by May 13, you will get a 2 percent discount. The due date is June 2.",
+    "p": "",
+    "k": "네. 5월 13일까지 전액 지불하시면 2퍼센트 할인을 받으세요. 지급 기일은 6월 2일입니다."
+   },
+   {
+    "s": "Ian",
+    "t": "And if I need an installment plan? I am asking about it because of my budget.",
+    "p": "",
+    "k": "그리고 분할 납부가 필요하면요? 예산 때문에 여쭤보는 거예요."
+   },
+   {
+    "s": "Teresa",
+    "t": "Please call our billing office before June 2. Regarding the late fee, it is $10, so please do not wait too long. We will also email you a monthly statement.",
+    "p": "",
+    "k": "6월 2일 전에 청구 부서로 전화해 주세요. 연체료는 10달러이니 너무 오래 기다리지 마세요. 월별 거래 내역서도 이메일로 보내 드릴게요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "청구서: 지급 조건이 있는 송장",
+  "p": "",
+  "text": "Lumina Web Services – Invoice No. 2087\nDate: May 3\nDue date: June 2\nBilled to: Ian McKenzie, McKenzie Design Studio\n\nItemized charges\nWeb hosting (3 months): $240\nDomain renewal: $20\nTechnical support (4 hours): $120\nSubtotal: $380\nTax (10%, except for the domain renewal): $36\nTotal: $416\nDeposit received on April 20: $100\nOutstanding amount: $316\n\nPayment terms\n- Please pay in full by June 2. Payment method: bank transfer or credit card.\n- Pay in full by May 13 and receive a 2% discount.\n- If you prefer installments, please call us before the due date.\n- Please write the invoice number on your payment. We cannot settle your account without it.\n- A late fee of $10 will be added to any payment after June 2.\n- Your monthly statement will be sent by email.\n\nFor questions regarding this invoice, call our billing office at 555-0142.",
+  "k": "루미나 웹 서비스 – 송장 번호 2087\n날짜: 5월 3일\n지급 기일: 6월 2일\n청구 대상: 이언 맥켄지, 맥켄지 디자인 스튜디오\n\n항목별 청구 내역\n웹 호스팅(3개월): 240달러\n도메인 갱신: 20달러\n기술 지원(4시간): 120달러\n소계: 380달러\n세금(도메인 갱신 제외 10%): 36달러\n합계: 416달러\n4월 20일에 받은 보증금: 100달러\n미납 금액: 316달러\n\n지급 조건\n- 6월 2일까지 전액 지불해 주세요. 결제 방법: 은행 송금 또는 신용카드.\n- 5월 13일까지 전액 지불하시면 2% 할인을 받으실 수 있습니다.\n- 분할 납부를 원하시면 지급 기일 전에 저희에게 전화해 주세요.\n- 결제 시 송장 번호를 적어 주세요. 송장 번호가 없으면 계정을 정산할 수 없습니다.\n- 6월 2일 이후에 결제하시면 연체료 10달러가 추가됩니다.\n- 월별 거래 내역서는 이메일로 발송됩니다.\n\n이 송장에 관한 문의는 청구 부서(555-0142)로 전화해 주세요."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 남자가 계산대에서 카드로 결제하고 있다.",
+   "script": [
+    {
+     "t": "(A) A man is paying with a credit card."
+    },
+    {
+     "t": "(B) A woman is counting some boxes."
+    },
+    {
+     "t": "(C) Some people are cooking in a kitchen."
+    },
+    {
+     "t": "(D) A cashier is wrapping some flowers."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 0,
+   "explain": "남자가 계산대에서 카드로 결제하는 사진이므로 'A man is paying with a credit card.'가 정답입니다. 'A woman is counting some boxes.'는 상자나 여자가 보이지 않아 틀리고, 'A cashier is wrapping some flowers.'는 포장하는 장면이 아닙니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "t": "How much is the outstanding amount?"
+    }
+   ],
+   "options": [
+    "Next to the billing office.",
+    "Yes, I received the deposit.",
+    "It is three hundred sixteen dollars.",
+    "By credit card, please."
+   ],
+   "answer": 2,
+   "explain": "미납 금액이 얼마인지 묻는 질문이므로 금액으로 답한 'It is three hundred sixteen dollars.'가 정답입니다. 'By credit card, please.'는 결제 방법에 대한 응답이라서 how much 질문과 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhen is the payment due?",
+   "script": [
+    {
+     "s": "Man",
+     "t": "Lumina Web Services, billing office. How can I help you?"
+    },
+    {
+     "s": "Woman",
+     "t": "Hello. I have a question about my invoice. Can I pay in installments?"
+    },
+    {
+     "s": "Man",
+     "t": "Yes, but we need to arrange it before the due date, June 2. I can do it now."
+    },
+    {
+     "s": "Woman",
+     "t": "Great. Is there a late fee if I pay after that?"
+    },
+    {
+     "s": "Man",
+     "t": "Yes, it is ten dollars."
+    }
+   ],
+   "k": "남: 루미나 웹 서비스 청구 부서입니다. 무엇을 도와드릴까요?\n여: 안녕하세요. 제 송장에 관해 질문이 있어요. 분할로 낼 수 있나요?\n남: 네, 하지만 지급 기일인 6월 2일 전에 처리해야 해요. 지금 해 드릴 수 있어요.\n여: 좋아요. 그 이후에 결제하면 연체료가 있나요?\n남: 네, 10달러입니다.",
+   "options": [
+    "May 3",
+    "May 13",
+    "April 20",
+    "June 2"
+   ],
+   "answer": 3,
+   "explain": "남자가 'the due date, June 2'라고 했으므로 'June 2'가 정답입니다. 'May 13'은 이 대화에 나오지 않으며, 'May 3'은 송장 발행일이라 대화 내용과 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nHow can the listener get a discount?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Hello, this is a message from Lumina Web Services regarding invoice 2087. Our records show an outstanding amount of $316. If you pay in full by May 13, you will receive a 2 percent discount. You can pay by bank transfer or credit card. Please write the invoice number on your payment."
+    }
+   ],
+   "k": "화자: 안녕하세요, 루미나 웹 서비스에서 송장 2087에 관해 남기는 메시지입니다. 기록상 미납 금액은 316달러입니다. 5월 13일까지 전액 지불하시면 2퍼센트 할인을 받으실 수 있습니다. 은행 송금이나 신용카드로 결제하실 수 있습니다. 결제 시 송장 번호를 적어 주세요.",
+   "options": [
+    "By calling the billing office",
+    "By paying in full by May 13",
+    "By using a credit card",
+    "By writing the invoice number"
+   ],
+   "answer": 1,
+   "explain": "화자가 'If you pay in full by May 13, you will receive a 2 percent discount.'라고 했으므로 'By paying in full by May 13'이 정답입니다. 'By writing the invoice number'는 결제 시 요청 사항이지 할인 조건이 아닙니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nQuestions ------- this invoice should be sent to the billing office.",
+   "options": [
+    "with",
+    "without",
+    "regarding",
+    "except"
+   ],
+   "answer": 2,
+   "explain": "'이 송장에 관한 문의'라는 뜻이므로 '~에 관하여'를 나타내는 regarding이 정답입니다. with와 without은 동반이나 부재를 나타내서 문의의 주제를 밝히지 못합니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTax applies to every item ------- the domain renewal.",
+   "options": [
+    "except",
+    "with",
+    "about",
+    "without"
+   ],
+   "answer": 0,
+   "explain": "'도메인 갱신을 제외한 모든 항목'이라는 뜻이므로 except가 정답입니다. without은 '~ 없이'라는 뜻이라 every item 뒤에서 일부를 제외하는 의미를 만들지 못하고, with는 함께 포함한다는 뜻이라 반대입니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice: We cannot settle your account ------- an invoice number. Please write it on your payment.",
+   "options": [
+    "with",
+    "without",
+    "except",
+    "about"
+   ],
+   "answer": 1,
+   "explain": "송장 번호를 적어 달라는 뒷문장으로 보아 '송장 번호가 없으면 정산할 수 없다'는 뜻이므로 without이 정답입니다. with를 넣으면 번호가 있어도 정산할 수 없다는 뜻이 되어 뒷문장과 모순됩니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWe offer a 2 percent ------- if you pay the full amount early.",
+   "options": [
+    "deposit",
+    "statement",
+    "method",
+    "discount"
+   ],
+   "answer": 3,
+   "explain": "'일찍 전액을 내면 2퍼센트 할인을 해 준다'는 뜻이므로 discount가 정답입니다. deposit(보증금)과 statement(내역서)는 퍼센트로 제공하는 혜택이 아니고, method(방법)도 의미가 맞지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 송장을 읽고 질문에 답하세요.\nHow much does Mr. McKenzie still owe?",
+   "options": [
+    "$316",
+    "$416",
+    "$380",
+    "$100"
+   ],
+   "answer": 0,
+   "explain": "합계 416달러에서 4월 20일 보증금 100달러가 이미 지불되었고 'Outstanding amount: $316'이라고 했으므로 '$316'이 정답입니다. '$416'은 보증금을 빼기 전의 합계이고, '$100'은 이미 낸 보증금입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 송장을 읽고 질문에 답하세요.\nWhat should customers write on their payment?",
+   "options": [
+    "Their phone number",
+    "Their billing address",
+    "The invoice number",
+    "The due date"
+   ],
+   "answer": 2,
+   "explain": "'Please write the invoice number on your payment.'라고 했으므로 'The invoice number'가 정답입니다. 'The due date'는 송장에 적힌 정보이지만 결제 시 적으라고 한 내용은 아닙니다."
+  }
+ ]
+}

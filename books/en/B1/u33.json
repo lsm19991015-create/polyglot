@@ -1,0 +1,409 @@
+{
+ "no": 33,
+ "title": "의문사 명사절",
+ "title_en": "Do You Know Who's in Charge?",
+ "goal": "의문사 명사절(간접의문문)과 '의문사 + to부정사'를 정확히 쓸 수 있다.",
+ "grammar": [
+  {
+   "pattern": "의문사 + 주어 + 동사 (간접의문문 어순)",
+   "meaning": "의문문이 다른 문장 안에 들어갈 때 의문사 뒤를 ‘주어 + 동사’의 평서문 어순으로 쓰는 명사절",
+   "explain": "Where is the help desk?처럼 직접 의문문은 동사가 주어 앞에 오지만, Do you know where the help desk is?처럼 다른 문장 안에 들어가면 의문사 뒤가 평서문 어순(주어 + 동사)이 됩니다. do/does/did도 사라지므로 What time does the meeting start?는 Could you tell me what time the meeting starts?가 됩니다. who나 what이 주어 자리에 있을 때는 어순이 원래부터 같습니다: I wonder who is in charge of the network. 문장 전체가 Do you know ...?, Could you tell me ...?처럼 질문이면 물음표로 끝나고, I don't know where ...처럼 평서문이면 마침표로 끝납니다. Part 5에서는 ×Could you tell me where is the VPN app?, ×I don't know what does the message mean처럼 의문문 어순이나 do를 넣은 오답이 자주 나옵니다. 한국 학습자는 한국어 어순의 영향으로 직접 의문문 어순을 그대로 가져오기 쉬우니, 절 안에서는 ‘의문사 + 주어 + 동사’를 기억하세요.",
+   "examples": [
+    {
+     "t": "Do you know where the help desk is?",
+     "p": "",
+     "k": "헬프 데스크가 어디에 있는지 아세요?"
+    },
+    {
+     "t": "Please tell us which error message you see on the screen.",
+     "p": "",
+     "k": "화면에 어떤 오류 메시지가 보이는지 알려 주세요."
+    },
+    {
+     "t": "I don't know who is in charge of the network.",
+     "p": "",
+     "k": "누가 네트워크를 담당하는지 모르겠습니다."
+    },
+    {
+     "t": "Could you tell me when the technician will arrive?",
+     "p": "",
+     "k": "기술자가 언제 도착할지 알려 주시겠어요?"
+    }
+   ]
+  },
+  {
+   "pattern": "의문사 + to부정사 (how to, where to)",
+   "meaning": "how, where, what, when, who, which 뒤에 to부정사를 붙여 ‘어떻게/어디서/무엇을/언제 ~할지’를 나타내는 표현",
+   "explain": "의문사 뒤에 to부정사가 오면 ‘의문사 + 주어 + should + 동사’를 줄인 명사구가 됩니다. I don't know how to log in.은 I don't know how I should log in.과 같은 뜻이고, show, tell, explain, ask, know, learn, decide 같은 동사의 목적어로 자주 쓰입니다: The technician showed me how to reset my password. 쓸 수 있는 의문사는 how, where, what, when, who(m), which이며, 일반적으로 why to는 쓰지 않습니다. 이 구조는 주절의 주어와 to부정사의 행위자가 같거나 문맥상 분명할 때 쓰고, 절 안에 주어가 따로 나와야 하면 간접의문문을 씁니다. Part 5에서는 ×how reset, ×how resetting, ×where I download to처럼 틀린 형태가 오답으로 나옵니다. 한국 학습자는 how 뒤에 to를 빠뜨리거나 ×how to I do처럼 주어를 넣는 실수를 하니 ‘의문사 + to + 동사원형’을 한 덩어리로 외우세요.",
+   "examples": [
+    {
+     "t": "Tomasz showed Grace how to log in to the network.",
+     "p": "",
+     "k": "토마시는 그레이스에게 네트워크에 로그인하는 방법을 알려 주었습니다."
+    },
+    {
+     "t": "I don't know where to download the VPN app.",
+     "p": "",
+     "k": "VPN 앱을 어디서 내려받아야 할지 모르겠습니다."
+    },
+    {
+     "t": "Please tell me what to do next.",
+     "p": "",
+     "k": "다음에 무엇을 해야 할지 알려 주세요."
+    },
+    {
+     "t": "Do you know who to call when a device malfunctions?",
+     "p": "",
+     "k": "기기가 오작동할 때 누구에게 전화해야 하는지 아세요?"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "password",
+   "r": "",
+   "k": "(명) 비밀번호"
+  },
+  {
+   "w": "log in",
+   "r": "",
+   "k": "(동) 로그인하다"
+  },
+  {
+   "w": "network",
+   "r": "",
+   "k": "(명) 네트워크"
+  },
+  {
+   "w": "software",
+   "r": "",
+   "k": "(명) 소프트웨어"
+  },
+  {
+   "w": "update",
+   "r": "",
+   "k": "(명·동) 업데이트(하다)"
+  },
+  {
+   "w": "install",
+   "r": "",
+   "k": "(동) 설치하다"
+  },
+  {
+   "w": "reset",
+   "r": "",
+   "k": "(동) 재설정하다"
+  },
+  {
+   "w": "laptop",
+   "r": "",
+   "k": "(명) 노트북 컴퓨터"
+  },
+  {
+   "w": "technician",
+   "r": "",
+   "k": "(명) 기술자"
+  },
+  {
+   "w": "ticket",
+   "r": "",
+   "k": "(명) (문의) 접수 건, 티켓"
+  },
+  {
+   "w": "help desk",
+   "r": "",
+   "k": "(명) 헬프 데스크"
+  },
+  {
+   "w": "backup",
+   "r": "",
+   "k": "(명·동) 백업(하다)"
+  },
+  {
+   "w": "firewall",
+   "r": "",
+   "k": "(명) 방화벽"
+  },
+  {
+   "w": "connection",
+   "r": "",
+   "k": "(명) 연결"
+  },
+  {
+   "w": "restart",
+   "r": "",
+   "k": "(동) 재시작하다"
+  },
+  {
+   "w": "access",
+   "r": "",
+   "k": "(명·동) 접근(하다)"
+  },
+  {
+   "w": "error message",
+   "r": "",
+   "k": "(명) 오류 메시지"
+  },
+  {
+   "w": "VPN",
+   "r": "",
+   "k": "(명) 가상 사설망"
+  },
+  {
+   "w": "download",
+   "r": "",
+   "k": "(동) 내려받다"
+  },
+  {
+   "w": "malfunction",
+   "r": "",
+   "k": "(동·명) 오작동(하다)"
+  }
+ ],
+ "dialogue": {
+  "scene": "IT 지원 담당자 토마시 비시니에프스키(Tomasz Wiśniewski)가 벡트라 파이낸스(Vectra Finance)에서 직원 그레이스 무투아(Grace Mutua)의 새 노트북 설정을 도와주는 자리",
+  "lines": [
+   {
+    "s": "Tomasz",
+    "t": "Hi Grace, I'm Tomasz from the IT help desk. I'm here to set up your new laptop.",
+    "p": "",
+    "k": "안녕하세요, 그레이스. 저는 IT 헬프 데스크의 토마시예요. 새 노트북을 설정해 드리러 왔어요."
+   },
+   {
+    "s": "Grace",
+    "t": "Thank you. I don't know how to log in to the network yet. Do you know what my password is?",
+    "p": "",
+    "k": "고마워요. 아직 네트워크에 로그인하는 방법을 몰라요. 제 비밀번호가 뭔지 아세요?"
+   },
+   {
+    "s": "Tomasz",
+    "t": "It's a temporary one, so I'll reset it now. Please tell me what your employee ID is.",
+    "p": "",
+    "k": "임시 비밀번호라서 지금 재설정할게요. 사원 번호가 뭔지 알려 주세요."
+   },
+   {
+    "s": "Grace",
+    "t": "It's 4821. Could you tell me who is in charge of software updates?",
+    "p": "",
+    "k": "4821이에요. 소프트웨어 업데이트는 누가 담당하는지 알려 주시겠어요?"
+   },
+   {
+    "s": "Tomasz",
+    "t": "Our technicians are. We'll email you when an update is ready, and we'll show you how to install it.",
+    "p": "",
+    "k": "저희 기술자들이 맡아요. 업데이트가 준비되면 이메일을 드리고, 설치 방법도 알려 드릴게요."
+   },
+   {
+    "s": "Grace",
+    "t": "I also work from home on Fridays. Can you show me where to download the VPN app?",
+    "p": "",
+    "k": "저는 금요일마다 재택근무도 해요. VPN 앱을 어디서 내려받는지 알려 주실 수 있나요?"
+   },
+   {
+    "s": "Tomasz",
+    "t": "It's on the company portal. Download it and install it, and the app will show you how to connect.",
+    "p": "",
+    "k": "회사 포털에 있어요. 내려받아 설치하면 앱이 연결하는 방법을 안내해 줄 거예요."
+   },
+   {
+    "s": "Grace",
+    "t": "Where should I save my files? I'm worried about losing them.",
+    "p": "",
+    "k": "파일은 어디에 저장해야 하나요? 잃어버릴까 봐 걱정돼요."
+   },
+   {
+    "s": "Tomasz",
+    "t": "Use the shared drive. It's backed up every night at 11 P.M. Files saved on your desktop are not backed up, so remember where to save important work.",
+    "p": "",
+    "k": "공유 드라이브를 쓰세요. 매일 밤 11시에 백업돼요. 바탕 화면에 저장한 파일은 백업되지 않으니 중요한 작업은 어디에 저장할지 기억하세요."
+   },
+   {
+    "s": "Grace",
+    "t": "Good to know. What should I do if I see an error message or the laptop malfunctions?",
+    "p": "",
+    "k": "알겠어요. 오류 메시지가 뜨거나 노트북이 오작동하면 어떻게 해야 하나요?"
+   },
+   {
+    "s": "Tomasz",
+    "t": "Restart it first. If the problem continues, call extension 4100 or submit a ticket and tell us what the message says. The help desk is open from 8 A.M. to 6 P.M.",
+    "p": "",
+    "k": "먼저 재시작해 보세요. 문제가 계속되면 내선 4100으로 전화하거나 티켓을 제출하고 메시지에 뭐라고 적혀 있는지 알려 주세요. 헬프 데스크는 오전 8시부터 오후 6시까지 열려 있어요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "FAQ: IT 헬프 데스크 자주 묻는 질문",
+  "text": "Vectra Finance · IT Help Desk · Frequently Asked Questions\nThe help desk is open Monday to Friday, from 8 A.M. to 6 P.M. Call extension 4100 or submit a ticket online.\nQ: I forgot my password. What should I do?\nA: You can reset it yourself. Click \"Reset password\" on the log-in page, and enter your employee ID. If you cannot remember what your employee ID is, ask your manager.\nQ: How do I connect to the network from home?\nA: Download the VPN app from the company portal and install it. The app will show you how to log in. If you cannot get access, first check whether your internet connection is working.\nQ: Who is in charge of software updates?\nA: The IT technicians are. We will email you when an update is ready, and we will show you how to install it.\nQ: My laptop is running slowly. What can I do?\nA: Restart it before you do anything else. If the problem continues, submit a ticket and tell us which error message you see. A technician will answer within four business hours.\nQ: Can I turn off the firewall?\nA: No. If a website is blocked, tell us which site you need and why. We will decide whether it is safe.\nQ: Are my files backed up?\nA: Files on the shared drive are backed up every night at 11 P.M. Files saved on your desktop are not backed up, so remember where to save important work.",
+  "p": "",
+  "k": "벡트라 파이낸스 · IT 헬프 데스크 · 자주 묻는 질문\n헬프 데스크는 월요일부터 금요일까지 오전 8시부터 오후 6시까지 운영합니다. 내선 4100으로 전화하거나 온라인으로 티켓을 제출하세요.\n질문: 비밀번호를 잊어버렸습니다. 어떻게 해야 하나요?\n답변: 직접 재설정할 수 있습니다. 로그인 페이지에서 ‘비밀번호 재설정’을 클릭하고 사원 번호를 입력하세요. 사원 번호가 기억나지 않으면 관리자에게 문의하세요.\n질문: 집에서 네트워크에 어떻게 연결하나요?\n답변: 회사 포털에서 VPN 앱을 내려받아 설치하세요. 앱이 로그인 방법을 안내해 줄 것입니다. 접속이 안 되면 먼저 인터넷 연결이 되는지 확인하세요.\n질문: 소프트웨어 업데이트는 누가 담당하나요?\n답변: IT 기술자들이 담당합니다. 업데이트가 준비되면 이메일로 알려 드리고, 설치 방법도 안내해 드립니다.\n질문: 노트북이 느리게 작동합니다. 어떻게 하나요?\n답변: 다른 무엇보다 먼저 재시작하세요. 문제가 계속되면 티켓을 제출하고, 어떤 오류 메시지가 보이는지 알려 주세요. 기술자가 영업시간 기준 4시간 이내에 답변합니다.\n질문: 방화벽을 꺼도 되나요?\n답변: 안 됩니다. 웹사이트가 차단되었다면 어떤 사이트가 필요한지와 이유를 알려 주세요. 안전한지 저희가 판단하겠습니다.\n질문: 제 파일은 백업되나요?\n답변: 공유 드라이브의 파일은 매일 밤 11시에 백업됩니다. 바탕 화면에 저장한 파일은 백업되지 않으므로 중요한 작업은 어디에 저장할지 기억하세요."
+ },
+ "exercises": [
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nCould you tell me where ------- the VPN app?",
+   "options": [
+    "I can download",
+    "can I download",
+    "do I download",
+    "to I download"
+   ],
+   "answer": 0,
+   "explain": "간접의문문은 ‘의문사 + 주어 + 동사’ 어순이므로 where I can download가 맞습니다. can I download와 do I download는 직접 의문문 어순이라 틀리고, to I download는 to부정사 구조에도 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe technician showed me how ------- my password.",
+   "options": [
+    "reset",
+    "resetting",
+    "to reset",
+    "resets"
+   ],
+   "answer": 2,
+   "explain": "‘how + to부정사’는 ‘~하는 방법’을 나타내므로 how to reset이 맞습니다. reset과 resets는 how 뒤에서 to 없이 쓸 수 없고, resetting도 이 구조에 맞지 않습니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 다음 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNotice from the IT Help Desk\nPlease let us know ------- you would like to schedule your laptop update. The technicians are available from 8 A.M. to 6 P.M.",
+   "options": [
+    "who",
+    "to",
+    "what",
+    "when"
+   ],
+   "answer": 3,
+   "explain": "‘you would like to schedule your laptop update’가 완전한 절이므로 시점을 묻는 when이 자연스럽습니다. what과 who 뒤에는 명사가 빠진 절이 와야 해서 그럴듯하지만 틀리고, to는 절을 이끌 수 없습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease do not turn off the ------- because it protects the company network from attacks.",
+   "options": [
+    "ticket",
+    "firewall",
+    "backup",
+    "password"
+   ],
+   "answer": 1,
+   "explain": "네트워크를 공격으로부터 보호하는 것은 firewall(방화벽)입니다. ticket은 문의 접수 건, backup은 복사본 저장, password는 비밀번호라 ‘끄면 안 되는 보호 장치’라는 문맥에 맞지 않습니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 남성이 노트북 컴퓨터 화면을 손가락으로 가리키고 있고 옆에서 여성이 보고 있다.",
+   "script": [
+    {
+     "t": "(A) Two people are shaking hands outside."
+    },
+    {
+     "t": "(B) A man is pointing at a laptop screen."
+    },
+    {
+     "t": "(C) A woman is unpacking boxes."
+    },
+    {
+     "t": "(D) A technician is climbing a ladder."
+    }
+   ],
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 1,
+   "explain": "남성이 노트북 화면을 가리키고 있으므로 ‘A man is pointing at a laptop screen.’이 맞습니다. 악수, 상자 풀기, 사다리 오르기는 사진에 없는 동작입니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Do you know who is in charge of the network?"
+    }
+   ],
+   "options": [
+    "It was reset yesterday.",
+    "On the company portal.",
+    "Because the connection was lost.",
+    "Tomasz Wiśniewski from the IT help desk."
+   ],
+   "answer": 3,
+   "explain": "누가 담당하는지 묻는 질문에는 사람을 말한 ‘Tomasz Wiśniewski from the IT help desk.’가 맞습니다. ‘On the company portal.’은 장소(where)의 답이고, ‘Because the connection was lost.’는 이유(why)의 답이며 ‘It was reset yesterday.’는 질문과 무관합니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat does the man suggest the woman do?",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "My laptop shows an error message, and I don't know what to do."
+    },
+    {
+     "s": "Man",
+     "t": "Did you restart it?"
+    },
+    {
+     "s": "Woman",
+     "t": "Twice. It still can't connect to the network."
+    },
+    {
+     "s": "Man",
+     "t": "Then submit a ticket. A technician will answer within four business hours."
+    }
+   ],
+   "k": "여자: 노트북에 오류 메시지가 뜨는데 어떻게 해야 할지 모르겠어요.\n남자: 재시작해 보셨어요?\n여자: 두 번이요. 그래도 네트워크에 연결이 안 돼요.\n남자: 그러면 티켓을 제출하세요. 기술자가 영업시간 기준 4시간 이내에 답할 거예요.",
+   "options": [
+    "Reset her password",
+    "Call a technician at home",
+    "Submit a ticket",
+    "Update the software"
+   ],
+   "answer": 2,
+   "explain": "남자가 ‘Then submit a ticket.’이라고 했으므로 Submit a ticket이 정답입니다. 재시작은 이미 두 번 했다고 했고, 비밀번호 재설정과 소프트웨어 업데이트는 언급되지 않았으며 기술자는 티켓에 답하는 것이지 집으로 전화하는 것이 아닙니다."
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 4 · 담화를 듣고, 질문에 가장 알맞은 답을 고르세요.\nWhat are employees asked to do before 2 P.M.?",
+   "script": [
+    {
+     "s": "Speaker",
+     "t": "Attention, all staff. This afternoon, from 2 P.M. to 4 P.M., the IT team will update the network software. You will not be able to access the network during that time. Please save your work and log out before 2 P.M. If you do not know how to save files to the shared drive, visit the help desk."
+    }
+   ],
+   "k": "전 직원께 알립니다. 오늘 오후 2시부터 4시까지 IT 팀이 네트워크 소프트웨어를 업데이트합니다. 그 시간 동안에는 네트워크에 접속할 수 없습니다. 오후 2시 전에 작업을 저장하고 로그아웃해 주세요. 공유 드라이브에 파일을 저장하는 방법을 모르시면 헬프 데스크를 방문하세요.",
+   "options": [
+    "Save their work and log out",
+    "Restart their laptops",
+    "Reset their passwords",
+    "Download the VPN app"
+   ],
+   "answer": 0,
+   "explain": "‘Please save your work and log out before 2 P.M.’이라고 했으므로 Save their work and log out이 정답입니다. 재시작, 비밀번호 재설정, VPN 앱 내려받기는 요청되지 않았습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is the first thing to try if a laptop is running slowly?",
+   "options": [
+    "Submit a ticket",
+    "Restart it",
+    "Turn off the firewall",
+    "Reset the password"
+   ],
+   "answer": 1,
+   "explain": "‘Restart it before you do anything else.’라고 했으므로 Restart it이 정답입니다. 티켓 제출은 문제가 계속될 때의 다음 단계이고, 방화벽을 끄는 것은 금지되어 있으며 비밀번호 재설정은 노트북 속도와 무관합니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhen are files on the shared drive backed up?",
+   "options": [
+    "Every morning at 8 A.M.",
+    "Every Friday at 6 P.M.",
+    "Every night at 11 P.M.",
+    "Every four hours"
+   ],
+   "answer": 2,
+   "explain": "‘Files on the shared drive are backed up every night at 11 P.M.’이라고 했으므로 Every night at 11 P.M.이 정답입니다. 8 A.M.과 6 P.M.은 헬프 데스크 운영 시간이고, four hours는 기술자의 답변 시간과 혼동하기 쉬운 오답입니다."
+  }
+ ]
+}

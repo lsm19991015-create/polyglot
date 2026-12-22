@@ -7,7 +7,7 @@
   {
    "pattern": "be located in/be scheduled for (수동 관용 표현)",
    "meaning": "장소와 일정을 말할 때 be located in/at, be scheduled for 같은 수동 표현을 쓴다",
-   "explain": "be located in/at(~에 위치해 있다)과 be scheduled for(~로 예정되어 있다)는 형태는 수동태지만 하나의 관용 표현처럼 굳어져 쓰인다. 장소 앞에는 located in/at을, 날짜·시간 앞에는 scheduled for/on/to를 쓴다: The warehouse is located in Building C. The pickup is scheduled for 2:00 P.M. Part 5에서는 be 동사 뒤 빈칸에 locate, locating, location 같은 보기가 오답으로 나오고, 정답은 과거분사 located 또는 scheduled다. 한국어로는 '위치한다', '예정이다'처럼 능동으로 말하기 때문에 ×The office locates in Seoul처럼 능동으로 쓰는 실수를 하기 쉽다. 또 scheduled 뒤에는 for 외에도 to + 동사원형이 올 수 있어 The truck is scheduled to depart at noon.처럼 쓴다.",
+   "explain": "be located in/at(~에 위치해 있다)과 be scheduled for(~로 예정되어 있다)는 형태는 수동태지만 하나의 관용 표현처럼 굳어져 쓰인다. 장소 앞에는 located in/at을, 날짜·시간 앞에는 scheduled for를 쓴다(요일·날짜 앞에서는 on도 쓴다): The warehouse is located in Building C. The pickup is scheduled for 2:00 P.M. Part 5에서는 be 동사 뒤 빈칸에 locate, locating, location 같은 보기가 오답으로 나오고, 정답은 과거분사 located 또는 scheduled다. 한국어로는 '위치한다', '예정이다'처럼 능동으로 말하기 때문에 ×The office locates in Seoul처럼 능동으로 쓰는 실수를 하기 쉽다. 또 scheduled 뒤에는 for 외에도 to + 동사원형이 올 수 있어 The truck is scheduled to depart at noon.처럼 쓴다.",
    "examples": [
     {
      "t": "The storage room is located on the second floor.",
@@ -166,9 +166,9 @@
   "lines": [
    {
     "s": "Bilal",
-    "t": "Hi, Carmen. Your pickup is scheduled for 2:00 P.M. at Dock 3.",
+    "t": "Hi, Carmen. Your pickup is scheduled for 1:00 P.M. at Dock 3.",
     "p": "",
-    "k": "안녕하세요, 카르멘. 픽업은 오후 2시에 3번 하역장에서 예정되어 있어요."
+    "k": "안녕하세요, 카르멘. 픽업은 오후 1시에 3번 하역장에서 예정되어 있어요."
    },
    {
     "s": "Carmen",
@@ -190,9 +190,9 @@
    },
    {
     "s": "Bilal",
-    "t": "Twelve. The freight must be loaded by 2:30, so you can depart on time.",
+    "t": "Twelve. The freight must be loaded by 1:30, so you can depart on time.",
     "p": "",
-    "k": "열두 개예요. 제시간에 출발하려면 화물이 2시 30분까지 실려야 해요."
+    "k": "열두 개예요. 제시간에 출발하려면 화물이 1시 30분까지 실려야 해요."
    },
    {
     "s": "Carmen",
@@ -208,9 +208,9 @@
    },
    {
     "s": "Carmen",
-    "t": "It's Fast Lane Freight. Which route should I take to the harbor?",
+    "t": "It's Fast Lane Freight. Which route should I take to City Office Supply?",
     "p": "",
-    "k": "패스트레인 화물이에요. 항구까지는 어느 경로로 가야 하나요?"
+    "k": "패스트레인 화물이에요. 시티 사무용품까지는 어느 경로로 가야 하나요?"
    },
    {
     "s": "Bilal",
@@ -288,7 +288,7 @@
    "script": [
     {
      "s": "Woman",
-     "t": "Is the shipment to Harbor Mall still scheduled for Tuesday?"
+     "t": "Is the shipment to Riverside Market still scheduled for Tuesday?"
     },
     {
      "s": "Man",
@@ -303,7 +303,7 @@
      "t": "Yes. I'll confirm the new time with the carrier and email you the tracking number."
     }
    ],
-   "k": "여: 하버 몰로 가는 배송은 여전히 화요일로 예정되어 있나요?\n남: 그랬는데, 하역장에서 지연이 생겼어요. 지게차를 수리 중이거든요.\n여: 그럼 수요일 아침에 보낼 수 있을까요?\n남: 네. 운송 업체와 새 시간을 확인해서 추적 번호를 이메일로 보내 드릴게요.",
+   "k": "여: 리버사이드 마켓으로 가는 배송은 여전히 화요일로 예정되어 있나요?\n남: 그랬는데, 하역장에서 지연이 생겼어요. 지게차를 수리 중이거든요.\n여: 그럼 수요일 아침에 보낼 수 있을까요?\n남: 네. 운송 업체와 새 시간을 확인해서 추적 번호를 이메일로 보내 드릴게요.",
    "options": [
     "A forklift is being repaired.",
     "The pallets are damaged.",
@@ -363,7 +363,7 @@
   },
   {
    "type": "vocab",
-   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe truck will ------- from the dock at 2:30 P.M.",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe truck will ------- from the dock at 1:30 P.M.",
    "options": [
     "unload",
     "depart",
@@ -371,7 +371,7 @@
     "assign"
    ],
    "answer": 1,
-   "explain": "트럭이 하역장에서 2시 30분에 출발한다는 뜻이므로 depart(출발하다)가 정답입니다. unload(짐을 내리다)는 목적어가 필요하고 from the dock과 어색하며, handle(처리하다)과 assign(배정하다)도 문맥에 맞지 않습니다."
+   "explain": "트럭이 하역장에서 1시 30분에 출발한다는 뜻이므로 depart(출발하다)가 정답입니다. unload(짐을 내리다)는 목적어가 필요하고 from the dock과 어색하며, handle(처리하다)과 assign(배정하다)도 문맥에 맞지 않습니다."
   },
   {
    "type": "reading",

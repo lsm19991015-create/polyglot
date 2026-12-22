@@ -1,0 +1,421 @@
+{
+  "no": 28,
+  "title": "문체와 격식",
+  "title_en": "Register and Tone",
+  "goal": "격식·비격식 표현과 완곡 표현을 구별해 상황에 맞게 쓸 수 있다.",
+  "grammar": [
+    {
+      "pattern": "We regret to inform you / Kindly note (격식 문체)",
+      "meaning": "We regret to inform you that ~(유감스럽지만 ~를 알려 드립니다), Kindly note that ~(~를 유의해 주십시오)는 공식 안내문과 통보문에 쓰는 격식 표현이다",
+      "explain": "We regret to inform you that ~은 거절, 불합격, 취소 같은 나쁜 소식을 공식적으로 전할 때 쓰는 정형 표현으로 뒤에 that절이 옵니다. 형태는 regret + to부정사(전하게 되어 유감)이며 ×We regret to informing you처럼 동명사로 바꾸면 틀립니다. Kindly note that ~과 Kindly + 동사원형(Kindly confirm, Kindly submit)은 공손한 지시·요청이며, please와 비슷하지만 더 격식 있고 문서에서 자주 보입니다. ×Kindly to note처럼 to를 붙이지 않고, 동사원형이 바로 따라옵니다. Part 5에서는 Kindly ------- the attached form에 note, review, complete 같은 동사원형을 고르는 문제나, We regret ------- inform you에서 to inform을 고르는 문제가 나옵니다. 한국어로는 '~해 주세요'와 '~해 주시기 바랍니다'의 차이가 크지 않아 문체 차이를 놓치기 쉽지만, 두 표현은 문체뿐 아니라 쓰이는 문서(공지·공문)가 정해져 있다는 점을 기억하세요. 모든 메시지에 남발하면 차갑게 들리므로 중요한 안내에만 씁니다.",
+      "examples": [
+        {
+          "t": "We regret to inform you that your application was not successful this year.",
+          "p": "",
+          "k": "올해 귀하의 지원이 채택되지 않았음을 알려 드리게 되어 유감입니다."
+        },
+        {
+          "t": "We regret to inform you that the workshop has been canceled.",
+          "p": "",
+          "k": "워크숍이 취소되었음을 알려 드리게 되어 유감입니다."
+        },
+        {
+          "t": "Kindly note that the office will be closed on Monday.",
+          "p": "",
+          "k": "월요일에는 사무실이 문을 닫는다는 점을 유의해 주시기 바랍니다."
+        },
+        {
+          "t": "Kindly submit the signed form by the end of the week.",
+          "p": "",
+          "k": "서명한 양식을 이번 주말까지 제출해 주시기 바랍니다."
+        }
+      ]
+    },
+    {
+      "pattern": "구어 vs 문어 표현 (get → obtain, ask for → request)",
+      "meaning": "get·ask for·need·tell 같은 구어 동사는 문서에서 obtain·request·require·inform 같은 격식 동사로 바꿔 쓴다",
+      "explain": "비즈니스 문서에서는 기본적인 구어 동사 대신 더 정확하고 격식 있는 동사를 씁니다. get은 obtain(얻다) 또는 receive(받다), ask for는 request(요청하다), need는 require(필요로 하다), tell은 inform(알리다), buy는 purchase(구매하다), help는 assist(돕다), start는 commence(시작하다)로 바꿉니다. 구어 표현이 틀린 영어는 아니므로 친한 동료에게 보내는 메모에서는 자연스럽지만, 고객 편지나 공문에서는 격식 동사가 기대됩니다. 형태도 달라서 inform은 inform + 사람 + that절(inform you that ~)이고 ×inform that ~, ×inform to you는 틀립니다. request는 request + 명사 또는 request that + 주어 + 동사원형 형태로도 쓰입니다. Part 5·6에서는 어휘 문제로 문맥의 격식도에 맞는 동사를 고르게 하므로, 문서 종류(고객 편지, 공문, 안내문)를 먼저 확인하세요. 앞뒤가 Dear Ms. Alvarez, Sincerely 같은 격식 틀이면 격식 동사를 선택합니다.",
+      "examples": [
+        {
+          "t": "To obtain a copy of the contract, please contact our legal office.",
+          "p": "",
+          "k": "계약서 사본을 받으시려면 법무 팀에 문의해 주십시오."
+        },
+        {
+          "t": "Clients may request an extension in writing.",
+          "p": "",
+          "k": "고객은 서면으로 기한 연장을 요청할 수 있습니다."
+        },
+        {
+          "t": "This position requires at least three years of consulting experience.",
+          "p": "",
+          "k": "이 직책은 컨설팅 경력 3년 이상이 필요합니다."
+        },
+        {
+          "t": "We would like to inform you that your order has been shipped.",
+          "p": "",
+          "k": "주문하신 상품이 발송되었음을 알려 드립니다."
+        }
+      ]
+    },
+    {
+      "pattern": "완곡 표현 (We are not in a position to)",
+      "meaning": "We are not in a position to ~는 '~할 수 없습니다'라는 직접적인 거절을 정중하게 돌려 말하는 완곡 표현이다",
+      "explain": "We are not in a position to + 동사원형은 can't, won't처럼 단호한 거절을 부드럽게 바꾼 문어체 표현으로, 권한이나 사정 때문에 지금은 어렵다는 뉘앙스를 줍니다. 같은 계열로 It appears that an error was made(오류가 있었던 것으로 보입니다), Unfortunately we are unable to ~, We would prefer not to ~, At this stage ~ 등이 있으며, 사람을 비난하는 You made a mistake 대신 수동태나 중립적 주어를 쓰는 것도 완곡 기법입니다. position 뒤에는 to부정사가 오므로 ×in a position of offering이나 ×in a position to offering처럼 동명사를 쓰면 틀립니다. Part 5에서는 in a position to ------- 뒤에 동사원형(approve, offer, discuss)을 고르거나, 'We are not in a ------- to'에서 position을 고르는 문제가 나옵니다. 한국어의 '어렵습니다'처럼 의미는 완곡해도 문법은 정확해야 하므로 to부정사 구조를 먼저 확인하세요. 거절문은 감사 → 완곡한 거절 → 한 가지 이유 → 대안의 순서로 쓰면 가장 자연스럽습니다.",
+      "examples": [
+        {
+          "t": "We are not in a position to offer a refund at this stage.",
+          "p": "",
+          "k": "현 단계에서는 환불을 해 드릴 수 있는 입장이 아닙니다."
+        },
+        {
+          "t": "Unfortunately, we are unable to extend the deadline.",
+          "p": "",
+          "k": "유감스럽게도 마감 기한을 연장해 드릴 수 없습니다."
+        },
+        {
+          "t": "It appears that an error was made in the order form.",
+          "p": "",
+          "k": "주문서에 오류가 있었던 것으로 보입니다."
+        },
+        {
+          "t": "We are not in a position to discuss the contract until legal approval is given.",
+          "p": "",
+          "k": "법무 승인이 나기 전에는 계약에 관해 논의드릴 수 있는 입장이 아닙니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "etiquette",
+      "r": "",
+      "k": "(명) 예절, 에티켓"
+    },
+    {
+      "w": "protocol",
+      "r": "",
+      "k": "(명) 규정, 절차"
+    },
+    {
+      "w": "courtesy",
+      "r": "",
+      "k": "(명) 예의, 정중함"
+    },
+    {
+      "w": "tone",
+      "r": "",
+      "k": "(명) 어조"
+    },
+    {
+      "w": "formal",
+      "r": "",
+      "k": "(형) 격식을 갖춘"
+    },
+    {
+      "w": "tactful",
+      "r": "",
+      "k": "(형) 눈치 있는, 배려하는"
+    },
+    {
+      "w": "diplomatic",
+      "r": "",
+      "k": "(형) 외교적인, 요령 있는"
+    },
+    {
+      "w": "salutation",
+      "r": "",
+      "k": "(명) 첫인사(Dear ~)"
+    },
+    {
+      "w": "closing",
+      "r": "",
+      "k": "(명) 맺음말"
+    },
+    {
+      "w": "professionalism",
+      "r": "",
+      "k": "(명) 전문성, 프로다운 태도"
+    },
+    {
+      "w": "confidentiality",
+      "r": "",
+      "k": "(명) 기밀 유지"
+    },
+    {
+      "w": "rapport",
+      "r": "",
+      "k": "(명) 친밀한 관계, 신뢰"
+    },
+    {
+      "w": "courteous",
+      "r": "",
+      "k": "(형) 공손한"
+    },
+    {
+      "w": "concise",
+      "r": "",
+      "k": "(형) 간결한"
+    },
+    {
+      "w": "acknowledge",
+      "r": "",
+      "k": "(동) 수신을 확인하다, 인정하다"
+    },
+    {
+      "w": "decline",
+      "r": "",
+      "k": "(동) 정중히 거절하다"
+    },
+    {
+      "w": "follow up",
+      "r": "",
+      "k": "(동) 후속 조치를 하다"
+    },
+    {
+      "w": "appropriate",
+      "r": "",
+      "k": "(형) 적절한"
+    },
+    {
+      "w": "punctuality",
+      "r": "",
+      "k": "(명) 시간 엄수"
+    },
+    {
+      "w": "honorific",
+      "r": "",
+      "k": "(명) 경칭(Dr., Ms. 등)"
+    }
+  ],
+  "dialogue": {
+    "scene": "의사소통 강사 베아트릭스 헤일(Beatrix Hale)이 오비탈 컨설팅의 신임 관리자 산제이 라오(Sanjay Rao)와 루시아 로메로(Lucía Romero)에게 글쓰기 문체를 코칭한다",
+    "lines": [
+      {
+        "s": "Beatrix",
+        "t": "Thanks for sending me your draft replies. Sanjay, let's start with yours. You wrote, \"We can't give you a refund.\" What register is that?",
+        "p": "",
+        "k": "초안 답장을 보내 줘서 고마워요. 산제이, 당신 것부터 볼게요. \"환불은 못 해 드립니다\"라고 썼는데, 어떤 문체일까요?"
+      },
+      {
+        "s": "Sanjay",
+        "t": "Quite casual, I suppose. The client's email sounded friendly, so I matched the tone.",
+        "p": "",
+        "k": "꽤 구어체인 것 같아요. 고객의 이메일이 친근해서 어조를 맞췄어요."
+      },
+      {
+        "s": "Beatrix",
+        "t": "Matching the tone is fine, but a refusal has to be diplomatic. Try this: \"We are not in a position to offer a refund at this stage.\"",
+        "p": "",
+        "k": "어조를 맞추는 건 좋지만 거절은 요령 있게 해야 해요. 이렇게 해 보세요. \"현 단계에서는 환불을 해 드릴 수 있는 입장이 아닙니다.\""
+      },
+      {
+        "s": "Lucía",
+        "t": "That sounds much more tactful. In my draft I wrote, \"Kindly note that the deadline has passed.\" Is that too stiff?",
+        "p": "",
+        "k": "훨씬 배려 있게 들리네요. 제 초안에는 \"마감이 지났음을 유의해 주시기 바랍니다\"라고 썼는데, 너무 딱딱한가요?"
+      },
+      {
+        "s": "Beatrix",
+        "t": "It's fine for a notice, but use it sparingly. I'd also replace \"ask for\" with \"request\" and \"get\" with \"obtain\" in your next line.",
+        "p": "",
+        "k": "공지에는 괜찮지만 아껴 쓰세요. 다음 줄에서는 \"ask for\"를 \"request\"로, \"get\"을 \"obtain\"으로 바꾸는 게 좋겠어요."
+      },
+      {
+        "s": "Lucía",
+        "t": "So: \"To obtain the report, please request access through the portal.\" That sounds more professional.",
+        "p": "",
+        "k": "그럼 \"보고서를 받으시려면 포털을 통해 접근 권한을 요청해 주십시오.\"가 되겠네요. 더 전문적으로 들려요."
+      },
+      {
+        "s": "Sanjay",
+        "t": "And for bad news about the contract? The client's director is waiting for our answer.",
+        "p": "",
+        "k": "그럼 계약에 관한 나쁜 소식은요? 고객사 이사가 우리 답변을 기다리고 있어요."
+      },
+      {
+        "s": "Beatrix",
+        "t": "Open with \"We regret to inform you that the contract extension has not been approved,\" then give one brief reason and offer an alternative. Use an honorific and surname in the salutation.",
+        "p": "",
+        "k": "\"계약 연장이 승인되지 않았음을 알려 드리게 되어 유감입니다\"로 시작하고, 간단한 이유 하나와 대안을 제시하세요. 첫인사에는 경칭과 성을 쓰고요."
+      },
+      {
+        "s": "Lucía",
+        "t": "And under our protocol we acknowledge every client email within one business day, right?",
+        "p": "",
+        "k": "그리고 우리 규정상 모든 고객 이메일은 영업일 하루 안에 수신 확인을 하는 거죠?"
+      },
+      {
+        "s": "Beatrix",
+        "t": "Right, and keep the message concise, under 150 words. Please come to the workshop on February 6 at 10:00 a.m. in Room 4B, and bring two recent emails with client names removed.",
+        "p": "",
+        "k": "맞아요, 그리고 메시지는 150단어 이내로 간결하게 쓰세요. 2월 6일 오전 10시 4B호 워크숍에 오고, 고객 이름을 지운 최근 이메일 두 건을 가져오세요."
+      },
+      {
+        "s": "Sanjay",
+        "t": "We'll be there. I'll close with \"Kind regards\" and follow up on Thursday.",
+        "p": "",
+        "k": "갈게요. 맺음말은 \"Kind regards\"로 하고 목요일에 후속 연락을 할게요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "지침서: 비즈니스 서신의 어조와 격식",
+    "text": "ORBITAL CONSULTING | Client Correspondence Guide\nTone and Register in Written Communication\nPrepared by Beatrix Hale, Communications Trainer | Version 3, January 14\n\nWhy tone matters\nA client rarely remembers a single sentence, but everyone remembers how a message made them feel. Good etiquette in writing protects our professionalism and builds rapport with clients before the first meeting. Courtesy costs nothing, and it is the quickest way to earn trust. This guide sets out three simple rules.\n\nRule 1: Match the register to the reader\nUse a formal tone with new clients, senior officials and anyone who has not written to you informally first. Choose the more courteous, precise verb: obtain rather than get, request rather than ask for, require rather than need, inform rather than tell. Begin with a salutation that uses an honorific and a surname, such as \"Dear Ms. Alvarez,\" until the client invites you to use a first name. Colleagues you know well may be addressed more casually, but anything sent to a client's director should be formal.\n\nRule 2: Soften bad news\nDirect refusals can sound abrupt, so be diplomatic and tactful. Instead of \"We can't give you a refund,\" write \"We are not in a position to offer a refund at this stage.\" Instead of \"You made a mistake,\" write \"It appears that an error was made in the order form.\" Formal notices often open with \"We regret to inform you that\" or \"Kindly note that,\" but do not use these phrases in every message, because too many of them can sound cold. To decline a request, thank the sender, give one brief reason and, where possible, suggest an alternative.\n\nRule 3: Be concise and reliable\nOur protocol is to acknowledge every client email within one business day, even if a full answer will take longer. Keep messages under 150 words and put the key request in the first two sentences. Respect confidentiality: never forward a client's financial data without written permission. Close with a specific next step, such as \"I will follow up on Thursday,\" and end with an appropriate closing, such as \"Kind regards\" or \"Sincerely,\" followed by your full name and title. Punctuality matters as much in writing as in meetings; if you promise an answer by Friday, send it by Friday.\n\nTraining\nNew managers must complete a one-hour writing workshop. The next session is on February 6 at 10:00 a.m. in Room 4B. Please bring two recent emails, with client names removed, for review.",
+    "p": "",
+    "k": "오비탈 컨설팅 | 고객 서신 지침\n서면 의사소통의 어조와 문체\n작성: 의사소통 강사 베아트릭스 헤일 | 3판, 1월 14일\n\n어조가 중요한 이유\n고객은 문장 하나하나를 기억하는 경우는 드물지만, 메시지가 어떤 느낌을 주었는지는 모두 기억합니다. 글쓰기에서의 좋은 예절은 우리의 전문성을 지켜 주고 첫 만남 전부터 고객과 신뢰 관계를 쌓아 줍니다. 예의는 비용이 들지 않으며 신뢰를 얻는 가장 빠른 길입니다. 이 지침은 세 가지 간단한 원칙을 제시합니다.\n\n원칙 1: 읽는 사람에게 문체를 맞추세요\n새 고객, 고위 관계자, 먼저 격식 없이 글을 보내지 않은 사람에게는 격식 있는 어조를 쓰십시오. 더 공손하고 정확한 동사를 고르세요. get 대신 obtain, ask for 대신 request, need 대신 require, tell 대신 inform을 씁니다. 고객이 이름을 부르라고 청하기 전까지는 \"Dear Ms. Alvarez,\"처럼 경칭과 성을 쓴 첫인사로 시작하세요. 잘 아는 동료에게는 좀 더 편하게 말해도 되지만, 고객사 이사에게 보내는 글은 반드시 격식을 갖춰야 합니다.\n\n원칙 2: 나쁜 소식은 부드럽게\n직접적인 거절은 퉁명스럽게 들릴 수 있으므로 요령 있고 배려 있게 쓰십시오. \"We can't give you a refund\" 대신 \"We are not in a position to offer a refund at this stage\"라고 쓰고, \"You made a mistake\" 대신 \"It appears that an error was made in the order form\"이라고 쓰십시오. 공식 통지는 흔히 \"We regret to inform you that\"이나 \"Kindly note that\"으로 시작하지만 너무 많이 쓰면 차갑게 들릴 수 있으므로 모든 메시지에 쓰지는 마십시오. 요청을 정중히 거절할 때는 보낸 사람에게 감사하고, 간단한 이유 하나를 들고, 가능하면 대안을 제안하세요.\n\n원칙 3: 간결하고 믿을 수 있게\n우리의 규정은 완전한 답변에 시간이 더 걸리더라도 모든 고객 이메일에 영업일 하루 안에 수신 확인을 하는 것입니다. 메시지는 150단어 이내로 쓰고 핵심 요청을 처음 두 문장에 넣으세요. 기밀을 지키십시오. 서면 허가 없이 고객의 재무 자료를 전달해서는 안 됩니다. \"I will follow up on Thursday\"처럼 구체적인 다음 단계로 마무리하고, \"Kind regards\"나 \"Sincerely\" 같은 적절한 맺음말 뒤에 전체 이름과 직함을 쓰십시오. 시간 엄수는 회의만큼 글에서도 중요합니다. 금요일까지 답하겠다고 약속했다면 금요일까지 보내세요.\n\n교육\n신임 관리자는 1시간짜리 글쓰기 워크숍을 이수해야 합니다. 다음 세션은 2월 6일 오전 10시 4B호입니다. 고객 이름을 지운 최근 이메일 두 건을 검토용으로 가져오십시오."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "Better to wait until the client invites you to.",
+        "Yes, it was sent on Monday.",
+        "In Room 4B.",
+        "Kind regards, then."
+      ],
+      "answer": 0,
+      "explain": "고객의 이름을 불러도 되느냐는 질문에 '고객이 청할 때까지 기다리는 게 좋다'고 답한 'Better to wait until the client invites you to.'가 알맞습니다. 'Kind regards, then.'은 맺음말 이야기라 질문에 대한 응답이 아닙니다.",
+      "script": [
+        {
+          "t": "Would it be all right if I used the client's first name in my email?"
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man suggest the woman do today?",
+      "options": [
+        "Waive the late fee",
+        "Send the full reply",
+        "Acknowledge the client's email",
+        "Offer a refund"
+      ],
+      "answer": 2,
+      "explain": "남자는 'Acknowledge their email today'라고 해 오늘은 수신 확인만 하라고 합니다. 'Send the full reply'는 재무 팀의 검토가 끝난 내일 보내라고 했으므로 오늘 할 일이 아닙니다.",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "The client asked us to waive the late fee, but I think we have to decline."
+        },
+        {
+          "s": "Man",
+          "t": "Then be tactful. Say, \"We are not in a position to waive the fee at this time,\" and offer a payment plan."
+        },
+        {
+          "s": "Woman",
+          "t": "Good idea. Should I send the reply today?"
+        },
+        {
+          "s": "Man",
+          "t": "Acknowledge their email today, and send the full reply tomorrow, after the finance team has reviewed it."
+        }
+      ],
+      "k": "여자: 고객이 연체료 면제를 요청했는데 거절해야 할 것 같아요.\n남자: 그럼 배려 있게 쓰세요. \"현재로서는 연체료를 면제해 드릴 수 있는 입장이 아닙니다\"라고 하고 분할 납부를 제안하세요.\n여자: 좋은 생각이에요. 오늘 답장을 보낼까요?\n남자: 오늘은 이메일 수신 확인만 하고, 내일 재무 팀이 검토한 뒤에 전체 답장을 보내세요."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are the listeners asked to bring to the workshop?",
+      "options": [
+        "A copy of the style guide",
+        "Their own laptops",
+        "A list of client names",
+        "Two recent emails with names removed"
+      ],
+      "answer": 3,
+      "explain": "화자는 'Please bring two recent emails with client names removed'라고 합니다. 'A list of client names'는 오히려 이름을 지우라고 했으므로 반대입니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Good afternoon, new managers. This is Beatrix Hale. A reminder that the writing workshop is on February 6 at 10:00 a.m. in Room 4B. Please bring two recent emails with client names removed, so that we can review the tone together. Participants will also practice replacing casual phrases, such as \"get\" and \"ask for,\" with more formal ones."
+        }
+      ],
+      "k": "신임 관리자 여러분, 안녕하세요. 베아트릭스 헤일입니다. 글쓰기 워크숍이 2월 6일 오전 10시 4B호에서 열린다는 점을 알려 드립니다. 어조를 함께 검토할 수 있도록 고객 이름을 지운 최근 이메일 두 건을 가져오세요. 참가자들은 \"get\"과 \"ask for\" 같은 구어 표현을 더 격식 있는 표현으로 바꾸는 연습도 하게 됩니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nKindly ------- that the office will be closed on Monday for the holiday.",
+      "options": [
+        "noting",
+        "note",
+        "noted",
+        "notes"
+      ],
+      "answer": 1,
+      "explain": "Kindly 뒤에는 동사원형이 와서 정중한 지시를 만들므로 note가 정답입니다. noting과 noted는 명령 형태가 아니고, notes는 3인칭 단수형이라 Kindly 뒤에 쓸 수 없습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease ------- receipt of this email by replying within one business day.",
+      "options": [
+        "apologize",
+        "decline",
+        "acknowledge",
+        "disclose"
+      ],
+      "answer": 2,
+      "explain": "이메일을 받았음을 알리라는 뜻이므로 acknowledge(수신을 확인하다)가 정답입니다. decline은 거절한다는 뜻이라 receipt와 어울리지 않고, disclose는 정보를 공개한다는 뜻이라 문맥이 다릅니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe manager's ------- response to the complaint calmed the client and kept the contract on track.",
+      "options": [
+        "tactful",
+        "blunt",
+        "reluctant",
+        "punctual"
+      ],
+      "answer": 0,
+      "explain": "불만을 가라앉혔다는 결과로 보아 배려 있는 응답이므로 tactful이 정답입니다. blunt는 퉁명스럽다는 뜻이라 고객을 진정시켰다는 결과와 맞지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 빈칸 [1]에 들어갈 가장 알맞은 문장을 고르세요.\nDear Ms. Alvarez,\nThank you for your email of March 4. We are not in a position to extend the deadline, but we can offer a short payment plan. [1]\nKind regards,\nSanjay Rao",
+      "options": [
+        "Let me know what you think, ok?",
+        "I will follow up with the details of the plan on Thursday.",
+        "Anyway, that's the best we can do.",
+        "Get back to us ASAP or we will cancel."
+      ],
+      "answer": 1,
+      "explain": "격식 있는 고객 이메일의 마무리로 구체적인 다음 단계를 제시한 'I will follow up with the details of the plan on Thursday.'가 알맞습니다. 'Anyway, that's the best we can do.'는 퉁명스러운 구어체라 앞의 완곡한 거절 문체와 어울리지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAlways use an ------- such as Dr. or Ms. with the client's surname in your first message.",
+      "options": [
+        "agreement",
+        "alternative",
+        "apology",
+        "honorific"
+      ],
+      "answer": 3,
+      "explain": "Dr., Ms.처럼 성 앞에 붙이는 말은 honorific(경칭)입니다. alternative와 agreement, apology는 Dr. 또는 Ms.와 같은 예시에 해당하지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 지침서를 읽고 질문에 답하세요.\nAccording to the guide, how should a writer decline a request?",
+      "options": [
+        "Apologize several times and ask for forgiveness",
+        "Forward the request to a senior manager",
+        "Thank the sender, give one brief reason and suggest an alternative",
+        "Open with \"We regret to inform you that\" in every message"
+      ],
+      "answer": 2,
+      "explain": "지침서는 'thank the sender, give one brief reason and, where possible, suggest an alternative'라고 합니다. 'Open with \"We regret to inform you that\" in every message'는 이 표현을 모든 메시지에 쓰면 차갑게 들린다고 했으므로 틀립니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 지침서를 읽고 질문에 답하세요.\nWhat does the guide say about phrases such as \"Kindly note that\"?",
+      "options": [
+        "Writers should never use them.",
+        "Writers should use them in every message.",
+        "They are suitable only for messages to colleagues.",
+        "Writers may use them, but not too often."
+      ],
+      "answer": 3,
+      "explain": "지침서는 이런 표현을 쓰되 'do not use these phrases in every message, because too many of them can sound cold'라고 합니다. 'Writers should use them in every message.'는 이 조언과 정반대입니다."
+    }
+  ]
+}

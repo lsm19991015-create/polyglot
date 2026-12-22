@@ -7,7 +7,7 @@
     {
       "pattern": "was/were + p.p., will be + p.p. (과거·미래 수동)",
       "meaning": "과거 수동은 was/were + p.p., 미래 수동은 will be + p.p.로 쓴다",
-      "explain": "수동태의 시제는 be동사의 형태로 나타내고 과거분사는 그대로 쓴다. 과거 수동은 was/were + p.p.(The parcel was dispatched on Monday.), 미래 수동은 will be + p.p.(The parcel will be delivered tomorrow.)이다. Part 5에서는 yesterday, last week 같은 과거 표현이나 tomorrow, by Friday 같은 미래 표현이 시제의 단서가 된다. 한국인 학습자는 ×The parcel will deliver tomorrow.처럼 will 뒤에 be를 빠뜨리거나, ×The order was sent yesterday by the clerk을 능동처럼 이해해서 will be sending, was sending 같은 진행형을 고르는 실수를 한다. will 뒤에는 항상 동사원형이 오므로 ×will been delivered, ×will is delivered도 틀린 형태다. 주어가 복수이면 were를 쓰는 것도 확인하자.",
+      "explain": "수동태의 시제는 be동사의 형태로 나타내고 과거분사는 그대로 쓴다. 과거 수동은 was/were + p.p.(The parcel was dispatched on Monday.), 미래 수동은 will be + p.p.(The parcel will be delivered tomorrow.)이다. Part 5에서는 yesterday, last week 같은 과거 표현이나 tomorrow, by Friday 같은 미래 표현이 시제의 단서가 된다. 한국인 학습자는 ×The parcel will deliver tomorrow.처럼 will 뒤에 be를 빠뜨리거나, 주어가 동작을 받는 쪽인데도 was sending, will be sending 같은 능동 진행형을 고르는 실수를 한다. will 뒤에는 항상 동사원형이 오므로 ×will been delivered, ×will is delivered도 틀린 형태다. 주어가 복수이면 were를 쓰는 것도 확인하자.",
       "examples": [
         {
           "t": "Your order was dispatched from our warehouse on Monday.",
@@ -34,7 +34,7 @@
     {
       "pattern": "has/have been + p.p. (완료 수동)",
       "meaning": "'이미 ~되었다'는 현재와 이어지는 결과는 has/have been + p.p.로 나타낸다",
-      "explain": "완료 수동은 has/have been + p.p. 형태로, 과거에 일어난 일의 결과가 지금도 이어지거나 방금 끝났음을 나타낸다: Your order has been shipped. 주어가 단수이면 has, 복수이면 have를 쓴다. already, yet, just, since, so far 같은 표현이 나오면 현재완료를 먼저 의심하자. 과거 수동은 yesterday처럼 구체적인 과거 시점과 함께 쓰고, 완료 수동은 그런 시점 없이 '지금까지의 결과'를 말한다는 점이 Part 5의 구별 포인트다. 한국인 학습자는 ×The order has shipped.처럼 been을 빼먹거나 ×The order has been ship.처럼 p.p. 대신 원형을 쓰는 실수를 자주 한다. been 뒤에는 목적어가 올 수 없다는 점도 기억하자.",
+      "explain": "완료 수동은 has/have been + p.p. 형태로, 과거에 일어난 일의 결과가 지금도 이어지거나 방금 끝났음을 나타낸다: Your order has been shipped. 주어가 단수이면 has, 복수이면 have를 쓴다. already, yet, just, since, so far 같은 표현이 나오면 현재완료를 먼저 의심하자. 과거 수동은 yesterday처럼 구체적인 과거 시점과 함께 쓰고, 완료 수동은 그런 시점 없이 '지금까지의 결과'를 말한다는 점이 Part 5의 구별 포인트다. 한국인 학습자는 ×The letter has sent.처럼 been을 빼먹거나 ×The letter has been send.처럼 p.p. 대신 원형을 쓰는 실수를 자주 한다. been 뒤에는 목적어가 올 수 없다는 점도 기억하자.",
       "examples": [
         {
           "t": "Your order has been shipped by express delivery.",
@@ -141,9 +141,9 @@
       "k": "(형) 깨지기 쉬운"
     },
     {
-      "w": "freight",
+      "w": "release",
       "r": "",
-      "k": "(명) 화물 운송"
+      "k": "(동) (세관 등에서) 내보내다, 통관시키다"
     },
     {
       "w": "express",
@@ -162,8 +162,14 @@
     }
   ],
   "dialogue": {
-    "scene": "스위프트라인 택배의 배송 담당 하야시 아유미가 고객 조지 파텔에게 전화로 주문 배송 상황을 알려 주고 있다.",
+    "scene": "고객 조지 파텔이 스위프트라인 택배에 전화해 배송 담당 하야시 아유미에게 주문한 상품의 배송 상황을 묻고 있다.",
     "lines": [
+      {
+        "s": "Ayumi",
+        "t": "Good morning. This is Swiftline Parcel. How can I help you?",
+        "p": "",
+        "k": "안녕하세요. 스위프트라인 택배입니다. 무엇을 도와드릴까요?"
+      },
       {
         "s": "George",
         "t": "Hello, this is George Patel. I placed an order last week, and it still hasn't arrived.",
@@ -172,9 +178,9 @@
       },
       {
         "s": "Ayumi",
-        "t": "Good morning, Mr. Patel. This is Swiftline Parcel. May I have your tracking number?",
+        "t": "I'm sorry to hear that, Mr. Patel. May I have your tracking number?",
         "p": "",
-        "k": "안녕하세요, 파텔 님. 스위프트라인 택배입니다. 운송장 번호를 알려 주시겠어요?"
+        "k": "죄송합니다, 파텔 님. 운송장 번호를 알려 주시겠어요?"
       },
       {
         "s": "George",
@@ -208,27 +214,27 @@
       },
       {
         "s": "Ayumi",
-        "t": "Yes, it will. The parcel is fragile, and the carrier has been told to hand it to you directly. The delivery can be rescheduled, or you can pick it up at our office.",
+        "t": "Yes, it will. The parcel is fragile, and the driver has been told to hand it to you directly. The delivery can be rescheduled, or you can pick it up at our office.",
         "p": "",
-        "k": "네, 필요합니다. 소포가 깨지기 쉬워서 운송 업체에 직접 전달하도록 안내해 두었습니다. 배송 일정을 다시 잡거나 저희 사무실에서 찾아가셔도 됩니다."
+        "k": "네, 필요합니다. 소포가 깨지기 쉬워서 기사에게 고객님께 직접 전달하라고 안내해 두었습니다. 배송 일정을 다시 잡거나 저희 사무실에서 찾아가셔도 됩니다."
       },
       {
         "s": "George",
-        "t": "I'll pick it up on Saturday. Is my address still correct?",
+        "t": "Can it be delivered in the afternoon instead? I'll be home after 2 P.M.",
         "p": "",
-        "k": "토요일에 찾으러 갈게요. 제 주소는 아직 맞나요?"
+        "k": "대신 오후에 배달받을 수 있을까요? 오후 2시 이후에는 집에 있어요."
       },
       {
         "s": "Ayumi",
-        "t": "Yes, your address has been checked. Our express service handles your freight, so the estimated time is accurate.",
+        "t": "Yes. The delivery has been rescheduled for tomorrow between 2 and 5 P.M., and your address has been checked.",
         "p": "",
-        "k": "네, 주소는 확인되었습니다. 저희 특급 서비스가 화물을 처리하므로 예상 시간은 정확합니다."
+        "k": "네. 배송 일정이 내일 오후 2시에서 5시 사이로 다시 잡혔고, 주소도 확인되었습니다."
       },
       {
         "s": "George",
-        "t": "Good. And if something is damaged, I'll get a refund?",
+        "t": "Good. And if anything is damaged, will I get a refund?",
         "p": "",
-        "k": "좋아요. 만약 손상된 것이 있으면 환불받을 수 있나요?"
+        "k": "좋아요. 그리고 혹시 손상된 것이 있으면 환불받을 수 있나요?"
       },
       {
         "s": "Ayumi",
@@ -317,7 +323,7 @@
         "A signature"
       ],
       "answer": 3,
-      "explain": "여자가 'Yes, a signature is required.'라고 했으므로 'A signature'가 정답입니다. 'An extra fee'는 배송 지연 이야기 때문에 헷갈릴 수 있지만 추가 요금은 언급되지 않았습니다."
+      "explain": "여자가 'Yes, a signature is required when the parcel arrives.'라고 했으므로 'A signature'가 정답입니다. 'An extra fee'는 배송 지연 이야기 때문에 헷갈릴 수 있지만 추가 요금은 언급되지 않았습니다."
     },
     {
       "type": "grammar",
@@ -345,15 +351,15 @@
     },
     {
       "type": "grammar",
-      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll of the damaged items ------- to the warehouse already.",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAll of the damaged items ------- to the supplier already.",
       "options": [
-        "returned",
-        "will return",
-        "was returned",
-        "have been returned"
+        "sent",
+        "will send",
+        "was sent",
+        "have been sent"
       ],
       "answer": 3,
-      "explain": "already는 현재완료의 단서이고 items는 반품되는 대상이므로 완료 수동 have been returned가 정답입니다. was returned는 주어 items(복수)와 수가 맞지 않고, returned와 will return은 능동이라 목적어가 필요합니다."
+      "explain": "already는 현재완료의 단서이고 items는 보내지는 대상이므로 완료 수동 have been sent가 정답입니다. was sent는 주어 items(복수)와 수가 맞지 않고, sent와 will send는 능동이라 뒤에 목적어가 필요합니다."
     },
     {
       "type": "grammar",
