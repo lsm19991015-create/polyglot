@@ -166,8 +166,10 @@ function make(u, next, { lang, level, hangul, collect }) {
   const units = []; pt.forEach((S, i) => { const K = pk.length === pt.length ? pk[i] : null; if (K && K.length === S.length) S.forEach((t, j) => units.push({ t, k: K[j], end: j === S.length - 1 })); else units.push({ t: S.join(lang === 'ko' ? ' ' : ''), S, k: K ? K.join(' ') : '', end: true }); });
   const LIM = lang === 'ko' ? 430 : lang === 'ja' ? 420 : 300; let used = 0; const take = []; let cut = false;
   for (const x of units) { if (take.length && used + x.t.length > LIM) { cut = true; break; } take.push(x); used += x.t.length; }
-  const rp = [[]]; const uh = x => lines(x.t, 43) * 58 + lines(x.k, 52) * 43;
-  let acc = 0; take.forEach(x => { const y = uh(x); if (rp[rp.length - 1].length && acc + y > 560) { rp.push([]); acc = 0; } rp[rp.length - 1].push(x); acc += y; });
+  // 쪽 나누기: 높이는 이어 붙인 길이로 어림하고, 쪽마다 분량을 고르게
+  const ph = P => Math.ceil(P.reduce((a, x) => a + wid(x.t), 0) / 41) * 58 + (P.some(x => x.k) ? Math.ceil(P.reduce((a, x) => a + wid(x.k), 0) / 50) * 43 : 0);
+  let np = 1; while (np < take.length && ph(take) / np > 545) np++;
+  const rp = []; { let rest = take.slice(); for (let left = np; left > 0; left--) { const goal = ph(rest) / left, P = [rest.shift()]; while (rest.length >= left && (left === 1 || ph([...P, rest[0]]) <= Math.max(goal + 40, 0))) P.push(rest.shift()); rp.push(P); } }
   rp.forEach((P, i) => {
     const head = T('읽기', 'Reading') + (rp.length > 1 ? ` ${i + 1} / ${rp.length}` : '');
     const bits = P.flatMap((x, a) => (x.S || [x.t]).map((t, b) => ({ t, k: `r${a}_${b}` })));

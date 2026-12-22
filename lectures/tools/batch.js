@@ -36,7 +36,7 @@ async function pcm(files) {   // mp3 여러 개를 한 번에 풀기 (ffmpeg 한
   fs.rmSync(dir, { recursive: true }); return map;
 }
 // 말소리 크기를 목소리마다 같게
-const level16 = x => { let s = 0, n = 0; for (const v of x) if (Math.abs(v) > 600) { s += v * v; n++; } const g = Math.min(4, 3900 / Math.sqrt(s / Math.max(1, n))); const o = new Int16Array(x.length); for (let i = 0; i < x.length; i++) { const y = x[i] * g; o[i] = Math.abs(y) < 26000 ? y : Math.sign(y) * (26000 + 6500 * Math.tanh((Math.abs(y) - 26000) / 6500)); } return o; };
+const level16 = x => { let s = 0, n = 0; for (const v of x) if (Math.abs(v) > 600) { s += v * v; n++; } const g = Math.min(5, 5600 / Math.sqrt(s / Math.max(1, n))); const o = new Int16Array(x.length); for (let i = 0; i < x.length; i++) { const y = x[i] * g; o[i] = Math.abs(y) < 20000 ? y : Math.sign(y) * (20000 + 8500 * Math.tanh((Math.abs(y) - 20000) / 8500)); } return o; };
 
 const doc = r => `<!doctype html><html lang="${UI.tts}"><head><meta charset="utf-8"><base href="file://${A.ROOT}/">
 <link rel="stylesheet" href="assets/fonts/pretendard/pretendardvariable-dynamic-subset.css"><link rel="stylesheet" href="assets/fonts/noto-sans-sc/noto-sans-sc.css"><link rel="stylesheet" href="assets/fonts/pretendard-jp/pretendardvariable-jp-dynamic-subset.css"><link rel="stylesheet" href="fonts.css"><style>${css}</style></head>
