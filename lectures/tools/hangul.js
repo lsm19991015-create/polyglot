@@ -5,6 +5,6 @@ for (const lang of process.argv.slice(2)) {
   const c = new Map();
   for (const level of fs.readdirSync(path.join(A.ROOT, 'books', lang))) { const U = A.load(lang, level); U.forEach((u, i) => A.make(u, U[i + 1], { lang, level, collect: c })); }
   fs.mkdirSync(path.join(__dirname, 'work'), { recursive: true });
-  fs.writeFileSync(path.join(__dirname, 'work', `hangul-${lang}.json`), execFileSync(process.env.PYTHON || 'python3', [path.join(__dirname, 'hangul.py'), lang], { input: JSON.stringify([...c.values()]), maxBuffer: 1e9 }));
-  console.log(lang, c.size);
+  const out = path.join(__dirname, 'work', `hangul-${lang}.json`); fs.writeFileSync(out + '.tmp', execFileSync(process.env.PYTHON || 'python3', [path.join(__dirname, 'hangul.py'), lang], { input: JSON.stringify([...c.values()]), maxBuffer: 1e9 }));
+  fs.renameSync(out + '.tmp', out); console.log(lang, c.size);
 }
