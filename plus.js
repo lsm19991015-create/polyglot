@@ -56,8 +56,8 @@ const titled=(lang,h)=>h.replace("<h1",'<h1 lang="'+ATTR[lang]+'" translate="no"
 function read(lang,level,id){
  const d=data("read",lang),h=(t,s)=>pageHead(t,s);if(!d)return h(LMETA[lang].name+" "+KINDS.read[0],"")+wait;
  const all=B().levels(lang).filter(l=>d[l]),lv=levelOf(lang,all,level),x=isOpen(lang,lv)&&d[lv].find((_,i)=>String(i+1)===id);
- if(!x)return h(LMETA[lang].name+" "+KINDS.read[0],KINDS.read[1])+tabs("read",lang,all,lv)+(isOpen(lang,lv)?'<section class="panel list-panel tl-units">'+d[lv].map((x,i)=>{const r=rec("read",lang,lv+"/"+(i+1));return row("read/"+lang+"/"+lv+"/"+(i+1),r,i+1,T(lang,x.t),S(x.tk),r?'<em class="tl-pct">'+r.s+'%</em>':'');}).join("")+'</section>':locked(lang));
- return text(lang,"read/"+lang+"/"+lv+"/"+id,x,x.tk,d[lv][Number(id)]?["read/"+lang+"/"+lv+"/"+(Number(id)+1),"다음 글"]:null);
+ if(!x)return h(LMETA[lang].name+" "+KINDS.read[0],KINDS.read[1])+tabs("read",lang,all,lv)+(isOpen(lang,lv)?'<section class="panel list-panel tl-units">'+d[lv].map((x,i)=>{const r=rec("read",lang,lv+"/"+(i+1));return row("read/"+lang+"/"+lv+"/"+(i+1),r,i+1,T(lang,x.t),typeof x.tk==="string"?S(x.tk):G(lang,x.tk),r?'<em class="tl-pct">'+r.s+'%</em>':'');}).join("")+'</section>':locked(lang));
+ return text(lang,"read/"+lang+"/"+lv+"/"+id,x,gl(lang,x.tk),d[lv][Number(id)]?["read/"+lang+"/"+lv+"/"+(Number(id)+1),"다음 글"]:null);
 }
 /* A text with its translation, words and questions; next: [route, name], shown once the questions are answered. */
 function text(lang,key,x,sub,next){

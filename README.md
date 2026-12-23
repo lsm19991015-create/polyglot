@@ -14,6 +14,8 @@
 - **연습 도구:** 교재 문장으로 하는 받아쓰기와 말하기 연습(브라우저 음성 인식), 교재 단어 시험, 급수별 문법 사전과 문형 비교가 연습 메뉴에 있습니다(`tools.js`). 문법 사전 목록은 `node books/grammar.cjs`로 만듭니다.
 - **한자 익히기:** 일본어(JLPT 급수별)와 중국어(HSK 급수별) 교재에 나오는 한자의 훈음, 읽기, 획순, 단어를 보고 화면에 따라 씁니다(`kanji.js`). 자료는 교재와 `kanji/hun.txt`(훈음)로 `node kanji/build.cjs <node_modules>`가 만듭니다.
 - **발음 구별·관용구와 속담·이어지는 이야기:** `drill.js`와 `plus.js`가 보여 주고 자료는 `drill/`과 `plus/story-*.json`에 있습니다.
+- **시험 보충 단어:** 교재에 없는 토익·HSK 3.0 단어를 연습 → 단어 시험에서 급수별로 외웁니다(`plus/words-*.json`).
+- **HSK 3.0 레벨 테스트:** 2026년 12월 정기시험부터 쓰는 새 형식의 1~6급 시험이 급수마다 2회 있습니다(`lt/zh/H1`~`H6`). 문항 수와 시간은 汉考国际가 공개한 시험 구조를 따르고, 문제는 직접 만들었습니다. 합격 기준 60%는 연습용입니다.
 - **오답 해설:** 틀린 문제에는 내가 고른 답이 왜 틀렸는지 나옵니다(`why.js`). 보기별 이유는 `why/src`에 쓰고 `node why/build.cjs`로 만듭니다. 없으면 기존 해설에서 고른 보기를 설명한 부분을 보여 줍니다.
 - **오답 복습:** 교재, 모의고사, 레벨 테스트에서 틀린 문제가 복습 카드로 저장됩니다(`wrong.js`). 예전 시험의 틀린 문제는 관리자가 회원 관리 → 레벨 → 틀린 문제 넣기에서 번호로 넣을 수 있습니다(`given.js`).
 - **숙제:** 관리자와 교사가 단원, 시험, 연습을 숙제로 내고 학생별 완료 여부와 점수를 봅니다(`homework.js`). 숙제는 회원 문서(`members/{uid}.homework`)에 저장됩니다.
@@ -41,6 +43,8 @@
 | 한국어 단어 | 국립국어원 한국어기초사전 (CC BY-SA 2.0 KR) |
 | 영어 단어 | wordfreq (CC BY-SA 4.0), CMUdict (BSD). 한국어 뜻은 직접 작성 (CC BY-SA 4.0) |
 | 중국어 단어 | hanjadict (CC BY-SA 4.0, CC-CEDICT 기반), complete-hsk-vocabulary (MIT) |
+| HSK 3.0 시험 보충 단어 목록 | hsk30 (MIT), @leonsilicon/hsk3.1 (MIT). 뜻과 예문은 직접 작성 |
+| HSK 3.0 시험 구조 | 汉考国际, 新版HSK（1-6级）考试结构与样题示例 (문항 수·시간만 참고) |
 | Firebase JS SDK (`vendor/`) | Apache License 2.0 |
 | 학습 로드맵·교재 표지 그림 (`scenes-levels.js`) | 코드로 직접 그린 SVG 일러스트 |
 | 한자 획순 (`kanji/*-*.json`) | 중국어: hanzi-writer-data(Make Me a Hanzi, Arphic Public License). 일본어: hanzi-writer-data-jp(Make Me a Hanzi·animCJK, Arphic Public License·LGPL). `licenses/hanzi-*` |

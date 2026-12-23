@@ -19,8 +19,10 @@ for(const lang of ["ja","zh"]){
  for(const lv of LV[lang])for(let i=1;i<=50;i++)for(const v of J(__dirname+"/../books/"+lang+"/"+lv+"/u"+String(i).padStart(2,"0")+".json").vocab)for(const c of new Set(v.w))if(HAN.test(c)){
   const x=all.get(c)||{c,l:lv,w:[]};all.set(c,x);if(!x.w.some(w=>w[0]===v.w))x.w.push([v.w,v.r||"",v.k,lv+"/"+i]);}
  let n=0,none=0;const levels=Object.fromEntries(LV[lang].map(l=>[l,[]]));
+ /* The rest of the 2,136 characters for general use (常用漢字), which the textbooks do not have: kanji/more.txt, character|name|word,reading,meaning;… */
+ const more=new Map();if(lang==="ja")for(const l of fs.readFileSync(__dirname+"/more.txt","utf8").split("\n").filter(Boolean)){const [c,name,w]=l.split("|");if(all.has(c))continue;more.set(c,name);all.set(c,{c,l:"N"+(K.get(c)?.jlpt||1),w:w.split(";").map(x=>[...x.split(","),""])});}
  for(const x of all.values()){
-  let t=toT[lang](x.c);if([...t].length!==1)t=x.c;const name=hun.get(t);if(!name)throw Error("no Korean name: "+t+" ("+x.c+")");
+  let t=toT[lang](x.c);if([...t].length!==1)t=x.c;const name=more.get(x.c)||hun.get(t);if(!name)throw Error("no Korean name: "+t+" ("+x.c+")");
   let read,strokes=null;const ink1=ink[lang]+x.c+".json";if(fs.existsSync(ink1))strokes=J(ink1);else none++;
   if(lang==="ja"){const k=K.get(x.c);if(k?.jlpt)x.l="N"+k.jlpt;/* Readings the textbook words use come first. */
    const use=r=>-x.w.filter(w=>w[1].includes(hira(r).split(".")[0])).length,sort=a=>[...new Set((a||[]).map(r=>r.replace(/-/g,"")))].map((r,i)=>[use(r)+i/100,r]).sort((p,q)=>p[0]-q[0]).map(p=>p[1]);read=[sort(k?.on_readings).slice(0,4),sort(k?.kun_readings).slice(0,5)];}
