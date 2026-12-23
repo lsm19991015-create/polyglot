@@ -90,7 +90,7 @@ document.addEventListener("click",e=>{
  /* Every card of this test, whether or not it is due today. */
  if(r)reviewStart(Object.keys(state.cards).filter(k=>k.startsWith("q:"+r.dataset.testReview+"#")));
 });
-function review(tab){
+function review(tab){globalThis.KotobaLang?.mend?.();
  if(reviewRun)return reviewSession();
  const tabs='<nav class="rv-tabs" aria-label="복습 노트">'+[["review","복습 카드",Object.keys(state.cards).length],["review/tests","시험 기록",testsTaken().length]].map(([h,t,n],i)=>'<a href="#'+h+'"'+((tab==="tests")===!!i?' aria-current="page"':'')+'>'+t+' <em>'+n+'</em></a>').join("")+'</nav>';
  if(tab==="tests")return pageHead("복습 노트","내가 본 시험의 점수와 틀린 문제를 모아 봅니다.")+tabs+testRecords();
@@ -106,7 +106,7 @@ function review(tab){
  '<label class="rv-search">'+ic("search",16)+'<input type="search" id="review-query" placeholder="카드 검색" aria-label="카드 검색" value="'+attr(reviewQuery)+'"></label></div>':'')+
  '<div id="review-list">'+reviewList()+'</div>';
 }
-function reviewStart(some){
+function reviewStart(some){globalThis.KotobaLang?.mend?.();
  const keys=some||Object.keys(state.cards).filter(k=>state.cards[k].due<=todayKey());if(!keys.length)return;
  for(let i=keys.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[keys[i],keys[j]]=[keys[j],keys[i]];}
  reviewRun={keys,total:keys.length,index:0,show:false,missed:new Set(),known:0};render();
