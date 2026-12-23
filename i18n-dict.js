@@ -4777,4 +4777,5 @@ globalThis.POLYGLOT_I18N={
 "듣고 찾기": {"en": "Listen and find", "ja": "聞いて探す", "zh": "听音找词"},
 "다른 풍경": {"en": "Other scenes", "ja": "ほかの風景", "zh": "其他风景"},
 "그림을 옆으로 밀면 더 볼 수 있습니다.": {"en": "Slide the picture sideways to see more.", "ja": "絵を横にずらすと続きが見られます。", "zh": "左右滑动图片可以看到更多。"},
+"새 버전이 있습니다": {"en": "A new version is available", "ja": "新しいバージョンがあります", "zh": "有新版本"},
 };
