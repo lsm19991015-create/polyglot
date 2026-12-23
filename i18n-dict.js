@@ -4869,4 +4869,9 @@ globalThis.POLYGLOT_I18N={
 "숫자 키로 답을 고르고 Enter 키로 다음 문제로 갑니다.": {"en": "Use the number keys to answer and Enter for the next question.", "ja": "数字キーで答えを選び、Enterキーで次の問題へ進みます。", "zh": "按数字键选择答案，按 Enter 键进入下一题。"},
 "이름, 이메일, 반": {"en": "Name, email or class", "ja": "名前、メール、クラス", "zh": "姓名、邮箱或班级"},
 "이 반만 보기": {"en": "Show only this class", "ja": "このクラスだけ見る", "zh": "只看这个班"},
+"글을 읽다가 모르는 단어가 나왔습니다.": {"en": "I found a word I don't know while reading.", "ja": "読んでいて知らない単語が出てきました。", "zh": "阅读时遇到了不认识的单词。"},
+"교재의 대화와 읽기에서 단어를 누르면 뜻이 바로 나옵니다. 책갈피를 누르면 복습 노트에 저장됩니다.": {"en": "Tap a word in a textbook dialogue or reading to see its meaning. Tap the bookmark to save it to your review notes.", "ja": "教材の会話や読解で単語を押すと、すぐに意味が出ます。しおりを押すと復習ノートに保存されます。", "zh": "在教材的对话和阅读中点按单词，会立即显示意思。点按书签即可保存到复习本。"},
+"교재 열기": {"en": "Open the textbook", "ja": "教材を開く", "zh": "打开教材"},
+"컴퓨터에서 문제를 빨리 풀고 싶습니다.": {"en": "I want to answer questions faster on a computer.", "ja": "パソコンで問題を速く解きたいです。", "zh": "想在电脑上更快地做题。"},
+"숫자 키로 답을 고르고 Enter 키로 다음 문제로 갈 수 있습니다. 검색은 / 키로 엽니다.": {"en": "Choose an answer with the number keys and press Enter for the next question. Press / to search.", "ja": "数字キーで答えを選び、Enterキーで次の問題へ進めます。検索は / キーで開きます。", "zh": "用数字键选择答案，按 Enter 键进入下一题。按 / 键打开搜索。"},
 };
