@@ -4857,4 +4857,10 @@ globalThis.POLYGLOT_I18N={
 "{0}문제가 남았습니다. 번호를 누르면 그 문제로 갑니다.": {"en": "{0} left. Tap a number to go to that question.", "ja": "あと{0}問あります。番号を押すとその問題に移動します。", "zh": "还剩{0}题。点击题号可跳转到该题。"},
 "모든 문제에 답했습니다. 제출하면 채점하고 해설을 보여 드립니다.": {"en": "You answered every question. Hand it in to see your score and the explanations.", "ja": "すべての問題に答えました。提出すると採点と解説を表示します。", "zh": "所有题目都已作答。提交后会显示评分和解析。"},
 "계속 풀기": {"en": "Keep going", "ja": "続けて解く", "zh": "继续作答"},
+"월간 보고서": {"en": "Monthly reports", "ja": "月間レポート", "zh": "月度报告"},
+"월간 보고서 인쇄": {"en": "Print monthly reports", "ja": "月間レポートを印刷", "zh": "打印月度报告"},
+"학생마다 한 장씩 이어서 인쇄하거나 PDF 하나로 저장합니다.": {"en": "Print one page per learner, or save them all as one PDF.", "ja": "学生1人1枚で続けて印刷、またはPDF1つに保存します。", "zh": "每位学生一页连续打印，或保存为一个PDF。"},
+"달": {"en": "Month", "ja": "月", "zh": "月份"},
+"모든 학생 인쇄": {"en": "Print for everyone", "ja": "全員分を印刷", "zh": "打印全部学生"},
+"인쇄할 학습 기록이 없습니다.": {"en": "There is no record to print.", "ja": "印刷する学習記録がありません。", "zh": "没有可打印的学习记录。"},
 };

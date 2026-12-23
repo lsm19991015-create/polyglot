@@ -61,7 +61,12 @@ document.addEventListener("click",async e=>{
  catch(x){console.warn(x);b.disabled=false;toast(T8("의견을 저장하지 못했습니다. 다시 시도해 주세요."));}
 });
 addEventListener("hashchange",e=>{if(!location.hash.startsWith("#monthly/"))people=null;});
+/* The sheets of several learners in one go, one page each. */
+function printAll(list,m){
+ const l=list.filter(p=>p.study&&(Object.keys(p.study.activity||{}).some(d=>d.startsWith(m))||Object.keys(p.study.book||{}).length));if(!l.length){toast(T8("인쇄할 학습 기록이 없습니다."));return;}
+ PolyglotPrint.run(l.map(p=>'<div class="mr-one">'+sheet(p,m)+'</div>').join(""));
+}
 /* The line on the growth page. */
 const row=()=>'<a class="panel rp-line" href="#monthly/me">'+ic("chart",18)+'<span class="grow"><b>월간 학습 보고서</b><small>한 달 동안 공부한 내용을 한 장으로 보고 인쇄합니다</small></span>'+ic("chev",15)+'</a>';
-globalThis.PolyglotMonthly={page,row,count};
+globalThis.PolyglotMonthly={page,row,count,printAll,move,label};
 })();

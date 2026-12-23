@@ -5,7 +5,7 @@
    members/{uid}.notice = {t, at, g}      the notice shown on the learner's home until they close it (state.noticeSeen = at) */
 (()=>{
 const S=t=>'<span>'+esc(t)+'</span>',T8=x=>globalThis.PolyglotI18n?.tr(x)??x;
-let people=null,failed=false,busy=false;const open=new Set(),form={t:"",g:""};
+let people=null,failed=false,busy=false;const open=new Set(),form={t:"",g:""};let month=todayKey().slice(0,7);
 const names=()=>[...new Set([...(state.classes||[]),...(people||[]).flatMap(m=>m.groups||[])])].sort((a,b)=>a.localeCompare(b,"ko"));
 const inside=g=>people.filter(m=>!g||m.groups?.includes(g));
 async function load(){try{people=(await PolyglotAccount.members()).filter(m=>m.status==="approved"&&m.id!==viewer.id).sort((a,b)=>a.name.localeCompare(b.name,"ko"));failed=false;}catch(e){console.warn(e);people=[];failed=true;}if(location.hash==="#classes")render(false);}
@@ -18,7 +18,7 @@ async function save(list,field,value){
 }
 function groupCard(g){
  const who=inside(g);
- return '<details class="hw-row cl-row" data-cl-row="'+attr(g)+'"'+(open.has(g)?" open":"")+'><summary><b translate="no">'+esc(g)+'</b><span>'+S("학생 "+who.length+"명")+'</span></summary><div class="hw-people">'+people.map(m=>'<label><input type="checkbox" data-cl-in="'+attr(m.id)+'" data-g="'+attr(g)+'"'+(m.groups?.includes(g)?" checked":"")+'><span translate="no">'+esc(m.name)+'</span></label>').join("")+'</div><div class="group"><button type="button" class="btn" data-cl="drop" data-g="'+attr(g)+'">반 지우기</button></div></details>';
+ return '<details class="hw-row cl-row" data-cl-row="'+attr(g)+'"'+(open.has(g)?" open":"")+'><summary><b translate="no">'+esc(g)+'</b><span>'+S("학생 "+who.length+"명")+'</span></summary><div class="hw-people">'+people.map(m=>'<label><input type="checkbox" data-cl-in="'+attr(m.id)+'" data-g="'+attr(g)+'"'+(m.groups?.includes(g)?" checked":"")+'><span translate="no">'+esc(m.name)+'</span></label>').join("")+'</div><div class="group">'+(who.length?'<button type="button" class="btn" data-cl="print" data-g="'+attr(g)+'">'+ic("printer",15)+'<span>월간 보고서 인쇄</span></button>':'')+'<button type="button" class="btn" data-cl="drop" data-g="'+attr(g)+'">반 지우기</button></div></details>';
 }
 function page(){
  if(viewer.role!=="owner")return home();
@@ -28,6 +28,7 @@ function page(){
  const gs=names(),by=new Map();for(const m of people)if(m.notice?.t){const k=m.notice.at+"|"+m.notice.t;by.set(k,[...(by.get(k)||[]),m]);}
  return top+'<div class="hw"><section class="panel hw-over"><h2>반</h2>'+(gs.length?gs.map(groupCard).join(""):'<p class="empty-small">아직 만든 반이 없습니다.</p>')+
   '<form class="cl-new" data-cl-form><label class="field"><span>새 반 이름</span><input name="g" maxlength="20" required placeholder="예: 월수 저녁반"></label><button class="btn">'+ic("plusbox",16)+'<span>반 만들기</span></button></form></section>'+
+  '<section class="panel hw-over"><h2>월간 보고서</h2><p class="muted">학생마다 한 장씩 이어서 인쇄하거나 PDF 하나로 저장합니다.</p><div class="cl-send"><label class="field"><span>달</span><select id="cl-month">'+[0,-1,-2].map(n=>{const m=PolyglotMonthly.move(todayKey().slice(0,7),n);return '<option value="'+m+'"'+(m===month?" selected":"")+'>'+esc(T8(PolyglotMonthly.label(m)))+'</option>';}).join("")+'</select></label><button type="button" class="btn" data-cl="print" data-g=""'+(people.length?"":" disabled")+'>'+ic("printer",15)+'<span>모든 학생 인쇄</span></button></div></section>'+
   '<section class="panel hw-over"><h2>공지 보내기</h2><p class="muted">학생이 확인을 누를 때까지 첫 화면 위에 보입니다. 새 공지를 보내면 전 공지는 사라집니다.</p><label class="field"><span>내용</span><textarea id="cl-text" rows="3" maxlength="300">'+esc(form.t)+'</textarea></label>'+
   '<div class="cl-send"><label class="field"><span>받는 사람</span><select id="cl-to"><option value="">'+esc(T8("모든 학생 "+people.length+"명"))+'</option>'+gs.map(g=>'<option value="'+attr(g)+'"'+(form.g===g?" selected":"")+' translate="no">'+esc(g)+' ('+inside(g).length+')</option>').join("")+'</select></label><button type="button" class="btn primary" data-cl="send"'+(form.t.trim()?"":" disabled")+'>공지 보내기</button></div>'+
   (by.size?'<h3>지금 보이는 공지</h3><ul class="gv-given">'+[...by].sort((a,b)=>b[1][0].notice.at-a[1][0].notice.at).map(([k,ms])=>'<li><div class="grow"><b translate="no">'+esc(ms[0].notice.t)+'</b><small>'+esc(todayKey(new Date(ms[0].notice.at)))+' · '+(ms[0].notice.g?'<span translate="no">'+esc(ms[0].notice.g)+'</span> · ':'')+S("받은 학생 "+ms.length+"명")+' · '+S("확인 "+ms.filter(m=>m.noticeSeen>=m.notice.at).length+"명")+'</small></div><button type="button" class="btn" data-cl="end" data-k="'+attr(k)+'">내리기</button></li>').join("")+'</ul>':'')+'</section></div>';
@@ -36,13 +37,14 @@ document.addEventListener("click",async e=>{
  const c=e.target.closest?.("[data-notice-ok]");if(c){state.noticeSeen={at:Number(c.dataset.noticeOk)};persist();c.closest(".nt").remove();return;}
  const b=e.target.closest?.("[data-cl]");if(!b)return;const k=b.dataset.cl,g=b.dataset.g;
  if(k==="load"){people=null;render(false);return;}
+ if(k==="print"){PolyglotMonthly.printAll(inside(g),month);return;}
  if(k==="drop"){if(!confirm(T8("이 반을 지울까요? 학생과 학습 기록은 그대로 남습니다.")))return;if(await save(inside(g),"groups",m=>{const a=m.groups.filter(x=>x!==g);return a.length?a:null;})){state.classes=(state.classes||[]).filter(x=>x!==g);if(form.g===g)form.g="";persist();toast(T8("반을 지웠습니다."));}}
  if(k==="send"){const to=inside(form.g),n={t:form.t.trim(),at:Date.now(),...(form.g?{g:form.g}:{})};if(!n.t)return;if(!to.length){toast(T8("받을 학생이 없습니다."));return;}b.disabled=true;if(await save(to,"notice",()=>n)){form.t="";toast(T8("공지를 보냈습니다."));}}
  if(k==="end"){const to=people.filter(m=>m.notice&&m.notice.at+"|"+m.notice.t===b.dataset.k);if(await save(to,"notice",()=>null))toast(T8("공지를 내렸습니다."));}
  render(false);
 });
 document.addEventListener("change",async e=>{
- const i=e.target.closest?.("[data-cl-in]");if(e.target.id==="cl-to"){form.g=e.target.value;return;}if(!i)return;
+ const i=e.target.closest?.("[data-cl-in]");if(e.target.id==="cl-to"){form.g=e.target.value;return;}if(e.target.id==="cl-month"){month=e.target.value;return;}if(!i)return;
  const m=people.find(m=>m.id===i.dataset.clIn),g=i.dataset.g,on=i.checked;if(busy){i.checked=!on;return;}
  /* An emptied class keeps its name. */
  const had=names();if(!await save([m],"groups",()=>{const a=(m.groups||[]).filter(x=>x!==g);if(on)a.push(g);return a.length?a:null;}))i.checked=!on;

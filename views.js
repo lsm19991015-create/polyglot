@@ -88,7 +88,10 @@ document.addEventListener("click",e=>{
 addEventListener("hashchange",()=>{if(!location.hash.startsWith("#view/")){at={};game=null;}});
 /* On a phone, start where the things are. */
 new MutationObserver(()=>{const f=document.querySelector(".vw-frame:not([data-set])");if(!f)return;f.dataset.set="1";const sc=DATA[at.lang]?.[at.n];if(sc&&f.scrollWidth>f.clientWidth)f.scrollLeft=sc.w.reduce((n,w)=>n+w[0],0)/sc.w.length/1200*f.scrollWidth-f.clientWidth/2;}).observe(document.querySelector("#layout"),{childList:true,subtree:true});
+/* On a computer the card shows about two thirds of the picture: the part around its subject (middle, 0–1200). */
+const FOCUS={ja:[850,830,810,620,650,900,560,820,690,680],ko:[900,690,740,890,750,800,900,880,690,660],en:[850,640,780,720,820,560,800,620,720,640],zh:[830,810,840,770,860,700,730,680,640,700]};
+const framed=(lang,n)=>{const s=sceneById(art(lang,n));return matchMedia("(max-width:760px)").matches?s:s.replace('viewBox="0 0 1200 400"','viewBox="'+Math.min(440,Math.max(0,FOCUS[lang][n-1]-380))+' 0 760 400"');};
 /* The picture on a language home. */
-const card=lang=>{const n=today(lang);return '<a class="next-art" href="#view/'+lang+'">'+'<span aria-hidden="true">'+sceneById(art(lang,n))+'</span><span class="next-tag">'+ic("search",13)+'<span>그림 속 단어 배우기</span></span></a>';};
+const card=lang=>{const n=today(lang);return '<a class="next-art" href="#view/'+lang+'">'+'<span aria-hidden="true">'+framed(lang,n)+'</span><span class="next-tag">'+ic("search",13)+'<span>그림 속 단어 배우기</span></span></a>';};
 globalThis.PolyglotViews={page,card,today,part,WHEN};
 })();
