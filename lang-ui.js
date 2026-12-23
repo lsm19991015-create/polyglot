@@ -187,9 +187,13 @@ function courses(lang){
  if(!data(lang))return [];
  return tracksOf(lang).map(([id,badge,name,desc,color])=>({id,badge,name,desc,color,level:level(id),total:data(lang)[id].length,done:doneIn(lang,id),href:"#"+lang+"/"+id}));
 }
-/* Some English practice questions had the wrong option marked as the answer. Review cards made from them get the right one. */
+/* Some questions had the wrong option marked as the answer. Review cards made from them get the right one.
+   MEND: textbook questions, as [words of the question, right option (from 0), its text]. */
+const MEND=[["考上大学了，全家一起去饭店",2,"庆祝（qìngzhù）"],["被学生们　② 王老师",1,"②①④③"]];
 function mend(){
- let n=0;for(const [k,v] of Object.entries(state.cards)){const m=/^q:en:((?:daily|business))-(\d+):(\d+)$/.exec(k),q=m&&data("en")?.[m[1]]?.[m[2]]?.quiz[m[3]];
+ let n=0;for(const v of Object.values(state.cards)){const m=v.type==="quiz"&&String(v.src).startsWith("book/zh/")&&MEND.find(m=>v.front?.includes(m[0]));
+  if(m&&v.back!==(m[1]+1)+". "+m[2]){v.back=(m[1]+1)+". "+m[2];if(v.mine===m[1])for(const x of ["mine","mt","why","wk","wg"])delete v[x];n++;}}
+ for(const [k,v] of Object.entries(state.cards)){const m=/^q:en:((?:daily|business))-(\d+):(\d+)$/.exec(k),q=m&&data("en")?.[m[1]]?.[m[2]]?.quiz[m[3]];
   if(q&&v.front===q[0]&&v.back!==q[1][q[2]]){v.back=q[1][q[2]];v.reason=q[3]||"";if(v.mine===q[2])for(const x of ["mine","mt","why","wk","wg"])delete v[x];n++;}}
  if(n)persist();
 }
