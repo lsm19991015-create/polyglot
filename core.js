@@ -20,7 +20,7 @@ const PATHS = {
  home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/>',
  map:'<path d="m3 5 6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15m6-12v15"/>',
  chat:'<path d="M21 11a8 8 0 0 1-8 8H8l-5 3 1-6a8 8 0 0 1-1-5 8 8 0 0 1 8-8h2a8 8 0 0 1 8 8Z"/><path d="M7.5 10.5h.1m4.2 0h.1m4.2 0h.1" stroke-width="2.8"/>',
- brief:'<rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a26 26 0 0 0 18 0m-9 0v3"/>',
+ image:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m4 17 5-4 4 3 3-2.5 4 3.5"/>',brief:'<rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a26 26 0 0 0 18 0m-9 0v3"/>',
  bookmarked:'<path d="M5 4a2 2 0 0 1 2-2h12v19H7a2 2 0 0 1-2-2V4Zm0 14h14M10 2v8l2.5-2 2.5 2V2"/>',
  chart:'<path d="M3 3v18h18M7 16v-4m5 4V7m5 9v-6"/>', settings:'<path d="m10 3-.7 2.1-2 .9-2.1-.5-2 3.4 1.5 1.6v2.7L3.2 15l2 3.4 2.2-.5 2 .9.6 2.2h4l.6-2.2 2-.9 2.2.5 2-3.4-1.5-1.8v-2.6l1.5-1.7-2-3.4-2.2.5-2-.9L14 3Z"/><circle cx="12" cy="12" r="3"/>',
  calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/>',
