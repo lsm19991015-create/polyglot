@@ -159,23 +159,24 @@ def notes(text):
 def find():
     """[(이름, 여는 함수, 크기, 과 제목, 장 목록)] — zip 안과 폴더의 mp4"""
     v = {}
-    for root, ds, fs in os.walk(HERE):
-        for f in sorted(fs):
-            p = os.path.join(root, f)
-            if f.lower().endswith('.zip'):
-                try:
-                    z = zipfile.ZipFile(p)
-                except zipfile.BadZipFile:
-                    print('! 덜 받아졌거나 깨진 파일이라 건너뜁니다:', f)
-                    continue
-                md = next((i for i in z.infolist() if i.filename.endswith('.md')), None)
-                N = notes(z.read(md).decode('utf-8')) if md else {}
-                for i in z.infolist():
-                    n = os.path.basename(i.filename)[:-4]
-                    if i.filename.endswith('.mp4') and NAME.match(n):
-                        v.setdefault(n, (n, lambda z=z, i=i: z.open(i), i.file_size, *N.get(n, ('', ''))))
-            elif f.endswith('.mp4') and NAME.match(f[:-4]):
-                v.setdefault(f[:-4], (f[:-4], lambda p=p: open(p, 'rb'), os.path.getsize(p), '', ''))
+    files = [(f, os.path.join(root, f)) for root, _, fs in os.walk(HERE) for f in fs]
+    # 같은 과가 여러 파일에 있으면 수정본을 쓴다: _v2 묶음 → fix_ 묶음 → 처음 묶음 → 낱개 mp4
+    rank = lambda f: 3 if not f.lower().endswith('.zip') else 0 if '_v2' in f else 1 if f.startswith('fix_') else 2
+    for f, p in sorted(files, key=lambda x: (rank(x[0]), x[0])):
+        if f.lower().endswith('.zip'):
+            try:
+                z = zipfile.ZipFile(p)
+            except zipfile.BadZipFile:
+                print('! 덜 받아졌거나 깨진 파일이라 건너뜁니다:', f)
+                continue
+            md = next((i for i in z.infolist() if i.filename.endswith('.md')), None)
+            N = notes(z.read(md).decode('utf-8')) if md else {}
+            for i in z.infolist():
+                n = os.path.basename(i.filename)[:-4]
+                if i.filename.endswith('.mp4') and NAME.match(n):
+                    v.setdefault(n, (n, lambda z=z, i=i: z.open(i), i.file_size, *N.get(n, ('', ''))))
+        elif f.endswith('.mp4') and NAME.match(f[:-4]):
+            v.setdefault(f[:-4], (f[:-4], lambda p=p: open(p, 'rb'), os.path.getsize(p), '', ''))
     order = ['HSK1', 'N5', 'TOPIK1', 'A1', 'HSK2', 'N4', 'TOPIK2', 'A2', 'HSK3', 'N3', 'TOPIK3', 'B1', 'HSK4', 'N2', 'TOPIK4', 'B2', 'HSK5', 'N1', 'TOPIK5', 'C1', 'HSK6', 'TOPIK6']
     return sorted(v.values(), key=lambda x: (order.index(x[0].split('-')[1]), x[0]))
 
@@ -284,7 +285,7 @@ def main():
             it = json.loads(b).get('items') if s == 200 else None
             now = it[0]['status']['privacyStatus'] if it else '확인 못 함'
             if now != PRIVACY:
-                print('\n시험 영상의 공개 범위가 "%s"입니다. Google 심사를 통과하기 전이면 비공개로 고정됩니다.' % now)
+                print('\n시험 영상의 공개 범위가 "%s"입니다. Google 심사가 필요한 계정일 수 있습니다. 이 화면을 캡처해서 보내 주세요.' % now)
                 print('심사 통과 메일을 받은 뒤 다시 실행하면, 시험 영상을 새로 올려 다시 확인합니다.')
                 st['videos'] = {k: i for k, i in st['videos'].items() if i != st['test']}
                 st.pop('test')
