@@ -115,7 +115,7 @@ document.addEventListener("click",e=>{const s=e.target.closest("[data-speed-step
  if(s.dataset.speedSet)setSpeechRate(s.dataset.speedSet);else setSpeechRate(speechRate()+Number(s.dataset.speedStep)*.1);});
 function stopSpeech(){speechRun++;if("speechSynthesis" in window)window.speechSynthesis.cancel();}
 if("speechSynthesis" in window)window.speechSynthesis.getVoices();
-function speak(value){if(!("speechSynthesis" in window)){toast("이 브라우저에서는 일본어 음성 재생을 지원하지 않습니다.");return;}stopSpeech();const id=speechRun;const parts=String(value).split(/\n+/).filter(Boolean);const voices=speechSynthesis.getVoices();const voice=voices.find(v=>v.lang.toLowerCase().startsWith("ja"));if(voices.length&&!voice){toast("기기에서 일본어 음성을 추가하면 발음을 들을 수 있습니다.");return;}function play(i){if(i>=parts.length||id!==speechRun)return;const u=new SpeechSynthesisUtterance(parts[i]);u.lang="ja-JP";if(voice)u.voice=voice;u.rate=speechRate();u.onend=()=>play(i+1);u.onerror=e=>{if(!["interrupted","canceled"].includes(e.error))toast("일본어 음성을 재생하지 못했습니다. 기기의 음성 설정을 확인해 주세요.");};speechSynthesis.speak(u);}play(0);}
+function speak(value){PolyglotVoice.play("ja",String(value).split(/\n+/));}
 function courseDone(c){return (DATABASE[c]||[]).filter((l,i)=>state.done[keyFor(c,i)]).length;}
 function recommended(){if(itemFor(state.last)&&!state.done[state.last])return state.last;
   if(itemFor(state.last)){const c=state.last.split("-")[0];const next=DATABASE[c].findIndex((l,i)=>!state.done[keyFor(c,i)]);if(next>=0)return keyFor(c,next);}

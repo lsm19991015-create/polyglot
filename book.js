@@ -95,13 +95,7 @@ const P=p=>p?'<span class="bk-p" lang="'+(p.match(/[āáǎàēéěèīíǐìōó
 const K=(lang,k)=>k?'<span class="bk-k"'+EX(lang)+(showTrans?'':' hidden')+'>'+esc(k)+'</span>':"";
 const sayBtn=(lang,text,lbl="듣기")=>'<button type="button" class="round bk-say" data-bk-say="'+attr(text)+'" data-bk-lang="'+lang+'" aria-label="'+attr(lbl)+'" title="'+attr(lbl)+'">'+ic("volume",15)+'</button>';
 /* rate: a slower or faster reading than the learner's own speed (tools.js). */
-function sayText(lang,text,rate){
- if(lang==="ja"&&!rate){speak(text);return;}
- if(lang!=="ko"&&!rate&&globalThis.KotobaLang){KotobaLang.say(text,lang);return;}
- if(!("speechSynthesis" in window)){toast("이 브라우저에서는 음성 재생을 지원하지 않습니다.");return;}
- const tag={ja:"ja-JP",ko:"ko-KR",en:"en-US",zh:"zh-CN"}[lang];stopSpeech();const u=new SpeechSynthesisUtterance(text);u.lang=tag;
- const vs=speechSynthesis.getVoices(),v=vs.find(x=>x.lang.replace("_","-")===tag)||vs.find(x=>x.lang.toLowerCase().startsWith(lang));if(v)u.voice=v;u.rate=rate?Math.max(SPEED_MIN,rate*speechRate()):speechRate();speechSynthesis.speak(u);
-}
+function sayText(lang,text,rate){PolyglotVoice.play(lang,text,{rate});}
 function head(lang,level,title,sub,side=""){
  return '<nav class="bk-crumbs" aria-label="교재 위치"><a href="#book/'+lang+'">'+esc(LMETA[lang].name)+' 교재</a>'+(level?'<span>›</span><a href="#book/'+lang+'/'+level+'">'+(lang==="zh"?'':esc(BOOKS[lang].exam)+' ')+esc(label(lang,level))+'</a>':'')+'</nav>'+pageHead(title,sub,side);
 }
@@ -199,7 +193,7 @@ function unitPage(lang,level,bk,u){
  const grammar=u.grammar.map((g,i)=>'<article class="bk-gram"><div class="bk-gram-head"><span class="bk-gno">'+(i+1)+'</span><div><h3>'+T(lang,g.pattern)+'</h3><p class="bk-meaning"'+EX(lang)+'>'+esc(g.meaning)+'</p></div></div><p class="bk-explain-text"'+EX(lang)+'>'+esc(g.explain)+'</p>'+
   '<ul class="bk-examples">'+g.examples.map(x=>'<li><div class="grow">'+T(lang,x.t)+P(x.p)+K(lang,x.k)+'</div>'+sayBtn(lang,x.t)+'</li>').join("")+'</ul></article>').join("");
  const vocab='<div class="bk-vocab">'+u.vocab.map(v=>'<div class="bk-word"><div class="grow"><b lang="'+BOOKS[lang].attr+'" data-no-furi>'+esc(v.w)+'</b>'+(v.r?'<small lang="'+(lang==="zh"?"zh-Latn":BOOKS[lang].attr)+'">'+esc(v.r)+'</small>':'')+'<span'+EX(lang)+'>'+esc(v.k)+'</span></div>'+sayBtn(lang,v.w)+bookmarkButton(v.w,v.r||"",v.k,lang)+'</div>').join("")+'</div>';
- const d=u.dialogue,all=d.lines.map(l=>l.t).join("\n");
+ const d=u.dialogue,all=d.lines.map(l=>l.s+"\t"+l.t).join("\n");/* speaker, tab, line: voice.js gives each speaker a voice */
  const dialogue='<p class="bk-scene"'+EX(lang)+'>'+ic("info",14)+esc(d.scene)+'</p><ol class="bk-lines">'+d.lines.map(l=>'<li><span class="bk-speaker" lang="'+BOOKS[lang].attr+'">'+esc(l.s)+'</span><div class="grow">'+T(lang,l.t)+P(l.p)+K(lang,l.k)+'</div>'+sayBtn(lang,l.t)+'</li>').join("")+'</ol>';
  const r=u.reading;
  const reading='<h3 class="bk-rtitle">'+T(lang,r.title)+'</h3><div class="bk-passage">'+r.text.split(/\n+/).map(p=>'<p lang="'+BOOKS[lang].attr+'">'+esc(p)+'</p>').join("")+'</div>'+(r.p?'<p class="bk-p-block">'+P(r.p)+'</p>':'')+
