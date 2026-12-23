@@ -17,6 +17,7 @@ function count(st,m){
  out.tests.sort((a,b)=>a.d.localeCompare(b.d));
  out.lessons=Object.values(st.done||{}).filter(on).length+Object.values(st.lang||{}).filter(x=>on(x?.done)).length+Object.entries(st.studio||{}).filter(([k,d])=>k.startsWith("done:")&&on(d)).length;
  out.write=Object.values(st.sent||{}).filter(s=>s?.at&&on(todayKey(new Date(s.at)))).length;
+ out.time=globalThis.PolyglotTime?.sum(st.time,on,st===state)||0;
  let run=0,last="";out.best=0;for(const d of days){run=last&&todayKey(dayShift(1,new Date(last+"T00:00")))===d?run+1:1;last=d;out.best=Math.max(out.best,run);}
  return out;
 }
@@ -34,7 +35,7 @@ function sheet(p,m){
  const hw=globalThis.PolyglotHomework,given=hw?hw.list(p.homework).filter(h=>h.at.slice(0,7)===m).map(h=>hw.status(h,st)):[],hd=given.reduce((n,s)=>n+s.done,0),ha=given.reduce((n,s)=>n+s.all,0),score=avg(a.scores);
  const sec=(t,h,none)=>'<section><h2>'+t+'</h2>'+(h||'<p class="muted">'+none+'</p>')+'</section>',talk=p.talk?.[m]?.t||"";
  return '<article class="mr"><header><div><small>월간 학습 보고서</small><h1><span translate="no" data-private>'+esc(p.name)+'</span></h1>'+(p.groups?.length?'<p translate="no">'+esc(p.groups.join(", "))+'</p>':'')+'</div><b>'+S(label(m))+'</b></header>'+
-  '<div class="mr-stats">'+stat("학습한 날",a.days.length+"일",delta(a.days.length,b.days.length,"일"))+stat("마친 단원과 복습",a.units+"개",score==null?delta(a.units,b.units,"개"):"문제 평균 "+score+"점")+stat("본 시험",a.tests.length+"번",a.tests.length?"평균 "+avg(a.tests.map(t=>t.pct))+"점":"이번 달 시험 없음")+stat("마친 레슨",a.lessons+"개",a.best?"가장 길게 "+a.best+"일 연속":delta(a.lessons,b.lessons,"개"))+'</div>'+
+  '<div class="mr-stats">'+stat("학습한 날",a.days.length+"일",a.time?"공부한 시간 "+PolyglotTime.text(a.time):delta(a.days.length,b.days.length,"일"))+stat("마친 단원과 복습",a.units+"개",score==null?delta(a.units,b.units,"개"):"문제 평균 "+score+"점")+stat("본 시험",a.tests.length+"번",a.tests.length?"평균 "+avg(a.tests.map(t=>t.pct))+"점":"이번 달 시험 없음")+stat("마친 레슨",a.lessons+"개",a.best?"가장 길게 "+a.best+"일 연속":delta(a.lessons,b.lessons,"개"))+'</div>'+
   '<div class="mr-two">'+sec("학습 달력",cal)+sec("지금 레벨과 교재 진도",road,"아직 시작한 교재가 없습니다.")+'</div>'+
   sec("시험 결과",a.tests.length?'<div class="lt-table-wrap"><table class="lt-table"><thead><tr><th>날짜</th><th>시험</th><th>점수</th><th>결과</th></tr></thead><tbody>'+a.tests.slice(-10).map(t=>'<tr><td>'+esc(t.d.slice(5).replace("-","."))+'</td><th scope="row">'+S(t.n)+' · '+S(t.p)+'</th><td>'+esc(t.s)+'</td><td>'+(t.v?S(t.v):t.pct+'%')+'</td></tr>').join("")+'</tbody></table></div>':"","이번 달에 본 시험이 없습니다.")+
   '<div class="mr-two">'+sec("자주 틀리는 유형",weak,"자주 틀리는 유형이 없습니다")+sec("숙제와 쓰기",'<p>'+(ha?S("숙제 "+ha+"개 가운데 "+hd+"개를 마쳤습니다."):S("이번 달에 받은 숙제가 없습니다."))+'</p>'+(a.write?'<p>'+S("선생님께 보낸 글 "+a.write+"개")+'</p>':''))+'</div>'+

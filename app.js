@@ -93,10 +93,10 @@ const memberLangs=m=>LANG_SHORT.filter(([c])=>{const t=m.study||{},has=(o,x)=>Ob
 function memberProgress(m){
  const L=globalThis.PolyglotLock;if(m.status!=="approved"||!L)return "";const units=memberUnits(m),lessons=memberLessons(m),act=m.study?.activity||{},last=Object.keys(act).sort().at(-1)||m.summary?.lastDay||"";
  if(!units&&!lessons&&!last)return '<div class="member-progress"><small class="muted">아직 학습 기록이 없습니다.</small></div>';
- const week=getWeek().filter(d=>act[todayKey(d)]).length;
+ const week=getWeek().filter(d=>act[todayKey(d)]).length,spent=globalThis.PolyglotTime?.week(m.study?.time)||0;
  return '<div class="member-progress">'+memberLangs(m).map(([c,n])=>{const o=L.open(c,m.study,m.levels,"member"),b=L.book(c,o,m.study),done=b?b.units+b.reviews+Math.min(b.tests,b.testsTotal):0,all=b?b.unitsTotal+b.reviewsTotal+b.testsTotal:0,pct=all?Math.min(100,Math.round(100*done/all)):0;
   return '<span class="mp-lang"><small><span>'+n+'</span> '+esc(L.name(c,o))+' · '+pct+'%</small><i><b style="width:'+pct+'%"></b></i></span>';}).join("")+
-  '<small class="mp-meta"><span>교재 '+units+'개</span> · <span>레슨 '+lessons+'개</span> · <span>이번 주 '+week+'일</span>'+(last?' · <span'+(memberIdle(m)?' class="m-idle"':'')+'>최근 학습 '+esc(last)+'</span>':'')+'</small></div>';
+  '<small class="mp-meta"><span>교재 '+units+'개</span> · <span>레슨 '+lessons+'개</span> · <span>이번 주 '+week+'일</span>'+(spent?' · <span>'+PolyglotTime.text(spent)+'</span>':'')+(last?' · <span'+(memberIdle(m)?' class="m-idle"':'')+'>최근 학습 '+esc(last)+'</span>':'')+'</small></div>';
 }
 const memberDone=m=>memberUnits(m)+memberLessons(m);
 const memberIdle=m=>m.status==="approved"&&m.id!==viewer.id&&(m.summary?.lastDay||(m.created?todayKey(new Date(m.created)):""))<todayKey(dayShift(-14));

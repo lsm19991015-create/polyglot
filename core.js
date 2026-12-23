@@ -69,7 +69,7 @@ function snapshot(){
  return result;
 }
 function persist(){
- if(!viewer)return;const next=snapshot();
+ if(!viewer)return;globalThis.PolyglotTime?.fold();const next=snapshot();
  for(const id of new Set([...baseline.keys(),...next.keys()])){if(baseline.get(id)===next.get(id))continue;
   const [field,key]=JSON.parse(id);pending.set(id,next.has(id)?{field,key,value:JSON.parse(next.get(id))}:{field,key,remove:true});}
  baseline=next;clearTimeout(saveTimer);if(pending.size)saveTimer=setTimeout(flush,350);
