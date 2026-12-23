@@ -103,10 +103,12 @@ function open(lang,f,x,y){
   :'<div class="tw-word"><div class="grow"><b lang="'+ATTR[lang]+'" translate="no" data-no-furi>'+esc(f.tok)+'</b><p>단어장에 없는 말입니다.</p></div></div>';
  document.body.append(card);const w=card.offsetWidth,h=card.offsetHeight,vw=document.documentElement.clientWidth;card.style.left=Math.max(10,Math.min(vw-w-10,x-w/2))+"px";const up=y-h-18;card.style.top=(up>70?up:y+22)+"px";
 }
+/* Pressing anywhere else puts the card away (a tap on empty space is no click on an iPhone); the same word again only closes it. */
+let before="";document.addEventListener("pointerdown",e=>{before=card?shown:"";if(card&&!card.contains(e.target))close();},true);
 document.addEventListener("click",async e=>{
  if(card&&card.contains(e.target))return;
  let el=e.target.closest?.(WHERE);for(let up;up=el?.parentElement.closest(WHERE);)el=up;if(el&&el.lang.slice(0,2)!==currentLang(currentRoute))el=null;if(!el||String(getSelection()||"").trim()||e.target.closest("button,a")){if(card)close();return;}
- const lang=currentLang(currentRoute),[page,,level]=location.hash.replace(/^#\/?/,"").split("/"),bk=page==="book"&&B()?.data(lang,level),p=ATTR[lang]&&place(el,e.clientX,e.clientY),was=shown;close();if(!p)return;
+ const lang=currentLang(currentRoute),[page,,level]=location.hash.replace(/^#\/?/,"").split("/"),bk=page==="book"&&B()?.data(lang,level),p=ATTR[lang]&&place(el,e.clientX,e.clientY),was=before;close();if(!p)return;
  const x=e.clientX,y=e.clientY,now=turn,more=await book(lang,lang==="ko"?B().glossLang():"");if(now!==turn)return;
  const f=find(lang,p.text,p.at,[...(bk?.units||[]).flatMap(u=>u.vocab),...more]);if(!f.tok||f.tok===was||!/\p{L}/u.test(f.tok))return;
  /* "A:" names a speaker; letters in a Korean, Japanese or Chinese text are names. */
