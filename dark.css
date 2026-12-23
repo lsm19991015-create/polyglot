@@ -990,6 +990,10 @@ button.sr-item{border:0;background:none;color:inherit}
 .sb-nos button{border:1px solid var(--line);background:var(--bg);color:inherit}
 .sb-nos button:hover{border-color:var(--red);color:color-mix(in oklab,var(--red) 56%,#fff)}
 .sb-here{box-shadow:0 0 0 3px color-mix(in srgb,var(--red) 45%,transparent)}
+.tw{border:1px solid var(--line);background:var(--paper);box-shadow:0 10px 30px #00000068}
+.tw-word+.tw-word{border-top:1px solid var(--line)}
+.tw small{color:var(--muted)}
+.tw-tip{color:var(--muted)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

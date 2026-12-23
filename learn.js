@@ -306,9 +306,12 @@ function searchPaint(){
 }
 /* The word book or the grammar pages, already filled in with what was typed. */
 document.addEventListener("click",e=>{
- const b=e.target.closest?.("[data-find]");if(!b)return;const q=document.querySelector("#sr-input").value.trim(),c=currentLang(currentRoute),words=b.dataset.find==="words",id=words?"#ks-word-search":"#tl-gq",to=words?"studio/"+(c==="ja"?"":c+"/")+"words":"grammar/"+c;closeDialog();go(to);
- let n=0;const t=setInterval(()=>{const i=document.querySelector(id);if(i&&location.hash==="#"+to){clearInterval(t);i.value=q;i.dispatchEvent(new Event("input",{bubbles:true}));}else if(++n>80)clearInterval(t);},150);
+ const b=e.target.closest?.("[data-find]");if(!b)return;const q=document.querySelector("#sr-input").value.trim();closeDialog();lookUp(b.dataset.find,q,currentLang(currentRoute));
 });
+function lookUp(kind,q,c){
+ const words=kind==="words",id=words?"#ks-word-search":"#tl-gq",to=words?"studio/"+(c==="ja"?"":c+"/")+"words":"grammar/"+c;go(to);
+ let n=0;const t=setInterval(()=>{const i=document.querySelector(id);if(i&&location.hash==="#"+to){clearInterval(t);i.value=q;i.dispatchEvent(new Event("input",{bubbles:true}));}else if(++n>80)clearInterval(t);},150);
+}
 async function openSearch(){
  if(!viewer||document.querySelector("#modal").open)return;
  if(!CODES_READY()){await PolyglotPacks.all();if(document.querySelector("#modal").open)return;}

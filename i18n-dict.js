@@ -4863,4 +4863,7 @@ globalThis.POLYGLOT_I18N={
 "달": {"en": "Month", "ja": "月", "zh": "月份"},
 "모든 학생 인쇄": {"en": "Print for everyone", "ja": "全員分を印刷", "zh": "打印全部学生"},
 "인쇄할 학습 기록이 없습니다.": {"en": "There is no record to print.", "ja": "印刷する学習記録がありません。", "zh": "没有可打印的学习记录。"},
+"단어를 누르면 뜻이 나옵니다.": {"en": "Tap a word to see what it means.", "ja": "単語を押すと意味が出ます。", "zh": "点按单词即可查看意思。"},
+"단어장에 없는 말입니다.": {"en": "This word is not in the word book.", "ja": "単語帳にない言葉です。", "zh": "单词本里没有这个词。"},
+"단어 뜻": {"en": "Word meaning", "ja": "単語の意味", "zh": "单词释义"},
 };

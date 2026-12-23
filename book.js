@@ -200,9 +200,9 @@ function unitPage(lang,level,bk,u){
   '<ul class="bk-examples">'+g.examples.map(x=>'<li><div class="grow">'+T(lang,x.t)+P(x.p)+K(lang,x.k)+'</div>'+sayBtn(lang,x.t)+'</li>').join("")+'</ul></article>').join("");
  const vocab='<div class="bk-vocab">'+u.vocab.map(v=>'<div class="bk-word"><div class="grow"><b lang="'+BOOKS[lang].attr+'" data-no-furi>'+esc(v.w)+'</b>'+(v.r?'<small lang="'+(lang==="zh"?"zh-Latn":BOOKS[lang].attr)+'">'+esc(v.r)+'</small>':'')+'<span'+EX(lang)+'>'+esc(v.k)+'</span></div>'+sayBtn(lang,v.w)+bookmarkButton(v.w,v.r||"",v.k,lang)+'</div>').join("")+'</div>';
  const d=u.dialogue,all=d.lines.map(l=>l.s+"\t"+l.t).join("\n");/* speaker, tab, line: voice.js gives each speaker a voice */
- const dialogue='<p class="bk-scene"'+EX(lang)+'>'+ic("info",14)+esc(d.scene)+'</p><ol class="bk-lines">'+d.lines.map(l=>'<li><span class="bk-speaker" lang="'+BOOKS[lang].attr+'">'+esc(l.s)+'</span><div class="grow">'+T(lang,l.t)+P(l.p)+K(lang,l.k)+'</div>'+sayBtn(lang,l.t)+'</li>').join("")+'</ol>';
- const r=u.reading;
- const reading='<h3 class="bk-rtitle">'+T(lang,r.title)+'</h3><div class="bk-passage">'+r.text.split(/\n+/).map(p=>'<p lang="'+BOOKS[lang].attr+'">'+esc(p)+'</p>').join("")+'</div>'+(r.p?'<p class="bk-p-block">'+P(r.p)+'</p>':'')+
+ const dialogue='<p class="bk-scene"'+EX(lang)+'>'+ic("info",14)+esc(d.scene)+'</p>'+(globalThis.PolyglotTap?.tip()||"")+'<ol class="bk-lines">'+d.lines.map(l=>'<li><span class="bk-speaker" lang="'+BOOKS[lang].attr+'">'+esc(l.s)+'</span><div class="grow">'+T(lang,l.t)+P(l.p)+K(lang,l.k)+'</div>'+sayBtn(lang,l.t)+'</li>').join("")+'</ol>';
+ const r=u.reading,tip=globalThis.PolyglotTap?.tip()||"";
+ const reading=tip+'<h3 class="bk-rtitle">'+T(lang,r.title)+'</h3><div class="bk-passage">'+r.text.split(/\n+/).map(p=>'<p lang="'+BOOKS[lang].attr+'">'+esc(p)+'</p>').join("")+'</div>'+(r.p?'<p class="bk-p-block">'+P(r.p)+'</p>':'')+
   (r.k?'<details class="bk-trans"><summary>'+esc(transName(lang))+' 보기</summary>'+r.k.split(/\n+/).map(p=>'<p'+EX(lang)+'>'+esc(p)+'</p>').join("")+'</details>':'');
  const at=stepOf(key,globalThis.PolyglotLecture?.get(lang,level,u.no)?"lecture":"grammar"),cur=id=>id===at?" at":"";
  const sec=(id,icon,title,body,extra="")=>'<section class="panel bk-sec'+cur(id)+'" id="bk-'+id+'"><div class="bk-sec-head"><h2>'+ic(icon,18)+esc(title)+'</h2>'+extra+'</div>'+body+'</section>';

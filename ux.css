@@ -300,3 +300,7 @@ button.sr-item{width:100%;border:0;background:none;font:inherit;color:inherit;te
 .sb p{margin:0 0 12px;line-height:1.7}.sb-nos{display:flex;flex-wrap:wrap;gap:7px;max-height:190px;overflow:auto;margin-bottom:16px}.sb-nos button{min-width:42px;height:42px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;font-weight:650;cursor:pointer}.sb-nos button:hover{border-color:var(--red);color:var(--red)}.sb .group{justify-content:flex-end}.sb-here{border-radius:12px;box-shadow:0 0 0 3px color-mix(in srgb,var(--red) 45%,transparent)}
 @media(min-width:1180px){.pr-groups{max-width:1080px;grid-template-columns:1fr 1fr;align-items:start}}
 @media print{.mr-one+.mr-one{break-before:page}}
+/* ---------- a word looked up in a text (tapword.js) ---------- */
+.tw{position:fixed;z-index:60;width:max-content;min-width:210px;max-width:min(340px,calc(100vw - 20px));padding:6px 15px;border:1px solid var(--line);border-radius:12px;background:var(--paper);box-shadow:0 10px 30px rgba(28,33,30,.17)}.tw-word{display:flex;align-items:center;gap:8px;padding:9px 0}.tw-word+.tw-word{border-top:1px solid var(--line)}.tw-word .grow{min-width:0}.tw b{font-size:18px}.tw small{color:var(--muted);font-size:13px}.tw p{margin:3px 0 0;font-size:14.5px;line-height:1.5}.tw-tip{margin:0 0 10px;font-size:13px;color:var(--muted)}
+@media(hover:hover){.bk-lines .bk-t,.bk-examples .bk-t,.bk-unit .bk-passage p[lang]{cursor:pointer}}
+.bk-scene svg{flex:none}
