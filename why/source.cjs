@@ -2,13 +2,15 @@
 const fs=require("fs"),path=require("path"),ROOT=path.join(__dirname,"..");
 globalThis.document??={querySelector(){}};require("../why.js");
 /* Languages a group is explained in: see glossOf in why.js. */
-const LANGS=group=>/^(lt\/|c\/)?ko(\/|$)/.test(group)?["en","ja","zh","ko"]:group==="q/ko"?["en"]:["ko"];
+const LANGS=group=>/^(lt\/|[cp]\/)?ko(\/|$)/.test(group)?["en","ja","zh","ko"]:group==="q/ko"?["en"]:["ko"];
 /* Questions that live in the site's own scripts: q/<lang> lesson quizzes (unit N5-1), s/<lang> scene lessons (unit: the lesson's id),
-   c/<lang> grammar comparisons (unit: the group's id). */
+   c/<lang> grammar comparisons (unit: the group's id), p/<lang> readings and everyday Korean of plus.js (unit N5-1, life-1). */
 let site;
 function lessons(group){
  const [kind,lang]=group.split("/"),out={};
  if(kind==="c"){for(const g of JSON.parse(fs.readFileSync(path.join(ROOT,"books/compare",lang+".json"),"utf8")).groups)out[g.id]=g.quiz.map(x=>({x:{...x,explain:LANGS(group).length===4?x.explain.en:x.explain},explain:LANGS(group).length===4?LANGS(group).map(l=>x.explain[l]):[x.explain]}));return out;}
+ if(kind==="p"){const read=n=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,"plus",n+"-"+lang+".json"),"utf8"));}catch{return null;}},put=(id,t,text)=>{out[id]=t.q.map(q=>{const e=q[3]||"",of=l=>typeof e==="string"?e:e[l]||e.en||e.ko||"";return {x:{q:q[0],options:q[1],answer:q[2],explain:of("ko")},text,explain:LANGS(group).map(of)};});};
+  for(const [l,ts] of Object.entries(read("read")||{}))ts.forEach((t,i)=>put(l+"-"+(i+1),t,t.x));(read("life")||[]).forEach((t,i)=>put("life-"+(i+1),t,t.d.map(l=>l[0]+": "+l[1]).join(" / ")));return out;}
  if(!site){site={document:{querySelector(){},addEventListener(){}},addEventListener(){}};site.globalThis=site.window=site;const vm=require("vm");vm.createContext(site);
   for(const f of ["beginner","advanced","practice","lang-en","lang-zh","lang-practice","studio-curriculum","studio-extra-curriculum","studio-third-curriculum","studio-en","studio-zh","studio-ko"])vm.runInContext(fs.readFileSync(path.join(ROOT,f+".js"),"utf8"),site,{filename:f});}
  if(kind==="q"){const src=lang==="ja"?{...site.KOTOBA_BEGINNER,...site.KOTOBA_ADVANCED,...site.KOTOBA_PRACTICE}:site.KOTOBA_LANG[lang];
@@ -17,7 +19,7 @@ function lessons(group){
  for(const u in out)for(const q of out[u]){q.text??="";q.explain??=[q.x.explain];}
  return out;
 }
-const SITE=/^[qsc]\//,cache={},lessonsOf=g=>cache[g]??=lessons(g);
+const SITE=/^[qscp]\//,cache={},lessonsOf=g=>cache[g]??=lessons(g);
 /* group: "ko/TOPIK2" (textbook) or "lt/ko/L2" (level test); unit: u01, r1, t1 or e1. */
 function load(group,unit){
  if(SITE.test(group)){const list=lessonsOf(group)[unit];if(!list)throw Error("no "+unit);return {list,title:unit};}

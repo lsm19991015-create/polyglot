@@ -1,7 +1,7 @@
 /* Prints questions and marks the options that still need a reason.
      node why/todo.cjs ja/N5 u01 u10        units u01 to u10
      node why/todo.cjs lt/ko/L2 e1          one level test round
-     node why/todo.cjs q/ja N5-1 N5-12      lesson quizzes; s/ja scene lessons, c/ja grammar comparisons (no unit: lists the units)
+     node why/todo.cjs q/ja N5-1 N5-12      lesson quizzes; s/ja scene lessons, c/ja grammar comparisons, p/ja readings (no unit: lists the units)
    "=" is the answer, "?" needs a reason, "·" is already explained by the text after "=>". */
 const {load,open,units}=require("./source.cjs"),[group,from,to=from]=process.argv.slice(2);
 const all=units(group),a=all.indexOf(from),b=all.indexOf(to);if(a<0||b<0){console.log("units:",all.join(" "));process.exit(1);}

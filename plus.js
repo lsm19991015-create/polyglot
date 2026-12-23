@@ -43,9 +43,9 @@ const picked=new Map(),ans=k=>{if(!picked.has(k))picked.set(k,[]);return picked.
 /* q: [question, options, answer, explanation]; group is where the answers are kept. */
 function quiz(lang,group,qs){
  const a=ans(group),end=qs.every((_,i)=>a[i]!=null),ok=qs.filter((q,i)=>a[i]===q[2]).length;
- return '<ol class="bk-qs">'+qs.map((q,i)=>{const done=a[i]!=null;return '<li class="bk-q'+(done?(a[i]===q[2]?" good":" bad"):"")+'" value="'+(i+1)+'" data-no-furi><p class="bk-qtext" lang="'+ATTR[lang]+'" translate="no">'+esc(q[0])+'</p><div class="bk-options">'+
+ return '<ol class="bk-qs">'+qs.map((q,i)=>{const done=a[i]!=null,x=done&&a[i]!==q[2]?{q:q[0],options:q[1],answer:q[2]}:null,w=x&&globalThis.PolyglotWhy?.about("p/"+lang,x,gl(lang,q[3]),a[i]);return '<li class="bk-q'+(done?(a[i]===q[2]?" good":" bad"):"")+'" value="'+(i+1)+'" data-no-furi><p class="bk-qtext" lang="'+ATTR[lang]+'" translate="no">'+esc(q[0])+'</p><div class="bk-options">'+
   q[1].map((o,j)=>'<button type="button" class="bk-opt'+(done&&j===q[2]?" right":"")+(done&&j===a[i]&&j!==q[2]?" wrong":"")+'" data-pl-pick="'+i+'" data-pl-opt="'+j+'"'+(done?" disabled":"")+'><span class="bk-n">'+(j+1)+'</span>'+T(lang,o)+'</button>').join("")+'</div>'+
-  (done?'<p class="bk-explain"><b>'+(a[i]===q[2]?"정답입니다.":"정답은 "+(q[2]+1)+"번입니다.")+'</b> '+G(lang,q[3])+'</p>':'')+'</li>';}).join("")+'</ol>'+
+  (done?'<p class="bk-explain"><b>'+(a[i]===q[2]?"정답입니다.":"정답은 "+(q[2]+1)+"번입니다.")+'</b> '+(w?'<span'+glAttr(lang,q[3])+'>'+esc(w.main)+'</span>'+PolyglotWhy.box(q[1][a[i]],a[i],w,lang==="ko"?' lang="'+({zh:"zh-CN"}[B().glossLang()]||B().glossLang())+'"':''):G(lang,q[3]))+'</p>':'')+'</li>';}).join("")+'</ol>'+
   (end?'<div class="bk-result"><b>'+qs.length+'문제 중 '+ok+'개를 맞혔습니다.</b><button type="button" class="btn" data-pl="again">다시 풀기</button></div>':'');
 }
 /* A title in the language being studied is not interface text. */
