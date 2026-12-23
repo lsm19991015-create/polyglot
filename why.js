@@ -9,7 +9,7 @@
    Written reasons are keyed by a hash of the question and its options, so an edited question simply loses them. */
 (()=>{
 /* group: explanation languages that have a file. Kept by why/build.cjs. */
-const READY={"ko/TOPIK2":["en","ja","zh","ko"],"ko/TOPIK3":["en","ja","zh","ko"],"ko/TOPIK4":["en","ja","zh","ko"],"ko/TOPIK5":["en","ja","zh","ko"],"ko/TOPIK6":["en","ja","zh","ko"]};
+const READY={"ja/N3":["ko"],"ja/N4":["ko"],"ja/N5":["ko"],"ko/TOPIK1":["en","ja","zh","ko"],"ko/TOPIK2":["en","ja","zh","ko"],"ko/TOPIK3":["en","ja","zh","ko"],"ko/TOPIK4":["en","ja","zh","ko"],"ko/TOPIK5":["en","ja","zh","ko"],"ko/TOPIK6":["en","ja","zh","ko"],"lt/en/A1":["ko"],"lt/en/A2":["ko"],"lt/en/B1":["ko"],"lt/en/F":["ko"],"lt/ja/N2":["ko"],"lt/ja/N3":["ko"],"lt/ja/N4":["ko"],"lt/ja/N5":["ko"],"lt/ko/I":["en","ja","zh","ko"],"lt/ko/II":["en","ja","zh","ko"],"lt/ko/L1":["en","ja","zh","ko"],"lt/ko/L2":["en","ja","zh","ko"],"lt/ko/L3":["en","ja","zh","ko"],"lt/ko/L4":["en","ja","zh","ko"],"lt/ko/L5":["en","ja","zh","ko"],"lt/ko/L6":["en","ja","zh","ko"]};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 /* The first line of a ko textbook question is its instruction, which follows the explanation language: it is left out.
    wk: the key book.js kept from before the question was laid over with another explanation language. */
