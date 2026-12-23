@@ -43,6 +43,7 @@ function render(scroll=true){
  else if(page==="records")content=records();
  else if(page==="lesson"&&COURSES[a]&&/^\d+$/.test(b||"")){content=openLesson(a,Number(b));}
  else if(page==="admin"&&(viewer.role==="owner"||viewer.role==="teacher"))content=adminPage();
+ else if(page==="reports"&&viewer.role==="owner"&&globalThis.PolyglotReport)content=PolyglotReport.page();
  else if(page==="download"&&globalThis.PolyglotApp)content=PolyglotApp.page();
  else content=home();
  const chartOpen=document.querySelector("#kana-chart")?.open;const prev=window.scrollY;
@@ -57,6 +58,7 @@ function render(scroll=true){
  document.title=(document.querySelector("main h1")?.textContent||"학습 홈")+" · 폴리글롯";
  if(page==="admin"&&(viewer.role==="owner"||viewer.role==="teacher"))loadMembers();
 }
+addEventListener("hashchange",()=>{if(location.hash==="#reports"&&viewer?.role==="owner")globalThis.PolyglotReport?.load();});
 function openDialog(html){const d=document.querySelector("#modal");d.innerHTML=html;if(!d.open)d.showModal();}
 function closeDialog(){document.querySelector("#modal").close();}
 function settings(){
@@ -65,7 +67,7 @@ function settings(){
 function adminPage(){
  if(viewer.role==="teacher")return pageHead("학생 레벨","학생별 레벨 테스트 결과와 열린 레벨을 확인하세요.")+'<section class="panel list-panel member-panel"><div id="member-list"><p class="empty-small">회원 목록을 불러오는 중입니다.</p></div></section>';
  return pageHead("회원 관리","가입 신청을 승인하고, 회원별 학습 진도를 확인하세요. 교사 권한을 받은 회원은 교사용·정답지를 인쇄할 수 있습니다.",'<div class="group"><button class="btn" data-do="copy-link">'+ic("share",15)+'<span>학습실 주소 복사</span></button><button class="btn" data-do="member-csv">'+ic("download",15)+'<span>엑셀용 파일 저장</span></button></div>')+
- '<div id="member-counts" class="stat-grid"></div><section class="panel list-panel member-panel"><div class="table-head"><h2>회원 목록</h2><div class="member-filters"><select id="member-filter" aria-label="회원 상태">'+[["all","전체 상태"],...Object.entries(STATUS_NAME),["idle","2주 넘게 학습하지 않음"]].map(([v,t])=>'<option value="'+v+'" '+(adminView.status===v?"selected":"")+'>'+t+'</option>').join("")+'</select><select id="member-sort" aria-label="정렬">'+[["","승인 대기 먼저"],["recent","최근 학습한 순"],["done","많이 완료한 순"],["name","이름순"]].map(([v,t])=>'<option value="'+v+'" '+(adminView.sort===v?"selected":"")+'>'+t+'</option>').join("")+'</select></div></div><form id="member-search"><input id="member-query" type="search" placeholder="이름 또는 이메일" aria-label="이름 또는 이메일" value="'+attr(adminView.q)+'"><button class="btn">검색</button></form><div id="member-list"><p class="empty-small">회원 목록을 불러오는 중입니다.</p></div></section>';
+ '<div id="member-counts" class="stat-grid"></div><div id="member-reports"></div><section class="panel list-panel member-panel"><div class="table-head"><h2>회원 목록</h2><div class="member-filters"><select id="member-filter" aria-label="회원 상태">'+[["all","전체 상태"],...Object.entries(STATUS_NAME),["idle","2주 넘게 학습하지 않음"]].map(([v,t])=>'<option value="'+v+'" '+(adminView.status===v?"selected":"")+'>'+t+'</option>').join("")+'</select><select id="member-sort" aria-label="정렬">'+[["","승인 대기 먼저"],["recent","최근 학습한 순"],["done","많이 완료한 순"],["name","이름순"]].map(([v,t])=>'<option value="'+v+'" '+(adminView.sort===v?"selected":"")+'>'+t+'</option>').join("")+'</select></div></div><form id="member-search"><input id="member-query" type="search" placeholder="이름 또는 이메일" aria-label="이름 또는 이메일" value="'+attr(adminView.q)+'"><button class="btn">검색</button></form><div id="member-list"><p class="empty-small">회원 목록을 불러오는 중입니다.</p></div></section>';
 }
 const LANG_SHORT=[["ja","일본어"],["ko","한국어"],["en","영어"],["zh","중국어"]];
 function memberProgress(m){
@@ -98,6 +100,7 @@ async function loadMembers(){
   const day=m=>m.summary?.lastDay||"";
   if(adminView.sort)adminItems.sort(adminView.sort==="name"?(a,b)=>a.name.localeCompare(b.name,"ko"):adminView.sort==="done"?(a,b)=>memberDone(b)-memberDone(a):(a,b)=>day(b).localeCompare(day(a)));
   document.querySelector("#member-counts").innerHTML=[["pending","승인 대기",counts.pending||0],["approved","이용 중",counts.approved||0],["idle","2주 넘게 쉬는 회원",all.filter(memberIdle).length],["closed","정지·거절",(counts.revoked||0)+(counts.declined||0)]].map(([k,t,n])=>'<button type="button" class="panel stat'+(k==="pending"&&n?" hot":"")+'" data-member-stat="'+k+'" aria-pressed="'+(adminView.status===k)+'"><p>'+t+'</p><h2>'+n+'명</h2></button>').join("");
+  const rp=document.querySelector("#member-reports");if(rp)rp.innerHTML=globalThis.PolyglotReport?.notice(all)||"";
   area.innerHTML=adminItems.length?adminItems.map((m,i)=>'<div class="member-row'+(m.status==="pending"?" is-pending":"")+'"><div class="grow"><b>'+esc(m.name)+(m.id===viewer.id?' <span class="tag">관리자</span>':m.teacher?' <span class="tag tag-teacher">교사</span>':'')+'</b><small>'+esc(m.email)+(m.provider==="google"?' · Google':'')+(m.created?' · <span>신청 '+todayKey(new Date(m.created))+'</span>':'')+'</small>'+memberProgress(m)+memberLevels(m)+'</div><span class="tag'+(m.status==="pending"?" tag-pending":"")+'">'+STATUS_NAME[m.status]+'</span><div class="group">'+
    (m.id===viewer.id||m.status!=="approved"?'':'<button class="btn" data-levels="'+i+'">레벨</button>')+
    (m.id===viewer.id||m.status!=="approved"?'':'<button class="btn" data-teacher="'+i+'" aria-pressed="'+m.teacher+'">'+(m.teacher?"교사 권한 해제":"교사 권한 주기")+'</button>')+

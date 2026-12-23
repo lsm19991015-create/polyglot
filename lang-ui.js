@@ -119,7 +119,7 @@ function quiz(lang,l,s){
  return '<h2>이해도 확인</h2><p class="explain">정답을 고르면 해설이 나옵니다. 모든 문제를 맞히면 다음 단계로 넘어갈 수 있습니다.</p>'+
  l.quiz.map(([q,choices,answer,why],idx)=>{const pick=s.answers[idx],right=pick===answer;
   return '<section class="question"><span class="micro">문제 '+(idx+1)+'</span><h3'+EN(lang)+'>'+esc(q)+'</h3><div class="answers">'+choices.map((ch,j)=>'<button type="button" data-lx-quiz="'+idx+'" data-lx-choice="'+j+'" '+(right?"disabled":"")+' class="'+(pick===j?(right?"correct":"wrong"):"")+'"><span class="option-n">'+num(j+1)+'</span><span class="grow"'+EN(lang)+'>'+esc(ch)+'</span>'+(right&&j===pick?ic("check",15):"")+'</button>').join("")+'</div>'+
-  (pick!==undefined?'<div class="feedback '+(right?"good":"bad")+'"><strong>'+(right?"정답입니다.":"다시 골라 보세요.")+'</strong> '+quizWhy(EN(lang),q,choices,answer,why,pick,"q/"+lang)+'</div>':'')+'</section>';}).join("")+footer(2,!allRight(l,s));}
+  (pick!==undefined?'<div class="feedback '+(right?"good":"bad")+'"><strong>'+(right?"정답입니다.":"다시 골라 보세요.")+'</strong> '+quizWhy(EN(lang),q,choices,answer,why,pick,"q/"+lang)+'</div>'+(globalThis.PolyglotReport?.button({q,options:choices,answer,explain:why},pick)||''):'')+'</section>';}).join("")+footer(2,!allRight(l,s));}
 function output(lang,l,s){const m=META[lang];
  return '<h2>나의 '+m.name+'로 표현하기</h2><div class="task-box"><p'+EN(lang)+'>'+esc(l.task)+'</p></div><label for="lx-draft" class="micro">내 답안</label><textarea id="lx-draft" maxlength="6000" lang="'+m.lang+'" placeholder="'+m.name+'로 답안을 작성하세요. 말하기 과제는 먼저 소리 내어 말한 뒤 적어 보세요.">'+esc(s.draft)+'</textarea>'+
  (!s.seen?'<button type="button" class="btn lx-compare" data-lx-act="sample" '+(!s.draft?.trim()?"disabled":"")+'>모범 답안과 비교하기 '+ic("chev",15)+'</button>':

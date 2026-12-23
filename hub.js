@@ -38,7 +38,7 @@ function menuPlace(route){
  const [p,a,b,c]=route.split("/");
  if(p==="home"||LANG_CODES.includes(p)&&!a)return "home";
  if(["book","lt","practice","review","records","display","admin","download","homework"].includes(p))return p;
- if(p==="bank")return "lt";
+ if(p==="bank")return "lt";if(p==="reports")return "admin";
  if(globalThis.PolyglotTools?.has(p)||globalThis.PolyglotPlus?.has(p))return "practice";
  if(p==="courses"||p==="lesson"&&LEVELS.includes(a)||(p==="en"||p==="zh")&&a!=="daily"&&a!=="business"||p==="studio"&&a==="ko"&&b==="courses"&&c==="topik")return "course";
  return langOfRoute(route)?"practice":"home";

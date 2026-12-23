@@ -156,7 +156,7 @@ function question(lang,level,g,it,no,run){
  const script=g.sound&&last&&all?'<div class="bk-script" lang="'+L+'"'+NT(lang)+'>'+x.script.map(l=>'<p>'+(l.s?'<b>'+esc(l.s)+'</b> ':'')+esc(l.t)+'</p>').join("")+(x.k?'<p class="bk-k" lang="ko">'+esc(x.k)+'</p>':'')+'</div>':'';
  return '<li class="bk-q'+(done?(ok?" good":" bad"):"")+'" value="'+no+'" data-no-furi>'+listen+'<p class="bk-qtext" lang="'+L+'"'+NT(lang)+'>'+esc(x.q)+'</p><div class="bk-options"'+NT(lang)+'>'+
   x.options.map((o,j)=>'<button type="button" class="bk-opt'+(done&&j===x.answer?" right":"")+(done&&j===a&&!ok?" wrong":"")+'" data-bank-pick="'+(no-1)+'" data-bank-opt="'+j+'"'+(done?" disabled":"")+'><span class="bk-n">'+(j+1)+'</span><span lang="'+L+'">'+esc(o)+'</span></button>').join("")+'</div>'+
-  (done?'<p class="bk-explain"><b>'+(ok?"정답입니다.":"정답은 "+(x.answer+1)+"번입니다.")+'</b> <span'+glossAttr(lang)+'>'+esc(why?why.main:explainOf(lang,x))+'</span>'+(why?PolyglotWhy.box(x.options[a],a,why,glossAttr(lang)):'')+'</p>':'')+script+'</li>';
+  (done?'<p class="bk-explain"><b>'+(ok?"정답입니다.":"정답은 "+(x.answer+1)+"번입니다.")+'</b> <span'+glossAttr(lang)+'>'+esc(why?why.main:explainOf(lang,x))+'</span>'+(why?PolyglotWhy.box(x.options[a],a,why,glossAttr(lang)):'')+'</p>'+(globalThis.PolyglotReport?.button({...x,explain:explainOf(lang,x)},a)||''):'')+script+'</li>';
 }
 function round(lang,level,type,wrong){
  const key=[lang,level,type,...(wrong?["wrong"]:[])].join("/"),title=levelName(lang,level)+" · "+nameOf(lang,type);

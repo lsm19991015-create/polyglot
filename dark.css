@@ -863,6 +863,18 @@ details.bk-part summary em.full{color:color-mix(in oklab,var(--green) 56%,#fff)}
 .gv p.gv-bad{color:color-mix(in oklab,var(--wrong) 56%,#fff)}
 .gv-given li{border-top:1px solid var(--line)}
 .gv-given small{color:var(--muted)}
+.rp{border:0;background:none;color:var(--muted)}
+.rp:hover,.rp.on{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.rp-q{background:var(--bg)}
+.rp-form fieldset{border:0}
+.rp-form textarea{border:1px solid var(--line);background:var(--paper);color:inherit}
+.rp-line{color:inherit;text-decoration:none}
+.rp-line small{color:var(--muted)}
+.rp-line.hot svg:first-child,.rp-line.hot small{color:color-mix(in oklab,var(--wrong) 56%,#fff)}
+.rp-card header small{color:var(--muted)}
+.rp-opts small{color:var(--muted)}
+.rp-ex{color:var(--muted)}
+.rp-notes{background:var(--bg)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}
