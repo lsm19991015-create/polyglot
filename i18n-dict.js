@@ -4969,4 +4969,5 @@ globalThis.POLYGLOT_I18N={
 "가입 신청 {0}명": {"en": "{0} sign-up requests", "ja": "登録申請 {0}名", "zh": "{0}个注册申请"},
 "첨삭할 글 {0}개": {"en": "{0} texts to correct", "ja": "添削する文章 {0}件", "zh": "{0}篇待批改作文"},
 "신고된 문제 {0}개": {"en": "{0} reported questions", "ja": "報告された問題 {0}件", "zh": "{0}道被举报的题目"},
+"저장 취소": {"en": "Remove from saved", "ja": "保存を取り消す", "zh": "取消保存"},
 };

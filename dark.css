@@ -1035,6 +1035,14 @@ button.tag-class:hover{text-decoration:underline}
 .round.playing{color:#fff;background:var(--red);border-color:var(--red)}
 :is(.bk-answered,.lt-count)[data-exam-nos]{border:1px solid var(--line);background:var(--paper);color:inherit}
 .sb-all .on{border-color:var(--green);background:var(--green);color:#fff}
+.ks-word-row .round.saved{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.ks-reveal{border:1px dashed var(--line);background:none;color:var(--muted)}
+.ks-reveal:hover{border-color:var(--red);color:color-mix(in oklab,var(--red) 56%,#fff)}
+#kotoba-studio .ks-word-answer{border-top:1px solid var(--line)}
+@media(max-width:760px){#kotoba-studio .ks-grid:not(.ks-word-grid){border:1px solid var(--line);background:var(--paper)}
+#kotoba-studio .ks-lesson-card{border:0;box-shadow:none;background:none}
+#kotoba-studio .ks-lesson-card+.ks-lesson-card{border-top:1px solid var(--line)}
+}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

@@ -159,6 +159,7 @@ function exercise(lang,key,x,i,passages,allDone,mode){
   '</div>'+script+(done?'<p class="bk-explain"'+(allDone?'':NT(lang))+'>'+verdict+'<span'+EX(lang)+'>'+esc(why?why.main:x.explain)+'</span>'+(why?PolyglotWhy.box(x.options[picked],picked,why,EX(lang)):'')+'</p>'+(globalThis.PolyglotReport?.button(x,picked)||''):'')+'</li>';
 }
 function quiz(lang,key,list,title,passages,boxes,mode){
+ if(!mode)resume(key,list.length);
  const a=answers.get(key)||{},count=Object.keys(a).length,score=list.filter((x,i)=>a[i]===x.answer).length,rec=store()[key];
  if(mode)return '<section class="panel bk-sec bk-quiz"><div class="bk-sec-head"><h2>'+ic("pen",18)+esc(title)+'</h2><span class="bk-score">'+(mode.graded?score+' / '+list.length+'점':count+' / '+list.length+' 풀이')+'</span></div>'+(mode.exam&&mode.start===1?globalThis.PolyglotKeys?.tip()||"":"")+
   '<ol class="bk-qs">'+withPassages(list,boxes,(x,i)=>exercise(lang,key,x,i,passages,mode.graded,{...mode,no:mode.start+i}))+'</ol></section>';
@@ -252,6 +253,9 @@ function keepRun(key){
  const T=timers.get(key),a=[];if(!T||T.end||submitted.has(key))return;for(let i=0;answers.has(key+"#"+i)||i<(T.n||0);i++)a.push(answers.get(key+"#"+i)||{});
  if(!a.some(x=>Object.keys(x).length))return;const r=runs();r[key]={u:Math.round((Date.now()-T.start)/1000),a,d:Date.now()};putRuns(r);
 }
+/* The practice questions of a unit or review, half answered: kept in the same way, without a clock. */
+const keepUnit=(key,n)=>{const a=answers.get(key)||{},r=runs();if(Object.keys(a).length>=n)delete r[key];else r[key]={a:[a],d:Date.now()};putRuns(r);};
+const resume=(key,n)=>{const r=!answers.has(key)&&runs()[key];if(r&&!r.u&&Date.now()-r.d<7*864e5&&Object.keys(r.a[0]).every(i=>i<n))answers.set(key,r.a[0]);};
 const dropRun=key=>{const r=runs();if(r[key]){delete r[key];putRuns(r);}};
 addEventListener("pagehide",()=>{if(typeof viewer!=="undefined"&&viewer)timers.forEach((_,k)=>keepRun(k));});
 const clock=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
@@ -364,12 +368,12 @@ document.addEventListener("click",e=>{
  if(pick){
   const key=pick.dataset.bkKey,i=Number(pick.dataset.bkPick),j=Number(pick.dataset.bkOpt);
   const base=key.split("#")[0],exam=/\/t\d$/.test(base);if(exam&&submitted.has(base))return;
-  const a=answers.get(key)||{};if(a[i]!=null&&!exam)return;a[i]=j;answers.set(key,a);if(exam)keepRun(base);record(key);
+  const a=answers.get(key)||{};if(a[i]!=null&&!exam)return;a[i]=j;answers.set(key,a);if(exam)keepRun(base);else keepUnit(key,pick.closest(".bk-qs").querySelectorAll(".bk-q").length);record(key);
   if(!exam)missed(base,i,j);
   const y=window.scrollY;render(false);window.scrollTo(0,y);return;
  }
  const reset=e.target.closest("[data-bk-reset]");
- if(reset){answers.delete(reset.dataset.bkReset);const y=window.scrollY;render(false);window.scrollTo(0,y);return;}
+ if(reset){answers.delete(reset.dataset.bkReset);dropRun(reset.dataset.bkReset);const y=window.scrollY;render(false);window.scrollTo(0,y);return;}
  const say=e.target.closest("[data-bk-say]");
  if(say){PolyglotVoice.follow(say,say.closest(".bk-sec-head")?.parentElement,say.dataset.bkLang,say.dataset.bkSay);return;}
  const all=e.target.closest("[data-bk-saveall]");
