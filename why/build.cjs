@@ -1,6 +1,6 @@
 /* Reasons why each wrong option is wrong (why.js), written in why/src and kept apart from the manuscripts in books/ and lt/.
    A source is named after its group, with "lt-" first for level tests: ko-TOPIK2-t1.txt, ja-N5-pu01.txt, lt-ko-L2-pe1.txt,
-   and q-ja-…, s-ja-…, c-ja-… for lesson quizzes, scene lessons and grammar comparisons (source.cjs).
+   and q-ja-…, s-ja-…, c-ja-…, p-ja-… for lesson quizzes, scene lessons, grammar comparisons and readings (source.cjs).
      @u01                      the manuscript the next lines are about (u01, r1, t1, e1); not needed when the file name ends in it
      question.option|reason    one line per wrong option; Korean questions give four reasons: |English|日本語|中文|한국어
    Question numbers run through the whole manuscript, as on the page. `node why/todo.cjs` lists what is still to be written: options the
