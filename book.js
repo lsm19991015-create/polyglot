@@ -129,7 +129,7 @@ function contents(lang,level){
  outline.forEach((o,i)=>{
   if(o.part!==part||(i%10===0&&!o.part)){if(part!==null)html+=review(partNo)+'</details>';part=o.part;partNo++;html+=partHead(o,i);}
   const u=units.get(o.no);
-  html+=u?row("#book/"+lang+"/"+level+"/"+o.no,String(o.no),o.title,u.grammar.map(g=>T(lang,g.pattern,"bk-mini")).join(" · "),unitKey(lang,level,o.no),typeof sceneThumb==="function"?sceneThumb(o.title+" "+(o.scene||u.dialogue?.scene||""),"","book:"+lang+"/"+level+"/"+o.no):"")
+  html+=u?row("#book/"+lang+"/"+level+"/"+o.no,String(o.no),o.title,u.title_en&&!/[가-힣]/.test(u.title_en)?'<span'+EX(lang)+'>'+esc(u.title_en)+'</span>':u.grammar.map(g=>T(lang,g.pattern,"bk-mini")).join(" · "),unitKey(lang,level,o.no),typeof sceneThumb==="function"?sceneThumb(o.title+" "+(o.scene||u.dialogue?.scene||""),"","book:"+lang+"/"+level+"/"+o.no):"")
    :'<div class="bk-row soon"><span class="bk-no">'+o.no+'</span><span class="grow"><b>'+esc(o.title)+'</b><small>준비 중</small></span></div>';
  });
  function review(n){const r=bk.reviews.find(x=>x.no==="r"+n);return r?row("#book/"+lang+"/"+level+"/r"+n,"R"+n,r.title,"문제 "+r.exercises.length+"개",unitKey(lang,level,"r"+n)):"";}

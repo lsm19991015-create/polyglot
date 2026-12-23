@@ -95,9 +95,11 @@ function place(el,x,y){
 /* ---------- the card ---------- */
 let card=null,shown="",turn=0,top0=0;
 const close=()=>{turn++;card?.remove();card=null;shown="";};
+/* One entry: the word, its reading and meaning, a button to hear it and one to keep it for review. */
+function wordRow(lang,v){const g=lang==="ko"?B().glossLang():"ko",tag=g==="zh"?"zh-CN":g;return '<div class="tw-word"><div class="grow"><b lang="'+ATTR[lang]+'" translate="no" data-no-furi>'+esc(v.w)+'</b>'+(v.r&&v.r!==v.w?' <small translate="no" lang="'+(lang==="zh"?"zh-Latn":ATTR[lang])+'">'+esc(v.r)+'</small>':'')+'<p'+(lang==="ko"?' lang="'+tag+'"':'')+'>'+esc(v.k)+'</p></div><button type="button" class="round" data-hub-say="'+attr(v.w)+'" data-hub-lang="'+lang+'" aria-label="듣기" title="듣기">'+ic("volume",16)+'</button>'+bookmarkButton(v.w,v.r||"",v.k,lang)+'</div>';}
 function open(lang,f,x,y){
- close();const g=lang==="ko"?B().glossLang():"ko",tag=g==="zh"?"zh-CN":g;shown=f.tok;top0=scrollY;card=document.createElement("div");card.className="tw";card.setAttribute("role","dialog");card.setAttribute("aria-label","단어 뜻");
- card.innerHTML=f.all.length?f.all.map(v=>'<div class="tw-word"><div class="grow"><b lang="'+ATTR[lang]+'" translate="no" data-no-furi>'+esc(v.w)+'</b>'+(v.r&&v.r!==v.w?' <small translate="no" lang="'+(lang==="zh"?"zh-Latn":ATTR[lang])+'">'+esc(v.r)+'</small>':'')+'<p'+(lang==="ko"?' lang="'+tag+'"':'')+'>'+esc(v.k)+'</p></div><button type="button" class="round" data-hub-say="'+attr(v.w)+'" data-hub-lang="'+lang+'" aria-label="듣기" title="듣기">'+ic("volume",16)+'</button>'+bookmarkButton(v.w,v.r||"",v.k,lang)+'</div>').join("")
+ close();shown=f.tok;top0=scrollY;card=document.createElement("div");card.className="tw";card.setAttribute("role","dialog");card.setAttribute("aria-label","단어 뜻");
+ card.innerHTML=f.all.length?f.all.map(v=>wordRow(lang,v)).join("")
   :'<div class="tw-word"><div class="grow"><b lang="'+ATTR[lang]+'" translate="no" data-no-furi>'+esc(f.tok)+'</b><p>단어장에 없는 말입니다.</p></div></div>';
  document.body.append(card);const w=card.offsetWidth,h=card.offsetHeight,vw=document.documentElement.clientWidth;card.style.left=Math.max(10,Math.min(vw-w-10,x-w/2))+"px";const up=y-h-18;card.style.top=(up>70?up:y+22)+"px";
 }
@@ -110,8 +112,16 @@ document.addEventListener("click",async e=>{
  open(lang,f,x,y);try{localStorage.setItem("polyglot-tap","1");}catch{}document.querySelectorAll(".tw-tip").forEach(t=>t.remove());
 });
 addEventListener("scroll",()=>{if(card&&Math.abs(scrollY-top0)>16)close();},{passive:true});addEventListener("hashchange",()=>{if(card)close();});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&card)close();});
+/* What was typed in the search box: a word of the language (in any form), its reading, or a meaning. */
+async function look(lang,q,max=4){
+ q=q.trim();if(!q||q.length>30)return "";const l=await book(lang,lang==="ko"?B().glossLang():""),low=q.toLowerCase(),out=[],add=v=>{if(v&&out.length<max&&!out.includes(v))out.push(v);};
+ const heads=v=>v.h??=v.k.toLowerCase().replace(/\([^)]*\)/g,"").split(/[;,/、，；]/).map(x=>x.replace(/^to /,"").replace(/[~～]/g,"").trim());
+ l.forEach(v=>bare(v).toLowerCase()===low&&add(v));if(!/\s/.test(q)&&(lang==="ko"?/^[가-힣]+$/:lang==="en"?/^[a-z'’-]+$/i:/^[ぁ-んァ-ヶー一-鿿々]+$/).test(q))(find(lang,q,0,l).all||[]).filter(v=>lang!=="ja"&&lang!=="zh"||bare(v).length>=q.length-3).forEach(add);
+ l.forEach(v=>v.r&&(v.r===q||v.r.normalize("NFD").replace(/[\u0300-\u036f\s]/g,"").toLowerCase()===low)&&add(v));l.forEach(v=>heads(v).includes(low)&&add(v));if(q.length>1&&!out.length)l.forEach(v=>bare(v).toLowerCase().startsWith(low)&&add(v));
+ return out.map(v=>wordRow(lang,v)).join("");
+}
 /* One line that tells about it, until a word has been looked up once. */
 const KEY="polyglot-tap";const used=()=>{try{return !!localStorage.getItem(KEY);}catch{return false;}};
 const tip=()=>used()?"":'<p class="tw-tip">단어를 누르면 뜻이 나옵니다.</p>';
-globalThis.PolyglotTap={find,korean,verb,tip};
+globalThis.PolyglotTap={find,korean,verb,tip,look};
 })();

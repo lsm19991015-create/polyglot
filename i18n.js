@@ -29,6 +29,8 @@ function tr(text){
  if(named){const t=DICT["{name}님, "+named[2]]?.[lang];if(t){withName=true;return fill(t.replace("{name}",named[1]));}}
  const date=/^(\d{4})년 (\d{1,2})월 (\d{1,2})일 ([월화수목금토일])요일$/.exec(text);
  if(date)return new Intl.DateTimeFormat({en:"en-US",ja:"ja-JP",zh:"zh-CN"}[lang],{dateStyle:"full"}).format(new Date(+date[1],date[2]-1,+date[3]));
+ /* "4과 · title": the parts that are known; a title in the language being studied stays. */
+ if(text.includes(" · ")){let known=0;const parts=text.split(" · ").map(x=>{const t=x&&!x.includes(" · ")?tr(x):null;if(t!=null)known++;return t??x;});if(known)return parts.join(" · ");}
  return null;
 }
 const SKIP="script,style,textarea,ruby,[data-no-i18n],[lang]:not(html)";
@@ -41,7 +43,7 @@ function textNode(n){
  else{withName=false;out=tr(core);}
  if(out!=null&&out!==core){n.data=m[1]+out+m[3];p.setAttribute("data-i18n","");
   /* Fully translated here: no page translator needs to see it (and the learner's name stays private). */
-  if(withName||!/[가-힣]/.test(p.textContent))p.setAttribute("translate","no");}
+  if(withName||!/[가-힣]/.test(p.textContent))p.setAttribute("translate","no");else if(!withName)globalThis.PolyglotAuto?.want(n);}
  else if(out==null)globalThis.PolyglotAuto?.want(n);
 }
 const ATTRS=["placeholder","aria-label","title"];

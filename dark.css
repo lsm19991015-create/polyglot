@@ -1026,6 +1026,8 @@ button.sr-item{border:0;background:none;color:inherit}
 .m-more .danger{color:color-mix(in oklab,var(--red) 56%,#fff)}
 button.tag-class{border:0}
 button.tag-class:hover{text-decoration:underline}
+.sr-dict:not(:empty){border-bottom:1px solid var(--line)}
+.sr-dict small{color:var(--muted)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

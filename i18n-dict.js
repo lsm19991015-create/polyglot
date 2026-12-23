@@ -4949,5 +4949,14 @@ globalThis.POLYGLOT_I18N={
 "열 편짜리 이야기 두 편":{"en":"Two stories of ten episodes","ja":"全10話の物語が二つ","zh":"两部十集故事"},
 "{0}/{1}화 읽음":{"en":"{0}/{1} episodes read","ja":"{0}/{1}話 読了","zh":"已读 {0}/{1} 集"},
 "모두 {0}화":{"en":"{0} episodes","ja":"全{0}話","zh":"共{0}集"},
-"다음 화":{"en":"Next episode","ja":"次の話","zh":"下一集"}
+"다음 화":{"en":"Next episode","ja":"次の話","zh":"下一集"},
+"일본어 교재 단어 시험": {"en": "Japanese textbook word test", "ja": "日本語の教材単語テスト", "zh": "日语教材单词测试"},
+"한국어 교재 단어 시험": {"en": "Korean textbook word test", "ja": "韓国語の教材単語テスト", "zh": "韩语教材单词测试"},
+"영어 교재 단어 시험": {"en": "English textbook word test", "ja": "英語の教材単語テスト", "zh": "英语教材单词测试"},
+"중국어 교재 단어 시험": {"en": "Chinese textbook word test", "ja": "中国語の教材単語テスト", "zh": "汉语教材单词测试"},
+"단어, 단원, 메뉴 검색": {"en": "Search words, units and menus", "ja": "単語・単元・メニューを検索", "zh": "搜索单词、单元和菜单"},
+"유형 연습: 그림 문제 2·3번": {"en": "Practice by type: picture questions 2 and 3", "ja": "タイプ別練習：絵の問題 2・3番", "zh": "题型练习：看图题第2、3题"},
+"유형 연습: 의견과 자료 4·5·6번": {"en": "Practice by type: opinions and data, questions 4 to 6", "ja": "タイプ別練習：意見と資料 4・5・6番", "zh": "题型练习：观点与资料第4、5、6题"},
+"자기소개, 경험, 지원 동기": {"en": "Self-introduction, experience and reasons for applying", "ja": "自己紹介、経験、志望動機", "zh": "自我介绍、经历、申请动机"},
+"한국어 인터뷰 · 면접": {"en": "Korean interview · job interview", "ja": "韓国語インタビュー・面接", "zh": "韩语访谈 · 面试"},
 };
