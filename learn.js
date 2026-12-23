@@ -38,12 +38,13 @@ function today(code){
  if(code!=="ja")globalThis.KotobaStudio?.ensure(code);
  const st=streak(),nb=nextBadge(),due=dueCount(),goal=state.settings.days,wk=weekCount(),cardsN=Object.keys(state.cards).length,d=new Date();
  const hw=globalThis.PolyglotHomework?.open()||[];
+ const plan=globalThis.PolyglotPlan?.rows(code)||{top:"",end:""};
  const task=(href,icon,k,t,done)=>'<a class="task'+(done?" done":"")+'" href="'+attr(href)+'"><span class="task-icon">'+ic(done?"check":icon,18)+'</span><span class="grow"><b>'+k+'</b><small>'+t+'</small></span>'+ic("chev",15)+'</a>';
  return '<header class="page-head"><div><h1>오늘의 학습</h1></div><span class="today-date">'+d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일 '+"일월화수목금토"[d.getDay()]+'요일</span></header>'+nextCard(code)+
- '<div class="today-grid"><section class="panel today-tasks">'+
+ '<div class="today-grid"><section class="panel today-tasks">'+plan.top+
   task("#review","repeat","복습하기",cardsN?(due?"카드 "+due+"장":"오늘 복습을 마쳤습니다"):"저장한 카드가 없습니다",cardsN>0&&!due)+
   task("#studio/"+(code==="ja"?"":code+"/")+"words","list","단어 익히기","오늘의 단어 10개",false)+
-  task("#practice/"+code,"headphones","연습하기","회화, 듣기, 읽기",false)+(hw.length?task("#homework","pen","숙제","남은 숙제 "+hw.length+"개",false):"")+'</section>'+
+  task("#practice/"+code,"headphones","연습하기","회화, 듣기, 읽기",false)+(hw.length?task("#homework","pen","숙제","남은 숙제 "+hw.length+"개",false):"")+plan.end+'</section>'+
  '<a class="panel hm-week" href="#records" aria-label="나의 성장 보기"><span class="hm-streak">'+FLAME+'<span><small>연속 학습</small><b>'+st.now+'일</b></span></span>'+weekDots()+
   '<span class="hm-goal"><span>이번 주 목표</span><b>'+wk+' / '+goal+'일</b></span>'+(nb?'<span class="hm-badge">'+medal(nb)+'<span><small>다음 배지</small><b>'+nb.name+'</b></span><em>'+nb.n+' / '+nb.need+'</em></span>':'')+'</a></div>'+(globalThis.PolyglotLock?.progress?.(code)||"");
 }

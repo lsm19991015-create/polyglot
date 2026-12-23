@@ -95,6 +95,7 @@ function practicePage(code){
 const SCRIPT_NAME={ja:"히라가나·가타카나",ko:"한글 기초",en:"알파벳·파닉스",zh:"병음·성조·필획"};
 /* The one thing to do next: the textbook unit once a book is open, else the next lesson. */
 function nextStudy(code){
+ const today=globalThis.PolyglotPlan?.next(code);if(today)return today;
  const s=langStats(code),n=s.next,B=globalThis.PolyglotBook,bk=B?.nextBook(code);
  if(bk&&bk.no!=null&&(bk.opened||!n))return {label:(bk.exam==="HSK"?"":bk.exam+" ")+bk.label+" 교재",title:(bk.head?bk.head+" · ":"")+bk.title,pct:bk.pct,href:bk.href,btn:bk.started?"이어서 공부하기":"첫 단원 시작하기",more:"#book/"+code+"/"+bk.level};
  if(n)return {label:n.label,title:n.title,pct:s.pct,href:n.href,btn:n.started?"이어서 학습하기":"학습 시작하기",more:"#book/"+code};
