@@ -160,8 +160,9 @@ def find():
     """[(이름, 여는 함수, 크기, 과 제목, 장 목록)] — zip 안과 폴더의 mp4"""
     v = {}
     files = [(f, os.path.join(root, f)) for root, _, fs in os.walk(HERE) for f in fs]
-    # 같은 과가 여러 파일에 있으면 수정본을 쓴다: _v2 묶음 → fix_ 묶음 → 처음 묶음 → 낱개 mp4
-    rank = lambda f: 3 if not f.lower().endswith('.zip') else 0 if '_v2' in f else 1 if f.startswith('fix_') else 2
+    T = load('titles.json', {})      # 과 제목과 장 목록 (안내문이 없는 묶음용)
+    # 같은 과가 여러 파일에 있으면 수정본을 쓴다: 최종 묶음(1-중국어_…)과 _v2 → fix_ 묶음 → 처음 묶음 → 낱개 mp4
+    rank = lambda f: 3 if not f.lower().endswith('.zip') else 0 if '_v2' in f or re.match('[1-4]-', f) else 1 if f.startswith('fix_') else 2
     for f, p in sorted(files, key=lambda x: (rank(x[0]), x[0])):
         if f.lower().endswith('.zip'):
             try:
@@ -174,9 +175,9 @@ def find():
             for i in z.infolist():
                 n = os.path.basename(i.filename)[:-4]
                 if i.filename.endswith('.mp4') and NAME.match(n):
-                    v.setdefault(n, (n, lambda z=z, i=i: z.open(i), i.file_size, *N.get(n, ('', ''))))
+                    v.setdefault(n, (n, lambda z=z, i=i: z.open(i), i.file_size, *(T.get(n) or N.get(n, ('', '')))))
         elif f.endswith('.mp4') and NAME.match(f[:-4]):
-            v.setdefault(f[:-4], (f[:-4], lambda p=p: open(p, 'rb'), os.path.getsize(p), '', ''))
+            v.setdefault(f[:-4], (f[:-4], lambda p=p: open(p, 'rb'), os.path.getsize(p), *T.get(f[:-4], ('', ''))))
     order = ['HSK1', 'N5', 'TOPIK1', 'A1', 'HSK2', 'N4', 'TOPIK2', 'A2', 'HSK3', 'N3', 'TOPIK3', 'B1', 'HSK4', 'N2', 'TOPIK4', 'B2', 'HSK5', 'N1', 'TOPIK5', 'C1', 'HSK6', 'TOPIK6']
     return sorted(v.values(), key=lambda x: (order.index(x[0].split('-')[1]), x[0]))
 
