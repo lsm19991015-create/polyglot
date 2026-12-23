@@ -81,6 +81,9 @@ function suggest(){
  for(const c of LANG_CODES){const l=m.study.bookLast?.[c]?.l,x=l&&globalThis.PolyglotBookIndex[c+"/"+l];if(!x)continue;for(let n=1;n<=x.units&&out.length<4;n++){const r="book/"+c+"/"+l+"/"+n;if(!m.study.book?.[r.slice(5)]&&!form.items.includes(r)){out.push(r);break;}}}
  return out.length?'<div class="hw-next"><span>'+S("다음 단원")+'</span>'+out.map(r=>{const n=itemName(r);return '<button type="button" class="btn" data-hw-next="'+attr(r)+'">'+ic("plusbox",15)+S(n.name)+' '+S(n.part)+'</button>';}).join("")+'</div>':"";
 }
+/* What "숙제 내기" sends: the list, or simply what is chosen above when nothing was put in the list. */
+const chosen=()=>form.items.length?form.items:routes();
+function now(){const r=routes();if(!r.length)return "";const a=itemName(r[0]),b=itemName(r.at(-1));return '<p class="hw-now">'+ic("pen",15)+'<span>'+S(a.lang)+' '+S(a.name)+' · '+S(a.part)+(r.length>1?' ~ '+S(b.part):'')+(a.kind&&a.kind!=="교재"?' '+S(a.kind):'')+'</span></p>';}
 function maker(){
  if(!form.lang)form.lang=currentLang(currentRoute);
  const lv=levels();if(!lv.some(([v])=>v===form.level))form.level=lv[0]?.[0]||"";
@@ -95,11 +98,11 @@ function maker(){
   (form.kind==="bank"?'<label class="field"><span>유형</span><select data-hw="type">'+types().map(([v,t])=>opt(v,t,form.type)).join("")+'</select></label>':'')+
   (max?'<label class="field"><span>시작</span><select data-hw="from">'+nums.map(n=>opt(n,unit+n+tail,form.from)).join("")+'</select></label><label class="field"><span>끝</span><select data-hw="to">'+nums.map(n=>opt(n,unit+n+tail,form.to)).join("")+'</select></label>':'')+
   '<button type="button" class="btn" data-hw-do="add"'+(form.level?"":" disabled")+'>'+ic("plusbox",16)+'<span>목록에 넣기</span></button></div>'+
-  (form.items.length?'<ul class="hw-chips">'+form.items.map((r,i)=>{const n=itemName(r);return '<li>'+S(n.lang)+' '+S(n.name)+' · '+S(n.part)+(n.kind&&n.kind!=="교재"?' '+S(n.kind):'')+'<button type="button" data-hw-del="'+i+'" aria-label="빼기">'+ic("close",12)+'</button></li>';}).join("")+'</ul>':'<p class="muted">숙제로 낼 내용을 골라 목록에 넣으세요. 여러 가지를 함께 낼 수 있습니다.</p>')+
+  (form.items.length?'<ul class="hw-chips">'+form.items.map((r,i)=>{const n=itemName(r);return '<li>'+S(n.lang)+' '+S(n.name)+' · '+S(n.part)+(n.kind&&n.kind!=="교재"?' '+S(n.kind):'')+'<button type="button" data-hw-del="'+i+'" aria-label="빼기">'+ic("close",12)+'</button></li>';}).join("")+'</ul>':now()+'<p class="muted hw-hint">여러 가지를 함께 내려면 고를 때마다 목록에 넣으세요.</p>')+
   '<div class="hw-grid"><label class="field"><span>기한</span><input type="date" data-hw="due" min="'+todayKey()+'" value="'+attr(form.due)+'"><span class="hw-days">'+[[1,"내일"],[3,"3일 뒤"],[7,"일주일 뒤"]].map(([n,t])=>{const d=todayKey(dayShift(n));return '<button type="button" data-hw-due="'+d+'" class="'+(form.due===d?"on":"")+'" aria-pressed="'+(form.due===d)+'">'+t+'</button>';}).join("")+'</span></label><label class="field hw-wide"><span>전할 말 (선택)</span><input type="text" data-hw="note" maxlength="200" value="'+attr(form.note)+'"></label></div>'+
   suggest()+'<fieldset class="hw-who"><legend>'+S("학생 "+form.who.size+"명 선택")+'</legend>'+(people.length>8?'<input type="search" data-hw="q" placeholder="이름 또는 이메일" aria-label="이름 또는 이메일" value="'+attr(form.q)+'">':'')+
   classChips()+'<div class="hw-people">'+(shown.length?shown.map(m=>'<label><input type="checkbox" data-hw-who="'+attr(m.id)+'"'+(form.who.has(m.id)?" checked":"")+'><span translate="no">'+esc(m.name)+'</span></label>').join(""):'<p class="empty-small">학생이 없습니다.</p>')+'</div>'+(shown.length>1?'<button type="button" class="plain" data-hw-do="all">모두 선택</button>':'')+'</fieldset>'+
-  '<button type="button" class="btn primary" data-hw-do="give"'+(form.items.length&&form.who.size&&!busy?"":" disabled")+'>'+S(busy?"저장하는 중입니다…":"숙제 내기")+'</button></section>';
+  '<button type="button" class="btn primary" data-hw-do="give"'+(chosen().length&&form.who.size&&!busy?"":" disabled")+'>'+S(busy?"저장하는 중입니다…":"숙제 내기")+'</button></section>';
 }
 function overview(){
  const rows=people.map(m=>({m,hw:list(m.homework)})).filter(x=>x.hw.length);
@@ -134,8 +137,8 @@ function board(){
 function page(){return '<div class="hw-page">'+(staff()?pageHead("숙제 관리","교재 단원, 시험, 연습을 숙제로 내고 학생별 완료 여부와 점수를 확인하세요.",'<button type="button" class="btn" data-hw-do="reload">'+ic("repeat",15)+'<span>새로 고침</span></button>')+board():mine())+'</div>';}
 
 async function give(){
- if(busy||!form.items.length||!form.who.size)return;busy=true;render(false);
- const id=Date.now().toString(36)+Math.random().toString(36).slice(2,5),h={items:form.items.slice(0,60),at:todayKey(),due:form.due||"",note:form.note.trim().slice(0,200)};
+ const items=chosen().slice(0,60);if(busy||!items.length||!form.who.size)return;busy=true;render(false);
+ const id=Date.now().toString(36)+Math.random().toString(36).slice(2,5),h={items,at:todayKey(),due:form.due||"",note:form.note.trim().slice(0,200)};
  let ok=0,denied=false;for(const uid of form.who){try{await A().setHomework(uid,id,h);const m=people.find(x=>x.id===uid);if(m)(m.homework||(m.homework={}))[id]=h;ok++;}catch(e){console.warn(e);denied=e?.code==="permission-denied";}}
  busy=false;const n=form.who.size;if(ok===n){form.items=[];form.note="";form.who.clear();toast(T8("숙제를 냈습니다."));}else toast(T8(denied?"숙제를 낼 권한이 아직 설정되지 않았습니다. 관리자에게 문의하세요.":"일부 학생에게 숙제를 내지 못했습니다. 다시 시도해 주세요."));
  render(false);

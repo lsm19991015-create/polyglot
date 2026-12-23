@@ -333,3 +333,4 @@ button.tag-class{border:0;cursor:pointer}button.tag-class:hover{text-decoration:
 /* ---------- a class this week (classes.js) ---------- */
 .cl-row .lt-table-wrap{margin:2px 0 10px}.cl-week th[scope] a{font-weight:650}.cl-week th[scope] a:hover{color:var(--red)}.cl-week .m-idle{color:var(--red)}.cl-pick{margin:0 0 12px}.cl-pick>summary{padding:6px 0;font-size:13.5px;color:var(--muted);cursor:pointer}
 .cl-pick>summary{gap:5px!important}.cl-pick>summary svg{transition:transform .2s}.cl-pick[open]>summary svg{transform:rotate(180deg)}
+.hw-now{display:flex;align-items:center;gap:8px;margin:0;padding:11px 14px;border-radius:10px;background:var(--bg);font-weight:600}.hw-now svg{color:var(--red);flex:none}.hw-hint{margin:-4px 0 0;font-size:13px}.page-head>.btn{margin-left:auto;white-space:nowrap}

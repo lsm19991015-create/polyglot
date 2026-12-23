@@ -4986,4 +4986,5 @@ globalThis.POLYGLOT_I18N={
 "학생 넣고 빼기": {"en": "Add or remove students", "ja": "生徒の追加・削除", "zh": "添加或移除学生"},
 "누가 공부를 쉬고 있는지 보려면?": {"en": "How do I see who has stopped studying?", "ja": "学習を休んでいる生徒を確認するには？", "zh": "如何查看谁最近没有学习？"},
 "반과 공지에서 반을 누르면 학생마다 이번 주 공부 시간, 학습일, 숙제, 최근 학습일이 나옵니다. 적게 공부한 학생이 위에 옵니다.": {"en": "Open a class in Classes and notices to see each student's study time, days, homework and last study day this week. Students who studied least come first.", "ja": "「クラスとお知らせ」でクラスを開くと、生徒ごとに今週の学習時間・学習日・宿題・最近の学習日が出ます。学習の少ない生徒が上に来ます。", "zh": "在“班级与通知”中打开班级，可查看每位学生本周的学习时间、学习天数、作业和最近学习日期。学习较少的学生排在前面。"},
+"여러 가지를 함께 내려면 고를 때마다 목록에 넣으세요.": {"en": "To assign several things at once, add each choice to the list.", "ja": "いくつかをまとめて出すときは、選ぶたびにリストに入れてください。", "zh": "若要同时布置多项，请每选一项就加入列表。"},
 };

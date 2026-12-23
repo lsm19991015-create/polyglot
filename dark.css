@@ -1046,6 +1046,8 @@ button.tag-class:hover{text-decoration:underline}
 .cl-week th[scope] a:hover{color:color-mix(in oklab,var(--red) 56%,#fff)}
 .cl-week .m-idle{color:color-mix(in oklab,var(--red) 56%,#fff)}
 .cl-pick>summary{color:var(--muted)}
+.hw-now{background:var(--bg)}
+.hw-now svg{color:color-mix(in oklab,var(--red) 56%,#fff)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}
