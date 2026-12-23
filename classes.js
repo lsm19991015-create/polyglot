@@ -5,7 +5,7 @@
    members/{uid}.notice = {t, at, g}      the notice shown on the learner's home until they close it (state.noticeSeen = at) */
 (()=>{
 const S=t=>'<span>'+esc(t)+'</span>',T8=x=>globalThis.PolyglotI18n?.tr(x)??x;
-let people=null,failed=false,busy=false;const open=new Set(),form={t:"",g:""};let month=todayKey().slice(0,7);
+let people=null,failed=false,busy=false;const open=new Set(),picking=new Set(),form={t:"",g:""};let month=todayKey().slice(0,7);
 const names=()=>[...new Set([...(state.classes||[]),...(people||[]).flatMap(m=>m.groups||[])])].sort((a,b)=>a.localeCompare(b,"ko"));
 const inside=g=>people.filter(m=>!g||m.groups?.includes(g));
 async function load(){try{people=(await PolyglotAccount.members()).filter(m=>m.status==="approved"&&m.id!==viewer.id).sort((a,b)=>a.name.localeCompare(b.name,"ko"));failed=false;}catch(e){console.warn(e);people=[];failed=true;}if(location.hash==="#classes")render(false);}
@@ -16,9 +16,15 @@ async function save(list,field,value){
  if(r.some(x=>x.status==="rejected")){ok=false;console.warn(r.find(x=>x.reason)?.reason);toast(T8("일부를 저장하지 못했습니다. 다시 시도해 주세요."));}
  busy=false;return ok;
 }
+/* This week at a glance: time, days, homework and the last day of each learner; the ones who studied least come first. */
+function weekTable(who){
+ const W=globalThis.PolyglotTime,hw=globalThis.PolyglotHomework,days=getWeek().map(d=>todayKey(d)),old=todayKey(dayShift(-7));
+ const rows=who.map(m=>{const act=m.study?.activity||{},h=hw?hw.list(m.homework).map(x=>hw.status(x,m.study)):[];return {m,t:W?.week(m.study?.time)||0,d:days.filter(k=>act[k]).length,ok:h.reduce((n,s)=>n+s.done,0),all:h.reduce((n,s)=>n+s.all,0),last:Object.keys(act).sort().at(-1)||m.summary?.lastDay||""};}).sort((a,b)=>a.t-b.t||a.d-b.d||a.last.localeCompare(b.last));
+ return '<div class="lt-table-wrap"><table class="lt-table cl-week"><thead><tr><th>이번 주</th><th>공부 시간</th><th>학습일</th><th>숙제</th><th>최근 학습</th></tr></thead><tbody>'+rows.map(r=>'<tr><th scope="row"><a href="#monthly/'+attr(r.m.id)+'" translate="no">'+esc(r.m.name)+'</a></th><td>'+(r.t?S(W.text(r.t)):'-')+'</td><td>'+S(r.d+"일")+'</td><td>'+(r.all?r.ok+' / '+r.all:'-')+'</td><td'+(r.last<old?' class="m-idle"':'')+'>'+(r.last?esc(r.last.slice(5).replace("-",".")):'<span>기록 없음</span>')+'</td></tr>').join("")+'</tbody></table></div>';
+}
 function groupCard(g){
  const who=inside(g);
- return '<details class="hw-row cl-row" data-cl-row="'+attr(g)+'"'+(open.has(g)?" open":"")+'><summary><b translate="no">'+esc(g)+'</b><span>'+S("학생 "+who.length+"명")+'</span></summary><div class="hw-people">'+people.map(m=>'<label><input type="checkbox" data-cl-in="'+attr(m.id)+'" data-g="'+attr(g)+'"'+(m.groups?.includes(g)?" checked":"")+'><span translate="no">'+esc(m.name)+'</span></label>').join("")+'</div><div class="group">'+(who.length?'<button type="button" class="btn" data-cl="print" data-g="'+attr(g)+'">'+ic("printer",15)+'<span>월간 보고서 인쇄</span></button>':'')+'<button type="button" class="btn" data-cl="drop" data-g="'+attr(g)+'">반 지우기</button></div></details>';
+ return '<details class="hw-row cl-row" data-cl-row="'+attr(g)+'"'+(open.has(g)?" open":"")+'><summary><b translate="no">'+esc(g)+'</b><span>'+S("학생 "+who.length+"명")+'</span></summary>'+(who.length?weekTable(who):'')+'<details class="cl-pick"'+(who.length&&!picking.has(g)?'':' open')+' data-cl-pick="'+attr(g)+'"><summary><span>학생 넣고 빼기</span>'+ic("down",14)+'</summary><div class="hw-people">'+people.map(m=>'<label><input type="checkbox" data-cl-in="'+attr(m.id)+'" data-g="'+attr(g)+'"'+(m.groups?.includes(g)?" checked":"")+'><span translate="no">'+esc(m.name)+'</span></label>').join("")+'</div></details><div class="group">'+(who.length?'<button type="button" class="btn" data-cl="print" data-g="'+attr(g)+'">'+ic("printer",15)+'<span>월간 보고서 인쇄</span></button>':'')+'<button type="button" class="btn" data-cl="drop" data-g="'+attr(g)+'">반 지우기</button></div></details>';
 }
 function page(){
  if(viewer.role!=="owner")return home();
@@ -52,7 +58,7 @@ document.addEventListener("change",async e=>{
 });
 document.addEventListener("input",e=>{if(e.target.id==="cl-text"){form.t=e.target.value;const b=document.querySelector('[data-cl="send"]');if(b)b.disabled=!form.t.trim();}});
 document.addEventListener("submit",e=>{const f=e.target.closest?.("[data-cl-form]");if(!f)return;e.preventDefault();const g=f.g.value.trim().replace(/\s+/g," ");if(!g)return;if(names().includes(g)){toast(T8("같은 이름의 반이 있습니다."));return;}state.classes=[...names(),g];open.add(g);persist();render(false);toast(T8("반을 만들었습니다. 학생을 골라 넣으세요."));});
-document.addEventListener("toggle",e=>{const g=e.target.dataset?.clRow;if(g!=null)e.target.open?open.add(g):open.delete(g);},true);
+document.addEventListener("toggle",e=>{const p=e.target.dataset?.clPick;if(p!=null)e.target.open?picking.add(p):picking.delete(p);const g=e.target.dataset?.clRow;if(g!=null)e.target.open?open.add(g):open.delete(g);},true);
 addEventListener("hashchange",()=>{if(location.hash==="#classes")people=null;});
 /* The notice on the learner's home. */
 const banner=()=>{const n=viewer.notice;return n?.t&&!(state.noticeSeen?.at>=n.at)?'<section class="panel nt" role="status">'+ic("info",18)+'<div class="grow"><small>'+S("공지")+' · '+esc(todayKey(new Date(n.at)))+'</small><p translate="no" data-no-furi>'+esc(n.t)+'</p></div><button type="button" class="btn" data-notice-ok="'+n.at+'">확인</button></section>':"";};

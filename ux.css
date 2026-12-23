@@ -330,3 +330,6 @@ button.tag-class{border:0;cursor:pointer}button.tag-class:hover{text-decoration:
 /* Today's ten words need no search box: it comes with the whole word book (and the search of the site looks words up). */
 #kotoba-studio:has([data-ks-action=wordMode][data-value=today][aria-pressed=true]) .ks-search{display:none}
 .hm-week .week-days,.hm-week .hm-goal{max-width:none}
+/* ---------- a class this week (classes.js) ---------- */
+.cl-row .lt-table-wrap{margin:2px 0 10px}.cl-week th[scope] a{font-weight:650}.cl-week th[scope] a:hover{color:var(--red)}.cl-week .m-idle{color:var(--red)}.cl-pick{margin:0 0 12px}.cl-pick>summary{padding:6px 0;font-size:13.5px;color:var(--muted);cursor:pointer}
+.cl-pick>summary{gap:5px!important}.cl-pick>summary svg{transition:transform .2s}.cl-pick[open]>summary svg{transform:rotate(180deg)}

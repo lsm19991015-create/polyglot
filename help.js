@@ -27,6 +27,7 @@ const OWN=[
  ["새 학생을 받으려면?","가입 신청이 오면 회원 관리 맨 위에 나타납니다. '승인'을 누르면 바로 쓸 수 있습니다.","회원 관리","admin"],
  ["학생의 급수를 직접 열어 주려면?","회원 관리에서 학생 옆의 '레벨'을 누르고 언어별로 급수를 고르세요.","회원 관리","admin"],
  ["반을 만들고 공지를 보내려면?","반과 공지에서 학생을 묶고, 모든 학생이나 한 반에 공지를 보낼 수 있습니다.","반과 공지","classes"],
+ ["누가 공부를 쉬고 있는지 보려면?","반과 공지에서 반을 누르면 학생마다 이번 주 공부 시간, 학습일, 숙제, 최근 학습일이 나옵니다. 적게 공부한 학생이 위에 옵니다.","반과 공지","classes"],
  ["신고된 문제를 처리하려면?","신고된 문제에서 내용을 확인하고 '고쳤습니다'나 '문제 없음'을 누르면 신고한 학생에게도 표시됩니다.","신고된 문제","reports"]];
 function page(){
  const l=currentLang(currentRoute),list=(t,a)=>'<section class="hp"><h2>'+t+'</h2><div class="panel">'+a.map(([q,x,b,r])=>'<details><summary>'+S(q)+ic("down",16)+'</summary><div><p>'+esc(x)+'</p>'+(!b?'':r[0]==="!"?'<button type="button" class="btn" data-do="'+r.slice(1)+'">'+S(b)+'</button>':'<a class="btn" href="#'+r.replace("{l}",l)+'">'+S(b)+ic("arrow",15)+'</a>')+'</div></details>').join("")+'</div></section>';

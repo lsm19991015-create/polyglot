@@ -1043,6 +1043,9 @@ button.tag-class:hover{text-decoration:underline}
 #kotoba-studio .ks-lesson-card{border:0;box-shadow:none;background:none}
 #kotoba-studio .ks-lesson-card+.ks-lesson-card{border-top:1px solid var(--line)}
 }
+.cl-week th[scope] a:hover{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.cl-week .m-idle{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.cl-pick>summary{color:var(--muted)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}
