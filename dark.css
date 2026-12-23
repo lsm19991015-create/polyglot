@@ -890,6 +890,11 @@ button.task{border:0;background:none;color:inherit}
 .pn-more{color:var(--muted)}
 .pn-form input{border:1px solid var(--line);background:var(--paper);color:inherit}
 .pn-pre:not(:empty){background:var(--bg)}
+.pl-box button.lv-row{color:inherit}
+.pl-top span{color:var(--muted)}
+.pl-act .text-link{border:0;background:none}
+.pl-res>small{color:var(--muted)}
+.pl-res>p.pl-lock{background:var(--bg)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

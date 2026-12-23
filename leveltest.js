@@ -103,7 +103,7 @@ function home(lang){
  const all=shown(lang),full=all.filter(([,,t])=>t.full),single=all.filter(([,,t])=>!t.full),[ft,fn,st,sn]=SPLIT[lang]||[],box=(title,note,l)=>'<section class="panel lt-panel"><h2>'+title+'</h2>'+(note?'<p class="muted lt-note">'+note+'</p>':'')+'<div class="lv-list">'+l.map(row).join("")+'</div>';
  const again='<p class="muted lt-note">같은 레벨을 다시 보면 아직 풀지 않은 회차가 나옵니다. 정답과 해설은 제출한 뒤 결과 화면에서만 볼 수 있습니다.</p></section>';
  return H(S(LMETA[lang].name)+" "+S("레벨 테스트"),S("실제 시험과 같은 영역·문항 수·제한 시간으로 지금 내 레벨을 확인합니다."))+
-  (full.length&&single.length?box(ft,fn,full)+'</section>'+box(st,sn,single):box("레벨 테스트","",all))+again+(globalThis.PolyglotBank?.entry(lang)||"")+
+  (full.length&&single.length?box(ft,fn,full)+'</section>'+box(st,sn,single):box("레벨 테스트","",all))+again+(globalThis.PolyglotPlace?.entry(lang)||"")+(globalThis.PolyglotBank?.entry(lang)||"")+
   '<section class="panel lt-panel"><h2>'+ic("target",18)+'내 레벨</h2>'+(table(lang)||'<p class="muted">아직 준비된 레벨 테스트가 없습니다.</p>')+'</section>';
 }
 function rules(t){

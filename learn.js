@@ -41,7 +41,7 @@ function today(code){
  const plan=globalThis.PolyglotPlan?.rows(code)||{top:"",end:""};
  const task=(href,icon,k,t,done)=>'<a class="task'+(done?" done":"")+'" href="'+attr(href)+'"><span class="task-icon">'+ic(done?"check":icon,18)+'</span><span class="grow"><b>'+k+'</b><small>'+t+'</small></span>'+ic("chev",15)+'</a>';
  return '<header class="page-head"><div><h1>오늘의 학습</h1></div><span class="today-date">'+d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일 '+"일월화수목금토"[d.getDay()]+'요일</span></header>'+nextCard(code)+
- '<div class="today-grid"><section class="panel today-tasks">'+plan.top+
+ '<div class="today-grid"><section class="panel today-tasks">'+plan.top+(globalThis.PolyglotPlace?.row(code)||"")+
   task("#review","repeat","복습하기",cardsN?(due?"카드 "+due+"장":"오늘 복습을 마쳤습니다"):"저장한 카드가 없습니다",cardsN>0&&!due)+
   task("#studio/"+(code==="ja"?"":code+"/")+"words","list","단어 익히기","오늘의 단어 10개",false)+
   task("#practice/"+code,"headphones","연습하기","회화, 듣기, 읽기",false)+(hw.length?task("#homework","pen","숙제","남은 숙제 "+hw.length+"개",false):"")+plan.end+'</section>'+
@@ -235,6 +235,7 @@ function studyOf(route){
  if(p==="lesson"&&b)return LEVELS.includes(a)?["courses/"+a,"JLPT "+a]:[a,COURSES[a]?.[0]||""];
  if((p==="en"||p==="zh"||p==="ko")&&a&&b!=null&&/^\d+$/.test(b))return [p+"/"+a,LMETA[p].name+" 코스"];
  if(p==="lt"&&b&&c)return ["lt/"+a,"레벨 테스트"];
+ if(p==="place")return ["lt/"+a,"레벨 테스트"];
  if(p==="bank"&&b&&c)return ["bank/"+a+(b==="-"?"":"/"+b),"유형별 문제"];
  if(globalThis.PolyglotPlus?.has(p)&&(p==="oral"||p==="life"||p==="photo"?b:c))return [p==="read"||p==="write"?p+"/"+a+"/"+b:p+"/"+a,PolyglotPlus.kinds[p][0]];
  if(b&&c&&globalThis.PolyglotTools?.has(p)&&p!=="grammar")return [p==="words"&&d?p+"/"+a+"/"+b+"/"+c:p+"/"+a+"/"+b,PolyglotTools.tools[p][0]];

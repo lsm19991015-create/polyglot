@@ -11,7 +11,7 @@ const levels=lang=>(L()?.levels(lang)||[]).filter(l=>B()?.available(lang).includ
 const levelName=(lang,l)=>EXAM[lang]+B().label(lang,l);
 const daysTo=d=>Math.round((new Date(d+"T00:00")-new Date(todayKey()+"T00:00"))/DAY);
 /* The level the learner is at: the textbook they have open, else the level open to them. */
-function from(lang,all){const last=all.indexOf(state.bookLast?.[lang]?.l);if(last>=0)return last;return viewer.role==="member"?Math.min(L().open(lang),all.length-1):0;}
+function from(lang,all){const rec=all.indexOf(state.place?.[lang]?.l);const last=all.indexOf(state.bookLast?.[lang]?.l);if(last>=0)return last;const max=Math.min(L().open(lang),all.length-1);return rec>=0?Math.min(rec,max):viewer.role==="member"?max:0;}
 /* The form of the real exam that ends the plan. */
 const examTest=(lang,l)=>lang==="ko"?(+l.slice(5)<3?"I":"II"):lang==="en"?"F":l;
 const gateTest=(lang,l)=>lang==="ko"?"L"+l.slice(5):l;

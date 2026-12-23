@@ -32,6 +32,7 @@ function render(scroll=true){
  else if((page==="en"||page==="zh")&&globalThis.KotobaLang)content=KotobaLang.page(page,a,b);
  else if(page==="book"&&globalThis.PolyglotBook)content=PolyglotBook.page(a,b,c);
  else if(page==="lt"&&globalThis.PolyglotLT)content=PolyglotLT.page(a,b,c);
+ else if(page==="place"&&globalThis.PolyglotPlace)content=PolyglotPlace.page(a);
  else if(page==="bank"&&globalThis.PolyglotBank)content=PolyglotBank.page(a,b,c,route.split("/")[4]);
  else if(globalThis.PolyglotPlus?.has(page))content=PolyglotPlus.page(page,a,b,c);
  else if(globalThis.PolyglotTools?.has(page))content=PolyglotTools.page(page,a,b,c,route.split("/")[4]);
@@ -124,7 +125,7 @@ function levelDialog(index){
     '<div class="ml-open"><span>열린 레벨</span>'+(viewer.role==="owner"?'<select data-level-set="'+index+'" data-lang="'+c+'" aria-label="'+attr(n+" 열린 레벨")+'"><option value=""'+(man==null?' selected':'')+'>자동</option>'+L.levels(c).map((x,i)=>'<option value="'+i+'"'+(man===i?' selected':'')+'>'+esc(L.name(c,i))+'</option>').join("")+'</select><small class="muted"><span>자동으로 열리는 레벨</span>: '+esc(L.name(c,auto))+'</small>':'<b>'+esc(L.name(c,o))+'</b>')+'</div>'+
     (b?'<p class="muted">'+esc(L.name(c,o))+' <span>교재</span>: <span>단원 '+b.units+'/'+b.unitsTotal+'</span> · <span>복습 '+b.reviews+'/'+b.reviewsTotal+'</span> · <span>모의고사 '+b.tests+'/'+b.testsTotal+'</span></p>'
      :cs?'<p class="muted">'+esc(L.name(c,o))+' <span>코스</span>: <span>레슨 '+cs.done+'/'+cs.total+'</span></p>':'');
-   return '<section class="ml-lang"><h3>'+n+'</h3>'+(T.has(c)?T.table(c,m.study,false):'<p class="muted">레벨 테스트 준비 중</p>')+ctl+'</section>';}).join("")+
+   return '<section class="ml-lang"><h3>'+n+'</h3>'+(T.has(c)?T.table(c,m.study,false):'<p class="muted">레벨 테스트 준비 중</p>')+(globalThis.PolyglotPlace?.told(c,m.study.place?.[c])||"")+ctl+'</section>';}).join("")+
    (viewer.role==="owner"?'<p class="foot-note">레벨을 지정하면 레벨 테스트 합격·교재(코스) 완료에 따른 자동 해제 대신 지정한 레벨까지만 열립니다. 자동을 고르면 다시 조건에 따라 열립니다.</p>':'')
   :''));
 }
