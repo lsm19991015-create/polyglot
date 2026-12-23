@@ -40,8 +40,8 @@ function today(code){
  const hw=globalThis.PolyglotHomework?.open()||[];
  const plan=globalThis.PolyglotPlan?.rows(code)||{top:"",end:""};
  const task=(href,icon,k,t,done)=>'<a class="task'+(done?" done":"")+'" href="'+attr(href)+'"><span class="task-icon">'+ic(done?"check":icon,18)+'</span><span class="grow"><b>'+k+'</b><small>'+t+'</small></span>'+ic("chev",15)+'</a>';
- return '<header class="page-head"><div><h1>오늘의 학습</h1></div><span class="today-date">'+d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일 '+"일월화수목금토"[d.getDay()]+'요일</span></header>'+nextCard(code)+
- '<div class="today-grid"><section class="panel today-tasks">'+plan.top+(globalThis.PolyglotPlace?.row(code)||"")+
+ return '<header class="page-head"><div><h1>오늘의 학습</h1></div><span class="today-date">'+d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일 '+"일월화수목금토"[d.getDay()]+'요일</span></header>'+(globalThis.PolyglotClasses?.banner()||"")+nextCard(code)+
+ '<div class="today-grid"><section class="panel today-tasks">'+(globalThis.PolyglotFix?.row()||"")+plan.top+(globalThis.PolyglotPlace?.row(code)||"")+
   task("#review","repeat","복습하기",cardsN?(due?"카드 "+due+"장":"오늘 복습을 마쳤습니다"):"저장한 카드가 없습니다",cardsN>0&&!due)+
   task("#studio/"+(code==="ja"?"":code+"/")+"words","list","단어 익히기","오늘의 단어 10개",false)+
   task("#practice/"+code,"headphones","연습하기","회화, 듣기, 읽기",false)+(hw.length?task("#homework","pen","숙제","남은 숙제 "+hw.length+"개",false):"")+plan.end+'</section>'+
@@ -219,7 +219,7 @@ function records(){
  const st=streak(),list=finishedItems(),wk=weekCount(),[now,,versus]=weekCompare(list);
  return pageHead("나의 성장","")+journey(currentLang(currentRoute))+
  '<div class="stat-grid rec-stats">'+[[FLAME,"연속 학습",st.now+"일","최고 기록 "+st.best+"일"],[ic("target",22),"이번 주 완료",now+"개",versus],[ic("book",22),"지금까지 완료",list.length+"개","누적 학습일 "+st.days+"일"]].map(a=>'<div class="panel stat">'+a[0]+'<p>'+a[1]+'</p><h2>'+a[2]+'</h2><small>'+a[3]+'</small></div>').join("")+'</div>'+badgeWall()+heatmap()+
- '<section class="rec-langs">'+titleBlock("언어별 진도","언어를 누르면 교재, 레슨, 레벨 테스트 결과를 자세히 볼 수 있습니다.")+LANG_CODES.map(recordLang).join("")+'</section>'+
+ '<section class="rec-langs">'+titleBlock("언어별 진도","언어를 누르면 교재, 레슨, 레벨 테스트 결과를 자세히 볼 수 있습니다.")+LANG_CODES.map(recordLang).join("")+'</section>'+(globalThis.PolyglotMonthly?.row()||"")+(globalThis.PolyglotCert?.wall()||"")+
  '<section class="panel list-panel"><div class="table-head"><h2>최근 완료한 학습</h2></div>'+(list.length?list.slice(0,10).map(x=>'<a class="lesson-row" href="'+attr(x.href)+'"><span class="row-num finished">'+ic("check",16)+'</span><span class="grow"><small>'+esc(x.k)+'</small><b>'+esc(x.t)+'</b></span>'+(x.s?'<em class="rec-score">'+x.s+'</em>':'')+'<span class="duration">'+esc(x.d)+'</span>'+ic("chev",16)+'</a>').join(""):'<p class="empty-small">첫 학습을 완료하면 여기에 기록됩니다.</p>')+'</section>';
 }
 document.addEventListener("toggle",e=>{const c=e.target.dataset?.rec;if(c)recordOpen[e.target.open?"add":"delete"](c);},true);
@@ -259,8 +259,8 @@ const CODES_READY=()=>LANG_CODES.every(PolyglotPacks.has);
 let searchItems=[],searchShown=[],searchAt=0;
 function searchIndex(){
  const out=[],tr=t=>globalThis.PolyglotI18n?.tr?.(t)||t,add=(lang,k,t,route,icon,extra="")=>out.push({lang,k,t,route,icon,key:flat([lang?LMETA[lang].name+LMETA[lang].eng:"",k,t,tr(t),extra].join(" ")),head:flat(t)});
- for(const [r,i,t] of [["home","home","홈"],["review","bookmarked","복습 노트"],["records","chart","나의 성장"],["download","download","앱 설치"]])add("","메뉴",t,r,i);
- for(const c of LANG_CODES){for(const [r,i,t] of LANG_MENU[c])add(c,"메뉴",t,r,i);if(globalThis.PolyglotLT?.has(c))for(const [k,v] of Object.entries(globalThis.PolyglotTools?.tools||{}))add(c,"연습",v[0],k+"/"+c,v[2]);for(const [k,v] of Object.entries(globalThis.PolyglotPlus?.kinds||{}))if(PolyglotPlus.of(k,c))add(c,"연습",v[0],k+"/"+c,v[2],{oral:"오픽 토익 스피킹 HSKK",life:"EPS-TOPIK 사회통합프로그램",write:"작문 라이팅"}[k]||"");if(globalThis.PolyglotBank)add(c,"연습","유형별 문제","bank/"+c,"list","문제은행");if(globalThis.PolyglotLT?.has(c))for(const t of PolyglotLT.tests(c))add(c,"레벨 테스트",t.name+" 레벨 테스트","lt/"+c+"/"+t.id,"target");}
+ for(const [r,i,t] of [["home","home","홈"],["review","bookmarked","복습 노트"],["records","chart","나의 성장"],["monthly/me","chart","월간 학습 보고서"],["download","download","앱 설치"]])add("","메뉴",t,r,i);
+ for(const c of LANG_CODES){for(const [r,i,t] of LANG_MENU[c])add(c,"메뉴",t,r,i);add(c,"연습","이어 듣기","listen/"+c,"play");if(globalThis.PolyglotLT?.has(c))for(const [k,v] of Object.entries(globalThis.PolyglotTools?.tools||{}))add(c,"연습",v[0],k+"/"+c,v[2]);for(const [k,v] of Object.entries(globalThis.PolyglotPlus?.kinds||{}))if(PolyglotPlus.of(k,c))add(c,"연습",v[0],k+"/"+c,v[2],{oral:"오픽 토익 스피킹 HSKK",life:"EPS-TOPIK 사회통합프로그램",write:"작문 라이팅"}[k]||"");if(globalThis.PolyglotBank)add(c,"연습","유형별 문제","bank/"+c,"list","문제은행");if(globalThis.PolyglotLT?.has(c))for(const t of PolyglotLT.tests(c))add(c,"레벨 테스트",t.name+" 레벨 테스트","lt/"+c+"/"+t.id,"target");}
  for(const [k,b] of Object.entries(globalThis.PolyglotBookIndex||{})){
   add(b.lang,"교재",b.title,"book/"+k,"textbook");(b.titles||[]).forEach((t,i)=>add(b.lang,b.title,(i+1)+"과 · "+t,"book/"+k+"/"+(i+1),"textbook"));
   for(let i=1;i<=b.tests;i++)add(b.lang,b.title,"모의고사 "+i,"book/"+k+"/t"+i,"clock");}

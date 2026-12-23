@@ -26,7 +26,7 @@ function langOfRoute(route){
  if(p==="ja"||p==="courses"||p==="daily"||p==="business"||p==="lesson")return "ja";
  if(p==="ko"||p==="en"||p==="zh")return p;
  if(p==="studio")return ["ko","en","zh"].includes(a)?a:"ja";
- if(p==="book"||p==="script"||p==="lt"||p==="bank"||p==="place"||p==="practice"||p==="display"||globalThis.PolyglotTools?.has(p)||globalThis.PolyglotPlus?.has(p))return LANG_CODES.includes(a)?a:null;
+ if(p==="book"||p==="script"||p==="lt"||p==="bank"||p==="place"||p==="listen"||p==="cert"||p==="practice"||p==="display"||globalThis.PolyglotTools?.has(p)||globalThis.PolyglotPlus?.has(p))return LANG_CODES.includes(a)?a:null;
  return null;
 }
 function currentLang(route){return langOfRoute(route)||(LANG_CODES.includes(state.settings.lang)?state.settings.lang:"ja");}
@@ -38,7 +38,7 @@ function menuPlace(route){
  const [p,a,b,c]=route.split("/");
  if(p==="home"||LANG_CODES.includes(p)&&!a)return "home";
  if(["book","lt","practice","review","records","display","admin","download","homework"].includes(p))return p;
- if(p==="bank"||p==="place")return "lt";if(p==="reports")return "admin";
+ if(p==="bank"||p==="place")return "lt";if(p==="reports"||p==="classes"||p==="monthly"&&a&&a!=="me")return "admin";if(p==="monthly"||p==="cert")return "records";if(p==="fixes")return "homework";if(p==="listen")return "practice";
  if(globalThis.PolyglotTools?.has(p)||globalThis.PolyglotPlus?.has(p))return "practice";
  if(p==="courses"||p==="lesson"&&LEVELS.includes(a)||(p==="en"||p==="zh")&&a!=="daily"&&a!=="business"||p==="studio"&&a==="ko"&&b==="courses"&&c==="topik")return "course";
  return langOfRoute(route)?"practice":"home";
@@ -86,7 +86,7 @@ function heroArt(code){if(HERO_PICK[code])return HERO_PICK[code];
 /* What a language offers for practice, in a few plain groups (#practice/<lang>). */
 function practicePage(code){
  const pre="studio/"+(code==="ja"?"":code+"/"),talk=code==="ja"?"":code+"/",work={ja:"실무 일본어",ko:"실무 한국어",en:"비즈니스 영어",zh:"비즈니스 중국어"}[code];
- const groups=[["듣고 말하기",[[talk+"daily","chat","일상 회화","인사, 식당, 여행 대화"],[talk+"business","brief",work,"메일, 회의, 거래처 대화"],[pre+"dialogues","headphones","대화 재생","역할을 맡아 따라 말하기"],["speaking/"+code,"mic","말하기 연습","따라 말하면 발음을 확인"],["dictation/"+code,"pen","받아쓰기","교재 문장을 듣고 적기"]]],
+ const groups=[["듣고 말하기",[[talk+"daily","chat","일상 회화","인사, 식당, 여행 대화"],[talk+"business","brief",work,"메일, 회의, 거래처 대화"],["listen/"+code,"play","이어 듣기","교재 대화와 단어를 계속 듣기"],[pre+"dialogues","headphones","대화 재생","역할을 맡아 따라 말하기"],["speaking/"+code,"mic","말하기 연습","따라 말하면 발음을 확인"],["dictation/"+code,"pen","받아쓰기","교재 문장을 듣고 적기"]]],
   ["읽고 외우기",[["words/"+code,"check","교재 단어 시험","카드, 뜻 고르기, 듣고 고르기"],["grammar/"+code,"search","문법 사전","급수별 문법과 문형 비교"],[pre+"words","list","단어장","하루 10개와 퀴즈"],["read/"+code,"book","짧은 글 읽기","급수별 글과 확인 문제"],[pre+"reading","textbook","긴 지문","지문 읽고 문제 풀기"]]],
   ["시험 준비",[["write/"+code,"pen","쓰기 연습",{ko:"TOPIK 51~54번과 생활 글쓰기",en:"이메일과 의견 쓰기",ja:"작문, 메일, 의견문",zh:"HSK 3~6급 쓰기"}[code]],...(code==="en"&&globalThis.PolyglotPhotos?[["photo/en","image","사진 묘사","실제 사진으로 토익 Part 1 연습"]]:[]),["oral/"+code,"mic","말하기 시험",{ko:"TOPIK 말하기 평가",en:"오픽과 토익 스피킹",ja:"일본어 오픽과 면접",zh:"HSKK 초급~고급"}[code]],...(code==="ko"?[["life/ko","brief","생활·취업 한국어","한국에서 살고 일할 때 필요한 말"]]:[])]],
   ["기초와 장면",[["script/"+code,"letters",SCRIPT_NAME[code],"읽기와 발음"],[pre+"courses","layers","장면 레슨","그림으로 배우는 상황별 표현"]]]];

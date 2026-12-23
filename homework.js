@@ -38,7 +38,7 @@ function card(h,st,links){
  const s=status(h,st);
  return '<section class="panel hw-card'+(s.done===s.all?" done":"")+'"><header><div><h2>'+S("숙제 "+h.items.length+"개")+'</h2><p class="muted">'+S("낸 날")+' '+esc(h.at)+(h.due?' · '+S("기한")+' '+esc(h.due):'')+'</p></div>'+dueText(h,s)+'</header>'+(h.note?'<p class="hw-note" translate="no">'+esc(h.note)+'</p>':'')+
   '<div class="bar"><i style="width:'+Math.round(100*s.done/s.all)+'%"></i></div><ul class="hw-items">'+h.items.map((r,i)=>{const n=itemName(r),x=s.p[i],inner='<span class="row-num'+(x.done?" finished":"")+'">'+(x.done?ic("check",15):i+1)+'</span><span class="grow"><b>'+S(n.name)+' · '+S(n.part)+'</b><small>'+S(n.lang)+(n.kind?' · '+S(n.kind):'')+(x.done?' · '+esc(x.d):'')+'</small></span>'+(x.done?'<em class="hw-score">'+esc(x.text)+'</em>':links?'<span class="btn">'+S("하러 가기")+'</span>':'<em class="hw-score none">'+S("안 함")+'</em>');
-   return '<li>'+(links?'<a href="#'+attr(r)+'">'+inner+'</a>':'<div>'+inner+'</div>')+'</li>';}).join("")+'</ul></section>';
+   return '<li>'+(links?'<a href="#'+attr(r)+'">'+inner+'</a>':'<div>'+inner+'</div>')+'</li>';}).join("")+'</ul>'+(links&&h.due&&s.done<s.all&&h.due>=todayKey()?'<button type="button" class="text-link hw-cal" data-rm-hw="'+attr(h.id)+'">'+ic("clock",14)+'<span>마감을 캘린더에 넣기</span></button>':'')+'</section>';
 }
 function mine(){
  const all=list(viewer.homework),todo=all.filter(h=>{const s=status(h,state);return s.done<s.all;}),done=all.filter(h=>!todo.includes(h)).reverse();
@@ -65,6 +65,11 @@ function routes(){
 }
 const opt=(v,t,cur)=>'<option value="'+attr(v)+'"'+(String(v)===String(cur)?" selected":"")+'>'+esc(t)+'</option>';
 function levels(){return form.kind==="lt"?(LT()?.tests(form.lang)||[]).map(t=>[t.id,t.name]):B().available(form.lang).map(l=>[l,B().label(form.lang,l)]);}
+/* One tap chooses or leaves out a whole class (classes.js). */
+function classChips(){
+ const gs=[...new Set(people.flatMap(m=>m.groups||[]))].sort((a,b)=>a.localeCompare(b,"ko"));if(!gs.length)return "";
+ return '<div class="hw-classes">'+gs.map(g=>{const m=people.filter(m=>m.groups?.includes(g)),on=m.every(m=>form.who.has(m.id));return '<button type="button" class="btn'+(on?" on":"")+'" aria-pressed="'+on+'" data-hw-class="'+attr(g)+'"><span translate="no">'+esc(g)+'</span> '+S(m.length+"명")+'</button>';}).join("")+'</div>';
+}
 function maker(){
  const lv=levels();if(!lv.some(([v])=>v===form.level))form.level=lv[0]?.[0]||"";
  if(form.kind==="bank"&&!types().some(t=>t[0]===form.type))form.type=types()[0]?.[0]||"";
@@ -81,7 +86,7 @@ function maker(){
   (form.items.length?'<ul class="hw-chips">'+form.items.map((r,i)=>{const n=itemName(r);return '<li>'+S(n.lang)+' '+S(n.name)+' · '+S(n.part)+(n.kind&&n.kind!=="교재"?' '+S(n.kind):'')+'<button type="button" data-hw-del="'+i+'" aria-label="빼기">'+ic("close",12)+'</button></li>';}).join("")+'</ul>':'<p class="muted">숙제로 낼 내용을 골라 목록에 넣으세요. 여러 가지를 함께 낼 수 있습니다.</p>')+
   '<div class="hw-grid"><label class="field"><span>기한</span><input type="date" data-hw="due" min="'+todayKey()+'" value="'+attr(form.due)+'"></label><label class="field hw-wide"><span>전할 말 (선택)</span><input type="text" data-hw="note" maxlength="200" value="'+attr(form.note)+'"></label></div>'+
   '<fieldset class="hw-who"><legend>'+S("학생 "+form.who.size+"명 선택")+'</legend>'+(people.length>8?'<input type="search" data-hw="q" placeholder="이름 또는 이메일" aria-label="이름 또는 이메일" value="'+attr(form.q)+'">':'')+
-  '<div class="hw-people">'+(shown.length?shown.map(m=>'<label><input type="checkbox" data-hw-who="'+attr(m.id)+'"'+(form.who.has(m.id)?" checked":"")+'><span translate="no">'+esc(m.name)+'</span></label>').join(""):'<p class="empty-small">학생이 없습니다.</p>')+'</div>'+(shown.length>1?'<button type="button" class="plain" data-hw-do="all">모두 선택</button>':'')+'</fieldset>'+
+  classChips()+'<div class="hw-people">'+(shown.length?shown.map(m=>'<label><input type="checkbox" data-hw-who="'+attr(m.id)+'"'+(form.who.has(m.id)?" checked":"")+'><span translate="no">'+esc(m.name)+'</span></label>').join(""):'<p class="empty-small">학생이 없습니다.</p>')+'</div>'+(shown.length>1?'<button type="button" class="plain" data-hw-do="all">모두 선택</button>':'')+'</fieldset>'+
   '<button type="button" class="btn primary" data-hw-do="give"'+(form.items.length&&form.who.size&&!busy?"":" disabled")+'>'+S(busy?"저장하는 중입니다…":"숙제 내기")+'</button></section>';
 }
 function overview(){
@@ -112,7 +117,7 @@ function weakness(){
 function board(){
  if(!people){loadPeople();return '<section class="panel"><p class="empty-small">학생 목록을 불러오는 중입니다…</p></section>';}
  if(failed)return '<section class="panel"><p class="empty-small">'+(failed==="perm"?'학생 기록을 볼 권한이 아직 설정되지 않았습니다. 관리자에게 문의하세요.':'학생 목록을 불러오지 못했습니다.')+'</p><button type="button" class="btn" data-hw-do="reload">다시 시도</button></section>';
- return '<div class="hw">'+maker()+weakness()+overview()+'</div>';
+ return '<div class="hw">'+(globalThis.PolyglotFix?.notice(people)||"")+maker()+weakness()+overview()+'</div>';
 }
 function page(){return '<div class="hw-page">'+(staff()?pageHead("숙제 관리","교재 단원, 시험, 연습을 숙제로 내고 학생별 완료 여부와 점수를 확인하세요.",'<button type="button" class="btn" data-hw-do="reload">'+ic("repeat",15)+'<span>새로 고침</span></button>')+board():mine())+'</div>';}
 
@@ -127,6 +132,7 @@ document.addEventListener("click",async e=>{
  const d=e.target.closest("[data-hw-do]"),x=e.target.closest("[data-hw-del]"),r=e.target.closest("[data-hw-drop]");
  const wk=e.target.closest("[data-hw-weak]");
  if(wk){const r=wk.dataset.hwWeak;if(!form.items.includes(r)&&form.items.length<60)form.items.push(r);form.who.add(wk.dataset.id);render(false);toast(T8("숙제 목록에 넣었습니다. 위에서 숙제 내기를 누르세요."));return;}
+ const cl=e.target.closest("[data-hw-class]");if(cl){const m=people.filter(m=>m.groups?.includes(cl.dataset.hwClass)),on=m.every(m=>form.who.has(m.id));m.forEach(m=>on?form.who.delete(m.id):form.who.add(m.id));render(false);return;}
  if(x){form.items.splice(Number(x.dataset.hwDel),1);render(false);return;}
  if(r){if(!confirm(T8("이 숙제를 지울까요? 학생의 학습 기록은 남습니다.")))return;r.disabled=true;const m=people.find(p=>p.id===r.dataset.hwDrop);
   try{await A().setHomework(m.id,r.dataset.hwId,null);delete m.homework[r.dataset.hwId];toast(T8("숙제를 지웠습니다."));}catch{toast(T8("숙제를 지우지 못했습니다. 다시 시도해 주세요."));}render(false);return;}

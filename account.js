@@ -88,10 +88,13 @@ async function enter(u){
   const saved=await loadState();
   watch(ref,"left");
   /* role: owner (the admin), teacher (a member the admin gave teacher rights: teacher prints and answer keys) or member. */
-  const viewer={id:u.uid,role:admin?"owner":m.teacher===true?"teacher":"member",name:m.name,email:u.email||"",levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},reports:m.reports||{}};current=viewer;
+  const viewer={id:u.uid,role:admin?"owner":m.teacher===true?"teacher":"member",name:m.name,email:u.email||"",levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},reports:m.reports||{},...given(m)};current=viewer;
   if(!started){started=true;onReady({viewer,saved});}else location.reload();
  }catch(e){console.warn(e);show('<h2>학습실을 열지 못했습니다</h2><p>'+h(msg(e))+'</p><div class="acc-actions"><button type="button" class="acc-secondary" data-acc="recheck">다시 시도</button><button type="button" class="acc-link" data-acc="logout">로그아웃</button></div>');}
 }
+/* What teachers and the admin leave for a learner: corrected texts (fix.js), a notice and classes (classes.js), comments
+   on monthly reports (monthly.js). */
+const given=m=>({fixes:m?.fixes||{},notice:m?.notice||null,groups:m?.groups||[],talk:m?.talk||{}});
 /* Pending members open the app as soon as they are approved; approved members leave it if access is revoked. */
 let current=null;
 /* Teacher rights given or taken by the admin apply at once, without reloading. */
@@ -104,6 +107,7 @@ function watch(ref,kind){
   if(kind==="left"&&current){const hw=JSON.stringify(d?.homework||{});if(hw!==JSON.stringify(current.homework||{})){current.homework=d?.homework||{};if(started&&typeof render==="function"&&/^#?(home|homework|ja|ko|en|zh)?$/.test(location.hash.replace("#","")))render(false);}}
   if(kind==="left"&&current){const lv=JSON.stringify(d?.levels||{});if(lv!==JSON.stringify(current.levels||{})){current.levels=d?.levels||{};if(started&&typeof render==="function")render(false);}}
   if(kind==="left"&&current){current.reports=d?.reports||{};globalThis.PolyglotReport?.refresh();}
+  if(kind==="left"&&current){const g=given(d),old=given(current);if(JSON.stringify(g)!==JSON.stringify(old)){Object.assign(current,g);if(started&&/^#?(home|ja|ko|en|zh|write\/.*)?$/.test(location.hash.replace("#",""))&&!document.activeElement?.matches("input,textarea"))render(false);}}
   /* Missed questions entered by the admin (given.js). */
   if(kind==="left"&&current&&JSON.stringify(d?.missed||{})!==JSON.stringify(current.missed||{})){current.missed=d?.missed||{};if(started)globalThis.PolyglotGiven?.apply();}},()=>{});
 }
@@ -193,8 +197,8 @@ globalThis.PolyglotAccount={
   const [ms,ss]=await Promise.all([db.collection("members").get(),db.collection("states").get()]);
   const sums=Object.fromEntries(ss.docs.map(d=>[d.id,d.data().summary||null]));
   /* The parts of each learner's state the level table and level lock need: level tests and textbook progress. */
-  const studies=Object.fromEntries(ss.docs.map(d=>{let x={};try{x=JSON.parse(d.data().data||"{}");}catch{}return [d.id,[{lt:x.lt||{},book:x.book||{},lang:x.lang||{},studio:x.studio||{},drill:x.drill||{},bank:x.bank||{},types:x.types||{},bookLast:x.bookLast||{},place:x.place||{}},x.reports||{}]];}));
-  return ms.docs.map(d=>{const m=d.data(),[study,reports]=studies[d.id]||[];return {reports:reports||{},handled:m.reports||{},id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",teacher:m.teacher===true,provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sums[d.id],levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},study:study||{lt:{},book:{},lang:{},studio:{},drill:{},bank:{},types:{},bookLast:{}}};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
+  const studies=Object.fromEntries(ss.docs.map(d=>{let x={};try{x=JSON.parse(d.data().data||"{}");}catch{}return [d.id,[{lt:x.lt||{},book:x.book||{},lang:x.lang||{},studio:x.studio||{},drill:x.drill||{},bank:x.bank||{},types:x.types||{},bookLast:x.bookLast||{},place:x.place||{},activity:x.activity||{},done:x.done||{},sent:x.sent||{},noticeSeen:x.noticeSeen?.at||0},x.reports||{}]];}));
+  return ms.docs.map(d=>{const m=d.data(),[study,reports]=studies[d.id]||[];return {reports:reports||{},handled:m.reports||{},id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",teacher:m.teacher===true,provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sums[d.id],levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},...given(m),sent:study?.sent||{},noticeSeen:study?.noticeSeen||0,study:study||{lt:{},book:{},lang:{},studio:{},drill:{},bank:{},types:{},bookLast:{}}};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
  },
  async setStatus(id,to){await db.collection("members").doc(id).update({status:to});},
  /* One homework (homework.js) in the learner's member document; null removes it. */
@@ -203,6 +207,8 @@ globalThis.PolyglotAccount={
  async setMissed(id,key,data){await db.collection("members").doc(id).update({["missed."+key]:data});},
  /* The admin's answer to one reported question (report.js). */
  async setReport(id,key,data){await db.collection("members").doc(id).update({["reports."+key]:data});},
+ /* One field of a member's document, given as a path (fix.js, classes.js, monthly.js); null removes it. */
+ async setField(id,path,data){await db.collection("members").doc(id).update(new firebase.firestore.FieldPath(...path),data??firebase.firestore.FieldValue.delete());},
  async setTeacher(id,on){await db.collection("members").doc(id).update({teacher:!!on});},
  /* The level a learner may study up to in one language (index into the exam's levels); null returns it to automatic. */
  async setLevel(id,lang,idx){await db.collection("members").doc(id).update({["levels."+lang]:idx==null?firebase.firestore.FieldValue.delete():idx});}

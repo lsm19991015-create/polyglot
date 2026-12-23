@@ -895,6 +895,52 @@ button.task{border:0;background:none;color:inherit}
 .pl-act .text-link{border:0;background:none}
 .pl-res>small{color:var(--muted)}
 .pl-res>p.pl-lock{background:var(--bg)}
+.fx-text{background:var(--bg)}
+.fx-text del,.fx-key del{color:color-mix(in oklab,var(--wrong) 56%,#fff)}
+.fx-text ins,.fx-key ins{color:color-mix(in oklab,var(--green) 56%,#fff);text-decoration:none;border-bottom:2px solid currentColor}
+.fx .fx-good,.fx-good{color:color-mix(in oklab,var(--green) 56%,#fff)}
+.fx-say{border:1px solid var(--line)}
+.fx-say b{color:var(--muted)}
+.fx-card header small{color:var(--muted)}
+.fx-src>b{color:var(--muted)}
+.fx-card textarea{border:1px solid var(--line);background:var(--paper);color:inherit}
+.cl-new input{border:1px solid var(--line);background:var(--paper);color:inherit}
+.hw-over .field{color:var(--muted)}
+#cl-text,#mr-talk{border:1px solid var(--line);background:var(--paper);color:inherit}
+.hw-classes .on{border-color:var(--green);background:var(--bg)}
+.hw-cal{border:0;background:none}
+.nt>svg{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.nt small{color:var(--muted)}
+.ls-kinds{border:0}
+.ls-kinds legend{color:var(--muted)}
+.ls-top{color:var(--muted)}
+.ls-now small{color:var(--muted)}
+.ls-read{color:var(--muted)}
+.ls-play{border:0;background:var(--red);color:#fff}
+.ls-foot .text-link{border:0;background:none}
+.rm-form input[type=time]{border:1px solid var(--line);background:var(--paper);color:inherit}
+.rm-form section{border-top:1px solid var(--line)}
+.rm-form section p{color:var(--muted)}
+.mr>header{border-bottom:2px solid currentColor}
+.mr>header small{color:var(--muted)}
+.mr>header p{color:var(--muted)}
+.mr-stats{border-bottom:1px solid var(--line)}
+.mr-stats small,.mr-stats span{color:var(--muted)}
+.mr-stats b{color:inherit}
+.mr-stats b span{color:inherit}
+.mr-cal b{color:var(--muted)}
+.mr-cal i{color:var(--muted)}
+.mr-cal .h1{background:#2a3730;color:#afd0c3}
+.mr-cal .h2{background:#305743;color:#bfdccf}
+.mr-cal .h3{background:#4f8067;color:#fff}
+.mr-bar .low i{background:var(--wrong)}
+.mr>footer{border-top:1px solid var(--line);color:var(--muted)}
+.ct{border:3px double var(--ct);background:#1f242a;color:#ccd8e2}
+.ct>div{border:1px solid color-mix(in srgb,var(--ct) 45%,#2c3239)}
+.ct small{color:#9ba19c}
+.ct h2{border-bottom:1px solid #454b52}
+.ct h3{color:var(--ct)}
+.ct footer{color:#939894}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

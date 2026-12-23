@@ -1,7 +1,7 @@
 "use strict";
 /* Speech for the whole site: picks the most natural voice the device has, gives the speakers of a dialogue different
    voices, and reads long texts sentence by sentence (some browsers stop after about fifteen seconds).
-   PolyglotVoice.play(lang, lines, {rate}) with lines = strings or {s: speaker, t: text}; pick(lang, "m"|"f"|"") = a voice.
+   PolyglotVoice.play(lang, lines, {rate, end, fail}) with lines = strings or {s: speaker, t: text}; pick(lang, "m"|"f"|"") = a voice.
    The learner's own choice is kept on the device (voices differ between devices): localStorage "polyglot-voice". */
 (()=>{
 const KEY="polyglot-voice",TAG={ja:"ja-JP",ko:"ko-KR",en:"en-US",zh:"zh-CN"};
@@ -35,17 +35,17 @@ function roles(lines){
 }
 const chunks=t=>String(t).split(/\n+/).flatMap(p=>p.length<=160?[p]:(p.match(/[^.!?。！？]+[.!?。！？]*["'”’」』)）]*\s*/g)||[p]).reduce((a,x)=>{if(a.length&&(a.at(-1)+x).length<=160)a[a.length-1]+=x;else a.push(x);return a;},[])).map(x=>x.trim()).filter(Boolean);
 const FAIL={ja:"일본어",ko:"한국어",en:"영어",zh:"중국어"};
-function play(lang,lines,{rate,end}={}){
- if(!("speechSynthesis" in window)){toast("이 브라우저에서는 음성 재생을 지원하지 않습니다.");return;}
+function play(lang,lines,{rate,end,fail}={}){
+ if(!("speechSynthesis" in window)){toast("이 브라우저에서는 음성 재생을 지원하지 않습니다.");fail?.();return;}
  stopSpeech();const run=speechRun;lines=(Array.isArray(lines)?lines:[lines]).filter(Boolean).flatMap(l=>typeof l==="string"&&l.includes("\t")?l.split("\n").map(x=>{const [s,...t]=x.split("\t");return {s,t:t.join(" ")};}):l);
- if(all().length&&!list(lang).length){toast("기기에서 "+FAIL[lang]+" 음성을 추가하면 발음을 들을 수 있습니다.");return;}
+ if(all().length&&!list(lang).length){toast("기기에서 "+FAIL[lang]+" 음성을 추가하면 발음을 들을 수 있습니다.");fail?.();return;}
  const who=roles(lines),talk=[...who.keys()].filter(Boolean).length>1;
  const q=lines.flatMap(l=>{const s=typeof l==="string"?"":String(l.s||""),c=chunks(typeof l==="string"?l:l.t);return c.map((t,i)=>({t,who:talk||s?who.get(s):"",gap:i===c.length-1?(talk?450:350):60}));});
  const speed=rate?Math.max(SPEED_MIN,rate*speechRate()):speechRate();
  const go=i=>{if(run!==speechRun)return;if(i>=q.length){end?.();return;}const x=q[i],u=new SpeechSynthesisUtterance(x.t),v=pick(lang,x.who);u.lang=TAG[lang];if(v)u.voice=v;u.rate=speed;
   /* Only one voice on the device: two speakers still sound different. */
   if(talk&&x.who&&(!v||sex(v)!==x.who))u.pitch=x.who==="m"?.75:1.2;
-  u.onend=()=>setTimeout(()=>go(i+1),x.gap);u.onerror=e=>{if(!["interrupted","canceled"].includes(e.error)&&run===speechRun)toast(FAIL[lang]+" 음성을 재생하지 못했습니다. 기기의 음성 설정을 확인해 주세요.");};speechSynthesis.speak(u);};
+  u.onend=()=>setTimeout(()=>go(i+1),x.gap);u.onerror=e=>{if(!["interrupted","canceled"].includes(e.error)&&run===speechRun)toast(FAIL[lang]+" 음성을 재생하지 못했습니다. 기기의 음성 설정을 확인해 주세요.");if(run===speechRun&&!["interrupted","canceled"].includes(e.error))fail?.();};speechSynthesis.speak(u);};
  go(0);
 }
 const TRY={ja:"こんにちは。今日も一緒に勉強しましょう。",ko:"안녕하세요. 오늘도 함께 공부해요.",en:"Hello. Let's study together again today.",zh:"你好，今天我们也一起学习吧。"};

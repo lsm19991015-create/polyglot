@@ -19,3 +19,15 @@ self.addEventListener("fetch",e=>{
   return res;
  }).catch(()=>caches.match(r,{ignoreSearch:true}).then(m=>m||(r.mode==="navigate"?caches.match("./index.html",{ignoreSearch:true}):Response.error()))));
 });
+/* A reminder while the app is closed (installed app on Android and computers). remind.js leaves what to say in remind.json;
+   the browser wakes this now and then, so a reminder may come up to four hours early rather than not at all. */
+self.addEventListener("periodicsync",e=>{if(e.tag==="study")e.waitUntil(remind());});
+async function remind(){
+ const c=await caches.open(CACHE),r=await c.match("./remind.json").then(x=>x&&x.json()).catch(()=>null);if(!r||!r.on)return;
+ const d=new Date(),two=n=>String(n).padStart(2,"0"),day=d.getFullYear()+"-"+two(d.getMonth()+1)+"-"+two(d.getDate());
+ if(r.last===day||r.shown===day||r.days==="work"&&(d.getDay()===0||d.getDay()===6)||d.getHours()<Number(r.time.slice(0,2))-4)return;
+ await self.registration.showNotification(r.title,{body:r.body,icon:"assets/app/icon-192.png",tag:"study",data:{url:"./#home"}});
+ await c.put("./remind.json",new Response(JSON.stringify({...r,shown:day}),{headers:{"content-type":"application/json"}}));
+}
+self.addEventListener("notificationclick",e=>{e.notification.close();const u=new URL(e.notification.data&&e.notification.data.url||"./#home",self.registration.scope).href;
+ e.waitUntil(self.clients.matchAll({type:"window",includeUncontrolled:true}).then(l=>l.length?l[0].focus():self.clients.openWindow(u)));});
