@@ -173,7 +173,7 @@ function checkBadges(){
  if(!fresh.length&&!first)return;fresh.forEach(b=>got[b.id]=todayKey());persist();if(first&&fresh.length>1)return;
  const b=fresh[fresh.length-1];if(!b)return;document.querySelector(".cheer")?.remove();
  const n=document.createElement("div");n.className="cheer";n.setAttribute("role","status");
- n.innerHTML=medal(b)+'<div><small>새 배지를 받았습니다</small><b>'+b.name+'</b><span>'+b.how+'</span></div><a href="#records">보기</a>';document.body.append(n);n.addEventListener("click",()=>n.remove());setTimeout(()=>n.remove(),6500);
+ n.innerHTML=medal(b)+'<div><small>새 배지를 받았습니다</small><b>'+b.name+'</b><span>'+b.how+'</span></div><a href="#records">보기</a>';document.body.append(n);n.addEventListener("click",()=>n.remove());setTimeout(()=>n.remove(),4200);
 }
 
 /* ---------- growth (#records) ---------- */

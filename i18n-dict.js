@@ -4847,4 +4847,9 @@ globalThis.POLYGLOT_I18N={
 "내일": {"en": "Tomorrow", "ja": "明日", "zh": "明天"},
 "일주일 뒤": {"en": "In a week", "ja": "1週間後", "zh": "一周后"},
 "다음 단원": {"en": "Next unit", "ja": "次の課", "zh": "下一单元"},
+"보기 설정": {"en": "View options", "ja": "表示の設定", "zh": "显示设置"},
+"모두 담기": {"en": "Save all", "ja": "すべて保存", "zh": "全部收藏"},
+"모두 담음": {"en": "All saved", "ja": "すべて保存済み", "zh": "已全部收藏"},
+"이 단어로 시험 보기": {"en": "Test these words", "ja": "この単語でテストする", "zh": "用这些单词测试"},
+"단어 {0}개를 복습 노트에 담았습니다.": {"en": "{0} words added to your review notes.", "ja": "単語{0}個を復習ノートに入れました。", "zh": "已将{0}个单词加入复习本。"},
 };

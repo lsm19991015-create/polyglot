@@ -185,6 +185,12 @@ function nav(lang,level,bk,no){
 }
 /* The explanation-language row under a ko book page's heading. */
 const glossRow=lang=>lang==="ko"&&glossLevel?glossPicker(glossLevel):"";
+/* On a phone the settings of a unit wait behind one button, so the lesson starts near the top. */
+const phone=()=>matchMedia("(max-width:760px)").matches;
+let viewOpen=false;
+document.addEventListener("toggle",e=>{if(e.target.classList?.contains("bk-view"))viewOpen=e.target.open;},true);
+/* Every word of the unit into the review notes at once. */
+const saveAll=(lang,u)=>{const left=u.vocab.filter(v=>!state.cards[wordKeyOf(v.w,lang)]).length;return '<button type="button" class="btn bk-saveall" data-bk-saveall'+(left?"":" disabled")+'>'+ic(left?"bookmark":"check",15)+'<span>'+(left?"모두 담기":"모두 담음")+'</span></button>';};
 function toolbar(lang,level,no){
  return '<div class="bk-tools">'+printButton(lang,level,no)+'<label class="bk-toggle"><input type="checkbox" data-bk-trans'+(showTrans?" checked":"")+'><span>해석 보기</span></label></div>';
 }
@@ -202,10 +208,10 @@ function unitPage(lang,level,bk,u){
  const sec=(id,icon,title,body,extra="")=>'<section class="panel bk-sec'+cur(id)+'" id="bk-'+id+'"><div class="bk-sec-head"><h2>'+ic(icon,18)+esc(title)+'</h2>'+extra+'</div>'+body+'</section>';
  /* A unit with a lecture video (lecture.js) shows it where the scene picture would be. */
  const lecture=globalThis.PolyglotLecture?PolyglotLecture.panel(lang,level,u.no):"";
- return head(lang,level,u.no+"과 · "+u.title+(u.title_en?" ("+u.title_en+")":""),u.goal,toolbar(lang,level,String(u.no)))+glossRow(lang)+
+ return head(lang,level,u.no+"과 · "+u.title+(u.title_en&&!phone()?" ("+u.title_en+")":""),u.goal,phone()?'<details class="bk-view"'+(viewOpen?" open":"")+'><summary aria-label="보기 설정" title="보기 설정">'+ic("settings",18)+'</summary>'+toolbar(lang,level,String(u.no))+glossRow(lang)+'</details>':toolbar(lang,level,String(u.no)))+(phone()?"":glossRow(lang))+
  '<div class="bk-steps" data-bk-unit="'+attr(key)+'" data-bk-next="'+attr(nextHref(lang,level,bk,u.no))+'"><nav class="bk-jump" aria-label="단원 안 이동">'+(lecture?["lecture"]:[]).concat(STEPS).map(id=>'<a href="#book/'+lang+'/'+level+'/'+u.no+'" data-bk-jump="bk-'+id+'"'+(id===at?' class="on" aria-current="step"':'')+'>'+STEP_NAME[id]+'</a>').join("")+'</nav>'+
  lecture.replace('class="panel bk-sec bk-lec"','class="panel bk-sec bk-lec'+cur("lecture")+'"')+
- '<div class="bk-unit'+study+'">'+sec("grammar","target","핵심 문법",grammar)+sec("vocab","list","단어 "+u.vocab.length+"개",vocab)+
+ '<div class="bk-unit'+study+'">'+sec("grammar","target","핵심 문법",grammar)+sec("vocab","list","단어 "+u.vocab.length+"개",vocab+'<div class="group bk-wtest"><a class="btn" href="#words/'+lang+'/'+level+'/'+u.no+'">'+ic("check",15)+'<span>이 단어로 시험 보기</span></a></div>',saveAll(lang,u))+
  sec("dialogue","chat","대화",dialogue,sayBtn(lang,all,"대화 전체 듣기"))+sec("reading","book","읽기",reading,sayBtn(lang,r.text,"지문 듣기"))+'</div>'+
  quiz(lang,key,u.exercises,"연습 문제").replace('class="panel bk-sec bk-quiz"','class="panel bk-sec bk-quiz'+cur("quiz")+'"')+'</div><div class="study-foot">'+stepFoot(at,!!lecture,nextHref(lang,level,bk,u.no))+'</div>';
 }
@@ -356,6 +362,10 @@ document.addEventListener("click",e=>{
  if(reset){answers.delete(reset.dataset.bkReset);const y=window.scrollY;render(false);window.scrollTo(0,y);return;}
  const say=e.target.closest("[data-bk-say]");
  if(say){sayText(say.dataset.bkLang,say.dataset.bkSay);return;}
+ const all=e.target.closest("[data-bk-saveall]");
+ if(all){const k=document.querySelector("[data-bk-unit]").dataset.bkUnit.split("/"),u=data(k[0],k[1])?.units.find(u=>String(u.no)===k[2]);if(!u)return;let n=0;
+  for(const v of u.vocab){const c=wordKeyOf(v.w,k[0]);if(state.cards[c])continue;state.cards[c]={type:"word",front:v.w,reading:v.r||"",back:v.k,stage:0,due:todayKey(dayShift(Math.floor(n/10))),...(k[0]!=="ja"?{lang:k[0]}:{})};n++;}
+  persist();render(false);toast("단어 "+n+"개를 복습 노트에 담았습니다.");return;}
  const jump=e.target.closest("[data-bk-jump]");
  if(jump){e.preventDefault();if(step(jump.dataset.bkJump.slice(3)))return;document.getElementById(jump.dataset.bkJump)?.scrollIntoView({behavior:"smooth",block:"start"});return;}
  const sub=e.target.closest("[data-bk-submit]");
