@@ -574,7 +574,8 @@
     }
     if(e.target.id==='ks-word-search'){
       term=e.target.value.trim().toLowerCase();limit=40;vocabQuiz=null;
-      if(term&&wordMode==='today'){wordMode='all';wordLevel='all';const s=document.querySelector('[data-ks-pick="wordLevel"]');if(s)s.value='all';}
+      /* Not in today's ten, or not at this level: the whole word book is searched. */
+      if(term&&(wordMode==='today'||wordMode==='all'&&wordLevel!=='all'&&!wordPool().length)){wordMode='all';wordLevel='all';const s=document.querySelector('[data-ks-pick="wordLevel"]');if(s)s.value='all';}
       const r=document.getElementById('ks-word-results');if(r){artReset();r.innerHTML=wordResults();}
       e.target.closest('#'+id)?.querySelectorAll('[data-ks-action="wordMode"]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.value===wordMode)));
     }

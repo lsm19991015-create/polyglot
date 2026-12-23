@@ -5,7 +5,7 @@
    entry: Korean endings and particles are checked against the forms an entry can take, not guessed from its beginning. */
 (()=>{
 const B=()=>globalThis.PolyglotBook,ATTR={ja:"ja",ko:"ko",en:"en",zh:"zh-CN"};
-const WHERE=".bk-lines .bk-t,.bk-examples .bk-t,.bk-unit .bk-passage p[lang],.pl-text p[lang]";
+const WHERE=".bk-lines .bk-t,.bk-examples .bk-t,.bk-unit .bk-passage p[lang],.pl-text p[lang],.lx-line .lx-t,.lx-sample .lx-t,.ks-dialogue [lang],.ks-paragraph [lang],.example-row .jp,.sample-box .sample";
 /* ---------- Korean forms ---------- */
 const HAN=c=>{const n=c.charCodeAt(0)-0xac00;return n>=0&&n<11172?[Math.floor(n/588),Math.floor(n%588/28),n%28]:null;},SYL=(l,v,t)=>String.fromCharCode(0xac00+l*588+v*28+t);
 const A=0,AE=1,EO=4,E_=5,YEO=6,O=8,WA=9,WAE=10,OE=11,U=13,WO=14,EU=18,I=20,T_N=4,T_D=7,T_L=8,T_B=17,T_S=19,T_SS=20;
@@ -105,10 +105,12 @@ function open(lang,f,x,y){
 }
 document.addEventListener("click",async e=>{
  if(card&&card.contains(e.target))return;
- const el=e.target.closest?.(WHERE);if(!el||String(getSelection()||"").trim()||e.target.closest("button,a")){if(card)close();return;}
- const [,lang,level]=location.hash.split("/"),bk=B()?.data(lang,level),p=ATTR[lang]&&place(el,e.clientX,e.clientY),was=shown;close();if(!p)return;
+ let el=e.target.closest?.(WHERE);for(let up;up=el?.parentElement.closest(WHERE);)el=up;if(el&&el.lang.slice(0,2)!==currentLang(currentRoute))el=null;if(!el||String(getSelection()||"").trim()||e.target.closest("button,a")){if(card)close();return;}
+ const lang=currentLang(currentRoute),[page,,level]=location.hash.replace(/^#\/?/,"").split("/"),bk=page==="book"&&B()?.data(lang,level),p=ATTR[lang]&&place(el,e.clientX,e.clientY),was=shown;close();if(!p)return;
  const x=e.clientX,y=e.clientY,now=turn,more=await book(lang,lang==="ko"?B().glossLang():"");if(now!==turn)return;
  const f=find(lang,p.text,p.at,[...(bk?.units||[]).flatMap(u=>u.vocab),...more]);if(!f.tok||f.tok===was||!/\p{L}/u.test(f.tok))return;
+ /* "A:" names a speaker; letters in a Korean, Japanese or Chinese text are names. */
+ if(/^[A-Za-z]$/.test(f.tok)&&/^\s*[:：]/.test(p.text.slice(p.at+1))||lang!=="en"&&!f.all.length&&/^[A-Za-z]+$/.test(f.tok))return;
  open(lang,f,x,y);try{localStorage.setItem("polyglot-tap","1");}catch{}document.querySelectorAll(".tw-tip").forEach(t=>t.remove());
 });
 addEventListener("scroll",()=>{if(card&&Math.abs(scrollY-top0)>16)close();},{passive:true});addEventListener("hashchange",()=>{if(card)close();});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&card)close();});
