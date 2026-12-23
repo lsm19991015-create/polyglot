@@ -83,11 +83,14 @@ function openKept(){
  hold=true;started=true;user={uid:v.id,email:v.email,kept:true};admin=v.role==="owner";current=v;first=c.data;firstText=JSON.stringify(c.data);firstTime=c.t;onReady({viewer:v,saved:c.data});return true;
 }
 let first=null,firstText="",firstTime=0,tries=0;
+/* A suspended or removed member may not read their record any more: that is an answer, not a failed connection. */
+const barred=e=>{if(e?.code==="permission-denied")return null;throw e;};
 /* The check behind a page opened from the device. */
 async function verify(u){
  try{
-  const ref=db.collection("members").doc(u.uid),[isAdmin,snap,doc]=await Promise.all([checkAdmin(),ref.get(),db.collection("states").doc(u.uid).get()]);
-  const m=snap.exists?snap.data():null;if(!m||m.status!=="approved"&&!isAdmin){forget();location.reload();return;}
+  const ref=db.collection("members").doc(u.uid),[isAdmin,snap,doc]=await Promise.all([checkAdmin(),ref.get().catch(barred),db.collection("states").doc(u.uid).get().catch(barred)]);
+  const m=snap?.exists?snap.data():null;if(!m||m.status!=="approved"&&!isAdmin){forget();location.reload();return;}
+  if(!doc)throw Error("no record");
   user=u;admin=isAdmin;stateRef=db.collection("states").doc(u.uid);
   const v=viewerOf(u,m),was=JSON.stringify(current);Object.assign(current,v);remember(v);
   ref.update({lastSeen:firebase.firestore.FieldValue.serverTimestamp()}).catch(()=>{});
