@@ -4991,4 +4991,5 @@ globalThis.POLYGLOT_I18N={
 "처음부터": {"en": "Start over", "ja": "最初から", "zh": "从头开始"},
 "틀린 문제를 모두 다시 맞혔습니다.": {"en": "You got every missed question right this time.", "ja": "間違えた問題にすべて正解しました。", "zh": "错题已全部答对。"},
 "아직 {0}문제가 남았습니다.": {"en": "{0} questions are still left.", "ja": "あと{0}問残っています。", "zh": "还剩{0}题。"},
+"따라 말하기": {"en": "Repeat aloud", "ja": "声に出してまねる", "zh": "跟读"},
 };
