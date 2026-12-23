@@ -6,8 +6,8 @@
    brings the other packs one at a time, so later pages open at once and the installed app has them offline. */
 (()=>{
 const PACKS={
- ja:["beginner","advanced","practice","studio-curriculum","studio-extra-curriculum","studio-third-curriculum","studio-annotations","studio-more-ja"],
- ko:["lang-practice-ko"],en:["lang-en","lang-practice-en"],zh:["lang-zh","lang-practice-zh"],
+ ja:["beginner","advanced","practice","practice-more","studio-curriculum","studio-extra-curriculum","studio-third-curriculum","studio-annotations","studio-more-ja"],
+ ko:["lang-practice-ko","lang-more-ko"],en:["lang-en","lang-practice-en","lang-more-en"],zh:["lang-zh","lang-practice-zh","lang-more-zh"],
  "hero-ja":["scenes-hero-ja","scenes-hero-ja-b","scenes-day"],"hero-ko":["scenes-hero-ko","scenes-hero-ko-b","scenes-day"],"hero-en":["scenes-hero-en","scenes-hero-en-b","scenes-day"],"hero-zh":["scenes-hero-zh","scenes-hero-zh-b","scenes-day"],
  pictures:["scenes-levels","scene-compose","scene-specs"],words:["studio-pictograms","studio-semantic-art"],script:["script-data","script-ko-gloss"],dict:["i18n-dict"]};
 const CODES=["ja","ko","en","zh"],KEY="polyglot-lang";

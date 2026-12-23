@@ -218,15 +218,30 @@ function wordsPage(lang,level,scope,mode){
  if(!isOpen(lang,lv))return head("words",lang)+levelTabs("words",lang,lv)+lockedBox(lang,lv);
  keepLevel(lang,lv);const bk=book(lang,lv);if(!bk)return head("words",lang)+levelTabs("words",lang,lv)+loading;
  const known=l=>l.filter(x=>wState(lang,lv,x)>=2).length;
+ if(/^x\d*$/.test(scope||"")&&moreCount(lang,lv))return morePage(lang,lv,scope,mode);
  if(!scope||(scope!=="all"&&!bk.units.some(u=>String(u.no)===scope))){const all=wordsOf(bk,"all"),k=known(all);
-  return head("words",lang)+levelTabs("words",lang,lv)+'<a class="panel tl-all" href="#words/'+lang+'/'+lv+'/all"><span class="tool-icon">'+ic("layers",20)+'</span><span class="grow"><b>'+S(label(lang,lv)+" 전체 단어 "+all.length+"개")+'</b><small>'+S("외운 단어 "+k+"개")+'</small><span class="bar"><i style="width:'+Math.round(100*k/all.length)+'%"></i></span></span>'+ic("chev",16)+'</a>'+
+  return head("words",lang)+levelTabs("words",lang,lv)+'<a class="panel tl-all" href="#words/'+lang+'/'+lv+'/all"><span class="tool-icon">'+ic("layers",20)+'</span><span class="grow"><b>'+S(label(lang,lv)+" 전체 단어 "+all.length+"개")+'</b><small>'+S("외운 단어 "+k+"개")+'</small><span class="bar"><i style="width:'+Math.round(100*k/all.length)+'%"></i></span></span>'+ic("chev",16)+'</a>'+(moreCount(lang,lv)?'<a class="panel tl-all" href="#words/'+lang+'/'+lv+'/x"><span class="tool-icon">'+ic("plusbox",20)+'</span><span class="grow"><b>'+S("시험 보충 단어 "+moreCount(lang,lv)+"개")+'</b><small>'+S("교재에 없는 단어")+' · '+S("외운 단어 "+moreKnown(lang,lv)+"개")+'</small></span>'+ic("chev",16)+'</a>':'')+
   unitList("words",lang,lv,bk,u=>{const l=wordsOf(bk,String(u.no));return S("단어 "+l.length+"개")+' · '+S("외운 단어 "+known(l)+"개");});}
  const list=wordsOf(bk,scope),title=scope==="all"?label(lang,lv)+" 전체 단어":scope+"과 · "+bk.units.find(u=>String(u.no)===scope).title,h=head("words",lang,[lv,title,""]);
  if(MODES[mode]){const key=[lang,lv,scope,mode].join("/");if(!wrun||wrun.key!==key)startWords(lang,lv,scope,mode,list,wordsOf(bk,"all"));return h+wordStep();}
  wrun=null;const weak=list.filter(x=>vocab()[lang+"/"+lv+"/"+x.u]?.[x.i]==="0"&&seenWord(lang,lv,x)).length;
- return h+'<div class="tool-grid tl-modes">'+Object.entries(MODES).map(([m,[t,d,i]])=>'<a class="tool-tile" href="#words/'+lang+'/'+lv+'/'+scope+'/'+m+'"><span class="tool-icon">'+ic(i,20)+'</span><b>'+S(t)+'</b><small>'+S(d)+'</small></a>').join("")+'</div>'+
+ return h+modeTiles(lang,lv,scope)+
   (scope==="all"?'':'<section class="panel bk-sec"><div class="bk-sec-head"><h2>'+S("단어 "+list.length+"개")+'</h2></div><div class="bk-vocab">'+list.map(x=>'<div class="bk-word"><div class="grow"><b lang="'+LANG[lang].attr+'" translate="no" data-no-furi>'+esc(x.w)+'</b>'+(x.r?'<small translate="no">'+esc(x.r)+'</small>':'')+'<span>'+esc(x.k)+'</span></div><i class="tl-dots s'+wState(lang,lv,x)+'" title="'+attr(["처음","익히는 중","거의 외움","외움"][wState(lang,lv,x)])+'"></i>'+sayBtn(lang,x.w)+'</div>').join("")+'</div></section>');
 }
+/* Words the exams use and the textbook does not have: plus/words-<lang>-<level>.json [[word, reading, meaning, example, translation]…], given
+   twenty at a time as #words/<lang>/<level>/x1, x2 …; the list of the groups is …/x. Progress is kept like a unit's, under "x1". */
+const MORE={en:{A1:517,A2:517,B1:517,B2:517,C1:517},zh:{HSK1:60,HSK2:55,HSK3:164,HSK4:319,HSK5:557,HSK6:964}},moreCount=(lang,lv)=>MORE[lang]?.[lv]||0;
+const moreKnown=(lang,lv)=>Object.entries(vocab()).filter(([k])=>k.startsWith(lang+"/"+lv+"/x")).reduce((n,[,s])=>n+[...s].filter(c=>c>="2").length,0);
+function moreWords(lang,lv){const d=globalThis.PolyglotDrill?.file("plus/words-"+lang+"-"+lv+".json");return d&&d.map((v,i)=>({w:v[0],r:v[1],k:v[2],x:v[3],y:v[4],u:"x"+(Math.floor(i/20)+1),i:i%20}));}
+function morePage(lang,lv,scope,mode){
+ const all=moreWords(lang,lv),name=label(lang,lv)+" 시험 보충 단어",back=head("words",lang,[lv,name,"교재에는 없지만 시험에 나오는 단어입니다."]);if(!all)return back+loading;
+ const known=l=>l.filter(x=>wState(lang,lv,x)>=2).length,groups=Math.ceil(all.length/20),n=Number(scope.slice(1));
+ if(!(n>=1&&n<=groups))return back+'<section class="panel list-panel tl-units">'+Array.from({length:groups},(_,g)=>{const l=all.slice(g*20,g*20+20),r=drill()["words/"+lang+"/"+lv+"/x"+(g+1)];return '<a class="lesson-row" href="#words/'+lang+'/'+lv+'/x'+(g+1)+'"><span class="row-num'+(r?" finished":"")+'">'+(r?ic("check",16):g+1)+'</span><span class="grow"><b lang="'+LANG[lang].attr+'" translate="no" data-no-furi>'+l.slice(0,3).map(x=>esc(x.w)).join(", ")+' …</b><small>'+S("단어 "+l.length+"개")+' · '+S("외운 단어 "+known(l)+"개")+'</small></span>'+(r?'<em class="tl-pct">'+r.s+'%</em>':'')+ic("chev",16)+'</a>';}).join("")+'</section>';
+ const list=all.filter(x=>x.u===scope),h=head("words",lang,[lv,name+" "+n,""]);
+ if(MODES[mode]){const key=[lang,lv,scope,mode].join("/");if(!wrun||wrun.key!==key)startWords(lang,lv,scope,mode,list,all);return h+wordStep();}
+ wrun=null;return h+modeTiles(lang,lv,scope)+'<section class="panel bk-sec"><div class="bk-sec-head"><h2>'+S("단어 "+list.length+"개")+'</h2></div><ul class="tl-more-words">'+list.map(x=>'<li><div class="grow"><b lang="'+LANG[lang].attr+'" translate="no" data-no-furi>'+esc(x.w)+'</b> <small translate="no">'+esc(x.r)+'</small><i class="tl-dots s'+wState(lang,lv,x)+'"></i><p>'+esc(x.k)+'</p><p class="tl-mw-ex" lang="'+LANG[lang].attr+'" translate="no" data-no-furi>'+esc(x.x)+'</p><p class="muted">'+esc(x.y)+'</p></div>'+sayBtn(lang,x.x)+bookmarkButton(x.w,x.r,x.k,lang)+'</li>').join("")+'</ul></section>';
+}
+const modeTiles=(lang,lv,scope)=>'<div class="tool-grid tl-modes">'+Object.entries(MODES).map(([m,[t,d,i]])=>'<a class="tool-tile" href="#words/'+lang+'/'+lv+'/'+scope+'/'+m+'"><span class="tool-icon">'+ic(i,20)+'</span><b>'+S(t)+'</b><small>'+S(d)+'</small></a>').join("")+'</div>';
 const seenWord=(lang,level,x)=>!!vocab()[lang+"/"+level+"/"+x.u];
 /* A round: 20 words at most, the least known first; choices come from the same level. */
 function startWords(lang,level,scope,mode,list,pool,only){

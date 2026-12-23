@@ -19,7 +19,10 @@ const TESTS={
      ["HSK3","HSK 3급",{minutes:90,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}],
      ["HSK4","HSK 4급",{minutes:105,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}],
      ["HSK5","HSK 5급",{minutes:125,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}],
-     ["HSK6","HSK 6급",{minutes:140,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}]],
+     ["HSK6","HSK 6급",{minutes:140,pass:180,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},{g:"write",name:"쓰기",max:100,min:0}]}],
+     /* H1–H6: the new HSK (HSK 3.0), the regular exam since 13 December 2026, after the structure published by the examining body
+        (汉考国际, 考试结构与样题示例, December 2025). Pictures are described in words; the essays of levels 4–6 are in the writing practice. */
+     ...[[40],[60,1],[83,1],[75,1],[70],[80]].map(([minutes,w],i)=>["H"+(i+1),"HSK 3.0 "+(i+1)+"급",{fresh:true,level:i+1,minutes,pass:w?180:120,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},...(w?[{g:"write",name:"쓰기",max:100,min:0}]:[])]}])],
 /* TOEIC (English): F is the full test (100 + 100 questions; each half scaled to 5–495 in steps of 5, an estimate of the
    official conversion). The others: one test per target score; LC and RC 100 points each, 120 of 200 (60%) to reach the level.
    The ids are the CEFR codes the English books and the level lock use (A1 = TOEIC 300 … C1 = TOEIC 900). */
@@ -83,6 +86,7 @@ function table(lang,st,link=true,taken=false){
 function estimate(lang,st){
  const list=TESTS[lang]||[];
  if(lang==="ko"){let g=0;for(const [id] of list)for(const r of results(lang,id,st))g=Math.max(g,r.grade||(r.pass&&testOf(lang,id).grade)||0);return S(g?"추정 레벨: TOPIK "+g+"급":"추정 레벨: 아직 판정 전");}
+ if(lang==="zh"){let g=0;for(const [id] of list)if(results(lang,id,st).some(r=>r.pass))g=Math.max(g,Number(id.slice(-1)));return S(g?"추정 레벨: HSK "+g+"급 합격 수준":"추정 레벨: 아직 판정 전");}
  let lv="";for(const [id,name,t] of list)if(!t.full&&(results(lang,id,st).some(r=>r.pass)||(lang==="en"&&results(lang,"F",st).some(r=>"TOEIC "+r.grade===name||r.grade>Number(name.slice(6))))))lv=name;
  return S(lv?"추정 레벨: "+lv+" 합격 수준":"추정 레벨: 아직 판정 전");
 }
@@ -96,12 +100,13 @@ function section(lang){
 /* Languages with both the whole real exam and tests of one level: title and note of each list. */
 const SPLIT={
  ko:["TOPIK 모의시험","실제 TOPIK과 같은 문항 수로 풀고, 점수에 따라 급을 판정합니다.","급별 시험","한 급수의 문제만 모은 연습 시험입니다. 실제 TOPIK에는 없는 형식입니다."],
- en:["TOEIC 실전 모의시험","실제 TOEIC과 같은 200문항을 120분 동안 풀고, 점수로 수준을 판정합니다.","목표 점수별 시험","목표 점수 하나에 맞춘 짧은 시험입니다. 60% 이상 맞히면 합격입니다."]
+ en:["TOEIC 실전 모의시험","실제 TOEIC과 같은 200문항을 120분 동안 풀고, 점수로 수준을 판정합니다.","목표 점수별 시험","목표 점수 하나에 맞춘 짧은 시험입니다. 60% 이상 맞히면 합격입니다."],
+ zh:["HSK 3.0 (지금 시험)","2026년 12월 13일 정기시험부터 쓰는 새 형식입니다. 4~6급의 작문은 쓰기 연습에 있습니다. 합격 기준 60%는 연습용입니다.","이전 형식 (HSK 2.0)","2026년 11월까지 쓰던 형식입니다. 문제를 더 풀고 싶을 때 이용하세요."]
 };
 function home(lang){
  const row=([id])=>{const t=testOf(lang,id),n=rounds(lang,id),res=results(lang,id),inRun=runs()[lang+"/"+id+"/"+nextRound(lang,id)];
   return '<a class="lv-row" href="#lt/'+lang+'/'+id+'"><span class="lv-row-icon">'+ic("clock",18)+'</span><span class="grow"><b>'+esc(t.name)+'</b><small><span>'+t.minutes+'분</span> · <span>'+n+'회분</span>'+(res.length?' · <span>응시 '+res.length+'회</span>':'')+'</small></span>'+(inRun?'<em>이어 풀기</em>':'')+ic("chev",15)+'</a>';};
- const all=shown(lang),full=all.filter(([,,t])=>t.full),single=all.filter(([,,t])=>!t.full),[ft,fn,st,sn]=SPLIT[lang]||[],box=(title,note,l)=>'<section class="panel lt-panel"><h2>'+title+'</h2>'+(note?'<p class="muted lt-note">'+note+'</p>':'')+'<div class="lv-list">'+l.map(row).join("")+'</div>';
+ const all=shown(lang),full=all.filter(([,,t])=>t.full||t.fresh),single=all.filter(([,,t])=>!t.full&&!t.fresh),[ft,fn,st,sn]=SPLIT[lang]||[],box=(title,note,l)=>'<section class="panel lt-panel"><h2>'+title+'</h2>'+(note?'<p class="muted lt-note">'+note+'</p>':'')+'<div class="lv-list">'+l.map(row).join("")+'</div>';
  const again='<p class="muted lt-note">같은 레벨을 다시 보면 아직 풀지 않은 회차가 나옵니다. 정답과 해설은 제출한 뒤 결과 화면에서만 볼 수 있습니다.</p></section>';
  return H(S(LMETA[lang].name)+" "+S("레벨 테스트"),S("실제 시험과 같은 영역·문항 수·제한 시간으로 지금 내 레벨을 확인합니다."))+
   (full.length&&single.length?box(ft,fn,full)+'</section>'+box(st,sn,single):box("레벨 테스트","",all))+again+(globalThis.PolyglotPlace?.entry(lang)||"")+(globalThis.PolyglotBank?.entry(lang)||"")+

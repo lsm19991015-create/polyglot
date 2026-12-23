@@ -24,15 +24,15 @@ for(const lang of fs.readdirSync(SRC).filter(d=>fs.statSync(path.join(SRC,d)).is
     (s.exercises||[]).forEach((q,qi)=>{
      const w=where+" q"+(qi+1);
      if(!q.q)err(w,"no question");
-     if(!Array.isArray(q.options)||q.options.length!==4||q.options.some(o=>typeof o!=="string"||!o.trim()))err(w,"needs 4 options");
-     else if(new Set(q.options).size!==4)err(w,"duplicate options");
-     if(!(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<=3))err(w,"answer must be 0-3");
+     if(!Array.isArray(q.options)||(/^H\d$/.test(id)?q.options.length<3||q.options.length>6:q.options.length!==4)||q.options.some(o=>typeof o!=="string"||!o.trim()))err(w,"needs 4 options");
+     else if(new Set(q.options).size!==q.options.length)err(w,"duplicate options");
+     if(!(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<q.options.length))err(w,"answer must be 0-3");
      if(!q.explain)err(w,"no explain");
      else if(lang!=="ko"&&!/[가-힣]/.test(q.explain))err(w,"explain must be in Korean");
      if(lang==="ko")for(const g of ["ja","zh","ko"])if(!q["explain_"+g])err(w,"missing explain_"+g);
      if(q.passage!=null&&!s.passages?.[q.passage])err(w,"passage "+q.passage+" missing");
      if(s.group==="listen"&&(!Array.isArray(q.script)||!q.script.length||q.script.some(l=>!l.t)))err(w,"listening needs a script");
-     const sig=(q.script?q.script.map(l=>l.t).join("|"):"")+"#"+q.q+"#"+q.options.join("|");
+     const sig=(q.script?q.script.map(l=>l.t).join("|"):"")+"#"+q.q+"#"+q.options.join("|")+(/번째에 올 단락/.test(q.q)?"#"+s.passages?.[q.passage]?.text:"");
      if(seen.has(sig))err(w,"same question as "+seen.get(sig));else seen.set(sig,w);
     });
    });
