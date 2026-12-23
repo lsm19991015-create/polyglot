@@ -4599,4 +4599,5 @@ globalThis.POLYGLOT_I18N={
 "어느 급수부터 시작할지 알아보기": {"en": "Find the level to start from", "ja": "どの級から始めるか調べる", "zh": "看看从哪个级别开始"},
 "짧은 문제 {0}개 이내": {"en": "{0} short questions or fewer", "ja": "短い問題{0}問以内", "zh": "不超过{0}道短题"},
 "지금 열린 급수는 {0}입니다.": {"en": "The level open to you now is {0}.", "ja": "今開いている級は{0}です。", "zh": "现在开放的级别是{0}。"},
+"학습 자료를 불러오는 중입니다…": {"en": "Loading the lessons…", "ja": "学習データを読み込んでいます…", "zh": "正在加载学习资料…"},
 };

@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   /* Polyglot studio: Japanese (built in) plus Korean, English and Chinese packs loaded on demand. */
-  const jaLessons = globalThis.KotobaCurriculum?.lessons || [];
+  const jaLessons = [];
   /* The Japanese word list (1.3 MB) loads with the word book, not with the site; the files build on each other in this order. */
   const JA_WORDS = ['studio-vocabulary.js','studio-extra-vocabulary.js','studio-third-vocabulary.js'], NO_WORDS=[];
   const art = globalThis.KotobaScene || (() => '');
@@ -43,6 +43,7 @@
   const packs = globalThis.KotobaStudioPacks ??= {};
   let lang='ja', L=LANGS.ja;
   const cache={ja:{lessons:jaLessons,byKey:null}};
+  PolyglotPacks.on('ja',()=>{jaLessons.push(...globalThis.KotobaCurriculum?.lessons||[]);});
   function lessonsOf(code){return code==='ja'?jaLessons:(packs[code]?.lessons||[]);}
   function parseWords(code){
     const p=packs[code];if(!p?.words||!p?.lessons)return null;
@@ -138,10 +139,10 @@
   const drafts = new Map();
   const viewAnswers = new Set();
   const shownLines = new Set();
-  const annotated=globalThis.KotobaAnnotations||Object.create(null);
   function withRuby(value){
     const text=String(value??'');
     if(lang!=='ja'||!showRuby)return safe(text);
+    const annotated=globalThis.KotobaAnnotations||{};
     if(!Object.hasOwn(annotated,text))return typeof furigana==='function'?furigana(text):safe(text);
     const spans=annotated[text];
     let at=0,out='';

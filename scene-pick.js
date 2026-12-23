@@ -68,7 +68,7 @@ function byKey(key){
  if(MEMO.has(key))return MEMO.get(key);
  const spec=globalThis.PolyglotSceneSpecs?.[key],C=globalThis.PolyglotCompose;
  const out=spec&&C?fill(C.render(spec)):"";
- MEMO.set(key,out);return out;
+ if(C&&globalThis.PolyglotSceneSpecs)MEMO.set(key,out);return out;
 }
 const svg=(text,kind,key)=>byKey(key)||(globalThis.KotobaScene?fill(KotobaScene(pick(text,kind))):"");
 /* A small picture for list rows; a wide one for page headers. */

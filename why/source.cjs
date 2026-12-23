@@ -14,7 +14,7 @@ function lessons(group){
   /* Photographs (photos.js): six to a page, unit photo-1; the photograph's file name stands for the question. */
   (read("photo")||[]).forEach((t,i)=>(out["photo-"+(Math.floor(i/6)+1)]??=[]).push({x:{q:t.f,options:t.a,answer:t.n,explain:t.e},text:"",explain:[t.e]}));return out;}
  if(!site){site={document:{querySelector(){},addEventListener(){}},addEventListener(){}};site.globalThis=site.window=site;const vm=require("vm");vm.createContext(site);
-  for(const f of ["beginner","advanced","practice","lang-en","lang-zh","lang-practice","studio-curriculum","studio-extra-curriculum","studio-third-curriculum","studio-en","studio-zh","studio-ko"])vm.runInContext(fs.readFileSync(path.join(ROOT,f+".js"),"utf8"),site,{filename:f});}
+  for(const f of ["beginner","advanced","practice","lang-en","lang-zh","lang-practice-en","lang-practice-zh","lang-practice-ko","studio-curriculum","studio-extra-curriculum","studio-third-curriculum","studio-en","studio-zh","studio-ko"])vm.runInContext(fs.readFileSync(path.join(ROOT,f+".js"),"utf8"),site,{filename:f});}
  if(kind==="q"){const src=lang==="ja"?{...site.KOTOBA_BEGINNER,...site.KOTOBA_ADVANCED,...site.KOTOBA_PRACTICE}:site.KOTOBA_LANG[lang];
   for(const [t,ls] of Object.entries(src))if(Array.isArray(ls))ls.forEach((l,i)=>{out[t+"-"+(i+1)]=(l.quiz||[]).map(q=>({x:{q:q[0],options:q[1],answer:q[2],explain:q[3]||""}}));});}
  else for(const l of lang==="ja"?site.KotobaCurriculum.lessons:site.KotobaStudioPacks[lang].lessons)out[l.id]=(l.questions||[]).map(q=>({x:{q:q.prompt,options:q.choices,answer:q.answer,explain:q.explanation||""},text:l[q.source]?.map?.(r=>(r.speaker?r.speaker+": ":"")+r.ja).join(" / ")||(l.dialogue||[]).map(r=>r.speaker+": "+r.ja).join(" / ")}));

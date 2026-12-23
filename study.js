@@ -145,8 +145,10 @@ function finishLesson(){const l=itemFor(currentKey),s=session(currentKey);if(!ca
     return '<section class="te-guide" aria-label="동사 그룹별 て형">'+groups.map(g=>'<section class="te-group"><h3>'+g.title+'</h3><p>'+g.rule+'</p><dl>'+g.rows.map(([rule,...samples])=>'<div><dt lang="ja">'+rule+'</dt><dd>'+samples.map(s=>'<span lang="ja">'+s+'</span>').join('')+'</dd></div>').join('')+'</dl><p class="te-note">'+g.note+'</p></section>').join('')+
       '<details class="te-check"><summary>読む・起きる・来る의 て형은? 정답 확인</summary><p lang="ja">読む → 読んで (1류)　／　起きる → 起きて (2류)　／　来る → 来て (3류)</p></details></section>';
   }
-  const lesson = DATABASE.N4[0];
-  lesson.teach = 'て형으로 동작을 순서대로 연결할 수 있습니다. 먼저 동사의 그룹을 확인하고, 앞 동사를 て형으로 바꿔 보세요. 마지막 동사가 문장 전체의 시제와 정중함을 나타냅니다.';
+  PolyglotPacks.on("ja",()=>{
+    const lesson = DATABASE.N4[0];
+    lesson.teach = 'て형으로 동작을 순서대로 연결할 수 있습니다. 먼저 동사의 그룹을 확인하고, 앞 동사를 て형으로 바꿔 보세요. 마지막 동사가 문장 전체의 시제와 정중함을 나타냅니다.';
+  });
   const originalConcept=concept;
   concept=function(l,s,c,i){
     const html=originalConcept(l,s,c,i);

@@ -1,6 +1,8 @@
 "use strict";
 
-const DATABASE = { ...window.KOTOBA_BEGINNER, ...window.KOTOBA_ADVANCED, ...window.KOTOBA_PRACTICE };
+/* The Japanese lessons; empty until their pack has come (packs.js). */
+const DATABASE = {};
+PolyglotPacks.on("ja",()=>Object.assign(DATABASE,window.KOTOBA_BEGINNER,window.KOTOBA_ADVANCED,window.KOTOBA_PRACTICE));
 const LEVELS = ["N5", "N4", "N3", "N2", "N1"];
 const COURSES = {
   N5: ["입문 일본어","문자부터 첫 문장까지","가나와 기초 표현을 읽고, 짧은 문장으로 나를 소개해 보세요."],

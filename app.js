@@ -1,6 +1,6 @@
 "use strict";
 
-let currentRoute="",adminView={status:"all",sort:"",page:0,q:""},adminItems=[],adminLoad=0;
+let currentRoute="",packsTried="",adminView={status:"all",sort:"",page:0,q:""},adminItems=[],adminLoad=0;
 const STATUS_NAME={pending:"승인 대기",approved:"이용 중",declined:"가입 거절",revoked:"이용 정지"};
 function sidebar(route=""){
  const due=dueCount(),code=currentLang(route),place=menuPlace(route);
@@ -13,10 +13,17 @@ function render(scroll=true){
  if(!viewer)return;
  const route=(location.hash.slice(1)||"home").replace(/^\//,""),[page,a,b,c]=route.split("/");
  if(currentRoute!==route){if(!route.startsWith("lesson/"))currentKey="";if(page!=="review")reviewRun=null;courseFilter="all";stopSpeech();}
+ const P=PolyglotPacks;
+ /* The page's lessons are still on their way: what is on screen stays until they are here. */
+ if(!P.ready(route)&&packsTried!==route){
+  const here=()=>(location.hash.slice(1)||"home").replace(/^\//,"")===route,slow=setTimeout(()=>{const m=document.querySelector("main:not(.splash)");if(m&&here())m.innerHTML='<section class="empty-panel"><span class="acc-spin" aria-hidden="true"></span><p>학습 자료를 불러오는 중입니다…</p></section>';},400);
+  P.need(route).then(ok=>{clearTimeout(slow);if(!ok)packsTried=route;if(here())render(scroll);});return;}
+ packsTried="";
  currentRoute=route;
  let content;
  const code=langOfRoute(route);
  if(code&&state.settings.lang!==code){state.settings.lang=code;persist();}
+ P.keep(state.settings.lang);
  /* Before the page is built: cards and icons take their colours from the language's theme. */
  globalThis.PolyglotLook?.apply(route);
  if(page==="studio"&&(!a||(["ko","en","zh"].includes(a)&&!b))){location.replace("#"+(a||"ja"));return;}
@@ -206,7 +213,7 @@ document.addEventListener("visibilitychange",()=>{if(document.visibilityState===
 window.addEventListener("pagehide",flush);
 async function boot(){
  try{PolyglotAccount.start(({viewer:v,saved})=>{viewer=v;saved=saved&&typeof saved==="object"?saved:{};
- state={...structuredClone(EMPTY),...saved,settings:{...EMPTY.settings,name:v.name||EMPTY.settings.name,...saved.settings}};baseline=snapshot();render();checkBadges();setTimeout(async()=>{await globalThis.PolyglotLT?.fillCards();globalThis.PolyglotGiven?.apply();},3000);});
+ state={...structuredClone(EMPTY),...saved,settings:{...EMPTY.settings,name:v.name||EMPTY.settings.name,...saved.settings}};baseline=snapshot();PolyglotPacks.keep(state.settings.lang);render();checkBadges();PolyglotPacks.rest();setTimeout(async()=>{await globalThis.PolyglotLT?.fillCards();globalThis.PolyglotGiven?.apply();},3000);});
  }catch{document.querySelector("#layout").innerHTML='<main><section class="empty-panel"><h1>학습실을 열지 못했습니다</h1><p>연결을 확인한 뒤 다시 시도해 주세요.</p><a class="btn" href="./">다시 열기</a></section></main>';}
 }
 globalThis.KotobaStudioSync={get:()=>state.studio,write(key,value){if(!viewer)return;if(value===undefined)delete state.studio[key];else state.studio[key]=value;persist();},activity(){if(viewer)activity();}};

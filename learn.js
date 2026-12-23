@@ -147,8 +147,8 @@ document.addEventListener("keydown",e=>{
 const TONE={bronze:["#e8b48c","#a8643a"],silver:["#dfe5e8","#8695a0"],gold:["#f6d98a","#c08a2c"],green:["#a9cdb8","#3f7560"]};
 function badgeList(){
  const st=streak(),book=Object.entries(state.book||{}),units=book.filter(([k])=>/\/\d+$/.test(k)).length,perfect=book.filter(([k,r])=>r?.n>=5&&r.s===r.n).length,known=Object.values(state.cards).filter(v=>(v.stage||0)>=4).length;
- const items=finishedItems(),pass=Object.values(state.lt||{}).flat().filter(r=>r?.pass).length,B=globalThis.PolyglotBook,books=B?LANG_CODES.reduce((n,c)=>n+B.available(c).filter(l=>B.progress(c,l).pct>=100).length,0):0;
- const langs=LANG_CODES.filter(c=>items.some(x=>x.lang===c)).length,best=Math.max(st.now,st.best);
+ const items=finishedLangs(),pass=Object.values(state.lt||{}).flat().filter(r=>r?.pass).length,B=globalThis.PolyglotBook,books=B?LANG_CODES.reduce((n,c)=>n+B.available(c).filter(l=>B.progress(c,l).pct>=100).length,0):0;
+ const langs=LANG_CODES.filter(c=>items.includes(c)).length,best=Math.max(st.now,st.best);
  return [["first","첫걸음","첫 학습 완료","1","bronze",items.length,1],["s3","3일 연속","3일 연속 학습","3","bronze",best,3],["s7","일주일 연속","7일 연속 학습","7","silver",best,7],["s30","한 달 연속","30일 연속 학습","30","gold",best,30],
   ["u10","열 과 완주","교재 10개 단원 완료","10","bronze",units,10],["u50","쉰 과 완주","교재 50개 단원 완료","50","silver",units,50],["u100","백 과 완주","교재 100개 단원 완료","100","gold",units,100],
   ["p1","만점","단원 문제 만점","★","green",perfect,1],["k20","단단한 기억","카드 20장 외우기","20","silver",known,20],["t1","레벨 합격","레벨 테스트 합격","✓","green",pass,1],["b1","책 한 권","교재 한 권 모두 완료","1","gold",books,1],["l2","두 언어","두 언어로 학습","2","green",langs,2]
@@ -191,6 +191,11 @@ function heatmap(){
   cells+=k>today?'<i class="off"></i>':'<i class="h'+(v>=16?4:v>=8?3:v>=3?2:v?1:0)+(k===today?" now":"")+'" title="'+k+'"></i>';}
  return '<section class="panel record-panel">'+titleBlock("학습 달력","최근 18주 동안 학습한 날입니다. 색이 진할수록 많이 공부한 날입니다.")+
   '<div class="heat" role="img" aria-label="최근 18주 동안 '+n+'일 학습">'+cells+'</div><div class="heat-key" aria-hidden="true"><span>적게</span><i class="h0"></i><i class="h1"></i><i class="h2"></i><i class="h3"></i><i class="h4"></i><span>많이</span></div></section>';
+}
+/* The language of each finished piece of work; needs no lesson data, unlike the list below. */
+function finishedLangs(){
+ return [...Object.keys(state.done).map(()=>"ja"),...Object.entries(state.book||{}).filter(([,r])=>r?.d).map(([k])=>k.split("/")[0]),...Object.entries(state.lang||{}).filter(([,s])=>s?.done).map(([k])=>k.split(":")[0]),
+  ...Object.entries(state.studio||{}).filter(([k,d])=>d&&k.startsWith("done:")).map(([k])=>/^(ko|en|zh)-/.exec(k.slice(5))?.[1]||"ja")];
 }
 /* Finished work of every kind, newest first. */
 function finishedItems(){
@@ -250,6 +255,7 @@ document.addEventListener("click",e=>{document.querySelectorAll(".lang-pick[open
 
 /* ---------- search ---------- */
 const flat=s=>String(s||"").normalize("NFKC").toLowerCase().replace(/[\s·.,!?~()\-]/g,"");
+const CODES_READY=()=>LANG_CODES.every(PolyglotPacks.has);
 let searchItems=[],searchShown=[],searchAt=0;
 function searchIndex(){
  const out=[],tr=t=>globalThis.PolyglotI18n?.tr?.(t)||t,add=(lang,k,t,route,icon,extra="")=>out.push({lang,k,t,route,icon,key:flat([lang?LMETA[lang].name+LMETA[lang].eng:"",k,t,tr(t),extra].join(" ")),head:flat(t)});
@@ -275,8 +281,9 @@ function searchPaint(){
  const locked=x=>viewer?.role==="member"&&globalThis.PolyglotLock?.check(x.route);
  box.innerHTML=searchShown.length?(q.trim()?'':'<p class="sr-title">바로 가기</p>')+searchShown.map((x,i)=>'<a class="sr-item'+(i?'':' at')+'" id="sr-'+i+'" role="option" aria-selected="'+!i+'" href="#'+attr(x.route)+'" data-dismiss'+(x.lang?' style="--lang-color:'+LMETA[x.lang].color+'"':'')+'><span class="sr-icon">'+ic(x.icon,17)+'</span><span class="grow"><b>'+x.t.split(" · ").map(t=>'<span>'+esc(t)+'</span>').join(" · ")+'</b><small>'+(x.lang?'<span>'+esc(LMETA[x.lang].name)+'</span> · ':'')+'<span>'+esc(x.k)+'</span></small></span>'+(locked(x)?PolyglotLock.icon:'')+'</a>').join(""):'<p class="empty-small">찾는 내용이 없습니다. 다른 낱말로 검색해 보세요.</p>';
 }
-function openSearch(){
+async function openSearch(){
  if(!viewer||document.querySelector("#modal").open)return;
+ if(!CODES_READY()){await PolyglotPacks.all();if(document.querySelector("#modal").open)return;}
  globalThis.KotobaStudio?.ensure?.(currentLang(currentRoute));searchItems=searchIndex();
  openDialog('<div class="sr"><div class="sr-box">'+ic("search",19)+'<input id="sr-input" type="search" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="sr-list" placeholder="단원, 레슨, 메뉴 검색" aria-label="단원, 레슨, 메뉴 검색"><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div><div id="sr-list" role="listbox" aria-label="검색 결과"></div></div>');
  const d=document.querySelector("#modal");d.classList.add("search-modal");d.addEventListener("close",()=>d.classList.remove("search-modal"),{once:true});

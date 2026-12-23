@@ -109,7 +109,7 @@ function watch(ref,kind){
 }
 async function loadState(){
  const cacheKey="polyglot-cache:"+user.uid;let server=null,cache=null;
- const doc=await stateRef.get();
+ const doc=await stateRef.get();lastSummary=doc.exists&&doc.data().summary||{};
  if(doc.exists){try{server={t:doc.data().updatedAt||0,data:JSON.parse(doc.data().data||"{}")};}catch{}}
  try{cache=JSON.parse(localStorage.getItem(cacheKey)||"null");}catch{}
  if(cache&&(!server||cache.t>server.t)){queue(cache.data);return cache.data;}
@@ -121,11 +121,13 @@ async function loadState(){
 
 /* ---------- saving ---------- */
 let timer=null,queued=null,last=0,writing=false;
+let lastSummary={};
+/* A language whose lessons are not loaded (packs.js) keeps the numbers of the last save. */
 function summary(st){
  const out={updated:Date.now()};
- try{for(const c of ["ja","ko","en","zh"]){const s=globalThis.langStats?.(c);if(s)out[c]={done:s.done,total:s.total};}}catch{}
+ try{for(const c of ["ja","ko","en","zh"]){const s=PolyglotPacks.has(c)?globalThis.langStats?.(c):lastSummary[c];if(s)out[c]={done:s.done,total:s.total};}}catch{}
  const days=Object.keys(st.activity||{}).sort();out.lastDay=days[days.length-1]||"";
- return out;
+ return lastSummary=out;
 }
 function cache(st){try{localStorage.setItem("polyglot-cache:"+user.uid,JSON.stringify({t:Date.now(),data:st}));}catch{}}
 function queue(st){queued=st;if(!timer)timer=setTimeout(write,Math.max(0,2000-(Date.now()-last)));}
