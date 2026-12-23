@@ -364,6 +364,44 @@
       ],
       "answer": 2,
       "explain": "The last paragraph says the mistake is not a big deal, everyone makes mistakes the first time, and the writer will do better next week. The stew is only a detail, and the writer actually plans to set two alarms."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "너는 하루도 안 빼고 일기를 써?"
+        }
+      ],
+      "k": "Man: Do you write in your diary every single day?",
+      "options": [
+        "응, 자기 전에 꼭 써.",
+        "응, 글씨가 참 예뻐.",
+        "아니, 띄어쓰기를 배웠어.",
+        "아니, 일기장이 두꺼워."
+      ],
+      "answer": 0,
+      "explain": "The man asks about a daily habit, so '응, 자기 전에 꼭 써' (Yes, I always write before bed) is right. Neat handwriting, learning word spacing and a thick diary do not say how often the person writes."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n발표하는 동안 남자에게 무슨 일이 있었어요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "오늘은 한국어로 발표를 했다. 밤새 연습했지만 발표하는 동안 갑자기 단어가 떠오르지 않았다. 다행히 친구들이 웃으면서 기다려 줘서 끝까지 말할 수 있었다. 수업이 끝나고 선생님께서 칭찬해 주셨다. 조금 아쉽지만 보람찬 하루였다. 다음에는 더 천천히 말할 것이다."
+        }
+      ],
+      "k": "Man: Today I gave a presentation in Korean. I had practised all night, but during the presentation a word suddenly wouldn't come to me. Luckily my friends smiled and waited, so I could speak to the end. After class the teacher praised me. I'm a little disappointed, but it was a rewarding day. Next time I will speak more slowly.",
+      "options": [
+        "선생님께 혼이 났어요.",
+        "단어가 생각나지 않았어요.",
+        "중간에 발표를 그만뒀어요.",
+        "너무 천천히 말했어요."
+      ],
+      "answer": 1,
+      "explain": "'갑자기 단어가 떠오르지 않았다' means a word did not come to mind. The teacher praised him, he spoke to the end, and speaking slowly is his plan for next time."
     }
   ]
 }

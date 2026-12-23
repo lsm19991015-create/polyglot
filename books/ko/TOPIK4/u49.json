@@ -364,6 +364,56 @@
       ],
       "answer": 3,
       "explain": "The essay shows how the writer accepted the gap between expectation and reality and still found value in the work. It does not claim broadcasting is harder than other work or that famous people matter."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "방송국 인턴은 생각했던 것과 달리 화려하지 않더라고요."
+        }
+      ],
+      "k": "Man: Unlike what I'd imagined, being an intern at a TV station isn't glamorous.",
+      "options": [
+        "그래요? 주로 어떤 일을 하시는데요?",
+        "그래요? 화려해서 정말 재미있겠어요.",
+        "그래요? 기대했던 대로라서 다행이네요.",
+        "그래요? 방송국에 지원하려고 하시는군요."
+      ],
+      "answer": 0,
+      "explain": "He says the job is not what he expected, so asking what he mostly does keeps the talk going. '화려해서' and '기대했던 대로라서' contradict him, and he is already an intern, not about to apply."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자의 생각으로 맞는 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "인턴 생활이 벌써 한 달이네. 어때, 할 만해?"
+        },
+        {
+          "s": "남",
+          "t": "편집을 배울 줄 알았는데 온종일 자막 오탈자만 찾고 있어요. 눈이 빠질 지경이에요."
+        },
+        {
+          "s": "여",
+          "t": "나도 막내 때는 그랬어. 그런데 그 일을 하면 방송을 처음부터 끝까지 보게 되잖아. 나중에 편집할 때 큰 도움이 돼."
+        },
+        {
+          "s": "남",
+          "t": "그렇게 생각해 본 적은 없었네요."
+        }
+      ],
+      "k": "Woman: You've already been an intern for a month. How is it, manageable?\nMan: I thought I'd be learning editing, but I spend all day looking for typos in the subtitles. My eyes are about to fall out.\nWoman: It was the same for me when I was the newest member. But doing that work makes you watch the whole program from start to finish. It'll be a great help when you edit later.\nMan: I'd never thought of it that way.",
+      "options": [
+        "자막 일은 인턴에게 시키면 안 된다.",
+        "지금 하는 일이 나중에 도움이 될 것이다.",
+        "편집은 처음부터 배우는 것이 좋다.",
+        "힘들면 다른 일을 찾아보는 것이 낫다."
+      ],
+      "answer": 1,
+      "explain": "She says of the subtitle work '나중에 편집할 때 큰 도움이 돼'. She did the same work as a newcomer and does not criticize it, it is the man who hoped to learn editing from the start, and she does not suggest another job."
     }
   ]
 }

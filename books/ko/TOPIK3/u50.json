@@ -364,6 +364,56 @@
       ],
       "answer": 1,
       "explain": "The text gives four tips and ends with 그 권리를 지키려면 소비자 스스로 규정을 잘 알아 두어야 한다. Paying by card is only a side point, policies differ from seller to seller, and warranty repairs go to the manufacturer's service center."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "산 지 한 달밖에 안 된 청소기가 고장 났는데, 수리비를 내야 해요?"
+        }
+      ],
+      "k": "Woman: My vacuum cleaner broke only a month after I bought it. Do I have to pay for the repair?",
+      "options": [
+        "네, 무상 수리니까 돈은 안 내셔도 됩니다.",
+        "아니요, 보증 기간이라서 무상으로 해 드려요.",
+        "아니요, 수리비로 오만 원을 내셔야 합니다.",
+        "네, 청소기는 다음 달에 새로 나올 겁니다."
+      ],
+      "answer": 1,
+      "explain": "She asks if she must pay, and '아니요, 보증 기간이라서 무상으로 해 드려요' says no because it is under warranty ('무상' means free of charge). '네' contradicts '안 내셔도 됩니다', and '아니요' contradicts '오만 원을 내셔야 합니다'. A new model next month does not answer the question."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 환불을 받을 수 없는 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "지난주에 산 운동화를 환불하고 싶은데요."
+        },
+        {
+          "s": "여",
+          "t": "네, 고객님. 상품에 결함이 있나요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 신고 나가 보니까 색이 옷하고 잘 안 어울려서요."
+        },
+        {
+          "s": "여",
+          "t": "죄송하지만 아시다시피 변심으로 환불하실 때는 신지 않은 상품만 가능합니다. 이미 밖에서 신으셨기 때문에 교환도 어렵습니다."
+        }
+      ],
+      "k": "Man: I'd like a refund for the sneakers I bought last week.\nWoman: Yes, sir. Is there a defect in the product?\nMan: No, I wore them out, and the color didn't go well with my clothes.\nWoman: I'm sorry, but as you know, when you return something because you changed your mind, only unworn items can be refunded. You've already worn them outside, so an exchange is difficult too.",
+      "options": [
+        "신발에서 결함을 발견해서",
+        "신발을 산 지 오래되어서",
+        "신발을 이미 신고 나가서",
+        "신발을 할인할 때 사서"
+      ],
+      "answer": 2,
+      "explain": "The woman says only unworn items can be refunded and that '이미 밖에서 신으셨기 때문에' it is not possible. The man says there is no defect. He bought them only last week, and a sale is never mentioned."
     }
   ]
 }

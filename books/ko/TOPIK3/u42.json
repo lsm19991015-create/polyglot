@@ -364,6 +364,56 @@
       ],
       "answer": 2,
       "explain": "The text introduces Tongyeong's specialties (oysters, Chungmu gimbap, honey bread) and its sights (the cable car, the sunset, the mural village). It does not explain how to build a farm or ride a cable car, and it is not about local people's jobs."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이번에 여수로 여행 간다면서요? 여수는 뭐로 유명해요?"
+        }
+      ],
+      "k": "Woman: I heard you're taking a trip to Yeosu. What is Yeosu famous for?",
+      "options": [
+        "기차로 세 시간쯤 걸린다고 해요.",
+        "친구 두 명하고 같이 가기로 했어요.",
+        "밤바다 풍경이 아름답기로 유명해요.",
+        "다음 주 금요일에 떠날 생각이에요."
+      ],
+      "answer": 2,
+      "explain": "She asks what Yeosu is known for, so '밤바다 풍경이 아름답기로 유명해요' answers it. '기차로 세 시간' is how long it takes, '친구 두 명하고' is who goes along, and '다음 주 금요일' is when."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n두 사람은 가장 먼저 무엇을 할 것입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "드디어 통영에 왔네요! 통영은 굴로 유명하니까 굴부터 먹을까요?"
+        },
+        {
+          "s": "여",
+          "t": "굴도 좋지만 케이블카를 먼저 타요. 오후에는 바람이 세져서 못 탈 수도 있대요."
+        },
+        {
+          "s": "남",
+          "t": "그래요? 그럼 점심은 케이블카에서 내려와서 먹어요."
+        },
+        {
+          "s": "여",
+          "t": "네, 저녁에는 해안 길을 걸으면서 일몰을 봐요. 여기 일몰이 멋지기로 유명해요."
+        }
+      ],
+      "k": "Man: We're finally in Tongyeong! It's famous for oysters, so shall we eat oysters first?\nWoman: Oysters sound good, but let's ride the cable car first. They say the wind will get stronger in the afternoon and it might stop running.\nMan: Really? Then let's have lunch after we come down from the cable car.\nWoman: Yes, and in the evening let's watch the sunset while walking along the coast. The sunset here is famous for being beautiful.",
+      "options": [
+        "굴을 먹는다.",
+        "일몰을 구경한다.",
+        "해안 길을 걷는다.",
+        "케이블카를 탄다."
+      ],
+      "answer": 3,
+      "explain": "The woman says '케이블카를 먼저 타요', and the man agrees to eat after coming down. The oysters are for lunch after the cable car, and the coastal walk and the sunset are for the evening."
     }
   ]
 }

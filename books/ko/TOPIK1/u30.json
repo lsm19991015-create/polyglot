@@ -364,6 +364,60 @@
       ],
       "answer": 3,
       "explain": "The bag says that if you still have a fever after finishing the medicine, you should go back to the clinic. You should not take it with coffee, drive after taking it, or keep it in the refrigerator."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "어서 오세요. 어디가 아프세요?"
+        }
+      ],
+      "k": "Woman: Come in, please. Where does it hurt?",
+      "options": [
+        "목이 아프고 기침이 나요.",
+        "약국에서 약을 샀어요.",
+        "병원은 이 층에 있어요.",
+        "아니요, 의사가 아니에요."
+      ],
+      "answer": 0,
+      "explain": "'어디가 아프세요?' asks which part hurts, so '목이 아프고 기침이 나요' fits. '약을 샀어요' and '이 층에 있어요' do not describe a pain, and '의사가 아니에요' is about a job."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 약을 어떻게 먹어야 해요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 약은 하루에 세 번, 식후에 드세요."
+        },
+        {
+          "s": "여",
+          "t": "네. 며칠 동안 먹어야 돼요?"
+        },
+        {
+          "s": "남",
+          "t": "삼 일 동안 드세요. 그리고 집에서 푹 쉬어야 해요."
+        },
+        {
+          "s": "여",
+          "t": "커피를 마시고 싶어요. 괜찮아요?"
+        },
+        {
+          "s": "남",
+          "t": "커피는 드시지 마세요. 따뜻한 물을 많이 드세요."
+        }
+      ],
+      "k": "Man: Take this medicine three times a day, after meals.\nWoman: OK. For how many days do I have to take it?\nMan: Take it for three days. And you have to get plenty of rest at home.\nWoman: I'd like to drink coffee. Is that OK?\nMan: Please don't drink coffee. Drink a lot of warm water.",
+      "options": [
+        "밥을 먹기 전에 먹어야 해요.",
+        "밥을 먹은 후에 먹어야 해요.",
+        "하루에 한 번 먹어야 해요.",
+        "일주일 동안 먹어야 해요."
+      ],
+      "answer": 1,
+      "explain": "The man says '식후에 드세요', and '식후' means after a meal. It is '하루에 세 번', not once, and '삼 일 동안', not for a week."
     }
   ]
 }

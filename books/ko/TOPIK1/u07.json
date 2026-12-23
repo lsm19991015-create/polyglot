@@ -385,6 +385,56 @@
       ],
       "answer": 3,
       "explain": "The last part says 토요일 저녁에는 우리 네 명이 같이 밥을 먹어요. The other activities are things each person does alone."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "토요일 저녁에 뭐 해요?"
+        }
+      ],
+      "k": "Man: What do you do on Saturday evenings?",
+      "options": [
+        "집에서 책을 읽어요.",
+        "네, 토요일이에요.",
+        "책이 가방 안에 있어요.",
+        "아니요, 저녁이 아니에요."
+      ],
+      "answer": 0,
+      "explain": "'뭐 해요?' asks about an activity, so '집에서 책을 읽어요' fits. '책이 가방 안에 있어요' says where a book is, and a '뭐' question is not answered with '네' or '아니요'."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 지금 카페에서 뭐 해요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "제임스 씨, 지금 어디예요?"
+        },
+        {
+          "s": "남",
+          "t": "학교 앞 카페예요."
+        },
+        {
+          "s": "여",
+          "t": "거기에서 공부해요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 친구를 기다려요. 친구하고 식당에서 저녁을 먹어요."
+        }
+      ],
+      "k": "Woman: James, where are you now?\nMan: At the café in front of the school.\nWoman: Are you studying there?\nMan: No, I'm waiting for a friend. My friend and I are having dinner at a restaurant.",
+      "options": [
+        "한국어를 공부해요.",
+        "친구를 기다려요.",
+        "저녁을 먹어요.",
+        "친구하고 이야기해요."
+      ],
+      "answer": 1,
+      "explain": "He says '친구를 기다려요'. He answers '아니요' to '공부해요?', and dinner is at a restaurant ('식당에서'), not at the café. His friend is not there yet, so he is not talking with the friend."
     }
   ]
 }

@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "장학금을 받은 학생은 매 학기 봉사 활동을 10시간 해야 합니다. The guide does not mention working at the office, another interview or retaking TOPIK."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "왜 한국어를 배우세요?"
+        }
+      ],
+      "k": "Woman: Why are you learning Korean?",
+      "options": [
+        "한국 대학원에 가려고요.",
+        "매일 두 시간씩 배워요.",
+        "작년 가을부터 배웠어요.",
+        "동네 학원에서 배워요."
+      ],
+      "answer": 0,
+      "explain": "'왜' asks for the purpose, and '-(으)려고요' gives it: to go to graduate school in Korea. The others tell how long each day, since when and where."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 이 대화 후에 바로 무엇을 할 거예요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "장학금을 신청하기 위해 서류를 다 준비했어요?"
+        },
+        {
+          "s": "남",
+          "t": "자기소개서는 썼는데 성적 증명서가 아직 없어요."
+        },
+        {
+          "s": "여",
+          "t": "내일이 마감이에요. 증명서는 학교 사무실에서 바로 받을 수 있어요."
+        },
+        {
+          "s": "남",
+          "t": "그래요? 그럼 지금 사무실에 갈게요."
+        }
+      ],
+      "k": "Woman: Have you prepared all the documents to apply for the scholarship?\nMan: I've written my personal statement, but I don't have my transcript yet.\nWoman: The deadline is tomorrow. You can get the transcript right away at the school office.\nMan: Really? Then I'll go to the office now.",
+      "options": [
+        "자기소개서를 써요.",
+        "성적 증명서를 받으러 가요.",
+        "면접을 보러 가요.",
+        "등록금을 내러 가요."
+      ],
+      "answer": 1,
+      "explain": "The man still needs '성적 증명서' and says '지금 사무실에 갈게요', so he goes to get it. The personal statement is already written, and an interview and tuition are not mentioned."
     }
   ]
 }

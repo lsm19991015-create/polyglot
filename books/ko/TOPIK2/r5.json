@@ -328,6 +328,79 @@
       ],
       "answer": 2,
       "explain": "A plan takes the future modifier -(으)ㄹ + 계획이다: 여행 갈 계획이에요. -는 and -았/었을 are the wrong forms, and 계획 must be followed by 이다 here, not 해요. (Unit 50)"
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "떡집에 간 김에 사무실 분들 것도 사 왔어요. 드셔 보세요."
+        }
+      ],
+      "k": "Woman: While I was at the rice cake shop, I bought some for everyone in the office, too. Please try some.",
+      "options": [
+        "고마워요. 잘 먹을게요.",
+        "미안해요. 떡이 상했군요.",
+        "네, 떡집은 아홉 시에 열어요.",
+        "아니요, 사무실이 비좁아요."
+      ],
+      "answer": 0,
+      "explain": "She offers rice cakes, so '고마워요. 잘 먹을게요' is the natural way to accept. Saying they have gone bad before trying them, the shop's opening time and a cramped office do not respond to the offer."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 왜 버스로 가요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "이번 주말에 고향에 가지?"
+        },
+        {
+          "s": "여",
+          "t": "응, 반년 만에 가. 부모님도 뵙고 친구 결혼식에도 갈 겸 가는 거야."
+        },
+        {
+          "s": "남",
+          "t": "기차로 가?"
+        },
+        {
+          "s": "여",
+          "t": "기차표가 매진돼서 버스로 가려고."
+        },
+        {
+          "s": "남",
+          "t": "주말에는 길이 막히기 쉬우니까 아침 일찍 출발해."
+        }
+      ],
+      "k": "Man: You're going to your hometown this weekend, right?\nWoman: Yes, for the first time in half a year. I'm going both to see my parents and to go to a friend's wedding.\nMan: Are you going by train?\nWoman: The train tickets are sold out, so I'm going by bus.\nMan: The roads easily get jammed at weekends, so leave early in the morning.",
+      "options": [
+        "버스가 더 빨라서",
+        "기차표가 다 팔려서",
+        "기차 요금이 비싸서",
+        "친구가 버스를 타서"
+      ],
+      "answer": 1,
+      "explain": "The woman says '기차표가 매진돼서 버스로 가려고', and '매진되다' means sold out. The man even warns that the roads may be jammed, and neither the train fare nor how the friend travels is mentioned."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자의 중심 생각은 무엇이에요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "저는 다음 달에 작은 빵집을 엽니다. 가게를 열어도 준비가 부족하면 실패하기 쉽습니다. 그래서 저는 회사에 다니면서 이 년 동안 주말마다 빵집에서 일을 배웠습니다. 몸은 힘들었지만 그 덕분에 자신감이 생겼습니다. 꿈을 이루려면 마음만 먹지 말고 오래 준비해야 합니다."
+        }
+      ],
+      "k": "Man: Next month I'm opening a small bakery. Even if you open a shop, it's easy to fail when you're not well prepared. So while I was working at a company, I spent every weekend for two years learning the job at a bakery. It was physically hard, but it gave me confidence. If you want to make a dream come true, don't just make up your mind; you have to prepare for a long time.",
+      "options": [
+        "꿈이 있으면 빨리 시작해야 해요.",
+        "몸이 힘든 일은 그만둬야 해요.",
+        "꿈을 이루려면 준비가 중요해요.",
+        "회사에 다니는 것이 더 안전해요."
+      ],
+      "answer": 2,
+      "explain": "His conclusion is '오래 준비해야 합니다'. Starting quickly is the opposite of his two years of preparation, he kept going although it was hard, and he does not say that a company job is safer."
     }
   ]
 }

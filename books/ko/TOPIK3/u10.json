@@ -364,6 +364,56 @@
       ],
       "answer": 2,
       "explain": "The guide says 발효되면서 국물이 생기므로 통은 80% 정도만 채우십시오. It does not mention ripening speed, drying out or weight."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "김칫소가 좀 싱거운 것 같은데 간 좀 봐 주세요."
+        }
+      ],
+      "k": "Man: I think the kimchi filling is a bit bland. Could you taste it for me?",
+      "options": [
+        "네, 물을 넉넉히 더 부어야겠네요.",
+        "아니요, 배추는 어제 다 절였는데요.",
+        "네, 새우젓을 조금 더 넣어야겠네요.",
+        "아니요, 열 포기면 충분할 것 같아요."
+      ],
+      "answer": 2,
+      "explain": "'간을 보다' means to check how salty something is. If it is bland, adding salted shrimp ('새우젓') is the natural answer. Adding water would make it even blander. When the cabbage was salted and how many heads are enough do not answer the request."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n두 사람은 배추를 몇 포기 사기로 했습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "작년에는 배추를 스무 포기 샀는데 김치가 모자랐어요. 올해는 서른 포기로 할까요?"
+        },
+        {
+          "s": "남",
+          "t": "일손이 우리 둘밖에 없는데 서른 포기는 너무 많아요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 작년보다 다섯 포기만 더 살까요?"
+        },
+        {
+          "s": "남",
+          "t": "네, 그게 좋겠어요. 우리가 할 수 있을 만큼만 해요."
+        }
+      ],
+      "k": "Woman: Last year we bought twenty heads of cabbage, but we ran out of kimchi. Shall we make it thirty this year?\nMan: There are only the two of us to do the work, so thirty is too many.\nWoman: Then shall we buy just five more than last year?\nMan: Yes, that sounds good. Let's do only as much as we can.",
+      "options": [
+        "스무 포기",
+        "서른 포기",
+        "서른다섯 포기",
+        "스물다섯 포기"
+      ],
+      "answer": 3,
+      "explain": "Last year they bought '스무 포기', and they agree on '작년보다 다섯 포기만 더', so 20 + 5 = 25. Twenty was last year's amount and was not enough, and the man says thirty is too many."
     }
   ]
 }

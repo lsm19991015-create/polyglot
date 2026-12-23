@@ -358,6 +358,56 @@
       ],
       "answer": 1,
       "explain": "The text says more than half spend over a third of their income on housing. Most said the burden is heavy, 1,000 people took part (3,000 is the number of homes), and the city reflected the results in the program."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "기사에 따르면 다음 달부터 청년들에게 월세를 지원해 준대요."
+        }
+      ],
+      "k": "Woman: According to an article, they'll be helping young people with their rent starting next month.",
+      "options": [
+        "지난달에 끝났다니 신청할 걸 그랬어요.",
+        "월세를 더 내야 한다니 부담스럽겠어요.",
+        "그 기사는 어르신들한테만 해당되겠네요.",
+        "저도 되는지 신청 조건을 알아봐야겠네요."
+      ],
+      "answer": 3,
+      "explain": "The support is for young people and starts next month, so checking '신청 조건' is a natural reaction. It has not ended yet, it helps with rent rather than raising it, and it is for young people, not the elderly."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n기사의 신청 기간이 틀린 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "김 기자, 어제 나간 기사에 신청 기간이 잘못 나왔어요. 십오 일까지가 아니라 이십오 일까지래요."
+        },
+        {
+          "s": "여",
+          "t": "죄송합니다. 보도자료에는 십오 일로 되어 있었는데요."
+        },
+        {
+          "s": "남",
+          "t": "시청에서 보도자료를 고쳐서 다시 보냈어요. 그걸 확인하고 정정 기사부터 올려 주세요."
+        },
+        {
+          "s": "여",
+          "t": "네, 바로 하겠습니다."
+        }
+      ],
+      "k": "Man: Reporter Kim, the application period was wrong in yesterday's article. They say it's until the 25th, not the 15th.\nWoman: I'm sorry. The press release said the 15th.\nMan: City hall corrected the press release and sent it again. Check that and post a correction first, please.\nWoman: Yes, I'll do it right away.",
+      "options": [
+        "처음 받은 보도자료가 잘못되어 있어서",
+        "기자가 보도자료를 읽지 않아서",
+        "기사를 올린 뒤에 기간이 연장돼서",
+        "다른 신문의 기사를 보고 베껴서"
+      ],
+      "answer": 0,
+      "explain": "The reporter says '보도자료에는 십오 일로 되어 있었는데요' and city hall later sent a corrected one, so the first press release was wrong. She did read it, the period is described as wrong rather than extended, and no other newspaper is mentioned."
     }
   ]
 }

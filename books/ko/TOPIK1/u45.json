@@ -364,6 +364,60 @@
       ],
       "answer": 0,
       "explain": "It gives working hours, the hourly wage, duties and how to apply, so it is a job advertisement for a part-time worker."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "내일부터 아침 여덟 시까지 와 주세요."
+        }
+      ],
+      "k": "Woman: Please come by eight in the morning from tomorrow.",
+      "options": [
+        "네, 지각하지 않겠습니다.",
+        "네, 아홉 시에 오겠습니다.",
+        "네, 어제 일찍 왔습니다.",
+        "아니요, 손님이 여덟 분입니다."
+      ],
+      "answer": 0,
+      "explain": "She tells the listener to come by eight, so promising '네, 지각하지 않겠습니다' (I won't be late) fits. '아홉 시' is later than eight, '어제 일찍 왔습니다' is about yesterday, and '손님이 여덟 분입니다' is about the number of customers."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 하루에 몇 시간 일할 거예요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "안녕하세요? 아르바이트 모집 안내를 보고 왔습니다."
+        },
+        {
+          "s": "여",
+          "t": "네, 빵집에서 일해 봤어요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 하지만 카페에서 일 년 동안 일했습니다."
+        },
+        {
+          "s": "여",
+          "t": "좋아요. 근무 시간은 평일 오후 두 시부터 여섯 시까지예요. 다음 주부터 계산대에서 일해 주세요."
+        },
+        {
+          "s": "남",
+          "t": "네, 열심히 하겠습니다."
+        }
+      ],
+      "k": "Man: Hello. I saw the notice about the part-time job and came.\nWoman: OK, have you worked at a bakery before?\nMan: No, but I worked at a café for a year.\nWoman: Good. The working hours are from two to six on weekday afternoons. Please work at the checkout from next week.\nMan: Yes, I'll work hard.",
+      "options": [
+        "두 시간",
+        "네 시간",
+        "여섯 시간",
+        "여덟 시간"
+      ],
+      "answer": 1,
+      "explain": "The working hours are '오후 두 시부터 여섯 시까지', which is four hours. '두 시' and '여섯 시' are the starting and finishing times, not the length, and eight hours is not mentioned."
     }
   ]
 }

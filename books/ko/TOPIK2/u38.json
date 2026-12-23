@@ -364,6 +364,60 @@
       ],
       "answer": 0,
       "explain": "The column tells three stories of the writer's mistakes on the way to work on Monday, Tuesday and Wednesday. Express trains, transit cards and buses appear only as parts of those mistakes."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "왜 이제 와? 삼십 분이나 기다렸잖아."
+        }
+      ],
+      "k": "Woman: Why are you only coming now? I waited a whole thirty minutes, you know.",
+      "options": [
+        "괜찮아. 나도 방금 도착했어.",
+        "고마워. 열차가 빨리 와서 좋았어.",
+        "그래. 개찰구는 저쪽에 있어.",
+        "미안해. 내릴 역을 지나치고 말았어."
+      ],
+      "answer": 3,
+      "explain": "She complains about waiting, so apologising with the reason '내릴 역을 지나치고 말았어' (I ended up missing my stop) is right. '나도 방금 도착했어' is what the person who waited would say, and the other two neither apologise nor explain the delay."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 왜 내릴 역을 지나쳤어요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "오늘 출근길에 급행을 탔는데 우리 회사 앞 역에 안 섰어요."
+        },
+        {
+          "s": "여",
+          "t": "급행은 큰 역에만 서잖아요. 몰랐어요?"
+        },
+        {
+          "s": "남",
+          "t": "네, 모든 역에 서는 줄 알았어요. 결국 반대편 열차를 타고 되돌아왔어요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 회의에 늦었겠네요."
+        },
+        {
+          "s": "남",
+          "t": "아니요, 다행히 겨우 시간에 맞게 도착했어요."
+        }
+      ],
+      "k": "Man: On my way to work today I took the express, but it didn't stop at the station by our office.\nWoman: The express stops only at big stations. Didn't you know?\nMan: No, I thought it stopped at every station. In the end I came back on a train going the other way.\nWoman: Then you must have been late for the meeting.\nMan: No, luckily I just made it in time.",
+      "options": [
+        "급행이 그 역에 안 서서",
+        "열차에서 깜빡 잠들어서",
+        "처음에 반대편 열차를 타서",
+        "사람이 많아서 못 내려서"
+      ],
+      "answer": 0,
+      "explain": "The man took the express and '우리 회사 앞 역에 안 섰어요'. He does not say he fell asleep or could not get off in a crowd, and he took the train going the other way only afterwards, to come back."
     }
   ]
 }

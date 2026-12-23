@@ -364,6 +364,56 @@
    ],
    "answer": 2,
    "explain": "Jiho writes 오후 두 시에 학교 도서관 3층에서 만나요. The café is where Jiho is now."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and choose the best reply.",
+   "script": [
+    {
+     "s": "여",
+     "t": "여보세요? 지금 뭐 하고 있어요?"
+    }
+   ],
+   "k": "Woman: Hello? What are you doing now?",
+   "options": [
+    "청소기가 부엌에 있어요.",
+    "어제 빨래를 했어요.",
+    "네, 세탁기가 있어요.",
+    "거실을 청소하고 있어요."
+   ],
+   "answer": 3,
+   "explain": "'지금 뭐 하고 있어요?' asks about an action going on now, so '거실을 청소하고 있어요' fits. '청소기가 부엌에 있어요' and '세탁기가 있어요' are about where or whether a thing is, and '어제 빨래를 했어요' is about yesterday."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and answer the question.\n여자는 지금 뭐 하고 있어요?",
+   "script": [
+    {
+     "s": "여",
+     "t": "지금 설거지하고 있어요?"
+    },
+    {
+     "s": "남",
+     "t": "아니요, 설거지는 아까 했어요. 지금은 냉장고를 정리하고 있어요."
+    },
+    {
+     "s": "여",
+     "t": "그럼 이따가 빨래를 좀 널어 주세요. 저는 지금 방에서 이불을 개고 있어요."
+    },
+    {
+     "s": "남",
+     "t": "네, 알았어요."
+    }
+   ],
+   "k": "Woman: Are you doing the dishes now?\nMan: No, I did the dishes earlier. Now I'm tidying up the refrigerator.\nWoman: Then please hang out the laundry later. I'm folding the blankets in the bedroom now.\nMan: OK, got it.",
+   "options": [
+    "이불을 개고 있어요.",
+    "빨래를 널고 있어요.",
+    "설거지하고 있어요.",
+    "냉장고를 정리하고 있어요."
+   ],
+   "answer": 0,
+   "explain": "The woman says '저는 지금 방에서 이불을 개고 있어요'. The man is the one tidying the refrigerator, the dishes are already done, and the laundry is what she asks the man to do later."
   }
  ]
 }

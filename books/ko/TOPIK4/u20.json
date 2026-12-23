@@ -358,6 +358,56 @@
       ],
       "answer": 0,
       "explain": "The text recommends preparing an emergency bag and securing furniture ahead of time. Running outside right away is discouraged, aftershocks may continue, and the text never says new buildings cannot collapse; it only says the gas is cut off automatically."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "지진에 대비해서 집에 뭘 준비해 두는 게 좋을까요?"
+        }
+      ],
+      "k": "Woman: What should I keep ready at home in case of an earthquake?",
+      "options": [
+        "흔들릴 때는 탁자 밑으로 들어가세요.",
+        "물하고 손전등은 꼭 챙겨 두세요.",
+        "지난번 지진 때 피해가 컸다고 해요.",
+        "학교 운동장이 대피소로 되어 있어요."
+      ],
+      "answer": 1,
+      "explain": "She asks what to prepare at home, and '물하고 손전등' names things to keep. Going under a table is what to do during the shaking, and the damage last time or the location of the shelter is not something to prepare."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 몇 시쯤 학교에 가야 합니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "안녕하세요, 학교에서 지진 대피 훈련을 한다는 안내문을 받았는데요. 부모도 참가하나요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 학생들만 해요. 훈련이 끝나면 운동장에서 부모님께 아이를 직접 보내 드리게 되어 있어요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 몇 시까지 가면 될까요?"
+        },
+        {
+          "s": "여",
+          "t": "훈련이 두 시에 시작해서 사십 분쯤 걸리니까 끝날 때 맞춰 오시면 돼요."
+        }
+      ],
+      "k": "Man: Hello, I got the notice about the earthquake evacuation drill at school. Do parents take part too?\nWoman: No, only the students. When the drill is over, the children are handed over directly to their parents on the playground.\nMan: Then what time should I be there?\nWoman: The drill starts at two and takes about forty minutes, so please come in time for when it ends.",
+      "options": [
+        "두 시 정각",
+        "세 시 사십 분",
+        "두 시 사십 분",
+        "한 시 이십 분"
+      ],
+      "answer": 2,
+      "explain": "The drill starts at two and '사십 분쯤 걸리니까', so it ends at about 2:40, when parents collect their children. Two o'clock is the start, in which parents do not take part; 3:40 is an hour too late; and 1:20 is before the drill begins."
     }
   ]
 }

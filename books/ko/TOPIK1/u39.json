@@ -364,6 +364,64 @@
       ],
       "answer": 3,
       "explain": "가장 빠른 선수는 3반의 리웨이 씨예요. Li Wei ran 50 meters in 7 seconds."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 선수들 중에서 누가 제일 빨라요?"
+        }
+      ],
+      "k": "Woman: Who is the fastest of these athletes?",
+      "options": [
+        "네, 정말 빨라요.",
+        "민호 씨가 제일 빨라요.",
+        "강가에서 달렸어요.",
+        "줄다리기가 제일 재미있어요."
+      ],
+      "answer": 1,
+      "explain": "'누가' asks for a person, so '민호 씨가 제일 빨라요' fits. '강가에서 달렸어요' is a place, '줄다리기가 제일 재미있어요' is about a game, and '네' does not answer a '누가' question."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n맞는 것은 뭐예요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "지수 씨, 운동회는 어땠어요?"
+        },
+        {
+          "s": "여",
+          "t": "재미있었어요. 우리 팀이 줄다리기에서는 졌지만 이어달리기에서는 이겼어요."
+        },
+        {
+          "s": "남",
+          "t": "지수 씨도 달렸어요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 그런데 저는 좀 느려요. 우리 팀에서는 수민 씨가 제일 빨랐어요."
+        },
+        {
+          "s": "남",
+          "t": "상품도 받았어요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 수건을 받았어요."
+        }
+      ],
+      "k": "Man: Jisu, how was the sports day?\nWoman: It was fun. Our team lost the tug-of-war but won the relay.\nMan: Did you run, too?\nWoman: Yes, but I'm a bit slow. Sumin was the fastest on our team.\nMan: Did you get a prize, too?\nWoman: Yes, we got towels.",
+      "options": [
+        "여자의 팀은 줄다리기에서 이겼어요.",
+        "여자는 팀에서 제일 빨랐어요.",
+        "여자의 팀은 이어달리기에서 이겼어요.",
+        "여자는 상품으로 메달을 받았어요."
+      ],
+      "answer": 2,
+      "explain": "She says '줄다리기에서는 졌지만 이어달리기에서는 이겼어요'. The fastest was Sumin; she calls herself '좀 느려요'. The prize was '수건', not a medal."
     }
   ]
 }

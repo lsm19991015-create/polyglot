@@ -364,6 +364,60 @@
       ],
       "answer": 1,
       "explain": "The title and the four tips (what to pack, food, the evening, trash) explain how to enjoy a picnic by the Han River. No restaurants, new rules or bicycles are discussed."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "모기가 들어오니까 창문 열지 마."
+        }
+      ],
+      "k": "Man: Mosquitoes will come in, so don't open the window.",
+      "options": [
+        "좋아. 창문을 두 개 샀어.",
+        "알았어. 그럼 에어컨 켤게.",
+        "그래. 우리 모기약 먹자.",
+        "고마워. 연을 날리고 있어."
+      ],
+      "answer": 1,
+      "explain": "The man says not to open the window, so agreeing and choosing another way to cool down, '그럼 에어컨 켤게', is natural. '모기약' is not something you eat, and buying windows or flying a kite has nothing to do with the request."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 무엇을 가져가요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "토요일에 강변으로 피크닉 가자."
+        },
+        {
+          "s": "남",
+          "t": "좋아. 내가 텐트를 가져올까?"
+        },
+        {
+          "s": "여",
+          "t": "아니, 무거우니까 가져오지 마. 거기서 대여하자. 너는 돗자리만 챙겨."
+        },
+        {
+          "s": "남",
+          "t": "알았어. 과자하고 음료수는?"
+        },
+        {
+          "s": "여",
+          "t": "그건 내가 살게."
+        }
+      ],
+      "k": "Woman: Let's go for a picnic by the river on Saturday.\nMan: Sounds good. Shall I bring a tent?\nWoman: No, it's heavy, so don't bring it. Let's rent one there. You just bring the mat.\nMan: OK. What about snacks and drinks?\nWoman: I'll buy those.",
+      "options": [
+        "텐트",
+        "과자",
+        "돗자리",
+        "음료수"
+      ],
+      "answer": 2,
+      "explain": "The woman tells him '너는 돗자리만 챙겨'. The tent will be rented there, and she will buy the snacks and drinks."
     }
   ]
 }

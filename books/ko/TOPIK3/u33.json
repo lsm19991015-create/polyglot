@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "Claims must be made within 60 days of the incident, and section 5 excludes claims made after 60 days, so a claim after 70 days is not paid. Dropping the phone, theft, and water damage on the premium plan are all covered."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "휴대폰을 지하철에 놓고 내린 것 같아요. 어떡하지요?"
+        }
+      ],
+      "k": "Woman: I think I left my phone on the subway. What should I do?",
+      "options": [
+        "화면이 깨졌으면 새로 바꾸세요.",
+        "우선 분실물 센터에 전화해 보세요.",
+        "요금제를 싼 것으로 바꿔 보세요.",
+        "거기까지는 지하철을 타고 가세요."
+      ],
+      "answer": 1,
+      "explain": "She lost her phone on the subway, so the lost-and-found center, '분실물 센터', is the right place to contact. The screen is not broken, and changing the phone plan does not help to find the phone. She is not asking how to get somewhere."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 내야 하는 돈은 얼마입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "휴대폰이 물에 빠져서 고장 났는데, 보험으로 수리할 수 있어요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 침수도 보장됩니다. 수리비가 이십만 원 나왔는데, 자기부담금은 수리비의 삼십 퍼센트예요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 나머지는 보험 회사에서 내는 거지요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 고객님은 자기부담금만 내시면 됩니다."
+        }
+      ],
+      "k": "Man: My phone fell into water and broke. Can I get it repaired with my insurance?\nWoman: Yes, water damage is covered too. The repair costs 200,000 won, and your share is 30 percent of the repair cost.\nMan: So the insurance company pays the rest, right?\nWoman: Yes, you only need to pay your share.",
+      "options": [
+        "이십만 원",
+        "십사만 원",
+        "육만 원",
+        "삼만 원"
+      ],
+      "answer": 2,
+      "explain": "His share is '수리비의 삼십 퍼센트', and 30 percent of 200,000 won is 60,000 won. 200,000 is the whole repair cost, and 140,000 is what the insurance company pays. 30,000 mixes up the percentage with the amount."
     }
   ]
 }

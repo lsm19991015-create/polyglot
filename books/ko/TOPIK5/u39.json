@@ -379,6 +379,44 @@
       ],
       "answer": 0,
       "explain": "The last paragraph says the sea can be preserved only when small habits, like reducing disposables and sorting trash, accumulate. The text does not claim cleanups solve everything, and an elementary school student took part and described what they learned."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "태풍이 지나간 해변인데도 이 정도면 꽤 깨끗한 편이네요."
+        }
+      ],
+      "k": "Man: For a beach that's just been through a typhoon, this is fairly clean.",
+      "options": [
+        "그러게요. 쓰레기투성이라 발 디딜 데도 없네요.",
+        "새벽부터 봉사자들이 쓰레기를 다 주웠거든요.",
+        "태풍이 아직 안 왔으니까 깨끗한 게 당연하죠.",
+        "그럼 오늘은 저희가 치울 게 정말 많겠는데요."
+      ],
+      "answer": 1,
+      "explain": "He is surprised at how clean the beach is, and '새벽부터 봉사자들이 쓰레기를 다 주웠거든요' gives the reason. '쓰레기투성이' and having a lot to clear up contradict 'clean', and the typhoon has already passed."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n폐그물을 발견하면 어떻게 해야 합니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "봉사자 여러분, 이른 아침부터 와 주셔서 감사합니다. 오늘은 두 시간 동안 약 1킬로미터 구간을 청소합니다. 유리 조각이 많으니 반드시 집게를 사용하시고, 맨손으로 줍지 마세요. 폐그물은 무거우니 직접 옮기지 마시고, 발견하시면 깃발만 꽂아 주십시오. 저희가 차로 수거하겠습니다. 플라스틱은 파란 자루에, 나머지는 흰 자루에 담아 주세요. 그럼 장갑과 집게부터 받아 가시기 바랍니다."
+        }
+      ],
+      "k": "Woman: Volunteers, thank you for coming so early in the morning. Today we'll clean a stretch of about one kilometre for two hours. There's a lot of broken glass, so be sure to use tongs and don't pick things up with your bare hands. Discarded nets are heavy, so don't move them yourselves; if you find one, just plant a flag. We'll collect them by truck. Please put plastic in the blue sacks and everything else in the white ones. Now, please come and get your gloves and tongs first.",
+      "options": [
+        "파란 자루에 담아서 모은다.",
+        "여러 명이 함께 차로 옮긴다.",
+        "그 자리에 깃발을 꽂아 둔다.",
+        "집게로 잘라서 흰 자루에 담는다."
+      ],
+      "answer": 2,
+      "explain": "She says '직접 옮기지 마시고, 발견하시면 깃발만 꽂아 주십시오'. The blue sacks are for plastic, the staff carry the nets away by truck, and cutting them up is not mentioned."
     }
   ]
 }

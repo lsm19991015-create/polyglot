@@ -385,6 +385,56 @@
       ],
       "answer": 1,
       "explain": "The final paragraph says a scholarship lightens one person's burden and makes that person help others, as Yujin's study group shows. The text does not recommend taking leave or borrowing, and it does not claim good grades guarantee a scholarship."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "아버지, 저 때문에 빚까지 내시는 거면 대학에 안 가도 괜찮아요."
+        }
+      ],
+      "k": "Woman: Father, if you're going into debt because of me, I don't mind not going to university.",
+      "options": [
+        "벌써 졸업했다니 세월이 참 빠르구나. 고생했다.",
+        "네 꿈을 위해서라면 뭘 못 하겠니. 걱정하지 마라.",
+        "그럼 네가 빌려준 돈은 다음 달에 꼭 갚으마.",
+        "장학금을 받게 됐다니 정말 자랑스럽구나."
+      ],
+      "answer": 1,
+      "explain": "The daughter offers to give up university to spare her father debt, and '네 꿈을 위해서라면 뭘 못 하겠니' reassures her. She has not graduated, she has not lent him any money, and she said nothing about winning a scholarship."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자에 대한 설명으로 맞는 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "지원 동기를 말씀해 주시겠어요?"
+        },
+        {
+          "s": "여",
+          "t": "저희 집은 할머니와 동생까지 네 식구인데, 어머니 혼자 가장 노릇을 하고 계십니다. 제가 휴학하고 일하면 형편이 나아지겠지만, 어머니께서는 빚을 내서라도 졸업시키겠다고 하십니다. 그 짐을 덜어 드리고 싶어 지원했습니다."
+        },
+        {
+          "s": "남",
+          "t": "장학생이 되면 어떻게 보답하실 생각인가요?"
+        },
+        {
+          "s": "여",
+          "t": "돈으로 갚는 것보다, 저처럼 공부를 포기할 뻔한 중학생들을 주말마다 가르치겠습니다. 이미 지난달부터 두 명을 맡고 있습니다."
+        }
+      ],
+      "k": "Man: Could you tell us why you applied?\nWoman: There are four of us at home, including my grandmother and younger sibling, and my mother supports us alone. If I took time off to work, things would be easier, but my mother says she'll see me through graduation even if she has to borrow. I applied because I want to lighten that load.\nMan: If you're awarded the scholarship, how do you plan to give back?\nWoman: Rather than paying it back in money, I'll teach middle school students every weekend who, like me, nearly gave up studying. I've already been teaching two since last month.",
+      "options": [
+        "지난달부터 휴학하고 일을 하고 있다.",
+        "어머니와 단둘이 살고 있다.",
+        "이미 중학생들에게 공부를 가르치고 있다.",
+        "나중에 장학금을 돈으로 갚으려고 한다."
+      ],
+      "answer": 2,
+      "explain": "She says '이미 지난달부터 두 명을 맡고 있습니다', about teaching middle school students. Taking time off is only a supposition, her family has four members, and she prefers teaching to paying back in money."
     }
   ]
 }

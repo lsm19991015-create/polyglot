@@ -358,6 +358,44 @@
       ],
       "answer": 0,
       "explain": "The release announces a trial of a new bus route designed from citizens' opinions. Fares are said to be unchanged, no subway line is removed and only one route is added."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "새로 생긴 버스 노선, 이용해 보니까 어때요?"
+        }
+      ],
+      "k": "Woman: How is the new bus route, now that you've tried it?",
+      "options": [
+        "다음 달부터 시범 운행을 한다고 해요.",
+        "시민들의 의견을 통해 결정했다고 해요.",
+        "아직 안 타 봤으면 한번 타 보세요.",
+        "환승을 안 해도 돼서 훨씬 편해졌어요."
+      ],
+      "answer": 3,
+      "explain": "She asks for an opinion after using the route, and '환승을 안 해도 돼서 훨씬 편해졌어요' gives one. When a trial service starts and how the route was decided are not opinions from use, and '아직 안 타 봤으면' ignores that she is the one asking about the speaker's experience."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n다음 달에 할인을 받을 수 있는 사람은 누구입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "시에서는 출퇴근 시간의 혼잡을 줄이기 위해 다음 달부터 아침 일곱 시 전에 지하철을 타는 시민에게 요금을 이십 퍼센트 할인해 주기로 했습니다. 이 제도는 석 달 동안 시범적으로 시행되며, 결과가 좋으면 버스로도 확대할 계획입니다."
+        }
+      ],
+      "k": "Man: To reduce rush-hour crowding, the city has decided to give a twenty percent fare discount to people who take the subway before seven in the morning, starting next month. The scheme will run for a three-month trial, and if the results are good, it will be extended to buses as well.",
+      "options": [
+        "아침 여섯 시 반에 지하철을 타는 사람",
+        "아침 여섯 시 반에 버스를 타는 사람",
+        "아침 여덟 시에 지하철을 타는 사람",
+        "저녁 일곱 시에 지하철을 타는 사람"
+      ],
+      "answer": 0,
+      "explain": "The discount is for those who ride '아침 일곱 시 전에 지하철을', so taking the subway at 6:30 a.m. qualifies. Buses may be added only if the trial goes well, eight in the morning is after seven, and evening rides are not included."
     }
   ]
 }

@@ -352,6 +352,56 @@
       ],
       "answer": 2,
       "explain": "The second paragraph says to research what the other side values most before persuading. Conceding nothing, giving up at once and demanding a lot are all advised against."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "단가를 더 내려 달라고 한 번만 더 말해 볼까요?"
+        }
+      ],
+      "k": "Man: Shall we ask them just once more to lower the unit price?",
+      "options": [
+        "말해 보나 마나예요. 벌써 두 번이나 거절했잖아요.",
+        "그럼요. 단가를 올려 주면 우리한테 이익이니까요.",
+        "말하자마자 바로 내려 줘서 정말 고마웠어요.",
+        "네, 우리가 양보했으니까 이제 계약은 끝났어요."
+      ],
+      "answer": 0,
+      "explain": "He suggests asking again, and '말해 보나 마나예요' says it would be useless because they have refused twice. A higher unit price is the opposite of what he wants, they have not lowered it yet, and a finished deal would leave nothing to ask."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자의 제안은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "거래처에서 납품을 일주일 앞당겨 달래요."
+        },
+        {
+          "s": "남",
+          "t": "그건 무리예요. 공장이 지금도 밤까지 돌아가는데요. 대신 물건을 두 번에 나눠서 보내면 어떨까요?"
+        },
+        {
+          "s": "여",
+          "t": "절반은 먼저 보내고 나머지는 원래 날짜에요?"
+        },
+        {
+          "s": "남",
+          "t": "네, 그 정도면 저쪽도 받아들일 것 같아요. 그렇게 제안해 봅시다."
+        }
+      ],
+      "k": "Woman: The client wants us to move the delivery up by a week.\nMan: That's not possible. The factory is already running into the night. What if we send the goods in two shipments instead?\nWoman: Half first, and the rest on the original date?\nMan: Yes, I think they'd accept that. Let's propose it.",
+      "options": [
+        "모든 물건을 일주일 일찍 보낸다.",
+        "물건의 절반을 먼저 보낸다.",
+        "공장을 밤늦게까지 돌린다.",
+        "납품 날짜를 일주일 뒤로 미룬다."
+      ],
+      "answer": 1,
+      "explain": "He suggests '물건을 두 번에 나눠서 보내면', with half sent first. Sending everything a week early is the client's request, which he calls impossible; the factory already runs into the night; and the rest goes out on the original date, not a week late."
     }
   ]
 }

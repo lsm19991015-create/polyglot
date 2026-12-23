@@ -379,6 +379,56 @@
       ],
       "answer": 1,
       "explain": "The writer concludes that the limit is a line the mind draws first, after finishing the race this year. The writer set a goal of finishing rather than time and was helped by strangers' cheering."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "더는 못 뛰겠어. 다리에 경련이 나기 일보 직전이야."
+        }
+      ],
+      "k": "Man: I can't run any more. My legs are just about to cramp up.",
+      "options": [
+        "벌써 결승선을 넘었다니 정말 대단하다.",
+        "경련이 다 나았으니까 속도를 더 올리자.",
+        "그럼 잠깐 멈춰서 근육부터 풀어 주자.",
+        "아직 출발도 안 했는데 왜 이렇게 서둘러?"
+      ],
+      "answer": 2,
+      "explain": "His legs are about to cramp, so stopping to loosen the muscles ('근육부터 풀어 주자') is the sensible reply. He has not finished, the cramp is about to come rather than gone, and he is clearly already running."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 왜 20킬로미터쯤에서 포기할 뻔했습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "첫 마라톤 완주를 축하드립니다! 가장 힘들었던 순간은 언제였나요?"
+        },
+        {
+          "s": "남",
+          "t": "다들 30킬로미터가 고비라고 하던데, 저는 오히려 20킬로미터쯤에서 포기할 뻔했습니다. 초반에 너무 빨리 뛰었거든요."
+        },
+        {
+          "s": "여",
+          "t": "그 고비를 어떻게 넘기셨어요?"
+        },
+        {
+          "s": "남",
+          "t": "기록 욕심을 버리고 페이스를 확 늦췄습니다. 보급소마다 들러 수분도 꼭 챙겼고요. 덕분에 결국 완주하고야 말았죠."
+        }
+      ],
+      "k": "Woman: Congratulations on finishing your first marathon! What was the hardest moment?\nMan: Everyone says 30 kilometres is the crunch point, but I actually almost gave up at around 20. I had run too fast at the start.\nWoman: How did you get over it?\nMan: I gave up on a good time and slowed my pace right down. I also made sure to stop at every aid station for fluids. Thanks to that, I made it to the finish in the end.",
+      "options": [
+        "수분을 제대로 못 마셨기 때문에",
+        "보급소를 찾지 못했기 때문에",
+        "기록이 좋지 않아 실망했기 때문에",
+        "초반에 속도를 너무 냈기 때문에"
+      ],
+      "answer": 3,
+      "explain": "He explains it with '초반에 너무 빨리 뛰었거든요'. He did take fluids at every aid station, and rather than being disappointed by his time, he let go of any ambition for a good record in order to keep going."
     }
   ]
 }

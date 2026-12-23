@@ -391,6 +391,56 @@
    ],
    "answer": 3,
    "explain": "The text says 배편: … 한 달 걸립니다 (it takes a month). 5–7 days is airmail."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and choose the best reply.",
+   "script": [
+    {
+     "s": "남",
+     "t": "이 상자 안에 뭐가 있어요?"
+    }
+   ],
+   "k": "Man: What is in this box?",
+   "options": [
+    "네, 상자가 있어요.",
+    "책하고 옷이 있어요.",
+    "우체국 앞에 있어요.",
+    "동생한테 보내요."
+   ],
+   "answer": 1,
+   "explain": "'뭐가 있어요?' asks about the contents, so '책하고 옷이 있어요' fits. '우체국 앞에 있어요' gives a place, '동생한테 보내요' tells who will receive it, and '네' does not answer a '뭐' question."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and answer the question.\n여자의 소포 요금은 얼마예요?",
+   "script": [
+    {
+     "s": "여",
+     "t": "이 소포를 베트남에 보내고 싶어요."
+    },
+    {
+     "s": "남",
+     "t": "네, 저울 위에 올려 주세요. 항공편은 삼만 원이고, 배편은 만 오천 원이에요."
+    },
+    {
+     "s": "여",
+     "t": "음, 항공편은 좀 비싸네요. 배편으로 보내 주세요."
+    },
+    {
+     "s": "남",
+     "t": "네, 여기에 주소를 써 주세요."
+    }
+   ],
+   "k": "Woman: I'd like to send this parcel to Vietnam.\nMan: OK, please put it on the scale. Airmail is 30,000 won, and sea mail is 15,000 won.\nWoman: Hmm, airmail is a bit expensive. Please send it by sea mail.\nMan: OK, please write the address here.",
+   "options": [
+    "삼만 원",
+    "만 삼천 원",
+    "만 오천 원",
+    "오만 원"
+   ],
+   "answer": 2,
+   "explain": "The woman chooses sea mail ('배편으로 보내 주세요'), and '배편은 만 오천 원이에요'. '삼만 원' is the airmail price. '만 삼천 원' and '오만 원' are not said."
   }
  ]
 }

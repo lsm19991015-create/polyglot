@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "The first paragraph says 도자기 그릇을 좋아해서 사기만 했는데, 직접 한번 만들어 보고 싶었거든요. Opening a shop, a company trip and a friend who teaches are not mentioned."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "저는 손재주가 없어서 도자기는 못 만들 것 같아요."
+        }
+      ],
+      "k": "Woman: I'm not good with my hands, so I don't think I can make pottery.",
+      "options": [
+        "벌써 완성하셨군요. 무늬가 참 예쁘네요.",
+        "직접 해 봐야 알지요. 한번 해 보세요.",
+        "손재주가 좋으셔서 금방 만드시겠어요.",
+        "도자기가 깨졌으면 새로 하나 사세요."
+      ],
+      "answer": 1,
+      "explain": "She doubts herself before trying, so encouraging her with '직접 해 봐야 알지요' (you won't know until you try) is natural. She has not made anything yet, so '벌써 완성하셨군요' is wrong. She says she is not good with her hands, and no pottery has been broken."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n찻잔에 금이 간 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "선생님, 제가 만든 찻잔에 금이 갔어요. 너무 세게 눌러서 그럴까요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 모양은 아주 잘 만드셨어요. 그런데 햇볕에서 너무 빨리 말리셨네요."
+        },
+        {
+          "s": "남",
+          "t": "이대로 가마에 넣으면 안 될까요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 가마에 넣어 봐야 더 갈라지기만 해요. 새로 하나 빚어서 이번에는 그늘에서 천천히 말리세요."
+        }
+      ],
+      "k": "Man: Ma'am, the teacup I made has cracked. Is it because I pressed too hard?\nWoman: No, you shaped it very well. But you dried it too quickly in the sun.\nMan: Can't I put it in the kiln as it is?\nWoman: No, putting it in the kiln will only make it crack more. Shape a new one, and this time dry it slowly in the shade.",
+      "options": [
+        "너무 세게 눌러서",
+        "가마가 너무 뜨거워서",
+        "너무 빨리 말려서",
+        "바닥에 떨어뜨려서"
+      ],
+      "answer": 2,
+      "explain": "The woman says '햇볕에서 너무 빨리 말리셨네요'. Pressing too hard was the man's guess, and she answers '아니요'. The cup has not been in the kiln yet, and nobody says it was dropped."
     }
   ]
 }

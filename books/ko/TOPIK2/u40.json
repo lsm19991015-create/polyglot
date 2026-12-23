@@ -364,6 +364,60 @@
       ],
       "answer": 3,
       "explain": "The article explains how the garden started, who looks after it, what happens to the vegetables and what it means to neighbors. It is not an advertisement or a recipe, and the park is only its location."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "점심은 뭐로 할까요? 먹고 싶은 거 있어요?"
+        }
+      ],
+      "k": "Woman: What shall we have for lunch? Is there anything you'd like to eat?",
+      "options": [
+        "저는 언제든지 괜찮아요.",
+        "저는 누구든지 만나요.",
+        "저는 어디든지 앉을게요.",
+        "저는 뭐든지 괜찮아요."
+      ],
+      "answer": 3,
+      "explain": "She asks what to eat, so '뭐든지' (anything) is right. '언제든지' answers when, '누구든지' answers who, and '어디든지' answers where."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n두 사람은 토요일에 텃밭에서 무엇을 해요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "토요일에 텃밭에서 봉사할 사람을 찾는데 같이 갈래요? 누구든지 참여할 수 있어요."
+        },
+        {
+          "s": "여",
+          "t": "저는 식물을 키워 본 적이 없는데 괜찮을까요?"
+        },
+        {
+          "s": "남",
+          "t": "그럼요. 모종은 지난주에 다 심었고 이번에는 잡초만 뽑으면 돼요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 갈게요. 상추도 가져올 수 있어요?"
+        },
+        {
+          "s": "남",
+          "t": "아직 작아요. 다음 달에 수확할 거예요."
+        }
+      ],
+      "k": "Man: We're looking for volunteers for the vegetable garden on Saturday. Will you come along? Anyone can take part.\nWoman: I've never grown plants. Would that be all right?\nMan: Of course. We planted all the seedlings last week, so this time you just have to pull weeds.\nWoman: Then I'll go. Can we bring some lettuce home, too?\nMan: It's still small. We'll harvest it next month.",
+      "options": [
+        "잡초를 뽑아요.",
+        "모종을 심어요.",
+        "상추를 수확해요.",
+        "땅에 물을 줘요."
+      ],
+      "answer": 0,
+      "explain": "The man says '이번에는 잡초만 뽑으면 돼요'. The seedlings were planted last week, the lettuce will be harvested next month, and watering is not mentioned."
     }
   ]
 }

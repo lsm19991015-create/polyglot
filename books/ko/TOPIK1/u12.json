@@ -385,6 +385,56 @@
    ],
    "answer": 3,
    "explain": "Carla writes 멕시코 음식도 매워요. 그래서 저는 매운 음식이 괜찮아요: she is used to spicy food because Mexican food is spicy too."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and choose the best reply.",
+   "script": [
+    {
+     "s": "남",
+     "t": "김치찌개를 좋아해요?"
+    }
+   ],
+   "k": "Man: Do you like kimchi stew?",
+   "options": [
+    "네, 별로 안 좋아해요.",
+    "아니요, 매운 음식을 안 좋아해요.",
+    "아니요, 정말 좋아해요.",
+    "네, 돼지고기가 아니에요."
+   ],
+   "answer": 1,
+   "explain": "'아니요' and the reason '매운 음식을 안 좋아해요' go together. '네, 별로 안 좋아해요' and '아니요, 정말 좋아해요' contradict themselves, and '돼지고기가 아니에요' does not say whether the speaker likes it."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and answer the question.\n남자는 왜 된장찌개를 안 먹어요?",
+   "script": [
+    {
+     "s": "여",
+     "t": "왜 된장찌개를 안 먹어요? 맛없어요?"
+    },
+    {
+     "s": "남",
+     "t": "아니요, 맛은 있어요. 그런데 저한테는 좀 짜요."
+    },
+    {
+     "s": "여",
+     "t": "그럼 이 불고기를 먹어요. 이건 짜지 않아요."
+    },
+    {
+     "s": "남",
+     "t": "네, 고마워요. 저는 불고기를 좋아해요."
+    }
+   ],
+   "k": "Woman: Why aren't you eating the soybean paste stew? Does it taste bad?\nMan: No, it tastes good. But it's a bit salty for me.\nWoman: Then have this bulgogi. This isn't salty.\nMan: Thanks. I like bulgogi.",
+   "options": [
+    "매워요.",
+    "맛없어요.",
+    "짜요.",
+    "싱거워요."
+   ],
+   "answer": 2,
+   "explain": "He says '저한테는 좀 짜요', so it is too salty for him. When she asks '맛없어요?', he answers '아니요, 맛은 있어요'. '매워요' is not mentioned, and '싱거워요' is the opposite of what he says."
   }
  ]
 }

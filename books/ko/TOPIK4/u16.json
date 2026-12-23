@@ -358,6 +358,56 @@
       ],
       "answer": 3,
       "explain": "The text says reactions were heated: some wrote that they could not believe it and respected her, one felt ashamed, and some doubted the article. It was not condemned by everyone, nor ignored, and nobody questioned her motive."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "옆집 할머니가 평생 모은 돈을 학교에 기부하셨대."
+        }
+      ],
+      "k": "Man: I hear the old lady next door donated her life savings to a school.",
+      "options": [
+        "그렇게 많은 돈을 받으시다니 부럽다.",
+        "전 재산을 내놓으시다니 정말 대단하시다.",
+        "학교에 다시 다니신다니 정말 놀랍다.",
+        "돈을 잃어버리시다니 얼마나 속상하실까."
+      ],
+      "answer": 1,
+      "explain": "The grandmother gave away her savings, so '전 재산을 내놓으시다니 정말 대단하시다' expresses admiration for that. She gave the money and did not receive or lose it, and the school is where she donated, not where she is studying."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 오후에 무엇을 할 것입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "우리 회사가 부산으로 이사 간다는 소문 들었어?"
+        },
+        {
+          "s": "남",
+          "t": "이사를 간다니? 누가 그래?"
+        },
+        {
+          "s": "여",
+          "t": "다들 그러던데. 댓글에도 그런 얘기가 있고."
+        },
+        {
+          "s": "남",
+          "t": "나는 못 믿겠어. 오후에 총무과에 전화해서 확인해 볼 테니까 그때까지는 다른 사람한테 말하지 마."
+        }
+      ],
+      "k": "Woman: Did you hear the rumor that our company is moving to Busan?\nMan: Moving? Who says so?\nWoman: Everyone does. There are comments about it online too.\nMan: I can't believe it. I'll call General Affairs this afternoon and check, so don't tell anyone else until then.",
+      "options": [
+        "회사 사람들에게 소식을 전한다.",
+        "댓글을 써서 소문을 부인한다.",
+        "소문이 사실인지 알아본다.",
+        "부산으로 이사할 준비를 한다."
+      ],
+      "answer": 2,
+      "explain": "He says '총무과에 전화해서 확인해 볼 테니까', so he will check whether the rumor is true. He asks her not to tell others, he does not say he will write a comment, and he does not even believe in the move."
     }
   ]
 }

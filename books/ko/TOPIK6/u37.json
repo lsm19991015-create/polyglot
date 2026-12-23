@@ -379,6 +379,56 @@
       ],
       "answer": 1,
       "explain": "The last paragraph says that yesterday the author saw one child hand their toy to the whimpering sibling. The author hardly remembers eating a meal sitting down, the routines never lined up, and the author no longer sighs as before at a messy living room."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "아이가 잠드는가 싶더니 또 깨서 칭얼대네요."
+        }
+      ],
+      "k": "Woman: I thought the baby was finally falling asleep, but now the baby's awake and fussing again.",
+      "options": [
+        "푹 자고 있다니 우리도 좀 쉬어요.",
+        "이번에는 제가 안고 달래 볼게요.",
+        "울지도 않고 잘 노니 기특하네요.",
+        "너무 오래 자니까 이제 깨워야겠어요."
+      ],
+      "answer": 1,
+      "explain": "The baby has woken and is fussing, so offering to hold and soothe the baby fits. The baby is not sound asleep, is whining rather than playing happily, and does not need waking."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 장난감을 어떻게 치웠습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "장난감을 치우는 족족 쌍둥이가 어질러 놓으니 하루 종일 치우기만 해요."
+        },
+        {
+          "s": "남",
+          "t": "저희도 그래서 낮에는 그냥 뒀어요. 대신 저녁 먹기 전에 노래를 한 곡 틀고, 끝날 때까지 다 같이 치웠지요."
+        },
+        {
+          "s": "여",
+          "t": "애들이 하자는 대로 해요?"
+        },
+        {
+          "s": "남",
+          "t": "놀이인 줄 알고 서로 먼저 하겠다던데요."
+        }
+      ],
+      "k": "Woman: As fast as I put the toys away, the twins scatter them again, so all I do all day is tidy up.\nMan: It was the same for us, so we just left them during the day. Instead, before dinner we'd play one song and all tidy up together until it ended.\nWoman: Do kids go along with that?\nMan: They thought it was a game and competed to go first.",
+      "options": [
+        "아이들이 잠든 뒤에 혼자 치웠다.",
+        "어지를 때마다 바로바로 치웠다.",
+        "저녁 전에 아이들과 함께 치웠다.",
+        "안 쓰는 장난감을 모두 내다 버렸다."
+      ],
+      "answer": 2,
+      "explain": "'저녁 먹기 전에 노래를 한 곡 틀고 … 다 같이 치웠지요' is the man's method. Tidying each time is what the woman does, and neither tidying alone after bedtime nor throwing toys out is mentioned."
     }
   ]
 }

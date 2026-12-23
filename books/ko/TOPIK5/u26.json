@@ -379,6 +379,56 @@
       ],
       "answer": 2,
       "explain": "The final paragraph says satire is a mirror and that we should reflect on our own way of working rather than just mock others. Stricter supervision and overtime are not advocated, and the text criticizes, not praises, being quick to read the mood."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "신입 말이야, 내가 설명하는데 듣는 둥 마는 둥 하더라."
+        }
+      ],
+      "k": "Woman: That new recruit was only half listening while I was explaining things.",
+      "options": [
+        "그래서 업무를 그렇게 건성으로 했구나.",
+        "그렇게 열심히 들었다니 기대가 되는데.",
+        "설명을 너무 잘해 줘서 정말 고마웠겠다.",
+        "아직 신입이 안 들어왔는데 누가 설명해?"
+      ],
+      "answer": 0,
+      "explain": "'듣는 둥 마는 둥' means barely paying attention, so linking it to careless work ('건성으로 했구나') is natural. '열심히 들었다니' is the opposite, being grateful for a good explanation does not match the attitude described, and the recruit has already joined."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 남자가 야근을 계속하는 이유가 무엇이라고 생각합니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "부장님은 하루 종일 언제 되느냐고 물어 대시고, 나 요즘 회사에서 살다시피 해."
+        },
+        {
+          "s": "여",
+          "t": "그런데 너 아까 두 시간이나 커피 마시면서 빈둥거리던데?"
+        },
+        {
+          "s": "남",
+          "t": "어차피 밤에 남아야 하니까 낮에는 의욕이 안 생겨."
+        },
+        {
+          "s": "여",
+          "t": "그게 문제야. 밤에 할 생각을 하니까 낮에 미루고, 그래서 또 야근하고. 내일은 퇴근 시간을 먼저 정해 놓고 거기에 맞춰서 해 봐."
+        }
+      ],
+      "k": "Man: The department head keeps asking all day when it'll be done, and I'm practically living at the office these days.\nWoman: But you were idling over coffee for two hours earlier, weren't you?\nMan: I have to stay at night anyway, so I can't get motivated during the day.\nWoman: That's the problem. You plan to do it at night, so you put it off in the daytime, and then you work overtime again. Tomorrow, try fixing the time you'll leave first and working to that.",
+      "options": [
+        "부장님이 일을 너무 많이 시키기 때문에",
+        "밤에 할 생각으로 낮에 일을 미루기 때문에",
+        "동료들이 일을 도와주지 않기 때문에",
+        "퇴근 시간이 너무 이르게 정해졌기 때문에"
+      ],
+      "answer": 1,
+      "explain": "She says '밤에 할 생각을 하니까 낮에 미루고, 그래서 또 야근하고'. The boss's pressing is the man's complaint, not her view of the cause; colleagues' help is not mentioned; and setting a leaving time is her advice."
     }
   ]
 }

@@ -328,6 +328,79 @@
       ],
       "answer": 1,
       "explain": "B states their intention for tomorrow, so -겠습니다 fits: 오겠습니다. 왔습니다 is past, 오셨어요 honors the speaker, and 오세요 is a request. (Unit 45)"
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "손님, 뭐로 하시겠어요?"
+        }
+      ],
+      "k": "Man: What would you like to order?",
+      "options": [
+        "저는 생선구이로 할게요.",
+        "저는 지하철로 갈게요.",
+        "젓가락으로 먹을게요.",
+        "아까 맛있게 먹었어요."
+      ],
+      "answer": 0,
+      "explain": "'뭐로 하시겠어요?' asks what the customer will order, so '생선구이로 할게요' fits. '지하철로 갈게요' is about transport, '젓가락으로 먹을게요' about what to eat with, and '아까 맛있게 먹었어요' about a meal already finished."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n기사님은 언제 올 거예요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "여보세요? 에어컨이 고장 났어요. 바람이 전혀 시원하지 않아요."
+        },
+        {
+          "s": "남",
+          "t": "네, 그럼 내일 오전에 기사님이 가실 거예요. 괜찮으세요?"
+        },
+        {
+          "s": "여",
+          "t": "내일 오전에는 회사에 있어요. 저녁은 안 돼요?"
+        },
+        {
+          "s": "남",
+          "t": "저녁도 돼요. 그럼 내일 저녁 일곱 시로 할게요."
+        },
+        {
+          "s": "여",
+          "t": "네, 고맙습니다."
+        }
+      ],
+      "k": "Woman: Hello? My air conditioner has broken down. The air isn't cool at all.\nMan: OK, then a technician will visit you tomorrow morning. Is that all right?\nWoman: I'll be at the office tomorrow morning. Isn't the evening possible?\nMan: The evening is possible, too. Then I'll make it seven tomorrow evening.\nWoman: Yes, thank you.",
+      "options": [
+        "내일 오전",
+        "내일 저녁",
+        "오늘 저녁",
+        "오늘 오전"
+      ],
+      "answer": 1,
+      "explain": "In the end the man says '내일 저녁 일곱 시로 할게요'. '내일 오전' was offered first, but the woman will be at the office then. Coming today is not mentioned."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n맞는 것은 뭐예요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "저는 육 개월 전부터 빵집에서 아르바이트를 하고 있어요. 처음에는 손님하고 말하기가 부끄러웠고 실수도 많이 했어요. 하지만 사장님께서 친절하게 가르쳐 주셨어요. 지금은 단골손님들하고 이야기도 많이 하고 한국어 실력도 늘었어요. 다음 달에는 월급으로 부모님께 선물을 보내려고 해요."
+        }
+      ],
+      "k": "Man: I've been working part-time at a bakery for six months. At first I was shy about talking with customers and made many mistakes, too. But the owner taught me kindly. Now I talk a lot with the regular customers, and my Korean has improved, too. Next month I'm going to send my parents a present with my pay.",
+      "options": [
+        "남자는 이제 빵집에서 일하지 않아요.",
+        "남자는 부모님께 선물을 받았어요.",
+        "남자는 한국어 실력이 늘었어요.",
+        "남자는 처음부터 실수를 안 했어요."
+      ],
+      "answer": 2,
+      "explain": "He says '한국어 실력도 늘었어요'. He is still working there ('아르바이트를 하고 있어요'), he is going to send a present, not receive one, and at first he '실수도 많이 했어요'."
     }
   ]
 }

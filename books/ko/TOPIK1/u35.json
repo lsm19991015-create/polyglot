@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "It speaks to someone for whom 한국 생활이 처음이에요 and explains what a buddy will do for them, so it is written for exchange students. The other people are not mentioned."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "짐이 많네요. 좀 들어 드릴까요?"
+        }
+      ],
+      "k": "Woman: You have a lot of luggage. Shall I carry some for you?",
+      "options": [
+        "네, 제가 들어 드릴게요.",
+        "네, 이 가방 좀 들어 주세요.",
+        "네, 짐을 벌써 다 풀었어요.",
+        "아니요, 이삿짐 트럭이에요."
+      ],
+      "answer": 1,
+      "explain": "She offers to help, so accepting with '이 가방 좀 들어 주세요' fits. '제가 들어 드릴게요' offers help to the person who is offering it, and '짐을 벌써 다 풀었어요' and '이삿짐 트럭이에요' do not answer the offer."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 이제 뭐 할 거예요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "리사 씨, 옷장은 다 옮겼어요. 이 상자는 무겁네요. 뭐가 있어요?"
+        },
+        {
+          "s": "여",
+          "t": "책이에요. 상자를 열어야 돼요. 그런데 가위가 없네요."
+        },
+        {
+          "s": "남",
+          "t": "제 가방에 가위가 있어요. 제가 꺼내 드릴게요."
+        },
+        {
+          "s": "여",
+          "t": "고마워요. 책은 제가 이따가 정리할게요."
+        }
+      ],
+      "k": "Man: Lisa, I've finished moving the wardrobe. This box is heavy. What's in it?\nWoman: Books. I have to open the box, but there are no scissors.\nMan: I have scissors in my bag. I'll take them out for you.\nWoman: Thank you. I'll put the books in order later.",
+      "options": [
+        "옷장을 옮길 거예요.",
+        "책을 정리할 거예요.",
+        "가위를 꺼낼 거예요.",
+        "가위를 살 거예요."
+      ],
+      "answer": 2,
+      "explain": "The man says '제 가방에 가위가 있어요. 제가 꺼내 드릴게요'. The wardrobe is already moved ('다 옮겼어요'), the woman will put the books in order, and he already has scissors, so he need not buy any."
     }
   ]
 }

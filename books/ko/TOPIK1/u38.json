@@ -364,6 +364,56 @@
       ],
       "answer": 3,
       "explain": "The title is 나의 꿈, and the essay explains why Bayar wants to become an interpreter and what Bayar does for that dream. Dramas and the university in Daegu are only details."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "나중에 뭐가 되고 싶어요?"
+        }
+      ],
+      "k": "Man: What do you want to be in the future?",
+      "options": [
+        "작년에 졸업했어요.",
+        "네, 되고 싶어요.",
+        "동생은 아직 어려요.",
+        "수의사가 되고 싶어요."
+      ],
+      "answer": 3,
+      "explain": "'뭐가 되고 싶어요?' asks about a future job, so '수의사가 되고 싶어요' fits. '작년에 졸업했어요' is about the past, '동생은 아직 어려요' is about a sibling, and '네' does not answer a '뭐' question."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 뭐가 되고 싶어 해요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "선배님은 전공이 뭐예요?"
+        },
+        {
+          "s": "남",
+          "t": "컴퓨터예요. 하지만 저는 프로그래머 말고 작가가 되고 싶어요. 그래서 매일 글을 써요."
+        },
+        {
+          "s": "여",
+          "t": "멋있네요. 저는 외국어를 잘하는 사람이 되고 싶어요. 제 꿈은 통역사예요."
+        },
+        {
+          "s": "남",
+          "t": "우리 같이 노력해요."
+        }
+      ],
+      "k": "Woman: What's your major?\nMan: Computers. But I want to be a writer, not a programmer. So I write every day.\nWoman: That's cool. I want to be someone who is good at foreign languages. My dream is to be an interpreter.\nMan: Let's both work hard.",
+      "options": [
+        "작가",
+        "프로그래머",
+        "통역사",
+        "선생님"
+      ],
+      "answer": 0,
+      "explain": "The man says '프로그래머 말고 작가가 되고 싶어요', which rules out programmer. '통역사' is the woman's dream, and '선생님' is not mentioned."
     }
   ]
 }

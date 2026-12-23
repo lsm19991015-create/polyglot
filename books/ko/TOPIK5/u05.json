@@ -379,6 +379,44 @@
       ],
       "answer": 3,
       "explain": "The essay ends with a question to separate what can be done now from what cannot, which lightens the day. It does not claim worry can be erased entirely or that train delays can be prevented."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "서준이가 도착할 시간이 한참 지났는데 연락이 없네. 무슨 일이 생긴 건 아니겠지?"
+        }
+      ],
+      "k": "Man: Seojun should have arrived long ago, but I haven't heard anything. Nothing has happened, right?",
+      "options": [
+        "길이 막히나 싶은데, 조금만 더 기다려 보자.",
+        "다행이다. 예정보다 일찍 도착했나 보네.",
+        "너무 서두르지 마. 출발하려면 아직 멀었어.",
+        "연락이 자꾸 와서 일에 집중을 못 하겠어."
+      ],
+      "answer": 0,
+      "explain": "He is worried because someone is late and has not called, so guessing at a harmless reason with '길이 막히나 싶은데' (I suspect there's traffic) and suggesting they wait is natural. '일찍 도착했나 보네' and '연락이 자꾸 와서' contradict what he said, and '출발하려면 아직 멀었어' does not fit someone already overdue."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n2시 열차는 언제, 어디에서 출발할 예정입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "승객 여러분께 안내 말씀 드립니다. 부산으로 가는 2시 정각 열차가 앞 구간의 신호 점검으로 약 30분 늦게 출발할 예정입니다. 승강장도 5번에서 8번으로 변경되었습니다. 급하신 분은 2시 10분에 출발하는 다음 열차로 바꾸실 수 있으며, 표는 1층 창구에서 무료로 교환해 드립니다. 이용에 불편을 드려 죄송합니다."
+        }
+      ],
+      "k": "Woman: Attention, passengers. The 2:00 train to Busan is expected to leave about 30 minutes late because of a signal inspection on the section ahead. The platform has also been changed from 5 to 8. Those in a hurry can switch to the next train, leaving at 2:10; tickets are exchanged free of charge at the counter on the first floor. We apologize for the inconvenience.",
+      "options": [
+        "2시 30분쯤, 5번 승강장",
+        "2시 30분쯤, 8번 승강장",
+        "2시 10분쯤, 8번 승강장",
+        "2시 10분쯤, 5번 승강장"
+      ],
+      "answer": 1,
+      "explain": "The 2:00 train leaves '약 30분 늦게', so around 2:30, and the platform changed '5번에서 8번으로'. 2:10 is the departure time of the next train, which passengers in a hurry can take instead."
     }
   ]
 }

@@ -373,6 +373,44 @@
       ],
       "answer": 2,
       "explain": "The notice describes scam methods, gives precautions and asks victims to report at once. It does not introduce jobs or investment products, and the police crackdown is only a supporting detail."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "검찰이라면서 제 계좌가 위험하니 돈을 다른 데로 옮기라는 전화가 왔어요."
+        }
+      ],
+      "k": "Woman: I got a call from someone claiming to be from the prosecutors' office, saying my account is in danger and I should move my money elsewhere.",
+      "options": [
+        "그럼 빨리 계좌 번호를 알려 드리고 돈을 보내세요.",
+        "전형적인 사기 수법이에요. 송금하지 말고 신고하세요.",
+        "검찰에서 돈을 돌려준다니 정말 다행이네요.",
+        "계좌를 새로 만드셨으면 은행에 물어보세요."
+      ],
+      "answer": 1,
+      "explain": "A caller posing as prosecutors who asks for money to be moved is a voice-phishing trick, so '송금하지 말고 신고하세요' is the right advice. Sending the money would mean falling for it, nobody promised to return money, and she did not say she had opened a new account."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n사기범들은 어떤 방법으로 돈을 받아 냈습니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "경찰은 취업 준비생을 겨냥한 신종 사기에 대해 경보를 내렸습니다. 이들은 재택근무로 고수익을 올릴 수 있다는 광고를 미끼로 구직자에게 접근한 뒤, 교육비 명목으로 돈을 송금하게 했습니다. 지난 석 달간 확인된 피해자는 120명, 피해액은 모두 3억 원에 이릅니다. 경찰은 채용 과정에서 돈을 먼저 요구하는 회사는 일단 의심하라고 당부했습니다."
+        }
+      ],
+      "k": "Man: Police have issued a warning about a new type of scam aimed at job seekers. The scammers used ads promising high earnings from working at home as bait to approach job seekers, then had them send money in the name of training fees. Over the past three months, 120 victims have been confirmed, with total losses reaching 300 million won. Police urged people to be suspicious of any company that asks for money first during hiring.",
+      "options": [
+        "개인 정보를 알아내 계좌에서 돈을 뺐다.",
+        "경찰을 사칭해 과태료를 내게 했다.",
+        "교육비가 필요하다며 돈을 보내게 했다.",
+        "고수익 상품에 투자하라고 권했다."
+      ],
+      "answer": 2,
+      "explain": "They had victims send money '교육비 명목으로'. Taking money directly from accounts is not mentioned, the police issued the warning and were not impersonated, and the 'high earnings' were promised for working at home, not for an investment."
     }
   ]
 }

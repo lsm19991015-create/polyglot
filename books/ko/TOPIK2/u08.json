@@ -358,6 +358,44 @@
       ],
       "answer": 2,
       "explain": "스마트폰은 멀리 두는 것이 좋습니다. She says music is different for everyone, so she does not forbid it, and she says nothing about studying only in libraries or for three hours a day."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "운전하면서 전화하면 위험해요."
+        }
+      ],
+      "k": "Man: It's dangerous to talk on the phone while driving.",
+      "options": [
+        "네, 전화번호가 바뀌었어요.",
+        "아니요, 라디오가 비싸요.",
+        "네, 도착해서 다시 할게요.",
+        "아니요, 길이 안 막혀요."
+      ],
+      "answer": 2,
+      "explain": "The man warns against phoning while driving, so '도착해서 다시 할게요' (I'll call again after I arrive) accepts the warning. A new number, the price of a radio and the traffic do not respond to it."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n음악을 들으면서 공부하는 학생은 몇 명이에요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "대학생 이백 명에게 공부하는 습관을 물었습니다. 절반은 음악을 들으면서 공부했습니다. 육십 명은 공부하는 동안 아무 소리도 듣지 않았습니다. 그리고 나머지 사십 명은 라디오를 켜고 공부했습니다."
+        }
+      ],
+      "k": "Woman: We asked two hundred university students about their study habits. Half of them studied while listening to music. Sixty listened to nothing at all while studying. And the remaining forty studied with the radio on.",
+      "options": [
+        "사십 명",
+        "육십 명",
+        "이백 명",
+        "백 명"
+      ],
+      "answer": 3,
+      "explain": "Half ('절반') of two hundred students is one hundred. Sixty listen to nothing, forty use the radio, and two hundred is the number of all students asked."
     }
   ]
 }

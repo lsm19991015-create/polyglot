@@ -358,6 +358,44 @@
       ],
       "answer": 0,
       "explain": "The first sentence sums up the week: 바람이 많이 불고 춥겠습니다. Rain falls only on Saturday, it is never hot, and Tuesday and Wednesday are not clear."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "오늘 부산 날씨는 어때요?"
+        }
+      ],
+      "k": "Woman: How is the weather in Busan today?",
+      "options": [
+        "저는 가을을 제일 좋아해요.",
+        "흐리고 바람이 불어요.",
+        "네, 부산에 있어요.",
+        "장갑을 하나 샀어요."
+      ],
+      "answer": 1,
+      "explain": "'날씨는 어때요?' asks about the weather, so '흐리고 바람이 불어요' fits. '가을을 제일 좋아해요' is about a favorite season, '부산에 있어요' tells where someone is, and '장갑을 하나 샀어요' is about shopping."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n내일 오후에 서울 날씨는 어때요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "내일 날씨입니다. 서울은 아침에는 맑겠습니다. 하지만 오후부터 비가 오겠습니다. 부산은 하루 종일 흐리고 바람이 많이 불겠습니다. 제주도는 맑고 따뜻하겠습니다."
+        }
+      ],
+      "k": "Man: Here is tomorrow's weather. In Seoul it will be clear in the morning. But it will rain from the afternoon. Busan will be cloudy all day with strong winds. Jeju Island will be clear and warm.",
+      "options": [
+        "맑고 따뜻해요.",
+        "눈이 와요.",
+        "비가 와요.",
+        "바람이 많이 불어요."
+      ],
+      "answer": 2,
+      "explain": "For Seoul he says '오후부터 비가 오겠습니다'. '맑고 따뜻하겠습니다' is Jeju Island, '바람이 많이 불겠습니다' is Busan, and snow is not mentioned."
     }
   ]
 }

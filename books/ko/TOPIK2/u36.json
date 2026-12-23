@@ -358,6 +358,56 @@
       ],
       "answer": 0,
       "explain": "The answer says not to worry too much, to wear the scarf only sometimes and to show thanks in another way, such as a handwritten letter. It does not tell the writer to return the scarf, never lie again or buy a new one."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "내가 거짓말한 걸 민호한테 들켰어. 어떡하지?"
+        }
+      ],
+      "k": "Woman: Minho found out that I lied. What should I do?",
+      "options": [
+        "비밀을 지켜 줘서 고마워.",
+        "거짓말을 안 해서 다행이야.",
+        "민호가 거짓말을 했구나.",
+        "솔직하게 사과하지 그래?"
+      ],
+      "answer": 3,
+      "explain": "She asks for advice, so '솔직하게 사과하지 그래?' (Why don't you apologise honestly?) fits. She did lie and was found out, so thanking her for keeping a secret, being glad she didn't lie, or saying Minho lied all contradict her words."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n지수에 대해 맞는 것은 무엇이에요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "내일 지수 생일 파티 준비는 다 됐어?"
+        },
+        {
+          "s": "여",
+          "t": "응, 풍선은 옷장에 숨겨 놓았어. 그런데 지수가 아까 옷장을 열고 살짝 웃었어."
+        },
+        {
+          "s": "남",
+          "t": "정말? 그럼 벌써 눈치챘네."
+        },
+        {
+          "s": "여",
+          "t": "응, 그런데 나한테는 아무 말도 안 하고 모르는 척했어. 우리도 그냥 모르는 척하자."
+        }
+      ],
+      "k": "Man: Is everything ready for Jisu's birthday party tomorrow?\nWoman: Yes, I hid the balloons in the wardrobe. But a little while ago Jisu opened the wardrobe and smiled a bit.\nMan: Really? Then Jisu has already noticed.\nWoman: Yes, but Jisu said nothing to me and pretended not to know. Let's just pretend not to know, too.",
+      "options": [
+        "파티 준비를 눈치챘어요.",
+        "풍선을 옷장에 숨겼어요.",
+        "여자에게 화를 냈어요.",
+        "오늘 생일 파티를 했어요."
+      ],
+      "answer": 0,
+      "explain": "Jisu saw the balloons and then '모르는 척했어', so Jisu has noticed. The woman hid the balloons, Jisu smiled rather than got angry, and the party is tomorrow."
     }
   ]
 }

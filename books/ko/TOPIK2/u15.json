@@ -364,6 +364,56 @@
       ],
       "answer": 1,
       "explain": "The title asks 왜 특별할까요? and the article explains the ingredients, the rice, the way of eating and the brass bowls, so it is about why Jeonju bibimbap is special. Brass bowls and soybean sprouts are only details."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 잡채 정말 맛있군요! 직접 만드셨어요?"
+        }
+      ],
+      "k": "Woman: This japchae is really delicious! Did you make it yourself?",
+      "options": [
+        "네, 한번 먹어 볼게요.",
+        "아니요, 잡채가 아니에요.",
+        "네, 상이 아주 커요.",
+        "네, 어머니께 배웠어요."
+      ],
+      "answer": 3,
+      "explain": "She asks if the dish is homemade, so '네, 어머니께 배웠어요' (Yes, I learned it from my mother) fits. '한번 먹어 볼게요' is what the guest would say, denying that it is japchae makes no sense, and the table size is unrelated."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 젓갈을 어떻게 먹는 것이 좋다고 해요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "와, 반찬이 정말 많군요!"
+        },
+        {
+          "s": "여",
+          "t": "이 지역은 한정식으로 유명하잖아요. 어서 드세요."
+        },
+        {
+          "s": "남",
+          "t": "나물은 맛있는데 이건 좀 짜군요."
+        },
+        {
+          "s": "여",
+          "t": "그건 젓갈이에요. 그냥 드시지 말고 밥하고 같이 드세요."
+        }
+      ],
+      "k": "Man: Wow, there are so many side dishes!\nWoman: This region is famous for its full-course Korean meals, you know. Please help yourself.\nMan: The seasoned vegetables are delicious, but this is a bit salty.\nWoman: That's jeotgal, salted seafood. Don't eat it by itself; have it with rice.",
+      "options": [
+        "밥하고 같이",
+        "나물하고 같이",
+        "물을 넣어서",
+        "그냥 조금씩"
+      ],
+      "answer": 0,
+      "explain": "The woman says '밥하고 같이 드세요'. She tells him not to eat it by itself, and she says nothing about mixing it with vegetables or adding water."
     }
   ]
 }

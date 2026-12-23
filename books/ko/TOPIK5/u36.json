@@ -379,6 +379,60 @@
       ],
       "answer": 3,
       "explain": "The writer ends by saying we should laugh off uncomfortable questions, because a holiday conversation is an old greeting for checking on one another. The text does not recommend avoiding relatives, banning questions or cooking less."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이번 명절엔 푹 쉬었어? 여행이라도 다녀왔나?"
+        }
+      ],
+      "k": "Man: Did you get a good rest over the holiday? Did you go on a trip or something?",
+      "options": [
+        "응, 여행 가서 뭘 먹을지 고민 중이야.",
+        "아니, 명절이 아직 한 달이나 남았잖아.",
+        "그래, 너도 여행 잘 다녀와. 조심하고.",
+        "여행은 무슨, 하루 종일 전만 부쳤어."
+      ],
+      "answer": 3,
+      "explain": "'여행은 무슨' (a trip? hardly!) denies the idea and says the day was spent frying holiday pancakes. The question is about a holiday already over, so planning what to eat on a trip, saying it is a month away, or seeing the man off on a trip do not fit."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 설날에 어떻게 하기로 했습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "삼촌, 저 이번 설에는 안 내려가면 안 될까요?"
+        },
+        {
+          "s": "남",
+          "t": "왜? 또 취직 얘기 들을까 봐 그러는구나."
+        },
+        {
+          "s": "여",
+          "t": "네. 작년에 친척 어른들이 한마디씩 하시는데, 덕담인지 잔소리인지……."
+        },
+        {
+          "s": "남",
+          "t": "하긴, 나도 네 나이 때는 결혼 얘기가 제일 듣기 싫었어. 그럼 이렇게 하자. 할머니가 너 떡국 먹이시겠다고 기다리시니까 아침에 와서 세배만 드리고 가. 친척들은 오후에 오시잖아."
+        },
+        {
+          "s": "여",
+          "t": "그럼 마주칠 일은 없겠네요. 그렇게 할게요."
+        }
+      ],
+      "k": "Woman: Uncle, would it be all right if I didn't come down this Lunar New Year?\nMan: Why? You're afraid of hearing about getting a job again, aren't you?\nWoman: Yes. Last year the older relatives each had something to say, and I couldn't tell if it was good wishes or nagging...\nMan: Well, at your age I hated hearing about marriage most of all. Let's do this, then. Your grandmother is waiting to feed you rice-cake soup, so come in the morning, just make your New Year's bow and go. The relatives come in the afternoon.\nWoman: Then I won't run into them. I'll do that.",
+      "options": [
+        "오전에만 할머니를 뵙고 간다.",
+        "오후에 친척들과 함께 식사한다.",
+        "내려가지 않고 전화로 인사한다.",
+        "삼촌과 함께 취직자리를 알아본다."
+      ],
+      "answer": 0,
+      "explain": "The uncle suggests '아침에 와서 세배만 드리고 가', and she answers '그렇게 할게요'. She wants to avoid the relatives who come in the afternoon, she does decide to go, and getting a job is only the topic she dislikes."
     }
   ]
 }

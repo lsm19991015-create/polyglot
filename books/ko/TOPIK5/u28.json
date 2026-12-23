@@ -379,6 +379,60 @@
       ],
       "answer": 3,
       "explain": "The writer concludes that management means daily checking and that even a late realization is valuable. A good location did not guarantee success, a bigger menu did not help, and the writer wishes to have asked an expert earlier."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "재고가 이렇게 쌓이고서야 주문을 너무 많이 했다는 걸 깨달았어요."
+        }
+      ],
+      "k": "Woman: It wasn't until stock piled up like this that I realized I had ordered too much.",
+      "options": [
+        "지금이라도 주문량을 줄이면 괜찮아질 거예요.",
+        "물건이 부족하다니 얼른 더 주문해야겠네요.",
+        "그러게요. 주문하기 전에 깨달아서 다행이에요.",
+        "재고가 하나도 없으니 정산은 간단하겠어요."
+      ],
+      "answer": 0,
+      "explain": "She regrets over-ordering, so consoling her that cutting orders now will help ('지금이라도 주문량을 줄이면') is natural. Stock is excessive, not short or gone, and she realized it only after ordering, not before."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 이 가게의 가장 큰 문제가 무엇이라고 봅니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "상담해 보니 매출 자체는 나쁘지 않으시네요. 한 달에 1,500만 원이면 이 골목에서는 상위권이에요."
+        },
+        {
+          "s": "남",
+          "t": "그런데 왜 매달 적자가 날까요?"
+        },
+        {
+          "s": "여",
+          "t": "임대료가 500만 원이에요. 매출의 3분의 1이죠. 보통은 15퍼센트를 넘기면 위험하다고 봅니다. 계약하기 전에 계산해 보셨어야 했는데요."
+        },
+        {
+          "s": "남",
+          "t": "유동 인구가 많다는 말만 듣고 덜컥 계약했거든요. 문을 닫을 지경이 되어서야 알겠네요."
+        },
+        {
+          "s": "여",
+          "t": "계약이 석 달 뒤에 끝나니까, 단골이 따라올 만한 가까운 곳으로 옮기는 걸 검토해 보세요."
+        }
+      ],
+      "k": "Woman: From our consultation, your sales themselves aren't bad. 15 million won a month puts you near the top on this street.\nMan: Then why am I in the red every month?\nWoman: Your rent is 5 million won. That's a third of your sales. Usually anything over 15 percent is considered risky. You should have worked that out before signing.\nMan: I signed on impulse just because I heard there was a lot of foot traffic. I only understand it now that I'm on the verge of closing.\nWoman: Your lease ends in three months, so consider moving somewhere close enough for your regulars to follow.",
+      "options": [
+        "단골손님이 다른 가게로 옮겨 간 것",
+        "매출에 비해 임대료가 너무 비싼 것",
+        "골목에 지나다니는 사람이 적은 것",
+        "매출이 주변 가게보다 많이 낮은 것"
+      ],
+      "answer": 1,
+      "explain": "She points out that the rent is '매출의 3분의 1', while over 15 percent is considered risky. Sales are near the top on the street, there is said to be plenty of foot traffic, and regulars have not left: she hopes they will follow the shop."
     }
   ]
 }

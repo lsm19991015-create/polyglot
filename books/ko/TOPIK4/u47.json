@@ -364,6 +364,56 @@
       ],
       "answer": 1,
       "explain": "The essay explains why text messages cause misunderstandings and recommends clear expression and quickly resolving them. It does not say calls are always more convenient, nor does it praise short replies."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "아까 표정이 안 좋으시던데, 저한테 화나셨어요?"
+        }
+      ],
+      "k": "Woman: You didn't look happy earlier. Are you angry with me?",
+      "options": [
+        "화가 났다기보다는 좀 피곤해서 그랬어요.",
+        "화를 낸 건 저니까 사과하지 않으셔도 돼요.",
+        "네, 화가 다 풀리셨다니 저도 마음이 놓여요.",
+        "아니요, 표정이 좋으셔서 저도 기분이 좋았어요."
+      ],
+      "answer": 0,
+      "explain": "She asks if the listener was angry, and '화가 났다기보다는 좀 피곤해서 그랬어요' clears it up. She has not apologized, it is not her anger that is in question, and the look she is asking about was the listener's own bad one, not a happy look on her face."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 남자에게 어떻게 하라고 했습니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "은주 씨가 내 문자에 답이 없어. 내가 뭘 잘못했나?"
+        },
+        {
+          "s": "여",
+          "t": "뭐라고 보냈는데 그래?"
+        },
+        {
+          "s": "남",
+          "t": "발표가 끝났다길래 잘했다고 칭찬한다는 게 잘났다고 보냈더라고. 지금 보니까 오타야."
+        },
+        {
+          "s": "여",
+          "t": "아이고, 그건 비꼬는 말로 들리지. 문자 말고 전화해서 설명해. 목소리를 들으면 오해가 풀릴 거야."
+        }
+      ],
+      "k": "Man: Eunju isn't answering my text. Did I do something wrong?\nWoman: What did you send?\nMan: I heard the presentation was over, and I meant to say \"well done\", but I sent \"aren't you something\". I see now it was a typo.\nWoman: Oh dear, that sounds sarcastic. Don't text, call and explain. Hearing your voice will clear up the misunderstanding.",
+      "options": [
+        "문자를 다시 보내 사과하라고 했다.",
+        "전화해서 오해를 풀라고 했다.",
+        "답장이 올 때까지 기다리라고 했다.",
+        "직접 만나서 발표를 도와주라고 했다."
+      ],
+      "answer": 1,
+      "explain": "She says '문자 말고 전화해서 설명해', so he should call. That rules out another text, she does not tell him to wait for a reply, and the presentation is already over."
     }
   ]
 }

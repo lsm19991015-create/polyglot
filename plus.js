@@ -10,7 +10,7 @@
    State: state.plus["<kind>/<lang>/<id>"] = {s: percent or 1, d: day}, and for writing {t: draft, c: "101" checks}. */
 (()=>{
 const KINDS={write:["쓰기 연습","시험의 쓰기 문제를 직접 써 보고 모범 답안과 비교합니다.","pen"],read:["짧은 글 읽기","급수에 맞는 짧은 글을 읽고 확인 문제를 풉니다.","book"],oral:["말하기 시험","준비 시간과 답변 시간에 맞춰 녹음하고 모범 답안과 비교합니다.","mic"],life:["생활·취업 한국어","한국에서 살고 일할 때 필요한 대화와 단어입니다. EPS-TOPIK과 사회통합프로그램 준비에 맞췄습니다.","brief"],story:["이어지는 이야기","같은 인물이 나오는 열 편짜리 이야기를 한 편씩 읽고 듣습니다.","textbook"],kanji:["한자 익히기","급수별 한자의 뜻과 음, 읽기, 획순을 익히고 화면에 써 봅니다.","pen"],sound:["발음 구별","헷갈리는 두 소리를 듣고 구별합니다.","headphones"],idiom:["관용구와 속담","뜻과 유래, 쓰는 상황을 익히고 퀴즈로 확인합니다.","chat"],photo:["사진 묘사","실제 사진을 보고 가장 알맞은 설명을 듣고 고릅니다.","image"]};
-const OF={write:["ja","ko","en","zh"],read:["ja","ko","en","zh"],oral:["ja","ko","en","zh"],life:["ko"],photo:["en"],story:["ja","en","zh"],kanji:["ja","zh"],sound:["ja","ko","en","zh"],idiom:["ja","en","zh"]};
+const OF={write:["ja","ko","en","zh"],read:["ja","ko","en","zh"],oral:["ja","ko","en","zh"],life:["ko"],photo:["en"],story:["ja","ko","en","zh"],kanji:["ja","zh"],sound:["ja","ko","en","zh"],idiom:["ja","ko","en","zh"]};
 const ATTR={ja:"ja",ko:"ko",en:"en",zh:"zh-CN"},S=t=>'<span>'+esc(t)+'</span>',B=()=>globalThis.PolyglotBook,V=()=>globalThis.PolyglotVoice;
 const T=(lang,t,cls="")=>'<span lang="'+ATTR[lang]+'" translate="no"'+(cls?' class="'+cls+'"':'')+'>'+esc(t)+'</span>';
 const T8=x=>globalThis.PolyglotI18n?.tr(x)??x;

@@ -364,6 +364,56 @@
       ],
       "answer": 1,
       "explain": "Starting before the elders looks rude: 어른보다 먼저 먹기 시작하면 예의가 없어 보입니다. The other three are all things the guide recommends."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "손님, 어떤 음식으로 하시겠어요?"
+        }
+      ],
+      "k": "Man: Which dish would you like to order?",
+      "options": [
+        "부모님을 모시고 왔어요.",
+        "갈비찜으로 할게요.",
+        "저쪽 자리에 앉을게요.",
+        "네, 아주 맛있었어요."
+      ],
+      "answer": 1,
+      "explain": "The waiter asks what the customer will order, so '갈비찜으로 할게요' is right. The others tell who came along, where to sit and how the food was after eating."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 선물에 대해 뭐라고 했어요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "다음 주에 남자 친구 부모님을 처음 뵙는데 걱정이에요."
+        },
+        {
+          "s": "남",
+          "t": "고개를 숙여서 정중하게 인사드리세요. 식사는 어른이 먼저 수저를 드신 다음에 시작하고요."
+        },
+        {
+          "s": "여",
+          "t": "선물은 뭐가 좋을까요?"
+        },
+        {
+          "s": "남",
+          "t": "남자 친구에게 먼저 물어보세요. 부모님이 뭘 좋아하시는지 제일 잘 알잖아요."
+        }
+      ],
+      "k": "Woman: I'm meeting my boyfriend's parents for the first time next week, and I'm worried.\nMan: Bow your head and greet them politely. And start eating only after the elders have picked up their spoons.\nWoman: What would be a good gift?\nMan: Ask your boyfriend first. He knows best what his parents like, doesn't he?",
+      "options": [
+        "부모님께 여쭤보세요.",
+        "비싼 물건을 사세요.",
+        "남자 친구에게 물어보세요.",
+        "선물은 나중에 드리세요."
+      ],
+      "answer": 2,
+      "explain": "The man says '남자 친구에게 먼저 물어보세요'. He does not tell her to ask the parents themselves, to buy something expensive or to give the gift later."
     }
   ]
 }

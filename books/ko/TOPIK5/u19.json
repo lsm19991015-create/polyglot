@@ -379,6 +379,44 @@
       ],
       "answer": 1,
       "explain": "The text announces recruitment, the application period, the selection process and the prizes. It does not promote an album, complain about results or analyze ratings."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "예선을 거쳐 드디어 본선에 진출하게 됐어요. 다음 주에 생중계된대요."
+        }
+      ],
+      "k": "Man: I got through the preliminaries and I'm finally in the main round. They say it'll be broadcast live next week.",
+      "options": [
+        "안타깝네요. 내년에 다시 접수해 보세요.",
+        "우승 상금은 벌써 다 쓰셨어요?",
+        "벌써 방송이 끝났다니 너무 아쉽네요.",
+        "축하해요! 방송 보면서 꼭 투표할게요."
+      ],
+      "answer": 3,
+      "explain": "Reaching the main round is good news and the broadcast is next week, so '축하해요! 방송 보면서 꼭 투표할게요' fits. The contestant has not been eliminated, has not won prize money yet, and the broadcast has not happened."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n예선은 어떻게 진행됩니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "제10회 청소년 노래 경연 대회 참가자를 모집합니다. 만 13세에서 18세에 이르기까지 누구나 신청할 수 있습니다. 접수는 5월 한 달간 홈페이지에서 받습니다. 6월에 영상 심사로 예선을 치르고, 7월 본선에서 열 팀을 선발합니다. 결선은 8월 15일 시민 회관에서 열리며, 심사 위원 점수 70퍼센트와 관객 투표 30퍼센트로 우승자를 가립니다. 우승 상금은 300만 원입니다."
+        }
+      ],
+      "k": "Woman: We are recruiting participants for the 10th Youth Singing Contest. Anyone from 13 to 18 years old can apply. Applications are accepted on our website throughout May. The preliminary round is a video screening in June, and ten teams will be selected in the main round in July. The final will be held on August 15 at the Civic Hall, and the winner will be decided by judges' scores (70 percent) and audience votes (30 percent). The winner receives 3 million won.",
+      "options": [
+        "참가자가 보낸 영상을 보고 심사한다.",
+        "시민 회관 무대에서 직접 노래한다.",
+        "관객 투표만으로 열 팀을 뽑는다.",
+        "홈페이지에서 관객이 점수를 준다."
+      ],
+      "answer": 0,
+      "explain": "It says '6월에 영상 심사로 예선을 치르고', so the preliminary is judged by video. The Civic Hall stage is for the final, the ten teams are chosen in the main round, and audience votes count for 30 percent only in the final."
     }
   ]
 }

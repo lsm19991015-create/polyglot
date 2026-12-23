@@ -373,6 +373,44 @@
       ],
       "answer": 3,
       "explain": "The experts say the parking problem and green space need not conflict and that transparency wins trust. The other options contradict the article, which has experts urging alternatives and the city planning two hearings."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "공원 자리에 주차장을 짓는 계획을 철회하라는 목소리가 높대요."
+        }
+      ],
+      "k": "Woman: I hear there are strong calls to withdraw the plan to build a car park where the park is.",
+      "options": [
+        "다행이네요. 다들 주차장을 빨리 지으라고 하는군요.",
+        "그럴 만해요. 주민들 의견도 안 듣고 정했다잖아요.",
+        "그럼 공원은 벌써 주차장으로 바뀌어 있겠네요.",
+        "네, 주민들이 그 계획을 칭찬하는 이유가 뭘까요?"
+      ],
+      "answer": 1,
+      "explain": "Calls to withdraw the plan mean opposition, so '그럴 만해요' with the reason that residents were not consulted is natural. People are not urging quick construction or praising the plan, and a plan people want withdrawn has not yet been carried out."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 말하는 내용의 중심 생각은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "저는 하늘마을 주민 대표입니다. 저희는 마을 뒷산 개발을 무조건 반대하는 것이 아닙니다. 일자리가 생긴다면 저희에게도 좋은 일이니까요. 그러나 시는 소음과 산림 훼손에 대한 조사 결과를 한 번도 공개하지 않았습니다. 숨기는 것이 없다면 왜 보여 주지 못합니까? 조사 결과를 투명하게 밝히고, 이달 안에 공청회를 열 것을 촉구합니다."
+        }
+      ],
+      "k": "Woman: I represent the residents of Haneul Village. We are not opposed to developing the hill behind our village no matter what. If it creates jobs, that's good for us too. But the city has never once released the findings on noise and damage to the forest. If there's nothing to hide, why can't it show us? We urge the city to disclose the findings openly and hold a public hearing within this month.",
+      "options": [
+        "마을 뒷산 개발은 무조건 중단해야 한다.",
+        "개발로 생긴 일자리는 주민에게 줘야 한다.",
+        "시는 정보를 공개하고 의견을 들어야 한다.",
+        "주민들이 소음을 직접 조사해야 한다."
+      ],
+      "answer": 2,
+      "explain": "Her demand is '조사 결과를 투명하게 밝히고, 이달 안에 공청회를 열 것을 촉구합니다': release the information and hear people's views. She says they do not oppose development unconditionally, she welcomes jobs but does not demand them for residents, and she wants the city's findings, not a survey by residents."
     }
   ]
 }

@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "대문 비밀번호는 예약 문자에 적혀 있습니다. The drawer holds towels and a hairdryer, and the guide does not mention the wall by the gate or the wooden hall for the code."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "방이 좀 추운데 창문이 열려 있어요?"
+        }
+      ],
+      "k": "Woman: The room is a bit cold. Is the window open?",
+      "options": [
+        "네, 제가 닫을게요.",
+        "네, 방이 두 개예요.",
+        "아니요, 벽이 하얘요.",
+        "아니요, 수건이 있어요."
+      ],
+      "answer": 0,
+      "explain": "The woman is cold and asks if the window is open, so '네, 제가 닫을게요' (Yes, I'll close it) solves the problem. The number of rooms, the colour of the wall and a towel say nothing about the window."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n들은 내용과 같은 것은 무엇이에요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "체크인하고 싶은데요. 이민호예요."
+        },
+        {
+          "s": "여",
+          "t": "네, 이 층 끝 방이에요. 문은 열려 있어요. 수건은 욕실에 있고요."
+        },
+        {
+          "s": "남",
+          "t": "밤에 춥지 않아요?"
+        },
+        {
+          "s": "여",
+          "t": "괜찮아요. 보일러가 켜져 있어서 바닥이 따뜻해요. 조식은 여덟 시부터 마당 옆 식당에서 드세요."
+        }
+      ],
+      "k": "Man: I'd like to check in. My name is Lee Minho.\nWoman: Yes, it's the room at the end of the second floor. The door is open. The towels are in the bathroom.\nMan: Isn't it cold at night?\nWoman: It's fine. The boiler is on, so the floor is warm. Breakfast is from eight in the dining room next to the yard.",
+      "options": [
+        "방문이 닫혀 있어요.",
+        "방바닥이 따뜻해요.",
+        "조식은 방에서 먹어요.",
+        "수건은 서랍에 있어요."
+      ],
+      "answer": 1,
+      "explain": "'보일러가 켜져 있어서 바닥이 따뜻해요' matches. The door is open, breakfast is eaten in the dining room by the yard, and the towels are in the bathroom."
     }
   ]
 }

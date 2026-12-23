@@ -385,6 +385,60 @@
       ],
       "answer": 0,
       "explain": "The text concludes that court language was a system of raising others and lowering oneself within a strict hierarchy, which shows how refined Korean honorifics are. It says it was not mere decoration, that dramas exaggerate, and that daily speech was likely softer."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "전하, 흉년으로 백성들이 굶주리고 있사옵니다. 통촉하여 주시옵소서."
+        }
+      ],
+      "k": "Man: Your Majesty, the people are starving because of the poor harvest. We beseech you to consider their plight.",
+      "options": [
+        "망극하옵니다. 분부대로 거행하겠나이다.",
+        "백성이 배불리 먹는다니 참으로 다행이로다.",
+        "알겠다. 곳간을 열어 곡식을 나누어 주어라.",
+        "소신이 전하께 그대로 아뢰겠사옵니다."
+      ],
+      "answer": 2,
+      "explain": "The listener is the king, so a king's order in plain speech ('나누어 주어라') fits. '망극하옵니다' and '전하께 … 아뢰겠사옵니다' are words of a subject, and the people are starving, not well fed."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n마마가 식사를 하지 않는 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "마마께서 어제부터 수라를 통 드시지 않으니 걱정이오."
+        },
+        {
+          "s": "남",
+          "t": "어디 편찮으신 게요?"
+        },
+        {
+          "s": "여",
+          "t": "아니오. 흉년에 백성이 굶는데 홀로 배불리 먹을 수 없다 하시며 상을 물리셨소."
+        },
+        {
+          "s": "남",
+          "t": "그럼 전하께 아뢰어야 하지 않겠소?"
+        },
+        {
+          "s": "여",
+          "t": "마마께서 절대 알리지 말라 분부하셨소."
+        }
+      ],
+      "k": "Woman: I am worried, for Her Majesty has eaten nothing at all since yesterday.\nMan: Is she unwell?\nWoman: No. She sent her table away, saying she cannot fill her stomach alone while the people starve in a year of poor harvest.\nMan: Then should we not inform His Majesty?\nWoman: She has commanded us never to let him know.",
+      "options": [
+        "몸이 아파서 입맛을 잃어서",
+        "전하께 꾸중을 들어 속상해서",
+        "궁중에 먹을 것이 다 떨어져서",
+        "굶주리는 백성이 마음에 걸려서"
+      ],
+      "answer": 3,
+      "explain": "'백성이 굶는데 홀로 배불리 먹을 수 없다 하시며' is the reason. Asked about illness the woman says '아니오', the king does not even know, and food was served but sent away, so it has not run out."
     }
   ]
 }

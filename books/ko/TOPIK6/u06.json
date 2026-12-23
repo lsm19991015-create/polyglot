@@ -379,6 +379,56 @@
       ],
       "answer": 1,
       "explain": "The second paragraph says a certain elder minister chose his words for ten days before speaking. The orators used metaphors only where necessary, they answered counterarguments calmly instead of raising their voices, and the author describes today as an age in which words overflow."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "단언하건대 이 계획은 반드시 성공합니다."
+        }
+      ],
+      "k": "Man: I can say with certainty that this plan will succeed.",
+      "options": [
+        "왜 실패할 거라고 보시는 겁니까?",
+        "아직 결과를 장담 못 하시는군요.",
+        "그렇게 확신하시는 근거가 무엇입니까?",
+        "언제 그렇게 크게 성공하셨습니까?"
+      ],
+      "answer": 2,
+      "explain": "The man firmly predicts success, so asking for the grounds ('근거가 무엇입니까') is natural. The man does not expect failure, is not hesitant, and the plan has not succeeded yet."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 연설문을 어떻게 고쳐야 합니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "내일 할 연설문인데 좀 봐 주시겠어요? 근거가 부족하지는 않은지요."
+        },
+        {
+          "s": "여",
+          "t": "논지도 일관되고 통계도 충분히 인용하셨네요. 그런데 소리 내어 읽어 본즉 문장이 너무 길어요. 청중은 눈이 아니라 귀로 듣잖아요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 비유를 더 넣어 볼까요?"
+        },
+        {
+          "s": "여",
+          "t": "그보다 문장을 짧게 끊는 게 먼저예요."
+        }
+      ],
+      "k": "Man: This is my speech for tomorrow. Could you take a look? I wonder if it lacks evidence.\nWoman: Your argument is consistent and you've quoted plenty of statistics. But when I read it aloud, the sentences are too long. The audience takes it in with their ears, not their eyes.\nMan: Then shall I add more metaphors?\nWoman: Before that, you need to break the sentences up.",
+      "options": [
+        "통계 자료를 더 인용한다.",
+        "새로운 비유를 넣는다.",
+        "논지를 일관되게 바꾼다.",
+        "긴 문장을 짧게 나눈다."
+      ],
+      "answer": 3,
+      "explain": "The woman says '문장을 짧게 끊는 게 먼저예요'. The statistics are already sufficient ('충분히'), the idea of adding metaphors is set aside with '그보다', and the argument is already consistent ('논지도 일관되고')."
     }
   ]
 }

@@ -364,6 +364,56 @@
       ],
       "answer": 3,
       "explain": "The croissant was disappointing and the price is high, but the writer says 기다린 보람이 있었어요 and plans to go back. The bread is described as expensive, the potato bread was a hit, and the writer will return."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "그 빵집은 줄이 너무 길어 가지고 그냥 돌아왔어요."
+        }
+      ],
+      "k": "Woman: The line at that bakery was so long that I just came back.",
+      "options": [
+        "그럼 빵은 못 먹어 봤겠네요.",
+        "그래서 직접 먹어 보니까 어땠어요?",
+        "기다리지 않고 바로 사서 좋았겠어요.",
+        "손님이 없어서 문을 일찍 닫았군요."
+      ],
+      "answer": 0,
+      "explain": "'그냥 돌아왔어요' means she came back without buying anything, so '빵은 못 먹어 봤겠네요' fits. She did not taste the bread or buy it quickly, and a long line means there were many customers, not none."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 이 떡볶이집을 어떻게 생각합니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "역 앞에 새로 생긴 떡볶이집 가 봤어요? 정말 맛있다던데요."
+        },
+        {
+          "s": "여",
+          "t": "네, 한 시간이나 기다려 가지고 먹었어요. 그런데 막상 먹어 보니까 다른 집이랑 비슷했어요."
+        },
+        {
+          "s": "남",
+          "t": "그래요? 값은 어때요?"
+        },
+        {
+          "s": "여",
+          "t": "값은 싼 편이에요. 하지만 굳이 줄을 서서 먹을 정도는 아니에요."
+        }
+      ],
+      "k": "Man: Have you been to the new tteokbokki place in front of the station? I heard it's really good.\nWoman: Yes, I waited a whole hour to eat there. But when I actually tried it, it was about the same as other places.\nMan: Really? How are the prices?\nWoman: They're on the cheap side. But it's not worth standing in line for.",
+      "options": [
+        "다른 집보다 훨씬 맛있다.",
+        "오래 기다려서 먹을 정도는 아니다.",
+        "맛에 비해서 값이 너무 비싸다.",
+        "손님이 적어서 조용하고 좋다."
+      ],
+      "answer": 1,
+      "explain": "The woman says '굳이 줄을 서서 먹을 정도는 아니에요'. She found the taste '다른 집이랑 비슷했어요', said the prices are cheap, and waited an hour, so there were many customers."
     }
   ]
 }

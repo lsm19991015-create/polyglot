@@ -364,6 +364,60 @@
       ],
       "answer": 2,
       "explain": "Daniel writes 열한 시나 한 시 반에 가세요 because the shop is crowded with students at lunchtime."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "여기 메뉴가 많네요. 뭐 먹을래요?"
+        }
+      ],
+      "k": "Woman: There are a lot of things on the menu here. What would you like to eat?",
+      "options": [
+        "네, 많이 먹었어요.",
+        "분식집이 학교 앞에 있어요.",
+        "저는 쫄면을 먹을래요.",
+        "아니요, 메뉴가 아니에요."
+      ],
+      "answer": 2,
+      "explain": "'뭐 먹을래요?' asks what the listener wants to eat, so '저는 쫄면을 먹을래요' fits. '많이 먹었어요' is about the past, '학교 앞에 있어요' gives a place, and '메뉴가 아니에요' does not choose a food."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n모두 얼마예요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "떡볶이 이 인분하고 김밥 하나 주세요."
+        },
+        {
+          "s": "남",
+          "t": "네, 떡볶이는 일 인분에 사천 원, 김밥은 삼천 원이에요. 떡볶이에 치즈를 추가하실래요? 치즈는 천 원이에요."
+        },
+        {
+          "s": "여",
+          "t": "네, 치즈도 하나 추가해 주세요."
+        },
+        {
+          "s": "남",
+          "t": "음료수는요?"
+        },
+        {
+          "s": "여",
+          "t": "음료수는 괜찮아요."
+        }
+      ],
+      "k": "Woman: Two servings of tteokbokki and one gimbap, please.\nMan: OK. Tteokbokki is 4,000 won per serving, and gimbap is 3,000 won. Would you like to add cheese to the tteokbokki? Cheese is 1,000 won.\nWoman: Yes, please add one cheese, too.\nMan: And drinks?\nWoman: No drinks, thanks.",
+      "options": [
+        "만 천 원",
+        "팔천 원",
+        "만 육천 원",
+        "만 이천 원"
+      ],
+      "answer": 3,
+      "explain": "Two servings of tteokbokki are 8,000 won ('일 인분에 사천 원'), gimbap is 3,000 and cheese is 1,000: 12,000 won in all. '만 천 원' leaves out the cheese, and '팔천 원' counts only the tteokbokki. '만 육천 원' is too much."
     }
   ]
 }

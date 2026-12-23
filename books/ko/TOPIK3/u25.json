@@ -364,6 +364,56 @@
       ],
       "answer": 3,
       "explain": "The guide begins and ends with the same idea: think about the recipient's taste and life first, because the thought matters more than the price. Pre-ordering and health foods are only examples."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "할머니 생신 선물로 뭐가 좋을까요? 치아가 좀 약하세요."
+        }
+      ],
+      "k": "Woman: What would be good for my grandmother's birthday present? Her teeth are a bit weak.",
+      "options": [
+        "저라면 딱딱한 견과류를 사 드릴 거예요.",
+        "할머니께서 벌써 고맙다고 하셨어요.",
+        "저라면 부드러운 떡을 사 드릴 거예요.",
+        "작년 생신에도 할머니를 찾아뵀어요."
+      ],
+      "answer": 2,
+      "explain": "She asks for a suggestion for someone with weak teeth, so '부드러운 떡' (soft rice cake) suits. Hard nuts would be difficult to chew. The present has not been given yet, so there are no thanks yet, and last year's visit does not suggest a present."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 산 선물은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "부모님께 드릴 추석 선물은 샀어요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 홍삼을 사려다가 집에 많이 있다고 하셔서 그만뒀어요. 한우는 너무 비쌌고요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 뭘 샀어요?"
+        },
+        {
+          "s": "여",
+          "t": "한과 세트요. 포장도 고급스럽고, 사은품으로 식용유도 주더라고요."
+        }
+      ],
+      "k": "Man: Did you buy the Chuseok present for your parents?\nWoman: Yes. I was going to buy red ginseng, but they said they have a lot at home, so I gave up on that. And Korean beef was too expensive.\nMan: So what did you buy?\nWoman: A set of traditional sweets. The packaging looks classy, and they even gave me cooking oil as a free gift.",
+      "options": [
+        "홍삼",
+        "한우",
+        "식용유",
+        "한과"
+      ],
+      "answer": 3,
+      "explain": "When asked what she bought, the woman answers '한과 세트요'. She gave up on red ginseng because her parents already have a lot, Korean beef was too expensive, and the cooking oil was a free gift."
     }
   ]
 }

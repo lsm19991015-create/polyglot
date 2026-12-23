@@ -364,6 +364,60 @@
       ],
       "answer": 1,
       "explain": "The notice lists ways to prevent house fires in winter and what to do if one breaks out. It does not introduce a fire station, sell heaters or take sign-ups for a class."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "부엌에서 탄내가 나지 않아요?"
+        }
+      ],
+      "k": "Man: Don't you smell something burning in the kitchen?",
+      "options": [
+        "앗, 냄비를 불에 올려놓은 채 잊고 있었어요!",
+        "네, 꽃향기가 정말 좋아서 두 송이 샀어요.",
+        "아니요, 저는 안 탔어요. 여기까지 걸어왔어요.",
+        "네, 부엌이 추워서 아까 창문을 닫았어요."
+      ],
+      "answer": 0,
+      "explain": "'탄내' is the smell of burning, so suddenly remembering the pot left on the stove, '불에 올려놓은 채 잊고 있었어요', is natural. It is not the scent of flowers. '저는 안 탔어요' is about riding a vehicle, which only sounds similar, and closing a window does not explain the smell."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 남자에게 가장 먼저 무엇을 하라고 했습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "손이 왜 그래요? 빨갛네요."
+        },
+        {
+          "s": "남",
+          "t": "잠깐 전화를 받는 사이에 국이 끓어 넘쳐서요. 급하게 냄비를 잡다가 데었어요."
+        },
+        {
+          "s": "여",
+          "t": "연고부터 바르면 안 돼요. 먼저 흐르는 찬물에 십 분 이상 식히세요."
+        },
+        {
+          "s": "남",
+          "t": "얼음을 대고 있으면 안 돼요?"
+        },
+        {
+          "s": "여",
+          "t": "얼음은 피부에 안 좋아요. 물로 충분히 식힌 다음에 병원에 가 보세요."
+        }
+      ],
+      "k": "Woman: What happened to your hand? It's red.\nMan: The soup boiled over while I was on the phone for a moment. I grabbed the pot in a hurry and got burned.\nWoman: You shouldn't put ointment on first. First cool it under cold running water for at least ten minutes.\nMan: Can't I hold ice on it?\nWoman: Ice isn't good for the skin. Cool it well with water and then go to a clinic.",
+      "options": [
+        "손에 연고를 바르라고",
+        "찬물로 손을 식히라고",
+        "얼음을 손에 대라고",
+        "바로 병원에 가라고"
+      ],
+      "answer": 1,
+      "explain": "The woman says '먼저 흐르는 찬물에 십 분 이상 식히세요'. She says not to start with ointment, she says ice is not good for the skin, and the clinic comes after cooling the hand with water."
     }
   ]
 }

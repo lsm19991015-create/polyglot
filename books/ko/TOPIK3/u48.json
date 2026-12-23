@@ -364,6 +364,44 @@
       ],
       "answer": 1,
       "explain": "The text says of Part 3, 직접 한글 글자를 디자인해 보는 체험 공간도 마련되어 있습니다. Part 1 shows the background and a video, Part 2 displays artifacts, and the information desk is where guided tours start."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "어제 박물관에서 한글에 관해 뭘 새로 알게 됐어요?"
+        }
+      ],
+      "k": "Woman: What new things did you learn about Hangeul at the museum yesterday?",
+      "options": [
+        "박물관이 지하철역에서 아주 가깝더군요.",
+        "자음이 발음 기관의 모양에서 나왔더군요.",
+        "주말이라서 관람객이 정말 많더군요.",
+        "전시관 안에 있는 카페가 조용하더군요."
+      ],
+      "answer": 1,
+      "explain": "She asks what was learned about Hangeul, so '자음이 발음 기관의 모양에서 나왔더군요' (the consonants came from the shapes of the speech organs) answers it. The distance to the station, the number of visitors and the quiet cafe are about the museum, not about Hangeul."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n세종대왕은 왜 훈민정음을 만들었습니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 전시관에서는 한글에 관한 유물을 보실 수 있습니다. 옛날 백성들은 한자가 너무 어려워서 글을 읽거나 쓰지 못하는 경우가 많았습니다. 세종대왕은 이것을 안타깝게 생각해서 누구나 쉽게 배울 수 있는 훈민정음을 창제했습니다. 안쪽 방에는 옛날 활자도 있습니다. 사진은 찍으셔도 되지만 유물은 만지지 말아 주십시오."
+        }
+      ],
+      "k": "Man: In this exhibition hall you can see historical items related to Hangeul. In the old days Chinese characters were so difficult that many ordinary people could not read or write. King Sejong felt sorry about this, so he created Hunminjeongeum, which anyone could learn easily. In the inner room there are also old printing types. You may take photos, but please do not touch the exhibits.",
+      "options": [
+        "백성들에게 한자를 널리 알리려고",
+        "옛날 활자를 더 많이 만들려고",
+        "백성들이 글을 쉽게 배우게 하려고",
+        "귀한 유물을 오래 보존하려고"
+      ],
+      "answer": 2,
+      "explain": "He says many people could not read or write and that the king made '누구나 쉽게 배울 수 있는 훈민정음'. Chinese characters were the difficulty, not something he wanted to spread. The printing types and other items are only things on display."
     }
   ]
 }

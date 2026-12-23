@@ -364,6 +364,60 @@
       ],
       "answer": 3,
       "explain": "Rule 3 says 떠들거나 통화하면 안 됩니다. Drinking water, reading and charging a laptop at the laptop seats are all allowed."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "실례합니다. 여기에 앉아도 돼요?"
+        }
+      ],
+      "k": "Man: Excuse me. May I sit here?",
+      "options": [
+        "네, 앉으면 안 돼요.",
+        "아니요, 의자가 아니에요.",
+        "네, 어제 앉았어요.",
+        "네, 앉으세요."
+      ],
+      "answer": 3,
+      "explain": "He asks for permission, so '네, 앉으세요' fits. '네, 앉으면 안 돼요' says yes and then forbids it, '의자가 아니에요' says what a thing is not, and '어제 앉았어요' is about yesterday."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n맞는 것은 뭐예요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 책하고 잡지를 빌리고 싶어요."
+        },
+        {
+          "s": "남",
+          "t": "책은 빌려도 되지만 잡지는 빌리면 안 돼요. 잡지는 열람실에서 읽으세요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 잡지를 복사해도 돼요?"
+        },
+        {
+          "s": "남",
+          "t": "네, 저기에서 복사해도 돼요. 회원증을 주시겠어요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 여기 있어요."
+        }
+      ],
+      "k": "Woman: I'd like to borrow this book and this magazine.\nMan: You may borrow the book, but you can't borrow magazines. Please read the magazine in the reading room.\nWoman: Then may I copy the magazine?\nMan: Yes, you may copy it over there. Could I have your membership card?\nWoman: Yes, here you are.",
+      "options": [
+        "잡지를 복사해도 돼요.",
+        "잡지를 빌려도 돼요.",
+        "여자는 회원증이 없어요.",
+        "열람실에서 잡지를 읽으면 안 돼요."
+      ],
+      "answer": 0,
+      "explain": "When she asks about copying the magazine, he says '네, 저기에서 복사해도 돼요'. '잡지는 빌리면 안 돼요', but it may be read in the reading room, and she hands over her membership card ('여기 있어요')."
     }
   ]
 }

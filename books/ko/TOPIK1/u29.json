@@ -364,6 +364,60 @@
       ],
       "answer": 0,
       "explain": "It lists five street foods, gives prices and places, and ends with 꼭 한번 가 보세요: it recommends street food to visitors."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 호떡 한번 드셔 보세요."
+        }
+      ],
+      "k": "Man: Please try this hotteok.",
+      "options": [
+        "네, 한번 드셔 보세요.",
+        "아니요, 호떡이 아니에요.",
+        "고맙습니다. 와, 맛있네요!",
+        "어제 호떡집을 구경했지요?"
+      ],
+      "answer": 2,
+      "explain": "He offers food to try, so thanking him and reacting to the taste, '고맙습니다. 와, 맛있네요!', fits. '한번 드셔 보세요' just gives the same offer back, and '호떡이 아니에요' and '구경했지요?' do not respond to the offer."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n두 사람은 이제 뭐 먹을 거예요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "리사 씨, 붕어빵 먹어 봤지요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 지난겨울에 먹어 봤어요. 아주 달콤했어요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 닭꼬치도 먹어 봤어요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 못 먹어 봤어요. 어디에서 팔아요?"
+        },
+        {
+          "s": "남",
+          "t": "저기 노점에서 팔아요. 지금 같이 먹으러 가요."
+        }
+      ],
+      "k": "Man: Lisa, you've tried bungeoppang, right?\nWoman: Yes, I tried it last winter. It was very sweet.\nMan: Then have you tried chicken skewers, too?\nWoman: No, I haven't. Where do they sell them?\nMan: At that street stall over there. Let's go and have some now.",
+      "options": [
+        "붕어빵",
+        "계란빵",
+        "군고구마",
+        "닭꼬치"
+      ],
+      "answer": 3,
+      "explain": "They are talking about '닭꼬치', which the woman has not tried, when the man says '지금 같이 먹으러 가요'. '붕어빵' is what she ate last winter. '계란빵' and '군고구마' are not mentioned."
     }
   ]
 }

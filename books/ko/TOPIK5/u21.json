@@ -379,6 +379,60 @@
       ],
       "answer": 1,
       "explain": "The text summarizes a proposal for a service, grounded in field research, that eases inventory management for small shops. It does not sell equipment, compare sales, or study smartphone users' ages."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "제안서는 잘 읽었습니다. 그런데 효과를 뒷받침할 근거가 좀 약하네요."
+        }
+      ],
+      "k": "Woman: I enjoyed reading your proposal. But the evidence backing up its effects is a little weak.",
+      "options": [
+        "네, 근거가 충분하다고 하시니 안심이 됩니다.",
+        "그럼 제안서를 언제쯤 읽어 보실 생각이세요?",
+        "네, 시범 운영 결과를 토대로 보완하겠습니다.",
+        "효과가 너무 강해서 걱정이라는 말씀이시군요."
+      ],
+      "answer": 2,
+      "explain": "She points out that the evidence is weak, so promising to strengthen it with '시범 운영 결과를 토대로 보완하겠습니다' responds to the criticism. She did not say the evidence was sufficient, she has already read the proposal, and what is weak is the evidence, not an effect that is too strong."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 먼저 할 일은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "사내 카페 제안서, 검토해 보셨어요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 취지는 좋은데 일정이 좀 무리예요. 두 달 만에 전 층에 설치하려면 예산도 부족하고요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 범위를 줄일까요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 이용자가 가장 많은 3층에서 먼저 시범으로 운영해 보죠. 그 결과를 토대로 나머지 층은 내년에 결정하고요. 우선 3층만 할 때 비용이 얼마나 드는지 다시 계산해 주세요."
+        },
+        {
+          "s": "남",
+          "t": "알겠습니다. 내일까지 뽑아 보겠습니다."
+        }
+      ],
+      "k": "Man: Have you gone over the proposal for the in-house café?\nWoman: Yes. The idea is good, but the schedule is a bit unreasonable. And the budget isn't enough to install one on every floor in two months.\nMan: Should we narrow the scope, then?\nWoman: Yes, let's run a trial first on the third floor, which has the most users. We'll decide on the other floors next year based on the results. First, please recalculate how much it would cost to do only the third floor.\nMan: All right. I'll have the figure by tomorrow.",
+      "options": [
+        "모든 층에 카페를 설치하기 시작한다.",
+        "이용자가 가장 많은 층을 조사한다.",
+        "내년 예산을 늘려 달라고 요청한다.",
+        "3층에만 설치하는 비용을 계산한다."
+      ],
+      "answer": 3,
+      "explain": "She asks '3층만 할 때 비용이 얼마나 드는지 다시 계산해 주세요' and he agrees to do it by tomorrow. Installing on all floors was judged unreasonable, they already know the third floor has the most users, and nobody asks for a bigger budget."
     }
   ]
 }

@@ -328,6 +328,79 @@
       ],
       "answer": 3,
       "explain": "N 차원에서 means 'as a matter of N': 환경 보호 차원에서. 로 보아 means 'judging from', 만 해도 means 'even just', and 이자 joins two roles. (Unit 50)"
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "어제 보낸 문자, 좀 차갑게 들렸다면 미안해요. 급하게 쓰느라고요."
+        }
+      ],
+      "k": "Woman: I'm sorry if the text I sent yesterday sounded cold. I was writing in a hurry.",
+      "options": [
+        "아니에요. 바쁘신가 보다 했어요.",
+        "괜찮아요. 제가 급하게 써서 죄송해요.",
+        "그래요? 문자를 안 보내셨다고요?",
+        "네, 따뜻하게 입으면 안 추울 거예요."
+      ],
+      "answer": 0,
+      "explain": "She apologizes for how her text sounded, and '아니에요. 바쁘신가 보다 했어요' says there were no hard feelings. She, not the listener, wrote it in a hurry; she says she did send it; and '차갑게' here is about tone, not the weather."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자에 대한 설명으로 맞는 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "자전거로 출퇴근한 지 한 달 됐지? 살 때는 비싸다고 고민하더니."
+        },
+        {
+          "s": "남",
+          "t": "응, 그런데 교통비만 해도 한 달에 팔만 원은 아끼더라. 사십만 원 줬으니까 다섯 달이면 본전이야."
+        },
+        {
+          "s": "여",
+          "t": "비 오는 날은 어떻게 해?"
+        },
+        {
+          "s": "남",
+          "t": "그날은 버스를 타. 매일 타야 한다고 생각하면 오래 못 하거든."
+        }
+      ],
+      "k": "Woman: You've been commuting by bicycle for a month now, right? You were worried it was expensive when you bought it.\nMan: Yes, but on transportation alone I save about 80,000 won a month. I paid 400,000, so it pays for itself in five months.\nWoman: What do you do on rainy days?\nMan: I take the bus then. If I thought I had to ride every day, I wouldn't keep it up for long.",
+      "options": [
+        "자전거를 팔만 원에 샀다.",
+        "비가 오면 버스로 출퇴근한다.",
+        "날씨와 상관없이 매일 자전거를 탄다.",
+        "다섯 달 전부터 자전거를 탔다."
+      ],
+      "answer": 1,
+      "explain": "Asked about rainy days he says '그날은 버스를 타'. The bicycle cost 400,000 won and 80,000 is what he saves each month, he does not ride every day, and he has been riding for one month; five months is how long it takes to recover the cost."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자의 말과 같은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "오늘 토론의 주제는 신입 사원 교육을 온라인으로만 하자는 것입니다. 먼저 찬성 측 말씀해 주시죠."
+        },
+        {
+          "s": "여",
+          "t": "온라인 교육은 비용이 적게 들고, 각자 이해할 때까지 반복해서 볼 수 있습니다. 물론 선배와 친해질 기회가 줄어든다는 지적은 타당합니다. 그러나 그것은 교육이 아니라 부서별 모임으로 해결할 문제입니다."
+        }
+      ],
+      "k": "Man: Today's debate is on the proposal to train new employees online only. Let's hear from the side in favor first.\nWoman: Online training costs less, and each person can watch it repeatedly until they understand. Of course, the point that there are fewer chances to get to know senior colleagues is valid. However, that is something to be solved through department gatherings, not through training.",
+      "options": [
+        "선배와 친해지려면 교육을 함께 받아야 한다.",
+        "온라인 교육은 비용이 많이 드는 것이 문제다.",
+        "온라인 교육은 여러 번 볼 수 있어서 좋다.",
+        "부서별 모임은 온라인으로 하는 것이 좋다."
+      ],
+      "answer": 2,
+      "explain": "She lists as an advantage '각자 이해할 때까지 반복해서 볼 수 있습니다'. Getting to know senior colleagues should be handled through department gatherings rather than training, online training costs less, and she does not say the gatherings should be online."
     }
   ]
 }

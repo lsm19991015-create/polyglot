@@ -364,6 +364,56 @@
       ],
       "answer": 1,
       "explain": "The letter asks partner companies to cooperate in a joint inspection by submitting names and forms. It neither cancels the inspection nor ends contracts or introduces new partners."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "안녕하세요, 총무팀입니다. 다름이 아니라 내일 회의실 사용 시간을 조정할 수 있을까 해서요."
+        }
+      ],
+      "k": "Man: Hello, this is the General Affairs team. The reason I'm calling is to ask whether we could adjust the time you're using the meeting room tomorrow.",
+      "options": [
+        "네, 어제 회의는 잘 끝났습니다.",
+        "네, 총무팀으로 연결해 드리겠습니다.",
+        "네, 몇 시로 옮기면 될까요?",
+        "네, 회의실은 삼 층에 있습니다."
+      ],
+      "answer": 2,
+      "explain": "He asks to change tomorrow's meeting room time, so asking for the new time with '몇 시로 옮기면 될까요?' cooperates. Yesterday's meeting and the location of the room are not what he asked, and he himself is from General Affairs, so connecting him there is pointless."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n대화의 내용과 같은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "안녕하세요. 지역 협력 차원에서 여는 직업 체험 행사 때문에 연락드렸습니다. 다름이 아니라 학생 스무 명이 귀사를 방문할 수 있을까 해서요."
+        },
+        {
+          "s": "남",
+          "t": "취지는 좋네요. 그런데 저희 견학실에는 한 번에 열 명까지만 들어갈 수 있습니다."
+        },
+        {
+          "s": "여",
+          "t": "그럼 오전과 오후로 나누면 어떨까요?"
+        },
+        {
+          "s": "남",
+          "t": "그러면 가능합니다. 참가자 명단을 메일로 보내 주시면 검토하고 회신드리겠습니다."
+        }
+      ],
+      "k": "Woman: Hello. I'm contacting you about a job experience event we're holding as part of local cooperation. I was wondering whether twenty students could visit your company.\nMan: It's a good purpose. But our visitor room can only take up to ten people at a time.\nWoman: Then what if we split them into morning and afternoon?\nMan: That would be possible. If you email us the list of participants, we'll review it and reply.",
+      "options": [
+        "견학실에는 스무 명이 함께 들어갈 수 있다.",
+        "남자가 학생들의 명단을 메일로 보낼 것이다.",
+        "회사는 인원이 많아서 방문을 거절했다.",
+        "학생들은 두 번에 나누어 방문할 것이다."
+      ],
+      "answer": 3,
+      "explain": "The woman suggests '오전과 오후로 나누면 어떨까요?' and the man says it is possible, so they come in two groups. The room holds ten at a time, it is the woman who will send the list, and the man did not refuse."
     }
   ]
 }

@@ -352,6 +352,56 @@
       ],
       "answer": 1,
       "explain": "The text asks for opinions or questions by email by 10 a.m. on the 14th. Materials are due the day before, presentations are limited to 15 minutes, and those who cannot attend must contact the team by October 10."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "회의에 앞서 자료를 미리 좀 볼 수 있을까요?"
+        }
+      ],
+      "k": "Man: Could I take a look at the materials in advance, before the meeting?",
+      "options": [
+        "네, 회의가 끝난 다음에 보여 드릴게요.",
+        "네, 회의에서 좋은 의견을 많이 내셨어요.",
+        "네, 오전 중에 메일로 공유해 드릴게요.",
+        "네, 회의록은 제가 벌써 다 정리했어요."
+      ],
+      "answer": 2,
+      "explain": "He wants the materials before the meeting ('회의에 앞서'), so sending them this morning by email meets the request. Showing them after the meeting does not, and praising opinions given at the meeting or having finished the minutes means the meeting is already over."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n회의는 몇 시에 시작합니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "금요일 회의 일정을 조율하고자 연락드렸습니다. 두 시로 되어 있는데 괜찮으세요?"
+        },
+        {
+          "s": "남",
+          "t": "제가 그날 점심에 거래처에 가야 해서 세 시 전에는 돌아오기 힘들 것 같아요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 세 시 반은 어떠세요? 회의실은 네 시 반까지 비어 있어요."
+        },
+        {
+          "s": "남",
+          "t": "좋습니다. 한 시간이면 충분하겠네요."
+        }
+      ],
+      "k": "Woman: I'm contacting you to arrange the time for Friday's meeting. It's set for two o'clock. Is that all right?\nMan: I have to visit a client at lunchtime that day, so I don't think I can be back before three.\nWoman: Then how about three thirty? The meeting room is free until four thirty.\nMan: Good. One hour should be enough.",
+      "options": [
+        "두 시",
+        "세 시",
+        "네 시 반",
+        "세 시 반"
+      ],
+      "answer": 3,
+      "explain": "She offers '세 시 반은 어떠세요?' and he answers '좋습니다'. Two was the original time, three is the earliest he could be back, and four thirty is when the meeting room stops being free."
     }
   ]
 }

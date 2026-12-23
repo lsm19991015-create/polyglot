@@ -352,6 +352,56 @@
       ],
       "answer": 1,
       "explain": "The fourth point says documents in the old form may be returned. The memo says to put the conclusion first, that a small typo can hurt trust, and that sentences should hold one idea."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "보고서는 이제 맞춤법만 확인하면 되니까 거의 끝난 셈이에요."
+        }
+      ],
+      "k": "Man: All that's left is to check the spelling, so the report is as good as finished.",
+      "options": [
+        "그럼 오늘 안에 제출할 수 있겠네요.",
+        "아직 시작도 못 하셨다니 큰일이네요.",
+        "그럼 주제부터 다시 정하셔야겠네요.",
+        "벌써 제출하셨다니 마음이 편하시겠어요."
+      ],
+      "answer": 0,
+      "explain": "Only a spelling check remains, so submitting it today is realistic. He is nearly done, not yet to begin; he does not need to choose the topic again; and it is '거의 끝난', so it has not been handed in yet."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 다음 주까지 해야 하는 일은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "편집자님, 원고 보셨어요? 고칠 데가 많죠?"
+        },
+        {
+          "s": "남",
+          "t": "내용은 좋아요. 다만 분량이 좀 많아서 마지막 장은 절반쯤 줄이면 좋겠어요."
+        },
+        {
+          "s": "여",
+          "t": "첫 장에 사진을 추가하는 건요?"
+        },
+        {
+          "s": "남",
+          "t": "그건 저희가 할게요. 작가님은 줄이는 것만 다음 주까지 해 주세요."
+        }
+      ],
+      "k": "Woman: Have you looked at my manuscript? There's a lot to fix, isn't there?\nMan: The content is good. It's just a bit long, so I'd like the last chapter cut by about half.\nWoman: What about adding photos to the first chapter?\nMan: We'll do that. You only need to do the cutting, by next week.",
+      "options": [
+        "첫 장에 사진을 넣는 것",
+        "마지막 장의 분량을 줄이는 것",
+        "책의 내용을 처음부터 다시 쓰는 것",
+        "마지막 장에 설명을 추가하는 것"
+      ],
+      "answer": 1,
+      "explain": "The editor wants the last chapter cut in half and says '작가님은 줄이는 것만 다음 주까지 해 주세요'. The publisher will add the photos ('그건 저희가 할게요'), the content is good as it is, and the last chapter should get shorter, not longer."
     }
   ]
 }

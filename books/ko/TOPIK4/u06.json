@@ -364,6 +364,44 @@
       ],
       "answer": 2,
       "explain": "The report compares how and why people commute and ends with suggestions on bus intervals, transfers and flexible hours. It does not claim cars are more convenient, nor that people should stay home or prefer bicycles."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "웬일로 오늘은 차를 안 가지고 오셨어요?"
+        }
+      ],
+      "k": "Man: How come you didn't bring your car today?",
+      "options": [
+        "주차할 데가 없어서 한참 돌았어요.",
+        "운전해서 오니까 삼십 분 걸렸어요.",
+        "눈이 많이 쌓였길래 지하철을 탔어요.",
+        "네, 차가 막혀도 운전이 편해요."
+      ],
+      "answer": 2,
+      "explain": "He asks why the car was left at home, and '눈이 많이 쌓였길래 지하철을 탔어요' gives the reason and the other transport used. Driving around to find parking, taking thirty minutes by car and finding driving comfortable all imply that the person did drive."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n안내 방송의 내용과 같은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "승객 여러분께 안내 말씀 드립니다. 눈길 제설 작업으로 2호선 열차 운행이 약 이십 분 지연되고 있습니다. 급하신 분은 이번 역에서 내려 9호선으로 환승하시기 바랍니다. 9호선은 정상 운행 중입니다."
+        }
+      ],
+      "k": "Woman: Attention, passengers. Because snow is being cleared, Line 2 trains are running about twenty minutes late. If you are in a hurry, please get off at this station and transfer to Line 9. Line 9 is running normally.",
+      "options": [
+        "2호선 운행이 완전히 중단되었다.",
+        "9호선도 이십 분쯤 늦어지고 있다.",
+        "급한 승객은 버스로 갈아타야 한다.",
+        "9호선은 평소처럼 운행하고 있다."
+      ],
+      "answer": 3,
+      "explain": "The announcement says '9호선은 정상 운행 중입니다', so Line 9 is running as usual. Line 2 is only delayed by about twenty minutes, not stopped; that delay is not on Line 9; and passengers in a hurry are told to change to Line 9, not to a bus."
     }
   ]
 }

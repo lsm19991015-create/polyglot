@@ -379,6 +379,56 @@
       ],
       "answer": 1,
       "explain": "The fourth paragraph says 서윤's heart was light only for a moment before regret returned. 서윤 arrived well before the time, it was 도현 who ignored 서윤's greeting before graduation, and 서윤 nodded to the proposal of meeting next week."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "어제 복도에서 저를 보고도 본체만체하고 지나가시던데요."
+        }
+      ],
+      "k": "Man: Yesterday in the hallway, you saw me but walked right by as if you hadn't.",
+      "options": [
+        "네, 먼저 반갑게 인사해 주셔서 고마웠어요.",
+        "그러게요. 오래 이야기하니 정말 즐겁더라고요.",
+        "복도 끝에서 오른쪽으로 가시면 바로 보여요.",
+        "정말요? 안경을 안 써서 못 알아봤나 봐요."
+      ],
+      "answer": 3,
+      "explain": "The man feels ignored, so explaining that the listener failed to recognize the man fits. A friendly greeting and a long talk did not happen, and the man is not asking for directions."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n상대방이 자꾸 시계를 본 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "소개팅은 어땠어?"
+        },
+        {
+          "s": "남",
+          "t": "처음엔 말이 잘 통했는데, 설렘도 잠시, 그분이 자꾸 시계를 보더라고. 내가 마음에 안 들었나 봐."
+        },
+        {
+          "s": "여",
+          "t": "오해야. 아까 통화했는데, 막차를 놓칠까 봐 조마조마했대. 다음엔 낮에 보고 싶다던데?"
+        },
+        {
+          "s": "남",
+          "t": "진짜? 그럼 토요일 점심에 시간 되는지 물어봐야겠다."
+        }
+      ],
+      "k": "Woman: How was the blind date?\nMan: At first we got along well, but the thrill didn't last; my date kept looking at the clock. I guess I didn't make a good impression.\nWoman: You've got it wrong. We talked on the phone earlier, and your date was nervous about missing the last bus. I heard daytime would be better next time.\nMan: Really? Then I'd better ask about lunch on Saturday.",
+      "options": [
+        "막차를 놓칠까 봐 걱정돼서",
+        "남자가 마음에 들지 않아서",
+        "토요일에 다른 약속이 있어서",
+        "남자의 이야기가 지루해서"
+      ],
+      "answer": 0,
+      "explain": "'막차를 놓칠까 봐 조마조마했대' is the real reason. That the date disliked the man is his misunderstanding ('오해야'), Saturday is only when the man wants to meet, and they had got along well in conversation."
     }
   ]
 }

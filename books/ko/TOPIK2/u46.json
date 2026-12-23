@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "The article explains a fixed bedtime routine and ends by saying that keeping it up will change the child's sleep habits. Naps and studying are not discussed, and singing a lullaby is recommended."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "아기가 졸린지 자꾸 칭얼거려요."
+        }
+      ],
+      "k": "Man: The baby keeps whining. I think it's sleepy.",
+      "options": [
+        "그럼 유모차를 깨끗이 닦으세요.",
+        "네, 어린이집이 문을 닫았어요.",
+        "그럼 안고 자장가로 재워 보세요.",
+        "네, 아기 신발이 정말 귀여워요."
+      ],
+      "answer": 2,
+      "explain": "A sleepy baby should be put to sleep, so '안고 자장가로 재워 보세요' (hold the baby and sing a lullaby) is useful advice. Wiping the pram, a closed nursery and cute shoes do not help."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 바로 다음에 무엇을 해요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "늦어서 미안해요. 아기는 뭐 해요?"
+        },
+        {
+          "s": "남",
+          "t": "방금 이유식을 먹이고 목욕도 시켰어요. 이제 잠옷을 입힐 거예요."
+        },
+        {
+          "s": "여",
+          "t": "고마워요. 재우는 건 제가 할게요."
+        },
+        {
+          "s": "남",
+          "t": "좋아요. 그럼 옷 입히고 나서 저는 좀 쉴게요."
+        }
+      ],
+      "k": "Woman: Sorry I'm late. What's the baby doing?\nMan: I've just fed the baby some baby food and given a bath, too. Now I'm going to put on the pyjamas.\nWoman: Thank you. I'll put the baby to sleep.\nMan: Good. Then after dressing the baby, I'll take a little rest.",
+      "options": [
+        "이유식을 먹여요.",
+        "목욕을 시켜요.",
+        "아기를 재워요.",
+        "잠옷을 입혀요."
+      ],
+      "answer": 3,
+      "explain": "The man says '이제 잠옷을 입힐 거예요'. The feeding and the bath are already done, and the woman will put the baby to sleep."
     }
   ]
 }

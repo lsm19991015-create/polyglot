@@ -364,6 +364,44 @@
       ],
       "answer": 2,
       "explain": "The article tells how a young entrepreneur returned home, began selling local jujubes online and grew the business through effort. Farming methods, return rules and the problems of Seoul office workers are not its subject."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "온라인 가게를 연 이후로 매출이 어때요?"
+        }
+      ],
+      "k": "Woman: How have sales been since you opened your online shop?",
+      "options": [
+        "작년 삼월에 처음 열었어요.",
+        "수공예 가방을 팔고 있어요.",
+        "동생하고 같이 운영해요.",
+        "매달 조금씩 늘고 있어요."
+      ],
+      "answer": 3,
+      "explain": "She asks about sales, so '매달 조금씩 늘고 있어요' answers how they are going. '작년 삼월' says when the shop opened, the handmade bags are what it sells, and '동생하고 같이' is who runs it."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 왜 주스를 만들기 시작했습니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "저희 부모님은 사과 농사를 지으십니다. 그런데 모양이 조금만 안 예뻐도 팔리지 않아서 버리는 사과가 많았습니다. 저는 그게 너무 아까워서 그런 사과로 주스를 만들어 팔기 시작했습니다. 가게를 연 이후로 주문량이 계속 늘어서, 지금은 이웃 농가의 사과까지 사고 있습니다. 내년에는 사과잼도 출시할 생각입니다."
+        }
+      ],
+      "k": "Man: My parents grow apples. But apples that looked even slightly less than perfect didn't sell, so many were thrown away. I thought that was such a waste that I started making juice from those apples and selling it. Since I opened the shop, orders have kept growing, and now I even buy apples from neighboring farms. Next year I plan to launch apple jam too.",
+      "options": [
+        "버리는 사과가 아까워서",
+        "이웃 농가가 부탁을 해서",
+        "사과잼이 잘 안 팔려서",
+        "부모님이 농사를 그만두셔서"
+      ],
+      "answer": 0,
+      "explain": "Many apples were thrown away, and he says '그게 너무 아까워서'. He started buying from the neighbors only after the orders grew, the jam has not been launched yet, and his parents still grow apples ('농사를 지으십니다')."
     }
   ]
 }

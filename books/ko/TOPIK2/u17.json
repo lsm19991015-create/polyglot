@@ -364,6 +364,56 @@
       ],
       "answer": 1,
       "explain": "등록금이 비싸서 부모님께 죄송했거든요. 그래서 학비의 반은 제가 내기로 했어요. He says nothing about travel or taking a leave of absence, and learning things is a result, not the reason he started."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "왜 이렇게 졸려 보여요?"
+        }
+      ],
+      "k": "Woman: Why do you look so sleepy?",
+      "options": [
+        "내일부터 휴가거든요.",
+        "커피가 좀 비싸거든요.",
+        "점장님이 친절하거든요.",
+        "새벽까지 일했거든요."
+      ],
+      "answer": 3,
+      "explain": "'-거든요' gives a reason, and working until dawn ('새벽까지 일했거든요') explains being sleepy. A holiday from tomorrow, the price of coffee and a kind manager do not."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 교대하고 나서 무엇을 가장 먼저 해야 해요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "교대하면 먼저 삼각김밥의 유통기한부터 확인하세요. 지난 것은 팔면 안 되거든요."
+        },
+        {
+          "s": "여",
+          "t": "네, 점장님. 음료수는 언제 진열해요?"
+        },
+        {
+          "s": "남",
+          "t": "유통기한을 다 확인하고 나서 하세요. 재고는 제가 저녁에 볼게요."
+        },
+        {
+          "s": "여",
+          "t": "알겠습니다. 수첩에 적어 놓을게요."
+        }
+      ],
+      "k": "Man: When you start your shift, first check the expiry dates on the triangle gimbap. We can't sell anything that's out of date, you see.\nWoman: Yes, sir. When do I put the drinks on the shelves?\nMan: Do that after you've checked all the dates. I'll look at the stock in the evening.\nWoman: Understood. I'll write it down in my notebook.",
+      "options": [
+        "유통기한을 확인해요.",
+        "음료수를 진열해요.",
+        "재고를 확인해요.",
+        "삼각김밥을 만들어요."
+      ],
+      "answer": 0,
+      "explain": "The man says '먼저 삼각김밥의 유통기한부터 확인하세요'. The drinks come after that, the man himself checks the stock in the evening, and making gimbap is not mentioned."
     }
   ]
 }

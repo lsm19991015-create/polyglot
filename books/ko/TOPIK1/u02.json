@@ -352,6 +352,56 @@
       ],
       "answer": 0,
       "explain": "She writes 오늘은 가방 속 물건 이야기예요 and shows the things in her bag one by one."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "저게 뭐예요?"
+        }
+      ],
+      "k": "Man: What is that over there?",
+      "options": [
+        "네, 칠판이에요.",
+        "아니요, 칠판이 아니에요.",
+        "저건 칠판이에요.",
+        "저 사람은 학생이에요."
+      ],
+      "answer": 2,
+      "explain": "'저게 뭐예요?' asks what a thing is, so the answer names it: '저건 칠판이에요'. A '뭐예요?' question is not answered with '네' or '아니요', and '저 사람은 학생이에요' is about a person, not a thing."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자의 물건은 뭐예요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "민수 씨, 이거 민수 씨 우산이에요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 제 우산이 아니에요. 그건 유미 씨 우산이에요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 이 안경은요?"
+        },
+        {
+          "s": "남",
+          "t": "아, 그건 제 안경이에요."
+        }
+      ],
+      "k": "Woman: Minsu, is this your umbrella?\nMan: No, it isn't mine. That's Yumi's umbrella.\nWoman: Then what about these glasses?\nMan: Oh, those are my glasses.",
+      "options": [
+        "우산",
+        "모자",
+        "지갑",
+        "안경"
+      ],
+      "answer": 3,
+      "explain": "The man says '그건 제 안경이에요', so the glasses are his. The umbrella is Yumi's ('유미 씨 우산이에요'), and '모자' and '지갑' are not mentioned."
     }
   ]
 }

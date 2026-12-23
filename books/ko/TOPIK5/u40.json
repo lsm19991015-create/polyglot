@@ -379,6 +379,44 @@
       ],
       "answer": 2,
       "explain": "The writer explains that if we calm our emotions, separate content from tone and accept what is useful, criticism helps us grow. The other options contradict this by advising avoidance, ignoring feelings, or stubbornness."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "제 글을 악의적으로 비난하는 댓글이 자꾸 달려서 속상해요."
+        }
+      ],
+      "k": "Woman: I'm upset because people keep leaving malicious comments attacking my writing.",
+      "options": [
+        "그분들께 칭찬받으셨다니 저도 기쁘네요.",
+        "댓글이 하나도 없으면 좀 서운하긴 하죠.",
+        "충고를 해 달라고 부탁하신 분이 누구예요?",
+        "남이 뭐라고 하든 말든 신경 쓰지 마세요."
+      ],
+      "answer": 3,
+      "explain": "Malicious comments are hurting her, so '남이 뭐라고 하든 말든 신경 쓰지 마세요' (never mind what others say) comforts her. She was attacked, not praised, there are many comments rather than none, and nobody asked for advice."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 말하는 비판을 받아들이는 방법은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "비판을 들으면 우리는 대개 두 가지 반응을 보입니다. 바로 변명하거나, 아니면 흘려듣지요. 저도 젊을 때는 그랬습니다. 그런데 어느 날부터 듣기 싫은 말을 공책에 적어 두고 일주일 뒤에 다시 읽어 봤습니다. 그러자 자존심이 상해 화가 났던 말들 가운데 절반은 맞는 말이더군요. 옳은지 그른지 따지기 이전에, 감정이 가라앉을 때까지 기다려 보십시오. 쓴소리는 그때 비로소 약이 됩니다."
+        }
+      ],
+      "k": "Man: When we hear criticism, we usually react in one of two ways: we make excuses at once, or we let it go in one ear and out the other. I was the same when I was young. But one day I started writing down things I didn't like hearing in a notebook and rereading them a week later. I found that half of the words that had hurt my pride and made me angry were actually right. Before you argue over whether it's right or wrong, wait until your feelings have settled. Only then does harsh advice become medicine.",
+      "options": [
+        "시간을 두고 감정이 가라앉은 뒤에 살펴본다.",
+        "옳은 말인지 그 자리에서 바로 따져 본다.",
+        "자존심이 상하는 말은 못 들은 척한다.",
+        "상대가 비판한 이유를 직접 물어본다."
+      ],
+      "answer": 0,
+      "explain": "He advises '감정이 가라앉을 때까지 기다려 보십시오', as he did by rereading his notes a week later. He says to wait before judging right and wrong, treats ignoring criticism as a common bad reaction, and does not mention asking the critic."
     }
   ]
 }

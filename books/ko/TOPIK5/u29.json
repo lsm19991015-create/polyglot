@@ -379,6 +379,56 @@
       ],
       "answer": 2,
       "explain": "The report concludes that price cuts do not secure an advantage and that consumers value quality from real use, so long-term trust matters. The market grew rather than shrank, and the new feature was criticized as mere promotional copy."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이번 신제품, 기대가 컸는데 기능이 지난번 것만 못하네요."
+        }
+      ],
+      "k": "Man: I had high hopes for this new product, but its features aren't as good as the last one's.",
+      "options": [
+        "그렇죠? 역시 새 제품이 훨씬 뛰어나다니까요.",
+        "네, 지난번 제품보다 좋아졌다니 다행이에요.",
+        "그러게요. 차라리 예전 제품을 계속 쓸걸 그랬어요.",
+        "그럼 신제품이 나올 때까지 조금 더 기다려 볼까요?"
+      ],
+      "answer": 2,
+      "explain": "'N만 못하다' means 'not as good as N', so the new product is worse, and regretting not staying with the old one ('예전 제품을 계속 쓸걸') agrees. Two replies say the new one is better, and it has already come out, so there is nothing to wait for."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n회사는 먼저 무엇을 개선하려고 합니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "우리 무선 이어폰의 점유율이 18퍼센트에 불과합니다. 2년 전만 해도 30퍼센트였는데요."
+        },
+        {
+          "s": "남",
+          "t": "경쟁사 제품이 소리가 더 좋은가요?"
+        },
+        {
+          "s": "여",
+          "t": "아닙니다. 전문가 평가에서 음질은 저희가 앞섰어요. 그런데 소비자 만족도 조사를 보니 불만의 절반이 배터리였습니다. 경쟁 제품은 열 시간을 쓰는데 저희 것은 다섯 시간이거든요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 홍보를 늘리기보다 그것부터 개선해야겠군요. 개발팀과 회의를 잡아 주세요."
+        }
+      ],
+      "k": "Woman: Our wireless earphones have a market share of only 18 percent. Just two years ago it was 30.\nMan: Do our competitors' products sound better?\nWoman: No. In expert reviews, we were ahead on sound quality. But in the consumer satisfaction survey, half of the complaints were about the battery. Competing products last ten hours, but ours lasts five.\nMan: Then rather than increase advertising, we need to improve that first. Please set up a meeting with the development team.",
+      "options": [
+        "이어폰의 음질",
+        "제품 홍보 방법",
+        "소비자 조사 방식",
+        "배터리 사용 시간"
+      ],
+      "answer": 3,
+      "explain": "Half the complaints concern the battery (five hours against ten), and the man says '그것부터 개선해야겠군요'. Their sound quality is already ahead, he puts improvement before more advertising, and nobody criticizes the survey itself."
     }
   ]
 }

@@ -364,6 +364,56 @@
       ],
       "answer": 1,
       "explain": "변하지 않은 것도 있어요. 가족을 생각하면 아직도 마음이 좀 아파요. The writer's Korean, favorite food and going out in winter have all changed."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "한국에 온 지 얼마나 됐어요?"
+        }
+      ],
+      "k": "Man: How long has it been since you came to Korea?",
+      "options": [
+        "반년 후에 갈 거예요.",
+        "이제 반년쯤 됐어요.",
+        "비행기로 두 시간 걸려요.",
+        "날씨가 점점 추워져요."
+      ],
+      "answer": 1,
+      "explain": "'-(으)ㄴ 지 얼마나 됐어요?' asks how much time has passed, so '이제 반년쯤 됐어요' (about half a year now) is right. The others are a future plan, the length of the flight and the weather."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n두 사람은 지금 어디에 있어요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "마중 나와 줘서 고마워요. 비행기가 늦게 도착해서 오래 기다렸지요?"
+        },
+        {
+          "s": "남",
+          "t": "아니에요. 우리가 못 본 지 벌써 삼 년이 됐네요."
+        },
+        {
+          "s": "여",
+          "t": "네, 여기 입국장도 예전보다 훨씬 커졌어요."
+        },
+        {
+          "s": "남",
+          "t": "많이 변했지요? 짐은 제가 들게요. 버스를 타러 가요."
+        }
+      ],
+      "k": "Woman: Thank you for coming to meet me. My plane arrived late, so you waited a long time, didn't you?\nMan: Not at all. It's already been three years since we last saw each other.\nWoman: Yes, and this arrivals hall has become much bigger than before.\nMan: It has changed a lot, hasn't it? I'll carry your luggage. Let's go and catch the bus.",
+      "options": [
+        "버스 안",
+        "기차역",
+        "공항",
+        "여행사"
+      ],
+      "answer": 2,
+      "explain": "They talk about a plane that arrived late and '여기 입국장' (this arrivals hall), so they are at the airport. They are only about to go to the bus, and a train station or travel agency does not match."
     }
   ]
 }

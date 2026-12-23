@@ -379,6 +379,48 @@
       ],
       "answer": 2,
       "explain": "The third paragraph says what matters is how well society guarantees opportunities to learn new capabilities. It also says new technologies created different jobs, that introducing tools does not complete innovation, and that many workplaces still circulate paper documents."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "시대 변화에 발맞추어 저희 식당도 주문을 기계로 받기로 했습니다."
+        }
+      ],
+      "k": "Man: In step with the changing times, our restaurant has also decided to take orders by machine.",
+      "options": [
+        "어르신들이 쓰시기에 어렵지는 않을까요?",
+        "기계를 없애신다니 좀 불편해지겠네요.",
+        "옛날 방식을 끝까지 지키시는군요.",
+        "주문을 더는 안 받으신다니 섭섭하네요."
+      ],
+      "answer": 0,
+      "explain": "The restaurant is introducing an ordering machine, so asking whether older customers will find it hard fits. The machine is being added, not removed; the old way is being changed; and orders will still be taken."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 번역 프로그램을 어떻게 대하고 있습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "번역 프로그램이 이렇게 좋아졌는데 통역사라는 직업이 남을까요?"
+        },
+        {
+          "s": "남",
+          "t": "속도에 관한 한 사람이 기계를 못 이기지요. 하지만 협상 자리에서는 상대가 말하지 않은 것까지 읽어야 합니다. 그래서 저는 자료 번역은 기계에 맡기고, 그렇게 번 시간에 의뢰인의 사정을 공부합니다."
+        }
+      ],
+      "k": "Woman: Translation programs have become so good. Will interpreting survive as a profession?\nMan: As far as speed is concerned, people can't beat machines. But at the negotiating table, you have to read even what the other side does not say. So I leave the translation of materials to the machine and use the time I save to study my client's circumstances.",
+      "options": [
+        "일자리를 빼앗길까 봐 전혀 쓰지 않는다.",
+        "맡길 일은 맡기고 사람이 할 일에 힘쓴다.",
+        "협상 통역까지 모두 프로그램에 맡긴다.",
+        "기계보다 빨라지려고 날마다 연습한다."
+      ],
+      "answer": 1,
+      "explain": "The man leaves '자료 번역' to the machine and spends the time on understanding the client. So the man does use it, keeps negotiation as human work, and admits people cannot win on speed."
     }
   ]
 }

@@ -364,6 +364,60 @@
       ],
       "answer": 0,
       "explain": "The letter introduces the 'One Job at Home' activity and ends with 협조를 부탁드립니다. It does not introduce a teacher, announce a meeting or change cleaning times."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "우리 아이는 제가 말하지 않으면 방을 안 치워요."
+        }
+      ],
+      "k": "Woman: My child doesn't tidy the room unless I say something.",
+      "options": [
+        "말하지 않아도 스스로 하다니 대견하네요.",
+        "방이 항상 가지런해서 정말 좋으시겠어요.",
+        "쉬운 일부터 맡겨서 책임감을 길러 주세요.",
+        "아이가 말을 못 해서 걱정이 많으시겠어요."
+      ],
+      "answer": 2,
+      "explain": "Her child does not tidy up without being told, so advice about building responsibility, '책임감을 길러 주세요', fits. The child does not do it alone and the room is not always tidy. '제가 말하지 않으면' is about her telling the child, not about the child being unable to speak."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 가장 중요하게 생각하는 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "어머니, 아드님이 요즘 숙제를 자주 안 해 옵니다."
+        },
+        {
+          "s": "여",
+          "t": "죄송해요, 선생님. 맞벌이라서 제가 매일 챙겨 주지 못했어요."
+        },
+        {
+          "s": "남",
+          "t": "부모님이 챙겨 주시는 게 아니라 아드님이 스스로 하는 게 중요합니다. 알림장을 혼자 확인하게 해 보세요."
+        },
+        {
+          "s": "여",
+          "t": "네, 안 하면 제가 꾸중을 좀 할까요?"
+        },
+        {
+          "s": "남",
+          "t": "꾸중보다는 잘했을 때 칭찬을 많이 해 주세요."
+        }
+      ],
+      "k": "Man: Ma'am, your son often comes without his homework these days.\nWoman: I'm sorry, sir. We both work, so I couldn't check it every day.\nMan: What matters isn't that his parents take care of it but that your son does it by himself. Have him check his notice book on his own.\nWoman: I see. Should I scold him if he doesn't do it?\nMan: Rather than scolding, please praise him a lot when he does well.",
+      "options": [
+        "부모가 매일 숙제를 봐 주는 것",
+        "숙제를 안 하면 꾸중하는 것",
+        "부모가 학교에 자주 오는 것",
+        "아이가 스스로 숙제를 하는 것"
+      ],
+      "answer": 3,
+      "explain": "The teacher says '아드님이 스스로 하는 게 중요합니다'. He says it is not about the parents taking care of it, and he prefers praise to scolding. Parents coming to school is not mentioned."
     }
   ]
 }

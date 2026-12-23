@@ -379,6 +379,56 @@
       ],
       "answer": 0,
       "explain": "The notice lists protective gear, work at heights, storage and violation measures and asks everyone to follow them. It mentions no schedule change, sale or recruitment."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "거기 안전모 안 쓰신 분, 위에서 자재가 떨어질 우려가 있습니다!"
+        }
+      ],
+      "k": "Man: You there without a safety helmet, there's a risk of materials falling from above!",
+      "options": [
+        "죄송합니다. 지금 바로 쓰겠습니다.",
+        "괜찮습니다. 자재는 이미 다 샀습니다.",
+        "네, 안전모를 쓰니까 정말 든든하네요.",
+        "알겠습니다. 제가 위에서 떨어뜨릴게요."
+      ],
+      "answer": 0,
+      "explain": "The man is warning someone who is not wearing a helmet, so apologizing and saying '지금 바로 쓰겠습니다' is right. Whether materials have been bought is beside the point, '안전모를 쓰니까' contradicts the situation, and offering to drop things makes the danger worse."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n점검에서 어떤 문제가 발견되었습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "점검 결과를 말씀드리겠습니다. 소화기는 모두 정상이었고 비상구 표시등도 잘 켜집니다."
+        },
+        {
+          "s": "남",
+          "t": "다행이네요. 그럼 문제는 없는 거죠?"
+        },
+        {
+          "s": "여",
+          "t": "한 가지 있습니다. 2층 비상구 앞에 상자가 쌓여 있던데, 화재 시 대피를 막을 소지가 있어 규정 위반입니다. 오늘은 과태료 대신 시정 명령만 내리겠습니다. 일주일 뒤 다시 와서 확인할 테니 그 전에 치워 주십시오."
+        },
+        {
+          "s": "남",
+          "t": "알겠습니다. 오늘 안으로 옮기겠습니다."
+        }
+      ],
+      "k": "Woman: Here are the inspection results. All the fire extinguishers were in order, and the emergency exit lights work well.\nMan: That's a relief. So there are no problems?\nWoman: There is one. Boxes were piled in front of the emergency exit on the second floor. They could block evacuation in a fire, so it's a violation of the rules. Today I'll issue only a correction order instead of a fine. I'll come back in a week to check, so please clear them before then.\nMan: Understood. I'll move them by the end of today.",
+      "options": [
+        "소화기 몇 개가 고장 나 있었다.",
+        "비상구 앞을 물건이 막고 있었다.",
+        "비상구 표시등이 켜지지 않았다.",
+        "과태료를 아직 내지 않고 있었다."
+      ],
+      "answer": 1,
+      "explain": "She says '2층 비상구 앞에 상자가 쌓여 있던데…규정 위반입니다'. The extinguishers were '모두 정상', the exit lights '잘 켜집니다', and there is no unpaid fine: she gives a correction order instead of a fine."
     }
   ]
 }

@@ -364,6 +364,56 @@
       ],
       "answer": 3,
       "explain": "The text describes how markets are reviving through new facilities, night markets and selling individual items, and ends by saying they must keep changing to survive. It does not predict closures, compare prices this way or say night markets are unpopular."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "시장에서 귤을 한 봉지 샀는데 아주머니가 다섯 개나 더 주셨어요."
+        }
+      ],
+      "k": "Woman: I bought a bag of tangerines at the market, and the lady gave me five extra.",
+      "options": [
+        "다섯 개나 모자라서 속상하시겠어요.",
+        "귤은 못 사고 그냥 돌아오셨군요.",
+        "역시 전통 시장은 덤이 있어서 좋네요.",
+        "대형 마트에서 사셨으면 더 주셨겠네요."
+      ],
+      "answer": 2,
+      "explain": "Getting extra for free is called '덤', and it is typical of traditional markets, so '역시 전통 시장은 덤이 있어서 좋네요' fits. She got five more, not five fewer, and she did buy tangerines. The extras came from the market lady, and nothing suggests that a large store would give more."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 시장에 가는 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "장은 주로 대형 마트에서 보세요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 요즘은 시장에 가요. 저는 혼자 사니까 조금씩 사야 하는데, 시장에서는 양파 한 개도 낱개로 살 수 있거든요."
+        },
+        {
+          "s": "여",
+          "t": "시장이 값도 더 싸지요?"
+        },
+        {
+          "s": "남",
+          "t": "꼭 그런 건 아니에요. 마트가 더 쌀 때도 있어요. 그래도 버리는 음식이 없으니까 지출이 줄었어요."
+        }
+      ],
+      "k": "Woman: Do you mostly do your grocery shopping at a large store?\nMan: No, these days I go to the market. I live alone, so I need to buy small amounts, and at the market you can buy even a single onion.\nWoman: The market is cheaper too, isn't it?\nMan: Not always. Sometimes the large store is cheaper. Still, I don't throw food away, so I spend less.",
+      "options": [
+        "모든 물건이 마트보다 싸서",
+        "시장이 집에서 더 가까워서",
+        "시장 상품권을 많이 받아서",
+        "필요한 만큼만 살 수 있어서"
+      ],
+      "answer": 3,
+      "explain": "He needs small amounts and says '시장에서는 양파 한 개도 낱개로 살 수 있거든요'. When asked about cheaper prices, he answers '꼭 그런 건 아니에요'. Distance and gift certificates are not mentioned."
     }
   ]
 }

@@ -364,6 +364,60 @@
       ],
       "answer": 1,
       "explain": "The sale price is 1,790,000원, which is 179 × 10,000: 백칠십구만 원. 이백십오만 원 (2,150,000) is the old price."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "지금 현금이 얼마나 있어요?"
+        }
+      ],
+      "k": "Man: How much cash do you have now?",
+      "options": [
+        "오천 원밖에 없어요.",
+        "어제 월급을 받았어요.",
+        "네, 충전기가 있어요.",
+        "이 프린터는 십만 원이에요."
+      ],
+      "answer": 0,
+      "explain": "'현금이 얼마나 있어요?' asks how much cash there is, so '오천 원밖에 없어요' (only 5,000 won) fits. '월급을 받았어요' gives no amount, '충전기가 있어요' is about another thing, and '십만 원이에요' is the price of a printer."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n노트북을 사면 여자는 돈이 얼마 남아요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 노트북은 얼마예요?"
+        },
+        {
+          "s": "남",
+          "t": "백이십만 원이에요."
+        },
+        {
+          "s": "여",
+          "t": "백만 원이 넘네요. 저는 팔십만 원밖에 없어요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 이 중고 노트북은 어떠세요? 고장도 없고, 육십오만 원이에요."
+        },
+        {
+          "s": "여",
+          "t": "좋네요. 그걸로 주세요."
+        }
+      ],
+      "k": "Woman: How much is this laptop?\nMan: It's 1,200,000 won.\nWoman: That's over a million won. I only have 800,000 won.\nMan: Then how about this used laptop? It works fine, and it's 650,000 won.\nWoman: That's nice. I'll take that one.",
+      "options": [
+        "이십만 원",
+        "십오만 원",
+        "사십만 원",
+        "육십오만 원"
+      ],
+      "answer": 1,
+      "explain": "She has '팔십만 원' and buys the used laptop for '육십오만 원', so 150,000 won is left. '육십오만 원' is the price of the laptop. '이십만 원' and '사십만 원' do not match the sum."
     }
   ]
 }

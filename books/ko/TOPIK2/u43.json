@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "Carlos apologizes, shares his news (a new job) and suggests a meal when he visits Daegu next month. Tteokbokki is only a memory, and he asks no favor about work or a new exchange partner."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "어제저녁에 왜 전화를 안 받았어?"
+        }
+      ],
+      "k": "Woman: Why didn't you answer your phone yesterday evening?",
+      "options": [
+        "야근하느라고 못 받았어.",
+        "전화번호를 바꾸려고 해.",
+        "네 목소리가 듣고 싶었어.",
+        "휴대폰을 싸게 샀거든."
+      ],
+      "answer": 0,
+      "explain": "'야근하느라고' gives the reason (working late) for missing the call. Wanting to change numbers, wanting to hear her voice and buying a phone cheaply do not explain why the call was missed yesterday."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 왜 남자에게 연락을 못 했어요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "정말 오랜만이다! 연락이 없어서 나한테 화난 줄 알았어."
+        },
+        {
+          "s": "여",
+          "t": "아니야, 오해야. 두 달 전에 이직해서 새 업무를 배우느라고 정신이 없었어."
+        },
+        {
+          "s": "남",
+          "t": "그랬구나. 학교 다닐 때는 매일 만났었는데."
+        },
+        {
+          "s": "여",
+          "t": "그러게. 이제 좀 한가하니까 자주 보자."
+        }
+      ],
+      "k": "Man: It's been ages! I didn't hear from you, so I thought you were angry with me.\nWoman: No, that's a misunderstanding. I changed jobs two months ago, and I was swamped learning my new work.\nMan: I see. We used to meet every day when we were at school.\nWoman: I know. I have a bit more time now, so let's see each other often.",
+      "options": [
+        "남자에게 많이 화가 나서",
+        "새 일을 배우느라고 바빠서",
+        "다른 나라로 출장을 가서",
+        "남자의 연락처를 잃어버려서"
+      ],
+      "answer": 1,
+      "explain": "The woman says '이직해서 새 업무를 배우느라고 정신이 없었어'. She calls the idea that she was angry '오해', and a business trip or a lost phone number is not mentioned."
     }
   ]
 }

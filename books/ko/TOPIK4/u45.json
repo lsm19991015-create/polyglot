@@ -352,6 +352,56 @@
       ],
       "answer": 2,
       "explain": "Yun-a says that satisfaction is still greater than income. Last month there were over fifty orders, Yun-a plans to continue working at the company, and experts see side jobs as a means of self-development."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 의자를 직접 만드셨다고요? 솜씨가 전문가 못지않네요."
+        }
+      ],
+      "k": "Woman: You made this chair yourself? You're as skilled as a professional.",
+      "options": [
+        "과찬이세요. 취미 삼아 틈틈이 배운 거예요.",
+        "죄송해요. 의자가 벌써 다 팔렸어요.",
+        "맞아요. 전문가에게 맡기길 잘했어요.",
+        "아니에요. 비싸지 않으니까 하나 사세요."
+      ],
+      "answer": 0,
+      "explain": "She praises the skill, so a modest reply saying it was learned as a hobby fits. The chair was handmade by the listener, not left to an expert, and she has not asked to buy one, so replies about being sold out or cheap do not fit."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 가게를 내지 않으려는 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "요즘 주말마다 공방에 간다면서? 이제 본업이 된 거 아니야?"
+        },
+        {
+          "s": "여",
+          "t": "아직은 부업이야. 그래도 지난달만 해도 주문이 열두 개나 들어왔어."
+        },
+        {
+          "s": "남",
+          "t": "대단하다. 그럼 회사는 그만두고 가게를 내는 건 어때?"
+        },
+        {
+          "s": "여",
+          "t": "그럴 생각은 없어. 일이 되면 즐겁게 못 만들 것 같아서."
+        }
+      ],
+      "k": "Man: I hear you go to the workshop every weekend these days. Hasn't it become your main job?\nWoman: It's still a side job. But last month alone I got as many as twelve orders.\nMan: That's amazing. Then how about quitting your company and opening a shop?\nWoman: I don't plan to. I think that if it became my work, I wouldn't enjoy making things.",
+      "options": [
+        "주문이 충분하지 않아서",
+        "만드는 즐거움을 잃을까 봐서",
+        "회사 월급이 많이 올라서",
+        "가게를 낼 돈이 모자라서"
+      ],
+      "answer": 1,
+      "explain": "She says '일이 되면 즐겁게 못 만들 것 같아서', so she fears losing the fun. She got as many as twelve orders last month, and neither a raise at work nor a lack of money is mentioned."
     }
   ]
 }

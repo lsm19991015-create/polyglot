@@ -379,6 +379,56 @@
       ],
       "answer": 3,
       "explain": "The last paragraph says Father is clumsy but has never hesitated to roll up his sleeves for his family. Mother silently spreads newspaper instead of stopping him, the neighbor had almost finished the repair already, and the younger sibling slips away to their room."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "수도를 고친답시고 건드렸다가 부엌을 물바다로 만들어 놨어."
+        }
+      ],
+      "k": "Man: I messed with the faucet, thinking I'd fix it, and ended up flooding the kitchen.",
+      "options": [
+        "혼자서 말끔히 고치다니 솜씨가 대단하네.",
+        "그러게 처음부터 기사를 부르자고 했잖아.",
+        "물이 한 방울도 안 샜다니 정말 다행이야.",
+        "손도 안 댔는데 저절로 고쳐졌다는 말이지?"
+      ],
+      "answer": 1,
+      "explain": "'-답시고' describes a clumsy attempt that went wrong, so scolding the man for not calling a repair person fits. It was not fixed neatly, '물바다' means water everywhere, and the man did touch it."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 이어서 무엇을 하겠습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "식탁이 왜 이렇게 흔들려? 눈 감고도 조립한다더니."
+        },
+        {
+          "s": "남",
+          "t": "조금 흔들린다뿐이지 쓰는 데는 아무 문제 없어."
+        },
+        {
+          "s": "여",
+          "t": "그럼 여기 남은 나사 다섯 개는 뭐야? 설명서에는 여분이 하나라고 쓰여 있는데?"
+        },
+        {
+          "s": "남",
+          "t": "…알았어. 다 풀어서 처음부터 다시 할게."
+        }
+      ],
+      "k": "Woman: Why is the table so wobbly? You said you could put it together with your eyes closed.\nMan: It just wobbles a little, that's all. There's no problem using it.\nWoman: Then what are these five leftover screws? The instructions say there's one spare.\nMan: ...All right. I'll take it all apart and start over.",
+      "options": [
+        "남은 나사를 상자에 넣어 둔다.",
+        "가게에 새 설명서를 부탁한다.",
+        "식탁을 풀어서 다시 조립한다.",
+        "흔들리는 식탁을 그냥 사용한다."
+      ],
+      "answer": 2,
+      "explain": "The man gives in: '다 풀어서 처음부터 다시 할게'. Just using the wobbly table was the man's earlier excuse; the leftover screws must be used, not stored; and they already have the instructions."
     }
   ]
 }

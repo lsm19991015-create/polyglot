@@ -364,6 +364,56 @@
       ],
       "answer": 2,
       "explain": "The text gives different steps for the subway or bus, a taxi and the street, so its main idea is that how you look for a lost item depends on where you lost it. The other options are not discussed."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "어떡해요! 휴대폰을 택시에 두고 내렸어요."
+        }
+      ],
+      "k": "Woman: Oh no! I left my phone in the taxi.",
+      "options": [
+        "그럼 거기에서 택시를 타세요.",
+        "휴대폰 케이스가 정말 예뻐요.",
+        "빨리 택시 회사에 전화해 보세요.",
+        "택시가 지하철보다 편하지요."
+      ],
+      "answer": 2,
+      "explain": "She has lost her phone in a taxi, so advising her to call the taxi company is helpful. Taking a taxi, praising the phone case and comparing taxis with the subway do not help."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자의 가방에 대해 맞는 것은 무엇이에요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "유실물 센터지요? 아까 지하철에 가방을 두고 내렸어요."
+        },
+        {
+          "s": "여",
+          "t": "어떤 가방인지 특징을 말씀해 주시겠어요?"
+        },
+        {
+          "s": "남",
+          "t": "검은색이고 작은 인형이 달려 있어요. 안에는 노트북이 있고요."
+        },
+        {
+          "s": "여",
+          "t": "아, 여기 있네요. 신분증을 가지고 여섯 시까지 오세요."
+        }
+      ],
+      "k": "Man: Is this the lost and found? I left my bag on the subway a little while ago.\nWoman: Could you describe the bag for me?\nMan: It's black and has a small doll hanging from it. There's a laptop inside.\nWoman: Ah, it's here. Please come by six with your ID.",
+      "options": [
+        "안에 신분증이 있어요.",
+        "색깔이 하얀색이에요.",
+        "버스에서 잃어버렸어요.",
+        "인형이 달려 있어요."
+      ],
+      "answer": 3,
+      "explain": "The man says '작은 인형이 달려 있어요'. The laptop is what is inside, the ID is something he must bring, the bag is black, and he left it on the subway."
     }
   ]
 }

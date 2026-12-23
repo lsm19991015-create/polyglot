@@ -332,6 +332,75 @@
       ],
       "answer": 3,
       "explain": "넓다 is an adjective, so the pattern is 얼마나 넓은지 몰라요 (you have no idea how big it is). ×넓는지 uses the verb form, and 넓게 and 넓어서 cannot come before 모르다 in this pattern. (Unit 40)"
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 할인권은 어린이도 사용할 수 있어요?"
+        }
+      ],
+      "k": "Woman: Can children use this discount coupon too?",
+      "options": [
+        "네, 어른을 제외하고는 못 써요.",
+        "네, 나이에 관계없이 쓸 수 있어요.",
+        "아니요, 누구나 다 쓸 수 있어요.",
+        "네, 어린이는 사용할 수 없어요."
+      ],
+      "answer": 1,
+      "explain": "'네, 나이에 관계없이 쓸 수 있어요' says that anyone can use it regardless of age, so children can too. '어른을 제외하고는 못 써요' and '어린이는 사용할 수 없어요' mean that children cannot use it, which contradicts '네', and '누구나 다 쓸 수 있어요' contradicts '아니요'."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 남자에게 어떻게 하라고 조언했습니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "작은 가게를 창업하고 싶은데 지금 직장을 그만두는 게 나을까요?"
+        },
+        {
+          "s": "여",
+          "t": "저는 가게를 열 때 회사를 바로 그만뒀는데 지금은 후회해요. 좀 더 준비했어야 했는데."
+        },
+        {
+          "s": "남",
+          "t": "그럼 어떻게 하는 게 좋아요?"
+        },
+        {
+          "s": "여",
+          "t": "직장에 다니면서 주말에만 작게 시작해 보세요. 매출이 안정될 때까지는 월급이 있는 게 나아요."
+        }
+      ],
+      "k": "Man: I'd like to start a small shop. Would it be better to quit my job now?\nWoman: I quit my company right away when I opened my shop, and I regret it now. I should have prepared more.\nMan: Then what's the best thing to do?\nWoman: Keep your job and try starting small, only on weekends. It's better to have a salary until your sales are stable.",
+      "options": [
+        "직장을 그만두고 준비에 집중하라고",
+        "창업을 포기하고 회사에 계속 다니라고",
+        "직장에 다니면서 가게를 시작하라고",
+        "월급이 더 많은 회사로 먼저 옮기라고"
+      ],
+      "answer": 2,
+      "explain": "The woman says '직장에 다니면서 주말에만 작게 시작해 보세요'. Quitting right away is what she did herself and regrets. She does not tell him to give up the idea of a shop, and changing companies is not mentioned."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n들은 내용과 같은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "저희 휴양림을 찾아 주셔서 감사합니다. 숙소 안에서는 불을 사용할 수 없으니 음식은 바깥 조리장에서 만드시기 바랍니다. 화재가 났을 경우에는 안내 방송을 듣고 주차장으로 대피해 주십시오. 방은 내일 오전 열한 시까지 비워 주셔야 합니다. 물건을 분실하신 분은 관리 사무소로 문의해 주십시오."
+        }
+      ],
+      "k": "Woman: Thank you for visiting our recreation forest. You cannot use fire inside the lodgings, so please cook in the outdoor cooking area. In case of fire, please listen to the announcement and evacuate to the parking lot. You must leave your room by 11 a.m. tomorrow. If you have lost something, please ask at the management office.",
+      "options": [
+        "불이 나면 관리 사무소로 가야 한다.",
+        "내일 오전 열한 시부터 방에 들어간다.",
+        "잃어버린 물건은 주차장에서 찾는다.",
+        "음식은 숙소 밖에서 만들어야 한다."
+      ],
+      "answer": 3,
+      "explain": "'음식은 바깥 조리장에서 만드시기 바랍니다' means cooking is done outside. In a fire people go to the parking lot, 11 a.m. is when they must leave the room, and lost items are handled by the management office."
     }
   ]
 }

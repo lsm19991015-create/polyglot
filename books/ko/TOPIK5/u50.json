@@ -406,6 +406,56 @@
       ],
       "answer": 3,
       "explain": "The feature shows a seventy-year-old brewery that keeps its traditional method while adapting to new sales and passing on the business. It is not an export manual, a home recipe, or an essay on jar prices."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 간장은 할머니께서 창업하신 이래 한 번도 맛이 변하지 않았대요."
+        }
+      ],
+      "k": "Man: They say the taste of this soy sauce hasn't changed once since the grandmother founded the business.",
+      "options": [
+        "맛이 자꾸 바뀌니까 손님이 줄었군요.",
+        "할머니께서 곧 가게를 여실 건가 봐요.",
+        "비법을 그대로 물려받았나 보네요.",
+        "간장을 안 만든 지 오래됐다니 아쉽네요."
+      ],
+      "answer": 2,
+      "explain": "An unchanged taste suggests that the recipe was handed down as it was: '비법을 그대로 물려받았나 보네요'. The taste has not kept changing, the business was founded long ago rather than about to open, and the soy sauce is still being made."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 양조장을 맡은 뒤 가장 어려웠던 점은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "3대째 양조장을 잇고 계신데, 원래는 물려받을 생각이 없으셨다고요?"
+        },
+        {
+          "s": "남",
+          "t": "네, 도시에서 회사에 다녔습니다. 아버지께서 편찮으시다는 연락을 받고 잠깐 도우러 왔다가 눌러앉게 됐지요."
+        },
+        {
+          "s": "여",
+          "t": "가장 힘든 점은 무엇이었나요?"
+        },
+        {
+          "s": "남",
+          "t": "술맛은 아버지 덕분에 지켰는데 팔 곳이 없었습니다. 동네 식당이 줄줄이 문을 닫았거든요. 그래서 처음 3년은 판로를 찾는 데 주력했습니다. 온라인 판매를 시작하면서 숨통이 트였고, 작년에는 창업 이래 처음으로 수출도 했습니다."
+        }
+      ],
+      "k": "Woman: You're the third generation to run this brewery, but you didn't originally intend to take it over?\nMan: No, I was working at a company in the city. I got word that my father was ill, came to help for a while, and ended up staying.\nWoman: What was the hardest part?\nMan: Thanks to my father the taste was preserved, but there was nowhere to sell. The local restaurants were closing one after another. So for the first three years I concentrated on finding sales channels. Things eased once we started selling online, and last year we exported for the first time since the brewery was founded.",
+      "options": [
+        "전통적인 술맛을 지키는 일",
+        "수출할 나라의 허가를 받는 일",
+        "아버지의 반대를 이겨 내는 일",
+        "술을 팔 곳을 찾는 일"
+      ],
+      "answer": 3,
+      "explain": "He says '팔 곳이 없었습니다' and that he spent three years on finding sales channels. The taste was preserved thanks to his father, exporting is mentioned as an achievement, and his father was ill, not opposed."
     }
   ]
 }

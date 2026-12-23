@@ -364,6 +364,44 @@
       ],
       "answer": 2,
       "explain": "The text describes the activities, prices and rules of a forest-healing program and ends with how to apply, so it introduces the program and invites participants. It says nothing about construction, hiring instructors or changing lodge rules."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이렇게 숲길을 걷기만 해도 머리가 맑아지는 것 같아요."
+        }
+      ],
+      "k": "Woman: Just walking along a forest path like this seems to clear my head.",
+      "options": [
+        "그럼 빨리 병원에 가 보세요.",
+        "그래서 숲에 오기 싫으셨군요.",
+        "맞아요. 여기는 너무 시끄러워요.",
+        "맞아요. 스트레스가 다 풀리네요."
+      ],
+      "answer": 3,
+      "explain": "She is enjoying the walk, so agreeing with '스트레스가 다 풀리네요' is natural. She does not feel ill and she likes the forest. '맞아요' agrees with her, but calling the place noisy does not match her good feeling."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n숲길을 걸을 때 어떻게 해야 합니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "숲 치유 프로그램에 오신 것을 환영합니다. 먼저 휴대폰은 무음으로 바꿔 주세요. 오늘은 신발을 벗고 맨발로 숲길을 걷겠습니다. 걷는 내내 옆 사람과 이야기하지 말고 새소리와 바람 소리에 집중해 보세요. 발바닥이 아프신 분은 천천히 걸으셔도 됩니다. 다 걸은 후에 따뜻한 차를 드리겠습니다."
+        }
+      ],
+      "k": "Man: Welcome to the forest healing program. First, please switch your phones to silent. Today we'll take off our shoes and walk the forest path barefoot. All through the walk, please don't talk to the people next to you, but concentrate on the sounds of the birds and the wind. If the soles of your feet hurt, you may walk slowly. After the walk we'll give you warm tea.",
+      "options": [
+        "말하지 않고 걸어야 한다.",
+        "신발을 신고 걸어야 한다.",
+        "차를 마시면서 걸어야 한다.",
+        "음악을 들으면서 걸어야 한다."
+      ],
+      "answer": 0,
+      "explain": "He says '걷는 내내 옆 사람과 이야기하지 말고'. They walk barefoot after taking off their shoes, the tea comes after the walk, and they should listen to birds and wind, not music."
     }
   ]
 }

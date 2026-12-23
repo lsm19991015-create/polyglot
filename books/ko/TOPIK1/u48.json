@@ -364,6 +364,60 @@
       ],
       "answer": 1,
       "explain": "Mulhoe is 15,000 won and extra rice is 1,000 won, so the total is 16,000 won: 만 육천 원."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "저녁 안 먹었어요?"
+        }
+      ],
+      "k": "Woman: You haven't had dinner?",
+      "options": [
+        "네, 아까 많이 먹었어요.",
+        "아니요, 숟가락이 없어요.",
+        "네, 아직 안 먹었어요.",
+        "네, 이 식당은 양이 많아요."
+      ],
+      "answer": 2,
+      "explain": "When a question has '안', '네' agrees with the negative, so '네, 아직 안 먹었어요' fits. '네, 아까 많이 먹었어요' should begin with '아니요'. The spoon and the size of the portions do not answer whether the speaker has eaten."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n두 사람은 뭐를 시킬 거예요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 식당은 물회가 유명해요. 그런데 좀 매워요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 저는 순한 걸로 고를게요. 음, 갈비탕으로 할게요."
+        },
+        {
+          "s": "남",
+          "t": "저는 물회로 할게요. 해물파전도 시킬까요?"
+        },
+        {
+          "s": "여",
+          "t": "양이 너무 많지 않아요?"
+        },
+        {
+          "s": "남",
+          "t": "네, 좀 많아요. 그럼 해물파전은 다음에 먹어요."
+        }
+      ],
+      "k": "Man: This restaurant is famous for its cold raw fish soup. But it's a bit spicy.\nWoman: Then I'll choose something mild. Hmm, I'll have the short rib soup.\nMan: I'll have the cold raw fish soup. Shall we order a seafood pancake, too?\nWoman: Isn't that too much food?\nMan: Yes, it is a bit much. Then let's have the seafood pancake next time.",
+      "options": [
+        "물회하고 해물파전",
+        "갈비탕하고 해물파전",
+        "비빔밥하고 물회",
+        "갈비탕하고 물회"
+      ],
+      "answer": 3,
+      "explain": "The woman says '갈비탕으로 할게요' and the man says '물회로 할게요'. They decide '해물파전은 다음에 먹어요', so it is not ordered, and '비빔밥' is not mentioned."
     }
   ]
 }

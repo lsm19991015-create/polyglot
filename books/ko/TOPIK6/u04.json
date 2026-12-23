@@ -379,6 +379,56 @@
       ],
       "answer": 2,
       "explain": "The profile shows a master who believes good bowls need more than dexterity, stays up at the kiln, smashes flawed pieces, and records his techniques so the craft continues. It never claims anyone can make pottery, compares kilns, or mentions sales."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 찻잔은 빛깔도 빛깔이거니와 무늬가 참 정교하네요."
+        }
+      ],
+      "k": "Man: This teacup has a beautiful color, and on top of that the pattern is really intricate.",
+      "options": [
+        "네, 빛깔이 탁해서 반값에 팔고 있어요.",
+        "그러게요, 무늬가 없으니 좀 허전하지요?",
+        "삼십 년 넘게 도자기를 빚은 장인의 작품이에요.",
+        "아니요, 차는 벌써 다 식어 버렸어요."
+      ],
+      "answer": 2,
+      "explain": "The man praises both the color and the pattern, so explaining that a master potter made it fits. A dull color or a missing pattern contradicts the praise, and whether the tea is cold is beside the point."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 항아리를 깨뜨린 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "선생님, 가마에서 막 꺼낸 항아리를 왜 깨뜨리십니까? 제 눈에는 멀쩡해 보이는데요."
+        },
+        {
+          "s": "남",
+          "t": "여기 유약이 조금 뭉쳤잖아요."
+        },
+        {
+          "s": "여",
+          "t": "손님은 알아보지도 못할 텐데요. 흠이 들킬세라 걱정하시는 건가요?"
+        },
+        {
+          "s": "남",
+          "t": "손님 눈이 무서운 게 아닙니다. 이 정도면 됐다고 한 번 넘어가면 제 손이 그 수준에 머물고 맙니다."
+        }
+      ],
+      "k": "Woman: Sir, why do you break a jar you've just taken out of the kiln? It looks perfectly fine to me.\nMan: The glaze has clumped a little here, you see.\nWoman: Customers wouldn't even notice. Are you worried the flaw might be found out?\nMan: It's not customers' eyes that I fear. If I let it pass once, saying \"this will do,\" my hands will stay at that level.",
+      "options": [
+        "손님이 흠을 알아보고 항의할까 봐",
+        "유약을 새로 발라 다시 구우려고",
+        "가마에서 꺼내다가 금이 가서",
+        "스스로 만족하는 기준이 낮아질까 봐"
+      ],
+      "answer": 3,
+      "explain": "'이 정도면 됐다고 한 번 넘어가면 제 손이 그 수준에 머물고 맙니다' shows the man fears lowering the standard. '손님 눈이 무서운 게 아닙니다' rules out worry about customers, and there is no talk of re-firing or of a crack; the flaw is clumped glaze."
     }
   ]
 }

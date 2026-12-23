@@ -385,6 +385,56 @@
       ],
       "answer": 2,
       "explain": "Carlos introduces his parents, his brother's family and his sister with a family photo, so the text is about his family."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "사진에서 이 사람은 누구예요?"
+        }
+      ],
+      "k": "Woman: Who is this person in the photo?",
+      "options": [
+        "제 남동생이에요.",
+        "제 가방이에요.",
+        "네, 가족 사진이에요.",
+        "아니요, 친구가 아니에요."
+      ],
+      "answer": 0,
+      "explain": "'누구예요?' asks who the person is, so '제 남동생이에요' fits. '제 가방이에요' names a thing, and a '누구' question is not answered with '네' or '아니요'."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자의 가족은 누구예요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "유미 씨, 이거 가족 사진이에요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 아버지하고 어머니, 그리고 우리 오빠예요."
+        },
+        {
+          "s": "남",
+          "t": "이 사람은 동생이에요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 동생이 아니에요. 제 친구예요."
+        }
+      ],
+      "k": "Man: Yumi, is this a family photo?\nWoman: Yes, it's my father and mother, and my older brother.\nMan: Is this person your younger sibling?\nWoman: No, not my younger sibling. That's my friend.",
+      "options": [
+        "아버지, 어머니, 동생",
+        "아버지, 어머니, 오빠",
+        "어머니, 오빠, 친구",
+        "아버지, 언니, 동생"
+      ],
+      "answer": 1,
+      "explain": "She lists '아버지하고 어머니, 그리고 우리 오빠'. The other person is '제 친구', and she says '동생이 아니에요', so answers with '동생' or '친구' are wrong. '언니' is not mentioned."
     }
   ]
 }

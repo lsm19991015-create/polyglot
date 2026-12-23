@@ -364,6 +364,44 @@
       ],
       "answer": 0,
       "explain": "The last paragraph says 비행기를 탈 때 적어도 두 시간 전에 공항에 도착해요. The writer also checks bags the day before, but says nothing about taking the subway, leaving all liquids at home or avoiding planes."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "탑승구가 갑자기 바뀌어서 하마터면 비행기를 놓칠 뻔했어요."
+        }
+      ],
+      "k": "Woman: The boarding gate changed suddenly, so I almost missed my flight.",
+      "options": [
+        "그래도 무사히 타서 다행이네요.",
+        "그래서 결국 비행기를 못 탔군요.",
+        "그럼 다음 비행기는 몇 시예요?",
+        "그럼 탑승구는 안 바뀌었네요."
+      ],
+      "answer": 0,
+      "explain": "'놓칠 뻔했어요' means she almost missed the plane but did not, so '무사히 타서 다행이네요' fits. '결국 비행기를 못 탔군요' and asking about the next flight both assume that she missed it. The gate did change, so '안 바뀌었네요' is also wrong."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n이 비행기는 몇 시에 출발할 예정입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "승객 여러분께 안내 말씀드립니다. 제주로 가는 304편은 강한 바람 때문에 출발이 사십 분 늦어지겠습니다. 원래 출발 시간은 두 시 십 분이었습니다. 탑승구는 7번에서 12번으로 바뀌었으니 확인해 주십시오. 불편을 드려 죄송합니다."
+        }
+      ],
+      "k": "Man: Attention, passengers. Flight 304 to Jeju will depart forty minutes late because of strong winds. The original departure time was 2:10. The boarding gate has changed from Gate 7 to Gate 12, so please check. We apologize for the inconvenience.",
+      "options": [
+        "두 시 십 분",
+        "두 시 오십 분",
+        "두 시 사십 분",
+        "세 시 십 분"
+      ],
+      "answer": 1,
+      "explain": "The original time was '두 시 십 분' and the departure is '사십 분' late, so the plane leaves at 2:50. 2:10 is the original time, and '사십 분' is the length of the delay, not the departure time."
     }
   ]
 }

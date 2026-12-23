@@ -379,6 +379,56 @@
       ],
       "answer": 0,
       "explain": "The fourth paragraph says the problem lies not in individuals' qualities but in a structure that rewards only speed and view counts. The author warns against generalizing about the whole press, says corrections appear small in inconspicuous places, and says readers bear responsibility too."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "요즘 인터넷 뉴스는 자극적인 제목 일색이에요."
+        }
+      ],
+      "k": "Woman: These days internet news is nothing but sensational headlines.",
+      "options": [
+        "그러게요. 제목이 참 다양해서 재미있어요.",
+        "그러게요. 제목이 밋밋해서 눈에 안 띄어요.",
+        "그러게요. 다들 조회 수만 노리는 것 같아요.",
+        "그러게요. 인터넷에는 뉴스가 하나도 없네요."
+      ],
+      "answer": 2,
+      "explain": "'N 일색' complains that everything is sensational, so agreeing that they only want clicks fits. '다양해서' and '밋밋해서' contradict 'sensational headlines everywhere', and there clearly is news online."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 이어서 무엇을 하겠습니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "부장님, 다른 언론사들은 벌써 속보를 냈습니다. 우리도 바로 내야 하는 것이 아닙니까?"
+        },
+        {
+          "s": "여",
+          "t": "출처가 어디예요?"
+        },
+        {
+          "s": "남",
+          "t": "인터넷 게시판에 올라온 글입니다."
+        },
+        {
+          "s": "여",
+          "t": "그럼 현장에 전화부터 해서 사실인지 확인하세요. 늦은 기사는 창피하고 말지만 오보는 사람을 다치게 합니다."
+        }
+      ],
+      "k": "Man: Chief, other news outlets have already put out breaking news. Shouldn't we run it right away too?\nWoman: What's the source?\nMan: It's a post on an internet board.\nWoman: Then first call the scene and verify whether it's true. A late story is just embarrassing, but a false report hurts people.",
+      "options": [
+        "게시판의 글로 속보를 내보낸다.",
+        "다른 언론사의 기사를 옮겨 싣는다.",
+        "잘못 나간 기사를 바로잡는다.",
+        "현장에 전화해 사실을 확인한다."
+      ],
+      "answer": 3,
+      "explain": "The chief's instruction is '현장에 전화부터 해서 사실인지 확인하세요'. Publishing at once is what the chief turned down, copying other outlets is not suggested, and nothing has been published yet, so there is nothing to correct."
     }
   ]
 }

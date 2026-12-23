@@ -391,6 +391,56 @@
       ],
       "answer": 2,
       "explain": "The message introduces three new employees one by one and ends by welcoming them."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "처음 뵙겠습니다. 김지은이라고 합니다."
+        }
+      ],
+      "k": "Woman: How do you do? My name is Kim Jieun.",
+      "options": [
+        "네, 저는 김지은입니다.",
+        "아니요, 회의가 없습니다.",
+        "반갑습니다. 저는 이준호입니다.",
+        "네, 여섯 시에 퇴근합니다."
+      ],
+      "answer": 2,
+      "explain": "She is introducing herself for the first time, so a greeting plus one's own name, '반갑습니다. 저는 이준호입니다', fits. '저는 김지은입니다' repeats her name as if it were one's own, and meetings or leaving work have nothing to do with the introduction."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 누구예요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "실례합니다. 박 팀장님입니까?"
+        },
+        {
+          "s": "남",
+          "t": "아닙니다. 저는 신입 사원 최민호입니다. 팀장님은 지금 회의실에 계십니다."
+        },
+        {
+          "s": "여",
+          "t": "회의가 몇 시에 끝납니까?"
+        },
+        {
+          "s": "남",
+          "t": "열한 시에 끝납니다."
+        }
+      ],
+      "k": "Woman: Excuse me. Are you Team Leader Park?\nMan: No. I'm Choi Minho, a new employee. The team leader is in the meeting room now.\nWoman: What time does the meeting end?\nMan: It ends at eleven.",
+      "options": [
+        "팀장님",
+        "사장님",
+        "선생님",
+        "신입 사원"
+      ],
+      "answer": 3,
+      "explain": "The man says '저는 신입 사원 최민호입니다'. '팀장님' is the person the woman is looking for, who is in the meeting room. '사장님' and '선생님' are not mentioned."
     }
   ]
 }

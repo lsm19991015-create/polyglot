@@ -358,6 +358,56 @@
       ],
       "answer": 0,
       "explain": "The first sentence says 관리실은 1층 101호예요. 310호 is the lounge, and the notice never puts the office behind the laundry room; they are next to each other."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "실례합니다. 관리실이 몇 층이에요?"
+        }
+      ],
+      "k": "Woman: Excuse me. What floor is the management office on?",
+      "options": [
+        "이 층이에요.",
+        "네, 관리실이에요.",
+        "아니요, 이 층이 아니에요.",
+        "전화번호예요."
+      ],
+      "answer": 0,
+      "explain": "'몇 층이에요?' asks for a floor, so '이 층이에요' fits. A '몇' question is not answered with '네' or '아니요', and '전화번호예요' has nothing to do with a floor."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n기숙사 전화번호가 몇 번이에요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "여보세요? 거기 한국 아파트 관리실이에요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 여기는 기숙사예요."
+        },
+        {
+          "s": "남",
+          "t": "네? 전화번호가 이칠이에 사일오육 아니에요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 여기는 이칠이에 사일오팔이에요."
+        }
+      ],
+      "k": "Man: Hello? Is this the management office of Hanguk Apartments?\nWoman: No, this is a dormitory.\nMan: Oh? Isn't the number 272-4156?\nWoman: No, this is 272-4158.",
+      "options": [
+        "272-4156",
+        "272-4158",
+        "272-4159",
+        "271-4158"
+      ],
+      "answer": 1,
+      "explain": "The woman, who is at the dormitory, says '여기는 이칠이에 사일오팔이에요', that is 272-4158. 272-4156 is the number the man wanted to call. The other two numbers are not said."
     }
   ]
 }

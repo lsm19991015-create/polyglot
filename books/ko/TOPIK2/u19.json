@@ -364,6 +364,56 @@
       ],
       "answer": 1,
       "explain": "이번 주 차례는 부엌 소피아, 욕실 하준, 분리수거 아딜이에요. So Hajun has the bathroom this week."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이번 주 화장실 청소 당번은 누구예요?"
+        }
+      ],
+      "k": "Woman: Whose turn is it to clean the bathroom this week?",
+      "options": [
+        "매주 토요일에 해요.",
+        "세제로 닦으면 돼요.",
+        "화장실은 복도 끝이에요.",
+        "이번에는 제 차례예요."
+      ],
+      "answer": 3,
+      "explain": "'누구예요?' asks who, so '제 차례예요' (it's my turn) answers it. The others say which day, how to clean and where the bathroom is."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 이번 주에 할 일은 무엇이에요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "우리끼리 집안일을 공평하게 나눠요. 저는 주방을 맡을게요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 저는 화장실 청소를 할게요. 분리수거는요?"
+        },
+        {
+          "s": "남",
+          "t": "그건 일주일씩 차례로 해요. 이번 주는 제가 먼저 할까요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 이번 주는 제가 할게요. 다음 주에 해 주세요."
+        }
+      ],
+      "k": "Man: Let's divide the housework fairly between ourselves. I'll take the kitchen.\nWoman: Then I'll clean the bathroom. What about the recycling?\nMan: Let's take turns, a week each. Shall I go first this week?\nWoman: No, I'll do it this week. Please do it next week.",
+      "options": [
+        "화장실 청소와 분리수거",
+        "주방 청소와 분리수거",
+        "화장실 청소와 주방 청소",
+        "화장실 청소만"
+      ],
+      "answer": 0,
+      "explain": "The woman takes the bathroom and says of the recycling, '이번 주는 제가 할게요', so she does both. The kitchen is the man's job."
     }
   ]
 }

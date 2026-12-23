@@ -364,6 +364,56 @@
       ],
       "answer": 2,
       "explain": "The text keeps returning to one point: choose your first job by your aptitude and the role you want, not by a company's fame, and rest if you need to. It does not recommend years of preparation, less rest or choosing by salary."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "대기업하고 중소기업 중에 어디에 지원하는 게 나을까요?"
+        }
+      ],
+      "k": "Man: Which would be better to apply to, a large company or a small or medium-sized one?",
+      "options": [
+        "저는 어제 오후에 면접을 보고 왔어요.",
+        "정규직이 되신 것을 정말 축하드려요.",
+        "회사까지 지하철을 타는 게 더 나아요.",
+        "회사 크기보다는 적성이 더 중요해요."
+      ],
+      "answer": 3,
+      "explain": "He asks for advice on which kind of company to choose, and '회사 크기보다는 적성이 더 중요해요' tells him what to base the choice on. Someone else's interview yesterday and the best way to get to work do not help him choose. He has not been hired yet, so congratulations do not fit."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자의 생각으로 맞는 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "회사를 그만둔 지 여섯 달이 됐어요. 아무 데나 빨리 들어가는 게 나을까요?"
+        },
+        {
+          "s": "남",
+          "t": "조급해하지 마세요. 적성에 안 맞는 회사에 들어가면 또 그만두게 돼요."
+        },
+        {
+          "s": "여",
+          "t": "그래도 공백이 길면 불리하잖아요."
+        },
+        {
+          "s": "남",
+          "t": "그동안 자격증도 따고 경험도 쌓으면 괜찮아요. 서두르기보다는 잘 맞는 곳을 찾는 게 중요해요."
+        }
+      ],
+      "k": "Woman: It's been six months since I quit my job. Would it be better to just join any company quickly?\nMan: Don't be impatient. If you join a company that doesn't suit you, you'll end up quitting again.\nWoman: Still, a long gap puts me at a disadvantage.\nMan: It's fine if you get certificates and build experience in the meantime. Finding a place that suits you matters more than hurrying.",
+      "options": [
+        "자기에게 맞는 회사를 찾아야 한다.",
+        "아무 회사나 빨리 들어가야 한다.",
+        "전에 다니던 회사로 돌아가야 한다.",
+        "쉬는 동안 아무것도 안 해야 한다."
+      ],
+      "answer": 0,
+      "explain": "The man says '서두르기보다는 잘 맞는 곳을 찾는 게 중요해요'. Joining any company quickly is what the woman was considering. He suggests getting certificates and experience during the gap, and going back to the old company is not mentioned."
     }
   ]
 }

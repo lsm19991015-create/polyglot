@@ -358,6 +358,44 @@
       ],
       "answer": 3,
       "explain": "The writer argues for 24-hour opening with three reasons (varied study hours, solvable safety issues, weak cost objection). Hiring staff is only a means, and the text says operation should be adjusted to the number of users, not kept the same."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "교내에서 휴대 전화 사용을 막아야 한다고 주장하시는데, 근거가 있습니까?"
+        }
+      ],
+      "k": "Woman: You argue that phone use should be banned at school. Do you have grounds for that?",
+      "options": [
+        "네, 수업에 집중하기 어렵다는 조사 결과가 있습니다.",
+        "네, 저도 그 주장에는 반대하는 입장이라고 했습니다.",
+        "네, 토론은 다음 주 수요일 오후에 열릴 예정입니다.",
+        "네, 휴대 전화는 교실에서 자유롭게 써도 됩니다."
+      ],
+      "answer": 0,
+      "explain": "She asks for grounds, and '조사 결과가 있습니다' supplies evidence for a ban. Being against the claim or saying phones may be used freely contradicts the speaker's own argument, and the date of the debate is not evidence."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자의 주장은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "저는 모든 가게에서 종이 영수증을 없애자는 의견에 반대합니다. 종이를 아끼자는 취지는 이해합니다. 그러나 휴대 전화로 영수증을 받기 어려운 어르신도 많습니다. 그러므로 일률적으로 없애기보다 손님이 고를 수 있게 하는 것이 타당합니다."
+        }
+      ],
+      "k": "Man: I am against the proposal to do away with paper receipts in all shops. I understand the aim of saving paper. However, there are many elderly people who find it difficult to receive receipts on a mobile phone. Therefore, letting customers choose is more reasonable than abolishing them across the board.",
+      "options": [
+        "모든 가게에서 종이 영수증을 없애야 한다.",
+        "손님이 영수증의 종류를 고르게 해야 한다.",
+        "어르신께 휴대 전화 사용법을 가르쳐야 한다.",
+        "종이를 아끼려는 노력은 필요하지 않다."
+      ],
+      "answer": 1,
+      "explain": "He concludes '손님이 고를 수 있게 하는 것이 타당합니다'. Abolishing paper receipts everywhere is what he opposes, he does not propose teaching the elderly to use phones, and he says he understands the aim of saving paper."
     }
   ]
 }

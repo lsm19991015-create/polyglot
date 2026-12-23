@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "The title 오시는 길 and every paragraph explain how to reach the museum by subway, bus, car or wheelchair. Exhibitions, parking fees and route changes are not discussed."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "시청역에 가려면 어디에서 갈아타면 돼요?"
+        }
+      ],
+      "k": "Man: Where should I change trains to get to City Hall Station?",
+      "options": [
+        "다음 역에서 환승하세요.",
+        "삼십 분쯤 걸려요.",
+        "시청은 여섯 시에 닫아요.",
+        "버스보다 훨씬 빨라요."
+      ],
+      "answer": 0,
+      "explain": "'어디에서 갈아타면 돼요?' asks for the transfer station, so '다음 역에서 환승하세요' is right. The others give the travel time, closing time and a comparison of speed."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n약국이 보이면 어떻게 해야 해요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "실례지만 박물관에 가려면 어떻게 가야 해요?"
+        },
+        {
+          "s": "남",
+          "t": "저기 육교를 건너서 쭉 가세요. 모퉁이에 약국이 보이면 거기에서 오른쪽으로 도세요."
+        },
+        {
+          "s": "여",
+          "t": "마을버스를 타는 게 좋을까요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 가까우니까 도보로 가면 돼요. 십 분도 안 걸려요."
+        }
+      ],
+      "k": "Woman: Excuse me, how do I get to the museum?\nMan: Cross that footbridge and go straight. When you see a pharmacy on the corner, turn right there.\nWoman: Would it be better to take the local bus?\nMan: No, it's close, so you can walk. It takes less than ten minutes.",
+      "options": [
+        "왼쪽으로 돌아요.",
+        "오른쪽으로 돌아요.",
+        "육교를 건너요.",
+        "마을버스를 타요."
+      ],
+      "answer": 1,
+      "explain": "The man says that at the pharmacy '거기에서 오른쪽으로 도세요'. The footbridge comes before the pharmacy, and he says there is no need for the bus."
     }
   ]
 }

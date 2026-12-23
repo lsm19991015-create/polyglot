@@ -385,6 +385,56 @@
       ],
       "answer": 1,
       "explain": "The lecture explains participant protection, honest results and social responsibility, and ends by calling ethics the foundation of trust in research. It is not about speeding up reviews, the history of gene editing, or competition."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "바쁘실지라도 피험자 동의서는 꼭 직접 받으셔야 합니다."
+        }
+      ],
+      "k": "Man: Even if you're busy, you must obtain the participants' consent forms in person.",
+      "options": [
+        "알겠습니다. 받지 않고서는 실험을 시작하지 않겠습니다.",
+        "네, 바쁘니까 동의서는 다음 연구 때부터 받겠습니다.",
+        "그럼 피험자 대신 제가 서명해서 바로 내겠습니다.",
+        "동의서를 이미 다 읽어 보셨다니 정말 다행이네요."
+      ],
+      "answer": 0,
+      "explain": "He insists on obtaining consent, and '받지 않고서는 실험을 시작하지 않겠습니다' (I won't start without it) accepts this. Putting it off to the next study or signing in the participants' place breaks the rule, and he said nothing about having read the forms."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n교수가 지적한 문제는 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "교수님, 제 논문이 표절 검사에서 18퍼센트로 나왔어요. 다 제가 쓴 문장인데요."
+        },
+        {
+          "s": "남",
+          "t": "어디 봅시다. 음, 여기 두 단락은 작년에 학생이 학회지에 낸 글과 거의 같네요."
+        },
+        {
+          "s": "여",
+          "t": "네, 제 글이라서 괜찮은 줄 알았어요."
+        },
+        {
+          "s": "남",
+          "t": "자기 글일지라도 이미 발표했다면 출처를 밝혀야 합니다. 그러지 않으면 새로운 연구 결과인 것처럼 보이니까요. 이 부분에 인용 표시를 하고 다시 제출하세요. 다른 부분은 문제없습니다."
+        }
+      ],
+      "k": "Woman: Professor, my thesis came out at 18 percent on the plagiarism check. But I wrote every sentence myself.\nMan: Let's see. Hmm, these two paragraphs are almost the same as the piece you published in a journal last year.\nWoman: Yes, I thought it was fine because it's my own writing.\nMan: Even if it's your own writing, once it's been published you have to give the source. Otherwise it looks like a new research result. Mark this part as a citation and submit it again. The rest is fine.",
+      "options": [
+        "다른 학생의 논문을 그대로 베껴 썼다.",
+        "이미 발표한 자기 글의 출처를 안 밝혔다.",
+        "실험 결과의 숫자를 마음대로 바꾸었다.",
+        "인용한 부분이 전체의 절반을 넘었다."
+      ],
+      "answer": 1,
+      "explain": "The professor says '자기 글일지라도 이미 발표했다면 출처를 밝혀야 합니다'. The matching paragraphs are the student's own from last year, not someone else's, altered figures are not mentioned, and the match rate was 18 percent."
     }
   ]
 }

@@ -385,6 +385,44 @@
       ],
       "answer": 0,
       "explain": "The text follows Myeongsuk's family to show food controls and the daily lives of ordinary people, ending with the ration book kept in a museum. It is not about museum architecture, soldiers, or the political background of foreign aid."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "지금 전문가의 감독하에 유물을 옮기고 있으니 들어오시면 안 됩니다."
+        }
+      ],
+      "k": "Woman: Artifacts are being moved right now under expert supervision, so you may not come in.",
+      "options": [
+        "벌써 다 옮기셨다니 이제 들어갈게요.",
+        "누구나 들어가도 된다니 잘됐네요.",
+        "그럼 안에서 천천히 구경하겠습니다.",
+        "네, 끝날 때까지 밖에서 기다리겠습니다."
+      ],
+      "answer": 3,
+      "explain": "Entry is not allowed while the move is going on, so waiting outside is the natural reply. The work is not finished ('옮기고 있으니'), and the other two assume that going in is allowed."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n배급표 뒷면에 글씨가 있는 까닭은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "이것은 전쟁 직후에 쓰던 쌀 배급표입니다. 식량난으로 말미암아 물가가 치솟자 당국의 통제하에 쌀을 나누어 주었지요. 그런데 뒷면을 보시면 삐뚤삐뚤한 글씨가 가득합니다. 종이가 귀하던 때라 아이가 공책 삼아 글자를 익힌 흔적입니다. 유물 한 장에서 한 시대의 경제와 한 아이의 하루를 함께 엿볼 수 있는 셈입니다."
+        }
+      ],
+      "k": "Woman: This is a rice ration ticket used right after the war. As prices soared because of the food shortage, rice was distributed under the control of the authorities. But if you look at the back, it is full of crooked handwriting. Paper was scarce at the time, and these are traces of a child practicing letters, using it as a notebook. From a single artifact, you can glimpse both the economy of an era and a day in one child's life.",
+      "options": [
+        "아이가 공책 대신 써서",
+        "쌀을 받은 날짜를 적어서",
+        "당국이 이름을 쓰게 해서",
+        "암시장의 쌀값을 기록해서"
+      ],
+      "answer": 0,
+      "explain": "'종이가 귀하던 때라 아이가 공책 삼아 글자를 익힌 흔적입니다' gives the reason. Dates, names required by the authorities and black-market prices are never mentioned."
     }
   ]
 }

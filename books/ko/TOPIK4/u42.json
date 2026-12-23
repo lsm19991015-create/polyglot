@@ -352,6 +352,56 @@
       ],
       "answer": 1,
       "explain": "The text admits that people who like flashy decoration may find the design plain. The price is described as reasonable, the bag has waterproofing, and it has a 25-liter capacity with a laptop compartment."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 가방은 가볍고 튼튼하며 방수까지 됩니다."
+        }
+      ],
+      "k": "Man: This bag is light and sturdy, and it's even waterproof.",
+      "options": [
+        "비에 젖는다니 여름에는 못 쓰겠네요.",
+        "무거워서 여행 갈 때는 불편하겠네요.",
+        "비 오는 날에 들고 다니기 좋겠네요.",
+        "금방 찢어진다니 다른 걸 봐야겠네요."
+      ],
+      "answer": 2,
+      "explain": "A waterproof bag is good for rainy days, so '비 오는 날에 들고 다니기 좋겠네요' follows. Getting wet, being heavy and tearing easily contradict '방수', '가볍고' and '튼튼하며'."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 광고를 어떻게 하자고 합니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "새 텐트 광고 문구인데 어때요? 가볍고 튼튼하며 누구나 혼자 칠 수 있다."
+        },
+        {
+          "s": "남",
+          "t": "장점은 잘 보이네요. 그런데 네 명이 쓰기에는 좀 좁지 않아요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 그게 단점이에요. 뺄까요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 두 사람이 쓰기 좋다고 솔직하게 쓰는 게 낫겠어요. 그래야 사고 나서 실망하지 않죠."
+        }
+      ],
+      "k": "Woman: This is the ad copy for the new tent. What do you think? \"Light and sturdy, and anyone can put it up alone.\"\nMan: It shows the strengths well. But isn't it a bit small for four people?\nWoman: Yes, that's the weak point. Should I leave it out?\nMan: No, it'd be better to say honestly that it's good for two. That way people won't be disappointed after buying it.",
+      "options": [
+        "텐트가 좁다는 말을 빼자고 한다.",
+        "네 명이 쓸 수 있다고 강조하자고 한다.",
+        "혼자 칠 수 있다는 말을 지우자고 한다.",
+        "두 사람에게 알맞다고 밝히자고 한다."
+      ],
+      "answer": 3,
+      "explain": "He says '두 사람이 쓰기 좋다고 솔직하게 쓰는 게 낫겠어요'. Leaving out the weak point is the woman's suggestion, which he turns down; he thinks the tent is small for four; and he does not ask to delete the line about putting it up alone."
     }
   ]
 }

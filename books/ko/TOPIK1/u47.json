@@ -364,6 +364,60 @@
       ],
       "answer": 0,
       "explain": "The first tip says 카드를 안 받는 가게도 있어요: some shops don't accept cards. The other reasons are not in the text."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "아주머니, 좀 비싸네요. 조금만 깎아 주세요."
+        }
+      ],
+      "k": "Man: Ma'am, it's a bit expensive. Please give me a small discount.",
+      "options": [
+        "그럼 천 원 깎아 드릴게요.",
+        "그럼 천 원 더 주세요.",
+        "네, 아주 튼튼해요.",
+        "네, 어제 시장에서 깎았어요."
+      ],
+      "answer": 0,
+      "explain": "He asks for a lower price, so '그럼 천 원 깎아 드릴게요' (I'll take 1,000 won off) fits. '천 원 더 주세요' asks for more money, '아주 튼튼해요' is about quality, and '어제 시장에서 깎았어요' is about yesterday."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n목도리 두 개는 모두 얼마예요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 목도리는 얼마예요?"
+        },
+        {
+          "s": "여",
+          "t": "원래 만 오천 원이지만 만 삼천 원에 드릴게요. 아주 부드러워요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 두 개 살게요. 조금 더 깎아 주세요."
+        },
+        {
+          "s": "여",
+          "t": "그러면 두 개에 이만 사천 원만 주세요."
+        },
+        {
+          "s": "남",
+          "t": "네, 좋아요. 비닐봉지는 괜찮아요. 장바구니가 있어요."
+        }
+      ],
+      "k": "Man: How much is this scarf?\nWoman: It's originally 15,000 won, but I'll give it to you for 13,000 won. It's very soft.\nMan: Then I'll buy two. Please give me a little more off.\nWoman: Then just give me 24,000 won for two.\nMan: OK, good. I don't need a plastic bag. I have a shopping bag.",
+      "options": [
+        "이만 육천 원",
+        "이만 사천 원",
+        "만 삼천 원",
+        "삼만 원"
+      ],
+      "answer": 1,
+      "explain": "In the end she says '두 개에 이만 사천 원만 주세요' and he agrees. '이만 육천 원' would be two at 13,000 won, '삼만 원' two at the original price, and '만 삼천 원' is the price of one."
     }
   ]
 }

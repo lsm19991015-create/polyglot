@@ -385,6 +385,60 @@
       ],
       "answer": 0,
       "explain": "The notice says 총무팀 이하나 씨에게 메신저로 신청하세요 (sign up with Lee Ha-na in General Affairs by messenger)."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "점심시간이네요. 같이 냉면 먹으러 갈까요?"
+        }
+      ],
+      "k": "Man: It's lunchtime. Shall we go eat naengmyeon together?",
+      "options": [
+        "네, 어제 먹었어요.",
+        "점심시간은 한 시간이에요.",
+        "좋아요. 같이 갑시다.",
+        "아니요, 여기는 식당이에요."
+      ],
+      "answer": 2,
+      "explain": "'갈까요?' is a suggestion, so agreeing with '좋아요. 같이 갑시다' fits. '네, 어제 먹었어요' accepts but talks about yesterday, and the length of the lunch break or what this place is does not answer the suggestion."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n두 사람은 어디에서 점심을 먹을 거예요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "오늘 점심은 구내식당에서 먹을까요?"
+        },
+        {
+          "s": "남",
+          "t": "오늘은 구내식당이 문을 안 열어요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 회사 앞 중국집에 갈까요?"
+        },
+        {
+          "s": "남",
+          "t": "거기는 지금 자리가 없을 거예요. 골목 안 칼국숫집에 갑시다."
+        },
+        {
+          "s": "여",
+          "t": "네, 좋아요. 로비에서 만나요."
+        }
+      ],
+      "k": "Woman: Shall we have lunch at the company cafeteria today?\nMan: The cafeteria isn't open today.\nWoman: Then shall we go to the Chinese restaurant in front of the office?\nMan: There won't be any seats there now. Let's go to the kalguksu place in the alley.\nWoman: OK, good. Let's meet in the lobby.",
+      "options": [
+        "구내식당",
+        "중국집",
+        "빵집",
+        "칼국숫집"
+      ],
+      "answer": 3,
+      "explain": "The man says '골목 안 칼국숫집에 갑시다' and the woman agrees. '구내식당' is closed today, '중국집' will have no seats, and '빵집' is not mentioned."
     }
   ]
 }

@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "자막이 있으니까 내용을 이해하는 것이 어렵지 않았어요: she watched it in a theater with subtitles. She says nothing about her Korean level, seeing it twice or a friend explaining it."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "내일 볼 영화는 누가 골랐어요?"
+        }
+      ],
+      "k": "Man: Who chose the movie we're going to watch tomorrow?",
+      "options": [
+        "액션 영화를 골랐어요.",
+        "조조로 보는 게 싸요.",
+        "제 동생이 골랐어요.",
+        "줄거리가 재미있어요."
+      ],
+      "answer": 2,
+      "explain": "'누가' asks who, so '제 동생이 골랐어요' is right. '액션 영화를 골랐어요' says what was chosen, and the other two are about the cheap morning show and the plot."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n두 사람은 언제 영화를 봐요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "오늘 일곱 시 영화는 벌써 매진됐어요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 아홉 시에 하는 영화는요?"
+        },
+        {
+          "s": "여",
+          "t": "자리는 있는데 너무 늦게 끝나요. 내일 조조로 볼까요? 표도 싸요."
+        },
+        {
+          "s": "남",
+          "t": "좋아요. 그럼 제가 지금 예매할게요."
+        }
+      ],
+      "k": "Woman: Today's seven o'clock movie is already sold out.\nMan: Then what about the one at nine?\nWoman: There are seats, but it ends too late. Shall we see the early morning show tomorrow? The tickets are cheap, too.\nMan: Good. Then I'll book them now.",
+      "options": [
+        "내일 저녁",
+        "오늘 저녁 일곱 시",
+        "오늘 밤 아홉 시",
+        "내일 아침"
+      ],
+      "answer": 3,
+      "explain": "'조조' is the early morning show, and the man agrees to '내일 조조', so it is tomorrow morning. Today at seven is sold out, and the woman rejects nine o'clock because it ends too late."
     }
   ]
 }

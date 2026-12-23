@@ -385,6 +385,44 @@
       ],
       "answer": 2,
       "explain": "The tale ends by saying a kindness shared with others comes back as strength for neighbors, while greed to keep everything leaves only an empty bundle. The tale does not say one must meet a goblin; greed ends in loss rather than gain; and helping the traveler is what brought the reward."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "짐승도 은혜를 갚는데 하물며 사람에 있어서랴."
+        }
+      ],
+      "k": "Woman: Even animals repay kindness; how much more so should people.",
+      "options": [
+        "사람은 은혜를 몰라도 된다는 말씀이시군요.",
+        "그 짐승이 은혜를 저버렸다니 참 괘씸하네요.",
+        "그러게요. 저도 신세 진 분께 인사드려야겠어요.",
+        "짐승이 사람보다 훨씬 더 힘이 세긴 하지요."
+      ],
+      "answer": 2,
+      "explain": "'하물며 사람에 있어서랴' stresses that people all the more must repay kindness, so deciding to thank a benefactor fits. It does not excuse people, the animals do repay kindness, and strength is not the topic."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n나무꾼은 모은 돈을 어떻게 했습니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "옛날 어느 산골에 가난한 나무꾼이 살았더라. 하루는 도깨비가 석 냥만 꾸어 달라기에 선뜻 내주었지. 이튿날 도깨비가 돈을 갚더니, 그다음 날도, 또 그다음 날도 찾아와 갚는 게 아니겠어. 갚은 걸 자꾸 잊어버리는 게지. 나무꾼은 이미 받았다고 말리다 못해 그 돈을 고스란히 모아 두었다가, 흉년이 들자 쌀을 사서 온 마을 사람과 나누어 먹었더란다."
+        }
+      ],
+      "k": "Man: Long ago in a mountain village there lived a poor woodcutter. One day a goblin asked to borrow just three coins, and the woodcutter gladly handed them over. The next day the goblin paid the money back, and then the day after that, and the day after that too, it came to pay it back again. It kept forgetting that it had already paid. Having told the goblin in vain that the debt was settled, the woodcutter saved all of that money, and when a year of famine came, bought rice and shared it with the whole village.",
+      "options": [
+        "도깨비를 찾아가 모두 돌려주었다.",
+        "산골에 자기가 살 큰 집을 지었다.",
+        "이웃에게 빌려주고 이자를 받았다.",
+        "쌀을 사서 마을 사람들과 나누었다."
+      ],
+      "answer": 3,
+      "explain": "'쌀을 사서 온 마을 사람과 나누어 먹었더란다' tells what became of the money. The woodcutter tried to refuse it but did not take it back to the goblin, and no house or lending for interest appears in the story."
     }
   ]
 }

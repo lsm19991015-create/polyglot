@@ -364,6 +364,60 @@
       ],
       "answer": 0,
       "explain": "The essay ends by saying the embarrassing day brought the writer closer to colleagues, so it wasn't all bad. Checking shoes and carrying coffee are details, and the writer now laughs along instead of hating work."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이번 주말에 제가 공연을 하는데 보러 와 줄 거지요?"
+        }
+      ],
+      "k": "Man: I'm performing this weekend. You'll come and see it, won't you?",
+      "options": [
+        "그럼요, 가고말고요.",
+        "네, 정말 잘 봤어요.",
+        "네, 표가 다 팔렸네요.",
+        "그럼요, 벌써 끝났어요."
+      ],
+      "answer": 0,
+      "explain": "'가고말고요' means 'of course I'll go', so it is the natural answer to an invitation. The performance is this weekend, so '잘 봤어요' (I enjoyed it) and '벌써 끝났어요' (it's already over) are too early. '표가 다 팔렸네요' does not go with '네' as a promise to come."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n사람들은 왜 남자를 보고 웃었습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "얼굴이 왜 그렇게 빨개요?"
+        },
+        {
+          "s": "남",
+          "t": "너무 민망해서요. 오늘 하루 종일 스웨터를 뒤집어 입고 다닌 거 있지요."
+        },
+        {
+          "s": "여",
+          "t": "정말요? 아무도 말 안 해 줬어요?"
+        },
+        {
+          "s": "남",
+          "t": "네, 다들 저를 보고 웃기만 했어요. 저는 제 발표가 재미있어서 웃는 줄 알았고요."
+        },
+        {
+          "s": "여",
+          "t": "저도 지난주에 양말을 짝짝이로 신고 출근했어요. 너무 쑥스러워하지 마세요."
+        }
+      ],
+      "k": "Woman: Why is your face so red?\nMan: I'm so embarrassed. Can you believe I went around all day with my sweater on inside out?\nWoman: Really? Didn't anyone tell you?\nMan: No, everyone just looked at me and laughed. I thought they were laughing because my presentation was funny.\nWoman: Last week I went to work in mismatched socks. Don't feel so embarrassed.",
+      "options": [
+        "발표를 재미있게 해서",
+        "스웨터를 뒤집어 입어서",
+        "양말을 짝짝이로 신어서",
+        "얼굴이 너무 빨개서"
+      ],
+      "answer": 1,
+      "explain": "The man went around '스웨터를 뒤집어 입고', and that is why people laughed. He only thought it was because of his presentation. The mismatched socks were the woman's, and his face is red now because he is embarrassed."
     }
   ]
 }

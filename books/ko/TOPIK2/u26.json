@@ -358,6 +358,44 @@
       ],
       "answer": 1,
       "explain": "The notice explains when the elevator will be replaced, which elevator can still be used, and who to contact for help. It is not about new residents, paying fees or cleaning the parking lot."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "지금 잠깐 통화할 수 있어요?"
+        }
+      ],
+      "k": "Man: Can you talk on the phone for a moment now?",
+      "options": [
+        "미안해요. 회의하는 중이에요.",
+        "고마워요. 휴대폰을 고쳤어요.",
+        "네, 어제 전화를 받았어요.",
+        "아니요, 번호가 안 바뀌었어요."
+      ],
+      "answer": 0,
+      "explain": "The man asks if the other person is free to talk now, so '회의하는 중이에요' (I'm in a meeting) is a clear reason to say no. The others talk about a repaired phone, yesterday's call and a phone number."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n내일 오전 열 시에 할 수 없는 것은 무엇이에요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "주민 여러분께 알립니다. 내일 오전 아홉 시부터 열두 시까지 배관을 교체하는 작업 때문에 물이 나오지 않습니다. 필요한 물은 오늘 밤에 받아 놓으세요. 전기는 평소처럼 쓸 수 있으니까 승강기를 타셔도 됩니다."
+        }
+      ],
+      "k": "Woman: Attention, residents. Tomorrow morning from nine to twelve there will be no water because of work to replace the pipes. Please store the water you need tonight. The electricity can be used as usual, so you may take the elevator.",
+      "options": [
+        "승강기 타기",
+        "수돗물 쓰기",
+        "전등 켜기",
+        "계단으로 내려가기"
+      ],
+      "answer": 1,
+      "explain": "Ten o'clock is within '아홉 시부터 열두 시까지', when '물이 나오지 않습니다'. The electricity and the elevator can be used, and nothing is said against using the stairs."
     }
   ]
 }

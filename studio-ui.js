@@ -620,7 +620,7 @@
     if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
   }
   /* Progress for the language hubs. Lesson ids of the ko/en/zh packs start with their language code. */
-  const FALLBACK_TOTAL={ko:88,en:88,zh:88};
+  const FALLBACK_TOTAL={ko:176,en:176,zh:176};
   const mine=code=>id=>code==='ja'?!/^(ko|en|zh)-/.test(id):id.startsWith(code+'-');
   function stats(code){
     bootstrapSync();

@@ -352,6 +352,44 @@
       ],
       "answer": 0,
       "explain": "After describing each age group, the text concludes that balance matters most at any age: eat a good mix of carbohydrates, protein and vegetables. It does not forbid delivery food or call a vegetarian diet the best, and it says meals HAVE changed."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "건강 검진을 했는데 나트륨을 너무 많이 먹는다고 해요."
+        }
+      ],
+      "k": "Man: I had a health checkup, and they say I consume too much sodium.",
+      "options": [
+        "그럼 국물은 되도록 남기세요.",
+        "그럼 라면을 더 자주 드세요.",
+        "그럼 소금을 넉넉히 넣으세요.",
+        "그럼 몸무게를 더 늘리세요."
+      ],
+      "answer": 0,
+      "explain": "Too much sodium means eating too much salt, so leaving the salty broth, '국물은 되도록 남기세요', helps. Eating instant noodles more often or adding plenty of salt would increase the sodium. Gaining weight does not solve the problem."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 말하는 중심 내용은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "필요한 영양소는 나이에 따라 다릅니다. 나이가 들면 근육이 줄어들기 때문에 단백질을 충분히 섭취해야 합니다. 그런데 어르신들은 고기를 먹으면 소화가 잘 안 된다고 하시면서 밥 위주로 드시는 경우가 많습니다. 고기가 부담스러우시면 두부나 생선, 달걀을 매일 조금씩 드셔 보세요."
+        }
+      ],
+      "k": "Woman: The nutrients we need differ with age. As we get older our muscles shrink, so we need to take in enough protein. But many elderly people say meat is hard to digest and eat mostly rice. If meat is too heavy for you, try eating a little tofu, fish or egg every day.",
+      "options": [
+        "어르신은 밥을 지금보다 많이 먹어야 한다.",
+        "어르신은 단백질을 충분히 먹어야 한다.",
+        "두부와 생선은 소화가 잘 안 되는 음식이다.",
+        "나이가 들면 고기를 전혀 먹지 말아야 한다."
+      ],
+      "answer": 1,
+      "explain": "She says older people lose muscle, so they must take in enough protein: '단백질을 충분히 섭취해야 합니다'. Eating mostly rice is the problem she points out. She recommends tofu and fish for people who find meat heavy, and she does not say to give up meat."
     }
   ]
 }

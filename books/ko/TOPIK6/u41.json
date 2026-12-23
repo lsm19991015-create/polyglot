@@ -385,6 +385,44 @@
       ],
       "answer": 0,
       "explain": "The text argues that translating sijo is not swapping words but carrying over both sense and breath. It does not say sijo is worthless, it says losing the melody is a problem, and it stresses that the endings differ (sigh versus declaration)."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "달이 이리도 밝은데 어찌 시 한 수 읊지 않으랴!"
+        }
+      ],
+      "k": "Woman: With the moon this bright, how could one not recite a poem!",
+      "options": [
+        "그럼 제가 먼저 한 수 읊어 볼까요?",
+        "시를 싫어하신다니 참 뜻밖입니다.",
+        "지금은 아홉 시가 조금 넘었습니다.",
+        "달이 안 보여서 저도 아쉽습니다."
+      ],
+      "answer": 0,
+      "explain": "'어찌 … 읊지 않으랴' is a rhetorical question meaning a poem must be recited, so offering to go first fits. The woman loves poetry, '시' here is a poem and not the hour, and the moon is bright."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n이 시조에서 소나무가 나타내는 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 시조의 초장과 중장에는 눈 덮인 산천만 나옵니다. 사람 하나 보이지 않지요. 그러다 종장에 이르러 홀로 푸른 소나무가 등장합니다. 모두 권세를 따를 때 나만은 절개를 지키리라, 그 다짐을 소나무에 빗댄 것입니다. 그렇다면 앞에 나온 눈도 그저 아름다운 풍경이 아니라, 시인이 견뎌야 했던 시련으로 읽을 수 있겠지요."
+        }
+      ],
+      "k": "Man: In the first and middle lines of this sijo, only mountains and rivers covered in snow appear. Not a single person is to be seen. Then, in the final line, a lone green pine tree appears. \"While everyone follows power, I alone will keep my integrity\": that vow is likened to the pine. In that case, the snow in the earlier lines can also be read not merely as beautiful scenery but as the hardship the poet had to endure.",
+      "options": [
+        "시인이 견뎌야 했던 힘든 시련",
+        "절개를 지키겠다는 시인의 다짐",
+        "권세를 좇는 사람들의 모습",
+        "멀리 떠난 사람에 대한 그리움"
+      ],
+      "answer": 1,
+      "explain": "'나만은 절개를 지키리라, 그 다짐을 소나무에 빗댄 것입니다' explains the pine. Hardship is what the snow stands for, those who follow power are contrasted with the pine, and longing for someone is not mentioned."
     }
   ]
 }

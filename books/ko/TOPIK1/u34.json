@@ -364,6 +364,44 @@
       ],
       "answer": 2,
       "explain": "The survey asks what office workers do on Sundays, so the topic is 직장인들의 일요일. Weekdays are mentioned only in one person's answer."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "휴일에는 주로 뭐 해요?"
+        }
+      ],
+      "k": "Man: What do you usually do on your days off?",
+      "options": [
+        "영화가 아홉 시에 끝나요.",
+        "네, 내일은 휴일이에요.",
+        "드디어 일을 끝냈어요.",
+        "영화를 보거나 집에서 쉬어요."
+      ],
+      "answer": 3,
+      "explain": "'주로 뭐 해요?' asks what the listener usually does, so '영화를 보거나 집에서 쉬어요' fits. '영화가 아홉 시에 끝나요' gives a time, '내일은 휴일이에요' talks about tomorrow, and '드디어 일을 끝냈어요' is one past event."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n휴일에 운동을 하는 사람은 몇 퍼센트예요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "설문 조사 결과입니다. 직장인 백 명이 대답했습니다. 질문은 '휴일에 주로 뭐 해요?'입니다. 사십오 퍼센트는 집에서 쉽니다. 삼십 퍼센트는 영화를 보거나 게임을 합니다. 이십 퍼센트는 운동을 합니다. 오 퍼센트는 친구를 만납니다."
+        }
+      ],
+      "k": "Woman: Here are the results of the survey. One hundred office workers answered. The question was \"What do you usually do on your days off?\" Forty-five percent rest at home. Thirty percent watch movies or play games. Twenty percent exercise. Five percent meet friends.",
+      "options": [
+        "이십 퍼센트",
+        "삼십 퍼센트",
+        "사십오 퍼센트",
+        "오 퍼센트"
+      ],
+      "answer": 0,
+      "explain": "She says '이십 퍼센트는 운동을 합니다'. Thirty percent watch movies or play games, forty-five percent rest at home, and five percent meet friends."
     }
   ]
 }

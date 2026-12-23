@@ -373,6 +373,48 @@
       ],
       "answer": 0,
       "explain": "The text explains why the semiconductor boom came, what challenges remain, and says long-term competitiveness depends on technology quality. It does not trace AI history, predict endlessly rising prices, or argue for overseas plants."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "반도체를 필두로 수출이 석 달째 늘고 있습니다."
+        }
+      ],
+      "k": "Man: Led by semiconductors, exports have been growing for three months in a row.",
+      "options": [
+        "석 달째 줄고 있다니 걱정이 크네요.",
+        "드디어 회복세로 돌아섰나 보네요.",
+        "반도체만 부진하다니 참 아쉽습니다.",
+        "이제부터 불황이 시작된다는 말씀이군요."
+      ],
+      "answer": 1,
+      "explain": "Exports are rising, so '회복세로 돌아섰나 보네요' fits. The other replies talk of a fall, of semiconductors doing badly, or of a coming slump, all the opposite of what the man says."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자의 중심 생각은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "작년 봄을 기점으로 반도체 업황이 살아났는데요, 투자를 늘려도 될까요?"
+        },
+        {
+          "s": "남",
+          "t": "지금은 인공지능 수요와 맞물려 없어서 못 팔 정도입니다. 하지만 내년에는 경쟁 업체들이 늘린 생산량이 한꺼번에 시장에 쏟아져 나옵니다. 재고가 쌓이면 가격은 금세 꺾이지요. 호황일 때일수록 투자는 한 박자 늦추는 편이 안전합니다."
+        }
+      ],
+      "k": "Woman: The semiconductor market has been recovering since last spring. Would it be all right to increase investment?\nMan: Right now, coinciding with the demand from AI, they can't make enough to sell. But next year, the extra output from competitors will flood the market all at once. Once inventory piles up, prices soon turn down. The better the times, the safer it is to hold investment back a beat.",
+      "options": [
+        "경쟁 업체보다 먼저 생산량을 늘려야 한다.",
+        "재고를 줄이려면 가격부터 낮춰야 한다.",
+        "호황이라고 서둘러 투자를 늘리면 안 된다.",
+        "인공지능 수요가 곧 사라질 것이다."
+      ],
+      "answer": 2,
+      "explain": "'호황일 때일수록 투자는 한 박자 늦추는 편이 안전합니다' is the main point. Increased output by competitors is given as a danger, not advice; the price fall is a forecast, not a remedy; and AI demand is only said to be strong now."
     }
   ]
 }

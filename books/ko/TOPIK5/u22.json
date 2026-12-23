@@ -379,6 +379,44 @@
       ],
       "answer": 3,
       "explain": "The text lays out principles on purpose and preparation, limiting attendees and sharing minutes the same day so that meetings are efficient. It states the opposite of the other options: attendees should be few, and minutes are shared the same day."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "회의 자료는 하루 전에 미리 공유하는 것이 바람직하다고 봅니다."
+        }
+      ],
+      "k": "Man: I think it would be desirable to share meeting materials a day in advance.",
+      "options": [
+        "동의합니다. 읽고 오면 회의 시간도 줄겠지요.",
+        "맞아요. 회의가 끝난 다음 날 주는 게 좋겠죠.",
+        "네, 자료를 아무에게도 보여 주지 않겠습니다.",
+        "그래서 어제 회의에는 참석하지 않으셨군요."
+      ],
+      "answer": 0,
+      "explain": "He proposes sharing materials in advance, and '읽고 오면 회의 시간도 줄겠지요' agrees and adds a benefit. '맞아요' does not go with handing them out after the meeting, keeping them secret is the opposite of sharing, and yesterday's attendance is not the topic."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n새 지침에 따르면 단순 보고는 어떻게 해야 합니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "다음 달부터 새 회의 지침을 시행합니다. 첫째, 정기 회의는 한 시간 안에 마쳐야 합니다. 둘째, 의사 결정이 필요 없는 단순 보고는 회의를 소집하지 말고 메일로 대신해 주십시오. 셋째, 회의록은 회의가 끝난 뒤 24시간 안에 진행자가 배포합니다. 지난 분기에 우리 부서는 일주일에 평균 열두 시간을 회의에 썼습니다. 불필요한 모임을 줄여 본래 업무에 집중하자는 것이 이번 지침의 목적입니다."
+        }
+      ],
+      "k": "Woman: New meeting guidelines take effect next month. First, regular meetings must finish within an hour. Second, for simple reports that need no decision, please use email instead of calling a meeting. Third, the chair will distribute the minutes within 24 hours after the meeting ends. Last quarter our department spent an average of twelve hours a week in meetings. The purpose of these guidelines is to cut unnecessary gatherings so that we can focus on our actual work.",
+      "options": [
+        "정기 회의에서 한 시간 안에 끝낸다.",
+        "회의를 열지 않고 메일로 보낸다.",
+        "24시간 안에 회의록으로 작성한다.",
+        "진행자에게 직접 말로 설명한다."
+      ],
+      "answer": 1,
+      "explain": "It says '단순 보고는 회의를 소집하지 말고 메일로 대신해 주십시오'. One hour is the limit for regular meetings, 24 hours is the deadline for distributing the minutes, and reporting orally to the chair is not mentioned."
     }
   ]
 }

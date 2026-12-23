@@ -391,6 +391,56 @@
       ],
       "answer": 0,
       "explain": "The guide says 편의점은 정문 옆에 있어요 on the 1st floor. The café is behind the convenience store, not the other way around."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "교실에 마리아 씨가 있어요?"
+        }
+      ],
+      "k": "Man: Is Maria in the classroom?",
+      "options": [
+        "아니요, 교실이 아니에요.",
+        "네, 저는 학생이에요.",
+        "아니요, 도서관에 있어요.",
+        "네, 학교 앞에 있어요."
+      ],
+      "answer": 2,
+      "explain": "He asks whether Maria is in the classroom, so '아니요, 도서관에 있어요' says no and tells where she is. '네, 학교 앞에 있어요' says yes but gives a different place. '교실이 아니에요' and '저는 학생이에요' do not say where Maria is."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n서점은 어디에 있어요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "실례합니다. 여기 서점이 있어요?"
+        },
+        {
+          "s": "남",
+          "t": "네, 저 건물 안에 있어요."
+        },
+        {
+          "s": "여",
+          "t": "카페 옆에 있어요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 카페 옆은 은행이에요. 서점은 카페 아래에 있어요."
+        }
+      ],
+      "k": "Woman: Excuse me. Is there a bookstore here?\nMan: Yes, it's inside that building.\nWoman: Is it next to the café?\nMan: No, the bank is next to the café. The bookstore is below the café.",
+      "options": [
+        "카페 옆",
+        "은행 앞",
+        "건물 밖",
+        "카페 아래"
+      ],
+      "answer": 3,
+      "explain": "The man says '서점은 카페 아래에 있어요'. Next to the café is the bank ('카페 옆은 은행이에요'). The bookstore is inside the building ('건물 안'), so '건물 밖' is wrong, and '은행 앞' is not mentioned."
     }
   ]
 }

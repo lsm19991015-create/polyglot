@@ -364,6 +364,56 @@
    ],
    "answer": 0,
    "explain": "Haeun tells Lucy her plans for the Chuseok holiday and suggests seeing a movie on the last day. She does not explain a recipe, cancel a plan or introduce a trip to Daejeon."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and choose the best reply.",
+   "script": [
+    {
+     "s": "남",
+     "t": "이번 추석에 뭐 할 거예요?"
+    }
+   ],
+   "k": "Man: What are you going to do this Chuseok?",
+   "options": [
+    "작년에 고향에 갔어요.",
+    "고향에서 송편을 만들 거예요.",
+    "네, 추석이에요.",
+    "길이 많이 막혔어요."
+   ],
+   "answer": 1,
+   "explain": "He asks about a plan with '할 거예요?', so '송편을 만들 거예요' fits. '작년에 고향에 갔어요' and '많이 막혔어요' are about the past, and '네' does not answer a '뭐' question."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and answer the question.\n남자는 이번 연휴에 뭐 할 거예요?",
+   "script": [
+    {
+     "s": "여",
+     "t": "준호 씨, 이번 연휴에 고향에 갈 거예요?"
+    },
+    {
+     "s": "남",
+     "t": "아니요, 이번에는 부모님께서 서울에 오실 거예요. 같이 박물관을 구경할 거예요."
+    },
+    {
+     "s": "여",
+     "t": "그래요? 저는 내일 고속버스로 고향에 가요."
+    },
+    {
+     "s": "남",
+     "t": "길이 많이 막힐 거예요. 조심해서 가세요."
+    }
+   ],
+   "k": "Woman: Junho, are you going to your hometown this holiday?\nMan: No, this time my parents are coming to Seoul. We're going to look around a museum together.\nWoman: Really? I'm going to my hometown tomorrow by express bus.\nMan: The roads will be very congested. Have a safe trip.",
+   "options": [
+    "고속버스로 고향에 갈 거예요.",
+    "혼자 집에서 쉴 거예요.",
+    "부모님하고 박물관에 갈 거예요.",
+    "친구하고 서울을 구경할 거예요."
+   ],
+   "answer": 2,
+   "explain": "The man says '부모님께서 서울에 오실 거예요. 같이 박물관을 구경할 거예요'. Going home by express bus is the woman's plan. He is with his parents, not alone or with a friend."
   }
  ]
 }

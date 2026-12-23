@@ -358,6 +358,44 @@
       ],
       "answer": 2,
       "explain": "The script reports the opening of the festival, the big crowds, the new facilities and the safety preparations. Traffic was only a side issue, the festival is open to everyone, and it was not postponed."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "비가 오는 가운데 축제장에 사람이 그렇게 많이 왔다면서요?"
+        }
+      ],
+      "k": "Woman: I heard that many people came to the festival even while it was raining?",
+      "options": [
+        "네, 날씨가 맑아서 사람이 많았어요.",
+        "아니요, 비가 와서 축제가 취소됐거든요.",
+        "아니요, 다음 주에 개막하니까 꼭 오세요.",
+        "네, 우산을 쓴 사람들로 북적였어요."
+      ],
+      "answer": 3,
+      "explain": "She asks whether many people came in spite of the rain, and '우산을 쓴 사람들로 북적였어요' confirms both the rain and the crowd. '날씨가 맑아서' contradicts the rain, and a canceled festival or one that opens next week does not match the fact that people already came."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n뉴스의 내용과 같은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "올해 진흙 축제가 어제 막을 내렸습니다. 열흘 동안 약 삼십만 명이 다녀가 작년보다 오만 명이 늘었습니다. 주최 측은 안전요원을 두 배로 늘리는 한편 체험 입장료를 낮춘 것이 도움이 됐다고 밝혔습니다. 큰 사고는 없었습니다."
+        }
+      ],
+      "k": "Man: This year's mud festival came to a close yesterday. About 300,000 people visited over ten days, 50,000 more than last year. The organizers said that doubling the number of safety staff while also lowering the activity entrance fee had helped. There were no major accidents.",
+      "options": [
+        "작년 방문객은 약 이십오만 명이었다.",
+        "체험 입장료가 작년보다 올랐다.",
+        "축제는 열흘 뒤에 끝날 예정이다.",
+        "안전요원이 부족해서 사고가 났다."
+      ],
+      "answer": 0,
+      "explain": "About 300,000 people came, '작년보다 오만 명이 늘었습니다', so last year there were about 250,000. The entrance fee was lowered, the festival ended yesterday after ten days, and the safety staff doubled with no major accidents."
     }
   ]
 }

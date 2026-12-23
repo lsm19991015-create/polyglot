@@ -352,6 +352,56 @@
       ],
       "answer": 1,
       "explain": "The text says residents are very concerned about night work noise. The safety inspection will not be cut, the work is about 60 percent done, and the completion date was not changed."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "시간이 좀 더 걸리더라도 점검은 제대로 하고 넘어갑시다."
+        }
+      ],
+      "k": "Woman: Even if it takes a little more time, let's do the inspection properly before moving on.",
+      "options": [
+        "맞아요. 점검은 빼고 빨리 끝냅시다.",
+        "맞아요. 시간이 있을 때 점검할 걸 그랬어요.",
+        "맞아요. 급하다고 대충 하면 안 되죠.",
+        "맞아요. 점검이 끝났으니 다행이에요."
+      ],
+      "answer": 2,
+      "explain": "She puts careful inspection ahead of speed, so '급하다고 대충 하면 안 되죠' agrees with her. Skipping it goes against her view though it starts with '맞아요', and regretting a missed inspection or being glad it is finished assumes the time for it has passed."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자의 생각으로 맞는 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "소장님, 비 때문에 공사가 닷새나 늦어졌는데 완공 날짜를 연장해야 하지 않을까요?"
+        },
+        {
+          "s": "여",
+          "t": "학교 건물이라 개학 전에는 꼭 끝내야 해요. 비가 더 온다고 해도 그건 못 바꿔요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 인력을 더 불러야겠네요."
+        },
+        {
+          "s": "여",
+          "t": "네, 추가 비용이 들더라도 그렇게 합시다. 내일부터 열 명을 더 쓰세요."
+        }
+      ],
+      "k": "Man: Chief, the construction is five days behind because of the rain. Shouldn't we extend the completion date?\nWoman: It's a school building, so it has to be done before the new term starts. Even if it rains more, that can't change.\nMan: Then we'll have to bring in more workers.\nWoman: Yes, let's do that even if it costs extra. Use ten more people from tomorrow.",
+      "options": [
+        "비가 그칠 때까지 공사를 쉬어야 한다.",
+        "개학 날짜를 뒤로 미루는 것이 좋다.",
+        "비용을 줄이려면 인력을 줄여야 한다.",
+        "돈이 더 들어도 날짜를 맞춰야 한다."
+      ],
+      "answer": 3,
+      "explain": "She says it must be done before the term starts and '추가 비용이 들더라도 그렇게 합시다', so the date comes before money. She does not stop the work, she cannot change the deadline set by the school opening, and she adds ten workers."
     }
   ]
 }

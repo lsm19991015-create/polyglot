@@ -379,6 +379,60 @@
       ],
       "answer": 2,
       "explain": "The writer concludes that turning today's mistake into tomorrow's lesson makes failure an experience and leads to growth. The text does not advise avoiding challenges, focus on punishment, or discuss bakery business."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "처음 맡은 일인데 누구나 실수하기 마련이죠. 너무 자책하지 마세요."
+        }
+      ],
+      "k": "Man: It's your first time doing this job, and everyone is bound to make mistakes. Don't blame yourself too much.",
+      "options": [
+        "그렇게 말씀해 주시니 마음이 놓이네요.",
+        "네, 다음부터는 실수하셔도 괜찮아요.",
+        "그럼 처음 맡은 분을 좀 위로해 주세요.",
+        "맞아요. 그분이 책임을 지는 게 당연하죠."
+      ],
+      "answer": 0,
+      "explain": "The man is comforting the listener over a mistake, so thanking him with '마음이 놓이네요' (I feel relieved) is natural. '실수하셔도 괜찮아요' speaks as if the man had made the mistake, and '처음 맡은 분' and '그분' talk about some third person, although the listener is the one who erred."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 이 대화 후에 먼저 무엇을 하겠습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "선배님, 어제 나간 기사에서 전시회 날짜가 틀렸어요. 12일인데 21일로 썼더라고요."
+        },
+        {
+          "s": "남",
+          "t": "마감에 쫓기면 그런 실수가 나오기 십상이지. 독자들한테 전화는 왔어?"
+        },
+        {
+          "s": "여",
+          "t": "네, 벌써 두 통이나 받았어요. 주최 측에 먼저 사과 전화를 드릴까요?"
+        },
+        {
+          "s": "남",
+          "t": "그것도 해야 하지만 정정 기사가 급해. 잘못된 날짜를 보고 헛걸음하는 사람이 생기면 안 되잖아. 그것부터 써서 나한테 보내 줘."
+        },
+        {
+          "s": "여",
+          "t": "네, 바로 쓰겠습니다."
+        }
+      ],
+      "k": "Woman: The exhibition date was wrong in the article we ran yesterday. It's the 12th, but I wrote the 21st.\nMan: Mistakes like that happen easily when you're chasing a deadline. Have any readers called?\nWoman: Yes, I've already had two calls. Should I phone the organizers first to apologize?\nMan: You need to do that too, but the correction is urgent. We can't have people making a wasted trip because they saw the wrong date. Write that first and send it to me.\nWoman: All right, I'll write it right away.",
+      "options": [
+        "주최 측에 사과 전화를 한다.",
+        "정정 기사를 작성한다.",
+        "독자들에게 전화를 건다.",
+        "전시회 날짜를 바꾼다."
+      ],
+      "answer": 1,
+      "explain": "The man says '정정 기사가 급해' and '그것부터 써서 나한테 보내 줘', and the woman answers '바로 쓰겠습니다'. The apology call to the organizers comes later, the readers were the ones who called, and the exhibition date itself does not change."
     }
   ]
 }

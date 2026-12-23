@@ -364,6 +364,44 @@
       ],
       "answer": 2,
       "explain": "The notice gives the date, place and steps of a fire evacuation drill and safety rules for it. It does not introduce new tenants, recruit firefighters or announce an elevator inspection."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "화재 경보가 울려요! 엘리베이터로 내려갈까요?"
+        }
+      ],
+      "k": "Woman: The fire alarm is ringing! Shall we go down by elevator?",
+      "options": [
+        "아니요, 경보는 아직 안 울렸는데요.",
+        "안 돼요. 비상계단으로 대피해야 돼요.",
+        "네, 소방서에는 지난주에 다녀왔어요.",
+        "아니요, 저는 회사까지 걸어서 다녀요."
+      ],
+      "answer": 1,
+      "explain": "She asks how to get down during a fire alarm, and '안 돼요. 비상계단으로 대피해야 돼요' answers no and gives the right way. The alarm is ringing now, so '안 울렸는데요' is wrong. A visit to the fire station and the way someone goes to work have nothing to do with it."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n입주자들은 어디로 모여야 합니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "입주자 여러분께 안내 말씀드립니다. 내일 오후 두 시에 화재 대피 훈련을 실시합니다. 경보가 울리면 비상계단을 이용해서 일 층으로 내려와 주시기 바랍니다. 집결지는 아파트 정문 옆 놀이터입니다. 지하 주차장은 위험하니 내려가지 마십시오. 많은 참여 부탁드립니다."
+        }
+      ],
+      "k": "Man: Attention, residents. A fire evacuation drill will be held tomorrow at 2 p.m. When the alarm rings, please use the emergency stairs to come down to the first floor. The assembly point is the playground next to the main gate of the apartment complex. The underground parking lot is dangerous, so please do not go down there. We look forward to your participation.",
+      "options": [
+        "지하 주차장",
+        "비상계단",
+        "놀이터",
+        "관리 사무소"
+      ],
+      "answer": 2,
+      "explain": "He says '집결지는 아파트 정문 옆 놀이터입니다', and '집결지' is the place to gather. The emergency stairs are only the way down, residents are told not to go to the underground parking lot, and the management office is not mentioned."
     }
   ]
 }

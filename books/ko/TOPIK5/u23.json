@@ -367,6 +367,48 @@
       ],
       "answer": 1,
       "explain": "The speaker thanks volunteers and sponsors, reports this year's results and promises further system improvement. The text neither recruits groups, nor discusses conflict, nor summarizes the ceremony's history."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 자리를 빌려 10년간 묵묵히 봉사해 주신 여러분께 감사드립니다."
+        }
+      ],
+      "k": "Man: I'd like to take this opportunity to thank all of you who have quietly volunteered for ten years.",
+      "options": [
+        "죄송하지만 그 자리는 빌려드릴 수 없습니다.",
+        "10년 뒤에도 꼭 봉사를 시작해 보겠습니다.",
+        "별말씀을요. 저희가 더 많이 배웠습니다.",
+        "네, 앞으로는 좀 더 조용히 하겠습니다."
+      ],
+      "answer": 2,
+      "explain": "Thanked for volunteering, they can answer modestly: '별말씀을요. 저희가 더 많이 배웠습니다'. '이 자리를 빌려' means taking the occasion, not borrowing a seat; they have already volunteered for ten years; and '묵묵히' praises steady service, not a request to be quiet."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 왜 이 상이 자기 것이 아니라고 했습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "수상을 축하드립니다. 소감 한 말씀 부탁드려요."
+        },
+        {
+          "s": "남",
+          "t": "감사합니다. 사실 이 상은 제 것이 아닙니다. 저희 빵집은 지역 나눔 활동의 일환으로 매일 저녁 남은 빵을 복지관에 보내 왔는데요, 비가 오나 눈이 오나 배달을 맡아 준 건 직원들이었습니다. 저는 문만 열어 놓았을 뿐이에요. 상금은 전부 복지관에 기부하고, 직원들에게는 제가 따로 저녁을 사겠습니다."
+        }
+      ],
+      "k": "Woman: Congratulations on your award. Could you say a few words?\nMan: Thank you. Actually, this award isn't mine. As part of a local sharing programme, our bakery has sent its leftover bread to the welfare centre every evening, and it was the staff who did the deliveries, rain or shine. All I did was keep the doors open. I'll donate all of the prize money to the welfare centre and treat the staff to dinner myself.",
+      "options": [
+        "상금을 직원들과 나누기로 해서",
+        "다른 빵집이 상을 받아야 해서",
+        "복지관에서 빵을 만들어 주어서",
+        "실제로 수고한 것은 직원들이어서"
+      ],
+      "answer": 3,
+      "explain": "He explains '배달을 맡아 준 건 직원들이었습니다. 저는 문만 열어 놓았을 뿐이에요', giving the credit to the staff. The prize money goes entirely to the welfare centre, other bakeries are not mentioned, and the centre receives the bread rather than making it."
     }
   ]
 }

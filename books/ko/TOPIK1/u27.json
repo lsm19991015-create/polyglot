@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "The review says 매운 음식을 못 먹어요? 지리(맑은 탕)를 주문하세요 (Can't eat spicy food? Order jiri, a clear soup)."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 매운탕 맛이 어때요?"
+        }
+      ],
+      "k": "Man: How does this spicy fish stew taste?",
+      "options": [
+        "저도 배고파요.",
+        "네, 매운탕이에요.",
+        "조금 맵지만 맛있어요.",
+        "새우하고 조개를 샀어요."
+      ],
+      "answer": 2,
+      "explain": "'맛이 어때요?' asks about the taste, so '조금 맵지만 맛있어요' fits. '배고파요' is about being hungry, '네, 매운탕이에요' only names the dish, and '새우하고 조개를 샀어요' tells what was bought."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 왜 기뻐요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "지수 씨, 무슨 좋은 일 있어요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 정말 기뻐요. 내일 언니가 한국에 와요. 일 년 동안 못 만났어요."
+        },
+        {
+          "s": "남",
+          "t": "와, 정말 좋겠네요. 언니하고 뭐 할 거예요?"
+        },
+        {
+          "s": "여",
+          "t": "바닷가에서 해산물을 먹을 거예요. 언니는 매운 음식을 못 먹어요. 그래서 매운탕은 안 먹고 회를 먹을 거예요."
+        }
+      ],
+      "k": "Man: Jisu, has something good happened?\nWoman: Yes, I'm really happy. My older sister is coming to Korea tomorrow. We haven't seen each other for a year.\nMan: Wow, that must be great. What are you going to do with her?\nWoman: We're going to eat seafood at the beach. My sister can't eat spicy food, so we'll have raw fish, not spicy fish stew.",
+      "options": [
+        "오늘 회를 먹었어요.",
+        "내일 고향에 갈 거예요.",
+        "매운탕이 맛있었어요.",
+        "내일 언니를 만날 거예요."
+      ],
+      "answer": 3,
+      "explain": "She is happy because '내일 언니가 한국에 와요' after a year apart. Eating raw fish is a plan, not something she did today, she will not eat '매운탕', and her sister is coming to Korea, so she is not going home."
     }
   ]
 }

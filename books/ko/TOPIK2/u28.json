@@ -358,6 +358,56 @@
       ],
       "answer": 2,
       "explain": "The writer compares the two cafés and ends by recommending 'Focus Space' for studying alone and 'Café On' for group work, so the point is to choose by purpose. The library is not discussed, and both cafés are called reasonably priced."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 카페는 왜 자주 와요?"
+        }
+      ],
+      "k": "Man: Why do you come to this café so often?",
+      "options": [
+        "조용해서 공부하기 좋아요.",
+        "지난주에도 두 번 왔어요.",
+        "커피를 한 잔 시켰어요.",
+        "독서실 이용권이 비싸졌어요."
+      ],
+      "answer": 0,
+      "explain": "'왜' asks for the reason, and '조용해서 공부하기 좋아요' (it's quiet and good for studying) gives it. The others say how often last week, what was ordered and that a study room pass has become more expensive."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 말한 카페의 단점은 무엇이에요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "시험공부는 카페에서 하는 게 좋을까요?"
+        },
+        {
+          "s": "남",
+          "t": "카페는 아늑하지만 오래 앉아 있으면 눈치가 보여요."
+        },
+        {
+          "s": "여",
+          "t": "독서실은 말을 할 수 없어서 같이 공부하기 불편해요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 학교 스터디룸에 가는 게 좋겠어요. 무료이고 공간도 넉넉해요."
+        }
+      ],
+      "k": "Woman: Would it be good to study for the exam at a café?\nMan: A café is cosy, but if you sit there for a long time, you feel awkward about it.\nWoman: You can't talk in a reading room, so it's inconvenient for studying together.\nMan: Then we'd better go to a study room at school. It's free, and there's plenty of space.",
+      "options": [
+        "말을 할 수 없어요.",
+        "오래 있기 불편해요.",
+        "자리가 너무 좁아요.",
+        "조명이 너무 어두워요."
+      ],
+      "answer": 1,
+      "explain": "The man says '오래 앉아 있으면 눈치가 보여요', which means it is uncomfortable to stay long. Not being able to talk is the woman's point about the reading room, and narrow seats and lighting are not mentioned."
     }
   ]
 }

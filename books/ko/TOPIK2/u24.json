@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "The text explains how to book, the deposit, and what happens if you change, cancel or do not show up. It does not introduce a menu, hire staff or announce a new location."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "토요일에 갈 식당은 예약해 놓았어요?"
+        }
+      ],
+      "k": "Man: Have you booked the restaurant we're going to on Saturday?",
+      "options": [
+        "네, 창가 자리로 했어요.",
+        "네, 디저트를 만들었어요.",
+        "아니요, 음식이 싱거웠어요.",
+        "네, 손님이 줄을 섰어요."
+      ],
+      "answer": 0,
+      "explain": "The man asks whether the booking is done, so '네, 창가 자리로 했어요' (Yes, a table by the window) fits. Making dessert, bland food and customers in a queue say nothing about a booking."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자의 예약은 어떻게 바뀌었어요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "토요일 열두 시에 네 명을 예약했는데요. 여섯 명으로 변경할 수 있어요?"
+        },
+        {
+          "s": "여",
+          "t": "죄송합니다. 열두 시에는 큰 테이블이 없습니다. 두 시는 어떠세요?"
+        },
+        {
+          "s": "남",
+          "t": "두 시도 괜찮아요. 그럼 그 시간에 여섯 명으로 해 주세요."
+        },
+        {
+          "s": "여",
+          "t": "네, 변경해 놓겠습니다. 예약금은 그대로 사만 원입니다."
+        }
+      ],
+      "k": "Man: I have a booking for four at twelve on Saturday. Can I change it to six people?\nWoman: I'm sorry. We have no large table at twelve. How about two o'clock?\nMan: Two is fine, too. Then please make it six people at that time.\nWoman: Yes, I'll change it for you. The deposit stays the same, forty thousand won.",
+      "options": [
+        "두 시, 네 명",
+        "두 시, 여섯 명",
+        "열두 시, 여섯 명",
+        "열두 시, 네 명"
+      ],
+      "answer": 1,
+      "explain": "The man accepts two o'clock and says '그 시간에 여섯 명으로 해 주세요'. Twelve o'clock for four people was the old booking, and there is no large table at twelve."
     }
   ]
 }

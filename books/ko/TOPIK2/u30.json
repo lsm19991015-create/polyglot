@@ -364,6 +364,60 @@
       ],
       "answer": 0,
       "explain": "The guide describes four elective courses, their capacity and how and when to register. It does not give a graduation date, recruit teachers or review a museum trip."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "한국 역사에 대한 책을 읽는데 너무 어려워요."
+        }
+      ],
+      "k": "Man: I'm reading a book about Korean history, but it's too difficult.",
+      "options": [
+        "쉬운 책부터 읽는 게 어때요?",
+        "역사 시험을 잘 봤군요.",
+        "저는 소설을 두 권 샀어요.",
+        "도서관은 여섯 시에 닫아요."
+      ],
+      "answer": 0,
+      "explain": "The man has a problem, so the suggestion '쉬운 책부터 읽는 게 어때요?' (How about starting with an easy one?) is natural. The exam, the novels bought and the library's closing time do not respond to his difficulty."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n서예 수업에 대해 맞는 것은 무엇이에요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "선택 과목으로 문학 수업을 들을까 해요."
+        },
+        {
+          "s": "남",
+          "t": "그건 고급 단계라서 토론이 많아요. 서예 수업을 들어 보는 게 어때요?"
+        },
+        {
+          "s": "여",
+          "t": "서예는 재료비가 많이 들지 않아요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 붓하고 종이는 학교에서 무료로 줘요."
+        },
+        {
+          "s": "여",
+          "t": "그래요? 그럼 서예 수업을 신청할게요."
+        }
+      ],
+      "k": "Woman: I'm thinking of taking the literature class as my elective.\nMan: That's an advanced class, so there's a lot of discussion. How about trying the calligraphy class?\nWoman: Don't you have to pay a lot for materials in calligraphy?\nMan: No, the school gives you brushes and paper for free.\nWoman: Really? Then I'll sign up for calligraphy.",
+      "options": [
+        "토론을 많이 해요.",
+        "붓을 무료로 받아요.",
+        "고급 단계 수업이에요.",
+        "모두 들어야 해요."
+      ],
+      "answer": 1,
+      "explain": "The man says '붓하고 종이는 학교에서 무료로 줘요'. Discussion and the advanced level belong to the literature class, and calligraphy is an elective, so not everyone has to take it."
     }
   ]
 }

@@ -358,6 +358,56 @@
       ],
       "answer": 1,
       "explain": "The text is a list of customers' questions with the company's answers about tracking, delivery and returns, so it is a delivery company's FAQ. It advertises nothing and does not recruit anyone."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "제 택배가 언제 도착하는지 알아요?"
+        }
+      ],
+      "k": "Woman: Do you know when my parcel will arrive?",
+      "options": [
+        "상자가 아주 무거워요.",
+        "배송비는 무료예요.",
+        "내일 오전에 올 거예요.",
+        "쇼핑몰에서 주문했어요."
+      ],
+      "answer": 2,
+      "explain": "'언제 도착하는지' asks about time, so '내일 오전에 올 거예요' is right. The others are about the weight of the box, the delivery fee and where it was ordered."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 남자에게 부탁한 것은 무엇이에요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "어제 컵을 받았는데 하나가 깨져 있어요."
+        },
+        {
+          "s": "여",
+          "t": "죄송합니다. 반품하시겠어요, 아니면 새 컵을 보내 드릴까요?"
+        },
+        {
+          "s": "남",
+          "t": "선물할 거라서 새 컵으로 받고 싶어요."
+        },
+        {
+          "s": "여",
+          "t": "네, 내일 바로 보내 드리겠습니다. 먼저 운송장 번호를 말씀해 주시겠어요?"
+        }
+      ],
+      "k": "Man: I received some cups yesterday, but one of them is broken.\nWoman: I'm sorry. Would you like to return them, or shall we send you a new cup?\nMan: They're a present, so I'd like a new cup.\nWoman: Yes, we'll send it right away tomorrow. First, could you tell me the tracking number?",
+      "options": [
+        "깨진 컵을 보내는 것",
+        "배송비를 결제하는 것",
+        "새 컵을 직접 고르는 것",
+        "운송장 번호를 말하는 것"
+      ],
+      "answer": 3,
+      "explain": "The woman asks, '운송장 번호를 말씀해 주시겠어요?'. She does not ask him to send back the broken cup, pay for delivery or choose a new cup himself."
     }
   ]
 }

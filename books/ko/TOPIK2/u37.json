@@ -358,6 +358,56 @@
       ],
       "answer": 0,
       "explain": "The writer shares three mistakes from a first interview and ends with 여러분은 저와 같은 실수를 하지 마세요, so the post gives advice through personal mistakes. The product and the traffic are only details of the story."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "면접에서 떨어졌어요. 더 준비할 걸 그랬어요."
+        }
+      ],
+      "k": "Man: I failed the interview. I should have prepared more.",
+      "options": [
+        "축하해요. 언제부터 출근해요?",
+        "힘내세요. 또 기회가 있을 거예요.",
+        "좋겠어요. 저도 합격하고 싶어요.",
+        "맞아요. 면접관은 세 명이에요."
+      ],
+      "answer": 1,
+      "explain": "The man regrets a failed interview, so encouraging him with '또 기회가 있을 거예요' is natural. '축하해요' and '좋겠어요' are for someone who passed, and the number of interviewers is beside the point."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 무엇을 후회해요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "오늘 면접은 어땠어요?"
+        },
+        {
+          "s": "남",
+          "t": "제품에 대한 질문은 잘 대답했어요. 홈페이지를 꼼꼼히 읽었거든요. 그런데 영어 질문이 나왔을 때는 웃기만 했어요."
+        },
+        {
+          "s": "여",
+          "t": "영어 질문은 예상 못 했군요."
+        },
+        {
+          "s": "남",
+          "t": "네, 영어도 연습할 걸 그랬어요."
+        }
+      ],
+      "k": "Woman: How was the interview today?\nMan: I answered the questions about the products well. I had read the website carefully, you see. But when a question came in English, all I did was smile.\nWoman: So you didn't expect an English question.\nMan: No. I should have practised English, too.",
+      "options": [
+        "홈페이지를 읽지 않은 것",
+        "제품을 잘 몰랐던 것",
+        "영어를 연습하지 않은 것",
+        "면접에 늦게 도착한 것"
+      ],
+      "answer": 2,
+      "explain": "'영어도 연습할 걸 그랬어요' expresses regret about not practising English. He read the website carefully and answered the product questions well, and being late is not mentioned."
     }
   ]
 }

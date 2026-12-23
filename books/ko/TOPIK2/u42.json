@@ -364,6 +364,60 @@
       ],
       "answer": 0,
       "explain": "The column gives four tips for shopping at traditional markets, as its title and first paragraph say. It does not compare prices in detail, advertise a particular market or give recipes."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "시장에 가는 김에 두부 좀 사다 주세요."
+        }
+      ],
+      "k": "Woman: While you're at the market, please get me some tofu.",
+      "options": [
+        "네, 시장에 사람이 많았어요.",
+        "아니요, 두부를 다 먹었어요.",
+        "네, 몇 개나 사 올까요?",
+        "네, 떡집은 옆 골목에 있어요."
+      ],
+      "answer": 2,
+      "explain": "The woman asks a favour, so agreeing and asking how many to buy is natural. The crowd at the market, tofu already eaten and the location of the rice cake shop do not respond to the request."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 모두 얼마를 내야 해요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 배추는 국산이에요? 하나에 얼마예요?"
+        },
+        {
+          "s": "남",
+          "t": "네, 국산이고 사천 원이에요. 세 개 사시면 만 원에 드릴게요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 세 개 주세요. 온 김에 대파도 살게요."
+        },
+        {
+          "s": "남",
+          "t": "대파는 한 단에 이천 원이에요."
+        },
+        {
+          "s": "여",
+          "t": "한 단만 주세요. 계좌 이체 할게요."
+        }
+      ],
+      "k": "Woman: Is this cabbage grown in Korea? How much is one?\nMan: Yes, it's Korean, and it's four thousand won. If you buy three, you can have them for ten thousand won.\nWoman: Then three, please. While I'm here, I'll get some green onions, too.\nMan: Green onions are two thousand won a bunch.\nWoman: Just one bunch, please. I'll pay by bank transfer.",
+      "options": [
+        "만 원",
+        "만 사천 원",
+        "육천 원",
+        "만 이천 원"
+      ],
+      "answer": 3,
+      "explain": "Three cabbages cost ten thousand won and one bunch of green onions costs two thousand, so the total is twelve thousand won. Ten thousand is the cabbage alone; fourteen thousand would be the total without the discount for three, and six thousand would be one cabbage and the onions."
     }
   ]
 }
