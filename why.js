@@ -21,7 +21,7 @@ const loading={};
 function ensure(group){
  const k=fileOf(group);if(!k||store()[k]||loading[k])return;loading[k]=1;
  const s=document.createElement("script");s.src="why/"+k.replace(/\//g,"-")+".js";
- s.onload=()=>{if(document.querySelector("[data-why]")){const y=scrollY;render(false);scrollTo(0,y);}};s.onerror=()=>{delete loading[k];s.remove();};document.head.append(s);
+ s.onload=()=>{if(document.querySelector("[data-why],.bk-q.bad")){const y=scrollY;render(false);scrollTo(0,y);}};s.onerror=()=>{delete loading[k];s.remove();};document.head.append(s);
 }
 /* A written reason, or "". */
 const written=(group,h,i)=>{const k=fileOf(group);return k&&store()[k]?.[h]?.[i]||"";};
