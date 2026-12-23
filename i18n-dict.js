@@ -4866,4 +4866,7 @@ globalThis.POLYGLOT_I18N={
 "단어를 누르면 뜻이 나옵니다.": {"en": "Tap a word to see what it means.", "ja": "単語を押すと意味が出ます。", "zh": "点按单词即可查看意思。"},
 "단어장에 없는 말입니다.": {"en": "This word is not in the word book.", "ja": "単語帳にない言葉です。", "zh": "单词本里没有这个词。"},
 "단어 뜻": {"en": "Word meaning", "ja": "単語の意味", "zh": "单词释义"},
+"숫자 키로 답을 고르고 Enter 키로 다음 문제로 갑니다.": {"en": "Use the number keys to answer and Enter for the next question.", "ja": "数字キーで答えを選び、Enterキーで次の問題へ進みます。", "zh": "按数字键选择答案，按 Enter 键进入下一题。"},
+"이름, 이메일, 반": {"en": "Name, email or class", "ja": "名前、メール、クラス", "zh": "姓名、邮箱或班级"},
+"이 반만 보기": {"en": "Show only this class", "ja": "このクラスだけ見る", "zh": "只看这个班"},
 };

@@ -160,10 +160,10 @@ function exercise(lang,key,x,i,passages,allDone,mode){
 }
 function quiz(lang,key,list,title,passages,boxes,mode){
  const a=answers.get(key)||{},count=Object.keys(a).length,score=list.filter((x,i)=>a[i]===x.answer).length,rec=store()[key];
- if(mode)return '<section class="panel bk-sec bk-quiz"><div class="bk-sec-head"><h2>'+ic("pen",18)+esc(title)+'</h2><span class="bk-score">'+(mode.graded?score+' / '+list.length+'점':count+' / '+list.length+' 풀이')+'</span></div>'+
+ if(mode)return '<section class="panel bk-sec bk-quiz"><div class="bk-sec-head"><h2>'+ic("pen",18)+esc(title)+'</h2><span class="bk-score">'+(mode.graded?score+' / '+list.length+'점':count+' / '+list.length+' 풀이')+'</span></div>'+(mode.exam&&mode.start===1?globalThis.PolyglotKeys?.tip()||"":"")+
   '<ol class="bk-qs">'+withPassages(list,boxes,(x,i)=>exercise(lang,key,x,i,passages,mode.graded,{...mode,no:mode.start+i}))+'</ol></section>';
  return '<section class="panel bk-sec bk-quiz" id="bk-quiz"><div class="bk-sec-head"><h2>'+ic("pen",18)+esc(title)+'</h2><span class="bk-score">'+(count===list.length?score+' / '+list.length+'점':count+' / '+list.length+' 풀이')+'</span></div>'+
- (rec&&!count?'<p class="bk-note">지난 기록: '+rec.n+'문제 중 '+rec.s+'개 정답 ('+esc(rec.d)+')</p>':'')+
+ (rec&&!count?'<p class="bk-note">지난 기록: '+rec.n+'문제 중 '+rec.s+'개 정답 ('+esc(rec.d)+')</p>':'')+(count<list.length?globalThis.PolyglotKeys?.tip()||"":"")+
  '<ol class="bk-qs">'+withPassages(list,boxes,(x,i)=>exercise(lang,key,x,i,passages,count===list.length))+'</ol>'+
  (count===list.length?'<div class="bk-result"><b>'+list.length+'문제 중 '+score+'개를 맞혔습니다.</b><button type="button" class="btn" data-bk-reset="'+attr(key)+'">'+ic("repeat",15)+'다시 풀기</button></div>':'')+'</section>';
 }

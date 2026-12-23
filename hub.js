@@ -98,9 +98,7 @@ document.addEventListener("click",e=>{
 });
 /* #en/courses, #zh/courses: the level course overview of the language rooms. */
 function levelCourses(code){
- const m=LMETA[code];
- return '<div class="lx-top"><a href="#'+code+'">'+ic("left",15)+esc(m.name)+' 홈</a></div>'+
- '<header class="lx-head" style="--course-color:'+m.color+'"><div><span class="lx-eyebrow">'+m.eng+'</span><h1>'+(code==="en"?"CEFR 단계별 코스":"HSK 급수별 코스")+'</h1><p>수준과 목적에 맞는 코스를 골라 4단계 레슨으로 학습하세요.</p></div></header>'+KotobaLang.grid(code);
+ return pageHead(code==="en"?"CEFR 단계별 코스":"HSK 급수별 코스","수준과 목적에 맞는 코스를 골라 4단계 레슨으로 학습하세요.")+KotobaLang.grid(code);
 }
 /* When a scene-lesson pack arrives, refresh the hub or home that is showing its numbers. */
 document.addEventListener("polyglot:pack",()=>{const p=(location.hash.slice(1)||"home").split("/")[0];if(["home","ko","en","zh","records"].includes(p)&&typeof render==="function")render(false);});

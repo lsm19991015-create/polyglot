@@ -302,5 +302,14 @@ button.sr-item{width:100%;border:0;background:none;font:inherit;color:inherit;te
 @media print{.mr-one+.mr-one{break-before:page}}
 /* ---------- a word looked up in a text (tapword.js) ---------- */
 .tw{position:fixed;z-index:60;width:max-content;min-width:210px;max-width:min(340px,calc(100vw - 20px));padding:6px 15px;border:1px solid var(--line);border-radius:12px;background:var(--paper);box-shadow:0 10px 30px rgba(28,33,30,.17)}.tw-word{display:flex;align-items:center;gap:8px;padding:9px 0}.tw-word+.tw-word{border-top:1px solid var(--line)}.tw-word .grow{min-width:0}.tw b{font-size:18px}.tw small{color:var(--muted);font-size:13px}.tw p{margin:3px 0 0;font-size:14.5px;line-height:1.5}.tw-tip{margin:0 0 10px;font-size:13px;color:var(--muted)}
-@media(hover:hover){.bk-lines .bk-t,.bk-examples .bk-t,.bk-unit .bk-passage p[lang]{cursor:pointer}}
+@media(hover:hover){.bk-lines .bk-t,.bk-examples .bk-t,.bk-unit .bk-passage p[lang],.pl-text p[lang]{cursor:pointer}}
 .bk-scene svg{flex:none}
+/* The grammar dictionary: "비교" shows on an open row, and on every row once one has been chosen. */
+.tl-g-open[aria-expanded=false]+.tl-pick{display:none}#tl-gbar:not(:empty)~#tl-gres .tl-pick{display:flex}
+@media(max-width:760px){.tl-glevels{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -4px}.tl-glevels button{flex:none}}
+/* ---------- keyboard answering (keys.js), the menu of a member row ---------- */
+@media(hover:hover){.bk-q.kb{position:relative}.bk-q.kb:after{content:"";position:absolute;left:-31px;top:3px;bottom:3px;width:3px;border-radius:3px;background:var(--red)}}
+.member-panel{overflow:visible}
+.m-more{position:relative}.m-more>summary{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;color:var(--muted);list-style:none;cursor:pointer}.m-more>summary::-webkit-details-marker{display:none}.m-more>summary:hover,.m-more[open]>summary{background:#f3f0e7;color:var(--ink)}.m-more>div{position:absolute;right:0;top:calc(100% + 4px);z-index:9;min-width:170px;padding:6px;border:1px solid var(--line);border-radius:12px;background:var(--paper);box-shadow:0 10px 30px rgba(28,33,30,.17)}.m-more button{display:block;width:100%;padding:11px 12px;border:0;border-radius:8px;background:none;text-align:left;font-size:14px}.m-more button:hover{background:#f3f0e7}.m-more .danger{color:var(--red)}
+button.tag-class{border:0;cursor:pointer}button.tag-class:hover{text-decoration:underline}
+@media(max-width:760px){.member-row>.group .m-more{flex:none}}

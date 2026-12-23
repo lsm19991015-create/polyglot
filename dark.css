@@ -994,6 +994,16 @@ button.sr-item{border:0;background:none;color:inherit}
 .tw-word+.tw-word{border-top:1px solid var(--line)}
 .tw small{color:var(--muted)}
 .tw-tip{color:var(--muted)}
+@media(hover:hover){.bk-q.kb:after{background:var(--red)}
+}
+.m-more>summary{color:var(--muted)}
+.m-more>summary:hover,.m-more[open]>summary{background:#282d33;color:var(--ink)}
+.m-more>div{border:1px solid var(--line);background:var(--paper);box-shadow:0 10px 30px #00000068}
+.m-more button{border:0;background:none}
+.m-more button:hover{background:#282d33}
+.m-more .danger{color:color-mix(in oklab,var(--red) 56%,#fff)}
+button.tag-class{border:0}
+button.tag-class:hover{text-decoration:underline}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

@@ -80,8 +80,8 @@ function home(lang){
 }
 function grid(lang){
  const tracks=tracksOf(lang);
- return '<div class="lx-grid">'+tracks.map(([id,badge,name,desc,color])=>{const n=data(lang)[id].length,d=doneIn(lang,id);
-  return '<a class="lx-card" href="#'+lang+'/'+id+'" style="--course-color:'+attr(color)+'"><span class="lx-card-top"><span>'+esc(badge)+'</span><i aria-hidden="true">'+esc(id.startsWith("HSK")?id.slice(3):id.length<3?id:"")+'</i></span><span class="lx-card-body"><b>'+esc(name)+'</b><small>'+esc(desc)+'</small><span class="lx-card-meta"><span>'+ic("book",13)+n+'개 레슨</span><em>'+Math.round(100*d/(n||1))+'%</em></span><span class="bar"><i style="width:'+(100*d/(n||1))+'%"></i></span></span></a>';}).join("")+'</div>';
+ return '<div class="lx-grid">'+tracks.map(([id,badge,name,desc,color])=>{const n=data(lang)[id].length,d=doneIn(lang,id),art=id==="daily"?sceneById("cafe","ui:"+lang+":daily"):id==="business"?sceneById("meeting","ui:"+lang+":business"):levelArt(lang,id);
+  return '<a class="lx-card'+(art?" has-scene":"")+'" href="#'+lang+'/'+id+'" style="--course-color:'+attr(color)+'"><span class="lx-card-top">'+art+'<span>'+esc(badge)+'</span></span><span class="lx-card-body"><b>'+esc(name)+'</b><small>'+esc(desc)+'</small><span class="lx-card-meta"><span>'+ic("book",13)+n+'개 레슨</span><em>'+Math.round(100*d/(n||1))+'%</em></span><span class="bar"><i style="width:'+(100*d/(n||1))+'%"></i></span></span></a>';}).join("")+'</div>';
 }
 
 function track(lang,t){
