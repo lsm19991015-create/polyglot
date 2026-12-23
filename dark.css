@@ -973,6 +973,8 @@ a.next-art{color:inherit}
 .hp summary svg{color:var(--muted)}
 .hp p{color:var(--muted)}
 .bw-more summary{color:var(--muted)}
+.rv-answer .rv-yes,.rv-answer .rv-no{color:color-mix(in oklab,var(--green) 56%,#fff)}
+.rv-answer .rv-no{color:color-mix(in oklab,var(--wrong) 56%,#fff)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

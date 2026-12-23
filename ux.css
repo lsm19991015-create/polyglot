@@ -285,3 +285,5 @@ body:has(.study-foot) .up-bar{bottom:calc(92px + var(--safe))}
 .rv-photo{display:block;max-width:min(100%,420px);max-height:240px;margin:0 auto 6px;border-radius:12px;object-fit:cover}
 @media(max-width:760px){.hp .panel{padding:2px 17px}}
 .bw-more summary{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:16px;padding:9px;color:var(--muted);font-size:13.5px;font-weight:600;cursor:pointer;list-style:none}.bw-more summary::-webkit-details-marker{display:none}.bw-more[open] summary svg{transform:rotate(180deg)}.bw-more ul{margin-top:12px}
+/* 복습 카드에서 답 고르기 */
+.rv-opts{width:100%;margin-top:8px;text-align:start}.rv-opts .bk-opt{min-height:46px}.rv-answer .rv-yes,.rv-answer .rv-no{font-weight:700;color:var(--green)}.rv-answer .rv-no{color:var(--wrong)}

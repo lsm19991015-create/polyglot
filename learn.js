@@ -121,23 +121,33 @@ function reviewRate(r){
   else if(run.missed.has(key))v.due=todayKey(dayShift(1));
   else{v.stage=Math.min(4,(v.stage||0)+1);v.due=todayKey(dayShift([1,3,7,14,30][v.stage]));run.known++;}
  }
- run.index++;run.show=false;activity();render();
+ run.index++;run.show=false;run.pick=null;activity();render();
 }
+/* The options of a missed question, from the text of its card: {q, o: options, a: right one}; null for other cards. */
+function cardChoices(v){
+ if(v.type==="word"||!/^[1-9]\. /.test(v.back||""))return null;const l=String(v.front).split("\n");let i=l.length-1;while(i>0&&!l[i].startsWith("1. "))i--;
+ const o=[];for(const t of l.slice(i)){const m=/^(\d)\. ?(.*)$/.exec(t);if(m&&Number(m[1])===o.length+1)o.push(m[2]);else if(o.length)o[o.length-1]+="\n"+t;}
+ const a=Number(v.back[0])-1;return i>0&&o.length>1&&a<o.length?{q:l.slice(0,i).join("\n"),o,a}:null;
+}
+function reviewPick(j){const run=reviewRun;if(!run||run.show)return;run.pick=j;run.show=true;render(false);}
 function reviewSession(){
  const r=reviewRun;while(r.index<r.keys.length&&!state.cards[r.keys[r.index]])r.index++;
  if(r.index>=r.keys.length)return '<section class="empty-panel rv-end"><span>'+ic("check",34)+'</span><h1>오늘의 복습을 마쳤습니다</h1><p>카드 '+r.total+'장 가운데 '+r.known+'장을 바로 기억했습니다.</p>'+(r.missed.size?'<p><span>다시 연습한 카드 '+r.missed.size+'장은 내일 또 나옵니다.</span></p>':'')+'<div class="group"><button class="btn" data-do="review-end">복습 노트로</button><a class="btn primary" href="#home">오늘의 학습으로 '+ic("arrow",15)+'</a></div></section>';
- const key=r.keys[r.index],card=state.cards[key],c=cardLang(card),word=card.type==="word",next=[1,3,7,14,30][Math.min(4,(card.stage||0)+1)],good=r.missed.has(key)?1:next;
+ const key=r.keys[r.index],card=state.cards[key],c=cardLang(card),word=card.type==="word",ch=cardChoices(card),pick=ch&&r.show?r.pick:null,wrong=pick!=null&&pick!==ch.a,next=[1,3,7,14,30][Math.min(4,(card.stage||0)+1)],good=r.missed.has(key)?1:next;
  return '<div class="rv-run"><div class="rv-run-top"><button class="round" data-do="review-end" aria-label="복습 그만하기" title="복습 그만하기">'+ic("close",16)+'</button><div class="bar" role="progressbar" aria-label="복습 진행" aria-valuemin="0" aria-valuemax="'+r.keys.length+'" aria-valuenow="'+r.index+'"><i style="width:'+Math.round(100*r.index/r.keys.length)+'%"></i></div><b>'+(r.index+1)+' / '+r.keys.length+'</b>'+homeButton()+'</div><h1 class="sr-only">카드 복습</h1>'+
- '<section class="panel flash rv-card"'+(c==="ja"?'':' data-no-furi')+'><span class="tag">'+esc(LMETA[c].name)+' · <span>'+(word?"표현":"오답")+'</span></span><h2'+(word?'':' class="rv-q"'+(r.show?'':' data-no-furi'))+(word?' lang="'+LMETA[c].attr+'"'+(r.show?'':' data-no-furi'):'')+'>'+esc(card.front)+'</h2>'+(card.photo?'<img class="rv-photo" src="assets/photo/'+attr(card.photo)+'" alt="문제 사진">':'')+(word?cardAudio(card):card.say?cardAudio({...card,front:card.say}):'')+
- (r.show?'<div class="rv-answer">'+(card.reading&&card.reading!==card.front?'<p>'+esc(card.reading)+'</p>':'')+'<h3>'+esc(card.back)+'</h3>'+(card.reason?'<p>'+esc(card.reason)+'</p>':'')+(globalThis.PolyglotWhy?.ofCard(card)||'')+(card.src?'<p><a class="text-link" href="#'+attr(card.src)+'">문제 있던 곳 보기'+ic("arrow",14)+'</a></p>':'')+(word?'':globalThis.PolyglotReport?.button({q:card.front,options:[],explain:card.back+(card.reason?"\n"+card.reason:"")})||'')+'</div>':'<p class="rv-hint">뜻을 먼저 떠올려 보세요.</p>')+'</section>'+
- (r.show?'<div class="rv-rate"><button class="btn" data-rating="again"><b>다시</b><small>잠시 뒤 또 보기</small></button><button class="btn" data-rating="hard"><b>어려워요</b><small>1일 뒤</small></button><button class="btn primary" data-rating="good"><b>기억해요</b><small>'+good+'일 뒤</small></button></div>':'<div class="rv-rate one"><button class="btn primary" data-do="review-reveal">답 확인하기</button></div>')+
- '<p class="rv-keys">키보드: 스페이스로 답 보기, 1·2·3으로 평가</p></div>';
+ '<section class="panel flash rv-card"'+(c==="ja"?'':' data-no-furi')+'><span class="tag">'+esc(LMETA[c].name)+' · <span>'+(word?"표현":"오답")+'</span></span><h2'+(word?'':' class="rv-q"'+(r.show?'':' data-no-furi'))+(word?' lang="'+LMETA[c].attr+'"'+(r.show?'':' data-no-furi'):'')+'>'+esc(ch?ch.q:card.front)+'</h2>'+(card.photo?'<img class="rv-photo" src="assets/photo/'+attr(card.photo)+'" alt="문제 사진">':'')+(word?cardAudio(card):card.say?cardAudio({...card,front:card.say}):'')+
+ (ch?'<div class="bk-options rv-opts" translate="no" data-no-furi>'+ch.o.map((o,j)=>'<button type="button" class="bk-opt'+(r.show&&j===ch.a?" right":wrong&&j===pick?" wrong":"")+'" data-review-pick="'+j+'"'+(r.show?" disabled":"")+'><span class="bk-n">'+(j+1)+'</span><span lang="'+LMETA[c].attr+'">'+esc(o)+'</span></button>').join("")+'</div>':'')+
+ (r.show?'<div class="rv-answer">'+(pick!=null?'<p class="'+(wrong?"rv-no":"rv-yes")+'">'+(wrong?"다시 볼 문제입니다":"맞혔습니다")+'</p>':'')+(card.reading&&card.reading!==card.front?'<p>'+esc(card.reading)+'</p>':'')+(ch?'':'<h3>'+esc(card.back)+'</h3>')+(card.reason?'<p>'+esc(card.reason)+'</p>':'')+(globalThis.PolyglotWhy?.ofCard(pick==null?card:wrong?{...card,mine:pick,mt:ch.o[pick],why:pick===card.mine?card.why:""}:{})||'')+(card.src?'<p><a class="text-link" href="#'+attr(card.src)+'">문제 있던 곳 보기'+ic("arrow",14)+'</a></p>':'')+(word?'':globalThis.PolyglotReport?.button({q:card.front,options:[],explain:card.back+(card.reason?"\n"+card.reason:"")})||'')+'</div>':'<p class="rv-hint">'+(ch?"답을 고르세요.":"뜻을 먼저 떠올려 보세요.")+'</p>')+'</section>'+
+ (r.show?'<div class="rv-rate"><button class="btn'+(wrong?" primary":"")+'" data-rating="again"><b>다시</b><small>잠시 뒤 또 보기</small></button><button class="btn" data-rating="hard"><b>어려워요</b><small>1일 뒤</small></button><button class="btn'+(wrong?"":" primary")+'" data-rating="good"><b>기억해요</b><small>'+good+'일 뒤</small></button></div>':'<div class="rv-rate one"><button class="btn'+(ch?"":" primary")+'" data-do="review-reveal">'+(ch?"모르겠습니다":"답 확인하기")+'</button></div>')+
+ '<p class="rv-keys">'+(ch&&!r.show?"키보드: 숫자로 답 고르기, 스페이스로 답 보기":"키보드: 스페이스로 답 보기, 1·2·3으로 평가")+'</p></div>';
 }
 document.addEventListener("input",e=>{if(e.target.id!=="review-query")return;reviewQuery=e.target.value;reviewLimit=40;const box=document.querySelector("#review-list");if(box)box.innerHTML=reviewList();});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-review-pick]");if(b)reviewPick(Number(b.dataset.reviewPick));});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-review-lang]");if(!b)return;reviewLang=b.dataset.reviewLang;reviewLimit=40;render(false);});
 document.addEventListener("keydown",e=>{
  if(!reviewRun||!/^#\/?review/.test(location.hash)||e.ctrlKey||e.metaKey||e.altKey||e.target.closest?.("input,textarea,select,dialog"))return;
  if((e.key===" "||e.key==="Enter")&&!reviewRun.show&&reviewRun.index<reviewRun.keys.length){if(e.target.closest?.("button,a")&&!e.target.closest('[data-do="review-reveal"]'))return;e.preventDefault();handleAction("review-reveal");}
+ else if(!reviewRun.show&&/^[1-9]$/.test(e.key)){const b=document.querySelector('[data-review-pick="'+(e.key-1)+'"]');if(b){e.preventDefault();b.click();}}
  else if(reviewRun.show&&["1","2","3"].includes(e.key)){e.preventDefault();reviewRate(["again","hard","good"][e.key-1]);}
 });
 

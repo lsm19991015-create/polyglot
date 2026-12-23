@@ -4830,4 +4830,8 @@ globalThis.POLYGLOT_I18N={
 "신고된 문제를 처리하려면?": {"en": "How do I handle reported questions?", "ja": "報告された問題を処理するには？", "zh": "如何处理被报告的题目？"},
 "신고된 문제에서 내용을 확인하고 '고쳤습니다'나 '문제 없음'을 누르면 신고한 학생에게도 표시됩니다.": {"en": "Check them in Reported questions and tap \"Fixed\" or \"No problem\"; the learner who reported it sees the result.", "ja": "報告された問題で内容を確認し、「直しました」か「問題なし」を押すと、報告した学生にも表示されます。", "zh": "在被报告的题目中确认内容，点击“已修正”或“没有问题”，报告的学生也会看到结果。"},
 "배지 모두 보기": {"en": "Show all badges", "ja": "すべてのバッジを見る", "zh": "查看全部徽章"},
+"답을 고르세요.": {"en": "Choose the answer.", "ja": "答えを選んでください。", "zh": "请选择答案。"},
+"맞혔습니다": {"en": "Correct", "ja": "正解です", "zh": "答对了"},
+"다시 볼 문제입니다": {"en": "One to see again", "ja": "もう一度見る問題です", "zh": "需要再看一次"},
+"키보드: 숫자로 답 고르기, 스페이스로 답 보기": {"en": "Keyboard: numbers to answer, space to show the answer", "ja": "キーボード: 数字で答えを選び、スペースで答えを表示", "zh": "键盘：数字选择答案，空格显示答案"},
 };
