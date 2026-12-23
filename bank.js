@@ -28,7 +28,7 @@ function kind(lang,x,sec=""){
  const q=x.q,first=q.split("\n")[0],inText=x.passage!=null;
  if(lang==="en"){const m=/Part ([1-7])/.exec(first);return m?"p"+m[1]:x.script?"p3":x.type==="reading"?"p7":"p5";}
  if(lang==="ja"){
-  if(x.script)return /返事|へんじ|こたえますか|言いますか|答えを選んで|答えは ?どれ/.test(q)?"reply":"listen";
+  if(x.script)return /返事|へんじ|こたえますか|言いますか|答えを選んで|答えは ?どれ|대답을 고르/.test(q)?"reply":"listen";
   if(x.type==="order"||/★/.test(q))return "order";
   if(/読み方|よみかた|읽습니까|읽는/.test(first))return "kread";
   if(/書き方|かきかた|한자로/.test(first))return "kwrite";
@@ -51,7 +51,7 @@ function kind(lang,x,sec=""){
   if(x.type==="reading"||inText)return "reading";
   return x.type==="grammar"?"grammar":x.type||/빈칸|_{3}|（ *　* *）/.test(q)?"vocab":"reading";
  }
- if(x.script)return /이어지는|대답/.test(first)?"reply":"listen";
+ if(x.script)return /이어지는|대답|best reply/.test(first)?"reply":"listen";
  if(x.type==="order"||/correct order|순서/.test(first))return "order";
  if(/headline|신문/.test(first))return "headline";
  if(!inText&&/What is this about|무엇에 대한/.test(first))return "topic";

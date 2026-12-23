@@ -12,6 +12,8 @@
 - **복습 노트:** 저장한 단어와 레슨에서 틀린 문제가 1·3·7·14·30일 간격으로 다시 나옵니다. ‘시험 기록’에는 교재 모의고사와 레벨 테스트의 점수, 정답과 해설, 시험별 오답 복습이 모입니다.
 - **앱:** `#download`에서 Windows·Mac 프로그램과 안드로이드 앱을 받을 수 있습니다. 안드로이드 앱은 `downloads/`에 있고, Windows·Mac 파일은 GitHub Releases에 같은 이름으로 올리면 버튼이 나타납니다.
 - **연습 도구:** 교재 문장으로 하는 받아쓰기와 말하기 연습(브라우저 음성 인식), 교재 단어 시험, 급수별 문법 사전과 문형 비교가 연습 메뉴에 있습니다(`tools.js`). 문법 사전 목록은 `node books/grammar.cjs`로 만듭니다.
+- **한자 익히기:** 일본어(JLPT 급수별)와 중국어(HSK 급수별) 교재에 나오는 한자의 훈음, 읽기, 획순, 단어를 보고 화면에 따라 씁니다(`kanji.js`). 자료는 교재와 `kanji/hun.txt`(훈음)로 `node kanji/build.cjs <node_modules>`가 만듭니다.
+- **발음 구별·관용구와 속담·이어지는 이야기:** `drill.js`와 `plus.js`가 보여 주고 자료는 `drill/`과 `plus/story-*.json`에 있습니다.
 - **오답 해설:** 틀린 문제에는 내가 고른 답이 왜 틀렸는지 나옵니다(`why.js`). 보기별 이유는 `why/src`에 쓰고 `node why/build.cjs`로 만듭니다. 없으면 기존 해설에서 고른 보기를 설명한 부분을 보여 줍니다.
 - **오답 복습:** 교재, 모의고사, 레벨 테스트에서 틀린 문제가 복습 카드로 저장됩니다(`wrong.js`). 예전 시험의 틀린 문제는 관리자가 회원 관리 → 레벨 → 틀린 문제 넣기에서 번호로 넣을 수 있습니다(`given.js`).
 - **숙제:** 관리자와 교사가 단원, 시험, 연습을 숙제로 내고 학생별 완료 여부와 점수를 봅니다(`homework.js`). 숙제는 회원 문서(`members/{uid}.homework`)에 저장됩니다.
@@ -41,6 +43,9 @@
 | 중국어 단어 | hanjadict (CC BY-SA 4.0, CC-CEDICT 기반), complete-hsk-vocabulary (MIT) |
 | Firebase JS SDK (`vendor/`) | Apache License 2.0 |
 | 학습 로드맵·교재 표지 그림 (`scenes-levels.js`) | 코드로 직접 그린 SVG 일러스트 |
+| 한자 획순 (`kanji/*-*.json`) | 중국어: hanzi-writer-data(Make Me a Hanzi, Arphic Public License). 일본어: hanzi-writer-data-jp(Make Me a Hanzi·animCJK, Arphic Public License·LGPL). `licenses/hanzi-*` |
+| 일본어 한자 읽기와 급수 | KANJIDIC2 © Electronic Dictionary Research and Development Group (CC BY-SA 4.0), kanji-data (MIT) |
+| 중국어 한자 병음 | pinyin-pro (MIT). 한국어 훈음은 직접 정리 |
 | 장면·상황 그림 (`studio-scenes.js`, `scenes-more.js`, `scenes-heroes.js`) | 직접 그린 SVG (코드와 같은 조건) |
 | 글꼴 | Pretendard, Pretendard JP, Noto Sans SC (SIL OFL 1.1, `assets/fonts/`, `licenses/`). 고를 수 있는 글꼴: Noto Serif KR·JP·SC, Klee One, LXGW WenKai, Source Serif 4, Atkinson Hyperlegible, Gowun Dodum (SIL OFL 1.1, `assets/fonts/<글꼴>/LICENSE.txt`) |
 
