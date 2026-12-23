@@ -27,6 +27,8 @@ function data(lang,level){
  if(!gl){if(glossReady(level,g))ensureGloss(level,g);return bk;}
  const key=level+"/"+g;if(overlaid.has(key))return overlaid.get(key);
  const out=structuredClone(bk);
+ /* Written reasons (why.js) are found by the original question: options can be in the explanation language too. */
+ if(globalThis.PolyglotWhy)for(const u of [...out.units,...out.reviews,...out.tests])for(const x of u.exercises||u.sections.flatMap(s=>s.exercises))x.wk=PolyglotWhy.hash(x,"ko/"+level);
  const put=(obj,path,v)=>{const ks=path.split(".");let o=obj;for(let i=0;i<ks.length-1;i++){o=o?.[ks[i]];if(o==null)return;}if(o&&typeof o[ks.at(-1)]==="string")o[ks.at(-1)]=v;};
  const apply=(obj,id)=>{const m=gl[id];if(m)for(const [p,v] of Object.entries(m))put(obj,p,v);};
  /* A Korean explanation does not translate Korean sentences: drop every translation except word meanings. */

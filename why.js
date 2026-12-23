@@ -11,8 +11,9 @@
 /* group: explanation languages that have a file. Kept by why/build.cjs. */
 const READY={"ko/TOPIK2":["en","ja","zh","ko"],"ko/TOPIK3":["en","ja","zh","ko"],"ko/TOPIK4":["en","ja","zh","ko"],"ko/TOPIK5":["en","ja","zh","ko"],"ko/TOPIK6":["en","ja","zh","ko"]};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-/* The first line of a ko textbook question is its instruction, which follows the explanation language: it is left out. */
-function hash(x,group=""){const q=group.startsWith("ko/")?x.q.split("\n").slice(1).join("\n"):x.q;let a=0xdeadbeef,b=0x41c6ce57;for(const c of q+"\u0001"+x.options.join("\u0001")){const n=c.codePointAt(0);a=Math.imul(a^n,2654435761);b=Math.imul(b^n,1597334677);}
+/* The first line of a ko textbook question is its instruction, which follows the explanation language: it is left out.
+   wk: the key book.js kept from before the question was laid over with another explanation language. */
+function hash(x,group=""){if(x.wk)return x.wk;const q=group.startsWith("ko/")?x.q.split("\n").slice(1).join("\n"):x.q;let a=0xdeadbeef,b=0x41c6ce57;for(const c of q+"\u0001"+x.options.join("\u0001")){const n=c.codePointAt(0);a=Math.imul(a^n,2654435761);b=Math.imul(b^n,1597334677);}
  a=Math.imul(a^(a>>>16),2246822507)^Math.imul(b^(b>>>13),3266489909);b=Math.imul(b^(b>>>16),2246822507)^Math.imul(a^(a>>>13),3266489909);return ((b>>>0)*1048576+((a>>>0)>>>12)).toString(36);}
 const store=()=>globalThis.PolyglotWhyData||(globalThis.PolyglotWhyData={});
 /* The language a group is explained in: Korean questions follow the learner's explanation language. */
