@@ -187,5 +187,11 @@ function courses(lang){
  if(!data(lang))return [];
  return tracksOf(lang).map(([id,badge,name,desc,color])=>({id,badge,name,desc,color,level:level(id),total:data(lang)[id].length,done:doneIn(lang,id),href:"#"+lang+"/"+id}));
 }
-globalThis.KotobaLang={page,meta:META,grid,stats,courses,say};
+/* Some English practice questions had the wrong option marked as the answer. Review cards made from them get the right one. */
+function mend(){
+ let n=0;for(const [k,v] of Object.entries(state.cards)){const m=/^q:en:((?:daily|business))-(\d+):(\d+)$/.exec(k),q=m&&data("en")?.[m[1]]?.[m[2]]?.quiz[m[3]];
+  if(q&&v.front===q[0]&&v.back!==q[1][q[2]]){v.back=q[1][q[2]];v.reason=q[3]||"";if(v.mine===q[2])for(const x of ["mine","mt","why","wk","wg"])delete v[x];n++;}}
+ if(n)persist();
+}
+globalThis.KotobaLang={page,meta:META,grid,stats,courses,say,mend};
 })();
