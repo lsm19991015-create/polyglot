@@ -216,6 +216,7 @@ function submit(key){
  else rec.pass=total>=t.pass&&groups.every(g=>g.s>=g.min);
  const all=state.lt||(state.lt={});(all[lang+"/"+id]||(all[lang+"/"+id]=[])).push(rec);
  globalThis.PolyglotWrong?.addTest(lang,"lt/"+lang+"/"+id+"/r"+n,missed(ex,run.a));
+ ex.sections.forEach((s,si)=>s.exercises.forEach((x,qi)=>{const p=run.a[si+"-"+qi];if(p!=null)globalThis.PolyglotBank?.note(lang,t.full?"":lang==="ko"?"TOPIK"+t.grade:id,x,s.name,p===x.answer);}));
  delete runs()[key];activity();persist();stopSpeech();
  location.hash="#lt/"+lang+"/"+id+"/r"+n;
 }

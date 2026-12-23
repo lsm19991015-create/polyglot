@@ -317,12 +317,13 @@ function page(lang,level,unit){
 /* ---------- actions ---------- */
 /* Missed questions become review cards (wrong.js): one by one in units and reviews, all at once after a mock test. */
 function missed(base,i,j){
- const [lang,level,no]=base.split("/"),bk=data(lang,level),u=/^\d+$/.test(no)?bk?.units.find(x=>x.no===Number(no)):bk?.reviews.find(x=>x.no===no),x=u?.exercises[i];
+ const [lang,level,no]=base.split("/"),bk=data(lang,level),u=/^\d+$/.test(no)?bk?.units.find(x=>x.no===Number(no)):bk?.reviews.find(x=>x.no===no),x=u?.exercises[i],r=/^\d+$/.test(no)?raw(lang,level)?.units.find(x=>x.no===Number(no)):raw(lang,level)?.reviews.find(x=>x.no===no);
+ if(x){globalThis.PolyglotBank?.note(lang,level,r?.exercises[i]||x,"",j===x.answer);persist();}
  if(x&&j!==x.answer)globalThis.PolyglotWrong?.add(lang,"book/"+base,i+1,x,x.type==="reading"?u.reading?.text:"",j);
 }
 function missedTest(key){
- const [lang,level,no]=key.split("/"),t=data(lang,level)?.tests.find(x=>x.no===no);if(!t)return;let n=0;const list=[];
- t.sections.forEach((s,si)=>{const a=answers.get(key+"#"+si)||{};s.exercises.forEach((x,i)=>{n++;if(a[i]!=null&&a[i]!==x.answer)list.push([n,x,s.passages?.[x.passage]?.text,a[i]]);});});
+ const [lang,level,no]=key.split("/"),t=data(lang,level)?.tests.find(x=>x.no===no);if(!t)return;let n=0;const list=[],r=raw(lang,level)?.tests.find(x=>x.no===no);
+ t.sections.forEach((s,si)=>{const a=answers.get(key+"#"+si)||{};s.exercises.forEach((x,i)=>{n++;if(a[i]!=null)globalThis.PolyglotBank?.note(lang,level,r?.sections[si]?.exercises[i]||x,s.name,a[i]===x.answer);if(a[i]!=null&&a[i]!==x.answer)list.push([n,x,s.passages?.[x.passage]?.text,a[i]]);});});
  globalThis.PolyglotWrong?.addTest(lang,"book/"+key,list);
 }
 function record(key,force){

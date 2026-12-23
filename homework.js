@@ -8,13 +8,13 @@
 (()=>{
 const A=()=>globalThis.PolyglotAccount,B=()=>globalThis.PolyglotBook,LT=()=>globalThis.PolyglotLT;
 const S=t=>'<span>'+esc(t)+'</span>',T8=x=>globalThis.PolyglotI18n?.tr(x)??x;
-const KINDS=[["unit","교재 단원"],["review","교재 복습"],["test","교재 모의고사"],["lt","레벨 테스트"],["words","단어 시험"],["dictation","받아쓰기"],["speaking","말하기 연습"]];
+const KINDS=[["unit","교재 단원"],["review","교재 복습"],["test","교재 모의고사"],["lt","레벨 테스트"],["words","단어 시험"],["dictation","받아쓰기"],["speaking","말하기 연습"],["bank","유형별 문제"]];
 const staff=()=>viewer.role==="owner"||viewer.role==="teacher";
 const list=hw=>Object.entries(hw||{}).filter(([,h])=>h&&Array.isArray(h.items)).map(([id,h])=>({id,...h})).sort((a,b)=>String(a.due||"9").localeCompare(String(b.due||"9")));
 /* What an item is called: [language, title]. */
 function itemName(route){
  const [k,lang,level,no]=route.split("/"),L=LMETA[lang]?.name||"",lv=k==="lt"?LT()?.tests(lang).find(t=>t.id===level)?.name||level:(lang==="ja"?"JLPT ":lang==="ko"?"TOPIK ":lang==="en"?"TOEIC ":"")+B().label(lang,level);
- const part=k==="lt"?"레벨 테스트":k==="book"?(/^r/.test(no)?"복습 "+no.slice(1):/^t/.test(no)?"모의고사 "+no.slice(1):no+"과"):no==="all"?"전체 단어":no+"과";
+ const part=k==="bank"?globalThis.PolyglotBank?.nameOf(lang,no)||"":k==="lt"?"레벨 테스트":k==="book"?(/^r/.test(no)?"복습 "+no.slice(1):/^t/.test(no)?"모의고사 "+no.slice(1):no+"과"):no==="all"?"전체 단어":no+"과";
  return {lang:L,name:lv,part,kind:k==="book"?"교재":k==="lt"?"":KINDS.find(x=>x[0]===k)?.[1]||""};
 }
 /* {done, pct, text, d} of one item for a learner's state. Tests count only when taken on or after the day they were given. */
@@ -22,7 +22,7 @@ function progress(route,at,st){
  const [k,lang,level,no]=route.split("/");
  if(k==="lt"){const r=(st.lt?.[lang+"/"+level]||[]).filter(x=>x.d>=at).sort((a,b)=>b.total-a.total)[0];return r?{done:true,pct:Math.round(100*r.total/r.max),text:r.total+" / "+r.max,d:r.d}:{done:false};}
  if(k==="book"){const r=st.book?.[lang+"/"+level+"/"+no];return r&&(!/^t/.test(no)||r.d>=at)?{done:true,pct:Math.round(100*r.s/(r.n||1)),text:r.s+" / "+r.n,d:r.d}:{done:false};}
- const r=st.drill?.[route];return r?{done:true,pct:r.s,text:r.s+"%",d:r.d}:{done:false};
+ const r=st.drill?.[route];return r&&(k!=="bank"||r.d>=at)?{done:true,pct:r.s,text:r.s+"%",d:r.d}:{done:false};
 }
 const status=(h,st)=>{const p=h.items.map(i=>progress(i,h.at,st)),done=p.filter(x=>x.done).length,scored=p.filter(x=>x.done);return {p,done,all:h.items.length,avg:scored.length?Math.round(scored.reduce((n,x)=>n+x.pct,0)/scored.length):null,late:done<h.items.length&&h.due&&h.due<todayKey()};};
 /* Homework still to do, for the menu and the home page. */
@@ -49,15 +49,17 @@ function mine(){
 
 /* ---------- teacher ---------- */
 let people=null,failed="",busy=false;
-const form={lang:"ja",level:"",kind:"unit",from:1,to:1,items:[],due:"",note:"",who:new Set(),q:""};
+const form={lang:"ja",level:"",kind:"unit",type:"",from:1,to:1,items:[],due:"",note:"",who:new Set(),q:""};
 async function loadPeople(){
- try{const all=await A().members();people=all.filter(m=>m.status==="approved"&&!m.teacher&&m.id!==viewer.id).sort((a,b)=>a.name.localeCompare(b.name));failed="";}
+ try{const all=await A().members();people=all.filter(m=>m.status==="approved"&&!m.teacher&&m.id!==viewer.id).sort((a,b)=>a.name.localeCompare(b.name));failed="";oldTests();}
  catch(e){console.warn(e);people=[];failed=e?.code==="permission-denied"?"perm":"net";}
  if(location.hash.startsWith("#homework"))render(false);
 }
-const maxOf=()=>{const n=globalThis.PolyglotBookIndex?.[form.lang+"/"+form.level]||{};return form.kind==="review"?n.reviews||0:form.kind==="test"?n.tests||0:form.kind==="lt"?0:n.units||0;};
+const maxOf=()=>{const n=globalThis.PolyglotBookIndex?.[form.lang+"/"+form.level]||{};return form.kind==="review"?n.reviews||0:form.kind==="test"?n.tests||0:form.kind==="lt"||form.kind==="bank"?0:n.units||0;};
+const types=()=>globalThis.PolyglotBank?.TYPES[form.lang]||[];
 function routes(){
  if(form.kind==="lt")return form.level?["lt/"+form.lang+"/"+form.level]:[];
+ if(form.kind==="bank")return form.level&&form.type?["bank/"+form.lang+"/"+form.level+"/"+form.type]:[];
  const a=Math.min(form.from,form.to),b=Math.min(Math.max(form.from,form.to),maxOf()),pre=form.kind==="unit"||form.kind==="review"||form.kind==="test"?"book":form.kind,mark={review:"r",test:"t"}[form.kind]||"";
  return Array.from({length:Math.max(0,b-a+1)},(_,i)=>pre+"/"+form.lang+"/"+form.level+"/"+mark+(a+i));
 }
@@ -65,6 +67,7 @@ const opt=(v,t,cur)=>'<option value="'+attr(v)+'"'+(String(v)===String(cur)?" se
 function levels(){return form.kind==="lt"?(LT()?.tests(form.lang)||[]).map(t=>[t.id,t.name]):B().available(form.lang).map(l=>[l,B().label(form.lang,l)]);}
 function maker(){
  const lv=levels();if(!lv.some(([v])=>v===form.level))form.level=lv[0]?.[0]||"";
+ if(form.kind==="bank"&&!types().some(t=>t[0]===form.type))form.type=types()[0]?.[0]||"";
  const max=maxOf();form.from=Math.min(form.from,max||1);form.to=Math.min(form.to,max||1);
  const nums=Array.from({length:max},(_,i)=>i+1),unit={review:"복습 ",test:"모의고사 "}[form.kind]||"",tail=unit?"":"과";
  const shown=people.filter(m=>!form.q||m.name.toLowerCase().includes(form.q.toLowerCase())||m.email.toLowerCase().includes(form.q.toLowerCase()));
@@ -72,6 +75,7 @@ function maker(){
   '<label class="field"><span>언어</span><select data-hw="lang">'+LANG_CODES.map(c=>opt(c,LMETA[c].name,form.lang)).join("")+'</select></label>'+
   '<label class="field"><span>종류</span><select data-hw="kind">'+KINDS.map(([v,t])=>opt(v,t,form.kind)).join("")+'</select></label>'+
   '<label class="field"><span>레벨</span><select data-hw="level">'+lv.map(([v,t])=>opt(v,t,form.level)).join("")+'</select></label>'+
+  (form.kind==="bank"?'<label class="field"><span>유형</span><select data-hw="type">'+types().map(([v,t])=>opt(v,t,form.type)).join("")+'</select></label>':'')+
   (max?'<label class="field"><span>시작</span><select data-hw="from">'+nums.map(n=>opt(n,unit+n+tail,form.from)).join("")+'</select></label><label class="field"><span>끝</span><select data-hw="to">'+nums.map(n=>opt(n,unit+n+tail,form.to)).join("")+'</select></label>':'')+
   '<button type="button" class="btn" data-hw-do="add"'+(form.level?"":" disabled")+'>'+ic("plusbox",16)+'<span>목록에 넣기</span></button></div>'+
   (form.items.length?'<ul class="hw-chips">'+form.items.map((r,i)=>{const n=itemName(r);return '<li>'+S(n.lang)+' '+S(n.name)+' · '+S(n.part)+(n.kind&&n.kind!=="교재"?' '+S(n.kind):'')+'<button type="button" data-hw-del="'+i+'" aria-label="빼기">'+ic("close",12)+'</button></li>';}).join("")+'</ul>':'<p class="muted">숙제로 낼 내용을 골라 목록에 넣으세요. 여러 가지를 함께 낼 수 있습니다.</p>')+
@@ -87,10 +91,28 @@ function overview(){
    hw.slice().reverse().map(h=>{const s=status(h,m.study);return card(h,m.study,false).replace('</header>','<button type="button" class="btn" data-hw-drop="'+attr(m.id)+'" data-hw-id="'+attr(h.id)+'">숙제 지우기</button></header>').replace('<ul class="hw-items">','<p class="muted hw-sum">'+S("완료 "+s.done+" / "+s.all)+(s.avg!=null?' · '+S("평균 "+s.avg+"점"):'')+'</p><ul class="hw-items">');}).join("")+'</details>';}).join(""):'<p class="empty-small">아직 낸 숙제가 없습니다.</p>')+'</section>';
 }
 const openRows=new Set();
+/* ---------- what each learner misses often ---------- */
+/* Level tests taken before answers were counted by type (bank.js) are counted here, from the answers kept with their results. */
+const files={};
+const ltFile=id=>files[id]??=new Promise(ok=>{if((globalThis.PolyglotLTData||{})[id])return ok();const s=document.createElement("script");s.src="lt-"+id.replace("/","-")+".js?v="+((globalThis.PolyglotLTIndex||{})[id]||0);s.onload=s.onerror=()=>ok();document.head.append(s);});
+async function oldTests(){
+ const BK=globalThis.PolyglotBank;if(!BK)return;let any=false;
+ for(const m of people){const T=m.study.types;
+  for(const [id,rs] of Object.entries(m.study.lt||{})){const [lang,t]=id.split("/");if(Object.keys(T).some(k=>k.startsWith(lang+"/"))||!BK.TYPES[lang])continue;
+   const level=lang==="ko"?/^L\d$/.test(t)?"TOPIK"+t[1]:"":B().available(lang).includes(t)?t:"",lv=level||m.study.bookLast?.[lang]?.l||B().available(lang)[lang==="ko"&&t==="II"?2:0];
+   for(const r of (rs||[]).filter(r=>r.a).slice(-2)){await ltFile(id);const ex=(globalThis.PolyglotLTData||{})[id]?.[r.n-1];if(!ex)continue;const o=(m.old||(m.old={}))[lang+"/"+lv]||(m.old[lang+"/"+lv]={});any=true;
+    ex.sections.forEach((s,si)=>s.exercises.forEach((x,qi)=>{const p=r.a[si+"-"+qi],k=BK.kind(lang,x,s.name);if(p!=null)o[k]=((o[k]||"")+(p===x.answer?1:0)).slice(-20);}));}}}
+ if(any&&location.hash.startsWith("#homework"))render(false);
+}
+function weakness(){
+ const BK=globalThis.PolyglotBank;if(!BK||!people.length)return "";
+ const rows=people.map(m=>{const t={...m.old,...m.study.types};return {m,any:Object.keys(t).length>0,w:BK.weakTypes(t).slice(0,3)};}).filter(r=>r.any);
+ return '<section class="panel hw-over hw-weak"><h2>자주 틀리는 유형</h2><p class="muted">최근에 푼 문제에서 정답률이 70%보다 낮은 유형입니다. 누르면 숙제 목록에 들어가고 그 학생이 선택됩니다.</p>'+(rows.length?rows.map(({m,w})=>'<div class="hw-wk"><b translate="no">'+esc(m.name)+'</b><div>'+(w.length?w.map(x=>{const r="bank/"+x.lang+"/"+x.level+"/"+x.type,on=form.items.includes(r)&&form.who.has(m.id);return '<button type="button" class="btn'+(on?" on":"")+'" aria-pressed="'+on+'" data-hw-weak="'+attr(r)+'" data-id="'+attr(m.id)+'">'+S(itemName(r).name)+' · '+S(BK.nameOf(x.lang,x.type))+' <em>'+Math.round(100*x.ok/x.n)+'%</em></button>';}).join(""):'<span class="muted">자주 틀리는 유형이 없습니다</span>')+'</div></div>').join(""):'<p class="empty-small">아직 푼 문제 기록이 없습니다.</p>')+'</section>';
+}
 function board(){
  if(!people){loadPeople();return '<section class="panel"><p class="empty-small">학생 목록을 불러오는 중입니다…</p></section>';}
  if(failed)return '<section class="panel"><p class="empty-small">'+(failed==="perm"?'학생 기록을 볼 권한이 아직 설정되지 않았습니다. 관리자에게 문의하세요.':'학생 목록을 불러오지 못했습니다.')+'</p><button type="button" class="btn" data-hw-do="reload">다시 시도</button></section>';
- return '<div class="hw">'+maker()+overview()+'</div>';
+ return '<div class="hw">'+maker()+weakness()+overview()+'</div>';
 }
 function page(){return '<div class="hw-page">'+(staff()?pageHead("숙제 관리","교재 단원, 시험, 연습을 숙제로 내고 학생별 완료 여부와 점수를 확인하세요.",'<button type="button" class="btn" data-hw-do="reload">'+ic("repeat",15)+'<span>새로 고침</span></button>')+board():mine())+'</div>';}
 
@@ -103,6 +125,8 @@ async function give(){
 }
 document.addEventListener("click",async e=>{
  const d=e.target.closest("[data-hw-do]"),x=e.target.closest("[data-hw-del]"),r=e.target.closest("[data-hw-drop]");
+ const wk=e.target.closest("[data-hw-weak]");
+ if(wk){const r=wk.dataset.hwWeak;if(!form.items.includes(r)&&form.items.length<60)form.items.push(r);form.who.add(wk.dataset.id);render(false);toast(T8("숙제 목록에 넣었습니다. 위에서 숙제 내기를 누르세요."));return;}
  if(x){form.items.splice(Number(x.dataset.hwDel),1);render(false);return;}
  if(r){if(!confirm(T8("이 숙제를 지울까요? 학생의 학습 기록은 남습니다.")))return;r.disabled=true;const m=people.find(p=>p.id===r.dataset.hwDrop);
   try{await A().setHomework(m.id,r.dataset.hwId,null);delete m.homework[r.dataset.hwId];toast(T8("숙제를 지웠습니다."));}catch{toast(T8("숙제를 지우지 못했습니다. 다시 시도해 주세요."));}render(false);return;}

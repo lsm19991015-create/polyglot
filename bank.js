@@ -6,7 +6,9 @@
      #bank/<lang>/-/<type>                  the same at the level last used
    Mock tests and level tests join in only after the learner has taken them, so no exam is given away.
    State: state.bank["<lang>/<level>"] = {"12":"0212…"}: one digit per question of a source (a unit, r3, t2, or e4 = level
-   test round 4), 0 not seen, 1 missed, 2 right the last time; state.settings.bankN = questions a round. */
+   test round 4), 0 not seen, 1 missed, 2 right the last time; state.settings.bankN = questions a round.
+   state.types["<lang>/<level>"] = {grammar:"1101…"}: the last 20 answers of each type anywhere (units, tests, practice),
+   1 right, 0 missed; teachers see from it what a learner misses often (homework.js). */
 (()=>{
 const B=()=>globalThis.PolyglotBook,LT=()=>globalThis.PolyglotLT,S=t=>'<span>'+esc(t)+'</span>';
 const ATTR={ja:"ja",ko:"ko",en:"en",zh:"zh-CN"};
@@ -106,6 +108,16 @@ function groups(lang,level){
 const mark=(lang,level,it)=>Number(store()[lang+"/"+level]?.[it.src]?.[it.no-1]||0);
 function keep(lang,level,it,ok){
  const m=store()[lang+"/"+level]||(store()[lang+"/"+level]={}),a=[...(m[it.src]||"")];while(a.length<it.no)a.push("0");a[it.no-1]=ok?"2":"1";m[it.src]=a.join("");
+}
+/* One answered question, for the learner's record by type. raw: the question as written (ko: with its English instruction). */
+function note(lang,level,raw,sec,ok){
+ if(!TYPES[lang]||!raw)return;const lv=B().available(lang).includes(level)?level:levelFor(lang,"");if(lv)count(lang,lv,kind(lang,raw,sec),ok);
+}
+function count(lang,level,type,ok){const all=state.types||(state.types={}),t=all[lang+"/"+level]||(all[lang+"/"+level]={});t[type]=((t[type]||"")+(ok?1:0)).slice(-20);}
+/* The types a learner often misses: [{lang, level, type, n, ok}] under 70% of at least five answers, weakest first. */
+function weakTypes(types){
+ const out=[];for(const [key,t] of Object.entries(types||{})){const [lang,level]=key.split("/");for(const [type,a] of Object.entries(t)){const n=a.length,ok=[...a].filter(c=>c==="1").length;if(n>=5&&ok/n<.7&&nameOf(lang,type))out.push({lang,level,type,n,ok});}}
+ return out.sort((a,b)=>a.ok/a.n-b.ok/b.n);
 }
 function tally(lang,level,list){const o={};for(const g of list){const t=o[g.type]||(o[g.type]={n:0,seen:0,right:0,wrong:0});for(const it of g.items){t.n++;const v=mark(lang,level,it);if(v)t.seen++;if(v===2)t.right++;if(v===1)t.wrong++;}}return o;}
 const pct=t=>t.seen?Math.round(100*t.right/t.seen):null;
@@ -207,10 +219,10 @@ document.addEventListener("click",e=>{
  const flat=c.run.gs.flatMap(g=>g.items.map(it=>({g,it})));
  if(say){const x=flat[Number(say.dataset.bankSay)]?.it.x;if(x)LT().say(c.lang,x.script);return;}
  const i=Number(p.dataset.bankPick),{g,it}=flat[i]||{};if(!it||c.run.a[i]!=null)return;
- const j=Number(p.dataset.bankOpt),ok=j===it.x.answer,lt=it.src[0]==="e";c.run.a[i]=j;keep(c.lang,c.level,it,ok);
+ const j=Number(p.dataset.bankOpt),ok=j===it.x.answer,lt=it.src[0]==="e";c.run.a[i]=j;keep(c.lang,c.level,it,ok);count(c.lang,c.level,g.type,ok);
  if(!ok)globalThis.PolyglotWrong?.add(c.lang,lt?"lt/"+c.lang+"/"+ltId(c.lang,c.level)+"/r"+it.src.slice(1):"book/"+c.lang+"/"+c.level+"/"+it.src,it.no,it.x,g.text?.t||"",j);
- if(flat.every((_,k)=>c.run.a[k]!=null))activity();else persist();
+ if(flat.every((_,k)=>c.run.a[k]!=null)){const key="bank/"+c.lang+"/"+c.level+"/"+g.type,s=Math.round(100*flat.filter(({it},k)=>c.run.a[k]===it.x.answer).length/flat.length);(state.drill||(state.drill={}))[key]={s,d:todayKey()};activity();}else persist();
  render(false);
 });
-globalThis.PolyglotBank={page,entry,weak,kind,groups,TYPES};
+globalThis.PolyglotBank={page,entry,weak,note,weakTypes,nameOf,kind,groups,TYPES};
 })();

@@ -4565,4 +4565,10 @@ globalThis.POLYGLOT_I18N={
 "합격하면 다음 급수가 열립니다": {"en": "Pass to open the next level", "ja": "合格すると次の級が開きます", "zh": "通过后开启下一级"},
 "지금 급수": {"en": "Level now", "ja": "今の級", "zh": "当前等级"},
 "목표 급수": {"en": "Target level", "ja": "目標の級", "zh": "目标等级"},
+"유형": {"en": "Type", "ja": "種類", "zh": "题型"},
+"자주 틀리는 유형": {"en": "Types often missed", "ja": "よく間違える種類", "zh": "常错题型"},
+"최근에 푼 문제에서 정답률이 70%보다 낮은 유형입니다. 누르면 숙제 목록에 들어가고 그 학생이 선택됩니다.": {"en": "Types with under 70% right in recent answers. Tap one to add it to the homework list and select the learner.", "ja": "最近解いた問題で正答率が70%より低い種類です。押すと宿題リストに入り、その生徒が選択されます。", "zh": "近期正确率低于70%的题型。点击后会加入作业列表并选中该学生。"},
+"자주 틀리는 유형이 없습니다": {"en": "No type is often missed", "ja": "よく間違える種類はありません", "zh": "没有常错题型"},
+"아직 푼 문제 기록이 없습니다.": {"en": "No answers recorded yet.", "ja": "まだ解いた問題の記録がありません。", "zh": "还没有做题记录。"},
+"숙제 목록에 넣었습니다. 위에서 숙제 내기를 누르세요.": {"en": "Added to the homework list. Press Assign homework above.", "ja": "宿題リストに入れました。上の「宿題を出す」を押してください。", "zh": "已加入作业列表。请点击上方的布置作业。"},
 };
