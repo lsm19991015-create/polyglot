@@ -8,10 +8,10 @@
 const S=t=>'<span>'+esc(t)+'</span>',T8=x=>globalThis.PolyglotI18n?.tr(x)??x,ATTR={ja:"ja",ko:"ko",en:"en",zh:"zh-CN"},V=()=>globalThis.PolyglotVoice;
 /* Each picture: parts of the day it suits, and its seasons ("" = any). */
 const WHEN={
- ja:[["night","sp"],["dusk","au"],["dusk",""],["night","wi"],["day","sp"],["night","su"],["night",""],["day",""]],
- ko:[["night",""],["dusk",""],["night",""],["dusk night","sp"],["day","au"],["day",""],["day","sp su"],["dusk night","wi"]],
- en:[["night",""],["night",""],["dusk",""],["dusk",""],["day",""],["day","au"],["night","wi"],["day","sp su"]],
- zh:[["dusk",""],["night",""],["dusk",""],["night",""],["day",""],["night","wi"],["day",""],["day","au"]]};
+ ja:[["night","sp"],["dusk","au"],["dusk",""],["night","wi"],["day","sp"],["night","su"],["night",""],["day",""],["day","wi"],["day","su sp"]],
+ ko:[["night",""],["dusk",""],["night",""],["dusk night","sp"],["day","au"],["day",""],["day","sp su"],["dusk night","wi"],["day","wi"],["day",""]],
+ en:[["night",""],["night",""],["dusk",""],["dusk",""],["day",""],["day","au"],["night","wi"],["day","sp su"],["day","wi"],["day","sp su au"]],
+ zh:[["dusk",""],["night",""],["dusk",""],["night",""],["day",""],["night","wi"],["day",""],["day","au"],["day","wi"],["day",""]]};
 /* The home pictures stand for the north, so do the seasons. */
 const season=d=>["wi","wi","sp","sp","sp","su","su","su","au","au","au","wi"][d.getMonth()];
 const DUSK={wi:16,sp:17,su:18,au:17};

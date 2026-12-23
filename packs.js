@@ -8,7 +8,7 @@
 const PACKS={
  ja:["beginner","advanced","practice","studio-curriculum","studio-extra-curriculum","studio-third-curriculum","studio-annotations"],
  ko:["lang-practice-ko"],en:["lang-en","lang-practice-en"],zh:["lang-zh","lang-practice-zh"],
- "hero-ja":["scenes-hero-ja","scenes-hero-ja-b"],"hero-ko":["scenes-hero-ko","scenes-hero-ko-b"],"hero-en":["scenes-hero-en","scenes-hero-en-b"],"hero-zh":["scenes-hero-zh","scenes-hero-zh-b"],
+ "hero-ja":["scenes-hero-ja","scenes-hero-ja-b","scenes-day"],"hero-ko":["scenes-hero-ko","scenes-hero-ko-b","scenes-day"],"hero-en":["scenes-hero-en","scenes-hero-en-b","scenes-day"],"hero-zh":["scenes-hero-zh","scenes-hero-zh-b","scenes-day"],
  pictures:["scenes-levels","scene-compose","scene-specs"],words:["studio-pictograms","studio-semantic-art"],script:["script-data","script-ko-gloss"],dict:["i18n-dict"]};
 const CODES=["ja","ko","en","zh"],KEY="polyglot-lang";
 /* Pages that show neither lesson pictures nor lesson lists. */

@@ -12,6 +12,6 @@ for(const l of read("scenes.txt")){
  if(l[0]==="="){const c=l.slice(1).split("|");if(c.length!==7)bad.push(l.slice(0,30)+": seven fields needed");cur.s=pick(c,lang);if(!cur.s[1]&&lang!=="en")bad.push(l.slice(0,30)+": reading");continue;}
  for(const p of l.split(";")){const m=/^(\d+),(\d+) (\w+)$/.exec(p.trim());if(!m||!W[m[3]]){bad.push("unknown "+p);continue;}const w=pick(W[m[3]],lang);if(cur.w.some(x=>x[2]===w[0]))bad.push(w[0]+": twice in one picture");for(const x of cur.w)if(Math.hypot(x[0]-m[1],x[1]-m[2])<42)bad.push(w[0]+" too close to "+x[2]);cur.w.push([+m[1],+m[2],...w]);}
 }
-for(const l in out)if(Object.keys(out[l]).length!==8)bad.push(l+": eight pictures needed");
+for(const l in out)if(Object.keys(out[l]).length!==10)bad.push(l+": ten pictures needed");
 if(bad.length){console.error(bad.join("\n"));process.exit(1);}
 for(const l in out){fs.writeFileSync(path.join(__dirname,l+".json"),JSON.stringify(out[l]));console.log(l,Object.values(out[l]).map(s=>s.w.length).join(" "),fs.statSync(path.join(__dirname,l+".json")).size);}
