@@ -172,9 +172,8 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#fff)}
 .bk-unit.study{padding:0}
 /* Explanation language of the Korean books (English, Japanese, Chinese). */
 .bk-gloss{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 14px;font-size:13px}
-.bk-gloss>span{margin-right:4px;font-weight:600;color:var(--muted)}
-.bk-gloss button{min-height:34px;padding:0 13px;border:1px solid var(--line);border-radius:17px;background:var(--paper);font-weight:600;color:inherit}
-.bk-gloss button[aria-pressed="true"]{border-color:var(--course-color,var(--red));background:color-mix(in srgb,var(--course-color,var(--red)) 12%,#fff);color:color-mix(in srgb,var(--course-color,var(--red)) 84%,#000)}
+.bk-gloss label{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-weight:600}
+.bk-gloss select{min-height:34px;padding:0 30px 0 12px;border:1px solid var(--line);border-radius:17px;background-color:var(--paper);font-weight:600;color:var(--ink)}
 .bk-gloss-note{flex-basis:100%;color:var(--muted);font-size:12px}
 .bk-tools .bk-gloss{margin:0}
 .bk-tools:has(.bk-gloss){display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}

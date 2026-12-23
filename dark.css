@@ -458,9 +458,8 @@ a.bk-row-item:hover{border-color:var(--line);background:var(--paper)}
 .pick-book small{color:color-mix(in oklab,var(--lang-color) 56%,#fff)}
 a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#1e2329)}
 .pick-book.soon{color:var(--muted)}
-.bk-gloss>span{color:var(--muted)}
-.bk-gloss button{border:1px solid var(--line);background:var(--paper);color:inherit}
-.bk-gloss button[aria-pressed="true"]{border-color:var(--course-color,var(--red));background:color-mix(in srgb,var(--course-color,var(--red)) 12%,#1e2329);color:color-mix(in srgb,color-mix(in oklab,var(--course-color) 56%,#fff) 84%,#ffffff)}
+.bk-gloss label{color:var(--muted)}
+.bk-gloss select{border:1px solid var(--line);background-color:var(--paper);color:var(--ink)}
 .bk-gloss-note{color:var(--muted)}
 .bk-feature.soon .bk-book{filter:grayscale(.55) opacity(.75)}
 .bk-print-dlg fieldset{border:0}
@@ -1028,6 +1027,9 @@ button.tag-class{border:0}
 button.tag-class:hover{text-decoration:underline}
 .sr-dict:not(:empty){border-bottom:1px solid var(--line)}
 .sr-dict small{color:var(--muted)}
+@media(max-width:760px){.pr-list{border:0;background:none;box-shadow:none}
+.pr-row,.pr-row+.pr-row{border:1px solid var(--line);background:var(--paper)}
+}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

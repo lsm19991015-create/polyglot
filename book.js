@@ -47,7 +47,7 @@ function ensureGloss(level,g){
 /* The explanation-language picker: on the Korean home, on ko book pages and in the translation remote. */
 function glossPicker(level){
  const g=glossLang(),soon=level&&!glossReady(level,g);
- return '<div class="bk-gloss" role="group" aria-label="해설 언어"><span>해설 언어</span>'+Object.entries(GLOSS).map(([c,v])=>'<button type="button" data-bk-gloss="'+c+'" lang="'+v.attr+'" aria-pressed="'+(c===g)+'">'+v.name+'</button>').join("")+
+ return '<div class="bk-gloss"><label><span>해설 언어</span><select data-bk-gloss translate="no" data-no-i18n>'+Object.entries(GLOSS).map(([c,v])=>'<option value="'+c+'" lang="'+v.attr+'"'+(c===g?" selected":"")+'>'+v.name+'</option>').join("")+'</select></label>'+
   (soon?'<small class="bk-gloss-note">'+esc(GLOSS[g].name)+' 해설은 준비 중이라 지금은 영어로 보여 드립니다.</small>':'')+'</div>';
 }
 function setGloss(g){if(!GLOSS[g])return;state.settings.koGloss=g;persist();overlaid.clear();render(false);document.dispatchEvent(new CustomEvent("polyglot-gloss",{detail:g}));}
@@ -135,7 +135,7 @@ function contents(lang,level){
  function review(n){const r=bk.reviews.find(x=>x.no==="r"+n);return r?row("#book/"+lang+"/"+level+"/r"+n,"R"+n,r.title,"문제 "+r.exercises.length+"개",unitKey(lang,level,"r"+n)):"";}
  if(part!==null)html+=review(partNo)+'</details>';
  const tests=bk.tests.length?'<section class="panel bk-part"><h2>모의고사</h2>'+bk.tests.map(t=>row("#book/"+lang+"/"+level+"/"+t.no,t.no.toUpperCase(),t.title,"제한 시간 "+t.minutes+"분 · "+t.sections.reduce((n,s)=>n+s.exercises.length,0)+"문제",unitKey(lang,level,t.no))).join("")+'</section>':"";
- return head(lang,level,bk.title||BOOKS[lang].exam+" "+label(lang,level)+" 교재",bk.intro||"",'<div class="bk-tools">'+printButton(lang,level,"")+'</div>')+(lang==="ko"?glossPicker(level):"")+
+ return head(lang,level,bk.title||BOOKS[lang].exam+" "+label(lang,level)+" 교재",bk.intro||"",printTools(lang,level,""))+(lang==="ko"?glossPicker(level):"")+
  '<section class="bk-summary">'+cover(lang,level)+'<div><span class="micro">교재 진도</span><h2>'+p.done+' <small>/ '+p.total+' 완료</small></h2><div class="bar"><i style="width:'+p.pct+'%"></i></div>'+
  (next?'<a class="btn primary" href="#book/'+lang+'/'+level+'/'+next.no+'">'+'<span>'+(p.done?'이어서 공부하기':'처음부터 시작하기')+'</span><span>'+next.no+'과</span>'+ic("arrow",15)+'</a>':'')+'</div></section>'+html+tests;
 }
@@ -236,7 +236,7 @@ function step(id){
 }
 function reviewPage(lang,level,bk,r){
  const key=unitKey(lang,level,r.no);
- return head(lang,level,r.title,r.covers?r.covers[0]+"과부터 "+r.covers[1]+"과까지 배운 문법을 정리하고 문제로 확인합니다.":"",'<div class="bk-tools">'+printButton(lang,level,r.no)+'</div>')+glossRow(lang)+
+ return head(lang,level,r.title,r.covers?r.covers[0]+"과부터 "+r.covers[1]+"과까지 배운 문법을 정리하고 문제로 확인합니다.":"",printTools(lang,level,r.no))+glossRow(lang)+
  '<section class="panel bk-sec"><div class="bk-sec-head"><h2>'+ic("list",18)+'문법 정리</h2></div><table class="bk-table"><tbody>'+r.summary.map(s=>'<tr><th>'+T(lang,s.pattern)+'</th><td'+EX(lang)+'>'+esc(s.meaning)+'</td></tr>').join("")+'</tbody></table></section>'+
  quiz(lang,key,r.exercises,"복습 문제")+nav(lang,level,bk,r.no);
 }
@@ -294,7 +294,7 @@ function testPage(lang,level,bk,t){
   offset+=s.exercises.length;return sub;
  }).join("");
  const total=offset;
- return head(lang,level,t.title,"들어오면 "+t.minutes+"분 타이머가 바로 시작됩니다. 다 풀고 제출하면 채점과 해설이 나옵니다. 시간이 끝나면 자동으로 제출됩니다.",'<div class="bk-tools">'+printButton(lang,level,t.no)+'</div>')+glossRow(lang)+
+ return head(lang,level,t.title,"들어오면 "+t.minutes+"분 타이머가 바로 시작됩니다. 다 풀고 제출하면 채점과 해설이 나옵니다. 시간이 끝나면 자동으로 제출됩니다.",printTools(lang,level,t.no))+glossRow(lang)+
  timerBox(key,t)+(graded?testSummary(key,t):'')+sections+
  (graded?'':'<div class="bk-submit-end"><button type="button" class="btn primary" data-bk-submit="'+attr(key)+'">제출하고 채점하기</button></div>')+nav(lang,level,bk,t.no);
 }
@@ -348,8 +348,6 @@ function record(key,force){
  store()[base]=rec;activity();persist();
 }
 document.addEventListener("click",e=>{
- const gl=e.target.closest("[data-bk-gloss]");
- if(gl){const y=window.scrollY;setGloss(gl.dataset.bkGloss);window.scrollTo(0,y);return;}
  const pick=e.target.closest("[data-bk-pick]");
  if(pick){
   const key=pick.dataset.bkKey,i=Number(pick.dataset.bkPick),j=Number(pick.dataset.bkOpt);
@@ -441,6 +439,8 @@ function printDocs(lang,level,what,opts){
  if(/^t\d$/.test(no)){const t=bk.tests.find(x=>x.no===no);return t?printTest(lang,level,t,opts):"";}
  return "";
 }
+/* Beside the title. A learner on a phone finds printing in the settings of a unit instead. */
+const printTools=(lang,level,no)=>phone()&&viewer.role==="member"?"":'<div class="bk-tools">'+printButton(lang,level,no)+'</div>';
 function printButton(lang,level,no){return '<button type="button" class="btn bk-print-btn" data-bk-print="'+attr(lang+"|"+level+"|"+(no||""))+'">'+ic("printer",16)+'인쇄</button>';}
 /* The print dialog of a book page (shared dialog in print.js): the textbook itself, or the units' words
    as a writing practice sheet or a dictation test. On the contents page a range of units is chosen first. */
@@ -490,5 +490,6 @@ function nextBook(lang){
 }
 /* Mock tests of one book, from the index. */
 const testsOf=(lang,level)=>index()[lang+"/"+level]?.tests||0;
+document.addEventListener("change",e=>{if(!e.target.matches?.("[data-bk-gloss]"))return;const y=window.scrollY;setGloss(e.target.value);window.scrollTo(0,y);document.querySelector("[data-bk-gloss]")?.focus({preventScroll:true});});
 globalThis.PolyglotBook={data,ensure,say:sayText,step,printDocs,nextBook,testsOf,glossPicker,setGloss,glossLang,GLOSS,page,progress,available,label,levels:l=>BOOKS[l]?.levels||[]};
 })();

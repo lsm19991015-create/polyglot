@@ -4959,4 +4959,7 @@ globalThis.POLYGLOT_I18N={
 "유형 연습: 의견과 자료 4·5·6번": {"en": "Practice by type: opinions and data, questions 4 to 6", "ja": "タイプ別練習：意見と資料 4・5・6番", "zh": "题型练习：观点与资料第4、5、6题"},
 "자기소개, 경험, 지원 동기": {"en": "Self-introduction, experience and reasons for applying", "ja": "自己紹介、経験、志望動機", "zh": "自我介绍、经历、申请动机"},
 "한국어 인터뷰 · 면접": {"en": "Korean interview · job interview", "ja": "韓国語インタビュー・面接", "zh": "韩语访谈 · 面试"},
+"한국어 음성을 재생하지 못했습니다. 기기의 음성 설정을 확인해 주세요.": {"en": "Korean speech could not be played. Please check the voice settings of your device.", "ja": "韓国語の音声を再生できませんでした。端末の音声設定を確認してください。", "zh": "无法播放韩语语音。请检查设备的语音设置。"},
+"영어 음성을 재생하지 못했습니다. 기기의 음성 설정을 확인해 주세요.": {"en": "English speech could not be played. Please check the voice settings of your device.", "ja": "英語の音声を再生できませんでした。端末の音声設定を確認してください。", "zh": "无法播放英语语音。请检查设备的语音设置。"},
+"중국어 음성을 재생하지 못했습니다. 기기의 음성 설정을 확인해 주세요.": {"en": "Chinese speech could not be played. Please check the voice settings of your device.", "ja": "中国語の音声を再生できませんでした。端末の音声設定を確認してください。", "zh": "无法播放汉语语音。请检查设备的语音设置。"},
 };
