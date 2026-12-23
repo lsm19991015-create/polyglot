@@ -15,8 +15,10 @@ const box=()=>caches.open(CACHE),nameOf=url=>{const p=new URL(url).pathname,b=ne
 /* What is known of the last publish: {s: its date, h: {file: fingerprint}}. The worker is often stopped, so it is stored. */
 let known=box().then(c=>c.match(META)).then(r=>r?r.json():{s:"",h:{}}).catch(()=>({s:"",h:{}}));
 const dateOf=res=>res.headers.get("last-modified")||res.headers.get("etag")||"";
+/* GitHub's servers give the same publish dates a few seconds apart. */
+const same=(a,b)=>a===b||Math.abs(Date.parse(a)-Date.parse(b))<20000;
 function publish(s){
- known=known.then(async m=>{if(DEV||!s||m.s===s)return m;
+ known=known.then(async m=>{if(DEV||!s||same(m.s,s))return m;
   const h=await fetch("./files.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({})),n={s,h};
   (await box()).put(META,new Response(JSON.stringify(n))).catch(()=>{});return n;});
  return known;

@@ -14,7 +14,7 @@ function bar(){
 }
 async function check(){
  if(fresh||!viewer||!navigator.onLine||Date.now()-last<EVERY)return;last=Date.now();
- try{const r=await fetch(location.pathname+"?up="+last,{method:"HEAD",cache:"no-store"}),d=Date.parse(r.headers.get("last-modified")||"");if(r.ok&&d-mine>5000){fresh=true;bar();}}catch{}
+ try{const r=await fetch(location.pathname+"?up="+last,{method:"HEAD",cache:"no-store"}),d=Date.parse(r.headers.get("last-modified")||"");if(r.ok&&d-mine>20000){fresh=true;bar();}}catch{}
 }
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")check();});
 setInterval(()=>{if(document.visibilityState==="visible")check();},6e4);
