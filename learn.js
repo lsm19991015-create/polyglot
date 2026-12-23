@@ -143,6 +143,8 @@ function reviewSession(){
 }
 document.addEventListener("input",e=>{if(e.target.id!=="review-query")return;reviewQuery=e.target.value;reviewLimit=40;const box=document.querySelector("#review-list");if(box)box.innerHTML=reviewList();});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-review-pick]");if(b)reviewPick(Number(b.dataset.reviewPick));});
+/* A word card turns over wherever it is pressed. */
+document.addEventListener("click",e=>{if(!reviewRun||reviewRun.show||!e.target.closest(".rv-card")||e.target.closest("button,a,img")||document.querySelector("[data-review-pick]")||String(getSelection()||""))return;handleAction("review-reveal");});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-review-lang]");if(!b)return;reviewLang=b.dataset.reviewLang;reviewLimit=40;render(false);});
 document.addEventListener("keydown",e=>{
  if(!reviewRun||!/^#\/?review/.test(location.hash)||e.ctrlKey||e.metaKey||e.altKey||e.target.closest?.("input,textarea,select,dialog"))return;

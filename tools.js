@@ -275,7 +275,11 @@ document.addEventListener("click",e=>{
  const t=e.target;let b;
  if((b=t.closest("[data-tl-say]"))){say(b.dataset.tlLang,b.dataset.tlSay);return;}
  if((b=t.closest("[data-tl-slow]"))){say(b.dataset.tlLang,b.dataset.tlSlow,.6);return;}
- if((b=t.closest("[data-tl-w]"))&&wrun&&wrun.pick==null){const x=wrun.list[wrun.i];wrun.pick=Number(b.dataset.tlW);wordAnswer(wrun.pick===x.at);if(x.ask==="meaning")say(wrun.lang,x.w);render(false);document.querySelector('[data-tl="wnext"]')?.focus();return;}
+ if((b=t.closest("[data-tl-w]"))&&wrun&&wrun.pick==null){const x=wrun.list[wrun.i];wrun.pick=Number(b.dataset.tlW);wordAnswer(wrun.pick===x.at);if(x.ask==="meaning")say(wrun.lang,x.w);render(false);document.querySelector('[data-tl="wnext"]')?.focus();
+  /* A right answer goes on by itself; a wrong one waits until it has been read. */
+  const r=wrun,i=r.i;if(r.pick===x.at&&i+1<r.list.length)setTimeout(()=>{if(wrun===r&&r.i===i&&r.pick!=null)wordNext();},1200);return;}
+ /* A card turns over wherever it is pressed. */
+ if(t.closest(".tl-flash")&&!t.closest("button,a")&&wrun&&!wrun.show){document.querySelector('[data-tl="wshow"]')?.click();return;}
  if((b=t.closest("[data-tl-cq]"))){const lang=here()[1],[id,i]=[b.dataset.tlCq.slice(0,b.dataset.tlCq.lastIndexOf(":")),Number(b.dataset.tlCq.split(":").at(-1))],g=gram(lang).groups.find(x=>x.id===id),st=quizState("cmp:"+lang+":"+id);if(st[i]!=null)return;st[i]=Number(b.dataset.tlO);
   if(Object.keys(st).length===g.quiz.length)best("compare/"+lang+"/"+id,Math.round(100*g.quiz.filter((q,n)=>q.answer===st[n]).length/g.quiz.length),g.quiz.length);render(false);return;}
  if((b=t.closest("[data-tl-g]"))){const lang=here()[1],i=Number(b.dataset.tlG),body=b.closest(".tl-g").querySelector(".tl-g-body"),open=body.hidden;b.setAttribute("aria-expanded",open);body.hidden=!open;
@@ -310,7 +314,10 @@ document.addEventListener("change",e=>{
 document.addEventListener("input",e=>{if(e.target.id!=="tl-gq")return;gx.q=e.target.value;gx.more=60;redrawG(here()[1]);});
 document.addEventListener("keydown",e=>{
  if(e.target.id==="tl-input"&&e.key==="Enter"&&!e.shiftKey&&!e.isComposing){e.preventDefault();document.querySelector('[data-tl="check"]')?.click();return;}
- if(wrun&&wrun.pick==null&&/^[1-4]$/.test(e.key)&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))document.querySelector('[data-tl-w="'+(Number(e.key)-1)+'"]')?.click();
+ if(!wrun||e.ctrlKey||e.metaKey||e.altKey||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;const tap=k=>{const b=document.querySelector('[data-tl="'+k+'"]');if(b){e.preventDefault();b.click();}return !!b;};
+ if(wrun.pick==null&&/^[1-4]$/.test(e.key)){const b=document.querySelector('[data-tl-w="'+(Number(e.key)-1)+'"]');if(b)b.click();else if(e.key<3)tap(e.key==="1"?"wno":"wyes");}
+ /* Space or Enter goes on: turn the card over, or to the next word. */
+ else if((e.key==="Enter"||e.key===" ")&&!e.target.closest?.("a,button:not([data-tl-w])"))tap("wshow")||tap("wnext");
 });
 /* Picked and opened points belong to one language. */
 addEventListener("hashchange",()=>{const lang=here()[1];if(here()[0]!=="grammar"||lang===gx.lang)return;if(gx.lang){gx.pick=[];gx.open.clear();gx.level="";gx.q="";}gx.lang=lang;});
