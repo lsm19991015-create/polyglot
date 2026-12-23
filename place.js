@@ -71,7 +71,7 @@ function result(lang){
 function review(lang){
  const N=NT(lang),at=lang==="ko"?' lang="'+ui()+'"':'';
  return '<h2 class="lt-review-head">정답과 해설</h2><section class="panel bk-sec"><ol class="bk-qs">'+shown.log.map(({x,p,at:lv},n)=>{
-  const q={q:say(x.q),options:x.o,answer:x.a,explain:say(x.e)||""},ok=p===x.a,W=globalThis.PolyglotWhy;let why=null;
+  const q={q:say(x.q),options:x.o,answer:x.a,explain:say(x.e)||"",from:"book/"+x.from},ok=p===x.a,W=globalThis.PolyglotWhy;let why=null;
   if(!ok&&p>=0&&W){const w=say(x.w)?.[p];why=w?{main:q.explain,why:w,word:""}:{...W.split(q,q.explain,p),word:""};}
   return '<li class="bk-q '+(ok?"good":"bad")+'" value="'+(n+1)+'" data-no-furi><small class="muted">'+esc(name(lang,DATA[lang][lv].l))+'</small><p class="bk-qtext" lang="'+ATTR[lang]+'"'+N+'>'+esc(q.q)+'</p><div class="bk-options"'+N+'>'+x.o.map((o,i)=>'<button type="button" class="bk-opt'+(i===x.a?" right":i===p?" wrong":"")+'" disabled><span class="bk-n">'+(i+1)+'</span><span lang="'+ATTR[lang]+'">'+esc(o)+'</span></button>').join("")+'</div>'+
    '<p class="bk-explain"><b>'+(ok?"정답입니다.":"정답은 "+(x.a+1)+"번입니다.")+'</b> <span'+at+'>'+esc(why?why.main:q.explain)+'</span>'+(why?W.box(x.o[p],p,why,at):"")+'</p>'+(globalThis.PolyglotReport?.button(q,p)||"")+'</li>';}).join("")+'</ol></section>';

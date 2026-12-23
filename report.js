@@ -1,6 +1,6 @@
 "use strict";
 /* Reporting a faulty question. Every graded question carries a small button; what is reported goes to the admin.
-     PolyglotReport.button(x, picked)   the button under a graded question; x: {q, options, answer, explain}
+     PolyglotReport.button(x, picked)   the button under a graded question; x: {q, options, answer, explain, from: "route#number" when it comes from elsewhere}
      #reports                           the admin's list, one card per question with everyone who reported it
    A member writes only to their own state (states/{uid}): state.reports[<question key>] =
      {t: time, r: route, n: number on the page, q, o: options, a: answer, p: picked, e: explanation, k: kinds, m: note}.
@@ -29,7 +29,7 @@ function numberOf(b){
 }
 let at=null;
 function open(k,from){
- const s=seen.get(k);if(!s)return;const old=mine()[k];at={k,...s,n:numberOf(from),from};
+ const s=seen.get(k);if(!s)return;const old=mine()[k];const src=/^(.+)#(\d+)$/.exec(s.x.from||"");at={k,...s,n:src?+src[2]:numberOf(from),r:src?.[1],from};
  openDialog('<form class="rp-form" data-rp-form><div class="modal-top"><h2>문제 신고</h2><button type="button" class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div>'+
   '<p class="rp-q" translate="no" data-no-furi>'+esc(cut(s.x.q,160))+'</p><fieldset><legend>어떤 점이 이상한가요?</legend>'+KINDS.map(([v,t])=>'<label><input type="checkbox" name="kind" value="'+v+'"'+(old?.k?.includes(v)?" checked":"")+'><span>'+t+'</span></label>').join("")+'</fieldset>'+
   '<label class="field"><span>자세한 내용 (선택)</span><textarea name="note" maxlength="300" rows="3">'+esc(old?.m||"")+'</textarea></label><p class="muted">이름과 함께 관리자에게 전달됩니다.</p>'+
@@ -38,9 +38,9 @@ function open(k,from){
 /* Only the button changes, so an unfinished test or an open review card stays as it is. */
 function repaint(k){document.querySelectorAll('[data-rp="'+k+'"]').forEach(b=>{b.classList.toggle("on",!!mine()[k]);b.querySelector("span").textContent=T8(label(k));});}
 function send(f){
- const {x,picked,k,n}=at,kinds=[...f.querySelectorAll("[name=kind]:checked")].map(i=>i.value);if(!kinds.length)return;
+ const {x,picked,k,n,r}=at,kinds=[...f.querySelectorAll("[name=kind]:checked")].map(i=>i.value);if(!kinds.length)return;
  const all=mine(),old=Object.keys(all);if(!all[k]&&old.length>=LIMIT)delete all[old.sort((a,b)=>all[a].t-all[b].t)[0]];
- all[k]={t:Date.now(),r:(location.hash.slice(1)||"home").slice(0,120),...(n?{n}:{}),q:cut(x.q,400),o:(x.options||[]).map(o=>cut(o,120)),a:x.answer,...(picked!=null&&picked>=0?{p:picked}:{}),e:cut(x.explain,240),k:kinds,m:cut(f.note.value,300)};
+ all[k]={t:Date.now(),r:(r||location.hash.slice(1)||"home").slice(0,120),...(n?{n}:{}),q:cut(x.q,400),o:(x.options||[]).map(o=>cut(o,120)),a:x.answer,...(picked!=null&&picked>=0?{p:picked}:{}),e:cut(x.explain,240),k:kinds,m:cut(f.note.value,300)};
  persist();closeDialog();repaint(k);toast(T8("신고했습니다. 확인한 뒤 고치겠습니다."));
 }
 document.addEventListener("change",e=>{const f=e.target.closest?.("[data-rp-form]");if(f&&e.target.name==="kind")f.querySelector(".btn.primary").disabled=!f.querySelector("[name=kind]:checked");});

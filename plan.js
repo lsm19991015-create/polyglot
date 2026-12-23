@@ -56,7 +56,7 @@ function rows(lang){
 /* What the big card on the language home opens: the first thing of today that is not done. */
 function next(lang){
  const p=planOf(lang);if(!p||!L()||!B())return null;const w=work(lang,p),x=w?.today.find(x=>!x.done);if(!x||w.left<=0)return null;
- return {label:levelName(lang,x.l)+" · "+T8("오늘 계획"),title:x.name+(x.sub&&!x.href.startsWith("lt/")?" · "+x.sub:""),pct:w.total?Math.round(100*w.done/w.total):0,href:"#"+x.href,btn:x.href.startsWith("lt/")||/\/t\d+$/.test(x.href)?"시험 보기":"이어서 공부하기",more:"#book/"+lang+"/"+x.l};
+ return {label:T8(levelName(lang,x.l))+" · "+T8("오늘 계획"),title:T8(x.name)+(x.sub&&!x.href.startsWith("lt/")?" · "+x.sub:""),pct:w.total?Math.round(100*w.done/w.total):0,href:"#"+x.href,btn:x.href.startsWith("lt/")||/\/t\d+$/.test(x.href)?"시험 보기":"이어서 공부하기",more:"#book/"+lang+"/"+x.l};
 }
 /* ---------- the dialog ---------- */
 let lang="ja";
