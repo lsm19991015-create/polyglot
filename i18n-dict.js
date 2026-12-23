@@ -4244,4 +4244,7 @@ globalThis.POLYGLOT_I18N={
 "고른 답": {"en": "Your answer", "ja": "選んだ答え", "zh": "你选的答案"},
 "뜻": {"en": "Meaning", "ja": "意味", "zh": "意思"},
 "이 뜻의 단어": {"en": "Word with this meaning", "ja": "この意味の単語", "zh": "这个意思的单词"},
+"듣기 목소리": {"en": "Voice", "ja": "読み上げの声", "zh": "朗读声音"},
+"자동으로 고르기": {"en": "Choose automatically", "ja": "自動で選ぶ", "zh": "自动选择"},
+"들어 보기": {"en": "Try it", "ja": "試聴", "zh": "试听"},
 };

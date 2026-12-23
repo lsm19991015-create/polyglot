@@ -103,14 +103,9 @@ function nextCard(code){
  const n=nextStudy(code),art=heroArt(code);
  return '<section class="next" style="--course-color:'+LMETA[code].color+'"><div class="next-copy">'+(n?(n.label?'<small>'+esc(n.label)+'</small>':'')+'<h2'+(code==="ja"?'':' data-no-furi')+'>'+esc(n.title)+'</h2><div class="next-prog"><span class="bar"><i style="width:'+n.pct+'%"></i></span><b>'+n.pct+'%</b></div><div class="next-act">'+primary(n.btn,n.href.slice(1))+'<a class="text-link" href="'+attr(n.more)+'">다른 단원 고르기</a></div>':'<h2>레슨 정보를 불러오는 중이에요</h2>')+'</div>'+(art?'<div class="next-art" aria-hidden="true">'+sceneById(art)+'</div>':'')+'</section>';
 }
-const VOICE={ko:"ko-KR",en:"en-US",zh:"zh-CN"};
 document.addEventListener("click",e=>{
  const b=e.target.closest("[data-hub-say]");if(!b)return;const code=b.dataset.hubLang;
- if(code!=="ko"&&globalThis.KotobaLang?.say){KotobaLang.say(b.dataset.hubSay,code);return;}
- if(!("speechSynthesis" in window)){toast("이 브라우저에서는 음성 재생을 지원하지 않습니다.");return;}
- stopSpeech();const voices=speechSynthesis.getVoices(),voice=voices.find(v=>v.lang.replace("_","-").toLowerCase().startsWith(code));
- if(voices.length&&!voice){toast("기기에서 "+LMETA[code].name+" 음성을 추가하면 발음을 들을 수 있습니다.");return;}
- const u=new SpeechSynthesisUtterance(b.dataset.hubSay);u.lang=VOICE[code];if(voice)u.voice=voice;u.rate=speechRate();speechSynthesis.speak(u);
+ PolyglotVoice.play(code,b.dataset.hubSay);
 });
 /* #en/courses, #zh/courses: the level course overview of the language rooms. */
 function levelCourses(code){
