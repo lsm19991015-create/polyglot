@@ -67,7 +67,8 @@ const glossReady=(level,g)=>g==="en"||(index()["ko/"+level]?.gloss||[]).includes
 let glossLevel="";
 const glossFor=level=>glossReady(level,glossLang())&&(globalThis.PolyglotBookGloss||{})["ko/"+level+"/"+glossLang()]?glossLang():"en";
 const EX=lang=>lang==="ko"?' lang="'+GLOSS[glossFor(glossLevel)].attr+'"':'';
-const answers=new Map();
+/* Units whose missed questions are being answered again: the score that was recorded stays. */
+const answers=new Map(),again=new Set();
 
 /* Load a book file once; the page renders again when it arrives. */
 const loading=new Set();
@@ -166,7 +167,7 @@ function quiz(lang,key,list,title,passages,boxes,mode){
  return '<section class="panel bk-sec bk-quiz" id="bk-quiz"><div class="bk-sec-head"><h2>'+ic("pen",18)+esc(title)+'</h2><span class="bk-score">'+(count===list.length?score+' / '+list.length+'점':count+' / '+list.length+' 풀이')+'</span></div>'+
  (rec&&!count?'<p class="bk-note">지난 기록: '+rec.n+'문제 중 '+rec.s+'개 정답 ('+esc(rec.d)+')</p>':'')+(count<list.length?globalThis.PolyglotKeys?.tip()||"":"")+
  '<ol class="bk-qs">'+withPassages(list,boxes,(x,i)=>exercise(lang,key,x,i,passages,count===list.length))+'</ol>'+
- (count===list.length?'<div class="bk-result"><b>'+list.length+'문제 중 '+score+'개를 맞혔습니다.</b><button type="button" class="btn" data-bk-reset="'+attr(key)+'">'+ic("repeat",15)+'다시 풀기</button></div>':'')+'</section>';
+ (count===list.length?'<div class="bk-result"><b>'+(again.has(key)?(score===list.length?'틀린 문제를 모두 다시 맞혔습니다.':'아직 '+(list.length-score)+'문제가 남았습니다.'):list.length+'문제 중 '+score+'개를 맞혔습니다.')+'</b><span class="group">'+(score<list.length?'<button type="button" class="btn primary" data-bk-again="'+attr(key)+'" data-no="'+list.map((x,i)=>a[i]===x.answer?-1:i).filter(i=>i>=0)+'">틀린 문제만 다시 풀기</button>':'')+'<button type="button" class="btn" data-bk-reset="'+attr(key)+'">'+ic("repeat",15)+(score<list.length?'처음부터':'다시 풀기')+'</button></span></div>':'')+'</section>';
 }
 /* Reading passages sit right above the first question that refers to them (a passage no question uses goes first). */
 function withPassages(list,boxes,row){
@@ -368,12 +369,16 @@ document.addEventListener("click",e=>{
  if(pick){
   const key=pick.dataset.bkKey,i=Number(pick.dataset.bkPick),j=Number(pick.dataset.bkOpt);
   const base=key.split("#")[0],exam=/\/t\d$/.test(base);if(exam&&submitted.has(base))return;
-  const a=answers.get(key)||{};if(a[i]!=null&&!exam)return;a[i]=j;answers.set(key,a);if(exam)keepRun(base);else keepUnit(key,pick.closest(".bk-qs").querySelectorAll(".bk-q").length);record(key);
+  const a=answers.get(key)||{};if(a[i]!=null&&!exam)return;a[i]=j;answers.set(key,a);
+  if(again.has(key)){if(!document.querySelector(".bk-q .bk-opt:not(:disabled):not([data-bk-pick=\""+i+"\"])"))activity();const y=window.scrollY;render(false);window.scrollTo(0,y);return;}
+  if(exam)keepRun(base);else keepUnit(key,pick.closest(".bk-qs").querySelectorAll(".bk-q").length);record(key);
   if(!exam)missed(base,i,j);
   const y=window.scrollY;render(false);window.scrollTo(0,y);return;
  }
  const reset=e.target.closest("[data-bk-reset]");
- if(reset){answers.delete(reset.dataset.bkReset);dropRun(reset.dataset.bkReset);const y=window.scrollY;render(false);window.scrollTo(0,y);return;}
+ const re=e.target.closest("[data-bk-again]");
+ if(re){const k=re.dataset.bkAgain,a=answers.get(k)||{},l=re.dataset.no.split(",");l.forEach(i=>delete a[i]);again.add(k);render(false);document.querySelectorAll("#bk-quiz .bk-q")[l[0]]?.scrollIntoView({block:"center"});return;}
+ if(reset){again.delete(reset.dataset.bkReset);answers.delete(reset.dataset.bkReset);dropRun(reset.dataset.bkReset);const y=window.scrollY;render(false);window.scrollTo(0,y);return;}
  const say=e.target.closest("[data-bk-say]");
  if(say){PolyglotVoice.follow(say,say.closest(".bk-sec-head")?.parentElement,say.dataset.bkLang,say.dataset.bkSay);return;}
  const all=e.target.closest("[data-bk-saveall]");

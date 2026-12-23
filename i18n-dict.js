@@ -4987,4 +4987,8 @@ globalThis.POLYGLOT_I18N={
 "누가 공부를 쉬고 있는지 보려면?": {"en": "How do I see who has stopped studying?", "ja": "学習を休んでいる生徒を確認するには？", "zh": "如何查看谁最近没有学习？"},
 "반과 공지에서 반을 누르면 학생마다 이번 주 공부 시간, 학습일, 숙제, 최근 학습일이 나옵니다. 적게 공부한 학생이 위에 옵니다.": {"en": "Open a class in Classes and notices to see each student's study time, days, homework and last study day this week. Students who studied least come first.", "ja": "「クラスとお知らせ」でクラスを開くと、生徒ごとに今週の学習時間・学習日・宿題・最近の学習日が出ます。学習の少ない生徒が上に来ます。", "zh": "在“班级与通知”中打开班级，可查看每位学生本周的学习时间、学习天数、作业和最近学习日期。学习较少的学生排在前面。"},
 "여러 가지를 함께 내려면 고를 때마다 목록에 넣으세요.": {"en": "To assign several things at once, add each choice to the list.", "ja": "いくつかをまとめて出すときは、選ぶたびにリストに入れてください。", "zh": "若要同时布置多项，请每选一项就加入列表。"},
+"틀린 문제만 다시 풀기": {"en": "Retry missed questions", "ja": "間違えた問題だけ解き直す", "zh": "只重做错题"},
+"처음부터": {"en": "Start over", "ja": "最初から", "zh": "从头开始"},
+"틀린 문제를 모두 다시 맞혔습니다.": {"en": "You got every missed question right this time.", "ja": "間違えた問題にすべて正解しました。", "zh": "错题已全部答对。"},
+"아직 {0}문제가 남았습니다.": {"en": "{0} questions are still left.", "ja": "あと{0}問残っています。", "zh": "还剩{0}题。"},
 };
