@@ -6,3 +6,6 @@
 /* The chosen part of a switch is lighter than its track. */
 .theme-pick button.on,.acc-tabs button[aria-selected="true"],.sidebar .nav-item.active{background:#39434a}
 .look-seg button[aria-pressed="true"]{background:#39434a}.look-deco{opacity:.2}.look-art svg{filter:brightness(.9)}
+
+/* The points on the scenery stay bright: the pictures do not change with the theme. */
+.vw-dot::before{background:#fff;border-color:#c2492f}.vw-dot.on::before{background:#c2492f;border-color:#fff}.vw-dot.done::before{background:#3f7a5e;border-color:#fff}.vw-dot.bad::before{background:#1f2a33;border-color:#c2492f}.vw-dot span,.next-tag{background:#fffffff5;color:#1f2a33}

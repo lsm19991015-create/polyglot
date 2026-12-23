@@ -302,7 +302,7 @@ function decorate(){
  const main=document.querySelector("#main");if(!main)return;
  const route=(location.hash.slice(1)||"home").replace(/^\//,"");
  const [page,a]=route.split("/");
- const skip=!page||["home","monthly","cert","classes","fixes","listen"].includes(page)||page==="place"&&!document.querySelector(".lt-review-head")||page==="admin"||page==="book"||page==="download"||page==="practice"||page==="display"||page==="records"||page==="courses"||(page==="lt"&&location.hash.split("/").length<4)||location.hash==="#en/courses"||location.hash==="#zh/courses"||(["ja","ko","en","zh"].includes(page)&&!a);
+ const skip=!page||["home","monthly","cert","classes","fixes","listen","view"].includes(page)||page==="place"&&!document.querySelector(".lt-review-head")||page==="admin"||page==="book"||page==="download"||page==="practice"||page==="display"||page==="records"||page==="courses"||(page==="lt"&&location.hash.split("/").length<4)||location.hash==="#en/courses"||location.hash==="#zh/courses"||(["ja","ko","en","zh"].includes(page)&&!a);
  const olds=[...main.querySelectorAll(".pg-print-btn")];
  olds.filter(x=>skip||x.closest("[hidden]")).forEach(x=>x.remove());
  if(skip||olds.some(x=>x.isConnected))return;

@@ -26,7 +26,7 @@ function langOfRoute(route){
  if(p==="ja"||p==="courses"||p==="daily"||p==="business"||p==="lesson")return "ja";
  if(p==="ko"||p==="en"||p==="zh")return p;
  if(p==="studio")return ["ko","en","zh"].includes(a)?a:"ja";
- if(p==="book"||p==="script"||p==="lt"||p==="bank"||p==="place"||p==="listen"||p==="cert"||p==="practice"||p==="display"||globalThis.PolyglotTools?.has(p)||globalThis.PolyglotPlus?.has(p))return LANG_CODES.includes(a)?a:null;
+ if(p==="book"||p==="script"||p==="lt"||p==="bank"||p==="place"||p==="listen"||p==="view"||p==="cert"||p==="practice"||p==="display"||globalThis.PolyglotTools?.has(p)||globalThis.PolyglotPlus?.has(p))return LANG_CODES.includes(a)?a:null;
  return null;
 }
 function currentLang(route){return langOfRoute(route)||(LANG_CODES.includes(state.settings.lang)?state.settings.lang:"ja");}
@@ -38,7 +38,7 @@ function menuPlace(route){
  const [p,a,b,c]=route.split("/");
  if(p==="home"||LANG_CODES.includes(p)&&!a)return "home";
  if(["book","lt","practice","review","records","display","admin","download","homework"].includes(p))return p;
- if(p==="bank"||p==="place")return "lt";if(p==="reports"||p==="classes"||p==="monthly"&&a&&a!=="me")return "admin";if(p==="monthly"||p==="cert")return "records";if(p==="fixes")return "homework";if(p==="listen")return "practice";
+ if(p==="bank"||p==="place")return "lt";if(p==="reports"||p==="classes"||p==="monthly"&&a&&a!=="me")return "admin";if(p==="monthly"||p==="cert")return "records";if(p==="fixes")return "homework";if(p==="listen"||p==="view")return "practice";
  if(globalThis.PolyglotTools?.has(p)||globalThis.PolyglotPlus?.has(p))return "practice";
  if(p==="courses"||p==="lesson"&&LEVELS.includes(a)||(p==="en"||p==="zh")&&a!=="daily"&&a!=="business"||p==="studio"&&a==="ko"&&b==="courses"&&c==="topik")return "course";
  return langOfRoute(route)?"practice":"home";
@@ -70,24 +70,11 @@ function langStats(code){
 /* Level pictures: SVG landmarks drawn in scenes-levels.js, ids level-ja-N5, level-ko-1, level-en-A1, level-zh-1 …
    Takes a level as the roadmap or the textbook names it (N5, 1급, TOPIK1, A1, HSK1, HSK 1). Empty when there is no picture. */
 const levelArt=(code,lv)=>sceneById("level-"+code+"-"+String(lv).replace(/^(TOPIK|HSK)\s*|급$/g,""));
-/* "오늘의 추천 학습" banner: one of the country's hero pictures, chosen once per page load.
-   A per-browser "shuffle bag" shows every picture once before any repeats, and never the same one twice in a row. */
-const HERO_PICK={};
-function heroArt(code){if(HERO_PICK[code])return HERO_PICK[code];
- const S=globalThis.KotobaScene,base="hero-"+code;if(!S?.ids)return "";
- const all=S.ids().filter(id=>id===base||id.startsWith(base+"-"));if(!all.length)return "";
- const key="polyglot-hero:"+code;let seen=[];
- try{seen=JSON.parse(localStorage.getItem(key)||"[]");if(!Array.isArray(seen))seen=[];}catch{seen=[];}
- let pool=all.filter(id=>!seen.includes(id));
- if(!pool.length){const last=seen[seen.length-1];seen=[];pool=all.filter(id=>id!==last);if(!pool.length)pool=all;}
- const pick=pool[Math.floor(Math.random()*pool.length)];seen.push(pick);
- try{localStorage.setItem(key,JSON.stringify(seen));}catch{}
- return HERO_PICK[code]=pick;}
 /* What a language offers for practice, in a few plain groups (#practice/<lang>). */
 function practicePage(code){
  const pre="studio/"+(code==="ja"?"":code+"/"),talk=code==="ja"?"":code+"/",work={ja:"실무 일본어",ko:"실무 한국어",en:"비즈니스 영어",zh:"비즈니스 중국어"}[code];
  const groups=[["듣고 말하기",[[talk+"daily","chat","일상 회화","인사, 식당, 여행 대화"],[talk+"business","brief",work,"메일, 회의, 거래처 대화"],["listen/"+code,"play","이어 듣기","교재 대화와 단어를 계속 듣기"],[pre+"dialogues","headphones","대화 재생","역할을 맡아 따라 말하기"],["speaking/"+code,"mic","말하기 연습","따라 말하면 발음을 확인"],["dictation/"+code,"pen","받아쓰기","교재 문장을 듣고 적기"]]],
-  ["읽고 외우기",[["words/"+code,"check","교재 단어 시험","카드, 뜻 고르기, 듣고 고르기"],["grammar/"+code,"search","문법 사전","급수별 문법과 문형 비교"],[pre+"words","list","단어장","하루 10개와 퀴즈"],["read/"+code,"book","짧은 글 읽기","급수별 글과 확인 문제"],[pre+"reading","textbook","긴 지문","지문 읽고 문제 풀기"]]],
+  ["읽고 외우기",[["words/"+code,"check","교재 단어 시험","카드, 뜻 고르기, 듣고 고르기"],["grammar/"+code,"search","문법 사전","급수별 문법과 문형 비교"],[pre+"words","list","단어장","하루 10개와 퀴즈"],["view/"+code,"image","그림으로 배우기","나라별 풍경 속 단어 찾기"],["read/"+code,"book","짧은 글 읽기","급수별 글과 확인 문제"],[pre+"reading","textbook","긴 지문","지문 읽고 문제 풀기"]]],
   ["시험 준비",[["write/"+code,"pen","쓰기 연습",{ko:"TOPIK 51~54번과 생활 글쓰기",en:"이메일과 의견 쓰기",ja:"작문, 메일, 의견문",zh:"HSK 3~6급 쓰기"}[code]],...(code==="en"&&globalThis.PolyglotPhotos?[["photo/en","image","사진 묘사","실제 사진으로 토익 Part 1 연습"]]:[]),["oral/"+code,"mic","말하기 시험",{ko:"TOPIK 말하기 평가",en:"오픽과 토익 스피킹",ja:"일본어 오픽과 면접",zh:"HSKK 초급~고급"}[code]],...(code==="ko"?[["life/ko","brief","생활·취업 한국어","한국에서 살고 일할 때 필요한 말"]]:[])]],
   ["기초와 장면",[["script/"+code,"letters",SCRIPT_NAME[code],"읽기와 발음"],[pre+"courses","layers","장면 레슨","그림으로 배우는 상황별 표현"]]]];
  return pageHead("연습","")+'<div class="pr-groups">'+groups.map(([t,list])=>'<section><h2>'+t+'</h2><div class="panel pr-list">'+list.map(([h,i,n,d])=>'<a class="pr-row" href="#'+h+'">'+ic(i,20)+'<span class="grow"><b>'+esc(n)+'</b><small>'+d+'</small></span>'+ic("chev",15)+'</a>').join("")+'</div></section>').join("")+'</div>';
@@ -102,8 +89,8 @@ function nextStudy(code){
  return s.loaded?{label:"",title:"모든 레슨을 마쳤습니다",pct:100,href:"#review",btn:"복습 노트",more:"#book/"+code}:null;
 }
 function nextCard(code){
- const n=nextStudy(code),art=heroArt(code);
- return '<section class="next" style="--course-color:'+LMETA[code].color+'"><div class="next-copy">'+(n?(n.label?'<small>'+esc(n.label)+'</small>':'')+'<h2'+(code==="ja"?'':' data-no-furi')+'>'+esc(n.title)+'</h2><div class="next-prog"><span class="bar"><i style="width:'+n.pct+'%"></i></span><b>'+n.pct+'%</b></div><div class="next-act">'+primary(n.btn,n.href.slice(1))+'<a class="text-link" href="'+attr(n.more)+'">다른 단원 고르기</a></div>':'<h2>레슨 정보를 불러오는 중이에요</h2>')+'</div>'+(art?'<div class="next-art" aria-hidden="true">'+sceneById(art)+'</div>':'')+'</section>';
+ const n=nextStudy(code);
+ return '<section class="next" style="--course-color:'+LMETA[code].color+'"><div class="next-copy">'+(n?(n.label?'<small>'+esc(n.label)+'</small>':'')+'<h2'+(code==="ja"?'':' data-no-furi')+'>'+esc(n.title)+'</h2><div class="next-prog"><span class="bar"><i style="width:'+n.pct+'%"></i></span><b>'+n.pct+'%</b></div><div class="next-act">'+primary(n.btn,n.href.slice(1))+'<a class="text-link" href="'+attr(n.more)+'">다른 단원 고르기</a></div>':'<h2>레슨 정보를 불러오는 중이에요</h2>')+'</div>'+(globalThis.PolyglotViews?.card(code)||"")+'</section>';
 }
 document.addEventListener("click",e=>{
  const b=e.target.closest("[data-hub-say]");if(!b)return;const code=b.dataset.hubLang;

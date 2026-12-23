@@ -43,6 +43,7 @@ function render(scroll=true){
  else if(page==="cert"&&globalThis.PolyglotCert)content=PolyglotCert.page(a,b,c);
  else if(page==="fixes"&&globalThis.PolyglotFix)content=PolyglotFix.page();
  else if(page==="classes"&&globalThis.PolyglotClasses)content=PolyglotClasses.page();
+ else if(page==="view"&&globalThis.PolyglotViews)content=PolyglotViews.page(a,b);
  else if(page==="listen"&&globalThis.PolyglotListen)content=PolyglotListen.page(a);
  else if(page==="place"&&globalThis.PolyglotPlace)content=PolyglotPlace.page(a);
  else if(page==="bank"&&globalThis.PolyglotBank)content=PolyglotBank.page(a,b,c,route.split("/")[4]);

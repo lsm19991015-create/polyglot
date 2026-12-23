@@ -12,14 +12,14 @@ const PACKS={
  pictures:["scenes-levels","scene-compose","scene-specs"],words:["studio-pictograms","studio-semantic-art"],script:["script-data","script-ko-gloss"],dict:["i18n-dict"]};
 const CODES=["ja","ko","en","zh"],KEY="polyglot-lang";
 /* Pages that show neither lesson pictures nor lesson lists. */
-const PLAIN=["home","practice","place","display","download","reports","monthly","classes","fixes","listen","cert"],ALL=["records","review","admin","homework"];
+const PLAIN=["home","practice","place","display","download","reports","monthly","classes","fixes","listen","cert","view"],ALL=["records","review","admin","homework"];
 let saved="";try{saved=localStorage.getItem(KEY)||"";}catch{}
 const clean=r=>String(r||"").replace(/^[#/]+/,"")||"home";
 function langOf(route){const [p,a]=route.split("/");return CODES.includes(p)?p:p==="studio"?CODES.includes(a)?a:"ja":["courses","daily","business","lesson"].includes(p)?"ja":CODES.includes(a)?a:saved;}
 function wants(route){
  route=clean(route);const [p,a]=route.split("/"),lang=langOf(route),home=p==="home"||CODES.includes(p)&&!a,out=[];
  if(ALL.includes(p))out.push(...CODES);else if(CODES.includes(lang))out.push(lang);
- if(home&&lang)out.push("hero-"+lang);
+ if((home||p==="view")&&lang)out.push("hero-"+lang);
  if(!home&&!PLAIN.includes(p))out.push("pictures");
  if(p==="studio"||p==="lesson")out.push("words");if(p==="script")out.push("script");
  return out;
