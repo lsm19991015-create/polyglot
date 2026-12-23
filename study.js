@@ -27,8 +27,8 @@ function examples(l){
  (hide?'<div class="sample-box">'+ic("headphones",20)+' &nbsp; 들으며 메모한 뒤 대본을 열어 확인하세요.</div>':
  l.lines.map(([jp,ko],idx)=>'<div class="example-row"><span class="row-num">'+num(idx+1)+'</span><div class="grow"><div class="jp" lang="ja">'+esc(jp)+'</div>'+(showTranslation?'<p class="ko">'+esc(ko)+'</p>':'')+'</div>'+audioButton(jp)+'</div>').join(""))+footer(1);}
 /* Explanation of a lesson question, with the part about a wrong choice in its own box (why.js). */
-function quizWhy(attrs,q,options,answer,why,pick){
- const W=globalThis.PolyglotWhy,a=W&&pick!=null&&pick!==answer?W.about("",{q,options,answer},why||"",pick):null;
+function quizWhy(attrs,q,options,answer,why,pick,group="q/ja"){
+ const W=globalThis.PolyglotWhy,a=W&&pick!=null&&pick!==answer?W.about(group,{q,options,answer},why||"",pick):null;
  return '<span'+attrs+'>'+esc(a?a.main:why)+'</span>'+(a?W.box(options[pick],pick,a,attrs):'');
 }
 function quiz(l,s){return '<h2>이해도 확인</h2><p class="explain">정답을 고르고 해설을 확인하세요. 틀린 문제는 복습 노트에 저장됩니다.</p>'+
@@ -42,7 +42,7 @@ function setStep(step){const s=session(currentKey);if(!Number.isInteger(step)||s
 function advance(){const l=itemFor(currentKey),s=session(currentKey);if(s.step>=3||(s.step===2&&!l.quiz.every((q,j)=>s.answers[j]===q[2])))return;s.max=Math.max(s.max,s.step+1);s.step++;activity();render();}
 function pickAnswer(index,choice){
  const l=itemFor(currentKey),s=session(currentKey),q=l.quiz[index];if(!q||choice<0||choice>=q[1].length)return;s.answers[index]=choice;
- if(choice!==q[2]){const k="q:"+currentKey+":"+index;state.cards[k]={type:"quiz",front:q[0],back:q[1][q[2]],reason:q[3],stage:0,due:todayKey(),...globalThis.PolyglotWhy?.keep("",{q:q[0],options:q[1],answer:q[2]},q[3],choice)};}
+ if(choice!==q[2]){const k="q:"+currentKey+":"+index;state.cards[k]={type:"quiz",front:q[0],back:q[1][q[2]],reason:q[3],stage:0,due:todayKey(),...globalThis.PolyglotWhy?.keep("",{q:q[0],options:q[1],answer:q[2]},q[3],choice,"q/ja")};}
  activity();render(false);
 }
 function finishLesson(){const l=itemFor(currentKey),s=session(currentKey);if(!canFinish(l,s))return;state.done[currentKey]=todayKey();activity();const c=currentKey.split("-")[0];const next=recommended();openDialog('<div class="empty-panel" style="border:0;padding:12px"><span>'+ic("check",32)+'</span><h2>레슨을 완료했습니다</h2><p>'+esc(l.title)+'</p><div class="group" style="justify-content:center"><a class="btn" data-dismiss href="#'+(LEVELS.includes(c)?"courses/"+c:c)+'">목록으로</a>'+(next!==currentKey&& !state.done[next]?'<a class="btn primary" data-dismiss href="#'+lessonRoute(next)+'">다음 레슨 '+ic("arrow",15)+'</a>':'')+'</div></div>');}

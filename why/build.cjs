@@ -1,5 +1,6 @@
 /* Reasons why each wrong option is wrong (why.js), written in why/src and kept apart from the manuscripts in books/ and lt/.
-   A source is named after its group, with "lt-" first for level tests: ko-TOPIK2-t1.txt, ja-N5-a.txt, lt-ko-L2-a.txt.
+   A source is named after its group, with "lt-" first for level tests: ko-TOPIK2-t1.txt, ja-N5-pu01.txt, lt-ko-L2-pe1.txt,
+   and q-ja-…, s-ja-…, c-ja-… for lesson quizzes, scene lessons and grammar comparisons (source.cjs).
      @u01                      the manuscript the next lines are about (u01, r1, t1, e1); not needed when the file name ends in it
      question.option|reason    one line per wrong option; Korean questions give four reasons: |English|日本語|中文|한국어
    Question numbers run through the whole manuscript, as on the page. `node why/todo.cjs` lists what is still to be written: options the
@@ -10,7 +11,7 @@ const fs=require("fs"),path=require("path"),{load,open,LANGS,ROOT}=require("./so
 const ONLY=process.argv[2]==="check"?process.argv[3]||"":null,SRC=path.join(__dirname,"src");
 const out={},bad=[],seen={},data={};let n=0,missing=0;
 for(const f of fs.readdirSync(SRC).filter(f=>f.endsWith(".txt")&&(ONLY==null||f.startsWith(ONLY))).sort()){
- const p=f.slice(0,-4).split("-"),lt=p[0]==="lt";if(lt)p.shift();const [lang,level,part]=p,group=(lt?"lt/":"")+lang+"/"+level,langs=LANGS(lang);
+ const p=f.slice(0,-4).split("-"),group=p.splice(0,p[0]==="lt"?3:2).join("/"),part=p.join("-"),langs=LANGS(group);
  let unit=/^[urte]\d+$/.test(part)?part:"";
  for(const line of fs.readFileSync(path.join(SRC,f),"utf8").split("\n")){if(!line.trim()||line[0]==="#")continue;
   if(line[0]==="@"){unit=line.slice(1).trim();continue;}
@@ -21,7 +22,7 @@ for(const f of fs.readdirSync(SRC).filter(f=>f.endsWith(".txt")&&(ONLY==null||f.
   if(why.length!==langs.length||why.some(w=>!w.trim()))bad.push(at+": "+langs.length+" reasons needed");
   if(why.some(w=>w.length>220))bad.push(at+": longer than 220 letters");
   if(langs.length===4){if(/[가-힣]{12,}/.test(why[0]))bad.push(at+": English?");if(!/[ぁ-ん]/.test(why[1]||""))bad.push(at+": Japanese?");if(/[ぁ-んァ-ヶ]/.test(why[2]||""))bad.push(at+": Chinese?");}
-  else if(!/(다|요)[.)\]'"’”」]*$/.test(why[0].trim()))bad.push(at+": the reason should be a Korean sentence");
+  else if(langs[0]==="ko"&&!/(다|요)[.)\]'"’”」]*$/.test(why[0].trim()))bad.push(at+": the reason should be a Korean sentence");
   const h=PolyglotWhy.hash(x,group);langs.forEach((g,i)=>{((out[group+"/"+g]??={})[h]??=x.options.map(()=>0))[o-1]=(why[i]||"").trim();});n++;}
 }
 for(const k in seen)data[k].forEach((q,i)=>q.x.options.forEach((_,j)=>{if(open(q,j)&&!seen[k].has((i+1)+"."+(j+1))){missing++;if(missing<=60)console.log("missing",k,(i+1)+"."+(j+1));}}));

@@ -1,7 +1,8 @@
 "use strict";
 /* Why the chosen answer is wrong. Every question page asks PolyglotWhy for the box under the explanation.
    The reason comes from, in this order:
-     1. why/<lang>-<level>-<explanation language>.js: reasons written for each wrong option (why/build.cjs);
+     1. why/<group>-<explanation language>.js (group: ko/TOPIK2 textbook, lt/ko/L2 level test, q/ja lesson quizzes,
+        s/ja scene lessons, c/ja grammar comparisons): reasons written for each wrong option (why/build.cjs);
      2. the part of the question's own explanation that speaks about the chosen option, moved into the box;
      3. the meaning of the chosen word in the textbook's word list.
    When none of them knows, only the chosen answer is shown: a reason is never made up.
@@ -15,13 +16,13 @@ function hash(x,group=""){const q=group.startsWith("ko/")?x.q.split("\n").slice(
  a=Math.imul(a^(a>>>16),2246822507)^Math.imul(b^(b>>>13),3266489909);b=Math.imul(b^(b>>>16),2246822507)^Math.imul(a^(a>>>13),3266489909);return ((b>>>0)*1048576+((a>>>0)>>>12)).toString(36);}
 const store=()=>globalThis.PolyglotWhyData||(globalThis.PolyglotWhyData={});
 /* The language a group is explained in: Korean questions follow the learner's explanation language. */
-const glossOf=group=>/^(lt\/)?ko\//.test(group)?globalThis.PolyglotBook?.glossLang?.()||"en":"ko";
+const glossOf=group=>/^(lt\/|c\/)?ko(\/|$)/.test(group)?globalThis.PolyglotBook?.glossLang?.()||"en":group==="q/ko"?"en":"ko";
 const fileOf=group=>{const g=glossOf(group),has=READY[group]||[];return has.includes(g)?group+"/"+g:"";};
 const loading={};
 function ensure(group){
  const k=fileOf(group);if(!k||store()[k]||loading[k])return;loading[k]=1;
  const s=document.createElement("script");s.src="why/"+k.replace(/\//g,"-")+".js";
- s.onload=()=>{if(document.querySelector("[data-why],.bk-q.bad")){const y=scrollY;render(false);scrollTo(0,y);}};s.onerror=()=>{delete loading[k];s.remove();};document.head.append(s);
+ s.onload=()=>{if(document.querySelector("[data-why],.bk-q.bad,.feedback.bad,.tl-q .wrong,.ks-wrong")){const y=scrollY;render(false);scrollTo(0,y);}};s.onerror=()=>{delete loading[k];s.remove();};document.head.append(s);
 }
 /* A written reason, or "". */
 const written=(group,h,i)=>{const k=fileOf(group);return k&&store()[k]?.[h]?.[i]||"";};
@@ -76,8 +77,8 @@ function box(option,no,a,attrs=""){
 }
 /* ---------- review cards ---------- */
 /* What a card keeps about the chosen answer: its number and text, the reason known now, and the key of a written one. */
-function keep(route,x,explain,i){
- if(i==null||i<0||i===x.answer)return null;const p=route.split("/"),group=p[0]==="lt"?p.slice(0,3).join("/"):p[0]==="book"?p.slice(1,3).join("/"):"",a=about(group,x,explain,i);
+function keep(route,x,explain,i,of=""){
+ if(i==null||i<0||i===x.answer)return null;const p=route.split("/"),group=p[0]==="lt"?p.slice(0,3).join("/"):p[0]==="book"?p.slice(1,3).join("/"):of,a=about(group,x,explain,i);
  return {mine:i,mt:String(spoken(x)[i]).slice(0,100),why:(a.why||(a.word?"= "+a.word:"")).slice(0,220),...(group?{wk:hash(x,group),wg:group}:{}),...(a.why&&a.main!==String(explain||"")?{reason:a.main.slice(0,320)}:{})};
 }
 function ofCard(v){

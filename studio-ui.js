@@ -356,7 +356,7 @@
       const cue=q.source==='reading'?'[독해] ':q.source==='dialogue'?'[대화] ':'';
       return '<fieldset class="ks-quiz"><legend>'+String(i+1)+'. '+(readingTest?safe(cue+q.prompt):safe(cue)+withRuby(q.prompt))+'</legend><div class="ks-choices">'+
       q.choices.map((c,j)=>'<button type="button" aria-pressed="'+(chosen&&answer===j)+'" class="'+(chosen&&j===q.answer?'ks-right':chosen&&answer===j?'ks-wrong':'')+'" data-ks-action="answer" data-value="'+i+':'+j+'">'+(readingTest?safe(c):withRuby(c))+'</button>').join('')+
-      '</div><p class="ks-feedback" aria-live="polite">'+(chosen?(answer===q.answer?'정답이에요. ':'다시 도전해 보세요. ')+(globalThis.PolyglotWhy&&answer!==q.answer?quizWhy('',q.prompt,q.choices,q.answer,q.explanation,answer):safe(q.explanation)):'')+'</p></fieldset>';
+      '</div><p class="ks-feedback" aria-live="polite">'+(chosen?(answer===q.answer?'정답이에요. ':'다시 도전해 보세요. ')+(globalThis.PolyglotWhy&&answer!==q.answer?quizWhy('',q.prompt,q.choices,q.answer,q.explanation,answer,'s/'+lang):safe(q.explanation)):'')+'</p></fieldset>';
     }).join('')+'<p id="ks-quiz-finished" role="status">'+(saved.done[l.id]?'✓ 학습 완료':'')+'</p></section>';
   }
   function writingSection(l){
