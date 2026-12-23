@@ -198,8 +198,7 @@ document.addEventListener("click",e=>{
  else if(x.kana!==undefined){kanaSet=Number(x.kana);render(false);document.querySelector("#kana-chart").open=true;}
  else if(x.quiz!==undefined)pickAnswer(Number(x.quiz),Number(x.choice));
  else if(x.reviewFilter){reviewFilter=x.reviewFilter;reviewLimit=40;render(false);}
- else if(x.remove!==undefined){openDialog('<h2>복습 카드를 삭제할까요?</h2><p class="explain">'+esc(state.cards[x.remove]?.front)+'</p><div class="group"><button class="btn" data-dismiss>취소</button><button class="btn primary" data-delete-card="'+attr(x.remove)+'">삭제</button></div>');}
- else if(x.deleteCard!==undefined){delete state.cards[x.deleteCard];persist();closeDialog();render(false);}
+ else if(x.remove!==undefined){const k=x.remove,old=state.cards[k];if(!old)return;delete state.cards[k];persist();render(false);toast("복습 노트에서 뺐습니다.",()=>{state.cards[k]=old;persist();render(false);});}
  else if(x.rating&&reviewRun)reviewRate(x.rating);
  else if(x.memberStat){adminView.status=adminView.status===x.memberStat?"all":x.memberStat;const f=document.querySelector("#member-filter");if(f)f.value=[...f.options].some(o=>o.value===adminView.status)?adminView.status:"all";loadMembers();}
  else if(x.member!==undefined)statusConfirm(Number(x.member),x.to);

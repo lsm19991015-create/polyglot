@@ -335,3 +335,4 @@ button.tag-class{border:0;cursor:pointer}button.tag-class:hover{text-decoration:
 .cl-pick>summary{gap:5px!important}.cl-pick>summary svg{transition:transform .2s}.cl-pick[open]>summary svg{transform:rotate(180deg)}
 .hw-now{display:flex;align-items:center;gap:8px;margin:0;padding:11px 14px;border-radius:10px;background:var(--bg);font-weight:600}.hw-now svg{color:var(--red);flex:none}.hw-hint{margin:-4px 0 0;font-size:13px}.page-head>.btn{margin-left:auto;white-space:nowrap}
 .tl-flash:has([data-tl=wshow]),.rv-card:not(:has(.rv-answer,[data-review-pick])){cursor:pointer}
+#status.act{pointer-events:auto;width:max-content;display:flex;align-items:center;gap:14px;padding:7px 8px 7px 16px}#status button{padding:7px 12px;border:0;border-radius:7px;background:#ffffff24;color:#fff;font-weight:650;white-space:nowrap}#status button:hover{background:#ffffff3d}#status.act:not(.show){pointer-events:none}

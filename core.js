@@ -85,7 +85,12 @@ async function flush(){
  finally{saving=false;if(pending.size){clearTimeout(saveTimer);saveTimer=setTimeout(flush,document.querySelector(".sync-error")?5000:20);}}
 }
 let toastTimer;
-function toast(message){const s=document.querySelector("#status");s.textContent=message;s.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>s.classList.remove("show"),3000);}
+/* undo: puts back what was just done; the message then stays a little longer with a button. */
+function toast(message,undo){
+ const s=document.querySelector("#status"),hide=()=>s.classList.remove("show","act");s.textContent=message;s.classList.toggle("act",!!undo);
+ if(undo){const b=document.createElement("button");b.type="button";b.textContent="되돌리기";b.onclick=()=>{hide();undo();};s.append(b);}
+ s.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(hide,undo?6000:3000);
+}
 function activity(){const day=todayKey();state.activity[day]=(state.activity[day]||0)+1;persist();
  /* After the answer itself is saved: a new badge may be due (learn.js). */
  setTimeout(()=>checkBadges(),60);}
@@ -96,8 +101,10 @@ function audioButton(content,label="일본어 듣기"){return '<button type="but
 /* Word cards: "w:<word>" for Japanese (as always), "w:<lang>:<word>" with a lang field for the other languages. */
 const wordKeyOf=(w,lang)=>"w:"+(lang&&lang!=="ja"?lang+":":"")+w;
 function bookmarkButton(jp,reading,ko,lang=""){const on=!!state.cards[wordKeyOf(jp,lang)];return '<button class="round '+(on?"saved":"")+'" data-save="'+attr(jp)+'" data-reading="'+attr(reading)+'" data-meaning="'+attr(ko)+'"'+(lang&&lang!=="ja"?' data-lang="'+lang+'"':'')+' aria-label="'+(on?"복습 노트에서 빼기":"복습 노트에 저장")+'" aria-pressed="'+on+'" title="'+(on?"저장됨":"복습 노트에 저장")+'">'+ic("bookmark",16)+'</button>';}
-function toggleWord(jp,reading,ko,lang=""){const key=wordKeyOf(jp,lang);if(state.cards[key]){delete state.cards[key];toast("복습 노트에서 뺐습니다.");}else{state.cards[key]={type:"word",front:jp,reading,back:ko,stage:0,due:todayKey(),...(lang&&lang!=="ja"?{lang}:{})};toast("복습 노트에 저장했습니다.");}persist();
- /* Only the bookmark changes: drawing the page again would stop a lecture video that is playing. */
+function toggleWord(jp,reading,ko,lang=""){const key=wordKeyOf(jp,lang);if(state.cards[key]){const old=state.cards[key];delete state.cards[key];toast("복습 노트에서 뺐습니다.",()=>{state.cards[key]=old;persist();showSaved(key);});}else{state.cards[key]={type:"word",front:jp,reading,back:ko,stage:0,due:todayKey(),...(lang&&lang!=="ja"?{lang}:{})};toast("복습 노트에 저장했습니다.");}persist();
+ showSaved(key);}
+/* Only the bookmarks change: drawing the page again would stop a lecture video that is playing. */
+function showSaved(key){
  const on=!!state.cards[key];document.querySelectorAll("[data-save]").forEach(b=>{if(wordKeyOf(b.dataset.save,b.dataset.lang)!==key)return;b.classList.toggle("saved",on);b.setAttribute("aria-pressed",String(on));b.setAttribute("aria-label",on?"복습 노트에서 빼기":"복습 노트에 저장");b.title=on?"저장됨":"복습 노트에 저장";});
  document.querySelectorAll(".nav-badge").forEach(b=>{const n=dueCount();b.textContent=n>99?"99+":n;b.hidden=!n;});}
 let speechRun=0;
