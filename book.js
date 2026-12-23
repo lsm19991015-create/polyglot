@@ -359,7 +359,7 @@ document.addEventListener("click",e=>{
  const reset=e.target.closest("[data-bk-reset]");
  if(reset){answers.delete(reset.dataset.bkReset);const y=window.scrollY;render(false);window.scrollTo(0,y);return;}
  const say=e.target.closest("[data-bk-say]");
- if(say){sayText(say.dataset.bkLang,say.dataset.bkSay);return;}
+ if(say){PolyglotVoice.follow(say,say.closest(".bk-sec-head")?.parentElement,say.dataset.bkLang,say.dataset.bkSay);return;}
  const all=e.target.closest("[data-bk-saveall]");
  if(all){const k=document.querySelector("[data-bk-unit]").dataset.bkUnit.split("/"),u=data(k[0],k[1])?.units.find(u=>String(u.no)===k[2]);if(!u)return;let n=0;
   for(const v of u.vocab){const c=wordKeyOf(v.w,k[0]);if(state.cards[c])continue;state.cards[c]={type:"word",front:v.w,reading:v.r||"",back:v.k,stage:0,due:todayKey(dayShift(Math.floor(n/10))),...(k[0]!=="ja"?{lang:k[0]}:{})};n++;}

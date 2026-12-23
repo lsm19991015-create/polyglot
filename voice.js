@@ -1,7 +1,7 @@
 "use strict";
 /* Speech for the whole site: picks the most natural voice the device has, gives the speakers of a dialogue different
    voices, and reads long texts sentence by sentence (some browsers stop after about fifteen seconds).
-   PolyglotVoice.play(lang, lines, {rate, end, fail}) with lines = strings or {s: speaker, t: text}; pick(lang, "m"|"f"|"") = a voice.
+   PolyglotVoice.play(lang, lines, {rate, end, fail, step}) with lines = strings or {s: speaker, t: text}; pick(lang, "m"|"f"|"") = a voice.
    The learner's own choice is kept on the device (voices differ between devices): localStorage "polyglot-voice". */
 (()=>{
 const KEY="polyglot-voice",TAG={ja:"ja-JP",ko:"ko-KR",en:"en-US",zh:"zh-CN"};
@@ -35,17 +35,19 @@ function roles(lines){
 }
 const chunks=t=>String(t).split(/\n+/).flatMap(p=>p.length<=160?[p]:(p.match(/[^.!?。！？]+[.!?。！？]*["'”’」』)）]*\s*/g)||[p]).reduce((a,x)=>{if(a.length&&(a.at(-1)+x).length<=160)a[a.length-1]+=x;else a.push(x);return a;},[])).map(x=>x.trim()).filter(Boolean);
 const FAIL={ja:"일본어",ko:"한국어",en:"영어",zh:"중국어"};
-function play(lang,lines,{rate,end,fail}={}){
+const sentences=t=>String(t).split(/\n+/).flatMap(p=>p.match(/[^.!?。！？]+[.!?。！？]*["'”’」』)）]*\s*/g)||[p]).map(x=>x.trim()).filter(Boolean);
+/* step(text): called with each sentence as it is read, and with null once nothing is being read any more. */
+function play(lang,lines,{rate,end,fail,step}={}){
  if(!("speechSynthesis" in window)){toast("이 브라우저에서는 음성 재생을 지원하지 않습니다.");fail?.();return;}
  stopSpeech();const run=speechRun;lines=(Array.isArray(lines)?lines:[lines]).filter(Boolean).flatMap(l=>typeof l==="string"&&l.includes("\t")?l.split("\n").map(x=>{const [s,...t]=x.split("\t");return {s,t:t.join(" ")};}):l);
  if(all().length&&!list(lang).length){toast("기기에서 "+FAIL[lang]+" 음성을 추가하면 발음을 들을 수 있습니다.");fail?.();return;}
  const who=roles(lines),talk=[...who.keys()].filter(Boolean).length>1;
- const q=lines.flatMap(l=>{const s=typeof l==="string"?"":String(l.s||""),c=chunks(typeof l==="string"?l:l.t);return c.map((t,i)=>({t,who:talk||s?who.get(s):"",gap:i===c.length-1?(talk?450:350):60}));});
+ const q=lines.flatMap(l=>{const s=typeof l==="string"?"":String(l.s||""),c=(step?sentences:chunks)(typeof l==="string"?l:l.t);return c.map((t,i)=>({t,who:talk||s?who.get(s):"",gap:i===c.length-1?(talk?450:350):60}));});
  const speed=rate?Math.max(SPEED_MIN,rate*speechRate()):speechRate();
- const go=i=>{if(run!==speechRun)return;if(i>=q.length){end?.();return;}const x=q[i],u=new SpeechSynthesisUtterance(x.t),v=pick(lang,x.who);u.lang=TAG[lang];if(v)u.voice=v;u.rate=speed;
+ const go=i=>{if(run!==speechRun)return;if(i>=q.length){step?.(null);end?.();return;}const x=q[i],u=new SpeechSynthesisUtterance(x.t),v=pick(lang,x.who);u.lang=TAG[lang];if(v)u.voice=v;u.rate=speed;
   /* Only one voice on the device: two speakers still sound different. */
   if(talk&&x.who&&(!v||sex(v)!==x.who))u.pitch=x.who==="m"?.75:1.2;
-  u.onend=()=>setTimeout(()=>go(i+1),x.gap);u.onerror=e=>{if(!["interrupted","canceled"].includes(e.error)&&run===speechRun)toast(FAIL[lang]+" 음성을 재생하지 못했습니다. 기기의 음성 설정을 확인해 주세요.");if(run===speechRun&&!["interrupted","canceled"].includes(e.error))fail?.();};speechSynthesis.speak(u);};
+  if(step)u.onstart=()=>run===speechRun&&step(x.t);u.onend=()=>{if(run===speechRun)setTimeout(()=>go(i+1),x.gap);else step?.(null);};u.onerror=e=>{step?.(null);if(!["interrupted","canceled"].includes(e.error)&&run===speechRun)toast(FAIL[lang]+" 음성을 재생하지 못했습니다. 기기의 음성 설정을 확인해 주세요.");if(run===speechRun&&!["interrupted","canceled"].includes(e.error))fail?.();};speechSynthesis.speak(u);};
  go(0);
 }
 const TRY={ja:"こんにちは。今日も一緒に勉強しましょう。",ko:"안녕하세요. 오늘도 함께 공부해요.",en:"Hello. Let's study together again today.",zh:"你好，今天我们也一起学习吧。"};
@@ -56,5 +58,23 @@ function picker(lang){
 }
 document.addEventListener("change",e=>{const s=e.target;if(s.id!=="voice-pick")return;const m=saved();if(s.value)m[s.dataset.voiceLang]=s.value;else delete m[s.dataset.voiceLang];try{localStorage.setItem(KEY,JSON.stringify(m));}catch{}play(s.dataset.voiceLang,TRY[s.dataset.voiceLang]);});
 document.addEventListener("click",e=>{const b=e.target.closest?.("[data-voice-try]");if(b)play(b.dataset.voiceTry,TRY[b.dataset.voiceTry]);});
-globalThis.PolyglotVoice={play,pick,list,picker,roles};
+/* ---------- following along ----------
+   follow(button, root, lang, lines, options): reads aloud and marks the sentence being read in the texts of root; the same
+   button stops it. The mark is a CSS highlight, so the text itself (furigana, tapped words) is not touched. */
+let now=null;
+function follow(b,root,lang,lines,opt={}){
+ if(now?.b===b&&now.run===speechRun){stopSpeech();now.clear();return;}
+ now?.clear();
+ const texts=[...(root?.querySelectorAll(".bk-lines .bk-t,.bk-passage p[lang]")||[])].map(el=>{const nodes=[];let t="";const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode())if(!n.parentElement.closest("rt,rp")){nodes.push([n,t.length]);t+=n.data;}return {el,t,nodes};});
+ const icon=b.innerHTML,me={b,run:0};let i=0,at=0;
+ const paint=(x,from,to)=>{
+  if(!globalThis.Highlight||!CSS.highlights)x.el.classList.add("voice-now");
+  else{const spot=(p,end)=>{const k=x.nodes.findLast(([,o])=>end?o<p:o<=p)||x.nodes[0];return [k[0],Math.min(k[0].data.length,p-k[1])];},r=document.createRange();r.setStart(...spot(from));r.setEnd(...spot(to,true));CSS.highlights.set("voice-now",new Highlight(r));}
+  const y=x.el.getBoundingClientRect();if(y.height&&(y.top<110||Math.min(y.bottom,y.top+200)>innerHeight-110))x.el.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});};
+ const wipe=()=>{globalThis.CSS?.highlights?.delete("voice-now");texts.forEach(x=>x.el.classList.remove("voice-now"));};
+ me.clear=()=>{if(now!==me)return;now=null;wipe();b.classList.remove("playing");b.innerHTML=icon;b.setAttribute("aria-pressed","false");};
+ const step=t=>{if(t==null){me.clear();return;}wipe();for(let k=i;k<texts.length;k++){const p=texts[k].t.indexOf(t,k===i?at:0);if(p>=0){i=k;at=p+t.length;if(texts[k].el.isConnected)paint(texts[k],p,at);return;}}};
+ play(lang,lines,{...opt,step});me.run=speechRun;now=me;b.classList.add("playing");b.innerHTML='<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2.5"/></svg>';b.setAttribute("aria-pressed","true");
+}
+globalThis.PolyglotVoice={play,follow,pick,list,picker,roles};
 })();

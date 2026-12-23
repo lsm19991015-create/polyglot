@@ -1030,6 +1030,9 @@ button.tag-class:hover{text-decoration:underline}
 @media(max-width:760px){.pr-list{border:0;background:none;box-shadow:none}
 .pr-row,.pr-row+.pr-row{border:1px solid var(--line);background:var(--paper)}
 }
+::highlight(voice-now){background-color:#40330f}
+.voice-now{background:#40330f}
+.round.playing{color:#fff;background:var(--red);border-color:var(--red)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

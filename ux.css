@@ -318,3 +318,5 @@ button.tag-class{border:0;cursor:pointer}button.tag-class:hover{text-decoration:
 @media(max-width:760px){.pr-groups{gap:18px}.pr-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0;border:0;background:none;box-shadow:none}.pr-row,.pr-row+.pr-row{gap:10px;padding:14px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}.pr-row small,.pr-row>svg:last-child{display:none}.pr-row b{font-size:14.5px;line-height:1.3}
  details.bk-part summary small{display:none}details.bk-part summary em{white-space:nowrap}}
 @media(max-width:760px){.page-head p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}}
+/* The sentence being read aloud, and the button that stops it (voice.js). */
+::highlight(voice-now){background-color:#fbe3a8}.voice-now{background:#fbe3a8}.round.playing{color:#fff;background:var(--red);border-color:var(--red)}

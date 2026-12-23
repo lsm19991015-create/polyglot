@@ -165,7 +165,7 @@ document.addEventListener("click",e=>{
  if(p){const i=Number(p.dataset.plPick),j=Number(p.dataset.plOpt),a=ans(c.key),q=c.qs[i];if(a[i]!=null)return;a[i]=j;
   if(j!==q[2])globalThis.PolyglotWrong?.add(c.lang,c.key,i+1,{q:q[0],options:q[1],answer:q[2],explain:gl(c.lang,q[3]),type:"reading"},c.text,j);
   if(c.qs.every((_,k)=>a[k]!=null))keep(c.kind,c.lang,c.id,Math.round(100*c.qs.filter((q,k)=>a[k]===q[2]).length/c.qs.length));else persist();render(false);return;}
- if(say){const k=say.dataset.plSay,l=/^l(\d+)$/.exec(k);V().play(c.lang,k==="text"?c.x.x:k==="model"?c.x.m:k==="q"?c.q.p:k==="om"?c.q.m:k==="life"?c.x.d.map(l=>({s:l[0],t:l[1]})):l?c.x.d[l[1]][1]:"");return;}
+ if(say){const k=say.dataset.plSay,l=/^l(\d+)$/.exec(k);(b=>b?(l,t)=>V().follow(say,b,l,t):V().play)(say.closest(".bk-sec-head")?.parentElement)(c.lang,k==="text"?c.x.x:k==="model"?c.x.m:k==="q"?c.q.p:k==="om"?c.q.m:k==="life"?c.x.d.map(l=>({s:l[0],t:l[1]})):l?c.x.d[l[1]][1]:"");return;}
  const k=act.dataset.pl;
  if(k==="again"){picked.delete(c.key);render(false);}
  else if(k==="paper"){sheet=!sheet;render(false);}
