@@ -11,6 +11,8 @@ const LEVEL={초급:0,중급:1,고급:2,A1:0,A2:1,B1:2,B2:3,C1:4,C2:5,HSK1:0,HSK
 function rows(lang,g){
  const m=new Map(),add=(w,r,k)=>{w=clean(w);k=short(k);if(!w||!k)return;const x=m.get(w);if(!x)m.set(w,[w,clean(r),[k]]);else if(x[2].length<3&&!x[2].some(y=>y.includes(k)||k.includes(y)))x[2].push(k);};
  for(const id of Object.keys(c.PolyglotBooks).filter(k=>k.startsWith(lang+"/"))){const gl=lang==="ko"&&g!=="en"?c.PolyglotBookGloss[id+"/"+g]:null;for(const u of c.PolyglotBooks[id].units)u.vocab.forEach((v,i)=>{if(!m.has(clean(v.w)))add(v.w,v.r,gl?gl["u"+String(u.no).padStart(2,"0")]?.["vocab."+i+".k"]||v.k:v.k);});}
+ /* Words of the exams that the textbooks do not teach (plus/words-<lang>-<level>.json: [word, reading, meaning, …]). */
+ for(const f of fs.readdirSync(path.join(ROOT,"plus")).filter(f=>f.startsWith("words-"+lang+"-")).sort())for(const v of JSON.parse(fs.readFileSync(path.join(ROOT,"plus",f),"utf8")))if(!m.has(clean(v[0])))add(v[0],v[1],v[2]);
  const own=new Set(m.keys()),word=lang==="ja"?c.KotobaVocabulary.map(v=>[v.ja,v.reading,v.ko,LEVEL[v.level]??9]):c.KotobaStudioPacks[lang].words.split("\n").map(l=>{const f=l.split("\t");return [f[1],f[2],lang==="ko"&&g==="ko"?f[6]:f[5],LEVEL[f[3]]??9];});
  /* Common words that neither list has. */
  (EXTRA[lang]||[]).forEach(x=>{const f=x.split("|");add(f[0],"",lang==="ko"?f[{en:1,ja:2,zh:3,ko:4}[g]]:f[1]);});
