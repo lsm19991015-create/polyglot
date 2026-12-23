@@ -93,7 +93,8 @@ async function done(b){
  render(false);
 }
 /* The line on the member page: how many questions wait for an answer. */
-function notice(members){const n=gather(members).filter(g=>g.open).length;return '<a class="panel rp-line'+(n?" hot":"")+'" href="#reports">'+ic("flag",18)+'<span class="grow"><b>신고된 문제</b><small>'+S(n?"확인할 문제 "+n+"개":"새로 들어온 신고가 없습니다")+'</small></span>'+ic("chev",15)+'</a>';}
+const count=members=>gather(members).filter(g=>g.open).length;
+function notice(members){const n=count(members);return '<a class="panel rp-line'+(n?" hot":"")+'" href="#reports">'+ic("flag",18)+'<span class="grow"><b>신고된 문제</b><small>'+S(n?"확인할 문제 "+n+"개":"새로 들어온 신고가 없습니다")+'</small></span>'+ic("chev",15)+'</a>';}
 document.addEventListener("click",async e=>{
  const t=e.target,b=t.closest?.("[data-rp]");if(b){e.preventDefault();open(b.dataset.rp,b);return;}
  if(t.closest?.("[data-rp-off]")){delete mine()[at.k];persist();closeDialog();repaint(at.k);toast(T8("신고를 취소했습니다."));return;}
@@ -104,5 +105,5 @@ document.addEventListener("click",async e=>{
 });
 /* An answer from the admin shows at once on the questions on the page. */
 const refresh=()=>document.querySelectorAll("[data-rp]").forEach(b=>repaint(b.dataset.rp));
-globalThis.PolyglotReport={button,refresh,page,notice,load(){list=null;load();},text};
+globalThis.PolyglotReport={button,refresh,page,notice,count,load(){list=null;load();},text};
 })();

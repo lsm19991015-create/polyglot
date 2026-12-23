@@ -39,7 +39,7 @@ function today(code){
  const st=streak(),nb=nextBadge(),due=dueCount(),goal=state.settings.days,wk=weekCount(),cardsN=Object.keys(state.cards).length,d=new Date();
  const plan=globalThis.PolyglotPlan?.rows(code)||{top:"",end:""};
  const task=(href,icon,k,t,done)=>'<a class="task'+(done?" done":"")+'" href="'+attr(href)+'"><span class="task-icon">'+ic(done?"check":icon,18)+'</span><span class="grow"><b>'+k+'</b><small>'+t+'</small></span>'+ic("chev",15)+'</a>';
- return '<header class="page-head"><div><h1>오늘의 학습</h1></div><span class="today-date">'+d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일 '+"일월화수목금토"[d.getDay()]+'요일</span></header>'+(globalThis.PolyglotClasses?.banner()||"")+(globalThis.PolyglotHomework?.banner()||"")+nextCard(code)+
+ return '<header class="page-head"><div><h1>오늘의 학습</h1></div><span class="today-date">'+d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일 '+"일월화수목금토"[d.getDay()]+'요일</span></header>'+(globalThis.PolyglotDesk?.place()||"")+(globalThis.PolyglotClasses?.banner()||"")+(globalThis.PolyglotHomework?.banner()||"")+nextCard(code)+
  '<div class="today-grid"><section class="panel today-tasks">'+(globalThis.PolyglotFix?.row()||"")+plan.top+(globalThis.PolyglotPlace?.row(code)||"")+
   task("#review","repeat","복습하기",cardsN?(due?"카드 "+due+"장":"오늘 복습을 마쳤습니다"):"저장한 카드가 없습니다",cardsN>0&&!due)+
   task("#studio/"+(code==="ja"?"":code+"/")+"words","list","단어 익히기","오늘의 단어 10개",false)+

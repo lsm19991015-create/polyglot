@@ -84,7 +84,8 @@ function page(){
   (show.length?'<div class="rp-list">'+show.map(card).join("")+'</div>':'<section class="panel empty-panel"><span>'+ic("pen",32)+'</span><h2>'+(tab==="new"?"기다리는 글이 없습니다":"돌려준 글이 없습니다")+'</h2></section>');
 }
 /* The line on the homework and member pages. */
-function notice(members){const n=members.filter(m=>m.status==="approved").reduce((n,m)=>n+waiting(m).length,0);return '<a class="panel rp-line'+(n?" hot":"")+'" href="#fixes">'+ic("pen",18)+'<span class="grow"><b>쓰기 첨삭</b><small>'+S(n?"기다리는 글 "+n+"개":"기다리는 글이 없습니다")+'</small></span>'+ic("chev",15)+'</a>';}
+const count=members=>members.filter(m=>m.status==="approved").reduce((n,m)=>n+waiting(m).length,0);
+function notice(members){const n=count(members);return '<a class="panel rp-line'+(n?" hot":"")+'" href="#fixes">'+ic("pen",18)+'<span class="grow"><b>쓰기 첨삭</b><small>'+S(n?"기다리는 글 "+n+"개":"기다리는 글이 없습니다")+'</small></span>'+ic("chev",15)+'</a>';}
 async function give(b,i){
  const v=form.get(i.id)||{t:i.f?.t||i.s.t,m:i.f?.m||""},t=v.t.trim(),m=v.m.trim();
  if(!t){toast(T8("고친 글을 써 주세요."));return;}if(t===i.s.t&&!m){toast(T8("글을 고치거나 의견을 적어 주세요."));return;}
@@ -109,5 +110,5 @@ document.addEventListener("input",e=>{
  if(a==="t"){clearTimeout(live);live=setTimeout(()=>{c.querySelector(".fx-live").innerHTML=v.t!==i.s.t?legend+marked(i.k.split("/")[0],i.s.t,v.t):"";},250);}
 });
 addEventListener("hashchange",()=>{if(location.hash==="#fixes"&&viewer&&staff())people=null;});
-globalThis.PolyglotFix={box,tag,row,page,notice,diff};
+globalThis.PolyglotFix={box,tag,row,page,notice,count,diff};
 })();

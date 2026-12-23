@@ -4,7 +4,7 @@ let currentRoute="",packsTried="",adminView={status:"all",sort:"",page:0,q:""},a
 const STATUS_NAME={pending:"승인 대기",approved:"이용 중",declined:"가입 거절",revoked:"이용 정지"};
 function sidebar(route=""){
  const due=dueCount(),code=currentLang(route),place=menuPlace(route);
- const nav=([k,href,icon,t])=>'<a href="#'+href+'" class="nav-item '+(place===k?"active":"")+'" '+(place===k?'aria-current="page"':'')+'>'+ic(icon,19)+'<span>'+esc(t)+'</span>'+(k==="review"?'<em class="nav-badge"'+(due?'':' hidden')+'>'+(due>99?"99+":due)+'</em>':'')+'</a>';
+ const nav=([k,href,icon,t])=>'<a href="#'+href+'" class="nav-item '+(place===k?"active":"")+'" '+(place===k?'aria-current="page"':'')+'>'+ic(icon,19)+'<span>'+esc(t)+'</span>'+(k==="review"?'<em class="nav-badge"'+(due?'':' hidden')+'>'+(due>99?"99+":due)+'</em>':k==="admin"&&viewer?.role==="owner"?globalThis.PolyglotDesk?.badge()||'':'')+'</a>';
  const admin=viewer?.role==="owner"?["admin","admin","list","회원 관리"]:viewer?.role==="teacher"?["admin","admin","list","학생 레벨"]:null;
  return '<aside id="sidebar" class="sidebar" aria-label="주 메뉴">'+langPick(code)+'<nav>'+mainMenu(code).map(nav).join("")+'</nav><div class="side-foot">'+(admin?nav(admin)+(globalThis.PolyglotHomework?nav(["homework","homework","pen","숙제 관리"]):''):globalThis.PolyglotHomework?.any()?nav(["homework","homework","pen","숙제"]):'')+(globalThis.PolyglotApp?.inProgram()?'':nav(["download","download","download","앱 설치"]))+
  nav(["help","help","info","사용 방법"])+'<button type="button" class="nav-item" data-do="search">'+ic("search",19)+'<span>검색</span><kbd aria-hidden="true">Ctrl K</kbd></button><button type="button" class="nav-item" data-do="settings">'+ic("settings",19)+'<span>설정</span></button></div></aside>';
@@ -111,7 +111,7 @@ function memberCsv(){
 async function loadMembers(){
  const id=++adminLoad;const area=document.querySelector("#member-list");if(!area)return;
  globalThis.KotobaStudio?.ensure?.("ko");/* TOPIK course lessons, for the open level of Korean learners */
- try{const all=await PolyglotAccount.members();if(id!==adminLoad||!area.isConnected)return;
+ try{const all=await PolyglotAccount.members();if(viewer.role==="owner")globalThis.PolyglotDesk?.take(all);if(id!==adminLoad||!area.isConnected)return;
   if(viewer.role==="teacher"){adminItems=all.filter(m=>m.status==="approved"&&!m.teacher&&m.id!==viewer.id);
    area.innerHTML=adminItems.length?adminItems.map((m,i)=>'<div class="member-row"><div class="grow"><b>'+esc(m.name)+'</b><small>'+esc(m.email)+'</small>'+memberProgress(m)+memberLevels(m)+'</div><div class="group"><button class="btn" data-levels="'+i+'">레벨 보기</button><a class="btn" href="#monthly/'+attr(m.id)+'">보고서</a></div></div>').join(""):'<div class="empty-small">학생이 없습니다.</div>';return;}
   const counts={};all.forEach(m=>counts[m.status]=(counts[m.status]||0)+1);

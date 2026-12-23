@@ -4965,4 +4965,8 @@ globalThis.POLYGLOT_I18N={
 "문제 번호판": {"en": "Question numbers", "ja": "問題番号一覧", "zh": "题号面板"},
 "번호를 누르면 그 문제로 갑니다. 색이 칠해진 번호는 답을 고른 문제입니다.": {"en": "Tap a number to go to that question. Filled numbers are already answered.", "ja": "番号を押すとその問題へ移動します。色のついた番号は回答済みです。", "zh": "点按题号即可跳转。已填色的题号表示已作答。"},
 "풀던 시험을 이어서 봅니다.": {"en": "Continuing the test where you left off.", "ja": "途中だった試験を続きから始めます。", "zh": "继续上次未完成的考试。"},
+"확인할 일이 있습니다": {"en": "Things to check", "ja": "確認することがあります", "zh": "有待处理的事项"},
+"가입 신청 {0}명": {"en": "{0} sign-up requests", "ja": "登録申請 {0}名", "zh": "{0}个注册申请"},
+"첨삭할 글 {0}개": {"en": "{0} texts to correct", "ja": "添削する文章 {0}件", "zh": "{0}篇待批改作文"},
+"신고된 문제 {0}개": {"en": "{0} reported questions", "ja": "報告された問題 {0}件", "zh": "{0}道被举报的题目"},
 };
