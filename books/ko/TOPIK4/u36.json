@@ -352,6 +352,44 @@
       ],
       "answer": 1,
       "explain": "The second paragraph says regular customers posted the restaurant's story online. The neighbors tried to save the shop, Eunji began online sales, and the restaurant reopened."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "십 년 단골이던 식당마저 다음 달에 문을 닫는대요."
+        }
+      ],
+      "k": "Man: Even the restaurant I've been a regular at for ten years is closing next month.",
+      "options": [
+        "새로 문을 연다니 한번 가 봐야겠네요.",
+        "오늘만 쉬는 거니까 내일 다시 가 보세요.",
+        "장사가 잘돼서 가게를 넓히나 보네요.",
+        "그 집도 결국 임대료를 못 버텼나 보네요."
+      ],
+      "answer": 3,
+      "explain": "Another shop, his favorite, is closing for good, so guessing the reason with '결국 임대료를 못 버텼나 보네요' is natural. It is not a new opening, not a one-day break, and not a business that is expanding."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n가게가 다시 살아난 계기는 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "저희 떡집이 작년에 정말 어려웠습니다. 재료비는 오르고 주문마저 끊겨서 폐업 신고를 하려고 했어요. 그런데 한 손님이 가게 사연을 인터넷에 올려 주셨고, 그 뒤로 전국에서 주문이 들어왔습니다. 그 손님이야말로 저희 가게를 살린 분입니다."
+        }
+      ],
+      "k": "Woman: Last year was really hard for our rice cake shop. Ingredient costs went up and even the orders stopped, so we were about to report the closure of our business. But one customer posted our story online, and after that orders came in from all over the country. That customer is truly the one who saved our shop.",
+      "options": [
+        "손님이 인터넷에 올린 글",
+        "재료비가 내려간 것",
+        "은행에서 받은 대출",
+        "새로운 떡을 개발한 것"
+      ],
+      "answer": 0,
+      "explain": "She says '한 손님이 가게 사연을 인터넷에 올려 주셨고', and orders came in after that. Ingredient costs went up, not down, and neither a loan nor a new rice cake is mentioned."
     }
   ]
 }

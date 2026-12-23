@@ -379,6 +379,48 @@
       ],
       "answer": 0,
       "explain": "The writer argues that when differences are seen as strengths, respected and complemented, the team becomes stronger. The other options contradict this by praising similarity, favoring one personality type, or avoiding speaking."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "새 팀장님은 어떤 분이세요? 꼼꼼하시다고 들었는데요."
+        }
+      ],
+      "k": "Woman: What is the new team leader like? I heard they're very meticulous.",
+      "options": [
+        "저는 덜렁거리는 편이라 실수가 잦아요.",
+        "아마 다음 주쯤 새로 오실 것 같은데요.",
+        "팀장님께서는 지금 회의실에 계십니다.",
+        "꼼꼼할뿐더러 후배들 의견도 잘 들어 주세요."
+      ],
+      "answer": 3,
+      "explain": "Asked about the team leader's character, '꼼꼼할뿐더러 후배들 의견도 잘 들어 주세요' confirms it and adds another trait. The other replies describe the speaker's own character, the arrival date, or where the team leader is now, none of which was asked."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 남자에게 권한 방법은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "저희 팀에는 회의에서 거침없이 의견을 내는 직원이 있는가 하면, 끝까지 한마디도 안 하는 직원도 있습니다. 조용한 직원들을 좀 더 적극적으로 바꿔야 할까요?"
+        },
+        {
+          "s": "여",
+          "t": "바꾸려고 하지 마세요. 말이 없다고 생각이 없는 건 아니거든요. 내향적인 사람은 생각을 정리할 시간이 필요할 뿐입니다. 안건을 미리 알려 주고 의견을 글로 받아 보세요. 성격을 고치기보다 저마다 편한 방식으로 말할 수 있게 해 주는 것이 팀장의 일입니다."
+        }
+      ],
+      "k": "Man: On my team, some employees give their opinions freely in meetings, while others don't say a word from beginning to end. Should I make the quiet ones more assertive?\nWoman: Don't try to change them. Not speaking doesn't mean having no thoughts. Introverted people just need time to organize their ideas. Try announcing the agenda in advance and collecting opinions in writing. A team leader's job isn't to fix personalities but to let each person speak in the way they find comfortable.",
+      "options": [
+        "회의 내용을 미리 알리고 글로 의견을 받는다.",
+        "조용한 직원에게 말하는 연습을 시킨다.",
+        "회의에서 직원마다 돌아가며 말하게 한다.",
+        "성격이 비슷한 직원끼리 팀을 만든다."
+      ],
+      "answer": 0,
+      "explain": "Her advice is '안건을 미리 알려 주고 의견을 글로 받아 보세요'. She is against changing the quiet employees ('바꾸려고 하지 마세요'), so speech training does not fit, and speaking in turn or grouping similar people is never mentioned."
     }
   ]
 }

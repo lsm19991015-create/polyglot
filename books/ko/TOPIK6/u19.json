@@ -379,6 +379,56 @@
       ],
       "answer": 1,
       "explain": "The article tells of a rescue achieved by one firefighter's courage and the villagers' cooperation, and adds that equipment and training must improve. It is not about recurring floods, pay, or the development of equipment."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "소방관 한 분이 위험을 무릅쓰고 불길 속에서 아이를 구해 냈대요."
+        }
+      ],
+      "k": "Woman: I heard a firefighter braved the danger and rescued a child from the flames.",
+      "options": [
+        "위험하다고 그냥 돌아갔다니 너무하네요.",
+        "아이가 소방관을 구했다니 기특하네요.",
+        "아무도 못 구했다니 정말 안타깝네요.",
+        "정말 용감한 분이네요. 아이는 괜찮대요?"
+      ],
+      "answer": 3,
+      "explain": "The news is that a brave firefighter saved a child, so admiration and a question about the child fit. The firefighter did not turn back, the child was the one rescued, and the rescue succeeded."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n들은 내용과 같은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "물이 허리까지 찼는데도 그 집에 다시 들어가셨다면서요. 무섭지 않으셨어요?"
+        },
+        {
+          "s": "남",
+          "t": "왜 안 무서웠겠어요. 이웃들도 다 말렸고요. 그런데 안에서 할머니 목소리가 들리는데 못 들은 척할 수가 있어야지요."
+        },
+        {
+          "s": "여",
+          "t": "이번에 표창을 받으시는데 소감이 어떠세요?"
+        },
+        {
+          "s": "남",
+          "t": "밖에서 밧줄을 붙잡아 준 이웃들에 힘입어 나온 겁니다. 상은 그분들이 받으셔야지요."
+        }
+      ],
+      "k": "Woman: I hear you went back into that house even though the water was up to your waist. Weren't you scared?\nMan: Of course I was. The neighbors all tried to stop me too. But I could hear the old lady's voice inside, and I just couldn't pretend I hadn't.\nWoman: You're receiving a commendation. How do you feel?\nMan: I got out thanks to the neighbors who held the rope outside. They are the ones who should get the award.",
+      "options": [
+        "남자는 이웃들의 도움으로 빠져나왔다.",
+        "남자는 조금도 두려움을 느끼지 않았다.",
+        "이웃들은 남자에게 들어가라고 권했다.",
+        "할머니는 혼자 힘으로 집에서 나왔다."
+      ],
+      "answer": 0,
+      "explain": "'밧줄을 붙잡아 준 이웃들에 힘입어 나온 겁니다' shows the neighbors helped the man out. '왜 안 무서웠겠어요' means the man was scared, the neighbors tried to stop the man ('말렸고요'), and the old lady needed rescuing."
     }
   ]
 }

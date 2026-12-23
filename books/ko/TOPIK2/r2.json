@@ -332,6 +332,75 @@
       ],
       "answer": 3,
       "explain": "The notice says 식이 끝난 후에는 같은 건물에서 식사를 할 예정입니다. The wedding is next Saturday at 2 p.m., and people must tell the general affairs team by Friday. (Units 16–20)"
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "표정이 왜 그래? 나한테 화난 것 같아."
+        }
+      ],
+      "k": "Man: Why do you have that look on your face? You seem angry with me.",
+      "options": [
+        "그래. 우리 같이 사진 찍자.",
+        "아니야. 저 사람은 내 동기야.",
+        "응. 정말 신나 보여서 좋아.",
+        "아니야. 그냥 좀 지쳐서 그래."
+      ],
+      "answer": 3,
+      "explain": "The man worries that the other person is angry, so denying it and giving the real reason, '그냥 좀 지쳐서 그래' (I'm just a bit tired), is natural. Taking a photo, who someone is, and looking excited do not answer him."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 결혼식에서 무엇을 해요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "민수 결혼식에서 네가 축가를 부르지?"
+        },
+        {
+          "s": "남",
+          "t": "아니, 축가는 민수 대학 동기가 부를 예정이야. 나는 사회를 맡았어."
+        },
+        {
+          "s": "여",
+          "t": "그렇구나. 나는 접수처에서 축의금을 받기로 했어."
+        },
+        {
+          "s": "남",
+          "t": "그럼 우리 둘 다 일찍 가야겠다. 열한 시에 만나서 같이 가자."
+        }
+      ],
+      "k": "Woman: You're singing at Minsu's wedding, right?\nMan: No, a university classmate of Minsu's is going to sing. I'm the MC.\nWoman: I see. I'm going to take the gift money at the reception desk.\nMan: Then we both have to go early. Let's meet at eleven and go together.",
+      "options": [
+        "사회를 봐요.",
+        "축가를 불러요.",
+        "축의금을 받아요.",
+        "사진을 찍어요."
+      ],
+      "answer": 0,
+      "explain": "The man says '나는 사회를 맡았어', so he is the MC. Minsu's university classmate sings, the woman receives the gift money, and photography is not mentioned."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 언제부터 룸메이트들과 친해졌어요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "제가 이 셰어하우스에 산 지 반년이 됐습니다. 처음에는 룸메이트들이 말이 없어서 좀 차가운 것 같았습니다. 그런데 제가 감기에 걸렸을 때 모두 걱정하면서 따뜻한 음식을 만들어 줬습니다. 그때부터 우리 사이가 훨씬 가까워졌습니다. 요즘은 주말마다 우리끼리 요리를 합니다."
+        }
+      ],
+      "k": "Woman: It's been half a year since I moved into this shared house. At first my housemates didn't talk much, so they seemed a bit cold. But when I caught a cold, they were all worried and made warm food for me. From then on we became much closer. These days we cook together every weekend.",
+      "options": [
+        "처음 이사 왔을 때부터",
+        "여자가 아팠을 때부터",
+        "같이 여행했을 때부터",
+        "룸메이트가 아팠을 때부터"
+      ],
+      "answer": 1,
+      "explain": "The woman caught a cold, her housemates cooked for her, and '그때부터 우리 사이가 훨씬 가까워졌습니다'. When she moved in they seemed cold, no trip is mentioned, and it was she, not a housemate, who was ill."
     }
   ]
 }

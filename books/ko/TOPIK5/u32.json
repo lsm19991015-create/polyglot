@@ -385,6 +385,64 @@
       ],
       "answer": 1,
       "explain": "The writer concludes that the biggest enemy was 'in the palm of my hand', the phone, rather than the noise at home. The text does not insist on a study room, shows the writer could study at home the next day, and mentions cramming only as a joke at the end."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "옆방에서 하도 떠들어서 공부에 집중할 수가 있어야지."
+        }
+      ],
+      "k": "Man: They're so loud in the next room that there's no way I can concentrate on studying.",
+      "options": [
+        "그렇게 집중이 잘된다니 정말 부럽다.",
+        "옆방이 조용하니까 졸음이 오는 거야.",
+        "공부를 벌써 다 끝냈으면 같이 떠들자.",
+        "그럼 귀마개를 끼든지 독서실로 가 봐."
+      ],
+      "answer": 3,
+      "explain": "'집중할 수가 있어야지' means he cannot concentrate, so suggesting earplugs or a study room helps. He is not concentrating well, the next room is noisy rather than quiet, and he has not finished studying."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 휴대폰을 어떻게 했습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "너 또 문제집 풀다 말고 휴대폰 보니?"
+        },
+        {
+          "s": "남",
+          "t": "알림이 와서 잠깐 확인만 했어."
+        },
+        {
+          "s": "여",
+          "t": "아까부터 한 시간 동안 열 번은 봤어. 그러다 흐름이 다 끊기지."
+        },
+        {
+          "s": "남",
+          "t": "그럼 소리를 꺼 놓을까?"
+        },
+        {
+          "s": "여",
+          "t": "화면이 켜지면 또 눈이 가잖아. 차라리 나한테 맡겨. 시험 범위 끝내면 간식이랑 같이 줄게."
+        },
+        {
+          "s": "남",
+          "t": "알았어. 여기 있어, 누나. 저녁 전까지 끝낼게."
+        }
+      ],
+      "k": "Woman: Did you stop halfway through your workbook to look at your phone again?\nMan: I just got a notification and checked it for a second.\nWoman: You've looked at it at least ten times in the past hour. That breaks your whole flow.\nMan: Should I turn the sound off, then?\nWoman: When the screen lights up, your eyes will go to it again. Better leave it with me. I'll give it back with a snack when you finish what's on the test.\nMan: OK. Here you go, sis. I'll finish before dinner.",
+      "options": [
+        "누나에게 맡겼다.",
+        "소리만 꺼 두었다.",
+        "화면을 꺼서 치웠다.",
+        "간식을 먹으며 보았다."
+      ],
+      "answer": 0,
+      "explain": "She says '차라리 나한테 맡겨' and he hands it over with '여기 있어, 누나'. Turning off the sound was only his suggestion, which she rejected, and the snack comes together with the phone after he finishes studying."
     }
   ]
 }

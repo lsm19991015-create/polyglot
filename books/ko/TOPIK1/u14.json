@@ -358,6 +358,60 @@
    ],
    "answer": 3,
    "explain": "The text is a travel agency brochure: it asks questions to attract customers and gives the schedule, price and booking number of a Jeju package."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and choose the best reply.",
+   "script": [
+    {
+     "s": "남",
+     "t": "이번 휴가에 어디에 가고 싶어요?"
+    }
+   ],
+   "k": "Man: Where do you want to go on this vacation?",
+   "options": [
+    "네, 가고 싶어요.",
+    "바닷가에 가고 싶어요.",
+    "어제 산에서 돌아왔어요.",
+    "비행기를 예약했어요."
+   ],
+   "answer": 1,
+   "explain": "'어디에 가고 싶어요?' asks for a place the listener wants to go to, so '바닷가에 가고 싶어요' fits. '네, 가고 싶어요' does not name a place, and the other two talk about things already done."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and answer the question.\n여자는 언제 돌아와요?",
+   "script": [
+    {
+     "s": "여",
+     "t": "안녕하세요? 제주도 여행을 예약하고 싶어요."
+    },
+    {
+     "s": "남",
+     "t": "네, 언제 출발하고 싶으세요?"
+    },
+    {
+     "s": "여",
+     "t": "금요일 아침에 출발하고 싶어요. 그리고 호텔에서 이 박 하고 싶어요."
+    },
+    {
+     "s": "남",
+     "t": "그럼 일요일에 돌아와요. 괜찮으세요?"
+    },
+    {
+     "s": "여",
+     "t": "네, 좋아요."
+    }
+   ],
+   "k": "Woman: Hello. I'd like to book a trip to Jeju Island.\nMan: OK, when do you want to leave?\nWoman: I want to leave on Friday morning. And I'd like to stay two nights at a hotel.\nMan: Then you'd come back on Sunday. Is that all right?\nWoman: Yes, that's good.",
+   "options": [
+    "금요일",
+    "토요일",
+    "일요일",
+    "월요일"
+   ],
+   "answer": 2,
+   "explain": "The man says '그럼 일요일에 돌아와요' and she agrees; two nights from Friday also makes Sunday. '금요일' is the day she leaves. '토요일' and '월요일' are not said."
   }
  ]
 }

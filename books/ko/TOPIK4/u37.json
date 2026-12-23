@@ -352,6 +352,56 @@
       ],
       "answer": 0,
       "explain": "The answer says the core of the problem is the feeling of being respected, not the amount of work. The husband does hardly any housework, and blaming leads to a bigger fight, not an apology."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "아무리 바빠도 그렇지, 어떻게 결혼기념일을 잊어버릴 수가 있어?"
+        }
+      ],
+      "k": "Woman: I know you're busy, but how could you forget our wedding anniversary?",
+      "options": [
+        "고마워. 당신이 기억해 줄 줄은 정말 몰랐어.",
+        "미안해. 변명할 말이 없네. 저녁이라도 같이 먹자.",
+        "괜찮아. 당신도 바쁘면 잊어버릴 수 있지.",
+        "그래. 바쁘지 않을 때 결혼하는 게 좋겠어."
+      ],
+      "answer": 1,
+      "explain": "She is upset that he forgot, so apologizing and offering dinner is the proper reply. Thanking her for remembering or forgiving her with '괜찮아' reverses who made the mistake, and they are already married."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 무엇이 문제라고 생각합니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "또 설거지 때문에 싸웠어. 내가 야근하고 와서 못 했더니 화를 내더라고."
+        },
+        {
+          "s": "여",
+          "t": "못 한다고 미리 말했어?"
+        },
+        {
+          "s": "남",
+          "t": "아니, 너무 피곤해서 그냥 잤지."
+        },
+        {
+          "s": "여",
+          "t": "그럼 서운할 만하네. 안 한 것보다 말을 안 한 게 문제야. 오늘 들어가면 그것부터 사과해."
+        }
+      ],
+      "k": "Man: We fought over the dishes again. I came home from overtime and didn't do them, and my spouse got angry.\nWoman: Did you say beforehand that you couldn't?\nMan: No, I was so tired I just went to sleep.\nWoman: Then it's no wonder there were hurt feelings. The problem isn't that you didn't do them but that you didn't say anything. Apologize for that first when you get home today.",
+      "options": [
+        "야근을 너무 자주 하는 것",
+        "설거지를 깨끗하게 하지 않은 것",
+        "못 한다고 미리 말하지 않은 것",
+        "싸운 뒤에 바로 사과한 것"
+      ],
+      "answer": 2,
+      "explain": "She says '안 한 것보다 말을 안 한 게 문제야'. She does not criticize the overtime, the dishes were not done at all rather than done badly, and he has not apologized yet, which is why she tells him to."
     }
   ]
 }

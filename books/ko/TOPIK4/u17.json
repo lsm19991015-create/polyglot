@@ -358,6 +358,56 @@
       ],
       "answer": 3,
       "explain": "Experts advise checking real-time traffic information before leaving, taking a detour when roads are jammed and resting every two hours. They do not tell people to stay home, and the waived toll may increase traffic, which is why they ask people to be careful; resting is encouraged, not discouraged."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "연휴를 앞두고 기차표가 벌써 다 팔렸다는데 어떡하죠?"
+        }
+      ],
+      "k": "Woman: They say train tickets are already sold out ahead of the holidays. What should we do?",
+      "options": [
+        "표가 많이 남았으니까 천천히 사세요.",
+        "그럼 역에 가서 기차표를 받아 올게요.",
+        "연휴에 기차가 붐비지 않아서 좋네요.",
+        "고속버스 표라도 있는지 알아봅시다."
+      ],
+      "answer": 3,
+      "explain": "Train tickets are sold out, so looking for another way with '고속버스 표라도' is sensible. Saying many tickets are left contradicts her, there are no train tickets to pick up, and sold-out trains will not be uncrowded."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n두 사람은 언제 출발하기로 했습니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "이번 설에는 언제 출발할까? 전날 아침에 갈까?"
+        },
+        {
+          "s": "여",
+          "t": "그때가 제일 막힌대. 전날 밤늦게 출발하는 건 어때?"
+        },
+        {
+          "s": "남",
+          "t": "밤에 운전하면 졸릴 것 같은데. 차라리 당일 새벽에 가자."
+        },
+        {
+          "s": "여",
+          "t": "그래, 네 시쯤 나가면 차례 지내기 전에 도착하겠다."
+        }
+      ],
+      "k": "Man: When should we leave this Lunar New Year? How about the morning of the day before?\nWoman: They say that's when traffic is worst. What about leaving late the night before?\nMan: I think I'd get sleepy driving at night. Let's go early in the morning on the day itself instead.\nWoman: Okay, if we leave around four, we'll arrive before the ancestral rite.",
+      "options": [
+        "설날 새벽",
+        "설 전날 아침",
+        "설 전날 밤",
+        "설날 저녁"
+      ],
+      "answer": 0,
+      "explain": "The man suggests '차라리 당일 새벽에 가자' and the woman agrees, so they leave early on New Year's Day. The morning before is rejected because of traffic, the night before because he would be sleepy, and nobody suggests the evening of the holiday."
     }
   ]
 }

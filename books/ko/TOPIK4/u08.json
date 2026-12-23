@@ -358,6 +358,56 @@
       ],
       "answer": 3,
       "explain": "The column says tantrums are a sign of growth and advises calming the child, reading feelings and staying consistent. Naps, supermarkets and language teaching are only side details or not mentioned."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "우리 애는 잘 놀다가도 제가 안 보이면 바로 울음을 터뜨려요."
+        }
+      ],
+      "k": "Man: My kid can be playing happily, but bursts into tears the moment I'm out of sight.",
+      "options": [
+        "혼자서도 잘 있다니 정말 다 컸네요.",
+        "울지 않고 잘 노니까 걱정이 없겠어요.",
+        "그 나이 때는 다 그래요. 곧 나아질 거예요.",
+        "아이가 안 보이면 빨리 신고하셔야죠."
+      ],
+      "answer": 2,
+      "explain": "The child cries when the parent is out of sight, so reassuring him with '그 나이 때는 다 그래요' fits. The child is not fine alone and does cry, so the two replies praising the child are wrong. It is the parent, not the child, who is out of sight, so there is nothing to report."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자의 생각으로 맞는 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "윤서가 요즘 마트만 가면 장난감을 사 달라고 떼를 쓰기 일쑤예요."
+        },
+        {
+          "s": "남",
+          "t": "그럴 때 어떻게 하세요?"
+        },
+        {
+          "s": "여",
+          "t": "사람들이 쳐다보니까 그냥 사 줘요."
+        },
+        {
+          "s": "남",
+          "t": "그러면 울면 사 준다고 생각하게 돼요. 가기 전에 오늘은 안 산다고 미리 약속하고, 울더라도 지키세요."
+        }
+      ],
+      "k": "Woman: These days Yunseo throws a tantrum for a toy practically every time we go to the supermarket.\nMan: What do you do then?\nWoman: People stare, so I just buy it.\nMan: Then the child learns that crying gets a toy. Before you go, agree that you won't buy one today, and stick to it even if there are tears.",
+      "options": [
+        "아이를 마트에 데려가지 말아야 한다.",
+        "울음을 그치면 장난감을 사 줘야 한다.",
+        "아이가 울면 바로 달래 줘야 한다.",
+        "미리 정한 약속을 끝까지 지켜야 한다."
+      ],
+      "answer": 3,
+      "explain": "He advises '미리 약속하고, 울더라도 지키세요', so the agreement must be kept to the end. He does not say to leave the child at home, he warns against linking crying with getting toys, and he says to hold firm rather than soothe at once."
     }
   ]
 }

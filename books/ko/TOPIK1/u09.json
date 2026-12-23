@@ -391,6 +391,60 @@
       ],
       "answer": 2,
       "explain": "The Wednesday (October 7th) line says 오전에 단어 시험이 있어요."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "한국어 시험이 무슨 요일이에요?"
+        }
+      ],
+      "k": "Man: What day of the week is the Korean test?",
+      "options": [
+        "목요일이에요.",
+        "네, 시험이에요.",
+        "두 시에 끝나요.",
+        "교실에서 봐요."
+      ],
+      "answer": 0,
+      "explain": "'무슨 요일이에요?' asks for a day of the week, so '목요일이에요' fits. '두 시에 끝나요' gives a time, '교실에서 봐요' gives a place, and '네' does not answer a '무슨' question."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n생일 파티는 언제 해요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "준호 씨, 생일이 언제예요?"
+        },
+        {
+          "s": "남",
+          "t": "오월 팔 일이에요. 지수 씨는요?"
+        },
+        {
+          "s": "여",
+          "t": "정말요? 저는 오월 십 일이에요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 우리 생일 파티는 오월 구 일에 해요."
+        },
+        {
+          "s": "여",
+          "t": "네, 좋아요."
+        }
+      ],
+      "k": "Woman: Junho, when is your birthday?\nMan: It's May 8th. And yours, Jisu?\nWoman: Really? Mine is May 10th.\nMan: Then let's have our birthday party on May 9th.\nWoman: Yes, sounds good.",
+      "options": [
+        "5월 8일",
+        "5월 9일",
+        "5월 10일",
+        "5월 5일"
+      ],
+      "answer": 1,
+      "explain": "The man says '생일 파티는 오월 구 일에 해요' and the woman agrees. May 8 is the man's birthday and May 10 is the woman's. May 5 is not mentioned."
     }
   ]
 }

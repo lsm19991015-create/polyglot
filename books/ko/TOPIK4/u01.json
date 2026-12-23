@@ -352,6 +352,56 @@
       ],
       "answer": 0,
       "explain": "'It's nobody's fault' is 누구 탓이 아니다. 덕분이 means 'thanks to' (a good cause), and 바람에 and 길래 are connective endings that cannot follow 누구 and end the clause."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "갑자기 폭우가 쏟아지는 바람에 야외 행사가 취소됐대요."
+        }
+      ],
+      "k": "Woman: I hear the outdoor event was canceled because it suddenly started pouring.",
+      "options": [
+        "준비를 많이 했을 텐데 아쉽겠네요.",
+        "그럼 저도 지금 행사장으로 갈게요.",
+        "행사가 무사히 끝나서 다행이에요.",
+        "비가 안 와서 걱정이 많으시겠어요."
+      ],
+      "answer": 0,
+      "explain": "The event was called off (취소됐대요), so sympathy such as '준비를 많이 했을 텐데 아쉽겠네요' fits. You would not go to a canceled event or say it ended safely ('무사히 끝나서'), and '비가 안 와서' contradicts the downpour."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 이 대화 후에 무엇을 할 것입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "내일 결혼식은 예정대로 정원에서 하는 거지?"
+        },
+        {
+          "s": "여",
+          "t": "아니, 강풍 예보가 있어서 실내로 옮기기로 했어. 시간은 그대로고."
+        },
+        {
+          "s": "남",
+          "t": "하객들한테는 알렸어?"
+        },
+        {
+          "s": "여",
+          "t": "이제 하려고. 지금 바로 문자를 보낼 거야."
+        }
+      ],
+      "k": "Man: Tomorrow's wedding is in the garden as planned, right?\nWoman: No, strong winds are forecast, so we decided to move it indoors. The time stays the same.\nMan: Have you told the guests?\nWoman: I'm just about to. I'm going to text them right now.",
+      "options": [
+        "결혼식 날짜를 다시 정한다.",
+        "하객들에게 장소 변경을 알린다.",
+        "정원에 의자를 가져다 놓는다.",
+        "하객들에게 전화로 사과한다."
+      ],
+      "answer": 1,
+      "explain": "She has not told the guests yet and says '지금 바로 문자를 보낼 거야', so she will tell them about the new place. The time stays the same, so no new date is set; the wedding moves indoors, so the garden is not prepared; and she will send texts, not phone to apologize."
     }
   ]
 }

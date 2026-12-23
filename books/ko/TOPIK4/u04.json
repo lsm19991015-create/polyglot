@@ -352,6 +352,56 @@
       ],
       "answer": 1,
       "explain": "People hire freelancers on a 계약, and the verb 맺다 goes with it. 경력 is accumulated (쌓다), 부담 is felt, and 자립 is achieved."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "막상 퇴사하고 보니 매달 나오던 월급이 얼마나 고마운지 알겠어요."
+        }
+      ],
+      "k": "Man: Now that I've actually quit, I realize how grateful I should have been for that monthly paycheck.",
+      "options": [
+        "월급이 올랐다니 정말 축하드려요.",
+        "그럼 언제쯤 회사를 그만두실 거예요?",
+        "수입이 불규칙하면 불안하기도 하죠.",
+        "이번 달 월급날이 언제인지 물어보세요."
+      ],
+      "answer": 2,
+      "explain": "He has quit and misses a regular salary, so '수입이 불규칙하면 불안하기도 하죠' shows understanding. His pay did not go up, he has already left the company, and since he no longer gets a salary, telling him to ask about payday is pointless."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자에 대한 설명으로 맞는 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "프리랜서로 일한 지 벌써 일 년이네. 혼자 일하니까 어때?"
+        },
+        {
+          "s": "남",
+          "t": "처음엔 고객이 없어서 후회도 했는데, 하다 보니 계약도 꾸준히 들어와."
+        },
+        {
+          "s": "여",
+          "t": "그럼 다시 회사에 들어갈 생각은 없어?"
+        },
+        {
+          "s": "남",
+          "t": "응. 시간을 내 마음대로 쓸 수 있어서 이제는 이 생활이 더 맞는 것 같아."
+        }
+      ],
+      "k": "Woman: It's already been a year since you went freelance. How is working on your own?\nMan: At first I had no clients and even regretted it, but as I kept going, contracts started coming in steadily.\nWoman: So you have no plans to go back to a company?\nMan: No. I can use my time as I like, so I think this life suits me better now.",
+      "options": [
+        "고객이 없어서 걱정하고 있다.",
+        "곧 회사에 다시 들어가려고 한다.",
+        "혼자 일한 것을 후회하고 있다.",
+        "지금의 생활에 만족하고 있다."
+      ],
+      "answer": 3,
+      "explain": "He says '이제는 이 생활이 더 맞는 것 같아', so he is happy with his life now. Having no clients and regretting it were only at the start ('처음엔'), and he answers '응' to having no plans to return to a company."
     }
   ]
 }

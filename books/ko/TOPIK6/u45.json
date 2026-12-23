@@ -385,6 +385,44 @@
       ],
       "answer": 0,
       "explain": "The conclusion says endings show the relationship the speaker wants with the reader, so readers must read them too. The text does not argue that instructions should be made polite, says commands may provoke resistance, and uses the disposables slogans only as examples."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "수험생 여러분, 휴대 전화는 시험장에 반입할 수 없습니다."
+        }
+      ],
+      "k": "Woman: Attention, test takers: mobile phones may not be brought into the examination room.",
+      "options": [
+        "그럼 어디에 맡기고 들어가면 됩니까?",
+        "네, 책상 위에 올려 두고 풀겠습니다.",
+        "시험 중에 써도 된다니 편리하네요.",
+        "시험이 끝났으니 이제 켜도 되겠군요."
+      ],
+      "answer": 0,
+      "explain": "Phones are not allowed in, so asking where to leave them fits. Putting one on the desk or using it during the test breaks the rule, and the test has not begun."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n답안지는 몇 시까지 바꿀 수 있습니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "시험 시작 전에 안내해 드립니다. 시험은 열 시에 시작하여 열한 시 십 분에 끝납니다. 답안지 교체는 종료 십 분 전까지만 가능하니, 필요하신 분은 조용히 손을 드십시오. 종료 종이 울린 뒤에 답을 적으면 부정행위로 처리됩니다. 화장실은 시험 시작 삼십 분 뒤부터 다녀오실 수 있습니다."
+        }
+      ],
+      "k": "Man: Here are some instructions before the test. The test begins at ten o'clock and ends at eleven ten. Answer sheets can be replaced only until ten minutes before the end, so if you need one, please raise your hand quietly. Writing answers after the final bell will be treated as cheating. You may go to the restroom from thirty minutes after the test begins.",
+      "options": [
+        "열한 시 십 분까지",
+        "열한 시까지",
+        "열 시 삼십 분까지",
+        "열 시 오십 분까지"
+      ],
+      "answer": 1,
+      "explain": "The test ends at 11:10 and sheets can be changed until ten minutes before the end ('종료 십 분 전까지만'), so until 11:00. 11:10 is the end of the test, and 10:30 is when restroom visits start."
     }
   ]
 }

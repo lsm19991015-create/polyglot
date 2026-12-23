@@ -379,6 +379,48 @@
       ],
       "answer": 2,
       "explain": "The last paragraph says that if the writer can be of help to the village, however small, that is enough. The writer began a month ago, the equipment is limited to a blood-pressure monitor and a stethoscope, and the village head gave potatoes and vegetables."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "작은 힘이나마 보태고 싶어서 찾아왔습니다."
+        }
+      ],
+      "k": "Man: I came because I want to help, even if only in a small way.",
+      "options": [
+        "이렇게 와 주신 것만으로도 큰 힘이 됩니다.",
+        "도와주실 수 없다니 어쩔 수 없지요.",
+        "그렇게 힘이 세시다니 정말 부럽습니다.",
+        "네, 제가 곧 도와드리러 가겠습니다."
+      ],
+      "answer": 0,
+      "explain": "'작은 힘이나마' is a humble offer of help, so grateful words fit. The man is not refusing, '힘' here means help and not muscle, and it is the man, not the listener, who has come to help."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 섬에 남기로 한 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "육지의 큰 병원에서 좋은 조건을 제안했는데도 섬에 남기로 하셨다면서요?"
+        },
+        {
+          "s": "남",
+          "t": "네, 월급이야 비교가 안 되지요. 그런데 이 섬에 의사라고는 저 하나뿐이에요. 지난겨울 배가 끊겼을 때 한밤중에 쓰러진 어르신이 계셨는데, 그 뒤로는 떠난다는 말이 안 나오더군요."
+        }
+      ],
+      "k": "Woman: I hear a big hospital on the mainland offered you good terms, but you decided to stay on the island?\nMan: Yes. The pay, of course, is no comparison. But I'm the only doctor on this island. Last winter, when the boats had stopped, an elderly person collapsed in the middle of the night, and ever since then I haven't been able to bring myself to say I'm leaving.",
+      "options": [
+        "섬에서 받는 월급이 더 많아서",
+        "자신이 떠나면 섬에 의사가 없어서",
+        "배가 끊겨 섬을 나갈 수 없어서",
+        "큰 병원에서 받아 주지 않아서"
+      ],
+      "answer": 1,
+      "explain": "'이 섬에 의사라고는 저 하나뿐이에요' is the reason: without the man there would be no doctor. The mainland pay is better, the boats stopped only for a time last winter, and the big hospital actually made an offer."
     }
   ]
 }

@@ -385,6 +385,60 @@
       ],
       "answer": 0,
       "explain": "The last card says 일본 사람이에요. 은행원이에요. — that is Yuki Tanaka. Maria is a nurse, Daniel a journalist and Tuya a cook."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "제임스 씨는 어느 나라 사람이에요?"
+        }
+      ],
+      "k": "Woman: James, what country are you from?",
+      "options": [
+        "저는 미국 사람이에요.",
+        "저는 요리사예요.",
+        "네, 제임스예요.",
+        "아니요, 저는 학생이에요."
+      ],
+      "answer": 0,
+      "explain": "She asks '어느 나라 사람이에요?' (what nationality), so naming a country, '미국 사람이에요', fits. '요리사예요' gives a job, '네, 제임스예요' only confirms a name, and a question with '어느' is not answered with '아니요'."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자의 직업이 뭐예요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "안녕하세요? 저는 왕밍이에요. 중국 사람이에요."
+        },
+        {
+          "s": "여",
+          "t": "안녕하세요? 저는 마리아예요."
+        },
+        {
+          "s": "남",
+          "t": "마리아 씨는 학생이에요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 저는 간호사예요. 왕밍 씨는요?"
+        },
+        {
+          "s": "남",
+          "t": "저는 기자예요."
+        }
+      ],
+      "k": "Man: Hello. I'm Wang Ming. I'm Chinese.\nWoman: Hello. I'm Maria.\nMan: Are you a student, Maria?\nWoman: No, I'm a nurse. And you, Wang Ming?\nMan: I'm a reporter.",
+      "options": [
+        "간호사",
+        "기자",
+        "학생",
+        "요리사"
+      ],
+      "answer": 1,
+      "explain": "The man says '저는 기자예요' at the end. '간호사' is the woman's job, '학생' is only what the man guessed about her, and '요리사' is not mentioned."
     }
   ]
 }

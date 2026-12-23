@@ -364,6 +364,60 @@
       ],
       "answer": 0,
       "explain": "The notice opens with 다음 안전 수칙을 꼭 확인해 주십시오 and lists safety rules about weather, rain, fire, insects and the dark. It says nothing about prices, a new opening or selling gear."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "밤에 추울까 봐 침낭을 하나 더 가져왔어요."
+        }
+      ],
+      "k": "Woman: I was worried it would be cold at night, so I brought one more sleeping bag.",
+      "options": [
+        "잘했어요. 일교차가 클 텐데.",
+        "그럼 침낭 없이 자야겠네요.",
+        "네, 어젯밤은 정말 추웠어요.",
+        "그걸 어디에서 잃어버렸어요?"
+      ],
+      "answer": 0,
+      "explain": "She brought an extra sleeping bag in case it is cold, so '잘했어요. 일교차가 클 텐데' (good, the temperature will drop a lot at night) fits. They have more sleeping bags, not none, and nothing was lost. She is talking about the coming night, not '어젯밤'."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 이제 무엇을 할 것입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "텐트는 차에 다 실었어요. 또 뭐가 필요할까요?"
+        },
+        {
+          "s": "여",
+          "t": "계곡 근처라서 벌레가 많을 텐데, 벌레 물린 데 바르는 약은 챙겼어요?"
+        },
+        {
+          "s": "남",
+          "t": "네, 구급약 상자에 넣었어요. 장작은 캠핑장에서 팔고요."
+        },
+        {
+          "s": "여",
+          "t": "저는 비가 올까 봐 좀 걱정이네요. 집에 들어가서 우산하고 여벌 옷을 가져올게요."
+        },
+        {
+          "s": "남",
+          "t": "네, 여기서 기다릴게요."
+        }
+      ],
+      "k": "Man: I've loaded the tent into the car. What else do we need?\nWoman: It's near a valley, so there'll be a lot of bugs. Did you pack the ointment for bug bites?\nMan: Yes, I put it in the first-aid box. And they sell firewood at the campsite.\nWoman: I'm a bit worried it might rain. I'll go back into the house and get umbrellas and spare clothes.\nMan: OK, I'll wait here.",
+      "options": [
+        "벌레 약을 사러 간다",
+        "우산과 옷을 가지러 간다",
+        "텐트를 차에 싣는다",
+        "장작을 준비한다"
+      ],
+      "answer": 1,
+      "explain": "She says '집에 들어가서 우산하고 여벌 옷을 가져올게요'. The medicine is already in the first-aid box, the tent is already in the car, and firewood is sold at the campsite."
     }
   ]
 }

@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "The post describes the park, playgrounds, gym, shops and transport around the complex and ends with 새 이웃 여러분, 반갑습니다!, so it introduces the neighborhood to new residents."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "제임스 씨는 어디에 사세요?"
+        }
+      ],
+      "k": "Woman: James, where do you live?",
+      "options": [
+        "학교 근처 기숙사에 살아요.",
+        "마트에서 과일을 사요.",
+        "작년에 이사했어요.",
+        "네, 우리 이웃이에요."
+      ],
+      "answer": 0,
+      "explain": "'어디에 사세요?' here is '살다' (to live), so '기숙사에 살아요' fits. '과일을 사요' is '사다' (to buy), '작년에 이사했어요' tells when, and '네' does not answer an '어디' question."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n맞는 것은 뭐예요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "새 동네는 어때요?"
+        },
+        {
+          "s": "여",
+          "t": "아주 편리해요. 집 앞에 마트하고 세탁소가 있어요."
+        },
+        {
+          "s": "남",
+          "t": "지하철역도 가까워요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 지하철역은 조금 멀어요. 걸어서 이십 분쯤 걸려요. 하지만 동네가 조용하고 이웃들도 친절해요."
+        }
+      ],
+      "k": "Man: How is your new neighborhood?\nWoman: It's very convenient. There's a supermarket and a dry cleaner's in front of my house.\nMan: Is the subway station close, too?\nWoman: No, the station is a bit far. It takes about twenty minutes on foot. But the neighborhood is quiet and the neighbors are kind.",
+      "options": [
+        "지하철역이 아주 가까워요.",
+        "집 앞에 세탁소가 있어요.",
+        "동네가 좀 시끄러워요.",
+        "집 앞에 미용실이 있어요."
+      ],
+      "answer": 1,
+      "explain": "She says '집 앞에 마트하고 세탁소가 있어요'. The station is '조금 멀어요', the neighborhood is '조용하고', and '미용실' is not mentioned."
     }
   ]
 }

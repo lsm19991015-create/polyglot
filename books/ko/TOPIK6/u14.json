@@ -379,6 +379,56 @@
       ],
       "answer": 1,
       "explain": "The fourth paragraph praises the faithful management of safety inspection records. Evidence for the private contracts was missing, inspection results were not shared across departments, and the estimates were written after the work."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "제출하신 서류를 검토한바 견적서가 누락되어 있습니다."
+        }
+      ],
+      "k": "Man: Upon reviewing the documents you submitted, we found that the written estimate is missing.",
+      "options": [
+        "빠진 서류가 없다니 마음이 놓입니다.",
+        "죄송합니다. 바로 챙겨서 다시 내겠습니다.",
+        "그럼 견적서는 빼고 제출하겠습니다.",
+        "검토를 언제 시작하실 예정입니까?"
+      ],
+      "answer": 1,
+      "explain": "'견적서가 누락되어 있습니다' means a document is missing, so apologizing and supplying it fits. Something is missing, it is needed rather than to be left out, and the review is already done ('검토한바')."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 지적한 문제는 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 지붕 공사는 왜 입찰 없이 수의계약으로 진행했습니까?"
+        },
+        {
+          "s": "남",
+          "t": "비가 새서 급히 고쳐야 했습니다. 긴급한 경우에는 규정에도 허용되어 있고요."
+        },
+        {
+          "s": "여",
+          "t": "그 규정은 압니다. 제가 지적하는 건 긴급했다는 증빙이 서류에 없다는 점입니다."
+        },
+        {
+          "s": "남",
+          "t": "당시에 찍은 사진과 보고서가 있습니다. 오늘 안으로 내겠습니다."
+        }
+      ],
+      "k": "Woman: Why was this roof work done under a private contract without bidding?\nMan: The roof was leaking and had to be fixed urgently. The rules allow it in an emergency.\nWoman: I know that rule. What I'm pointing out is that there is no proof in the file that it was urgent.\nMan: We have photos taken at the time and a report. I'll submit them by the end of today.",
+      "options": [
+        "규정에서 금지한 방식으로 계약했다.",
+        "지붕 공사에 돈을 너무 많이 썼다.",
+        "급한 공사였음을 증명할 자료가 없다.",
+        "공사를 마친 뒤에도 비가 새고 있다."
+      ],
+      "answer": 2,
+      "explain": "'긴급했다는 증빙이 서류에 없다는 점' is the point. The woman accepts that the rules allow this kind of contract ('그 규정은 압니다'), the cost is not discussed, and the leak was the reason for the work, not a result."
     }
   ]
 }

@@ -391,6 +391,44 @@
       ],
       "answer": 3,
       "explain": "Two adult all-day passes cost 54,000 won each, 108,000 won in total, and a child under 3 is free. 148,000원 wrongly adds a children's pass, and 162,000원 counts three adults."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "어른 한 명하고 다섯 살 아이 한 명인데 입장료가 얼마예요?"
+        }
+      ],
+      "k": "Man: It's one adult and one five-year-old child. How much is the admission?",
+      "options": [
+        "두 분 다 어린이시니까 표가 필요 없습니다.",
+        "오전 아홉 시에 개장해서 여섯 시에 닫습니다.",
+        "놀이기구는 키가 작은 아이는 탈 수 없습니다.",
+        "아이는 무료라서 만 원만 내시면 됩니다."
+      ],
+      "answer": 3,
+      "explain": "He asks about the price, so '아이는 무료라서 만 원만 내시면 됩니다' answers him. One of the two is an adult, so '두 분 다 어린이' is wrong. Opening hours and height limits for rides do not tell him the price."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n들은 내용과 같은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "미술관 요금을 안내해 드리겠습니다. 정가는 성인 만 이천 원, 청소년 팔천 원이고, 일곱 살 미만 어린이는 무료입니다. 스무 명 이상 단체는 이십 퍼센트를 할인해 드리지만, 다른 할인과 중복해서 받으실 수 없습니다. 학생 할인을 받으실 분은 표를 사실 때 학생증을 제시해 주십시오."
+        }
+      ],
+      "k": "Woman: Here is the information on museum fees. The regular price is 12,000 won for adults and 8,000 won for teenagers, and children under seven are free. Groups of twenty or more get a 20 percent discount, but it cannot be combined with other discounts. If you want the student discount, please show your student ID when you buy your ticket.",
+      "options": [
+        "여섯 살 아이는 돈을 안 낸다.",
+        "청소년은 무료로 들어갈 수 있다.",
+        "단체는 다른 할인도 같이 받는다.",
+        "학생증이 없어도 할인을 받는다."
+      ],
+      "answer": 0,
+      "explain": "'일곱 살 미만 어린이는 무료' means children under seven are free, so a six-year-old pays nothing. Teenagers pay 8,000 won, the group discount cannot be combined with others, and a student ID must be shown for the student discount."
     }
   ]
 }

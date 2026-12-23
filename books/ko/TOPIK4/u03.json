@@ -352,6 +352,56 @@
       ],
       "answer": 0,
       "explain": "The speaker saw the younger sibling's past dislike and now sees a contrasting taste, so -더니. -았/었더니 is for the speaker's own action, and 싫어하는 탓에 states a negative cause."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "지훈 씨, 헬스장에 다니더니 눈에 띄게 달라졌네요."
+        }
+      ],
+      "k": "Woman: Jihoon, you've changed noticeably since you started going to the gym.",
+      "options": [
+        "그래요? 근육이 좀 늘기는 했어요.",
+        "네, 헬스장이 어디에 있는지 몰라요.",
+        "맞아요. 운동을 한 번도 안 했거든요.",
+        "아니요, 회원권을 아직 안 샀어요."
+      ],
+      "answer": 0,
+      "explain": "She notices a change after he started going to the gym, so '근육이 좀 늘기는 했어요' answers her naturally. He already goes there, so not knowing where it is, never having exercised or not yet having a membership all clash with what she says."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 남자에게 무엇을 권합니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "요즘 식단 조절을 했더니 체중은 줄었는데 자꾸 피곤해요."
+        },
+        {
+          "s": "여",
+          "t": "식사량을 너무 줄이신 거 아니에요? 단백질은 충분히 드세요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 주로 샐러드만 먹고 있어요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 근육까지 빠져요. 끼니마다 달걀이나 생선을 꼭 챙겨 드세요."
+        }
+      ],
+      "k": "Man: I've been watching my diet lately, and I've lost weight, but I keep feeling tired.\nWoman: Haven't you cut down on food too much? Are you getting enough protein?\nMan: No, I mostly just eat salad.\nWoman: Then you'll lose muscle too. Make sure you have eggs or fish at every meal.",
+      "options": [
+        "식사량을 더 줄이는 것",
+        "단백질이 든 음식을 먹는 것",
+        "유산소 운동을 시작하는 것",
+        "샐러드를 더 자주 먹는 것"
+      ],
+      "answer": 1,
+      "explain": "She tells him '끼니마다 달걀이나 생선을 꼭 챙겨 드세요' after asking about protein, so she recommends food with protein. She thinks he already eats too little, sees eating only salad as the problem, and never mentions cardio."
     }
   ]
 }

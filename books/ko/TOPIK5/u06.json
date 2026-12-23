@@ -379,6 +379,56 @@
       ],
       "answer": 2,
       "explain": "The text says that saving what is left usually leaves nothing, so saving first treats the money as not existing. Interest rates, taxes and skipping the account book are not given as reasons."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "동창한테 빌려준 십만 원, 벌써 일 년이 넘었는데 아직도 못 받았어?"
+        }
+      ],
+      "k": "Woman: That 100,000 won you lent an old classmate, it's been over a year. Still haven't got it back?",
+      "options": [
+        "응, 다음 달까지 꼭 갚을게.",
+        "아니, 이자까지 더 빌려야 해.",
+        "응, 그냥 없는 돈인 셈 치려고.",
+        "아니, 처음부터 안 갚으려고 했어."
+      ],
+      "answer": 2,
+      "explain": "Asked whether he still has not been repaid, the lender can say he will treat it as money he never had: '없는 돈인 셈 치려고'. '갚을게', '더 빌려야 해' and '안 갚으려고 했어' are all things the borrower would say, not the person who lent the money."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 남자에게 권한 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "이번 달에도 또 적자야. 월급이 280만 원인데 지출이 300만 원이나 돼."
+        },
+        {
+          "s": "여",
+          "t": "가계부 좀 보자. 고정비가 150만 원, 식비가 60만 원…… 그런데 이 옷값 40만 원은 뭐야?"
+        },
+        {
+          "s": "남",
+          "t": "그건 할인한다기에 나도 모르게 그만……."
+        },
+        {
+          "s": "여",
+          "t": "전형적인 충동구매네. 고정비는 당장 줄이기 어려우니까, 사고 싶은 게 생기면 사흘만 기다렸다가 결정해 봐. 옷만 안 샀어도 20만 원은 남았겠다."
+        }
+      ],
+      "k": "Man: I'm in the red again this month. My salary is 2.8 million won, but my spending comes to 3 million.\nWoman: Let me see your household accounts. Fixed costs 1.5 million, food 600,000... but what's this 400,000 for clothes?\nMan: That... they were on sale and before I knew it...\nWoman: A classic impulse buy. Fixed costs are hard to cut right away, so when you want something, try waiting just three days before deciding. If you hadn't bought the clothes, you'd have 200,000 left over.",
+      "options": [
+        "고정비를 이번 달부터 줄이는 것",
+        "할인할 때 필요한 옷을 사 두는 것",
+        "식비를 40만 원으로 낮추는 것",
+        "며칠 생각해 본 뒤에 물건을 사는 것"
+      ],
+      "answer": 3,
+      "explain": "She advises '사고 싶은 게 생기면 사흘만 기다렸다가 결정해 봐', that is, thinking for a few days before buying. She says fixed costs are hard to cut right away, calls the discounted clothes an impulse buy, and 400,000 won is what he spent on clothes, not a target for food."
     }
   ]
 }

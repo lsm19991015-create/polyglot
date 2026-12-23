@@ -358,6 +358,56 @@
       ],
       "answer": 0,
       "explain": "회의가 늦게 끝나서 … 비가 와서 길이 많이 막혀요: the meeting ran late and the roads are jammed. She does not mention missing a bus, oversleeping or not knowing the way."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "오래 기다렸지요? 늦어서 정말 미안해요."
+        }
+      ],
+      "k": "Man: You waited a long time, didn't you? I'm really sorry I'm late.",
+      "options": [
+        "축하해요. 정말 잘됐어요.",
+        "네, 내일은 일찍 일어날 거예요.",
+        "괜찮아요. 저도 방금 왔어요.",
+        "아니요, 신호등이 없어요."
+      ],
+      "answer": 2,
+      "explain": "The man apologises for being late, so '괜찮아요. 저도 방금 왔어요' is the natural way to accept it. '축하해요' is for good news, getting up early tomorrow is about the other person's own plan, and the traffic light has nothing to do with an apology."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 왜 전화를 안 받았어요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "왜 이렇게 늦었어요? 전화도 안 받아서 걱정했어요."
+        },
+        {
+          "s": "남",
+          "t": "죄송해요. 사거리에서 사고가 나서 길이 많이 막혔어요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 전화는 왜 안 받았어요?"
+        },
+        {
+          "s": "남",
+          "t": "배터리가 없어서 휴대폰이 꺼졌어요. 다음에는 일찍 출발할게요."
+        }
+      ],
+      "k": "Woman: Why are you so late? You didn't answer your phone either, so I was worried.\nMan: I'm sorry. There was an accident at the intersection, so the traffic was terrible.\nWoman: Then why didn't you answer the phone?\nMan: The battery ran out and my phone went off. Next time I'll leave early.",
+      "options": [
+        "휴대폰을 잃어버려서",
+        "운전하고 있어서",
+        "버스가 시끄러워서",
+        "휴대폰이 꺼져서"
+      ],
+      "answer": 3,
+      "explain": "The man says '배터리가 없어서 휴대폰이 꺼졌어요', so his phone was off. He does not say that he lost it, was driving or was on a noisy bus; the accident explains only why he was late."
     }
   ]
 }

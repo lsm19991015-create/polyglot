@@ -352,6 +352,56 @@
       ],
       "answer": 0,
       "explain": "The third paragraph says experts value small gatherings where neighbors greet and eat together. Moving, new furniture and lunch box discounts are mentioned in other contexts or not at all as help against loneliness."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "혼자 사는 사람이 늘어남에 따라 마트에도 소포장 상품이 많아졌더라고요."
+        }
+      ],
+      "k": "Woman: As more people live alone, supermarkets have started carrying more small packs, I've noticed.",
+      "options": [
+        "맞아요. 양이 너무 많아서 혼자 다 못 먹어요.",
+        "맞아요. 조금씩 살 수 있어서 남길 일이 없어요.",
+        "맞아요. 요즘은 가족이 많은 집이 대부분이에요.",
+        "맞아요. 혼자 사는 사람이 줄어서 걱정이에요."
+      ],
+      "answer": 1,
+      "explain": "She talks about small packs for people living alone, and being able to buy a little at a time without leftovers is their benefit. '양이 너무 많아서' is the opposite of a small pack, and the replies about mostly large families or fewer people living alone contradict what she says."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 공유 주택을 좋아하는 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "공유 주택에서 살아 보니까 어때? 불편하지 않아?"
+        },
+        {
+          "s": "여",
+          "t": "부엌을 같이 쓰는 건 좀 불편해. 그래도 저녁마다 안부를 묻는 사람이 있어서 좋아."
+        },
+        {
+          "s": "남",
+          "t": "원룸에 살 때는 외롭다고 했잖아."
+        },
+        {
+          "s": "여",
+          "t": "응, 관리비는 거기가 더 쌌는데 다시 돌아가고 싶지는 않아."
+        }
+      ],
+      "k": "Man: How is it, living in a shared house? Isn't it inconvenient?\nWoman: Sharing the kitchen is a bit inconvenient. Still, it's nice to have people who ask how I am every evening.\nMan: You said you were lonely when you lived in a studio.\nWoman: Yes. The maintenance fee was lower there, but I don't want to go back.",
+      "options": [
+        "관리비가 원룸보다 싸서",
+        "부엌을 혼자 쓸 수 있어서",
+        "안부를 물어 주는 사람이 있어서",
+        "집에서 회사까지 가까워서"
+      ],
+      "answer": 2,
+      "explain": "She says '저녁마다 안부를 묻는 사람이 있어서 좋아'. The maintenance fee was lower in the studio, the kitchen is shared and that is the inconvenient part, and the distance to work is not mentioned."
     }
   ]
 }

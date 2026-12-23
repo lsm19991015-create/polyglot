@@ -385,6 +385,56 @@
       ],
       "answer": 3,
       "explain": "One apple is 1,500 won, so two apples are 3,000 won (삼천 원)."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "아저씨, 이 딸기 얼마예요?"
+        }
+      ],
+      "k": "Woman: Excuse me, sir, how much are these strawberries?",
+      "options": [
+        "다섯 개예요.",
+        "네, 딸기예요.",
+        "오천 원이에요.",
+        "두 개 주세요."
+      ],
+      "answer": 2,
+      "explain": "'얼마예요?' asks the price, so '오천 원이에요' fits. '다섯 개예요' gives a number of items, '네, 딸기예요' only confirms what it is, and '두 개 주세요' is what a customer says, not the seller."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 배를 몇 개 사요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "아저씨, 사과 세 개하고 배 두 개 주세요."
+        },
+        {
+          "s": "남",
+          "t": "네, 사과 세 개, 배 두 개요."
+        },
+        {
+          "s": "여",
+          "t": "아, 배는 한 개 주세요. 그리고 귤 다섯 개도 주세요."
+        },
+        {
+          "s": "남",
+          "t": "네, 여기 있어요."
+        }
+      ],
+      "k": "Woman: Three apples and two pears, please, sir.\nMan: OK, three apples and two pears.\nWoman: Oh, just one pear, please. And five tangerines too.\nMan: OK, here you are.",
+      "options": [
+        "두 개",
+        "세 개",
+        "다섯 개",
+        "한 개"
+      ],
+      "answer": 3,
+      "explain": "At first she says '배 두 개', but then she changes it: '아, 배는 한 개 주세요'. '세 개' is the number of apples and '다섯 개' the number of tangerines."
     }
   ]
 }

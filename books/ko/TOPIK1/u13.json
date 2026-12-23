@@ -358,6 +358,60 @@
    ],
    "answer": 3,
    "explain": "He writes 서울에는 차가 너무 많아요. He drove well in Brazil, so it is not that he never learned."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and choose the best reply.",
+   "script": [
+    {
+     "s": "여",
+     "t": "피아노를 잘 쳐요?"
+    }
+   ],
+   "k": "Woman: Do you play the piano well?",
+   "options": [
+    "네, 축구를 잘해요.",
+    "아니요, 피아노가 아니에요.",
+    "네, 노래방에 갔어요.",
+    "아니요, 잘 못 쳐요."
+   ],
+   "answer": 3,
+   "explain": "She asks about piano skill, so '아니요, 잘 못 쳐요' (I can't play well) fits. '축구를 잘해요' is about soccer, '피아노가 아니에요' says what a thing is not, and '노래방에 갔어요' is about a place the speaker went to."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and answer the question.\n두 사람은 토요일에 뭐 해요?",
+   "script": [
+    {
+     "s": "남",
+     "t": "미나 씨, 토요일에 같이 테니스 쳐요."
+    },
+    {
+     "s": "여",
+     "t": "미안해요. 저는 테니스를 못 쳐요."
+    },
+    {
+     "s": "남",
+     "t": "그럼 농구는요?"
+    },
+    {
+     "s": "여",
+     "t": "농구도 잘 못해요. 하지만 축구는 잘해요."
+    },
+    {
+     "s": "남",
+     "t": "좋아요. 그럼 우리 축구를 해요."
+    }
+   ],
+   "k": "Man: Mina, let's play tennis together on Saturday.\nWoman: Sorry. I can't play tennis.\nMan: Then how about basketball?\nWoman: I'm not good at basketball, either. But I'm good at soccer.\nMan: Great. Then let's play soccer.",
+   "options": [
+    "축구를 해요.",
+    "농구를 해요.",
+    "테니스를 쳐요.",
+    "스키를 타요."
+   ],
+   "answer": 0,
+   "explain": "In the end the man says '그럼 우리 축구를 해요'. The woman can't play tennis ('못 쳐요') and is not good at basketball ('잘 못해요'). '스키' is not mentioned."
   }
  ]
 }

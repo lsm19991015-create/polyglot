@@ -379,6 +379,56 @@
       ],
       "answer": 2,
       "explain": "The last section says both sides agreed to split the cost of the mat equally. They had tried direct talks several times before, the upstairs resident ended up willing to apologize sincerely, and the report stresses that the mediator did not hand down a verdict."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "양쪽이 저렇게 막무가내로 나오는데야 저도 조정할 방법이 없습니다."
+        }
+      ],
+      "k": "Man: When both sides are being this unreasonable, even I have no way to mediate.",
+      "options": [
+        "두 분이 벌써 화해하셨다니 마음이 놓입니다.",
+        "양쪽이 조금씩 양보한 덕분에 잘 풀렸군요.",
+        "그럼 이제 합의서에 서명만 하면 되겠네요.",
+        "그래도 절충안을 한번 내 보시면 어떨까요?"
+      ],
+      "answer": 3,
+      "explain": "The man is at a loss because neither side gives way, so suggesting a compromise plan fits. The other replies assume that the two sides have made up, conceded or reached agreement."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n윗집에서 소리가 난 까닭은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "윗집에서 밤마다 쿵쿵거린다더니, 가서 따졌어요?"
+        },
+        {
+          "s": "남",
+          "t": "따지기로 들면 할 말이 산더미였는데, 귤 한 봉지 들고 올라가 봤어요. 아이가 다리를 다쳐서 목발을 짚고 다니더라고요."
+        },
+        {
+          "s": "여",
+          "t": "아, 그 소리였구나. 그래서요?"
+        },
+        {
+          "s": "남",
+          "t": "사정도 모르고 속으로 욕한 게 부끄러워서, 그냥 빨리 나으라고 하고 내려왔어요."
+        }
+      ],
+      "k": "Woman: You said there was thumping from upstairs every night. Did you go and complain?\nMan: If I'd set out to complain, I had a mountain of things to say, but I went up with a bag of tangerines. It turned out their child had hurt a leg and was getting around on crutches.\nWoman: Oh, so that was the sound. And then?\nMan: I was ashamed of having cursed them in my mind without knowing the situation, so I just told the child to get well soon and came back down.",
+      "options": [
+        "아이가 목발을 짚고 다녀서",
+        "아이가 밤늦게까지 뛰어놀아서",
+        "윗집에서 집을 고치고 있어서",
+        "윗집에 손님들이 자주 찾아와서"
+      ],
+      "answer": 0,
+      "explain": "'아이가 다리를 다쳐서 목발을 짚고 다니더라고요' explains the thumping. A child with a hurt leg was not running around, and repairs or guests are not mentioned."
     }
   ]
 }

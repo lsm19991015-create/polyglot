@@ -352,6 +352,56 @@
       ],
       "answer": 0,
       "explain": "The second paragraph says a two-week trial operation was agreed. The delay caused no big setback, the training was on the second day, and the next trip's details are still to be confirmed."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "안 그래도 전화하려던 차에 마침 연락을 주셨네요."
+        }
+      ],
+      "k": "Man: You've contacted me just as I was about to call you.",
+      "options": [
+        "그래요? 무슨 일로 전화하려고 하셨어요?",
+        "그래요? 왜 전화를 안 받으셨어요?",
+        "그래요? 전화번호를 잘못 누르셨나 봐요.",
+        "그래요? 아까 전화했을 때 뭐라고 하셨죠?"
+      ],
+      "answer": 0,
+      "explain": "He was about to call but had not yet done so ('전화하려던 차에'), so asking what it was about is natural. He did not miss a call, dial a wrong number, or say anything in an earlier call."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 오늘 무엇을 먼저 할 것입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "출장은 잘 다녀오셨어요? 피곤하시죠?"
+        },
+        {
+          "s": "남",
+          "t": "비행기가 세 시간이나 지연돼서 새벽에 도착했어요. 그래도 계약은 잘 끝났어요."
+        },
+        {
+          "s": "여",
+          "t": "축하드려요. 영수증은 오늘까지 내셔야 정산이 된대요."
+        },
+        {
+          "s": "남",
+          "t": "아, 그럼 보고서는 내일 쓰고 그것부터 정리해야겠네요."
+        }
+      ],
+      "k": "Woman: Did your business trip go well? You must be tired.\nMan: The plane was delayed by three hours, so I got in before dawn. But the contract was wrapped up nicely.\nWoman: Congratulations. They say you have to hand in your receipts today to be reimbursed.\nMan: Oh, then I'll write the report tomorrow and sort those out first.",
+      "options": [
+        "출장 보고서를 작성한다.",
+        "영수증을 정리해서 낸다.",
+        "계약서에 서명을 받는다.",
+        "항공사에 지연을 항의한다."
+      ],
+      "answer": 1,
+      "explain": "The receipts are due today and he says '그것부터 정리해야겠네요', where '그것' is the receipts. The report is put off until tomorrow, the contract is already done, and he does not say he will complain to the airline."
     }
   ]
 }

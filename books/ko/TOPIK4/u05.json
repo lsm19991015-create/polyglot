@@ -352,6 +352,56 @@
       ],
       "answer": 2,
       "explain": "The share of blame in an accident is the 과실 ratio. 보험금, 수리비 and 보상 are about money or compensation, not fault."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "제가 후진할 때 뒤만 잘 봤더라면 사고가 안 났을 텐데요."
+        }
+      ],
+      "k": "Woman: If only I had looked behind me properly when I was backing up, the accident wouldn't have happened.",
+      "options": [
+        "그래도 다친 사람이 없어서 다행이에요.",
+        "뒤를 잘 보신 덕분에 사고를 피했네요.",
+        "다음에는 앞만 보고 후진하세요.",
+        "사고가 안 나서 정말 다행이에요."
+      ],
+      "answer": 0,
+      "explain": "'봤더라면 … 안 났을 텐데요' regrets something that really happened: she did not look and there was an accident. So '그래도 다친 사람이 없어서 다행이에요' comforts her. Saying the accident was avoided or did not happen contradicts this, and backing up while looking only ahead is dangerous advice."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 가장 먼저 해야 할 일은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "주차장에 세워 둔 차가 긁혔는데요. 보험 접수를 하려면 뭐가 필요한가요?"
+        },
+        {
+          "s": "남",
+          "t": "상대방 연락처는 받으셨어요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 누가 그랬는지도 몰라요. 그런데 블랙박스가 켜져 있었어요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 그 영상부터 확인해서 보내 주세요. 수리비 서류는 나중에 내셔도 됩니다."
+        }
+      ],
+      "k": "Woman: My car got scratched while it was parked in the lot. What do I need to file an insurance claim?\nMan: Did you get the other person's contact details?\nWoman: No, I don't even know who did it. But my dashcam was on.\nMan: Then please check that video first and send it to us. You can hand in the repair cost documents later.",
+      "options": [
+        "수리비 서류를 제출한다.",
+        "블랙박스 영상을 확인한다.",
+        "상대방에게 전화를 건다.",
+        "차를 수리하러 간다."
+      ],
+      "answer": 1,
+      "explain": "The man says '그 영상부터 확인해서 보내 주세요', and '부터' marks the first thing to do. The repair documents can come later ('나중에 내셔도 됩니다'), she does not know who did it so she cannot call, and he does not tell her to go for repairs."
     }
   ]
 }

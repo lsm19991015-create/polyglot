@@ -358,6 +358,44 @@
       ],
       "answer": 1,
       "explain": "The notice welcomes new residents and lists the dormitory rules on entry, curfew, cooking, noise and rubbish. It says nothing about class times, kitchen fees or introducing the supervisor."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "룸메이트가 자고 있는데 저는 숙제를 해야 해요."
+        }
+      ],
+      "k": "Man: My roommate is asleep, but I have to do my homework.",
+      "options": [
+        "일찍 일어나도록 깨워 주세요.",
+        "깨지 않도록 조용히 하세요.",
+        "숙제를 벌써 다 냈군요.",
+        "침대가 아주 편하네요."
+      ],
+      "answer": 1,
+      "explain": "The roommate is asleep, so '깨지 않도록 조용히 하세요' (be quiet so they don't wake up) is good advice. Waking the roommate up, homework already handed in and a comfortable bed do not match the situation."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n토요일에 외박하고 싶은 학생은 언제까지 신청서를 내야 해요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "새로 입사한 학생 여러분, 기숙사 규칙을 알려 드리겠습니다. 문은 밤 열한 시에 닫힙니다. 그 이후에는 카드키가 있어도 들어올 수 없습니다. 외박하려면 하루 전까지 신청서를 내야 합니다. 세탁실은 밤 열 시까지 쓸 수 있고, 방에서는 취사를 하면 안 됩니다."
+        }
+      ],
+      "k": "Woman: To all students who have just moved in, let me tell you the dormitory rules. The door closes at eleven at night. After that, you cannot come in even with a key card. If you want to stay out overnight, you must hand in a form at least one day before. The laundry room is open until ten at night, and you must not cook in your rooms.",
+      "options": [
+        "토요일까지",
+        "목요일까지",
+        "금요일까지",
+        "일요일까지"
+      ],
+      "answer": 2,
+      "explain": "The form is due '하루 전까지'. One day before Saturday is Friday, so Saturday or Sunday is too late, and it does not have to be in by Thursday."
     }
   ]
 }

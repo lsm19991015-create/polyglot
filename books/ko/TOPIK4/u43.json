@@ -352,6 +352,56 @@
       ],
       "answer": 2,
       "explain": "The writer asks us to doubt rumors, meet people directly and remember our judgment may be wrong. The text says 'of course we cannot live putting off every judgment', and it does not say rumors are mostly true."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "새로 온 팀장님, 무서운 분이라고 소문이 났던데요."
+        }
+      ],
+      "k": "Woman: Rumor has it that the new team leader is a scary person.",
+      "options": [
+        "소문만 듣고서 판단하면 안 되죠.",
+        "소문이 났다고 해서 다 유명한 건 아니에요.",
+        "팀장님이 언제 오실지 아직 몰라요.",
+        "제가 직접 말한 소문이니까 믿지 마세요."
+      ],
+      "answer": 0,
+      "explain": "She judges the leader from a rumor, and '소문만 듣고서 판단하면 안 되죠' warns against that. Being famous is not the topic, the leader has already come ('새로 온'), and it makes no sense to spread a rumor oneself and then say not to believe it."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 이 대화 후에 무엇을 할 것입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "수아 씨가 회사를 그만둔다며? 인사도 안 하고 짐을 싸더라."
+        },
+        {
+          "s": "여",
+          "t": "그만두긴. 삼 층으로 자리를 옮기는 거야. 아까 본인한테 들었어."
+        },
+        {
+          "s": "남",
+          "t": "어떡하지? 나 벌써 민호 씨한테 말했는데."
+        },
+        {
+          "s": "여",
+          "t": "얼른 가서 아니라고 해. 짐 싸는 것만 보고 그렇게 말하면 어떡해."
+        }
+      ],
+      "k": "Man: I hear Sua is quitting? Sua was packing up without even saying goodbye.\nWoman: Not quitting at all. It's just a move to a desk on the third floor. I heard it from Sua just now.\nMan: Oh no. I've already told Minho.\nWoman: Hurry over and say it isn't true. You can't say that just because you saw someone packing.",
+      "options": [
+        "수아 씨의 짐을 삼 층으로 옮겨 준다.",
+        "민호 씨에게 사실을 바로잡아 준다.",
+        "수아 씨에게 작별 인사를 하러 간다.",
+        "본인에게 그만두는 이유를 물어본다."
+      ],
+      "answer": 1,
+      "explain": "She tells him '얼른 가서 아니라고 해', meaning to correct what he told Minho. Sua's things are moving to the third floor, but he is not asked to carry them, and since Sua is not quitting there is no farewell to say or reason to ask about."
     }
   ]
 }

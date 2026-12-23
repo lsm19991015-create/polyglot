@@ -379,6 +379,44 @@
       ],
       "answer": 1,
       "explain": "The article ends by stressing that the carrying-out of the promises after signing decides whether trust is built. It does not say strikes are frequent, that raising wages removes safety problems, or that talks always break down."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "협약서에 서명한 이상 양쪽 모두 약속을 지켜야 합니다."
+        }
+      ],
+      "k": "Woman: Now that we have signed the agreement, both sides must keep their promises.",
+      "options": [
+        "물론입니다. 합의한 내용은 반드시 이행하겠습니다.",
+        "맞습니다. 협상이 결렬됐으니 어쩔 수 없지요.",
+        "네, 서명은 조건을 좀 더 본 뒤에 하겠습니다.",
+        "그럼 한쪽만 약속을 지키면 된다는 말씀이군요."
+      ],
+      "answer": 0,
+      "explain": "The agreement is signed, so '합의한 내용은 반드시 이행하겠습니다' accepts the obligation. The talks did not break down, signing cannot be put off since it is done, and she said both sides, not one side."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n들은 내용과 같은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "한빛버스 노사가 오늘 새벽 임금 협상에 합의했습니다. 노조는 당초 8퍼센트 인상을, 사측은 3퍼센트를 제시했으나, 열네 시간에 걸친 협상 끝에 5퍼센트로 의견을 모았습니다. 이에 따라 노조는 오늘 아침으로 예정했던 파업을 철회했고, 버스는 첫차부터 정상적으로 운행되고 있습니다. 다만 운전기사의 휴식 시간을 늘리는 문제는 다음 달에 다시 논의하기로 했습니다."
+        }
+      ],
+      "k": "Man: Labour and management at Hanbit Bus reached a wage agreement early this morning. The union had originally asked for an 8 percent raise and management had offered 3 percent, but after fourteen hours of talks they settled on 5 percent. As a result, the union called off the strike planned for this morning, and buses have been running normally since the first service. However, the issue of longer breaks for drivers will be discussed again next month.",
+      "options": [
+        "임금은 노조가 요구한 만큼 오르게 됐다.",
+        "휴식 시간 문제는 아직 합의하지 못했다.",
+        "파업 때문에 아침에 버스가 다니지 않았다.",
+        "협상은 시작한 지 세 시간 만에 끝났다."
+      ],
+      "answer": 1,
+      "explain": "Longer breaks are to be '다음 달에 다시 논의하기로 했습니다', so that issue is unsettled. The raise is 5 percent, not the 8 the union wanted, the strike was called off and buses run normally, and the talks took fourteen hours."
     }
   ]
 }

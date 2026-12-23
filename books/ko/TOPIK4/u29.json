@@ -352,6 +352,56 @@
       ],
       "answer": 0,
       "explain": "The third paragraph asks non-presenters to turn their cameras off. The server expansion ends on Friday, a conference call is for three or more failures, and inquiries go to an extension number."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "죄송해요. 회의 도중에 접속이 끊겨서 뒷부분을 못 들었어요."
+        }
+      ],
+      "k": "Woman: I'm sorry. I got disconnected in the middle of the meeting and missed the last part.",
+      "options": [
+        "괜찮아요. 처음부터 끝까지 잘 들으셨네요.",
+        "괜찮아요. 회의는 내일 처음 시작하니까요.",
+        "괜찮아요. 녹화한 파일을 보내 드릴게요.",
+        "괜찮아요. 제 목소리가 작아서 그랬나 봐요."
+      ],
+      "answer": 2,
+      "explain": "She missed the last part, so offering the recording helps her. She did not hear everything, the meeting has already been held, and the cause was the lost connection ('접속이 끊겨서'), not a quiet voice."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 바로 무엇을 할 것입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "부장님, 제 말 들리세요? 화면은 보이는데 소리가 안 나요."
+        },
+        {
+          "s": "남",
+          "t": "저는 잘 들려요. 다른 분들도 괜찮다고 하시고요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 제 컴퓨터 문제인가 봐요. 나갔다가 다시 접속해 볼게요."
+        },
+        {
+          "s": "남",
+          "t": "그러세요. 그동안 저희는 자료를 훑어보고 있을게요."
+        }
+      ],
+      "k": "Woman: Sir, can you hear me? I can see the screen, but there's no sound.\nMan: I can hear you fine. The others say theirs is fine too.\nWoman: Then it must be my computer. I'll leave and try connecting again.\nMan: Go ahead. We'll look over the materials in the meantime.",
+      "options": [
+        "자료를 훑어본다.",
+        "화면을 공유한다.",
+        "컴퓨터를 고치러 간다.",
+        "회의에 다시 접속한다."
+      ],
+      "answer": 3,
+      "explain": "She says '나갔다가 다시 접속해 볼게요'. Looking over the materials is what the others will do while waiting, sharing a screen is not mentioned, and she blames her computer but does not say she will take it for repair."
     }
   ]
 }

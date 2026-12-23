@@ -364,6 +364,60 @@
       ],
       "answer": 0,
       "explain": "The notice says 신분증을 꼭 가져오세요 (be sure to bring your ID)."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "잃어버린 가방이 무슨 색이에요?"
+        }
+      ],
+      "k": "Man: What color is the bag you lost?",
+      "options": [
+        "네모난 모양이에요.",
+        "아주 큰 가방이에요.",
+        "까만색이에요.",
+        "네, 제 가방이에요."
+      ],
+      "answer": 2,
+      "explain": "'무슨 색이에요?' asks for a color, so '까만색이에요' fits. '네모난 모양' is a shape, '아주 큰 가방' is about size, and '네' does not answer a '무슨' question."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자의 배낭은 어떤 배낭이에요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "저, 어제 지하철에서 배낭을 잃어버렸어요."
+        },
+        {
+          "s": "남",
+          "t": "어떤 배낭이에요?"
+        },
+        {
+          "s": "여",
+          "t": "파란색이고, 하얀 줄무늬가 있어요. 안에 이어폰하고 회색 지갑이 있어요."
+        },
+        {
+          "s": "남",
+          "t": "잠깐만 기다리세요. 아, 이 배낭이에요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 맞아요. 감사합니다."
+        }
+      ],
+      "k": "Woman: Excuse me, I lost my backpack on the subway yesterday.\nMan: What kind of backpack is it?\nWoman: It's blue with white stripes. There are earphones and a gray wallet in it.\nMan: Just a moment, please. Oh, is it this backpack?\nWoman: Yes, that's it. Thank you.",
+      "options": [
+        "하얀색에 파란 줄무늬가 있어요.",
+        "회색에 하얀 줄무늬가 있어요.",
+        "파란색에 까만 줄무늬가 있어요.",
+        "파란색에 하얀 줄무늬가 있어요."
+      ],
+      "answer": 3,
+      "explain": "She says '파란색이고, 하얀 줄무늬가 있어요': the bag is blue and the stripes are white. '회색' is the color of the wallet inside, and '까만' is not mentioned."
     }
   ]
 }

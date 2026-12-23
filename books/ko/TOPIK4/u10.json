@@ -358,6 +358,56 @@
       ],
       "answer": 2,
       "explain": "The feature reports growing noise conflicts and ends with mediation and consideration for one another as the solution. The law, remote work and housing types are not the point."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "윗집이 공사하는 통에 며칠째 잠을 설쳤어요."
+        }
+      ],
+      "k": "Man: With all the construction at the upstairs neighbor's, I haven't slept properly for days.",
+      "options": [
+        "푹 주무셔서 그런지 얼굴이 좋아요.",
+        "며칠째 공사하시느라 힘드시겠어요.",
+        "그 정도면 화가 날 만도 하네요.",
+        "윗집이 조용한 편이라 다행이네요."
+      ],
+      "answer": 2,
+      "explain": "He has lost sleep for days because of the noise, so '화가 날 만도 하네요' shows sympathy. He did not sleep well, it is the upstairs neighbor and not he who is doing the work, and the neighbor is not quiet."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 관리사무소에 전화한 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "관리사무소죠? 아랫집인데요, 윗집에서 밤늦게 자꾸 쿵쿵거려요."
+        },
+        {
+          "s": "남",
+          "t": "불편하시겠어요. 저희가 윗집에 연락해 볼까요?"
+        },
+        {
+          "s": "여",
+          "t": "네. 직접 찾아가면 싸움이 될까 봐서요. 열 시 이후에만 조심해 달라고 해 주세요."
+        },
+        {
+          "s": "남",
+          "t": "알겠습니다. 바로 전하고 결과를 알려 드리겠습니다."
+        }
+      ],
+      "k": "Woman: Is this the management office? I live downstairs, and there's constant thumping from upstairs late at night.\nMan: That must be unpleasant. Shall we contact the people upstairs?\nWoman: Yes. I'm afraid it would turn into a fight if I went up myself. Please just ask them to be careful after ten.\nMan: I understand. I'll tell them right away and let you know how it goes.",
+      "options": [
+        "윗집 사람과 싸운 일을 사과하려고",
+        "공사가 언제 끝나는지 물어보려고",
+        "자기 집 소음에 대해 양해를 구하려고",
+        "윗집에 말을 대신 전해 달라고 부탁하려고"
+      ],
+      "answer": 3,
+      "explain": "She is afraid of a fight if she goes herself and asks '열 시 이후에만 조심해 달라고 해 주세요', so she wants the office to pass on her message. No fight has happened, construction is not mentioned, and the noise comes from upstairs, not from her home."
     }
   ]
 }

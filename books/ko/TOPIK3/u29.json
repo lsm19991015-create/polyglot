@@ -364,6 +364,44 @@
       ],
       "answer": 0,
       "explain": "The poster describes Bori and where she was lost, asks for information and offers a reward: the owner wants to find the dog. Nothing is for sale, and the shelter and the park are only mentioned in passing."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "저 강아지는 끊어진 목줄을 단 채 혼자 떨고 있네요."
+        }
+      ],
+      "k": "Man: That puppy is trembling all alone, with a broken leash still on.",
+      "options": [
+        "주인하고 산책하는 듯해요.",
+        "목줄을 새로 산 듯해요.",
+        "주인을 잃어버린 듯해요.",
+        "기분이 아주 좋은 듯해요."
+      ],
+      "answer": 2,
+      "explain": "'-(으)ㄴ 듯해요' gives a guess. A broken leash and a dog trembling alone suggest that it is lost, so '주인을 잃어버린 듯해요' fits. It is alone, so it is not on a walk with its owner. The leash is broken rather than new, and trembling does not suggest a good mood."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n강아지를 발견한 사람은 어떻게 해야 합니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "강아지를 찾습니다. 지난 일요일 저녁 한강 공원에서 세 살 된 갈색 강아지를 잃어버렸습니다. 이름은 콩이이고 꼬리 끝만 하얀색입니다. 낯을 많이 가려서 가까이 가면 도망갈 수 있습니다. 콩이를 발견하시면 잡으려고 하지 마시고 바로 저에게 전화해 주세요. 사례금을 드리겠습니다."
+        }
+      ],
+      "k": "Woman: I'm looking for my dog. Last Sunday evening I lost my three-year-old brown dog at the Han River park. Its name is Kong-i, and only the tip of its tail is white. It is very shy with strangers and may run away if you get close. If you find Kong-i, please don't try to catch it; call me right away. I'll give you a reward.",
+      "options": [
+        "강아지를 잡아서 데려온다.",
+        "강아지에게 먹이를 준다.",
+        "보호소에 먼저 연락한다.",
+        "여자에게 바로 전화한다."
+      ],
+      "answer": 3,
+      "explain": "She says '바로 저에게 전화해 주세요'. She asks people not to try to catch the dog because it may run away. Giving it food and contacting a shelter are not mentioned."
     }
   ]
 }

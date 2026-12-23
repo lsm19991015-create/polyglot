@@ -364,6 +364,60 @@
       ],
       "answer": 1,
       "explain": "신청: 3월 15일까지 학생회관 앞 부스로 오세요. The third floor on Wednesday evening is where the club meets, not where you sign up, and the poster mentions no e-mail."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "준호 씨는 취미가 뭐예요?"
+        }
+      ],
+      "k": "Woman: Junho, what's your hobby?",
+      "options": [
+        "친구가 만화책을 샀어요.",
+        "제 취미는 그림 그리기예요.",
+        "네, 관심이 있어요.",
+        "가끔 만나요."
+      ],
+      "answer": 1,
+      "explain": "She asks what the hobby is, so '제 취미는 그림 그리기예요' fits. '친구가 만화책을 샀어요' is about what a friend bought, '가끔 만나요' tells how often people meet, and '네' does not answer a '뭐' question."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n이 동아리는 캠핑을 얼마나 자주 가요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "우리 캠핑 동아리에 가입하세요. 회비는 한 달에 만 원이에요."
+        },
+        {
+          "s": "여",
+          "t": "캠핑을 자주 가요?"
+        },
+        {
+          "s": "남",
+          "t": "한 달에 한 번 가요. 그리고 매주 금요일에 모임이 있어요."
+        },
+        {
+          "s": "여",
+          "t": "저는 캠핑을 전혀 안 해 봤어요. 괜찮아요?"
+        },
+        {
+          "s": "남",
+          "t": "그럼요. 우리가 가르쳐 드릴 거예요."
+        }
+      ],
+      "k": "Man: Please join our camping club. The membership fee is 10,000 won a month.\nWoman: Do you go camping often?\nMan: We go once a month. And we have a meeting every Friday.\nWoman: I've never been camping at all. Is that OK?\nMan: Of course. We'll teach you.",
+      "options": [
+        "일주일에 한 번",
+        "일 년에 한 번",
+        "한 달에 한 번",
+        "한 달에 두 번"
+      ],
+      "answer": 2,
+      "explain": "Asked about camping, the man says '한 달에 한 번 가요'. Once a week is the meeting ('매주 금요일에 모임'), not camping. Once a year and twice a month are not mentioned."
     }
   ]
 }

@@ -328,6 +328,75 @@
       ],
       "answer": 2,
       "explain": "Being close to the station and the market describes the location: 위치가 좋아요. 남향 is about which way the home faces, 보증금 is a deposit, and 옵션 are built-in appliances. (Unit 10)"
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "영화가 곧 시작하는데 지금 어디예요?"
+        }
+      ],
+      "k": "Man: The movie is starting soon. Where are you now?",
+      "options": [
+        "미안해요. 아직 버스 안이에요.",
+        "네, 정말 재미있는 영화예요.",
+        "상영관은 어제 열었어요.",
+        "아니요, 후기를 읽었어요."
+      ],
+      "answer": 0,
+      "explain": "'지금 어디예요?' asks where the other person is, so '아직 버스 안이에요' with an apology is right. The others comment on the movie, say when the theatre opened, or mention reading reviews."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 왜 다음 달에 탁구를 안 배워요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "다음 달부터 탁구를 배우기로 했어요. 같이 배울래요?"
+        },
+        {
+          "s": "남",
+          "t": "재미있겠네요. 하지만 다음 달에는 장학금 서류 때문에 바빠요."
+        },
+        {
+          "s": "여",
+          "t": "그래요? 초급 강좌라서 어렵지 않아요."
+        },
+        {
+          "s": "남",
+          "t": "서류를 다 내고 나서 시작할게요. 저도 어렸을 때 탁구를 좋아했어요."
+        }
+      ],
+      "k": "Woman: I've decided to learn table tennis from next month. Do you want to learn with me?\nMan: That sounds fun. But next month I'll be busy because of my scholarship documents.\nWoman: Really? It's a beginner class, so it isn't hard.\nMan: I'll start after I've handed in all the documents. I liked table tennis when I was little, too.",
+      "options": [
+        "탁구를 싫어해서",
+        "서류를 준비해야 해서",
+        "강좌가 너무 어려워서",
+        "이미 정원이 다 차서"
+      ],
+      "answer": 1,
+      "explain": "The man says '장학금 서류 때문에 바빠요'. He liked table tennis as a child, the class is for beginners, and nobody says it is full."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n지금 할 수 있는 것은 무엇이에요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "안내 말씀 드립니다. 지금 비가 오기 때문에 마당에서 하는 체험 행사는 쉽니다. 그 대신 이 층 방에서 옛날 사진을 볼 수 있습니다. 비가 그치면 네 시부터 숲길을 산책하려고 합니다. 산책하실 분은 일 층으로 오세요."
+        }
+      ],
+      "k": "Woman: May I have your attention, please. Because it is raining now, the activities in the yard are not being held. Instead, you can see old photographs in the room on the second floor. If the rain stops, we plan to take a walk along the forest path from four. If you would like to join the walk, please come to the first floor.",
+      "options": [
+        "숲길 산책하기",
+        "마당에서 체험하기",
+        "옛날 사진 보기",
+        "사진 찍는 법 배우기"
+      ],
+      "answer": 2,
+      "explain": "Right now it is raining, and '이 층 방에서 옛날 사진을 볼 수 있습니다'. The walk is only from four if the rain stops, the yard activities are off, and no photo class is mentioned."
     }
   ]
 }

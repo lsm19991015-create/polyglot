@@ -358,6 +358,56 @@
       ],
       "answer": 2,
       "explain": "The column follows Yuna's training and ends with the belief that results come in proportion to effort. Height, the toughness of competition and injuries appear only as background."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이번 대회에서 우승하다니, 그동안 땀 흘린 만큼 결과가 나왔네."
+        }
+      ],
+      "k": "Woman: You won the tournament! The result matches all the sweat you put in.",
+      "options": [
+        "고마워. 힘들어도 훈련한 보람이 있어.",
+        "미안해. 다음 대회에는 꼭 우승할게.",
+        "그러게. 연습을 안 했는데 이겨서 놀랐어.",
+        "괜찮아. 졌지만 좋은 경험이 됐어."
+      ],
+      "answer": 0,
+      "explain": "She praises a win that came from hard work, so thanking her with '훈련한 보람이 있어' fits. Apologizing and promising to win next time, or saying '졌지만', means losing, and '연습을 안 했는데' contradicts '땀 흘린 만큼'."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 신인 선수를 처음부터 내보내지 않는 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "오늘 후반전에 들어간 신인 선수, 주전 못지않게 잘하던데요."
+        },
+        {
+          "s": "여",
+          "t": "네, 작년에 부상으로 반년이나 쉬었는데 재활을 정말 열심히 했어요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 다음 경기에는 처음부터 뛰게 하실 건가요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 아직 체력이 부족해서 당분간은 후반에만 내보낼 생각입니다."
+        }
+      ],
+      "k": "Man: The rookie who came on in the second half today played as well as any starter.\nWoman: Yes, the player was out for half a year with an injury last year but worked really hard at rehab.\nMan: Then will you have the rookie play from the start in the next match?\nWoman: No, the stamina isn't there yet, so for now I plan to use the rookie only in the second half.",
+      "options": [
+        "부상이 다시 심해져서",
+        "아직 체력이 충분하지 않아서",
+        "주전보다 실력이 부족해서",
+        "재활을 열심히 하지 않아서"
+      ],
+      "answer": 1,
+      "explain": "The coach says '아직 체력이 부족해서', so stamina is the reason. The injury was last year and nothing says it got worse, the man says the rookie plays '주전 못지않게', and she praises the hard work in rehab."
     }
   ]
 }

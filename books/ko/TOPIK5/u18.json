@@ -379,6 +379,56 @@
       ],
       "answer": 0,
       "explain": "The text reports damage from the heat wave and ends by urging adaptation and compensation. It says the phenomenon is not temporary, that price rises did not help farm income, and that southern farms are giving up apples."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이렇게 더운데도 불구하고 올해 복숭아는 작황이 꽤 좋다면서요?"
+        }
+      ],
+      "k": "Woman: I hear the peach crop is quite good this year in spite of all this heat?",
+      "options": [
+        "네, 수확을 거의 못 해서 걱정이에요.",
+        "네, 더위에 강한 품종으로 바꾼 덕분이에요.",
+        "아니요, 올해는 날씨가 시원한 편이에요.",
+        "아니요, 작년보다 생산량이 늘었어요."
+      ],
+      "answer": 1,
+      "explain": "She asks to confirm that the crop is good despite the heat, and '더위에 강한 품종으로 바꾼 덕분이에요' agrees and explains why. '수확을 거의 못 해서' contradicts '네', the weather is described as hot, and '아니요' does not go with increased output."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n올해 이 농가의 수확량이 줄어든 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "30년 전만 해도 사과는 대구가 대표 산지였는데, 지금은 이곳 강원도에서도 사과가 잘 자란다면서요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 기온이 오르면서 재배지가 계속 북상했거든요. 저도 5년 전까지는 배추를 키우다가 사과로 바꿨습니다. 여기는 일교차가 커서 색이 곱게 들어요."
+        },
+        {
+          "s": "남",
+          "t": "소득도 늘었겠네요."
+        },
+        {
+          "s": "여",
+          "t": "작년까지는요. 올해는 봄에 갑자기 추워져서 꽃이 많이 얼었어요. 수확량이 절반으로 줄어서, 값이 올랐는데도 남는 게 별로 없습니다."
+        }
+      ],
+      "k": "Man: Thirty years ago Daegu was the main apple-growing area, but now apples grow well here in Gangwon Province too, right?\nWoman: Yes, as temperatures rose, the growing area kept moving north. I grew cabbages myself until five years ago, then switched to apples. The temperature difference between day and night is big here, so they colour beautifully.\nMan: Your income must have gone up too.\nWoman: Until last year, yes. This spring it suddenly turned cold and a lot of the blossoms froze. The harvest was cut in half, so even though prices went up, there isn't much left over.",
+      "options": [
+        "여름에 폭염이 계속되어서",
+        "낮과 밤의 기온 차가 커서",
+        "봄에 추위로 꽃이 얼어서",
+        "배추에서 사과로 바꿔서"
+      ],
+      "answer": 2,
+      "explain": "She says '봄에 갑자기 추워져서 꽃이 많이 얼었어요' and then that the harvest was halved. A heat wave is not mentioned, the big temperature difference is an advantage that gives good colour, and the switch from cabbages was five years ago."
     }
   ]
 }

@@ -385,6 +385,56 @@
       ],
       "answer": 0,
       "explain": "The note says drama speech is a convention that shows status and relationships, so writers must balance rigor and understanding. It states the speech is not an exact transfer, and the traveler also uses 하오체 to the host, so it is not only for inferiors."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "날이 저물었으니 오늘 밤은 여기서 묵고 가시오."
+        }
+      ],
+      "k": "Man: It has grown dark, so do stay here for the night before you go on.",
+      "options": [
+        "고맙습니다. 하룻밤 신세를 지겠습니다.",
+        "지금 당장 떠나라니 너무하십니다.",
+        "네, 살펴 가십시오. 또 뵙겠습니다.",
+        "날이 밝았으니 어서 일어나십시오."
+      ],
+      "answer": 0,
+      "explain": "'묵고 가시오' invites a traveler to stay the night, so accepting with thanks fits. The man is not driving the traveler out, '살펴 가십시오' is said to someone leaving, and it is dusk, not dawn."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 이어서 무엇을 하겠습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "잠깐만요. 장군이 하인한테 '이리 오십시오'라고 하면 어떡해요?"
+        },
+        {
+          "s": "남",
+          "t": "죄송합니다, 감독님. 대본에는 '이리 오너라'인데 긴장해서 잘못 나왔습니다."
+        },
+        {
+          "s": "여",
+          "t": "대사는 다시 하면 되고요, 그보다 손목에 그 시계부터 푸세요. 사극에 손목시계라니요."
+        },
+        {
+          "s": "남",
+          "t": "앗, 바로 풀고 오겠습니다."
+        }
+      ],
+      "k": "Woman: Hold on. How can a general say \"please come here, sir\" to a servant?\nMan: I'm sorry, director. The script says \"come hither,\" but I was nervous and it came out wrong.\nWoman: We can redo the line. More importantly, take off that watch on your wrist first. A wristwatch in a historical drama!\nMan: Oh! I'll take it off right away.",
+      "options": [
+        "대본의 대사를 고친다.",
+        "손목시계를 푼다.",
+        "다른 의상으로 갈아입는다.",
+        "하인 역할을 연습한다."
+      ],
+      "answer": 1,
+      "explain": "The man answers '바로 풀고 오겠습니다' about the watch. The script is right and only the man's line was wrong, no change of costume is asked for, and the man plays the general, not the servant."
     }
   ]
 }

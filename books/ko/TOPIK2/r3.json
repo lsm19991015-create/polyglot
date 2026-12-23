@@ -328,6 +328,79 @@
       ],
       "answer": 0,
       "explain": "The text says 붓으로 한글을 써 봅니다. The school prepares the brushes and paper, so there is no separate fee, and the class is suggested to students who are interested in Korean culture. (Units 26, 30)"
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 근처에 현금인출기가 어디 있는지 아세요?"
+        }
+      ],
+      "k": "Woman: Do you know where there's an ATM near here?",
+      "options": [
+        "수수료가 좀 비싸요.",
+        "체크카드로 결제했어요.",
+        "저 편의점 안에 있어요.",
+        "통장을 집에 두고 왔어요."
+      ],
+      "answer": 2,
+      "explain": "'어디 있는지 아세요?' asks for a location, so '저 편의점 안에 있어요' (inside that convenience store) is right. The fee, paying by debit card and a bankbook left at home do not say where it is."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 이제 무엇을 할 거예요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "여보세요? 식당에 가는 길인데 길을 잘 모르겠어요."
+        },
+        {
+          "s": "여",
+          "t": "지금 어디에 계세요?"
+        },
+        {
+          "s": "남",
+          "t": "지하철역 이 번 출구 앞이에요."
+        },
+        {
+          "s": "여",
+          "t": "식당은 길 건너편이에요. 지하도로 건너오면 돼요. 저는 창가 자리에 앉아 있어요."
+        },
+        {
+          "s": "남",
+          "t": "네, 바로 갈게요."
+        }
+      ],
+      "k": "Man: Hello? I'm on my way to the restaurant, but I'm not sure of the way.\nWoman: Where are you now?\nMan: In front of Exit 2 of the subway station.\nWoman: The restaurant is across the street. Just come over through the underpass. I'm sitting by the window.\nMan: OK, I'll be right there.",
+      "options": [
+        "지하철로 갈아타요.",
+        "창가 자리를 예약해요.",
+        "역 앞에서 여자를 기다려요.",
+        "지하도로 길을 건너요."
+      ],
+      "answer": 3,
+      "explain": "The woman says '지하도로 건너오면 돼요' and the man answers '바로 갈게요'. He is already out of the station, the woman already has a window seat, and she is waiting at the restaurant."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n들은 내용과 같은 것은 무엇이에요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "하늘 독서실에서 알려 드립니다. 지금 승강기를 교체하는 중이라서 금요일까지 계단을 이용해 주세요. 불편을 드려 죄송합니다. 이번 주에 오시는 분께는 음료수 쿠폰을 한 장씩 드리겠습니다. 자리를 예약하려면 홈페이지를 이용하세요. 전화 예약은 받지 않습니다."
+        }
+      ],
+      "k": "Man: This is an announcement from Haneul Reading Room. The elevator is being replaced now, so please use the stairs until Friday. We are sorry for the inconvenience. We will give a drink coupon to everyone who comes this week. To book a seat, please use our website. We do not take bookings by phone.",
+      "options": [
+        "이번 주에 가면 쿠폰을 받아요.",
+        "금요일부터 문을 닫아요.",
+        "자리는 전화로 예약해요.",
+        "지금 승강기를 탈 수 있어요."
+      ],
+      "answer": 0,
+      "explain": "'이번 주에 오시는 분께는 음료수 쿠폰을 한 장씩 드리겠습니다' matches. The reading room does not close, bookings are made on the website, and the elevator is being replaced."
     }
   ]
 }

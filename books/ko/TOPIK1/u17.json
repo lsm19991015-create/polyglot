@@ -391,6 +391,56 @@
    ],
    "answer": 1,
    "explain": "The letter says 수아는 영어를 배우고 싶어 해요. 그래서 엘리 씨를 정말 기다려요: Sua wants to learn English."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and choose the best reply.",
+   "script": [
+    {
+     "s": "여",
+     "t": "할머니께서는 연세가 어떻게 되세요?"
+    }
+   ],
+   "k": "Woman: How old is your grandmother?",
+   "options": [
+    "성함은 김영숙이세요.",
+    "생신은 팔월 십 일이세요.",
+    "지금 댁에 계세요.",
+    "올해 일흔다섯이세요."
+   ],
+   "answer": 3,
+   "explain": "'연세' is the honorific word for age, so '올해 일흔다섯이세요' fits. '성함' is a name, '생신' is a birthday, and '댁에 계세요' tells where she is."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and answer the question.\n할머니께서는 지금 뭐 하세요?",
+   "script": [
+    {
+     "s": "남",
+     "t": "유미 씨, 할아버지께서는 댁에 계세요?"
+    },
+    {
+     "s": "여",
+     "t": "아니요, 지금 고모하고 식당에서 점심을 드세요."
+    },
+    {
+     "s": "남",
+     "t": "할머니께서도 같이 가셨어요?"
+    },
+    {
+     "s": "여",
+     "t": "아니요, 할머니께서는 조금 편찮으세요. 그래서 방에서 주무세요."
+    }
+   ],
+   "k": "Man: Yumi, is your grandfather at home?\nWoman: No, he's having lunch at a restaurant with my aunt now.\nMan: Did your grandmother go with them, too?\nWoman: No, my grandmother is a little unwell, so she's sleeping in her room.",
+   "options": [
+    "방에서 주무세요.",
+    "식당에서 점심을 드세요.",
+    "고모하고 이야기하세요.",
+    "병원에서 기다리세요."
+   ],
+   "answer": 0,
+   "explain": "The woman says '할머니께서는 조금 편찮으세요. 그래서 방에서 주무세요'. The grandfather is the one having lunch with the aunt, and a hospital is not mentioned."
   }
  ]
 }

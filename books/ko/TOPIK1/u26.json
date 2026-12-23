@@ -364,6 +364,44 @@
       ],
       "answer": 2,
       "explain": "Step 3 says 당근은 썬 후에 프라이팬에 볶으세요, so you slice the carrots before frying them. The chili paste goes in just before eating, the beef is stir-fried, and the recipe is for two servings."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "양파는 언제 넣어요?"
+        }
+      ],
+      "k": "Woman: When do I put in the onion?",
+      "options": [
+        "고기를 볶은 후에 넣으세요.",
+        "큰 냄비에 넣으세요.",
+        "양파를 두 개 넣으세요.",
+        "칼로 양파를 썰어 주세요."
+      ],
+      "answer": 0,
+      "explain": "'언제' asks when, so '고기를 볶은 후에 넣으세요' fits. '큰 냄비에' tells where to put it, '두 개' how many, and '칼로 양파를 썰어 주세요' how to cut it."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n시금치를 자른 후에 뭐 해요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "오늘은 시금치 반찬을 만들 거예요. 먼저 시금치를 뜨거운 물에 삶으세요. 삶은 후에 찬물에 씻으세요. 그리고 시금치를 자르세요. 시금치를 자른 후에 소금하고 참기름을 넣고 섞으세요. 아주 간단해요."
+        }
+      ],
+      "k": "Woman: Today we're going to make a spinach side dish. First, boil the spinach in hot water. After boiling it, rinse it in cold water. Then cut the spinach. After cutting it, add salt and sesame oil and mix. It's very simple.",
+      "options": [
+        "뜨거운 물에 삶아요.",
+        "소금하고 참기름을 넣어요.",
+        "찬물에 씻어요.",
+        "프라이팬에 볶아요."
+      ],
+      "answer": 1,
+      "explain": "She says '시금치를 자른 후에 소금하고 참기름을 넣고 섞으세요'. Boiling and rinsing come before cutting, and frying is not mentioned."
     }
   ]
 }

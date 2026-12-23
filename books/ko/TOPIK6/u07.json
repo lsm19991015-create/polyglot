@@ -379,6 +379,44 @@
       ],
       "answer": 0,
       "explain": "The closing words say that making bylaws risked hurting neighborly warmth, while not making them risked frequent disputes, so only the indispensable items were set. The text says nothing about reducing members or blocking cars, and the fine is only up to 50,000 won for repeated violations."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "반려동물은 허용하되 복도에서는 반드시 목줄을 매 주세요."
+        }
+      ],
+      "k": "Woman: Pets are allowed, but please be sure to keep them on a leash in the hallway.",
+      "options": [
+        "네, 문밖에 나설 때 꼭 매겠습니다.",
+        "그럼 저희는 이사를 가야겠네요. 못 키우니까요.",
+        "집 안에서만 매면 된다는 말씀이군요.",
+        "예외 없이 금지하신다니 아쉽습니다."
+      ],
+      "answer": 0,
+      "explain": "'-되' allows pets with one condition: a leash in the hallway. Promising to put it on when going out the door follows that condition. The others assume pets are banned or put the leash rule in the wrong place."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n들은 내용과 같은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "조합원 여러분, 어제 총회에서 의결된 사항을 알려 드립니다. 공용 회의실은 조합원이면 누구나 이용하되 하루 두 시간을 넘길 수 없습니다. 예약은 사흘 전까지 하셔야 하며, 예약하고 나오지 않으시면 과태료 만 원이 부과됩니다. 다만 이용 전날까지 취소하시면 과태료는 없습니다."
+        }
+      ],
+      "k": "Man: Members, here is what was decided at yesterday's general meeting. Any member may use the shared meeting room, but for no more than two hours a day. Reservations must be made at least three days in advance, and if you reserve and do not show up, a penalty of 10,000 won will be charged. However, there is no penalty if you cancel by the day before use.",
+      "options": [
+        "회의실은 하루에 세 시간까지 쓸 수 있다.",
+        "하루 전에 취소하면 과태료를 안 낸다.",
+        "예약은 이용하는 날 아침에도 할 수 있다.",
+        "이 규정은 다음 총회에서 결정될 예정이다."
+      ],
+      "answer": 1,
+      "explain": "'이용 전날까지 취소하시면 과태료는 없습니다' means cancelling a day ahead costs nothing. The limit is two hours, reservations close three days before, and the rule was already passed yesterday ('어제 총회에서 의결된')."
     }
   ]
 }

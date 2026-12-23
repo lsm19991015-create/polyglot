@@ -379,6 +379,44 @@
       ],
       "answer": 3,
       "explain": "The article reports that evidence suggests a king's tomb and academia is paying close attention. The others contradict or are not in the text."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이렇게 화려한 금관이 나온 걸 보면 왕의 무덤임에 틀림없어요."
+        }
+      ],
+      "k": "Woman: Seeing that such a splendid gold crown was found, this must surely be a king's tomb.",
+      "options": [
+        "아니요, 금관은 아직 발견되지 않았어요.",
+        "네, 평범한 농민의 집이었던 것 같아요.",
+        "네, 신분을 짐작하기에 충분한 증거죠.",
+        "그러게요. 부장품이 하나도 없어서 아쉽네요."
+      ],
+      "answer": 2,
+      "explain": "The woman infers a royal tomb from the gold crown, so agreeing that it is '신분을 짐작하기에 충분한 증거' follows naturally. The crown has already been found, so '아직 발견되지 않았어요' and '부장품이 하나도 없어서' contradict her, and a farmer's house does not go with '네'."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n들은 내용과 같은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "지난주 이 언덕에서 도로 공사를 하던 중 대규모 무덤이 발견됐습니다. 무덤에서는 금 귀걸이와 청동 거울 등 장신구 40여 점이 출토됐는데요. 학계는 거울 뒷면의 문양을 단서로 6세기 초의 무덤으로 추정하고 있습니다. 다만 주인의 이름을 알 수 있는 글자는 나오지 않았습니다. 조사단은 이달 말까지 발굴을 마친 뒤 유물의 복원을 시작할 계획이며, 도로 공사는 그때까지 중단됩니다."
+        }
+      ],
+      "k": "Man: Last week, a large tomb was discovered during road construction on this hill. About 40 ornaments, including gold earrings and a bronze mirror, were excavated from it. Based on the pattern on the back of the mirror, scholars estimate that the tomb dates from the early 6th century. However, no writing that would reveal its owner's name has been found. The team plans to finish the excavation by the end of this month and then begin restoring the artifacts; the road work is suspended until then.",
+      "options": [
+        "무덤 주인의 이름이 글자로 확인됐다.",
+        "유물 복원 작업이 이미 시작됐다.",
+        "도로 공사는 계획대로 계속되고 있다.",
+        "거울의 문양으로 무덤의 시대를 추정했다."
+      ],
+      "answer": 3,
+      "explain": "It says '거울 뒷면의 문양을 단서로 6세기 초의 무덤으로 추정하고 있습니다'. Writing with the owner's name '나오지 않았습니다', restoration starts only after the excavation ends this month, and the road work is '중단됩니다'."
     }
   ]
 }

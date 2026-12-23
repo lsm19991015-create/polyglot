@@ -360,6 +360,75 @@
       ],
       "answer": 2,
       "explain": "살다 has a stem ending in ㄹ, which drops before -ㅂ니다: 삽니다. ×살습니다 and ×사습니다 add -습니다 wrongly. (Unit 10)"
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "여기 커피 두 잔 주세요."
+        }
+      ],
+      "k": "Man: Two coffees, please.",
+      "options": [
+        "네, 팔천 원이에요.",
+        "네, 저도 커피를 마셔요.",
+        "아니요, 카페가 아니에요.",
+        "두 시까지 일해요."
+      ],
+      "answer": 0,
+      "explain": "The man is ordering, so the clerk takes the order and says the price: '네, 팔천 원이에요'. '저도 커피를 마셔요' talks about what the speaker drinks, and '카페가 아니에요' and '두 시까지 일해요' do not answer an order."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n두 사람은 어디에서 만나요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "민수 씨, 지금 집에 있어요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 도서관에서 공부해요. 여섯 시에 끝나요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 여섯 시 반에 도서관 앞에서 만나요."
+        },
+        {
+          "s": "남",
+          "t": "네, 좋아요. 저녁은 학교 식당에서 먹어요."
+        }
+      ],
+      "k": "Woman: Minsu, are you at home now?\nMan: No, I'm studying at the library. I finish at six.\nWoman: Then let's meet in front of the library at half past six.\nMan: OK, good. Let's have dinner at the school cafeteria.",
+      "options": [
+        "학교 식당",
+        "도서관 앞",
+        "남자의 집",
+        "여자의 집"
+      ],
+      "answer": 1,
+      "explain": "The woman says '도서관 앞에서 만나요' and the man agrees. '학교 식당' is where they will eat after meeting. The man is not at home, and the woman's home is not mentioned."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n맞는 것은 뭐예요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "안녕하세요? 저는 린이에요. 베트남 사람이에요. 우리 가족은 아버지, 어머니, 언니, 그리고 저예요. 언니는 간호사예요. 저는 한국 대학교에서 한국어를 배워요. 월요일부터 목요일까지 수업이 있어요."
+        }
+      ],
+      "k": "Woman: Hello. I'm Linh. I'm Vietnamese. In my family there are my father, my mother, my older sister and me. My sister is a nurse. I'm learning Korean at a university in Korea. I have classes from Monday to Thursday.",
+      "options": [
+        "여자는 간호사예요.",
+        "여자는 중국 사람이에요.",
+        "여자는 언니가 있어요.",
+        "여자는 금요일에 수업이 있어요."
+      ],
+      "answer": 2,
+      "explain": "She lists '언니' in her family, so '여자는 언니가 있어요' is true. The nurse is her sister, she is '베트남 사람', and her classes are '월요일부터 목요일까지', so there is no class on Friday."
     }
   ]
 }

@@ -379,6 +379,56 @@
       ],
       "answer": 1,
       "explain": "The column explains how secondhand fashion is moving beyond a passing fad toward a lasting culture, while noting the trust it still needs to build. Prices, the market's history and app instructions are only minor or absent details."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "요즘은 중고 물건을 사는 게 창피한 일이 아니라 하나의 취향이 됐어요."
+        }
+      ],
+      "k": "Man: These days, buying second-hand isn't something to be ashamed of; it's become a matter of taste.",
+      "options": [
+        "그러게요. 그래서 다들 새 물건만 사려고 하나 봐요.",
+        "네, 저도 창피해서 중고는 산 적이 없다고 말해요.",
+        "맞아요. 저도 남들과 다른 걸 찾으려고 자주 가요.",
+        "그럼 중고 가게가 하나도 안 남은 이유가 있었네요."
+      ],
+      "answer": 2,
+      "explain": "He says second-hand shopping has become an accepted taste, and '저도 남들과 다른 걸 찾으려고 자주 가요' agrees with personal experience. People wanting only new goods, being ashamed of second-hand, and shops disappearing all go against what he said."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 LP 유행이 일시적이지 않다고 보는 근거는 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 골목에 LP 가게만 여덟 곳이네요. 한때의 열풍이라고 보는 사람도 있던데요."
+        },
+        {
+          "s": "남",
+          "t": "저도 처음엔 그렇게 생각했어요. 그런데 3년째 되니까 손님이 달라졌습니다. 전에는 사진만 찍고 가는 분이 많았는데, 지금은 매주 와서 한 장씩 고르는 단골이 절반이 넘어요."
+        },
+        {
+          "s": "여",
+          "t": "왜 LP일까요? 휴대폰으로 들으면 편한데."
+        },
+        {
+          "s": "남",
+          "t": "불편해서 좋다고들 하세요. 판을 닦고 뒤집다 보면 음악에만 집중하게 된다고요. 가격에 거품이 있던 희귀 음반은 오히려 많이 내렸습니다."
+        }
+      ],
+      "k": "Woman: There are eight LP shops on this street alone. Some people see it as a passing craze.\nMan: I thought so too at first. But by the third year, the customers had changed. Before, many people just took photos and left, but now more than half are regulars who come every week and pick out one record at a time.\nWoman: Why LPs? It's easy to listen on your phone.\nMan: They say they like it because it's inconvenient. As they wipe the record and turn it over, they end up focusing on the music alone. The rare records whose prices were inflated have actually come down a lot.",
+      "options": [
+        "사진을 찍으러 오는 손님이 더 많아졌다.",
+        "희귀한 음반의 가격이 계속 오르고 있다.",
+        "LP가 휴대폰보다 사용하기에 편리하다.",
+        "꾸준히 찾아와 음반을 사는 단골이 늘었다."
+      ],
+      "answer": 3,
+      "explain": "He says that now '매주 와서 한 장씩 고르는 단골이 절반이 넘어요', unlike before. Customers who only take photos were the earlier type, rare records have become cheaper, and people like LPs precisely because they are inconvenient."
     }
   ]
 }

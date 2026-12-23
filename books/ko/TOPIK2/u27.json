@@ -364,6 +364,60 @@
       ],
       "answer": 0,
       "explain": "The first customer's perms usually come out quickly, but the one done here has lasted two months, so she is satisfied (five stars). She mentions thin hair only as background, does not talk about price, and says the stylist explained kindly."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "앞머리는 어떻게 해 드릴까요?"
+        }
+      ],
+      "k": "Woman: What shall I do with your bangs?",
+      "options": [
+        "미용실이 가까운 편이에요.",
+        "어제 샴푸를 새로 샀어요.",
+        "자르지 말고 그냥 두세요.",
+        "네, 머리를 자주 감아요."
+      ],
+      "answer": 2,
+      "explain": "The hairdresser asks for instructions, so '자르지 말고 그냥 두세요' (don't cut them, just leave them) is right. The distance to the salon, buying shampoo and washing hair often are not instructions."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 오늘 미용실에서 무엇을 해요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "어깨까지 자르고 파마도 하고 싶어요."
+        },
+        {
+          "s": "남",
+          "t": "머리카락이 많이 상한 편이네요. 오늘은 파마하지 말고 커트만 하세요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 파마는 언제 하는 게 좋을까요?"
+        },
+        {
+          "s": "남",
+          "t": "한 달쯤 후에 오세요. 염색도 그때까지 하지 마시고요."
+        },
+        {
+          "s": "여",
+          "t": "네, 그렇게 할게요."
+        }
+      ],
+      "k": "Woman: I'd like it cut to my shoulders, and I'd like a perm, too.\nMan: Your hair is rather damaged. Don't have a perm today; just have a cut.\nWoman: Then when would be a good time for the perm?\nMan: Come in about a month. And please don't dye it until then, either.\nWoman: OK, I'll do that.",
+      "options": [
+        "파마를 해요.",
+        "염색을 해요.",
+        "머리를 펴요.",
+        "머리를 잘라요."
+      ],
+      "answer": 3,
+      "explain": "The man says '오늘은 파마하지 말고 커트만 하세요' and the woman agrees. The perm is for about a month later, dyeing must wait, and straightening is not mentioned."
     }
   ]
 }

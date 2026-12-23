@@ -373,6 +373,56 @@
       ],
       "answer": 3,
       "explain": "The last sentence says the study's significance lies in showing that young people's loneliness should be seen as an urban-environment problem, not an individual one. The study surveyed only 600 people, did not redefine elderly isolation, and proved nothing about reducing online relationships."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 연구의 의의는 도시화와 외로움의 관계를 처음으로 입증했다는 데 있습니다."
+        }
+      ],
+      "k": "Man: The significance of this study lies in having proved, for the first time, the relationship between urbanization and loneliness.",
+      "options": [
+        "그렇다면 한계로는 어떤 점을 들 수 있을까요?",
+        "선행 연구에서 이미 다 입증된 내용이라는 거죠?",
+        "그럼 그 관계는 결국 밝혀내지 못하신 거네요.",
+        "외로움이 연구 주제가 아니라니 뜻밖인데요."
+      ],
+      "answer": 0,
+      "explain": "After hearing the significance of the study, asking about its limits ('한계로는 어떤 점을 들 수 있을까요?') is a natural next question. It was proved for the first time, so earlier studies had not done it, the relationship was found, and loneliness is the very topic."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n연구 결과에 따르면 노인의 외로움에 더 큰 영향을 주는 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "혼자 사는 노인들의 외로움을 연구하셨는데, 결과가 예상과 달랐다고요?"
+        },
+        {
+          "s": "남",
+          "t": "네, 처음 세운 가설은 '가족과 자주 만날수록 덜 외롭다'였습니다. 그런데 실제로 면담해 보니 더 큰 요인은 이웃이었어요. 자녀가 매주 찾아와도 동네에 인사할 사람이 없는 분은 외로움이 심했습니다."
+        },
+        {
+          "s": "여",
+          "t": "시사하는 바가 크네요."
+        },
+        {
+          "s": "남",
+          "t": "그렇습니다. 고립 문제를 가족에게만 맡겨서는 안 된다는 거죠. 동네 빨래방이나 공동 텃밭처럼 자연스럽게 마주치는 공간이 필요합니다."
+        }
+      ],
+      "k": "Woman: You studied loneliness among older people living alone. The results were different from what you expected?\nMan: Yes. Our initial hypothesis was that 'the more often they see family, the less lonely they are'. But when we actually interviewed them, the bigger factor was neighbours. Even with children visiting every week, people with no one to greet in the neighbourhood were very lonely.\nWoman: That has significant implications.\nMan: It does. It means isolation shouldn't be left to families alone. We need places where people naturally run into each other, like a neighbourhood laundry or a shared vegetable garden.",
+      "options": [
+        "자녀의 방문 횟수",
+        "이웃과의 관계",
+        "함께 사는 가족의 수",
+        "집의 크기와 환경"
+      ],
+      "answer": 1,
+      "explain": "He says '더 큰 요인은 이웃이었어요'. The number of children's visits was the original hypothesis, but even those visited weekly were lonely; the subjects live alone; and the size of the home is not mentioned."
     }
   ]
 }

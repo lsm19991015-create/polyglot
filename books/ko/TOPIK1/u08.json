@@ -391,6 +391,44 @@
       ],
       "answer": 0,
       "explain": "The last sentence says 수업은 12시에 끝나요. The class starts at 10, and 8 o'clock is when yoga ends."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "수영장이 몇 시에 문을 닫아요?"
+        }
+      ],
+      "k": "Woman: What time does the swimming pool close?",
+      "options": [
+        "아침 여섯 시에 열어요.",
+        "지금 세 시 반이에요.",
+        "밤 아홉 시에 닫아요.",
+        "매일 수영을 해요."
+      ],
+      "answer": 2,
+      "explain": "She asks the closing time ('문을 닫아요?'), so '밤 아홉 시에 닫아요' fits. '아침 여섯 시에 열어요' is the opening time, '지금 세 시 반이에요' is the current time, and '매일 수영을 해요' does not give a time."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n저녁 수업은 몇 시에 끝나요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "안녕하세요? 하나 수영장이에요. 우리 수영장은 아침 여섯 시부터 밤 열 시까지 문을 열어요. 아침 수업은 일곱 시부터 여덟 시까지예요. 저녁 수업은 일곱 시 반부터 여덟 시 반까지예요."
+        }
+      ],
+      "k": "Woman: Hello, this is Hana Swimming Pool. Our pool is open from six in the morning until ten at night. The morning class is from seven to eight. The evening class is from half past seven to half past eight.",
+      "options": [
+        "여덟 시",
+        "일곱 시 반",
+        "열 시",
+        "여덟 시 반"
+      ],
+      "answer": 3,
+      "explain": "The evening class is '일곱 시 반부터 여덟 시 반까지', so it ends at '여덟 시 반'. '일곱 시 반' is when it starts, '여덟 시' is when the morning class ends, and '열 시' is when the pool closes."
     }
   ]
 }

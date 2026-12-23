@@ -57,7 +57,7 @@ function checkUnit(u,file,lang,no){
  else d.lines.forEach((l,i)=>{if(!l.s||!studied(l.t)||!l.k)e.push("dialogue line "+(i+1)+": s/t/k missing");});
  const r=u.reading;
  if(!r||!studied(r.text)||!r.k||!r.title)e.push("reading: title/text/k missing");
- e.push(...checkExercises(u.exercises,file,lang,10,10));
+ e.push(...checkExercises(u.exercises,file,lang,10,12));
  if(Array.isArray(u.exercises)){
   answerSpread(u.exercises,file);
   if(u.exercises.filter(x=>x.type==="reading").length<2)say("W",file,"fewer than 2 reading questions");
@@ -72,7 +72,7 @@ function checkReview(u,file,lang,n){
  if(u.no!=="r"+n)e.push("no should be r"+n);
  if(!u.title)e.push("title missing");
  if(!Array.isArray(u.summary)||u.summary.length<10)e.push("summary: list the ten units' grammar");
- e.push(...checkExercises(u.exercises,file,lang,18,25));
+ e.push(...checkExercises(u.exercises,file,lang,18,28));
  if(Array.isArray(u.exercises))answerSpread(u.exercises,file);
  return e;
 }

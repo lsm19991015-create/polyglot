@@ -379,6 +379,56 @@
       ],
       "answer": 1,
       "explain": "The speech ends by saying that the joy shared together with neighbors is the greatest strength that has sustained the village. It does not argue for cutting costs, says nothing about young people leaving, and describes years of hardship rather than easy work."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "우리 마을은 인심으로 말하면 어디에도 뒤지지 않습니다."
+        }
+      ],
+      "k": "Man: When it comes to warm-heartedness, our village is second to none.",
+      "options": [
+        "정말 그래요. 이사 첫날부터 반찬을 나눠 주시더군요.",
+        "인심이 그렇게 박하다니 이사를 다시 생각해야겠네요.",
+        "다른 마을보다 한참 뒤떨어졌다니 속이 상하시겠어요.",
+        "주머니를 아무리 뒤져도 안 나오면 다시 찾아보세요."
+      ],
+      "answer": 0,
+      "explain": "The man boasts of the village's kindness, so agreeing with an example of neighbors sharing food fits. '뒤지지 않습니다' means not falling behind, so the village is neither stingy nor behind others, and it has nothing to do with searching pockets."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n빈집에 살게 될 청년들은 무엇을 해야 합니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "이장님, 마을에 빈집이 스무 채나 된다면서요? 어떻게 하실 생각이세요?"
+        },
+        {
+          "s": "남",
+          "t": "헐자는 의견도 있었는데, 어촌계와 더불어 세 채를 먼저 고쳐서 도시 청년들에게 빌려주기로 했습니다."
+        },
+        {
+          "s": "여",
+          "t": "집세는 얼마나 받으세요?"
+        },
+        {
+          "s": "남",
+          "t": "안 받습니다. 대신 한 달에 이틀은 나와서 갯벌 청소를 하거나 어르신들 일손을 도와야 해요."
+        }
+      ],
+      "k": "Woman: I hear there are as many as twenty empty houses in the village. What do you plan to do with them?\nMan: Some suggested tearing them down, but together with the fishing cooperative, we decided to repair three first and lend them to young people from the city.\nWoman: How much rent will you charge?\nMan: None. Instead, two days a month they have to come out and clean the tidal flats or give the elderly a hand.",
+      "options": [
+        "다달이 정해진 집세를 내야 한다.",
+        "한 달에 이틀 마을 일을 도와야 한다.",
+        "들어가기 전에 집을 고쳐야 한다.",
+        "날마다 갯벌에 나가 일해야 한다."
+      ],
+      "answer": 1,
+      "explain": "'한 달에 이틀은 나와서 갯벌 청소를 하거나 어르신들 일손을 도와야 해요' is the condition. No rent is charged ('안 받습니다'), the village and the fishing cooperative repair the houses, and it is two days a month, not every day."
     }
   ]
 }

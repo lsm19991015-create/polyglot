@@ -379,6 +379,60 @@
       ],
       "answer": 2,
       "explain": "The article concludes the claim is not true as stated, but real risks exist and one should check sources before sharing. It does not say charging at night is banned, that all posts are false, or that batteries must be replaced yearly."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "우리 회사가 곧 문을 닫는다는 글이 인터넷에 올라왔던데, 사실이에요?"
+        }
+      ],
+      "k": "Man: I saw a post online saying our company is closing down soon. Is that true?",
+      "options": [
+        "그럴 턱이 없어요. 지난달에도 흑자였는걸요.",
+        "글쎄요, 저는 그런 글을 올린 적이 많아요.",
+        "네, 이제 막 문을 열었으니까 구경하러 오세요.",
+        "다행이네요. 그 글을 쓴 사람이 바로 전문가군요."
+      ],
+      "answer": 0,
+      "explain": "He asks whether the rumour is true, and '그럴 턱이 없어요' (there's no way) denies it with a reason: the company was in profit last month. Having posted such things often does not answer the question, '이제 막 문을 열었으니까' is about a new shop, and '다행이네요' does not suit news of a closure."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 이 게시물을 믿지 않는 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 게시물 봤어? 귤 껍질을 끓여 마시면 감기가 하루 만에 낫는대. 조회 수가 백만이 넘었어."
+        },
+        {
+          "s": "남",
+          "t": "그럴 법한 이야기처럼 들리지만 난 못 믿겠는데. 출처가 어디야?"
+        },
+        {
+          "s": "여",
+          "t": "음…… '유명한 의사가 말했다'라고만 되어 있고 이름은 없네."
+        },
+        {
+          "s": "남",
+          "t": "바로 그게 문제야. 조회 수가 높다고 사실인 건 아니잖아. 누가 말했는지 확인할 수 없으면 일단 의심해야지."
+        },
+        {
+          "s": "여",
+          "t": "하긴, 가족들한테 보내려고 했는데 그만둬야겠다."
+        }
+      ],
+      "k": "Woman: Did you see this post? It says if you boil and drink tangerine peel, a cold is cured in a day. It has over a million views.\nMan: It sounds plausible, but I can't believe it. What's the source?\nWoman: Hmm... it only says 'a famous doctor said so', with no name.\nMan: That's exactly the problem. A high view count doesn't make it true. If you can't check who said it, you should be suspicious first.\nWoman: True. I was going to send it to my family, but I'd better not.",
+      "options": [
+        "조회 수가 생각보다 너무 낮아서",
+        "말한 사람이 누구인지 확인할 수 없어서",
+        "직접 해 봤는데 효과가 없어서",
+        "아는 의사가 거짓이라고 말해 줘서"
+      ],
+      "answer": 1,
+      "explain": "When he hears that no name is given, he says '바로 그게 문제야' and '누가 말했는지 확인할 수 없으면 일단 의심해야지'. The view count is over a million, so it is not low, and he mentions neither trying it himself nor asking a doctor he knows."
     }
   ]
 }

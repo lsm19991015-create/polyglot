@@ -352,6 +352,60 @@
       ],
       "answer": 0,
       "explain": "The last paragraph concludes that a good complaint is made politely and clearly, not angrily. The text does not say you must always consult an agency or must always endure."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "액정이 살짝 긁혔는데 새 걸로 바꿔 달라고 할까요?"
+        }
+      ],
+      "k": "Man: The screen has a slight scratch. Should I ask them to replace it with a new one?",
+      "options": [
+        "벌써 새것으로 바꿨는데 왜 또 긁혔어요?",
+        "네, 액정이 깨끗하니까 안심하셔도 돼요.",
+        "영수증이 없어서 살 수가 없었어요.",
+        "잘 보이지도 않는데 바꿀 것까지는 없어요."
+      ],
+      "answer": 3,
+      "explain": "He wonders whether to demand a new one for a slight scratch, and '바꿀 것까지는 없어요' says that would be going too far. It has not been replaced yet, a scratched screen is not clean, and he is asking about replacing it, not about buying it."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 어떻게 하기로 했습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 청소기, 산 지 한 달도 안 됐는데 소리만 나고 먼지가 안 빨려요."
+        },
+        {
+          "s": "남",
+          "t": "죄송합니다. 보증 기간이라 수리는 무료입니다. 삼 일 정도 걸리는데 괜찮으세요?"
+        },
+        {
+          "s": "여",
+          "t": "집에 어린아이가 있어서 그동안 청소를 안 할 수가 없는데요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 수리하는 동안 쓰실 제품을 빌려 드리겠습니다."
+        },
+        {
+          "s": "여",
+          "t": "네, 그러면 되겠네요. 그렇게 해 주세요."
+        }
+      ],
+      "k": "Woman: I've had this vacuum cleaner for less than a month, and it makes noise but doesn't pick up dust.\nMan: I'm sorry. It's under warranty, so the repair is free. It takes about three days. Is that all right?\nWoman: I have a small child at home, so I can't go without cleaning for that long.\nMan: Then we'll lend you one to use while yours is being repaired.\nWoman: All right, that will do. Please go ahead.",
+      "options": [
+        "청소기를 맡기고 다른 것을 빌려 쓴다.",
+        "돈을 내고 새 청소기로 교환한다.",
+        "청소기를 환불받고 다른 가게에서 산다.",
+        "삼 일 뒤에 다시 와서 수리를 맡긴다."
+      ],
+      "answer": 0,
+      "explain": "The man offers '수리하는 동안 쓰실 제품을 빌려 드리겠습니다' and she says '그렇게 해 주세요'. The repair is free and no exchange or refund is discussed; three days is how long the repair takes, not when she will come back to leave it."
     }
   ]
 }

@@ -379,6 +379,56 @@
       ],
       "answer": 1,
       "explain": "The column says honorifics target honored people and their related things, and that excessive honorifics and 압존법 at work should be avoided. The other options contradict this."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "손님, 주문하신 커피 나오셨습니다. 이 표현, 어색하지 않아요?"
+        }
+      ],
+      "k": "Woman: 'Your coffee has graciously come out.' Doesn't this expression sound odd?",
+      "options": [
+        "맞아요. 커피까지 높이는 건 어법에 어긋나죠.",
+        "네, 저는 따뜻한 커피로 한 잔 부탁드릴게요.",
+        "아니요, 저는 커피를 주문한 적이 없는데요.",
+        "그래요? 제가 가서 커피를 받아 올까요?"
+      ],
+      "answer": 0,
+      "explain": "She is asking about the expression, and '커피까지 높이는 건 어법에 어긋나죠' explains the problem: '나오셨습니다' honours the coffee itself. The other replies treat it as a real coffee order instead of a question about language."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n직원들이 잘못된 표현을 쓰는 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "과장님, 고객 게시판에 '사이즈가 없으십니다'라는 말이 거슬린다는 글이 올라왔어요."
+        },
+        {
+          "s": "여",
+          "t": "또요? 지난달에 교육을 했는데도 습관이 돼서 잘 안 고쳐지네요."
+        },
+        {
+          "s": "남",
+          "t": "직원들 말로는, '없습니다'라고 하면 불친절하다고 느끼는 손님이 있을까 봐 그런대요."
+        },
+        {
+          "s": "여",
+          "t": "그 마음은 이해하지만, 물건이 아니라 사람을 높여야죠. '찾으시는 사이즈가 없습니다. 죄송합니다'라고 하면 충분히 공손해요. 예문을 정리해서 계산대에 붙여 둡시다."
+        }
+      ],
+      "k": "Man: Someone posted on the customer board that they find it grating when staff use an honorific for a size being out of stock.\nWoman: Again? We held training last month, but it's become a habit and is hard to fix.\nMan: The staff say they do it because they fear some customers will find a plain 'we don't have it' unfriendly.\nWoman: I understand the feeling, but we should honour people, not things. 'We don't have the size you're looking for. I'm sorry' is polite enough. Let's put together some sample sentences and post them at the counter.",
+      "options": [
+        "높임말 교육을 한 번도 받지 못해서",
+        "손님이 불친절하다고 느낄까 봐 걱정해서",
+        "손님들이 그런 표현을 써 달라고 해서",
+        "계산대에 붙어 있는 예문이 틀려서"
+      ],
+      "answer": 1,
+      "explain": "The man reports that they worry some customers will find '없습니다' unfriendly ('불친절하다고 느끼는 손님이 있을까 봐'). Training was held last month, a customer actually complained about the expression, and the sample sentences have not been posted yet."
     }
   ]
 }

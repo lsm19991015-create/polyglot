@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "The title and ending say the taste is the best but the packaging was disappointing. The writer only suggests ordering early on rainy days, mentions one late delivery, and found the rider polite."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "약속이 여섯 시인데 아직 집에 있어요?"
+        }
+      ],
+      "k": "Woman: We're meeting at six. Are you still at home?",
+      "options": [
+        "지금 막 나가려던 참이에요.",
+        "아까 막 도착한 참이에요.",
+        "초인종이 고장 난 것 같아요.",
+        "여섯 시에 저녁을 먹었어요."
+      ],
+      "answer": 0,
+      "explain": "She worries that the other person has not left, so '지금 막 나가려던 참이에요' (I was just about to leave) is right. Having already arrived does not fit still being at home, and a broken doorbell or dinner at six does not answer her."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 이제 어떻게 해요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "배달 왔는데요. 음식을 현관문 앞에 놓을까요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 국물이 쏟아질지도 모르니까 제가 직접 받을게요."
+        },
+        {
+          "s": "남",
+          "t": "네, 그럼 초인종을 누르겠습니다."
+        },
+        {
+          "s": "여",
+          "t": "아기가 자고 있어서요. 누르지 말고 잠깐만 기다려 주세요. 지금 나가려던 참이었어요."
+        }
+      ],
+      "k": "Man: I have your delivery. Shall I leave the food in front of your door?\nWoman: No, the soup might spill, so I'll take it myself.\nMan: OK, then I'll ring the bell.\nWoman: The baby is sleeping. Please don't ring; just wait a moment. I was just about to come out.",
+      "options": [
+        "초인종을 눌러요.",
+        "문 앞에서 기다려요.",
+        "음식을 문 앞에 놓아요.",
+        "음식을 다시 포장해요."
+      ],
+      "answer": 1,
+      "explain": "The woman says '누르지 말고 잠깐만 기다려 주세요'. He must not ring because the baby is asleep, she wants to take the food herself rather than have it left, and repacking is not mentioned."
     }
   ]
 }

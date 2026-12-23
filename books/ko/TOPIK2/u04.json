@@ -352,6 +352,56 @@
       ],
       "answer": 0,
       "explain": "The notice gives the date, place, program and rules of a weekend festival at Seoul Forest. It is not about construction, protecting deer or the weather forecast."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "날씨가 선선한데 좀 걸을까요?"
+        }
+      ],
+      "k": "Man: It's nice and cool. Shall we walk a little?",
+      "options": [
+        "네, 어제는 비가 왔어요.",
+        "아니요, 마스크를 샀어요.",
+        "좋아요. 저 숲길로 가요.",
+        "맞아요. 단풍은 빨간색이에요."
+      ],
+      "answer": 2,
+      "explain": "'걸을까요?' is a suggestion, so agreeing and naming a path, '좋아요. 저 숲길로 가요', fits. Yesterday's rain, buying a mask and the colour of the leaves do not respond to the suggestion."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n두 사람은 언제 꽃구경을 가요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "벚꽃이 많이 피었는데 토요일에 꽃구경 갈까요?"
+        },
+        {
+          "s": "남",
+          "t": "토요일은 미세먼지가 심할 거예요. 일요일은 어때요?"
+        },
+        {
+          "s": "여",
+          "t": "오전에는 약속이 있는데요. 오후에는 시간이 있어요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 그때 만나요. 돗자리는 제가 가져갈게요."
+        }
+      ],
+      "k": "Woman: The cherry blossoms are out. Shall we go and see them on Saturday?\nMan: There will be a lot of fine dust on Saturday. How about Sunday?\nWoman: I have plans in the morning. I'm free in the afternoon.\nMan: Then let's meet at that time. I'll bring the picnic mat.",
+      "options": [
+        "일요일 오전",
+        "토요일 오후",
+        "토요일 오전",
+        "일요일 오후"
+      ],
+      "answer": 3,
+      "explain": "The man suggests Sunday because of the dust on Saturday, and the woman is free only in the afternoon ('오후에는 시간이 있어요'). So they go on Sunday afternoon, not on Saturday or on Sunday morning, when she has plans."
     }
   ]
 }

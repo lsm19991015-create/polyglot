@@ -379,6 +379,56 @@
       ],
       "answer": 0,
       "explain": "The notice explains why and how the noise standards change, when they take effect and how to submit opinions. It does not report complaint results, explain how to apply for permits, or ban construction altogether; it only limits working hours near residential areas."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "관련 법에 의거하여 주차 위반 과태료가 부과되었습니다. 이의가 있으시면 육십 일 안에 신청하십시오."
+        }
+      ],
+      "k": "Man: In accordance with the relevant law, you have been fined for a parking violation. If you object, please file within sixty days.",
+      "options": [
+        "과태료를 취소해 주신다니 정말 감사합니다.",
+        "저는 그날 차를 몬 적이 없어서 이의를 내겠습니다.",
+        "그럼 육십 일이 지난 다음에 신청하러 오겠습니다.",
+        "위반한 적이 없다고 인정해 주셔서 다행이네요."
+      ],
+      "answer": 1,
+      "explain": "The man says an objection may be filed, so stating a reason and objecting is natural. The fine has been imposed, not cancelled; the deadline is within sixty days, not after; and the notice says there was a violation."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 여자에게 먼저 무엇을 하라고 했습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "계약이 일 년이나 남았는데 집주인이 다음 달에 집을 비우래요. 계약서에 '집주인이 원하면 언제든지 비운다'는 조항이 있기는 해요."
+        },
+        {
+          "s": "남",
+          "t": "법에 어긋나는 조항은 계약서에 있어도 효력이 없습니다. 계약이 끝날 때까지 사실 권리가 있어요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 바로 소송을 해야 하나요?"
+        },
+        {
+          "s": "남",
+          "t": "소송은 나중 일이고요. 우선 나갈 의무가 없다는 내용을 문서로 써서 집주인에게 보내세요."
+        }
+      ],
+      "k": "Woman: There's still a year left on my lease, but the landlord wants me out next month. The contract does have a clause saying \"the tenant will vacate whenever the landlord wishes.\"\nMan: A clause that violates the law has no effect even if it is in the contract. You have the right to live there until the lease ends.\nWoman: Then do I have to sue right away?\nMan: A lawsuit comes later. First, write a document saying that you have no obligation to leave, and send it to the landlord.",
+      "options": [
+        "법원에 소송을 내라고 했다.",
+        "계약서 조항을 고쳐 쓰라고 했다.",
+        "집주인에게 문서를 보내라고 했다.",
+        "다음 달까지 새 집을 구하라고 했다."
+      ],
+      "answer": 2,
+      "explain": "'우선 … 문서로 써서 집주인에게 보내세요' is the first step. A lawsuit is '나중 일', the clause simply has no effect so rewriting it is not suggested, and the woman has the right to stay, so there is no need to find a new home."
     }
   ]
 }

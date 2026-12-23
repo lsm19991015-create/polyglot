@@ -364,6 +364,56 @@
       ],
       "answer": 1,
       "explain": "Taejun invites his team to a housewarming on Saturday and asks who can come. He says he will send the address separately, and he is not choosing a dinner venue or asking for help with moving."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "일 끝나고 커피라도 한잔할까요?"
+        }
+      ],
+      "k": "Woman: Shall we have a coffee or something after work?",
+      "options": [
+        "좋아요. 어제 정말 재미있었어요.",
+        "네, 집들이 선물을 받았어요.",
+        "미안해요. 오늘은 선약이 있어요.",
+        "아니요, 커피를 안 쏟았어요."
+      ],
+      "answer": 2,
+      "explain": "The woman makes an invitation, and '선약이 있어요' (I already have plans) politely turns it down. The others talk about yesterday, a housewarming gift and spilled coffee."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 오늘 저녁에 무엇을 해요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "오늘 저녁에 회식이 있지요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 과장님이 바쁘셔서 다음 주로 미뤘어요. 저는 집에서 라면이라도 먹을까 해요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 저하고 떡볶이 먹으러 가요. 저도 마침 출출해요."
+        },
+        {
+          "s": "남",
+          "t": "좋지요. 모처럼 시간이 비었는데 같이 가요."
+        }
+      ],
+      "k": "Woman: There's a company dinner this evening, isn't there?\nMan: No, the section chief is busy, so it was moved to next week. I was thinking of having instant noodles or something at home.\nWoman: Then let's go and eat tteokbokki. I'm a bit hungry myself.\nMan: Great. I have some free time for once, so let's go together.",
+      "options": [
+        "회사 사람들과 회식해요.",
+        "집에서 라면을 먹어요.",
+        "과장님과 약속이 있어요.",
+        "여자와 떡볶이를 먹어요."
+      ],
+      "answer": 3,
+      "explain": "The man accepts the woman's idea of tteokbokki with '좋지요' and '같이 가요'. The company dinner was moved to next week, and noodles at home was only his plan before her invitation."
     }
   ]
 }

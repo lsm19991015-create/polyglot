@@ -373,6 +373,52 @@
       ],
       "answer": 3,
       "explain": "The text sets out the province's recovery measures, river project and simplified support procedure as an official position. Advertising housing, recruiting volunteers and criticizing river work are not its aims; volunteers are only thanked at the end."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "앞서 말씀드린 바와 같이 지원금 신청은 이달 말에 마감됩니다."
+        }
+      ],
+      "k": "Woman: As I mentioned earlier, applications for the support payment close at the end of this month.",
+      "options": [
+        "다음 달에 신청해도 된다니 여유가 있네요.",
+        "벌써 마감이 됐다니 한발 늦었네요.",
+        "아직 마감일이 정해지지 않았군요.",
+        "그럼 서둘러 서류를 갖추어야겠네요."
+      ],
+      "answer": 3,
+      "explain": "The deadline is still ahead, at the end of this month, so hurrying to prepare the documents fits. Next month is too late, it has not closed yet, and the date has been set."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n들은 내용과 같은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "정부는 이번 홍수로 피해를 입은 가구에 삼백만 원을 지급하기로 했습니다. 지난주에 밝힌 바 있는 이백만 원보다 백만 원을 늘렸습니다. 접수는 다음 주 월요일부터 주민센터에서 받습니다."
+        },
+        {
+          "s": "여",
+          "t": "집을 빌려 사는 사람도 받을 수 있습니까?"
+        },
+        {
+          "s": "남",
+          "t": "네, 피해를 입은 집에 실제로 살고 있었다면 세입자도 받을 수 있습니다."
+        }
+      ],
+      "k": "Man: The government has decided to pay three million won to each household damaged by the recent flood. That is one million more than the two million announced last week. Applications will be accepted at community centers from next Monday.\nWoman: Can people who rent their homes receive it too?\nMan: Yes, tenants can receive it as well, as long as they were actually living in the damaged home.",
+      "options": [
+        "세입자도 지원금을 받을 수 있다.",
+        "지원금이 지난주 발표보다 줄었다.",
+        "지원금 접수는 이미 시작되었다.",
+        "신청은 인터넷으로만 할 수 있다."
+      ],
+      "answer": 0,
+      "explain": "'세입자도 받을 수 있습니다' answers the woman's question. The amount rose from two to three million won, applications start next Monday, and they are taken at community centers."
     }
   ]
 }

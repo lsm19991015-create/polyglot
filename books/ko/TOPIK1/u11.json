@@ -364,6 +364,56 @@
    ],
    "answer": 0,
    "explain": "The whole entry describes what the writer did with a friend at Hangang Park on Sunday. The other options are not in the text at all: there is nothing about bike prices or rain, and the writer says the ramyeon was delicious."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and choose the best reply.",
+   "script": [
+    {
+     "s": "여",
+     "t": "지난 주말에 뭐 했어요?"
+    }
+   ],
+   "k": "Woman: What did you do last weekend?",
+   "options": [
+    "네, 주말에 했어요.",
+    "내일 공원에 가요.",
+    "영화관은 저기에 있어요.",
+    "친구하고 등산했어요."
+   ],
+   "answer": 3,
+   "explain": "'뭐 했어요?' asks about a past activity, so '친구하고 등산했어요' fits. '내일 공원에 가요' is about tomorrow, '영화관은 저기에 있어요' gives a location, and a '뭐' question is not answered with '네'."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and answer the question.\n여자는 토요일에 뭐 했어요?",
+   "script": [
+    {
+     "s": "남",
+     "t": "수진 씨, 어제 일요일에 뭐 했어요?"
+    },
+    {
+     "s": "여",
+     "t": "집에서 쉬었어요. 아침에는 늦잠도 잤어요."
+    },
+    {
+     "s": "남",
+     "t": "많이 피곤했어요?"
+    },
+    {
+     "s": "여",
+     "t": "네, 토요일에 동생이랑 같이 놀이공원에 갔어요. 아주 재미있었어요."
+    }
+   ],
+   "k": "Man: Sujin, what did you do yesterday, on Sunday?\nWoman: I rested at home. I slept in in the morning, too.\nMan: Were you very tired?\nWoman: Yes, on Saturday I went to an amusement park with my younger brother. It was a lot of fun.",
+   "options": [
+    "놀이공원에 갔어요.",
+    "집에서 쉬었어요.",
+    "늦잠을 잤어요.",
+    "혼자 산책했어요."
+   ],
+   "answer": 0,
+   "explain": "She says '토요일에 동생이랑 같이 놀이공원에 갔어요'. Resting at home and sleeping late were on Sunday. Taking a walk alone is not mentioned."
   }
  ]
 }

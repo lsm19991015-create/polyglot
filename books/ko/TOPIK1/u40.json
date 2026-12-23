@@ -364,6 +364,64 @@
       ],
       "answer": 2,
       "explain": "The message reminds students about the homework (pages, task, deadline) and announces next Monday's dictation. Nothing is said about canceling class, changing books or presents."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "한국어 숙제를 다 했어요?"
+        }
+      ],
+      "k": "Man: Have you finished your Korean homework?",
+      "options": [
+        "아니요, 벌써 다 했어요.",
+        "네, 아직 안 했어요.",
+        "네, 정답이 틀렸어요.",
+        "아니요, 아직 안 했어요."
+      ],
+      "answer": 3,
+      "explain": "'아니요' and '아직 안 했어요' go together. '아니요, 벌써 다 했어요' and '네, 아직 안 했어요' contradict themselves, and '정답이 틀렸어요' does not say whether the homework is done."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 이제 뭐 할 거예요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "내일 발표 준비는 다 했어요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 어제 많이 아팠어요. 그래서 아직 아무것도 준비하지 못했어요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 선생님께 전화해 보세요."
+        },
+        {
+          "s": "남",
+          "t": "아까 전화했지만 안 받으셨어요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 이메일을 보내세요."
+        },
+        {
+          "s": "남",
+          "t": "네, 지금 보낼게요."
+        }
+      ],
+      "k": "Woman: Have you finished preparing for tomorrow's presentation?\nMan: No, I was very sick yesterday. So I haven't been able to prepare anything yet.\nWoman: Then try calling the teacher.\nMan: I called earlier, but there was no answer.\nWoman: Then send an email.\nMan: OK, I'll send one now.",
+      "options": [
+        "이메일을 보낼 거예요.",
+        "선생님께 전화할 거예요.",
+        "발표를 연습할 거예요.",
+        "병원에 갈 거예요."
+      ],
+      "answer": 0,
+      "explain": "When she says '이메일을 보내세요', he answers '네, 지금 보낼게요'. He already called earlier. Practising the presentation and going to a hospital are not mentioned."
     }
   ]
 }

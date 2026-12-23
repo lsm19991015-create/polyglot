@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "남향이라서 겨울에도 햇빛이 잘 들어오고 따뜻합니다. The listing does not mention a new boiler or the floor as reasons, and the repaired bathroom explains why it is clean, not why it is warm."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "왜 회사 근처로 이사하게 됐어요?"
+        }
+      ],
+      "k": "Man: How come you ended up moving near your company?",
+      "options": [
+        "다음 달 초에 이사해요.",
+        "방이 두 개 있는 집이에요.",
+        "출퇴근이 너무 힘들어서요.",
+        "친구가 도와주기로 했어요."
+      ],
+      "answer": 2,
+      "explain": "'왜' asks for the reason, so '출퇴근이 너무 힘들어서요' (because commuting was too hard) is right. The others give the date, the size of the home and who will help."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 왜 지금 계약하지 않아요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 투룸은 남향이라서 햇빛이 잘 들어와요. 관리비도 싸고요."
+        },
+        {
+          "s": "남",
+          "t": "위치도 마음에 들어요. 그런데 욕실에 물이 안 나오는데요."
+        },
+        {
+          "s": "여",
+          "t": "집주인이 이번 주에 수리하기로 했어요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 수리가 끝난 다음에 계약할게요."
+        }
+      ],
+      "k": "Woman: This two-room flat faces south, so it gets plenty of sun. The maintenance fee is low, too.\nMan: I like the location as well. But there's no water in the bathroom.\nWoman: The landlord has agreed to repair it this week.\nMan: Then I'll sign the contract after the repair is finished.",
+      "options": [
+        "관리비가 비싸서",
+        "햇빛이 안 들어와서",
+        "위치가 안 좋아서",
+        "욕실을 고쳐야 해서"
+      ],
+      "answer": 3,
+      "explain": "There is no water in the bathroom, and the man says '수리가 끝난 다음에 계약할게요'. The fee is low, the flat gets plenty of sun, and he likes the location."
     }
   ]
 }

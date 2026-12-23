@@ -364,6 +364,60 @@
       ],
       "answer": 0,
       "explain": "She writes 생각보다 조금 크지만 디자인이 예쁘고 아주 편해요, and says the price is cheaper (싸요) than at a department store."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 치마 좀 짧네요. 더 긴 치마 있어요?"
+        }
+      ],
+      "k": "Woman: This skirt is a bit short. Do you have a longer one?",
+      "options": [
+        "네, 이 치마가 더 길어요.",
+        "네, 아주 짧은 치마예요.",
+        "아니요, 바지를 샀어요.",
+        "탈의실은 저쪽이에요."
+      ],
+      "answer": 0,
+      "explain": "She wants a longer skirt, so offering one with '이 치마가 더 길어요' fits. '아주 짧은 치마예요' is the opposite of what she wants, '바지를 샀어요' tells what someone bought, and '탈의실은 저쪽이에요' gives the place of the fitting room."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 어떤 재킷을 사요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "얇은 재킷 있어요?"
+        },
+        {
+          "s": "남",
+          "t": "네, 이 긴 재킷은 어떠세요? 얇고 디자인도 예뻐요. 오늘 할인도 해요."
+        },
+        {
+          "s": "여",
+          "t": "예쁘지만 저는 긴 재킷보다 짧은 재킷이 더 좋아요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 이건 어떠세요? 짧고 아주 얇아요. 하지만 할인은 안 해요."
+        },
+        {
+          "s": "여",
+          "t": "괜찮아요. 그거 주세요."
+        }
+      ],
+      "k": "Woman: Do you have a thin jacket?\nMan: Yes, how about this long jacket? It's thin and the design is nice, too. It's also on sale today.\nWoman: It's pretty, but I like short jackets better than long ones.\nMan: Then how about this one? It's short and very thin. But it's not on sale.\nWoman: That's OK. I'll take it.",
+      "options": [
+        "길고 얇은 재킷",
+        "짧고 얇은 재킷",
+        "짧고 두꺼운 재킷",
+        "길고 두꺼운 재킷"
+      ],
+      "answer": 1,
+      "explain": "She takes the one described as '짧고 아주 얇아요' ('그거 주세요'). The long thin jacket was the first one, but she says '짧은 재킷이 더 좋아요'. No thick jacket is mentioned."
     }
   ]
 }

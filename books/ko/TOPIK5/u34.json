@@ -391,6 +391,60 @@
       ],
       "answer": 3,
       "explain": "The last sentence says the one star was taken off 'purely because of the room size'. The maintenance fee and the traffic noise are mentioned as minor complaints, but the reviewer explicitly names room size as the only reason, and the landlord's repairs were praised as quick."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 방, 채광도 좋고 역도 가까운데 비좁은 게 흠이네요."
+        }
+      ],
+      "k": "Man: This room gets good light and is close to the station, but its one flaw is that it's cramped.",
+      "options": [
+        "네, 방이 넓은 대신에 햇빛이 전혀 안 들어와요.",
+        "그래서 역까지 버스를 타고 가셔야 하는 거예요.",
+        "넓어서 마음에 드신다니 바로 계약하시겠어요?",
+        "이 가격에 역세권인 것만으로도 괜찮은 편이에요."
+      ],
+      "answer": 3,
+      "explain": "He likes everything but the size, so pointing out that being near a station at this price is already good ('역세권인 것만으로도 괜찮은 편이에요') answers him. The room is cramped, not large, it gets good light, and it is close to the station."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 집주인에게 먼저 해 달라고 한 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "사장님, 어제 계약한 301호 세입자인데요. 오늘 짐을 넣으려고 보니 벽에 곰팡이가 피어 있어요. 후기에는 그런 말이 없었거든요."
+        },
+        {
+          "s": "남",
+          "t": "아, 지난주까지 비가 계속 와서 그런가 봅니다. 도배를 새로 해 드릴게요."
+        },
+        {
+          "s": "여",
+          "t": "벽지만 바꾸면 또 생기지 않을까요? 창문 틈으로 물이 새는 것 같던데, 거기부터 고쳐 주세요."
+        },
+        {
+          "s": "남",
+          "t": "그렇군요. 그럼 내일 사람을 불러 창문부터 손보고, 마르면 도배를 하겠습니다. 입주는 사흘쯤 미루셔도 괜찮으시겠어요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 그렇게 할게요."
+        }
+      ],
+      "k": "Woman: Hello, I'm the tenant for unit 301 who signed the lease yesterday. I came to move my things in today and there's mould on the wall. There was nothing about it in the reviews.\nMan: Ah, it must be because it kept raining until last week. I'll have it re-wallpapered for you.\nWoman: If you only change the wallpaper, won't it come back? Water seems to be leaking in through a gap by the window, so please fix that first.\nMan: I see. Then I'll call someone tomorrow to repair the window first and do the wallpaper once it's dry. Would you mind putting off moving in for about three days?\nWoman: No, that's fine.",
+      "options": [
+        "물이 새는 창문 틈을 고치는 것",
+        "곰팡이가 핀 벽지를 바꾸는 것",
+        "입주 날짜를 앞당겨 주는 것",
+        "다른 층의 방으로 바꿔 주는 것"
+      ],
+      "answer": 0,
+      "explain": "She says water seems to leak through the window gap: '거기부터 고쳐 주세요'. New wallpaper was the landlord's idea and comes after the window dries, moving in is postponed rather than brought forward, and changing rooms is not discussed."
     }
   ]
 }

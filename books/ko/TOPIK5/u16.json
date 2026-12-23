@@ -379,6 +379,56 @@
       ],
       "answer": 0,
       "explain": "The last paragraph argues for long-term, stable investment in working conditions, emergency transport and budget. The writer does not propose moving residents, calls remote consultation meaningful though limited, and wants more, not fewer, medical staff."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 섬에는 의사가 한 명뿐이라 밤에 아이가 아프면 막막한 실정이에요."
+        }
+      ],
+      "k": "Woman: There's only one doctor on this island, so the reality is that we're at a loss when a child gets sick at night.",
+      "options": [
+        "의사가 그렇게 많으니 밤에도 안심이 되겠어요.",
+        "응급 환자를 이송할 방법부터 마련해야겠군요.",
+        "아이가 다 나았다니 이제 집에 가셔도 됩니다.",
+        "그럼 낮에도 의사를 만날 수 없다는 말씀이군요."
+      ],
+      "answer": 1,
+      "explain": "The problem is having almost no medical care at night, so saying a way to transport emergency patients is needed ('이송할 방법부터 마련해야겠군요') fits. One doctor is not many, no particular child has recovered, and since there is a doctor, it does not follow that nobody can see one in the daytime."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 원격 진료에 대해 어떻게 생각합니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "선생님, 이 섬에서 2년째 근무하고 계신데 가장 어려운 점이 무엇입니까?"
+        },
+        {
+          "s": "여",
+          "t": "장비 부족도 문제지만, 역시 이송입니다. 심장 질환 같은 경우엔 육지의 큰 병원으로 옮겨야 하는데, 안개가 끼면 헬기도 배도 못 뜹니다."
+        },
+        {
+          "s": "남",
+          "t": "원격 진료가 대안이 될 수 있을까요?"
+        },
+        {
+          "s": "여",
+          "t": "혈압이나 당뇨 같은 만성질환을 관리하는 데는 큰 도움이 됩니다. 하지만 응급 환자에게는 한계가 있죠. 화면으로 수술을 할 수는 없으니까요."
+        }
+      ],
+      "k": "Man: Doctor, you're in your second year working on this island. What is the hardest part?\nWoman: The lack of equipment is a problem too, but it's really transport. With something like heart disease the patient must be moved to a large hospital on the mainland, but when there's fog, neither helicopters nor boats can go.\nMan: Could telemedicine be an alternative?\nWoman: It's a big help in managing chronic illnesses such as high blood pressure or diabetes. But it has its limits for emergency patients. You can't operate through a screen.",
+      "options": [
+        "장비가 비싸서 섬에서는 이용하기가 어렵다.",
+        "응급 환자를 이송하는 일을 완전히 대신할 수 있다.",
+        "만성질환 관리에는 유용하지만 응급에는 부족하다.",
+        "안개가 끼는 날에는 화면이 끊겨 쓸 수 없다."
+      ],
+      "answer": 2,
+      "explain": "She says it is '큰 도움' for managing chronic illness but '응급 환자에게는 한계가 있죠'. That rules out its fully replacing transport; she does not mention its cost, and fog stops helicopters and boats, not the screen."
     }
   ]
 }

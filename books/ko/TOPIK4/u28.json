@@ -352,6 +352,56 @@
       ],
       "answer": 1,
       "explain": "The third paragraph says more than half would choose the better design at the same price. Consumers do check reviews, a bigger battery makes the product heavier, and the launch is planned for next spring."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "만약 가게를 창업한다면 어떤 걸 해 보고 싶어요?"
+        }
+      ],
+      "k": "Man: If you were to open your own shop, what would you like to do?",
+      "options": [
+        "작은 책방을 열어서 손님들과 이야기하고 싶어요.",
+        "창업하기 전에 시장 조사를 꼭 하셔야 해요.",
+        "작년에 창업했는데 손님이 없어서 문을 닫았어요.",
+        "창업하려거든 경쟁이 적은 동네를 고르세요."
+      ],
+      "answer": 0,
+      "explain": "He asks about an imagined shop of the listener's own, and '작은 책방을 열어서' tells what kind. Advice to do market research or choose an area is what you would tell him, not an answer about your own wish, and a shop closed last year is a past fact."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n두 사람은 제품의 무엇을 고치려고 합니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "시제품 써 보신 분들 후기가 나왔는데요, 디자인은 평이 아주 좋아요."
+        },
+        {
+          "s": "남",
+          "t": "다행이네요. 불만은 없었어요?"
+        },
+        {
+          "s": "여",
+          "t": "무겁다는 얘기가 많았어요. 가격은 다들 적당하다고 했고요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 출시하기 전에 그것부터 개선합시다. 경쟁사 제품은 훨씬 가볍잖아요."
+        }
+      ],
+      "k": "Woman: The reviews from people who tried the prototype are in, and the design is getting very good comments.\nMan: That's a relief. Were there no complaints?\nWoman: Many said it's heavy. Everyone said the price is reasonable.\nMan: Then let's improve that first, before we launch. The competitor's product is much lighter, after all.",
+      "options": [
+        "디자인",
+        "무게",
+        "가격",
+        "기능"
+      ],
+      "answer": 1,
+      "explain": "Many users found it heavy, and the man says '출시하기 전에 그것부터 개선합시다', comparing it with a lighter rival. The design is praised, the price is called reasonable, and functions are not discussed."
     }
   ]
 }

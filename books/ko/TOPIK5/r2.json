@@ -428,6 +428,79 @@
       ],
       "answer": 1,
       "explain": "N에 대응해(서) means 'in response to N': 해킹 시도에 대응해 보안을 강화한다. 에 반해 ('in contrast to'), 을 골자로 ('with … as the main point') and 을 거쳐 ('via') do not describe a response. (Unit 20)"
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이 보도 자료의 통계 말이에요. 표본이 고작 50명에 불과한데 믿어도 될까요?"
+        }
+      ],
+      "k": "Man: About the statistics in this press release: the sample is a mere 50 people. Can we trust them?",
+      "options": [
+        "표본이 그렇게 크니까 신뢰도가 높겠네요.",
+        "통계가 하나도 없어서 저도 답답했어요.",
+        "50명이 모두 거짓말을 한 것으로 드러났어요.",
+        "전체 의견으로 보기에는 한계가 있겠네요."
+      ],
+      "answer": 3,
+      "explain": "A sample of only 50 is small, so doubting that it represents everyone ('한계가 있겠네요') is the natural answer. The sample is not large, statistics do exist, and nothing suggests that the respondents lied."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 배추 값이 언제쯤 안정될 것으로 봅니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "폭염 때문에 배추 값이 작년 대비 40퍼센트나 올랐다고 하네요."
+        },
+        {
+          "s": "남",
+          "t": "네, 산지에서 병충해까지 퍼져서 출하량이 크게 줄었습니다. 그래서 정부가 저장해 둔 배추를 다음 주부터 시장에 풀 방침이라고 해요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 곧 내려가겠네요?"
+        },
+        {
+          "s": "남",
+          "t": "조금은 내려가겠지만 추석까지는 예년보다 비쌀 전망입니다. 새로 심은 배추는 10월에나 나오거든요. 본격적으로 안정되는 건 그때쯤일 겁니다."
+        }
+      ],
+      "k": "Woman: They say cabbage prices are up as much as 40 percent on last year because of the heat wave.\nMan: Yes, pests and disease have spread in the growing areas as well, so shipments have fallen sharply. That's why the government plans to release its stored cabbages onto the market from next week.\nWoman: So prices will come down soon?\nMan: They'll come down a little, but they're expected to stay higher than usual until Chuseok. The newly planted cabbages won't be out until October. It should be around then that prices really stabilize.",
+      "options": [
+        "새 배추가 나오는 10월쯤",
+        "저장 배추가 풀리는 다음 주",
+        "추석이 시작되기 직전",
+        "폭염이 끝나는 이번 달 말"
+      ],
+      "answer": 0,
+      "explain": "He says newly planted cabbages come out in October and '본격적으로 안정되는 건 그때쯤일 겁니다'. Next week's release will bring prices down only a little, prices stay high until Chuseok, and he says nothing about when the heat will end."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자의 생각으로 알맞은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "도서 지역 응급 이송 체계를 두고 논의가 한창인데, 어떻게 보십니까?"
+        },
+        {
+          "s": "여",
+          "t": "헬기를 늘리자는 의견이 많습니다만, 저는 순서가 틀렸다고 생각합니다. 조사 결과를 보면 섬 주민의 응급 상황 중 60퍼센트는 만성질환을 제때 관리하지 못해 생긴 것으로 나타났습니다. 헬기 한 대 값이면 간호 인력 수십 명을 상주시킬 수 있습니다. 비싼 장비보다 평소에 돌봐 줄 사람이 먼저입니다."
+        }
+      ],
+      "k": "Man: There's a lively debate about the emergency transport system for island areas. What's your view?\nWoman: Many people want more helicopters, but I think that has the order wrong. The survey shows that 60 percent of emergencies among islanders came from chronic illnesses not being managed in time. For the price of one helicopter, we could station dozens of nursing staff there. People who can provide everyday care come before expensive equipment.",
+      "options": [
+        "응급 이송용 헬기를 더 도입해야 한다.",
+        "섬에 상주하는 간호 인력을 늘려야 한다.",
+        "응급 환자는 모두 배로 이송해야 한다.",
+        "섬 주민은 육지로 옮겨 살아야 한다."
+      ],
+      "answer": 1,
+      "explain": "She concludes '비싼 장비보다 평소에 돌봐 줄 사람이 먼저입니다' and mentions stationing dozens of nursing staff. She says that calls for more helicopters have the order wrong, and she talks neither about using boats nor about moving residents."
     }
   ]
 }

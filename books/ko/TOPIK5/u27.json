@@ -379,6 +379,48 @@
       ],
       "answer": 1,
       "explain": "The interview shows an artist who keeps going for the readers while also learning to leave room to rest. The text does not say many assistants are required, that health must be given up, or that comments harm quality."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "작가님, 이번 회차 원고 마감이 어제였는데 어떻게 됐나요?"
+        }
+      ],
+      "k": "Man: The deadline for this episode's manuscript was yesterday. How is it going?",
+      "options": [
+        "벌써 독촉하시네요. 아직 기한이 일주일이나 남았는데요.",
+        "네, 독자들이 이번 회차를 정말 재미있게 읽었대요.",
+        "죄송해요. 완성하기가 무섭게 바로 보내 드릴게요.",
+        "그럼 제가 원고를 받는 대로 수정해 드리겠습니다."
+      ],
+      "answer": 2,
+      "explain": "The deadline has passed, so the writer apologizes and promises to send it the moment it is done ('완성하기가 무섭게'). No week is left since the deadline was yesterday, readers cannot have read an unfinished episode, and receiving and editing a manuscript is the editor's job."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 휴재를 결심한 결정적인 계기는 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "웹툰을 연재하신 지 5년 만에 처음으로 휴재를 결정하셨는데요. 이유가 뭔가요?"
+        },
+        {
+          "s": "남",
+          "t": "그림 그리랴 이야기 구상하랴 하루에 네 시간도 못 잤습니다. 앉았다 하면 열 시간이니 손목도 많이 상했고요. 그래도 그건 견딜 만했는데, 어느 날 제가 만든 인물이 다음에 무슨 말을 할지 전혀 떠오르지 않더군요. 그때 멈춰야겠다고 생각했습니다. 두 달간 여행도 하고 책도 읽으면서 이야기를 채워 오겠습니다."
+        }
+      ],
+      "k": "Woman: You've decided to take a break for the first time in five years of serializing your webtoon. Why?\nMan: What with drawing and working out the story, I slept less than four hours a day. Once I sat down it would be ten hours, so my wrist suffered a lot too. Still, that was bearable. But one day I had absolutely no idea what a character I had created would say next. That's when I thought I had to stop. I'll spend two months travelling and reading and come back filled up with stories.",
+      "options": [
+        "손목을 다쳐 그림을 못 그리게 된 것",
+        "두 달 동안 잠을 자지 못한 것",
+        "독자들의 반응이 나빠진 것",
+        "다음 이야기가 떠오르지 않은 것"
+      ],
+      "answer": 3,
+      "explain": "He says the lack of sleep and wrist pain were bearable ('그건 견딜 만했는데'), but he decided to stop when he could not think of what his character would say next ('전혀 떠오르지 않더군요'). Two months is the length of the break, and readers' reactions are not mentioned."
     }
   ]
 }

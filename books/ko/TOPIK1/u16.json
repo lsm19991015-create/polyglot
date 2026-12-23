@@ -364,6 +364,56 @@
    ],
    "answer": 1,
    "explain": "The last line says 질문은 1층 안내 데스크에서 하세요 (ask your questions at the information desk on the first floor)."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and choose the best reply.",
+   "script": [
+    {
+     "s": "남",
+     "t": "저, 쓰레기는 어디에 버려요?"
+    }
+   ],
+   "k": "Man: Excuse me, where do I throw away trash?",
+   "options": [
+    "네, 이건 쓰레기예요.",
+    "출구 옆 쓰레기통에 버리세요.",
+    "쓰레기통이 아주 크네요.",
+    "아니요, 안 버렸어요."
+   ],
+   "answer": 1,
+   "explain": "He asks for a place with '어디에', so '출구 옆 쓰레기통에 버리세요' fits. '쓰레기통이 아주 크네요' only says the bin is big, and an '어디' question is not answered with '네' or '아니요'."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and answer the question.\n남자는 이제 어디에서 사진을 찍어요?",
+   "script": [
+    {
+     "s": "여",
+     "t": "저기요, 전시실 안에서 사진을 찍지 마세요."
+    },
+    {
+     "s": "남",
+     "t": "아, 죄송합니다. 그럼 어디에서 사진을 찍어요?"
+    },
+    {
+     "s": "여",
+     "t": "입구 옆에서 찍으세요. 거기에 큰 작품이 있어요."
+    },
+    {
+     "s": "남",
+     "t": "네, 감사합니다."
+    }
+   ],
+   "k": "Woman: Excuse me, please don't take photos in the exhibition room.\nMan: Oh, I'm sorry. Then where can I take photos?\nWoman: Take them next to the entrance. There's a big artwork there.\nMan: OK, thank you.",
+   "options": [
+    "출구 옆",
+    "전시실 안",
+    "입구 옆",
+    "박물관 앞"
+   ],
+   "answer": 2,
+   "explain": "The woman says '입구 옆에서 찍으세요'. In '전시실 안' photos are not allowed ('찍지 마세요'). '출구 옆' and '박물관 앞' are not mentioned."
   }
  ]
 }

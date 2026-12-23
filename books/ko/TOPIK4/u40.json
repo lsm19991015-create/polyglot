@@ -379,6 +379,56 @@
       ],
       "answer": 3,
       "explain": "The last paragraph says enough staff and shift time must be guaranteed. The writer does not say nurses should be stronger or that night shifts should be abolished."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이번 주말에는 좀 쉬었어요?"
+        }
+      ],
+      "k": "Man: Did you get some rest this weekend?",
+      "options": [
+        "네, 응급실은 주말에도 문을 열어요.",
+        "피곤하시면 이번 주말에는 좀 쉬세요.",
+        "아니요, 푹 잤더니 피로가 다 풀렸어요.",
+        "환자가 밀려서 쉬려야 쉴 수가 없었어요."
+      ],
+      "answer": 3,
+      "explain": "He asks whether the listener rested, and '쉬려야 쉴 수가 없었어요' says that it was impossible because of all the patients. The ER's opening days and advice for him to rest do not answer, and '아니요' contradicts having slept well."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 걸어서 집에 가는 이유로 맞는 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "선배님, 야간 근무가 끝나면 바로 주무세요?"
+        },
+        {
+          "s": "남",
+          "t": "아니, 집까지 삼십 분쯤 걸어가. 햇빛은 눈부시니까 선글라스를 쓰고."
+        },
+        {
+          "s": "여",
+          "t": "피곤한데 왜 걸으세요?"
+        },
+        {
+          "s": "남",
+          "t": "버스를 타면 졸다가 내릴 데를 놓치기 일쑤거든. 그리고 조금 걸으면 머리가 정리돼서 집에 가서 잠도 잘 와."
+        }
+      ],
+      "k": "Woman: When your night shift is over, do you go straight to sleep?\nMan: No, I walk home, about thirty minutes. The sunlight is dazzling, so I wear sunglasses.\nWoman: Why walk when you're tired?\nMan: On the bus I'm always dozing off and missing my stop. And walking a little clears my head, so I fall asleep easily at home.",
+      "options": [
+        "집에 가서 잠이 잘 와서",
+        "버스비를 아끼려고",
+        "햇빛을 많이 받으려고",
+        "집 근처에 버스가 안 서서"
+      ],
+      "answer": 0,
+      "explain": "He says that after walking '집에 가서 잠도 잘 와'. Saving the fare is not mentioned, he wears sunglasses because the sunlight is dazzling, and there is a bus, but he dozes off and misses his stop."
     }
   ]
 }

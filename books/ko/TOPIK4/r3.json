@@ -328,6 +328,79 @@
       ],
       "answer": 0,
       "explain": "-고 나면 means 'once it is finished': 끝나고 나면 갈까요? 끝나던 차에 means 'just as it was about to end', 끝나는 도중에 contradicts going to lunch, and 끝나더라도 means 'even if it ends'. (Unit 30)"
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 제안서, 거래처에서 거절할 게 뻔한데 그래도 보낼까요?"
+        }
+      ],
+      "k": "Woman: The client is obviously going to turn down this proposal. Should we send it anyway?",
+      "options": [
+        "벌써 받아들였다니까 안심하세요.",
+        "네, 거래처에서 보낸 제안서가 좋네요.",
+        "거절하더라도 우리 입장은 알려야죠.",
+        "거절해서 죄송하다고 전해 주세요."
+      ],
+      "answer": 2,
+      "explain": "She doubts whether to send it, and '거절하더라도 우리 입장은 알려야죠' says to send it all the same. The client has not seen it yet, so it cannot have accepted; the proposal is ours, not the client's; and it is the client, not us, who may refuse."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n이하준 씨를 뽑기로 한 가장 큰 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "최종 면접 결과가 나왔는데, 두 명 중에 누구를 뽑을지 고민이에요."
+        },
+        {
+          "s": "여",
+          "t": "박지우 씨는 경력이 십 년이나 되잖아요."
+        },
+        {
+          "s": "남",
+          "t": "네, 그런데 다음 달까지는 못 온대요. 이하준 씨는 경력은 짧지만 태도가 성실하고 바로 근무할 수 있대요."
+        },
+        {
+          "s": "여",
+          "t": "지금 일손이 부족하니까 바로 올 수 있는 분이 낫겠어요."
+        },
+        {
+          "s": "남",
+          "t": "저도 그렇게 생각합니다. 그럼 그분께 연락드릴게요."
+        }
+      ],
+      "k": "Man: The final interview results are in, and I can't decide which of the two to hire.\nWoman: Park Jiwoo has as much as ten years of experience.\nMan: Yes, but they can't come until after next month. Lee Hajun has less experience but has a sincere attitude and can start right away.\nWoman: We're short of hands now, so someone who can come right away would be better.\nMan: I think so too. Then I'll contact that person.",
+      "options": [
+        "경력이 십 년이나 되어서",
+        "면접 점수가 제일 높아서",
+        "월급을 적게 받아도 된다고 해서",
+        "바로 일을 시작할 수 있어서"
+      ],
+      "answer": 3,
+      "explain": "The woman says '바로 올 수 있는 분이 낫겠어요' and the man agrees, so being able to start at once decided it. Ten years of experience belongs to 박지우, and interview scores and pay are not mentioned."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n직원들이 여섯 시 전에 해야 할 일은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "직원 여러분께 알려 드립니다. 서버 점검으로 인해 오늘 오후 여섯 시부터 아홉 시까지 회사 메일을 쓸 수 없습니다. 작성 중인 문서는 여섯 시 전에 꼭 저장해 주십시오. 급한 연락은 전화로 하시기 바랍니다. 점검이 끝나고 나면 다시 공지하겠습니다."
+        }
+      ],
+      "k": "Woman: Attention, all staff. Because of server maintenance, company email will be unavailable from six to nine this evening. Please be sure to save any documents you are working on before six. For urgent matters, please use the telephone. We will make another announcement once the maintenance is finished.",
+      "options": [
+        "쓰고 있던 문서를 저장한다.",
+        "급한 메일을 다시 확인한다.",
+        "서버에 문제가 있는지 점검한다.",
+        "거래처에 전화로 공지를 전한다."
+      ],
+      "answer": 0,
+      "explain": "The notice says '작성 중인 문서는 여섯 시 전에 꼭 저장해 주십시오'. Checking urgent mail is not requested, the server check is the reason for the outage rather than a task for staff, and the phone is for urgent contact during the maintenance."
     }
   ]
 }

@@ -4,16 +4,18 @@
      #read/<lang>[/<level>[/<id>]]    short texts by level with questions
      #oral/<lang>[/<set>[/<no>]]      speaking exams: question, preparation time, recording, model answer
      #life/ko[/<id>]                  Korean for living and working in Korea (EPS-TOPIK, social integration programme)
-     #photo/en[/<no>]                 TOEIC Part 1 with real photographs
+     #photo/en[/<no>]                 TOEIC Part 1 with real photographs (photos.js)
+     #story/<lang>[/<series>[/<no>]]  stories in ten episodes with the same characters
+     #kanji, #sound, #idiom           kanji.js and drill.js
    State: state.plus["<kind>/<lang>/<id>"] = {s: percent or 1, d: day}, and for writing {t: draft, c: "101" checks}. */
 (()=>{
-const KINDS={write:["쓰기 연습","시험의 쓰기 문제를 직접 써 보고 모범 답안과 비교합니다.","pen"],read:["짧은 글 읽기","급수에 맞는 짧은 글을 읽고 확인 문제를 풉니다.","book"],oral:["말하기 시험","준비 시간과 답변 시간에 맞춰 녹음하고 모범 답안과 비교합니다.","mic"],life:["생활·취업 한국어","한국에서 살고 일할 때 필요한 대화와 단어입니다. EPS-TOPIK과 사회통합프로그램 준비에 맞췄습니다.","brief"],photo:["사진 묘사","실제 사진을 보고 가장 알맞은 설명을 듣고 고릅니다.","image"]};
-const OF={write:["ja","ko","en","zh"],read:["ja","ko","en","zh"],oral:["ja","ko","en","zh"],life:["ko"],photo:["en"]};
+const KINDS={write:["쓰기 연습","시험의 쓰기 문제를 직접 써 보고 모범 답안과 비교합니다.","pen"],read:["짧은 글 읽기","급수에 맞는 짧은 글을 읽고 확인 문제를 풉니다.","book"],oral:["말하기 시험","준비 시간과 답변 시간에 맞춰 녹음하고 모범 답안과 비교합니다.","mic"],life:["생활·취업 한국어","한국에서 살고 일할 때 필요한 대화와 단어입니다. EPS-TOPIK과 사회통합프로그램 준비에 맞췄습니다.","brief"],story:["이어지는 이야기","같은 인물이 나오는 열 편짜리 이야기를 한 편씩 읽고 듣습니다.","textbook"],kanji:["한자 익히기","급수별 한자의 뜻과 음, 읽기, 획순을 익히고 화면에 써 봅니다.","pen"],sound:["발음 구별","헷갈리는 두 소리를 듣고 구별합니다.","headphones"],idiom:["관용구와 속담","뜻과 유래, 쓰는 상황을 익히고 퀴즈로 확인합니다.","chat"],photo:["사진 묘사","실제 사진을 보고 가장 알맞은 설명을 듣고 고릅니다.","image"]};
+const OF={write:["ja","ko","en","zh"],read:["ja","ko","en","zh"],oral:["ja","ko","en","zh"],life:["ko"],photo:["en"],story:["ja","ko","en","zh"],kanji:["ja","zh"],sound:["ja","ko","en","zh"],idiom:["ja","ko","en","zh"]};
 const ATTR={ja:"ja",ko:"ko",en:"en",zh:"zh-CN"},S=t=>'<span>'+esc(t)+'</span>',B=()=>globalThis.PolyglotBook,V=()=>globalThis.PolyglotVoice;
 const T=(lang,t,cls="")=>'<span lang="'+ATTR[lang]+'" translate="no"'+(cls?' class="'+cls+'"':'')+'>'+esc(t)+'</span>';
 const T8=x=>globalThis.PolyglotI18n?.tr(x)??x;
 const store=()=>state.plus||(state.plus={});
-const has=(kind,lang)=>!!OF[kind]?.includes(lang)&&(kind!=="photo"||!!globalThis.PolyglotPhotos);
+const has=(kind,lang)=>!!OF[kind]?.includes(lang)&&(kind!=="photo"||!!globalThis.PolyglotPhotos)&&(kind!=="kanji"||!!globalThis.PolyglotKanji)&&(!["sound","idiom"].includes(kind)||!!globalThis.PolyglotDrill);
 /* ---------- data ---------- */
 const DATA={},busy={};
 function data(kind,lang){
@@ -49,16 +51,28 @@ function quiz(lang,group,qs){
   (end?'<div class="bk-result"><b>'+qs.length+'문제 중 '+ok+'개를 맞혔습니다.</b><button type="button" class="btn" data-pl="again">다시 풀기</button></div>':'');
 }
 /* A title in the language being studied is not interface text. */
-const titled=(lang,h)=>h.replace("<h1",'<h1 lang="'+ATTR[lang]+'" translate="no"');
+const titled=(lang,h)=>h.replace("<h1",'<h1 lang="'+ATTR[lang]+'" translate="no" data-no-furi');
 /* ---------- reading ---------- */
 function read(lang,level,id){
  const d=data("read",lang),h=(t,s)=>pageHead(t,s);if(!d)return h(LMETA[lang].name+" "+KINDS.read[0],"")+wait;
  const all=B().levels(lang).filter(l=>d[l]),lv=levelOf(lang,all,level),x=isOpen(lang,lv)&&d[lv].find((_,i)=>String(i+1)===id);
  if(!x)return h(LMETA[lang].name+" "+KINDS.read[0],KINDS.read[1])+tabs("read",lang,all,lv)+(isOpen(lang,lv)?'<section class="panel list-panel tl-units">'+d[lv].map((x,i)=>{const r=rec("read",lang,lv+"/"+(i+1));return row("read/"+lang+"/"+lv+"/"+(i+1),r,i+1,T(lang,x.t),S(x.tk),r?'<em class="tl-pct">'+r.s+'%</em>':'');}).join("")+'</section>':locked(lang));
- const key="read/"+lang+"/"+lv+"/"+id,a=ans(key),end=x.q.every((_,i)=>a[i]!=null),next=d[lv][Number(id)]&&end;
- return '<div class="pl-page">'+titled(lang,h(x.t,x.tk))+picker(lang)+'<section class="panel bk-sec"><div class="bk-sec-head"><h2>'+ic("book",18)+S("읽기")+'</h2><button type="button" class="round" data-pl-say="text" aria-label="지문 듣기" title="지문 듣기">'+ic("volume",15)+'</button></div>'+(globalThis.PolyglotTap?.tip()||"")+'<div class="bk-passage pl-text">'+x.x.split("\n").map(p=>'<p lang="'+ATTR[lang]+'" translate="no">'+esc(p)+'</p>').join("")+'</div>'+
+ return text(lang,"read/"+lang+"/"+lv+"/"+id,x,x.tk,d[lv][Number(id)]?["read/"+lang+"/"+lv+"/"+(Number(id)+1),"다음 글"]:null);
+}
+/* A text with its translation, words and questions; next: [route, name], shown once the questions are answered. */
+function text(lang,key,x,sub,next){
+ const a=ans(key),end=x.q.every((_,i)=>a[i]!=null);
+ return '<div class="pl-page">'+titled(lang,pageHead(x.t,sub))+picker(lang)+'<section class="panel bk-sec"><div class="bk-sec-head"><h2>'+ic("book",18)+S("읽기")+'</h2><button type="button" class="round" data-pl-say="text" aria-label="지문 듣기" title="지문 듣기">'+ic("volume",15)+'</button></div>'+(globalThis.PolyglotTap?.tip()||"")+'<div class="bk-passage pl-text">'+x.x.split("\n").map(p=>'<p lang="'+ATTR[lang]+'" translate="no">'+esc(p)+'</p>').join("")+'</div>'+
   '<details class="bk-trans"><summary>해석 보기</summary>'+gl(lang,x.k).split("\n").map(p=>'<p'+glAttr(lang,x.k)+'>'+esc(p)+'</p>').join("")+'</details><details class="bk-trans"><summary>단어 보기</summary><ul class="pl-words">'+x.w.map(w=>'<li>'+T(lang,w[0],"pl-w")+(w[1]?'<small translate="no" lang="'+(lang==="zh"?"zh-Latn":ATTR[lang])+'">'+esc(w[1])+'</small>':'')+G(lang,w[2])+'</li>').join("")+'</ul></details></section>'+
-  '<section class="panel bk-sec bk-quiz"><div class="bk-sec-head"><h2>'+ic("pen",18)+S("확인 문제")+'</h2></div>'+quiz(lang,key,x.q)+'</section>'+(next?'<div class="group"><a class="btn primary" href="#read/'+lang+'/'+lv+'/'+(Number(id)+1)+'">'+S("다음 글")+ic("arrow",15)+'</a></div>':'')+'</div>';
+  '<section class="panel bk-sec bk-quiz"><div class="bk-sec-head"><h2>'+ic("pen",18)+S("확인 문제")+'</h2></div>'+quiz(lang,key,x.q)+'</section>'+(next&&end?'<div class="group"><a class="btn primary" href="#'+next[0]+'">'+S(next[1])+ic("arrow",15)+'</a></div>':'')+'</div>';
+}
+/* ---------- stories ---------- */
+function story(lang,id,no){
+ const d=data("story",lang),title=LMETA[lang].name+" "+KINDS.story[0];if(!d)return pageHead(title,"")+wait;
+ const s=d.find(x=>x.id===id),x=s?.eps[Number(no)-1],read=s=>s.eps.filter((_,i)=>rec("story",lang,s.id+"/"+(i+1))).length;
+ if(!s)return pageHead(title,KINDS.story[1])+picker(lang)+'<section class="panel list-panel tl-units">'+d.map((s,i)=>{const n=read(s);return row("story/"+lang+"/"+s.id,n===s.eps.length,i+1,T(lang,s.t),'<span class="tag">'+esc(B().label(lang,s.l))+'</span> '+G(lang,s.n)+' '+S(n?n+"/"+s.eps.length+"화 읽음":"모두 "+s.eps.length+"화"));}).join("")+'</section>';
+ if(!x)return titled(lang,pageHead(s.t,""))+picker(lang)+'<p class="muted pl-note">'+G(lang,s.n)+'</p><section class="panel list-panel tl-units">'+s.eps.map((x,i)=>{const r=rec("story",lang,s.id+"/"+(i+1));return row("story/"+lang+"/"+s.id+"/"+(i+1),r,i+1,T(lang,x.t),G(lang,x.tk),r?'<em class="tl-pct">'+r.s+'%</em>':"");}).join("")+'</section>';
+ return text(lang,"story/"+lang+"/"+s.id+"/"+no,x,gl(lang,x.tk),s.eps[Number(no)]?["story/"+lang+"/"+s.id+"/"+(Number(no)+1),"다음 화"]:null);
 }
 /* ---------- writing ---------- */
 const count=(lang,t)=>lang==="en"?(t.match(/[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu)||[]).length:[...t.replace(/\n/g,"")].length;
@@ -134,12 +148,13 @@ let shownAt="";
 function page(kind,lang,a,b){
  if(!has(kind,lang))lang=OF[kind][0];
  const at=[kind,lang,a,b].join("/");if(at!==shownAt){halt(true);shownAt=at;}
- return '<div class="tl"'+(lang==="ja"?'':' data-no-furi')+' style="--course-color:'+LMETA[lang].color+'">'+(kind==="read"?read(lang,a,b):kind==="write"?write(lang,a,b):kind==="oral"?oral(lang,a,b):kind==="life"?life(a):globalThis.PolyglotPhotos?PolyglotPhotos.page(a):"")+'</div>';
+ return '<div class="tl"'+(lang==="ja"?'':' data-no-furi')+' style="--course-color:'+LMETA[lang].color+'">'+(kind==="read"?read(lang,a,b):kind==="write"?write(lang,a,b):kind==="oral"?oral(lang,a,b):kind==="life"?life(a):kind==="story"?story(lang,a,b):kind==="kanji"?PolyglotKanji.page(lang,a,b):kind==="sound"?PolyglotDrill.sound(lang,a):kind==="idiom"?PolyglotDrill.idiom(lang,a):globalThis.PolyglotPhotos?PolyglotPhotos.page(a):"")+'</div>';
 }
 /* The item on the page: {kind, lang, x, q (speaking), qs, key, id}. */
 function now(){
  const [kind,lang,a,b]=location.hash.slice(1).split("/"),d=DATA[kind+"-"+lang];if(!KINDS[kind]||!d)return null;
  if(kind==="read"){const x=d[a]?.[Number(b)-1];return x&&{kind,lang,x,qs:x.q,key:"read/"+lang+"/"+a+"/"+b,id:a+"/"+b,text:x.x};}
+ if(kind==="story"){const x=d.find(s=>s.id===a)?.eps[Number(b)-1];return x&&{kind,lang,x,qs:x.q,key:"story/"+lang+"/"+a+"/"+b,id:a+"/"+b,text:x.x};}
  if(kind==="write"){const x=d.find(x=>x.id===b);return x&&{kind,lang,x};}
  if(kind==="life"){const x=d[Number(a)-1];return x&&{kind,lang,x,qs:x.q,key:"life/ko/"+a,id:a,text:""};}
  if(kind==="oral"){const s=d.find(x=>x.id===a),i=Math.max(Number(b)||1,1);return s?.qs[i-1]&&{kind,lang,x:s,q:s.qs[i-1],id:a+"/"+i};}

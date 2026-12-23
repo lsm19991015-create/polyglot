@@ -352,6 +352,56 @@
       ],
       "answer": 0,
       "explain": "A period when results stop improving is a 슬럼프. 성취감 is the feeling of achievement, 시행착오 is trial and error, and 응원 is cheering; none of them can be fallen into this way."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "네 번이나 떨어진 끝에 드디어 공무원 시험에 합격했어요."
+        }
+      ],
+      "k": "Man: After failing as many as four times, I finally passed the civil service exam.",
+      "options": [
+        "이번에도 떨어졌다니 정말 속상하겠어요.",
+        "한 번에 합격하다니 비결이 뭐예요?",
+        "끝까지 포기하지 않은 보람이 있네요.",
+        "발표가 언제 나는지 알려 주세요."
+      ],
+      "answer": 2,
+      "explain": "He passed after several failures, so '포기하지 않은 보람이 있네요' (your persistence paid off) fits. He did not fail this time ('이번에도 떨어졌다니'), he did not pass on the first try ('한 번에'), and the result is already out, so asking when it will be announced is odd."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 슬럼프를 어떻게 극복했습니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "완주하신 걸 축하드립니다. 마라톤을 준비하면서 언제가 제일 힘드셨어요?"
+        },
+        {
+          "s": "남",
+          "t": "두 달 전에 슬럼프가 왔을 때요. 아무리 연습해도 기록이 그대로였거든요."
+        },
+        {
+          "s": "여",
+          "t": "어떻게 극복하셨어요?"
+        },
+        {
+          "s": "남",
+          "t": "기록은 잊고 매일 조금씩이라도 꾸준히 뛰었어요. 그러다 보니 결국 해내게 되더라고요."
+        }
+      ],
+      "k": "Woman: Congratulations on finishing the race. When was the hardest time while preparing for the marathon?\nMan: When I hit a slump two months ago. No matter how much I practiced, my time stayed the same.\nWoman: How did you get over it?\nMan: I forgot about my time and just kept running steadily every day, even if only a little. In the end I managed it.",
+      "options": [
+        "두 달 동안 운동을 완전히 쉬었다.",
+        "기록이 좋은 선수에게 방법을 배웠다.",
+        "연습 시간을 두 배로 늘렸다.",
+        "기록에 신경 쓰지 않고 매일 달렸다."
+      ],
+      "answer": 3,
+      "explain": "He says '기록은 잊고 매일 조금씩이라도 꾸준히 뛰었어요', so he ran every day without worrying about his time. Two months ago is when the slump came, not how long he rested, and he mentions neither learning from another runner nor doubling his practice."
     }
   ]
 }

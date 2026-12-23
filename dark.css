@@ -696,6 +696,28 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#1e2329)}
 .hw-wk{border-top:1px solid var(--line)}
 .hw-wk .btn em{color:color-mix(in oklab,var(--wrong) 56%,#fff)}
 .hw-wk .btn.on{border-color:var(--green)}
+.dr-ask{color:var(--muted)}
+.dr-after{background:rgba(127,127,127,.08)}
+.dr-after small{color:var(--muted)}
+.dr-idiom summary small{color:var(--muted)}
+.dr-idiom h3{color:var(--muted)}
+.kj-tile{border:1px solid var(--line)}
+.kj-tile small{color:var(--muted)}
+.kj-tile:hover{border-color:var(--course-color,var(--red))}
+.kj-tile.known{background:rgba(79,140,103,.12);border-color:rgba(79,140,103,.45)}
+.kj-big{border:1px solid var(--line);background:var(--paper)}
+.kj-guide{fill:none;stroke:var(--line)}
+.kj-ghost{fill:var(--line)}
+.kj-ink{fill:var(--ink)}
+.kj-now{fill:color-mix(in oklab,var(--red) 56%,#fff)}
+.kj-hint{fill:color-mix(in oklab,var(--red) 56%,#fff)}
+.kj-stroke{fill:none;stroke:var(--ink)}
+.kj-pen{fill:none;stroke:color-mix(in oklab,var(--red) 56%,#fff)}
+.kj-say{color:var(--muted)}
+.kj-facts>div{border-bottom:1px solid var(--line)}
+.kj-facts dt{color:var(--muted)}
+.kj-steps svg{border:1px solid var(--line);background:var(--paper)}
+.kj-w{color:var(--ink)}
 /* ux.css */
 :root{--tabs:60px;--safe:env(safe-area-inset-bottom,0px);--bg:#15191d;--paper:#1e2328;--line:#343b41;--sidebar:212px}
 .pg-print-btn{color:var(--muted)}

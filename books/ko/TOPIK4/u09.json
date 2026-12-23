@@ -352,6 +352,56 @@
       ],
       "answer": 0,
       "explain": "The article warns against irregular, short sleep and gives habits for sound sleep. It says staying up all night does not help, caffeine should be avoided in the afternoon, and chores should not be pushed into late night."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "저는 밤을 새워 버릇해서 그런지 아침에 일어나기가 너무 힘들어요."
+        }
+      ],
+      "k": "Woman: Maybe because I'm in the habit of staying up all night, I find it really hard to get up in the morning.",
+      "options": [
+        "오늘부터라도 조금씩 일찍 자 보세요.",
+        "일찍 주무시니까 아침에 안 피곤하겠어요.",
+        "아침에 일찍 일어나는 비결이 뭐예요?",
+        "그럼 커피를 자기 전에 드셔 보세요."
+      ],
+      "answer": 0,
+      "explain": "Her trouble is a habit of staying up, so '오늘부터라도 조금씩 일찍 자 보세요' is good advice. She does not go to bed early or get up easily, so the replies about early nights and the secret of early rising do not fit, and coffee before bed would make sleep harder."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자가 지금 할 일은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "설거지는 내가 벌써 해치웠어. 빨래도 다 갰고."
+        },
+        {
+          "s": "여",
+          "t": "고마워. 그럼 이제 청소기만 돌리면 되겠네."
+        },
+        {
+          "s": "남",
+          "t": "지금은 밤이라 시끄러우니까 청소기는 내일 하고, 쓰레기나 버리고 올게."
+        },
+        {
+          "s": "여",
+          "t": "그래. 나는 그동안 책상 정리를 할게."
+        }
+      ],
+      "k": "Man: I've already gotten the dishes out of the way. I folded all the laundry too.\nWoman: Thanks. Then all that's left is vacuuming.\nMan: It's night now and that's noisy, so let's vacuum tomorrow. I'll go and take out the trash.\nWoman: Okay. I'll tidy up the desk in the meantime.",
+      "options": [
+        "청소기로 바닥을 청소한다.",
+        "쓰레기를 버리러 나간다.",
+        "빨래를 개어서 넣는다.",
+        "책상 위를 정리한다."
+      ],
+      "answer": 1,
+      "explain": "He says '쓰레기나 버리고 올게', so he will take out the trash. Vacuuming is put off until tomorrow because it is noisy at night, the laundry is already folded ('다 갰고'), and tidying the desk is what the woman will do."
     }
   ]
 }

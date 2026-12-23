@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "The whole notice gives the classes, times, fees and how to register: it is recruiting students for winter classes. It does not explain pool rules, announce a tournament or look for staff."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "혹시 스케이트 탈 줄 알아요?"
+        }
+      ],
+      "k": "Woman: Do you know how to skate, by any chance?",
+      "options": [
+        "네, 작년에 배웠어요.",
+        "네, 스케이트장이 넓어요.",
+        "아니요, 수영장이 깊어요.",
+        "아니요, 스케이트가 비싸요."
+      ],
+      "answer": 0,
+      "explain": "'탈 줄 알아요?' asks about a skill, so '네, 작년에 배웠어요' (I learned last year) fits. The others talk about the size of the rink, the depth of a pool or the price of skates, not about being able to skate."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 왜 이번 달에 초급 강좌를 들을 수 없어요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "성인 수영 강좌를 신청하고 싶어요. 지금 접수할 수 있어요?"
+        },
+        {
+          "s": "여",
+          "t": "이번 달 초급은 정원이 다 찼어요. 중급은 아직 자리가 있어요."
+        },
+        {
+          "s": "남",
+          "t": "저는 수영을 전혀 할 줄 몰라요."
+        },
+        {
+          "s": "여",
+          "t": "그럼 다음 달 초급 강좌를 신청하세요. 접수는 25일부터예요."
+        }
+      ],
+      "k": "Man: I'd like to sign up for an adult swimming class. Can I register now?\nWoman: This month's beginner class is full. There are still places in the intermediate class.\nMan: I can't swim at all.\nWoman: Then please apply for next month's beginner class. Registration starts on the 25th.",
+      "options": [
+        "수강료가 비싸서",
+        "정원이 다 차서",
+        "강사가 바뀌어서",
+        "몸을 다쳐서"
+      ],
+      "answer": 1,
+      "explain": "The woman says '이번 달 초급은 정원이 다 찼어요', so the class is full. The fee, a change of instructor and an injury are never mentioned."
     }
   ]
 }

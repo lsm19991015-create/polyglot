@@ -364,6 +364,60 @@
       ],
       "answer": 0,
       "explain": "점심을 드신 후에는 낮잠을 주무세요: he takes a nap. He reads the paper after breakfast and walks on the beach in the early morning."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "여보세요? 실례지만, 김 선생님 계세요?"
+        }
+      ],
+      "k": "Woman: Hello? Excuse me, is Teacher Kim there?",
+      "options": [
+        "네, 잠깐만 기다리세요.",
+        "아니요, 지금 계세요.",
+        "네, 목소리가 좋으시네요.",
+        "네, 전화를 걸었어요."
+      ],
+      "answer": 0,
+      "explain": "She wants to talk to 김 선생님, so '네, 잠깐만 기다리세요' (yes, one moment) fits. '아니요, 지금 계세요' contradicts itself, and the voice or having made a call does not answer whether 김 선생님 is there."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 나중에 뭐 할 거예요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "여보세요? 저는 지민이 친구 현우예요. 지민이 있어요?"
+        },
+        {
+          "s": "여",
+          "t": "지민이는 사촌 형하고 외출했어요. 여섯 시쯤 올 거예요."
+        },
+        {
+          "s": "남",
+          "t": "아, 지민이 어머님이세요? 안녕하세요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 안녕하세요? 지민이한테 말을 전해 줄까요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 괜찮아요. 제가 나중에 다시 전화할게요."
+        }
+      ],
+      "k": "Man: Hello? I'm Hyunwoo, Jimin's friend. Is Jimin there?\nWoman: Jimin has gone out with his cousin. He'll be back around six.\nMan: Oh, are you Jimin's mother? Hello.\nWoman: Yes, hello. Shall I give Jimin a message?\nMan: No, that's OK. I'll call again later.",
+      "options": [
+        "말을 남길 거예요.",
+        "다시 전화할 거예요.",
+        "지민 씨 집에 갈 거예요.",
+        "사촌 형을 만날 거예요."
+      ],
+      "answer": 1,
+      "explain": "The man says '제가 나중에 다시 전화할게요'. He turns down leaving a message with '아니요, 괜찮아요'. The cousin is with Jimin now, and going to Jimin's home is not mentioned."
     }
   ]
 }

@@ -364,6 +364,56 @@
       ],
       "answer": 3,
       "explain": "Michael thanks the grandmother for the porridge, the parcels and the kimchi, and gives her tea, so the card expresses his thanks. He is not moving out or inviting her to a party, and the parcels are mentioned only as past help."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "아까부터 위층이 왜 이렇게 시끄럽지요?"
+        }
+      ],
+      "k": "Man: Why has it been so noisy upstairs for a while now?",
+      "options": [
+        "복도가 아주 환한가 봐요.",
+        "새로 이사를 오나 봐요.",
+        "우리 집은 삼 층이에요.",
+        "이웃집에 떡을 드렸어요."
+      ],
+      "answer": 1,
+      "explain": "The man wonders why it is noisy, and '이사를 오나 봐요' (it seems someone is moving in) guesses a reason. A bright corridor, one's own floor and rice cakes given to a neighbour do not explain noise."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 왜 남자를 찾아왔어요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "안녕하세요? 옆집에 새로 이사 왔어요. 이 떡 좀 드세요."
+        },
+        {
+          "s": "남",
+          "t": "고맙습니다. 어제 사다리차가 온 걸 보고 누가 이사를 하나 보다 했어요."
+        },
+        {
+          "s": "여",
+          "t": "이사하느라 많이 시끄러웠지요? 죄송해요."
+        },
+        {
+          "s": "남",
+          "t": "아니에요. 이웃이 생겨서 반가워요. 필요한 게 있으면 말씀하세요."
+        }
+      ],
+      "k": "Woman: Hello. I've just moved in next door. Please have some of these rice cakes.\nMan: Thank you. I saw the ladder truck yesterday and thought someone must be moving.\nWoman: It must have been noisy because of the move. I'm sorry.\nMan: Not at all. I'm happy to have a neighbour. Tell me if you need anything.",
+      "options": [
+        "사다리차를 부르려고",
+        "조용히 해 달라고 하려고",
+        "이사 떡을 주려고",
+        "필요한 물건을 빌리려고"
+      ],
+      "answer": 2,
+      "explain": "The woman has just moved in and says '이 떡 좀 드세요'. The ladder truck was there yesterday, she is the one apologising for noise, and she does not ask to borrow anything."
     }
   ]
 }

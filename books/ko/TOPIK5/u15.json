@@ -379,6 +379,48 @@
       ],
       "answer": 2,
       "explain": "The article's title and body present box-office success alongside divided evaluations. It was not praised by everyone, screenings are increasing rather than stopped, and it was noted to be more polished than the director's earlier work."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "이번 영화, 연출은 극찬을 받았는데 줄거리가 너무 뻔하다는 비판도 받더라."
+        }
+      ],
+      "k": "Man: The directing in this film was praised to the skies, but it was also criticized for a very predictable plot.",
+      "options": [
+        "줄거리가 그렇게 새롭다니 꼭 봐야겠다.",
+        "연출까지 혹평을 받았으면 볼 필요가 없겠네.",
+        "아직 개봉 전이라 평가가 하나도 없구나.",
+        "평가가 엇갈리네. 직접 보고 판단해야겠다."
+      ],
+      "answer": 3,
+      "explain": "Praise for the directing and criticism of the plot mean mixed reviews, so '평가가 엇갈리네' is right. The plot was called predictable, not new, the directing was praised rather than panned, and reviews already exist."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n남자는 이 영화가 흥행한 이유를 무엇이라고 봅니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "지난달 개봉한 '마지막 등대'가 관객 500만 명을 넘었습니다. 개봉 첫 주에는 유명 배우가 나오지 않아 7위에 머물렀는데요, 어떻게 이런 흥행이 가능했을까요?"
+        },
+        {
+          "s": "남",
+          "t": "감독의 이름값 때문이라는 분도 계시지만, 사실 이번이 첫 작품입니다. 저는 관객의 입소문이 컸다고 봅니다. 결말의 해석을 두고 온라인에서 토론이 벌어졌고, 그걸 확인하러 다시 극장을 찾는 분들이 많았거든요."
+        }
+      ],
+      "k": "Woman: 'The Last Lighthouse', released last month, has passed 5 million viewers. In its first week it was stuck in seventh place because it had no famous actors. How was such a hit possible?\nMan: Some people credit the director's reputation, but this is actually the director's first work. I think audience word of mouth played a big part. There was a debate online about how to interpret the ending, and many people went back to the cinema to check for themselves.",
+      "options": [
+        "결말에 대한 관객들의 관심과 입소문",
+        "감독이 이전 작품으로 얻은 명성",
+        "유명한 배우들의 뛰어난 연기",
+        "개봉 첫 주에 거둔 높은 순위"
+      ],
+      "answer": 0,
+      "explain": "He says '관객의 입소문이 컸다고 봅니다' and explains that debate over the ending brought people back. The director has no earlier films, no famous actors appear, and the film was only seventh in its first week."
     }
   ]
 }

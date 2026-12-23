@@ -364,6 +364,56 @@
       ],
       "answer": 0,
       "explain": "After the survey results, the last paragraph gives the writer's point: ask what the other person can answer comfortably and think of their feelings first. The other options are either not in the text or contradict it."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "아까 출입국 사무소 직원이 뭐라고 했어요?"
+        }
+      ],
+      "k": "Man: What did the immigration officer say earlier?",
+      "options": [
+        "저는 사무소까지 지하철로 갔어요.",
+        "한국에 온 목적이 뭐냐고 물었어요.",
+        "네, 서류는 벌써 다 첨부했어요.",
+        "사무소는 여섯 시에 문을 닫아요."
+      ],
+      "answer": 1,
+      "explain": "He asks what the officer said, so reporting the officer's question with '뭐냐고 물었어요' fits. The way of getting there, whether the papers were attached, and when the office closes do not report anyone's words."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 해야 할 일은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "비자를 연장하러 왔는데요. 여권하고 재학 증명서는 가져왔어요."
+        },
+        {
+          "s": "남",
+          "t": "네, 신청서도 볼까요? 음, 여기 거주지 항목이 비어 있네요."
+        },
+        {
+          "s": "여",
+          "t": "아, 전에 살던 집 주소를 써야 해요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 지금 사시는 곳 주소를 기입해 주세요. 사진은 안 내셔도 됩니다."
+        }
+      ],
+      "k": "Woman: I'm here to extend my visa. I've brought my passport and certificate of enrollment.\nMan: OK, may I see your application too? Hmm, the residence section here is blank.\nWoman: Oh, do I need to write the address of my previous home?\nMan: No, please fill in the address where you live now. You don't need to submit a photo.",
+      "options": [
+        "재학 증명서를 발급받는다.",
+        "전에 살던 집 주소를 쓴다.",
+        "지금 사는 곳의 주소를 쓴다.",
+        "신청서에 붙일 사진을 찍는다."
+      ],
+      "answer": 2,
+      "explain": "The man says '지금 사시는 곳 주소를 기입해 주세요'. She already brought the certificate, he answers '아니요' about the previous address, and he says a photo is not needed."
     }
   ]
 }

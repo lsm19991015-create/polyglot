@@ -364,6 +364,60 @@
       ],
       "answer": 3,
       "explain": "바쁜 직장인은 엘리베이터를 타지 마세요. 계단을 이용하세요. Taking the elevator is exactly what they should not do, and the column suggests a walk after lunch, not skipping lunch."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "하루에 얼마나 걸어요?"
+        }
+      ],
+      "k": "Man: How long do you walk a day?",
+      "options": [
+        "공원에서 걸어요.",
+        "친구하고 걸어요.",
+        "천천히 걸어요.",
+        "한 시간씩 걸어요."
+      ],
+      "answer": 3,
+      "explain": "'얼마나 걸어요?' asks how much, so the amount of time '한 시간씩' fits. '공원에서' is a place, '친구하고' is a companion, and '천천히' is the way of walking."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 요즘 무슨 운동을 해요?",
+      "script": [
+        {
+          "s": "남",
+          "t": "지영 씨, 요즘도 매일 달리기를 해요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 다리가 좀 아파요. 그래서 요즘은 달리지 않고 걸어요."
+        },
+        {
+          "s": "남",
+          "t": "얼마나 걸어요?"
+        },
+        {
+          "s": "여",
+          "t": "아침마다 삼십 분씩 운동장을 걸어요. 준호 씨는 무슨 운동을 해요?"
+        },
+        {
+          "s": "남",
+          "t": "저는 체육관에서 배드민턴을 쳐요."
+        }
+      ],
+      "k": "Man: Jiyoung, do you still run every day?\nWoman: No, my legs hurt a bit. So these days I walk instead of running.\nMan: How long do you walk?\nWoman: I walk around the sports field for thirty minutes every morning. What exercise do you do, Junho?\nMan: I play badminton at the gym.",
+      "options": [
+        "걷기",
+        "달리기",
+        "배드민턴",
+        "줄넘기"
+      ],
+      "answer": 0,
+      "explain": "The woman says '요즘은 달리지 않고 걸어요'. She stopped running because her legs hurt, '배드민턴' is the man's exercise, and '줄넘기' is not mentioned."
     }
   ]
 }

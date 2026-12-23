@@ -379,6 +379,56 @@
       ],
       "answer": 0,
       "explain": "The fifth paragraph says neither side opposed building the library itself. The text says six billion of nine billion won comes from city funds with the rest national, that not even half of the water-pipe cost was included, and that the amendment would be deliberated the next day."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "비용 문제는 차치하고, 연말까지 공사를 끝낼 수는 있습니까?"
+        }
+      ],
+      "k": "Woman: Setting aside the matter of cost, can you finish the construction by the end of the year?",
+      "options": [
+        "네, 비용은 그리 많이 들지 않습니다.",
+        "그럼 공사비를 조금 깎아 드릴까요?",
+        "네, 일정은 충분히 맞출 수 있습니다.",
+        "네, 작년 연말에 이미 다 끝냈습니다."
+      ],
+      "answer": 2,
+      "explain": "'N은 차치하고' puts cost aside and asks about the deadline, so an answer about the schedule fits. Two of the replies talk about cost, which is not the question, and the work has not been finished yet."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 올해 무엇을 하려고 합니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "놀이터 보수 예산으로 삼억 원을 신청했는데 이억만 통과됐다면서요?"
+        },
+        {
+          "s": "여",
+          "t": "네, 새 놀이 기구는 고사하고 낡은 바닥도 다 못 갈 형편이에요."
+        },
+        {
+          "s": "남",
+          "t": "그럼 어디부터 하실 겁니까?"
+        },
+        {
+          "s": "여",
+          "t": "위험하다고 신고가 들어온 네 곳을 올해 안에 고치고, 나머지는 내년에 다시 신청해야지요."
+        }
+      ],
+      "k": "Man: I hear you requested a budget of 300 million won to repair the playgrounds, but only 200 million was approved?\nWoman: Yes. Never mind new play equipment; we can't even replace all the worn-out flooring.\nMan: Then where will you start?\nWoman: We'll fix the four places reported as dangerous within this year, and we'll have to apply again next year for the rest.",
+      "options": [
+        "모든 놀이터의 바닥을 새로 간다.",
+        "놀이터마다 새 놀이 기구를 놓는다.",
+        "공사를 전부 내년으로 미룬다.",
+        "위험하다고 신고된 곳을 고친다."
+      ],
+      "answer": 3,
+      "explain": "'신고가 들어온 네 곳을 올해 안에 고치고' is this year's plan. New equipment is out of the question ('고사하고'), not all the floors can be replaced ('다 못 갈'), and only the rest is put off to next year."
     }
   ]
 }

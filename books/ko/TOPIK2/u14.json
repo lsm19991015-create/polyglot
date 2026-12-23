@@ -364,6 +364,56 @@
       ],
       "answer": 1,
       "explain": "The column explains why holding feelings in is bad and how to express your own and respond to others', so its point is that expressing emotions well matters at work too."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "많이 피곤해 보여요. 무슨 일 있어요?"
+        }
+      ],
+      "k": "Man: You look very tired. Is something wrong?",
+      "options": [
+        "그럼 오늘은 푹 쉬세요.",
+        "어제 잠을 거의 못 잤어요.",
+        "그 옷이 잘 어울려요.",
+        "네, 그 일은 정말 쉬워요."
+      ],
+      "answer": 1,
+      "explain": "The man asks why the other person looks tired, so '어제 잠을 거의 못 잤어요' explains it. '푹 쉬세요' is what you say to the tired person, and the clothes and an easy job do not explain anything."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n지훈 씨는 왜 기분이 안 좋아요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "지훈 씨가 우울해 보여요. 발표를 잘 못했어요?"
+        },
+        {
+          "s": "남",
+          "t": "아니요, 발표는 아주 좋았어요. 친한 동료가 다음 주에 회사를 그만두기로 했어요."
+        },
+        {
+          "s": "여",
+          "t": "그래서 섭섭해하는군요."
+        },
+        {
+          "s": "남",
+          "t": "네, 우리가 커피를 마시면서 위로해 줄까요?"
+        }
+      ],
+      "k": "Woman: Jihun looks down. Did the presentation go badly?\nMan: No, the presentation was very good. A close colleague has decided to leave the company next week.\nWoman: So that's why Jihun is feeling sad.\nMan: Yes. Shall we have some coffee together and offer some comfort?",
+      "options": [
+        "회사에서 발표를 잘 못해서",
+        "커피를 같이 못 마셔서",
+        "친한 동료가 회사를 떠나서",
+        "동료와 크게 싸워서"
+      ],
+      "answer": 2,
+      "explain": "The man explains '친한 동료가 다음 주에 회사를 그만두기로 했어요'. The presentation went very well, coffee is only an idea for comforting Jihun, and no quarrel is mentioned."
     }
   ]
 }

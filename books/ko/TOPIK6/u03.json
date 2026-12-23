@@ -379,6 +379,56 @@
       ],
       "answer": 1,
       "explain": "The writer concludes that not every effort bears fruit but an effort without fruit is not wasted, and the final image looks to new shoots next spring. Insurance is not mentioned in the text, the neighbors' help is only one episode, and the father does not decide to quit."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "밤을 새워 준비했건만 발표가 갑자기 취소됐대요. 허탈하네요."
+        }
+      ],
+      "k": "Woman: I stayed up all night preparing, but they say the presentation was suddenly cancelled. I feel so deflated.",
+      "options": [
+        "그렇게 애썼는데 정말 속상하시겠어요.",
+        "발표를 무사히 마치셨다니 축하드려요.",
+        "준비를 안 했으니 어쩔 수 없지요.",
+        "밤새 푹 주무셨다니 다행이네요."
+      ],
+      "answer": 0,
+      "explain": "The woman worked hard for nothing, so sympathy ('정말 속상하시겠어요') fits. The presentation did not take place, the woman did prepare, and '밤을 새워' means having had no sleep."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n들은 내용과 같은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "올해 사과 농사는 어떠셨어요?"
+        },
+        {
+          "s": "여",
+          "t": "말도 마세요. 봄부터 그토록 정성을 들였건만, 수확을 일주일 앞두고 우박이 쏟아져서 절반이 흠집투성이가 됐어요."
+        },
+        {
+          "s": "남",
+          "t": "저런, 그럼 다 버리셔야 해요?"
+        },
+        {
+          "s": "여",
+          "t": "처음엔 막막했는데, 맛은 그대로라서 흠이 난 건 주스로 만들어 팔기로 했어요."
+        }
+      ],
+      "k": "Man: How was your apple crop this year?\nWoman: Don't even ask. I had put so much care into it since spring, but a week before harvest hail poured down and half of them were covered in marks.\nMan: Oh dear. Then do you have to throw them all away?\nWoman: I felt lost at first, but the taste is unchanged, so I've decided to make juice from the marked ones and sell it.",
+      "options": [
+        "수확을 마친 뒤에 우박이 쏟아졌다.",
+        "흠이 난 사과를 주스로 만들 계획이다.",
+        "사과가 한 개도 남김없이 상했다.",
+        "우박을 맞아 사과 맛이 떨어졌다."
+      ],
+      "answer": 1,
+      "explain": "'흠이 난 건 주스로 만들어 팔기로 했어요' matches the plan to make juice. The hail came a week before harvest ('수확을 일주일 앞두고'), only half were damaged ('절반'), and the taste is unchanged ('맛은 그대로')."
     }
   ]
 }

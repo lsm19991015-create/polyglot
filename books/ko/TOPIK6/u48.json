@@ -379,6 +379,44 @@
       ],
       "answer": 2,
       "explain": "The essay argues that the second battle should not be dismissed as a mere defeat and that people's choices must be understood carefully through sources. It does not call the battle a victory, say that research is impossible, or discuss grain production beyond Honam's importance."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "끝까지 성을 지키던 장군이 싸우지도 않고 달아났을 리 만무합니다."
+        }
+      ],
+      "k": "Man: There is no way that a general who defended the fortress to the end would have fled without a fight.",
+      "options": [
+        "장군이 왜 달아났다고 보십니까?",
+        "역시 달아난 게 틀림없다는 말씀이군요.",
+        "그 말을 뒷받침할 사료가 있습니까?",
+        "성을 지킨 사람이 없었다는 말씀이군요."
+      ],
+      "answer": 2,
+      "explain": "The man firmly denies that the general fled ('-을 리 만무합니다'), so asking for historical evidence fits. The other replies take it that the general did flee, or that nobody defended the fortress."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자의 주장으로 알맞은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 성은 사흘 만에 함락된 것으로 알려져 왔습니다. 침략군의 기록을 그대로 믿은 결과이지요. 그런데 최근 발굴에서 전투가 벌어진 뒤 한 달 넘게 밥을 지어 먹은 흔적이 나왔습니다. 사흘 만에 무너진 성에 그런 유물이 남을 리 만무합니다. 침략군이 고전한 사실을 숨기려고 기록을 왜곡했다고 볼 수밖에 없습니다."
+        }
+      ],
+      "k": "Woman: This fortress has been known to have fallen in just three days. That is the result of taking the invading army's records at face value. But a recent excavation uncovered traces of the defenders cooking and eating for over a month after the fighting began. Such remains could not possibly have been left in a fortress that collapsed in three days. We can only conclude that the invaders distorted their records to hide how hard they had struggled.",
+      "options": [
+        "성은 기록대로 사흘 만에 무너졌다.",
+        "침략군의 기록은 믿을 만하다.",
+        "발굴된 유물은 후대의 것이다.",
+        "성은 알려진 것보다 오래 버텼다."
+      ],
+      "answer": 3,
+      "explain": "Traces of over a month of cooking lead the woman to deny the three-day fall, so the fortress held out longer. The woman says the invaders distorted the record, and uses the excavated remains as evidence rather than doubting their date."
     }
   ]
 }

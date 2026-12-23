@@ -379,6 +379,56 @@
       ],
       "answer": 2,
       "explain": "The text guides readers through eligibility, exclusions and the application procedure. It does not require high parental income, discuss house prices, or explain buying a home."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "월세 지원은 만 34세 이하에 한해 신청할 수 있대. 너도 해당되지?"
+        }
+      ],
+      "k": "Man: They say only people aged 34 or under can apply for the rent support. You qualify too, don't you?",
+      "options": [
+        "응, 올해 마흔이라서 요건에 딱 맞아.",
+        "아니, 서른이라서 내년부터 신청할 수 있어.",
+        "아니, 지난달에 서른다섯이 돼서 안 돼.",
+        "응, 나이는 상관없다니까 정말 다행이야."
+      ],
+      "answer": 2,
+      "explain": "The limit is 34 or under, so someone who has just turned 35 cannot apply: '지난달에 서른다섯이 돼서 안 돼'. A person of forty does not meet the condition, a person of thirty could apply now, and age clearly does matter."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 지금 신청할 수 없는 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "청년 전세 대출 이자 지원을 신청하려고 하는데요. 무주택자이고, 연 소득은 3천2백만 원이에요."
+        },
+        {
+          "s": "남",
+          "t": "소득은 4천만 원 이하니까 요건을 충족하시네요. 세대주이신가요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 아직 부모님 댁에 주소가 있어요. 이사는 다음 주에 해요."
+        },
+        {
+          "s": "남",
+          "t": "이 제도는 세대주에 한해 신청할 수 있습니다. 이사하신 뒤에 주소를 옮기고 세대주로 등록하신 다음, 계약서와 소득 증빙 서류를 가지고 다시 오세요. 접수는 이달 말까지입니다."
+        }
+      ],
+      "k": "Woman: I'd like to apply for the interest support on housing deposit loans for young people. I don't own a home, and my annual income is 32 million won.\nMan: The limit is 40 million won, so you meet the income requirement. Are you the head of a household?\nWoman: No, I'm still registered at my parents' address. I'm moving next week.\nMan: Only heads of household can apply for this. After you move, change your address and register as head of household, then come back with your lease and proof of income. Applications are open until the end of this month.",
+      "options": [
+        "소득이 기준보다 많아서",
+        "자기 집을 갖고 있어서",
+        "신청 기간이 끝나서",
+        "아직 세대주가 아니라서"
+      ],
+      "answer": 3,
+      "explain": "The clerk says '세대주에 한해 신청할 수 있습니다', and she is still registered at her parents' address. Her income of 32 million won is under the 40 million limit, she owns no home ('무주택자'), and applications are open until the end of the month."
     }
   ]
 }

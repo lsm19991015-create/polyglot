@@ -340,6 +340,79 @@
    ],
    "answer": 3,
    "explain": "Every sentence tells visitors what to do or not to do in the library (-(으)세요, -지 마세요), so it is a list of library rules."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and choose the best reply.",
+   "script": [
+    {
+     "s": "남",
+     "t": "왜 어제 축제에 안 갔어요?"
+    }
+   ],
+   "k": "Man: Why didn't you go to the festival yesterday?",
+   "options": [
+    "친구랑 같이 갔어요.",
+    "축제가 정말 재미있었어요.",
+    "공원에서 축제를 해요.",
+    "너무 피곤했어요."
+   ],
+   "answer": 3,
+   "explain": "'왜 어제 축제에 안 갔어요?' asks for a reason for not going, so '너무 피곤했어요' fits. '같이 갔어요' and '재미있었어요' mean the speaker did go, and '공원에서 축제를 해요' only gives the place."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and answer the question.\n남자는 이제 뭐 할 거예요?",
+   "script": [
+    {
+     "s": "남",
+     "t": "오늘 할머니께서 우리 집에 오실 거예요. 거실이 좀 더럽네요."
+    },
+    {
+     "s": "여",
+     "t": "거실은 제가 청소할 거예요. 시장에서 과일을 좀 사 주세요."
+    },
+    {
+     "s": "남",
+     "t": "부엌은요?"
+    },
+    {
+     "s": "여",
+     "t": "부엌은 아침에 정리했어요. 할머니께서 배를 좋아하세요. 배를 사 주세요."
+    },
+    {
+     "s": "남",
+     "t": "네, 알았어요."
+    }
+   ],
+   "k": "Man: Grandmother is coming to our house today. The living room is a bit dirty.\nWoman: I'm going to clean the living room. Please buy some fruit at the market.\nMan: What about the kitchen?\nWoman: I tidied the kitchen this morning. Grandmother likes pears. Please buy pears.\nMan: OK, got it.",
+   "options": [
+    "과일을 살 거예요.",
+    "거실을 청소할 거예요.",
+    "부엌을 정리할 거예요.",
+    "할머니 댁에 갈 거예요."
+   ],
+   "answer": 0,
+   "explain": "The woman asks him '시장에서 과일을 좀 사 주세요', and he says '네, 알았어요'. The woman will clean the living room herself, the kitchen was tidied in the morning, and the grandmother is coming to their house."
+  },
+  {
+   "type": "listening",
+   "q": "Listen and answer the question.\n맞는 것은 뭐예요?",
+   "script": [
+    {
+     "s": "남",
+     "t": "지난주에 친구하고 부산에 갔어요. 바다를 구경하고 자전거도 탔어요. 호텔은 작지만 깨끗하고 조용했어요. 저는 생선을 먹고 싶었지만 친구는 생선을 안 좋아해요. 그래서 같이 불고기를 먹었어요. 다음에는 가족하고 가고 싶어요."
+    }
+   ],
+   "k": "Man: Last week I went to Busan with a friend. We looked at the sea and rode bicycles, too. The hotel was small but clean and quiet. I wanted to eat fish, but my friend doesn't like fish. So we had bulgogi together. Next time I want to go with my family.",
+   "options": [
+    "두 사람은 생선을 먹었어요.",
+    "호텔이 조용했어요.",
+    "남자는 가족하고 여행했어요.",
+    "호텔이 크고 깨끗했어요."
+   ],
+   "answer": 1,
+   "explain": "He says the hotel was '작지만 깨끗하고 조용했어요', so '호텔이 조용했어요' is true and '크고' is wrong. They ate '불고기', not fish. He travelled with a friend; going with his family is what he wants to do next time."
   }
  ]
 }

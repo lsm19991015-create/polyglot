@@ -379,6 +379,56 @@
       ],
       "answer": 0,
       "explain": "The third paragraph proposes a system that automatically connects owners with counseling when sales have fallen for three months in a row, and a society that does not see closure only as failure. Interest exemption, forced closure and exclusive use of one shop are never suggested."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "가게 문을 닫느냐 마느냐 하는 판에 해외여행이라니요?"
+        }
+      ],
+      "k": "Man: A trip abroad, when we're facing whether or not to close the shop?",
+      "options": [
+        "미안해요. 상황을 너무 가볍게 봤네요.",
+        "네, 가게는 저녁 아홉 시에 닫아요.",
+        "장사가 그렇게 잘되니 떠나도 되겠네요.",
+        "그렇죠? 저도 같이 가고 싶었어요."
+      ],
+      "answer": 0,
+      "explain": "'-는 판에' criticizes talking of travel in a crisis, so an apology fits. '문을 닫느냐 마느냐' is about going out of business, not closing time; business is not going well; and the man is not suggesting a trip."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자가 가게를 정리하려는 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "단골이 이렇게 많은데 왜 가게를 정리하려고 하세요?"
+        },
+        {
+          "s": "여",
+          "t": "손님은 예전 그대로예요. 그런데 다음 달부터 임대료가 두 배로 오르는지라 팔아도 남는 게 없어요."
+        },
+        {
+          "s": "남",
+          "t": "인건비를 줄여 보시는 건 어때요?"
+        },
+        {
+          "s": "여",
+          "t": "이미 저 혼자 하고 있는걸요. 대출까지 받아서 버틸 생각은 없고요."
+        }
+      ],
+      "k": "Man: You have so many regulars. Why are you closing the shop?\nWoman: The number of customers is the same as ever. But the rent doubles from next month, so nothing is left however much I sell.\nMan: How about cutting labor costs?\nWoman: I'm already running it alone. And I don't intend to take out a loan just to hold on.",
+      "options": [
+        "찾아오는 손님이 줄어들어서",
+        "임대료가 크게 오르게 되어서",
+        "직원들 월급이 부담스러워서",
+        "은행에서 대출을 거절해서"
+      ],
+      "answer": 1,
+      "explain": "'임대료가 두 배로 오르는지라 팔아도 남는 게 없어요' gives the reason. Customers are '예전 그대로', the woman works alone so there are no staff wages, and the woman has no wish to borrow; no bank refused."
     }
   ]
 }

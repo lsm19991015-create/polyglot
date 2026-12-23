@@ -364,6 +364,44 @@
       ],
       "answer": 0,
       "explain": "The notice gives four points to check when using trains during the Chuseok holiday. It does not introduce a new train, announce a price rise (only cancellation fees are mentioned) or talk about food."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "고향에는 얼마 만에 가는 거예요?"
+        }
+      ],
+      "k": "Man: How long has it been since you last went to your hometown?",
+      "options": [
+        "세 시간쯤 걸려요.",
+        "추석 전날에 가요.",
+        "삼 년 만에 가요.",
+        "왕복으로 끊었어요."
+      ],
+      "answer": 2,
+      "explain": "'얼마 만에' asks how much time has passed since the last visit, so '삼 년 만에 가요' is right. '세 시간' is the travel time, '추석 전날' is the date, and '왕복' is the kind of ticket."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n부산행 열차는 몇 시에 출발해요?",
+      "script": [
+        {
+          "s": "여",
+          "t": "승객 여러분께 안내 말씀 드립니다. 오후 두 시 십 분에 출발하는 부산행 열차가 이십 분 지연되고 있습니다. 그리고 타는 곳이 삼 번에서 오 번으로 바뀌었습니다. 추석이라서 통로가 혼잡하니 짐을 잘 챙기시기 바랍니다. 불편을 드려 죄송합니다."
+        }
+      ],
+      "k": "Woman: Attention, passengers. The train to Busan departing at 2:10 p.m. is delayed by twenty minutes. In addition, the platform has changed from number 3 to number 5. The passageways are crowded because of Chuseok, so please take good care of your luggage. We are sorry for the inconvenience.",
+      "options": [
+        "두 시 십 분",
+        "두 시 이십 분",
+        "두 시 오십 분",
+        "두 시 삼십 분"
+      ],
+      "answer": 3,
+      "explain": "The train was due at 2:10 and is '이십 분 지연', so it leaves at 2:30. 2:10 is the original time, twenty is the length of the delay, and 2:50 would be a delay of forty minutes."
     }
   ]
 }

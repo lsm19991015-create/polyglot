@@ -364,6 +364,44 @@
       ],
       "answer": 0,
       "explain": "The notice lists four improvements that make public facilities easier to use for everyone and asks citizens for cooperation. It says nothing about fares, removing parking spaces or closing city hall."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "휠체어를 탄 분도 쉽게 들어올 수 있게 입구를 고쳤으면 좋겠어요."
+        }
+      ],
+      "k": "Woman: I wish we could fix the entrance so that people in wheelchairs can come in easily too.",
+      "options": [
+        "그럼 입구의 문턱을 더 높일까요?",
+        "그럼 계단 옆에 경사로를 만들까요?",
+        "그럼 휠체어를 입구에서 팔까요?",
+        "그럼 출입구를 더 좁게 만들까요?"
+      ],
+      "answer": 1,
+      "explain": "A ramp ('경사로') lets wheelchairs in without using the stairs, so '경사로를 만들까요?' fits her wish. A higher threshold or a narrower entrance would make it harder to get in, and selling wheelchairs has nothing to do with fixing the entrance."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n아직 끝나지 않은 것은 무엇입니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "시립 도서관이 새롭게 바뀌었습니다. 출입구를 넓히고 문턱을 없애서 휠체어나 유모차도 쉽게 들어올 수 있습니다. 안내판에는 점자를 넣었고, 음성 안내도 들으실 수 있습니다. 나이에 관계없이 누구나 쉴 수 있는 공간도 생겼습니다. 다만 엘리베이터 공사는 다음 달에 끝나니 그때까지는 불편하시더라도 이해해 주시기 바랍니다."
+        }
+      ],
+      "k": "Woman: The city library has a new look. We've widened the entrance and removed the threshold, so wheelchairs and strollers can come in easily. We've added braille to the information signs, and you can also listen to voice guidance. There's also a new space where anyone can rest, regardless of age. However, the elevator work will be finished next month, so please bear with us until then.",
+      "options": [
+        "출입구를 넓히는 일",
+        "점자 안내판 설치",
+        "엘리베이터 공사",
+        "쉬는 공간을 만드는 일"
+      ],
+      "answer": 2,
+      "explain": "She says '엘리베이터 공사는 다음 달에 끝나니', so that work is still going on. The entrance has been widened, braille has been added to the signs, and the resting space has already opened."
     }
   ]
 }

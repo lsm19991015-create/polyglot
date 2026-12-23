@@ -364,6 +364,44 @@
       ],
       "answer": 3,
       "explain": "The report describes holiday traffic on the expressways: the number of cars, travel times, an accident, police enforcement and the forecast. Rest areas and accidents appear only as details, and no new equipment is mentioned."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "남",
+          "t": "왜 이렇게 늦었어요? 영화가 벌써 시작했어요."
+        }
+      ],
+      "k": "Man: Why are you so late? The movie has already started.",
+      "options": [
+        "오늘은 길이 안 막혀서 금방 왔어요.",
+        "괜찮아요. 저는 조금 더 기다릴 수 있어요.",
+        "차가 꼼짝도 못 해서 늦을 수밖에 없었어요.",
+        "이 영화가 재미없을 리가 없지요."
+      ],
+      "answer": 2,
+      "explain": "He asks for the reason, and '차가 꼼짝도 못 해서 늦을 수밖에 없었어요' (the car couldn't move, so I couldn't help being late) gives it. If the roads were clear, there would be no reason to be late. '기다릴 수 있어요' is what the person waiting would say, and whether the movie is good is not the question."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n여자는 운전자들에게 어떻게 하라고 합니까?",
+      "script": [
+        {
+          "s": "여",
+          "t": "교통 정보입니다. 지금 서울 방향 고속도로가 많이 막히고 있습니다. 천안 휴게소 근처에서 접촉 사고가 나서 차선 두 개를 이용할 수 없습니다. 견인차가 도착했지만 정체는 한 시간 이상 이어질 것으로 예상됩니다. 서울로 가시는 분들은 국도로 우회하시는 게 좋겠습니다."
+        }
+      ],
+      "k": "Woman: Here is the traffic report. The expressway toward Seoul is very congested now. There was a minor collision near the Cheonan rest area, and two lanes cannot be used. A tow truck has arrived, but the congestion is expected to last for more than an hour. If you are going to Seoul, it would be better to take a detour on the national road.",
+      "options": [
+        "휴게소에서 쉬었다 가라고",
+        "갓길로 빠져나가라고",
+        "한 시간 뒤에 출발하라고",
+        "다른 길로 돌아가라고"
+      ],
+      "answer": 3,
+      "explain": "She says '국도로 우회하시는 게 좋겠습니다', and '우회하다' means to go by another road. The rest area is only where the accident happened, the shoulder is not mentioned, and one hour is how long the congestion will last at least, not advice about leaving later."
     }
   ]
 }

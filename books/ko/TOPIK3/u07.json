@@ -364,6 +364,56 @@
       ],
       "answer": 2,
       "explain": "Step 1 is 상자에서 부품을 꺼내고 부품 목록과 같은지 확인하십시오. Tightening the screws, fixing the back panel and fixing the shelf to the wall all come later."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and choose the best reply.",
+      "script": [
+        {
+          "s": "여",
+          "t": "이 책장은 혼자 조립하기에는 너무 크네요."
+        }
+      ],
+      "k": "Woman: This bookcase is too big for me to assemble alone.",
+      "options": [
+        "그럼 제가 옆에서 잡아 드릴게요.",
+        "그래서 혼자 금방 끝내셨군요.",
+        "네, 너무 작아서 잘 안 보여요.",
+        "책을 읽는 데 오래 걸렸어요."
+      ],
+      "answer": 0,
+      "explain": "She means it is hard to do alone, so offering help with '제가 옆에서 잡아 드릴게요' is natural. She has not finished it, the bookcase is big rather than small, and the time spent reading a book has nothing to do with it."
+    },
+    {
+      "type": "listening",
+      "q": "Listen and answer the question.\n의자가 기울어지는 이유는 무엇입니까?",
+      "script": [
+        {
+          "s": "남",
+          "t": "의자를 다 조립했는데 자꾸 한쪽으로 기울어져요. 나사가 헐거운 걸까요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 나사는 단단하게 조이셨는데요. 아, 여기 다리 부품을 거꾸로 끼우셨어요."
+        },
+        {
+          "s": "남",
+          "t": "정말이네요. 이걸 고치는 데 오래 걸릴까요?"
+        },
+        {
+          "s": "여",
+          "t": "아니요, 다리 하나만 분리해서 다시 끼우면 돼요."
+        }
+      ],
+      "k": "Man: I've finished assembling the chair, but it keeps leaning to one side. Could the screws be loose?\nWoman: No, you've tightened the screws firmly. Oh, you put this leg part on upside down.\nMan: You're right. Will it take long to fix?\nWoman: No, you just need to take off one leg and put it back on.",
+      "options": [
+        "나사를 약하게 조여서",
+        "다리 부품을 거꾸로 끼워서",
+        "부품 하나가 부족해서",
+        "바닥이 수평이 아니라서"
+      ],
+      "answer": 1,
+      "explain": "The woman finds the cause: '다리 부품을 거꾸로 끼우셨어요'. The man suspected the screws, but she says they are tight ('단단하게 조이셨는데요'). A missing part and an uneven floor are never mentioned."
     }
   ]
 }
