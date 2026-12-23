@@ -512,5 +512,11 @@ function nextBook(lang){
 /* Mock tests of one book, from the index. */
 const testsOf=(lang,level)=>index()[lang+"/"+level]?.tests||0;
 document.addEventListener("change",e=>{if(!e.target.matches?.("[data-bk-gloss]"))return;const y=window.scrollY;setGloss(e.target.value);window.scrollTo(0,y);document.querySelector("[data-bk-gloss]")?.focus({preventScroll:true});});
-globalThis.PolyglotBook={data,ensure,say:sayText,step,printDocs,nextBook,testsOf,glossPicker,setGloss,glossLang,GLOSS,page,progress,available,label,levels:l=>BOOKS[l]?.levels||[]};
+/* The textbook being studied is fetched quietly once the first page is up, so it opens at once (only fetched, not run). */
+function warm(lang){
+ if(navigator.connection?.saveData||!BOOKS[lang])return;const l=state.bookLast?.[lang]?.l||available(lang)[0];if(!l||raw(lang,l))return;
+ const g=glossLang(),list=["book-"+lang+"-"+l+".js?v="+(index()[lang+"/"+l]?.units||0),...(lang==="ko"&&g!=="en"&&glossReady(l,g)?["book-ko-"+l+"-"+g+".js?v="+(index()["ko/"+l]?.units||0)]:[])];
+ setTimeout(async()=>{for(const u of list)try{await (await fetch(u,{priority:"low"})).arrayBuffer();}catch{}},3500);
+}
+globalThis.PolyglotBook={data,warm,ensure,say:sayText,step,printDocs,nextBook,testsOf,glossPicker,setGloss,glossLang,GLOSS,page,progress,available,label,levels:l=>BOOKS[l]?.levels||[]};
 })();

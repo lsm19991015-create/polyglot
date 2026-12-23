@@ -1,24 +1,68 @@
-/* Service worker for the installed app (PWA).
-   Network first (revalidated every time), so a new version of the site is used as soon as it is published;
-   files already opened are kept in a cache so the app still opens and shows them offline.
-   Only this site's own files are handled: sign-in and saving (Firebase) always go to the network. */
-const CACHE="polyglot-v2";
-const CORE=["./","./index.html","./manifest.webmanifest","./assets/mark.svg","./assets/app/icon-192.png"];
+/* Service worker for the installed app (PWA) and for fast visits.
+   Every publish gives index.html a new date. While that date is the one seen last, everything already on the device is used
+   at once, without asking the server. After a publish files.json (files.cjs) tells which files really changed: only those are
+   fetched, and the others are used at once and checked quietly a little later, so a forgotten files.json can not keep an
+   old file for longer than one visit. Offline, what is on the device is used.
+   Only this site's own files are handled: sign-in and saving (Firebase) always go to the network.
+   A kept copy carries x-s (the publish it was checked against) and x-h (its fingerprint). */
+const CACHE="polyglot-v2",META="./__meta",INDEX="./index.html",WAIT=1200;
+const CORE=["./manifest.webmanifest","./assets/mark.svg","./assets/app/icon-192.png"];
+/* On a developer's computer the server gives no publish date, so files are always asked for (?fast turns this off for tests). */
+const DEV=/^(localhost|127\.0\.0\.1)$/.test(self.location.hostname)&&!self.location.search.includes("fast");
 self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).catch(()=>{}));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
+const box=()=>caches.open(CACHE),nameOf=url=>{const p=new URL(url).pathname,b=new URL(self.registration.scope).pathname;return decodeURIComponent(p.startsWith(b)?p.slice(b.length):p);};
+/* What is known of the last publish: {s: its date, h: {file: fingerprint}}. The worker is often stopped, so it is stored. */
+let known=box().then(c=>c.match(META)).then(r=>r?r.json():{s:"",h:{}}).catch(()=>({s:"",h:{}}));
+const dateOf=res=>res.headers.get("last-modified")||res.headers.get("etag")||"";
+function publish(s){
+ known=known.then(async m=>{if(DEV||!s||m.s===s)return m;
+  const h=await fetch("./files.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({})),n={s,h};
+  (await box()).put(META,new Response(JSON.stringify(n))).catch(()=>{});return n;});
+ return known;
+}
+async function keep(r,res){
+ const m=await known,buf=await res.arrayBuffer(),x=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-1",buf)),b=>b.toString(16).padStart(2,"0")).join("").slice(0,10),want=m.h[nameOf(r.url)],h=new Headers(res.headers);
+ h.delete("content-encoding");h.delete("content-length");h.set("x-h",x);h.set("cache-control","no-cache");/* else a reload in the same tab would use the copy in memory, past this worker */
+ /* Right after a publish a server may still give out the old file: it is used, but asked for again next time. */
+ h.set("x-s",want&&want!==x?"":m.s);await (await box()).put(r,new Response(buf,{status:200,headers:h}));
+}
+async function get(e,r,mode="no-cache"){const res=await fetch(r,{cache:mode});if(res.ok&&res.type==="basic")e.waitUntil(keep(r,res.clone()).catch(()=>{}));return res;}
+/* Copies used without asking are checked one after another, once the page has had time to finish. */
+let queue=[],going=null;
+function later(e,r){
+ queue.push(r);going??=(async()=>{await new Promise(f=>setTimeout(f,9000));if(!self.navigator.connection?.saveData)for(let q;q=queue.shift();)try{const res=await fetch(q,{cache:"no-cache"});if(res.ok&&res.type==="basic")await keep(q,res);}catch{}queue=[];going=null;})();
+ e.waitUntil(going);
+}
+async function file(e,r){
+ const m=await known,c=await box(),hit=await c.match(r),name=nameOf(r.url);
+ if(hit&&!DEV&&m.s){
+  if(hit.headers.get("x-s")===m.s||name.startsWith("assets/fonts/"))return hit;
+  const h=hit.headers.get("x-h");if(h&&(m.h[name]===h||name.startsWith("assets/"))){later(e,r);return hit;}
+ }
+ return get(e,r).catch(async()=>hit||await c.match(r,{ignoreSearch:true})||Response.error());
+}
+/* The page itself comes from the server, so a new version shows at once; when the connection is very slow or gone, from the device. */
+async function page(e,r){
+ const c=await box(),old=await c.match(INDEX);let late=false;
+ const net=fetch(new Request(r.url,{cache:"no-cache",credentials:"same-origin"})).then(res=>{if(res.ok){const copy=res.clone(),take=()=>{publish(dateOf(res));return copy.arrayBuffer().then(b=>c.put(INDEX,new Response(b,{headers:copy.headers}))).catch(()=>{});};
+  /* The page is already open with the kept version: the new one is taken in once that has loaded. */
+  if(late)e.waitUntil(new Promise(f=>setTimeout(f,15000)).then(take));else e.waitUntil(take());}return res;});
+ if(!old)return net;e.waitUntil(net.catch(()=>{}));
+ return Promise.race([net.catch(()=>old),new Promise(f=>setTimeout(()=>{late=true;f(old);},WAIT))]);
+}
 self.addEventListener("fetch",e=>{
  const r=e.request;if(r.method!=="GET")return;
- const u=new URL(r.url);if(u.origin!==self.location.origin)return;
+ const u=new URL(r.url);if(u.origin!==self.location.origin||!u.href.startsWith(self.registration.scope))return;
  /* Lecture videos stream in pieces (range requests): leave them to the browser, uncached. */
  if(r.headers.has("range")||u.pathname.endsWith(".mp4"))return;
- /* no-cache: always ask the server whether the file changed (a cheap 304 when it did not),
-    so a new version shows right after publishing instead of after the 10-minute browser cache. */
- const fresh=r.mode==="navigate"?fetch(new Request(r.url,{cache:"no-cache",credentials:"same-origin"})):fetch(r,{cache:"no-cache"});
- e.respondWith(fresh.then(res=>{
-  if(res.ok&&res.type==="basic"){const copy=res.clone();caches.open(CACHE).then(c=>c.put(r,copy)).catch(()=>{});}
-  return res;
- }).catch(()=>caches.match(r,{ignoreSearch:true}).then(m=>m||(r.mode==="navigate"?caches.match("./index.html",{ignoreSearch:true}):Response.error()))));
+ e.respondWith(r.mode==="navigate"&&/(\/|index\.html)$/.test(u.pathname)?page(e,r):file(e,r));
 });
+/* The first visit is not handled here, so the page hands over the addresses it used: the next visit is already fast. */
+self.addEventListener("message",e=>{const l=e.data&&e.data.keep;if(!Array.isArray(l)||DEV)return;e.waitUntil((async()=>{
+ const c=await box(),i=await fetch("./",{cache:"no-cache"});if(!i.ok)return;await publish(dateOf(i));await c.put(INDEX,i);
+ for(const u of l)try{const r=new Request(u);if(new URL(u).origin!==self.location.origin||await c.match(r))continue;const res=await fetch(r);if(res.ok&&res.type==="basic")await keep(r,res);}catch{}
+})().catch(()=>{}));});
 /* A reminder while the app is closed (installed app on Android and computers). remind.js leaves what to say in remind.json;
    the browser wakes this now and then, so a reminder may come up to four hours early rather than not at all. */
 self.addEventListener("periodicsync",e=>{if(e.tag==="study")e.waitUntil(remind());});

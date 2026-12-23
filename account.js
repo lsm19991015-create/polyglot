@@ -68,12 +68,46 @@ const loading=t=>{const l=layout();if(l)l.innerHTML='<main id="main" class="spla
 
 /* ---------- sign-in flow ---------- */
 const provider=u=>u?.providerData?.[0]?.providerId==="google.com"?"google":"password";
-async function checkAdmin(){try{await db.collection("members").limit(1).get();return true;}catch{return false;}}
+async function checkAdmin(){try{await db.collection("members").limit(1).get();return true;}catch(e){if(e?.code==="permission-denied")return false;throw e;}}
+/* ---------- opening from the device ----------
+   A learner who has used this device before sees the site at once, from the copy kept here ("polyglot-me": who they are;
+   "polyglot-cache:<uid>": their record). Meanwhile the account and the record on the server are checked. Nothing is written
+   to the server before that: what is done in those seconds is put on top of the newer record (app.js, onFresh). */
+const ME="polyglot-me",me=()=>{try{const x=JSON.parse(localStorage.getItem(ME));return x?.id?x:null;}catch{return null;}};
+const kept=id=>{try{return JSON.parse(localStorage.getItem("polyglot-cache:"+id)||"null");}catch{return null;}};
+const remember=v=>{try{localStorage.setItem(ME,JSON.stringify(v));}catch{}},forget=()=>{try{localStorage.removeItem(ME);}catch{}};
+let hold=false,onFresh=null,isReady,ready=new Promise(ok=>isReady=ok);
+const viewerOf=(u,m)=>({id:u.uid,role:admin?"owner":m.teacher===true?"teacher":"member",name:m.name,email:u.email||"",levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},reports:m.reports||{},...given(m)});
+function openKept(){
+ const v=me(),c=v&&kept(v.id);if(!v||!c?.data)return false;
+ hold=true;started=true;user={uid:v.id,email:v.email,kept:true};admin=v.role==="owner";current=v;first=c.data;firstText=JSON.stringify(c.data);firstTime=c.t;onReady({viewer:v,saved:c.data});return true;
+}
+let first=null,firstText="",firstTime=0,tries=0;
+/* The check behind a page opened from the device. */
+async function verify(u){
+ try{
+  const ref=db.collection("members").doc(u.uid),[isAdmin,snap,doc]=await Promise.all([checkAdmin(),ref.get(),db.collection("states").doc(u.uid).get()]);
+  const m=snap.exists?snap.data():null;if(!m||m.status!=="approved"&&!isAdmin){forget();location.reload();return;}
+  user=u;admin=isAdmin;stateRef=db.collection("states").doc(u.uid);
+  const v=viewerOf(u,m),was=JSON.stringify(current);Object.assign(current,v);remember(v);
+  ref.update({lastSeen:firebase.firestore.FieldValue.serverTimestamp()}).catch(()=>{});
+  lastSummary=doc.exists&&doc.data().summary||{};
+  const text=doc.exists?doc.data().data||"{}":"",at=doc.exists?doc.data().updatedAt||0:0;let newer=false;
+  if(text&&text!==firstText&&at>firstTime){try{const d=JSON.parse(text);try{localStorage.setItem("polyglot-cache:"+u.uid,JSON.stringify({t:at,data:d}));}catch{}onFresh?.(d);newer=true;}catch(e){console.warn(e);}}
+  else if(text!==firstText&&!queued)queued=first;
+  hold=false;isReady();if(queued)queue(queued);watch(ref,"left");
+  if(!newer&&was!==JSON.stringify(current)&&typeof render==="function"&&!document.activeElement?.matches("input,textarea"))render(false);
+ }catch(e){
+  /* No connection: the page goes on from the device and the check is made again. */
+  console.warn(e);setTimeout(()=>verify(u),Math.min(60000,4000*2**tries++));
+ }
+}
 async function enter(u){
+ if(user?.kept){if(user.uid===u.uid){verify(u);return;}forget();location.reload();return;}
  user=u;loading("계정을 확인하는 중입니다…");
  try{
-  admin=await checkAdmin();
-  const ref=db.collection("members").doc(u.uid);let snap=await ref.get();
+  const ref=db.collection("members").doc(u.uid),mine=db.collection("states").doc(u.uid);
+  const [isAdmin,got,record]=await Promise.all([checkAdmin(),ref.get(),mine.get().catch(()=>null)]);admin=isAdmin;let snap=got;
   if(!snap.exists){
    const name=(applyName||u.displayName||"").trim();
    if(!admin&&!name){applyName="";show(applyPanel());return;}
@@ -84,11 +118,11 @@ async function enter(u){
   if(admin&&m.status!=="approved"){await ref.update({status:"approved"});m={...m,status:"approved"};}
   if(m.status!=="approved"){show(statusPanel(m));watch(ref,"approved");return;}
   ref.update({lastSeen:firebase.firestore.FieldValue.serverTimestamp()}).catch(()=>{});
-  stateRef=db.collection("states").doc(u.uid);
-  const saved=await loadState();
-  watch(ref,"left");
+  stateRef=mine;
+  const saved=await loadState(record);
+  watch(ref,"left");isReady();
   /* role: owner (the admin), teacher (a member the admin gave teacher rights: teacher prints and answer keys) or member. */
-  const viewer={id:u.uid,role:admin?"owner":m.teacher===true?"teacher":"member",name:m.name,email:u.email||"",levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},reports:m.reports||{},...given(m)};current=viewer;
+  const viewer=viewerOf(u,m);current=viewer;remember(viewer);
   if(!started){started=true;onReady({viewer,saved});}else location.reload();
  }catch(e){console.warn(e);show('<h2>학습실을 열지 못했습니다</h2><p>'+h(msg(e))+'</p><div class="acc-actions"><button type="button" class="acc-secondary" data-acc="recheck">다시 시도</button><button type="button" class="acc-link" data-acc="logout">로그아웃</button></div>');}
 }
@@ -100,7 +134,7 @@ let current=null;
 /* Teacher rights given or taken by the admin apply at once, without reloading. */
 function watch(ref,kind){
  unwatch?.();
- unwatch=ref.onSnapshot(s=>{const d=s.data(),st=d?.status;if(kind==="approved"&&st==="approved")enter(user);if(kind==="left"&&st!=="approved")location.reload();
+ unwatch=ref.onSnapshot(s=>{const d=s.data(),st=d?.status;if(kind==="approved"&&st==="approved")enter(user);if(kind==="left"&&st!=="approved"){forget();location.reload();}
   if(kind==="left"&&st==="approved"&&current&&current.role!=="owner")current.role=d?.teacher===true?"teacher":"member";
   /* Levels opened by the admin (members/{uid}.levels) apply at once. */
   /* Homework given or removed by a teacher shows up at once. */
@@ -111,13 +145,14 @@ function watch(ref,kind){
   /* Missed questions entered by the admin (given.js). */
   if(kind==="left"&&current&&JSON.stringify(d?.missed||{})!==JSON.stringify(current.missed||{})){current.missed=d?.missed||{};if(started)globalThis.PolyglotGiven?.apply();}},()=>{});
 }
-async function loadState(){
+async function loadState(got){
  const cacheKey="polyglot-cache:"+user.uid;let server=null,cache=null;
- const doc=await stateRef.get();lastSummary=doc.exists&&doc.data().summary||{};
+ const doc=got||await stateRef.get();lastSummary=doc.exists&&doc.data().summary||{};
  if(doc.exists){try{server={t:doc.data().updatedAt||0,data:JSON.parse(doc.data().data||"{}")};}catch{}}
  try{cache=JSON.parse(localStorage.getItem(cacheKey)||"null");}catch{}
  if(cache&&(!server||cache.t>server.t)){queue(cache.data);return cache.data;}
- if(server)return server.data;
+ /* Kept on the device for the next visit. */
+ if(server){try{localStorage.setItem(cacheKey,JSON.stringify(server));}catch{}return server.data;}
  /* First sign-in: bring over records kept in this browser before accounts existed. */
  try{const old=JSON.parse(localStorage.getItem(LEGACY)||"null");if(old&&typeof old==="object"){cache(old);queue(old);localStorage.removeItem(LEGACY);return old;}}catch{}
  return {};
@@ -135,9 +170,9 @@ function summary(st){
 }
 function cache(st){try{localStorage.setItem("polyglot-cache:"+user.uid,JSON.stringify({t:Date.now(),data:st}));}catch{}}
 function queue(st){queued=st;if(!timer)timer=setTimeout(write,Math.max(0,2000-(Date.now()-last)));}
-function save(st){if(!stateRef)return;cache(st);queue(st);}
+function save(st){if(!user)return;cache(st);if(hold)queued=st;else if(stateRef)queue(st);}
 async function write(){
- timer=null;if(!queued||!stateRef)return;if(writing){timer=setTimeout(write,500);return;}
+ timer=null;if(hold||!queued||!stateRef)return;if(writing){timer=setTimeout(write,500);return;}
  const st=queued;queued=null;last=Date.now();writing=true;
  try{await stateRef.set({data:JSON.stringify(st),summary:summary(st),updatedAt:Date.now()});document.querySelector(".sync-error")?.remove();}
  catch(e){console.warn(e);if(!queued)queued=st;if(!document.querySelector(".sync-error")){const n=document.createElement("button");n.className="sync-error";n.textContent="학습 기록 저장 대기 중 · 다시 시도";n.onclick=()=>{clearTimeout(timer);write();};document.body.append(n);}timer=setTimeout(write,8000);}
@@ -149,10 +184,10 @@ addEventListener("pagehide",flushNow);
 
 /* ---------- events on the sign-in screens ---------- */
 document.addEventListener("click",async e=>{
- const b=e.target.closest("[data-acc]");if(!b||!auth)return;const act=b.dataset.acc;
+ const b=e.target.closest("[data-acc]");if(!b)return;const act=b.dataset.acc;if(!auth&&!/^(eye|tab-)/.test(act))await opened;
  if(act==="eye"){e.preventDefault();const i=document.querySelector("#acc-password"),on=i.type==="password";i.type=on?"text":"password";b.setAttribute("aria-pressed",String(on));b.textContent=on?"가리기":"보기";return;}
  if(act==="tab-login"||act==="tab-join"){mode=act==="tab-join"?"join":"login";show(loginPanel());return;}
- if(act==="logout"){unwatch?.();await auth.signOut();return;}
+ if(act==="logout"){forget();unwatch?.();await auth.signOut();return;}
  if(act==="recheck"){if(user)enter(user);return;}
  if(act==="reset"){const email=document.querySelector("#acc-email")?.value.trim();if(!email){note("비밀번호를 재설정할 이메일을 먼저 입력해 주세요.");return;}
   try{await auth.sendPasswordResetEmail(email);note("비밀번호 재설정 메일을 보냈습니다. 메일함을 확인해 주세요.","ok");}catch(err){note(msg(err));}return;}
@@ -167,7 +202,7 @@ document.addEventListener("submit",async e=>{
  if(e.target.id!=="acc-form")return;e.preventDefault();if(busy)return;
  const email=document.querySelector("#acc-email").value.trim(),pw=document.querySelector("#acc-password").value,name=document.querySelector("#acc-name")?.value.trim();
  if(mode==="join"&&!name){note("이름을 입력해 주세요.");return;}
- const btn=e.target.querySelector("button[type=submit]");busy=true;btn.disabled=true;note("");
+ const btn=e.target.querySelector("button[type=submit]");busy=true;btn.disabled=true;note("");await opened;
  try{
   if(mode==="join"){applyName=name;const c=await auth.createUserWithEmailAndPassword(email,pw);c.user.updateProfile({displayName:name}).catch(()=>{});}
   else await auth.signInWithEmailAndPassword(email,pw);
@@ -176,42 +211,58 @@ document.addEventListener("submit",async e=>{
 });
 
 /* ---------- API used by the app ---------- */
-globalThis.PolyglotAccount={
- start(ready){
-  onReady=ready;
+const LIBS=["app","auth","firestore"].map(x=>"vendor/firebase-"+x+"-compat.js");let lib=Promise.resolve();
+const load=()=>globalThis.firebase?.firestore?Promise.resolve():Promise.all(LIBS.map(f=>new Promise(ok=>{const s=document.createElement("script");s.src=f;s.async=false;s.onload=s.onerror=ok;document.head.append(s);})));
+/* Signing in, once its program is here. */
+let isOpened,opened=new Promise(ok=>isOpened=ok);
+function connect(){
   if(!cfg||!globalThis.firebase){show('<h2>학습실을 열지 못했습니다</h2><p>로그인 기능을 불러오지 못했습니다. 새로고침해 주세요.</p>');return;}
   firebase.initializeApp(cfg);auth=firebase.auth();db=firebase.firestore();auth.languageCode="ko";
   const emu=new URLSearchParams(location.search).get("emulator");
   if(emu&&/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){auth.useEmulator("http://127.0.0.1:9099",{disableWarnings:true});db.useEmulator("127.0.0.1",8080);}
-  loading("학습실을 여는 중입니다…");
   auth.getRedirectResult().catch(err=>{if(err?.code)note(msg(err));});
-  auth.onAuthStateChanged(u=>{if(u)enter(u);else{user=null;unwatch?.();if(started){location.reload();return;}show(loginPanel());}});
+  auth.onAuthStateChanged(u=>{if(u)enter(u);else{user=null;forget();unwatch?.();if(started){location.reload();return;}if(!document.querySelector("#acc-form"))show(loginPanel());}});
+ isOpened();
+}
+globalThis.PolyglotAccount={
+ async start(ready,fresh){
+  onReady=ready;onFresh=fresh;const here=openKept();
+  if(!here&&!document.querySelector("#acc-form"))loading("학습실을 여는 중입니다…");
+  /* Signing in needs 480 KB of program: a page opened from the device draws itself first. */
+  if(here)await new Promise(ok=>requestAnimationFrame(()=>setTimeout(ok,60)));
+  lib=load();await lib;
+  /* Offline, or the files did not come: the page goes on from the device, and they are asked for again. */
+  if(here&&!globalThis.firebase){setTimeout(async function again(){lib=load();await lib;globalThis.firebase?connect():setTimeout(again,20000);},15000);return;}
+  connect();
  },
  save,
  isAdmin:()=>admin,
  email:()=>user?.email||"",
  canResetPassword:()=>provider(user)==="password",
- async rename(name){if(user)await db.collection("members").doc(user.uid).update({name}).catch(()=>{});},
- async resetPassword(){await auth.sendPasswordResetEmail(user.email);},
- async signOut(){flushNow();await new Promise(r=>setTimeout(r,300));await auth.signOut();},
- async members(){
+ async rename(name){await ready;if(user)await db.collection("members").doc(user.uid).update({name}).catch(()=>{});},
+ async resetPassword(){await ready;await auth.sendPasswordResetEmail(user.email);},
+ async signOut(){flushNow();await new Promise(r=>setTimeout(r,300));forget();await lib;if(auth)await auth.signOut();else location.reload();},
+ async members(){await ready;
   const [ms,ss]=await Promise.all([db.collection("members").get(),db.collection("states").get()]);
   const sums=Object.fromEntries(ss.docs.map(d=>[d.id,d.data().summary||null]));
   /* The parts of each learner's state the level table and level lock need: level tests and textbook progress. */
   const studies=Object.fromEntries(ss.docs.map(d=>{let x={};try{x=JSON.parse(d.data().data||"{}");}catch{}return [d.id,[{lt:x.lt||{},book:x.book||{},lang:x.lang||{},studio:x.studio||{},drill:x.drill||{},bank:x.bank||{},types:x.types||{},bookLast:x.bookLast||{},place:x.place||{},activity:x.activity||{},time:x.time||{},done:x.done||{},sent:x.sent||{},noticeSeen:x.noticeSeen?.at||0},x.reports||{}]];}));
   return ms.docs.map(d=>{const m=d.data(),[study,reports]=studies[d.id]||[];return {reports:reports||{},handled:m.reports||{},id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",teacher:m.teacher===true,provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sums[d.id],levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},...given(m),sent:study?.sent||{},noticeSeen:study?.noticeSeen||0,study:study||{lt:{},book:{},lang:{},studio:{},drill:{},bank:{},types:{},bookLast:{}}};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
  },
- async setStatus(id,to){await db.collection("members").doc(id).update({status:to});},
+ async setStatus(id,to){await ready;await db.collection("members").doc(id).update({status:to});},
  /* One homework (homework.js) in the learner's member document; null removes it. */
- async setHomework(id,hw,data){await db.collection("members").doc(id).update({["homework."+hw]:data||firebase.firestore.FieldValue.delete()});},
+ async setHomework(id,hw,data){await ready;await db.collection("members").doc(id).update({["homework."+hw]:data||firebase.firestore.FieldValue.delete()});},
  /* Question numbers missed in one test (given.js); the member's page makes review cards of them. */
- async setMissed(id,key,data){await db.collection("members").doc(id).update({["missed."+key]:data});},
+ async setMissed(id,key,data){await ready;await db.collection("members").doc(id).update({["missed."+key]:data});},
  /* The admin's answer to one reported question (report.js). */
- async setReport(id,key,data){await db.collection("members").doc(id).update({["reports."+key]:data});},
+ async setReport(id,key,data){await ready;await db.collection("members").doc(id).update({["reports."+key]:data});},
  /* One field of a member's document, given as a path (fix.js, classes.js, monthly.js); null removes it. */
- async setField(id,path,data){await db.collection("members").doc(id).update(new firebase.firestore.FieldPath(...path),data??firebase.firestore.FieldValue.delete());},
- async setTeacher(id,on){await db.collection("members").doc(id).update({teacher:!!on});},
+ async setField(id,path,data){await ready;await db.collection("members").doc(id).update(new firebase.firestore.FieldPath(...path),data??firebase.firestore.FieldValue.delete());},
+ async setTeacher(id,on){await ready;await db.collection("members").doc(id).update({teacher:!!on});},
  /* The level a learner may study up to in one language (index into the exam's levels); null returns it to automatic. */
- async setLevel(id,lang,idx){await db.collection("members").doc(id).update({["levels."+lang]:idx==null?firebase.firestore.FieldValue.delete():idx});}
+ async setLevel(id,lang,idx){await ready;await db.collection("members").doc(id).update({["levels."+lang]:idx==null?firebase.firestore.FieldValue.delete():idx});}
 };
+/* Someone new sees the sign-in form as soon as this file is here, before the rest of the program; where a record is kept,
+   the learner is probably still signed in, and the mark stays until that is known. */
+try{if(!me()&&!Object.keys(localStorage).some(k=>k.startsWith("polyglot-cache:")))show(loginPanel());}catch(e){console.warn(e);}
 })();

@@ -322,11 +322,12 @@ function lookUp(kind,q,c){
 }
 async function openSearch(){
  if(!viewer||document.querySelector("#modal").open)return;
- if(!CODES_READY()){await PolyglotPacks.all();if(document.querySelector("#modal").open)return;}
  globalThis.KotobaStudio?.ensure?.(currentLang(currentRoute));searchItems=searchIndex();
  openDialog('<div class="sr"><div class="sr-box">'+ic("search",19)+'<input id="sr-input" type="search" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="sr-list" placeholder="단어, 단원, 메뉴 검색" aria-label="단어, 단원, 메뉴 검색"><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div><div id="sr-dict" class="sr-dict" aria-live="polite"></div><div id="sr-list" role="listbox" aria-label="검색 결과"></div></div>');
  const d=document.querySelector("#modal");d.classList.add("search-modal");d.addEventListener("close",()=>d.classList.remove("search-modal"),{once:true});
  searchPaint();document.querySelector("#sr-input").focus();
+ /* Languages that are not loaded yet join the results when they come. */
+ if(!CODES_READY())PolyglotPacks.all().then(()=>{if(document.querySelector("#sr-input")){searchItems=searchIndex();searchPaint();}});
 }
 /* The dictionary answers above the other results: the language being studied, or Japanese when kana was typed. */
 let dictTurn=0;

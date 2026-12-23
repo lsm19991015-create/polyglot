@@ -8,7 +8,11 @@
 (()=>{
 let deferred=null,installed=false;
 if("serviceWorker" in navigator&&/^https:|^http:\/\/(localhost|127\.0\.0\.1)/.test(location.href)){
- addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(e=>console.warn("service worker",e)));
+ const first=!navigator.serviceWorker.controller,fast=/[?&]fast\b/.test(location.search)?"?fast":"";
+ addEventListener("load",()=>navigator.serviceWorker.register("sw.js"+fast).then(()=>navigator.serviceWorker.ready).then(g=>{
+  /* The files of this first visit are kept for the next one (sw.js). */
+  if(first)setTimeout(()=>g.active?.postMessage({keep:[...new Set(performance.getEntriesByType("resource").map(x=>x.name).filter(u=>u.startsWith(location.origin)&&!/\.mp4|\?up=/.test(u)))]}),4000);
+ }).catch(e=>console.warn("service worker",e)));
 }
 const rerender=()=>{if(/^#download/.test(location.hash)&&typeof render==="function")render(false);};
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e;rerender();});

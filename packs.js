@@ -37,10 +37,11 @@ function fetchFile(f){
 /* True when every file came. */
 async function load(keys){const r=await Promise.allSettled(keys.flatMap(k=>PACKS[k]).map(fetchFile));arrived();return r.every(x=>x.status==="fulfilled");}
 let resting=false;
-function rest(){
+/* mine: the languages this learner studies; the others wait until a page or the search asks for them. */
+function rest(mine=CODES){
  if(resting)return;resting=true;if(navigator.connection?.saveData)return;
  const idle=f=>globalThis.requestIdleCallback?requestIdleCallback(f,{timeout:3000}):setTimeout(f,300);
- const left=[...wants(saved||"home"),"pictures","words","script",...CODES,...CODES.map(c=>"hero-"+c)].flatMap(k=>PACKS[k]);
+ const left=[...wants(saved||"home"),"pictures","words","script",...mine,...mine.map(c=>"hero-"+c)].flatMap(k=>PACKS[k]);
  const step=()=>{const f=left.shift();if(!f)return;if(files[f]==="on")return step();fetchFile(f).catch(()=>{}).then(()=>{arrived();idle(step);});};
  setTimeout(()=>idle(step),1500);
 }
@@ -50,5 +51,7 @@ let ui="";try{ui=localStorage.getItem("polyglot-ui-lang")||"";}catch{}
 if(!["ko","en","ja","zh"].includes(ui)){ui=String(navigator.language||"ko").slice(0,2).toLowerCase();}
 const wait={},first=[...(["en","ja","zh"].includes(ui)?["dict"]:[]),...wants(location.hash)];
 globalThis.PolyglotPacks={ready:r=>wants(r).every(isOn),need:r=>load(wants(r)),has:isOn,load,on,rest,keep,all:()=>load(CODES),ran:f=>{files[f]="on";wait[f][0]();arrived();},failed:f=>{delete files[f];wait[f][1](Error(f));}};
+/* The program for signing in: account.js loads it. Someone who is not known on this device waits for it, so it starts now. */
+try{if(!localStorage.getItem("polyglot-me"))document.write(["app","auth","firestore"].map(x=>'<link rel="preload" as="script" href="vendor/firebase-'+x+'-compat.js">').join(""));}catch{}
 for(const f of first.flatMap(k=>PACKS[k])){files[f]=new Promise((ok,no)=>{wait[f]=[ok,no];});files[f].catch(()=>{});document.write('<script src="'+f+'.js" defer onload="PolyglotPacks.ran(\''+f+'\')" onerror="PolyglotPacks.failed(\''+f+'\')"><\/script>');}
 })();
