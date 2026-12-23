@@ -235,6 +235,7 @@ function studyOf(route){
  if((p==="en"||p==="zh"||p==="ko")&&a&&b!=null&&/^\d+$/.test(b))return [p+"/"+a,LMETA[p].name+" 코스"];
  if(p==="lt"&&b&&c)return ["lt/"+a,"레벨 테스트"];
  if(p==="bank"&&b&&c)return ["bank/"+a+(b==="-"?"":"/"+b),"유형별 문제"];
+ if(globalThis.PolyglotPlus?.has(p)&&(p==="oral"||p==="life"||p==="photo"?b:c))return [p==="read"||p==="write"?p+"/"+a+"/"+b:p+"/"+a,PolyglotPlus.kinds[p][0]];
  if(b&&c&&globalThis.PolyglotTools?.has(p)&&p!=="grammar")return [p==="words"&&d?p+"/"+a+"/"+b+"/"+c:p+"/"+a+"/"+b,PolyglotTools.tools[p][0]];
  if(p==="studio"){const x=["ko","en","zh"].includes(a)?[a+"/",b]:["",a];if(x[1]==="lesson")return ["studio/"+x[0]+"courses","장면 레슨"];}
  return null;
@@ -251,7 +252,7 @@ let searchItems=[],searchShown=[],searchAt=0;
 function searchIndex(){
  const out=[],tr=t=>globalThis.PolyglotI18n?.tr?.(t)||t,add=(lang,k,t,route,icon,extra="")=>out.push({lang,k,t,route,icon,key:flat([lang?LMETA[lang].name+LMETA[lang].eng:"",k,t,tr(t),extra].join(" ")),head:flat(t)});
  for(const [r,i,t] of [["home","home","홈"],["review","bookmarked","복습 노트"],["records","chart","나의 성장"],["download","download","앱 설치"]])add("","메뉴",t,r,i);
- for(const c of LANG_CODES){for(const [r,i,t] of LANG_MENU[c])add(c,"메뉴",t,r,i);if(globalThis.PolyglotLT?.has(c))for(const [k,v] of Object.entries(globalThis.PolyglotTools?.tools||{}))add(c,"연습",v[0],k+"/"+c,v[2]);if(globalThis.PolyglotBank)add(c,"연습","유형별 문제","bank/"+c,"list","문제은행");if(globalThis.PolyglotLT?.has(c))for(const t of PolyglotLT.tests(c))add(c,"레벨 테스트",t.name+" 레벨 테스트","lt/"+c+"/"+t.id,"target");}
+ for(const c of LANG_CODES){for(const [r,i,t] of LANG_MENU[c])add(c,"메뉴",t,r,i);if(globalThis.PolyglotLT?.has(c))for(const [k,v] of Object.entries(globalThis.PolyglotTools?.tools||{}))add(c,"연습",v[0],k+"/"+c,v[2]);for(const [k,v] of Object.entries(globalThis.PolyglotPlus?.kinds||{}))if(PolyglotPlus.of(k,c))add(c,"연습",v[0],k+"/"+c,v[2],{oral:"오픽 토익 스피킹 HSKK",life:"EPS-TOPIK 사회통합프로그램",write:"작문 라이팅"}[k]||"");if(globalThis.PolyglotBank)add(c,"연습","유형별 문제","bank/"+c,"list","문제은행");if(globalThis.PolyglotLT?.has(c))for(const t of PolyglotLT.tests(c))add(c,"레벨 테스트",t.name+" 레벨 테스트","lt/"+c+"/"+t.id,"target");}
  for(const [k,b] of Object.entries(globalThis.PolyglotBookIndex||{})){
   add(b.lang,"교재",b.title,"book/"+k,"textbook");(b.titles||[]).forEach((t,i)=>add(b.lang,b.title,(i+1)+"과 · "+t,"book/"+k+"/"+(i+1),"textbook"));
   for(let i=1;i<=b.tests;i++)add(b.lang,b.title,"모의고사 "+i,"book/"+k+"/t"+i,"clock");}

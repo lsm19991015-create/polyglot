@@ -5,7 +5,6 @@
 (()=>{
 const D=()=>globalThis.PolyglotScriptData||{};
 PATHS.letters='<path d="M4 19 9 5l5 14M5.8 14h6.4"/><path d="M15.5 10.5c.6-1 1.5-1.5 2.7-1.5 1.8 0 2.8 1 2.8 2.8V19m0-4.6c-.9-.6-1.9-.9-3-.9-1.8 0-3 .9-3 2.4s1.1 2.5 2.7 2.5c1.4 0 2.5-.6 3.3-1.6"/>';
-const VOICE={ja:"ja-JP",ko:"ko-KR",en:"en-US",zh:"zh-CN"};
 const ATTR={ja:"ja",ko:"ko",en:"en",zh:"zh-CN"};
 const KEY="pg-script-v1";
 const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{};}catch{return {};}};
@@ -14,15 +13,7 @@ const sp=s=>String(s).replace(/_/g," ");
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 
 /* ---------- speech ---------- */
-function say(text,lang){
- if(!text)return;
- if(!("speechSynthesis" in window)){toast("이 브라우저에서는 음성 재생을 지원하지 않습니다.");return;}
- stopSpeech();
- const tag=VOICE[lang]||lang,voices=speechSynthesis.getVoices();
- const v=voices.find(x=>x.lang.replace("_","-").toLowerCase()===tag.toLowerCase())||voices.find(x=>x.lang.toLowerCase().startsWith(tag.slice(0,2)));
- const u=new SpeechSynthesisUtterance(text);u.lang=tag;if(v)u.voice=v;u.rate=speechRate();
- speechSynthesis.speak(u);
-}
+function say(text,lang){if(text)PolyglotVoice.play(lang,text);}
 const sayBtn=(text,lang,label="듣기")=>'<button type="button" class="round sc-say" data-sc-say="'+attr(text)+'" data-sc-lang="'+lang+'" aria-label="'+attr(label)+'" title="'+attr(label)+'">'+ic("volume",15)+'</button>';
 
 /* ---------- small building blocks ---------- */

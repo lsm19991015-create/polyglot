@@ -290,12 +290,12 @@
     const box=document.getElementById(id); if(!box)return;
     box.querySelectorAll('[data-dialog-line]').forEach((el,i)=>{el.classList.toggle('ks-speaking',i===active);if(i===active)el.setAttribute('aria-current','true');else el.removeAttribute('aria-current');});
   }
-  function say(str,rate=speechRate()){
+  function say(str,rate=speechRate(),who=""){
     return new Promise(ok=>{
       if(!speakCap||!str)return ok(false);
       const u=new SpeechSynthesisUtterance(str);
       u.lang=L.voice;u.rate=rate;
-      const voice=speechSynthesis.getVoices().find(v=>L.voiceRe.test(v.lang));
+      const voice=PolyglotVoice.pick(L.voice.slice(0,2),who);
       if(voice)u.voice=voice;
       let timeout; const end=done=>{clearTimeout(timeout);ok(done);};
       u.onend=()=>end(true);u.onerror=()=>end(false);
@@ -309,7 +309,7 @@
     stop();
     const token=sessionToken;
     const rate=speechRate();
-    const rows=l.dialogue||[];
+    const rows=l.dialogue||[],who=PolyglotVoice.roles(rows.map(r=>({s:r.speaker})));
     for(let i=start;i<Math.min(rows.length,one?start+1:rows.length);i++){
       if(token!==sessionToken)return;
       const r=rows[i];active=i;highlight();
@@ -318,7 +318,7 @@
         await sleep(Math.max(3200,Math.min(7500,r.ja.length*(lang==='ja'||lang==='zh'?190:75))));
       }else{
         status(r.speaker+' 대사 재생 중');
-        const ok=await say(r.ja,rate);
+        const ok=await say(r.ja,rate,who.get(r.speaker));
         if(token!==sessionToken)return;
         if(!ok){status(L.name+' 음성을 재생할 수 없어요. 기기의 '+L.name+' 음성 설정을 확인해 주세요.');active=-1;highlight();return;}
         if(!one) await sleep(320);

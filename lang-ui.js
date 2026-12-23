@@ -141,20 +141,8 @@ function here(){
  return {lang,t,i:Number(i),l,s:sess(current)};
 }
 
-function pickVoice(voices,tag){
- const want=tag.toLowerCase(),base=want.split("-")[0],norm=v=>String(v.lang||"").toLowerCase().replace("_","-");
- return voices.find(v=>norm(v)===want)||voices.find(v=>norm(v).startsWith(base)&&!/hk|yue/.test(norm(v)))||voices.find(v=>norm(v).startsWith(base))||null;
-}
 function say(text,lang){
- const m=META[lang];if(!m)return;
- if(!("speechSynthesis" in window)){toast("이 브라우저에서는 음성 재생을 지원하지 않습니다.");return;}
- stopSpeech();const run=speechRun;
- const parts=String(text).split(/\n+/).map(x=>x.replace(/^\s*[A-Z]\s*[:：]\s*/,"").trim()).filter(Boolean);
- const voices=speechSynthesis.getVoices(),voice=pickVoice(voices,m.voice);
- if(voices.length&&!voice){toast("기기에서 "+m.name+" 음성을 추가하면 발음을 들을 수 있습니다.");return;}
- const play=n=>{if(n>=parts.length||run!==speechRun)return;const u=new SpeechSynthesisUtterance(parts[n]);u.lang=m.voice;if(voice)u.voice=voice;u.rate=speechRate();
-  u.onend=()=>play(n+1);u.onerror=e=>{if(!["interrupted","canceled"].includes(e.error))toast(m.name+" 음성을 재생하지 못했습니다. 기기의 음성 설정을 확인해 주세요.");};speechSynthesis.speak(u);};
- play(0);
+ if(META[lang])PolyglotVoice.play(lang,String(text).split(/\n+/).map(x=>{const m=/^\s*([A-Z])\s*[:：]\s*(.*)$/.exec(x);return m?{s:m[1],t:m[2]}:x;}));
 }
 
 function finish(c){

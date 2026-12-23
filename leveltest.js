@@ -219,12 +219,8 @@ function submit(key){
  delete runs()[key];activity();persist();stopSpeech();
  location.hash="#lt/"+lang+"/"+id+"/r"+n;
 }
-function say(lang,lines){
- if(!("speechSynthesis" in window)){toast(T("이 브라우저에서는 음성 재생을 지원하지 않습니다."));return;}
- stopSpeech();const id=speechRun,voice=speechSynthesis.getVoices().find(v=>v.lang.replace("_","-").toLowerCase().startsWith(VOICE[lang].slice(0,2)));
- const play=i=>{if(i>=lines.length||id!==speechRun)return;const u=new SpeechSynthesisUtterance(lines[i]);u.lang=VOICE[lang];if(voice)u.voice=voice;u.rate=speechRate();u.onend=()=>setTimeout(()=>play(i+1),350);speechSynthesis.speak(u);};
- play(0);
-}
+/* lines: strings, or {s, t} lines of a script (each speaker gets a voice). */
+function say(lang,lines){PolyglotVoice.play(lang,lines);}
 function tick(){
  const el=document.querySelector("[data-lt-timer]");if(!el){clearInterval(timer);timer=null;return;}
  const key=el.dataset.ltTimer,[lang,id]=key.split("/"),run=runs()[key],t=testOf(lang,id);if(!run||!t)return;
@@ -240,7 +236,7 @@ document.addEventListener("click",e=>{
   const c=document.querySelector(".lt-done");if(c)c.textContent=Object.keys(run.a).length;return;}
  const s=e.target.closest("[data-lt-say]");
  if(s){const [lang,id,n]=(location.hash.slice(4)).split("/"),num=Number(String(n).replace("r","")),ex=data(lang,id)?.[num-1];const [si,qi]=s.dataset.ltSay.split("-").map(Number);
-  const x=ex?.sections[si]?.exercises[qi];if(x?.script){const q=/[가-힣]/.test(x.q)&&lang!=="ko"?[]:[x.q];say(lang,[...q,...x.script.map(l=>l.t),...q]);}return;}
+  const x=ex?.sections[si]?.exercises[qi];if(x?.script){const q=/[가-힣]/.test(x.q)&&lang!=="ko"?[]:[x.q];say(lang,[...q,...x.script,...q]);}return;}
  const sub=e.target.closest("[data-lt-submit]");
  if(sub){const key=sub.dataset.ltSubmit,[lang,id,n]=key.split("/"),ex=data(lang,id)?.[Number(n)-1],run=runs()[key];if(!ex||!run)return;
   const total=ex.sections.reduce((a,s)=>a+s.exercises.length,0),rest=total-Object.keys(run.a).length;
