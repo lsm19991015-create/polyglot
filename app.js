@@ -32,6 +32,7 @@ function render(scroll=true){
  else if((page==="en"||page==="zh")&&globalThis.KotobaLang)content=KotobaLang.page(page,a,b);
  else if(page==="book"&&globalThis.PolyglotBook)content=PolyglotBook.page(a,b,c);
  else if(page==="lt"&&globalThis.PolyglotLT)content=PolyglotLT.page(a,b,c);
+ else if(page==="bank"&&globalThis.PolyglotBank)content=PolyglotBank.page(a,b,c,route.split("/")[4]);
  else if(globalThis.PolyglotTools?.has(page))content=PolyglotTools.page(page,a,b,c,route.split("/")[4]);
  else if(page==="homework"&&globalThis.PolyglotHomework)content=PolyglotHomework.page();
  else if(page==="script"&&globalThis.PolyglotScript)content=PolyglotScript.page(a,b);

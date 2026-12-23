@@ -26,7 +26,7 @@ function langOfRoute(route){
  if(p==="ja"||p==="courses"||p==="daily"||p==="business"||p==="lesson")return "ja";
  if(p==="ko"||p==="en"||p==="zh")return p;
  if(p==="studio")return ["ko","en","zh"].includes(a)?a:"ja";
- if(p==="book"||p==="script"||p==="lt"||p==="practice"||p==="display"||globalThis.PolyglotTools?.has(p))return LANG_CODES.includes(a)?a:null;
+ if(p==="book"||p==="script"||p==="lt"||p==="bank"||p==="practice"||p==="display"||globalThis.PolyglotTools?.has(p))return LANG_CODES.includes(a)?a:null;
  return null;
 }
 function currentLang(route){return langOfRoute(route)||(LANG_CODES.includes(state.settings.lang)?state.settings.lang:"ja");}
@@ -38,6 +38,7 @@ function menuPlace(route){
  const [p,a,b,c]=route.split("/");
  if(p==="home"||LANG_CODES.includes(p)&&!a)return "home";
  if(["book","lt","practice","review","records","display","admin","download","homework"].includes(p))return p;
+ if(p==="bank")return "lt";
  if(globalThis.PolyglotTools?.has(p))return "practice";
  if(p==="courses"||p==="lesson"&&LEVELS.includes(a)||(p==="en"||p==="zh")&&a!=="daily"&&a!=="business"||p==="studio"&&a==="ko"&&b==="courses"&&c==="topik")return "course";
  return langOfRoute(route)?"practice":"home";

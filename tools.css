@@ -42,3 +42,9 @@
 @media(max-width:640px){.hw-wide{grid-column:auto}.hw-row summary{flex-wrap:wrap}}
 /* Missed questions on review cards: the question with its options, not a headline. */
 .rv-card h2.rv-q{font-size:18px;line-height:1.7;white-space:pre-line;text-align:left;font-weight:600}.review-row b:not([lang]){white-space:pre-line;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* Practice by question type (bank.js) */
+.bank-size{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--muted)}.bank-size .btn{min-height:36px;padding:6px 14px}.bank-size .btn.on{border-color:var(--red);color:var(--red);font-weight:700}
+.bank-row a.grow{display:block;min-width:0}.bank-row small{display:block}.bank-row b .bank-low{margin-left:6px;font-style:normal;color:var(--wrong)}.bank-row>.btn{flex:none;min-height:36px;padding:6px 12px;font-size:13px}
+.bank-text{list-style:none}.bank-text .bk-rtitle{margin:0 0 8px}.bank-end{display:flex;flex-wrap:wrap;gap:8px}
+.bank-weak{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 4px}.bank-weak .btn{min-height:38px}.bank-weak em{font-style:normal;color:var(--wrong);font-weight:700;margin-left:4px}
+@media(max-width:540px){.bank-row{flex-wrap:wrap}.bank-row a.grow{flex:1 1 60%}}

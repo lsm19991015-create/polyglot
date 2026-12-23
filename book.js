@@ -274,7 +274,7 @@ function testSummary(key,t){
   '<div class="bk-sum-secs">'+secs.map(([nm,a,b])=>'<div><span>'+esc(nm)+'</span><b>'+a+' / '+b+'</b></div>').join("")+'</div>'+
   (wrong.length?'<p class="bk-sum-row"><span class="bk-sum-label bad">틀린 문제 '+wrong.length+'</span><span class="bk-sum-links">'+links(wrong)+'</span></p>':'')+
   (skipped.length?'<p class="bk-sum-row"><span class="bk-sum-label skp">풀지 않은 문제 '+skipped.length+'</span><span class="bk-sum-links">'+links(skipped)+'</span></p>':'')+
-  (!wrong.length&&!skipped.length?'<p class="bk-sum-row"><b>모두 맞혔습니다.</b></p>':'<p class="bk-note">번호를 누르면 그 문제의 해설로 이동합니다.</p>')+'</section>';
+  (!wrong.length&&!skipped.length?'<p class="bk-sum-row"><b>모두 맞혔습니다.</b></p>':'<p class="bk-note">번호를 누르면 그 문제의 해설로 이동합니다.</p>')+(globalThis.PolyglotBank?.weak(...key.split("/").slice(0,2),t.sections,(si,i)=>answers.get(key+"#"+si)?.[i],raw(...key.split("/").slice(0,2))?.tests.find(x=>x.no===t.no)?.sections)||"")+'</section>';
 }
 /* A test finished earlier opens with its result; "처음부터 다시" starts it anew. */
 function restore(key,t){

@@ -673,6 +673,10 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#1e2329)}
 .hw-row summary span{color:var(--muted)}
 .hw-row .hw-card{background:#21262c}
 .nav-badge{background:var(--red);color:#fff}
+.bank-size{color:var(--muted)}
+.bank-size .btn.on{border-color:var(--red);color:color-mix(in oklab,var(--red) 56%,#fff)}
+.bank-row b .bank-low{color:color-mix(in oklab,var(--wrong) 56%,#fff)}
+.bank-weak em{color:color-mix(in oklab,var(--wrong) 56%,#fff)}
 /* ux.css */
 :root{--tabs:60px;--safe:env(safe-area-inset-bottom,0px);--bg:#15191d;--paper:#1e2328;--line:#343b41;--sidebar:212px}
 .pg-print-btn{color:var(--muted)}
