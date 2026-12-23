@@ -979,6 +979,10 @@ a.next-art{color:inherit}
 button.sr-item{border:0;background:none;color:inherit}
 .sr-item+.sr-more,.sr-more:first-child{border-top:1px solid var(--line)}
 .dl-url{color:var(--ink)}
+.ml-more summary{color:var(--muted)}
+.hw-days button{border:1px solid var(--line);background:var(--paper);color:var(--muted)}
+.hw-days .on{border-color:var(--green);color:color-mix(in oklab,var(--green) 56%,#fff)}
+.hw-next{color:var(--muted)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

@@ -71,9 +71,10 @@ function verdict(t,r){
  return r.pass?'<b class="lt-pass">합격</b>':'<b class="lt-fail">불합격</b>';
 }
 /* The learner's level table for one language. */
-function table(lang,st,link=true){
+/* taken: only the tests that were taken. */
+function table(lang,st,link=true,taken=false){
  if(!has(lang))return "";
- const rows=shown(lang).map(([id])=>{
+ const rows=shown(lang).filter(([id])=>!taken||results(lang,id,st).length).map(([id])=>{
   const t=testOf(lang,id),res=results(lang,id,st),last=res[res.length-1],best=res.slice().sort((a,b)=>b.total-a.total)[0];
   return '<tr><th scope="row">'+(link?'<a href="#lt/'+lang+'/'+id+'">'+esc(t.name)+'</a>':esc(t.name))+'</th><td>'+res.length+'회</td><td>'+fmt(last)+'</td><td>'+fmt(best)+'</td><td>'+(t.grades?verdict(t,best):(res.some(r=>r.pass)?'<b class="lt-pass">합격</b>':res.length?'<b class="lt-fail">불합격</b>':'-'))+'</td></tr>';
  }).join("");

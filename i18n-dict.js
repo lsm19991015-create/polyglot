@@ -4839,4 +4839,12 @@ globalThis.POLYGLOT_I18N={
 "인터넷 연결이 끊겼습니다": {"en": "You are offline", "ja": "オフラインです", "zh": "网络连接已断开"},
 "학습 기록은 기기에 저장했다가 연결되면 보냅니다.": {"en": "Your record is kept on this device and sent when you are back online.", "ja": "学習記録は端末に保存し、接続すると送信します。", "zh": "学习记录会保存在设备上，联网后自动发送。"},
 "다시 연결되었습니다.": {"en": "Back online.", "ja": "再接続しました。", "zh": "已重新连接。"},
+"교재 {0}개": {"en": "{0} textbook units", "ja": "教材 {0}個", "zh": "教材{0}个"},
+"레슨 {0}개": {"en": "{0} lessons", "ja": "レッスン {0}個", "zh": "课程{0}个"},
+"이번 주 {0}일": {"en": "{0} days this week", "ja": "今週 {0}日", "zh": "本周{0}天"},
+"다른 언어": {"en": "Other languages", "ja": "ほかの言語", "zh": "其他语言"},
+"아직 본 레벨 테스트가 없습니다.": {"en": "No level tests taken yet.", "ja": "まだ受けたレベルテストはありません。", "zh": "还没有参加过水平测试。"},
+"내일": {"en": "Tomorrow", "ja": "明日", "zh": "明天"},
+"일주일 뒤": {"en": "In a week", "ja": "1週間後", "zh": "一周后"},
+"다음 단원": {"en": "Next unit", "ja": "次の課", "zh": "下一单元"},
 };

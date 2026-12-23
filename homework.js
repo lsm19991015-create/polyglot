@@ -54,7 +54,7 @@ function banner(){
 }
 /* ---------- teacher ---------- */
 let people=null,failed="",busy=false;
-const form={lang:"ja",level:"",kind:"unit",type:"",from:1,to:1,items:[],due:"",note:"",who:new Set(),q:""};
+const form={lang:"",level:"",kind:"unit",type:"",from:1,to:1,items:[],due:"",note:"",who:new Set(),q:""};
 async function loadPeople(){
  try{const all=await A().members();people=all.filter(m=>m.status==="approved"&&!m.teacher&&m.id!==viewer.id).sort((a,b)=>a.name.localeCompare(b.name));failed="";oldTests();}
  catch(e){console.warn(e);people=[];failed=e?.code==="permission-denied"?"perm":"net";}
@@ -75,7 +75,14 @@ function classChips(){
  const gs=[...new Set(people.flatMap(m=>m.groups||[]))].sort((a,b)=>a.localeCompare(b,"ko"));if(!gs.length)return "";
  return '<div class="hw-classes">'+gs.map(g=>{const m=people.filter(m=>m.groups?.includes(g)),on=m.every(m=>form.who.has(m.id));return '<button type="button" class="btn'+(on?" on":"")+'" aria-pressed="'+on+'" data-hw-class="'+attr(g)+'"><span translate="no">'+esc(g)+'</span> '+S(m.length+"명")+'</button>';}).join("")+'</div>';
 }
+/* With one learner chosen: the next units of the textbook they are in, one tap away. */
+function suggest(){
+ if(form.who.size!==1)return "";const m=people.find(m=>form.who.has(m.id)),out=[];if(!m)return "";
+ for(const c of LANG_CODES){const l=m.study.bookLast?.[c]?.l,x=l&&globalThis.PolyglotBookIndex[c+"/"+l];if(!x)continue;for(let n=1;n<=x.units&&out.length<4;n++){const r="book/"+c+"/"+l+"/"+n;if(!m.study.book?.[r.slice(5)]&&!form.items.includes(r)){out.push(r);break;}}}
+ return out.length?'<div class="hw-next"><span>'+S("다음 단원")+'</span>'+out.map(r=>{const n=itemName(r);return '<button type="button" class="btn" data-hw-next="'+attr(r)+'">'+ic("plusbox",15)+S(n.name)+' '+S(n.part)+'</button>';}).join("")+'</div>':"";
+}
 function maker(){
+ if(!form.lang)form.lang=currentLang(currentRoute);
  const lv=levels();if(!lv.some(([v])=>v===form.level))form.level=lv[0]?.[0]||"";
  if(form.kind==="bank"&&!types().some(t=>t[0]===form.type))form.type=types()[0]?.[0]||"";
  const max=maxOf();form.from=Math.min(form.from,max||1);form.to=Math.min(form.to,max||1);
@@ -89,8 +96,8 @@ function maker(){
   (max?'<label class="field"><span>시작</span><select data-hw="from">'+nums.map(n=>opt(n,unit+n+tail,form.from)).join("")+'</select></label><label class="field"><span>끝</span><select data-hw="to">'+nums.map(n=>opt(n,unit+n+tail,form.to)).join("")+'</select></label>':'')+
   '<button type="button" class="btn" data-hw-do="add"'+(form.level?"":" disabled")+'>'+ic("plusbox",16)+'<span>목록에 넣기</span></button></div>'+
   (form.items.length?'<ul class="hw-chips">'+form.items.map((r,i)=>{const n=itemName(r);return '<li>'+S(n.lang)+' '+S(n.name)+' · '+S(n.part)+(n.kind&&n.kind!=="교재"?' '+S(n.kind):'')+'<button type="button" data-hw-del="'+i+'" aria-label="빼기">'+ic("close",12)+'</button></li>';}).join("")+'</ul>':'<p class="muted">숙제로 낼 내용을 골라 목록에 넣으세요. 여러 가지를 함께 낼 수 있습니다.</p>')+
-  '<div class="hw-grid"><label class="field"><span>기한</span><input type="date" data-hw="due" min="'+todayKey()+'" value="'+attr(form.due)+'"></label><label class="field hw-wide"><span>전할 말 (선택)</span><input type="text" data-hw="note" maxlength="200" value="'+attr(form.note)+'"></label></div>'+
-  '<fieldset class="hw-who"><legend>'+S("학생 "+form.who.size+"명 선택")+'</legend>'+(people.length>8?'<input type="search" data-hw="q" placeholder="이름 또는 이메일" aria-label="이름 또는 이메일" value="'+attr(form.q)+'">':'')+
+  '<div class="hw-grid"><label class="field"><span>기한</span><input type="date" data-hw="due" min="'+todayKey()+'" value="'+attr(form.due)+'"><span class="hw-days">'+[[1,"내일"],[3,"3일 뒤"],[7,"일주일 뒤"]].map(([n,t])=>{const d=todayKey(dayShift(n));return '<button type="button" data-hw-due="'+d+'" class="'+(form.due===d?"on":"")+'" aria-pressed="'+(form.due===d)+'">'+t+'</button>';}).join("")+'</span></label><label class="field hw-wide"><span>전할 말 (선택)</span><input type="text" data-hw="note" maxlength="200" value="'+attr(form.note)+'"></label></div>'+
+  suggest()+'<fieldset class="hw-who"><legend>'+S("학생 "+form.who.size+"명 선택")+'</legend>'+(people.length>8?'<input type="search" data-hw="q" placeholder="이름 또는 이메일" aria-label="이름 또는 이메일" value="'+attr(form.q)+'">':'')+
   classChips()+'<div class="hw-people">'+(shown.length?shown.map(m=>'<label><input type="checkbox" data-hw-who="'+attr(m.id)+'"'+(form.who.has(m.id)?" checked":"")+'><span translate="no">'+esc(m.name)+'</span></label>').join(""):'<p class="empty-small">학생이 없습니다.</p>')+'</div>'+(shown.length>1?'<button type="button" class="plain" data-hw-do="all">모두 선택</button>':'')+'</fieldset>'+
   '<button type="button" class="btn primary" data-hw-do="give"'+(form.items.length&&form.who.size&&!busy?"":" disabled")+'>'+S(busy?"저장하는 중입니다…":"숙제 내기")+'</button></section>';
 }
@@ -137,6 +144,9 @@ document.addEventListener("click",async e=>{
  const d=e.target.closest("[data-hw-do]"),x=e.target.closest("[data-hw-del]"),r=e.target.closest("[data-hw-drop]");
  const wk=e.target.closest("[data-hw-weak]");
  if(wk){const r=wk.dataset.hwWeak;if(!form.items.includes(r)&&form.items.length<60)form.items.push(r);form.who.add(wk.dataset.id);render(false);toast(T8("숙제 목록에 넣었습니다. 위에서 숙제 내기를 누르세요."));return;}
+ const nx=e.target.closest("[data-hw-next]"),du=e.target.closest("[data-hw-due]");
+ if(nx){if(form.items.length<60)form.items.push(nx.dataset.hwNext);render(false);return;}
+ if(du){e.preventDefault();form.due=form.due===du.dataset.hwDue?"":du.dataset.hwDue;render(false);return;}
  const cl=e.target.closest("[data-hw-class]");if(cl){const m=people.filter(m=>m.groups?.includes(cl.dataset.hwClass)),on=m.every(m=>form.who.has(m.id));m.forEach(m=>on?form.who.delete(m.id):form.who.add(m.id));render(false);return;}
  if(x){form.items.splice(Number(x.dataset.hwDel),1);render(false);return;}
  if(r){if(!confirm(T8("이 숙제를 지울까요? 학생의 학습 기록은 남습니다.")))return;r.disabled=true;const m=people.find(p=>p.id===r.dataset.hwDrop);

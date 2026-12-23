@@ -85,22 +85,27 @@ function adminPage(){
  '<div id="member-counts" class="stat-grid"></div><div id="member-reports"></div><section class="panel list-panel member-panel"><div class="table-head"><h2>회원 목록</h2><div class="member-filters"><select id="member-filter" aria-label="회원 상태">'+[["all","전체 상태"],...Object.entries(STATUS_NAME),["idle","2주 넘게 학습하지 않음"]].map(([v,t])=>'<option value="'+v+'" '+(adminView.status===v?"selected":"")+'>'+t+'</option>').join("")+'</select><select id="member-sort" aria-label="정렬">'+[["","승인 대기 먼저"],["recent","최근 학습한 순"],["done","많이 완료한 순"],["name","이름순"]].map(([v,t])=>'<option value="'+v+'" '+(adminView.sort===v?"selected":"")+'>'+t+'</option>').join("")+'</select></div></div><form id="member-search"><input id="member-query" type="search" placeholder="이름 또는 이메일" aria-label="이름 또는 이메일" value="'+attr(adminView.q)+'"><button class="btn">검색</button></form><div id="member-list"><p class="empty-small">회원 목록을 불러오는 중입니다.</p></div></section>';
 }
 const LANG_SHORT=[["ja","일본어"],["ko","한국어"],["en","영어"],["zh","중국어"]];
+/* What a learner has really done, from their own record: textbook units, tests and lessons. */
+const memberUnits=m=>Object.keys(m.study?.book||{}).length;
+const memberLessons=m=>{const t=m.study||{};return Object.keys(t.done||{}).length+Object.values(t.lang||{}).filter(x=>x?.done).length+Object.entries(t.studio||{}).filter(([k,d])=>d&&k.startsWith("done:")).length;};
+const memberLangs=m=>LANG_SHORT.filter(([c])=>{const t=m.study||{},has=(o,x)=>Object.keys(o||{}).some(k=>k.startsWith(c+x));return has(t.book,"/")||has(t.lt,"/")||has(t.lang,":")||c==="ja"&&Object.keys(t.done||{}).length>0;});
+/* One line for each language being studied: the open level and how much of its textbook is done. */
 function memberProgress(m){
- const s=m.summary;if(m.status!=="approved")return "";
- if(!s)return '<div class="member-progress"><small class="muted">아직 학습 기록이 없습니다.</small></div>';
- const done=LANG_SHORT.reduce((n,[c])=>n+(s[c]?.done||0),0);
- return '<div class="member-progress">'+LANG_SHORT.map(([c,n])=>{const p=s[c]||{done:0,total:0},pct=p.total?Math.round(100*p.done/p.total):0;
-  return '<span class="mp-lang"><small>'+n+' '+p.done+'/'+(p.total||"-")+'</small><i><b style="width:'+pct+'%"></b></i></span>';}).join("")+
-  '<small class="mp-meta"><span>완료 '+done+'개</span>'+(s.lastDay?' · <span'+(memberIdle(m)?' class="m-idle"':'')+'>최근 학습 '+esc(s.lastDay)+'</span>':'')+'</small></div>';
+ const L=globalThis.PolyglotLock;if(m.status!=="approved"||!L)return "";const units=memberUnits(m),lessons=memberLessons(m),act=m.study?.activity||{},last=Object.keys(act).sort().at(-1)||m.summary?.lastDay||"";
+ if(!units&&!lessons&&!last)return '<div class="member-progress"><small class="muted">아직 학습 기록이 없습니다.</small></div>';
+ const week=getWeek().filter(d=>act[todayKey(d)]).length;
+ return '<div class="member-progress">'+memberLangs(m).map(([c,n])=>{const o=L.open(c,m.study,m.levels,"member"),b=L.book(c,o,m.study),done=b?b.units+b.reviews+Math.min(b.tests,b.testsTotal):0,all=b?b.unitsTotal+b.reviewsTotal+b.testsTotal:0,pct=all?Math.min(100,Math.round(100*done/all)):0;
+  return '<span class="mp-lang"><small><span>'+n+'</span> '+esc(L.name(c,o))+' · '+pct+'%</small><i><b style="width:'+pct+'%"></b></i></span>';}).join("")+
+  '<small class="mp-meta"><span>교재 '+units+'개</span> · <span>레슨 '+lessons+'개</span> · <span>이번 주 '+week+'일</span>'+(last?' · <span'+(memberIdle(m)?' class="m-idle"':'')+'>최근 학습 '+esc(last)+'</span>':'')+'</small></div>';
 }
-const memberDone=m=>LANG_SHORT.reduce((n,[c])=>n+(m.summary?.[c]?.done||0),0);
+const memberDone=m=>memberUnits(m)+memberLessons(m);
 const memberIdle=m=>m.status==="approved"&&m.id!==viewer.id&&(m.summary?.lastDay||(m.created?todayKey(new Date(m.created)):""))<todayKey(dayShift(-14));
 /* The member list shown now as a CSV file that Excel opens (with a BOM, so Korean text is read as UTF-8). */
 function memberCsv(){
  if(!adminItems.length){toast("저장할 회원이 없습니다.");return;}
  /* A leading = + - @ would be read as a formula. */
  const q=v=>{const s=String(v??"");return '"'+(/^[=+\-@]/.test(s)?"'":"")+s.replace(/"/g,'""')+'"';};
- const rows=[["이름","이메일","상태","교사","가입 신청일","최근 학습일",...LANG_SHORT.map(x=>x[1]+" 완료 레슨")],...adminItems.map(m=>[m.name,m.email,STATUS_NAME[m.status],m.teacher?"예":"",m.created?todayKey(new Date(m.created)):"",m.summary?.lastDay||"",...LANG_SHORT.map(([c])=>m.summary?.[c]?.done||0)])];
+ const rows=[["이름","이메일","상태","교사","가입 신청일","최근 학습일","반","마친 교재 단원·시험","완료 레슨"],...adminItems.map(m=>[m.name,m.email,STATUS_NAME[m.status],m.teacher?"예":"",m.created?todayKey(new Date(m.created)):"",m.summary?.lastDay||"",(m.groups||[]).join(", "),memberUnits(m),memberLessons(m)])];
  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+rows.map(r=>r.map(q).join(",")).join("\r\n")],{type:"text/csv"}));a.download="polyglot-members-"+todayKey()+".csv";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
 }
 async function loadMembers(){
@@ -108,7 +113,7 @@ async function loadMembers(){
  globalThis.KotobaStudio?.ensure?.("ko");/* TOPIK course lessons, for the open level of Korean learners */
  try{const all=await PolyglotAccount.members();if(id!==adminLoad||!area.isConnected)return;
   if(viewer.role==="teacher"){adminItems=all.filter(m=>m.status==="approved"&&!m.teacher&&m.id!==viewer.id);
-   area.innerHTML=adminItems.length?adminItems.map((m,i)=>'<div class="member-row"><div class="grow"><b>'+esc(m.name)+'</b><small>'+esc(m.email)+'</small>'+memberLevels(m)+'</div><div class="group"><button class="btn" data-levels="'+i+'">레벨 보기</button><a class="btn" href="#monthly/'+attr(m.id)+'">보고서</a></div></div>').join(""):'<div class="empty-small">학생이 없습니다.</div>';return;}
+   area.innerHTML=adminItems.length?adminItems.map((m,i)=>'<div class="member-row"><div class="grow"><b>'+esc(m.name)+'</b><small>'+esc(m.email)+'</small>'+memberProgress(m)+memberLevels(m)+'</div><div class="group"><button class="btn" data-levels="'+i+'">레벨 보기</button><a class="btn" href="#monthly/'+attr(m.id)+'">보고서</a></div></div>').join(""):'<div class="empty-small">학생이 없습니다.</div>';return;}
   const counts={};all.forEach(m=>counts[m.status]=(counts[m.status]||0)+1);
   const q=adminView.q.toLowerCase();
   adminItems=all.filter(m=>(adminView.status==="all"||(adminView.status==="idle"?memberIdle(m):adminView.status==="closed"?(m.status==="revoked"||m.status==="declined"):m.status===adminView.status))&&(!q||m.name.toLowerCase().includes(q)||m.email.toLowerCase().includes(q)));
@@ -122,24 +127,26 @@ async function loadMembers(){
    (m.id===viewer.id?'':(m.status==="pending"?'<button class="btn" data-member="'+i+'" data-to="declined">거절</button>':'')+'<button class="btn '+(m.status!=="approved"?"primary":"")+'" data-member="'+i+'" data-to="'+(m.status==="approved"?"revoked":"approved")+'">'+(m.status==="approved"?"이용 정지하기":m.status==="pending"?"승인":"이용 허용")+'</button>')+'</div></div>').join(""):'<div class="empty-small">조건에 맞는 회원이 없습니다.</div>';
  }catch(e){console.warn(e);if(area.isConnected)area.innerHTML='<p class="empty-small">'+(viewer.role==="teacher"&&e?.code==="permission-denied"?'<span>학생 기록을 볼 권한이 아직 설정되지 않았습니다. 관리자에게 문의하세요.</span>':'<span>회원 목록을 불러오지 못했습니다.</span> <button class="plain" data-do="reload-members">다시 시도</button>')+'</p>';}
 }
-/* One line per language with level tests: the level the learner may study up to. */
+/* Levels opened by hand; the others follow from the learner's record (memberProgress). */
 function memberLevels(m){
  const L=globalThis.PolyglotLock;if(!L||m.status!=="approved"||m.teacher||m.id===viewer.id)return "";
- const parts=LANG_SHORT.filter(([c])=>L.on(c)).map(([c,n])=>{const o=L.open(c,m.study,m.levels,"member");return '<span>'+n+'</span> '+esc(L.name(c,o))+(Number.isInteger(m.levels?.[c])?' <span>(지정)</span>':'');});
+ const parts=LANG_SHORT.filter(([c])=>L.on(c)&&Number.isInteger(m.levels?.[c])).map(([c,n])=>{const o=L.open(c,m.study,m.levels,"member");return '<span>'+n+'</span> '+esc(L.name(c,o))+(Number.isInteger(m.levels?.[c])?' <span>(지정)</span>':'');});
  return parts.length?'<small class="member-levels"><span>열린 레벨</span>: '+parts.join(" · ")+'</small>':"";
 }
+/* The languages a learner studies are open; the others wait behind one line. */
+function foldLangs(m,langs,draw){const on=memberLangs(m).map(x=>x[0]),a=langs.filter(([c])=>on.includes(c)),b=langs.filter(([c])=>!on.includes(c));return a.length&&b.length?a.map(draw).join("")+'<details class="ml-more"><summary><span>다른 언어</span>: '+b.map(x=>'<span>'+x[1]+'</span>').join(", ")+'</summary>'+b.map(draw).join("")+'</details>':langs.map(draw).join("");}
 /* The level dialog of one learner: level test table per language and, for the admin, the open level. */
 function levelDialog(index){
  const m=adminItems[index],L=globalThis.PolyglotLock,T=globalThis.PolyglotLT;if(!m||!L||!T)return;
  const langs=LANG_SHORT.filter(([c])=>L.on(c));
  openDialog('<div class="modal-top"><h2>'+esc(m.name)+' · <span>레벨</span></h2><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div>'+(viewer.role==="owner"?(globalThis.PolyglotGiven?.form(index,m)||''):'')+
-  (langs.length?langs.map(([c,n])=>{
+  (langs.length?foldLangs(m,langs,([c,n])=>{
    const auto=L.auto(c,m.study),man=Number.isInteger(m.levels?.[c])?m.levels[c]:null,o=man!=null?man:auto,b=L.book(c,o,m.study),cs=b?null:L.course(c,o,m.study);
    const ctl=m.teacher?'<p class="muted">교사는 레벨 잠금이 없습니다.</p>':
     '<div class="ml-open"><span>열린 레벨</span>'+(viewer.role==="owner"?'<select data-level-set="'+index+'" data-lang="'+c+'" aria-label="'+attr(n+" 열린 레벨")+'"><option value=""'+(man==null?' selected':'')+'>자동</option>'+L.levels(c).map((x,i)=>'<option value="'+i+'"'+(man===i?' selected':'')+'>'+esc(L.name(c,i))+'</option>').join("")+'</select><small class="muted"><span>자동으로 열리는 레벨</span>: '+esc(L.name(c,auto))+'</small>':'<b>'+esc(L.name(c,o))+'</b>')+'</div>'+
     (b?'<p class="muted">'+esc(L.name(c,o))+' <span>교재</span>: <span>단원 '+b.units+'/'+b.unitsTotal+'</span> · <span>복습 '+b.reviews+'/'+b.reviewsTotal+'</span> · <span>모의고사 '+b.tests+'/'+b.testsTotal+'</span></p>'
      :cs?'<p class="muted">'+esc(L.name(c,o))+' <span>코스</span>: <span>레슨 '+cs.done+'/'+cs.total+'</span></p>':'');
-   return '<section class="ml-lang"><h3>'+n+'</h3>'+(T.has(c)?T.table(c,m.study,false):'<p class="muted">레벨 테스트 준비 중</p>')+(globalThis.PolyglotPlace?.told(c,m.study.place?.[c])||"")+ctl+'</section>';}).join("")+
+   return '<section class="ml-lang"><h3>'+n+'</h3>'+(T.has(c)?(T.tests(c).some(t=>T.results(c,t.id,m.study).length)?T.table(c,m.study,false,true):'<p class="muted">아직 본 레벨 테스트가 없습니다.</p>'):'<p class="muted">레벨 테스트 준비 중</p>')+(globalThis.PolyglotPlace?.told(c,m.study.place?.[c])||"")+ctl+'</section>';})+
    (viewer.role==="owner"?'<p class="foot-note">레벨을 지정하면 레벨 테스트 합격·교재(코스) 완료에 따른 자동 해제 대신 지정한 레벨까지만 열립니다. 자동을 고르면 다시 조건에 따라 열립니다.</p>':'')
   :''));
 }
