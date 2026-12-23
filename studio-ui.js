@@ -205,7 +205,7 @@
     if(!standalone&&sync()){sync().write(group+':'+key,saved[group][key]);return;}
     if(storage)localStorage.setItem(storage,JSON.stringify(saved));
   }catch{}}
-  let mode='all', level='all', track='all', wordMode='today', term='', limit=40, wordTrack='all',wordLevel='all',dialogLevel='all', role='', active=-1;
+  let mode='all', level='all', track='all', wordMode='today', term='', limit=40, wordTrack='all',wordLevel='',dialogLevel='all', role='', active=-1;
   let vocabQuiz=null, lessonLimit=24, lessonTerm='', courseSub='';
   let sessionToken=0, answers={}, current='', revealed = new Set(), showTranslations=false;
   let lessons=jaLessons, words=NO_WORDS;
@@ -217,15 +217,23 @@
   function setLang(code){
     if(code===lang)return;
     lang=code;L=LANGS[code];
-    mode='all';level='all';track='all';wordMode='today';term='';limit=40;wordTrack='all';wordLevel='all';dialogLevel='all';
+    mode='all';level='all';track='all';wordMode='today';term='';limit=40;wordTrack='all';wordLevel='';dialogLevel='all';
     vocabQuiz=null;lessonLimit=24;lessonTerm='';revealed=new Set();
   }
   const dateNo=()=>Math.floor((Date.now()+9*60*60*1000)/86400000);
   function dayScroll(list, len){
     if(!list.length) return [];
     const step = Math.min(len,list.length);
-    const offset=((dateNo()*step)%list.length+list.length)%list.length;
-    return Array.from({length:step},(_,i)=>list[(offset+i)%list.length]);
+    /* The lists are in dictionary order: a stride without a common factor mixes them, and every word still comes once
+       before any comes again. */
+    const n=list.length,gcd=(a,b)=>b?gcd(b,a%b):a;let stride=Math.max(1,Math.round(n*.381966));while(gcd(stride,n)>1)stride++;
+    return Array.from({length:step},(_,i)=>list[(((dateNo()*step+i)%n)*stride)%n]);
+  }
+  /* The word level nearest to where the learner is: the textbook in use, else the highest level open to them. */
+  function myWordLevel(){
+    const W=L.wordLevels,B=globalThis.PolyglotBook;if(standalone||!B||!globalThis.PolyglotLock||typeof state==='undefined'||!viewer)return 'all';
+    const all=B.levels(lang),rec=all.indexOf(state.place?.[lang]?.l),i=Math.max(0,all.indexOf(state.bookLast?.[lang]?.l)>=0?all.indexOf(state.bookLast[lang].l):viewer.role==='member'?Math.min(PolyglotLock.open(lang),rec>=0?rec:9):Math.max(0,rec));
+    return lang==='ko'?W[Math.floor(i/2)]:W[Math.min(i,W.length-1)];
   }
   const levelScene={jlpt:'jlpt',topik:'jlpt',cefr:'jlpt',hsk:'jlpt',travel:'station',daily:'home',business:'office',career:'factory'};
   function scene(l) {
@@ -239,7 +247,11 @@
   function tag(x){return '<span class="ks-pill">'+safe(x)+'</span>';}
   function featureHeading(label,title,desc,extra=''){return '<header class="ks-header"><p class="ks-kicker">'+safe(label)+'</p><h1>'+safe(title)+'</h1><p>'+safe(desc)+'</p>'+extra+'</header>';}
   function filters(items,selected,kind,allLabel){
-    return '<div class="ks-filters" aria-label="'+(kind.toLowerCase().includes('level')?'난이도':'주제')+'">'+[['all',allLabel],...items].map(([k,v])=>'<button type="button" data-ks-action="'+kind+'" data-value="'+safe(k)+'" aria-pressed="'+(selected===k)+'">'+safe(v)+'</button>').join('')+'</div>';
+    return '<div class="ks-filters" aria-label="'+(kind.toLowerCase().includes('level')?'난이도':'주제')+'">'+[...(allLabel?[['all',allLabel]]:[]),...items].map(([k,v])=>'<button type="button" data-ks-action="'+kind+'" data-value="'+safe(k)+'" aria-pressed="'+(selected===k)+'">'+safe(v)+'</button>').join('')+'</div>';
+  }
+  /* Finer choices as small menus in one row: [items, selected, kind, all, name]. */
+  function picks(list){
+    return '<div class="ks-picks">'+list.map(([items,selected,kind,allLabel,name])=>'<label><span>'+name+'</span><select data-ks-pick="'+kind+'">'+[['all',allLabel],...items].map(([k,v])=>'<option value="'+safe(k)+'"'+(selected===k?' selected':'')+'>'+safe(v)+'</option>').join('')+'</select></label>').join('')+'</div>';
   }
   function langTabs(route){
     const keep=/^(courses|dialogues|reading|words)$/.test(route.split('/')[0])?route.split('/')[0]:'';
@@ -271,7 +283,7 @@
     const tr=tracks()[sub]?sub:track;
     const shown=lessons.filter(l=>(!lessonTerm||(l.title+' '+l.description).toLowerCase().includes(lessonTerm))&&(tr==='all'||l.track===tr)&&(level==='all'||l.level===level)&&(mode==='all'||(mode==='reading'?l.reading?.length:l.dialogue?.length)));
     return featureHeading('상황별 코스',L.name+' 코스 탐색','주제와 난이도를 조합해서 나에게 맞는 레슨을 찾으세요.')+
-      filters(Object.entries(tracks()),tr,'track','전체 주제')+filters(L.levels.map(v=>[v,v]),level,'level','전체 단계')+filters([['reading','긴 지문'],['dialogue','대화']],mode,'mode','모든 형식')+
+      picks([[Object.entries(tracks()),tr,'track','전체 주제','주제'],[L.levels.map(v=>[v,v]),level,'level','전체 단계','단계'],[[['reading','긴 지문'],['dialogue','대화']],mode,'mode','모든 형식','형식']])+
       '<label class="ks-search">레슨 검색<input type="search" id="ks-lesson-search" placeholder="'+safe(L.search)+'" value="'+safe(lessonTerm)+'"></label><div id="ks-lesson-results">'+lessonResults(shown)+'</div>';
   }
   function lessonResults(shown,destination=''){
@@ -437,17 +449,18 @@
     const subset=wordSubset();
     // word pictures claim theirs first, so an opened example sentence never takes a later card's picture
     for(const w of subset.slice(0,limit))claimArt(w.ja,w.ko,'word');
-    return '<p class="ks-count">'+(wordMode==='today'?'한국시간 기준 매일 바뀌는 단어 · ':'')+subset.length.toLocaleString('ko-KR')+'개</p><div class="ks-grid ks-word-grid">'+
+    return '<p class="ks-count">'+(wordMode==='today'?'매일 바뀌는 단어 · ':'')+subset.length.toLocaleString('ko-KR')+'개</p><div class="ks-grid ks-word-grid">'+
       (subset.slice(0,limit).map(wordCard).join('')||'<p>조건에 맞는 단어가 없어요. 다른 조건으로 검색해 보세요.</p>')+'</div>'+
       (subset.length>limit?'<button type="button" class="ks-button ks-more" data-ks-action="more">40개 더 보기</button>':'');
   }
   function wordsPage(){
+    if(!wordLevel)wordLevel=myWordLevel();
     const ready=need(lang,'words');
     const head='<section class="ks-hero"><div>'+featureHeading('이미지 단어장',L.wordHead,'오늘의 단어로 시작하고, 검색과 저장으로 나만의 복습 목록을 만드세요.')+'</div>'+sceneMarkup(wordTrack==='all'?'vocabulary':{jlpt:'jlpt',topik:'jlpt',cefr:'jlpt',hsk:'jlpt',travel:'station',daily:'home',business:'meeting',career:'shipping',dictionary:'vocabulary'}[wordTrack],wordTrack==='all'||wordTrack==='dictionary'?uiKey('words-head'):uiKey('track:'+wordTrack))+'</section>';
     if(ready!=='done')return head+loadingPanel(ready);
     return head+
-      filters([['today','오늘 10개'],['all','전체 단어'],['saved','저장한 단어'],['review','오늘 복습'],['quiz','오늘의 퀴즈'],['bank','단어 문제은행']].filter(([k])=>k!=='all'),wordMode,'wordMode','전체 단어')+
-      filters(Object.entries(wordTracks()),wordTrack,'wordTrack','전체 주제')+filters(L.wordLevels.map(v=>[v,levelName(v)]),wordLevel,'wordLevel','전체 단계')+
+      filters([['today','오늘 10개'],['quiz','오늘의 퀴즈'],['all','전체 단어'],['saved','저장한 단어'],['review','오늘 복습'],['bank','단어 문제은행']],wordMode,'wordMode')+
+      picks([[L.wordLevels.map(v=>[v,levelName(v)]),wordLevel,'wordLevel','전체 단계','단계'],[Object.entries(wordTracks()),wordTrack,'wordTrack','전체 주제','주제']])+
       (L.levelNote?'<p class="ks-muted ks-level-note">'+safe(L.levelNote)+'</p>':'')+
       '<label class="ks-search">단어 검색<input id="ks-word-search" type="search" placeholder="'+safe(L.wordSearch)+'" value="'+safe(term)+'"></label><div id="ks-word-results">'+wordResults()+'</div><p class="ks-vocab-credit">'+L.credits.map(([u,t])=>'<a href="'+u+'" target="_blank" rel="noopener">'+safe(t)+'</a>').join(' · ')+'</p>';
   }
@@ -496,15 +509,16 @@
     if(focus){const h=node.querySelector('h1');h?.setAttribute('tabindex','-1');h?.focus({preventScroll:true});}
   }
   function route(){stop();lessonLimit=24;requestAnimationFrame(()=>render({focus:true,scroll:true}));}
-  document.addEventListener('click',e=>{
-    const b=e.target.closest('#'+id+' [data-ks-action]');if(!b)return;
-    const a=b.dataset.ksAction,v=b.dataset.value;
+  document.addEventListener('change',e=>{const s=e.target.closest?.('#'+id+' [data-ks-pick]');if(s)act(s.dataset.ksPick,s.value);});
+  document.addEventListener('click',e=>{const b=e.target.closest('#'+id+' [data-ks-action]');if(b)act(b.dataset.ksAction,b.dataset.value,b);});
+  function act(a,v,b){
     const lesson=lessons.find(x=>x.id===current);
     if(a==='track'){lessonLimit=24;track=v;if(location.hash!==href('courses'))history.replaceState(null,'',href('courses'));}
     else if(a==='level'){lessonLimit=24;level=v;}
     else if(a==='mode'){lessonLimit=24;mode=v;}
     else if(a==='dialogLevel'){lessonLimit=24;dialogLevel=v;}
-    else if(a==='wordMode'){wordMode=v;limit=40;vocabQuiz=null;}
+    /* Saved words and reviews are shown whatever their level; the day's words follow the learner's level again. */
+    else if(a==='wordMode'){if(v==='saved'||v==='review'){wordLevel=wordTrack='all';}else if(wordMode==='saved'||wordMode==='review')wordLevel=myWordLevel();wordMode=v;limit=40;vocabQuiz=null;}
     else if(a==='wordTrack'){wordTrack=v;limit=40;vocabQuiz=null;}
     else if(a==='wordLevel'){wordLevel=v;limit=40;vocabQuiz=null;}
     else if(a==='vocAnswer'&&vocabQuiz){vocabQuiz.picked=Number(v);}
@@ -536,7 +550,7 @@
       return;
     }
     render();
-  });
+  }
   document.addEventListener('change',e=>{
     if(e.target.id==='ks-ruby'){
       showRuby=e.target.checked;if(!standalone)sync()?.write('pref:ruby',showRuby);
@@ -560,7 +574,7 @@
     }
     if(e.target.id==='ks-word-search'){
       term=e.target.value.trim().toLowerCase();limit=40;vocabQuiz=null;
-      if(term&&wordMode==='today')wordMode='all';
+      if(term&&wordMode==='today'){wordMode='all';wordLevel='all';const s=document.querySelector('[data-ks-pick="wordLevel"]');if(s)s.value='all';}
       const r=document.getElementById('ks-word-results');if(r){artReset();r.innerHTML=wordResults();}
       e.target.closest('#'+id)?.querySelectorAll('[data-ks-action="wordMode"]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.value===wordMode)));
     }

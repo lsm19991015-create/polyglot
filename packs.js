@@ -12,7 +12,7 @@ const PACKS={
  pictures:["scenes-levels","scene-compose","scene-specs"],words:["studio-pictograms","studio-semantic-art"],script:["script-data","script-ko-gloss"],dict:["i18n-dict"]};
 const CODES=["ja","ko","en","zh"],KEY="polyglot-lang";
 /* Pages that show neither lesson pictures nor lesson lists. */
-const PLAIN=["home","practice","place","display","download","reports","monthly","classes","fixes","listen","cert","view"],ALL=["records","review","admin","homework"];
+const PLAIN=["home","practice","place","display","download","reports","monthly","classes","fixes","listen","cert","view","help"],ALL=["records","review","admin","homework"];
 let saved="";try{saved=localStorage.getItem(KEY)||"";}catch{}
 const clean=r=>String(r||"").replace(/^[#/]+/,"")||"home";
 function langOf(route){const [p,a]=route.split("/");return CODES.includes(p)?p:p==="studio"?CODES.includes(a)?a:"ja":["courses","daily","business","lesson"].includes(p)?"ja":CODES.includes(a)?a:saved;}

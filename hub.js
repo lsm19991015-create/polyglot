@@ -37,7 +37,7 @@ const mainMenu=code=>[["home",code,"home","홈"],["book","book/"+code,"textbook"
 function menuPlace(route){
  const [p,a,b,c]=route.split("/");
  if(p==="home"||LANG_CODES.includes(p)&&!a)return "home";
- if(["book","lt","practice","review","records","display","admin","download","homework"].includes(p))return p;
+ if(["book","lt","practice","review","records","display","admin","download","homework","help"].includes(p))return p;
  if(p==="bank"||p==="place")return "lt";if(p==="reports"||p==="classes"||p==="monthly"&&a&&a!=="me")return "admin";if(p==="monthly"||p==="cert")return "records";if(p==="fixes")return "homework";if(p==="listen"||p==="view")return "practice";
  if(globalThis.PolyglotTools?.has(p)||globalThis.PolyglotPlus?.has(p))return "practice";
  if(p==="courses"||p==="lesson"&&LEVELS.includes(a)||(p==="en"||p==="zh")&&a!=="daily"&&a!=="business"||p==="studio"&&a==="ko"&&b==="courses"&&c==="topik")return "course";

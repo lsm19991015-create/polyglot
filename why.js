@@ -79,7 +79,7 @@ function box(option,no,a,attrs=""){
 /* ---------- review cards ---------- */
 /* What a card keeps about the chosen answer: its number and text, the reason known now, and the key of a written one. */
 function keep(route,x,explain,i,of=""){
- if(i==null||i<0||i===x.answer)return null;const p=route.split("/"),group=p[0]==="lt"?p.slice(0,3).join("/"):p[0]==="book"?p.slice(1,3).join("/"):p[0]==="read"||p[0]==="life"?"p/"+p[1]:of,a=about(group,x,explain,i);
+ if(i==null||i<0||i===x.answer)return null;const p=route.split("/"),group=p[0]==="lt"?p.slice(0,3).join("/"):p[0]==="book"?p.slice(1,3).join("/"):p[0]==="read"||p[0]==="life"||p[0]==="photo"?"p/"+p[1]:of,a=about(group,x,explain,i);
  return {mine:i,mt:String(spoken(x)[i]).slice(0,100),why:(a.why||(a.word?"= "+a.word:"")).slice(0,220),...(group?{wk:hash(x,group),wg:group}:{}),...(a.why&&a.main!==String(explain||"")?{reason:a.main.slice(0,320)}:{})};
 }
 function ofCard(v){

@@ -965,6 +965,14 @@ a.next-art{color:inherit}
 .vw-slide{color:var(--muted)}
 }
 .up-bar{border:1px solid var(--line);background:var(--paper);box-shadow:0 6px 26px #0000007a}
+.hw-now{border-color:color-mix(in srgb,var(--red) 38%,var(--line))}
+.hw-now>.grow{color:inherit;text-decoration:none}
+.hw-now small{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.ks-picks label{color:var(--muted)}
+.hp details+details{border-top:1px solid var(--line)}
+.hp summary svg{color:var(--muted)}
+.hp p{color:var(--muted)}
+.bw-more summary{color:var(--muted)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

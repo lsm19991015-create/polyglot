@@ -47,6 +47,11 @@ function mine(){
  :'<section class="panel empty-panel"><span>'+ic("pen",32)+'</span><h2>아직 숙제가 없습니다</h2><p>선생님이 숙제를 내면 여기에 나타납니다.</p></section>');
 }
 
+/* On the home page: the homework due first, with its next item one tap away. */
+function banner(){
+ const l=open();if(!l.length)return "";const h=l[0],s=status(h,state),i=s.p.findIndex(x=>!x.done),n=itemName(h.items[i]),more=l.reduce((k,h)=>{const s=status(h,state);return k+s.all-s.done;},0)-1;
+ return '<section class="panel hw-now"><a href="#homework" class="grow"><small>'+S("숙제")+dueText(h,s)+'</small><b>'+S(n.name)+' · '+S(n.part)+(n.kind&&n.kind!=="교재"?' '+S(n.kind):'')+'</b>'+(more?'<span class="muted">'+S("그 밖에 "+more+"개")+'</span>':'')+'</a><a class="btn primary" href="#'+attr(h.items[i])+'">'+S("숙제 하기")+ic("arrow",15)+'</a></section>';
+}
 /* ---------- teacher ---------- */
 let people=null,failed="",busy=false;
 const form={lang:"ja",level:"",kind:"unit",type:"",from:1,to:1,items:[],due:"",note:"",who:new Set(),q:""};
@@ -151,5 +156,5 @@ document.addEventListener("change",e=>{
 document.addEventListener("input",e=>{const f=e.target;if(f.dataset?.hw==="note")form.note=f.value;if(f.dataset?.hw==="q"&&!e.isComposing){form.q=f.value;const at=f.selectionStart;render(false);const n=document.querySelector('[data-hw="q"]');n?.focus();n?.setSelectionRange(at,at);}});
 document.addEventListener("toggle",e=>{const r=e.target.dataset?.hwRow;if(r)e.target.open?openRows.add(r):openRows.delete(r);},true);
 addEventListener("hashchange",()=>{if(location.hash.startsWith("#homework")&&staff())people=null;});
-globalThis.PolyglotHomework={page,open,any:()=>list(viewer?.homework).length>0,status,list};
+globalThis.PolyglotHomework={banner,page,open,any:()=>list(viewer?.homework).length>0,status,list};
 })();

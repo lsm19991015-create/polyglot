@@ -7,7 +7,7 @@ function sidebar(route=""){
  const nav=([k,href,icon,t])=>'<a href="#'+href+'" class="nav-item '+(place===k?"active":"")+'" '+(place===k?'aria-current="page"':'')+'>'+ic(icon,19)+'<span>'+esc(t)+'</span>'+(k==="review"?'<em class="nav-badge"'+(due?'':' hidden')+'>'+(due>99?"99+":due)+'</em>':'')+'</a>';
  const admin=viewer?.role==="owner"?["admin","admin","list","회원 관리"]:viewer?.role==="teacher"?["admin","admin","list","학생 레벨"]:null;
  return '<aside id="sidebar" class="sidebar" aria-label="주 메뉴">'+langPick(code)+'<nav>'+mainMenu(code).map(nav).join("")+'</nav><div class="side-foot">'+(admin?nav(admin)+(globalThis.PolyglotHomework?nav(["homework","homework","pen","숙제 관리"]):''):globalThis.PolyglotHomework?.any()?nav(["homework","homework","pen","숙제"]):'')+(globalThis.PolyglotApp?.inProgram()?'':nav(["download","download","download","앱 설치"]))+
- '<button type="button" class="nav-item" data-do="search">'+ic("search",19)+'<span>검색</span><kbd aria-hidden="true">Ctrl K</kbd></button><button type="button" class="nav-item" data-do="settings">'+ic("settings",19)+'<span>설정</span></button></div></aside>';
+ nav(["help","help","info","사용 방법"])+'<button type="button" class="nav-item" data-do="search">'+ic("search",19)+'<span>검색</span><kbd aria-hidden="true">Ctrl K</kbd></button><button type="button" class="nav-item" data-do="settings">'+ic("settings",19)+'<span>설정</span></button></div></aside>';
 }
 function render(scroll=true){
  if(!viewer)return;
@@ -43,6 +43,7 @@ function render(scroll=true){
  else if(page==="cert"&&globalThis.PolyglotCert)content=PolyglotCert.page(a,b,c);
  else if(page==="fixes"&&globalThis.PolyglotFix)content=PolyglotFix.page();
  else if(page==="classes"&&globalThis.PolyglotClasses)content=PolyglotClasses.page();
+ else if(page==="help"&&globalThis.PolyglotHelp)content=PolyglotHelp.page();
  else if(page==="view"&&globalThis.PolyglotViews)content=PolyglotViews.page(a,b);
  else if(page==="listen"&&globalThis.PolyglotListen)content=PolyglotListen.page(a);
  else if(page==="place"&&globalThis.PolyglotPlace)content=PolyglotPlace.page(a);

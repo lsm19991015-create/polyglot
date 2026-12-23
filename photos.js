@@ -28,6 +28,8 @@ document.addEventListener("click",e=>{
  if(say){PolyglotVoice.play("en",lines(list[say.dataset.phSay]));return;}
  if(again){a.length=0;render(false);scrollTo(0,0);return;}
  const j=Number(p.dataset.phPick),o=Number(p.dataset.phOpt),x=list[j];if(a[j]!=null)return;a[j]=o;stopSpeech();
+ /* A missed one becomes a review card with its photograph; the reason is kept under the photograph's name (why.js). */
+ if(o!==x.n)globalThis.PolyglotWrong?.add("en","photo/en/"+set,j+1,{q:"Look at the picture. Which statement best describes it?",options:x.a,answer:x.n,explain:x.e,photo:x.f,script:lines(x),wk:PolyglotWhy.hash({q:x.f,options:x.a})},"",o);
  if(list.every((_,k)=>a[k]!=null))P().keep("photo","en",set,Math.round(100*list.filter((x,k)=>a[k]===x.n).length/list.length));
  render(false);
 });
