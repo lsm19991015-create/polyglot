@@ -4852,4 +4852,9 @@ globalThis.POLYGLOT_I18N={
 "모두 담음": {"en": "All saved", "ja": "すべて保存済み", "zh": "已全部收藏"},
 "이 단어로 시험 보기": {"en": "Test these words", "ja": "この単語でテストする", "zh": "用这些单词测试"},
 "단어 {0}개를 복습 노트에 담았습니다.": {"en": "{0} words added to your review notes.", "ja": "単語{0}個を復習ノートに入れました。", "zh": "已将{0}个单词加入复习本。"},
+"풀지 않은 문제가 있습니다": {"en": "Some questions are not answered", "ja": "解いていない問題があります", "zh": "还有未作答的题目"},
+"제출할까요?": {"en": "Hand it in?", "ja": "提出しますか。", "zh": "要提交吗？"},
+"{0}문제가 남았습니다. 번호를 누르면 그 문제로 갑니다.": {"en": "{0} left. Tap a number to go to that question.", "ja": "あと{0}問あります。番号を押すとその問題に移動します。", "zh": "还剩{0}题。点击题号可跳转到该题。"},
+"모든 문제에 답했습니다. 제출하면 채점하고 해설을 보여 드립니다.": {"en": "You answered every question. Hand it in to see your score and the explanations.", "ja": "すべての問題に答えました。提出すると採点と解説を表示します。", "zh": "所有题目都已作答。提交后会显示评分和解析。"},
+"계속 풀기": {"en": "Keep going", "ja": "続けて解く", "zh": "继续作答"},
 };

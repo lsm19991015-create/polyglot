@@ -246,7 +246,7 @@ function reviewPage(lang,level,bk,r){
 const timers=new Map(),submitted=new Set();
 const clock=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
 /* Ends the exam: grades every section at once (unanswered questions count as wrong) and records the score. */
-function submitTest(key,auto){
+function submitTest(key,auto){if(document.querySelector("dialog[open] .sb"))closeDialog();
  if(submitted.has(key))return;submitted.add(key);
  const T=timers.get(key);if(T&&!T.end)T.end=Date.now();
  record(key+"#0",true);missedTest(key);render(false);window.scrollTo(0,0);
@@ -369,7 +369,7 @@ document.addEventListener("click",e=>{
  const jump=e.target.closest("[data-bk-jump]");
  if(jump){e.preventDefault();if(step(jump.dataset.bkJump.slice(3)))return;document.getElementById(jump.dataset.bkJump)?.scrollIntoView({behavior:"smooth",block:"start"});return;}
  const sub=e.target.closest("[data-bk-submit]");
- if(sub){const k=sub.dataset.bkSubmit,tk=document.querySelector("[data-bk-tkey]"),left=Number(tk?.querySelector("[data-bk-left]")?.dataset.bkLeft||0);if(left&&!confirm((globalThis.PolyglotI18n?.tr||String)("아직 풀지 않은 문제가 "+left+"개 있습니다. 제출할까요? 풀지 않은 문제는 틀린 것으로 채점됩니다.")))return;submitTest(k);return;}
+ if(sub){const k=sub.dataset.bkSubmit;askSubmit(()=>submitTest(k));return;}
 const restart=e.target.closest("[data-bk-restart]");
  if(restart){const k=restart.dataset.bkRestart;submitted.delete(k);for(let i=0;i<Number(restart.dataset.bkNsec);i++)answers.delete(k+"#"+i);timers.set(k,{start:Date.now()});render(false);window.scrollTo(0,0);return;}
 });

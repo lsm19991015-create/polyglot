@@ -241,8 +241,7 @@ document.addEventListener("click",e=>{
   const x=ex?.sections[si]?.exercises[qi];if(x?.script){const q=/[가-힣]/.test(x.q)&&lang!=="ko"?[]:[x.q];say(lang,[...q,...x.script,...q]);}return;}
  const sub=e.target.closest("[data-lt-submit]");
  if(sub){const key=sub.dataset.ltSubmit,[lang,id,n]=key.split("/"),ex=data(lang,id)?.[Number(n)-1],run=runs()[key];if(!ex||!run)return;
-  const total=ex.sections.reduce((a,s)=>a+s.exercises.length,0),rest=total-Object.keys(run.a).length;
-  if(!confirm(rest?T("풀지 않은 문제가 "+rest+"개 있습니다. 제출할까요?"):T("제출하고 채점할까요?")))return;submit(key);}
+  askSubmit(()=>submit(key));}
 });
 globalThis.PolyglotLT={say,fillCards,page,mount,section,table,has,results,tests:l=>(TESTS[l]||[]).filter(t=>rounds(l,t[0])).map(t=>({id:t[0],name:t[1],grade:t[2].grade}))};
 })();

@@ -371,6 +371,7 @@ a.today-cell:hover{border-color:#454b52}
 .mp-lang i{background:#2d3238}
 .mp-lang i b{background:var(--green)}
 .mp-meta{color:var(--muted)}
+.acc-eye{border:0;background:none;color:var(--muted)}
 /* book.css */
 .bk-crumbs{color:var(--muted)}
 .bk-crumbs a:hover{color:color-mix(in oklab,var(--red) 56%,#fff)}
@@ -986,6 +987,9 @@ button.sr-item{border:0;background:none;color:inherit}
 @media(max-width:760px){.bk-view>summary{border:1px solid var(--line);background:var(--paper);color:var(--muted)}
 .bk-view[open]>summary{color:color-mix(in oklab,var(--red) 56%,#fff);border-color:var(--red)}
 }
+.sb-nos button{border:1px solid var(--line);background:var(--bg);color:inherit}
+.sb-nos button:hover{border-color:var(--red);color:color-mix(in oklab,var(--red) 56%,#fff)}
+.sb-here{box-shadow:0 0 0 3px color-mix(in srgb,var(--red) 45%,transparent)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

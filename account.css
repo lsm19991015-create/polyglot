@@ -40,3 +40,4 @@
 .mp-lang{display:grid;gap:3px;min-width:96px}.mp-lang small{font-size:12px;color:var(--muted)}
 .mp-lang i{display:block;height:5px;border-radius:9px;background:#ece9e1;overflow:hidden}.mp-lang i b{display:block;height:100%;background:var(--green);border-radius:9px}
 .mp-meta{font-size:12px;color:var(--muted);flex-basis:100%}
+.acc-field:has(.acc-eye){position:relative}.acc-field:has(.acc-eye) input{padding-right:70px}.acc-eye{position:absolute;right:5px;bottom:4px;min-height:38px;padding:0 13px;border:0;background:none;color:var(--muted);font:inherit;font-size:13px;font-weight:600;cursor:pointer}

@@ -264,6 +264,17 @@ const studyBar=s=>'<header class="study-bar"><a href="#'+attr(s[0])+'" class="st
 /* Only one language menu or none is open; a click elsewhere closes it. */
 document.addEventListener("click",e=>{document.querySelectorAll(".lang-pick[open]").forEach(x=>{if(!x.contains(e.target)||e.target.closest("a"))x.open=false;});});
 
+/* ---------- handing in a test ---------- */
+/* Asks once before a test is handed in, with the numbers of the questions still open; a number leads to its question. */
+let handIn=null;
+function askSubmit(done){
+ const open=[...document.querySelectorAll("#main .bk-qs>li")].map((li,i)=>[li,i+1]).filter(([li])=>li.querySelector(".bk-opt")&&!li.querySelector(".bk-opt.chosen"));handIn={done,open};
+ openDialog('<div class="sb"><div class="modal-top"><h2>'+(open.length?"풀지 않은 문제가 있습니다":"제출할까요?")+'</h2><button type="button" class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div>'+(open.length?'<p>'+'<span>'+open.length+'문제가 남았습니다. 번호를 누르면 그 문제로 갑니다.</span></p><div class="sb-nos">'+open.map(([,n],i)=>'<button type="button" data-sb="'+i+'">'+n+'</button>').join("")+'</div>':'<p>모든 문제에 답했습니다. 제출하면 채점하고 해설을 보여 드립니다.</p>')+'<div class="group"><button type="button" class="btn" data-dismiss>계속 풀기</button><button type="button" class="btn primary" data-sb="go">제출하기</button></div></div>');
+}
+document.addEventListener("click",e=>{
+ const b=e.target.closest?.("[data-sb]");if(!b||!handIn)return;const h=handIn;handIn=null;closeDialog();if(b.dataset.sb==="go"){h.done();return;}
+ const li=h.open[b.dataset.sb]?.[0];if(!li)return;li.scrollIntoView({block:"center"});li.classList.add("sb-here");setTimeout(()=>li.classList.remove("sb-here"),1800);li.querySelector(".bk-opt")?.focus({preventScroll:true});
+});
 /* ---------- search ---------- */
 const flat=s=>String(s||"").normalize("NFKC").toLowerCase().replace(/[\s·.,!?~()\-]/g,"");
 const CODES_READY=()=>LANG_CODES.every(PolyglotPacks.has);

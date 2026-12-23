@@ -48,7 +48,7 @@ function loginPanel(){
  (join?'<h2>가입 신청</h2><p class="acc-sub">신청하면 관리자가 확인한 뒤 승인합니다. 승인 후 같은 계정으로 로그인하면 바로 학습을 시작할 수 있어요.</p>':'<h2>로그인</h2><p class="acc-sub">승인된 계정으로 로그인하세요. 처음이라면 가입 신청을 해 주세요.</p>')+
  '<form id="acc-form" novalidate>'+(join?'<label class="acc-field">이름<input id="acc-name" type="text" required maxlength="50" autocomplete="name" placeholder="홍길동"></label>':'')+
  '<label class="acc-field">이메일<input id="acc-email" type="email" required autocomplete="email" placeholder="name@company.com"></label>'+
- '<label class="acc-field">비밀번호<input id="acc-password" type="password" required minlength="6" autocomplete="'+(join?"new-password":"current-password")+'" placeholder="'+(join?"6자 이상":"")+'"></label>'+
+ '<label class="acc-field">비밀번호<input id="acc-password" type="password" required minlength="6" autocomplete="'+(join?"new-password":"current-password")+'" placeholder="'+(join?"6자 이상":"")+'"><button type="button" class="acc-eye" data-acc="eye" aria-pressed="false">보기</button></label>'+
  '<p id="acc-note" class="acc-note" hidden></p>'+
  '<button class="acc-primary" type="submit">'+(join?"가입 신청하기":"로그인")+'</button></form>'+
  (join?'':'<button type="button" class="acc-link" data-acc="reset">비밀번호를 잊으셨나요?</button>')+
@@ -150,6 +150,7 @@ addEventListener("pagehide",flushNow);
 /* ---------- events on the sign-in screens ---------- */
 document.addEventListener("click",async e=>{
  const b=e.target.closest("[data-acc]");if(!b||!auth)return;const act=b.dataset.acc;
+ if(act==="eye"){e.preventDefault();const i=document.querySelector("#acc-password"),on=i.type==="password";i.type=on?"text":"password";b.setAttribute("aria-pressed",String(on));b.textContent=on?"가리기":"보기";return;}
  if(act==="tab-login"||act==="tab-join"){mode=act==="tab-join"?"join":"login";show(loginPanel());return;}
  if(act==="logout"){unwatch?.();await auth.signOut();return;}
  if(act==="recheck"){if(user)enter(user);return;}
