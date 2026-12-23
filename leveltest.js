@@ -103,7 +103,7 @@ function home(lang){
  const all=shown(lang),full=all.filter(([,,t])=>t.full),single=all.filter(([,,t])=>!t.full),[ft,fn,st,sn]=SPLIT[lang]||[],box=(title,note,l)=>'<section class="panel lt-panel"><h2>'+title+'</h2>'+(note?'<p class="muted lt-note">'+note+'</p>':'')+'<div class="lv-list">'+l.map(row).join("")+'</div>';
  const again='<p class="muted lt-note">같은 레벨을 다시 보면 아직 풀지 않은 회차가 나옵니다. 정답과 해설은 제출한 뒤 결과 화면에서만 볼 수 있습니다.</p></section>';
  return H(S(LMETA[lang].name)+" "+S("레벨 테스트"),S("실제 시험과 같은 영역·문항 수·제한 시간으로 지금 내 레벨을 확인합니다."))+
-  (full.length&&single.length?box(ft,fn,full)+'</section>'+box(st,sn,single):box("레벨 테스트","",all))+again+
+  (full.length&&single.length?box(ft,fn,full)+'</section>'+box(st,sn,single):box("레벨 테스트","",all))+again+(globalThis.PolyglotBank?.entry(lang)||"")+
   '<section class="panel lt-panel"><h2>'+ic("target",18)+'내 레벨</h2>'+(table(lang)||'<p class="muted">아직 준비된 레벨 테스트가 없습니다.</p>')+'</section>';
 }
 function rules(t){
@@ -170,7 +170,7 @@ function result(lang,id,n){
   r.groups.map(g=>'<tr><th scope="row">'+esc(g.name)+'</th><td>'+g.s+' / '+g.max+'</td><td>'+(t.grades||t.groups.every(g=>!g.min)?g.max:g.min+(g.s<g.min?' <b class="lt-fail">과락</b>':''))+'</td></tr>').join("")+
   '<tr class="lt-sum"><th scope="row">총점</th><td>'+r.total+' / '+r.max+'</td><td>'+verdict(t,r)+'</td></tr></tbody></table></div>';
  return H(S(t.name)+" "+S("제"+n+"회 결과"),S(r.d)+" "+S("응시"))+
-  '<section class="panel lt-panel lt-result">'+groups+'<p class="lt-est">'+rules(t)+'</p><p class="lt-est">'+estimate(lang)+'</p><div class="lt-actions"><a class="btn" href="#lt/'+lang+'">내 레벨 보기</a><a class="btn primary" href="#lt/'+lang+'/'+id+'">다시 응시하기</a></div></section>'+
+  '<section class="panel lt-panel lt-result">'+groups+'<p class="lt-est">'+rules(t)+'</p><p class="lt-est">'+estimate(lang)+'</p>'+(ex&&r.a?globalThis.PolyglotBank?.weak(lang,t.full?"":lang==="ko"?"TOPIK"+t.grade:id,ex.sections,(si,qi)=>r.a[si+"-"+qi])||"":"")+'<div class="lt-actions"><a class="btn" href="#lt/'+lang+'">내 레벨 보기</a><a class="btn primary" href="#lt/'+lang+'/'+id+'">다시 응시하기</a></div></section>'+
   (ex&&r.a?wrongList(ex,r.a)+'<h2 class="lt-review-head">정답과 해설</h2>'+sheet(lang,id,n,ex,{a:r.a},true):ex?'':'<p class="muted">문제를 불러오는 중입니다…</p>');
 }
 function page(lang,id,n){
@@ -246,5 +246,5 @@ document.addEventListener("click",e=>{
   const total=ex.sections.reduce((a,s)=>a+s.exercises.length,0),rest=total-Object.keys(run.a).length;
   if(!confirm(rest?T("풀지 않은 문제가 "+rest+"개 있습니다. 제출할까요?"):T("제출하고 채점할까요?")))return;submit(key);}
 });
-globalThis.PolyglotLT={fillCards,page,mount,section,table,has,results,tests:l=>(TESTS[l]||[]).filter(t=>rounds(l,t[0])).map(t=>({id:t[0],name:t[1],grade:t[2].grade}))};
+globalThis.PolyglotLT={say,fillCards,page,mount,section,table,has,results,tests:l=>(TESTS[l]||[]).filter(t=>rounds(l,t[0])).map(t=>({id:t[0],name:t[1],grade:t[2].grade}))};
 })();
