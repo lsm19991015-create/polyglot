@@ -320,3 +320,5 @@ button.tag-class{border:0;cursor:pointer}button.tag-class:hover{text-decoration:
 @media(max-width:760px){.page-head p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}}
 /* The sentence being read aloud, and the button that stops it (voice.js). */
 ::highlight(voice-now){background-color:#fbe3a8}.voice-now{background:#fbe3a8}.round.playing{color:#fff;background:var(--red);border-color:var(--red)}
+/* The question numbers of a test in progress. */
+:is(.bk-answered,.lt-count)[data-exam-nos]{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:4px 10px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:inherit;font-variant-numeric:tabular-nums;white-space:nowrap}.sb-all{max-height:min(420px,56vh);margin-bottom:4px}.sb-all .on{border-color:var(--green);background:var(--green);color:#fff}

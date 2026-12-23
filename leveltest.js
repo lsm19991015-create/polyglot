@@ -150,7 +150,7 @@ function exam(lang,id,n){
  if(!run){run=runs()[key]={start:Date.now(),a:{}};persist();}
  const total=ex.sections.reduce((a,s)=>a+s.exercises.length,0),done=Object.keys(run.a).length;
  return H(S(t.name)+" "+S("레벨 테스트")+" · "+S("제"+n+"회"),S("제한 시간 "+t.minutes+"분")+" · "+S(total+"문제"))+
-  '<div class="lt-bar"><span class="lt-time"><span>남은 시간</span> <b data-lt-timer="'+key+'"></b></span><span class="lt-count"><b class="lt-done">'+done+'</b> / '+total+'</span><button type="button" class="btn primary" data-lt-submit="'+key+'">제출하기</button></div>'+
+  '<div class="lt-bar"><span class="lt-time"><span>남은 시간</span> <b data-lt-timer="'+key+'"></b></span><button type="button" class="lt-count" data-exam-nos aria-label="문제 번호판" title="문제 번호판">'+ic("grid",15)+'<span><b class="lt-done">'+done+'</b> / '+total+'</span></button><button type="button" class="btn primary" data-lt-submit="'+key+'">제출하기</button></div>'+
   sheet(lang,id,n,ex,run,false)+
   '<div class="lt-end"><button type="button" class="btn primary" data-lt-submit="'+key+'">제출하고 채점하기</button></div>';
 }

@@ -244,10 +244,20 @@ function reviewPage(lang,level,bk,r){
    learner moves around the site. It lives with the answers (in memory), so a reload or "처음부터 다시" starts both over.
    When every question is answered it stops and shows the time taken. */
 const timers=new Map(),submitted=new Set();
+/* A mock test in progress is kept on this device, so closing the page or reloading loses nothing. The time away does not
+   count: {key: {u: seconds used, a: answers of each section, d: when}}; forgotten after a week. */
+const runsKey=()=>"polyglot-runs:"+viewer.id,runs=()=>{try{return JSON.parse(localStorage.getItem(runsKey()))||{};}catch{return {};}};
+const putRuns=r=>{try{Object.keys(r).length?localStorage.setItem(runsKey(),JSON.stringify(r)):localStorage.removeItem(runsKey());}catch{}};
+function keepRun(key){
+ const T=timers.get(key),a=[];if(!T||T.end||submitted.has(key))return;for(let i=0;answers.has(key+"#"+i)||i<(T.n||0);i++)a.push(answers.get(key+"#"+i)||{});
+ if(!a.some(x=>Object.keys(x).length))return;const r=runs();r[key]={u:Math.round((Date.now()-T.start)/1000),a,d:Date.now()};putRuns(r);
+}
+const dropRun=key=>{const r=runs();if(r[key]){delete r[key];putRuns(r);}};
+addEventListener("pagehide",()=>{if(typeof viewer!=="undefined"&&viewer)timers.forEach((_,k)=>keepRun(k));});
 const clock=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
 /* Ends the exam: grades every section at once (unanswered questions count as wrong) and records the score. */
 function submitTest(key,auto){if(document.querySelector("dialog[open] .sb"))closeDialog();
- if(submitted.has(key))return;submitted.add(key);
+ if(submitted.has(key))return;submitted.add(key);dropRun(key);
  const T=timers.get(key);if(T&&!T.end)T.end=Date.now();
  record(key+"#0",true);missedTest(key);render(false);window.scrollTo(0,0);
  toast(auto?"시간이 끝나 자동으로 제출했습니다.":"제출했습니다. 틀린 문제와 해설을 확인하세요.");
@@ -260,10 +270,10 @@ function timerText(key,el,noAuto){
  return '남은 시간 <b>'+clock(left)+'</b>';
 }
 function timerBox(key,t){
- if(!timers.has(key))timers.set(key,{start:Date.now()});
+ if(!timers.has(key))timers.set(key,{start:Date.now()});timers.get(key).n=t.sections.length;
  const done=submitted.has(key),total=t.sections.reduce((n,s)=>n+s.exercises.length,0),answered=t.sections.reduce((n,s,i)=>n+Object.keys(answers.get(key+"#"+i)||{}).length,0);
  return '<div class="bk-timer" data-bk-tkey="'+attr(key)+'" data-bk-min="'+t.minutes+'">'+ic("clock",15)+'<span class="bk-time" aria-live="off">'+timerText(key,{dataset:{bkMin:t.minutes}},true)+'</span>'+
-  (done?'':'<span class="bk-answered">'+answered+' / '+total+'</span><button type="button" class="btn primary" data-bk-submit="'+attr(key)+'" data-bk-left="'+(total-answered)+'">제출하기</button>')+
+  (done?'':'<button type="button" class="bk-answered" data-exam-nos aria-label="문제 번호판" title="문제 번호판">'+ic("grid",15)+'<span>'+answered+' / '+total+'</span></button><button type="button" class="btn primary" data-bk-submit="'+attr(key)+'" data-bk-left="'+(total-answered)+'">제출하기</button>')+
   '<button type="button" class="btn" data-bk-restart="'+attr(key)+'" data-bk-nsec="'+t.sections.length+'">'+ic("repeat",15)+'처음부터 다시</button></div>';
 }
 setInterval(()=>{document.querySelectorAll("[data-bk-tkey]").forEach(el=>{const out=el.querySelector(".bk-time"),h=timerText(el.dataset.bkTkey,el);if(h&&out.innerHTML!==h)out.innerHTML=h;});},1000);
@@ -280,6 +290,8 @@ function testSummary(key,t){
 }
 /* A test finished earlier opens with its result; "처음부터 다시" starts it anew. */
 function restore(key,t){
+ const run=!timers.has(key)&&!submitted.has(key)&&runs()[key];
+ if(run&&run.a.length===t.sections.length&&Date.now()-run.d<7*864e5){run.a.forEach((a,i)=>answers.set(key+"#"+i,a));timers.set(key,{start:Date.now()-run.u*1000});setTimeout(()=>toast("풀던 시험을 이어서 봅니다."));return;}
  const r=store()[key];if(timers.has(key)||submitted.has(key)||!r?.a||r.a.length!==t.sections.length||t.sections.some((s,i)=>s.exercises.length!==r.a[i].length))return;
  r.a.forEach((l,si)=>{const a={};l.forEach((v,i)=>{if(v>=0)a[i]=v;});answers.set(key+"#"+si,a);});
  const now=Date.now();timers.set(key,{start:now-(r.u||0)*1000,end:now});submitted.add(key);
@@ -352,7 +364,7 @@ document.addEventListener("click",e=>{
  if(pick){
   const key=pick.dataset.bkKey,i=Number(pick.dataset.bkPick),j=Number(pick.dataset.bkOpt);
   const base=key.split("#")[0],exam=/\/t\d$/.test(base);if(exam&&submitted.has(base))return;
-  const a=answers.get(key)||{};if(a[i]!=null&&!exam)return;a[i]=j;answers.set(key,a);record(key);
+  const a=answers.get(key)||{};if(a[i]!=null&&!exam)return;a[i]=j;answers.set(key,a);if(exam)keepRun(base);record(key);
   if(!exam)missed(base,i,j);
   const y=window.scrollY;render(false);window.scrollTo(0,y);return;
  }
@@ -369,7 +381,7 @@ document.addEventListener("click",e=>{
  const sub=e.target.closest("[data-bk-submit]");
  if(sub){const k=sub.dataset.bkSubmit;askSubmit(()=>submitTest(k));return;}
 const restart=e.target.closest("[data-bk-restart]");
- if(restart){const k=restart.dataset.bkRestart;submitted.delete(k);for(let i=0;i<Number(restart.dataset.bkNsec);i++)answers.delete(k+"#"+i);timers.set(k,{start:Date.now()});render(false);window.scrollTo(0,0);return;}
+ if(restart){const k=restart.dataset.bkRestart;submitted.delete(k);dropRun(k);for(let i=0;i<Number(restart.dataset.bkNsec);i++)answers.delete(k+"#"+i);timers.set(k,{start:Date.now()});render(false);window.scrollTo(0,0);return;}
 });
 document.addEventListener("change",e=>{
  if(e.target.matches("[data-bk-trans]")){showTrans=e.target.checked;document.querySelectorAll(".bk-k").forEach(k=>k.hidden=!showTrans);}
