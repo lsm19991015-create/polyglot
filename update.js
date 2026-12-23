@@ -20,5 +20,8 @@ document.addEventListener("visibilitychange",()=>{if(document.visibilityState===
 setInterval(()=>{if(document.visibilityState==="visible")check();},6e4);
 addEventListener("hashchange",()=>{if(fresh&&calm()&&!document.querySelector("dialog[open]"))again();});
 document.addEventListener("click",e=>{const k=e.target.closest?.("[data-up]")?.dataset.up;if(k==="now")again();if(k==="later"){later=true;document.querySelector(".up-bar")?.remove();}});
+/* Offline: what is on the device goes on working, and the record is sent when the connection is back. */
+function net(){const off=!navigator.onLine;document.querySelector(".off-bar")?.remove();if(!off)return;const b=document.createElement("div");b.className="off-bar";b.setAttribute("role","status");b.innerHTML='<span>인터넷 연결이 끊겼습니다</span> <small>학습 기록은 기기에 저장했다가 연결되면 보냅니다.</small>';document.body.append(b);}
+addEventListener("offline",net);addEventListener("online",()=>{const was=document.querySelector(".off-bar");net();if(was)toast(T8("다시 연결되었습니다."));});if(!navigator.onLine)net();
 globalThis.PolyglotUpdate={check:()=>{last=0;return check();},get fresh(){return fresh;}};
 })();

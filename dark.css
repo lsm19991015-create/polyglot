@@ -1,7 +1,7 @@
 @charset "utf-8";
 /* Built by theme/build.cjs from style.css, lang.css, studio.css, poly.css, account.css, book.css, script.css, print.css, pwa.css, tools.css, ux.css, look.css. Do not edit. */
 /* style.css */
-:root{--bg:#15191d;--paper:#1e2328;--ink:#e7e9e8;--muted:#a1aaa8;--line:#343b41;--red:#c4573f;--wrong:#c4573f;--red-dark:#d2674e;--peach:#3b2b25;--navy:#33506a;--green:#4d7e68;--sidebar:220px;color:var(--ink);background:var(--bg)}
+:root{--bg:#15191d;--paper:#1e2328;--ink:#e7e9e8;--muted:#a1aaa8;--line:#343b41;--red:#be523a;--wrong:#be523a;--red-dark:#d2674e;--peach:#3b2b25;--navy:#33506a;--green:#4d7e68;--sidebar:220px;color:var(--ink);background:var(--bg)}
 button{color:inherit}
 a{color:inherit;text-decoration:none}
 button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #318ea2;outline-offset:3px}
@@ -79,7 +79,7 @@ button{border:0;background:none}
 select,input[type=text],textarea{border:1px solid #3f454c;color:var(--ink);background:var(--paper)}
 .lesson-row,.review-row{border-top:1px solid var(--line)}
 .lesson-row:hover{background:#23282e}
-.row-num{background:#292f35;color:#a0a59c}
+.row-num{background:#292f35;color:#aaafa7}
 .finished{background:#2b3325;color:#95b495}
 .grow small,.duration,.review-row small{color:var(--muted)}
 .empty-small,.empty-panel p,.flash p{color:var(--muted)}
@@ -459,7 +459,7 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#1e2329)}
 .pick-book.soon{color:var(--muted)}
 .bk-gloss>span{color:var(--muted)}
 .bk-gloss button{border:1px solid var(--line);background:var(--paper);color:inherit}
-.bk-gloss button[aria-pressed="true"]{border-color:var(--course-color,var(--red));background:color-mix(in srgb,var(--course-color,var(--red)) 12%,#1e2329);color:color-mix(in oklab,var(--course-color) 56%,#fff)}
+.bk-gloss button[aria-pressed="true"]{border-color:var(--course-color,var(--red));background:color-mix(in srgb,var(--course-color,var(--red)) 12%,#1e2329);color:color-mix(in srgb,color-mix(in oklab,var(--course-color) 56%,#fff) 84%,#ffffff)}
 .bk-gloss-note{color:var(--muted)}
 .bk-feature.soon .bk-book{filter:grayscale(.55) opacity(.75)}
 .bk-print-dlg fieldset{border:0}
@@ -711,9 +711,9 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#1e2329)}
 .sidebar .nav-item{border:0;background:none;color:#b3bbb9}
 .sidebar .nav-item:hover{background:#2c3237}
 .sidebar .nav-item.active{background:#1e2329;color:color-mix(in oklab,var(--red) 56%,#fff);box-shadow:0 1px 3px #00000037}
-.sidebar .nav-item kbd{color:#8f9088}
+.sidebar .nav-item kbd{color:#a9aba3}
 .side-foot{border-top:1px solid var(--line)}
-.side-foot .nav-item{color:#a3aaa6}
+.side-foot .nav-item{color:#a7aeaa}
 .set-tr{border:0;background:none}
 .theme-pick{background:#282e34}
 .theme-pick button{border:0;background:none;color:#abb2ac}
@@ -761,7 +761,7 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#1e2329)}
 .study-shell .spd-pop{border:0;background:none}
 .study-shell .spd-pop .spd{background:#1e2329;box-shadow:0 14px 34px #0000005b}
 .study-shell .bk-jump{background:var(--bg)}
-.study-shell .bk-jump a{border:0;border-bottom:3px solid var(--line);background:none;color:#9ba19c}
+.study-shell .bk-jump a{border:0;border-bottom:3px solid var(--line);background:none;color:#a9afaa}
 .study-shell .bk-jump a:hover{color:var(--ink)}
 .study-shell .bk-jump a.on{color:color-mix(in oklab,var(--red) 56%,#fff);border-color:var(--red);background:none}
 .study-shell :is(.bk-word,.bk-gram){background:#1e2329}
@@ -797,7 +797,7 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#1e2329)}
 .jr-top small{color:color-mix(in oklab,var(--course-color) 56%,#fff)}
 .jr-top p{color:var(--muted)}
 .jr-ring{background:radial-gradient(closest-side,#1e2329 79%,transparent 80%),conic-gradient(var(--course-color) calc(var(--p)*1%),#2c3238 0)}
-.jr-road li{color:#8c918b}
+.jr-road li{color:#a3a9a4}
 .jr-road li+li:before{background:#2c3238}
 .jr-road .done:before,.jr-road .done+.now:before{background:var(--course-color)!important}
 .jr-road i{border:3px solid #3a4147;background:#1e2329}
@@ -806,10 +806,10 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#1e2329)}
 .jr-road .now i:after{background:var(--course-color)}
 .jr-road .now span{color:var(--ink)}
 .bw-head b{color:var(--muted)}
-.bw li b{color:#9ca19d}
+.bw li b{color:#a7ada8}
 .bw li.got b{color:var(--ink)}
 .bw li small{color:var(--muted)}
-.bw li em{color:#8c918b}
+.bw li em{color:#a3a9a4}
 .hm-badge{border-top:1px solid #333a40}
 .hm-badge small{color:var(--muted)}
 .hm-badge em{color:var(--muted)}
@@ -852,7 +852,7 @@ details.bk-part summary em.full{color:color-mix(in oklab,var(--green) 56%,#fff)}
 .mobile-bar{background:var(--bg)}
 .mobile-bar .bar-icon{border:0;background:none;color:#b3bbb9}
 .tabs-bottom{background:#1e2329f7;border-top:1px solid var(--line)}
-.tabs-bottom>*{border:0;background:none;color:#9aa09c}
+.tabs-bottom>*{border:0;background:none;color:#a9afaa}
 .tabs-bottom .on{color:color-mix(in oklab,var(--red) 56%,#fff)}
 }
 .study-home{border:1px solid var(--line);background:var(--paper);color:#b3bbb9}
@@ -937,7 +937,7 @@ button.task{border:0;background:none;color:inherit}
 .mr>footer{border-top:1px solid var(--line);color:var(--muted)}
 .ct{border:3px double var(--ct);background:#1f242a;color:#ccd8e2}
 .ct>div{border:1px solid color-mix(in srgb,var(--ct) 45%,#2c3239)}
-.ct small{color:#9ba19c}
+.ct small{color:#a9afaa}
 .ct h2{border-bottom:1px solid #454b52}
 .ct h3{color:var(--ct)}
 .ct footer{color:#939894}
@@ -975,6 +975,10 @@ a.next-art{color:inherit}
 .bw-more summary{color:var(--muted)}
 .rv-answer .rv-yes,.rv-answer .rv-no{color:color-mix(in oklab,var(--green) 56%,#fff)}
 .rv-answer .rv-no{color:color-mix(in oklab,var(--wrong) 56%,#fff)}
+.off-bar{background:#48524f;color:#fff}
+button.sr-item{border:0;background:none;color:inherit}
+.sr-item+.sr-more,.sr-more:first-child{border-top:1px solid var(--line)}
+.dl-url{color:var(--ink)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

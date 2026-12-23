@@ -310,7 +310,7 @@ function decorate(){
  const vis=x=>!x.closest("[hidden]");
  let h=[...main.querySelectorAll(".page-head,.ks-header,.sc-head,.lx-head")].find(vis);
  if(!h){const t=[...main.querySelectorAll("h1")].find(vis);if(!t)return;const b=document.createElement("div");b.className="pg-print-row";t.after(b);h=b;}
- const b=document.createElement("button");b.type="button";b.className="btn pg-print-btn";b.dataset.pgPrint="";b.innerHTML=ic("printer",16)+"<span>인쇄</span>";
+ const b=document.createElement("button");b.type="button";b.className="btn pg-print-btn";b.dataset.pgPrint="";b.innerHTML=ic("printer",16)+"<span>인쇄</span>";b.setAttribute("aria-label","인쇄");b.title="인쇄";
  h.append(b);
 }
 let queued=false;

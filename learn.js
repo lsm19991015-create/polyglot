@@ -290,8 +290,14 @@ function searchPaint(){
  const box=document.querySelector("#sr-list"),q=document.querySelector("#sr-input")?.value||"";if(!box)return;
  searchShown=searchRows(q);searchAt=0;
  const locked=x=>viewer?.role==="member"&&globalThis.PolyglotLock?.check(x.route);
- box.innerHTML=searchShown.length?(q.trim()?'':'<p class="sr-title">바로 가기</p>')+searchShown.map((x,i)=>'<a class="sr-item'+(i?'':' at')+'" id="sr-'+i+'" role="option" aria-selected="'+!i+'" href="#'+attr(x.route)+'" data-dismiss'+(x.lang?' style="--lang-color:'+LMETA[x.lang].color+'"':'')+'><span class="sr-icon">'+ic(x.icon,17)+'</span><span class="grow"><b>'+x.t.split(" · ").map(t=>'<span>'+esc(t)+'</span>').join(" · ")+'</b><small>'+(x.lang?'<span>'+esc(LMETA[x.lang].name)+'</span> · ':'')+'<span>'+esc(x.k)+'</span></small></span>'+(locked(x)?PolyglotLock.icon:'')+'</a>').join(""):'<p class="empty-small">찾는 내용이 없습니다. 다른 낱말로 검색해 보세요.</p>';
+ box.innerHTML=searchShown.length?(q.trim()?'':'<p class="sr-title">바로 가기</p>')+searchShown.map((x,i)=>'<a class="sr-item'+(i?'':' at')+'" id="sr-'+i+'" role="option" aria-selected="'+!i+'" href="#'+attr(x.route)+'" data-dismiss'+(x.lang?' style="--lang-color:'+LMETA[x.lang].color+'"':'')+'><span class="sr-icon">'+ic(x.icon,17)+'</span><span class="grow"><b>'+x.t.split(" · ").map(t=>'<span>'+esc(t)+'</span>').join(" · ")+'</b><small>'+(x.lang?'<span>'+esc(LMETA[x.lang].name)+'</span> · ':'')+'<span>'+esc(x.k)+'</span></small></span>'+(locked(x)?PolyglotLock.icon:'')+'</a>').join(""):'';
+ const code=currentLang(currentRoute);if(q.trim())box.innerHTML+=[["list","단어장에서 찾기","words"],["search","문법 사전에서 찾기","grammar"]].map(([i,t,k])=>'<button type="button" class="sr-item sr-more" data-find="'+k+'"><span class="sr-icon">'+ic(i,17)+'</span><span class="grow"><b translate="no">'+esc(q.trim())+'</b><small><span>'+esc(LMETA[code].name)+'</span> · <span>'+t+'</span></small></span></button>').join("");
 }
+/* The word book or the grammar pages, already filled in with what was typed. */
+document.addEventListener("click",e=>{
+ const b=e.target.closest?.("[data-find]");if(!b)return;const q=document.querySelector("#sr-input").value.trim(),c=currentLang(currentRoute),words=b.dataset.find==="words",id=words?"#ks-word-search":"#tl-gq",to=words?"studio/"+(c==="ja"?"":c+"/")+"words":"grammar/"+c;closeDialog();go(to);
+ let n=0;const t=setInterval(()=>{const i=document.querySelector(id);if(i&&location.hash==="#"+to){clearInterval(t);i.value=q;i.dispatchEvent(new Event("input",{bubbles:true}));}else if(++n>80)clearInterval(t);},150);
+});
 async function openSearch(){
  if(!viewer||document.querySelector("#modal").open)return;
  if(!CODES_READY()){await PolyglotPacks.all();if(document.querySelector("#modal").open)return;}

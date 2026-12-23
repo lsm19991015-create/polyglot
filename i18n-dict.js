@@ -4834,4 +4834,9 @@ globalThis.POLYGLOT_I18N={
 "맞혔습니다": {"en": "Correct", "ja": "正解です", "zh": "答对了"},
 "다시 볼 문제입니다": {"en": "One to see again", "ja": "もう一度見る問題です", "zh": "需要再看一次"},
 "키보드: 숫자로 답 고르기, 스페이스로 답 보기": {"en": "Keyboard: numbers to answer, space to show the answer", "ja": "キーボード: 数字で答えを選び、スペースで答えを表示", "zh": "键盘：数字选择答案，空格显示答案"},
+"단어장에서 찾기": {"en": "Look up in the word book", "ja": "単語帳で探す", "zh": "在单词本中查找"},
+"문법 사전에서 찾기": {"en": "Look up in the grammar guide", "ja": "文法辞典で探す", "zh": "在语法词典中查找"},
+"인터넷 연결이 끊겼습니다": {"en": "You are offline", "ja": "オフラインです", "zh": "网络连接已断开"},
+"학습 기록은 기기에 저장했다가 연결되면 보냅니다.": {"en": "Your record is kept on this device and sent when you are back online.", "ja": "学習記録は端末に保存し、接続すると送信します。", "zh": "学习记录会保存在设备上，联网后自动发送。"},
+"다시 연결되었습니다.": {"en": "Back online.", "ja": "再接続しました。", "zh": "已重新连接。"},
 };
