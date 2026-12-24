@@ -5083,4 +5083,7 @@ globalThis.POLYGLOT_I18N={
 "TOEIC {0} 교재": {"en": "TOEIC {0} textbook", "ja": "TOEIC {0} 教材", "zh": "TOEIC {0} 教材"},
 "HSK {0} {1}급 제{2}회": {"en": "HSK {0} Level {1} · Test {2}", "ja": "HSK {0} {1}級 第{2}回", "zh": "HSK {0} {1}级 第{2}回"},
 "저장 공간이 거의 차서 가장 잘 아는 단어 {0}개를 복습 노트에서 정리했습니다.": {"en": "Storage was almost full, so the {0} words you know best were removed from your review notes.", "ja": "保存容量がいっぱいに近づいたため、よく覚えている単語{0}語を復習ノートから整理しました。", "zh": "存储空间快满了，已从复习本中清理您最熟悉的{0}个单词。"},
+"듣기 대본": {"en": "Listening scripts", "ja": "聴解スクリプト", "zh": "听力原文"},
+"[듣기]": {"en": "[Listening]", "ja": "[聴解]", "zh": "[听力]"},
+"학생용에는 지문의 번역과 발음을 넣지 않습니다": {"en": "The student version leaves out translations and pronunciation", "ja": "学生用には本文の訳と発音を入れません", "zh": "学生版不附短文的翻译和发音"},
 };

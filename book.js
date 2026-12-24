@@ -424,15 +424,18 @@ document.addEventListener("change",e=>{
    or for students with the answer key on its own last page, the last two for the teacher's account only;
    and whether translations are printed. print.js prints the HTML built here; print CSS in book.css lays it out. */
 const CIRCLED="①②③④⑤";
+const scriptLine=x=>x.script.map(l=>(l.s?esc(l.s)+": ":"")+esc(l.t)).join(" / ");
 function printQs(lang,list,opts,start,passages){
  return '<ol class="pr-qs" start="'+start+'">'+list.map(x=>{
   const [first,...rest]=String(x.q).split("\n");
-  return '<li class="pr-q">'+(x.passage!=null&&passages?.[x.passage]?'<span class="pr-ref">지문 '+(x.passage+1)+'</span> ':'')+(Array.isArray(x.script)&&x.script.length?'<div class="pr-prompt" lang="'+BOOKS[lang].attr+'"><b>[듣기 대본]</b> '+x.script.map(l=>(l.s?esc(l.s)+': ':'')+esc(l.t)).join(" / ")+'</div>':'')+'<span'+EX(lang)+'>'+esc(first)+'</span>'+(rest.length?'<div class="pr-prompt" lang="'+BOOKS[lang].attr+'">'+rest.map(esc).join("<br>")+'</div>':'')+
+  return '<li class="pr-q">'+(x.passage!=null&&passages?.[x.passage]?'<span class="pr-ref">지문 '+(x.passage+1)+'</span> ':'')+(Array.isArray(x.script)&&x.script.length?opts.read?'<b>[듣기]</b> ':'<div class="pr-prompt" lang="'+BOOKS[lang].attr+'"><b>[듣기 대본]</b> '+scriptLine(x)+'</div>':'')+'<span'+EX(lang)+'>'+esc(first)+'</span>'+(rest.length?'<div class="pr-prompt" lang="'+BOOKS[lang].attr+'">'+rest.map(esc).join("<br>")+'</div>':'')+
    '<ol class="pr-opts">'+x.options.map((o,j)=>'<li class="'+(opts.kind==="teacher"&&j===x.answer?"right":"")+'"><span class="pr-n">'+CIRCLED[j]+'</span><span lang="'+BOOKS[lang].attr+'">'+esc(o)+'</span></li>').join("")+'</ol>'+
    (opts.kind==="teacher"?'<p class="pr-ans"><b>정답 '+CIRCLED[x.answer]+'</b> <span'+EX(lang)+'>'+esc(x.explain||"")+'</span></p>':'')+'</li>';}).join("")+'</ol>';
 }
-function printKey(groups){
- return '<section class="pr-keypage"><h2>정답</h2>'+groups.map(([title,list,start])=>'<div class="pr-keygroup"><h3>'+esc(title)+'</h3><ol class="pr-keylist" start="'+start+'">'+list.map(x=>'<li>'+CIRCLED[x.answer]+'</li>').join("")+'</ol></div>').join("")+'</section>';
+/* lang: with the scripts of the listening questions, which the learners' sheets of a test leave out. */
+function printKey(groups,lang){
+ return '<section class="pr-keypage"><h2>정답</h2>'+groups.map(([title,list,start])=>'<div class="pr-keygroup"><h3>'+esc(title)+'</h3><ol class="pr-keylist" start="'+start+'">'+list.map(x=>'<li>'+CIRCLED[x.answer]+'</li>').join("")+'</ol></div>').join("")+
+  (lang&&groups.some(g=>g[1].some(x=>x.script?.length))?'<h2>듣기 대본</h2><div class="pr-keygroup" lang="'+BOOKS[lang].attr+'">'+groups.map(([,list,start])=>list.map((x,i)=>x.script?.length?'<p><b>'+(start+i)+'.</b> '+scriptLine(x)+'</p>':'').join("")).join("")+'</div>':'')+'</section>';
 }
 const prTrans=(lang,k,opts,cls="pr-k")=>opts.trans&&k?'<div class="'+cls+'"'+EX(lang)+'>'+esc(k).replace(/\n+/g,"<br>")+'</div>':"";
 const prP=p=>p?'<div class="pr-p">'+esc(p)+'</div>':"";
@@ -460,15 +463,17 @@ function printReview(lang,level,r,opts){
   '<section class="pr-sec"><h2>복습 문제</h2>'+printQs(lang,r.exercises,opts,1)+'</section>'+(opts.kind==="key"?printKey([[r.title,r.exercises,1]]):"")+'</article>';
 }
 function printTest(lang,level,t,opts){
+ /* A test for learners: no translation or pronunciation beside the texts, and a teacher's class hears the scripts read aloud. */
+ const teach=opts.kind==="teacher";opts={...opts,trans:opts.trans&&teach,read:opts.teacher&&!teach};
  const A=BOOKS[lang].attr;let n=1;const groups=[];
  const secs=t.sections.map((s,si)=>{const start=n;n+=s.exercises.length;groups.push([(si+1)+". "+s.name,s.exercises,start]);
-  const ps=(s.passages||[]).map((p,i)=>'<div class="pr-passage pr-box"><span class="pr-ref">지문 '+(i+1)+'</span>'+p.text.split(/\n+/).map(x=>'<p lang="'+A+'">'+esc(x)+'</p>').join("")+prP(p.p)+prTrans(lang,p.k,opts,"pr-k pr-ktext")+'</div>');
+  const ps=(s.passages||[]).map((p,i)=>'<div class="pr-passage pr-box"><span class="pr-ref">지문 '+(i+1)+'</span>'+p.text.split(/\n+/).map(x=>'<p lang="'+A+'">'+esc(x)+'</p>').join("")+(teach?prP(p.p):"")+prTrans(lang,p.k,opts,"pr-k pr-ktext")+'</div>');
   /* Each passage is printed right above the first question that uses it; the questions in between keep their numbers. */
   const used=new Set(s.exercises.map(x=>x.passage).filter(v=>v!=null)),shown=new Set();let html=ps.filter((_,i)=>!used.has(i)).join(""),run=[],runStart=start;
   const flush=()=>{if(run.length)html+=printQs(lang,run,opts,runStart,s.passages);run=[];};
   s.exercises.forEach((x,i)=>{if(x.passage!=null&&ps[x.passage]&&!shown.has(x.passage)){flush();shown.add(x.passage);html+=ps[x.passage];runStart=start+i;}run.push(x);});flush();
   return '<section class="pr-sec"><h2>'+(si+1)+'. '+esc(s.name)+'</h2>'+html+'</section>';}).join("");
- return '<article class="pr-doc">'+printHeader(lang,level,t.title,"제한 시간 "+t.minutes+"분 · "+(n-1)+"문제",opts)+secs+(opts.kind==="key"?printKey(groups):"")+'</article>';
+ return '<article class="pr-doc">'+printHeader(lang,level,t.title,"제한 시간 "+t.minutes+"분 · "+(n-1)+"문제",opts)+secs+(opts.kind==="key"?printKey(groups,opts.read?lang:""):"")+'</article>';
 }
 /* What to print: one unit, review or test, or units from..to of a book (with the reviews inside the range). */
 function printDocs(lang,level,what,opts){
@@ -495,8 +500,8 @@ function printDialog(lang,level,no){
  const range=f=>{if(no){if(/^\d+$/.test(no))return [+no,+no];const r=bk.reviews.find(x=>x.no===no);return r?.covers||null;}const a=+f.from.value,b=+f.to.value;return [Math.min(a,b),Math.max(a,b)];};
  const words=f=>{const r=range(f);return r?bk.units.filter(u=>u.no>=r[0]&&u.no<=r[1]).flatMap(u=>u.vocab||[]).map(v=>({w:v.w,r:v.r,k:v.k})):[];};
  const name=f=>{const r=range(f);return r?(r[0]===r[1]?r[0]+"과":r[0]+"~"+r[1]+"과"):"";};
- const choices=[{id:"book",label:"교재",desc:"문법·단어·대화·읽기·문제",kinds:true,trans:true,build:(opts,f)=>printDocs(lang,level,no?{no}:{range:range(f),reviews:f.reviews?.checked},opts)}];
- if(!/^t\d$/.test(no||""))choices.push(...P.wordChoices(lang,tag,name,words,lang==="ko"?GLOSS[glossFor(level)].attr:""));
+ const test=/^t\d$/.test(no||""),choices=[{id:"book",label:test?"모의고사":"교재",desc:test?"학생용에는 지문의 번역과 발음을 넣지 않습니다":"문법·단어·대화·읽기·문제",kinds:true,trans:true,build:(opts,f)=>printDocs(lang,level,no?{no}:{range:range(f),reviews:f.reviews?.checked},opts)}];
+ if(!test)choices.push(...P.wordChoices(lang,tag,name,words,lang==="ko"?GLOSS[glossFor(level)].attr:""));
  P.open({key:"book",common,choices});
 }
 document.addEventListener("click",e=>{
