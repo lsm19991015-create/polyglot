@@ -84,12 +84,12 @@ async function flush(){
  }catch{if(!document.querySelector(".sync-error")){const n=document.createElement("button");n.className="sync-error";n.textContent="학습 기록 저장 대기 중 · 다시 시도";n.onclick=flush;document.body.append(n);}}
  finally{saving=false;if(pending.size){clearTimeout(saveTimer);saveTimer=setTimeout(flush,document.querySelector(".sync-error")?5000:20);}}
 }
-let toastTimer;
+let toastTimer,toastAt=0;
 /* undo: puts back what was just done; the message then stays a little longer with a button. */
 function toast(message,undo){
  const s=document.querySelector("#status"),hide=()=>s.classList.remove("show","act");s.textContent=message;s.classList.toggle("act",!!undo);
  if(undo){const b=document.createElement("button");b.type="button";b.textContent="되돌리기";b.onclick=()=>{hide();undo();};s.append(b);}
- s.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(hide,undo?6000:3000);
+ s.classList.add("show");toastAt=Date.now();clearTimeout(toastTimer);toastTimer=setTimeout(hide,undo?6000:3000);
 }
 function activity(){const day=todayKey();state.activity[day]=(state.activity[day]||0)+1;persist();
  /* After the answer itself is saved: a new badge may be due (learn.js). */

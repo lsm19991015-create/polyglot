@@ -170,10 +170,15 @@ function medal(b){const [a,z]=b.got?TONE[b.tone]:["#efede8","#cfccc4"],g="md-"+(
 /* The unearned badge closest to done. */
 const nextBadge=()=>badgeList().filter(b=>!b.got).sort((a,b)=>b.n/b.need-a.n/a.need)[0];
 /* New badges are noted with their day and shown once. What was earned before badges existed is noted without a card. */
+let waiting=null;/* a badge earned in the middle of a unit or test waits for the next menu page, so it covers nothing being read */
 function checkBadges(){
  if(!viewer)return;const first=!state.badges,got=state.badges||(state.badges={}),fresh=badgeList().filter(b=>b.got&&!got[b.id]);
  if(!fresh.length&&!first)return;fresh.forEach(b=>got[b.id]=todayKey());persist();if(first&&fresh.length>1)return;
- const b=fresh[fresh.length-1];if(!b)return;document.querySelector(".cheer")?.remove();
+ const b=fresh[fresh.length-1];if(!b)return;if(studyOf(currentRoute))waiting=b;else cheer(b);
+}
+addEventListener("hashchange",()=>{if(waiting)setTimeout(()=>{if(waiting&&!studyOf(currentRoute)){cheer(waiting);waiting=null;}},500);});
+function cheer(b){
+ document.querySelector(".cheer")?.remove();
  const n=document.createElement("div");n.className="cheer";n.setAttribute("role","status");
  n.innerHTML=medal(b)+'<div><small>새 배지를 받았습니다</small><b>'+b.name+'</b><span>'+b.how+'</span></div><a href="#records">보기</a>';document.body.append(n);n.addEventListener("click",()=>n.remove());setTimeout(()=>n.remove(),4200);
 }

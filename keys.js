@@ -12,7 +12,12 @@ const show=i=>{const q=all()[i];if(!q)return;mark(i);q.scrollIntoView({block:"ce
 const next=from=>{const l=all(),i=l.findIndex((q,n)=>n>from&&open(q));return i>=0?i:l.findIndex(open);};
 document.addEventListener("keydown",e=>{
  if(e.ctrlKey||e.metaKey||e.altKey||e.isComposing||OWN.test(location.hash)||document.querySelector("dialog[open]")||e.target.closest?.("input,textarea,select,[contenteditable]"))return;
- const l=all();if(!l.length)return;
+ const l=all();
+ /* One question at a time (sound, idioms, characters …): the number answers, Enter goes on. */
+ if(!l.length){const one=[...document.querySelectorAll("#main .bk-options")].filter(o=>o.getClientRects().length);if(one.length!==1)return;
+  if(/^[1-9]$/.test(e.key)){const b=one[0].querySelectorAll(".bk-opt")[e.key-1];if(b&&!b.disabled){e.preventDefault();b.click();}}
+  else if(e.key==="Enter"&&!e.target.closest?.("a,button:not(.bk-opt)")){const n=document.querySelector("#main .tl-next .btn.primary");if(n){e.preventDefault();n.click();}}
+  return;}
  if(/^[1-9]$/.test(e.key)){
   let i=at>=0&&l[at]&&seen(l[at])&&l[at].querySelector(".bk-opt:not(:disabled)")?at:l.findIndex(q=>open(q)&&seen(q));if(i<0)return;
   const b=l[i].querySelectorAll(".bk-opt")[e.key-1];if(!b||b.disabled)return;e.preventDefault();b.click();try{localStorage.setItem(KEY,"1");}catch{}

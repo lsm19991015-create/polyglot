@@ -12,7 +12,7 @@ function sidebar(route=""){
 function render(scroll=true){
  if(!viewer)return;
  const route=(location.hash.slice(1)||"home").replace(/^\//,""),[page,a,b,c]=route.split("/");
- if(currentRoute!==route){if(!route.startsWith("lesson/"))currentKey="";if(page!=="review")reviewRun=null;courseFilter="all";stopSpeech();}
+ if(currentRoute!==route){if(document.querySelector("#status.show:not(.act)")&&currentRoute&&Date.now()-toastAt>700)document.querySelector("#status").classList.remove("show");if(!route.startsWith("lesson/"))currentKey="";if(page!=="review")reviewRun=null;courseFilter="all";stopSpeech();}
  const P=PolyglotPacks;
  /* The page's lessons are still on their way: what is on screen stays until they are here. */
  if(!P.ready(route)&&packsTried!==route){
