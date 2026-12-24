@@ -40,7 +40,7 @@ function today(code){
  const plan=globalThis.PolyglotPlan?.rows(code)||{top:"",end:""};
  const task=(href,icon,k,t,done)=>'<a class="task'+(done?" done":"")+'" href="'+attr(href)+'"><span class="task-icon">'+ic(done?"check":icon,18)+'</span><span class="grow"><b>'+k+'</b><small>'+t+'</small></span>'+ic("chev",15)+'</a>';
  return '<header class="page-head"><div><h1>오늘의 학습</h1></div><span class="today-date">'+d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일 '+"일월화수목금토"[d.getDay()]+'요일</span></header>'+(globalThis.PolyglotDesk?.place()||"")+(globalThis.PolyglotClasses?.banner()||"")+(globalThis.PolyglotHomework?.banner()||"")+nextCard(code)+
- '<div class="today-grid"><section class="panel today-tasks">'+(globalThis.PolyglotFix?.row()||"")+plan.top+(globalThis.PolyglotPlace?.row(code)||"")+
+ '<div class="today-grid"><section class="panel today-tasks">'+(globalThis.PolyglotFix?.row()||"")+(globalThis.PolyglotReport?.row()||"")+plan.top+(globalThis.PolyglotPlace?.row(code)||"")+
   (cardsN?task("#review","repeat","복습하기",due?"카드 "+due+"장":"오늘 복습을 마쳤습니다",!due):st.best?"":task("#script/"+code,"letters",SCRIPT_NAME[code],"글자부터 처음이라면 여기서 시작하세요",false))+
   task("#studio/"+(code==="ja"?"":code+"/")+"words","list","단어 익히기","오늘의 단어 10개",false)+
   task("#practice/"+code,"headphones","연습하기","회화, 듣기, 읽기",false)+plan.end+'</section>'+

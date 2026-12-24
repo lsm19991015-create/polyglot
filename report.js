@@ -99,6 +99,7 @@ const count=members=>gather(members).filter(g=>g.open).length;
 function notice(members){const n=count(members);return '<a class="panel rp-line'+(n?" hot":"")+'" href="#reports">'+ic("flag",18)+'<span class="grow"><b>신고된 문제</b><small>'+S(n?"확인할 문제 "+n+"개":"새로 들어온 신고가 없습니다")+'</small></span>'+ic("chev",15)+'</a>';}
 document.addEventListener("click",async e=>{
  const t=e.target,b=t.closest?.("[data-rp]");if(b){e.preventDefault();open(b.dataset.rp,b);return;}
+ if(t.closest?.("[data-rp-seen]")){for(const [,r,g] of news())r.seen=g.at;persist();return;}
  if(t.closest?.("[data-rp-off]")){delete mine()[at.k];persist();closeDialog();repaint(at.k);toast(T8("신고를 취소했습니다."));return;}
  const tb=t.closest?.("[data-rp-tab]");if(tb){tab=tb.dataset.rpTab;render(false);return;}
  if(t.closest?.("[data-rp-load]")){list=null;render(false);load();return;}
@@ -107,5 +108,11 @@ document.addEventListener("click",async e=>{
 });
 /* An answer from the admin shows at once on the questions on the page. */
 const refresh=()=>document.querySelectorAll("[data-rp]").forEach(b=>repaint(b.dataset.rp));
-globalThis.PolyglotReport={button,refresh,page,notice,count,load(){list=null;load();},text};
+/* The line on the language home when a reported question was looked at, until it is opened (or for two weeks). */
+const news=()=>Object.entries(mine()).map(([k,r])=>[k,r,viewer.reports?.[k]]).filter(([,r,g])=>r?.q&&answerOf(r,g)&&r.seen!==g.at&&Date.now()-g.at<12096e5).sort((a,b)=>b[2].at-a[2].at);
+function row(){
+ const n=news();if(!n.length)return "";const [k,r]=n[0];
+ return '<a class="task" href="#'+attr(r.r||"home")+'" data-rp-seen><span class="task-icon">'+ic("flag",18)+'</span><span class="grow"><b>'+S(label(k))+'</b><small><span translate="no" data-no-furi>'+esc(cut(r.q,60))+'</span>'+(n.length>1?' · '+S("그 밖에 "+(n.length-1)+"개"):'')+'</small></span>'+ic("chev",15)+'</a>';
+}
+globalThis.PolyglotReport={button,refresh,row,page,notice,count,load(){list=null;load();},text};
 })();

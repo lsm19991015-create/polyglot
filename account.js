@@ -149,7 +149,7 @@ function watch(ref,kind){
   /* Homework given or removed by a teacher shows up at once. */
   if(kind==="left"&&current){const hw=JSON.stringify(d?.homework||{});if(hw!==JSON.stringify(current.homework||{})){current.homework=d?.homework||{};if(started&&typeof render==="function"&&/^#?(home|homework|ja|ko|en|zh)?$/.test(location.hash.replace("#","")))render(false);}}
   if(kind==="left"&&current){const lv=JSON.stringify(d?.levels||{});if(lv!==JSON.stringify(current.levels||{})){current.levels=d?.levels||{};if(started&&typeof render==="function")render(false);}}
-  if(kind==="left"&&current){current.reports=d?.reports||{};globalThis.PolyglotReport?.refresh();}
+  if(kind==="left"&&current&&JSON.stringify(d?.reports||{})!==JSON.stringify(current.reports||{})){current.reports=d?.reports||{};globalThis.PolyglotReport?.refresh();if(started&&/^#?(home|ja|ko|en|zh)?$/.test(location.hash))render(false);}
   if(kind==="left"&&current){const g=given(d),old=given(current);if(JSON.stringify(g)!==JSON.stringify(old)){Object.assign(current,g);if(started&&/^#?(home|ja|ko|en|zh|write\/.*)?$/.test(location.hash.replace("#",""))&&!document.activeElement?.matches("input,textarea"))render(false);}}
   /* Missed questions entered by the admin (given.js). */
   if(kind==="left"&&current&&JSON.stringify(d?.missed||{})!==JSON.stringify(current.missed||{})){current.missed=d?.missed||{};if(started)globalThis.PolyglotGiven?.apply();}},()=>{});
