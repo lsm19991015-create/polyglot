@@ -118,6 +118,8 @@ function shelf(lang){
 /* ---------- contents of one book ---------- */
 const partOpen=new Map();
 document.addEventListener("toggle",e=>{const id=e.target.dataset?.bkPart;if(id)partOpen.set(id,e.target.open);},true);
+/* A finished book leads to the next one. */
+function after(lang,level){const n=nextBook(lang);return n&&n.level!==level&&n.no?'<a class="btn primary" href="#book/'+lang+'/'+n.level+'"><span>다음 교재</span><span>'+esc(n.label)+'</span>'+ic("arrow",15)+'</a>':"";}
 /* The pictures of a folded part are drawn when it is opened: sixty of them at once made the page slow on phones. */
 const thumbs=new Map(),drawThumbs=part=>part?.querySelectorAll("[data-bk-thumb]").forEach(x=>{const f=thumbs.get(x.dataset.bkThumb);if(f)x.outerHTML=f();else x.remove();});
 document.addEventListener("click",e=>drawThumbs(e.target.closest?.(".bk-part>summary")?.parentElement),true);
@@ -144,7 +146,7 @@ function contents(lang,level){
  const tests=bk.tests.length?'<section class="panel bk-part"><h2>모의고사</h2>'+bk.tests.map(t=>row("#book/"+lang+"/"+level+"/"+t.no,t.no.toUpperCase(),t.title,"제한 시간 "+t.minutes+"분 · "+t.sections.reduce((n,s)=>n+s.exercises.length,0)+"문제",unitKey(lang,level,t.no))).join("")+'</section>':"";
  return head(lang,level,bk.title||BOOKS[lang].exam+" "+label(lang,level)+" 교재",bk.intro||"",printTools(lang,level,""))+(lang==="ko"?glossPicker(level):"")+
  '<section class="bk-summary">'+cover(lang,level)+'<div><span class="micro">교재 진도</span><h2>'+p.done+' <small>/ '+p.total+' 완료</small></h2><div class="bar"><i style="width:'+p.pct+'%"></i></div>'+
- (next?'<a class="btn primary" href="#book/'+lang+'/'+level+'/'+next.no+'">'+'<span>'+(p.done?'이어서 공부하기':'처음부터 시작하기')+'</span><span>'+next.no+'과</span>'+ic("arrow",15)+'</a>':'')+'</div></section>'+html+tests;
+ (next?'<a class="btn primary" href="#book/'+lang+'/'+level+'/'+next.no+'">'+'<span>'+(p.done?'이어서 공부하기':'처음부터 시작하기')+'</span><span>'+next.no+'과</span>'+ic("arrow",15)+'</a>':after(lang,level))+'</div></section>'+html+tests;
 }
 
 /* ---------- one unit ---------- */
@@ -521,9 +523,13 @@ function nextOf(lang,level){
 }
 /* The next unit of the book to show first, for the "continue" card of the language home. */
 function nextBook(lang){
- const cur=BOOKS[lang]&&current(lang);if(!cur)return null;
- const nx=nextOf(lang,cur),p=progress(lang,cur);
- return {level:cur,exam:BOOKS[lang].exam,label:label(lang,cur),pct:p.pct,started:p.done>0||state.bookLast?.[lang]?.l===cur,opened:state.bookLast?.[lang]?.l===cur,
+ let cur=BOOKS[lang]&&current(lang),moved=false;if(!cur)return null;
+ let nx=nextOf(lang,cur);
+ /* A book finished to the last test: on to the next level that is open and has something left. */
+ if(!nx){const open=viewer?.role==="member"&&globalThis.PolyglotLock?PolyglotLock.open(lang):99,all=BOOKS[lang].levels;
+  for(const l of available(lang))if(all.indexOf(l)>all.indexOf(cur)&&all.indexOf(l)<=open&&nextOf(lang,l)){cur=l;nx=nextOf(lang,l);moved=true;break;}}
+ const p=progress(lang,cur);
+ return {level:cur,exam:BOOKS[lang].exam,label:label(lang,cur),pct:p.pct,started:p.done>0||state.bookLast?.[lang]?.l===cur,opened:moved||state.bookLast?.[lang]?.l===cur,
   no:nx?.no,head:nx?.head||"",title:nx?.title||"",href:"#book/"+lang+"/"+cur+(nx?"/"+nx.no:"")};
 }
 /* Mock tests of one book, from the index. */

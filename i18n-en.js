@@ -2645,4 +2645,7 @@ globalThis.POLYGLOT_I18N={"유형별 문제":"Practice by question type",
 "합격까지 {0}점":"{0} points short of passing",
 "틀린 문제 복습하기":"Review the ones you missed",
 "한국어 해설 언어":"Korean lessons explained in",
-"설정에서 화면 언어와 한국어 해설 언어, 화면 모드를 바꾸고, 화면 꾸미기에서 글꼴과 글자 크기를 고를 수 있습니다.":"In the settings you can change the screen language, the language Korean lessons are explained in and light or dark mode, and under appearance the typeface and text size."};
+"설정에서 화면 언어와 한국어 해설 언어, 화면 모드를 바꾸고, 화면 꾸미기에서 글꼴과 글자 크기를 고를 수 있습니다.":"In the settings you can change the screen language, the language Korean lessons are explained in and light or dark mode, and under appearance the typeface and text size.",
+"다음 교재":"Next textbook",
+"열린 교재를 모두 마쳤습니다":"You have finished every textbook open to you",
+"유형별 문제 풀기":"Practice by question type"};

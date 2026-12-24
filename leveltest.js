@@ -175,11 +175,13 @@ function result(lang,id,n){
  const ex=data(lang,id)?.[n-1];
  /* The verdict and the score first; the parts below them, with the least each needs where the exam has one. */
  const min=!t.grades&&t.groups.some(g=>g.min),gap=!t.step&&!t.grades&&!r.pass&&t.pass>r.total?t.pass-r.total:0,miss=Object.keys(state.cards).some(k=>k.startsWith("q:lt/"+lang+"/"+id+"/"+n+"#"));
+ /* Passed: the textbook of the next level, once it is open, is the way on. */
+ const B=globalThis.PolyglotBook,all=B?.levels(lang)||[],at=all.indexOf(lang==="ko"?"TOPIK"+String(id).slice(1):id),up=r.pass&&!t.grades&&!t.step&&at>=0&&B.available(lang).includes(all[at+1])&&(viewer?.role!=="member"||!globalThis.PolyglotLock||PolyglotLock.open(lang)>at)?all[at+1]:"";
  const groups='<div class="lt-verd">'+verdict(t,r)+'<strong>'+r.total+'<small> / '+r.max+'</small></strong>'+(gap?'<span>'+S("합격까지 "+gap+"점")+'</span>':'')+'</div>'+
   (r.groups.length>1?'<div class="lt-table-wrap"><table class="lt-table"><thead><tr><th>영역</th><th>점수</th>'+(min?'<th>기준점</th>':'')+'</tr></thead><tbody>'+
   r.groups.map(g=>'<tr><th scope="row">'+esc(g.name)+'</th><td>'+g.s+' / '+g.max+'</td>'+(min?'<td>'+(g.min||0)+(g.s<g.min?' <b class="lt-fail">과락</b>':'')+'</td>':'')+'</tr>').join("")+'</tbody></table></div>':'');
  return H(S(t.name)+" "+S("제"+n+"회 결과"),S(r.d)+" "+S("응시"))+
-  '<section class="panel lt-panel lt-result">'+groups+'<p class="lt-est">'+rules(t)+'</p><p class="lt-est">'+estimate(lang)+'</p>'+(ex&&r.a?globalThis.PolyglotBank?.weak(lang,t.full?"":lang==="ko"?"TOPIK"+t.grade:id,ex.sections,(si,qi)=>r.a[si+"-"+qi])||"":"")+'<div class="lt-actions"><a class="btn" href="#lt/'+lang+'">내 레벨 보기</a><a class="btn'+(miss?"":" primary")+'" href="#lt/'+lang+'/'+id+'">다시 응시하기</a>'+(miss?'<button type="button" class="btn primary" data-test-review="lt/'+lang+'/'+id+'/'+n+'">틀린 문제 복습하기</button>':'')+'</div></section>'+
+  '<section class="panel lt-panel lt-result">'+groups+'<p class="lt-est">'+rules(t)+'</p><p class="lt-est">'+estimate(lang)+'</p>'+(ex&&r.a?globalThis.PolyglotBank?.weak(lang,t.full?"":lang==="ko"?"TOPIK"+t.grade:id,ex.sections,(si,qi)=>r.a[si+"-"+qi])||"":"")+'<div class="lt-actions"><a class="btn" href="#lt/'+lang+'">내 레벨 보기</a>'+(up?'':'<a class="btn'+(miss?"":" primary")+'" href="#lt/'+lang+'/'+id+'">다시 응시하기</a>')+(miss?'<button type="button" class="btn'+(up?"":" primary")+'" data-test-review="lt/'+lang+'/'+id+'/'+n+'">틀린 문제 복습하기</button>':'')+(up?'<a class="btn primary" href="#book/'+lang+'/'+up+'"><span>다음 교재</span><span>'+esc(B.label(lang,up))+'</span>'+ic("arrow",15)+'</a>':'')+'</div></section>'+
   (ex&&r.a?wrongList(ex,r.a)+'<h2 class="lt-review-head">정답과 해설</h2>'+sheet(lang,id,n,ex,{a:r.a},true):ex?'':'<p class="muted">문제를 불러오는 중입니다…</p>');
 }
 function page(lang,id,n){

@@ -5063,4 +5063,7 @@ globalThis.POLYGLOT_I18N={
 "틀린 문제 복습하기": {"en": "Review the ones you missed", "ja": "間違えた問題を復習する", "zh": "复习做错的题"},
 "한국어 해설 언어": {"en": "Korean lessons explained in", "ja": "韓国語の解説の言語", "zh": "韩语讲解语言"},
 "설정에서 화면 언어와 한국어 해설 언어, 화면 모드를 바꾸고, 화면 꾸미기에서 글꼴과 글자 크기를 고를 수 있습니다.": {"en": "In the settings you can change the screen language, the language Korean lessons are explained in and light or dark mode, and under appearance the typeface and text size.", "ja": "設定で画面の言語、韓国語の解説の言語、画面モードを変え、画面のデザインで書体と文字の大きさを選べます。", "zh": "在设置中可以更改界面语言、韩语讲解语言和显示模式，在外观设置中可以选择字体和字号。"},
+"다음 교재": {"en": "Next textbook", "ja": "次の教材", "zh": "下一本教材"},
+"열린 교재를 모두 마쳤습니다": {"en": "You have finished every textbook open to you", "ja": "開いている教材をすべて終えました", "zh": "已完成所有开放的教材"},
+"유형별 문제 풀기": {"en": "Practice by question type", "ja": "問題タイプ別に解く", "zh": "按题型练习"},
 };
