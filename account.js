@@ -181,12 +181,13 @@ function summary(st){
 function keepCopy(st,d){try{localStorage.setItem("polyglot-cache:"+user.uid,JSON.stringify({t:Date.now(),data:st,s:syncAt,d}));}catch{}}
 const cache=st=>keepCopy(st,1),mark=()=>{const c=kept(user.uid);if(c?.data)keepCopy(c.data,0);};
 /* The server's record as last seen or written here. */
-let syncText="",syncAt=0;const known=(text,at)=>{syncText=text;syncAt=at;};
+/* sent: the dates of what this page wrote itself. An answer can get lost on the way: its own record is not another device's. */
+let syncText="",syncAt=0;const sent=new Set();const known=(text,at)=>{syncText=text;syncAt=at;};
 function queue(st){queued=st;if(!timer)timer=setTimeout(write,Math.max(0,2000-(Date.now()-last)));}
 function save(st){if(!user)return;cache(st);if(hold)queued=st;else if(stateRef)queue(st);}
 /* Another device has written: its record is taken in and what was done here since the last common record goes on top. */
 function adopt(text,at){
- if(at===syncAt||text===syncText){known(text,at);return;}const base=syncText?JSON.parse(syncText):null;known(text,at);
+ if(at===syncAt||text===syncText||sent.has(at)){known(text,at);return;}const base=syncText?JSON.parse(syncText):null;known(text,at);
  take(text,base);
 }
 function take(text,base){const r=onFresh?.(JSON.parse(text),base);if(r)keepCopy(r.state,r.unsent?1:0);}
@@ -197,18 +198,35 @@ function listen(){
 /* quick: the page is being closed, there is no time to ask first. */
 async function write(quick){
  timer=null;if(hold||!queued||!stateRef)return;if(writing){timer=setTimeout(write,500);return;}
- const st=queued,text=JSON.stringify(st),at=Date.now(),doc={data:text,summary:summary(st),updatedAt:at};queued=null;last=at;writing=true;let other=null;
+ const st=queued,text=JSON.stringify(st),at=Date.now(),doc={data:text,summary:summary(st),updatedAt:at};queued=null;last=at;writing=true;sent.add(at);const my=db;let other=null;
  try{
   if(quick===true)await stateRef.set(doc);
-  else other=await db.runTransaction(async t=>{const d=await t.get(stateRef),v=d.exists?d.data():null;if(v&&(v.updatedAt||0)!==syncAt&&(v.data||"{}")!==syncText)return v;t.set(stateRef,doc);return null;});
+  else other=await db.runTransaction(async t=>{const d=await t.get(stateRef),v=d.exists?d.data():null;if(v&&(v.updatedAt||0)!==syncAt&&(v.data||"{}")!==syncText&&!sent.has(v.updatedAt))return v;t.set(stateRef,doc);return null;});
+  if(my!==db)return;/* given up meanwhile (reopen) */
   document.querySelector(".sync-error")?.remove();
   if(!other){known(text,at);if(!queued)keepCopy(st,0);}
  }
- catch(e){console.warn(e);if(!queued)queued=st;if(!document.querySelector(".sync-error")){const n=document.createElement("button");n.className="sync-error";n.textContent="학습 기록 저장 대기 중 · 다시 시도";n.onclick=()=>{clearTimeout(timer);write();};document.body.append(n);}timer=setTimeout(write,8000);}
- finally{writing=false;}
+ catch(e){console.warn(e);if(my!==db)return;if(!queued)queued=st;if(DEAD.test(e?.message))setTimeout(reopen,0);if(!document.querySelector(".sync-error")){const n=document.createElement("button");n.className="sync-error";n.textContent="학습 기록 저장 대기 중 · 다시 시도";n.onclick=()=>{clearTimeout(timer);write();};document.body.append(n);}timer=setTimeout(write,8000);}
+ finally{if(my===db)writing=false;}
  /* Another device was faster: its record is taken in, and what remains to be sent is saved again from there. */
  if(other)adopt(other.data||"{}",other.updatedAt||0);
 }
+/* The database program can stop by itself after a connection has come and gone ("INTERNAL ASSERTION FAILED") and then answers
+   nothing more. It is opened anew, and what waits on this device is sent. */
+const DEAD=/INTERNAL ASSERTION FAILED|client has already been terminated/;let reopened=0;
+function openDb(){
+ db=firebase.firestore();const emu=new URLSearchParams(location.search).get("emulator");
+ if(emu&&/^(localhost|127\.0\.0\.1)$/.test(location.hostname))db.useEmulator("127.0.0.1",8080);
+}
+function reopen(){
+ if(!db)return;const wait=reopened+15000-Date.now();if(wait>0){setTimeout(()=>{if(document.querySelector(".sync-error"))reopen();},wait);return;}
+ reopened=Date.now();try{db.terminate().catch(()=>{});}catch{}
+ openDb();writing=false;clearTimeout(timer);timer=null;if(!user||user.kept)return;/* still being checked: verify() tries again */
+ if(!started){enter(user);return;}if(!stateRef)return;
+ stateRef=db.collection("states").doc(user.uid);watch(db.collection("members").doc(user.uid),"left");listen();
+ const c=kept(user.uid);if(c?.d&&c.data)queue(queued||c.data);
+}
+for(const e of ["error","unhandledrejection"])addEventListener(e,x=>{if(DEAD.test(x.message||x.reason?.message||""))reopen();});
 function flushNow(){if(queued){clearTimeout(timer);write(true);}}
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")flushNow();});
 addEventListener("pagehide",flushNow);
@@ -248,9 +266,9 @@ const load=()=>globalThis.firebase?.firestore?Promise.resolve():Promise.all(LIBS
 let isOpened,opened=new Promise(ok=>isOpened=ok);
 function connect(){
   if(!cfg||!globalThis.firebase){show('<h2>학습실을 열지 못했습니다</h2><p>로그인 기능을 불러오지 못했습니다. 새로고침해 주세요.</p>');return;}
-  firebase.initializeApp(cfg);auth=firebase.auth();db=firebase.firestore();auth.languageCode="ko";
+  firebase.initializeApp(cfg);auth=firebase.auth();openDb();auth.languageCode="ko";
   const emu=new URLSearchParams(location.search).get("emulator");
-  if(emu&&/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){auth.useEmulator("http://127.0.0.1:9099",{disableWarnings:true});db.useEmulator("127.0.0.1",8080);}
+  if(emu&&/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){auth.useEmulator("http://127.0.0.1:9099",{disableWarnings:true});}
   auth.getRedirectResult().catch(err=>{if(err?.code)note(msg(err));});
   auth.onAuthStateChanged(u=>{if(u)enter(u);else{user=null;forget();unwatch?.();if(started){location.reload();return;}if(!document.querySelector("#acc-form"))show(loginPanel());}});
  isOpened();
