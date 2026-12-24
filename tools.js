@@ -40,8 +40,11 @@ function best(key,pct,n){const d=drill()[key];if(!d||pct>=d.s)drill()[key]={s:pc
 
 /* ---------- unit list shared by dictation, speaking and words ---------- */
 function unitList(tool,lang,level,bk,sub){
- return '<section class="panel list-panel tl-units">'+bk.units.map(u=>{const r=drill()[tool+"/"+lang+"/"+level+"/"+u.no];
-  return '<a class="lesson-row" href="#'+tool+'/'+lang+'/'+level+'/'+u.no+'"><span class="row-num'+(r?" finished":"")+'">'+(r?ic("check",16):u.no)+'</span><span class="grow"><b>'+S(u.no+"과")+' · '+S(u.title)+'</b><small>'+sub(u)+'</small></span>'+(r?'<em class="tl-pct">'+r.s+'%</em>':'')+ic("chev",16)+'</a>';}).join("")+'</section>';
+ const row=u=>{const r=drill()[tool+"/"+lang+"/"+level+"/"+u.no];
+  return '<a class="lesson-row" href="#'+tool+'/'+lang+'/'+level+'/'+u.no+'"><span class="row-num'+(r?" finished":"")+'">'+(r?ic("check",16):u.no)+'</span><span class="grow"><b>'+S(u.no+"과")+' · '+S(u.title)+'</b><small>'+sub(u)+'</small></span>'+(r?'<em class="tl-pct">'+r.s+'%</em>':'')+ic("chev",16)+'</a>';};
+ /* The unit last studied in the textbook comes first: in a list of fifty it is the one looked for. */
+ const last=state.bookLast?.[lang],now=last?.l===level&&bk.units.find(u=>String(u.no)===String(last.no));
+ return (now?'<section class="panel list-panel tl-units tl-now"><h2 class="micro">'+S("지금 배우는 단원")+'</h2>'+row(now)+'</section>':'')+'<section class="panel list-panel tl-units">'+bk.units.map(row).join("")+'</section>';
 }
 
 /* ---------- comparing what was typed or said with the sentence ---------- */

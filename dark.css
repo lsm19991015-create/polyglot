@@ -720,6 +720,8 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#1e2329)}
 .tl-more-words li{border-top:1px solid var(--line)}
 .tl-more-words li:first-child{border:0}
 .tl-more-words small{color:var(--muted)}
+#main .tl-now h2.micro{border:0;color:var(--muted)}
+#main .tl-now .lesson-row{border-top:0}
 /* ux.css */
 :root{--tabs:60px;--safe:env(safe-area-inset-bottom,0px);--bg:#15191d;--paper:#1e2328;--line:#343b41;--sidebar:212px}
 .pg-print-btn{color:var(--muted)}
