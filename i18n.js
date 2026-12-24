@@ -2,16 +2,13 @@
 /* Interface language for Polyglot: Korean (default), English, Japanese, Chinese.
    The pages are written in Korean; after each render this replaces the interface text it knows
    (menus, buttons, headings, notices) with the chosen language. Lesson content stays as written.
-   Dictionary: i18n-dict.js (globalThis.POLYGLOT_I18N), keyed by the Korean text, with digits as {0}, {1}… */
+   Dictionary: i18n-dict.js, keyed by the Korean text, with digits as {0}, {1}…; files.cjs makes i18n-en.js, i18n-ja.js and
+   i18n-zh.js of it, and a visitor gets only the one in use (globalThis.POLYGLOT_I18N: Korean text → text). */
 (()=>{
 const KEY="polyglot-ui-lang",CODES=["ko","en","ja","zh"];
 const NAMES={ko:"한국어",en:"English",ja:"日本語",zh:"中文"};
-function initial(){
- try{const s=localStorage.getItem(KEY);if(CODES.includes(s))return s;}catch{}
- const n=String(navigator.language||"ko").slice(0,2).toLowerCase();
- return CODES.includes(n)?n:"ko";
-}
-let lang=initial();
+/* Decided at the top of index.html. */
+let lang=globalThis.POLYGLOT_UI||"ko";
 /* Comes with its pack (packs.js), before this file, unless the site is in Korean. */
 const DICT=globalThis.POLYGLOT_I18N||{};
 const DAYS={en:["M","T","W","T","F","S","S"],ja:["月","火","水","木","金","土","日"],zh:["一","二","三","四","五","六","日"]};
@@ -21,12 +18,12 @@ let withName=false;
 /* Text the dictionary does not know is left as it is. */
 function tr(text){
  if(lang==="ko"||!text||!/[가-힣]/.test(text))return null;
- const hit=DICT[text];if(hit?.[lang])return hit[lang];
+ const hit=DICT[text];if(hit)return hit;
  const nums=[];let i=0;const key=text.replace(NUM,m=>{nums.push(m);return "{"+(i++)+"}";});
  const fill=s=>s.replace(/\{(\d+)\}/g,(m,n)=>nums[n]??m);
- if(nums.length&&DICT[key]?.[lang])return fill(DICT[key][lang]);
+ if(nums.length&&DICT[key])return fill(DICT[key]);
  const named=/^(.+?)님, (.+)$/.exec(key);
- if(named){const t=DICT["{name}님, "+named[2]]?.[lang];if(t){withName=true;return fill(t.replace("{name}",named[1]));}}
+ if(named){const t=DICT["{name}님, "+named[2]];if(t){withName=true;return fill(t.replace("{name}",named[1]));}}
  const date=/^(\d{4})년 (\d{1,2})월 (\d{1,2})일 ([월화수목금토일])요일$/.exec(text);
  if(date)return new Intl.DateTimeFormat({en:"en-US",ja:"ja-JP",zh:"zh-CN"}[lang],{dateStyle:"full"}).format(new Date(+date[1],date[2]-1,+date[3]));
  /* "4과 · title": the parts that are known; a title in the language being studied stays. */

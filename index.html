@@ -28,6 +28,8 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="폴리글롯">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <!-- The screen language: the one chosen here, else the browser's, else English. Its dictionary is asked for at once, as every program waits for it. -->
+  <script>{let u="";const L=["ko","en","ja","zh"];try{u=localStorage.getItem("polyglot-ui-lang")||"";}catch{}if(!L.includes(u))u=String(navigator.language||"en").slice(0,2).toLowerCase();if(!L.includes(u))u="en";globalThis.POLYGLOT_UI=u;if(u!=="ko")document.write('<link rel="preload" as="script" fetchpriority="high" href="i18n-'+u+'.js">');}</script>
   <link rel="stylesheet" href="assets/fonts/pretendard/pretendardvariable-dynamic-subset.css">
   <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="style.css">

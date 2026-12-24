@@ -9,7 +9,7 @@ const PACKS={
  ja:["beginner","advanced","practice","practice-more","studio-curriculum","studio-extra-curriculum","studio-third-curriculum","studio-annotations","studio-more-ja"],
  ko:["lang-practice-ko","lang-more-ko"],en:["lang-en","lang-practice-en","lang-more-en"],zh:["lang-zh","lang-practice-zh","lang-more-zh"],
  "hero-ja":["scenes-hero-ja","scenes-hero-ja-b","scenes-day"],"hero-ko":["scenes-hero-ko","scenes-hero-ko-b","scenes-day"],"hero-en":["scenes-hero-en","scenes-hero-en-b","scenes-day"],"hero-zh":["scenes-hero-zh","scenes-hero-zh-b","scenes-day"],
- pictures:["scenes-levels","scene-compose","scene-specs"],words:["studio-pictograms","studio-semantic-art"],script:["script-data","script-ko-gloss"],dict:["i18n-dict"]};
+ pictures:["scenes-levels","scene-compose","scene-specs"],words:["studio-pictograms","studio-semantic-art"],script:["script-data","script-ko-gloss"]};
 const CODES=["ja","ko","en","zh"],KEY="polyglot-lang";
 /* Pages that show neither lesson pictures nor lesson lists. */
 const PLAIN=["home","practice","place","display","download","reports","monthly","classes","fixes","listen","cert","view","help","kanji","sound","idiom","story"],ALL=["records","review","admin","homework"];
@@ -47,13 +47,12 @@ function rest(mine=CODES){
 }
 function keep(lang){if(lang===saved||!CODES.includes(lang))return;saved=lang;try{localStorage.setItem(KEY,lang);}catch{}}
 /* ---------- the first page ---------- */
-let ui="";try{ui=localStorage.getItem("polyglot-ui-lang")||"";}catch{}
-if(!["ko","en","ja","zh"].includes(ui)){ui=String(navigator.language||"ko").slice(0,2).toLowerCase();}
-const wait={},first=[...(["en","ja","zh"].includes(ui)?["dict"]:[]),...wants(location.hash)];
+const ui=globalThis.POLYGLOT_UI||"ko";PACKS.dict=ui==="ko"?[]:["i18n-"+ui];
+const wait={},first=["dict",...wants(location.hash)];
 globalThis.PolyglotPacks={ready:r=>wants(r).every(isOn),need:r=>load(wants(r)),has:isOn,load,on,rest,keep,all:()=>load(CODES),ran:f=>{files[f]="on";wait[f][0]();arrived();},failed:f=>{delete files[f];wait[f][1](Error(f));}};
-/* The program for signing in: account.js loads it. Someone who is not known on this device waits for it, so it starts now. */
-try{if(!localStorage.getItem("polyglot-me"))document.write(["app","auth","firestore"].map(x=>'<link rel="preload" as="script" href="vendor/firebase-'+x+'-compat.js">').join(""));}catch{}
-for(const f of first.flatMap(k=>PACKS[k])){files[f]=new Promise((ok,no)=>{wait[f]=[ok,no];});files[f].catch(()=>{});document.write('<script src="'+f+'.js" defer onload="PolyglotPacks.ran(\''+f+'\')" onerror="PolyglotPacks.failed(\''+f+'\')"><\/script>');}
+/* The program for signing in: account.js loads it. Someone who is not known on this device waits for it, so it starts now, behind the files the form itself needs. */
+try{if(!localStorage.getItem("polyglot-me"))document.write(["app","auth","firestore"].map(x=>'<link rel="preload" as="script" fetchpriority="low" href="vendor/firebase-'+x+'-compat.js">').join(""));}catch{}
+for(const f of first.flatMap(k=>PACKS[k])){files[f]=new Promise((ok,no)=>{wait[f]=[ok,no];});files[f].catch(()=>{});document.write('<script src="'+f+'.js" defer'+(f.startsWith("i18n")?' fetchpriority="high"':'')+' onload="PolyglotPacks.ran(\''+f+'\')" onerror="PolyglotPacks.failed(\''+f+'\')"><\/script>');}
 /* The lists of the Japanese and Chinese typefaces (60 KB): at once where that language is studied or shown, else after the page. */
 {const F={ja:"assets/fonts/pretendard-jp/pretendardvariable-jp-dynamic-subset.css",zh:"assets/fonts/noto-sans-sc/noto-sans-sc.css"},now=[ui,langOf(clean(location.hash))||saved];
  const add=c=>{const l=document.createElement("link");l.rel="stylesheet";l.href=F[c];document.head.insertBefore(l,document.querySelector('link[href="fonts.css"]'));};
