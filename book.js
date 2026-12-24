@@ -323,9 +323,10 @@ function testPage(lang,level,bk,t){
  /* Opening the page starts nothing: the clock runs from "시험 시작". */
  if(!graded&&!timers.has(key))return head(lang,level,t.title,"제한 시간 "+t.minutes+"분 · "+t.sections.reduce((n,s)=>n+s.exercises.length,0)+"문제",printTools(lang,level,t.no))+'<section class="panel lt-panel"><ul class="lt-list"><li>시작하면 타이머가 돌아가고, 시간이 끝나면 자동으로 제출됩니다.</li><li>중간에 닫아도 답과 남은 시간이 그대로 남아 이어서 풀 수 있습니다.</li><li>제출하면 채점하고 해설을 보여 드립니다.</li></ul><button type="button" class="btn primary" data-bk-begin="'+attr(key)+'"><span>시험 시작</span>'+ic("arrow",15)+'</button></section>'+nav(lang,level,bk,t.no);
  let offset=0;
+ /* The pronunciation and translation of the texts come with the result, as in a real test. */
  const sections=t.sections.map((s,si)=>{
   const secKey=key+"#"+si;
-  const boxes=(s.passages||[]).map((p,i)=>'<article class="bk-passage-box"'+NT(lang)+'><span class="micro">지문 '+(i+1)+'</span><div class="bk-passage">'+p.text.split(/\n+/).map(x=>'<p lang="'+BOOKS[lang].attr+'">'+esc(x)+'</p>').join("")+'</div>'+(p.p?'<p class="bk-p-block">'+P(p.p)+'</p>':'')+(p.k&&(lang!=="ko"||graded)?'<details class="bk-trans"'+(lang==="ko"?' translate="yes"':'')+'><summary>'+esc(transName(lang))+' 보기</summary><p'+EX(lang)+'>'+esc(p.k)+'</p></details>':'')+'</article>');
+  const boxes=(s.passages||[]).map((p,i)=>'<article class="bk-passage-box"'+NT(lang)+'><span class="micro">지문 '+(i+1)+'</span><div class="bk-passage">'+p.text.split(/\n+/).map(x=>'<p lang="'+BOOKS[lang].attr+'">'+esc(x)+'</p>').join("")+'</div>'+(p.p&&graded?'<p class="bk-p-block">'+P(p.p)+'</p>':'')+(p.k&&graded?'<details class="bk-trans"'+(lang==="ko"?' translate="yes"':'')+'><summary>'+esc(transName(lang))+' 보기</summary><p'+EX(lang)+'>'+esc(p.k)+'</p></details>':'')+'</article>');
   const sub=quiz(lang,secKey,s.exercises,(si+1)+". "+s.name,s.passages,boxes,graded?{graded:true,start:offset+1}:{exam:true,start:offset+1}).replace('<ol class="bk-qs">','<ol class="bk-qs" start="'+(offset+1)+'">');
   offset+=s.exercises.length;return sub;
  }).join("");
