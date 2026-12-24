@@ -2637,4 +2637,9 @@ globalThis.POLYGLOT_I18N={"유형별 문제":"Practice by question type",
 "이어서 하기":"Keep going",
 "교재와 시험에서 틀린 문제, 단어 시험에서 틀린 단어가 복습 노트에 저절로 저장됩니다. 잊을 때쯤 다시 나오니 하루에 한 번 들러 보세요.":"Questions you miss in textbooks and tests, and words you miss in word tests, are saved to your review notes by themselves. They come back just before you would forget them, so stop by once a day.",
 "글자부터 처음이라면 여기서 시작하세요":"Start here if the letters are new to you",
-"아직 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.":"This has not loaded yet. Please check your internet connection."};
+"아직 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.":"This has not loaded yet. Please check your internet connection.",
+"모두 승인":"Approve all",
+"{0}명을 승인했습니다.":"{0} people approved.",
+"{0}명을 모두 승인할까요?":"Approve all {0}?",
+"{name}님을 승인했습니다.":"{name} has been approved.",
+"가입 신청한 순":"By date of request"};

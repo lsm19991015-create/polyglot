@@ -1065,6 +1065,9 @@ button.tag-class:hover{text-decoration:underline}
 .ks-quiz-end li span{color:var(--muted)}
 #kotoba-studio a.btn.primary{color:#fff}
 .wait-more p{color:var(--muted)}
+.ask-panel{border-color:color-mix(in srgb,var(--red) 45%,var(--line))}
+.ask-row{border-top:1px solid var(--line)}
+.ask-row small{color:var(--muted)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

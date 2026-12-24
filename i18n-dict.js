@@ -5055,4 +5055,9 @@ globalThis.POLYGLOT_I18N={
 "교재와 시험에서 틀린 문제, 단어 시험에서 틀린 단어가 복습 노트에 저절로 저장됩니다. 잊을 때쯤 다시 나오니 하루에 한 번 들러 보세요.": {"en": "Questions you miss in textbooks and tests, and words you miss in word tests, are saved to your review notes by themselves. They come back just before you would forget them, so stop by once a day.", "ja": "教材と試験で間違えた問題、単語テストで間違えた単語は、復習ノートに自動で保存されます。忘れる頃にまた出てくるので、一日に一度のぞいてみてください。", "zh": "教材和考试中做错的题、单词测试中答错的单词会自动保存到复习本。快要忘记时会再次出现，请每天看一次。"},
 "글자부터 처음이라면 여기서 시작하세요": {"en": "Start here if the letters are new to you", "ja": "文字から始める方はこちらから", "zh": "如果还不认识文字，请从这里开始"},
 "아직 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.": {"en": "This has not loaded yet. Please check your internet connection.", "ja": "まだ読み込めていません。インターネット接続を確認してください。", "zh": "尚未加载完成。请检查网络连接。"},
+"모두 승인": {"en": "Approve all", "ja": "すべて承認", "zh": "全部批准"},
+"{0}명을 승인했습니다.": {"en": "{0} people approved.", "ja": "{0}名を承認しました。", "zh": "已批准{0}人。"},
+"{0}명을 모두 승인할까요?": {"en": "Approve all {0}?", "ja": "{0}名をすべて承認しますか。", "zh": "要批准全部{0}人吗？"},
+"{name}님을 승인했습니다.": {"en": "{name} has been approved.", "ja": "{name}さんを承認しました。", "zh": "已批准{name}。"},
+"가입 신청한 순": {"en": "By date of request", "ja": "申請順", "zh": "按申请时间"},
 };
