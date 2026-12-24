@@ -52,7 +52,7 @@ let list=null,failed=false,tab="new",loadNo=0;
 function gather(members){
  const by={};
  for(const m of members)for(const [k,r] of Object.entries(m.reports||{})){if(!r?.q)continue;
-  const g=by[k]||(by[k]={k,who:[],t:0});g.who.push({id:m.id,name:m.name,...r,s:answerOf(r,m.handled?.[k])});if(r.t>g.t){g.t=r.t;g.r=r;}}
+  const g=by[k]||(by[k]={k,who:[],t:0});g.who.push({id:m.id,name:m.name,...r,s:answerOf(r,m.handled?.[k])});if(!g.r||r.t>g.t){g.t=r.t;g.r=r;}}
  return Object.values(by).map(g=>({...g,open:g.who.some(w=>!w.s)})).sort((a,b)=>b.who.length-a.who.length||b.t-a.t);
 }
 let asked=false;

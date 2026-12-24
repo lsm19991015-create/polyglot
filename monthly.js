@@ -47,7 +47,7 @@ async function load(){try{people=await PolyglotAccount.members();failed=false;}c
 const me=()=>({id:viewer.id,me:true,name:state.settings.name,groups:viewer.groups,study:state,levels:viewer.levels,homework:viewer.homework,talk:viewer.talk});
 function page(id,m){
  const now=todayKey().slice(0,7),own=!id||id==="me"||id===viewer.id;if(!own&&!staff())return home();m=/^\d{4}-(0[1-9]|1[0-2])$/.test(m||"")&&m<=now?m:now;
- const back='<div class="lx-top"><a href="#'+(own?"records":"admin")+'">'+ic("left",15)+(own?"나의 성장":"회원 관리")+'</a></div>';
+ const back='<div class="lx-top"><a href="#'+(own?"records":"admin")+'">'+ic("left",15)+(own?"나의 성장":viewer.role==="owner"?"회원 관리":"학생 레벨")+'</a></div>';
  if(!own&&!people){load();return back+pageHead("월간 학습 보고서","학생 기록을 불러오는 중입니다…");}
  const p=own?me():people.find(x=>x.id===id);if(!p)return back+pageHead("월간 학습 보고서",failed?"학생 기록을 불러오지 못했습니다.":"학생을 찾지 못했습니다.");
  shown={p,m};const to=x=>'#monthly/'+(own?"me":p.id)+'/'+x;

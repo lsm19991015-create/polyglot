@@ -70,6 +70,8 @@ const loading=t=>{const l=layout();if(l)l.innerHTML='<main id="main" class="spla
 const provider=u=>u?.providerData?.[0]?.providerId==="google.com"?"google":"password";
 /* Only the owner and, where the rules allow it, teachers may list the members: a teacher is known by their own record. */
 const ownerOf=(lists,snap)=>lists&&!(snap?.exists&&snap.data().teacher===true);
+/* The owner's own record says so, and teachers' lists leave it out. Only the owner may write that field. */
+const seen=(ref,m)=>ref.update({lastSeen:firebase.firestore.FieldValue.serverTimestamp(),...(admin&&m.owner!==true?{owner:true}:{})}).catch(()=>{});
 async function checkAdmin(){try{await db.collection("members").limit(1).get();return true;}catch(e){if(e?.code==="permission-denied")return false;throw e;}}
 /* ---------- opening from the device ----------
    A learner who has used this device before sees the site at once, from the copy kept here ("polyglot-me": who they are;
@@ -95,7 +97,7 @@ async function verify(u){
   if(!doc)throw Error("no record");
   user=u;admin=isAdmin;stateRef=db.collection("states").doc(u.uid);
   const v=viewerOf(u,m),was=JSON.stringify(current);Object.assign(current,v);remember(v);
-  ref.update({lastSeen:firebase.firestore.FieldValue.serverTimestamp()}).catch(()=>{});
+  seen(ref,m);
   lastSummary=doc.exists&&doc.data().summary||{};
   const text=doc.exists?doc.data().data||"{}":"",at=doc.exists?doc.data().updatedAt||0:0;let newer=false;
   if(text===firstText||!text||firstSync&&at===firstSync||!firstSync&&at<=firstTime){
@@ -128,7 +130,7 @@ async function enter(u){
   let m=snap.data();
   if(admin&&m.status!=="approved"){await ref.update({status:"approved"});m={...m,status:"approved"};}
   if(m.status!=="approved"){show(statusPanel(m));watch(ref,"approved");return;}
-  ref.update({lastSeen:firebase.firestore.FieldValue.serverTimestamp()}).catch(()=>{});
+  seen(ref,m);
   stateRef=mine;
   const saved=await loadState(record);
   watch(ref,"left");isReady();listen();
@@ -325,10 +327,25 @@ globalThis.PolyglotAccount={
   if(!part){recs.clear();recFull=now;recDb=db;}recAt=now;
   /* Of the practices of plus.js only the scores homework shows, not what learners wrote there. */
   const scores=p=>Object.fromEntries(Object.entries(p||{}).filter(([k])=>/^(kanji|sound|idiom|story)\//.test(k)));
+  /* A record is written by its learner, so it is not trusted here: marks that could become part of a page are taken out of
+     every name and value, and what a learner wrote in words (texts, reports; always shown escaped) is made sure to be words. */
+  const plain=v=>typeof v==="string"?v.replace(/[<>"`]/g,""):Array.isArray(v)?v.map(plain):v&&typeof v==="object"?Object.fromEntries(Object.entries(v).map(([k,x])=>[plain(k),plain(x)])):v;
+  const fields=v=>{const o=plain(v);return o&&typeof o==="object"&&!Array.isArray(o)?o:{};},word=t=>t==null?"":String(t);
+  /* rows: the entries that are records, each value of the kind it should be: n number, s words, l list, o fields. */
+  const kind={n:v=>Number.isFinite(+v)&&typeof v!=="object"?+v:0,s:v=>typeof v==="object"?"":word(v),l:v=>Array.isArray(v)?v:[],o:fields};
+  const shape=(r,is)=>{const o={...r};for(const k in is)if(o[k]!=null)o[k]=kind[is[k]](o[k]);else delete o[k];return o;};
+  const rows=(o,is)=>Object.fromEntries(Object.entries(fields(o)).filter(([,r])=>r&&typeof r==="object"&&!Array.isArray(r)).map(([k,r])=>[k,shape(r,is)]));
+  const values=(o,k)=>Object.fromEntries(Object.entries(fields(o)).map(([d,v])=>[d,kind[k](v)]));
+  const SCORE={s:"n",n:"n",b:"n",u:"n",d:"s",a:"l",h:"l"},scored=o=>Object.fromEntries(Object.entries(rows(o,SCORE)).map(([k,r])=>[k,{...r,d:r.d||"",s:r.s||0,...(r.h?{h:r.h.filter(x=>x&&typeof x==="object").map(x=>shape(x,SCORE))}:{}),...(r.a?{a:r.a.map(kind.l)}:{})}]));
+  const tests=o=>Object.fromEntries(Object.entries(fields(o)).filter(([,l])=>Array.isArray(l)).map(([k,l])=>[k,l.filter(r=>r&&typeof r==="object").map(r=>({d:"",t:0,n:1,total:0,max:1,a:{},...shape(r,{n:"n",d:"s",t:"n",total:"n",max:"n",grade:"n",a:"o"}),groups:kind.l(r.groups).filter(g=>g&&typeof g==="object").map(g=>({name:"",s:0,max:1,min:0,...shape(g,{name:"s",s:"n",max:"n",min:"n"})}))}))]));
+  const written=(o,is,f)=>Object.fromEntries(Object.entries(o&&typeof o==="object"?o:{}).filter(([,r])=>r&&typeof r==="object").map(([k,r])=>[plain(k),{...shape(fields(r),is),...f(r)}]));
   /* The parts of each learner's state the level table and level lock need: level tests and textbook progress. */
-  for(const d of ss.docs){const v=d.data(),old=recs.get(d.id);if(old&&old[2]===v.updatedAt)continue;let x={};try{x=JSON.parse(v.data||"{}");}catch{}
-   recs.set(d.id,[{lt:x.lt||{},book:x.book||{},lang:x.lang||{},studio:x.studio||{},drill:x.drill||{},plus:scores(x.plus),bank:x.bank||{},types:x.types||{},bookLast:x.bookLast||{},place:x.place||{},activity:x.activity||{},time:x.time||{},done:x.done||{},sent:x.sent||{},settings:{tz:x.settings?.tz},noticeSeen:x.noticeSeen?.at||0},x.reports||{},v.updatedAt||0,v.summary||null]);}
-  return ms.docs.map(d=>{const m=d.data(),[study,reports,,sum]=recs.get(d.id)||[];return {reports:reports||{},handled:m.reports||{},id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",teacher:m.teacher===true,provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sum,levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},...given(m),sent:study?.sent||{},noticeSeen:study?.noticeSeen||0,study:study||{lt:{},book:{},lang:{},studio:{},drill:{},bank:{},types:{},bookLast:{}}};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
+  for(const d of ss.docs){const v=d.data(),old=recs.get(d.id);if(old&&old[2]===v.updatedAt)continue;let x=null;try{x=JSON.parse(v.data||"{}");}catch{}if(!x||typeof x!=="object")x={};
+   recs.set(d.id,[{lt:tests(x.lt),book:scored(x.book),drill:scored(x.drill),plus:scores(scored(x.plus)),lang:rows(x.lang,{}),studio:fields(x.studio),bank:fields(x.bank),done:fields(x.done),
+     types:Object.fromEntries(Object.entries(rows(x.types,{})).map(([k,r])=>[k,values(r,"s")])),bookLast:rows(x.bookLast,{l:"s",no:"s"}),place:rows(x.place,{l:"s",d:"s",s:"n",n:"n",t:"n"}),activity:values(x.activity,"n"),time:values(x.time,"n"),
+     sent:written(x.sent,{l:"s"},r=>({l:kind.s(plain(r.l)),t:kind.s(r.t),n:kind.s(r.n),at:kind.n(r.at)})),settings:{tz:Number.isFinite(x.settings?.tz)?x.settings.tz:undefined},noticeSeen:kind.n(x.noticeSeen?.at||0)},
+    written(x.reports,{n:"n",a:"n",p:"n"},r=>({r:kind.s(plain(r.r)),q:kind.s(r.q),m:kind.s(r.m),e:kind.s(r.e),o:kind.l(r.o).map(kind.s),k:kind.l(r.k).map(kind.s),t:kind.n(r.t)})),v.updatedAt||0,v.summary?fields(v.summary):null]);}
+  return ms.docs.filter(d=>admin||d.data().owner!==true).map(d=>{const m=d.data(),[study,reports,,sum]=recs.get(d.id)||[];return {reports:reports||{},handled:m.reports||{},id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",teacher:m.teacher===true,provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sum,levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},...given(m),sent:study?.sent||{},noticeSeen:study?.noticeSeen||0,study:study||{lt:{},book:{},lang:{},studio:{},drill:{},bank:{},types:{},bookLast:{}}};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
  },
  async setStatus(id,to){await ready;await db.collection("members").doc(id).update({status:to});},
  /* One homework (homework.js) in the learner's member document; null removes it. */
