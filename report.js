@@ -55,9 +55,10 @@ function gather(members){
   const g=by[k]||(by[k]={k,who:[],t:0});g.who.push({id:m.id,name:m.name,...r,s:answerOf(r,m.handled?.[k])});if(r.t>g.t){g.t=r.t;g.r=r;}}
  return Object.values(by).map(g=>({...g,open:g.who.some(w=>!w.s)})).sort((a,b)=>b.who.length-a.who.length||b.t-a.t);
 }
+let asked=false;
 async function load(){
- const no=++loadNo;try{const l=gather(await PolyglotAccount.members());if(no!==loadNo)return;list=l;failed=false;}catch(e){console.warn(e);if(no!==loadNo)return;list=[];failed=true;}
- if(/^#reports/.test(location.hash))render(false);
+ asked=true;const no=++loadNo;try{const l=gather(await PolyglotAccount.members());if(no!==loadNo)return;list=l;failed=false;}catch(e){console.warn(e);if(no!==loadNo)return;list=[];failed=true;}
+ asked=false;if(/^#reports/.test(location.hash))render(false);
 }
 /* Where a question is, from its route: "HSK 3급 교재 · 복습 5 · 19번". */
 function place(r){
@@ -76,6 +77,7 @@ function entry(g){
 }
 function page(){
  if(viewer.role!=="owner")return home();
+ if(!list&&!asked)load();/* also when the page is opened directly or reloaded */
  const now=list?.filter(g=>g.open)||[],old=list?.filter(g=>!g.open)||[],show=tab==="new"?now:old;
  return '<div class="lx-top"><a href="#admin">'+ic("left",15)+'회원 관리</a></div>'+pageHead("신고된 문제","학습자가 알린 문제를 확인하고 처리합니다. 처리하면 신고한 사람에게도 표시됩니다.",now.length?'<button type="button" class="btn" data-rp-copy>'+ic("share",15)+'<span>목록 복사</span></button>':'')+
  (list?'<div class="tabbar rp-tabs">'+[["new","새 신고",now.length],["old","처리한 신고",old.length]].map(([k,t,n])=>'<button type="button" data-rp-tab="'+k+'" class="'+(tab===k?"on":"")+'" aria-pressed="'+(tab===k)+'">'+S(t)+' '+n+'</button>').join("")+'</div>'+
