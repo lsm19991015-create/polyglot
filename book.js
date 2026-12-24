@@ -303,6 +303,8 @@ function restore(key,t){
 }
 function testPage(lang,level,bk,t){
  const key=unitKey(lang,level,t.no);restore(key,t);const graded=submitted.has(key);
+ /* Opening the page starts nothing: the clock runs from "시험 시작". */
+ if(!graded&&!timers.has(key))return head(lang,level,t.title,"제한 시간 "+t.minutes+"분 · "+t.sections.reduce((n,s)=>n+s.exercises.length,0)+"문제",printTools(lang,level,t.no))+'<section class="panel lt-panel"><ul class="lt-list"><li>시작하면 타이머가 돌아가고, 시간이 끝나면 자동으로 제출됩니다.</li><li>중간에 닫아도 답과 남은 시간이 그대로 남아 이어서 풀 수 있습니다.</li><li>제출하면 채점하고 해설을 보여 드립니다.</li></ul><button type="button" class="btn primary" data-bk-begin="'+attr(key)+'"><span>시험 시작</span>'+ic("arrow",15)+'</button></section>'+nav(lang,level,bk,t.no);
  let offset=0;
  const sections=t.sections.map((s,si)=>{
   const secKey=key+"#"+si;
@@ -311,7 +313,7 @@ function testPage(lang,level,bk,t){
   offset+=s.exercises.length;return sub;
  }).join("");
  const total=offset;
- return head(lang,level,t.title,"들어오면 "+t.minutes+"분 타이머가 바로 시작됩니다. 다 풀고 제출하면 채점과 해설이 나옵니다. 시간이 끝나면 자동으로 제출됩니다.",printTools(lang,level,t.no))+glossRow(lang)+
+ return head(lang,level,t.title,graded?"번호를 누르면 그 문제의 해설로 이동합니다.":"다 풀고 제출하면 채점과 해설이 나옵니다. 시간이 끝나면 자동으로 제출됩니다.",printTools(lang,level,t.no))+glossRow(lang)+
  timerBox(key,t)+(graded?testSummary(key,t):'')+sections+
  (graded?'':'<div class="bk-submit-end"><button type="button" class="btn primary" data-bk-submit="'+attr(key)+'">제출하고 채점하기</button></div>')+nav(lang,level,bk,t.no);
 }
@@ -376,6 +378,8 @@ document.addEventListener("click",e=>{
   const y=window.scrollY;render(false);window.scrollTo(0,y);return;
  }
  const reset=e.target.closest("[data-bk-reset]");
+ const begin=e.target.closest("[data-bk-begin]");
+ if(begin){timers.set(begin.dataset.bkBegin,{start:Date.now()});render(true);return;}
  const re=e.target.closest("[data-bk-again]");
  if(re){const k=re.dataset.bkAgain,a=answers.get(k)||{},l=re.dataset.no.split(",");l.forEach(i=>delete a[i]);again.add(k);render(false);document.querySelectorAll("#bk-quiz .bk-q")[l[0]]?.scrollIntoView({block:"center"});return;}
  if(reset){again.delete(reset.dataset.bkReset);answers.delete(reset.dataset.bkReset);dropRun(reset.dataset.bkReset);const y=window.scrollY;render(false);window.scrollTo(0,y);return;}

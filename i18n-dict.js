@@ -5032,4 +5032,7 @@ globalThis.POLYGLOT_I18N={
 "받침 ㄴ / ㅇ / ㅁ":{"en": "Final ㄴ / ㅇ / ㅁ", "ja": "パッチム ㄴ / ㅇ / ㅁ", "zh": "收音 ㄴ / ㅇ / ㅁ"},
 "받침 ㄱ / ㄷ / ㅂ":{"en": "Final ㄱ / ㄷ / ㅂ", "ja": "パッチム ㄱ / ㄷ / ㅂ", "zh": "收音 ㄱ / ㄷ / ㅂ"},
 "받침이 없을 때 / ㄹ 받침":{"en": "No final / final ㄹ", "ja": "パッチムなし / ㄹパッチム", "zh": "无收音 / ㄹ收音"},
+"다 풀고 제출하면 채점과 해설이 나옵니다. 시간이 끝나면 자동으로 제출됩니다.": {"en": "Submit when you finish to see your score and explanations. The test is submitted automatically when time runs out.", "ja": "解き終わって提出すると、採点と解説が出ます。時間が終わると自動で提出されます。", "zh": "做完后提交即可查看评分和解析。时间结束时会自动提交。"},
+"중간에 닫아도 답과 남은 시간이 그대로 남아 이어서 풀 수 있습니다.": {"en": "You can close it at any time: your answers and the time left are kept.", "ja": "途中で閉じても、答えと残り時間はそのまま残り、続きから解けます。", "zh": "中途关闭也会保留答案和剩余时间，可以继续作答。"},
+"제출하면 채점하고 해설을 보여 드립니다.": {"en": "After you submit, you will see your score and explanations.", "ja": "提出すると採点し、解説を表示します。", "zh": "提交后会评分并显示解析。"},
 };
