@@ -352,3 +352,5 @@ body:has(.cheer) #status{bottom:calc(210px + var(--safe))}
 .dl-grid.one{grid-template-columns:minmax(0,1fr);margin-top:14px}
 /* Very narrow screens (small phones, enlarged display): nothing may push past the edge. */
 .rv-search input{min-width:0}.bk-table :is(th,td){overflow-wrap:anywhere}.sc-panel{min-width:0}
+@media(max-width:760px){.bk-summary>div{min-width:0;grid-template-columns:minmax(0,1fr)}.bk-summary .btn{max-width:100%;height:auto;white-space:normal;text-align:left;flex-wrap:wrap;gap:2px 8px}:root:is([data-size="1.25"],[data-size="1.4"]) .bk-summary .bk-art{display:none}.bank-size{flex-wrap:wrap}.bk-timer{gap:8px 10px}.rv-tools .tabbar :is(a,button){min-height:38px}}
+@media(max-width:340px){.bk-timer{flex-wrap:wrap}.bk-timer .bk-time{flex:1 1 100%}}
