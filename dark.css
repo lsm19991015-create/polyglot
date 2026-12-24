@@ -372,6 +372,10 @@ a.today-cell:hover{border-color:#454b52}
 .mp-lang i b{background:var(--green)}
 .mp-meta{color:var(--muted)}
 .acc-eye{border:0;background:none;color:var(--muted)}
+.acc-try{border-top:1px solid var(--line)}
+.acc-try a{border:1px solid var(--line);color:inherit;text-decoration:none}
+.acc-try a:hover{border-color:var(--accent)}
+.acc-try small{color:var(--muted)}
 /* book.css */
 .bk-crumbs{color:var(--muted)}
 .bk-crumbs a:hover{color:color-mix(in oklab,var(--red) 56%,#fff)}

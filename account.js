@@ -58,7 +58,20 @@ function loginPanel(){
 }
 function statusPanel(m){
  const info={pending:["가입 승인 대기 중","관리자가 신청을 확인하고 있습니다. 승인되면 이 화면이 자동으로 학습실로 바뀝니다."],declined:["가입 신청이 거절되었습니다","이용을 원하시면 학습실 관리자에게 문의해 주세요."],revoked:["현재 이용이 정지되었습니다","이용 재개는 학습실 관리자에게 문의해 주세요."]}[m.status]||["계정을 확인하는 중입니다",""];
- return '<h2>'+info[0]+'</h2><p class="acc-sub">'+h(m.name)+' · '+h(m.email||user?.email)+'</p><p>'+info[1]+'</p><div class="acc-actions"><button type="button" class="acc-secondary" data-acc="recheck">상태 다시 확인</button><button type="button" class="acc-link" data-acc="logout">다른 계정으로 로그인</button></div>';
+ return '<h2>'+info[0]+'</h2><p class="acc-sub">'+h(m.name)+' · '+h(m.email||user?.email)+'</p><p>'+info[1]+'</p><div class="acc-actions"><button type="button" class="acc-secondary" data-acc="recheck">상태 다시 확인</button><button type="button" class="acc-link" data-acc="logout">다른 계정으로 로그인</button></div>'+(m.status==="pending"?tryPanel():"");
+}
+/* While waiting for the approval: the first unit of each language. The app runs with viewer.trial, which opens nothing else
+   (app.js) and keeps the record on this device only; the first sign-in after the approval takes it over (loadState). */
+const FIRST=[["ja","N5","일본어"],["ko","TOPIK1","한국어"],["en","A1","영어"],["zh","HSK1","중국어"]],
+ tryRoute=r=>FIRST.some(([c,l])=>r==="book/"+c+"/"+l+"/1");
+function tryPanel(){
+ return '<section class="acc-try"><h3>기다리는 동안 첫 과를 공부해 보세요</h3><p class="acc-sub">여기서 공부한 기록은 승인된 뒤에도 그대로 이어집니다.</p><div>'+FIRST.map(([c,l,n])=>{const k=c+"/"+l,done=current?.trial&&state.book?.[k+"/1"];
+  return '<a href="#book/'+k+'/1"><strong>'+n+'</strong><small>'+(done?"학습 완료":"1과")+'</small></a>';}).join("")+'</div></section>';
+}
+let waits=null;
+function tryOut(u,m){
+ waits=m;if(started){show(statusPanel(m));return;}
+ started=true;current={...viewerOf(u,m),role:"member",trial:true};onReady({viewer:current,saved:kept(u.uid)?.data||{}});
 }
 function applyPanel(){
  return '<h2>가입 신청</h2><p class="acc-sub">'+h(user.email)+' 계정으로 신청합니다. 관리자가 이름과 이메일을 확인한 뒤 승인합니다.</p><form id="acc-apply"><label class="acc-field">이름<input id="acc-name" type="text" required maxlength="50" autocomplete="name" value="'+h(user.displayName||"")+'"></label><p id="acc-note" class="acc-note" hidden></p><button class="acc-primary">가입 신청하기</button></form><div class="acc-actions"><button type="button" class="acc-link" data-acc="logout">다른 계정으로 로그인</button></div>';
@@ -134,6 +147,8 @@ async function verify(u){
 }
 async function enter(u){
  if(user?.kept){if(user.uid===u.uid){verify(u);return;}forget();location.reload();return;}
+ /* Approved (or declined) while the first unit is open. */
+ if(current?.trial){try{flush();sessionStorage.setItem("polyglot-joined","1");}catch{}location.reload();return;}
  user=u;loading("계정을 확인하는 중입니다…");const ears=[];
  try{
   const ref=db.collection("members").doc(u.uid),mine=db.collection("states").doc(u.uid);
@@ -149,14 +164,14 @@ async function enter(u){
   }
   let m=snap.data();
   if(admin&&m.status!=="approved"){await ref.update({status:"approved"});m={...m,status:"approved"};}
-  if(m.status!=="approved"){show(statusPanel(m));watch(ref,"approved");return;}
+  if(m.status!=="approved"){m.status==="pending"?tryOut(u,m):show(statusPanel(m));watch(ref,"approved");return;}
   seen(ref,m);
   stateRef=mine;
   const saved=await loadState(record);
   watch(ref,"left",me);isReady();listen(own);
   /* role: owner (the admin), teacher (a member the admin gave teacher rights: teacher prints and answer keys) or member. */
   const viewer=viewerOf(u,m);current=viewer;remember(viewer);
-  if(!started){started=true;onReady({viewer,saved});}else location.reload();
+  if(!started){started=true;onReady({viewer,saved});try{if(sessionStorage.getItem("polyglot-joined")){sessionStorage.removeItem("polyglot-joined");toast("가입이 승인되었습니다. 이제 모든 학습을 이용할 수 있습니다.");}}catch{}}else location.reload();
  }catch(e){console.warn(e);ears.forEach(x=>x.stop());show('<h2>학습실을 열지 못했습니다</h2><p>'+h(msg(e))+'</p><div class="acc-actions"><button type="button" class="acc-secondary" data-acc="recheck">다시 시도</button><button type="button" class="acc-link" data-acc="logout">로그아웃</button></div>');}
 }
 /* What teachers and the admin leave for a learner: corrected texts (fix.js), a notice and classes (classes.js), comments
@@ -166,7 +181,7 @@ const given=m=>({fixes:m?.fixes||{},notice:m?.notice||null,groups:m?.groups||[],
 let current=null;
 /* Teacher rights given or taken by the admin apply at once, without reloading. */
 function watch(ref,kind,ear){
- unwatch?.();const heard=s=>{const d=s.data(),st=d?.status;if(kind==="approved"&&st==="approved")enter(user);if(kind==="left"&&st!=="approved"){forget();location.reload();}
+ unwatch?.();const heard=s=>{const d=s.data(),st=d?.status;if(kind==="approved"&&(st==="approved"||current?.trial&&st&&st!=="pending"))enter(user);if(kind==="left"&&st!=="approved"){forget();location.reload();}
   if(kind==="left"&&st==="approved"&&current&&current.role!=="owner")current.role=d?.teacher===true?"teacher":"member";
   /* Levels opened by the admin (members/{uid}.levels) apply at once. */
   /* Homework given or removed by a teacher shows up at once. */
@@ -322,6 +337,7 @@ function connect(){
  isOpened();
 }
 globalThis.PolyglotAccount={
+ tryRoute,waiting(){show(statusPanel(waits));},
  /* The size of the learner's record on the server in bytes; it can not be larger than 1 MB there. */
  size(){if(sized[0]!==syncText)sized=[syncText,syncText.length<3e5?syncText.length:new Blob([syncText]).size];return sized[1];},
  /* The next members() reads everything again. */

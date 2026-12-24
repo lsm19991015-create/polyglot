@@ -15,7 +15,7 @@ const answer=(r,fixes,k)=>{const f=fixes?.[ID+k];return r&&f?.t&&f.at>=r.at?f:nu
 const about=new Map();
 const label=k=>{const r=mine()[k];return !r?"질문하기":answer(r,viewer.fixes,k)?"답변 보기":"질문했습니다";};
 function button(k,x){
- if(viewer?.role!=="member")return "";about.set(k,x);if(about.size>400)about.delete(about.keys().next().value);
+ if(viewer?.role!=="member"||viewer.trial)return "";about.set(k,x);if(about.size>400)about.delete(about.keys().next().value);
  return '<button type="button" class="rp qa'+(mine()[k]?" on":"")+'" data-qa="'+attr(k)+'">'+ic("chat",13)+S(label(k))+'</button>';
 }
 /* ---------- one question, as both sides see it ---------- */

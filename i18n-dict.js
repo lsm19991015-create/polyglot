@@ -5128,4 +5128,9 @@ globalThis.POLYGLOT_I18N={
 "학생이 문제나 문법 옆의 '질문하기'로 보낸 질문이 학생 질문에 모입니다. 답을 보내면 학생의 홈에 바로 알려 줍니다.": {"en": "Questions sent with \"Ask\" beside a question or grammar point are gathered under Questions from learners. When you answer, the learner is told on their home page.", "ja": "学生が「質問する」で送った質問は「学生の質問」に集まります。回答すると学生のホームにすぐ表示されます。", "zh": "学生通过“提问”发送的问题会汇集在“学生提问”中。回答后会立即显示在学生的主页。"},
 "모르는 것을 선생님께 물어보고 싶습니다.": {"en": "I want to ask my teacher something.", "ja": "分からないことを先生に質問したいです。", "zh": "我想向老师提问。"},
 "답을 고른 뒤 문제 아래의 '질문하기'나 문법 설명 아래의 '질문하기'를 누르세요. 답이 오면 홈에 나타납니다.": {"en": "After answering, press \"Ask\" under the question, or \"Ask\" under a grammar point. The answer will appear on your home page.", "ja": "答えを選んだ後、問題の下か文法説明の下の「質問する」を押してください。回答が届くとホームに表示されます。", "zh": "作答后点击题目下方或语法说明下方的“提问”。收到回答后会显示在主页。"},
+"기다리는 동안 첫 과를 공부해 보세요": {"en": "Study the first unit while you wait", "ja": "待っている間に第1課を学んでみましょう", "zh": "等待期间，先学第一课吧"},
+"여기서 공부한 기록은 승인된 뒤에도 그대로 이어집니다.": {"en": "What you study here carries over once you are approved.", "ja": "ここでの学習記録は、承認後もそのまま引き継がれます。", "zh": "在这里的学习记录在批准后会继续保留。"},
+"가입이 승인되었습니다. 이제 모든 학습을 이용할 수 있습니다.": {"en": "Your sign-up has been approved. Everything is now open to you.", "ja": "登録が承認されました。すべての学習を利用できます。", "zh": "注册已获批准，现在可以使用全部学习内容。"},
+"학습 완료": {"en": "Completed", "ja": "学習完了", "zh": "学习完成"},
+"1과": {"en": "Unit 1", "ja": "第1課", "zh": "第1课"},
 };

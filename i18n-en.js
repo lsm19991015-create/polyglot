@@ -2710,4 +2710,9 @@ globalThis.POLYGLOT_I18N={"유형별 문제":"Practice by question type",
 "학생의 질문에 답하려면?":"How do I answer learners' questions?",
 "학생이 문제나 문법 옆의 '질문하기'로 보낸 질문이 학생 질문에 모입니다. 답을 보내면 학생의 홈에 바로 알려 줍니다.":"Questions sent with \"Ask\" beside a question or grammar point are gathered under Questions from learners. When you answer, the learner is told on their home page.",
 "모르는 것을 선생님께 물어보고 싶습니다.":"I want to ask my teacher something.",
-"답을 고른 뒤 문제 아래의 '질문하기'나 문법 설명 아래의 '질문하기'를 누르세요. 답이 오면 홈에 나타납니다.":"After answering, press \"Ask\" under the question, or \"Ask\" under a grammar point. The answer will appear on your home page."};
+"답을 고른 뒤 문제 아래의 '질문하기'나 문법 설명 아래의 '질문하기'를 누르세요. 답이 오면 홈에 나타납니다.":"After answering, press \"Ask\" under the question, or \"Ask\" under a grammar point. The answer will appear on your home page.",
+"기다리는 동안 첫 과를 공부해 보세요":"Study the first unit while you wait",
+"여기서 공부한 기록은 승인된 뒤에도 그대로 이어집니다.":"What you study here carries over once you are approved.",
+"가입이 승인되었습니다. 이제 모든 학습을 이용할 수 있습니다.":"Your sign-up has been approved. Everything is now open to you.",
+"학습 완료":"Completed",
+"1과":"Unit 1"};

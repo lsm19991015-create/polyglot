@@ -25,6 +25,8 @@ addEventListener("online",()=>setTimeout(()=>{if(waitFor?.isConnected||document.
 function render(scroll=true){
  if(!viewer)return;
  const route=(location.hash.slice(1)||"home").replace(/^\//,""),[page,a,b,c]=route.split("/");
+ /* Not approved yet: the waiting page and the first units, nothing else (account.js). */
+ if(viewer.trial&&!PolyglotAccount.tryRoute(route)){if(route!=="home"){location.replace("#home");return;}currentRoute=route;stopSpeech();PolyglotAccount.waiting();return;}
  /* An address without its language, or with an unknown one: the language being studied. */
  if(/^(book|bank|words|dictation|speaking|grammar|kanji|read|write|oral|story|idiom|sound|listen|view|lt|place|script|practice)$/.test(page)&&!LANG_CODES.includes(a)){location.replace("#"+page+"/"+currentLang(""));return;}
  if(currentRoute!==route){if(document.querySelector("#status.show:not(.act)")&&currentRoute&&Date.now()-toastAt>700)document.querySelector("#status").classList.remove("show");if(!route.startsWith("lesson/"))currentKey="";if(page!=="review")reviewRun=null;courseFilter="all";stopSpeech();}
