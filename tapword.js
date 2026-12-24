@@ -5,7 +5,7 @@
    entry: Korean endings and particles are checked against the forms an entry can take, not guessed from its beginning. */
 (()=>{
 const B=()=>globalThis.PolyglotBook,ATTR={ja:"ja",ko:"ko",en:"en",zh:"zh-CN"};
-const WHERE=".bk-lines .bk-t,.bk-examples .bk-t,.bk-unit .bk-passage p[lang],.pl-text p[lang],.lx-line .lx-t,.lx-sample .lx-t,.ks-dialogue [lang],.ks-paragraph [lang],.example-row .jp,.sample-box .sample";
+const WHERE=".bk-lines .bk-t,.bk-examples .bk-t,.bk-unit .bk-passage p[lang],.pl-text p[lang],.lx-line .lx-t,.lx-sample .lx-t,.ks-dialogue [lang],.ks-paragraph [lang],.rl-doc p[lang],.br-talk div>[lang]:first-child,.bk-lines .grow>[lang]:first-child,.nr-list p[lang],.dr-ex[lang],.example-row .jp,.sample-box .sample";
 /* ---------- Korean forms ---------- */
 const HAN=c=>{const n=c.charCodeAt(0)-0xac00;return n>=0&&n<11172?[Math.floor(n/588),Math.floor(n%588/28),n%28]:null;},SYL=(l,v,t)=>String.fromCharCode(0xac00+l*588+v*28+t);
 const A=0,AE=1,EO=4,E_=5,YEO=6,O=8,WA=9,WAE=10,OE=11,U=13,WO=14,EU=18,I=20,T_N=4,T_D=7,T_L=8,T_B=17,T_S=19,T_SS=20;

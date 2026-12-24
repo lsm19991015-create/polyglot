@@ -127,9 +127,16 @@ const size=()=>state.settings.bankN===20?20:10;
 /* Kept in memory, so leaving the page and coming back finds it as it was. */
 const runs=new Map();
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+/* A little of everything, about twelve questions in the order of the exam: one group of each type in turn, those not yet answered right first. */
+function mixed(lang,list,of){
+ const by=TYPES[lang].map(([t])=>{const p=shuffle(list.filter(g=>g.type===t&&g.items.length<5));return [...p.filter(g=>of(g).some(v=>v<2)),...p.filter(g=>!of(g).some(v=>v<2))];}),out=new Set();let c=0;
+ for(let turn=0;turn<6&&c<12;turn++)for(const i of shuffle(by.map((_,i)=>i))){const g=by[i][turn];if(!g||c>=12||c&&c+g.items.length>14)continue;out.add(g);c+=g.items.length;}
+ return by.flat().filter(g=>out.has(g));
+}
 /* Questions not seen or missed come first, in random order; those answered right fill up the rest. */
 function pick(lang,level,list,type,wrong){
- const n=size(),of=g=>g.items.map(it=>mark(lang,level,it));
+ const of=g=>g.items.map(it=>mark(lang,level,it));
+ if(type==="mix")return mixed(lang,list,of);const n=size();
  let pool=shuffle(list.filter(g=>g.type===type&&(!wrong||of(g).includes(1))));
  if(!wrong)pool=[...pool.filter(g=>of(g).some(v=>v<2)),...pool.filter(g=>!of(g).some(v=>v<2))];
  const out=[];let c=0;for(const g of pool){if(c>=n)break;if(c&&c+g.items.length>n+2)continue;out.push(g);c+=g.items.length;}
@@ -137,7 +144,7 @@ function pick(lang,level,list,type,wrong){
 }
 
 /* ---------- pages ---------- */
-const nameOf=(lang,type)=>TYPES[lang].find(t=>t[0]===type)?.[1]||"";
+const nameOf=(lang,type)=>type==="mix"?"10분 모의고사":TYPES[lang].find(t=>t[0]===type)?.[1]||"";
 const levelName=(lang,l)=>(lang==="ko"?"TOPIK ":lang==="en"?"TOEIC ":lang==="ja"?"JLPT ":"")+B().label(lang,l);
 const isOpen=(lang,l)=>!globalThis.PolyglotLock||PolyglotLock.free(lang,B().levels(lang).indexOf(l));
 function levelFor(lang,level){
@@ -184,7 +191,7 @@ function round(lang,level,type,wrong){
  const body=run.gs.map(g=>{const from=no,done=g.items.every((_,i)=>run.a[from+i]!=null);
   return (g.text?'<li class="bk-passage-box bank-text"'+NT(lang)+'>'+(g.text.title?'<h3 class="bk-rtitle" lang="'+ATTR[lang]+'">'+esc(g.text.title)+'</h3>':'')+'<div class="bk-passage">'+g.text.t.split(/\n+/).map(p=>'<p lang="'+ATTR[lang]+'">'+esc(p)+'</p>').join("")+'</div>'+
    (done&&g.text.k?'<details class="bk-trans"><summary>해석 보기</summary>'+g.text.k.split(/\n+/).map(p=>'<p'+glossAttr(lang)+' translate="yes">'+esc(p)+'</p>').join("")+'</details>':'')+'</li>':'')+g.items.map(it=>question(lang,level,g,it,++no,run)).join("");}).join("");
- return pageHead(title,wrong?"전에 틀린 문제만 다시 풉니다.":TYPES[lang].find(t=>t[0]===type)[2])+""+
+ return pageHead(title,wrong?"전에 틀린 문제만 다시 풉니다.":type==="mix"?"듣기, 문법, 단어, 읽기를 섞어 짧게 풉니다.":TYPES[lang].find(t=>t[0]===type)[2])+""+
   '<section class="panel bk-sec bk-quiz"><div class="bk-sec-head"><h2>'+ic("pen",18)+S(wrong?"틀린 문제":"문제")+'</h2><span class="bk-score">'+(end?right+' / '+items.length+'점':count+' / '+items.length+' 풀이')+'</span></div><ol class="bk-qs">'+body+'</ol>'+
   (end?'<div class="bk-result"><b>'+items.length+'문제 중 '+right+'개를 맞혔습니다.</b><span class="bank-end"><a class="btn" href="#bank/'+lang+'/'+level+'">유형 목록</a><button type="button" class="btn primary" data-bank-next="'+attr(key)+'">'+S(wrong?"남은 틀린 문제 풀기":"다음 문제 풀기")+ic("arrow",15)+'</button></span></div>':'')+'</section>';
 }
@@ -193,7 +200,7 @@ function page(lang,level,type,sub){
  const lv=levelFor(lang,level),lock=viewer?.role==="member"&&globalThis.PolyglotLock&&!PolyglotLock.given()?PolyglotLock.check("book/"+lang+"/"+lv):null;
  if(lock)return lock;
  const m=state.settings.toolLevel||(state.settings.toolLevel={});if(m[lang]!==lv){m[lang]=lv;persist();}
- return type&&TYPES[lang].some(t=>t[0]===type)?round(lang,lv,type,sub==="wrong"):home(lang,lv);
+ return type==="mix"||type&&TYPES[lang].some(t=>t[0]===type)?round(lang,lv,type,sub==="wrong"):home(lang,lv);
 }
 
 /* ---------- weak types of a test just taken ---------- */
@@ -205,7 +212,7 @@ function weak(lang,level,sections,a,raw=sections){
  return list.length?'<div class="bank-weak"><b>약한 유형</b>'+list.map(([k,t])=>'<a class="btn" href="#bank/'+lang+'/'+(level||"-")+'/'+k+'">'+S(nameOf(lang,k))+' <em>'+t.ok+' / '+t.n+'</em></a>').join("")+'</div>':"";
 }
 /* The way in from the level test page. */
-const entry=lang=>TYPES[lang]&&B()?.available(lang).length?'<section class="panel lt-panel"><h2>유형별 연습</h2><div class="lv-list"><a class="lv-row" href="#bank/'+lang+'"><span class="lv-row-icon">'+ic("list",18)+'</span><span class="grow"><b>유형별 문제</b><small>약한 유형만 골라 10문제씩 풉니다.</small></span>'+ic("chev",15)+'</a></div></section>':"";
+const entry=lang=>TYPES[lang]&&B()?.available(lang).length?'<section class="panel lt-panel"><h2>유형별 연습</h2><div class="lv-list"><a class="lv-row" href="#bank/'+lang+'"><span class="lv-row-icon">'+ic("list",18)+'</span><span class="grow"><b>유형별 문제</b><small>약한 유형만 골라 10문제씩 풉니다.</small></span>'+ic("chev",15)+'</a><a class="lv-row" href="#bank/'+lang+'/-/mix"><span class="lv-row-icon">'+ic("clock",18)+'</span><span class="grow"><b>10분 모의고사</b><small>듣기, 문법, 단어, 읽기를 섞은 짧은 시험입니다.</small></span>'+ic("chev",15)+'</a>'+(globalThis.PolyglotMore?.has("note",lang)?'<a class="lv-row" href="#note/'+lang+'"><span class="lv-row-icon">'+ic("book",18)+'</span><span class="grow"><b>시험 직전 요약 노트</b><small>핵심 문형, 함정, 시간 배분을 인쇄용으로 모았습니다.</small></span>'+ic("chev",15)+'</a>':'')+'</div></section>':"";
 
 /* ---------- actions ---------- */
 function current(){const [p,lang,level,type,sub]=location.hash.slice(1).split("/");if(p!=="bank")return null;const lv=levelFor(lang,level),key=[lang,lv,type,...(sub==="wrong"?["wrong"]:[])].join("/");return {lang,level:lv,key,run:runs.get(key)};}
@@ -221,7 +228,7 @@ document.addEventListener("click",e=>{
  const i=Number(p.dataset.bankPick),{g,it}=flat[i]||{};if(!it||c.run.a[i]!=null)return;
  const j=Number(p.dataset.bankOpt),ok=j===it.x.answer,lt=it.src[0]==="e";c.run.a[i]=j;keep(c.lang,c.level,it,ok);count(c.lang,c.level,g.type,ok);
  if(!ok)globalThis.PolyglotWrong?.add(c.lang,lt?"lt/"+c.lang+"/"+ltId(c.lang,c.level)+"/r"+it.src.slice(1):"book/"+c.lang+"/"+c.level+"/"+it.src,it.no,it.x,g.text?.t||"",j);
- if(flat.every((_,k)=>c.run.a[k]!=null)){const key="bank/"+c.lang+"/"+c.level+"/"+g.type,s=Math.round(100*flat.filter(({it},k)=>c.run.a[k]===it.x.answer).length/flat.length);(state.drill||(state.drill={}))[key]={s,d:todayKey()};activity();}else persist();
+ if(flat.every((_,k)=>c.run.a[k]!=null)){const key="bank/"+c.lang+"/"+c.level+"/"+c.key.split("/")[2],s=Math.round(100*flat.filter(({it},k)=>c.run.a[k]===it.x.answer).length/flat.length);(state.drill||(state.drill={}))[key]={s,d:todayKey()};activity();}else persist();
  render(false);
 });
 globalThis.PolyglotBank={page,entry,weak,note,weakTypes,nameOf,kind,groups,TYPES};

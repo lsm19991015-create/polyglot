@@ -2,7 +2,9 @@
 /* node plus/build.cjs - plus-index.js: what the practices hold, so homework (homework.js) can list and name them
    without loading their data: how many characters a level has, the sound pairs, the stories and writing tasks with their levels.
    Run it after changing kanji/, drill/sound-*.json or plus/story-*.json, plus/write-*.json. */
-const fs=require("fs"),path=require("path"),ROOT=path.join(__dirname,".."),read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,f),"utf8")),out={kanji:{},sound:{},story:{},write:{}};
+const fs=require("fs"),path=require("path"),ROOT=path.join(__dirname,".."),read=f=>JSON.parse(fs.readFileSync(path.join(ROOT,f),"utf8")),out={kanji:{},sound:{},story:{},more:{},write:{}};
+/* more.js shows a kind only where its file exists. */
+for(const k of ["real","msg","branch","job","trap","near","onom","note"])out.more[k]=["ja","ko","en","zh"].filter(l=>fs.existsSync(path.join(__dirname,k+"-"+l+".json")));
 for(const l of ["ja","ko","en","zh"]){
  out.sound[l]=read("drill/sound-"+l+".json").map(x=>x.t);
  out.story[l]=read("plus/story-"+l+".json").map(s=>[s.l,s.id,s.eps.length,s.t]);

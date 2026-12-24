@@ -723,6 +723,36 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#1e2329)}
 .tl-more-words small{color:var(--muted)}
 #main .tl-now h2.micro{border:0;color:var(--muted)}
 #main .tl-now .lesson-row{border-top:0}
+.rl-doc{border:1px solid var(--line);background:var(--paper);box-shadow:0 2px 10px #00000025}
+.rl-doc .kv{border-bottom:1px dashed var(--line)}
+.rl-doc .kv span{color:var(--muted)}
+.rl-doc .im{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.rl-doc .sm{color:var(--muted)}
+.rl-doc th,.rl-doc td{border:1px solid var(--line)}
+.rl-doc th{background:rgba(127,127,127,.08)}
+.rl-sms h3{color:var(--muted)}
+.rl-sms .in{background:rgba(127,127,127,.13)}
+.rl-sms .me{background:rgba(79,140,103,.2)}
+.rl-receipt{border-style:dashed}
+.rl-notice,.rl-ad{border-top:5px solid var(--course-color,var(--red))}
+.br-talk .br-in>b{color:var(--muted)}
+.br-talk li>div{background:rgba(127,127,127,.11)}
+.br-talk li>div small{color:var(--muted)}
+.br-talk .br-me>div{background:rgba(79,140,103,.18)}
+.br-talk .br-why{color:var(--muted)}
+.br-why.good svg{color:color-mix(in oklab,var(--green) 56%,#fff)}
+.br-why.bad svg,.br-why.bad{color:color-mix(in oklab,var(--wrong) 56%,#fff)}
+.br-ask{border-top:1px solid var(--line)}
+.br-end{border-top:1px solid var(--line)}
+.tr-bad{color:var(--muted)}
+.tr-bad span{text-decoration:line-through;text-decoration-color:color-mix(in oklab,var(--wrong) 56%,#fff)}
+.tr-bad svg{color:color-mix(in oklab,var(--wrong) 56%,#fff)}
+.tr-good svg{color:color-mix(in oklab,var(--green) 56%,#fff)}
+.nr-list li{border:1px solid var(--line)}
+.nt-g li{border-bottom:1px solid var(--line)}
+.nt-g li small{color:var(--muted)}
+.nt-r li{border-bottom:1px solid var(--line)}
+.nt-c svg{color:color-mix(in oklab,var(--green) 56%,#fff)}
 /* ux.css */
 :root{--tabs:60px;--safe:env(safe-area-inset-bottom,0px);--bg:#15191d;--paper:#1e2328;--line:#343b41;--sidebar:212px}
 .pg-print-btn{color:var(--muted)}
