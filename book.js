@@ -221,7 +221,12 @@ function unitPage(lang,level,bk,u){
    again, so a lecture keeps playing (in its small window) while the learner reads on. */
 const STEPS=["grammar","vocab","dialogue","reading","quiz"],STEP_NAME={lecture:"강의",grammar:"문법",vocab:"단어",dialogue:"대화",reading:"읽기",quiz:"문제"};
 let unitStep={key:"",at:""};
-function stepOf(key,first){if(unitStep.key!==key)unitStep={key,at:first};return unitStep.at;}
+/* The step a unit was left at comes back, also on another day or device; a finished unit opens from its beginning. */
+function stepOf(key,first){
+ if(unitStep.key!==key){const [lang,l,no]=key.split("/"),v=state.bookLast?.[lang],s=v?.l===l&&v.no===no&&!store()[key]?v.s:"";unitStep={key,at:s&&(STEPS.includes(s)||s===first)?s:first};}
+ return unitStep.at;
+}
+function keepStep(id){const [lang,l,no]=unitStep.key.split("/"),v=state.bookLast?.[lang];if(v?.l===l&&v.no===no&&v.s!==id){v.s=id;persist();}}
 function nextHref(lang,level,bk,no){const list=bk.outline.flatMap((o,i)=>(i+1)%10===0?[String(o.no),"r"+(i+1)/10]:[String(o.no)]).filter(s=>s[0]==="r"?bk.reviews.some(r=>r.no===s):bk.units.some(u=>String(u.no)===s)),n=list[list.indexOf(String(no))+1];return "book/"+lang+"/"+level+(n?"/"+n:"");}
 function stepFoot(at,lecture,next){
  const all=(lecture?["lecture"]:[]).concat(STEPS),i=all.indexOf(at),last=i===all.length-1,no=next.split("/")[3];
@@ -231,7 +236,7 @@ function stepFoot(at,lecture,next){
 /* Shows one step of the open unit; false when the page has no such step. */
 function step(id){
  const root=document.querySelector(".bk-steps"),to=root&&document.getElementById("bk-"+id);if(!to?.classList.contains("bk-sec"))return false;
- unitStep.at=id;root.querySelectorAll(".bk-sec").forEach(x=>{x.classList.toggle("at",x===to);x.classList.toggle("moved",x===to);});
+ unitStep.at=id;keepStep(id);root.querySelectorAll(".bk-sec").forEach(x=>{x.classList.toggle("at",x===to);x.classList.toggle("moved",x===to);});
  root.querySelectorAll(".bk-jump a").forEach(a=>{const on=a.dataset.bkJump==="bk-"+id;a.classList.toggle("on",on);if(on){a.setAttribute("aria-current","step");a.parentElement.scrollLeft=a.offsetLeft-60;}else a.removeAttribute("aria-current");});
  const foot=document.querySelector(".study-foot");if(foot)foot.innerHTML=stepFoot(id,!!document.getElementById("bk-lecture"),root.dataset.bkNext);
  window.scrollTo(0,0);return true;
