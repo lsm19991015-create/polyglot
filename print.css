@@ -72,3 +72,5 @@
  .pr-screen #kotoba-studio{display:block!important}
  .pr-screen .ks-hero{background:#fff!important;border:0!important;padding:0!important;display:block!important}
 }
+/* Summary notes (more.js): two pages, no line cut in half */
+@media print{.pp-screen .nt-page{gap:8px}.pp-screen .nt-page .panel{padding:12px 16px}.pp-screen .nt-g li,.pp-screen .nt-r li,.pp-screen .nt-time tr{break-inside:avoid;padding-block:5px}.pp-screen .nt-time td,.pp-screen .nt-time th{padding:5px 9px}}

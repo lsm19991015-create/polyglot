@@ -10,12 +10,12 @@
    Locked: the textbook, JLPT course, scene-lesson level track and level test of every level above the open one.
    Tools (script basics, words, dialogues, long readings, review notes, travel/daily/business tracks) stay open. */
 (()=>{
-const LEVELS={ja:["N5","N4","N3","N2","N1"],ko:["TOPIK1","TOPIK2","TOPIK3","TOPIK4","TOPIK5","TOPIK6"],en:["A1","A2","B1","B2","C1"],zh:["HSK1","HSK2","HSK3","HSK4","HSK5","HSK6"]};
+const LEVELS={ja:["N5","N4","N3","N2","N1"],ko:["TOPIK1","TOPIK2","TOPIK3","TOPIK4","TOPIK5","TOPIK6"],en:["A1","A2","B1","B2","C1",...(globalThis.PolyglotBookIndex?.["en/C2"]?["C2"]:[])],zh:["HSK1","HSK2","HSK3","HSK4","HSK5","HSK6"]};
 const LT=()=>globalThis.PolyglotLT,B=()=>globalThis.PolyglotBook;
 const name=(lang,i)=>B()?B().label(lang,LEVELS[lang][i]):LEVELS[lang][i];
 /* The level test that judges level i, and whether that test was passed at level i. */
 /* Korean: the one-grade test L1–L6 once it is published, else TOPIK I or II. Either one opens the next level. */
-const topik=i=>i<2?"I":"II",gradeTest=i=>"L"+(i+1),TOEIC=[300,450,600,750,900];
+const topik=i=>i<2?"I":"II",gradeTest=i=>"L"+(i+1),TOEIC=[300,450,600,750,900,950];
 const testFor=(lang,i)=>lang==="zh"&&(LT()?.tests("zh")||[]).some(t=>t.id==="H"+(i+1))?"H"+(i+1):lang!=="ko"?LEVELS[lang][i]:(LT()?.tests("ko")||[]).some(t=>t.id===gradeTest(i))?gradeTest(i):topik(i);
 function passed(lang,i,st){
  const res=id=>LT()?.results(lang,id,st)||[];

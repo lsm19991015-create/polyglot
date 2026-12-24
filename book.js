@@ -8,11 +8,11 @@
 const BOOKS={
  ja:{exam:"JLPT",levels:["N5","N4","N3","N2","N1"],attr:"ja",trans:"한국어 해석"},
  ko:{exam:"TOPIK",levels:["TOPIK1","TOPIK2","TOPIK3","TOPIK4","TOPIK5","TOPIK6"],attr:"ko",trans:"English"},
- en:{exam:"TOEIC",levels:["A1","A2","B1","B2","C1"],attr:"en",trans:"한국어 해석"},
+ en:{exam:"TOEIC",levels:["A1","A2","B1","B2","C1",...(globalThis.PolyglotBookIndex?.["en/C2"]?["C2"]:[])],attr:"en",trans:"한국어 해석"},
  zh:{exam:"HSK",levels:["HSK1","HSK2","HSK3","HSK4","HSK5","HSK6"],attr:"zh-CN",trans:"한국어 해석"}
 };
-/* English books are TOEIC books by target score; their internal level codes stay A1–C1 (shared with the CEFR courses and the level lock). */
-const TOEIC={A1:"300",A2:"450",B1:"600",B2:"750",C1:"900"};
+/* English books are TOEIC books by target score; their internal level codes stay A1–C1 and C2 for 990 (shared with the CEFR courses and the level lock). */
+const TOEIC={A1:"300",A2:"450",B1:"600",B2:"750",C1:"900",C2:"990"};
 const label=(lang,level)=>lang==="ko"?level.replace("TOPIK","")+"급":lang==="zh"?level.replace("HSK","HSK "):lang==="en"?(TOEIC[level]||level):level;
 /* The level's SVG picture (levelArt in hub.js, drawn in scenes-levels.js). */
 const cover=(lang,l)=>{const a=levelArt(lang,l);return a?'<span class="bk-art" aria-hidden="true">'+a+'</span>':'';};

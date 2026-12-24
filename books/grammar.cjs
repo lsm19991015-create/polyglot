@@ -6,7 +6,7 @@
    Usage: node books/grammar.cjs [--check] */
 const fs=require("fs"),path=require("path");
 const ROOT=__dirname,SITE=path.join(ROOT,".."),CHECK=process.argv.includes("--check");
-const LEVELS={ja:["N5","N4","N3","N2","N1"],ko:["TOPIK1","TOPIK2","TOPIK3","TOPIK4","TOPIK5","TOPIK6"],en:["A1","A2","B1","B2","C1"],zh:["HSK1","HSK2","HSK3","HSK4","HSK5","HSK6"]};
+const LEVELS={ja:["N5","N4","N3","N2","N1"],ko:["TOPIK1","TOPIK2","TOPIK3","TOPIK4","TOPIK5","TOPIK6"],en:["A1","A2","B1","B2","C1","C2"],zh:["HSK1","HSK2","HSK3","HSK4","HSK5","HSK6"]};
 const read=p=>JSON.parse(fs.readFileSync(p,"utf8"));let errors=0;const err=m=>{errors++;console.error("ERROR "+m);};
 for(const [lang,levels] of Object.entries(LEVELS)){
  const list=[],units=new Set();

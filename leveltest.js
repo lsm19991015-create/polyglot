@@ -25,13 +25,14 @@ const TESTS={
      ...[[40],[60,1],[83,1],[75,1],[70],[80]].map(([minutes,w],i)=>["H"+(i+1),"HSK 3.0 "+(i+1)+"급",{fresh:true,level:i+1,minutes,pass:w?180:120,groups:[{g:"listen",name:"듣기",max:100,min:0},{g:"read",name:"독해",max:100,min:0},...(w?[{g:"write",name:"쓰기",max:100,min:0}]:[])]}])],
 /* TOEIC (English): F is the full test (100 + 100 questions; each half scaled to 5–495 in steps of 5, an estimate of the
    official conversion). The others: one test per target score; LC and RC 100 points each, 120 of 200 (60%) to reach the level.
-   The ids are the CEFR codes the English books and the level lock use (A1 = TOEIC 300 … C1 = TOEIC 900). */
- en:[["F","TOEIC 실전 모의시험",{full:true,minutes:120,step:5,groups:[{g:"listen",name:"Listening (LC)",max:495},{g:"read",name:"Reading (RC)",max:495}],grades:[300,450,600,750,900].map(s=>[s,s])}],
+   The ids are the CEFR codes the English books and the level lock use (A1 = TOEIC 300 … C1 = TOEIC 900, C2 = TOEIC 990). */
+ en:[["F","TOEIC 실전 모의시험",{full:true,minutes:120,step:5,groups:[{g:"listen",name:"Listening (LC)",max:495},{g:"read",name:"Reading (RC)",max:495}],grades:[300,450,600,750,900,950].map(s=>[s,s])}],
      ["A1","TOEIC 300",{minutes:40,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
      ["A2","TOEIC 450",{minutes:45,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
      ["B1","TOEIC 600",{minutes:50,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
      ["B2","TOEIC 750",{minutes:55,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
-     ["C1","TOEIC 900",{minutes:60,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}]],
+     ["C1","TOEIC 900",{minutes:60,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}],
+     ["C2","TOEIC 990",{minutes:60,pass:120,groups:[{g:"listen",name:"Listening (LC)",max:100,min:0},{g:"read",name:"Reading (RC)",max:100,min:0}]}]],
  ko:[["I","TOPIK I",{full:true,minutes:100,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[1,80],[2,140]]}],
      ["II","TOPIK II",{full:true,minutes:130,scale:1.5,groups:[{g:"listen",name:"듣기",max:100},{g:"read",name:"읽기",max:100}],grades:[[3,120],[4,150],[5,190],[6,230]]}],
      /* One-grade practice tests (not a real TOPIK form): L<grade>, listening and reading, 120 of 200 to pass. */
