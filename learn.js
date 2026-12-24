@@ -50,7 +50,7 @@ function today(code){
 
 /* ---------- memory cards ---------- */
 let reviewFilter="all",reviewLang="all",reviewQuery="",reviewLimit=40,reviewRun=null;
-/* Memory stages: the card comes back after 1, 3, 7, 14 and 30 days. */
+/* Memory stages: the card comes back after 3, 7, 14 and 30 days, then more and more rarely (nextGap). */
 const STAGES=[["새 카드","#c9a27a"],["익히는 중","#d98b5f"],["기억하는 중","#7fa08a"],["거의 외움","#4f8067"],["외운 카드","#2f5a49"]];
 function reviewMatches(){
  const q=reviewQuery.trim().toLowerCase();
@@ -120,14 +120,18 @@ function reviewStart(some){globalThis.KotobaLang?.mend?.();
 }
 /* again: back to the first stage, due tomorrow, and shown once more at the end of this session.
    hard: same stage, due tomorrow. good: next stage, unless it was missed earlier in this session. */
+/* Days until a remembered card comes back: 3, 7, 14, 30 with the stages, then twice as long each time up to half a year.
+   With 30 days for ever, ten new words a day made more than 200 reviews a day after a year; this way it is about 100. */
+const nextGap=v=>(v.stage||0)<4?[1,3,7,14,30][(v.stage||0)+1]:Math.min(180,(v.gap||30)*2);
 function reviewRate(r){
  const run=reviewRun,key=run?.keys[run.index],v=state.cards[key];if(!run||!run.show)return;
  run.last={key,card:v?structuredClone(v):null,index:run.index,length:run.keys.length,missed:run.missed.has(key),known:run.known,pick:run.pick};
  if(v){
+  if(r!=="good")delete v.gap;
   if(r==="again"){v.stage=0;v.due=todayKey(dayShift(1));run.missed.add(key);run.keys.push(key);}
   else if(r==="hard"){v.due=todayKey(dayShift(1));if(!run.missed.has(key))run.known++;}
   else if(run.missed.has(key))v.due=todayKey(dayShift(1));
-  else{v.stage=Math.min(4,(v.stage||0)+1);v.due=todayKey(dayShift([1,3,7,14,30][v.stage]));run.known++;}
+  else{const days=nextGap(v);if((v.stage||0)>=4)v.gap=days;else v.stage=(v.stage||0)+1;v.due=todayKey(dayShift(days));run.known++;}
  }
  run.index++;run.show=false;run.pick=null;activity();render();
 }
@@ -149,7 +153,7 @@ function reviewSession(){
  const left=r.index>=r.keys.length?dueCount():0;
  if(r.index>=r.keys.length)return '<section class="empty-panel rv-end"><span>'+ic("check",34)+'</span><h1>'+(left?r.total+'장을 마쳤습니다':'오늘의 복습을 마쳤습니다')+'</h1><p>카드 '+r.total+'장 가운데 '+r.known+'장을 바로 기억했습니다.</p>'+(r.missed.size?'<p><span>다시 연습한 카드 '+r.missed.size+'장은 내일 또 나옵니다.</span></p>':'')+(left?'<p><span>남은 카드 '+left+'장</span></p><div class="group"><a class="btn" href="#home">여기까지 하기</a><button class="btn primary" data-do="review-start">이어서 하기 '+ic("arrow",15)+'</button></div></section>':
   '<div class="group"><button class="btn" data-do="review-end">복습 노트로</button><a class="btn primary" href="#home">오늘의 학습으로 '+ic("arrow",15)+'</a></div>'+(r.last?'<p><button class="text-link" data-do="review-undo"><span>앞 카드 다시 평가하기</span></button></p>':'')+'</section>');
- const key=r.keys[r.index],card=state.cards[key],c=cardLang(card),word=card.type==="word",ch=cardChoices(card),pick=ch&&r.show?r.pick:null,wrong=pick!=null&&pick!==ch.a,next=[1,3,7,14,30][Math.min(4,(card.stage||0)+1)],good=r.missed.has(key)?1:next;
+ const key=r.keys[r.index],card=state.cards[key],c=cardLang(card),word=card.type==="word",ch=cardChoices(card),pick=ch&&r.show?r.pick:null,wrong=pick!=null&&pick!==ch.a,next=nextGap(card),good=r.missed.has(key)?1:next;
  return '<div class="rv-run"><div class="rv-run-top"><button class="round" data-do="review-end" aria-label="복습 그만하기" title="복습 그만하기">'+ic("close",16)+'</button><div class="bar" role="progressbar" aria-label="복습 진행" aria-valuemin="0" aria-valuemax="'+r.keys.length+'" aria-valuenow="'+r.index+'"><i style="width:'+Math.round(100*r.index/r.keys.length)+'%"></i></div>'+(r.last?'<button class="round" data-do="review-undo" aria-label="앞 카드 다시 평가하기" title="앞 카드 다시 평가하기">'+ic("undo",16)+'</button>':'')+'<b>'+(r.index+1)+' / '+r.keys.length+'</b>'+homeButton()+'</div><h1 class="sr-only">카드 복습</h1>'+
  '<section class="panel flash rv-card"'+(c==="ja"?'':' data-no-furi')+'><span class="tag"><span>'+esc(LMETA[c].name)+'</span> · <span>'+(word?"표현":"오답")+'</span></span><h2'+(word?'':' class="rv-q"'+(r.show?'':' data-no-furi'))+(word?' lang="'+LMETA[c].attr+'"'+(r.show?'':' data-no-furi'):'')+'>'+esc(ch?ch.q:card.front)+'</h2>'+(card.photo?'<img class="rv-photo" src="assets/photo/'+attr(card.photo)+'" alt="문제 사진">':'')+(word?cardAudio(card):card.say?cardAudio({...card,front:card.say}):'')+
  (ch?'<div class="bk-options rv-opts" translate="no" data-no-furi>'+ch.o.map((o,j)=>'<button type="button" class="bk-opt'+(r.show&&j===ch.a?" right":wrong&&j===pick?" wrong":"")+'" data-review-pick="'+j+'"'+(r.show?" disabled":"")+'><span class="bk-n">'+(j+1)+'</span><span lang="'+LMETA[c].attr+'">'+esc(o)+'</span></button>').join("")+'</div>':'')+
