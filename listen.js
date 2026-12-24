@@ -3,7 +3,8 @@
      #listen/<lang>
    The voices are the device's own (voice.js). A silent sound loops underneath, so the phone treats the page as a player:
    its lock screen and earphone buttons work, and the screen can be kept on (some phones stop the voice when it goes off).
-   What was chosen is kept in state.listen["<lang>"] = {l: level, a: first unit, b: last unit, k: "talk,words", m: meanings too, r: repeat}. */
+   What was chosen is kept in state.listen["<lang>"] = {l: level, a: first unit, b: last unit, k: "talk,words", m: meanings too, r: repeat;
+   at, no: the level and unit studied when it was chosen}. */
 (()=>{
 const S=t=>'<span>'+esc(t)+'</span>',T8=x=>globalThis.PolyglotI18n?.tr(x)??x,ATTR={ja:"ja",ko:"ko",en:"en",zh:"zh-CN"},B=()=>globalThis.PolyglotBook,V=()=>globalThis.PolyglotVoice;
 PATHS.pause='<path d="M8 5v14M16 5v14" stroke-width="3"/>';
@@ -11,9 +12,12 @@ const KIND=[["talk","대화"],["text","짧은 글"],["words","단어"]];
 let run=null,sleep=0,lock=null,quiet=null,token=0,wake=true;
 const meanLang=()=>{const g=B().glossLang();return g;};
 const allowed=lang=>B().available(lang).filter(l=>!globalThis.PolyglotLock||B().levels(lang).indexOf(l)<=PolyglotLock.open(lang));
+/* The unit being studied. Without a range chosen since then, the last three units are offered. */
+const nowAt=(lang,l)=>{const v=state.bookLast?.[lang];return v?.l===l?Number(/^\d+$/.test(v.no)?v.no:/^r\d$/.test(v.no)?v.no.slice(1)*10:0)||0:0;};
 function pref(lang){
- const p=state.listen?.[lang]||{},all=allowed(lang),last=state.bookLast?.[lang]?.l,l=all.includes(p.l)?p.l:all.includes(last)?last:all[0],n=globalThis.PolyglotBookIndex[lang+"/"+l]?.units||1,a=p.l===l?Math.min(p.a||1,n):1;
- return {l,a,b:p.l===l?Math.max(a,Math.min(p.b||a+4,n)):Math.min(5,n),k:p.k||"talk,words",m:p.m!==false,r:!!p.r,n};
+ const p=state.listen?.[lang]||{},all=allowed(lang),last=state.bookLast?.[lang]?.l,l=all.includes(p.l)&&(!last||p.at===last||!all.includes(last))?p.l:all.includes(last)?last:all[0],n=globalThis.PolyglotBookIndex[lang+"/"+l]?.units||1;
+ const cur=Math.min(nowAt(lang,l),n),own=p.l===l&&p.a&&(p.no||0)===nowAt(lang,l),a=own?Math.min(p.a,n):Math.max(1,cur-2);
+ return {l,a,b:own?Math.max(a,Math.min(p.b||a+4,n)):cur||Math.min(5,n),k:p.k||"talk,words",m:p.m!==false,r:!!p.r,n};
 }
 const bare=t=>String(t).replace(/[（(\[][^）)\]]*[）)\]]/g,"").replace(/[~～…]/g," ").trim();
 /* Everything to be read, in order. */
@@ -79,7 +83,7 @@ function page(lang){
   '<fieldset class="ls-kinds"><legend>들을 내용</legend>'+KIND.map(([v,t])=>'<label><input type="checkbox" data-ls-k="'+v+'"'+(k.includes(v)?" checked":"")+'><span>'+t+'</span></label>').join("")+'</fieldset><fieldset class="ls-kinds"><legend>듣는 방법</legend>'+(lang==="ko"&&B().glossLang()==="ko"?'':'<label><input type="checkbox" data-ls-in="m"'+(p.m?" checked":"")+'><span>단어 뜻도 듣기</span></label>')+'<label><input type="checkbox" data-ls-in="r"'+(p.r?" checked":"")+'><span>끝나면 처음부터 다시</span></label></fieldset>'+
   '<button type="button" class="btn primary" data-ls="start"'+(bk&&p.k?"":" disabled")+'>'+ic("play",16)+'<span>'+(bk?"듣기 시작":"교재를 불러오는 중입니다…")+'</span></button><p class="muted">기기의 음성으로 읽습니다. 휴대폰에 따라 화면이 꺼지면 소리가 멈출 수 있어 듣는 동안 화면을 켜 둡니다.</p></section>';
 }
-const set=(lang,v)=>{const {n,...p}=pref(lang);(state.listen||(state.listen={}))[lang]={...p,...v};persist();render(false);};
+const set=(lang,v)=>{const {n,...p}=pref(lang);const o={...p,...v};o.at=state.bookLast?.[lang]?.l||"";o.no=nowAt(lang,o.l);(state.listen||(state.listen={}))[lang]=o;persist();render(false);};
 document.addEventListener("click",e=>{
  const b=e.target.closest?.("[data-ls]");if(!b)return;const k=b.dataset.ls,lang=location.hash.split("/")[1];
  if(k==="start"){const p=pref(lang),bk=B().data(lang,p.l),q=bk?list(lang,p,bk):[];if(!q.length){toast(T8("들을 내용이 없습니다. 다른 단원이나 내용을 골라 주세요."));return;}run={lang,p,q,i:0,on:false,nap:0};render(false);play();}
