@@ -99,15 +99,18 @@ function review(tab){globalThis.KotobaLang?.mend?.();
  if(reviewLang!=="all"&&!langs.includes(reviewLang))reviewLang="all";
  const chip=(k,v,t)=>'<button data-'+k+'="'+v+'" class="'+((k==="review-lang"?reviewLang:reviewFilter)===v?"on":"")+'" aria-pressed="'+((k==="review-lang"?reviewLang:reviewFilter)===v)+'">'+t+'</button>';
  return pageHead("복습 노트","잊을 때쯤 다시 보여 드립니다. 저장한 표현과 틀린 문제를 카드로 복습하세요.")+tabs+
- '<section class="panel rv-top"><div class="rv-due"><span class="quick-icon">'+ic("repeat",25)+'</span><div class="grow"><span class="micro">오늘 복습할 카드</span><h2>'+due+'장</h2><small>'+(due?'<span>한 장에 10초면 충분합니다.</span>':all.length?'<span>오늘 복습을 마쳤습니다.</span>':'<span>저장한 카드가 없습니다</span>')+(soon?' <span>앞으로 7일 동안 '+soon+'장 예정</span>':'')+'</small></div>'+(due?'<button class="btn primary" data-do="review-start">복습 시작 '+ic("arrow",16)+'</button>':'')+'</div>'+
+ '<section class="panel rv-top"><div class="rv-due"><span class="quick-icon">'+ic("repeat",25)+'</span><div class="grow"><span class="micro">오늘 복습할 카드</span><h2>'+due+'장</h2><small>'+(due?'<span>'+(inBatches(due)?BATCH+'장씩 나누어 합니다.':'한 장에 10초면 충분합니다.')+'</span>':all.length?'<span>오늘 복습을 마쳤습니다.</span>':'<span>저장한 카드가 없습니다</span>')+(soon?' <span>앞으로 7일 동안 '+soon+'장 예정</span>':'')+'</small></div>'+(due?'<button class="btn primary" data-do="review-start">복습 시작 '+ic("arrow",16)+'</button>':'')+'</div>'+
  (all.length?'<div class="rv-stages"><div class="rv-bar" aria-hidden="true">'+counts.map((n,i)=>n?'<i style="flex:'+n+';background:'+STAGES[i][1]+'"></i>':'').join("")+'</div><ul>'+STAGES.map(([t,c],i)=>counts[i]?'<li><i style="background:'+c+'"></i><span>'+t+'</span> <b>'+counts[i]+'</b></li>':'').join("")+'</ul></div>':'')+'</section>'+
  (all.length?'<div class="rv-tools"><div class="tabbar">'+[["all","전체"],["word","저장한 표현"],["quiz","오답"]].map(([v,t])=>chip("review-filter",v,t)).join("")+'</div>'+
  (langs.length>1?'<div class="tabbar">'+chip("review-lang","all","모든 언어")+langs.map(c=>chip("review-lang",c,LMETA[c].name)).join("")+'</div>':'')+
  '<label class="rv-search">'+ic("search",16)+'<input type="search" id="review-query" placeholder="카드 검색" aria-label="카드 검색" value="'+attr(reviewQuery)+'"></label></div>':'')+
  '<div id="review-list">'+reviewList()+'</div>';
 }
+/* A long list is done twenty cards at a time, those waiting longest first. */
+const BATCH=20,inBatches=n=>n>BATCH+5;
 function reviewStart(some){globalThis.KotobaLang?.mend?.();
- const keys=some||Object.keys(state.cards).filter(k=>state.cards[k].due<=todayKey());if(!keys.length)return;
+ let keys=some||Object.keys(state.cards).filter(k=>state.cards[k].due<=todayKey());if(!keys.length)return;
+ if(!some&&inBatches(keys.length))keys=keys.sort((a,b)=>state.cards[a].due<state.cards[b].due?-1:state.cards[a].due>state.cards[b].due?1:0).slice(0,BATCH);
  for(let i=keys.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[keys[i],keys[j]]=[keys[j],keys[i]];}
  reviewRun={keys,total:keys.length,index:0,show:false,missed:new Set(),known:0};render();
 }
@@ -132,7 +135,9 @@ function cardChoices(v){
 function reviewPick(j){const run=reviewRun;if(!run||run.show)return;run.pick=j;run.show=true;render(false);}
 function reviewSession(){
  const r=reviewRun;while(r.index<r.keys.length&&!state.cards[r.keys[r.index]])r.index++;
- if(r.index>=r.keys.length)return '<section class="empty-panel rv-end"><span>'+ic("check",34)+'</span><h1>오늘의 복습을 마쳤습니다</h1><p>카드 '+r.total+'장 가운데 '+r.known+'장을 바로 기억했습니다.</p>'+(r.missed.size?'<p><span>다시 연습한 카드 '+r.missed.size+'장은 내일 또 나옵니다.</span></p>':'')+'<div class="group"><button class="btn" data-do="review-end">복습 노트로</button><a class="btn primary" href="#home">오늘의 학습으로 '+ic("arrow",15)+'</a></div></section>';
+ const left=r.index>=r.keys.length?dueCount():0;
+ if(r.index>=r.keys.length)return '<section class="empty-panel rv-end"><span>'+ic("check",34)+'</span><h1>'+(left?r.total+'장을 마쳤습니다':'오늘의 복습을 마쳤습니다')+'</h1><p>카드 '+r.total+'장 가운데 '+r.known+'장을 바로 기억했습니다.</p>'+(r.missed.size?'<p><span>다시 연습한 카드 '+r.missed.size+'장은 내일 또 나옵니다.</span></p>':'')+(left?'<p><span>남은 카드 '+left+'장</span></p><div class="group"><a class="btn" href="#home">여기까지 하기</a><button class="btn primary" data-do="review-start">이어서 하기 '+ic("arrow",15)+'</button></div></section>':
+  '<div class="group"><button class="btn" data-do="review-end">복습 노트로</button><a class="btn primary" href="#home">오늘의 학습으로 '+ic("arrow",15)+'</a></div></section>');
  const key=r.keys[r.index],card=state.cards[key],c=cardLang(card),word=card.type==="word",ch=cardChoices(card),pick=ch&&r.show?r.pick:null,wrong=pick!=null&&pick!==ch.a,next=[1,3,7,14,30][Math.min(4,(card.stage||0)+1)],good=r.missed.has(key)?1:next;
  return '<div class="rv-run"><div class="rv-run-top"><button class="round" data-do="review-end" aria-label="복습 그만하기" title="복습 그만하기">'+ic("close",16)+'</button><div class="bar" role="progressbar" aria-label="복습 진행" aria-valuemin="0" aria-valuemax="'+r.keys.length+'" aria-valuenow="'+r.index+'"><i style="width:'+Math.round(100*r.index/r.keys.length)+'%"></i></div><b>'+(r.index+1)+' / '+r.keys.length+'</b>'+homeButton()+'</div><h1 class="sr-only">카드 복습</h1>'+
  '<section class="panel flash rv-card"'+(c==="ja"?'':' data-no-furi')+'><span class="tag">'+esc(LMETA[c].name)+' · <span>'+(word?"표현":"오답")+'</span></span><h2'+(word?'':' class="rv-q"'+(r.show?'':' data-no-furi'))+(word?' lang="'+LMETA[c].attr+'"'+(r.show?'':' data-no-furi'):'')+'>'+esc(ch?ch.q:card.front)+'</h2>'+(card.photo?'<img class="rv-photo" src="assets/photo/'+attr(card.photo)+'" alt="문제 사진">':'')+(word?cardAudio(card):card.say?cardAudio({...card,front:card.say}):'')+

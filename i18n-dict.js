@@ -4795,7 +4795,6 @@ globalThis.POLYGLOT_I18N={
 "다음 급수가 잠겨 있습니다.": {"en": "The next level is locked.", "ja": "次の級がロックされています。", "zh": "下一个级别被锁定了。"},
 "지금 급수의 교재를 모두 마치거나 레벨 테스트에 합격하면 열립니다.": {"en": "It opens when you finish this level's textbook or pass its level test.", "ja": "今の級の教材をすべて終えるか、レベルテストに合格すると開きます。", "zh": "学完当前级别的教材或通过水平测试后就会开放。"},
 "틀린 문제는 어디에 모이나요?": {"en": "Where do my missed questions go?", "ja": "間違えた問題はどこに集まりますか。", "zh": "做错的题会收集在哪里？"},
-"교재와 시험에서 틀린 문제는 복습 노트에 저절로 저장됩니다. 잊을 때쯤 다시 나오니 하루에 한 번 들러 보세요.": {"en": "Questions you miss are saved to your review notes and come back just before you forget them. Visit once a day.", "ja": "教材と試験で間違えた問題は復習ノートに自動で保存されます。忘れるころにまた出るので、1日1回開いてみてください。", "zh": "教材和考试中做错的题会自动保存到复习本，在快要忘记时再次出现。每天来看一次吧。"},
 "시험 날짜에 맞춰 공부하고 싶습니다.": {"en": "I want to study for an exam date.", "ja": "試験日に合わせて勉強したいです。", "zh": "我想按考试日期来学习。"},
 "홈에서 시험일과 목표 급수를 정하면 날마다 할 일을 나눠 드립니다.": {"en": "Set the exam date and target level on the home page, and the work is split day by day.", "ja": "ホームで試験日と目標の級を決めると、毎日の課題に分けます。", "zh": "在首页设定考试日期和目标级别后，会为你安排每天的任务。"},
 "홈으로": {"en": "Go to home", "ja": "ホームへ", "zh": "回到首页"},
@@ -5048,4 +5047,10 @@ globalThis.POLYGLOT_I18N={
 "결과 보기 →": {"en": "See the result →", "ja": "結果を見る →", "zh": "查看结果 →"},
 "다른 기기에 설치하기": {"en": "Install on another device", "ja": "他の端末にインストールする", "zh": "在其他设备上安装"},
 "지금 배우는 단원": {"en": "The unit you are on", "ja": "今学んでいる課", "zh": "正在学习的单元"},
+"{0}장씩 나누어 합니다.": {"en": "Done {0} cards at a time.", "ja": "{0}枚ずつに分けて行います。", "zh": "每次复习{0}张。"},
+"{0}장을 마쳤습니다": {"en": "{0} cards done", "ja": "{0}枚終わりました", "zh": "已完成{0}张"},
+"남은 카드 {0}장": {"en": "{0} cards left", "ja": "残りのカード {0}枚", "zh": "剩余{0}张卡片"},
+"여기까지 하기": {"en": "Stop here", "ja": "ここまでにする", "zh": "到此为止"},
+"이어서 하기": {"en": "Keep going", "ja": "続ける", "zh": "继续"},
+"교재와 시험에서 틀린 문제, 단어 시험에서 틀린 단어가 복습 노트에 저절로 저장됩니다. 잊을 때쯤 다시 나오니 하루에 한 번 들러 보세요.": {"en": "Questions you miss in textbooks and tests, and words you miss in word tests, are saved to your review notes by themselves. They come back just before you would forget them, so stop by once a day.", "ja": "教材と試験で間違えた問題、単語テストで間違えた単語は、復習ノートに自動で保存されます。忘れる頃にまた出てくるので、一日に一度のぞいてみてください。", "zh": "教材和考试中做错的题、单词测试中答错的单词会自动保存到复习本。快要忘记时会再次出现，请每天看一次。"},
 };

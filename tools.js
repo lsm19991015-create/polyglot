@@ -270,10 +270,13 @@ function wordStep(){
 }
 function wordDone(){
  const r=wrun,n=r.list.length,pct=Math.round(100*r.right/n);
- return '<section class="panel tl-card tl-done"><h2>'+S(MODES[r.mode][0]+" 결과")+'</h2><p class="tl-score"><b>'+r.right+' / '+n+'</b></p>'+(r.wrong.length?'<h3>'+S(r.mode==="cards"?"다시 볼 단어":"틀린 단어")+'</h3><ol class="tl-list">'+r.wrong.map(x=>'<li><div class="grow">'+T(r.lang,x.w)+(x.r?' <small translate="no">'+esc(x.r)+'</small>':'')+'<small>'+esc(x.k)+'</small></div>'+sayBtn(r.lang,x.w)+bookmarkButton(x.w,x.r,x.k,r.lang)+'</li>').join("")+'</ol>':'<p>모두 맞혔습니다.</p>')+
+ return '<section class="panel tl-card tl-done"><h2>'+S(MODES[r.mode][0]+" 결과")+'</h2><p class="tl-score"><b>'+r.right+' / '+n+'</b></p>'+(r.wrong.length?'<h3>'+S(r.mode==="cards"?"다시 볼 단어":"틀린 단어")+'</h3>'+(r.mode==="cards"?'':'<p class="muted">틀린 단어는 복습 노트에 담았습니다.</p>')+'<ol class="tl-list">'+r.wrong.map(x=>'<li><div class="grow">'+T(r.lang,x.w)+(x.r?' <small translate="no">'+esc(x.r)+'</small>':'')+'<small>'+esc(x.k)+'</small></div>'+sayBtn(r.lang,x.w)+bookmarkButton(x.w,x.r,x.k,r.lang)+'</li>').join("")+'</ol>':'<p>모두 맞혔습니다.</p>')+
   '<div class="group">'+(r.wrong.length?'<button type="button" class="btn primary" data-tl="wretry">'+S("틀린 단어 "+r.wrong.length+"개 다시 하기")+'</button>':'')+'<button type="button" class="btn'+(r.wrong.length?"":" primary")+'" data-tl="wagain">새로 20개 하기</button><a class="btn" href="#words/'+r.lang+'/'+r.level+'/'+r.scope+'">목록으로</a></div></section>';
 }
-function wordAnswer(ok){const r=wrun,x=r.list[r.i];if(ok)r.right++;else r.wrong.push(x);wMark(r.lang,r.level,x,ok);persist();}
+function wordAnswer(ok){const r=wrun,x=r.list[r.i];if(ok)r.right++;else{r.wrong.push(x);
+  /* A wrong answer goes into the review notes, as everywhere; cards one turns over oneself are only listed. */
+  const k=wordKeyOf(x.w,r.lang);if(r.mode!=="cards"&&!state.cards[k])state.cards[k]={type:"word",front:x.w,reading:x.r||"",back:x.k,stage:0,due:todayKey(),...(r.lang!=="ja"?{lang:r.lang}:{})};}
+ wMark(r.lang,r.level,x,ok);persist();}
 function wordNext(){const r=wrun;r.i++;r.pick=null;r.show=false;
  if(r.i>=r.list.length){const pct=Math.round(100*r.right/r.list.length);if(!r.part&&r.mode!=="cards")best("words/"+r.lang+"/"+r.level+"/"+r.scope,pct,r.list.length);else activity();}
  render(false);const x=r.list[r.i];if(x?.ask==="listen")say(r.lang,x.w);
