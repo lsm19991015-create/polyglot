@@ -1,0 +1,428 @@
+{
+  "no": 10,
+  "title": "남은 한 문제",
+  "title_en": "The Last Missing Point",
+  "goal": "문법만으로 풀리지 않는 문제를 논리와 문체로 해결하고 답을 검증할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "네 보기가 모두 문법에 맞을 때 (논리·결합어·문체로 고르기)",
+      "meaning": "네 보기의 품사와 형태가 모두 맞으면 논리, 결합어, 문체의 순서로 답을 좁힌다",
+      "explain": "만점을 가르는 문제에서는 네 보기가 모두 같은 품사이고 문법에도 맞아 형태로는 하나도 지울 수 없습니다. 이때는 먼저 문장의 논리를 봅니다. After five winters of daily use처럼 조건을 정해 주는 말이 있으면 뒤가 예상대로인지 예상 밖인지가 답을 정합니다. 논리로 둘이 남으면 결합어를 봅니다. meet a deadline, place an order처럼 짝이 정해진 말이면 뜻이 비슷해도 하나만 자연스럽습니다. 그래도 남으면 문체를 보아, 공지문이라면 get보다 obtain을 고릅니다. 가장 흔한 실수는 빈칸 앞뒤 세 단어만 보고 고르는 것이니, 이 유형은 반드시 문장 끝까지 읽고 나머지 셋이 왜 틀렸는지 한마디로 말할 수 있어야 합니다.",
+      "examples": [
+        {
+          "t": "After five years of daily use, the lining shows hardly any wear.",
+          "p": "",
+          "k": "5년 동안 매일 사용했는데도 안감은 거의 닳지 않았습니다."
+        },
+        {
+          "t": "The factory met the deadline, but only by working through the weekend.",
+          "p": "",
+          "k": "공장은 기한을 맞췄지만 주말 내내 일해서 겨우 맞춘 것이었습니다."
+        },
+        {
+          "t": "The sample is cheap; even so, few customers have placed an order.",
+          "p": "",
+          "k": "견본은 저렴하지만 그래도 주문한 고객은 거의 없습니다."
+        },
+        {
+          "t": "Please obtain written approval before you cut the fabric.",
+          "p": "",
+          "k": "원단을 자르기 전에 서면 승인을 받으십시오."
+        }
+      ]
+    },
+    {
+      "pattern": "admittedly/arguably/presumably/incidentally (필자의 태도를 드러내는 문장 부사)",
+      "meaning": "admittedly(인정하건대), arguably(아마 틀림없이, ~라고 할 만하게), presumably(짐작건대), incidentally(그런데, 덧붙이자면)는 문장 전체에 대한 필자의 태도를 나타낸다",
+      "explain": "네 부사는 모두 문장 앞이나 동사 근처에 올 수 있어 자리로는 구별되지 않습니다. admittedly는 불리한 사실을 먼저 인정하는 말로, 뒤에 but이나 still로 반박이 이어지는 것이 보통입니다. arguably는 '근거를 들어 주장할 수 있다'라는 뜻으로 the best, the most ~ 같은 평가에 붙으며, 확인할 수 있는 사실이나 숫자에는 쓰지 않습니다. presumably는 확인하지 못한 추측이라서 because나 must와 잘 어울립니다. incidentally는 본론과 다른 이야기를 덧붙일 때 씁니다. arguably를 '논쟁의 여지가 있게'라고 부정적으로 읽는 오해가 많은데, 실제로는 '아마 ~일 것이다'라는 긍정에 가깝다는 점이 Part 7 어조 문제의 함정이 됩니다.",
+      "examples": [
+        {
+          "t": "Admittedly, the coat is heavy, but nothing keeps you warmer.",
+          "p": "",
+          "k": "인정하건대 그 코트는 무겁지만 그보다 따뜻한 옷은 없습니다."
+        },
+        {
+          "t": "She is arguably the finest pattern maker in the industry.",
+          "p": "",
+          "k": "그 직원은 업계에서 가장 뛰어난 패턴사라고 할 만합니다."
+        },
+        {
+          "t": "The lights are off, so they have presumably gone home.",
+          "p": "",
+          "k": "불이 꺼진 것을 보니 아마 다들 퇴근한 모양입니다."
+        },
+        {
+          "t": "Incidentally, the workshop will be closed on Friday.",
+          "p": "",
+          "k": "덧붙이자면 작업실은 금요일에 문을 닫습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "Part 5·6 46문항 이중 검토 (확신도 표시와 재확인 순서)",
+      "meaning": "Part 5(30문항)와 Part 6(16문항)는 확신도를 표시하며 풀고, 표시한 문제만 정해진 순서로 다시 본다",
+      "explain": "처음 풀 때는 근거를 말할 수 있으면 표시하지 않고, 둘 중에서 고민했으면 물음표, 감으로 골랐으면 별표를 문제지에 남깁니다. 검토할 때는 별표가 아니라 물음표부터 봅니다. 물음표는 단서를 하나 더 찾으면 뒤집을 수 있지만 별표는 시간을 들여도 잘 바뀌지 않기 때문입니다. 다시 볼 때는 고른 답을 빈칸에 넣어 문장 끝까지 읽고 주어와 동사의 수, 시제를 정하는 표현, 전치사의 짝을 차례로 확인합니다. Part 6에서는 빈칸 문장만이 아니라 앞뒤 문장의 시제와 지시어까지 맞아야 합니다. 새로운 근거가 없는데 불안해서 답을 바꾸는 것이 가장 흔한 실점 원인이니, 바꿀 때는 이유를 한마디로 댈 수 있어야 합니다. 아래 예문은 끝까지 읽어야 답이 정해지는 문장들입니다.",
+      "examples": [
+        {
+          "t": "The quality of the buttons on these shirts has improved since March.",
+          "p": "",
+          "k": "이 셔츠들의 단추 품질은 3월 이후로 좋아졌습니다."
+        },
+        {
+          "t": "By the time the fabric arrives, the designers will have finished the drawings.",
+          "p": "",
+          "k": "원단이 도착할 때쯤이면 디자이너들이 도안을 끝냈을 것입니다."
+        },
+        {
+          "t": "Neither the color nor the lining was what the client had ordered.",
+          "p": "",
+          "k": "색상도 안감도 고객이 주문한 것이 아니었습니다."
+        },
+        {
+          "t": "Rather than repair the machine, the owner decided to buy a new one.",
+          "p": "",
+          "k": "주인은 기계를 수리하기보다 새것을 사기로 했습니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "launder",
+      "r": "",
+      "k": "(동) 세탁하다"
+    },
+    {
+      "w": "fray",
+      "r": "",
+      "k": "(동) (천의 가장자리가) 풀리다, 해지다"
+    },
+    {
+      "w": "stitch",
+      "r": "",
+      "k": "(동) 꿰매다, 박음질하다"
+    },
+    {
+      "w": "weave",
+      "r": "",
+      "k": "(동) (천을) 짜다"
+    },
+    {
+      "w": "dye",
+      "r": "",
+      "k": "(동) 염색하다, (명) 염료"
+    },
+    {
+      "w": "embroider",
+      "r": "",
+      "k": "(동) 수를 놓다"
+    },
+    {
+      "w": "tailor",
+      "r": "",
+      "k": "(동) (옷을) 맞추다, 몸에 맞게 고치다, (명) 재단사"
+    },
+    {
+      "w": "breathable",
+      "r": "",
+      "k": "(형) 통기성이 좋은"
+    },
+    {
+      "w": "wrinkle-free",
+      "r": "",
+      "k": "(형) 구김이 없는"
+    },
+    {
+      "w": "seamless",
+      "r": "",
+      "k": "(형) 이음매가 없는, 매끄러운"
+    },
+    {
+      "w": "admittedly",
+      "r": "",
+      "k": "(부) 인정하건대, 사실"
+    },
+    {
+      "w": "custom-made",
+      "r": "",
+      "k": "(형) 맞춤 제작한"
+    },
+    {
+      "w": "ready-to-wear",
+      "r": "",
+      "k": "(형) 기성복의"
+    },
+    {
+      "w": "upholstery fabric",
+      "r": "",
+      "k": "(명) 가구용 원단, 소파 천"
+    },
+    {
+      "w": "yarn",
+      "r": "",
+      "k": "(명) 실, 방적사"
+    },
+    {
+      "w": "cuff",
+      "r": "",
+      "k": "(명) 소맷부리, 커프스"
+    },
+    {
+      "w": "textile mill",
+      "r": "",
+      "k": "(명) 직물 공장"
+    },
+    {
+      "w": "zipper",
+      "r": "",
+      "k": "(명) 지퍼"
+    },
+    {
+      "w": "seam",
+      "r": "",
+      "k": "(명) 솔기, 이음매"
+    },
+    {
+      "w": "sewing machine",
+      "r": "",
+      "k": "(명) 재봉틀"
+    }
+  ],
+  "dialogue": {
+    "scene": "윌로스레드 어패럴(Willowthread Apparel)의 생산 기획자 탄데카 모코에나(Thandeka Mokoena)와 디자이너 마테오 비앙키(Matteo Bianchi)가 여행용 셔츠의 원단 공급업체를 고른다",
+    "lines": [
+      {
+        "s": "Thandeka",
+        "t": "Matteo, we need to choose a supplier for the travel shirts today. It's between Brindlecombe and Tarrasch.",
+        "p": "",
+        "k": "마테오 씨, 여행용 셔츠의 공급업체를 오늘 정해야 해요. 브린들콤과 타라슈 중 하나예요."
+      },
+      {
+        "s": "Matteo",
+        "t": "Brindlecombe, for me. Their Breezewell fabric is breathable and wrinkle-free, and it's arguably the softest blend I've ever worked with.",
+        "p": "",
+        "k": "저는 브린들콤이요. 거기 브리즈웰 원단은 통기성이 좋고 구김도 안 가는 데다, 제가 써 본 혼방 중에 가장 부드럽다고 할 만해요."
+      },
+      {
+        "s": "Thandeka",
+        "t": "Admittedly, it feels lovely. But it costs 12 percent more than their standard cotton, and dyed orders are taking seven weeks.",
+        "p": "",
+        "k": "촉감이 좋은 건 인정해요. 하지만 그쪽 일반 면보다 12퍼센트 비싸고, 염색 주문은 7주가 걸려요."
+      },
+      {
+        "s": "Matteo",
+        "t": "Seven? I thought it was four.",
+        "p": "",
+        "k": "7주요? 4주인 줄 알았는데요."
+      },
+      {
+        "s": "Thandeka",
+        "t": "One of their dyeing machines has broken down. Tarrasch can deliver in three.",
+        "p": "",
+        "k": "염색 기계 한 대가 고장 났대요. 타라슈는 3주면 납품할 수 있고요."
+      },
+      {
+        "s": "Matteo",
+        "t": "But look at the Tarrasch sample. I've laundered it twice, and the cuffs are already fraying.",
+        "p": "",
+        "k": "그런데 타라슈 견본 좀 보세요. 두 번 세탁했는데 벌써 소맷부리가 풀리고 있어요."
+      },
+      {
+        "s": "Thandeka",
+        "t": "Presumably that's just the edge. Couldn't we stitch it twice?",
+        "p": "",
+        "k": "가장자리만 그런 거겠죠. 두 번 박으면 안 될까요?"
+      },
+      {
+        "s": "Matteo",
+        "t": "On a custom-made shirt, maybe. This is a ready-to-wear line, and we can't afford the extra sewing on two thousand of them.",
+        "p": "",
+        "k": "맞춤 셔츠라면 몰라도요. 이건 기성복 제품이라 2,000장에 추가 봉제를 할 여유가 없어요."
+      },
+      {
+        "s": "Thandeka",
+        "t": "Then what if we ordered Breezewell undyed? That still takes only four weeks, and the workshop on Cass Road could dye it for us.",
+        "p": "",
+        "k": "그럼 브리즈웰을 염색하지 않은 상태로 주문하면요? 그건 여전히 4주면 되고, 카스 로드의 작업장이 염색해 줄 수 있어요."
+      },
+      {
+        "s": "Matteo",
+        "t": "I like that. Incidentally, they embroidered the logo on our spring jackets, so they could do that at the same time.",
+        "p": "",
+        "k": "좋은데요. 그러고 보니 거기서 봄 재킷 로고도 수놓아 줬으니까 그것도 함께 맡길 수 있겠어요."
+      },
+      {
+        "s": "Thandeka",
+        "t": "Perfect. I'll ask both of them for prices this afternoon.",
+        "p": "",
+        "k": "완벽해요. 오늘 오후에 두 곳 모두에 가격을 문의할게요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "공급업체 소식지: 통기성 원단과 공장 지연",
+    "text": "THE LOOM LETTER\nNews for customers of Brindlecombe Textiles\nMay issue\n\nMeet Breezewell\nAfter two years of development, we are proud to introduce Breezewell, a cotton blend made for warm days and long flights. In independent tests, it let moisture escape 40 percent faster than our standard cotton, which makes it the most breathable fabric we have ever produced. It was also wrinkle-free after being laundered fifty times. Because the yarn is dyed before it is woven, the color is slow to fade.\n\nAdmittedly, Breezewell is not our cheapest fabric. At $8.40 a meter, it costs 12 percent more than standard cotton. For makers of ready-to-wear travel clothing, however, we believe it is well worth the difference.\n\nDelays at Fennbrook\nOne of the three dyeing machines at our Fennbrook textile mill broke down on May 2 and cannot be repaired. A new one will be running by the end of June. Until then, please allow three weeks more than usual for dyed fabric. Undyed fabric, including undyed Breezewell, is not affected and will reach you in the normal four weeks. Several customers have chosen to have undyed cloth colored closer to home, and we would be happy to suggest workshops that can help.\n\nAnyone whose order is already in progress has been contacted individually. If you have not heard from us, your delivery date has not changed.\n\nUpholstery fabric\nDemand for our upholstery fabric has risen by a third since January, presumably because so many people are furnishing home offices. It is produced at our Dunlow site, so orders are being filled on time.\n\nFrom the sample room\nBreezewell frays a little more easily than standard cotton until its edges have been finished. We suggest stitching each seam twice and running your sewing machine at a slightly lower speed. On cuffs, a narrow fold gives an almost seamless look. Incidentally, if you plan to add a zipper, wash the fabric first. It shrinks by about 2 percent the first time and not at all after that.\n\nMeet us in June\nWe will be at the Port Linden Textile Fair from June 12 to 14, at Stand 48. Bring a sketch, and our team will help you find a fabric to match. Any order placed at the stand will qualify for a 5 percent discount.\n\nTo receive a free set of samples, simply reply to this newsletter with your postal address.",
+    "p": "",
+    "k": "룸 레터\n브린들콤 텍스타일 고객 소식지\n5월호\n\n브리즈웰을 소개합니다\n2년간의 개발 끝에 더운 날과 긴 비행을 위해 만든 면 혼방 원단 브리즈웰을 자랑스럽게 소개합니다. 외부 기관의 시험에서 저희 일반 면보다 습기를 40퍼센트 빨리 내보내, 지금까지 저희가 만든 원단 중 통기성이 가장 좋습니다. 또한 50번 세탁한 뒤에도 구김이 없었습니다. 실을 짜기 전에 염색하기 때문에 색이 잘 바래지 않습니다.\n\n사실 브리즈웰은 저희 원단 중 가장 저렴한 제품은 아닙니다. 1미터에 8.40달러로 일반 면보다 12퍼센트 비쌉니다. 그러나 여행용 기성복을 만드는 업체라면 그 차이만큼의 가치가 충분하다고 믿습니다.\n\n펜브룩 공장의 지연\n펜브룩 직물 공장의 염색 기계 세 대 중 한 대가 5월 2일에 고장 났고 수리할 수 없습니다. 새 기계는 6월 말까지 가동됩니다. 그때까지 염색 원단은 평소보다 3주를 더 잡아 주십시오. 염색하지 않은 브리즈웰을 비롯한 무염색 원단은 영향이 없으며 평소대로 4주 안에 받으실 수 있습니다. 무염색 원단을 가까운 곳에서 염색하기로 한 고객도 여럿 계시며, 도와줄 수 있는 작업장을 기꺼이 추천해 드리겠습니다.\n\n이미 진행 중인 주문이 있는 고객께는 모두 개별적으로 연락드렸습니다. 저희에게 연락을 받지 않으셨다면 납품일은 바뀌지 않은 것입니다.\n\n가구용 원단\n가구용 원단의 수요가 1월 이후 3분의 1 늘었는데, 아마도 집에 사무 공간을 꾸미는 분이 많기 때문일 것입니다. 이 원단은 던로 공장에서 생산하므로 주문은 제때 처리되고 있습니다.\n\n견본실에서\n브리즈웰은 가장자리를 마감하기 전에는 일반 면보다 조금 더 쉽게 풀립니다. 솔기마다 두 번 박음질하고 재봉틀 속도를 약간 낮추시기를 권합니다. 소맷부리는 좁게 접으면 이음매가 거의 없는 것처럼 보입니다. 덧붙이자면, 지퍼를 달 계획이라면 원단을 먼저 세탁하십시오. 처음 세탁할 때 약 2퍼센트 줄어들고 그 뒤로는 전혀 줄지 않습니다.\n\n6월에 만나요\n6월 12일부터 14일까지 포트 린덴 섬유 박람회의 48번 부스에서 뵙겠습니다. 스케치를 가져오시면 어울리는 원단을 찾도록 저희 팀이 도와드립니다. 부스에서 하신 주문에는 모두 5퍼센트 할인이 적용됩니다.\n\n무료 견본 세트를 받으시려면 이 소식지에 우편 주소를 적어 회신해 주십시오."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 작업실에서 한 사람이 재봉틀 앞에 앉아 천을 박고 있다. 뒤쪽 벽의 선반에는 여러 색의 실이 가지런히 놓여 있다.",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 1,
+      "explain": "재봉틀 앞에 앉아 있는 상태를 묘사한 (B) 'A worker is seated at a sewing machine.'이 정답입니다. (C)는 선반의 실이 사진에 있어 가장 끌리지만, is being arranged는 누군가 지금 정리하고 있다는 뜻이라 이미 놓여 있는 상태와 다릅니다.",
+      "script": [
+        {
+          "t": "(A) Some fabric is being folded on a table."
+        },
+        {
+          "t": "(B) A worker is seated at a sewing machine."
+        },
+        {
+          "t": "(C) Some yarn is being arranged on a shelf."
+        },
+        {
+          "t": "(D) A worker is trying on a jacket."
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 문장을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "The drawing I was given didn't show any.",
+        "I always keep it in my pocket.",
+        "They're supposed to arrive by train.",
+        "About thirty dollars each."
+      ],
+      "answer": 0,
+      "explain": "주머니에 자수가 있어야 했다는 지적에 '제가 받은 도안에는 없었다'고 해명한 'The drawing I was given didn't show any.'가 정답이며, any 뒤에는 embroidered pockets가 생략되어 있습니다. 'They're supposed to arrive by train.'은 supposed to를 되풀이하지만 지적에 대한 반응이 되지 못합니다.",
+      "script": [
+        {
+          "t": "These jackets were supposed to have embroidered pockets."
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the woman mention her train?",
+      "options": [
+        "To ask for directions to the station",
+        "To apologize for arriving late",
+        "To arrange for a delivery",
+        "To explain that she cannot wait"
+      ],
+      "answer": 3,
+      "explain": "고치는 데 'about forty minutes'가 걸린다는 말에 3시 20분이고 기차가 4시라고 답했으므로 'To explain that she cannot wait'가 정답입니다. 'To ask for directions to the station'은 train에서 연상되지만, 남자의 대답이 길 안내가 아니라 가져가라는 말이어서 흐름에 맞지 않습니다.",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "Hello. I'm here to collect the suit I had tailored. The name's Eijkman."
+        },
+        {
+          "s": "Man",
+          "t": "Here you are. We've shortened the sleeves and put in a new zipper. Would you like to try it on? If anything needs adjusting, it'll take about forty minutes."
+        },
+        {
+          "s": "Woman",
+          "t": "It's twenty past three, and my train is at four."
+        },
+        {
+          "s": "Man",
+          "t": "Then take it with you. If it isn't quite right, bring it back within two weeks, and we'll fix it at no charge."
+        }
+      ],
+      "k": "여자: 안녕하세요. 수선 맡긴 정장을 찾으러 왔어요. 이름은 에이크만이에요.\n남자: 여기 있습니다. 소매를 줄이고 지퍼를 새로 달았어요. 입어 보시겠어요? 고칠 데가 있으면 40분쯤 걸립니다.\n여자: 지금 3시 20분인데 제 기차가 4시예요.\n남자: 그럼 그냥 가져가세요. 잘 안 맞으면 2주 안에 다시 가져오시면 무료로 고쳐 드릴게요."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEven after five winters of daily use, the coat's lining shows ------- any signs of wear.",
+      "options": [
+        "nearly",
+        "clearly",
+        "hardly",
+        "evenly"
+      ],
+      "answer": 2,
+      "explain": "Even이 '오래 썼는데도'라는 예상 밖의 결과를 예고하고 뒤에 any가 있으므로 부정의 뜻을 지닌 'hardly'가 정답입니다. 'clearly'는 shows signs와 어울려 끌리지만 '뚜렷이 닳았다'는 뜻이 되어 Even과 모순되고, any와도 이어지지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n-------, our new model costs more than its rivals, but its guarantee lasts twice as long.",
+      "options": [
+        "Admittedly",
+        "Presumably",
+        "Arguably",
+        "Incidentally"
+      ],
+      "answer": 0,
+      "explain": "자사 제품에 불리한 사실을 먼저 인정한 뒤 but으로 반박하는 구조이므로 'Admittedly'가 정답입니다. 'Presumably'는 자기 회사 제품의 가격을 짐작한다는 말이 되어 어색하고, 'Arguably'는 확인할 수 있는 가격 차이가 아니라 평가를 말할 때 씁니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNo one at the textile mill is answering the phone this morning, ------- because it is a public holiday there.",
+      "options": [
+        "incidentally",
+        "admittedly",
+        "seamlessly",
+        "presumably"
+      ],
+      "answer": 3,
+      "explain": "전화를 받지 않는 이유를 확인하지 못한 채 짐작하고 있으므로 '아마도'라는 뜻의 'presumably'가 정답입니다. 'admittedly'는 말하는 사람이 자기에게 불리한 사실을 인정할 때 쓰는 말이라, 다른 회사가 쉬는 이유를 추측하는 이 문장과 맞지 않습니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nUnless the cut edges are finished with a second row of stitching, the cloth will soon begin to -------.",
+      "options": [
+        "fade",
+        "fray",
+        "shine",
+        "settle"
+      ],
+      "answer": 1,
+      "explain": "네 보기가 모두 문법에 맞으므로 논리로 골라야 하며, 잘린 가장자리를 박음질하지 않으면 생기는 일은 'fray', 곧 올이 풀리는 것입니다. 'fade'도 천에 자주 쓰는 말이지만 색이 바래는 것은 가장자리의 박음질과 관계가 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDear Ms. Tshering,\n\nThank you for returning the two sample shirts. You are quite right: the collars are not exactly the same shade of blue. ------- . From now on, we will cut every collar in an order from a single roll.",
+      "options": [
+        "Blue remains our most popular color this season",
+        "The shirts were shipped a day ahead of schedule",
+        "The cloth for them came from two separate batches",
+        "We would be glad to embroider your logo on them"
+      ],
+      "answer": 2,
+      "explain": "앞에는 색이 다르다는 문제가, 뒤에는 앞으로 한 롤에서만 재단하겠다는 대책이 있으므로 그 원인을 밝힌 'The cloth for them came from two separate batches'가 정답입니다. 'Blue remains our most popular color this season'은 blue를 이어받지만 뒤의 대책과 아무 관계가 없습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 소식지를 읽고 질문에 답하세요.\nIf a customer orders dyed fabric on May 20, about how long will delivery take?",
+      "options": [
+        "Three weeks",
+        "Four weeks",
+        "Seven weeks",
+        "Twelve weeks"
+      ],
+      "answer": 2,
+      "explain": "평소 납품 기간은 'the normal four weeks'이고 염색 원단은 'three weeks more than usual'을 잡으라고 했으므로 둘을 더한 'Seven weeks'가 정답입니다. 'Three weeks'는 전체 기간이 아니라 추가되는 기간만 본 것입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 소식지를 읽고 질문에 답하세요.\nWhat is indicated about Brindlecombe's upholstery fabric?",
+      "options": [
+        "It will be discounted by a third.",
+        "It frays more easily than standard cotton.",
+        "It was introduced in January.",
+        "It is not made at the Fennbrook mill."
+      ],
+      "answer": 3,
+      "explain": "'It is produced at our Dunlow site, so orders are being filled on time'이라고 했으므로 펜브룩 공장에서 만들지 않는다는 'It is not made at the Fennbrook mill.'이 맞습니다. 'It will be discounted by a third.'는 a third가 나와 끌리지만, 3분의 1은 할인율이 아니라 수요의 증가 폭입니다."
+    }
+  ]
+}

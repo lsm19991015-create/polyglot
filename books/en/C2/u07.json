@@ -1,0 +1,435 @@
+{
+  "no": 7,
+  "title": "어긋난 병렬 찾기",
+  "title_en": "Spotting Broken Parallels",
+  "goal": "긴 문장에서 짝을 이루는 요소를 찾아 형태를 맞출 수 있다.",
+  "grammar": [
+    {
+      "pattern": "rather than/as opposed to/let alone (앞뒤 형태를 맞추는 대조 병렬)",
+      "meaning": "rather than(~보다는), as opposed to(~이 아니라), let alone(~은 말할 것도 없고)의 앞뒤에는 같은 형태가 온다",
+      "explain": "대조를 나타내는 이 세 표현은 앞뒤의 문법 형태를 맞추는 것이 원칙입니다. focused on keeping donors as opposed to attracting new ones처럼 앞이 동명사이면 뒤도 동명사이고, could barely pay the rent, let alone hire staff처럼 앞이 조동사 뒤의 동사원형이면 뒤도 원형입니다. as opposed to의 to는 전치사라 뒤에 동사원형이 바로 올 수 없습니다. let alone은 barely, cannot, few 같은 부정적인 말 뒤에서 '더 어려운 일은 당연히 못 한다'는 뜻을 더하므로 뒤에 더 큰 일이 와야 합니다. 앞이 to부정사이면 rather than 뒤에는 보통 to를 뺀 원형이 오며 격식 있는 글에서는 to를 되풀이하기도 합니다. Part 5에서는 빈칸 가까이의 전치사만 보지 말고, 대조되는 짝을 앞에서 찾아 형태를 맞추십시오.",
+      "examples": [
+        {
+          "t": "We want to build lasting partnerships rather than collect one-time gifts.",
+          "p": "",
+          "k": "저희는 일회성 기부를 모으기보다 지속적인 협력 관계를 쌓고자 합니다."
+        },
+        {
+          "t": "The grant is for buying books, as opposed to renting space.",
+          "p": "",
+          "k": "그 보조금은 공간을 빌리는 것이 아니라 책을 사는 데 쓰는 것입니다."
+        },
+        {
+          "t": "The charity could hardly pay its rent, let alone open a second office.",
+          "p": "",
+          "k": "그 자선 단체는 두 번째 사무소를 여는 것은 고사하고 임대료도 겨우 냈습니다."
+        },
+        {
+          "t": "Few of the guests had heard of the project, let alone donated to it.",
+          "p": "",
+          "k": "그 사업에 기부한 것은 고사하고 들어 본 손님도 거의 없었습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "interested in and committed to + 목적어 (전치사가 다른 두 표현의 목적어 공유)",
+      "meaning": "두 형용사가 목적어 하나를 공유할 때 전치사가 서로 다르면 각각 모두 써야 한다",
+      "explain": "interested는 in, committed는 to를 받으므로 두 말을 and로 묶어 목적어를 한 번만 쓰려면 interested in and committed to the project라고 전치사를 둘 다 남깁니다. ×interested and committed to the project는 interested to가 되어 버려 틀립니다. 두 말의 전치사가 같을 때만 familiar and comfortable with the software처럼 하나로 줄일 수 있습니다. 동사도 마찬가지로 contribute to and benefit from the fund처럼 씁니다. Part 5에서는 'A in and ------- to B'의 틀에서 뒤쪽 전치사에 맞는 형용사를 고르게 하거나, 거꾸로 앞쪽 전치사 자리를 비워 둡니다. 빈칸 문제를 풀 때 and와 그 앞의 말을 가리고 뒤의 말만으로 문장을 읽어 보면 짝이 바로 확인됩니다.",
+      "examples": [
+        {
+          "t": "Our volunteers are interested in and committed to adult education.",
+          "p": "",
+          "k": "저희 자원봉사자들은 성인 교육에 관심이 있고 헌신적입니다."
+        },
+        {
+          "t": "Local shops both contribute to and benefit from the festival.",
+          "p": "",
+          "k": "지역 상점들은 축제에 기여하는 동시에 혜택도 받습니다."
+        },
+        {
+          "t": "Applicants should be familiar with and enthusiastic about our work.",
+          "p": "",
+          "k": "지원자는 저희 활동을 잘 알고 열의가 있어야 합니다."
+        },
+        {
+          "t": "The trustees are aware of and grateful for your support.",
+          "p": "",
+          "k": "이사들은 여러분의 후원을 알고 있으며 감사하게 생각합니다."
+        }
+      ]
+    },
+    {
+      "pattern": "셋 이상 나열에서 to·전치사·that의 반복과 생략 (병렬 표지의 일관성)",
+      "meaning": "셋 이상을 나열할 때 to·전치사·that은 매번 되풀이하거나 맨 앞에 한 번만 쓴다",
+      "explain": "나열되는 항목은 모두 같은 형태여야 하고, 앞에 붙는 표지도 일관되어야 합니다. to sort, to pack and to deliver처럼 매번 쓰거나 to sort, pack and deliver처럼 처음에만 쓰며, ×to sort, pack and to deliver처럼 중간에 빼면 안 됩니다. 전치사도 on cost, on speed and on quality 또는 on cost, speed and quality로 씁니다. that절이 이어질 때는 뜻을 분명히 하려고 say that A and that B처럼 두 번째 that을 살리는 것이 보통입니다. Part 5에서는 긴 수식어 때문에 앞의 항목이 멀어지므로, and 바로 앞이 아니라 첫 번째 항목의 형태를 확인해야 합니다. 앞에 to sign in at the desk가 있으면 desk에 이끌리지 말고 to sign과 짝을 맞추십시오.",
+      "examples": [
+        {
+          "t": "Volunteers help to sort donations, to pack boxes and to load the vans.",
+          "p": "",
+          "k": "자원봉사자들은 기부품을 분류하고, 상자를 포장하고, 차에 싣는 일을 돕습니다."
+        },
+        {
+          "t": "We will report on costs, on attendance and on public feedback.",
+          "p": "",
+          "k": "저희는 비용, 참석 인원, 대중의 의견에 관해 보고할 것입니다."
+        },
+        {
+          "t": "The letter says that the gift was received and that a receipt will follow.",
+          "p": "",
+          "k": "편지에는 기부금을 받았으며 영수증을 곧 보낸다고 쓰여 있습니다."
+        },
+        {
+          "t": "The fund exists to train teachers, supply books and repair classrooms.",
+          "p": "",
+          "k": "이 기금은 교사를 교육하고, 책을 공급하고, 교실을 고치기 위해 존재합니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "solicit",
+      "r": "",
+      "k": "(동) (기부·의견을) 요청하다"
+    },
+    {
+      "w": "administer",
+      "r": "",
+      "k": "(동) 관리하다, 운영하다"
+    },
+    {
+      "w": "enlist",
+      "r": "",
+      "k": "(동) (도움·협력을) 얻다, 모집하다"
+    },
+    {
+      "w": "mobilize",
+      "r": "",
+      "k": "(동) 동원하다"
+    },
+    {
+      "w": "channel",
+      "r": "",
+      "k": "(동) (자금·노력을) 투입하다, 돌리다"
+    },
+    {
+      "w": "raise funds",
+      "r": "",
+      "k": "(구) 기금을 모으다"
+    },
+    {
+      "w": "foster",
+      "r": "",
+      "k": "(동) 조성하다, 육성하다"
+    },
+    {
+      "w": "philanthropic",
+      "r": "",
+      "k": "(형) 자선의, 박애의"
+    },
+    {
+      "w": "grassroots",
+      "r": "",
+      "k": "(형) 풀뿌리의, 지역 주민이 이끄는"
+    },
+    {
+      "w": "underserved",
+      "r": "",
+      "k": "(형) 서비스 혜택이 부족한"
+    },
+    {
+      "w": "tax-deductible",
+      "r": "",
+      "k": "(형) 세금 공제가 되는"
+    },
+    {
+      "w": "generously",
+      "r": "",
+      "k": "(부) 후하게, 너그럽게"
+    },
+    {
+      "w": "community-based",
+      "r": "",
+      "k": "(형) 지역 사회에 기반을 둔"
+    },
+    {
+      "w": "fundraiser",
+      "r": "",
+      "k": "(명) 모금 행사, 모금 담당자"
+    },
+    {
+      "w": "grant proposal",
+      "r": "",
+      "k": "(명) 보조금 신청서"
+    },
+    {
+      "w": "benefactor",
+      "r": "",
+      "k": "(명) 후원자"
+    },
+    {
+      "w": "matching gift",
+      "r": "",
+      "k": "(명) 매칭 기부(금)"
+    },
+    {
+      "w": "philanthropist",
+      "r": "",
+      "k": "(명) 자선가"
+    },
+    {
+      "w": "raffle",
+      "r": "",
+      "k": "(명) 경품 추첨 (행사)"
+    },
+    {
+      "w": "devote",
+      "r": "",
+      "k": "(동) (시간·노력을) 쏟다, 바치다"
+    }
+  ],
+  "dialogue": {
+    "scene": "페이지라이트 독서 기금(Pagelight Reading Fund)의 모금 책임자 마거리트 폰테노(Marguerite Fontenot)와 자원봉사 담당자 이사무 호시노(Isamu Hoshino)가 매칭 기부 캠페인을 구상한다",
+    "lines": [
+      {
+        "s": "Marguerite",
+        "t": "Isamu, the grant proposal is done. Now for the matching-gift drive. Adaeze Ezeudu will match whatever individuals give, up to $25,000.",
+        "p": "",
+        "k": "이사무 씨, 보조금 신청서는 끝났어요. 이제 매칭 기부 캠페인 차례예요. 아다에즈 에제우두 씨가 개인 기부금과 같은 금액을 최대 25,000달러까지 내 주신대요."
+      },
+      {
+        "s": "Isamu",
+        "t": "So if we bring in 25, we end up with 50. How long do we have?",
+        "p": "",
+        "k": "그럼 우리가 25,000달러를 모으면 50,000달러가 되네요. 기간은 얼마나 되죠?"
+      },
+      {
+        "s": "Marguerite",
+        "t": "Six weeks, from October 1 to November 12. I'd like to devote the first two to phone calls as opposed to mailings.",
+        "p": "",
+        "k": "10월 1일부터 11월 12일까지 6주요. 처음 2주는 우편물이 아니라 전화에 쏟고 싶어요."
+      },
+      {
+        "s": "Isamu",
+        "t": "Good. Last year we barely had time to print the letters, let alone follow them up.",
+        "p": "",
+        "k": "좋아요. 작년에는 후속 연락은 고사하고 편지를 인쇄할 시간도 빠듯했잖아요."
+      },
+      {
+        "s": "Marguerite",
+        "t": "How many volunteers could you mobilize?",
+        "p": "",
+        "k": "자원봉사자를 몇 명이나 동원할 수 있어요?"
+      },
+      {
+        "s": "Isamu",
+        "t": "Twenty, maybe twenty-five. They're interested in and committed to the project, but most of them hate asking for money.",
+        "p": "",
+        "k": "스무 명, 많으면 스물다섯 명이요. 사업에 관심도 있고 헌신적이지만, 돈을 부탁하는 건 대부분 싫어해요."
+      },
+      {
+        "s": "Marguerite",
+        "t": "Then they shouldn't solicit gifts at all. They can talk about the vans, and I'll do the asking.",
+        "p": "",
+        "k": "그럼 기부 요청은 아예 하지 않게 하죠. 그분들은 이동도서관 이야기를 하고, 부탁은 제가 할게요."
+      },
+      {
+        "s": "Isamu",
+        "t": "They'll be relieved. Could we approach companies too, rather than rely only on individuals?",
+        "p": "",
+        "k": "다들 안심하겠네요. 개인에게만 기대지 말고 기업에도 연락해 보면 어떨까요?"
+      },
+      {
+        "s": "Marguerite",
+        "t": "Company gifts won't be matched, I'm afraid. But companies could donate prizes for the raffle.",
+        "p": "",
+        "k": "아쉽게도 기업 기부금은 매칭이 안 돼요. 그래도 경품 추첨에 상품을 기부할 수는 있죠."
+      },
+      {
+        "s": "Isamu",
+        "t": "The bakery on Dell Street has already offered. The owners have a real philanthropic streak.",
+        "p": "",
+        "k": "델 스트리트의 빵집은 벌써 제안했어요. 주인들이 자선 활동에 정말 적극적이거든요."
+      },
+      {
+        "s": "Marguerite",
+        "t": "Wonderful. Let's keep our message short: your gift is doubled, it's tax-deductible, and it puts a van on the road.",
+        "p": "",
+        "k": "훌륭해요. 메시지는 짧게 하죠. 기부금이 두 배가 되고, 세금 공제가 되고, 이동도서관을 달리게 한다고요."
+      },
+      {
+        "s": "Isamu",
+        "t": "Three reasons, one breath. I'll draft a call script by Thursday.",
+        "p": "",
+        "k": "한 번에 말할 수 있는 세 가지 이유네요. 목요일까지 전화 대본 초안을 쓸게요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "보조금 신청서 요약: 이동도서관 사업",
+    "text": "GRANT PROPOSAL SUMMARY\n\nSubmitted to: The Saint-Onge Foundation\nApplicant: Pagelight Reading Fund\nProject: Books on the Move\nAmount requested: $180,000 over two years\n\nThe need\nIn the eastern districts of Wetherden County, the nearest public library is, on average, 19 kilometers away. Families in these underserved areas are interested in and eager for books but have no practical way of borrowing them. Few of the local schools can afford new titles, let alone a librarian.\n\nThe project\nWe propose to operate two mobile libraries, each carrying 2,500 books and stopping at 14 locations every two weeks. Our aim is to foster lasting reading habits rather than to hand out books once and drive away.\n\nEvidence\nLast year we tested the idea with a rented van and six stops. In eight months, 1,900 people borrowed books, and 72 percent of them had never held a library card. Attendance at story hours grew every month except February, when snow closed the roads.\n\nPeople\nPagelight is a community-based organization that depends on grassroots support. We have enlisted 40 volunteers to shelve books, to read to children and to welcome visitors. Two full-time drivers, both trained in library work, will be hired. Our own office will administer the project, and no part of the grant will be spent on administration.\n\nBudget\nThe project will cost $260,000. A grant from the Foundation would be channeled into three items: vans ($96,000), books ($34,000) and wages ($50,000). We will raise funds for the remaining $80,000 ourselves. Of this sum, $30,000 will come from our annual raffle and spring fundraiser. The other $50,000 will come from a matching-gift drive this autumn. A long-standing benefactor, the philanthropist Adaeze Ezeudu, has generously agreed to match every dollar given by individuals, up to a limit of $25,000.\n\nMeasuring success\nWe will report to the Foundation every six months on the number of loans, on new library cards issued and on the cost of each visit. By the end of the second year, we expect to have served 9,000 borrowers and to have persuaded the county to take over at least half of the running costs.\n\nContact\nMarguerite Fontenot, Development Director, would be glad to answer questions, to provide full accounts for the past three years or to arrange a visit to one of last year's stops.",
+    "p": "",
+    "k": "보조금 신청서 요약\n\n제출처: 생통주 재단\n신청 기관: 페이지라이트 독서 기금\n사업명: 움직이는 책\n신청 금액: 2년간 180,000달러\n\n필요성\n웨더든 카운티 동부 지역에서는 가장 가까운 공공 도서관이 평균 19킬로미터 떨어져 있습니다. 서비스 혜택이 부족한 이 지역의 가정은 책에 관심이 있고 책을 간절히 원하지만 빌릴 현실적인 방법이 없습니다. 지역 학교 중 사서는 고사하고 신간을 살 여유가 있는 곳도 거의 없습니다.\n\n사업 내용\n저희는 이동도서관 두 대를 운영하고자 합니다. 한 대마다 책 2,500권을 싣고 2주마다 14곳에 들릅니다. 책을 한 번 나누어 주고 떠나는 것이 아니라 오래가는 독서 습관을 길러 주는 것이 목표입니다.\n\n근거\n작년에 저희는 빌린 차량 한 대와 여섯 곳의 정차지로 이 구상을 시험했습니다. 8개월 동안 1,900명이 책을 빌렸는데, 그중 72퍼센트는 도서관 카드를 가져 본 적이 없었습니다. 이야기 시간의 참석자는 눈으로 길이 막힌 2월을 빼고 매달 늘었습니다.\n\n인력\n페이지라이트는 풀뿌리 후원에 의지하는 지역 사회 기반 단체입니다. 책을 정리하고, 아이들에게 책을 읽어 주고, 방문객을 맞이할 자원봉사자 40명의 도움을 확보했습니다. 도서관 업무 교육을 받은 전일제 운전사 두 명을 채용할 예정입니다. 사업 관리는 저희 사무국이 맡으며, 보조금은 관리 비용으로 전혀 쓰지 않습니다.\n\n예산\n사업비는 260,000달러입니다. 재단의 보조금은 차량(96,000달러), 도서(34,000달러), 임금(50,000달러)의 세 항목에 투입됩니다. 나머지 80,000달러는 저희가 직접 모금합니다. 이 중 30,000달러는 매년 여는 경품 추첨과 봄 모금 행사로 마련합니다. 나머지 50,000달러는 올가을 매칭 기부 캠페인으로 마련합니다. 오랜 후원자인 자선가 아다에즈 에제우두 씨가 개인이 기부하는 금액과 같은 금액을 25,000달러 한도까지 내 주시기로 너그럽게 약속했습니다.\n\n성과 측정\n대출 권수, 새로 발급한 도서관 카드 수, 방문 1회당 비용을 6개월마다 재단에 보고하겠습니다. 2년 차가 끝날 때까지 이용자 9,000명에게 서비스를 제공하고, 운영비의 절반 이상을 카운티가 맡도록 설득할 것으로 기대합니다.\n\n연락처\n모금 책임자 마거리트 폰테노가 기꺼이 질문에 답하고, 지난 3년간의 회계 자료 전체를 제공하며, 작년 정차지 중 한 곳의 방문을 주선해 드리겠습니다."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "Whichever costs less.",
+        "Yes, that's a great idea.",
+        "Roughly two hundred guests.",
+        "The mail came at noon."
+      ],
+      "answer": 0,
+      "explain": "우편과 이메일 중 하나를 고르는 질문에 '비용이 덜 드는 쪽'이라고 기준을 말한 'Whichever costs less.'가 정답입니다. 'Yes, that's a great idea.'는 제안에 대한 답처럼 들리지만, 둘 중 하나를 고르는 선택 의문문에는 Yes로 답할 수 없습니다.",
+      "script": [
+        {
+          "t": "Should we mail the invitations or send them electronically?"
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the woman most likely do next?",
+      "options": [
+        "Print more tickets",
+        "Collect some pottery",
+        "Announce an auction",
+        "Contact a city office"
+      ],
+      "answer": 3,
+      "explain": "여자가 'I'd rather hear it from the city clerk before we announce anything'이라고 했으므로 'Contact a city office'가 정답입니다. 'Announce an auction'은 앞으로 할 일이기는 하지만 'before we announce anything'이라고 하여 확인이 먼저임을 분명히 했습니다.",
+      "script": [
+        {
+          "s": "Man",
+          "t": "The raffle tickets have sold out, and it's only Tuesday."
+        },
+        {
+          "s": "Woman",
+          "t": "Can't we print more?"
+        },
+        {
+          "s": "Man",
+          "t": "The permit says five hundred, and not one more."
+        },
+        {
+          "s": "Woman",
+          "t": "Then how about a silent auction? The pottery studio has given us six bowls we haven't found a use for."
+        },
+        {
+          "s": "Man",
+          "t": "I like it. I don't think we'd need a permit for that."
+        },
+        {
+          "s": "Woman",
+          "t": "Neither do I, but I'd rather hear it from the city clerk before we announce anything."
+        }
+      ],
+      "k": "남자: 경품 추첨권이 다 팔렸는데, 이제 겨우 화요일이에요.\n여자: 더 인쇄하면 안 되나요?\n남자: 허가서에 500장이라고 되어 있어서 한 장도 더는 안 돼요.\n여자: 그럼 서면 입찰식 경매는 어때요? 도자기 공방에서 준 그릇 여섯 개를 아직 못 쓰고 있잖아요.\n남자: 좋네요. 그건 허가가 필요 없을 것 같아요.\n여자: 저도 그렇게 생각하지만, 발표하기 전에 시청 담당자에게 직접 듣고 싶어요."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are people who have already donated asked to do?",
+      "options": [
+        "Increase their gift",
+        "Call back before midnight",
+        "Pass a message on to others",
+        "Volunteer at the office"
+      ],
+      "answer": 2,
+      "explain": "이미 기부한 사람에게는 'forward this morning's e-mail to one friend'를 부탁하므로 'Pass a message on to others'가 정답입니다. 'Increase their gift'는 모금 안내라서 당연해 보이지만 'We don't want you to give again'이라고 분명히 부정했습니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Hello, this is Marguerite Fontenot from the Pagelight Reading Fund. Our matching-gift drive ends at midnight tonight, and we are just eighteen hundred dollars short of our goal. Every dollar you give before then will be doubled. If you've given already, thank you. We don't want you to give again. What would help is for you to forward this morning's e-mail to one friend who loves books. And if you have questions, the office is staffed until nine."
+        }
+      ],
+      "k": "화자: 안녕하세요, 페이지라이트 독서 기금의 마거리트 폰테노입니다. 매칭 기부 캠페인이 오늘 밤 자정에 끝나는데 목표까지 1,800달러가 모자랍니다. 그 전에 기부하시는 돈은 모두 두 배가 됩니다. 이미 기부하셨다면 감사합니다. 다시 기부하시기를 바라는 것은 아닙니다. 오늘 아침 이메일을 책을 사랑하는 친구 한 분께 전달해 주시면 도움이 되겠습니다. 질문이 있으시면 사무실에 9시까지 직원이 있습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThis year the committee has concentrated on keeping its current donors as opposed to ------- new ones.",
+      "options": [
+        "attract",
+        "attracting",
+        "attracted",
+        "attraction"
+      ],
+      "answer": 1,
+      "explain": "as opposed to의 to는 전치사이고 앞의 짝이 keeping이므로 같은 동명사인 'attracting'이 정답입니다. 'attract'는 to 뒤라서 끌리지만 to부정사가 아니며, 'attraction'은 명사라 전치사 뒤에 올 수는 있어도 목적어 new ones를 받지 못합니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe animal shelter could barely cover its heating bills last winter, ------- hire another veterinarian.",
+      "options": [
+        "instead of",
+        "in addition to",
+        "as opposed to",
+        "let alone"
+      ],
+      "answer": 3,
+      "explain": "앞에 부정적인 barely가 있고 뒤의 hire가 could에 이어지는 동사원형이므로 'let alone'이 정답입니다. 'instead of'와 'as opposed to'는 대조의 뜻이라 그럴듯하지만 전치사로 끝나 hiring이 필요하고, 'in addition to'도 마찬가지입니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nCandidates for the board must be familiar with and ------- to the charity's long-term goals.",
+      "options": [
+        "enthusiastic",
+        "interested",
+        "committed",
+        "aware"
+      ],
+      "answer": 2,
+      "explain": "목적어 the charity's long-term goals를 familiar with와 함께 받으면서 뒤의 to와 짝이 되는 형용사는 'committed'뿐입니다. 'interested'는 뜻이 잘 통하지만 in을, 'enthusiastic'은 about을, 'aware'는 of를 받아야 합니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nHelpers are asked to arrive by eight, to sign in at the desk beside the main entrance and ------- their badges throughout the event.",
+      "options": [
+        "to wear",
+        "wearing",
+        "worn",
+        "they wear"
+      ],
+      "answer": 0,
+      "explain": "asked에 이어지는 항목이 'to arrive', 'to sign in'으로 to를 매번 되풀이하고 있으므로 세 번째도 'to wear'가 정답입니다. 'wearing'은 분사구처럼 보이지만 and로 이어지는 나열의 형태를 깨뜨리고, 'they wear'는 to부정사와 짝이 되지 않는 절입니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDear Supporter,\n\nYou asked how your gift was used last year. We do not hand out cash to individuals. Instead, we ------- donations into three neighborhood kitchens, where volunteers served more than 11,000 meals between January and December. A full report is enclosed.",
+      "options": [
+        "enlist",
+        "solicit",
+        "foster",
+        "channel"
+      ],
+      "answer": 3,
+      "explain": "목적어 donations 뒤에 into가 와서 '기부금을 ~에 투입하다'라는 뜻이 되므로 'channel'이 정답입니다. 'solicit'는 donations와 자주 어울려 가장 끌리지만 '요청하다'라는 뜻이라 into와 이어지지 않고, 돈이 어떻게 쓰였는지에 대한 답도 되지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 제안서 요약을 읽고 질문에 답하세요.\nHow much must individuals give for Ms. Ezeudu to contribute the full amount she has offered?",
+      "options": [
+        "$80,000",
+        "$25,000",
+        "$50,000",
+        "$30,000"
+      ],
+      "answer": 1,
+      "explain": "에제우두 씨는 개인 기부금과 같은 금액을 'up to a limit of $25,000'까지 내므로 개인들이 '$25,000'를 모아야 전액을 받습니다. '$50,000'는 개인 기부금과 에제우두 씨의 기부금을 합친 캠페인 전체의 금액입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 제안서 요약을 읽고 질문에 답하세요.\nWhat is indicated about last year's trial?",
+      "options": [
+        "It was carried out with two vans.",
+        "It was paid for by the county.",
+        "Most of its borrowers had no previous library card.",
+        "It was canceled when snow closed the roads."
+      ],
+      "answer": 2,
+      "explain": "'72 percent of them had never held a library card'라고 했으므로 'Most of its borrowers had no previous library card.'가 맞습니다. 'It was canceled when snow closed the roads.'는 snow가 나와 끌리지만, 눈은 2월에 참석자가 늘지 않은 이유일 뿐 시험 운영은 8개월 동안 이어졌습니다."
+    }
+  ]
+}

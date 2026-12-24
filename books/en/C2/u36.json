@@ -1,0 +1,428 @@
+{
+ "no": 36,
+ "title": "세 지문의 지름길",
+ "title_en": "Shortcuts Through Three Texts",
+ "goal": "문제마다 필요한 지문만 골라 세 지문 세트를 빠르게 풀 수 있다.",
+ "grammar": [
+  {
+   "pattern": "문제별 지문 지도 만들기 (세 지문 중 필요한 두 개 고르기)",
+   "meaning": "세 지문 문제마다 어느 지문이 필요한지 먼저 정해, 관련 없는 지문을 다시 읽지 않는 전략",
+   "explain": "세 지문 세트의 다섯 문제 중 대체로 두세 문제는 한 지문만 보면 풀리고, 나머지 두 문제쯤은 두 지문을 연결해야 풀립니다. 먼저 각 지문의 제목, 보낸 사람, 날짜만 훑어 '① 요금 안내, ② 고객의 문의, ③ 회사의 답장'처럼 지도를 그리십시오. 질문에 According to the ticket처럼 지문이 지정되어 있으면 그 지문만 봅니다. 질문에 지문 이름이 없고 most likely나 probably가 있으면 두 지문을 연결하는 문제일 가능성이 큽니다. 연결 고리는 보통 숫자, 요금제 이름, 날짜, 사람 이름처럼 두 지문에 모두 나오는 것입니다. 세 지문을 처음부터 끝까지 두 번 읽는 것이 가장 흔한 시간 낭비입니다. 또 한 지문에서 답처럼 보이는 것을 찾았더라도, 나중 지문에 그것을 바꾸는 내용이 없는지 확인하십시오.",
+   "examples": [
+    {
+     "t": "The chart gives the limits; the ticket gives the head count. You need both.",
+     "p": "",
+     "k": "표에는 한도가, 문의 글에는 인원수가 있습니다. 둘 다 필요합니다."
+    },
+    {
+     "t": "According to the ticket, the trouble began on Monday night.",
+     "p": "",
+     "k": "문의 글에 따르면 문제는 월요일 밤에 시작되었습니다. (한 지문만 필요)"
+    },
+    {
+     "t": "The reply names a version that the first two texts never mention.",
+     "p": "",
+     "k": "답장에는 앞의 두 지문에 전혀 나오지 않는 버전이 언급됩니다."
+    },
+    {
+     "t": "Match the reply time promised on the web page with the one the customer expects.",
+     "p": "",
+     "k": "웹페이지에서 약속한 답변 시간과 고객이 기대하는 시간을 맞추어 보십시오."
+    }
+   ]
+  },
+  {
+   "pattern": "요금제 비교표와 문의 글로 고객의 요금제 역추적하기",
+   "meaning": "고객이 직접 밝히지 않은 요금제를 인원수, 지원 방식, 기능 같은 단서로 거꾸로 알아내는 추론",
+   "explain": "고객은 문의 글에서 '저는 중간 요금제입니다'라고 친절하게 쓰지 않습니다. 대신 We have 14 users, I know we are only owed an e-mail within one business day처럼 요금제의 조건을 스치듯 말합니다. 이 조건을 비교표의 각 줄과 대조해 맞지 않는 요금제를 하나씩 지우십시오. 단서 하나로는 두 요금제가 남도록 문제를 만들기 때문에, 단서가 두 개 이상 겹치는 줄을 찾아야 합니다. 함정은 고객이 '원하는' 기능이나 '예전에 썼던' 기능을 지금의 요금제로 착각하게 하는 것입니다. used to, during the trial, until Sunday 같은 말이 붙은 기능은 현재 요금제의 것이 아닙니다. 답을 고른 뒤에는 그 요금제의 다른 조건도 고객의 상황과 모순되지 않는지 확인하십시오.",
+   "examples": [
+    {
+     "t": "Only the top plan includes phone support, so a customer who called at noon must be on it.",
+     "p": "",
+     "k": "전화 지원은 최상위 요금제에만 있으므로, 정오에 전화한 고객은 그 요금제를 쓰는 것이 분명합니다."
+    },
+    {
+     "t": "We were able to add a sixth user, which the basic plan does not allow.",
+     "p": "",
+     "k": "저희는 여섯 번째 사용자를 추가할 수 있었는데, 기본 요금제에서는 안 되는 일입니다."
+    },
+    {
+     "t": "During the trial we could print labels, but that option has since disappeared.",
+     "p": "",
+     "k": "체험 기간에는 라벨을 인쇄할 수 있었는데, 그 뒤로 그 메뉴가 없어졌습니다."
+    },
+    {
+     "t": "Judging by her bill of $45, she cannot be on the cheapest plan.",
+     "p": "",
+     "k": "청구액이 45달러인 것으로 보아 그분은 가장 싼 요금제일 리가 없습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "나중 문서가 앞 문서를 바로잡을 때 (최신 정보 우선)",
+   "meaning": "뒤에 작성된 문서가 앞 문서의 정보를 고치거나 뒤집을 때 최신 정보를 기준으로 답하는 원칙",
+   "explain": "여러 지문 세트에서는 마지막 문서가 앞 문서의 숫자나 날짜를 바로잡는 일이 많습니다. since March 1, no longer, has been raised to, contrary to what the page says 같은 표현이 나오면 앞 지문의 해당 숫자에 줄을 그으십시오. 질문이 '지금' 또는 '앞으로'의 사실을 물으면 최신 정보가 답이고, 앞 문서에 있는 옛 숫자는 반드시 오답 보기로 나옵니다. 반대로 질문이 '3월 10일에 무엇을 할 수 있었는가'처럼 과거의 한 시점을 물으면 그때 유효하던 정보를 골라야 합니다. 문서마다 작성일이나 updated 표시를 먼저 보는 습관이 도움이 됩니다. rather than, instead of, not A but B도 정정을 나타내는 신호입니다. 한국인 학습자는 표에 있는 숫자를 문장 속 숫자보다 더 믿는 경향이 있으니 특히 주의하십시오.",
+   "examples": [
+    {
+     "t": "Please ignore the price on the flyer; it was raised to $32 last week.",
+     "p": "",
+     "k": "전단에 적힌 가격은 무시해 주십시오. 지난주에 32달러로 올랐습니다."
+    },
+    {
+     "t": "Contrary to what our website says, the store no longer opens on Sundays.",
+     "p": "",
+     "k": "저희 웹사이트의 안내와 달리 매장은 이제 일요일에 열지 않습니다."
+    },
+    {
+     "t": "The meeting is in Room 8 rather than Room 3, as first announced.",
+     "p": "",
+     "k": "회의는 처음 공지한 3호실이 아니라 8호실에서 열립니다."
+    },
+    {
+     "t": "Since May the limit has been thirty guests, not twenty-five.",
+     "p": "",
+     "k": "5월부터 인원 한도는 25명이 아니라 30명입니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "decrypt",
+   "r": "",
+   "k": "(동) 암호를 해독하다, 복호화하다"
+  },
+  {
+   "w": "overwrite",
+   "r": "",
+   "k": "(동) 덮어쓰다"
+  },
+  {
+   "w": "sync",
+   "r": "",
+   "k": "(동) 동기화하다 (명) 동기화"
+  },
+  {
+   "w": "uninstall",
+   "r": "",
+   "k": "(동) (프로그램을) 삭제하다"
+  },
+  {
+   "w": "reboot",
+   "r": "",
+   "k": "(동) 재부팅하다"
+  },
+  {
+   "w": "revert",
+   "r": "",
+   "k": "(동) (이전 상태로) 되돌아가다, 되돌리다"
+  },
+  {
+   "w": "opt out",
+   "r": "",
+   "k": "(구동사) 참여하지 않기로 하다, 거부하다"
+  },
+  {
+   "w": "glitchy",
+   "r": "",
+   "k": "(형) 오류가 잦은"
+  },
+  {
+   "w": "incompatible",
+   "r": "",
+   "k": "(형) 호환되지 않는"
+  },
+  {
+   "w": "up-to-date",
+   "r": "",
+   "k": "(형) 최신의"
+  },
+  {
+   "w": "out-of-date",
+   "r": "",
+   "k": "(형) 구식의, 최신이 아닌"
+  },
+  {
+   "w": "error-free",
+   "r": "",
+   "k": "(형) 오류가 없는"
+  },
+  {
+   "w": "intuitive",
+   "r": "",
+   "k": "(형) 직관적인, 쓰기 쉬운"
+  },
+  {
+   "w": "legacy system",
+   "r": "",
+   "k": "(명) (교체되지 않은) 구형 시스템"
+  },
+  {
+   "w": "interoperability",
+   "r": "",
+   "k": "(명) 상호 운용성"
+  },
+  {
+   "w": "free trial",
+   "r": "",
+   "k": "(명) 무료 체험"
+  },
+  {
+   "w": "knowledge base",
+   "r": "",
+   "k": "(명) 지식 자료실, 도움말 모음"
+  },
+  {
+   "w": "release notes",
+   "r": "",
+   "k": "(명) (새 버전의) 출시 노트"
+  },
+  {
+   "w": "service level agreement",
+   "r": "",
+   "k": "(명) 서비스 수준 계약"
+  },
+  {
+   "w": "uptime",
+   "r": "",
+   "k": "(명) (시스템의) 가동 시간"
+  }
+ ],
+ "dialogue": {
+  "scene": "다음 날 아침, 예약 관리 소프트웨어 회사 탤리버드(Tallybird)의 지원 팀장 안잘리 데슈판데(Anjali Deshpande)가 물리 치료원 관리자 베르트랑 콜라(Bertrand Colas)에게 전화해 동기화 문제가 해결되었는지 확인한다",
+  "lines": [
+   {
+    "s": "Anjali",
+    "t": "Mr. Colas, it's Anjali from Tallybird. How did the calendars behave overnight?",
+    "p": "",
+    "k": "콜라 씨, 탤리버드의 안잘리입니다. 밤사이 일정표는 어땠나요?"
+   },
+   {
+    "s": "Bertrand",
+    "t": "Perfectly, thank you. When we opened at eight, every phone matched the front desk.",
+    "p": "",
+    "k": "완벽했어요, 감사합니다. 8시에 문을 열었을 때 모든 휴대폰이 접수대와 일치하더군요."
+   },
+   {
+    "s": "Anjali",
+    "t": "That's what I like to hear. Did anyone install the update by mistake?",
+    "p": "",
+    "k": "반가운 말씀이네요. 혹시 실수로 업데이트를 설치한 분이 있나요?"
+   },
+   {
+    "s": "Bertrand",
+    "t": "One therapist nearly did. The app kept telling her it was out-of-date, so I stuck a note on her screen.",
+    "p": "",
+    "k": "치료사 한 분이 그럴 뻔했어요. 앱이 자꾸 최신 버전이 아니라고 해서, 제가 화면에 메모를 붙여 뒀죠."
+   },
+   {
+    "s": "Anjali",
+    "t": "Smart. The corrected version is out tomorrow. Read the release notes first, and don't uninstall the old one. The update replaces it.",
+    "p": "",
+    "k": "잘하셨어요. 수정된 버전이 내일 나옵니다. 출시 노트를 먼저 읽어 보시고, 기존 버전은 삭제하지 마세요. 업데이트가 알아서 대체합니다."
+   },
+   {
+    "s": "Bertrand",
+    "t": "Understood. I must say, it's an intuitive program when it isn't being glitchy.",
+    "p": "",
+    "k": "알겠습니다. 정말이지, 오류만 안 나면 쓰기 쉬운 프로그램이에요."
+   },
+   {
+    "s": "Anjali",
+    "t": "I'll take that as a compliment. Now, about your old system. Do you need the two to work together for good?",
+    "p": "",
+    "k": "칭찬으로 받아들일게요. 그럼 예전 시스템 얘기인데요. 두 시스템이 앞으로 계속 함께 작동해야 하나요?"
+   },
+   {
+    "s": "Bertrand",
+    "t": "Interoperability would be nice, but no. I just need fifteen years of records moved once.",
+    "p": "",
+    "k": "상호 운용이 되면 좋겠지만 꼭 그렇지는 않아요. 15년 치 기록을 한 번 옮기기만 하면 돼요."
+   },
+   {
+    "s": "Anjali",
+    "t": "Then don't upgrade. Your trial runs until March 31. Import everything before that, and stay on your present plan.",
+    "p": "",
+    "k": "그럼 업그레이드하지 마세요. 체험 기간이 3월 31일까지니까 그 전에 전부 가져오시고 지금 요금제를 유지하세요."
+   },
+   {
+    "s": "Bertrand",
+    "t": "At half the price? That's not the advice I usually get from software companies.",
+    "p": "",
+    "k": "절반 가격으로요? 소프트웨어 회사에서 흔히 듣는 조언은 아닌데요."
+   },
+   {
+    "s": "Anjali",
+    "t": "I'm in support, not sales. You'll need a key to decrypt the old files, by the way. It's in our knowledge base, under \"Moving Day.\"",
+    "p": "",
+    "k": "저는 영업이 아니라 지원 담당이니까요. 참, 옛 파일의 암호를 풀려면 키가 필요해요. 저희 도움말 자료실의 '이사하는 날' 항목에 있어요."
+   },
+   {
+    "s": "Bertrand",
+    "t": "\"Moving Day.\" I'd never have looked there. Thank you, Ms. Deshpande.",
+    "p": "",
+    "k": "'이사하는 날'이라. 거기는 절대 안 찾아봤을 거예요. 감사합니다, 데슈판데 씨."
+   }
+  ]
+ },
+ "reading": {
+  "title": "요금제 비교표·문의 글·답장: 동기화 오류",
+  "text": "TALLYBIRD PLANS (page updated January 5)\n\nNest, $18 a month: one calendar, up to 5 users. Help: knowledge base only.\nFlock, $45 a month: unlimited calendars, up to 20 users. Help: e-mail, with a reply within one business day.\nMigration, $90 a month: unlimited calendars and users, plus sync with legacy systems. Help: phone and e-mail, with a reply within two hours. Includes a service level agreement guaranteeing 99.9 percent uptime.\n\nEvery new account begins with a 30-day free trial of Migration. Unless you opt out, you will be moved to Flock when it ends.\n\n- - - - - - - - - - - - - - -\n\nSupport ticket 5518\nOpened: Tuesday, March 10, 9:05 a.m.\nFrom: Bertrand Colas, Manager, Larkmoor Physiotherapy\n\nSince last night's update, appointments entered at our front desk no longer reach the therapists' phones. The screen says \"Sync complete,\" but it is not. Worse, two bookings made this morning were overwritten by older ones. I have rebooted both computers and do not dare touch anything else.\n\nA second problem: patient records from our old system stopped arriving on Sunday.\n\nThere are fourteen of us sharing three calendars, and eight more people will join in April. I know we are only owed an e-mail by tomorrow morning, but the waiting room is filling up. Please hurry if you can.\n\n- - - - - - - - - - - - - - -\n\nTo: Bertrand Colas\nFrom: Anjali Deshpande, Support Lead\nSent: Tuesday, March 10, 11:40 a.m.\n\nDear Mr. Colas,\n\nThe first problem is our fault. Version 6.2, released yesterday, is incompatible with certain phones. We have reverted your account to version 6.1 and recovered both bookings, so your calendars should be error-free again. For now, please disregard any message saying that you are not up-to-date. A corrected version will be available on Thursday, and the first line of its release notes will mention your phones.\n\nThe second is not a fault. Your trial ended on Sunday, and the link to your old system ended with it. Because our web page should explain this better, I have reopened the trial until March 31. After that, you may upgrade or simply stay on your present plan.\n\nThat page is behind the times in another respect, too. Since March 1, Flock has allowed up to 25 users at the same price.\n\nPlease accept my apologies for a difficult morning.\n\nAnjali Deshpande",
+  "p": "",
+  "k": "탤리버드 요금제 (1월 5일 업데이트)\n\n네스트, 월 18달러: 일정표 1개, 사용자 최대 5명. 지원: 도움말 자료실만 이용.\n플록, 월 45달러: 일정표 무제한, 사용자 최대 20명. 지원: 이메일, 1영업일 이내 답변.\n마이그레이션, 월 90달러: 일정표와 사용자 무제한, 구형 시스템과의 동기화 추가. 지원: 전화와 이메일, 2시간 이내 답변. 가동 시간 99.9퍼센트를 보장하는 서비스 수준 계약 포함.\n\n모든 신규 계정은 마이그레이션 30일 무료 체험으로 시작합니다. 거부하지 않으시면 체험이 끝날 때 플록으로 전환됩니다.\n\n- - - - - - - - - - - - - - -\n\n지원 문의 5518번\n접수: 3월 10일 화요일 오전 9시 5분\n보낸 사람: 베르트랑 콜라, 관리자, 라크무어 물리 치료원\n\n어젯밤 업데이트 이후 접수대에서 입력한 예약이 치료사들의 휴대폰에 전달되지 않습니다. 화면에는 '동기화 완료'라고 나오지만 그렇지 않습니다. 더 큰 문제는 오늘 아침에 잡은 예약 두 건이 예전 예약으로 덮어써졌다는 것입니다. 컴퓨터 두 대를 재부팅했고, 다른 것은 감히 건드리지 못하고 있습니다.\n\n두 번째 문제는, 예전 시스템의 환자 기록이 일요일부터 들어오지 않는다는 것입니다.\n\n저희는 열네 명이 일정표 세 개를 함께 쓰고 있으며, 4월에는 여덟 명이 더 들어옵니다. 내일 아침까지 이메일을 받기로 되어 있을 뿐이라는 것은 알지만, 대기실이 차고 있습니다. 가능하면 서둘러 주십시오.\n\n- - - - - - - - - - - - - - -\n\n받는 사람: 베르트랑 콜라\n보낸 사람: 안잘리 데슈판데, 지원 팀장\n발송: 3월 10일 화요일 오전 11시 40분\n\n콜라 씨께\n\n첫 번째 문제는 저희 잘못입니다. 어제 출시된 6.2 버전이 일부 휴대폰과 호환되지 않습니다. 고객님의 계정을 6.1 버전으로 되돌리고 두 예약을 모두 복구했으니, 일정표에 이제 오류가 없을 것입니다. 당분간 최신 버전이 아니라는 메시지가 나오더라도 무시해 주십시오. 수정된 버전은 목요일에 나오며, 출시 노트의 첫 줄에 고객님의 휴대폰이 언급될 것입니다.\n\n두 번째는 오류가 아닙니다. 체험 기간이 일요일에 끝나면서 예전 시스템과의 연결도 함께 종료되었습니다. 저희 웹페이지가 이 점을 더 잘 설명했어야 하므로, 체험을 3월 31일까지 다시 열어 드렸습니다. 그 후에는 업그레이드하셔도 되고 지금의 요금제를 그대로 쓰셔도 됩니다.\n\n그 페이지는 다른 면에서도 최신이 아닙니다. 3월 1일부터 플록은 같은 가격에 사용자를 25명까지 허용합니다.\n\n힘든 아침을 보내시게 해 죄송합니다.\n\n안잘리 데슈판데 드림"
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "Twice, and it's still frozen.",
+    "Yes, a new pair is on order.",
+    "It's projected to rise by May.",
+    "No, I haven't seen that film yet."
+   ],
+   "answer": 0,
+   "explain": "프로젝터를 재부팅해 보았느냐는 질문에 'Twice, and it's still frozen.'은 '두 번 했는데 여전히 멈춰 있다'고 답합니다. 'Yes, a new pair is on order.'는 reboot에서 boots를 떠올리게 하고, 'It's projected to rise by May.'는 projector와 비슷한 projected를 쓴 소리 함정입니다.",
+   "script": [
+    {
+     "t": "Have you tried rebooting the projector?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the woman most likely do next?",
+   "options": [
+    "Restart her computer",
+    "Install a new version",
+    "Call the help desk",
+    "Save her work"
+   ],
+   "answer": 3,
+   "explain": "남자가 재시동을 권하자 여자가 'Let me just save these first'라고 했으므로 바로 다음에 할 일은 'Save her work'입니다. 'Restart her computer'는 그 뒤에 할 일이라 순서를 놓치면 고르게 되는 함정입니다.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "None of these invoices will open. It says the file type is incompatible."
+    },
+    {
+     "s": "Man",
+     "t": "Is your program up-to-date?"
+    },
+    {
+     "s": "Woman",
+     "t": "It claims to be. I checked this morning."
+    },
+    {
+     "s": "Man",
+     "t": "Mine did the same thing yesterday. It was fine once I restarted the computer."
+    },
+    {
+     "s": "Woman",
+     "t": "All right, but I have three reports open. Let me just save these first."
+    },
+    {
+     "s": "Man",
+     "t": "Good idea. And if it still won't work, the help desk is open until six."
+    }
+   ],
+   "k": "여자: 이 청구서들이 하나도 안 열려요. 파일 형식이 호환되지 않는대요.\n남자: 프로그램이 최신 버전인가요?\n여자: 그렇다고 나와요. 오늘 아침에 확인했어요.\n남자: 제 것도 어제 그랬어요. 컴퓨터를 다시 시작했더니 괜찮아지던데요.\n여자: 알겠어요, 그런데 보고서 세 개를 열어 놨거든요. 이것부터 저장할게요.\n남자: 좋은 생각이에요. 그래도 안 되면 지원 센터가 6시까지 해요."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nSubscribers who have tired of our weekly tips may ------- at any time by changing a single setting.",
+   "options": [
+    "opt in",
+    "opt out",
+    "leave out",
+    "turn out"
+   ],
+   "answer": 1,
+   "explain": "매주 보내는 도움말(weekly tips)에 싫증 난 구독자가 할 일이므로 '수신을 거부하다'의 'opt out'이 정답입니다. 'opt in'은 '참여하기로 하다'로 뜻이 반대이고, 'leave out'은 '빠뜨리다'라는 타동사라 목적어가 있어야 합니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAfter a week of complaints about the new menu screen, the developers decided to ------- to the earlier layout.",
+   "options": [
+    "restore",
+    "replace",
+    "revert",
+    "recover"
+   ],
+   "answer": 2,
+   "explain": "목적어 없이 to와 함께 '(이전 상태로) 되돌아가다'를 뜻하는 'revert'가 정답입니다. 'restore'는 '복원하다'라는 뜻이 어울려 보이지만 restore the earlier layout처럼 목적어를 바로 받아야 하고, 'replace'도 타동사입니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBecause the plug-in is ------- with browsers released before 2022, users of older machines must update first.",
+   "options": [
+    "incompatible",
+    "incapable",
+    "incomplete",
+    "indifferent"
+   ],
+   "answer": 0,
+   "explain": "옛 브라우저와 함께 작동하지 않는다는 뜻이므로 with와 어울리는 'incompatible'이 정답입니다. 'incapable'은 '~할 수 없는'이라는 뜻이 그럴듯하지만 of를 쓰고, 'indifferent'는 '무관심한'으로 to를 씁니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 문맥상 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nPlease note a correction to last week's notice. The booking server will be taken offline on the evening of Saturday, June 6, ------- Friday, June 5. Friday's service will therefore run as normal. We apologize for any confusion.",
+   "options": [
+    "as well as",
+    "no later than",
+    "as early as",
+    "rather than"
+   ],
+   "answer": 3,
+   "explain": "지난주 공지를 바로잡는 글이고 금요일에는 정상 운영한다고 했으므로 '금요일이 아니라'라는 뜻의 'rather than'이 정답입니다. 'as well as'를 넣으면 금요일에도 서버가 멈춘다는 뜻이 되어 Friday's service will therefore run as normal과 모순됩니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 세 지문을 읽고 질문에 답하세요.\nWhich type of service did Larkmoor Physiotherapy most likely have when the ticket was opened?",
+   "options": [
+    "Nest",
+    "Migration",
+    "Flock",
+    "A free trial"
+   ],
+   "answer": 2,
+   "explain": "콜라 씨가 'we are only owed an e-mail by tomorrow morning'이라고 한 것은 1영업일 이내에 이메일로 답하는 플록의 조건이고, 체험이 일요일에 끝났다는 답장과도 맞으므로 'Flock'이 정답입니다. 'A free trial'은 이틀 전에 끝났고, 'Nest'는 사용자가 5명까지라 열네 명이 쓸 수 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 세 지문을 읽고 질문에 답하세요.\nWhy did the clinic stop receiving records from its old system?",
+   "options": [
+    "An update had overwritten them.",
+    "Its trial period had expired.",
+    "It had too many registered users.",
+    "Its old system had been removed."
+   ],
+   "answer": 1,
+   "explain": "'Your trial ended on Sunday, and the link to your old system ended with it'라고 했고, 구형 시스템과의 동기화는 마이그레이션에만 있으므로 'Its trial period had expired.'가 정답입니다. 덮어써진 것은 오늘 아침의 예약 두 건이므로 'An update had overwritten them.'은 두 문제를 섞은 함정입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 세 지문을 읽고 질문에 답하세요.\nWhat is suggested about the clinic's new employees?",
+   "options": [
+    "They can be added without a change of plan.",
+    "They will need a second Tallybird account.",
+    "They will begin work before the trial ends.",
+    "They will bring the monthly cost to $90."
+   ],
+   "answer": 0,
+   "explain": "현재 14명에 4월에 8명이 더해지면 22명인데, 답장에서 플록의 한도가 'up to 25 users at the same price'로 바뀌었다고 했으므로 'They can be added without a change of plan.'이 정답입니다. 요금제 페이지의 옛 한도 20명만 보면 90달러짜리로 올려야 한다고 생각해 'They will bring the monthly cost to $90.'를 고르게 됩니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 세 지문을 읽고 질문에 답하세요.\nWhat does Ms. Deshpande advise Mr. Colas to do for the time being?",
+   "options": [
+    "Restart the front desk computers",
+    "Enter two bookings a second time",
+    "Avoid opening any release notes",
+    "Ignore prompts to update the app"
+   ],
+   "answer": 3,
+   "explain": "'please disregard any message saying that you are not up-to-date'를 바꿔 쓴 'Ignore prompts to update the app'이 정답입니다. 컴퓨터 재부팅은 콜라 씨가 이미 한 일이고, 두 예약은 회사가 복구했으므로 'Enter two bookings a second time'은 필요 없습니다."
+  }
+ ]
+}

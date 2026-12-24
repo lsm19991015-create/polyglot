@@ -75,7 +75,7 @@ Amounts per study unit:
 - `reading.text` length (characters for ja/zh/ko, words for en):
   JLPT N5 150–250 · N4 250–400 · N3 400–600 · N2 600–800 · N1 700–1000 chars;
   TOPIK 1급 150–250 · 2급 250–400 · 3급 400–550 · 4급 550–700 · 5급 650–850 · 6급 750–1000 chars;
-  CEFR A1 80–120 · A2 120–180 · B1 180–260 · B2 250–350 · C1 330–450 words;
+  CEFR A1 80–120 · A2 120–180 · B1 180–260 · B2 250–350 · C1 330–450 · C2 350–450 words;
   HSK1 60–100 · HSK2 100–160 · HSK3 160–260 · HSK4 260–380 · HSK5 380–520 · HSK6 500–700 chars.
 - `exercises`: exactly 10, four options each, `answer` = index 0–3 of the right option, `explain`
   says why it is right (and why a tempting wrong option is wrong). Spread the right answer over
@@ -121,7 +121,7 @@ Reading questions may refer to a passage with `"passage": 0` (index into `passag
   backgrounds; no stereotypes; nothing political, religious or adult.
 - Keep each unit self-contained: its exercises test its own grammar and vocabulary.
 
-## English books = TOEIC books (books/en/A1 … C1)
+## English books = TOEIC books (books/en/A1 … C2)
 
 The English textbooks prepare for the TOEIC Listening & Reading test. The folders keep the CEFR codes
 because the level lock, the CEFR courses and the scene lessons use them; the site shows each book by its

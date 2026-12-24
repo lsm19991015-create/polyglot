@@ -1,0 +1,425 @@
+{
+  "no": 46,
+  "title": "실전 세트: 영화와 음악",
+  "title_en": "Full Set: Film and Music",
+  "goal": "문화 분야의 혼합 세트에서 긴 인물 소개와 다의어를 정확히 읽을 수 있다.",
+  "grammar": [
+    {
+      "pattern": "영화제 일정·평론·예매 안내 연결하기 (문화 세트)",
+      "meaning": "영화제 일정의 시각과 장소, 평론의 평가, 예매 안내의 조건을 작품 이름을 고리로 잇는 방법",
+      "explain": "문화 세트에서는 작품 제목이 세 지문을 잇는 고리입니다. 평론은 제목 대신 the documentary, her second feature처럼 돌려 말하는 일이 많으므로, 프로그램에서 감독·장르·상영 시간을 보고 어느 작품인지 먼저 확정하세요. 예매 안내의 조건은 제목이 아니라 장소(the Boathouse)나 시각(after 8 p.m.)으로 적혀 있어 프로그램을 거쳐야 적용할 수 있습니다. 그래서 '평론가가 칭찬한 영화의 표를 어떻게 사야 하는가' 같은 문제는 세 지문을 모두 거치게 됩니다. 흔한 오답은 같은 날 또는 같은 장소의 다른 작품에 맞는 조건입니다. 평론의 어조는 첫 문장보다 but, yet, if only 뒤에서 드러난다는 점도 기억하세요.",
+      "examples": [
+        {
+          "t": "The review never gives the title, but only one film on the program has no dialogue.",
+          "p": "",
+          "k": "평론에는 제목이 나오지 않지만, 프로그램에서 대사가 없는 영화는 하나뿐입니다."
+        },
+        {
+          "t": "Tickets for the riverside stage go on sale a week later than the rest.",
+          "p": "",
+          "k": "강변 무대의 표는 나머지보다 일주일 늦게 판매됩니다."
+        },
+        {
+          "t": "Since the comedy starts at nine, the late-show discount applies to it.",
+          "p": "",
+          "k": "그 코미디는 9시에 시작하므로 심야 할인이 적용됩니다."
+        },
+        {
+          "t": "The critic admires the acting yet finds the ending rushed.",
+          "p": "",
+          "k": "평론가는 연기를 높이 평가하면서도 결말은 성급하다고 봅니다."
+        }
+      ]
+    },
+    {
+      "pattern": "긴 수식어가 겹친 인물 소개 문장 해체하기 (예술 기사)",
+      "meaning": "관계절, 동격, 분사구가 겹겹이 붙은 예술 기사의 인물 소개 문장에서 뼈대(주어 + 동사)를 먼저 찾는 방법",
+      "explain": "예술 기사의 인물 소개는 한 문장에 출신, 경력, 수상, 근황을 모두 담으려 하므로 주어와 동사 사이가 매우 깁니다. 읽는 순서는 ① 첫 이름을 주어로 잡고, ② 콤마로 묶인 동격·관계절·분사구를 괄호로 묶고, ③ 콤마가 닫힌 뒤 처음 나오는 시제 있는 동사를 찾는 것입니다. 관계절 안의 동사를 본동사로 착각하는 것이 가장 흔한 실수입니다. whose, with whom, for which가 나오면 누구의 무엇인지 화살표를 그려 보세요. 특히 a former student of X처럼 다른 사람의 이름이 끼어들면 수상 경력이나 작품이 누구의 것인지 바꿔 놓은 보기가 나옵니다. 문장이 Trained as, Born in 같은 분사구로 시작할 때도 주인공은 콤마 바로 뒤의 주어입니다.",
+      "examples": [
+        {
+          "t": "Mr. Wetherall, a pianist whose first teacher was his grandmother, now runs the school she founded.",
+          "p": "",
+          "k": "첫 스승이 할머니였던 피아니스트 웨더럴 씨는 이제 할머니가 세운 학교를 운영합니다."
+        },
+        {
+          "t": "Trained as an architect, the director designs all of her own sets.",
+          "p": "",
+          "k": "건축가로 교육받은 그 감독은 자신의 무대를 모두 직접 디자인합니다."
+        },
+        {
+          "t": "The singer for whom the piece was written never performed it.",
+          "p": "",
+          "k": "그 곡은 그 가수를 위해 쓰였지만, 정작 그 가수는 한 번도 부르지 않았습니다."
+        },
+        {
+          "t": "Ms. Pereira, who narrated the first two films and has since turned to directing, will not return for the third.",
+          "p": "",
+          "k": "처음 두 편에서 해설을 맡았고 그 뒤 연출로 방향을 바꾼 페레이라 씨는 세 번째 편에는 돌아오지 않습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "run/score/house/piece (예술 지문의 동의어 문제)",
+      "meaning": "run(공연 기간), score(영화 음악), house(극장, 관객), piece(작품)처럼 예술 지문에서 뜻이 달라지는 다의어",
+      "explain": "동의어 문제는 단어를 아는지가 아니라 '이 문장에서의 뜻'을 묻습니다. 예술 지문에서 run은 '달리기'가 아니라 공연이나 상영이 이어지는 기간이고, score는 점수가 아니라 영화나 무대를 위해 쓴 음악입니다. house는 극장이나 객석, 또는 관객 전체를 가리키며, a full house는 만석이라는 뜻입니다. piece는 음악, 그림, 글 어느 것이든 '한 작품'을 가리키며 신문 기사에도 씁니다. 풀 때는 보기를 원래 문장에 하나씩 넣어 보고, 문법까지 맞는지 확인하세요. 가장 먼저 떠오르는 사전 첫 번째 뜻이 거의 항상 오답 보기에 들어 있습니다.",
+      "examples": [
+        {
+          "t": "The musical has been extended for a six-week run.",
+          "p": "",
+          "k": "그 뮤지컬은 6주간 더 공연하기로 연장되었습니다."
+        },
+        {
+          "t": "She wrote the score in under a month.",
+          "p": "",
+          "k": "그분은 영화 음악을 한 달도 안 되어 썼습니다."
+        },
+        {
+          "t": "They played to a full house every night.",
+          "p": "",
+          "k": "그들은 매일 밤 만석인 객석 앞에서 연주했습니다."
+        },
+        {
+          "t": "The gallery's best-known piece is a small clay horse.",
+          "p": "",
+          "k": "그 화랑에서 가장 유명한 작품은 작은 점토 말입니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "stream",
+      "r": "",
+      "k": "(동) 온라인으로 재생하다, 스트리밍하다"
+    },
+    {
+      "w": "dub",
+      "r": "",
+      "k": "(동) (다른 언어로) 더빙하다"
+    },
+    {
+      "w": "debut",
+      "r": "",
+      "k": "(동) 첫선을 보이다 (명) 데뷔"
+    },
+    {
+      "w": "star in",
+      "r": "",
+      "k": "(구) ~에 주연으로 출연하다"
+    },
+    {
+      "w": "narrate",
+      "r": "",
+      "k": "(동) 해설을 맡다, 내레이션을 하다"
+    },
+    {
+      "w": "compose",
+      "r": "",
+      "k": "(동) 작곡하다"
+    },
+    {
+      "w": "animate",
+      "r": "",
+      "k": "(동) 만화 영화로 만들다, 생기를 불어넣다"
+    },
+    {
+      "w": "riveting",
+      "r": "",
+      "k": "(형) 눈을 뗄 수 없는"
+    },
+    {
+      "w": "long-awaited",
+      "r": "",
+      "k": "(형) 오래 기다려 온"
+    },
+    {
+      "w": "critically acclaimed",
+      "r": "",
+      "k": "(형) 평단의 호평을 받은"
+    },
+    {
+      "w": "award-winning",
+      "r": "",
+      "k": "(형) 상을 받은"
+    },
+    {
+      "w": "orchestral",
+      "r": "",
+      "k": "(형) 관현악의"
+    },
+    {
+      "w": "behind-the-scenes",
+      "r": "",
+      "k": "(형) 무대 뒤의, 제작 뒷이야기의"
+    },
+    {
+      "w": "ensemble",
+      "r": "",
+      "k": "(명) 합주단, 출연진 전체"
+    },
+    {
+      "w": "understudy",
+      "r": "",
+      "k": "(명) 대역 배우"
+    },
+    {
+      "w": "rendition",
+      "r": "",
+      "k": "(명) (곡·역할의) 연주, 해석"
+    },
+    {
+      "w": "accompaniment",
+      "r": "",
+      "k": "(명) 반주"
+    },
+    {
+      "w": "soundtrack",
+      "r": "",
+      "k": "(명) 영화 음악, 사운드트랙"
+    },
+    {
+      "w": "box office",
+      "r": "",
+      "k": "(명) 매표소, 흥행 성적"
+    },
+    {
+      "w": "documentary",
+      "r": "",
+      "k": "(명) 다큐멘터리"
+    }
+  ],
+  "dialogue": {
+    "scene": "솔트마시 영화제(Saltmarsh Film Festival)의 프로그래머 뤼시엔 아바디(Lucienne Abadie)와 작곡가 할도르 비크(Haldor Vik)가 다큐멘터리 개봉 상영의 라이브 연주를 의논한다",
+    "lines": [
+      {
+        "s": "Lucienne",
+        "t": "Haldor, the premiere of your documentary is confirmed: Friday, September 18, at 8:30, in the Boathouse.",
+        "p": "",
+        "k": "할도르 씨, 다큐멘터리 첫 상영이 확정됐어요. 9월 18일 금요일 8시 30분, 보트하우스에서요."
+      },
+      {
+        "s": "Haldor",
+        "t": "Not mine, Lucienne. Ingeborg directed it. I only composed the music.",
+        "p": "",
+        "k": "제 영화가 아니에요, 뤼시엔 씨. 잉에보르가 연출했죠. 저는 음악을 작곡했을 뿐이에요."
+      },
+      {
+        "s": "Lucienne",
+        "t": "Only? The score's half the film. Which is why I'd like you to perform it live.",
+        "p": "",
+        "k": "뿐이라니요? 음악이 영화의 절반인걸요. 그래서 라이브로 연주해 주셨으면 해요."
+      },
+      {
+        "s": "Haldor",
+        "t": "In the Boathouse? I wrote orchestral music. You couldn't fit forty players in there if you hung them from the ceiling.",
+        "p": "",
+        "k": "보트하우스에서요? 저는 관현악곡을 썼어요. 연주자를 천장에 매달아도 마흔 명은 못 들어가요."
+      },
+      {
+        "s": "Lucienne",
+        "t": "What about a small ensemble? A piano accompaniment, two strings...",
+        "p": "",
+        "k": "소규모 합주단은요? 피아노 반주에 현악기 둘 정도…"
+      },
+      {
+        "s": "Haldor",
+        "t": "I could write a version for five. It would be a different rendition from the one on the soundtrack, though.",
+        "p": "",
+        "k": "다섯 명용으로 편곡할 수는 있어요. 하지만 사운드트랙과는 다른 연주가 될 겁니다."
+      },
+      {
+        "s": "Lucienne",
+        "t": "All the better. Nobody can stream that at home.",
+        "p": "",
+        "k": "오히려 좋죠. 집에서 스트리밍으로는 못 듣는 거니까요."
+      },
+      {
+        "s": "Haldor",
+        "t": "And if our pianist falls ill? We don't have understudies, you know.",
+        "p": "",
+        "k": "그런데 피아니스트가 아프면요? 아시다시피 우리한테는 대역이 없어요."
+      },
+      {
+        "s": "Lucienne",
+        "t": "You play the piano, don't you?",
+        "p": "",
+        "k": "피아노 치실 줄 아시죠?"
+      },
+      {
+        "s": "Haldor",
+        "t": "I was afraid you'd remember that. How long will the box office hold my family's tickets?",
+        "p": "",
+        "k": "그걸 기억하실까 봐 걱정했는데. 매표소에서 우리 가족 표는 얼마나 맡아 주나요?"
+      },
+      {
+        "s": "Lucienne",
+        "t": "Four seats, in your name, until an hour before the show. After that they go to the line outside.",
+        "p": "",
+        "k": "비크 씨 이름으로 네 자리, 공연 한 시간 전까지요. 그 뒤에는 밖에 줄 선 분들께 넘어갑니다."
+      }
+    ]
+  },
+  "reading": {
+    "title": "복합 지문: 영화제 프로그램, 평론, 예매 안내",
+    "text": "SALTMARSH FILM FESTIVAL: Friday, September 18\n\nThe Paper Lighthouse | 4:00 p.m. | Main Hall | Family film, animated entirely by hand. Dubbed into English.\nSecond Violin | 6:30 p.m. | Main Hall | Comedy. Tamsin Ogilvy stars in the story of an understudy who refuses to go home.\nNine Winters | 8:30 p.m. | The Boathouse | Documentary by Ingeborg Straume. Premiere, with the music performed live by five players.\nHarbor Lights | 9:00 p.m. | Main Hall | Drama. Critically acclaimed in Lisbon last spring.\n\nTHE CRITIC'S CHOICE\nBy Osric Penhallow\n\nIngeborg Straume, a former ferry captain whose award-winning short about her old crew debuted at this festival six years ago, returns at last with a full-length film. It has been worth the wait. Filmed over nine years in a village of thirty people, it follows a schoolteacher with ever fewer pupils to teach. Nobody narrates; nobody needs to. The music, by Haldor Vik, does the talking, and his orchestral score is riveting. I confess I do not know how five musicians will manage in Saltmarsh what took forty in the recording studio, but I shall be there to find out.\n\nI was less taken with the drama that ends the evening in the Main Hall. Lisbon, evidently, was in a generous mood. If you must see something in that house, make it the comedy, in which Tamsin Ogilvy does not put a foot wrong.\n\nBOOKING INFORMATION\n\nTickets are $14, or $9 for screenings that begin before 5 p.m., and may be bought online or at the box office.\n\nThe Boathouse holds only 90 people. To give everyone a fair chance, its tickets are not sold online and are limited to two per person. The box office opens at 10 a.m. on the day of each screening. Unclaimed reservations are released one hour before the film begins.\n\nFestival pass holders may enter any Main Hall screening without a ticket, but for the Boathouse they too must collect one.\n\nA long-awaited behind-the-scenes tour of the Main Hall will take place on Saturday at 11 a.m. It is free, but places must be reserved.",
+    "p": "",
+    "k": "솔트마시 영화제: 9월 18일 금요일\n\n종이 등대 | 오후 4:00 | 메인 홀 | 전부 손으로 그린 가족용 애니메이션. 영어 더빙.\n제2바이올린 | 오후 6:30 | 메인 홀 | 코미디. 탬신 오길비가 집에 가기를 거부하는 대역 배우의 이야기에 주연으로 출연.\n아홉 번의 겨울 | 오후 8:30 | 보트하우스 | 잉에보르 스트라우메의 다큐멘터리. 첫 상영, 연주자 5명의 라이브 음악.\n항구의 불빛 | 오후 9:00 | 메인 홀 | 드라마. 지난봄 리스본에서 평단의 호평을 받음.\n\n평론가의 선택\n오스릭 펜핼로\n\n전직 여객선 선장으로, 옛 동료 선원들을 다룬 단편이 6년 전 이 영화제에서 첫선을 보여 상까지 받은 잉에보르 스트라우메가 마침내 장편 영화로 돌아왔다. 기다린 보람이 있었다. 주민 서른 명의 마을에서 9년에 걸쳐 찍은 이 영화는 가르칠 학생이 점점 줄어드는 교사를 따라간다. 해설자는 없다. 있을 필요도 없다. 할도르 비크의 음악이 대신 말하며, 그 관현악곡은 귀를 뗄 수 없게 한다. 녹음실에서 마흔 명이 한 일을 솔트마시에서 음악가 다섯 명이 어떻게 해낼지 솔직히 모르겠지만, 확인하러 갈 생각이다.\n\n메인 홀에서 그날 밤을 마무리하는 드라마는 그만큼 마음에 들지 않았다. 리스본은 아마 너그러운 기분이었나 보다. 그 극장에서 꼭 무언가를 봐야 한다면, 탬신 오길비가 흠잡을 데 없는 연기를 보여 주는 코미디를 보시라.\n\n예매 안내\n\n표는 14달러이며, 오후 5시 이전에 시작하는 상영은 9달러입니다. 온라인이나 매표소에서 살 수 있습니다.\n\n보트하우스는 90명만 들어갈 수 있습니다. 모두에게 공평한 기회를 드리기 위해 보트하우스의 표는 온라인으로 판매하지 않으며 1인당 두 장으로 제한합니다. 매표소는 상영 당일 오전 10시에 엽니다. 찾아가지 않은 예약 표는 영화 시작 한 시간 전에 풀립니다.\n\n영화제 패스 소지자는 메인 홀의 모든 상영에 표 없이 입장할 수 있지만, 보트하우스는 패스 소지자도 표를 받아야 합니다.\n\n오래 기다려 온 메인 홀 무대 뒤 견학이 토요일 오전 11시에 열립니다. 무료이지만 자리를 예약해야 합니다."
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "In the second row, on the aisle.",
+        "There's an understudy, thankfully.",
+        "I gave up singing years ago.",
+        "Yes, the show starts at seven."
+      ],
+      "answer": 1,
+      "explain": "주연이 목소리를 잃으면 어떻게 하느냐는 물음에 대신할 사람이 있다고 답한 There's an understudy, thankfully.가 정답입니다. I gave up singing years ago.는 singer에서 떠오르는 말로 끌지만 오늘 밤의 대책이 아니고, Yes, the show starts at seven.은 What 질문에 Yes로 답해 틀립니다.",
+      "script": [
+        {
+          "t": "What happens if the lead singer loses her voice tonight?"
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the woman say, \"The last bus is at ten forty\"?",
+      "options": [
+        "To offer the man a ride home",
+        "To explain why she arrived late",
+        "To suggest that the performance is too long",
+        "To recommend a different venue"
+      ],
+      "answer": 2,
+      "explain": "11시쯤 끝난다는 말에 막차가 10시 40분이라고 하고, 이어 'Could the second piece wait'라며 한 곡을 빼자고 하므로 공연이 너무 길다는 뜻입니다. 따라서 To suggest that the performance is too long이 정답입니다. 버스 이야기 때문에 To offer the man a ride home을 고르기 쉽지만 걱정하는 것은 관객의 귀갓길입니다.",
+      "script": [
+        {
+          "s": "Man",
+          "t": "So that's the full evening: the two short pieces, an intermission, and then the symphony. We'd be finished by eleven, give or take."
+        },
+        {
+          "s": "Woman",
+          "t": "It's a lovely program. The last bus is at ten forty."
+        },
+        {
+          "s": "Man",
+          "t": "Ah. And most of our audience comes in from the villages."
+        },
+        {
+          "s": "Woman",
+          "t": "Could the second piece wait until the spring concert?"
+        },
+        {
+          "s": "Man",
+          "t": "I suppose it could. I'll break it to the cellist."
+        }
+      ],
+      "k": "남자: 그러면 이게 저녁 전체 순서예요. 짧은 곡 두 개, 휴식, 그다음 교향곡. 대략 11시면 끝날 거예요.\n여자: 멋진 프로그램이네요. 막차가 10시 40분이에요.\n남자: 아. 게다가 우리 관객은 대부분 근처 마을에서 오죠.\n여자: 두 번째 곡은 봄 연주회로 미룰 수 있을까요?\n남자: 그럴 수 있을 것 같네요. 첼리스트에게는 제가 말할게요."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 라디오 방송을 듣고 질문에 답하세요.\nWhat did Ms. Kallio do before she became a composer?",
+      "options": [
+        "She repaired instruments.",
+        "She taught at a school.",
+        "She acted in films.",
+        "She hosted a radio program."
+      ],
+      "answer": 0,
+      "explain": "'spent ten years mending violins'라고 했고 mend는 '고치다'라는 뜻이므로 She repaired instruments.가 정답입니다. 학생과 영화가 언급되지만 학생은 가게에 들어온 감독 지망생이고, 라디오 진행자는 칼리오 씨가 아니라 화자입니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "You're listening to Evening Notes. My guest tonight is Senja Kallio, who spent ten years mending violins in the back room of a shop in Tampere before a film student wandered in and asked whether she could also write for them. She could, as it turned out. That student is now a well-known director, and Ms. Kallio has composed the music for all seven of the director's films, the latest of which begins its run in theaters tomorrow. In a moment she'll tell us why she still keeps a set of tools in her studio."
+        }
+      ],
+      "k": "'저녁의 음표'를 듣고 계십니다. 오늘 밤 손님은 센야 칼리오 씨입니다. 탐페레의 한 가게 뒷방에서 10년 동안 바이올린을 고치던 중, 영화과 학생 한 명이 우연히 들어와 바이올린 곡도 쓸 수 있느냐고 물었지요. 알고 보니 쓸 수 있었습니다. 그 학생은 이제 유명한 감독이고, 칼리오 씨는 그 감독의 영화 일곱 편 모두의 음악을 작곡했으며, 최신작이 내일 극장에서 상영을 시작합니다. 잠시 후 왜 아직도 작업실에 공구 한 벌을 두고 있는지 들려주실 겁니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nMr. Skarsholm, a cellist ------- first recording was made in a disused railway tunnel, will open the concert season in Bergen.",
+      "options": [
+        "who",
+        "which",
+        "his",
+        "whose"
+      ],
+      "answer": 3,
+      "explain": "뒤의 명사 first recording과 함께 '그의 첫 녹음'이라는 뜻을 이루며 a cellist를 꾸미는 절을 이끌어야 하므로 소유격 관계대명사 whose가 정답입니다. his는 뜻은 통하지만 절을 연결하는 기능이 없어 본동사 will open과 충돌하고, who 뒤에는 동사가 와야 합니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBecause demand has been so strong, the play's ------- at the Corwen Theatre will be extended by three weeks.",
+      "options": [
+        "run",
+        "cast",
+        "score",
+        "stage"
+      ],
+      "answer": 0,
+      "explain": "3주 연장할 수 있는 것은 공연이 이어지는 기간이므로 run이 정답입니다. cast는 출연진, score는 공연을 위한 음악, stage는 무대로, 모두 연극과 관련된 말이라 끌리지만 'by three weeks'만큼 늘릴 수 있는 대상이 아닙니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe director, who had never intended for the film to be shown outside her hometown, ------- astonished by the response abroad.",
+      "options": [
+        "being",
+        "to be",
+        "was",
+        "having been"
+      ],
+      "answer": 2,
+      "explain": "콤마 사이의 who절을 지우면 The director ------- astonished만 남아 본동사 자리가 비어 있으므로 was가 정답입니다. had never intended를 본동사로 착각하면 분사 being이나 having been을 고르게 되지만, 그것은 관계절 안의 동사입니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 문맥상 빈칸에 들어갈 가장 알맞은 문장을 고르세요.\nDear Season Ticket Holder,\nThe opening night of our autumn season has been moved from October 2 to October 9, as repairs to the theater ceiling are taking longer than expected. -------. If the new date does not suit you, please return your ticket by September 25 for a full refund.",
+      "options": [
+        "The ceiling was painted by a well-known local artist",
+        "Tickets already issued will be accepted on the later date",
+        "Refunds cannot be given under any circumstances",
+        "The theater will reopen as planned on October 2"
+      ],
+      "answer": 1,
+      "explain": "날짜가 바뀐 뒤 '새 날짜가 맞지 않으면 환불하라'는 문장이 이어지므로, 그 사이에는 날짜가 괜찮은 사람의 표가 어떻게 되는지를 말하는 Tickets already issued will be accepted on the later date가 알맞습니다. Refunds cannot be given under any circumstances는 바로 뒤의 전액 환불과 모순되고, 천장 화가 이야기는 앞뒤 어느 쪽과도 이어지지 않습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 영화제 프로그램, 평론, 예매 안내를 읽고 질문에 답하세요.\nHow can someone obtain a ticket for the film Mr. Penhallow praises most highly?",
+      "options": [
+        "By ordering it from the festival's Web site",
+        "By showing a festival pass at the door",
+        "By reserving a place on Saturday's tour",
+        "By going to the box office on September 18"
+      ],
+      "answer": 3,
+      "explain": "평론가가 가장 칭찬한 것은 스트라우메의 다큐멘터리이고, 프로그램에 따르면 이 영화는 보트하우스에서 9월 18일에 상영됩니다. 안내문에서 보트하우스 표는 온라인으로 팔지 않고 매표소가 상영 당일에 연다고 했으므로 By going to the box office on September 18이 정답입니다. 패스 소지자도 보트하우스는 따로 표를 받아야 하므로 By showing a festival pass at the door는 메인 홀에만 해당합니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 영화제 프로그램, 평론, 예매 안내를 읽고 질문에 답하세요.\nWhat is indicated about Ms. Straume?",
+      "options": [
+        "She once worked at sea.",
+        "She teaches at a village school.",
+        "She appears in her own documentary.",
+        "She is attending the festival for the first time."
+      ],
+      "answer": 0,
+      "explain": "평론의 긴 동격구에 'a former ferry captain'이라고 나오므로 She once worked at sea.가 정답입니다. 교사는 영화 속 인물이고, 단편이 6년 전 이 영화제에서 첫선을 보였다고 했으므로 이번이 처음이라고 볼 근거가 없습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 영화제 프로그램, 평론, 예매 안내를 읽고 질문에 답하세요.\nIn the review, the word \"house\" is closest in meaning to",
+      "options": [
+        "home",
+        "company",
+        "theater",
+        "audience"
+      ],
+      "answer": 2,
+      "explain": "'If you must see something in that house'의 that house는 바로 앞의 the Main Hall을 가리키므로 theater가 정답입니다. house에는 a full house처럼 관객이라는 뜻도 있어 audience가 끌리지만, '그 관객 안에서 영화를 본다'는 말은 성립하지 않습니다."
+    }
+  ]
+}

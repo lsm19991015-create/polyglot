@@ -1,0 +1,415 @@
+{
+ "no": 34,
+ "title": "빈자리의 양쪽",
+ "title_en": "Both Sides of the Gap",
+ "goal": "앞뒤 문장을 모두 확인해 문장 삽입 위치를 확정할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "삽입 위치의 양쪽 검증 (앞 문장과 뒤 문장에 모두 이어 보기)",
+   "meaning": "빈칸 앞 문장과의 연결뿐 아니라 뒤 문장이 자연스럽게 이어지는지까지 확인해 위치를 확정하는 방법",
+   "explain": "문장 삽입 문제에서 앞 문장과만 맞추어 보면 그럴듯한 자리가 두 곳쯤 남습니다. 이때 삽입 문장을 넣은 뒤 바로 다음 문장을 소리 내어 읽어 보고, 그 문장의 it, they, ours, the other 같은 말이 무엇을 가리키는지 확인해야 합니다. 예를 들어 다음 문장이 What saved ours로 시작한다면, 그 앞에는 '우리 것이 아닌 다른 가게들'이 나와 있어야 합니다. 반대로 원래 붙어 있어야 할 두 문장, 곧 질문과 답이나 the building과 그 건물을 처음 소개한 문장 사이에 끼어들면 연결이 끊어지므로 오답입니다. 앞쪽 단서는 such, this, the same이고, 뒤쪽 단서는 대명사와 정관사라고 정리해 두십시오. 한국인 학습자는 주제가 같은 단락이면 어디든 괜찮다고 보는 실수를 자주 합니다. 만점을 목표로 한다면 양쪽 근거를 하나씩 말할 수 있을 때만 표시하십시오.",
+   "examples": [
+    {
+     "t": "The first store lost money for two years. The second did not, and it paid the debts of the first.",
+     "p": "",
+     "k": "첫 매장은 2년 동안 적자였습니다. 둘째 매장은 그렇지 않았고, 첫 매장의 빚까지 갚아 주었습니다."
+    },
+    {
+     "t": "Two rival shops closed that winter. Ours stayed open.",
+     "p": "",
+     "k": "그해 겨울 경쟁 가게 두 곳이 문을 닫았습니다. 우리 가게는 계속 영업했습니다. (ours가 다른 가게들과 대비됨)"
+    },
+    {
+     "t": "Such patience is rare. It is also expensive.",
+     "p": "",
+     "k": "그런 인내심은 드뭅니다. 그리고 비용도 많이 듭니다. (such 앞에 인내를 보여 준 일이 있어야 함)"
+    },
+    {
+     "t": "Why walnut? Because it was the only wood the island had.",
+     "p": "",
+     "k": "왜 호두나무였을까요? 그 섬에 있는 나무가 그것뿐이었기 때문입니다. (질문과 답 사이에는 끼어들 수 없음)"
+    }
+   ]
+  },
+  {
+   "pattern": "Not surprisingly/The same was true of (단서가 약한 삽입 문장)",
+   "meaning": "지시어가 거의 없는 삽입 문장에서 논리 관계만으로 자리를 찾게 하는 연결 표현",
+   "explain": "This나 However 같은 뚜렷한 표시가 없는 삽입 문장은 난도가 높습니다. Not surprisingly는 '그럴 만한 이유가 이미 나왔다'는 신호이므로, 앞에는 원인이 있어야 합니다. The same was true of ~는 '~도 마찬가지였다'라는 뜻이어서, 앞에는 다른 대상에 관한 똑같은 상황이 있어야 합니다. 이 표현의 of 뒤에는 새 대상이 오고, 동사의 시제는 앞 문장의 시제를 따릅니다. For all that(그럼에도)이나 Even so는 반대되는 내용을, If anything(오히려)은 앞의 예상을 뒤집는 내용을 요구합니다. 함정은 이런 말을 단순한 추가로 보고 단락 끝에 아무렇게나 넣는 것입니다. 삽입 문장을 우리말로 '당연히', '~도 그랬다'처럼 바꾸어 보면 앞에 무엇이 필요한지 쉽게 보입니다.",
+   "examples": [
+    {
+     "t": "The glue needs two days to set. Not surprisingly, rush orders are refused.",
+     "p": "",
+     "k": "접착제가 굳는 데 이틀이 걸립니다. 당연히 급한 주문은 받지 않습니다."
+    },
+    {
+     "t": "The oak had doubled in price. The same was true of the brass fittings.",
+     "p": "",
+     "k": "참나무 값이 두 배로 뛰었습니다. 황동 부속도 마찬가지였습니다."
+    },
+    {
+     "t": "The new lathe is louder than the old one. For all that, nobody wants to give it up.",
+     "p": "",
+     "k": "새 선반 기계는 예전 것보다 시끄럽습니다. 그런데도 아무도 포기하려 하지 않습니다."
+    },
+    {
+     "t": "Orders did not fall after the price rise. If anything, they went up.",
+     "p": "",
+     "k": "가격 인상 후에도 주문은 줄지 않았습니다. 오히려 늘었습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "by then/within months/it was not until (연대순 지문의 삽입 위치)",
+   "meaning": "회사 연혁처럼 시간순으로 흐르는 글에서 삽입 문장의 자리를 정해 주는 시간 표현",
+   "explain": "연혁 지문의 삽입 문장에는 시간 표현이 들어 있는 경우가 많습니다. by then은 '그때는 이미'라는 뜻이라 앞에 기준 시점이 나와야 하고, 동사는 과거나 과거완료 또는 과거진행을 씁니다. within months는 '몇 달 안에'라는 뜻으로, 앞 사건 직후의 빠른 결과를 이끕니다. it was not until 1951 that ~은 '1951년이 되어서야 비로소 ~했다'이고, that 자리에 when이나 then을 쓰면 ×입니다. 또 이 문장은 '예상보다 늦었다'는 어감이 있어, 앞에는 더 일찍 일어났을 법한 상황이 옵니다. 앞뒤 단락의 연도를 적어 놓고 삽입 문장이 어느 두 연도 사이에 들어가는지 확인하십시오. until then은 '그때까지는 계속'이라서 by then과 뜻이 다르다는 점도 시험에 나옵니다.",
+   "examples": [
+    {
+     "t": "We moved in 1983. By then, the firm had outgrown two buildings.",
+     "p": "",
+     "k": "우리는 1983년에 이사했습니다. 그때는 이미 건물 두 곳이 비좁아진 뒤였습니다."
+    },
+    {
+     "t": "She sold her first bowl in May, and within months she had a waiting list.",
+     "p": "",
+     "k": "그분은 5월에 첫 그릇을 팔았고, 몇 달 만에 대기자 명단이 생겼습니다."
+    },
+    {
+     "t": "It was not until his brother retired that he learned to keep the books.",
+     "p": "",
+     "k": "형이 은퇴하고 나서야 그분은 장부 쓰는 법을 배웠습니다."
+    },
+    {
+     "t": "The road opened in 1974. Until then, timber had arrived by boat.",
+     "p": "",
+     "k": "도로는 1974년에 개통되었습니다. 그때까지 목재는 배로 들어왔습니다."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "carve",
+   "r": "",
+   "k": "(동) 조각하다, 새기다"
+  },
+  {
+   "w": "handcraft",
+   "r": "",
+   "k": "(동) 손으로 만들다"
+  },
+  {
+   "w": "sand",
+   "r": "",
+   "k": "(동) 사포질하다"
+  },
+  {
+   "w": "varnish",
+   "r": "",
+   "k": "(동) 광택제를 바르다 (명) 광택제"
+  },
+  {
+   "w": "pass down",
+   "r": "",
+   "k": "(구동사) (후대에) 물려주다"
+  },
+  {
+   "w": "upholster",
+   "r": "",
+   "k": "(동) (의자 등에) 천·가죽을 씌우다"
+  },
+  {
+   "w": "hone",
+   "r": "",
+   "k": "(동) (기술을) 연마하다"
+  },
+  {
+   "w": "time-honored",
+   "r": "",
+   "k": "(형) 유서 깊은, 전통적인"
+  },
+  {
+   "w": "rustic",
+   "r": "",
+   "k": "(형) 시골풍의, 소박한"
+  },
+  {
+   "w": "labor-intensive",
+   "r": "",
+   "k": "(형) 노동 집약적인, 손이 많이 가는"
+  },
+  {
+   "w": "intricate",
+   "r": "",
+   "k": "(형) 정교한, 복잡한"
+  },
+  {
+   "w": "skilled",
+   "r": "",
+   "k": "(형) 숙련된"
+  },
+  {
+   "w": "artisanal",
+   "r": "",
+   "k": "(형) 장인이 만든, 수제의"
+  },
+  {
+   "w": "craftsmanship",
+   "r": "",
+   "k": "(명) 솜씨, 장인 정신"
+  },
+  {
+   "w": "artisan",
+   "r": "",
+   "k": "(명) 장인"
+  },
+  {
+   "w": "hardwood",
+   "r": "",
+   "k": "(명) 단단한 목재, 경재"
+  },
+  {
+   "w": "heirloom",
+   "r": "",
+   "k": "(명) 가보, 대대로 물려받은 물건"
+  },
+  {
+   "w": "furniture maker",
+   "r": "",
+   "k": "(명) 가구 제작자"
+  },
+  {
+   "w": "apprenticeship",
+   "r": "",
+   "k": "(명) 수습(도제) 기간"
+  },
+  {
+   "w": "veneer",
+   "r": "",
+   "k": "(명) 무늬목, 얇은 겉판"
+  }
+ ],
+ "dialogue": {
+  "scene": "가구 공방 텔레스 앤드 도터스(Teles & Daughters)에서 수석 목수 조아킹 텔레스(Joaquim Teles)와 견습생 프레야 린드홀름(Freya Lindholm)이 창립 100주년 전시에 내놓을 의자를 손질한다",
+  "lines": [
+   {
+    "s": "Freya",
+    "t": "I've sanded the seat twice, Joaquim. Shall I start varnishing?",
+    "p": "",
+    "k": "좌판을 두 번 사포질했어요, 조아킹. 이제 광택제를 발라도 될까요?"
+   },
+   {
+    "s": "Joaquim",
+    "t": "Not yet. Run your hand along the back leg. Do you feel that?",
+    "p": "",
+    "k": "아직요. 뒷다리를 손으로 쓸어 봐요. 뭐가 느껴지나요?"
+   },
+   {
+    "s": "Freya",
+    "t": "A ridge. It's tiny, though. Nobody at the exhibition will notice.",
+    "p": "",
+    "k": "도드라진 부분이 있네요. 그래도 아주 작아요. 전시회에서는 아무도 모를 거예요."
+   },
+   {
+    "s": "Joaquim",
+    "t": "Not on the day. But someone will sit in that chair for fifty years, and then it's an heirloom with a ridge.",
+    "p": "",
+    "k": "그날은 그렇겠죠. 하지만 누군가 그 의자에 50년을 앉을 거고, 그러면 그건 도드라진 자국이 있는 가보가 돼요."
+   },
+   {
+    "s": "Freya",
+    "t": "Fair enough. How long did it take you to hone that touch of yours?",
+    "p": "",
+    "k": "그렇네요. 그 손끝 감각을 연마하는 데 얼마나 걸리셨어요?"
+   },
+   {
+    "s": "Joaquim",
+    "t": "My apprenticeship lasted four years, and it was not until the third that I was allowed near the walnut.",
+    "p": "",
+    "k": "제 수습 기간은 4년이었는데, 3년째가 되어서야 호두나무 근처에 갈 수 있었어요."
+   },
+   {
+    "s": "Freya",
+    "t": "And here I am, carving a back rail after eighteen months.",
+    "p": "",
+    "k": "그런데 저는 1년 반 만에 등받이 가로대를 조각하고 있네요."
+   },
+   {
+    "s": "Joaquim",
+    "t": "You've earned it. Besides, we have twenty chairs to handcraft by September 14, and only six are finished.",
+    "p": "",
+    "k": "그럴 자격이 있어요. 게다가 9월 14일까지 의자 스무 개를 손으로 만들어야 하는데 여섯 개밖에 못 끝냈잖아요."
+   },
+   {
+    "s": "Freya",
+    "t": "A visitor asked me yesterday whether our work was \"artisanal.\" I didn't know what to say.",
+    "p": "",
+    "k": "어제 어떤 방문객이 저희 제품이 '수제 장인' 제품이냐고 물었어요. 뭐라고 해야 할지 모르겠더라고요."
+   },
+   {
+    "s": "Joaquim",
+    "t": "They print that word on potato chips these days. Say it was built by a furniture maker with sore hands.",
+    "p": "",
+    "k": "요즘은 감자칩에도 그 말을 찍어요. 손이 욱신거리는 가구 제작자가 만들었다고 하세요."
+   },
+   {
+    "s": "Freya",
+    "t": "I told her the method was time-honored and that craftsmanship takes time. She ordered two.",
+    "p": "",
+    "k": "전통 방식이고 좋은 솜씨에는 시간이 든다고 했어요. 두 개를 주문하시던데요."
+   },
+   {
+    "s": "Joaquim",
+    "t": "Then you can greet all the visitors in September. Now, that ridge, please.",
+    "p": "",
+    "k": "그럼 9월에 방문객 맞이는 다 맡길게요. 자, 이제 그 도드라진 부분을 부탁해요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "회사 연혁: 가구 공방의 100년",
+  "text": "A HUNDRED YEARS AT THE BENCH\nTeles & Daughters, 1926 to Today\n\nOur workshop began with an unpaid bill. In 1926 a harbor hotel could not pay Amadeu Teles, a young artisan fresh from his apprenticeship, for twenty chairs he had already delivered. It offered him its disused laundry instead, and he moved his tools in the same week. —[1]— The building, its drains still running beneath the floor, has been our home ever since.\n\nAmadeu worked alone in local hardwood and sold rustic tables to the farms inland. His daughters, Lucinda and Rosário, learned to sand and varnish before they could ride a bicycle. —[2]— It was not until 1951, however, that the sign over the door was changed to include them. By then Lucinda was known along the coast for her intricate carving, while Rosário, who had taught herself to upholster, was keeping the accounts as well.\n\nThe 1960s were hard. Factories were turning out tables finished in thin veneer at a third of our prices, and customers who had once waited months for a Teles cupboard could now take one home the same afternoon. By 1968 our staff of eleven had shrunk to three. —[3]— What saved ours was a repair. In 1971 a theater asked Lucinda to mend one broken seat; within months she had been hired to restore all six hundred. Museums and town halls followed, and restoration still brings in about half of our income.\n\nToday the workshop is run by Lucinda's grandson, Joaquim, and employs fourteen skilled craftspeople. The methods have changed less than the customers. Every joint is still cut by hand, a labor-intensive habit that no accountant has ever managed to cure. —[4]— Pieces built here in the 1930s come back to us for new seats, usually carried in by the grandchildren of the people who bought them, and we are told that the stories are passed down along with the chairs.\n\nTo mark our centenary, we will display twenty new chairs in the old laundry from September 14 to October 30. They are copies, down to the last curve, of the twenty for which our founder was never paid. The originals, we are pleased to report, are still in the hotel's dining room, and nobody has ever asked us to mend one.",
+  "p": "",
+  "k": "작업대에서 보낸 100년\n텔레스 앤드 도터스, 1926년부터 오늘까지\n\n우리 공방은 받지 못한 대금에서 시작되었습니다. 1926년, 항구의 한 호텔이 수습을 갓 마친 젊은 장인 아마데우 텔레스에게 이미 납품받은 의자 스무 개의 값을 치르지 못했습니다. 호텔은 대신 쓰지 않는 세탁장을 내주었고, 아마데우는 그 주에 연장을 옮겨 왔습니다. —[1]— 지금도 바닥 아래로 배수로가 지나는 그 건물은 그때부터 줄곧 우리의 보금자리입니다.\n\n아마데우는 혼자서 지역에서 난 단단한 목재로 작업하며 내륙 농가에 소박한 식탁을 팔았습니다. 두 딸 루신다와 로자리우는 자전거를 타기도 전에 사포질과 광택제 칠을 배웠습니다. —[2]— 그러나 문 위의 간판이 두 사람을 포함하도록 바뀐 것은 1951년이 되어서였습니다. 그 무렵 루신다는 정교한 조각으로 해안 일대에 이름이 나 있었고, 천 씌우는 일을 혼자 익힌 로자리우는 장부까지 맡고 있었습니다.\n\n1960년대는 힘들었습니다. 공장들은 얇은 무늬목으로 마감한 식탁을 우리 가격의 3분의 1에 쏟아 냈고, 예전에는 텔레스의 찬장을 몇 달씩 기다리던 고객들이 이제는 그날 오후에 하나를 집에 가져갈 수 있었습니다. 1968년에는 열한 명이던 직원이 세 명으로 줄어 있었습니다. —[3]— 우리 공방을 살린 것은 수리 작업이었습니다. 1971년에 한 극장이 루신다에게 부서진 좌석 하나를 고쳐 달라고 부탁했는데, 몇 달 만에 루신다는 600석 전부를 복원하는 일을 맡게 되었습니다. 박물관과 시청이 뒤를 이었고, 지금도 복원 작업이 수입의 절반가량을 차지합니다.\n\n오늘날 공방은 루신다의 손자 조아킹이 이끌고 있으며 숙련된 장인 열네 명이 일합니다. 고객에 비하면 작업 방식은 덜 변했습니다. 모든 이음매는 여전히 손으로 깎는데, 어떤 회계사도 고치지 못한 손이 많이 가는 습관입니다. —[4]— 1930년대에 이곳에서 만든 가구들이 좌판을 갈러 돌아오는데, 대개 처음 산 분들의 손주들이 들고 오며, 이야기도 의자와 함께 대물림된다고 합니다.\n\n100주년을 기념해 9월 14일부터 10월 30일까지 옛 세탁장에서 새 의자 스무 개를 전시합니다. 창업자가 끝내 값을 받지 못한 스무 개를 마지막 곡선까지 똑같이 되살린 것입니다. 기쁘게도 원래의 의자들은 지금도 그 호텔 식당에 있으며, 고쳐 달라는 부탁은 한 번도 없었습니다."
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 앞치마를 두른 여자가 작업대 앞에서 의자 다리를 사포로 문지르고 있다. 뒤쪽 벽에는 톱과 끌이 걸려 있다.",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": 2,
+   "explain": "사포질하는 동작을 '나뭇조각을 매끄럽게 하고 있다'로 바꿔 말한 (C)가 정답입니다. (A)는 being hung이라서 누군가 지금 도구를 거는 중이어야 하는데, 도구는 이미 걸려 있습니다. (B)는 앞치마를 지금 매고 있는 동작이라 틀리고, 쌓인 의자는 사진에 없습니다.",
+   "script": [
+    {
+     "t": "(A) Some tools are being hung on a wall."
+    },
+    {
+     "t": "(B) She's tying an apron around her waist."
+    },
+    {
+     "t": "(C) She's smoothing a piece of wood."
+    },
+    {
+     "t": "(D) Some chairs have been stacked in a corner."
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "It accounts for half of our income.",
+    "Not until the theater called us.",
+    "Yes, I'd be glad to take it on.",
+    "At the bench beside the window."
+   ],
+   "answer": 1,
+   "explain": "복원 일을 언제 시작했는지 묻는 말에 'Not until the theater called us.'는 '극장에서 연락이 온 뒤에야'라고 시점을 답합니다. 'It accounts for half of our income.'은 복원 일에 관한 내용이지만 비중을 말할 뿐이고, 'Yes, I'd be glad to take it on.'은 When 질문에 Yes로 답해 맞지 않습니다.",
+   "script": [
+    {
+     "t": "When did you start taking on restoration work?"
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nIt was not until the lacquer had dried completely ------- the scratch on the lid became visible.",
+   "options": [
+    "when",
+    "then",
+    "before",
+    "that"
+   ],
+   "answer": 3,
+   "explain": "It was not until ~ that …은 '~하고 나서야 비로소 …했다'는 강조 구문이므로 'that'이 정답입니다. 'when'은 시간을 말하는 문장이라 끌리지만, It was ~ that 강조 구문이 완성되지 않습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe tabletop appears to be solid oak, but it is actually a thin ------- glued onto inexpensive board.",
+   "options": [
+    "veneer",
+    "varnish",
+    "heirloom",
+    "furnishing"
+   ],
+   "answer": 0,
+   "explain": "값싼 판 위에 접착한 얇은 겉판이므로 'veneer'가 알맞습니다. 'varnish'는 모양이 비슷하지만 바르는 광택제라 glued와 어울리지 않고, 'furnishing'은 보통 furnishings로 써서 가구와 비품 전체를 가리킵니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nLace making is so ------- that a single tablecloth can occupy two people for an entire month.",
+   "options": [
+    "time-honored",
+    "skilled",
+    "labor-intensive",
+    "artisanal"
+   ],
+   "answer": 2,
+   "explain": "식탁보 하나에 두 사람이 한 달이 걸린다는 결과가 이어지므로 '손이 많이 가는' 'labor-intensive'가 정답입니다. 'time-honored'는 '전통 있는'이라는 뜻으로 레이스 뜨기에 어울려 보이지만 걸리는 시간의 원인이 될 수 없고, 'skilled'는 보통 사람이나 노동을 꾸밉니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 문맥상 빈칸에 들어갈 가장 알맞은 문장을 고르세요.\nIn 1988 the Hakimi brothers rented a stall at the Saturday market. Within months they had more orders than they could fill, and in the spring of 1990 they opened a proper shop on Brewer's Row. -------. The stall was given up a year later, much to the regret of its regulars.",
+   "options": [
+    "Until then, the shop had closed on Saturdays",
+    "By then, they were employing six people",
+    "Soon afterward, they rented their first stall",
+    "The same is true of the market today"
+   ],
+   "answer": 1,
+   "explain": "1990년 봄이라는 기준 시점 바로 뒤에서 그때의 규모를 말하는 'By then, they were employing six people'이 알맞습니다. 'Until then, the shop had closed on Saturdays'는 가게가 1990년에야 생겼으므로 모순이고, 'Soon afterward, they rented their first stall'은 1988년의 일이어서 순서가 맞지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 회사 연혁을 읽고 질문에 답하세요.\nIn which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"The same was true of the two other family workshops on our street, neither of which survived the decade.\"",
+   "options": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+   ],
+   "answer": 2,
+   "explain": "앞에는 '직원이 열한 명에서 세 명으로 줄었다'는 똑같은 어려움이 있고, 뒤에는 다른 공방과 대비되는 What saved ours가 이어지므로 [3]이 정답입니다. [4]는 손으로 이음매를 깎는 오늘날의 이야기라서 the decade가 가리킬 1960년대와 연결되지 않습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 회사 연혁을 읽고 질문에 답하세요.\nIn which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Not surprisingly, such furniture tends to outlive its first owners.\"",
+   "options": [
+    "[1]",
+    "[2]",
+    "[3]",
+    "[4]"
+   ],
+   "answer": 3,
+   "explain": "오래가는 이유(이음매를 손으로 깎음)가 앞에 나오고, 1930년대 가구를 손주들이 들고 온다는 예가 뒤에 이어지는 [4]가 정답입니다. [2]도 가구 이야기 근처이지만 앞 문장은 딸들이 일을 배운 내용이라 '당연히 오래간다'의 원인이 되지 못합니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 회사 연혁을 읽고 질문에 답하세요.\nWhat is true about the chairs made for the hotel in 1926?",
+   "options": [
+    "They have never been repaired by the workshop.",
+    "They were paid for several decades later.",
+    "They will be on display in the old laundry.",
+    "They were among the seats restored in 1971."
+   ],
+   "answer": 0,
+   "explain": "원래의 의자들은 아직 호텔 식당에 있고 'nobody has ever asked us to mend one'이라고 하므로 'They have never been repaired by the workshop.'이 맞습니다. 전시되는 것은 똑같이 만든 새 의자(copies)이므로 'They will be on display in the old laundry.'는 가장 끌리기 쉬운 함정입니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 회사 연혁을 읽고 질문에 답하세요.\nWhat is indicated about Lucinda Teles?",
+   "options": [
+    "She taught herself to cover seats with fabric.",
+    "One small job of hers led to much larger ones.",
+    "She turned down an offer from a museum.",
+    "Her name was on the sign from the beginning."
+   ],
+   "answer": 1,
+   "explain": "부서진 좌석 하나를 고친 일이 600석 복원으로, 다시 박물관과 시청 일로 이어졌으므로 'One small job of hers led to much larger ones.'가 정답입니다. 천 씌우는 일을 혼자 익힌 사람은 로자리우이므로 'She taught herself to cover seats with fabric.'은 두 자매를 바꾸어 놓은 보기입니다."
+  }
+ ]
+}

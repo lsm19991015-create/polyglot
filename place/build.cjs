@@ -5,7 +5,7 @@
    from: where the question stands in the textbook, for reports. w: why each wrong option is wrong (from why/*.js), in the same languages as e. */
 const fs=require("fs"),path=require("path"),B=path.join(__dirname,"../books");
 const LEVELS={ja:["N5","N4","N3","N2","N1"],ko:["TOPIK1","TOPIK2","TOPIK3","TOPIK4","TOPIK5","TOPIK6"],en:["A1","A2","B1","B2","C1","C2"],zh:["HSK1","HSK2","HSK3","HSK4","HSK5","HSK6"]};
-require("../why.js");const W=(g,h,l)=>{const k=g+"/"+l;if(!globalThis.PolyglotWhyData?.[k])require("../why/"+k.replace(/\//g,"-")+".js");return globalThis.PolyglotWhyData[k][h]||null;};
+require("../why.js");const W=(g,h,l)=>{const k=g+"/"+l;const f=path.join(__dirname,"../why",k.replace(/\//g,"-")+".js");if(!globalThis.PolyglotWhyData?.[k]&&fs.existsSync(f))require(f);return globalThis.PolyglotWhyData?.[k]?.[h]||null;};
 const read=f=>JSON.parse(fs.readFileSync(f,"utf8")),EACH=10;
 for(const [lang,ls] of Object.entries(LEVELS)){
  const out=ls.map(l=>{const by=["r2","r3","r4","r5"].map(r=>{const d=read(path.join(B,lang,l,r+".json")),G=lang==="ko"?Object.fromEntries(["ja","zh","ko"].map(g=>[g,read(path.join(B,lang,l,"gloss",g,r+".json"))])):null;
