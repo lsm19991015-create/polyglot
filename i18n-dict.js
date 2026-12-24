@@ -5066,4 +5066,7 @@ globalThis.POLYGLOT_I18N={
 "다음 교재": {"en": "Next textbook", "ja": "次の教材", "zh": "下一本教材"},
 "열린 교재를 모두 마쳤습니다": {"en": "You have finished every textbook open to you", "ja": "開いている教材をすべて終えました", "zh": "已完成所有开放的教材"},
 "유형별 문제 풀기": {"en": "Practice by question type", "ja": "問題タイプ別に解く", "zh": "按题型练习"},
+"약한 유형만 골라 짧게 풉니다.": {"en": "Short rounds on the types you find hard", "ja": "苦手なタイプだけを短く解きます。", "zh": "只挑薄弱题型，短时间练习。"},
+"교재를 모두 마치기에는 날이 모자랍니다. 시험 형식과 틀린 문제부터 익히세요.": {"en": "There are not enough days left to finish the textbook. Get used to the exam format and go over what you missed.", "ja": "教材をすべて終えるには日数が足りません。試験の形式と間違えた問題から始めましょう。", "zh": "剩下的天数不够学完教材。请先熟悉考试形式，复习做错的题。"},
+"가볍게 훑어보고 잘 다녀오세요.": {"en": "A light look over, and good luck.", "ja": "軽く見直して、行ってらっしゃい。", "zh": "轻松看一遍，祝你考试顺利。"},
 };

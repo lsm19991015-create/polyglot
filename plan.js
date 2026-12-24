@@ -37,7 +37,14 @@ function work(lang,plan){
  const inMock=left<=keep,last=mock.map(x=>x.d).filter(Boolean).sort().at(-1),gap=Math.max(1,Math.floor(left/(mTodo+1)));
  /* One mock test a day at most, spread evenly over the days that are left. */
  const mPer=inMock&&(mNow.length||!last||-daysTo(last)>=gap)?1:0;
- return {left,done:study.length+mock.length-sTodo-mTodo,total:study.length+mock.length,today:left>0?[...pick(study,sNow,inMock?(sTodo?perDay:0):perDay),...pick(mock,mNow,mPer)]:[],perDay,mockDays:keep,late:perDay>3,study:sTodo};
+ /* More than anyone does in a day: no list of units then, but the form of the exam and what was missed. */
+ const tight=left>0&&perDay>6&&sTodo>0,free=x=>!(viewer?.role==="member"&&L()?.check(x.href)),real=x=>x.href.startsWith("lt/")?0:1;
+ if(tight||left===0){
+  const wrong=Object.values(state.cards).filter(v=>v.type==="quiz"&&(v.lang||"ja")===lang&&v.due<=day).length,test=mock.filter(x=>!x.done&&free(x)).sort((a,b)=>real(a)-real(b))[0];
+  const today=[...(left?(mNow.length?mNow.slice(0,1):test?[test]:[]):[]),...(wrong?[{href:"review",name:"틀린 문제 복습하기",note:"카드 "+wrong+"장"}]:[]),...(left&&globalThis.PolyglotBank?[{href:"bank/"+lang,name:"유형별 문제",note:"약한 유형만 골라 짧게 풉니다."}]:[])];
+  return {left,done:study.length+mock.length-sTodo-mTodo,total:study.length+mock.length,today,perDay,mockDays:keep,late:false,tight,study:sTodo};
+ }
+ return {left,done:study.length+mock.length-sTodo-mTodo,total:study.length+mock.length,today:[...pick(study,sNow,inMock?(sTodo?perDay:0):perDay),...pick(mock,mNow,mPer)],perDay,mockDays:keep,late:perDay>3,study:sTodo};
 }
 const planOf=lang=>{const p=state.plan?.[lang];return p&&/^\d{4}-\d\d-\d\d$/.test(p.d)&&levels(lang).includes(p.l)?p:null;};
 /* ---------- the language home ---------- */
@@ -48,21 +55,24 @@ function rows(lang){
  const p=planOf(lang);if(!p||!L()||!B())return {top:"",end:B()&&levels(lang).length?setRow("시험일 정하기","남은 날에 맞춰 할 일을 나눠 드립니다"):""};
  const w=work(lang,p),name=levelName(lang,p.l);if(!w)return {top:"",end:""};
  if(w.left<0)return {top:"",end:setRow("시험일이 지났습니다","새 시험일을 정하세요")};
- const pct=w.total?Math.round(100*w.done/w.total):100,todo=w.today.filter(x=>!x.done).length;
+ const pct=w.total?Math.round(100*w.done/w.total):100,todo=w.today.filter(x=>!x.done).length,
+  /* the first of them is in the big card above already */
+  first=w.left>0?w.today.find(x=>!x.done):null,list=w.today.filter(x=>x!==first);
  return {end:"",top:'<div class="pn"><div class="pn-top"><div><b>'+S(name)+'</b><small>'+(w.left?S("시험까지 "+w.left+"일"):S("오늘이 시험일입니다"))+'</small></div><button type="button" class="text-link" data-pn="open">바꾸기</button></div><div class="next-prog"><span class="bar"><i style="width:'+pct+'%"></i></span><b>'+pct+'%</b></div>'+
-  (w.late?'<p class="pn-late">'+S("하루 "+w.perDay+"개씩 해야 합니다. 시험일이나 목표를 바꿔 보세요.")+'</p>':w.today.length&&!todo?'<p class="pn-ok">오늘 계획을 모두 마쳤습니다</p>':'')+'</div>'+
-  w.today.slice(0,6).map(x=>task(x.href,x.href.startsWith("lt/")||/\/t\d+$/.test(x.href)?"target":/\/r\d+$/.test(x.href)?"repeat":"textbook",S(x.name)+(x.sub&&!x.href.startsWith("lt/")?' · '+S(x.sub):''),S(levelName(lang,x.l))+(x.done?' · <span>마침</span>':''),x.done)).join("")+(w.today.length>6?'<p class="pn-more">'+S("그 밖에 "+(w.today.length-6)+"개")+'</p>':'')};
+  (w.tight?'<p class="pn-late">교재를 모두 마치기에는 날이 모자랍니다. 시험 형식과 틀린 문제부터 익히세요.</p>':w.left===0?'<p class="pn-ok">가볍게 훑어보고 잘 다녀오세요.</p>':w.late?'<p class="pn-late">'+S("하루 "+w.perDay+"개씩 해야 합니다. 시험일이나 목표를 바꿔 보세요.")+'</p>':w.today.length&&!todo?'<p class="pn-ok">오늘 계획을 모두 마쳤습니다</p>':'')+'</div>'+
+  list.slice(0,6).map(x=>task(x.href,x.href==="review"?"repeat":x.href.startsWith("bank/")?"list":x.href.startsWith("lt/")||/\/t\d+$/.test(x.href)?"target":/\/r\d+$/.test(x.href)?"repeat":"textbook",S(x.name)+(x.sub&&!x.href.startsWith("lt/")?' · '+S(x.sub):''),(x.note?S(x.note):S(levelName(lang,x.l)))+(x.done?' · <span>마침</span>':''),x.done)).join("")+(list.length>6?'<p class="pn-more">'+S("그 밖에 "+(list.length-6)+"개")+'</p>':'')};
 }
 /* What the big card on the language home opens: the first thing of today that is not done. */
 function next(lang){
  const p=planOf(lang);if(!p||!L()||!B())return null;const w=work(lang,p),x=w?.today.find(x=>!x.done);if(!x||w.left<=0)return null;
- return {label:T8(levelName(lang,x.l))+" · "+T8("오늘 계획"),title:T8(x.name)+(x.sub&&!x.href.startsWith("lt/")?" · "+x.sub:""),pct:w.total?Math.round(100*w.done/w.total):0,href:"#"+x.href,btn:x.href.startsWith("lt/")||/\/t\d+$/.test(x.href)?"시험 보기":"이어서 공부하기",more:"#book/"+lang+"/"+x.l};
+ return {label:(x.l?T8(levelName(lang,x.l))+" · ":"")+T8("오늘 계획"),title:T8(x.name)+(x.sub&&!x.href.startsWith("lt/")?" · "+x.sub:""),pct:w.total?Math.round(100*w.done/w.total):0,href:"#"+x.href,btn:x.href.startsWith("lt/")||/\/t\d+$/.test(x.href)?"시험 보기":x.l?"이어서 공부하기":"시작하기",more:"#book/"+lang+(x.l?"/"+x.l:"")};
 }
 /* ---------- the dialog ---------- */
 let lang="ja";
 function preview(f){
  const d=f.date.value,out=f.querySelector(".pn-pre"),btn=f.querySelector(".btn.primary");if(!d||daysTo(d)<1){out.innerHTML=d?'<p>내일이나 그 뒤의 날짜를 고르세요.</p>':"";btn.disabled=true;return;}
  btn.disabled=false;const w=work(lang,{d,l:f.level.value,f:f.from.value});if(!w){out.innerHTML="";return;}
+ if(w.tight){out.innerHTML='<p>'+S("시험까지 "+w.left+"일")+'</p><p class="pn-late">교재를 모두 마치기에는 날이 모자랍니다. 시험 형식과 틀린 문제부터 익히세요.</p>';return;}
  out.innerHTML='<p>'+S("시험까지 "+w.left+"일")+'</p><ul>'+(w.study?'<li>'+S("교재와 복습: 하루 "+w.perDay+"개씩")+'</li>':'')+(w.mockDays?'<li>'+S("마지막 "+w.mockDays+"일: 모의고사와 실전 테스트")+'</li>':'')+'</ul>'+(w.late?'<p class="pn-late">하루에 할 일이 많습니다. 시험일을 늦추거나 목표를 낮추는 것이 좋습니다.</p>':'');
 }
 function dialog(){

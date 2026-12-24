@@ -2648,4 +2648,7 @@ globalThis.POLYGLOT_I18N={"유형별 문제":"Practice by question type",
 "설정에서 화면 언어와 한국어 해설 언어, 화면 모드를 바꾸고, 화면 꾸미기에서 글꼴과 글자 크기를 고를 수 있습니다.":"In the settings you can change the screen language, the language Korean lessons are explained in and light or dark mode, and under appearance the typeface and text size.",
 "다음 교재":"Next textbook",
 "열린 교재를 모두 마쳤습니다":"You have finished every textbook open to you",
-"유형별 문제 풀기":"Practice by question type"};
+"유형별 문제 풀기":"Practice by question type",
+"약한 유형만 골라 짧게 풉니다.":"Short rounds on the types you find hard",
+"교재를 모두 마치기에는 날이 모자랍니다. 시험 형식과 틀린 문제부터 익히세요.":"There are not enough days left to finish the textbook. Get used to the exam format and go over what you missed.",
+"가볍게 훑어보고 잘 다녀오세요.":"A light look over, and good luck."};
