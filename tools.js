@@ -49,23 +49,8 @@ function unitList(tool,lang,level,bk,sub){
 
 /* ---------- comparing what was typed or said with the sentence ---------- */
 const PUNCT=/[\s\p{P}\p{S}]/gu;
-const units=(lang,t)=>{t=t.normalize("NFKC");return lang==="en"?(t.match(/[\p{L}\p{N}]+(?:['’][\p{L}]+)*/gu)||[]).map(w=>w.toLowerCase().replace(/’/g,"'")):[...t.toLowerCase().replace(PUNCT,"")];};
-/* Longest common subsequence: which units of the sentence were matched. */
-function match(a,b){
- const n=a.length,m=b.length,w=m+1,L=new Uint16Array((n+1)*w);
- for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i*w+j]=a[i]===b[j]?L[(i+1)*w+j+1]+1:Math.max(L[(i+1)*w+j],L[i*w+j+1]);
- const hit=new Array(n).fill(false),extra=[];let i=0,j=0;
- while(i<n&&j<m){if(a[i]===b[j]){hit[i]=true;i++;j++;}else if(L[(i+1)*w+j]>=L[i*w+j+1])i++;else extra.push(b[j++]);}
- while(j<m)extra.push(b[j++]);
- return {hit,ok:hit.filter(Boolean).length,extra};
-}
-const plainPinyin=s=>s.normalize("NFD").replace(/u\u0308/g,"v").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z]/g,"");
-/* Score of an answer, 0–100. Chinese may also be typed in pinyin without tone marks. */
-function grade(lang,line,answer){
- if(lang==="zh"&&line.p&&/[a-z]/i.test(answer)&&!/[一-鿿]/.test(answer)){const a=[...plainPinyin(line.p)],b=[...plainPinyin(answer.replace(/ü/g,"v"))],r=match(a,b),pct=Math.round(100*r.ok/Math.max(a.length,b.length,1));return {pct,pinyin:true,hit:null,extra:[]};}
- const a=units(lang,line.t),b=units(lang,answer),r=match(a,b);
- return {pct:a.length?Math.round(100*r.ok/Math.max(a.length,b.length)):0,hit:r.hit,extra:r.extra};
-}
+/* What sounds the same counts as the same (grade.js). */
+const grade=(lang,line,answer)=>PolyglotGrade(lang,line,answer);
 /* The sentence with the parts that were missed marked. */
 function marked(lang,line,r){
  if(!r.hit)return T(lang,line.t,"tl-line");
@@ -86,6 +71,7 @@ function sentences(u,tool){
 }
 const LANGLEN={en:2.4,ko:1.4};
 function startRun(tool,lang,level,u,only){
+ PolyglotGrade.ready(lang);
  const key=tool+"/"+lang+"/"+level+"/"+u.no;
  run={key,tool,lang,level,unit:u.no,title:u.title,list:only||sentences({...u,lang},tool),i:0,res:[],now:null,part:!!only};
 }
@@ -123,7 +109,7 @@ function summary(){
   '<div class="group">'+(low.length&&low.length<r.list.length&&!(r.tool==="speaking"&&!Rec)?'<button type="button" class="btn primary" data-tl="retry">'+S("틀린 문장 "+low.length+"개 다시 하기")+'</button>':'')+'<button type="button" class="btn" data-tl="again">처음부터 다시</button><a class="btn" href="#book/'+r.lang+'/'+r.level+'/'+r.unit+'">교재에서 보기</a></div></section>';
 }
 function settle(answer,force){
- const line=run.list[run.i];run.now=force!=null?{pct:force,hit:force===100?units(run.lang,line.t).map(()=>true):null,extra:[],text:answer}:{...grade(run.lang,line,answer),text:answer};
+ const line=run.list[run.i];run.now=force!=null?{pct:force,hit:force===100?grade(run.lang,line,line.t).hit:null,extra:[],text:answer}:{...grade(run.lang,line,answer),text:answer};
  render(false);setTimeout(()=>document.querySelector('[data-tl="next"]')?.focus(),0);
 }
 function next(){

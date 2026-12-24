@@ -154,6 +154,8 @@ function finishLesson(){const l=itemFor(currentKey),s=session(currentKey);if(!ca
     const html=originalConcept(l,s,c,i);
     return c==='N4' && i===0 ? html.replace('<h3>핵심 어휘</h3>',guide()+'<h3>핵심 어휘</h3>') : html;
   };
+  /* The text in pieces: strings, and [kanji, reading] (grade.js). */
+  globalThis.PolyglotReading=parts;
   function annotate(root) {
     const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
     const nodes=[];
