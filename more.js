@@ -54,12 +54,14 @@ function msg(lang,d,no){
 }
 /* ---------- a conversation with choices ---------- */
 const runs=new Map();/* "<lang>/<id>" → [index chosen, …] */
+/* Scene directions in brackets are read, not said. */
+const spoken=t=>t.replace(/[（(][^（()）]*[)）]\s*/g,"")||t;
 const MARK=["bad","so","good"];
 function branch(lang,d,id){
  const x=d.find(x=>x.id===id);if(!x)return list("branch",lang,d,x=>T(lang,x.t),x=>lvTag(lang,x.l)+G(lang,x.tk));
  const key=lang+"/"+id,run=runs.get(key)||[];let at="a",sum=0;const out=[];
- const line=n=>'<li class="br-in"><b lang="'+ATTR[lang]+'" translate="no">'+esc(x.who)+'</b><div>'+T(lang,n.l)+G(lang,n.k,"small")+'</div>'+say(lang,n.l)+'</li>';
- for(const i of run){const n=x.n[at],c=n.c[i];out.push(line(n),'<li class="br-me"><div>'+T(lang,c[0])+G(lang,c[1],"small")+'</div>'+say(lang,c[0])+'</li>','<li class="br-why '+MARK[c[2]]+'">'+ic(c[2]===2?"check":"info",15)+G(lang,c[4])+'</li>');sum+=c[2];at=c[3];if(!at)break;}
+ const line=n=>'<li class="br-in"><b lang="'+ATTR[lang]+'" translate="no">'+esc(x.who)+'</b><div>'+T(lang,n.l)+G(lang,n.k,"small")+'</div>'+say(lang,spoken(n.l))+'</li>';
+ for(const i of run){const n=x.n[at],c=n.c[i];out.push(line(n),'<li class="br-me"><div>'+T(lang,c[0])+G(lang,c[1],"small")+'</div>'+say(lang,spoken(c[0]))+'</li>','<li class="br-why '+MARK[c[2]]+'">'+ic(c[2]===2?"check":"info",15)+G(lang,c[4])+'</li>');sum+=c[2];at=c[3];if(!at)break;}
  const n=at&&x.n[at],score=run.length?Math.round(50*sum/run.length):0,z=!n&&x.z.find(z=>score>=z[0]);
  return '<div class="pl-page">'+K().titled(lang,pageHead(x.t,K().gl(lang,x.tk)))+K().picker(lang)+'<section class="panel bk-sec"><div class="pl-tip dr-tip">'+ic("info",15)+G(lang,x.s,"p")+'</div><ol class="br-talk">'+out.join("")+(n?line(n):'')+'</ol>'+
   (n?'<div class="tl-q br-ask" id="br-ask"><p class="dr-ask">'+S("뭐라고 할까요?")+'</p><div class="bk-options">'+n.c.map((c,i)=>'<button type="button" class="bk-opt" data-br="'+i+'"><span class="bk-n">'+(i+1)+'</span>'+T(lang,c[0])+'</button>').join("")+'</div></div>'

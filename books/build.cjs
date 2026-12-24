@@ -5,7 +5,7 @@
    Exit code 1 when any file has an error; files with errors are not built. */
 const fs=require("fs"),path=require("path");
 const ROOT=path.join(__dirname),SITE=path.join(__dirname,"..");
-const LEVELS={ja:["N5","N4","N3","N2","N1"],ko:["TOPIK1","TOPIK2","TOPIK3","TOPIK4","TOPIK5","TOPIK6"],en:["A1","A2","B1","B2","C1"],zh:["HSK1","HSK2","HSK3","HSK4","HSK5","HSK6"]};
+const LEVELS={ja:["N5","N4","N3","N2","N1"],ko:["TOPIK1","TOPIK2","TOPIK3","TOPIK4","TOPIK5","TOPIK6"],en:["A1","A2","B1","B2","C1","C2"],zh:["HSK1","HSK2","HSK3","HSK4","HSK5","HSK6"]};
 const SCRIPT={ja:/[぀-ヿ一-鿿]/,ko:/[가-힣]/,en:/[A-Za-z]/,zh:/[一-鿿]/};
 const HANGUL=/[가-힣]/;
 const CHECK=process.argv.includes("--check");
