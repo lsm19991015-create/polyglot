@@ -237,6 +237,7 @@ function handleAction(act){
  if(act==="review-start")reviewStart();
  if(act==="review-more"){reviewLimit+=40;render(false);}
  if(act==="review-end"){reviewRun=null;render();}
+ if(act==="review-undo")reviewUndo();
  if(act==="review-reveal"){reviewRun.show=true;render(false);}
  if(act==="reload-members"){PolyglotAccount.again();loadMembers();}
  if(act==="logout"){closeDialog();PolyglotAccount.signOut();}

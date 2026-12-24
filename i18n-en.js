@@ -2660,4 +2660,5 @@ globalThis.POLYGLOT_I18N={"유형별 문제":"Practice by question type",
 "이 결과는 관리자에게 전달되며, 관리자가 추천 급수를 열어 줄 수 있습니다.":"The site owner is told of this result and can open the suggested level for you.",
 "과제":"Task",
 "보냄":"Sent",
-"숙제입니다. 다 쓴 글을 선생님께 보내야 완료됩니다.":"This is homework. It counts as done once you send your text to the teacher."};
+"숙제입니다. 다 쓴 글을 선생님께 보내야 완료됩니다.":"This is homework. It counts as done once you send your text to the teacher.",
+"앞 카드 다시 평가하기":"Rate the last card again"};
