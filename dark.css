@@ -1053,6 +1053,10 @@ button.tag-class:hover{text-decoration:underline}
 .hw-pick svg{color:color-mix(in oklab,var(--red) 56%,#fff)}
 #status button{border:0;background:#ffffff12;color:#fff}
 #status button:hover{background:#ffffff1f}
+.pr-recent h2{color:var(--muted)}
+.pr-recent a{border:1px solid var(--line);background:var(--paper)}
+.pr-recent a:hover{border-color:var(--red)}
+.pr-recent small{color:var(--muted)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}
