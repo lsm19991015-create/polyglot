@@ -116,21 +116,25 @@ function shelf(lang){
 /* ---------- contents of one book ---------- */
 const partOpen=new Map();
 document.addEventListener("toggle",e=>{const id=e.target.dataset?.bkPart;if(id)partOpen.set(id,e.target.open);},true);
+/* The pictures of a folded part are drawn when it is opened: sixty of them at once made the page slow on phones. */
+const thumbs=new Map(),drawThumbs=part=>part?.querySelectorAll("[data-bk-thumb]").forEach(x=>{const f=thumbs.get(x.dataset.bkThumb);if(f)x.outerHTML=f();else x.remove();});
+document.addEventListener("click",e=>drawThumbs(e.target.closest?.(".bk-part>summary")?.parentElement),true);
+document.addEventListener("toggle",e=>{if(e.target.matches?.(".bk-part[open]"))drawThumbs(e.target);},true);
 function contents(lang,level){
  const bk=data(lang,level);if(!bk){ensure(lang,level);return head(lang,level,BOOKS[lang].exam+" "+label(lang,level)+" 교재","교재를 불러오는 중입니다…");}
  const p=progress(lang,level)||{done:0,total:0,pct:0};
  const units=new Map(bk.units.map(u=>[u.no,u])),outline=bk.outline.length?bk.outline:bk.units.map(u=>({no:u.no,title:u.title,part:""}));
  const row=(href,no,title,sub,key,pic="")=>{const r=store()[key];return '<a class="bk-row'+(r?" done":"")+'" href="'+href+'"><span class="bk-no">'+(r?ic("check",16):esc(no))+'</span>'+pic+'<span class="grow"><b>'+esc(title)+'</b>'+(sub?'<small>'+sub+'</small>':'')+'</span>'+(r?'<em>'+r.s+' / '+r.n+'</em>':'')+ic("chev",16)+'</a>';};
- let html="",part=null,partNo=0;
+ let html="",part=null,partNo=0,isOpen=false;thumbs.clear();
  /* Parts fold: the one being studied is open, the others show their progress in the title. */
  const next=outline.find(o=>units.has(o.no)&&!store()[unitKey(lang,level,o.no)]);
  const partHead=(o,i)=>{const same=[];for(let j=i;j<outline.length&&outline[j].part===o.part&&(o.part||j<i+10);j++)same.push(outline[j]);
-  const d=same.filter(x=>store()[unitKey(lang,level,x.no)]).length,id=lang+"/"+level+"/"+(partNo),open=partOpen.has(id)?partOpen.get(id):same.includes(next)||(!next&&partNo===1);
+  const d=same.filter(x=>store()[unitKey(lang,level,x.no)]).length,id=lang+"/"+level+"/"+(partNo),open=partOpen.has(id)?partOpen.get(id):same.includes(next)||(!next&&partNo===1);isOpen=open;
   return '<details class="panel bk-part" data-bk-part="'+id+'"'+(open?" open":"")+'><summary><h2>'+esc(o.part||(partNo+"부"))+'</h2><small>'+same[0].no+'~'+same[same.length-1].no+'과</small><em class="'+(d===same.length?"full":"")+'">'+(d===same.length?ic("check",14):'')+d+' / '+same.length+'</em>'+ic("down",16)+'</summary>';};
  outline.forEach((o,i)=>{
   if(o.part!==part||(i%10===0&&!o.part)){if(part!==null)html+=review(partNo)+'</details>';part=o.part;partNo++;html+=partHead(o,i);}
-  const u=units.get(o.no);
-  html+=u?row("#book/"+lang+"/"+level+"/"+o.no,String(o.no),o.title,u.title_en&&!/[가-힣]/.test(u.title_en)?'<span'+EX(lang)+'>'+esc(u.title_en)+'</span>':u.grammar.map(g=>T(lang,g.pattern,"bk-mini")).join(" · "),unitKey(lang,level,o.no),typeof sceneThumb==="function"?sceneThumb(o.title+" "+(o.scene||u.dialogue?.scene||""),"","book:"+lang+"/"+level+"/"+o.no):"")
+  const u=units.get(o.no),pic=(t,k)=>{if(typeof sceneThumb!=="function")return "";if(isOpen)return sceneThumb(t,"",k);thumbs.set(k,()=>sceneThumb(t,"",k));return '<i hidden data-bk-thumb="'+attr(k)+'"></i>';};
+  html+=u?row("#book/"+lang+"/"+level+"/"+o.no,String(o.no),o.title,u.title_en&&!/[가-힣]/.test(u.title_en)?'<span'+EX(lang)+'>'+esc(u.title_en)+'</span>':u.grammar.map(g=>T(lang,g.pattern,"bk-mini")).join(" · "),unitKey(lang,level,o.no),pic(o.title+" "+(o.scene||u.dialogue?.scene||""),"book:"+lang+"/"+level+"/"+o.no))
    :'<div class="bk-row soon"><span class="bk-no">'+o.no+'</span><span class="grow"><b>'+esc(o.title)+'</b><small>준비 중</small></span></div>';
  });
  function review(n){const r=bk.reviews.find(x=>x.no==="r"+n);return r?row("#book/"+lang+"/"+level+"/r"+n,"R"+n,r.title,"문제 "+r.exercises.length+"개",unitKey(lang,level,"r"+n)):"";}
