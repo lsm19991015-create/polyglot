@@ -46,13 +46,13 @@ const fresh=()=>Object.entries(sent()).filter(([k,s])=>{const f=answer(s,viewer.
 /* The line on the language home when a corrected text has come. */
 function row(){
  const n=fresh();if(!n.length)return "";const [k,s]=n[0],[lang,id]=k.split("/");
- return '<a class="task" href="#write/'+lang+'/'+s.l+'/'+id+'"><span class="task-icon">'+ic("pen",18)+'</span><span class="grow"><b>첨삭이 도착했습니다</b><small>'+S(s.n)+(n.length>1?' · '+S("그 밖에 "+(n.length-1)+"개"):'')+'</small></span>'+ic("chev",15)+'</a>';
+ return '<a class="task" href="#'+(s.rec?PolyglotRecord.routeOf(k):"write/"+lang+"/"+s.l+"/"+id)+'"><span class="task-icon">'+ic(s.rec?"mic":"pen",18)+'</span><span class="grow"><b>'+(s.rec?"녹음에 답이 왔습니다":"첨삭이 도착했습니다")+'</b><small>'+S(s.n)+(n.length>1?' · '+S("그 밖에 "+(n.length-1)+"개"):'')+'</small></span>'+ic("chev",15)+'</a>';
 }
 function send(){
  const {k,level,x}=cur,t=(state.plus?.["write/"+k]?.t||"").trim().slice(0,MAX),s=sent()[k];
  if(t.length<5){toast(T8("먼저 글을 써 주세요."));return;}
  if(s&&s.t===t){toast(T8("보낸 글과 같습니다. 고친 뒤에 보내 주세요."));return;}
- const all=sent(),old=Object.keys(all);if(!s&&old.length>=KEEP)delete all[old.sort((a,b)=>all[a].at-all[b].at)[0]];
+ const all=sent(),old=Object.keys(all).filter(x=>!all[x].rec);if(!s&&old.length>=KEEP)delete all[old.sort((a,b)=>all[a].at-all[b].at)[0]];
  all[k]={t,l:level,n:x.t,at:Date.now()};activity();render(false);toast(T8("선생님께 보냈습니다."));
 }
 /* ---------- the teacher ---------- */
@@ -64,7 +64,7 @@ async function load(){
  globalThis.PolyglotDesk?.set({t:count(people)});if(location.hash==="#fixes")render(false);
 }
 /* A text without a mistake goes back with one press; the button says so. */
-const giveText=(i,v)=>v.t.trim()===i.s.t&&!v.m.trim()?"고칠 곳 없음으로 보내기":"첨삭 보내기";
+const giveText=(i,v)=>i.s.rec?v.m.trim()?"의견 보내기":"잘 읽었다고 보내기":v.t.trim()===i.s.t&&!v.m.trim()?"고칠 곳 없음으로 보내기":"첨삭 보내기";
 /* A correction under way is kept on this device until it is sent: the page may be left or loaded again. */
 const DRAFT="polyglot-fix-drafts",save=()=>{try{form.size?localStorage.setItem(DRAFT,JSON.stringify({id:viewer.id,l:[...form]})):localStorage.removeItem(DRAFT);}catch{}};
 function drafts(){try{const d=JSON.parse(localStorage.getItem(DRAFT));if(d?.id===viewer.id)for(const [k,v] of d.l)if(!form.has(k))form.set(k,v);}catch{}
@@ -75,7 +75,10 @@ function card(i){
  const p=t=>t.split("\n").map(l=>'<p lang="'+ATTR[lang]+'" translate="no" data-no-furi>'+esc(l)+'</p>').join("");
  return '<article class="panel fx-card" data-fx-id="'+attr(id)+'"><header><div class="grow"><b translate="no">'+esc(m.name)+'</b><small>'+S(LMETA[lang]?.name||"")+' '+S(globalThis.PolyglotBook?.label(lang,s.l)||s.l)+' · '+S(s.n||"")+'</small></div><small>'+esc(day(s.at))+'</small></header>'+
   (x?'<details class="bk-trans"><summary>문제와 모범 답안 보기</summary><div class="bk-passage pl-text">'+p(x.p)+'</div>'+(x.data?'<table class="pl-table" lang="'+ATTR[lang]+'" translate="no">'+x.data.map((r,i)=>'<tr>'+r.map((v,j)=>(i&&j?'<td>':'<th>')+esc(v)+(i&&j?'</td>':'</th>')).join("")+'</tr>').join("")+'</table>':'')+'<h3>모범 답안</h3><div class="bk-passage pl-text">'+p(x.m||"")+'</div></details>':'')+
-  (edit?'<div class="fx-src"><b>학생이 쓴 글</b><div class="fx-text" lang="'+ATTR[lang]+'" translate="no" data-no-furi>'+esc(s.t)+'</div></div>'+
+  (s.rec?PolyglotRecord.player(m.id,k)+'<details class="bk-trans"><summary>읽은 글 보기</summary><div class="bk-passage pl-text">'+p(s.t)+'</div></details>'+
+   (edit?'<label class="tl-field"><span class="micro">의견</span><textarea data-fx-in="m" rows="3" maxlength="1000">'+esc(v.m)+'</textarea></label><div class="group">'+(f?'<button type="button" class="btn" data-fx="close">닫기</button>':'')+'<button type="button" class="btn primary" data-fx="give">'+S(giveText(i,v))+'</button></div>'
+   :PolyglotRecord.said(f)+'<div class="group"><button type="button" class="btn" data-fx="again">다시 고치기</button></div>')
+  :edit?'<div class="fx-src"><b>학생이 쓴 글</b><div class="fx-text" lang="'+ATTR[lang]+'" translate="no" data-no-furi>'+esc(s.t)+'</div></div>'+
    '<label class="tl-field"><span class="micro">고친 글</span><textarea data-fx-in="t" rows="'+Math.min(14,Math.max(4,Math.ceil(s.t.length/45)+s.t.split("\n").length))+'" maxlength="'+MAX+'" lang="'+ATTR[lang]+'" spellcheck="false">'+esc(v.t)+'</textarea></label><div class="fx-live">'+(v.t!==s.t?legend+marked(lang,s.t,v.t):'')+'</div>'+
    '<label class="tl-field"><span class="micro">의견</span><textarea data-fx-in="m" rows="3" maxlength="1000">'+esc(v.m)+'</textarea></label><div class="group">'+(f?'<button type="button" class="btn" data-fx="close">닫기</button>':'')+'<button type="button" class="btn primary" data-fx="give">'+S(giveText(i,v))+'</button></div>'
   :reply(lang,s,f)+'<div class="group"><button type="button" class="btn" data-fx="again">다시 고치기</button></div>')+'</article>';

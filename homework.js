@@ -8,10 +8,10 @@
 (()=>{
 const A=()=>globalThis.PolyglotAccount,B=()=>globalThis.PolyglotBook,LT=()=>globalThis.PolyglotLT;
 const S=t=>'<span>'+esc(t)+'</span>',T8=x=>globalThis.PolyglotI18n?.tr(x)??x;
-const KINDS=[["unit","교재 단원"],["review","교재 복습"],["test","교재 모의고사"],["lt","레벨 테스트"],["words","단어 시험"],["dictation","받아쓰기"],["speaking","말하기 연습"],["write","쓰기"],["bank","유형별 문제"],["kanji","한자 퀴즈"],["sound","발음 구별"],["idiom","관용구와 속담"],["story","이야기"]];
+const KINDS=[["unit","교재 단원"],["review","교재 복습"],["test","교재 모의고사"],["lt","레벨 테스트"],["words","단어 시험"],["dictation","받아쓰기"],["speaking","말하기 연습"],["record","녹음 보내기"],["write","쓰기"],["bank","유형별 문제"],["kanji","한자 퀴즈"],["sound","발음 구별"],["idiom","관용구와 속담"],["story","이야기"]];
 /* The practices of plus.js: their routes are also the keys of state.plus. What they hold comes from plus-index.js. */
 const PLUS=["kanji","sound","idiom","story"],X=k=>globalThis.PolyglotPlusIndex?.[k]||{},GROUP=20;
-const kindsOf=lang=>KINDS.filter(([k])=>!PLUS.includes(k)||k==="idiom"||X(k)[lang]);
+const kindsOf=lang=>KINDS.filter(([k])=>k!=="record"||globalThis.PolyglotRecord?.ready()).filter(([k])=>!PLUS.includes(k)||k==="idiom"||X(k)[lang]);
 const tasksOf=(lang,level)=>(X("write")[lang]||[]).filter(w=>w[0]===level);
 const storyOf=(lang,id)=>(X("story")[lang]||[]).find(s=>s[1]===id);
 /* Characters 21~40 of a level are group 2 of its quiz. */
@@ -37,7 +37,7 @@ function progress(route,at,st){
  /* The idiom quiz is the same page every time, so only one taken since that day counts, with the best score of its last day. */
  if(PLUS.includes(k)){const r=st.plus?.[route],s=k==="idiom"?r?.b??r?.s:r?.s;return r&&(k!=="idiom"||r.d>=at)?{done:true,pct:s,text:s+"%",d:r.d}:{done:false};}
  /* A writing task is done when the text was sent to the teacher (fix.js). It has no score. */
- if(k==="write"){const s=st.sent?.[lang+"/"+no],d=s&&dayOf(s.at,zone(st));return s&&d>=at?{done:true,pct:null,text:T8("보냄"),d}:{done:false};}
+ if(k==="write"||k==="record"){const s=st.sent?.[k==="write"?lang+"/"+no:lang+"/rec-"+level+"-"+no],d=s&&dayOf(s.at,zone(st));return s&&d>=at?{done:true,pct:null,text:T8("보냄"),d}:{done:false};}
  const r=st.drill?.[route];return r&&(k!=="bank"||r.d>=at)?{done:true,pct:r.s,text:r.s+"%",d:r.d}:{done:false};
 }
 /* The day homework was given, as the learner's own calendar had it: a teacher in Seoul is often a day ahead of a learner

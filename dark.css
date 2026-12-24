@@ -1115,6 +1115,9 @@ button.tag-class:hover{text-decoration:underline}
 .vo-none svg{color:color-mix(in oklab,var(--red) 56%,#fff)}
 .hw-set-x{border:1px solid var(--line);border-left:0;background:var(--paper);color:var(--muted)}
 .hw-set-x:hover{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.rc-lines b{color:var(--muted)}
+.rc-bar{box-shadow:0 8px 30px #00000031}
+.rc-go.on{background:var(--green);border-color:var(--green)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

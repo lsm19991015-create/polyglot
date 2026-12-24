@@ -384,7 +384,7 @@ globalThis.PolyglotAccount={
   for(const d of ss.docs){const v=d.data(),old=recs.get(d.id);if(old&&old[2]===v.updatedAt)continue;let x=null;try{x=JSON.parse(v.data||"{}");}catch{}if(!x||typeof x!=="object")x={};
    recs.set(d.id,[{lt:tests(x.lt),book:scored(x.book),drill:scored(x.drill),plus:scores(scored(x.plus)),lang:rows(x.lang,{}),studio:fields(x.studio),bank:fields(x.bank),done:fields(x.done),
      types:Object.fromEntries(Object.entries(rows(x.types,{})).map(([k,r])=>[k,values(r,"s")])),bookLast:rows(x.bookLast,{l:"s",no:"s"}),place:rows(x.place,{l:"s",d:"s",s:"n",n:"n",t:"n"}),activity:values(x.activity,"n"),time:values(x.time,"n"),
-     sent:written(x.sent,{l:"s"},r=>({l:kind.s(plain(r.l)),t:kind.s(r.t),n:kind.s(r.n),at:kind.n(r.at)})),asks:written(x.asks,{a:"n"},r=>({t:kind.s(r.t),q:kind.s(r.q),r:kind.s(plain(r.r)),o:kind.l(r.o).map(kind.s),h:kind.l(r.h).filter(Array.isArray).map(l=>l.map(kind.s)),at:kind.n(r.at)})),
+     sent:written(x.sent,{l:"s"},r=>({l:kind.s(plain(r.l)),t:kind.s(r.t),n:kind.s(r.n),at:kind.n(r.at),...(r.rec?{rec:1}:{})})),asks:written(x.asks,{a:"n"},r=>({t:kind.s(r.t),q:kind.s(r.q),r:kind.s(plain(r.r)),o:kind.l(r.o).map(kind.s),h:kind.l(r.h).filter(Array.isArray).map(l=>l.map(kind.s)),at:kind.n(r.at)})),
      settings:{tz:Number.isFinite(x.settings?.tz)?x.settings.tz:undefined},noticeSeen:kind.n(x.noticeSeen?.at||0)},
     written(x.reports,{n:"n",a:"n",p:"n"},r=>({r:kind.s(plain(r.r)),q:kind.s(r.q),m:kind.s(r.m),e:kind.s(r.e),o:kind.l(r.o).map(kind.s),k:kind.l(r.k).map(kind.s),t:kind.n(r.t)})),v.updatedAt||0,v.summary?fields(v.summary):null]);}
   keepRecs({id:user.uid,form,at:recAt,full:recFull,l:[...recs]});
@@ -399,6 +399,11 @@ globalThis.PolyglotAccount={
  async setReport(id,key,data){await ready;await db.collection("members").doc(id).update({["reports."+key]:data});},
  /* One field of a member's document, given as a path (fix.js, classes.js, monthly.js); null removes it. */
  async setField(id,path,data){await ready;await db.collection("members").doc(id).update(new firebase.firestore.FieldPath(...path),data??firebase.firestore.FieldValue.delete());},
+ /* Recordings (record.js), one document each; bytes come and go as they are. */
+ async canRecord(){await ready;try{await db.collection("recordings").doc(user.uid+"_check").get();return true;}catch(e){if(e?.code==="permission-denied")return false;throw e;}},
+ async putRecording(id,b,type){await ready;await db.collection("recordings").doc(id).set({b:firebase.firestore.Blob.fromUint8Array(b),type,at:Date.now()});},
+ async getRecording(id){await ready;const d=await db.collection("recordings").doc(id).get();return d.exists?{b:d.data().b.toUint8Array(),type:String(d.data().type||"")}:null;},
+ async dropRecording(id){await ready;await db.collection("recordings").doc(id).delete();},
  async setTeacher(id,on){await ready;await db.collection("members").doc(id).update({teacher:!!on});},
  /* The level a learner may study up to in one language (index into the exam's levels); null returns it to automatic. */
  async setLevel(id,lang,idx){await ready;await db.collection("members").doc(id).update({["levels."+lang]:idx==null?firebase.firestore.FieldValue.delete():idx});}

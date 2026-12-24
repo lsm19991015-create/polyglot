@@ -373,3 +373,7 @@ body:has(.cheer) #status{bottom:calc(210px + var(--safe))}
 .hw-sets{margin:0 0 16px}.hw-set{display:inline-flex}.hw-set .btn:first-child{border-radius:999px 0 0 999px;padding-right:10px;max-width:16em;overflow:hidden}.hw-set-x{min-width:38px;border:1px solid var(--line);border-left:0;border-radius:0 999px 999px 0;background:var(--paper);color:var(--muted);cursor:pointer}.hw-set-x:hover{color:var(--red)}
 .hw-keep{margin:0 0 14px}.hw-setform{display:grid;gap:14px}.hw-setform .btn{justify-self:start}
 .hw-inbox{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.hw-inbox>*{margin:0}.hw-inbox:empty{display:none}
+/* reading aloud, recorded (record.js) */
+.rc-lines{display:grid;gap:14px;font-size:1.12rem;line-height:1.75}.rc-lines p{margin:0;display:grid;grid-template-columns:minmax(3.2em,auto) 1fr;gap:4px 14px}.rc-lines b{color:var(--muted);font-size:.86rem;line-height:2.2}
+.rc-bar{position:sticky;bottom:12px;z-index:3;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;box-shadow:0 8px 30px rgba(0,0,0,.08)}.rc-bar audio,.rc-play audio{width:100%;max-width:420px}.rc-go{min-height:52px;padding:0 26px;font-size:16px}.rc-go.on{background:var(--green);border-color:var(--green)}.rc-time{font-size:1.2rem;font-variant-numeric:tabular-nums}.rc-play{margin:14px 0}
+@media(max-width:760px){.rc-bar{bottom:calc(74px + env(safe-area-inset-bottom))}.rc-lines p{grid-template-columns:1fr}.rc-lines b{line-height:1.4}}

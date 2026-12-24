@@ -1,0 +1,10 @@
+    // 녹음 숙제: 학습자는 자기 녹음만 올리고 지우며, 선생님과 관리자는 듣기만 합니다.
+    match /recordings/{id} {
+      function me() { return get(/databases/$(database)/documents/members/$(request.auth.uid)).data; }
+      function mine() { return request.auth != null && id.matches('^' + request.auth.uid + '_.+$'); }
+      allow read: if mine() || (request.auth != null
+        && (me().get('owner', false) == true || me().get('teacher', false) == true));
+      allow create, update: if mine() && me().status == 'approved'
+        && request.resource.data.keys().hasOnly(['b', 'type', 'at']);
+      allow delete: if mine();
+    }

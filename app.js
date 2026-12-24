@@ -28,7 +28,7 @@ function render(scroll=true){
  /* Not approved yet: the waiting page and the first units, nothing else (account.js). */
  if(viewer.trial&&!PolyglotAccount.tryRoute(route)){if(route!=="home"){location.replace("#home");return;}currentRoute=route;stopSpeech();PolyglotAccount.waiting();return;}
  /* An address without its language, or with an unknown one: the language being studied. */
- if(/^(book|bank|words|dictation|speaking|grammar|kanji|read|write|oral|story|idiom|sound|listen|view|lt|place|script|practice)$/.test(page)&&!LANG_CODES.includes(a)){location.replace("#"+page+"/"+currentLang(""));return;}
+ if(/^(book|bank|words|dictation|speaking|grammar|kanji|read|write|oral|story|idiom|sound|listen|view|lt|place|script|practice|record)$/.test(page)&&!LANG_CODES.includes(a)){location.replace("#"+page+"/"+currentLang(""));return;}
  if(currentRoute!==route){if(document.querySelector("#status.show:not(.act)")&&currentRoute&&Date.now()-toastAt>700)document.querySelector("#status").classList.remove("show");if(!route.startsWith("lesson/"))currentKey="";if(page!=="review")reviewRun=null;courseFilter="all";stopSpeech();}
  const P=PolyglotPacks;
  /* The page's lessons are still on their way: what is on screen stays until they are here. */
@@ -58,6 +58,7 @@ function render(scroll=true){
  else if(page==="lt"&&globalThis.PolyglotLT)content=PolyglotLT.page(a,b,c);
  else if(page==="monthly"&&globalThis.PolyglotMonthly)content=PolyglotMonthly.page(a,b);
  else if(page==="cert"&&globalThis.PolyglotCert)content=PolyglotCert.page(a,b,c);
+ else if(page==="record"&&globalThis.PolyglotRecord)content=PolyglotRecord.page(a,b,c);
  else if(page==="fixes"&&globalThis.PolyglotFix)content=PolyglotFix.page();
  else if(page==="asks"&&globalThis.PolyglotAsk)content=PolyglotAsk.page();
  else if(page==="classes"&&globalThis.PolyglotClasses)content=PolyglotClasses.page();

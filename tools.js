@@ -83,7 +83,7 @@ function sentencePage(tool,lang,level,unit){
  const u=/^\d+$/.test(unit||"")&&bk.units.find(x=>x.no===Number(unit));
  if(!u)return head(tool,lang)+levelTabs(tool,lang,lv)+PolyglotVoice.note(lang)+(tool==="speaking"?micNote():"")+unitList(tool,lang,lv,bk,x=>S("문장 "+sentences({...x,lang},tool).length+"개"));
  const key=tool+"/"+lang+"/"+lv+"/"+u.no;if(!run||run.key!==key)startRun(tool,lang,lv,u);
- return head(tool,lang,[lv,u.no+"과 · "+u.title,tool==="dictation"?"듣고 들리는 대로 적어 보세요. 띄어쓰기와 문장 부호는 채점하지 않습니다.":"먼저 듣고, 마이크 버튼을 누른 뒤 따라 말해 보세요."])+(run.i>=run.list.length?summary():step());
+ return head(tool,lang,[lv,u.no+"과 · "+u.title,tool==="dictation"?"듣고 들리는 대로 적어 보세요. 띄어쓰기와 문장 부호는 채점하지 않습니다.":"먼저 듣고, 마이크 버튼을 누른 뒤 따라 말해 보세요."])+(run.i>=run.list.length?summary():step())+(tool==="speaking"&&viewer.role==="member"&&globalThis.PolyglotRecord?.ready()?'<a class="text-link" href="#record/'+lang+'/'+lv+'/'+u.no+'">'+S("녹음해서 선생님께 보내기")+ic("arrow",14)+'</a>':'');
 }
 const micNote=()=>'<p class="muted tl-note">'+(Rec?S("음성 인식은 브라우저의 기능을 사용하며, 말한 음성이 브라우저 회사의 서버로 전송될 수 있습니다."):S("이 브라우저는 음성 인식을 지원하지 않습니다. 대신 내 목소리를 녹음해 원래 문장과 비교해 들을 수 있습니다. 음성 인식은 Chrome, Edge, Safari에서 됩니다."))+'</p>';
 function step(){
