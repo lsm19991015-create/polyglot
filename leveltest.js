@@ -122,7 +122,7 @@ function start(lang,id){
  const t=testOf(lang,id),n=nextRound(lang,id),inRun=runs()[lang+"/"+id+"/"+n],res=results(lang,id);
  return H(S(t.name)+" "+S("레벨 테스트"),S("제한 시간 "+t.minutes+"분"))+
   '<section class="panel lt-panel"><p class="lt-est">'+rules(t)+'</p><p>'+S(inRun?"풀던 제"+n+"회를 이어서 풉니다. 남은 시간도 이어집니다.":"이번에 볼 회차는 제"+n+"회입니다.")+'</p>'+
-  '<ul class="lt-list"><li>시작하면 타이머가 돌아가고, 시간이 끝나면 자동으로 제출됩니다.</li><li>고른 답은 바로 저장되어 창을 닫아도 이어서 풀 수 있습니다.</li><li>듣기 문제는 재생 버튼을 눌러 들은 뒤 답을 고르세요.</li></ul>'+
+  '<ul class="lt-list"><li>시작하면 타이머가 돌아가고, 시간이 끝나면 자동으로 제출됩니다.</li><li>고른 답은 바로 저장되어 창을 닫아도 이어서 풀 수 있습니다.</li><li>듣기 문제는 재생 버튼을 눌러 들은 뒤 답을 고르세요.</li></ul>'+PolyglotVoice.note(lang)+
   '<a class="btn primary" href="#lt/'+lang+'/'+id+'/'+n+'" data-lt-begin="'+lang+'/'+id+'/'+n+'">'+S(inRun?"이어서 풀기":"시험 시작")+ic("arrow",15)+'</a></section>'+
   (res.length?'<section class="panel lt-panel"><h2>응시 기록</h2><ul class="lt-hist">'+res.slice().reverse().map(r=>'<li><a href="#lt/'+lang+'/'+id+'/r'+r.n+'"><span>'+esc(r.d)+'</span><span>제'+r.n+'회</span><span>'+r.total+' / '+r.max+'</span>'+verdict(t,r)+'</a></li>').join("")+'</ul></section>':'');
 }

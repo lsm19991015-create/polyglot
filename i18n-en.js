@@ -2668,4 +2668,8 @@ globalThis.POLYGLOT_I18N={"유형별 문제":"Practice by question type",
 "저장 공간이 거의 차서 가장 잘 아는 단어 {0}개를 복습 노트에서 정리했습니다.":"Storage was almost full, so the {0} words you know best were removed from your review notes.",
 "듣기 대본":"Listening scripts",
 "[듣기]":"[Listening]",
-"학생용에는 지문의 번역과 발음을 넣지 않습니다":"The student version leaves out translations and pronunciation"};
+"학생용에는 지문의 번역과 발음을 넣지 않습니다":"The student version leaves out translations and pronunciation",
+"이 기기에는 일본어 음성이 없어 발음과 듣기 문제를 들을 수 없습니다. 크롬이나 엣지로 열거나 기기 설정에서 음성을 추가해 주세요.":"This device has no Japanese voice, so pronunciation and listening questions can't be played. Open the site in Chrome or Edge, or add the voice in your device settings.",
+"이 기기에는 한국어 음성이 없어 발음과 듣기 문제를 들을 수 없습니다. 크롬이나 엣지로 열거나 기기 설정에서 음성을 추가해 주세요.":"This device has no Korean voice, so pronunciation and listening questions can't be played. Open the site in Chrome or Edge, or add the voice in your device settings.",
+"이 기기에는 영어 음성이 없어 발음과 듣기 문제를 들을 수 없습니다. 크롬이나 엣지로 열거나 기기 설정에서 음성을 추가해 주세요.":"This device has no English voice, so pronunciation and listening questions can't be played. Open the site in Chrome or Edge, or add the voice in your device settings.",
+"이 기기에는 중국어 음성이 없어 발음과 듣기 문제를 들을 수 없습니다. 크롬이나 엣지로 열거나 기기 설정에서 음성을 추가해 주세요.":"This device has no Chinese voice, so pronunciation and listening questions can't be played. Open the site in Chrome or Edge, or add the voice in your device settings."};

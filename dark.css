@@ -1071,6 +1071,8 @@ button.tag-class:hover{text-decoration:underline}
 .ask-row{border-top:1px solid var(--line)}
 .ask-row small{color:var(--muted)}
 .set-gloss .bk-gloss label{color:var(--ink)}
+.vo-none{background:color-mix(in srgb,var(--red) 9%,transparent)}
+.vo-none svg{color:color-mix(in oklab,var(--red) 56%,#fff)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

@@ -81,7 +81,7 @@ function sentencePage(tool,lang,level,unit){
  keepLevel(lang,lv);const bk=book(lang,lv);
  if(!bk)return head(tool,lang)+levelTabs(tool,lang,lv)+loading;
  const u=/^\d+$/.test(unit||"")&&bk.units.find(x=>x.no===Number(unit));
- if(!u)return head(tool,lang)+levelTabs(tool,lang,lv)+(tool==="speaking"?micNote():"")+unitList(tool,lang,lv,bk,x=>S("문장 "+sentences({...x,lang},tool).length+"개"));
+ if(!u)return head(tool,lang)+levelTabs(tool,lang,lv)+PolyglotVoice.note(lang)+(tool==="speaking"?micNote():"")+unitList(tool,lang,lv,bk,x=>S("문장 "+sentences({...x,lang},tool).length+"개"));
  const key=tool+"/"+lang+"/"+lv+"/"+u.no;if(!run||run.key!==key)startRun(tool,lang,lv,u);
  return head(tool,lang,[lv,u.no+"과 · "+u.title,tool==="dictation"?"듣고 들리는 대로 적어 보세요. 띄어쓰기와 문장 부호는 채점하지 않습니다.":"먼저 듣고, 마이크 버튼을 누른 뒤 따라 말해 보세요."])+(run.i>=run.list.length?summary():step());
 }

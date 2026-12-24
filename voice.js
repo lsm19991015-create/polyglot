@@ -76,5 +76,11 @@ function follow(b,root,lang,lines,opt={}){
  const step=t=>{if(t==null){me.clear();return;}wipe();for(let k=i;k<texts.length;k++){const p=texts[k].t.indexOf(t,k===i?at:0);if(p>=0){i=k;at=p+t.length;if(texts[k].el.isConnected)paint(texts[k],p,at);return;}}};
  play(lang,lines,{...opt,step});me.run=speechRun;now=me;b.classList.add("playing");b.innerHTML='<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2.5"/></svg>';b.setAttribute("aria-pressed","true");
 }
-globalThis.PolyglotVoice={play,follow,pick,list,picker,roles};
+/* Said before listening starts, not in the middle of a test: this device can not read the language aloud. The browser often
+   hands over its voices only after a moment, so the place is filled when they are known. */
+const missing=lang=>!("speechSynthesis" in window)||all().length>0&&!list(lang).length;
+const words=lang=>missing(lang)?'<p class="vo-none">'+ic("volume",15)+'<span>'+esc((globalThis.PolyglotI18n?.tr??(x=>x))("이 기기에는 "+FAIL[lang]+" 음성이 없어 발음과 듣기 문제를 들을 수 없습니다. 크롬이나 엣지로 열거나 기기 설정에서 음성을 추가해 주세요."))+'</span></p>':"";
+const note=lang=>'<div data-vo-note="'+lang+'">'+words(lang)+'</div>';
+if("speechSynthesis" in window)speechSynthesis.addEventListener?.("voiceschanged",()=>document.querySelectorAll("[data-vo-note]").forEach(e=>{e.innerHTML=words(e.dataset.voNote);}));
+globalThis.PolyglotVoice={note,missing,play,follow,pick,list,picker,roles};
 })();
