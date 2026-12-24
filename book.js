@@ -337,6 +337,8 @@ function testPage(lang,level,bk,t){
 /* ---------- entry ---------- */
 /* The book last opened in each language, so the language home can offer it first. */
 function remember(lang,level,unit){
+ /* A unit of a closed level, given as homework, does not become the learner's textbook. */
+ if(viewer?.role==="member"&&globalThis.PolyglotLock&&BOOKS[lang].levels.indexOf(level)>PolyglotLock.open(lang))return;
  const m=state.bookLast||(state.bookLast={}),v=m[lang];
  if(v&&v.l===level&&v.no===String(unit))return;
  m[lang]={l:level,no:String(unit)};persist();

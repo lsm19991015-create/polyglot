@@ -5075,4 +5075,7 @@ globalThis.POLYGLOT_I18N={
 "열기": {"en": "Open", "ja": "開く", "zh": "开放"},
 "지정한 급수를 마쳤습니다": {"en": "has finished the level set for them", "ja": "指定した級を終えました", "zh": "已完成指定的级别"},
 "이 결과는 관리자에게 전달되며, 관리자가 추천 급수를 열어 줄 수 있습니다.": {"en": "The site owner is told of this result and can open the suggested level for you.", "ja": "この結果は管理者に伝わり、管理者がおすすめの級を開くことができます。", "zh": "此结果会告知管理员，管理员可以为你开放推荐的级别。"},
+"과제": {"en": "Task", "ja": "課題", "zh": "任务"},
+"보냄": {"en": "Sent", "ja": "送信済み", "zh": "已发送"},
+"숙제입니다. 다 쓴 글을 선생님께 보내야 완료됩니다.": {"en": "This is homework. It counts as done once you send your text to the teacher.", "ja": "宿題です。書き終えた文章を先生に送ると完了になります。", "zh": "这是作业。写完后发送给老师才算完成。"},
 };

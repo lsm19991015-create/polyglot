@@ -56,6 +56,9 @@ function open(lang,st,levels,role){
  const m=manual(lang,levels||viewer?.levels);return m!=null?Math.min(m,LEVELS[lang].length-1):auto(lang,st,levels||viewer?.levels);
 }
 const locked=(lang,i)=>i>open(lang);
+/* Homework opens its own page, also of a level that is still closed: a teacher chose it. The rest of the level stays closed. */
+const given=(route=currentRoute)=>viewer?.role==="member"&&Object.values(viewer.homework||{}).some(h=>Array.isArray(h?.items)&&h.items.some(i=>route===i||route.startsWith(i+"/")));
+const free=(lang,i)=>!locked(lang,i)||given()&&LEVELS[lang][i]===currentRoute.split("/")[2];
 
 /* The language and level index a route belongs to, or null for routes that are never locked. */
 function levelOf(route){
@@ -79,7 +82,7 @@ function levelOf(route){
  return null;
 }
 function check(route){
- const hit=levelOf(route);if(!hit)return null;const [lang,i]=hit;
+ const hit=levelOf(route);if(!hit||given(route))return null;const [lang,i]=hit;
  if(!(i>=0)||!locked(lang,i))return null;
  return page(lang,i);
 }
@@ -106,5 +109,5 @@ function progress(lang){
  const id=testFor(lang,o),has=(LT()?.tests(lang)||[]).some(t=>t.id===id),S=x=>'<span>'+esc(x)+'</span>';
  return '<div class="lk-next"><span class="lk-next-icon">'+LOCK_ICON+'</span><div class="grow"><b>'+S("다음 레벨")+' '+S(name(lang,o+1))+'</b><small>'+S("지금 레벨의 학습을 모두 마치거나 레벨 테스트에 합격하면 열립니다.")+'</small><span class="lk-next-bar"><span class="bar"><i style="width:'+pct+'%"></i></span><em>'+done+' / '+total+'</em></span></div>'+(has?'<a class="btn" href="#lt/'+lang+'/'+id+'">'+S("레벨 테스트 보기")+'</a>':'')+'</div>';
 }
-globalThis.PolyglotLock={base,progress,check,open,auto,book,course,bookDone,on,mark,levels:l=>LEVELS[l]||[],name,icon:LOCK_ICON};
+globalThis.PolyglotLock={base,given,free,progress,check,open,auto,book,course,bookDone,on,mark,levels:l=>LEVELS[l]||[],name,icon:LOCK_ICON};
 })();

@@ -16,7 +16,7 @@ const TOOLS={dictation:["받아쓰기","문장을 듣고 그대로 받아 적습
 const B=()=>globalThis.PolyglotBook,S=t=>'<span>'+esc(t)+'</span>';
 const drill=()=>state.drill||(state.drill={}),vocab=()=>state.vocab||(state.vocab={});
 const levelIndex=(lang,l)=>B().levels(lang).indexOf(l);
-const isOpen=(lang,l)=>!globalThis.PolyglotLock||levelIndex(lang,l)<=PolyglotLock.open(lang);
+const isOpen=(lang,l)=>!globalThis.PolyglotLock||PolyglotLock.free(lang,levelIndex(lang,l));
 const label=(lang,l)=>(lang==="ko"?"TOPIK ":lang==="en"?"TOEIC ":lang==="ja"?"JLPT ":"")+B().label(lang,l);
 const say=(lang,text,rate)=>B().say(lang,text,rate);
 const sayBtn=(lang,text,cls="round",body=ic("volume",16))=>'<button type="button" class="'+cls+'" data-tl-say="'+attr(text)+'" data-tl-lang="'+lang+'" aria-label="듣기" title="듣기">'+body+'</button>';
@@ -118,7 +118,7 @@ const MIC='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="c
 function bookmarkFor(line){const on=!!state.cards[wordKeyOf(line.t,run.lang)];return '<button type="button" class="btn" data-tl="save" aria-pressed="'+on+'">'+ic("bookmark",15)+S(on?"복습 노트에 저장됨":"복습 노트에 저장")+'</button>';}
 function summary(){
  const r=run,n=r.res.length,avg=n?Math.round(r.res.reduce((a,x)=>a+x.pct,0)/n):0,low=r.list.filter((_,i)=>(r.res[i]?.pct??0)<80);
- return '<section class="panel tl-card tl-done"><h2>'+S(TOOLS[r.tool][0]+" 결과")+'</h2>'+(r.tool==="speaking"&&!Rec?'<p>'+S("문장 "+r.list.length+"개를 연습했습니다.")+'</p>':'<p class="tl-score"><b>'+avg+'%</b></p><p>'+S("문장 "+r.list.length+"개 가운데 "+(r.list.length-low.length)+"개를 80% 이상 맞혔습니다.")+'</p>')+
+ return '<section class="panel tl-card tl-done"><h2>'+S(TOOLS[r.tool][0]+" 결과")+'</h2>'+(r.tool==="speaking"&&!Rec?'<p>'+S("문장 "+r.res.filter(x=>x?.pct).length+"개를 연습했습니다.")+'</p>':'<p class="tl-score"><b>'+avg+'%</b></p><p>'+S("문장 "+r.list.length+"개 가운데 "+(r.list.length-low.length)+"개를 80% 이상 맞혔습니다.")+'</p>')+
   '<ol class="tl-list">'+r.list.map((x,i)=>'<li><div class="grow">'+T(r.lang,x.t)+'<small>'+esc(x.k||"")+'</small></div>'+(r.tool==="speaking"&&!Rec?'':'<em class="'+((r.res[i]?.pct??0)>=80?"good":"bad")+'">'+(r.res[i]?.pct??0)+'%</em>')+sayBtn(r.lang,x.t)+'</li>').join("")+'</ol>'+
   '<div class="group">'+(low.length&&low.length<r.list.length&&!(r.tool==="speaking"&&!Rec)?'<button type="button" class="btn primary" data-tl="retry">'+S("틀린 문장 "+low.length+"개 다시 하기")+'</button>':'')+'<button type="button" class="btn" data-tl="again">처음부터 다시</button><a class="btn" href="#book/'+r.lang+'/'+r.level+'/'+r.unit+'">교재에서 보기</a></div></section>';
 }
@@ -127,8 +127,9 @@ function settle(answer,force){
  render(false);setTimeout(()=>document.querySelector('[data-tl="next"]')?.focus(),0);
 }
 function next(){
- stopRec();if(clip){URL.revokeObjectURL(clip);clip="";}
- run.res[run.i]={pct:run.now?.pct??(run.tool==="speaking"&&!Rec?100:0),text:run.now?.text||""};run.i++;run.now=null;
+ /* Without speech recognition a recorded sentence counts, a skipped one does not. */
+ const said=!!clip;stopRec();if(clip){URL.revokeObjectURL(clip);clip="";}
+ run.res[run.i]={pct:run.now?.pct??(said&&run.tool==="speaking"&&!Rec?100:0),text:run.now?.text||""};run.i++;run.now=null;
  if(run.i>=run.list.length){const n=run.res.length;if(n&&!run.part)best(run.key,Math.round(run.res.reduce((a,x)=>a+x.pct,0)/n),n);}
  render(false);if(run.i<run.list.length){say(run.lang,run.list[run.i].t);document.querySelector("#tl-input")?.focus();}
 }

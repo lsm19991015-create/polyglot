@@ -29,7 +29,7 @@ const gl=(lang,v)=>typeof v==="string"?v:v?(v[B().glossLang()]||v.en||v.ko||""):
 const glAttr=(lang,v)=>typeof v==="string"||!v?'':' lang="'+({zh:"zh-CN"}[B().glossLang()]||B().glossLang())+'"';
 const G=(lang,v,tag="span",cls="")=>v?'<'+tag+glAttr(lang,v)+(cls?' class="'+cls+'"':'')+'>'+esc(gl(lang,v))+'</'+tag+'>':"";
 /* ---------- levels ---------- */
-const isOpen=(lang,l)=>!globalThis.PolyglotLock||B().levels(lang).indexOf(l)<=PolyglotLock.open(lang);
+const isOpen=(lang,l)=>!globalThis.PolyglotLock||PolyglotLock.free(lang,B().levels(lang).indexOf(l));
 function levelOf(lang,all,l){
  if(all.includes(l))return l;const m=state.settings.toolLevel?.[lang];if(all.includes(m)&&isOpen(lang,m))return m;
  const c=state.bookLast?.[lang]?.l;if(all.includes(c)&&isOpen(lang,c))return c;return all.filter(x=>isOpen(lang,x)).at(-1)||all[0];

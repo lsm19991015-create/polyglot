@@ -38,7 +38,7 @@ function box(lang,level,x,draft){
  return '<section class="panel bk-sec fx" id="fx-box"><div class="bk-sec-head"><h2>'+ic("pen",18)+'선생님 첨삭</h2>'+(s?'<span class="tag">'+(f?"첨삭 도착":"기다리는 중")+'</span>':'')+'</div>'+
   (f?reply(lang,s,f)+'<div class="group">'+btn("고쳐서 다시 보내기")+'</div>'
   :s?'<p>'+S(day(s.at)+"에 보냈습니다.")+' <span>선생님이 고치면 여기에 나타납니다.</span></p><div class="group"><button type="button" class="btn" data-fx="undo">보내기 취소</button>'+btn("지금 글로 다시 보내기")+'</div>'
-  :'<p>다 쓴 글을 보내면 선생님이 고친 글과 의견을 돌려줍니다.</p><div class="group">'+btn("선생님께 보내기")+'</div>')+'</section>';
+  :'<p>'+(globalThis.PolyglotLock?.given()?'숙제입니다. 다 쓴 글을 선생님께 보내야 완료됩니다.':'다 쓴 글을 보내면 선생님이 고친 글과 의견을 돌려줍니다.')+'</p><div class="group">'+btn("선생님께 보내기",globalThis.PolyglotLock?.given())+'</div>')+'</section>';
 }
 /* For a row of the task list. */
 const tag=(lang,x)=>{const k=lang+"/"+x.id,s=sent()[k];return s?answer(s,viewer.fixes,k)?'<em class="tl-pct">첨삭 도착</em>':'<em class="tl-pct">첨삭 기다리는 중</em>':"";};

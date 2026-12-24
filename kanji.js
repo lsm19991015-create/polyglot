@@ -10,7 +10,7 @@ const ATTR={ja:"ja",zh:"zh-CN"},S=t=>'<span>'+esc(t)+'</span>',B=()=>globalThis.
 const T=(lang,t,cls="")=>'<span lang="'+ATTR[lang]+'" translate="no" data-no-furi'+(cls?' class="'+cls+'"':'')+'>'+esc(t)+'</span>';
 const known=lang=>{const k=state.kanji||(state.kanji={});return k[lang]||(k[lang]={});};
 function mark(lang,c,ok){const k=known(lang);if(ok)k[c]=Math.min(2,(k[c]||0)+1);else delete k[c];}
-const isOpen=(lang,l)=>!globalThis.PolyglotLock||B().levels(lang).indexOf(l)<=PolyglotLock.open(lang);
+const isOpen=(lang,l)=>!globalThis.PolyglotLock||PolyglotLock.free(lang,B().levels(lang).indexOf(l));
 const levelNow=(lang,l)=>{const all=B().levels(lang);if(all.includes(l))return l;const c=state.bookLast?.[lang]?.l;return all.includes(c)&&isOpen(lang,c)?c:all.filter(x=>isOpen(lang,x)).at(-1)||all[0];};
 const head=lang=>pageHead(LMETA[lang].name+" "+P().kinds.kanji[0],P().kinds.kanji[1]);
 /* まな.ぶ → まな(ぶ): what is written in kana after the character. */

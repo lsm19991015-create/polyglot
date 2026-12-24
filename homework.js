@@ -8,10 +8,11 @@
 (()=>{
 const A=()=>globalThis.PolyglotAccount,B=()=>globalThis.PolyglotBook,LT=()=>globalThis.PolyglotLT;
 const S=t=>'<span>'+esc(t)+'</span>',T8=x=>globalThis.PolyglotI18n?.tr(x)??x;
-const KINDS=[["unit","교재 단원"],["review","교재 복습"],["test","교재 모의고사"],["lt","레벨 테스트"],["words","단어 시험"],["dictation","받아쓰기"],["speaking","말하기 연습"],["bank","유형별 문제"],["kanji","한자 퀴즈"],["sound","발음 구별"],["idiom","관용구와 속담"],["story","이야기"]];
+const KINDS=[["unit","교재 단원"],["review","교재 복습"],["test","교재 모의고사"],["lt","레벨 테스트"],["words","단어 시험"],["dictation","받아쓰기"],["speaking","말하기 연습"],["write","쓰기"],["bank","유형별 문제"],["kanji","한자 퀴즈"],["sound","발음 구별"],["idiom","관용구와 속담"],["story","이야기"]];
 /* The practices of plus.js: their routes are also the keys of state.plus. What they hold comes from plus-index.js. */
 const PLUS=["kanji","sound","idiom","story"],X=k=>globalThis.PolyglotPlusIndex?.[k]||{},GROUP=20;
 const kindsOf=lang=>KINDS.filter(([k])=>!PLUS.includes(k)||k==="idiom"||X(k)[lang]);
+const tasksOf=(lang,level)=>(X("write")[lang]||[]).filter(w=>w[0]===level);
 const storyOf=(lang,id)=>(X("story")[lang]||[]).find(s=>s[1]===id);
 /* Characters 21~40 of a level are group 2 of its quiz. */
 const span=(lang,level,a,b=a)=>((a-1)*GROUP+1)+"~"+Math.min(b*GROUP,X("kanji")[lang]?.[level]||b*GROUP);
@@ -25,8 +26,8 @@ function itemName(route){
  if(k==="idiom")return {lang:L,name:"관용구와 속담",part:"퀴즈 10문제",kind:""};
  if(k==="story"){const s=storyOf(lang,level);return {lang:L,name:s?EXAM(lang)+B().label(lang,s[0]):"이어지는 이야기",part:no+"화",kind:"이야기"};}
  const lv=k==="lt"?LT()?.tests(lang).find(t=>t.id===level)?.name||level:EXAM(lang)+B().label(lang,level);
- const part=k==="kanji"?span(lang,level,Number(no.slice(1))):k==="bank"?globalThis.PolyglotBank?.nameOf(lang,no)||"":k==="lt"?"레벨 테스트":k==="book"?(/^r/.test(no)?"복습 "+no.slice(1):/^t/.test(no)?"모의고사 "+no.slice(1):no+"과"):no==="all"?"전체 단어":no+"과";
- return {lang:L,name:lv,part,kind:k==="book"?"교재":k==="lt"?"":KINDS.find(x=>x[0]===k)?.[1]||""};
+ const part=k==="write"?(X("write")[lang]||[]).find(w=>w[1]===no)?.[2]||"":k==="kanji"?span(lang,level,Number(no.slice(1))):k==="bank"?globalThis.PolyglotBank?.nameOf(lang,no)||"":k==="lt"?"레벨 테스트":k==="book"?(/^r/.test(no)?"복습 "+no.slice(1):/^t/.test(no)?"모의고사 "+no.slice(1):no+"과"):no==="all"?"전체 단어":no+"과";
+ return {lang:L,name:lv,part,kind:k==="book"?"교재":k==="lt"||k==="write"&&part.endsWith("쓰기")?"":KINDS.find(x=>x[0]===k)?.[1]||""};
 }
 /* {done, pct, text, d} of one item for a learner's state. Tests count only when taken on or after the day they were given. */
 function progress(route,at,st){
@@ -35,9 +36,11 @@ function progress(route,at,st){
  if(k==="book"){const r=st.book?.[lang+"/"+level+"/"+no];return r&&(!/^t/.test(no)||r.d>=at)?{done:true,pct:Math.round(100*r.s/(r.n||1)),text:r.s+" / "+r.n,d:r.d}:{done:false};}
  /* The idiom quiz is the same page every time, so only one taken since that day counts, with the best score of its last day. */
  if(PLUS.includes(k)){const r=st.plus?.[route],s=k==="idiom"?r?.b??r?.s:r?.s;return r&&(k!=="idiom"||r.d>=at)?{done:true,pct:s,text:s+"%",d:r.d}:{done:false};}
+ /* A writing task is done when the text was sent to the teacher (fix.js). It has no score. */
+ if(k==="write"){const s=st.sent?.[lang+"/"+no],d=s&&todayKey(new Date(s.at));return s&&d>=at?{done:true,pct:null,text:T8("보냄"),d}:{done:false};}
  const r=st.drill?.[route];return r&&(k!=="bank"||r.d>=at)?{done:true,pct:r.s,text:r.s+"%",d:r.d}:{done:false};
 }
-const status=(h,st)=>{const p=h.items.map(i=>progress(i,h.at,st)),done=p.filter(x=>x.done).length,scored=p.filter(x=>x.done);return {p,done,all:h.items.length,avg:scored.length?Math.round(scored.reduce((n,x)=>n+x.pct,0)/scored.length):null,late:done<h.items.length&&h.due&&h.due<todayKey()};};
+const status=(h,st)=>{const p=h.items.map(i=>progress(i,h.at,st)),done=p.filter(x=>x.done).length,scored=p.filter(x=>x.done&&x.pct!=null);return {p,done,all:h.items.length,avg:scored.length?Math.round(scored.reduce((n,x)=>n+x.pct,0)/scored.length):null,late:done<h.items.length&&h.due&&h.due<todayKey()};};
 /* Homework still to do, for the menu and the home page. */
 const open=()=>viewer.role==="member"?list(viewer.homework).filter(h=>{const s=status(h,state);return s.done<s.all;}):[];
 
@@ -73,18 +76,19 @@ async function loadPeople(){
  catch(e){console.warn(e);people=[];failed=e?.code==="permission-denied"?"perm":"net";}
  if(location.hash.startsWith("#homework"))render(false);
 }
-const maxOf=()=>{const n=globalThis.PolyglotBookIndex?.[form.lang+"/"+form.level]||{};return form.kind==="review"?n.reviews||0:form.kind==="test"?n.tests||0:form.kind==="kanji"?Math.ceil((X("kanji")[form.lang]?.[form.level]||0)/GROUP):form.kind==="sound"?(X("sound")[form.lang]||[]).length:form.kind==="story"?story()?.[2]||0:["lt","bank","idiom"].includes(form.kind)?0:n.units||0;};
+const maxOf=()=>{const n=globalThis.PolyglotBookIndex?.[form.lang+"/"+form.level]||{};return form.kind==="review"?n.reviews||0:form.kind==="test"?n.tests||0:form.kind==="kanji"?Math.ceil((X("kanji")[form.lang]?.[form.level]||0)/GROUP):form.kind==="sound"?(X("sound")[form.lang]||[]).length:form.kind==="story"?story()?.[2]||0:["lt","bank","idiom","write"].includes(form.kind)?0:n.units||0;};
 const story=()=>(X("story")[form.lang]||[]).find(s=>s[0]===form.level);
 const types=()=>globalThis.PolyglotBank?.TYPES[form.lang]||[];
 function routes(){
  if(form.kind==="lt")return form.level?["lt/"+form.lang+"/"+form.level]:[];
  if(form.kind==="bank")return form.level&&form.type?["bank/"+form.lang+"/"+form.level+"/"+form.type]:[];
+ if(form.kind==="write")return form.task?["write/"+form.lang+"/"+form.level+"/"+form.task]:[];
  if(form.kind==="idiom")return ["idiom/"+form.lang+"/quiz"];
  const a=Math.min(form.from,form.to),b=Math.min(Math.max(form.from,form.to),maxOf()),pre=form.kind==="unit"||form.kind==="review"||form.kind==="test"?"book":form.kind,mark={review:"r",test:"t",kanji:"q"}[form.kind]||"",mid=form.kind==="sound"?"":form.kind==="story"?story()?.[1]+"/":form.level+"/";
  return Array.from({length:Math.max(0,b-a+1)},(_,i)=>pre+"/"+form.lang+"/"+mid+mark+(a+i));
 }
 const opt=(v,t,cur)=>'<option value="'+attr(v)+'"'+(String(v)===String(cur)?" selected":"")+'>'+esc(t)+'</option>';
-function levels(){return form.kind==="lt"?(LT()?.tests(form.lang)||[]).map(t=>[t.id,t.name]):form.kind==="sound"||form.kind==="idiom"?[]:form.kind==="story"?(X("story")[form.lang]||[]).map(s=>[s[0],B().label(form.lang,s[0])+" · "+s[3]]):form.kind==="kanji"?B().levels(form.lang).filter(l=>X("kanji")[form.lang]?.[l]).map(l=>[l,B().label(form.lang,l)]):B().available(form.lang).map(l=>[l,B().label(form.lang,l)]);}
+function levels(){return form.kind==="lt"?(LT()?.tests(form.lang)||[]).map(t=>[t.id,t.name]):form.kind==="sound"||form.kind==="idiom"?[]:form.kind==="story"?(X("story")[form.lang]||[]).map(s=>[s[0],B().label(form.lang,s[0])+" · "+s[3]]):form.kind==="kanji"||form.kind==="write"?B().levels(form.lang).filter(l=>form.kind==="write"?tasksOf(form.lang,l).length:X("kanji")[form.lang]?.[l]).map(l=>[l,B().label(form.lang,l)]):B().available(form.lang).map(l=>[l,B().label(form.lang,l)]);}
 /* One tap chooses or leaves out a whole class (classes.js). */
 function classChips(){
  const gs=[...new Set(people.flatMap(m=>m.groups||[]))].sort((a,b)=>a.localeCompare(b,"ko"));if(!gs.length)return "";
@@ -104,6 +108,7 @@ function maker(){
  if(!kindsOf(form.lang).some(([k])=>k===form.kind))form.kind="unit";
  const lv=levels();if(lv.length&&!lv.some(([v])=>v===form.level))form.level=lv[0][0];
  if(form.kind==="bank"&&!types().some(t=>t[0]===form.type))form.type=types()[0]?.[0]||"";
+ const tasks=form.kind==="write"?tasksOf(form.lang,form.level):[];if(!tasks.some(w=>w[1]===form.task))form.task=tasks[0]?.[1]||"";
  const max=maxOf();form.from=Math.min(form.from,max||1);form.to=Math.min(form.to,max||1);
  const nums=Array.from({length:max},(_,i)=>i+1),unit={review:"복습 ",test:"모의고사 "}[form.kind]||"",tail=unit?"":form.kind==="story"?"화":"과",num=n=>form.kind==="kanji"?span(form.lang,form.level,n):form.kind==="sound"?X("sound")[form.lang][n-1]:unit+n+tail;
  const shown=people.filter(m=>!form.q||m.name.toLowerCase().includes(form.q.toLowerCase())||m.email.toLowerCase().includes(form.q.toLowerCase()));
@@ -112,6 +117,7 @@ function maker(){
   '<label class="field"><span>종류</span><select data-hw="kind">'+kindsOf(form.lang).map(([v,t])=>opt(v,t,form.kind)).join("")+'</select></label>'+
   (lv.length?'<label class="field"><span>레벨</span><select data-hw="level">'+lv.map(([v,t])=>opt(v,t,form.level)).join("")+'</select></label>':'')+
   (form.kind==="bank"?'<label class="field"><span>유형</span><select data-hw="type">'+types().map(([v,t])=>opt(v,t,form.type)).join("")+'</select></label>':'')+
+  (tasks.length?'<label class="field"><span>과제</span><select data-hw="task">'+tasks.map(w=>opt(w[1],w[2],form.task)).join("")+'</select></label>':'')+
   (max?'<label class="field"><span>시작</span><select data-hw="from">'+nums.map(n=>opt(n,num(n),form.from)).join("")+'</select></label><label class="field"><span>끝</span><select data-hw="to">'+nums.map(n=>opt(n,num(n),form.to)).join("")+'</select></label>':'')+
   '<button type="button" class="btn" data-hw-do="add"'+(routes().length?"":" disabled")+'>'+ic("plusbox",16)+'<span>목록에 넣기</span></button></div>'+
   (form.items.length?'<ul class="hw-chips">'+form.items.map((r,i)=>{const n=itemName(r);return '<li>'+S(n.lang)+' '+S(n.name)+' · '+S(n.part)+(n.kind&&n.kind!=="교재"?' '+S(n.kind):'')+'<button type="button" data-hw-del="'+i+'" aria-label="빼기">'+ic("close",12)+'</button></li>';}).join("")+'</ul>':now()+'<p class="muted hw-hint">여러 가지를 함께 내려면 고를 때마다 목록에 넣으세요.</p>')+

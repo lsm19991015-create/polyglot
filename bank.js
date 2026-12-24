@@ -139,7 +139,7 @@ function pick(lang,level,list,type,wrong){
 /* ---------- pages ---------- */
 const nameOf=(lang,type)=>TYPES[lang].find(t=>t[0]===type)?.[1]||"";
 const levelName=(lang,l)=>(lang==="ko"?"TOPIK ":lang==="en"?"TOEIC ":lang==="ja"?"JLPT ":"")+B().label(lang,l);
-const isOpen=(lang,l)=>!globalThis.PolyglotLock||B().levels(lang).indexOf(l)<=PolyglotLock.open(lang);
+const isOpen=(lang,l)=>!globalThis.PolyglotLock||PolyglotLock.free(lang,B().levels(lang).indexOf(l));
 function levelFor(lang,level){
  const all=B().available(lang);if(all.includes(level))return level;
  for(const l of [state.settings.toolLevel?.[lang],state.bookLast?.[lang]?.l])if(all.includes(l)&&isOpen(lang,l))return l;
@@ -190,7 +190,7 @@ function round(lang,level,type,wrong){
 }
 function page(lang,level,type,sub){
  if(!TYPES[lang]||!B())return pageHead("유형별 문제","");
- const lv=levelFor(lang,level),lock=viewer?.role==="member"&&globalThis.PolyglotLock?PolyglotLock.check("book/"+lang+"/"+lv):null;
+ const lv=levelFor(lang,level),lock=viewer?.role==="member"&&globalThis.PolyglotLock&&!PolyglotLock.given()?PolyglotLock.check("book/"+lang+"/"+lv):null;
  if(lock)return lock;
  const m=state.settings.toolLevel||(state.settings.toolLevel={});if(m[lang]!==lv){m[lang]=lv;persist();}
  return type&&TYPES[lang].some(t=>t[0]===type)?round(lang,lv,type,sub==="wrong"):home(lang,lv);
