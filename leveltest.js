@@ -126,6 +126,7 @@ function start(lang,id){
   '<a class="btn primary" href="#lt/'+lang+'/'+id+'/'+n+'" data-lt-begin="'+lang+'/'+id+'/'+n+'">'+S(inRun?"이어서 풀기":"시험 시작")+ic("arrow",15)+'</a></section>'+
   (res.length?'<section class="panel lt-panel"><h2>응시 기록</h2><ul class="lt-hist">'+res.slice().reverse().map(r=>'<li><a href="#lt/'+lang+'/'+id+'/r'+r.n+'"><span>'+esc(r.d)+'</span><span>제'+r.n+'회</span><span>'+r.total+' / '+r.max+'</span>'+verdict(t,r)+'</a></li>').join("")+'</ul></section>':'');
 }
+let begun="";document.addEventListener("click",e=>{const b=e.target.closest("[data-lt-begin]");if(!b)return;begun=b.dataset.ltBegin;if(location.hash===b.getAttribute("href")){e.preventDefault();render();}},true);
 const left=(t,run)=>Math.max(0,Math.round(t.minutes*60-(Date.now()-run.start)/1000));
 /* Korean tests cannot be translated (translate="no" on questions, options, scripts and passages);
    only the explanations on the result page (the answer sheet) stay translatable. */
@@ -152,7 +153,7 @@ function withPassages(s,boxes,row){
 function exam(lang,id,n){
  const t=testOf(lang,id),ex=data(lang,id)?.[n-1];if(!ex)return H(S(t.name),S("레벨 테스트를 불러오는 중입니다…"));
  const key=lang+"/"+id+"/"+n;let run=runs()[key];
- if(!run){run=runs()[key]={start:Date.now(),a:{}};persist();}
+ if(!run){run=runs()[key]={start:Date.now(),a:{}};begun="";persist();}
  const total=ex.sections.reduce((a,s)=>a+s.exercises.length,0),done=Object.keys(run.a).length;
  return H(S(t.name)+" "+S("레벨 테스트")+" · "+S("제"+n+"회"),S("제한 시간 "+t.minutes+"분")+" · "+S(total+"문제"))+
   '<div class="lt-bar"><span class="lt-time"><span>남은 시간</span> <b data-lt-timer="'+key+'"></b></span><button type="button" class="lt-count" data-exam-nos aria-label="문제 번호판" title="문제 번호판">'+ic("grid",15)+'<span><b class="lt-done">'+done+'</b> / '+total+'</span></button><button type="button" class="btn primary" data-lt-submit="'+key+'">제출하기</button></div>'+
@@ -188,8 +189,8 @@ function page(lang,id,n){
  if(!(num>=1&&num<=rounds(lang,id)))return start(lang,id);
  if(!data(lang,id))ensure(lang,id);
  if(review)return result(lang,id,num);
- /* A round already finished and not restarted shows its result instead of a blank sheet. */
- if(!runs()[lang+"/"+id+"/"+num]&&nextRound(lang,id)!==num)return start(lang,id);
+ /* However one gets here (a plan, a link, going back), the clock runs only from the button of the start page. */
+ if(!runs()[lang+"/"+id+"/"+num]&&(nextRound(lang,id)!==num||begun!==lang+"/"+id+"/"+num))return start(lang,id);
  return exam(lang,id,num);
 }
 

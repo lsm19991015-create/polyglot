@@ -63,6 +63,7 @@ function render(scroll=true){
  else content=home();
  const chartOpen=document.querySelector("#kana-chart")?.open;const prev=window.scrollY;
  const study=lockPage?null:studyOf(route);
+ if(study)document.querySelector(".cheer")?.remove();/* studying begins: the badge card makes room */
  document.querySelector("#layout").innerHTML=study?'<div class="main-shell study-shell">'+(reviewRun?'':studyBar(study)+'<div class="spd-pop" id="spd-pop" hidden>'+speedControl()+'</div>')+'<main id="main" tabindex="-1"'+(scroll?' class="enter"':'')+'>'+content+'</main></div>':sidebar(route)+'<button class="scrim" data-do="menu" aria-label="메뉴 닫기"></button><div class="main-shell">'+(globalThis.PolyglotLook?.ornament(route)||"")+'<div class="mobile-bar">'+langPick(currentLang(route))+'<button class="bar-icon" data-do="search" aria-label="검색">'+ic("search",21)+'</button><button class="bar-icon" data-do="settings" aria-label="설정">'+ic("settings",21)+'</button></div><main id="main" tabindex="-1"'+(scroll?' class="enter"':'')+'>'+content+'</main></div>'+tabbar(route);
  if(!scroll&&chartOpen&&document.querySelector("#kana-chart"))document.querySelector("#kana-chart").open=true;
  if(scroll){window.scrollTo(0,0);}else{window.scrollTo(0,prev);}
