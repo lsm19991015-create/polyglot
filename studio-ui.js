@@ -47,7 +47,8 @@
   function lessonsOf(code){return code==='ja'?jaLessons:(packs[code]?.lessons||[]);}
   function parseWords(code){
     const p=packs[code];if(!p?.words||!p?.lessons)return null;
-    if(cache[code]?.words)return cache[code].words;
+    const extra=code==='en'&&globalThis.KotobaStudioExtra?.en||'';
+    if(cache[code]?.words&&cache[code].extra===extra)return cache[code].words;
     const tracksOf=LANGS[code].tracks;
     const list=[];
     for(const line of p.words.split('\n')){
@@ -63,7 +64,12 @@
       const lv=code==='ko'?(['1급','2급'].includes(l.level)?'초급':['3급','4급'].includes(l.level)?'중급':'고급'):wl.includes(l.level)?l.level:wl[0];
       list.push({id:l.id+'.'+i,ja:x.ja,reading:x.reading,level:lv,track:l.track,ko:x.ko,definitionKo:x.note||'',exampleJa:'',exampleKo:'',pron:''});
     }
-    cache[code]={...cache[code],words:list};
+    // TOEIC words (studio-en-toeic.js): a track of their own, by target score. Those the frequency list has too show only in it.
+    for(const line of extra.split('\n')){
+      if(!line)continue;const [ja,reading,level,ko,example,exampleKo]=line.split('\t');
+      list.push({id:'t.'+ja,ja,reading,level,track:'toeic',ko,definitionKo:'',exampleJa:example||'',exampleKo:exampleKo||'',pron:'',dup:seen.has(ja)||seen.has(ja.toLowerCase())});
+    }
+    cache[code]={...cache[code],words:list,extra};
     return list;
   }
   function wordsOf(code){return code==='ja'?(JA_WORDS.every(f=>loading.get(f)==='done')?globalThis.KotobaVocabulary||NO_WORDS:NO_WORDS):(parseWords(code)||[]);}
@@ -80,8 +86,8 @@
   function need(code,part){
     if(code==='ja'){if(part==='lessons')return 'done';const st=JA_WORDS.map(load);return st.includes('error')?'error':st.every(x=>x==='done')?'done':'pending';}
     if(part==='lessons'){if(packs[code]?.lessons)return 'done';return load('studio-'+code+'.js');}
-    const a=packs[code]?.lessons?'done':load('studio-'+code+'.js'), b=packs[code]?.words?'done':load('studio-'+code+'-words.js');
-    return a==='error'||b==='error'?'error':a==='done'&&b==='done'?'done':'pending';
+    const a=packs[code]?.lessons?'done':load('studio-'+code+'.js'), b=packs[code]?.words?'done':load('studio-'+code+'-words.js'), t=code==='en'?load('studio-en-toeic.js'):'done';
+    return a==='error'||b==='error'?'error':a==='done'&&b==='done'&&t!=='pending'?'done':'pending';
   }
   /* Meaning pictures. A picture is shown only when it really depicts the word (or a thing the sentence names);
      there is no generic fallback. One page never shows the same picture twice: `artPool` is reset at the start
@@ -134,9 +140,11 @@
   const sync=()=>globalThis.KotobaStudioSync;
   let synced=false, showRuby=true, showPinyin=true;
   const ungradedName='난이도 미지정';
-  const levelName=l=>l==='ungraded'?ungradedName:l;
+  const levelName=l=>l==='ungraded'?ungradedName:wordTrack==='toeic'&&globalThis.PolyglotBook?'TOEIC '+PolyglotBook.label('en',l):l;
   const tracks=()=>L.tracks;
-  const wordTracks=()=>({...L.tracks,dictionary:L.dictionary});
+  const wordTracks=()=>({...(lang==='en'?{toeic:'토익 단어'}:{}),...L.tracks,dictionary:L.dictionary});
+  /* TOEIC words go by target score (A1 = TOEIC 300 …), the others by CEFR level. */
+  const wordLevelsNow=()=>wordTrack==='toeic'?(globalThis.PolyglotBook?.levels('en')||L.wordLevels):L.wordLevels;
   const drafts = new Map();
   const viewAnswers = new Set();
   const shownLines = new Set();
@@ -415,7 +423,7 @@
     '<div class="ks-row"><button type="button" class="ks-button" data-ks-action="reveal" data-value="'+key+'" aria-expanded="true">가리기</button><button type="button" class="ks-button" data-ks-action="known" data-value="'+key+'" aria-pressed="'+known+'">'+(known?'복습 완료':'외웠어요')+'</button></div></div>'
     :'<button type="button" class="ks-reveal" data-ks-action="reveal" data-value="'+key+'" aria-expanded="false">뜻 보기</button>')+'</article>';
   }
-  function wordPool(){return words.filter(w=>(wordTrack==='all'||w.track===wordTrack)&&(wordLevel==='all'||w.level===wordLevel)&&(!term||[w.ja,w.reading,w.ko].some(x=>String(x||'').toLowerCase().includes(term))));}
+  function wordPool(){return words.filter(w=>(wordTrack==='all'?!w.dup:w.track===wordTrack)&&(wordLevel==='all'||w.level===wordLevel)&&(!term||[w.ja,w.reading,w.ko].some(x=>String(x||'').toLowerCase().includes(term))));}
   function pickQuiz(index=0){
     const pool=wordPool();
     const full=wordMode==='bank';
@@ -477,11 +485,11 @@
   function wordsPage(){
     if(!wordLevel)wordLevel=myWordLevel();
     const ready=need(lang,'words');
-    const head='<section class="ks-hero"><div>'+featureHeading('이미지 단어장',L.wordHead,'오늘의 단어로 시작하고, 검색과 저장으로 나만의 복습 목록을 만드세요.')+'</div>'+sceneMarkup(wordTrack==='all'?'vocabulary':{jlpt:'jlpt',topik:'jlpt',cefr:'jlpt',hsk:'jlpt',travel:'station',daily:'home',business:'meeting',career:'shipping',dictionary:'vocabulary'}[wordTrack],wordTrack==='all'||wordTrack==='dictionary'?uiKey('words-head'):uiKey('track:'+wordTrack))+'</section>';
+    const head='<section class="ks-hero"><div>'+featureHeading('이미지 단어장',L.wordHead,'오늘의 단어로 시작하고, 검색과 저장으로 나만의 복습 목록을 만드세요.')+'</div>'+sceneMarkup(wordTrack==='all'?'vocabulary':{jlpt:'jlpt',topik:'jlpt',cefr:'jlpt',hsk:'jlpt',travel:'station',daily:'home',business:'meeting',career:'shipping',dictionary:'vocabulary',toeic:'office'}[wordTrack],wordTrack==='all'||wordTrack==='dictionary'?uiKey('words-head'):uiKey('track:'+wordTrack))+'</section>';
     if(ready!=='done')return head+loadingPanel(ready);
     return head+
       filters([['today','오늘 10개'],['quiz','오늘의 퀴즈'],['all','전체 단어'],['saved','저장한 단어'],['review','오늘 복습'],['bank','단어 문제은행']],wordMode,'wordMode')+
-      picks([[L.wordLevels.map(v=>[v,levelName(v)]),wordLevel,'wordLevel','전체 단계','단계'],[Object.entries(wordTracks()),wordTrack,'wordTrack','전체 주제','주제']])+
+      picks([[wordLevelsNow().map(v=>[v,levelName(v)]),wordLevel,'wordLevel','전체 단계','단계'],[Object.entries(wordTracks()),wordTrack,'wordTrack','전체 주제','주제']])+
       (L.levelNote?'<p class="ks-muted ks-level-note">'+safe(L.levelNote)+'</p>':'')+
       '<label class="ks-search">단어 검색<input id="ks-word-search" type="search" placeholder="'+safe(L.wordSearch)+'" value="'+safe(term)+'"></label><div id="ks-word-results">'+wordResults()+'</div><p class="ks-vocab-credit">'+L.credits.map(([u,t])=>'<a href="'+u+'" target="_blank" rel="noopener">'+safe(t)+'</a>').join(' · ')+'</p>';
   }
@@ -540,7 +548,7 @@
     else if(a==='dialogLevel'){lessonLimit=24;dialogLevel=v;}
     /* Saved words and reviews are shown whatever their level; the day's words follow the learner's level again. */
     else if(a==='wordMode'){if(v==='saved'||v==='review'){wordLevel=wordTrack='all';}else if(wordMode==='saved'||wordMode==='review')wordLevel=myWordLevel();wordMode=v;limit=40;vocabQuiz=null;if(v==='today'||v==='quiz'||v==='bank')term='';}
-    else if(a==='wordTrack'){wordTrack=v;limit=40;vocabQuiz=null;}
+    else if(a==='wordTrack'){wordTrack=v;if(wordLevel!=='all'&&!wordLevelsNow().includes(wordLevel))wordLevel='all';limit=40;vocabQuiz=null;}
     else if(a==='wordLevel'){wordLevel=v;limit=40;vocabQuiz=null;}
     else if(a==='vocAnswer'&&vocabQuiz){
       if(vocabQuiz.picked>=0)return;const z=vocabQuiz;z.picked=Number(v);

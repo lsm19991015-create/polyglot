@@ -9,13 +9,14 @@
      #kanji, #sound, #idiom           kanji.js and drill.js
    State: state.plus["<kind>/<lang>/<id>"] = {s: percent or 1, d: day}, and for writing {t: draft, c: "101" checks}. */
 (()=>{
-const KINDS={write:["쓰기 연습","시험의 쓰기 문제를 직접 써 보고 모범 답안과 비교합니다.","pen"],read:["짧은 글 읽기","급수에 맞는 짧은 글을 읽고 확인 문제를 풉니다.","book"],oral:["말하기 시험","준비 시간과 답변 시간에 맞춰 녹음하고 모범 답안과 비교합니다.","mic"],life:["생활·취업 한국어","한국에서 살고 일할 때 필요한 대화와 단어입니다. EPS-TOPIK과 사회통합프로그램 준비에 맞췄습니다.","brief"],story:["이어지는 이야기","같은 인물이 나오는 열 편짜리 이야기를 한 편씩 읽고 듣습니다.","textbook"],kanji:["한자 익히기","급수별 한자의 뜻과 음, 읽기, 획순을 익히고 화면에 써 봅니다.","pen"],sound:["발음 구별","헷갈리는 두 소리를 듣고 구별합니다.","headphones"],idiom:["관용구와 속담","뜻과 유래, 쓰는 상황을 익히고 퀴즈로 확인합니다.","chat"],photo:["사진 묘사","실제 사진을 보고 가장 알맞은 설명을 듣고 고릅니다.","image"]};
+const KINDS={write:["쓰기 연습","시험의 쓰기 문제를 직접 써 보고 모범 답안과 비교합니다.","pen"],read:["짧은 글 읽기","급수에 맞는 짧은 글을 읽고 확인 문제를 풉니다.","book"],oral:["말하기 시험","준비 시간과 답변 시간에 맞춰 녹음하고 모범 답안과 비교합니다.","mic"],life:["생활·취업 한국어","한국에서 살고 일할 때 필요한 대화와 단어입니다. EPS-TOPIK과 사회통합프로그램 준비에 맞췄습니다.","brief"],story:["이어지는 이야기","같은 인물이 나오는 열 편짜리 이야기를 한 편씩 읽고 듣습니다.","textbook"],kanji:["한자 익히기","급수별 한자의 뜻과 음, 읽기, 획순을 익히고 화면에 써 봅니다.","pen"],sound:["발음 구별","헷갈리는 두 소리를 듣고 구별합니다.","headphones"],idiom:["관용구와 속담","뜻과 유래, 쓰는 상황을 익히고 퀴즈로 확인합니다.","chat"],real:["실전 자료","메뉴판, 안내문, 문자, 계약서처럼 실제로 만나는 글을 읽고 문제를 풉니다.","brief"],msg:["상황별 메시지","같은 일을 친구, 윗사람, 고객에게 각각 어떻게 쓰는지 비교합니다.","chat"],branch:["선택형 대화","내가 고른 말에 따라 상대의 반응과 결말이 달라집니다.","chat"],job:["직무 표현","일터마다 꼭 필요한 단어와 대화입니다.","brief"],trap:["자주 틀리는 말","뜻이 다르거나 그대로 옮기면 어색한 표현을 바로잡습니다.","search"],near:["비슷한 단어","뜻이 겹치는 단어의 차이를 예문으로 비교합니다.","search"],onom:["소리·단위 말","소리와 모습을 흉내 내는 말과 물건을 세는 말입니다.","search"],note:["요약 노트","시험 직전에 볼 내용만 모았습니다. 인쇄해서 가져갈 수 있습니다.","list"],photo:["사진 묘사","실제 사진을 보고 가장 알맞은 설명을 듣고 고릅니다.","image"]};
 const OF={write:["ja","ko","en","zh"],read:["ja","ko","en","zh"],oral:["ja","ko","en","zh"],life:["ko"],photo:["en"],story:["ja","ko","en","zh"],kanji:["ja","zh"],sound:["ja","ko","en","zh"],idiom:["ja","ko","en","zh"]};
 const ATTR={ja:"ja",ko:"ko",en:"en",zh:"zh-CN"},S=t=>'<span>'+esc(t)+'</span>',B=()=>globalThis.PolyglotBook,V=()=>globalThis.PolyglotVoice;
 const T=(lang,t,cls="")=>'<span lang="'+ATTR[lang]+'" translate="no"'+(cls?' class="'+cls+'"':'')+'>'+esc(t)+'</span>';
 const T8=x=>globalThis.PolyglotI18n?.tr(x)??x;
 const store=()=>state.plus||(state.plus={});
-const has=(kind,lang)=>!!OF[kind]?.includes(lang)&&(kind!=="photo"||!!globalThis.PolyglotPhotos)&&(kind!=="kanji"||!!globalThis.PolyglotKanji)&&(!["sound","idiom"].includes(kind)||!!globalThis.PolyglotDrill);
+const MORE=["real","msg","branch","job","trap","near","onom","note"];
+const has=(kind,lang)=>MORE.includes(kind)?!!globalThis.PolyglotMore?.has(kind,lang):!!OF[kind]?.includes(lang)&&(kind!=="photo"||!!globalThis.PolyglotPhotos)&&(kind!=="kanji"||!!globalThis.PolyglotKanji)&&(!["sound","idiom"].includes(kind)||!!globalThis.PolyglotDrill);
 /* ---------- data ---------- */
 const DATA={},busy={};
 function data(kind,lang){
@@ -58,7 +59,7 @@ const titled=(lang,h)=>h.replace("<h1",'<h1 lang="'+ATTR[lang]+'" translate="no"
 function read(lang,level,id){
  const d=data("read",lang),h=(t,s)=>pageHead(t,s);if(!d)return h(LMETA[lang].name+" "+KINDS.read[0],"")+wait;
  const all=B().levels(lang).filter(l=>d[l]),lv=levelOf(lang,all,level),x=isOpen(lang,lv)&&d[lv].find((_,i)=>String(i+1)===id);
- if(!x)return h(LMETA[lang].name+" "+KINDS.read[0],KINDS.read[1])+tabs("read",lang,all,lv)+(isOpen(lang,lv)?'<section class="panel list-panel tl-units">'+d[lv].map((x,i)=>{const r=rec("read",lang,lv+"/"+(i+1));return row("read/"+lang+"/"+lv+"/"+(i+1),r,i+1,T(lang,x.t),typeof x.tk==="string"?S(x.tk):G(lang,x.tk),r?'<em class="tl-pct">'+r.s+'%</em>':'');}).join("")+'</section>':locked(lang));
+ if(!x)return h(LMETA[lang].name+" "+KINDS.read[0],KINDS.read[1])+tabs("read",lang,all,lv)+(isOpen(lang,lv)?'<section class="panel list-panel tl-units">'+d[lv].map((x,i)=>{const r=rec("read",lang,lv+"/"+(i+1));return row("read/"+lang+"/"+lv+"/"+(i+1),r,i+1,T(lang,x.t),(x.c?'<span class="tag">'+S("문화")+'</span> ':'')+(typeof x.tk==="string"?S(x.tk):G(lang,x.tk)),r?'<em class="tl-pct">'+r.s+'%</em>':'');}).join("")+'</section>':locked(lang));
  return text(lang,"read/"+lang+"/"+lv+"/"+id,x,gl(lang,x.tk),d[lv][Number(id)]?["read/"+lang+"/"+lv+"/"+(Number(id)+1),"다음 글"]:null);
 }
 /* A text with its translation, words and questions; next: [route, name], shown once the questions are answered. */
@@ -115,7 +116,7 @@ function halt(drop){clearInterval(clock);clock=null;phase="";try{if(mic?.state==
 function oral(lang,set,no){
  const d=data("oral",lang),title=LMETA[lang].name+" "+KINDS.oral[0];if(!d)return pageHead(title,"")+wait;
  const s=d.find(x=>x.id===set);
- if(!s)return pageHead(title,KINDS.oral[1])+'<section class="panel list-panel tl-units">'+d.map((s,i)=>{const n=s.qs.filter((_,j)=>rec("oral",lang,s.id+"/"+(j+1))).length;return row("oral/"+lang+"/"+s.id,n===s.qs.length,i+1,S(s.t),S(s.exam)+' · '+S(s.qs.length+"문제")+(n?' · '+S("연습한 문제 "+n+"개"):''));}).join("")+'</section><p class="muted tl-note">'+S("녹음한 소리는 이 기기에서만 재생되고 저장되거나 전송되지 않습니다.")+'</p>';
+ if(!s)return pageHead(title,KINDS.oral[1])+[...new Set(d.map(s=>s.exam))].map(e=>'<h2 class="pl-h">'+S(e)+'</h2><section class="panel list-panel tl-units">'+d.filter(s=>s.exam===e).map((s,i)=>{const n=s.qs.filter((_,j)=>rec("oral",lang,s.id+"/"+(j+1))).length;return row("oral/"+lang+"/"+s.id,n===s.qs.length,i+1,S(s.t),S(s.qs.length+"문제")+(n?' · '+S("연습한 문제 "+n+"개"):''));}).join("")+'</section>').join("")+'<p class="muted tl-note">'+S("녹음한 소리는 이 기기에서만 재생되고 저장되거나 전송되지 않습니다.")+'</p>';
  const i=Math.min(Math.max(Number(no)||1,1),s.qs.length)-1,q=s.qs[i],id=s.id+"/"+(i+1),open=shown.has("oral/"+lang+"/"+id);
  const photo=q.photo&&globalThis.PolyglotPhotos?PolyglotPhotos.figure(q.photo):"";
  return '<div class="pl-page">'+pageHead(s.t,s.exam)+picker(lang)+(s.note?'<p class="muted pl-note">'+esc(s.note)+'</p>':'')+'<div class="tabbar pl-nos" role="navigation" aria-label="문제 번호">'+s.qs.map((_,j)=>'<a href="#oral/'+lang+'/'+s.id+'/'+(j+1)+'" class="'+(j===i?"on":"")+'"'+(j===i?' aria-current="page"':'')+'>'+(j+1)+'</a>').join("")+'</div>'+
@@ -148,15 +149,16 @@ function life(id){
 /* ---------- page and actions ---------- */
 let shownAt="";
 function page(kind,lang,a,b){
- if(!has(kind,lang))lang=OF[kind][0];
+ if(!has(kind,lang)){if(MORE.includes(kind))return pageHead(KINDS[kind][0],"")+'<section class="panel"><p class="empty-small">아직 준비된 내용이 없습니다.</p></section>';lang=OF[kind][0];}
  const at=[kind,lang,a,b].join("/");if(at!==shownAt){halt(true);shownAt=at;}
- return '<div class="tl"'+(lang==="ja"?'':' data-no-furi')+' style="--course-color:'+LMETA[lang].color+'">'+(kind==="read"?read(lang,a,b):kind==="write"?write(lang,a,b):kind==="oral"?oral(lang,a,b):kind==="life"?life(a):kind==="story"?story(lang,a,b):kind==="kanji"?PolyglotKanji.page(lang,a,b):kind==="sound"?PolyglotDrill.sound(lang,a):kind==="idiom"?PolyglotDrill.idiom(lang,a):globalThis.PolyglotPhotos?PolyglotPhotos.page(a):"")+'</div>';
+ return '<div class="tl"'+(lang==="ja"?'':' data-no-furi')+' style="--course-color:'+LMETA[lang].color+'">'+(MORE.includes(kind)?PolyglotMore.page(kind,lang,a,b):kind==="read"?read(lang,a,b):kind==="write"?write(lang,a,b):kind==="oral"?oral(lang,a,b):kind==="life"?life(a):kind==="story"?story(lang,a,b):kind==="kanji"?PolyglotKanji.page(lang,a,b):kind==="sound"?PolyglotDrill.sound(lang,a):kind==="idiom"?PolyglotDrill.idiom(lang,a):globalThis.PolyglotPhotos?PolyglotPhotos.page(a):"")+'</div>';
 }
 /* The item on the page: {kind, lang, x, q (speaking), qs, key, id}. */
 function now(){
  const [kind,lang,a,b]=location.hash.slice(1).split("/"),d=DATA[kind+"-"+lang];if(!KINDS[kind]||!d)return null;
  if(kind==="read"){const x=d[a]?.[Number(b)-1];return x&&{kind,lang,x,qs:x.q,key:"read/"+lang+"/"+a+"/"+b,id:a+"/"+b,text:x.x};}
  if(kind==="story"){const x=d.find(s=>s.id===a)?.eps[Number(b)-1];return x&&{kind,lang,x,qs:x.q,key:"story/"+lang+"/"+a+"/"+b,id:a+"/"+b,text:x.x};}
+ if(MORE.includes(kind))return PolyglotMore.now(kind,lang,a,d);
  if(kind==="write"){const x=d.find(x=>x.id===b);return x&&{kind,lang,x};}
  if(kind==="life"){const x=d[Number(a)-1];return x&&{kind,lang,x,qs:x.q,key:"life/ko/"+a,id:a,text:""};}
  if(kind==="oral"){const s=d.find(x=>x.id===a),i=Math.max(Number(b)||1,1);return s?.qs[i-1]&&{kind,lang,x:s,q:s.qs[i-1],id:a+"/"+i};}
@@ -167,7 +169,7 @@ document.addEventListener("click",e=>{
  if(p){const i=Number(p.dataset.plPick),j=Number(p.dataset.plOpt),a=ans(c.key),q=c.qs[i];if(a[i]!=null)return;a[i]=j;
   if(j!==q[2])globalThis.PolyglotWrong?.add(c.lang,c.key,i+1,{q:q[0],options:q[1],answer:q[2],explain:gl(c.lang,q[3]),type:"reading"},c.text,j);
   if(c.qs.every((_,k)=>a[k]!=null))keep(c.kind,c.lang,c.id,Math.round(100*c.qs.filter((q,k)=>a[k]===q[2]).length/c.qs.length));else persist();render(false);return;}
- if(say){const k=say.dataset.plSay,l=/^l(\d+)$/.exec(k);(b=>b?(l,t)=>V().follow(say,b,l,t):V().play)(say.closest(".bk-sec-head")?.parentElement)(c.lang,k==="text"?c.x.x:k==="model"?c.x.m:k==="q"?c.q.p:k==="om"?c.q.m:k==="life"?c.x.d.map(l=>({s:l[0],t:l[1]})):l?c.x.d[l[1]][1]:"");return;}
+ if(say){const k=say.dataset.plSay,l=/^l(\d+)$/.exec(k);(b=>b?(l,t)=>V().follow(say,b,l,t):V().play)(say.closest(".bk-sec-head")?.parentElement)(c.lang,k==="text"?c.x.x:k==="model"?c.x.m:k==="q"?c.q.p:k==="om"?c.q.m:k==="life"||k==="job"?c.x.d.map(l=>({s:l[0],t:l[1]})):l?c.x.d[l[1]][1]:"");return;}
  const k=act.dataset.pl;
  if(k==="again"){picked.delete(c.key);render(false);}
  else if(k==="paper"){sheet=!sheet;render(false);}
@@ -181,5 +183,5 @@ document.addEventListener("input",e=>{
  const t=e.target.value;draft(c.lang,c.x,t);document.querySelector("#pl-n").textContent=count(c.lang,t);const l=document.querySelector("#pl-checks");if(l)l.innerHTML=checkList(c.lang,c.x,t);const s=document.querySelector("#pl-sheet");if(s)s.innerHTML=paper(c.lang,t);
 });
 document.addEventListener("change",e=>{const i=e.target.dataset?.plSelf;if(i==null)return;const c=now();if(!c)return;const k="write/"+c.lang+"/"+c.x.id,o=store()[k]||(store()[k]={}),a=[...(o.c||"000").padEnd(3,"0")];a[i]=e.target.checked?"1":"0";o.c=a.join("");persist();});
-globalThis.PolyglotPlus={page,has:k=>!!KINDS[k],of:has,kinds:KINDS,quiz,ans,keep,today,rec,row,now};
+globalThis.PolyglotPlus={page,has:k=>!!KINDS[k],of:has,kinds:KINDS,quiz,ans,keep,today,rec,row,now,kit:{T,G,gl,glAttr,titled,picker,data,wait,tabs,levelOf,isOpen,locked}};
 })();
