@@ -28,6 +28,13 @@ function run(html){
  const ready=document.fonts?.ready||Promise.resolve();
  Promise.race([ready,new Promise(r=>setTimeout(r,1500))]).then(()=>setTimeout(go,80));
 }
+/* Printing from the browser's own menu on a certificate or a report gives the same sheet as the button. */
+addEventListener("beforeprint",()=>{
+ const paper=document.querySelector(".mr-paper");if(!paper||document.body.classList.contains("bk-printing"))return;
+ let root=document.getElementById("bk-print");if(!root){root=document.createElement("div");root.id="bk-print";root.setAttribute("translate","no");document.body.appendChild(root);}
+ root.innerHTML=paper.innerHTML;document.body.classList.add("bk-printing");
+ addEventListener("afterprint",()=>{document.body.classList.remove("bk-printing");root.innerHTML="";},{once:true});
+});
 
 /* ---------- the dialog ----------
    cfg={key, common?, choices:[{id,label,desc,fields?,kinds?,trans?,build(opts,form)}]} */

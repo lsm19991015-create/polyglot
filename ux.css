@@ -361,3 +361,4 @@ body:has(.cheer) #status{bottom:calc(210px + var(--safe))}
 .lt-result+.panel{margin-top:14px}
 .set-gloss .bk-gloss{margin:0 0 16px}.set-gloss .bk-gloss label{display:flex;justify-content:space-between;width:100%;font-size:16px;font-weight:400;color:var(--ink)}.set-gloss .bk-gloss{margin:0 0 14px}
 .bk-score{white-space:nowrap}
+@media print{.sidebar,.mobile-bar,.scrim,.skip,.cheer,#status,.sync-error,.tr-fab{display:none!important}.main-shell{margin:0!important;padding:0!important}}
