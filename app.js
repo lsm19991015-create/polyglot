@@ -232,7 +232,7 @@ function copyDialog(url){openDialog('<h2>학습실 주소</h2><label class="fiel
 document.addEventListener("click",e=>{
  const t=e.target.closest("button,a");if(!t)return;const x=t.dataset;
  if(x.dismiss!==undefined){closeDialog();return;}
- if(x.do)handleAction(x.do);
+ if(x.do){if(t.getAttribute("href")==="#")e.preventDefault();handleAction(x.do);}
  else if(x.speak!==undefined)speak(x.speak);
  else if(x.save!==undefined)toggleWord(x.save,x.reading,x.meaning,x.lang);
  else if(x.step!==undefined)setStep(Number(x.step));

@@ -298,9 +298,17 @@ document.addEventListener("click",e=>{
 const flat=s=>String(s||"").normalize("NFKC").toLowerCase().replace(/[\s·.,!?~()\-]/g,"");
 const CODES_READY=()=>LANG_CODES.every(PolyglotPacks.has);
 let searchItems=[],searchShown=[],searchAt=0;
+/* What people type when they look for a function rather than a lesson: [route, icon, name, other words for it]. */
+const FUNCTIONS=[["homework","pen","숙제","과제 homework assignment 宿題 课题 作业"],["!settings","settings","학습 설정","설정|settings|환경설정|화면 언어|언어 바꾸기|language|이름|로그아웃|log out|logout|sign out|비밀번호|password|다크모드|다크 모드|dark mode|라이트|알림|학습 알림|reminder|notification|해설 언어|속도|speed|設定|设置"],
+ ["display","brush","화면 꾸미기","글자 크기|글꼴|폰트|테마|줄 간격|font|text size|theme|appearance|文字サイズ|字号"],["review","bookmarked","복습 노트","틀린 문제|오답|오답 노트|저장한 단어|복습 카드|mistakes|wrong answers|missed questions|saved words|flashcards|間違えた問題|错题"],
+ ["review/tests","target","시험 기록","성적|점수|시험 결과|결과|score|results|grades|成績|成绩"],["records","chart","나의 성장","배지|뱃지|연속 학습|통계|공부 시간|진도|badges|streak|progress|statistics|バッジ|徽章"],
+ ["monthly/me","chart","월간 학습 보고서","보고서|리포트|report"],["download","download","앱 설치","설치|어플|install|app|アプリ|安装"],["help","info","사용 방법","도움말|문의|질문|신고|사용법|help|faq|how to|ヘルプ|帮助"]],
+ STAFF=[["admin","list","회원 관리","학생 관리|승인|가입 신청|members|students"],["homework","pen","숙제 관리","숙제 내기|give homework"],["fixes","pen","쓰기 첨삭","첨삭|corrections"],["classes","list","반과 공지","공지|반|notice|classes"],["reports","flag","신고된 문제","신고|reports"]];
 function searchIndex(){
- const out=[],tr=t=>globalThis.PolyglotI18n?.tr?.(t)||t,add=(lang,k,t,route,icon,extra="")=>out.push({lang,k,t,route,icon,key:flat([lang?LMETA[lang].name+LMETA[lang].eng:"",k,t,tr(t),extra].join(" ")),head:flat(t)});
- for(const [r,i,t] of [["home","home","홈"],["review","bookmarked","복습 노트"],["records","chart","나의 성장"],["monthly/me","chart","월간 학습 보고서"],["download","download","앱 설치"],["help","info","사용 방법"]])add("","메뉴",t,r,i);
+ const out=[],tr=t=>globalThis.PolyglotI18n?.tr?.(t)||t,add=(lang,k,t,route,icon,extra="",more)=>out.push({lang,k,t,route,icon,key:flat([lang?LMETA[lang].name+LMETA[lang].eng:"",k,t,tr(t),extra].join(" ")),head:flat(t),...more});
+ for(const [r,i,t] of [["home","home","홈"],["review","bookmarked","복습 노트"],["records","chart","나의 성장"],["monthly/me","chart","월간 학습 보고서"],["download","download","앱 설치"],["help","info","사용 방법"]])add("","메뉴",t,r,i,"",{plain:1});
+ for(const [r,i,t,w] of [...FUNCTIONS.filter(x=>x[0]!=="homework"||viewer?.role==="member"),...(viewer?.role==="owner"?STAFF:viewer?.role==="teacher"?STAFF.slice(0,4):[])])add("","메뉴",t,r,i,w,{fn:1,alias:[...w.split("|"),tr(t)].map(flat)});
+ for(const c of LANG_CODES)if(globalThis.PolyglotLT?.has(c)){add(c,"메뉴","레벨 테스트","lt/"+c,"target","실력 시험|level test",{fn:1,alias:["leveltest","시험"]});if(globalThis.PolyglotPlace)add(c,"메뉴","진단 테스트","place/"+c,"target","placement",{fn:1,alias:["진단","placement","placementtest"]});}
  for(const c of LANG_CODES){for(const [r,i,t] of LANG_MENU[c])add(c,"메뉴",t,r,i);add(c,"연습","이어 듣기","listen/"+c,"play");add(c,"연습","그림으로 배우기","view/"+c,"image");if(globalThis.PolyglotLT?.has(c))for(const [k,v] of Object.entries(globalThis.PolyglotTools?.tools||{}))add(c,"연습",v[0],k+"/"+c,v[2]);for(const [k,v] of Object.entries(globalThis.PolyglotPlus?.kinds||{}))if(PolyglotPlus.of(k,c))add(c,"연습",v[0],k+"/"+c,v[2],{oral:"오픽 토익 스피킹 HSKK",life:"EPS-TOPIK 사회통합프로그램",write:"작문 라이팅",kanji:"칸지 훈음 획순",idiom:"사자성어 숙어",story:"소설 연재"}[k]||"");if(globalThis.PolyglotBank)add(c,"연습","유형별 문제","bank/"+c,"list","문제은행");if(globalThis.PolyglotLT?.has(c))for(const t of PolyglotLT.tests(c))add(c,"레벨 테스트",t.name+" 레벨 테스트","lt/"+c+"/"+t.id,"target");}
  for(const [k,b] of Object.entries(globalThis.PolyglotBookIndex||{})){
   add(b.lang,"교재",b.title,"book/"+k,"textbook");(b.titles||[]).forEach((t,i)=>add(b.lang,b.title,(i+1)+"과 · "+t,"book/"+k+"/"+(i+1),"textbook"));
@@ -311,16 +319,20 @@ function searchIndex(){
  return out;
 }
 function searchRows(q){
+ /* 토픽, 토익: the names of the exams as they are said */
+ q=q.replace(/토픽/g,"TOPIK").replace(/토익/g,"TOEIC");
  const words=q.trim().split(/\s+/).map(flat).filter(Boolean),code=currentLang(currentRoute);
- if(!words.length)return searchItems.filter(x=>x.k==="메뉴"&&(x.lang===code||!x.lang)).slice(0,14);
+ if(!words.length)return searchItems.filter(x=>x.k==="메뉴"&&!x.fn&&(x.lang===code||!x.lang)).slice(0,14);
  const all=flat(q);
- return searchItems.filter(x=>words.every(w=>x.key.includes(w))).map(x=>({x,s:(x.head===all?0:x.head.startsWith(all)?1:x.head.includes(all)?2:3)+(x.lang===code?0:.5)+(x.k==="메뉴"?-.2:0)})).sort((a,b)=>a.s-b.s).slice(0,30).map(r=>r.x);
+ /* A function found by another word for it comes first; its plain menu line would say the same again. */
+ const hit=x=>x.alias?.some(w=>w===all||all.length>1&&w.startsWith(all)),fns=new Set(searchItems.filter(x=>x.fn&&(hit(x)||words.every(w=>x.key.includes(w)))).map(x=>x.route));
+ return searchItems.filter(x=>(hit(x)||words.every(w=>x.key.includes(w)))&&!(x.plain&&fns.has(x.route))).map(x=>({x,s:(x.head===all||hit(x)?0:x.head.startsWith(all)?1:x.head.includes(all)?2:3)+(x.lang===code?0:.5)+(x.k==="메뉴"?-.2:0)})).sort((a,b)=>a.s-b.s).slice(0,30).map(r=>r.x);
 }
 function searchPaint(){
  const box=document.querySelector("#sr-list"),q=document.querySelector("#sr-input")?.value||"";if(!box)return;
  searchShown=searchRows(q);searchAt=0;
  const locked=x=>viewer?.role==="member"&&globalThis.PolyglotLock?.check(x.route);
- box.innerHTML=searchShown.length?(q.trim()?'':'<p class="sr-title">바로 가기</p>')+searchShown.map((x,i)=>'<a class="sr-item'+(i?'':' at')+'" id="sr-'+i+'" role="option" aria-selected="'+!i+'" href="#'+attr(x.route)+'" data-dismiss'+(x.lang?' style="--lang-color:'+LMETA[x.lang].color+'"':'')+'><span class="sr-icon">'+ic(x.icon,17)+'</span><span class="grow"><b>'+x.t.split(" · ").map(t=>'<span>'+esc(t)+'</span>').join(" · ")+'</b><small>'+(x.lang?'<span>'+esc(LMETA[x.lang].name)+'</span> · ':'')+'<span>'+esc(x.k)+'</span></small></span>'+(locked(x)?PolyglotLock.icon:'')+'</a>').join(""):'';
+ box.innerHTML=searchShown.length?(q.trim()?'':'<p class="sr-title">바로 가기</p>')+searchShown.map((x,i)=>'<a class="sr-item'+(i?'':' at')+'" id="sr-'+i+'" role="option" aria-selected="'+!i+'" '+(x.route[0]==="!"?'href="#" data-do="'+x.route.slice(1)+'"':'href="#'+attr(x.route)+'" data-dismiss')+(x.lang?' style="--lang-color:'+LMETA[x.lang].color+'"':'')+'><span class="sr-icon">'+ic(x.icon,17)+'</span><span class="grow"><b>'+x.t.split(" · ").map(t=>'<span>'+esc(t)+'</span>').join(" · ")+'</b><small>'+(x.lang?'<span>'+esc(LMETA[x.lang].name)+'</span> · ':'')+'<span>'+esc(x.k)+'</span></small></span>'+(locked(x)?PolyglotLock.icon:'')+'</a>').join(""):'';
  const code=currentLang(currentRoute);if(q.trim())box.innerHTML+=[["list","단어장에서 찾기","words"],["search","문법 사전에서 찾기","grammar"]].map(([i,t,k])=>'<button type="button" class="sr-item sr-more" data-find="'+k+'"><span class="sr-icon">'+ic(i,17)+'</span><span class="grow"><b translate="no">'+esc(q.trim())+'</b><small><span>'+esc(LMETA[code].name)+'</span> · <span>'+t+'</span></small></span></button>').join("");
 }
 /* The word book or the grammar pages, already filled in with what was typed. */
