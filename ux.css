@@ -360,3 +360,4 @@ body:has(.cheer) #status{bottom:calc(210px + var(--safe))}
 @media(max-height:500px) and (min-width:500px){.study-foot{padding-block:6px calc(6px + var(--safe))}.study-foot .btn{min-height:40px}.study-shell .page-head{margin-bottom:4px}.study-shell .page-head p{margin-top:2px}}
 .lt-result+.panel{margin-top:14px}
 .set-gloss .bk-gloss{margin:0 0 16px}.set-gloss .bk-gloss label{display:flex;justify-content:space-between;width:100%;font-size:16px;font-weight:400;color:var(--ink)}.set-gloss .bk-gloss{margin:0 0 14px}
+.bk-score{white-space:nowrap}

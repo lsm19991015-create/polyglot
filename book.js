@@ -302,11 +302,12 @@ function testSummary(key,t){
  let n=0,s=0;const wrong=[],skipped=[],secs=[];
  t.sections.forEach((sec,si)=>{const a=answers.get(key+"#"+si)||{};let ss=0;sec.exercises.forEach((x,i)=>{n++;if(a[i]===x.answer){s++;ss++;}else (a[i]==null?skipped:wrong).push(n);});secs.push([sec.name,ss,sec.exercises.length]);});
  const links=list=>list.map(q=>'<a href="#bk-q-'+q+'" data-bk-jump="bk-q-'+q+'">'+q+'</a>').join("");
- return '<section class="panel bk-sec bk-summary"><div class="bk-sec-head"><h2>'+ic("check",18)+'채점 결과</h2><span class="bk-score">'+s+' / '+n+'점</span></div>'+
+ return '<section class="panel bk-sec bk-summary"><div class="bk-sec-head"><h2>'+ic("check",18)+'채점 결과</h2></div><div class="lt-verd"><strong>'+s+'<small> / '+n+'</small></strong></div>'+
   '<div class="bk-sum-secs">'+secs.map(([nm,a,b])=>'<div><span>'+esc(nm)+'</span><b>'+a+' / '+b+'</b></div>').join("")+'</div>'+
   (wrong.length?'<p class="bk-sum-row"><span class="bk-sum-label bad">틀린 문제 '+wrong.length+'</span><span class="bk-sum-links">'+links(wrong)+'</span></p>':'')+
   (skipped.length?'<p class="bk-sum-row"><span class="bk-sum-label skp">풀지 않은 문제 '+skipped.length+'</span><span class="bk-sum-links">'+links(skipped)+'</span></p>':'')+
-  (!wrong.length&&!skipped.length?'<p class="bk-sum-row"><b>모두 맞혔습니다.</b></p>':'<p class="bk-note">번호를 누르면 그 문제의 해설로 이동합니다.</p>')+(globalThis.PolyglotBank?.weak(...key.split("/").slice(0,2),t.sections,(si,i)=>answers.get(key+"#"+si)?.[i],raw(...key.split("/").slice(0,2))?.tests.find(x=>x.no===t.no)?.sections)||"")+'</section>';
+  (!wrong.length&&!skipped.length?'<p class="bk-sum-row"><b>모두 맞혔습니다.</b></p>':'<p class="bk-note">번호를 누르면 그 문제의 해설로 이동합니다.</p>')+(globalThis.PolyglotBank?.weak(...key.split("/").slice(0,2),t.sections,(si,i)=>answers.get(key+"#"+si)?.[i],raw(...key.split("/").slice(0,2))?.tests.find(x=>x.no===t.no)?.sections)||"")+
+  (Object.keys(state.cards).some(k=>k.startsWith("q:book/"+key+"#"))?'<div class="lt-actions"><button type="button" class="btn primary" data-test-review="book/'+attr(key)+'">틀린 문제 복습하기</button></div>':'')+'</section>';
 }
 /* A test finished earlier opens with its result; "처음부터 다시" starts it anew. */
 function restore(key,t){
