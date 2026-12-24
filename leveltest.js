@@ -222,10 +222,10 @@ function submit(key){
  const groups=t.groups.map(g=>{const c=tally[g.g]||{c:0,n:0};return {name:g.name,s:!c.n?0:t.step?Math.max(t.step,Math.round(c.c/c.n*g.max/t.step)*t.step):Math.round(c.c/c.n*g.max),max:g.max,min:g.min};});
  let total=groups.reduce((a,g)=>a+g.s,0),max=groups.reduce((a,g)=>a+g.max,0);
  if(t.scale){total=Math.round(total*t.scale);max=Math.round(max*t.scale);}
- const rec={n,d:todayKey(),t:Date.now(),total,max,groups,a:run.a};
+ const rec={n,d:todayKey(),t:Date.now(),from:run.start,total,max,groups,a:run.a};
  if(t.grades){rec.grade=0;for(const [g,s] of t.grades)if(total>=s)rec.grade=g;rec.pass=rec.grade>0;}
  else rec.pass=total>=t.pass&&groups.every(g=>g.s>=g.min);
- const all=state.lt||(state.lt={});(all[lang+"/"+id]||(all[lang+"/"+id]=[])).push(rec);
+ const all=state.lt||(state.lt={}),had=all[lang+"/"+id]||[];all[lang+"/"+id]=PolyglotSync.results(had,[rec]);
  globalThis.PolyglotWrong?.addTest(lang,"lt/"+lang+"/"+id+"/r"+n,missed(ex,run.a));
  ex.sections.forEach((s,si)=>s.exercises.forEach((x,qi)=>{const p=run.a[si+"-"+qi];if(p!=null)globalThis.PolyglotBank?.note(lang,t.full?"":lang==="ko"?"TOPIK"+t.grade:id,x,s.name,p===x.answer);}));
  delete runs()[key];activity();persist();stopSpeech();
@@ -235,7 +235,9 @@ function submit(key){
 function say(lang,lines){PolyglotVoice.play(lang,lines);}
 function tick(){
  const el=document.querySelector("[data-lt-timer]");if(!el){clearInterval(timer);timer=null;return;}
- const key=el.dataset.ltTimer,[lang,id]=key.split("/"),run=runs()[key],t=testOf(lang,id);if(!run||!t)return;
+ const key=el.dataset.ltTimer,[lang,id]=key.split("/"),run=runs()[key],t=testOf(lang,id);if(!t)return;
+ /* Handed in on another device: this one shows what came of it. */
+ if(!run){if(!document.querySelector("dialog[open]")){clearInterval(timer);timer=null;const n=key.split("/")[2];stopSpeech();if(results(lang,id).some(r=>r.n===Number(n)))location.hash="#lt/"+lang+"/"+id+"/r"+n;else render(false);}return;}
  const s=left(t,run);el.textContent=Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
  if(s<=0){clearInterval(timer);timer=null;toast(T("시간이 끝나 자동으로 제출했습니다."));submit(key);}
 }
