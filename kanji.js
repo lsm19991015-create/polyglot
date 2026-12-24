@@ -3,7 +3,8 @@
      #kanji/<lang>[/<level>]          all characters of a level, in groups of twenty
      #kanji/<lang>/<level>/<no>       one character: its Korean name, readings, stroke order, words; writing on the screen
      #kanji/<lang>/<level>/q<group>   a quiz on a group (q0: the least known of the level)
-   Data: kanji/*.json, made by kanji/build.cjs. State: state.kanji["<lang>"] = {character: 1 right once, 2 known}. */
+   Data: kanji/*.json, made by kanji/build.cjs. State: state.kanji["<lang>"] = {character: 1 right once, 2 known};
+   best quiz scores: state.plus["kanji/<lang>/<level>/q<group>"] (plus.js). */
 (()=>{
 const ATTR={ja:"ja",zh:"zh-CN"},S=t=>'<span>'+esc(t)+'</span>',B=()=>globalThis.PolyglotBook,D=()=>globalThis.PolyglotDrill,P=()=>globalThis.PolyglotPlus,SIZE=20;
 const T=(lang,t,cls="")=>'<span lang="'+ATTR[lang]+'" translate="no" data-no-furi'+(cls?' class="'+cls+'"':'')+'>'+esc(t)+'</span>';
@@ -94,7 +95,7 @@ function quiz(lang,lv,g){
    if(mode===1){const len=[...word[1]].length,[opts,a]=D().among(word[1],words.filter(y=>y[0]!==word[0]).sort((p,q)=>Math.abs([...p[1]].length-len)-Math.abs([...q[1]].length-len)).slice(0,8).sort(()=>Math.random()-.5).map(y=>y[1]));return {q:word[0]+" 읽기",html:'<p class="dr-ask">'+S("이 단어를 바르게 읽은 것을 고르세요.")+'</p><b class="tl-word"'+w+'>'+esc(word[0])+'</b>',opts,a,optAttr:rd,after,plain,mark:done};}
    if(mode===2){const [opts,a]=D().among(x[0],pool.filter(y=>y[2]!==x[2]).map(y=>y[0]));return {q:x[2],html:'<p class="dr-ask">'+S("이 뜻과 음을 가진 한자를 고르세요.")+'</p><p class="tl-mean">'+esc(x[2].replace(/·/g,", "))+'</p>',opts,a,optAttr:w+' class="dr-big"',after,plain,mark:done};}
    const [opts,a]=D().among(x[2],pool.map(y=>y[2]));return {q:x[0],html:'<p class="dr-ask">'+S("이 한자의 뜻과 음을 고르세요.")+'</p><b class="tl-word kj-ask"'+w+'>'+x[0]+'</b>',opts,a,after,plain,mark:done};});};
- return '<div class="pl-page">'+pageHead("한자 퀴즈",B().label(lang,lv))+D().view(at,make,{lang,at,back:"kanji/"+lang+"/"+lv,done:()=>activity()})+'</div>';
+ return '<div class="pl-page">'+pageHead("한자 퀴즈",B().label(lang,lv))+D().view(at,make,{lang,at,back:"kanji/"+lang+"/"+lv,done:s=>P().keep("kanji",lang,lv+"/q"+g,s)})+'</div>';
 }
 function page(lang,level,no){const lv=levelNow(lang,level);return isOpen(lang,lv)&&/^q\d+$/.test(no||"")?quiz(lang,lv,Number(no.slice(1))):isOpen(lang,lv)&&/^\d+$/.test(no||"")?one(lang,lv,no):list(lang,lv);}
 globalThis.PolyglotKanji={page};
