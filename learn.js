@@ -88,7 +88,8 @@ document.addEventListener("click",e=>{
  const l=e.target.closest("[data-test-lang]"),r=e.target.closest("[data-test-review]");
  if(l){testLang=l.dataset.testLang;render(false);}
  /* Every card of this test, whether or not it is due today. */
- if(r)reviewStart(Object.keys(state.cards).filter(k=>k.startsWith("q:"+r.dataset.testReview+"#")));
+ if(!r)return;const run=()=>reviewStart(Object.keys(state.cards).filter(k=>k.startsWith("q:"+r.dataset.testReview+"#")));
+ if(/^#\/?review/.test(location.hash))run();else{addEventListener("hashchange",()=>setTimeout(run,0),{once:true});location.hash="#review";}
 });
 function review(tab){globalThis.KotobaLang?.mend?.();
  if(reviewRun)return reviewSession();

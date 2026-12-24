@@ -188,7 +188,9 @@ function nav(lang,level,bk,no){
 /* The explanation-language row under a ko book page's heading. */
 const glossRow=lang=>lang==="ko"&&glossLevel?glossPicker(glossLevel):"";
 /* On a phone the settings of a unit wait behind one button, so the lesson starts near the top. */
-const phone=()=>matchMedia("(max-width:760px)").matches;
+/* also a phone held sideways */
+const PHONE=matchMedia("(max-width:760px),(max-height:500px)"),phone=()=>PHONE.matches;
+PHONE.addEventListener?.("change",()=>{if(document.querySelector(".bk-steps")&&!document.activeElement?.matches("input,textarea,select")&&!document.querySelector("dialog[open]"))render(false);});
 let viewOpen=false;
 document.addEventListener("toggle",e=>{if(e.target.classList?.contains("bk-view"))viewOpen=e.target.open;},true);
 /* Every word of the unit into the review notes at once. */

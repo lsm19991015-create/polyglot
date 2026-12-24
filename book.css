@@ -280,7 +280,7 @@ a.pick-book:hover{background:color-mix(in srgb,var(--lang-color) 14%,#fff)}
 .lt-table-wrap{overflow-x:auto}.lt-table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
 .lt-table th,.lt-table td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
 .lt-table thead th{font-size:12px;color:var(--muted);font-weight:600}.lt-table tbody th a{color:var(--ink);font-weight:700}.lt-table tbody th a:hover{color:var(--red)}
-.lt-sum th,.lt-sum td{font-weight:700;border-bottom:0}
+.lt-verd{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin-bottom:12px}.lt-verd>b{font-size:19px}.lt-verd strong{font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}.lt-verd small{font-size:16px;font-weight:600;color:var(--muted)}.lt-verd span{font-size:14px;color:var(--muted)}
 .lt-pass{color:#2f6b4c}.lt-fail{color:var(--wrong)}.muted{color:var(--muted)}
 .lt-est{margin-top:10px;font-size:13px;color:var(--muted)}.lt-note{font-size:13px;margin-top:12px}.lt-panel h2+.lt-note{margin:-2px 0 12px}
 .lt-list{margin:10px 0 18px;padding-left:20px;line-height:1.8;font-size:14px;color:#4c5654}

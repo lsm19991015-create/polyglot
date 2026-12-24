@@ -2642,4 +2642,6 @@ globalThis.POLYGLOT_I18N={"유형별 문제":"Practice by question type",
 "{0}명을 승인했습니다.":"{0} people approved.",
 "{0}명을 모두 승인할까요?":"Approve all {0}?",
 "{name}님을 승인했습니다.":"{name} has been approved.",
-"가입 신청한 순":"By date of request"};
+"가입 신청한 순":"By date of request",
+"합격까지 {0}점":"{0} points short of passing",
+"틀린 문제 복습하기":"Review the ones you missed"};

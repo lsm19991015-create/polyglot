@@ -5060,4 +5060,6 @@ globalThis.POLYGLOT_I18N={
 "{0}명을 모두 승인할까요?": {"en": "Approve all {0}?", "ja": "{0}名をすべて承認しますか。", "zh": "要批准全部{0}人吗？"},
 "{name}님을 승인했습니다.": {"en": "{name} has been approved.", "ja": "{name}さんを承認しました。", "zh": "已批准{name}。"},
 "가입 신청한 순": {"en": "By date of request", "ja": "申請順", "zh": "按申请时间"},
+"합격까지 {0}점": {"en": "{0} points short of passing", "ja": "合格まであと{0}点", "zh": "距离合格还差{0}分"},
+"틀린 문제 복습하기": {"en": "Review the ones you missed", "ja": "間違えた問題を復習する", "zh": "复习做错的题"},
 };
