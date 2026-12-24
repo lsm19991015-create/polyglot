@@ -302,10 +302,11 @@ const opened=(v,saved)=>({...structuredClone(EMPTY),...saved,settings:{...EMPTY.
 /* The server has a record written by another device: it takes the place of this one, with what was done here since the record
    both had in common (base) on top (sync.js). Returns the record as it is now and whether anything in it is still to be sent. */
 function fresh(theirs,base){
- const mine=state,lang=mine.settings.lang;state=opened(viewer,structuredClone(theirs));baseline=snapshot();
- state=opened(viewer,PolyglotSync.merge(base,mine,theirs));persist();const unsent=pending.size>0;
+ const mine=state,lang=mine.settings.lang,before=opened(viewer,structuredClone(theirs));
+ state=opened(viewer,PolyglotSync.merge(base,mine,theirs));globalThis.PolyglotTime?.fold();const unsent=differs(before,state);
  /* The language on this screen stays, whatever the other device was used for; it is not a change to send. */
- if(lang&&state.settings.lang!==lang){state.settings.lang=lang;baseline=snapshot();}
+ if(lang&&state.settings.lang!==lang)state.settings.lang=lang;
+ if(unsent){baseline="";persist();}else{dirty=false;clearTimeout(saveTimer);baseline=JSON.stringify(state);}
  drawNews();checkBadges();return {state,unsent};
 }
 /* A page showing records is drawn again once nobody is in the middle of something on it. A unit, test or review under way is
@@ -321,7 +322,7 @@ const newDay=()=>{if(viewer&&document.visibilityState==="visible"&&todayKey()!==
 document.addEventListener("visibilitychange",newDay);addEventListener("pageshow",newDay);setInterval(newDay,6e4);
 async function boot(){
  try{PolyglotAccount.start(({viewer:v,saved})=>{viewer=v;saved=saved&&typeof saved==="object"?saved:{};
- state=opened(v,saved);trail.push(routeNow());spotAt=routeNow();baseline=snapshot();PolyglotPacks.keep(state.settings.lang);render();checkBadges();{const has=(o,c)=>Object.keys(o||{}).some(k=>k.startsWith(c+"/")||k.startsWith(c+":")),mine=LANG_CODES.filter(c=>c===state.settings.lang||has(state.book,c)||has(state.lang,c)||has(state.lt,c)||c==="ja"&&Object.keys(state.done).length);PolyglotPacks.rest(mine);globalThis.PolyglotBook?.warm(state.settings.lang);}setTimeout(async()=>{await globalThis.PolyglotLT?.fillCards();globalThis.PolyglotGiven?.apply();},3000);},fresh);
+ state=opened(v,saved);trail.push(routeNow());spotAt=routeNow();baseline=JSON.stringify(state);PolyglotPacks.keep(state.settings.lang);render();checkBadges();{const has=(o,c)=>Object.keys(o||{}).some(k=>k.startsWith(c+"/")||k.startsWith(c+":")),mine=LANG_CODES.filter(c=>c===state.settings.lang||has(state.book,c)||has(state.lang,c)||has(state.lt,c)||c==="ja"&&Object.keys(state.done).length);PolyglotPacks.rest(mine);globalThis.PolyglotBook?.warm(state.settings.lang);}setTimeout(async()=>{await globalThis.PolyglotLT?.fillCards();globalThis.PolyglotGiven?.apply();},3000);},fresh);
  }catch{document.querySelector("#layout").innerHTML='<main><section class="empty-panel"><h1>학습실을 열지 못했습니다</h1><p>연결을 확인한 뒤 다시 시도해 주세요.</p><a class="btn" href="./">다시 열기</a></section></main>';}
 }
 globalThis.KotobaStudioSync={get:()=>state.studio,write(key,value){if(!viewer)return;if(value===undefined)delete state.studio[key];else state.studio[key]=value;persist();},activity(){if(viewer)activity();}};

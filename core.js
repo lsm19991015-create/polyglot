@@ -59,20 +59,20 @@ function dayShift(n,origin=new Date()){const d=new Date(origin);d.setDate(d.getD
 function getWeek(){const off=(new Date().getDay()+6)%7;return Array.from({length:7},(_,i)=>dayShift(i-off));}
 const EMPTY={lang:{},studio:{},book:{},bookLast:{},done:{},sessions:{},cards:{},activity:{},last:"",settings:{name:"학습자",days:4,speed:1}};
 let state=structuredClone(EMPTY);
-let viewer=null, baseline=new Map(), pending=new Map(), saveTimer, saving=false;
-function snapshot(){
+let viewer=null, baseline="", dirty=false, saveTimer;
+/* The record entry by entry, to find what differs from another one (app.js, fresh). */
+function snapshot(st=state){
  const result=new Map();
- for(const [field,obj] of Object.entries(state)){
+ for(const [field,obj] of Object.entries(st)){
   const entries=field==="last"?[["",obj]]:Object.entries(obj||{});
-  for(const [key,value] of entries){const id=JSON.stringify([field,key]);result.set(id,JSON.stringify(value));}
+  for(const [key,value] of entries)result.set(JSON.stringify([field,key]),JSON.stringify(value));
  }
  return result;
 }
+const differs=(a,b)=>{const x=snapshot(a),y=snapshot(b);if(x.size!==y.size)return true;for(const [k,v] of x)if(y.get(k)!==v)return true;return false;};
+/* Something may have changed. What it is and saving it wait a moment, so that a press is never held up by a large record. */
 function persist(){
- if(!viewer)return;globalThis.PolyglotTime?.fold();const next=snapshot();
- for(const id of new Set([...baseline.keys(),...next.keys()])){if(baseline.get(id)===next.get(id))continue;
-  const [field,key]=JSON.parse(id);pending.set(id,next.has(id)?{field,key,value:JSON.parse(next.get(id))}:{field,key,remove:true});}
- baseline=next;clearTimeout(saveTimer);if(pending.size)saveTimer=setTimeout(flush,350);
+ if(!viewer)return;globalThis.PolyglotTime?.fold();dirty=true;clearTimeout(saveTimer);saveTimer=setTimeout(flush,350);
 }
 /* After years of saved words a record comes near the 1 MB a server record may have, and could then not be saved any more.
    The words known longest (last stage, due farthest away) leave the review notes first, a few hundred at a time. */
@@ -80,17 +80,11 @@ let roomAt=0;function makeRoom(){
  const size=globalThis.PolyglotAccount?.size?.()||0;if(size<9e5||size===roomAt)return;roomAt=size;/* once for each saved record */
  const known=Object.entries(state.cards).filter(([,v])=>v?.type==="word").sort((a,b)=>(b[1].stage||0)-(a[1].stage||0)||String(b[1].due).localeCompare(String(a[1].due)));let free=size-8e5,n=0;
  for(const [k,v] of known){if(free<=0)break;free-=new Blob([JSON.stringify([k,v])]).size;delete state.cards[k];n++;}
- if(n){baseline=snapshot();toast(globalThis.PolyglotI18n?.tr("저장 공간이 거의 차서 가장 잘 아는 단어 "+n+"개를 복습 노트에서 정리했습니다.")??"");}
+ if(n){toast(globalThis.PolyglotI18n?.tr("저장 공간이 거의 차서 가장 잘 아는 단어 "+n+"개를 복습 노트에서 정리했습니다.")??"");}
 }
-async function flush(){
- if(!pending.size)return;makeRoom();pending.clear();globalThis.PolyglotAccount?.save(state);return;
- if(saving||!pending.size)return;saving=true;const batch=Array.from(pending).slice(0,25);
- try{const r=await fetch("/api/state",{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify({ops:batch.map(x=>x[1])}),keepalive:true});
-  if(r.status===401||r.status===403){location.replace("/");return;}if(!r.ok)throw Error();
-  for(const [key,op] of batch)if(pending.get(key)===op)pending.delete(key);
-  document.querySelector(".sync-error")?.remove();
- }catch{if(!document.querySelector(".sync-error")){const n=document.createElement("button");n.className="sync-error";n.textContent="학습 기록 저장 대기 중 · 다시 시도";n.onclick=flush;document.body.append(n);}}
- finally{saving=false;if(pending.size){clearTimeout(saveTimer);saveTimer=setTimeout(flush,document.querySelector(".sync-error")?5000:20);}}
+function flush(){
+ if(!dirty)return;dirty=false;clearTimeout(saveTimer);makeRoom();const text=JSON.stringify(state);if(text===baseline)return;
+ baseline=text;globalThis.PolyglotAccount?.save(state,text);
 }
 let toastTimer,toastAt=0;
 /* undo: puts back what was just done; the message then stays a little longer with a button. */

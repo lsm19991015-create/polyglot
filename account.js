@@ -202,13 +202,13 @@ function summary(st){
  return lastSummary=out;
 }
 /* The copy on this device: s is the date of the server's record it is based on, d that something in it was not sent yet. */
-function keepCopy(st,d){try{localStorage.setItem("polyglot-cache:"+user.uid,JSON.stringify({t:Date.now(),data:st,s:syncAt,d}));}catch{}}
-const cache=st=>keepCopy(st,1),mark=()=>{const c=kept(user.uid);if(c?.data)keepCopy(c.data,0);};
+function keepCopy(st,d,text=JSON.stringify(st)){try{localStorage.setItem("polyglot-cache:"+user.uid,JSON.stringify({t:Date.now(),s:syncAt,d}).slice(0,-1)+',"data":'+text+"}");}catch{}}
+const cache=(st,text)=>keepCopy(st,1,text),mark=()=>{const c=kept(user.uid);if(c?.data)keepCopy(c.data,0);};
 /* The server's record as last seen or written here. */
 /* A record is known by its date and its text: two devices that answer the same news can write in the same millisecond. */
 const markOf=(text,at)=>{let h=0;for(let i=0;i<text.length;i++)h=Math.imul(h,31)+text.charCodeAt(i)|0;return at+":"+text.length+":"+h;};
 /* sent: what this page wrote itself. An answer can get lost on the way: its own record is not another device's. */
-let syncText="",syncAt=0;const sent=new Set();
+let syncText="",syncAt=0,sized=["",0];const sent=new Set();
 /* past: every record this page has already known. The news of an older one can come late, after a newer one was
    saved from here: taking that for another device's work would undo what was just done. */
 const past=new Set(),known=(text,at)=>{syncText=text;syncAt=at;past.add(markOf(text,at));bases.delete(at);bases.set(at,text);if(bases.size>4)bases.delete(bases.keys().next().value);};
@@ -216,7 +216,7 @@ const past=new Set(),known=(text,at)=>{syncText=text;syncAt=at;past.add(markOf(t
    every 2 to 15 seconds. The copy on the device is always kept at once, and leaving the page sends what waits (flushNow). */
 const gap=()=>Math.min(15000,Math.max(2000,syncText.length*.06));
 function queue(st){queued=st;if(!timer)timer=setTimeout(write,Math.max(0,gap()-(Date.now()-last)));}
-function save(st){if(!user)return;cache(st);if(hold)queued=st;else if(stateRef)queue(st);}
+function save(st,text){if(!user)return;cache(st,text);if(hold)queued=st;else if(stateRef)queue(st);}
 /* Another device has written: its record is taken in and what was done here since the last common record goes on top. */
 function adopt(text,at){
  const k=markOf(text,at),own=sent.has(k);if(text!==syncText&&(past.has(k)||own&&sent.has(markOf(syncText,syncAt))&&at<syncAt))return;
@@ -240,7 +240,7 @@ async function write(quick){
   else other=await db.runTransaction(async t=>{const d=await t.get(stateRef),v=d.exists?d.data():null;if(v&&(v.data||"{}")!==syncText&&!sent.has(markOf(v.data||"{}",v.updatedAt||0)))return v;t.set(stateRef,doc);return null;});
   if(my!==db)return;/* given up meanwhile (reopen) */
   document.querySelector(".sync-error")?.remove();
-  if(!other){known(text,at);if(!queued)keepCopy(st,JSON.stringify(st)===text?0:1);}/* st is the living record: it may have changed meanwhile */
+  if(!other){known(text,at);if(!queued){const now=JSON.stringify(st);keepCopy(st,now===text?0:1,now);}}/* st is the living record: it may have changed meanwhile */
  }
  catch(e){console.warn(e);if(my!==db)return;if(!queued)queued=st;if(DEAD.test(e?.message))setTimeout(reopen,0);if(!document.querySelector(".sync-error")){const n=document.createElement("button");n.className="sync-error";n.textContent="학습 기록 저장 대기 중 · 다시 시도";n.onclick=()=>{clearTimeout(timer);write();};document.body.append(n);}timer=setTimeout(write,8000);}
  finally{if(my===db)writing=false;}
@@ -264,7 +264,7 @@ function reopen(){
 }
 for(const e of ["error","unhandledrejection"])addEventListener(e,x=>{if(DEAD.test(x.message||x.reason?.message||""))reopen();});
 function flushNow(){if(queued){clearTimeout(timer);write(true);}}
-document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")flushNow();});
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"){try{flush();}catch{}flushNow();}});
 /* A tab that is closed hands what may not have been sent to the other open tabs of this browser: they share the copy on the
    device and would write over it. from: what is still to be sent, on top of the server's record of the date s. If the closed
    tab opens again at once (a reload), it sends it itself. */
@@ -323,7 +323,7 @@ function connect(){
 }
 globalThis.PolyglotAccount={
  /* The size of the learner's record on the server in bytes; it can not be larger than 1 MB there. */
- size:()=>syncText.length<3e5?syncText.length:new Blob([syncText]).size,
+ size(){if(sized[0]!==syncText)sized=[syncText,syncText.length<3e5?syncText.length:new Blob([syncText]).size];return sized[1];},
  /* The next members() reads everything again. */
  again(){recFull=-1;},
  async start(ready,fresh){
