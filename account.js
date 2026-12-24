@@ -89,10 +89,18 @@ function openKept(){
 let first=null,firstText="",firstTime=0,firstSync=0,firstDirty=false,tries=0;
 /* A suspended or removed member may not read their record any more: that is an answer, not a failed connection. */
 const barred=e=>{if(e?.code==="permission-denied")return null;throw e;};
+/* Listens to a record from the start: its first answer is what the page opens with, and on() goes on with the later ones.
+   Reading first and listening afterwards fetched every record twice. */
+function hear(ref){
+ let then=null,last=null,ok,no;const first=new Promise((a,b)=>{ok=a;no=b;});first.catch(()=>{});
+ const stop=ref.onSnapshot({includeMetadataChanges:true},s=>{if(!last&&s.metadata.fromCache)return;last=s;ok(s);then?.(s);},no);
+ return {first,stop,on(f){then=f;if(last)f(last);}};
+}
 /* The check behind a page opened from the device. */
 async function verify(u){
+ const ref=db.collection("members").doc(u.uid),me=hear(ref),mine=hear(db.collection("states").doc(u.uid));
  try{
-  const ref=db.collection("members").doc(u.uid),[lists,snap,doc]=await Promise.all([checkAdmin(),ref.get().catch(barred),db.collection("states").doc(u.uid).get().catch(barred)]),isAdmin=ownerOf(lists,snap);
+  const [lists,snap,doc]=await Promise.all([checkAdmin(),me.first.catch(barred),mine.first.catch(barred)]),isAdmin=ownerOf(lists,snap);
   const m=snap?.exists?snap.data():null;if(!m||m.status!=="approved"&&!isAdmin){forget();location.reload();return;}
   if(!doc)throw Error("no record");
   user=u;admin=isAdmin;stateRef=db.collection("states").doc(u.uid);
@@ -108,19 +116,23 @@ async function verify(u){
       either, everything that is here. */
    newer=true;known(text,at);take(text,firstSync&&firstDirty?null:JSON.parse(firstText));
   }
-  woke();hold=false;isReady();if(queued)queue(queued);else if(!newer)mark();watch(ref,"left");listen();
+  woke();hold=false;isReady();if(queued)queue(queued);else if(!newer)mark();watch(ref,"left",me);listen(mine);
   if(!newer&&was!==JSON.stringify(current)&&typeof render==="function"&&!document.activeElement?.matches("input,textarea"))render(false);
  }catch(e){
   /* No connection: the page goes on from the device and the check is made again. */
+  me.stop();mine.stop();
   console.warn(e);setTimeout(()=>verify(u),Math.min(60000,4000*2**tries++));
  }
 }
 async function enter(u){
  if(user?.kept){if(user.uid===u.uid){verify(u);return;}forget();location.reload();return;}
- user=u;loading("계정을 확인하는 중입니다…");
+ user=u;loading("계정을 확인하는 중입니다…");const ears=[];
  try{
   const ref=db.collection("members").doc(u.uid),mine=db.collection("states").doc(u.uid);
-  const [lists,got,record]=await Promise.all([checkAdmin(),ref.get(),mine.get().catch(()=>null)]);admin=ownerOf(lists,got);let snap=got;
+  ears.push(hear(ref),hear(mine));let [me,own]=ears;
+  const [lists,got,record]=await Promise.all([checkAdmin(),me.first,own.first.catch(()=>null)]);admin=ownerOf(lists,got);let snap=got;
+  /* A record still to be made or approved is read again after that. */
+  if(!snap.exists||snap.data().status!=="approved"||!record){me.stop();own.stop();me=own=null;}
   if(!snap.exists){
    const name=(applyName||u.displayName||"").trim();
    if(!admin&&!name){applyName="";show(applyPanel());return;}
@@ -133,11 +145,11 @@ async function enter(u){
   seen(ref,m);
   stateRef=mine;
   const saved=await loadState(record);
-  watch(ref,"left");isReady();listen();
+  watch(ref,"left",me);isReady();listen(own);
   /* role: owner (the admin), teacher (a member the admin gave teacher rights: teacher prints and answer keys) or member. */
   const viewer=viewerOf(u,m);current=viewer;remember(viewer);
   if(!started){started=true;onReady({viewer,saved});}else location.reload();
- }catch(e){console.warn(e);show('<h2>학습실을 열지 못했습니다</h2><p>'+h(msg(e))+'</p><div class="acc-actions"><button type="button" class="acc-secondary" data-acc="recheck">다시 시도</button><button type="button" class="acc-link" data-acc="logout">로그아웃</button></div>');}
+ }catch(e){console.warn(e);ears.forEach(x=>x.stop());show('<h2>학습실을 열지 못했습니다</h2><p>'+h(msg(e))+'</p><div class="acc-actions"><button type="button" class="acc-secondary" data-acc="recheck">다시 시도</button><button type="button" class="acc-link" data-acc="logout">로그아웃</button></div>');}
 }
 /* What teachers and the admin leave for a learner: corrected texts (fix.js), a notice and classes (classes.js), comments
    on monthly reports (monthly.js). */
@@ -145,9 +157,8 @@ const given=m=>({fixes:m?.fixes||{},notice:m?.notice||null,groups:m?.groups||[],
 /* Pending members open the app as soon as they are approved; approved members leave it if access is revoked. */
 let current=null;
 /* Teacher rights given or taken by the admin apply at once, without reloading. */
-function watch(ref,kind){
- unwatch?.();
- unwatch=ref.onSnapshot(s=>{const d=s.data(),st=d?.status;if(kind==="approved"&&st==="approved")enter(user);if(kind==="left"&&st!=="approved"){forget();location.reload();}
+function watch(ref,kind,ear){
+ unwatch?.();const heard=s=>{const d=s.data(),st=d?.status;if(kind==="approved"&&st==="approved")enter(user);if(kind==="left"&&st!=="approved"){forget();location.reload();}
   if(kind==="left"&&st==="approved"&&current&&current.role!=="owner")current.role=d?.teacher===true?"teacher":"member";
   /* Levels opened by the admin (members/{uid}.levels) apply at once. */
   /* Homework given or removed by a teacher shows up at once. */
@@ -156,7 +167,8 @@ function watch(ref,kind){
   if(kind==="left"&&current&&JSON.stringify(d?.reports||{})!==JSON.stringify(current.reports||{})){current.reports=d?.reports||{};globalThis.PolyglotReport?.refresh();if(started&&/^#?(home|ja|ko|en|zh)?$/.test(location.hash))render(false);}
   if(kind==="left"&&current){const g=given(d),old=given(current);if(JSON.stringify(g)!==JSON.stringify(old)){Object.assign(current,g);if(started&&/^#?(home|ja|ko|en|zh|write\/.*)?$/.test(location.hash.replace("#",""))&&!document.activeElement?.matches("input,textarea"))render(false);}}
   /* Missed questions entered by the admin (given.js). */
-  if(kind==="left"&&current&&JSON.stringify(d?.missed||{})!==JSON.stringify(current.missed||{})){current.missed=d?.missed||{};if(started)globalThis.PolyglotGiven?.apply();}},()=>{});
+  if(kind==="left"&&current&&JSON.stringify(d?.missed||{})!==JSON.stringify(current.missed||{})){current.missed=d?.missed||{};if(started)globalThis.PolyglotGiven?.apply();}};
+ if(ear){unwatch=ear.stop;ear.on(heard);}else unwatch=ref.onSnapshot(heard,()=>{});
 }
 async function loadState(got){
  const doc=got||await stateRef.get(),here=kept(user.uid);let server=null;lastSummary=doc.exists&&doc.data().summary||{};
@@ -192,7 +204,10 @@ let syncText="",syncAt=0;const sent=new Set();
 /* past: every record this page has already known. The news of an older one can come late, after a newer one was
    saved from here: taking that for another device's work would undo what was just done. */
 const past=new Set(),known=(text,at)=>{syncText=text;syncAt=at;past.add(markOf(text,at));bases.delete(at);bases.set(at,text);if(bases.size>4)bases.delete(bases.keys().next().value);};
-function queue(st){queued=st;if(!timer)timer=setTimeout(write,Math.max(0,2000-(Date.now()-last)));}
+/* Every save sends the whole record and gets it back, so a large one (900 cards: 140 KB) is sent less often while studying:
+   every 2 to 15 seconds. The copy on the device is always kept at once, and leaving the page sends what waits (flushNow). */
+const gap=()=>Math.min(15000,Math.max(2000,syncText.length*.06));
+function queue(st){queued=st;if(!timer)timer=setTimeout(write,Math.max(0,gap()-(Date.now()-last)));}
 function save(st){if(!user)return;cache(st);if(hold)queued=st;else if(stateRef)queue(st);}
 /* Another device has written: its record is taken in and what was done here since the last common record goes on top. */
 function adopt(text,at){
@@ -203,8 +218,8 @@ function adopt(text,at){
 /* What was waiting to be sent is the record from before they were put together: sending that would undo the other device's work. */
 function take(text,base){const r=onFresh?.(JSON.parse(text),base);if(!r)return;if(queued)queued=r.unsent?r.state:null;keepCopy(r.state,r.unsent?1:0);}
 let stop=null;
-function listen(){
- stop?.();stop=stateRef.onSnapshot(s=>{const v=s.data();if(!v||hold||writing||s.metadata.hasPendingWrites||s.metadata.fromCache)return;adopt(v.data||"{}",v.updatedAt||0);},()=>{});
+function listen(ear){
+ stop?.();const heard=s=>{const v=s.data();if(!v||hold||writing||s.metadata.hasPendingWrites||s.metadata.fromCache)return;adopt(v.data||"{}",v.updatedAt||0);};if(ear){stop=ear.stop;ear.on(heard);}else stop=stateRef.onSnapshot(heard,()=>{});
 }
 /* quick: the page is being closed, there is no time to ask first. Not right after the page or the connection came back: what
    another device did meanwhile may not have arrived yet. Then it is asked first, and at worst sent from here the next time. */
