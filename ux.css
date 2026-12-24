@@ -329,7 +329,7 @@ button.tag-class{border:0;cursor:pointer}button.tag-class:hover{text-decoration:
 @media(max-width:760px){#kotoba-studio{padding:0}
  #kotoba-studio .ks-grid:not(.ks-word-grid){gap:0;border:1px solid var(--line);border-radius:14px;background:var(--paper);overflow:hidden}#kotoba-studio .ks-lesson-card{flex-direction:row;align-items:center;gap:12px;padding:11px 13px;border:0;border-radius:0;box-shadow:none;background:none}#kotoba-studio .ks-lesson-card+.ks-lesson-card{border-top:1px solid var(--line)}#kotoba-studio .ks-lesson-card>.ks-scene{flex:none;width:86px;height:58px;min-height:0;border-radius:9px;overflow:hidden}#kotoba-studio .ks-lesson-card>.ks-scene{display:flex;justify-content:center}#kotoba-studio .ks-lesson-card>.ks-scene svg{flex:none;width:auto;height:100%;max-width:none}#kotoba-studio .ks-lesson-card>div:not(.ks-scene){flex:1;min-width:0;padding:0}#kotoba-studio .ks-lesson-card h2{font-size:15px;margin:3px 0 0}#kotoba-studio .ks-lesson-card :is(p,small){display:none}#kotoba-studio .ks-lesson-card .ks-tags{margin:0}#kotoba-studio .ks-word-grid{gap:9px}}
 /* Today's ten words need no search box: it comes with the whole word book (and the search of the site looks words up). */
-#kotoba-studio:has([data-ks-action=wordMode][data-value=today][aria-pressed=true]) .ks-search{display:none}
+#kotoba-studio:has([data-ks-action=wordMode]:is([data-value=today],[data-value=quiz],[data-value=bank])[aria-pressed=true]) .ks-search{display:none}
 .hm-week :is(.week-days,.hm-goal,.hm-badge){max-width:none}
 /* ---------- a class this week (classes.js) ---------- */
 .cl-row .lt-table-wrap{margin:2px 0 10px}.cl-week th[scope] a{font-weight:650}.cl-week th[scope] a:hover{color:var(--red)}.cl-week .m-idle{color:var(--red)}.cl-pick{margin:0 0 12px}.cl-pick>summary{padding:6px 0;font-size:13.5px;color:var(--muted);cursor:pointer}
@@ -342,3 +342,10 @@ body:has(.cheer) #status{bottom:calc(210px + var(--safe))}
 .pr-recent{max-width:1080px;margin-bottom:24px}.pr-recent h2{margin-bottom:8px;font-size:14px;color:var(--muted)}.pr-recent>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.pr-recent a{display:grid;gap:2px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}.pr-recent a:hover{border-color:var(--red)}.pr-recent small{color:var(--muted);font-size:12.5px}.pr-recent b{font-size:14.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:760px){.pr-recent{margin-bottom:18px}.pr-recent>div{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}.pr-recent a{flex:0 0 62%;padding:12px 14px}.pr-recent a:only-child{flex:1}}
 @media(max-width:760px){#member-search{padding:0 14px 14px}}
+/* The word page: all meanings at once, and on to the quiz. */
+.ks-count-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ks-all{min-height:40px;padding:0 4px;border:0;background:none;color:var(--muted);font:inherit;font-size:14px;text-decoration:underline;text-underline-offset:3px}.ks-all:hover{color:var(--red)}
+.ks-to-quiz{display:flex;width:fit-content;margin:18px auto 0}
+.ks-quiz-end ul{margin:12px 0 18px;padding:0;list-style:none}.ks-quiz-end li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0;border-top:1px solid var(--line)}.ks-quiz-end li b{font-size:1.1rem}.ks-quiz-end li span{color:var(--muted);text-align:right}
+#kotoba-studio a.btn.primary{color:#fff}#kotoba-studio .ks-vocab-quiz{margin-top:14px}
+.ks-quiz-end .btn{min-height:44px;font-size:15px}

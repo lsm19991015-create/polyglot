@@ -1057,6 +1057,11 @@ button.tag-class:hover{text-decoration:underline}
 .pr-recent a{border:1px solid var(--line);background:var(--paper)}
 .pr-recent a:hover{border-color:var(--red)}
 .pr-recent small{color:var(--muted)}
+.ks-all{border:0;background:none;color:var(--muted);text-decoration:underline}
+.ks-all:hover{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.ks-quiz-end li{border-top:1px solid var(--line)}
+.ks-quiz-end li span{color:var(--muted)}
+#kotoba-studio a.btn.primary{color:#fff}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

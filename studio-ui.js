@@ -205,6 +205,18 @@
     if(!standalone&&sync()){sync().write(group+':'+key,saved[group][key]);return;}
     if(storage)localStorage.setItem(storage,JSON.stringify(saved));
   }catch{}}
+  /* A word saved here goes into the review notes like any other word of the site, and one saved elsewhere shows as saved here. */
+  const notes=()=>!standalone&&typeof state!=='undefined'&&typeof viewer!=='undefined'&&viewer?state.cards:null;
+  const isSaved=w=>!!saved.favorites[encodeURIComponent(wordKey(w))]||!!notes()?.[wordKeyOf(w.ja,lang)];
+  function toNotes(w){const c=notes(),k=c&&wordKeyOf(w.ja,lang);if(!c||c[k])return;c[k]={type:'word',front:w.ja,reading:w.reading||'',back:w.ko,stage:0,due:todayKey(),...(lang!=='ja'?{lang}:{})};persist();showSaved(k);}
+  function saveWord(key){
+    const w=wordByKey(key),c=notes(),k=c&&w&&wordKeyOf(w.ja,lang),on=!(w?isSaved(w):saved.favorites[key]),old=k&&c[k];
+    const put=v=>{if(v)saved.favorites[key]=true;else delete saved.favorites[key];write('favorites',key);};
+    put(on);if(!k)return;
+    if(on){toNotes(w);toast('복습 노트에 저장했습니다.');return;}
+    if(old){delete c[k];persist();showSaved(k);}
+    toast('복습 노트에서 뺐습니다.',()=>{if(old)c[k]=old;put(true);persist();showSaved(k);render();});
+  }
   let mode='all', level='all', track='all', wordMode='today', term='', limit=40, wordTrack='all',wordLevel='',dialogLevel='all', role='', active=-1;
   let vocabQuiz=null, lessonLimit=24, lessonTerm='', courseSub='';
   let sessionToken=0, answers={}, current='', revealed = new Set(), showTranslations=false;
@@ -394,7 +406,7 @@
   function wordCard(w){
     const key=encodeURIComponent(wordKey(w));
     const opened=revealed.has(key);
-    const fav=!!saved.favorites[key], known=!!saved.known[key];
+    const fav=isSaved(w), known=!!saved.known[key];
     const meaningLang=lang==='ko'?' lang="en"':'';
     const round=(act,on,icon,name)=>'<button type="button" class="round'+(on?' saved':'')+'" data-ks-action="'+act+'" data-value="'+key+'"'+(act==='fav'?' aria-pressed="'+fav+'"':'')+' aria-label="'+name+'" title="'+name+'">'+ic(icon,16)+'</button>';
     return '<article class="ks-word"><div class="ks-word-row"><div class="grow"><h3 lang="'+L.attr+'">'+wordMarkup(w)+'</h3><p class="ks-reading"'+(lang==='ja'?' lang="ja"':'')+'>'+safe(readingLine(w))+'</p></div>'+artThumb(w.ja,w.ko,'word')+round('speak-word',false,'volume','듣기')+round('fav',fav,fav?'bookmarked':'bookmark',fav?'저장 취소':'저장')+'</div>'+
@@ -430,27 +442,35 @@
     if(!vocabQuiz)pickQuiz();
     if(!vocabQuiz)return '<p>조건에 맞는 단어가 없어요.</p>';
     const {deck,w,index,choices,correct,picked}=vocabQuiz;
+    if(vocabQuiz.end){
+      const miss=vocabQuiz.miss||[],right=vocabQuiz.right||0;
+      return '<section class="ks-panel ks-vocab-quiz ks-quiz-end"><h2>'+deck.length+'개 중 '+right+'개를 맞혔습니다</h2>'+
+        (miss.length?'<p class="ks-muted">'+(notes()?'틀린 단어는 복습 노트에 담았습니다.':'틀린 단어')+'</p><ul>'+miss.map(x=>'<li><b lang="'+L.attr+'">'+wordMarkup(x)+'</b><span'+(lang==='ko'?' lang="en"':'')+'>'+safe(x.ko)+'</span></li>').join('')+'</ul>':'<p class="ks-muted">모두 맞혔습니다.</p>')+
+        '<div class="ks-row"><button type="button" class="btn" data-ks-action="vocNext">다시 풀기</button>'+(miss.length&&notes()?'<a class="btn primary" href="#review">복습 노트 열기</a>':'<button type="button" class="btn primary" data-ks-action="wordMode" data-value="today">단어로 돌아가기</button>')+'</div></section>';
+    }
     const meaningLang=lang==='ko'?' lang="en"':'';
     return '<section class="ks-panel ks-vocab-quiz"><h2>'+(wordMode==='bank'?'단어 문제은행':'오늘의 단어 퀴즈')+'</h2><p class="ks-muted">'+(index+1).toLocaleString('ko-KR')+' / '+deck.length.toLocaleString('ko-KR')+' · 단어장에 등록된 뜻을 고르세요.</p>'+
       '<div class="ks-quiz-visual">'+(picked>=0?studyArt(w.ja,w.ko,'word',{scene:w.scene,category:w.category,definition:w.definitionKo},w.scene):sceneMarkup('vocabulary',uiKey('quiz')))+'<div><h3 lang="'+L.attr+'">'+wordMarkup(w)+'</h3><p>'+safe(readingLine(w))+'</p></div></div>'+
       '<div class="ks-choices">'+choices.map((c,i)=>'<button type="button"'+meaningLang+' class="'+(picked>=0&&i===correct?'ks-right':picked===i?'ks-wrong':'')+'" data-ks-action="vocAnswer" data-value="'+i+'">'+safe(c)+'</button>').join('')+'</div>'+
       '<p class="ks-feedback" role="status">'+(picked<0?'':(picked===correct?'정답이에요. ':'정답은 '+safe(w.ko)+'입니다. ')+(w.exampleJa?safe(w.exampleJa)+(w.exampleKo?' · '+safe(w.exampleKo):''):''))+'</p>'+pickedWord(w,choices[picked],picked,correct)+
-      (picked>=0?'<button type="button" class="ks-button" data-ks-action="vocNext">'+(index+1<deck.length?'다음 단어 →':'퀴즈 다시 시작')+'</button>':'')+'</section>';
+      (picked>=0?'<button type="button" class="ks-button" data-ks-action="vocNext">'+(index+1<deck.length?'다음 단어 →':'결과 보기 →')+'</button>':'')+'</section>';
   }
   /* The words the word book shows now: today's ten, saved, due for review or all that match the filters. */
   function wordSubset(){
     const filter=wordPool();
     const due=w=>{const k=saved.known[encodeURIComponent(wordKey(w))];return k&&k.due<=dateNo();};
     const studyPool=wordLevel==='all'?filter.filter(w=>w.level!=='ungraded'||wordTrack==='dictionary'):filter;
-    return wordMode==='saved'?filter.filter(w=>saved.favorites[encodeURIComponent(wordKey(w))]):wordMode==='review'?filter.filter(due):(wordMode==='today'||wordMode==='quiz')?dayScroll(studyPool,10):filter;
+    return wordMode==='saved'?filter.filter(isSaved):wordMode==='review'?filter.filter(due):(wordMode==='today'||wordMode==='quiz')?dayScroll(studyPool,10):filter;
   }
   function wordResults(){
     if(wordMode==='quiz'||wordMode==='bank')return wordQuiz();
     const subset=wordSubset();
     // word pictures claim theirs first, so an opened example sentence never takes a later card's picture
     for(const w of subset.slice(0,limit))claimArt(w.ja,w.ko,'word');
-    return '<p class="ks-count">'+(wordMode==='today'?'매일 바뀌는 단어 · ':'')+subset.length.toLocaleString('ko-KR')+'개</p><div class="ks-grid ks-word-grid">'+
-      (subset.slice(0,limit).map(wordCard).join('')||'<p>조건에 맞는 단어가 없어요. 다른 조건으로 검색해 보세요.</p>')+'</div>'+
+    const shown=subset.slice(0,limit),open=shown.length>0&&shown.every(w=>revealed.has(encodeURIComponent(wordKey(w)))),none=!term&&wordTrack==='all'&&wordLevel==='all'&&{saved:'저장한 단어가 없습니다. 단어 옆의 책갈피를 누르면 여기에 모입니다.',review:'오늘 복습할 단어가 없습니다. 뜻을 보고 ‘외웠어요’를 누른 단어가 날짜에 맞춰 나옵니다.'}[wordMode];
+    return '<div class="ks-count-row"><p class="ks-count">'+(wordMode==='today'?'매일 바뀌는 단어 · ':'')+subset.length.toLocaleString('ko-KR')+'개</p>'+(shown.length>1?'<button type="button" class="ks-all" data-ks-action="revealAll" data-value="'+(open?'0':'1')+'">'+(open?'뜻 모두 가리기':'뜻 모두 보기')+'</button>':'')+'</div><div class="ks-grid ks-word-grid">'+
+      (shown.map(wordCard).join('')||'<p>'+(none||'조건에 맞는 단어가 없어요. 다른 조건으로 검색해 보세요.')+'</p>')+'</div>'+
+      (wordMode==='today'&&shown.length?'<button type="button" class="btn primary ks-to-quiz" data-ks-action="wordMode" data-value="quiz">이 단어로 퀴즈 풀기 '+ic('arrow',16)+'</button>':'')+
       (subset.length>limit?'<button type="button" class="ks-button ks-more" data-ks-action="more">40개 더 보기</button>':'');
   }
   function wordsPage(){
@@ -504,7 +524,7 @@
     node.dataset.lang=code;
     node.classList.toggle('ks-no-ruby',code==='ja'&&!showRuby);
     if(!standalone)document.title=L.name+' '+({courses:'레슨',dialogues:'대화 재생',reading:'긴 지문',words:'단어장',lesson:'레슨'}[page]||'학습')+' · 폴리글롯';
-    if(action&&!scroll){[...node.querySelectorAll('[data-ks-action]')].find(x=>x.dataset.ksAction===action&&x.dataset.value===value)?.focus({preventScroll:true});}
+    if(action&&!scroll){[...node.querySelectorAll('[data-ks-action]')].find(x=>x.dataset.ksAction===action&&(x.dataset.value===value||action==='revealAll'))?.focus({preventScroll:true});}
     if(scroll)window.scrollTo(0,0);
     if(focus){const h=node.querySelector('h1');h?.setAttribute('tabindex','-1');h?.focus({preventScroll:true});}
   }
@@ -518,15 +538,24 @@
     else if(a==='mode'){lessonLimit=24;mode=v;}
     else if(a==='dialogLevel'){lessonLimit=24;dialogLevel=v;}
     /* Saved words and reviews are shown whatever their level; the day's words follow the learner's level again. */
-    else if(a==='wordMode'){if(v==='saved'||v==='review'){wordLevel=wordTrack='all';}else if(wordMode==='saved'||wordMode==='review')wordLevel=myWordLevel();wordMode=v;limit=40;vocabQuiz=null;}
+    else if(a==='wordMode'){if(v==='saved'||v==='review'){wordLevel=wordTrack='all';}else if(wordMode==='saved'||wordMode==='review')wordLevel=myWordLevel();wordMode=v;limit=40;vocabQuiz=null;if(v==='today'||v==='quiz'||v==='bank')term='';}
     else if(a==='wordTrack'){wordTrack=v;limit=40;vocabQuiz=null;}
     else if(a==='wordLevel'){wordLevel=v;limit=40;vocabQuiz=null;}
-    else if(a==='vocAnswer'&&vocabQuiz){vocabQuiz.picked=Number(v);}
-    else if(a==='vocNext'&&vocabQuiz){pickQuiz((vocabQuiz.index+1)%vocabQuiz.deck.length);}
+    else if(a==='vocAnswer'&&vocabQuiz){
+      if(vocabQuiz.picked>=0)return;const z=vocabQuiz;z.picked=Number(v);
+      if(z.picked===z.correct)z.right=(z.right||0)+1;else{(z.miss??=[]).push(z.w);toNotes(z.w);}
+    }
+    else if(a==='vocNext'&&vocabQuiz){
+      const {right,miss,index,deck,end}=vocabQuiz;
+      if(end)pickQuiz(0);
+      else if(index+1<deck.length){pickQuiz(index+1);Object.assign(vocabQuiz,{right,miss});}
+      else{vocabQuiz.end=true;if(!standalone)sync()?.activity();}
+    }
     else if(a==='more')limit+=40;
     else if(a==='moreLessons')lessonLimit+=24;
     else if(a==='reveal'){if(revealed.has(v))revealed.delete(v);else revealed.add(v);}
-    else if(a==='fav'){if(saved.favorites[v])delete saved.favorites[v];else saved.favorites[v]=true;write('favorites',v);}
+    else if(a==='revealAll'){for(const w of wordSubset().slice(0,limit)){const k=encodeURIComponent(wordKey(w));if(v==='1')revealed.add(k);else revealed.delete(k);}}
+    else if(a==='fav')saveWord(v);
     else if(a==='known'){
       const old=saved.known[v], next=Math.min(3,(old?.stage??-1)+1);
       saved.known[v]={stage:next,due:dateNo()+[1,3,7,14][next]};
