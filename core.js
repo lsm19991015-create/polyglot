@@ -106,7 +106,7 @@ function toggleWord(jp,reading,ko,lang=""){const key=wordKeyOf(jp,lang);if(state
 /* Only the bookmarks change: drawing the page again would stop a lecture video that is playing. */
 function showSaved(key){
  const on=!!state.cards[key];document.querySelectorAll("[data-save]").forEach(b=>{if(wordKeyOf(b.dataset.save,b.dataset.lang)!==key)return;b.classList.toggle("saved",on);b.setAttribute("aria-pressed",String(on));b.setAttribute("aria-label",on?"복습 노트에서 빼기":"복습 노트에 저장");b.title=on?"저장됨":"복습 노트에 저장";});
- document.querySelectorAll(".nav-badge").forEach(b=>{const n=dueCount();b.textContent=n>99?"99+":n;b.hidden=!n;});}
+ document.querySelectorAll(".nav-badge:not([data-desk])").forEach(b=>{const n=dueCount();b.textContent=n>99?"99+":n;b.hidden=!n;});}
 let speechRun=0;
 /* Listening speed for every voice on the site: x1 is normal, 0.1 steps from 0.1 to 2.
    Older saves kept 0.85 as "normal"; it reads as 1. speedControl() is the shared widget (sidebar, settings, studio). */

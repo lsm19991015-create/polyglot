@@ -195,5 +195,5 @@ document.addEventListener("change",e=>{
 document.addEventListener("input",e=>{const f=e.target;if(f.dataset?.hw==="note")form.note=f.value;if(f.dataset?.hw==="q"&&!e.isComposing){form.q=f.value;const at=f.selectionStart;render(false);const n=document.querySelector('[data-hw="q"]');n?.focus();n?.setSelectionRange(at,at);}});
 document.addEventListener("toggle",e=>{const r=e.target.dataset?.hwRow;if(r)e.target.open?openRows.add(r):openRows.delete(r);},true);
 addEventListener("hashchange",()=>{if(location.hash.startsWith("#homework")&&staff())people=null;});
-globalThis.PolyglotHomework={banner,page,open,any:()=>list(viewer?.homework).length>0,status,list};
+globalThis.PolyglotHomework={draft:()=>!!(form.items.length||form.note),banner,page,open,any:()=>list(viewer?.homework).length>0,status,list};
 })();

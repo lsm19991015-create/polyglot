@@ -91,7 +91,7 @@ function text(){
 }
 async function done(b){
  const g=list.find(g=>g.k===b.dataset.k);if(!g)return;b.closest(".group").querySelectorAll("button").forEach(x=>x.disabled=true);const v={s:b.dataset.rpDone,at:Date.now()};
- try{for(const w of g.who)if(!w.s){await PolyglotAccount.setReport(w.id,g.k,v);w.s=v.s;}g.open=false;toast(T8("신고를 처리했습니다."));}catch(e){console.warn(e);toast(T8("신고를 처리하지 못했습니다. 다시 시도해 주세요."));}
+ try{for(const w of g.who)if(!w.s){await PolyglotAccount.setReport(w.id,g.k,v);w.s=v.s;}g.open=false;globalThis.PolyglotDesk?.set({r:list.filter(g=>g.open).length});toast(T8("신고를 처리했습니다."));}catch(e){console.warn(e);toast(T8("신고를 처리하지 못했습니다. 다시 시도해 주세요."));}
  render(false);
 }
 /* The line on the member page: how many questions wait for an answer. */

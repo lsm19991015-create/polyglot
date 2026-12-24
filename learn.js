@@ -4,7 +4,7 @@
    the phone's bottom tab bar and the search box (Ctrl/⌘ K). Styles: ux.css. */
 
 /* ---------- small helpers ---------- */
-const dueCount=()=>Object.values(state.cards).filter(v=>v.due<=todayKey()).length;
+const dueCount=()=>{const day=todayKey();let n=0;for(const k in state.cards)if(state.cards[k].due<=day)n++;return n;};
 /* Days in a row up to today (or yesterday, while today is still open), and the longest run so far. */
 function streak(){
  const has=d=>!!state.activity[todayKey(d)];let now=0,d=new Date();

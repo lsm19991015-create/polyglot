@@ -5079,4 +5079,5 @@ globalThis.POLYGLOT_I18N={
 "보냄": {"en": "Sent", "ja": "送信済み", "zh": "已发送"},
 "숙제입니다. 다 쓴 글을 선생님께 보내야 완료됩니다.": {"en": "This is homework. It counts as done once you send your text to the teacher.", "ja": "宿題です。書き終えた文章を先生に送ると完了になります。", "zh": "这是作业。写完后发送给老师才算完成。"},
 "앞 카드 다시 평가하기": {"en": "Rate the last card again", "ja": "前のカードを評価し直す", "zh": "重新评价上一张卡片"},
+"고칠 곳 없음으로 보내기": {"en": "Send back: nothing to correct", "ja": "直すところなしで返す", "zh": "无需修改，直接返回"},
 };

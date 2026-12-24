@@ -68,6 +68,8 @@ const loading=t=>{const l=layout();if(l)l.innerHTML='<main id="main" class="spla
 
 /* ---------- sign-in flow ---------- */
 const provider=u=>u?.providerData?.[0]?.providerId==="google.com"?"google":"password";
+/* Only the owner and, where the rules allow it, teachers may list the members: a teacher is known by their own record. */
+const ownerOf=(lists,snap)=>lists&&!(snap?.exists&&snap.data().teacher===true);
 async function checkAdmin(){try{await db.collection("members").limit(1).get();return true;}catch(e){if(e?.code==="permission-denied")return false;throw e;}}
 /* ---------- opening from the device ----------
    A learner who has used this device before sees the site at once, from the copy kept here ("polyglot-me": who they are;
@@ -88,7 +90,7 @@ const barred=e=>{if(e?.code==="permission-denied")return null;throw e;};
 /* The check behind a page opened from the device. */
 async function verify(u){
  try{
-  const ref=db.collection("members").doc(u.uid),[isAdmin,snap,doc]=await Promise.all([checkAdmin(),ref.get().catch(barred),db.collection("states").doc(u.uid).get().catch(barred)]);
+  const ref=db.collection("members").doc(u.uid),[lists,snap,doc]=await Promise.all([checkAdmin(),ref.get().catch(barred),db.collection("states").doc(u.uid).get().catch(barred)]),isAdmin=ownerOf(lists,snap);
   const m=snap?.exists?snap.data():null;if(!m||m.status!=="approved"&&!isAdmin){forget();location.reload();return;}
   if(!doc)throw Error("no record");
   user=u;admin=isAdmin;stateRef=db.collection("states").doc(u.uid);
@@ -116,7 +118,7 @@ async function enter(u){
  user=u;loading("계정을 확인하는 중입니다…");
  try{
   const ref=db.collection("members").doc(u.uid),mine=db.collection("states").doc(u.uid);
-  const [isAdmin,got,record]=await Promise.all([checkAdmin(),ref.get(),mine.get().catch(()=>null)]);admin=isAdmin;let snap=got;
+  const [lists,got,record]=await Promise.all([checkAdmin(),ref.get(),mine.get().catch(()=>null)]);admin=ownerOf(lists,got);let snap=got;
   if(!snap.exists){
    const name=(applyName||u.displayName||"").trim();
    if(!admin&&!name){applyName="";show(applyPanel());return;}

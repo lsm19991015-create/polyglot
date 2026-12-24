@@ -63,5 +63,5 @@ addEventListener("hashchange",()=>{if(location.hash==="#classes")people=null;});
 /* The notice on the learner's home. */
 const banner=()=>{const n=viewer.notice;return n?.t&&!(state.noticeSeen?.at>=n.at)?'<section class="panel nt" role="status">'+ic("info",18)+'<div class="grow"><small>'+S("공지")+' · '+esc(todayKey(new Date(n.at)))+'</small><p translate="no" data-no-furi>'+esc(n.t)+'</p></div><button type="button" class="btn" data-notice-ok="'+n.at+'">확인</button></section>':"";};
 const line=()=>'<a class="panel rp-line" href="#classes">'+ic("list",18)+'<span class="grow"><b>반과 공지</b><small>학생을 반으로 묶고 공지를 보냅니다</small></span>'+ic("chev",15)+'</a>';
-globalThis.PolyglotClasses={page,banner,line};
+globalThis.PolyglotClasses={draft:()=>!!form.t.trim(),page,banner,line};
 })();
