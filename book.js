@@ -505,6 +505,9 @@ function current(lang){
  const ready=available(lang);if(!ready.length)return null;
  const last=state.bookLast?.[lang]?.l;
  if(last&&ready.includes(last))return last;
+ /* No book opened yet: the level the placement test found, as far as it is open. */
+ const all=BOOKS[lang].levels,rec=all.indexOf(state.place?.[lang]?.l),open=viewer?.role==="member"&&globalThis.PolyglotLock?PolyglotLock.open(lang):99,at=all[Math.min(rec,open)];
+ if(rec>0&&ready.includes(at)&&progress(lang,at).pct<100)return at;
  return ready.find(l=>progress(lang,l).pct<100)||ready[ready.length-1];
 }
 /* The next thing to study in a book, from the index alone: the first unit not done, then reviews and tests. */

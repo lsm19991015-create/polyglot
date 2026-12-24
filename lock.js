@@ -43,14 +43,17 @@ function course(lang,i,st){
  return null;
 }
 function learned(lang,i,st){const b=book(lang,i,st);if(b)return bookDone(b);const c=course(lang,i,st);return !!c&&c.done>=c.total;}
-function auto(lang,st){let o=0;while(o<LEVELS[lang].length-1&&(passed(lang,o,st)||learned(lang,o,st)))o++;return o;}
+/* levels["koFrom"]: the level the owner let the learner begin at (after the placement test); from there it goes up by itself.
+   levels["ko"], set in the level dialog, is fixed instead. */
+const base=(lang,levels)=>{const v=(levels||{})[lang+"From"];return Number.isInteger(v)?Math.min(v,LEVELS[lang].length-1):null;};
+function auto(lang,st,levels){let o=base(lang,levels)||0;while(o<LEVELS[lang].length-1&&(passed(lang,o,st)||learned(lang,o,st)))o++;return o;}
 const on=lang=>!!LEVELS[lang];
 const manual=(lang,levels)=>{const v=(levels||{})[lang];return Number.isInteger(v)?v:null;};
 /* The highest level index open to this learner (st and levels default to the signed-in learner). */
 function open(lang,st,levels,role){
  if(!on(lang))return LEVELS[lang]?LEVELS[lang].length-1:0;
  if((role||viewer?.role)!=="member")return LEVELS[lang].length-1;
- const m=manual(lang,levels||viewer?.levels);return m!=null?Math.min(m,LEVELS[lang].length-1):auto(lang,st);
+ const m=manual(lang,levels||viewer?.levels);return m!=null?Math.min(m,LEVELS[lang].length-1):auto(lang,st,levels||viewer?.levels);
 }
 const locked=(lang,i)=>i>open(lang);
 
@@ -103,5 +106,5 @@ function progress(lang){
  const id=testFor(lang,o),has=(LT()?.tests(lang)||[]).some(t=>t.id===id),S=x=>'<span>'+esc(x)+'</span>';
  return '<div class="lk-next"><span class="lk-next-icon">'+LOCK_ICON+'</span><div class="grow"><b>'+S("다음 레벨")+' '+S(name(lang,o+1))+'</b><small>'+S("지금 레벨의 학습을 모두 마치거나 레벨 테스트에 합격하면 열립니다.")+'</small><span class="lk-next-bar"><span class="bar"><i style="width:'+pct+'%"></i></span><em>'+done+' / '+total+'</em></span></div>'+(has?'<a class="btn" href="#lt/'+lang+'/'+id+'">'+S("레벨 테스트 보기")+'</a>':'')+'</div>';
 }
-globalThis.PolyglotLock={progress,check,open,auto,book,course,bookDone,on,mark,levels:l=>LEVELS[l]||[],name,icon:LOCK_ICON};
+globalThis.PolyglotLock={base,progress,check,open,auto,book,course,bookDone,on,mark,levels:l=>LEVELS[l]||[],name,icon:LOCK_ICON};
 })();

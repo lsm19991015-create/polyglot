@@ -5,18 +5,18 @@
 (()=>{
 let got=null,at=0,busy=false;const OLD=36e5,KEY="polyglot-desk",S=t=>'<span>'+esc(t)+'</span>',owner=()=>typeof viewer!=="undefined"&&viewer?.role==="owner";
 function take(all){
- got={p:all.filter(m=>m.status==="pending").length,t:globalThis.PolyglotFix?.count?.(all)||0,r:globalThis.PolyglotReport?.count?.(all)||0};at=Date.now();try{localStorage.setItem(KEY,JSON.stringify({got,at,id:viewer.id}));}catch{}draw();
+ got={p:all.filter(m=>m.status==="pending").length,t:globalThis.PolyglotFix?.count?.(all)||0,r:globalThis.PolyglotReport?.count?.(all)||0,l:typeof memberPlaced==="function"?all.filter(m=>memberPlaced(m).length).length:0};at=Date.now();try{localStorage.setItem(KEY,JSON.stringify({got,at,id:viewer.id}));}catch{}draw();
 }
 try{const k=JSON.parse(localStorage.getItem(KEY));if(k?.got){got=k.got;at=k.at;got.id=k.id;}}catch{}
-const count=()=>got&&(!got.id||got.id===viewer?.id)?got.p+got.t+got.r:0;
+const count=()=>got&&(!got.id||got.id===viewer?.id)?got.p+got.t+got.r+(got.l||0):0;
 async function look(){
  if(!owner()||busy||Date.now()-at<OLD||document.hidden||navigator.connection?.saveData)return;busy=true;
  try{take(await PolyglotAccount.members());}catch(e){console.warn(e);at=Date.now();}busy=false;
 }
 /* One line above the learner's own page; nothing when nothing waits. */
 function row(){
- if(!owner()||!count())return "";const one=got.p?"admin":got.t&&!got.r?"fixes":got.r&&!got.t?"reports":"admin";
- return '<a class="panel rp-line hot dk-line" href="#'+one+'">'+ic("list",18)+'<span class="grow"><b>확인할 일이 있습니다</b><small>'+[[got.p,"가입 신청 "+got.p+"명"],[got.t,"첨삭할 글 "+got.t+"개"],[got.r,"신고된 문제 "+got.r+"개"]].filter(x=>x[0]).map(x=>S(x[1])).join(" · ")+'</small></span>'+ic("chev",15)+'</a>';
+ if(!owner()||!count())return "";const one=got.p||got.l?"admin":got.t&&!got.r?"fixes":got.r&&!got.t?"reports":"admin";
+ return '<a class="panel rp-line hot dk-line" href="#'+one+'">'+ic("list",18)+'<span class="grow"><b>확인할 일이 있습니다</b><small>'+[[got.p,"가입 신청 "+got.p+"명"],[got.l,"급수를 열어 줄 학생 "+got.l+"명"],[got.t,"첨삭할 글 "+got.t+"개"],[got.r,"신고된 문제 "+got.r+"개"]].filter(x=>x[0]).map(x=>S(x[1])).join(" · ")+'</small></span>'+ic("chev",15)+'</a>';
 }
 const badge=()=>'<em class="nav-badge" data-desk'+(count()?'':' hidden')+'>'+(count()>99?"99+":count())+'</em>';
 function draw(){

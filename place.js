@@ -65,7 +65,7 @@ function result(lang){
  return H(S(LMETA[lang].name)+" "+S("진단 결과"),S(res.d))+
   '<section class="panel pl-box pl-res"><small>추천 급수</small><h2>'+esc(name(lang,res.l))+'</h2><p>'+(first?"첫 급수부터 차근차근 시작하세요.":top?"가장 높은 급수까지 풀 수 있습니다. 이 급수의 교재와 모의고사로 마무리하세요.":"이 급수의 교재부터 시작하면 알맞습니다.")+'</p>'+(bars?'<div class="pl-rows">'+bars+'</div>':'')+
   (first?'<p class="pl-lock">'+ic("letters",17)+'<span><span>글자를 아직 모르면 여기부터 시작하세요.</span> <a class="text-link" href="#script/'+lang+'">'+SCRIPT_NAME[lang]+'</a></span></p>':'')+
-  (lock?'<p class="pl-lock">'+L().icon+'<span>'+S("지금 열린 급수는 "+name(lang,all[open])+"입니다.")+' <span>이 결과는 관리자도 볼 수 있으니, 추천 급수부터 공부하고 싶으면 관리자에게 알려 주세요.</span></span></p>':'')+
+  (lock?'<p class="pl-lock">'+L().icon+'<span>'+S("지금 열린 급수는 "+name(lang,all[open])+"입니다.")+' <span>이 결과는 관리자에게 전달되며, 관리자가 추천 급수를 열어 줄 수 있습니다.</span></span></p>':'')+
   '<div class="pl-act"><button type="button" class="text-link" data-pl="again">다시 하기</button><span class="group"><button type="button" class="btn" data-pn="open">시험일 정하기</button>'+primary(lock?"열린 급수 공부하기":"교재 시작하기","book/"+lang+"/"+all[go])+'</span></div></section>'+
   (shown?.lang===lang?review(lang):"");
 }
