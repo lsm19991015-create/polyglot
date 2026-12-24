@@ -273,7 +273,10 @@ function connect(){
   auth.onAuthStateChanged(u=>{if(u)enter(u);else{user=null;forget();unwatch?.();if(started){location.reload();return;}if(!document.querySelector("#acc-form"))show(loginPanel());}});
  isOpened();
 }
+const recs=new Map();let recAt=0,recFull=0,recDb=null;
 globalThis.PolyglotAccount={
+ /* The next members() reads everything again. */
+ again(){recFull=0;},
  async start(ready,fresh){
   onReady=ready;onFresh=fresh;const here=openKept();
   if(!here&&!document.querySelector("#acc-form"))loading("학습실을 여는 중입니다…");
@@ -291,14 +294,18 @@ globalThis.PolyglotAccount={
  async rename(name){await ready;if(user)await db.collection("members").doc(user.uid).update({name}).catch(()=>{});},
  async resetPassword(){await ready;await auth.sendPasswordResetEmail(user.email);},
  async signOut(){flushNow();await new Promise(r=>setTimeout(r,300));forget();await lib;if(auth)await auth.signOut();else location.reload();},
+ /* The records of all learners are large (some 60 KB each). They are read whole at first and every ten minutes; in between only
+    those written since the last look are asked for (with ten minutes to spare, as the date comes from the learner's device). */
  async members(){await ready;
-  const [ms,ss]=await Promise.all([db.collection("members").get(),db.collection("states").get()]);
-  const sums=Object.fromEntries(ss.docs.map(d=>[d.id,d.data().summary||null]));
+  const now=Date.now(),part=recFull&&now-recFull<6e5&&recDb===db,states=db.collection("states");
+  const [ms,ss]=await Promise.all([db.collection("members").get(),(part?states.where("updatedAt",">",recAt-6e5):states).get()]);
+  if(!part){recs.clear();recFull=now;recDb=db;}recAt=now;
   /* Of the practices of plus.js only the scores homework shows, not what learners wrote there. */
   const scores=p=>Object.fromEntries(Object.entries(p||{}).filter(([k])=>/^(kanji|sound|idiom|story)\//.test(k)));
   /* The parts of each learner's state the level table and level lock need: level tests and textbook progress. */
-  const studies=Object.fromEntries(ss.docs.map(d=>{let x={};try{x=JSON.parse(d.data().data||"{}");}catch{}return [d.id,[{lt:x.lt||{},book:x.book||{},lang:x.lang||{},studio:x.studio||{},drill:x.drill||{},plus:scores(x.plus),bank:x.bank||{},types:x.types||{},bookLast:x.bookLast||{},place:x.place||{},activity:x.activity||{},time:x.time||{},done:x.done||{},sent:x.sent||{},noticeSeen:x.noticeSeen?.at||0},x.reports||{}]];}));
-  return ms.docs.map(d=>{const m=d.data(),[study,reports]=studies[d.id]||[];return {reports:reports||{},handled:m.reports||{},id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",teacher:m.teacher===true,provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sums[d.id],levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},...given(m),sent:study?.sent||{},noticeSeen:study?.noticeSeen||0,study:study||{lt:{},book:{},lang:{},studio:{},drill:{},bank:{},types:{},bookLast:{}}};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
+  for(const d of ss.docs){const v=d.data(),old=recs.get(d.id);if(old&&old[2]===v.updatedAt)continue;let x={};try{x=JSON.parse(v.data||"{}");}catch{}
+   recs.set(d.id,[{lt:x.lt||{},book:x.book||{},lang:x.lang||{},studio:x.studio||{},drill:x.drill||{},plus:scores(x.plus),bank:x.bank||{},types:x.types||{},bookLast:x.bookLast||{},place:x.place||{},activity:x.activity||{},time:x.time||{},done:x.done||{},sent:x.sent||{},noticeSeen:x.noticeSeen?.at||0},x.reports||{},v.updatedAt||0,v.summary||null]);}
+  return ms.docs.map(d=>{const m=d.data(),[study,reports,,sum]=recs.get(d.id)||[];return {reports:reports||{},handled:m.reports||{},id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",teacher:m.teacher===true,provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sum,levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},...given(m),sent:study?.sent||{},noticeSeen:study?.noticeSeen||0,study:study||{lt:{},book:{},lang:{},studio:{},drill:{},bank:{},types:{},bookLast:{}}};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
  },
  async setStatus(id,to){await ready;await db.collection("members").doc(id).update({status:to});},
  /* One homework (homework.js) in the learner's member document; null removes it. */

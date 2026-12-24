@@ -174,7 +174,7 @@ document.addEventListener("click",async e=>{
  if(d.dataset.hwDo==="add"){for(const i of routes())if(!form.items.includes(i)&&form.items.length<60)form.items.push(i);render(false);}
  if(d.dataset.hwDo==="all"){people.forEach(m=>{if(!form.q||m.name.toLowerCase().includes(form.q.toLowerCase())||m.email.toLowerCase().includes(form.q.toLowerCase()))form.who.add(m.id);});render(false);}
  if(d.dataset.hwDo==="give")give();
- if(d.dataset.hwDo==="reload"){people=null;render(false);}
+ if(d.dataset.hwDo==="reload"){people=null;A().again();render(false);}
 });
 document.addEventListener("change",e=>{
  const w=e.target.closest("[data-hw-who]");if(w){w.checked?form.who.add(w.dataset.hwWho):form.who.delete(w.dataset.hwWho);render(false);return;}

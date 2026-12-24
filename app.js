@@ -238,7 +238,7 @@ function handleAction(act){
  if(act==="review-more"){reviewLimit+=40;render(false);}
  if(act==="review-end"){reviewRun=null;render();}
  if(act==="review-reveal"){reviewRun.show=true;render(false);}
- if(act==="reload-members")loadMembers();
+ if(act==="reload-members"){PolyglotAccount.again();loadMembers();}
  if(act==="logout"){closeDialog();PolyglotAccount.signOut();}
  if(act==="password"){PolyglotAccount.resetPassword().then(()=>toast("비밀번호 변경 메일을 보냈습니다. 메일함을 확인해 주세요.")).catch(()=>toast("메일을 보내지 못했습니다. 잠시 뒤 다시 시도해 주세요."));}
  if(act==="member-csv"&&viewer?.role==="owner")memberCsv();
