@@ -30,7 +30,7 @@
 .sc-steps{display:grid;gap:8px;padding-left:20px;font-size:14px;line-height:1.7;color:#46534c}
 
 /* rules */
-.sc-rules{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.sc-rules{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:12px}
 .sc-rule{border:1px solid var(--line);border-radius:10px;padding:15px 16px;background:#fbfaf6}
 .sc-rule h3{font-size:15px}
 .sc-rule p{font-size:13px;line-height:1.7;color:#4d5a51;margin:6px 0 10px}
