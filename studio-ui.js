@@ -14,21 +14,21 @@
       hero:['그림으로 만나고, 일본어로 말해요.','여행부터 실무까지. 지금 필요한 장면을 골라 읽고, 듣고, 직접 말해 보세요.'],
       trackDesc:{jlpt:'N5부터 N1까지 단계별 학습',...commonDesc,business:'메일·회의·협상과 경어'},
       readDesc:'일본어 지문을 읽고 한국어 풀이로 확인한 뒤 문제에 답해 보세요.',readHint:'먼저 일본어로 읽고, 막히는 부분에서만 풀이를 열어 보세요.',
-      search:'예: 환승, 면접, 납기',wordSearch:'일본어, 읽는 법 또는 한국어로 검색',wordHead:'하루 10개, 매일 일본어',
+      search:'예: 환승, 면접, 납기',wordSearch:'일본어, 읽는 법 또는 한국어로 검색',wordHead:'단어장',
       credits:[['studio-vocabulary-sources.html','위키낱말사전 출처 및 라이선스'],['studio-wave2-vocabulary-sources.html','국립국어원 사전 출처 및 라이선스']]},
     ko:{name:'한국어',attr:'ko',voice:'ko-KR',voiceRe:/^ko[-_]/i,trans:'영어',gloss:'영어 번역',toggle:'',
       tracks:{topik:'TOPIK',...common},levels:['1급','2급','3급','4급','5급','6급'],wordLevels:['초급','중급','고급'],dictionary:'기초 사전',
       hero:['그림으로 만나고, 한국어로 말해요.','외국인 학습자를 위한 한국어. TOPIK 1~6급부터 여행·일상·회사 생활까지 쉬운 설명과 영어 번역으로 익혀요.'],
       trackDesc:{topik:'1급부터 6급까지 단계별 학습',...commonDesc,business:'보고·회의·협상과 존댓말'},
       readDesc:'한국어 지문을 읽고 영어 번역으로 확인한 뒤 문제에 답해 보세요.',readHint:'먼저 한국어로 읽고, 막히는 부분에서만 번역을 열어 보세요.',
-      search:'예: 지하철, 회의, 병원',wordSearch:'한국어, 로마자 또는 영어 뜻으로 검색',wordHead:'하루 10개, 매일 한국어',
+      search:'예: 지하철, 회의, 병원',wordSearch:'한국어, 로마자 또는 영어 뜻으로 검색',wordHead:'단어장',
       credits:[['studio-ko-sources.html','국립국어원 한국어기초사전 출처 및 라이선스']]},
     en:{name:'영어',attr:'en',voice:'en-US',voiceRe:/^en[-_]/i,trans:'한국어',gloss:'한국어 번역',toggle:'',
       tracks:{cefr:'CEFR',...common},levels:['A1','A2','B1','B2','C1'],wordLevels:['A1','A2','B1','B2','C1'],dictionary:'빈도 단어',
       hero:['그림으로 만나고, 영어로 말해요.','CEFR A1부터 C1까지. 여행, 일상, 비즈니스, 직무 영어를 장면으로 읽고 듣고 말해 보세요.'],
       trackDesc:{cefr:'A1부터 C1까지 단계별 학습',...commonDesc},
       readDesc:'영어 지문을 읽고 한국어 번역으로 확인한 뒤 문제에 답해 보세요.',readHint:'먼저 영어로 읽고, 막히는 부분에서만 번역을 열어 보세요.',
-      search:'예: 호텔, 회의, 견적',wordSearch:'영어 단어나 한국어 뜻으로 검색',wordHead:'하루 10개, 매일 영어',
+      search:'예: 호텔, 회의, 견적',wordSearch:'영어 단어나 한국어 뜻으로 검색',wordHead:'단어장',
       levelNote:'단어 등급은 사용 빈도를 바탕으로 한 추정 등급입니다.',
       credits:[['studio-en-sources.html','영어 단어 목록 출처 및 라이선스']]},
     zh:{name:'중국어',attr:'zh-CN',voice:'zh-CN',voiceRe:/^zh[-_](CN|Hans)/i,trans:'한국어',gloss:'한국어 번역',toggle:'병음 표시',
@@ -36,7 +36,7 @@
       hero:['그림으로 만나고, 중국어로 말해요.','HSK 1급부터 6급까지. 병음과 함께 여행, 일상, 비즈니스, 직무 중국어를 익혀요.'],
       trackDesc:{hsk:'HSK 1급부터 6급까지 단계별 학습',...commonDesc},
       readDesc:'중국어 지문을 읽고 한국어 번역으로 확인한 뒤 문제에 답해 보세요.',readHint:'먼저 중국어로 읽고, 막히는 부분에서만 번역을 열어 보세요.',
-      search:'예: 지하철, 회의, 납기',wordSearch:'중국어, 병음 또는 한국어 뜻으로 검색',wordHead:'하루 10개, 매일 중국어',
+      search:'예: 지하철, 회의, 납기',wordSearch:'중국어, 병음 또는 한국어 뜻으로 검색',wordHead:'단어장',
       credits:[['studio-zh-sources.html','HSK 단어 출처 및 라이선스']]}
   };
   const langOrder=['ja','ko','en','zh'];
@@ -272,7 +272,7 @@
   }
   function nav(route){
     const toggle=lang==='ja'?'<label class="ks-ruby"><input id="ks-ruby" type="checkbox" '+(showRuby?'checked':'')+'> '+L.toggle+'</label>':lang==='zh'?'<label class="ks-ruby"><input id="ks-pinyin" type="checkbox" '+(showPinyin?'checked':'')+'> '+L.toggle+'</label>':'';
-    return langTabs(route)+'<div class="ks-nav-area">'+toggle+'<nav class="ks-tabs" aria-label="'+L.name+' 레슨 메뉴">'+[['',L.name+' 홈'],['courses','코스 탐색'],['dialogues','대화 재생'],['reading','긴 지문'],['words','매일 단어장']].map(([d,caption])=>'<a href="'+(d?href(d):'#'+lang)+'" '+((route===d||d==='courses'&&route.startsWith('lesson/'))?'aria-current="page"':'')+'>'+caption+'</a>').join('')+'</nav></div>';
+    return langTabs(route)+'<div class="ks-nav-area">'+toggle+'<nav class="ks-tabs" aria-label="'+L.name+' 레슨 메뉴">'+[['',L.name+' 홈'],['courses','장면 레슨'],['dialogues','대화 재생'],['reading','긴 지문'],['words','매일 단어장']].map(([d,caption])=>'<a href="'+(d?href(d):'#'+lang)+'" '+((route===d||d==='courses'&&route.startsWith('lesson/'))?'aria-current="page"':'')+'>'+caption+'</a>').join('')+'</nav></div>';
   }
   function wordOfDay(){
     if(lang!=='ja'&&!(packs[lang]?.words&&packs[lang]?.lessons))return '';   // the word file is large: only show it once the word page loaded it
@@ -295,7 +295,7 @@
   function coursePage(sub){
     const tr=tracks()[sub]?sub:track;
     const shown=lessons.filter(l=>(!lessonTerm||(l.title+' '+l.description).toLowerCase().includes(lessonTerm))&&(tr==='all'||l.track===tr)&&(level==='all'||l.level===level)&&(mode==='all'||(mode==='reading'?l.reading?.length:l.dialogue?.length)));
-    return featureHeading('상황별 코스',L.name+' 코스 탐색','주제와 난이도를 조합해서 나에게 맞는 레슨을 찾으세요.')+
+    return featureHeading('상황별 코스','장면 레슨','주제와 난이도를 조합해서 나에게 맞는 레슨을 찾으세요.')+
       picks([[Object.entries(tracks()),tr,'track','전체 주제','주제'],[L.levels.map(v=>[v,v]),level,'level','전체 단계','단계'],[[['reading','긴 지문'],['dialogue','대화']],mode,'mode','모든 형식','형식']])+
       '<label class="ks-search">레슨 검색<input type="search" id="ks-lesson-search" placeholder="'+safe(L.search)+'" value="'+safe(lessonTerm)+'"></label><div id="ks-lesson-results">'+lessonResults(shown)+'</div>';
   }
@@ -306,7 +306,7 @@
   function practiceList(kind){
     const reading=kind==='reading';
     const filtered=lessons.filter(l=>(dialogLevel==='all'||l.level===dialogLevel)&&(reading?l.reading?.length:l.dialogue?.length));
-    return featureHeading(reading?'천천히 읽기':'상황 속 역할극',reading?'단계별 긴 지문':'역할별 대화 재생',reading?L.readDesc:'전체 대화를 듣거나 한 역할을 맡아 직접 말해 보세요.')+
+    return featureHeading(reading?'천천히 읽기':'상황 속 역할극',reading?'긴 지문':'대화 재생',reading?L.readDesc:'전체 대화를 듣거나 한 역할을 맡아 직접 말해 보세요.')+
       filters(L.levels.map(v=>[v,v]),dialogLevel,'dialogLevel','전체 단계')+
       lessonResults(filtered,reading?'reading':'dialogue');
   }

@@ -44,10 +44,12 @@ function ensureGloss(level,g){
  const s=document.createElement("script");s.src="book-ko-"+level+"-"+g+".js?v="+(index()["ko/"+level]?.units||0);
  s.onload=()=>{loading.delete(id);render(false);};s.onerror=()=>{loading.delete(id);};document.head.appendChild(s);
 }
-/* The explanation-language picker: on the Korean home, on ko book pages and in the translation remote. */
-function glossPicker(level){
+/* The explanation-language picker: on Korean textbook pages and in the settings. It is chosen once, so practice pages
+   (which pass no level) do not repeat it. */
+function glossPicker(level,name="해설 언어"){
+ if(!level&&level!==null)return "";
  const g=glossLang(),soon=level&&!glossReady(level,g);
- return '<div class="bk-gloss"><label><span>해설 언어</span><select data-bk-gloss translate="no" data-no-i18n>'+Object.entries(GLOSS).map(([c,v])=>'<option value="'+c+'" lang="'+v.attr+'"'+(c===g?" selected":"")+'>'+v.name+'</option>').join("")+'</select></label>'+
+ return '<div class="bk-gloss"><label><span>'+name+'</span><select data-bk-gloss translate="no" data-no-i18n>'+Object.entries(GLOSS).map(([c,v])=>'<option value="'+c+'" lang="'+v.attr+'"'+(c===g?" selected":"")+'>'+v.name+'</option>').join("")+'</select></label>'+
   (soon?'<small class="bk-gloss-note">'+esc(GLOSS[g].name)+' 해설은 준비 중이라 지금은 영어로 보여 드립니다.</small>':'')+'</div>';
 }
 function setGloss(g){if(!GLOSS[g])return;state.settings.koGloss=g;persist();overlaid.clear();render(false);document.dispatchEvent(new CustomEvent("polyglot-gloss",{detail:g}));}

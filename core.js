@@ -14,7 +14,7 @@ const COURSES = {
   business: ["실무 일본어","업무 상황별 실습","견적 문의부터 납기 조율과 회신 메일까지, 거래처와 주고받는 일본어를 연습하세요."]
 };
 const NAV = [
-  ["home","home","학습 홈"],["courses","map","JLPT 커리큘럼"],["daily","chat","일상 회화"],
+  ["home","home","학습 홈"],["courses","map","JLPT 코스"],["daily","chat","일상 회화"],
   ["business","brief","실무 일본어"],["review","bookmarked","복습 노트"],["records","chart","학습 기록"]
 ];
 const PATHS = {

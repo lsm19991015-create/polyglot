@@ -10,7 +10,7 @@ function roadmap(){
 }
 function courses(c){
  if(LEVELS.includes(c))return coursePage(c);
- return pageHead("JLPT 커리큘럼","문자와 문법을 익히고, 독해와 청해를 거쳐 나만의 문장으로 표현해 보세요.")+roadmap()+
+ return pageHead("JLPT 코스","문자와 문법을 익히고, 독해와 청해를 거쳐 나만의 문장으로 표현해 보세요.")+roadmap()+
  '<section class="panel course-guide">'+titleBlock("학습 순서","각 레슨은 네 단계로 진행됩니다.")+'<div class="guide-grid">'+[["book","개념 익히기","핵심 문형과 새 어휘를 익힙니다."],["headphones","예문 연습","문장을 듣고 뜻과 쓰임을 살핍니다."],["target","확인 문제","선택지를 고르고 해설을 확인합니다."],["pen","직접 표현","배운 내용을 사용해 과제를 완성합니다."]].map(x=>'<div>'+ic(x[0],24)+'<b>'+x[1]+'</b><p>'+x[2]+'</p></div>').join("")+'</div></section>'+
  '<p class="foot-note">급수별 목표는 <a href="https://www.jlpt.jp/e/about/levelsummary.html" target="_blank" rel="noopener">JLPT 공식 수준 안내 ↗</a>를 참고했습니다. 회화와 작문은 폴리글롯의 별도 실습입니다.</p>';
 }

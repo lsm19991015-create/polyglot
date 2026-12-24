@@ -4806,7 +4806,6 @@ globalThis.POLYGLOT_I18N={
 "기기의 음량과 무음 모드를 먼저 확인하세요. 그래도 안 들리면 기기 설정에서 배우는 언어의 음성을 추가해 주세요.": {"en": "Check the volume and silent mode first. If there is still no sound, add a voice for the language in your device settings.", "ja": "まず音量とマナーモードを確認してください。それでも聞こえなければ、端末の設定で学ぶ言語の音声を追加してください。", "zh": "请先检查音量和静音模式。如果仍然听不到，请在设备设置中添加所学语言的语音。"},
 "듣기 설정": {"en": "Sound settings", "ja": "音声の設定", "zh": "声音设置"},
 "화면 언어나 글자 크기를 바꾸고 싶습니다.": {"en": "I want to change the display language or text size.", "ja": "表示言語や文字の大きさを変えたいです。", "zh": "我想更改界面语言或字号。"},
-"설정에서 화면 언어와 화면 모드를 바꾸고, 화면 꾸미기에서 글꼴과 글자 크기를 고를 수 있습니다.": {"en": "Change the display language and theme in Settings, and the font and text size under Appearance.", "ja": "設定で表示言語と画面モードを変え、画面のカスタマイズで書体と文字の大きさを選べます。", "zh": "可以在设置中更改界面语言和显示模式，在界面装饰中选择字体和字号。"},
 "설정 열기": {"en": "Open settings", "ja": "設定を開く", "zh": "打开设置"},
 "날마다 알림을 받고 싶습니다.": {"en": "I want a daily reminder.", "ja": "毎日お知らせを受け取りたいです。", "zh": "我想每天收到提醒。"},
 "설정의 학습 알림에서 시각을 정하세요. 캘린더에 넣으면 모든 기기에서 알려 줍니다.": {"en": "Set a time under Study reminder in Settings. A calendar entry works on every device.", "ja": "設定の学習リマインダーで時刻を決めてください。カレンダーに入れるとどの端末でも知らせます。", "zh": "在设置的学习提醒中选择时间。加入日历后，所有设备都会提醒你。"},
@@ -5062,4 +5061,6 @@ globalThis.POLYGLOT_I18N={
 "가입 신청한 순": {"en": "By date of request", "ja": "申請順", "zh": "按申请时间"},
 "합격까지 {0}점": {"en": "{0} points short of passing", "ja": "合格まであと{0}点", "zh": "距离合格还差{0}分"},
 "틀린 문제 복습하기": {"en": "Review the ones you missed", "ja": "間違えた問題を復習する", "zh": "复习做错的题"},
+"한국어 해설 언어": {"en": "Korean lessons explained in", "ja": "韓国語の解説の言語", "zh": "韩语讲解语言"},
+"설정에서 화면 언어와 한국어 해설 언어, 화면 모드를 바꾸고, 화면 꾸미기에서 글꼴과 글자 크기를 고를 수 있습니다.": {"en": "In the settings you can change the screen language, the language Korean lessons are explained in and light or dark mode, and under appearance the typeface and text size.", "ja": "設定で画面の言語、韓国語の解説の言語、画面モードを変え、画面のデザインで書体と文字の大きさを選べます。", "zh": "在设置中可以更改界面语言、韩语讲解语言和显示模式，在外观设置中可以选择字体和字号。"},
 };

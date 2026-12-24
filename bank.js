@@ -184,7 +184,7 @@ function round(lang,level,type,wrong){
  const body=run.gs.map(g=>{const from=no,done=g.items.every((_,i)=>run.a[from+i]!=null);
   return (g.text?'<li class="bk-passage-box bank-text"'+NT(lang)+'>'+(g.text.title?'<h3 class="bk-rtitle" lang="'+ATTR[lang]+'">'+esc(g.text.title)+'</h3>':'')+'<div class="bk-passage">'+g.text.t.split(/\n+/).map(p=>'<p lang="'+ATTR[lang]+'">'+esc(p)+'</p>').join("")+'</div>'+
    (done&&g.text.k?'<details class="bk-trans"><summary>해석 보기</summary>'+g.text.k.split(/\n+/).map(p=>'<p'+glossAttr(lang)+' translate="yes">'+esc(p)+'</p>').join("")+'</details>':'')+'</li>':'')+g.items.map(it=>question(lang,level,g,it,++no,run)).join("");}).join("");
- return pageHead(title,wrong?"전에 틀린 문제만 다시 풉니다.":TYPES[lang].find(t=>t[0]===type)[2])+(lang==="ko"?B().glossPicker(level):"")+
+ return pageHead(title,wrong?"전에 틀린 문제만 다시 풉니다.":TYPES[lang].find(t=>t[0]===type)[2])+""+
   '<section class="panel bk-sec bk-quiz"><div class="bk-sec-head"><h2>'+ic("pen",18)+S(wrong?"틀린 문제":"문제")+'</h2><span class="bk-score">'+(end?right+' / '+items.length+'점':count+' / '+items.length+' 풀이')+'</span></div><ol class="bk-qs">'+body+'</ol>'+
   (end?'<div class="bk-result"><b>'+items.length+'문제 중 '+right+'개를 맞혔습니다.</b><span class="bank-end"><a class="btn" href="#bank/'+lang+'/'+level+'">유형 목록</a><button type="button" class="btn primary" data-bank-next="'+attr(key)+'">'+S(wrong?"남은 틀린 문제 풀기":"다음 문제 풀기")+ic("arrow",15)+'</button></span></div>':'')+'</section>';
 }
