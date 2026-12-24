@@ -54,4 +54,8 @@ globalThis.PolyglotPacks={ready:r=>wants(r).every(isOn),need:r=>load(wants(r)),h
 /* The program for signing in: account.js loads it. Someone who is not known on this device waits for it, so it starts now. */
 try{if(!localStorage.getItem("polyglot-me"))document.write(["app","auth","firestore"].map(x=>'<link rel="preload" as="script" href="vendor/firebase-'+x+'-compat.js">').join(""));}catch{}
 for(const f of first.flatMap(k=>PACKS[k])){files[f]=new Promise((ok,no)=>{wait[f]=[ok,no];});files[f].catch(()=>{});document.write('<script src="'+f+'.js" defer onload="PolyglotPacks.ran(\''+f+'\')" onerror="PolyglotPacks.failed(\''+f+'\')"><\/script>');}
+/* The lists of the Japanese and Chinese typefaces (60 KB): at once where that language is studied or shown, else after the page. */
+{const F={ja:"assets/fonts/pretendard-jp/pretendardvariable-jp-dynamic-subset.css",zh:"assets/fonts/noto-sans-sc/noto-sans-sc.css"},now=[ui,langOf(clean(location.hash))||saved];
+ const add=c=>{const l=document.createElement("link");l.rel="stylesheet";l.href=F[c];document.head.insertBefore(l,document.querySelector('link[href="fonts.css"]'));};
+ for(const c of ["ja","zh"])if(now.includes(c))document.write('<link rel="stylesheet" href="'+F[c]+'" media="print" onload="this.media=\'all\'">');else addEventListener("load",()=>setTimeout(add,1500,c));}
 })();
