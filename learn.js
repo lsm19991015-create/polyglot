@@ -111,8 +111,11 @@ function review(tab){globalThis.KotobaLang?.mend?.();
 const BATCH=20,inBatches=n=>n>BATCH+5;
 function reviewStart(some){globalThis.KotobaLang?.mend?.();
  let keys=some||Object.keys(state.cards).filter(k=>state.cards[k].due<=todayKey());if(!keys.length)return;
- if(!some&&inBatches(keys.length))keys=keys.sort((a,b)=>state.cards[a].due<state.cards[b].due?-1:state.cards[a].due>state.cards[b].due?1:0).slice(0,BATCH);
+ /* The language being studied comes first, then the others one after the other: no switching from card to card. */
+ const now=currentLang(currentRoute),rank=k=>{const c=cardLang(state.cards[k]);return c===now?-1:LANG_CODES.indexOf(c);};
+ if(!some&&inBatches(keys.length))keys=keys.sort((a,b)=>rank(a)-rank(b)||(state.cards[a].due<state.cards[b].due?-1:state.cards[a].due>state.cards[b].due?1:0)).slice(0,BATCH);
  for(let i=keys.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[keys[i],keys[j]]=[keys[j],keys[i]];}
+ keys.sort((a,b)=>rank(a)-rank(b));
  reviewRun={keys,total:keys.length,index:0,show:false,missed:new Set(),known:0};render();
 }
 /* again: back to the first stage, due tomorrow, and shown once more at the end of this session.
