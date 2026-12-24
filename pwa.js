@@ -90,12 +90,17 @@ function page(){
  findRelease();
  const d=device(),kind=d.kind!=="desktop"?d.kind:/Mac/.test(navigator.userAgent)?"mac":"windows";
  const list=[...PROGRAMS].sort((a,b)=>(b[0]===kind)-(a[0]===kind));
+ const row=([k,i,t,sub,all,note])=>{const files=all.filter(([f])=>fileUrl(f)),wait=all.length&&!files.length;return '<article class="ap-row'+(k===kind?" here":"")+'"><span class="ap-icon">'+ic(i,22)+'</span><div class="grow"><h2>'+t+(k===kind?' <span class="tag">지금 이 기기</span>':'')+'</h2><small>'+sub+'</small>'+(k==="ios"?iosSteps({...d,browser:"safari"}):'<p>'+(wait?"프로그램 파일은 준비 중입니다. 지금은 아래 방법으로 브라우저에서 설치하면 똑같이 창으로 쓸 수 있습니다.":note)+'</p>')+'</div>'+(files.length?'<div class="ap-get">'+files.map(([f,l])=>'<a class="btn'+(k===kind?" primary":"")+'" href="'+fileUrl(f)+'"'+(LOCAL[f]?" download":"")+'>'+ic("download",16)+'<span>'+l+'</span></a>').join("")+'</div>':'')+'</article>';};
+ const card=([k,i,t,sub,fn])=>'<article class="dl-card"><div class="dl-card-head"><span class="dl-icon">'+ic(i,22)+'</span><div><h2>'+t+'</h2><small>'+sub+'</small></div></div>'+fn(k===d.kind?d:{...d,browser:k==="ios"?"safari":"chrome",mac:false})+'</article>';
+ const here=list.find(x=>x[0]===kind&&(!x[4].length||x[4].some(([f])=>fileUrl(f))));
  const cards=[...CARDS].sort((a,b)=>(a[0]===d.kind?-1:0)-(b[0]===d.kind?-1:0));
  return pageHead("앱 설치","설치해도 로그인과 학습 기록은 그대로 이어집니다.")+(d.inapp?hero(d):"")+
-  '<section class="panel ap-list">'+list.map(([k,i,t,sub,all,note])=>{const files=all.filter(([f])=>fileUrl(f)),wait=all.length&&!files.length;return '<article class="ap-row'+(k===kind?" here":"")+'"><span class="ap-icon">'+ic(i,22)+'</span><div class="grow"><h2>'+t+(k===kind?' <span class="tag">지금 이 기기</span>':'')+'</h2><small>'+sub+'</small>'+(k==="ios"?iosSteps({...d,browser:"safari"}):'<p>'+(wait?"프로그램 파일은 준비 중입니다. 지금은 아래 방법으로 브라우저에서 설치하면 똑같이 창으로 쓸 수 있습니다.":note)+'</p>')+'</div>'+(files.length?'<div class="ap-get">'+files.map(([f,l])=>'<a class="btn'+(k===kind?" primary":"")+'" href="'+fileUrl(f)+'"'+(LOCAL[f]?" download":"")+'>'+ic("download",16)+'<span>'+l+'</span></a>').join("")+'</div>':'')+'</article>';}).join("")+'</section>'+
-  '<details class="panel ap-more"'+(d.kind==="desktop"&&!released?.has("Polyglot-Windows-Setup.exe")?" open":"")+'><summary>'+ic("info",17)+'<b>파일 없이 브라우저에서 바로 설치하기</b>'+ic("down",16)+'</summary><div>'+(d.inapp?"":hero(d))+incognito(d)+
-  '<section class="dl-grid">'+cards.map(([k,i,t,sub,fn])=>'<article class="dl-card"><div class="dl-card-head"><span class="dl-icon">'+ic(i,22)+'</span><div><h2>'+t+'</h2><small>'+sub+'</small></div></div>'+fn(k===d.kind?d:{...d,browser:k==="ios"?"safari":"chrome",mac:false})+'</article>').join("")+'</section></div></details>'+
-  '<p class="ap-share"><span>학생에게는 이 주소를 보내세요.</span> <code class="dl-url">'+esc(appUrl()+"#download")+'</code><button class="btn" data-dl="copy">'+ic("bookmark",16)+'<span>주소 복사</span></button></p>';
+  /* This device first and alone; the others are a tap away. Where its program file is not ready yet, installing from the browser takes its place. */
+  (here?'<section class="panel ap-list">'+row(here)+'</section>':d.inapp?"":hero(d)+incognito(d)+'<section class="dl-grid one">'+cards.filter(x=>x[0]===d.kind).map(card).join("")+'</section>')+
+  '<details class="panel ap-more"><summary>'+ic("monitor",17)+'<b>다른 기기에 설치하기</b>'+ic("down",16)+'</summary><div class="ap-list">'+list.filter(x=>x[0]!==kind).map(row).join("")+'</div></details>'+
+  '<details class="panel ap-more"><summary>'+ic("info",17)+'<b>파일 없이 브라우저에서 바로 설치하기</b>'+ic("down",16)+'</summary><div>'+(d.inapp||!here?"":hero(d)+incognito(d))+
+  '<section class="dl-grid">'+cards.filter(x=>here||x[0]!==d.kind).map(card).join("")+'</section></div></details>'+
+  (["owner","teacher"].includes(viewer?.role)?'<p class="ap-share"><span>학생에게는 이 주소를 보내세요.</span> <code class="dl-url">'+esc(appUrl()+"#download")+'</code><button class="btn" data-dl="copy">'+ic("bookmark",16)+'<span>주소 복사</span></button></p>':'');
 }
 document.addEventListener("click",async e=>{
  const b=e.target.closest("[data-dl]");if(!b)return;

@@ -5046,4 +5046,5 @@ globalThis.POLYGLOT_I18N={
 "단어로 돌아가기": {"en": "Back to the words", "ja": "単語に戻る", "zh": "返回单词"},
 "복습 노트 열기": {"en": "Open review notes", "ja": "復習ノートを開く", "zh": "打开复习本"},
 "결과 보기 →": {"en": "See the result →", "ja": "結果を見る →", "zh": "查看结果 →"},
+"다른 기기에 설치하기": {"en": "Install on another device", "ja": "他の端末にインストールする", "zh": "在其他设备上安装"},
 };

@@ -349,3 +349,4 @@ body:has(.cheer) #status{bottom:calc(210px + var(--safe))}
 .ks-quiz-end ul{margin:12px 0 18px;padding:0;list-style:none}.ks-quiz-end li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0;border-top:1px solid var(--line)}.ks-quiz-end li b{font-size:1.1rem}.ks-quiz-end li span{color:var(--muted);text-align:right}
 #kotoba-studio a.btn.primary{color:#fff}#kotoba-studio .ks-vocab-quiz{margin-top:14px}
 .ks-quiz-end .btn{min-height:44px;font-size:15px}
+.dl-grid.one{grid-template-columns:minmax(0,1fr);margin-top:14px}
