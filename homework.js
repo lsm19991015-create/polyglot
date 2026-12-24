@@ -37,10 +37,14 @@ function progress(route,at,st){
  /* The idiom quiz is the same page every time, so only one taken since that day counts, with the best score of its last day. */
  if(PLUS.includes(k)){const r=st.plus?.[route],s=k==="idiom"?r?.b??r?.s:r?.s;return r&&(k!=="idiom"||r.d>=at)?{done:true,pct:s,text:s+"%",d:r.d}:{done:false};}
  /* A writing task is done when the text was sent to the teacher (fix.js). It has no score. */
- if(k==="write"){const s=st.sent?.[lang+"/"+no],d=s&&todayKey(new Date(s.at));return s&&d>=at?{done:true,pct:null,text:T8("보냄"),d}:{done:false};}
+ if(k==="write"){const s=st.sent?.[lang+"/"+no],d=s&&dayOf(s.at,zone(st));return s&&d>=at?{done:true,pct:null,text:T8("보냄"),d}:{done:false};}
  const r=st.drill?.[route];return r&&(k!=="bank"||r.d>=at)?{done:true,pct:r.s,text:r.s+"%",d:r.d}:{done:false};
 }
-const status=(h,st)=>{const p=h.items.map(i=>progress(i,h.at,st)),done=p.filter(x=>x.done).length,scored=p.filter(x=>x.done&&x.pct!=null);return {p,done,all:h.items.length,avg:scored.length?Math.round(scored.reduce((n,x)=>n+x.pct,0)/scored.length):null,late:done<h.items.length&&h.due&&h.due<todayKey()};};
+/* The day homework was given, as the learner's own calendar had it: a teacher in Seoul is often a day ahead of a learner
+   abroad. The time is in the homework's id (give), the learner's time zone in their settings (core.js, activity). */
+const zone=st=>st===state?new Date().getTimezoneOffset():st.settings?.tz??new Date().getTimezoneOffset(),dayOf=(t,off)=>new Date(t-off*6e4).toISOString().slice(0,10);
+const givenOn=(h,st)=>{const t=parseInt(String(h.id||"").slice(0,8),36);return String(h.id).length>9&&t>17e11&&t<4e12?dayOf(t,zone(st)):h.at;};
+const status=(h,st)=>{const from=givenOn(h,st),p=h.items.map(i=>progress(i,from,st)),done=p.filter(x=>x.done).length,scored=p.filter(x=>x.done&&x.pct!=null);return {p,done,all:h.items.length,avg:scored.length?Math.round(scored.reduce((n,x)=>n+x.pct,0)/scored.length):null,late:done<h.items.length&&h.due&&h.due<todayKey()};};
 /* Homework still to do, for the menu and the home page. */
 const open=()=>viewer.role==="member"?list(viewer.homework).filter(h=>{const s=status(h,state);return s.done<s.all;}):[];
 
@@ -52,7 +56,7 @@ function dueText(h,s){
 }
 function card(h,st,links){
  const s=status(h,st);
- return '<section class="panel hw-card'+(s.done===s.all?" done":"")+'"><header><div><h2>'+S("숙제 "+h.items.length+"개")+'</h2><p class="muted">'+S("낸 날")+' '+esc(h.at)+(h.due?' · '+S("기한")+' '+esc(h.due):'')+'</p></div>'+dueText(h,s)+'</header>'+(h.note?'<p class="hw-note" translate="no">'+esc(h.note)+'</p>':'')+
+ return '<section class="panel hw-card'+(s.done===s.all?" done":"")+'"><header><div><h2>'+S("숙제 "+h.items.length+"개")+'</h2><p class="muted">'+S("낸 날")+' '+esc(givenOn(h,st))+(h.due?' · '+S("기한")+' '+esc(h.due):'')+'</p></div>'+dueText(h,s)+'</header>'+(h.note?'<p class="hw-note" translate="no">'+esc(h.note)+'</p>':'')+
   '<div class="bar"><i style="width:'+Math.round(100*s.done/s.all)+'%"></i></div><ul class="hw-items">'+h.items.map((r,i)=>{const n=itemName(r),x=s.p[i],inner='<span class="row-num'+(x.done?" finished":"")+'">'+(x.done?ic("check",15):i+1)+'</span><span class="grow"><b>'+S(n.name)+' · '+S(n.part)+'</b><small>'+S(n.lang)+(n.kind?' · '+S(n.kind):'')+(x.done?' · '+esc(x.d):'')+'</small></span>'+(x.done?'<em class="hw-score">'+esc(x.text)+'</em>':links?'<span class="btn">'+S("하러 가기")+'</span>':'<em class="hw-score none">'+S("안 함")+'</em>');
    return '<li>'+(links?'<a href="#'+attr(r)+'">'+inner+'</a>':'<div>'+inner+'</div>')+'</li>';}).join("")+'</ul>'+(links&&h.due&&s.done<s.all&&h.due>=todayKey()?'<button type="button" class="text-link hw-cal" data-rm-hw="'+attr(h.id)+'">'+ic("clock",14)+'<span>마감을 캘린더에 넣기</span></button>':'')+'</section>';
 }

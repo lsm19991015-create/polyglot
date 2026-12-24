@@ -91,7 +91,7 @@ function toast(message,undo){
  if(undo){const b=document.createElement("button");b.type="button";b.textContent="되돌리기";b.onclick=()=>{hide();undo();};s.append(b);}
  s.classList.add("show");toastAt=Date.now();clearTimeout(toastTimer);toastTimer=setTimeout(hide,undo?6000:3000);
 }
-function activity(){const day=todayKey();state.activity[day]=(state.activity[day]||0)+1;persist();
+function activity(){const day=todayKey(),tz=new Date().getTimezoneOffset();if(state.settings.tz!==tz)state.settings.tz=tz;state.activity[day]=(state.activity[day]||0)+1;persist();
  /* After the answer itself is saved: a new badge may be due (learn.js). */
  setTimeout(()=>checkBadges(),60);}
 function go(route){if(location.hash==="#"+route){render();}else{location.hash=route;}}
