@@ -45,7 +45,8 @@ function menuPlace(route){
 }
 function langPick(code){
  const m=LMETA[code],glyph=x=>'<i class="lc-glyph" lang="'+x.attr+'" style="--lang-color:'+x.color+'" aria-hidden="true">'+esc(x.glyph)+'</i>';
- return '<details class="lang-pick"><summary aria-label="학습 언어 바꾸기">'+glyph(m)+'<b>'+esc(m.name)+'</b>'+ic("down",15)+'</summary><div>'+LANG_CODES.map(c=>'<a href="#'+c+'"'+(c===code?' aria-current="true"':'')+'>'+glyph(LMETA[c])+'<span>'+esc(LMETA[c].name)+'</span>'+(c===code?ic("check",15):'')+'</a>').join("")+'</div></details>';
+ const none=!LANG_CODES.includes(state.settings.lang)&&currentRoute==="home";/* no language chosen yet */
+ return '<details class="lang-pick"><summary aria-label="학습 언어 바꾸기">'+(none?'<i class="lc-glyph" style="--lang-color:var(--muted)" aria-hidden="true">A</i><b>'+esc("언어 선택")+'</b>':glyph(m)+'<b>'+esc(m.name)+'</b>')+ic("down",15)+'</summary><div>'+LANG_CODES.map(c=>'<a href="#'+c+'"'+(c===code&&!none?' aria-current="true"':'')+'>'+glyph(LMETA[c])+'<span>'+esc(LMETA[c].name)+'</span>'+(c===code&&!none?ic("check",15):'')+'</a>').join("")+'</div></details>';
 }
 
 /* Combined progress of one language. */

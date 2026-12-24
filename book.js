@@ -241,7 +241,8 @@ function nextHref(lang,level,bk,no){const list=bk.outline.flatMap((o,i)=>(i+1)%1
 function stepFoot(at,lecture,next){
  const all=(lecture?["lecture"]:[]).concat(STEPS),i=all.indexOf(at),last=i===all.length-1,no=next.split("/")[3];
  return (i?'<button type="button" class="btn" data-bk-jump="bk-'+all[i-1]+'">'+ic("left",16)+'<span>'+STEP_NAME[all[i-1]]+'</span></button>':'<span></span>')+'<span class="study-count">'+(i+1)+' / '+all.length+'</span>'+
- (last?'<a class="btn primary" href="#'+attr(next)+'"><span>'+(no?(no[0]==="r"?"복습 "+no.slice(1):no+"과"):"목차")+'</span>'+ic("arrow",16)+'</a>':'<button type="button" class="btn primary" data-bk-jump="bk-'+all[i+1]+'"><span>'+STEP_NAME[all[i+1]]+'</span>'+ic("arrow",16)+'</button>');
+ /* The next unit stands out once the questions of this one are done. */
+ (last?'<a class="btn'+(store()[unitStep.key]?' primary':'')+'" href="#'+attr(next)+'"><span>'+(no?(no[0]==="r"?"복습 "+no.slice(1):no+"과"):"목차")+'</span>'+ic("arrow",16)+'</a>':'<button type="button" class="btn primary" data-bk-jump="bk-'+all[i+1]+'"><span>'+STEP_NAME[all[i+1]]+'</span>'+ic("arrow",16)+'</button>');
 }
 /* Shows one step of the open unit; false when the page has no such step. */
 function step(id){
