@@ -38,6 +38,8 @@ const tabs=(kind,lang,all,cur)=>'<div class="tabbar tl-tabs" role="navigation" a
 const locked=lang=>'<section class="panel empty-panel"><h2>'+S("이 레벨은 아직 잠겨 있습니다")+'</h2><p>지금 레벨을 마치거나 레벨 테스트에 합격하면 열립니다.</p><a class="btn" href="#book/'+lang+'">교재 보기</a></section>';
 const rec=(kind,lang,id)=>store()[kind+"/"+lang+"/"+id];
 function keep(kind,lang,id,s,more={}){const k=kind+"/"+lang+"/"+id,o=store()[k]||{};store()[k]={...o,...more,s:Math.max(o.s||0,s),d:todayKey()};activity();}
+/* b: the best score of the last day, for homework that only counts from the day it was given (homework.js). */
+const today=(kind,lang,id,s)=>{const o=rec(kind,lang,id);return {b:o?.d===todayKey()?Math.max(o.b??0,s):s};};
 const row=(href,done,no,title,sub,side="")=>'<a class="lesson-row" href="#'+href+'"><span class="row-num'+(done?" finished":"")+'">'+(done?ic("check",16):no)+'</span><span class="grow"><b>'+title+'</b><small>'+sub+'</small></span>'+side+ic("chev",16)+'</a>';
 const picker=lang=>lang==="ko"&&B().glossPicker?B().glossPicker(""):"";
 /* ---------- questions with choices ---------- */
@@ -179,5 +181,5 @@ document.addEventListener("input",e=>{
  const t=e.target.value;draft(c.lang,c.x,t);document.querySelector("#pl-n").textContent=count(c.lang,t);const l=document.querySelector("#pl-checks");if(l)l.innerHTML=checkList(c.lang,c.x,t);const s=document.querySelector("#pl-sheet");if(s)s.innerHTML=paper(c.lang,t);
 });
 document.addEventListener("change",e=>{const i=e.target.dataset?.plSelf;if(i==null)return;const c=now();if(!c)return;const k="write/"+c.lang+"/"+c.x.id,o=store()[k]||(store()[k]={}),a=[...(o.c||"000").padEnd(3,"0")];a[i]=e.target.checked?"1":"0";o.c=a.join("");persist();});
-globalThis.PolyglotPlus={page,has:k=>!!KINDS[k],of:has,kinds:KINDS,quiz,ans,keep,rec,row,now};
+globalThis.PolyglotPlus={page,has:k=>!!KINDS[k],of:has,kinds:KINDS,quiz,ans,keep,today,rec,row,now};
 })();
