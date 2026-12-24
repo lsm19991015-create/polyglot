@@ -24,7 +24,7 @@ function today(lang,d=new Date()){
 }
 const art=(lang,n)=>"hero-"+lang+(n===1?"":"-"+n);
 /* ---------- words ---------- */
-const DATA={};let failed="";
+const DATA={};let failed="";document.addEventListener("polyglot:retry",()=>{failed="";});
 function load(lang){
  if(DATA[lang])return;DATA[lang]="…";failed="";
  fetch("views/"+lang+".json").then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{DATA[lang]=d;},e=>{console.warn(e);delete DATA[lang];failed=lang;}).then(()=>{if(location.hash.startsWith("#view/"+lang))render(false);});
@@ -80,7 +80,7 @@ function choose(i){
 document.addEventListener("click",e=>{
  if(!location.hash.startsWith("#view/"))return;const t=e.target,p=t.closest?.("[data-vw]"),s=t.closest?.("[data-vw-say]"),d=t.closest?.("[data-vw-do]")?.dataset.vwDo;
  if(p){choose(Number(p.dataset.vw));return;}if(s){say(at.lang,s.dataset.vwSay);return;}if(!d)return;const sc=DATA[at.lang]?.[at.n];
- if(d==="load"){render(false);return;}
+ if(d==="load"){failed="";render(false);return;}
  if(d==="game"){game={q:mix(sc.w.map((_,i)=>i)),i:0,miss:[],wrong:-1};at.w=-1;paint();say(at.lang,sc.w[game.q[0]][2]);}
  if(d==="stop"||d==="look"){game=null;stopSpeech();paint();}
  if(d==="save"){for(const i of game.miss){const w=sc.w[i],k=wordKeyOf(w[2],at.lang);if(!state.cards[k])state.cards[k]={type:"word",front:w[2],reading:w[3],back:mine(w[4]),stage:0,due:todayKey(),...(at.lang!=="ja"?{lang:at.lang}:{})};}persist();paint();toast(T8("복습 노트에 담았습니다."));}

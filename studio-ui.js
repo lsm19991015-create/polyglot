@@ -68,6 +68,7 @@
   }
   function wordsOf(code){return code==='ja'?(JA_WORDS.every(f=>loading.get(f)==='done')?globalThis.KotobaVocabulary||NO_WORDS:NO_WORDS):(parseWords(code)||[]);}
   const loading=new Map();
+  document.addEventListener('polyglot:retry',()=>{for(const [f,s] of loading)if(s==='error')loading.delete(f);});
   function load(file){
     if(loading.has(file))return loading.get(file);
     const s=document.createElement('script');s.src=file;s.async=false;
@@ -485,7 +486,7 @@
       '<label class="ks-search">단어 검색<input id="ks-word-search" type="search" placeholder="'+safe(L.wordSearch)+'" value="'+safe(term)+'"></label><div id="ks-word-results">'+wordResults()+'</div><p class="ks-vocab-credit">'+L.credits.map(([u,t])=>'<a href="'+u+'" target="_blank" rel="noopener">'+safe(t)+'</a>').join(' · ')+'</p>';
   }
   function loadingPanel(state){
-    return '<section class="ks-panel ks-loading" role="status">'+(state==='error'?'<p>'+L.name+' 자료를 불러오지 못했어요. 연결을 확인한 뒤 <a href="'+href('')+'">다시 열어</a> 주세요.</p>':'<p>'+L.name+' 자료를 불러오는 중이에요…</p>')+'</section>';
+    return '<section class="ks-panel ks-loading" role="status">'+(state==='error'?'<p>아직 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.</p><button type="button" class="btn" data-do="retry">다시 시도</button>':'<p>'+L.name+' 자료를 불러오는 중이에요…</p>')+'</section>';
   }
   function parse(){
     const path=location.hash.replace(/^#\/?/,'');

@@ -14,6 +14,7 @@ const say=v=>v&&typeof v==="object"&&!Array.isArray(v)?v[ui()]||v.en:v;
 const B=()=>globalThis.PolyglotBook,L=()=>globalThis.PolyglotLock,name=(lang,l)=>EXAM[lang]+B().label(lang,l);
 const H=(t,sub)=>'<header class="page-head"><div><h1>'+t+'</h1><p>'+sub+'</p></div></header>';
 const DATA={};let failed="",run=null,shown=null;
+document.addEventListener("polyglot:retry",()=>{failed="";});
 function load(lang){
  if(DATA[lang])return;DATA[lang]="…";failed="";
  fetch("place/"+lang+".json").then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{DATA[lang]=d;},e=>{console.warn(e);delete DATA[lang];failed=lang;}).then(()=>{if(location.hash==="#place/"+lang)render(false);});

@@ -9,6 +9,19 @@ function sidebar(route=""){
  return '<aside id="sidebar" class="sidebar" aria-label="주 메뉴">'+langPick(code)+'<nav>'+mainMenu(code).map(nav).join("")+'</nav><div class="side-foot">'+(admin?nav(admin)+(globalThis.PolyglotHomework?nav(["homework","homework","pen","숙제 관리"]):''):globalThis.PolyglotHomework?.any()?nav(["homework","homework","pen","숙제"]):'')+(globalThis.PolyglotApp?.inProgram()?'':nav(["download","download","download","앱 설치"]))+
  nav(["help","help","info","사용 방법"])+'<button type="button" class="nav-item" data-do="search">'+ic("search",19)+'<span>검색</span><kbd aria-hidden="true">Ctrl K</kbd></button><button type="button" class="nav-item" data-do="settings">'+ic("settings",19)+'<span>설정</span></button></div></aside>';
 }
+/* A page still waiting for its material after a while (or at once without a connection) says so and offers to try again;
+   when the connection is back it tries by itself. */
+let waitTimer=0,waitFor=null,waitOn=["",0];
+function watchWait(content){
+ clearTimeout(waitTimer);waitFor=null;if(!content.includes("불러오는 중")){waitOn=["",0];return;}
+ if(waitOn[0]!==currentRoute)waitOn=[currentRoute,Date.now()];
+ const at=currentRoute,el=[...document.querySelectorAll("#main :is(h1,h2,p,span)")].find(e=>e.textContent.includes("불러오는 중"));if(!el)return;waitFor=el;
+ waitTimer=setTimeout(()=>{if(currentRoute!==at||!el.isConnected||document.querySelector(".wait-more"))return;
+  const n=document.createElement("section");n.className="panel wait-more";n.setAttribute("role","status");n.innerHTML='<p>아직 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.</p><button type="button" class="btn" data-do="retry">다시 시도</button>';document.querySelector("#main").append(n);},Math.max(50,waitOn[1]+(navigator.onLine?8000:1500)-Date.now()));
+}
+/* "polyglot:retry": whoever noted a failed download forgets it, so the page asks for it again. */
+const retry=()=>{packsTried="";waitOn=["",0];document.dispatchEvent(new Event("polyglot:retry"));render(false);};
+addEventListener("online",()=>setTimeout(()=>{if(waitFor?.isConnected||document.querySelector("#main [data-do=retry],#main [data-pl=load],#main [data-vw-do=load]"))retry();},300));
 function render(scroll=true){
  if(!viewer)return;
  const route=(location.hash.slice(1)||"home").replace(/^\//,""),[page,a,b,c]=route.split("/");
@@ -65,6 +78,7 @@ function render(scroll=true){
  const study=lockPage?null:studyOf(route);
  if(study)document.querySelector(".cheer")?.remove();/* studying begins: the badge card makes room */
  document.querySelector("#layout").innerHTML=study?'<div class="main-shell study-shell">'+(reviewRun?'':studyBar(study)+'<div class="spd-pop" id="spd-pop" hidden>'+speedControl()+'</div>')+'<main id="main" tabindex="-1"'+(scroll?' class="enter"':'')+'>'+content+'</main></div>':sidebar(route)+'<button class="scrim" data-do="menu" aria-label="메뉴 닫기"></button><div class="main-shell">'+(globalThis.PolyglotLook?.ornament(route)||"")+'<div class="mobile-bar">'+langPick(currentLang(route))+'<button class="bar-icon" data-do="search" aria-label="검색">'+ic("search",21)+'</button><button class="bar-icon" data-do="settings" aria-label="설정">'+ic("settings",21)+'</button></div><main id="main" tabindex="-1"'+(scroll?' class="enter"':'')+'>'+content+'</main></div>'+tabbar(route);
+ watchWait(content);
  if(!scroll&&chartOpen&&document.querySelector("#kana-chart"))document.querySelector("#kana-chart").open=true;
  if(scroll){window.scrollTo(0,0);}else{window.scrollTo(0,prev);}
  if(page==="studio"&&!lockPage)globalThis.KotobaStudio?.render();
@@ -181,6 +195,7 @@ function handleAction(act){
  if(act==="search"){if(document.querySelector(".sidebar.open"))handleAction("menu");openSearch();}
  if(act==="settings")settings();if(act==="advance")advance();if(act==="finish")finishLesson();
  if(act==="sample"){const s=session(currentKey);if(s.draft.trim()){s.seen=true;persist();render(false);}}
+ if(act==="retry")retry();
  if(act==="review-start")reviewStart();
  if(act==="review-more"){reviewLimit+=40;render(false);}
  if(act==="review-end"){reviewRun=null;render();}

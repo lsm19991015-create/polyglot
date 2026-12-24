@@ -9,6 +9,8 @@
 const ATTR={ja:"ja",ko:"ko",en:"en",zh:"zh-CN"},S=t=>'<span>'+esc(t)+'</span>',B=()=>globalThis.PolyglotBook,P=()=>globalThis.PolyglotPlus;
 const T=(lang,t,cls="")=>'<span lang="'+ATTR[lang]+'" translate="no" data-no-furi'+(cls?' class="'+cls+'"':'')+'>'+esc(t)+'</span>';
 const T8=x=>globalThis.PolyglotI18n?.tr(x)??x;
+/* asked again: a download that failed a moment ago is tried at once */
+document.addEventListener("polyglot:retry",()=>{for(const k in busy)if(!DATA[k])delete busy[k];});
 const wait='<section class="panel"><p class="empty-small">자료를 불러오는 중입니다…</p></section>';
 const DATA={},busy={};
 /* A JSON file of the site; null while it is on its way. */
