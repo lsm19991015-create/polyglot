@@ -229,7 +229,7 @@ function wordsPage(lang,level,scope,mode){
  if(MODES[mode]){const key=[lang,lv,scope,mode].join("/");if(!wrun||wrun.key!==key)startWords(lang,lv,scope,mode,list,wordsOf(bk,"all"));return h+wordStep();}
  wrun=null;const weak=list.filter(x=>vocab()[lang+"/"+lv+"/"+x.u]?.[x.i]==="0"&&seenWord(lang,lv,x)).length;
  return h+modeTiles(lang,lv,scope)+
-  (scope==="all"?'':'<section class="panel bk-sec"><div class="bk-sec-head"><h2>'+S("단어 "+list.length+"개")+'</h2></div><div class="bk-vocab">'+list.map(x=>'<div class="bk-word"><div class="grow"><b lang="'+LANG[lang].attr+'" translate="no" data-no-furi>'+esc(x.w)+'</b>'+(x.r?'<small translate="no">'+esc(x.r)+'</small>':'')+'<span>'+esc(x.k)+'</span></div><i class="tl-dots s'+wState(lang,lv,x)+'" title="'+attr(["처음","익히는 중","거의 외움","외움"][wState(lang,lv,x)])+'"></i>'+sayBtn(lang,x.w)+'</div>').join("")+'</div></section>');
+  (scope==="all"?'':'<section class="panel bk-sec"><div class="bk-sec-head"><h2>'+S("단어 "+list.length+"개")+'</h2></div><div class="bk-vocab">'+list.map(x=>'<div class="bk-word"><div class="grow"><b lang="'+LANG[lang].attr+'" translate="no" data-no-furi>'+esc(x.w)+'</b>'+(x.r&&x.r!==x.w?'<small translate="no">'+esc(x.r)+'</small>':'')+'<span>'+esc(x.k)+'</span></div><i class="tl-dots s'+wState(lang,lv,x)+'" title="'+attr(["처음","익히는 중","거의 외움","외움"][wState(lang,lv,x)])+'"></i>'+sayBtn(lang,x.w)+'</div>').join("")+'</div></section>');
 }
 /* Words the exams use and the textbook does not have: plus/words-<lang>-<level>.json [[word, reading, meaning, example, translation]…], given
    twenty at a time as #words/<lang>/<level>/x1, x2 …; the list of the groups is …/x. Progress is kept like a unit's, under "x1". */
@@ -270,7 +270,7 @@ function wordStep(){
 }
 function wordDone(){
  const r=wrun,n=r.list.length,pct=Math.round(100*r.right/n);
- return '<section class="panel tl-card tl-done"><h2>'+S(MODES[r.mode][0]+" 결과")+'</h2><p class="tl-score"><b>'+r.right+' / '+n+'</b></p>'+(r.wrong.length?'<h3>'+S(r.mode==="cards"?"다시 볼 단어":"틀린 단어")+'</h3>'+(r.mode==="cards"?'':'<p class="muted">틀린 단어는 복습 노트에 담았습니다.</p>')+'<ol class="tl-list">'+r.wrong.map(x=>'<li><div class="grow">'+T(r.lang,x.w)+(x.r?' <small translate="no">'+esc(x.r)+'</small>':'')+'<small>'+esc(x.k)+'</small></div>'+sayBtn(r.lang,x.w)+bookmarkButton(x.w,x.r,x.k,r.lang)+'</li>').join("")+'</ol>':'<p>모두 맞혔습니다.</p>')+
+ return '<section class="panel tl-card tl-done"><h2>'+S(MODES[r.mode][0]+" 결과")+'</h2><p class="tl-score"><b>'+r.right+' / '+n+'</b></p>'+(r.wrong.length?'<h3>'+S(r.mode==="cards"?"다시 볼 단어":"틀린 단어")+'</h3>'+(r.mode==="cards"?'':'<p class="muted">틀린 단어는 복습 노트에 담았습니다.</p>')+'<ol class="tl-list">'+r.wrong.map(x=>'<li><div class="grow">'+T(r.lang,x.w)+(x.r&&x.r!==x.w?' <small translate="no">'+esc(x.r)+'</small>':'')+'<small>'+esc(x.k)+'</small></div>'+sayBtn(r.lang,x.w)+bookmarkButton(x.w,x.r,x.k,r.lang)+'</li>').join("")+'</ol>':'<p>모두 맞혔습니다.</p>')+
   '<div class="group">'+(r.wrong.length?'<button type="button" class="btn primary" data-tl="wretry">'+S("틀린 단어 "+r.wrong.length+"개 다시 하기")+'</button>':'')+'<button type="button" class="btn'+(r.wrong.length?"":" primary")+'" data-tl="wagain">새로 20개 하기</button><a class="btn" href="#words/'+r.lang+'/'+r.level+'/'+r.scope+'">목록으로</a></div></section>';
 }
 function wordAnswer(ok){const r=wrun,x=r.list[r.i];if(ok)r.right++;else{r.wrong.push(x);
