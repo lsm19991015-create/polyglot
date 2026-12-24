@@ -168,7 +168,7 @@ async function loadState(got){
 }
 
 /* ---------- saving ---------- */
-let timer=null,queued=null,last=0,writing=false;
+let timer=null,queued=null,last=0,writing=false,sending=null;
 let lastSummary={};
 /* A language whose lessons are not loaded (packs.js) keeps the numbers of the last save. */
 function summary(st){
@@ -187,7 +187,7 @@ const markOf=(text,at)=>{let h=0;for(let i=0;i<text.length;i++)h=Math.imul(h,31)
 let syncText="",syncAt=0;const sent=new Set();
 /* past: every record this page has already known. The news of an older one can come late, after a newer one was
    saved from here: taking that for another device's work would undo what was just done. */
-const past=new Set(),known=(text,at)=>{syncText=text;syncAt=at;past.add(markOf(text,at));};
+const past=new Set(),known=(text,at)=>{syncText=text;syncAt=at;past.add(markOf(text,at));bases.delete(at);bases.set(at,text);if(bases.size>4)bases.delete(bases.keys().next().value);};
 function queue(st){queued=st;if(!timer)timer=setTimeout(write,Math.max(0,2000-(Date.now()-last)));}
 function save(st){if(!user)return;cache(st);if(hold)queued=st;else if(stateRef)queue(st);}
 /* Another device has written: its record is taken in and what was done here since the last common record goes on top. */
@@ -207,7 +207,7 @@ function listen(){
 let awake=0;const woke=()=>{awake=Date.now();};addEventListener("online",woke);document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")woke();});
 async function write(quick){
  timer=null;if(hold||!queued||!stateRef)return;if(writing){timer=setTimeout(write,500);return;}
- const st=queued,text=JSON.stringify(st),at=Date.now(),doc={data:text,summary:summary(st),updatedAt:at};queued=null;last=at;writing=true;sent.add(markOf(text,at));const my=db;let other=null;
+ const st=queued,text=JSON.stringify(st),at=Date.now(),doc={data:text,summary:summary(st),updatedAt:at};queued=null;last=at;writing=true;sending=st;sent.add(markOf(text,at));const my=db;let other=null;
  try{
   if(quick===true&&navigator.onLine&&Date.now()-awake>10000)await stateRef.set(doc);
   else other=await db.runTransaction(async t=>{const d=await t.get(stateRef),v=d.exists?d.data():null;if(v&&(v.data||"{}")!==syncText&&!sent.has(markOf(v.data||"{}",v.updatedAt||0)))return v;t.set(stateRef,doc);return null;});
@@ -238,7 +238,19 @@ function reopen(){
 for(const e of ["error","unhandledrejection"])addEventListener(e,x=>{if(DEAD.test(x.message||x.reason?.message||""))reopen();});
 function flushNow(){if(queued){clearTimeout(timer);write(true);}}
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")flushNow();});
-addEventListener("pagehide",flushNow);
+/* A tab that is closed hands what may not have been sent to the other open tabs of this browser: they share the copy on the
+   device and would write over it. from: what is still to be sent, on top of the server's record of the date s. If the closed
+   tab opens again at once (a reload), it sends it itself. */
+const tabs=typeof BroadcastChannel==="function"?new BroadcastChannel("polyglot-tabs"):null,bases=new Map(),waitFor=new Map();let tab="";
+try{tab=sessionStorage.getItem("polyglot-tab")||Math.random().toString(36).slice(2);sessionStorage.setItem("polyglot-tab",tab);}catch{}
+addEventListener("pagehide",()=>{
+ /* What was answered in the last moment is taken along (core.js). */
+ try{flush();}catch{}const st=queued||(writing?sending:null);if(st&&user){if(!hold)cache(st);tabs?.postMessage({tab,uid:user.uid,s:hold?firstSync:syncAt,from:JSON.stringify(st)});}flushNow();
+});
+if(tabs){tabs.onmessage=e=>{const m=e.data;if(!m)return;if(m.back){clearTimeout(waitFor.get(m.back));return;}if(!m.from||m.uid!==user?.uid)return;
+  waitFor.set(m.tab,setTimeout(()=>{if(hold||!stateRef||m.from===syncText||[...past].some(k=>k.slice(k.indexOf(":"))===markOf(m.from,"")))return;
+   const r=onFresh?.(JSON.parse(m.from),bases.has(m.s)?JSON.parse(bases.get(m.s)):null);if(r){cache(r.state);queue(r.state);}},1200));};
+ tabs.postMessage({back:tab});}
 
 /* ---------- events on the sign-in screens ---------- */
 document.addEventListener("click",async e=>{
