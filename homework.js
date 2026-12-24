@@ -98,7 +98,7 @@ function suggest(){
 }
 /* What "숙제 내기" sends: the list, or simply what is chosen above when nothing was put in the list. */
 const chosen=()=>form.items.length?form.items:routes();
-function now(){const r=routes();if(!r.length)return "";const a=itemName(r[0]),b=itemName(r.at(-1));return '<p class="hw-now">'+ic("pen",15)+'<span>'+S(a.lang)+' '+S(a.name)+' · '+(form.kind==="kanji"?S(a.part.split("~")[0]+"~"+b.part.split("~")[1]):S(a.part)+(r.length>1?' ~ '+S(b.part):''))+(a.kind&&a.kind!=="교재"?' '+S(a.kind):'')+'</span></p>';}
+function now(){const r=routes();if(!r.length)return "";const a=itemName(r[0]),b=itemName(r.at(-1));return '<p class="hw-pick">'+ic("pen",15)+'<span>'+S(a.lang)+' '+S(a.name)+' · '+(form.kind==="kanji"?S(a.part.split("~")[0]+"~"+b.part.split("~")[1]):S(a.part)+(r.length>1?' ~ '+S(b.part):''))+(a.kind&&a.kind!=="교재"?' '+S(a.kind):'')+'</span></p>';}
 function maker(){
  if(!form.lang)form.lang=currentLang(currentRoute);
  if(!kindsOf(form.lang).some(([k])=>k===form.kind))form.kind="unit";

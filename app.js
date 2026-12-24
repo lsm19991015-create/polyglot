@@ -221,7 +221,20 @@ document.addEventListener("submit",e=>{
  if(e.target.id==="member-search"){e.preventDefault();adminView.q=document.querySelector("#member-query").value.trim();adminView.page=0;loadMembers();}
 });
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.querySelector(".sidebar.open"))handleAction("menu");});
-window.addEventListener("hashchange",()=>{const d=document.querySelector("dialog");if(d.open)d.close();render();});
+/* Going back to the page one came from (a long list, say) finds it where it was left; every other page starts at the top. */
+const trail=[],spots=new Map();let spotAt="";
+addEventListener("scroll",()=>{if(currentRoute&&spotAt===currentRoute)spots.set(currentRoute,scrollY);},{passive:true});
+const routeNow=()=>(location.hash.slice(1)||"home").replace(/^\//,"");
+window.addEventListener("hashchange",()=>{
+ const d=document.querySelector("dialog");if(d.open)d.close();const to=routeNow(),was=trail.at(-2),now=trail.at(-1)||"";
+ /* The arrow of a word test leads to words/ko/TOPIK1, which is the list words/ko one came from with its level named. */
+ const back=was===to||!!was&&to.startsWith(was+"/")&&now.startsWith(to+"/"),y=back?spots.get(was)||0:0;
+ if(back)trail.pop();else{trail.push(to);if(trail.length>60)trail.shift();}
+ spotAt="";render();const put=()=>{if(routeNow()!==to)return;if(y)window.scrollTo(0,y);spotAt=to;};
+ /* Lists that draw a moment later (lesson lists, a textbook still loading) are followed for a short while. */
+ put();if(y)for(const t of [60,250,700])setTimeout(()=>{if(routeNow()===to&&Math.abs(scrollY-y)>40&&document.documentElement.scrollHeight>=y+innerHeight*.5&&!moved)window.scrollTo(0,y);},t);moved=false;
+});
+let moved=false;for(const e of ["wheel","touchstart","keydown"])addEventListener(e,()=>{moved=true;},{passive:true});
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"){stopSpeech();flush();}});
 window.addEventListener("pagehide",flush);
 const opened=(v,saved)=>({...structuredClone(EMPTY),...saved,settings:{...EMPTY.settings,name:v.name||EMPTY.settings.name,...saved.settings}});
@@ -236,7 +249,7 @@ function fresh(saved){
 }
 async function boot(){
  try{PolyglotAccount.start(({viewer:v,saved})=>{viewer=v;saved=saved&&typeof saved==="object"?saved:{};
- state=opened(v,saved);baseline=bootBase=snapshot();PolyglotPacks.keep(state.settings.lang);render();checkBadges();{const has=(o,c)=>Object.keys(o||{}).some(k=>k.startsWith(c+"/")||k.startsWith(c+":")),mine=LANG_CODES.filter(c=>c===state.settings.lang||has(state.book,c)||has(state.lang,c)||has(state.lt,c)||c==="ja"&&Object.keys(state.done).length);PolyglotPacks.rest(mine);globalThis.PolyglotBook?.warm(state.settings.lang);}setTimeout(async()=>{await globalThis.PolyglotLT?.fillCards();globalThis.PolyglotGiven?.apply();},3000);},fresh);
+ state=opened(v,saved);trail.push(routeNow());spotAt=routeNow();baseline=bootBase=snapshot();PolyglotPacks.keep(state.settings.lang);render();checkBadges();{const has=(o,c)=>Object.keys(o||{}).some(k=>k.startsWith(c+"/")||k.startsWith(c+":")),mine=LANG_CODES.filter(c=>c===state.settings.lang||has(state.book,c)||has(state.lang,c)||has(state.lt,c)||c==="ja"&&Object.keys(state.done).length);PolyglotPacks.rest(mine);globalThis.PolyglotBook?.warm(state.settings.lang);}setTimeout(async()=>{await globalThis.PolyglotLT?.fillCards();globalThis.PolyglotGiven?.apply();},3000);},fresh);
  }catch{document.querySelector("#layout").innerHTML='<main><section class="empty-panel"><h1>학습실을 열지 못했습니다</h1><p>연결을 확인한 뒤 다시 시도해 주세요.</p><a class="btn" href="./">다시 열기</a></section></main>';}
 }
 globalThis.KotobaStudioSync={get:()=>state.studio,write(key,value){if(!viewer)return;if(value===undefined)delete state.studio[key];else state.studio[key]=value;persist();},activity(){if(viewer)activity();}};
