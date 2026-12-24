@@ -248,7 +248,9 @@ function fresh(theirs,base){
  state=opened(viewer,PolyglotSync.merge(base,mine,theirs));persist();const unsent=pending.size>0;
  /* The language on this screen stays, whatever the other device was used for; it is not a change to send. */
  if(lang&&state.settings.lang!==lang){state.settings.lang=lang;baseline=snapshot();}
- if(!document.querySelector("dialog[open]")&&!document.activeElement?.matches("input,textarea"))render(false);checkBadges();return {state,unsent};
+ /* A unit, test or review under way is left as it is; its page shows the merged record from the next page on. */
+ const under=performance.now()>8000&&studyOf(currentRoute);
+ if(!under&&!document.querySelector("dialog[open],.sidebar.open")&&!document.activeElement?.matches("input,textarea"))render(false);checkBadges();return {state,unsent};
 }
 async function boot(){
  try{PolyglotAccount.start(({viewer:v,saved})=>{viewer=v;saved=saved&&typeof saved==="object"?saved:{};
