@@ -5010,4 +5010,10 @@ globalThis.POLYGLOT_I18N={
 "HSK {0} 시험 보충 단어 {1}":{"en": "HSK {0} extra exam words {1}", "ja": "HSK {0} 試験の追加単語 {1}", "zh": "HSK {0} 考试补充词 {1}"},
 "{0}점 시험 보충 단어":{"en": "Extra exam words for {0}", "ja": "{0}点 試験の追加単語", "zh": "{0}分 考试补充词"},
 "{0}점 시험 보충 단어 {1}":{"en": "Extra exam words for {0}, group {1}", "ja": "{0}点 試験の追加単語 {1}", "zh": "{0}分 考试补充词 {1}"},
+"기초와 코스": {"en": "Basics and courses", "ja": "基礎とコース", "zh": "基础与课程"},
+"JLPT 코스": {"en": "JLPT course", "ja": "JLPTコース", "zh": "JLPT课程"},
+"급수를 따라 차례로 배우는 레슨": {"en": "Lessons in order, level by level", "ja": "級に沿って順番に学ぶレッスン", "zh": "按级别循序学习的课程"},
+"코스는 어디에 있나요?": {"en": "Where are the courses?", "ja": "コースはどこにありますか？", "zh": "课程在哪里？"},
+"연습 화면의 맨 위에 있습니다. 급수를 따라 차례로 배우는 레슨입니다.": {"en": "At the top of the Practice page. They are lessons to take in order, level by level.", "ja": "練習画面のいちばん上にあります。級に沿って順番に学ぶレッスンです。", "zh": "在“练习”页面的最上方，是按级别循序学习的课程。"},
+"연습 열기": {"en": "Open Practice", "ja": "練習を開く", "zh": "打开练习"},
 };
