@@ -57,6 +57,7 @@ function render(scroll=true){
  else if(page==="monthly"&&globalThis.PolyglotMonthly)content=PolyglotMonthly.page(a,b);
  else if(page==="cert"&&globalThis.PolyglotCert)content=PolyglotCert.page(a,b,c);
  else if(page==="fixes"&&globalThis.PolyglotFix)content=PolyglotFix.page();
+ else if(page==="asks"&&globalThis.PolyglotAsk)content=PolyglotAsk.page();
  else if(page==="classes"&&globalThis.PolyglotClasses)content=PolyglotClasses.page();
  else if(page==="help"&&globalThis.PolyglotHelp)content=PolyglotHelp.page();
  else if(page==="view"&&globalThis.PolyglotViews)content=PolyglotViews.page(a,b);

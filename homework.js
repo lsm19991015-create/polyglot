@@ -159,7 +159,7 @@ function weakness(){
 function board(){
  if(!people){loadPeople();return '<section class="panel"><p class="empty-small">학생 목록을 불러오는 중입니다…</p></section>';}
  if(failed)return '<section class="panel"><p class="empty-small">'+(failed==="perm"?'학생 기록을 볼 권한이 아직 설정되지 않았습니다. 관리자에게 문의하세요.':'학생 목록을 불러오지 못했습니다.')+'</p><button type="button" class="btn" data-hw-do="reload">다시 시도</button></section>';
- return '<div class="hw">'+(globalThis.PolyglotFix?.notice(people)||"")+maker()+weakness()+overview()+'</div>';
+ return '<div class="hw">'+(globalThis.PolyglotFix?.notice(people)||"")+(globalThis.PolyglotAsk?.notice(people)||"")+maker()+weakness()+overview()+'</div>';
 }
 function page(){return '<div class="hw-page">'+(staff()?pageHead("숙제 관리","교재 단원, 시험, 연습을 숙제로 내고 학생별 완료 여부와 점수를 확인하세요.",'<button type="button" class="btn" data-hw-do="reload">'+ic("repeat",15)+'<span>새로 고침</span></button>')+board():mine())+'</div>';}
 

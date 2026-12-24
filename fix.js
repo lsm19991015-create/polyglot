@@ -97,7 +97,7 @@ async function give(b,i){
  if(!t){toast(T8("고친 글을 써 주세요."));return;}
  b.disabled=true;const f={t,m,at:Date.now()};
  /* Answers to texts the learner no longer keeps are dropped, so the member document stays small. */
- const drop=Object.keys(i.m.fixes||{}).filter(k=>!i.m.sent[k]);
+ const drop=Object.keys(i.m.fixes||{}).filter(k=>!k.startsWith("ask:")&&!i.m.sent[k]);/* ask:… are answers to questions (ask.js) */
  try{await PolyglotAccount.setField(i.m.id,["fixes",i.k],f);for(const k of drop){await PolyglotAccount.setField(i.m.id,["fixes",k],null);delete i.m.fixes[k];}
   (i.m.fixes||(i.m.fixes={}))[i.k]=f;form.delete(i.id);again.delete(i.id);toast(T8("첨삭을 보냈습니다."));globalThis.PolyglotDesk?.set({t:count(people)});save();render(false);}
  catch(e){console.warn(e);b.disabled=false;toast(T8(e?.code==="permission-denied"?"첨삭을 보낼 권한이 아직 설정되지 않았습니다. 관리자에게 문의하세요.":"첨삭을 보내지 못했습니다. 다시 시도해 주세요."));}

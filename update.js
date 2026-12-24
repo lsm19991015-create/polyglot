@@ -8,7 +8,7 @@
 const T8=x=>globalThis.PolyglotI18n?.tr(x)??x,EVERY=10*6e4,mine=Date.parse(document.lastModified);let last=Date.now(),fresh=0,later=false;
 /* Pages where nothing is under way. */
 const calm=()=>{const r=(location.hash.slice(1)||"home").replace(/^\//,""),p=r.split("/");return ["home","practice","records","courses"].includes(p[0])||LANG_CODES.includes(p[0])&&!p[1]||p[0]==="book"&&!p[2];};
-const desk=()=>["admin","homework","reports","fixes","classes","monthly","help","download"].includes(location.hash.slice(1).split("/")[0]);
+const desk=()=>["admin","homework","reports","fixes","asks","classes","monthly","help","download"].includes(location.hash.slice(1).split("/")[0]);
 const still=()=>calm()&&!open()&&!document.querySelector("dialog[open]")&&!document.activeElement?.matches("input,textarea,select");
 /* Homework being put together or a notice being written would be gone. */
 const open=()=>!!(globalThis.PolyglotHomework?.draft?.()||globalThis.PolyglotClasses?.draft?.());

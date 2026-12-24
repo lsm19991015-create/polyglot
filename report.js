@@ -19,7 +19,7 @@ const label=k=>{const r=mine()[k];if(!r)return "문제 신고";const s=answerOf(
 function button(x,picked){
  if(!viewer||!globalThis.PolyglotWhy)return "";
  const k=PolyglotWhy.hash(x);seen.set(k,{x,picked});if(seen.size>400)seen.delete(seen.keys().next().value);
- return '<button type="button" class="rp'+(mine()[k]?" on":"")+'" data-rp="'+k+'">'+ic("flag",13)+S(label(k))+'</button>';
+ return '<div class="rp-row">'+(globalThis.PolyglotAsk?.button(k,x)||"")+'<button type="button" class="rp'+(mine()[k]?" on":"")+'" data-rp="'+k+'">'+ic("flag",13)+S(label(k))+'</button></div>';
 }
 /* ---------- the dialog ---------- */
 /* The question's number as the page counts it. */

@@ -906,6 +906,12 @@ details.bk-part summary em.full{color:color-mix(in oklab,var(--green) 56%,#fff)}
 .rp-opts small{color:var(--muted)}
 .rp-ex{color:var(--muted)}
 .rp-notes{background:var(--bg)}
+.qa-topic{background:var(--bg)}
+.qa-topic .right{color:color-mix(in oklab,var(--green) 56%,#fff)}
+.qa-q{background:color-mix(in srgb,var(--green) 13%,transparent)}
+.qa-a{border:1px solid var(--line)}
+.qa-a b{color:var(--muted)}
+.qa-card>header small{color:var(--muted)}
 button.task{border:0;background:none;color:inherit}
 .task+button.task{border-top:1px solid #333a40}
 .pn{border-bottom:1px solid #333a40}
