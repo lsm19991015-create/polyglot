@@ -98,13 +98,13 @@ async function verify(u){
   const text=doc.exists?doc.data().data||"{}":"",at=doc.exists?doc.data().updatedAt||0:0;let newer=false;
   if(text===firstText||!text||firstSync&&at===firstSync||!firstSync&&at<=firstTime){
    /* Nobody else has written since: what is here is the newest. */
-   known(text,at);if(text!==firstText&&!queued&&(firstDirty||!firstSync))queued=first;
+   known(text,at);if(text!==firstText&&!queued)queued=first;
   }else{
    /* Another device was used. What was done here goes on top: since the page opened, or, when earlier work had not been sent
       either, everything that is here. */
    newer=true;known(text,at);take(text,firstSync&&firstDirty?null:JSON.parse(firstText));
   }
-  hold=false;isReady();if(queued)queue(queued);else if(!newer)mark();watch(ref,"left");listen();
+  woke();hold=false;isReady();if(queued)queue(queued);else if(!newer)mark();watch(ref,"left");listen();
   if(!newer&&was!==JSON.stringify(current)&&typeof render==="function"&&!document.activeElement?.matches("input,textarea"))render(false);
  }catch(e){
   /* No connection: the page goes on from the device and the check is made again. */
@@ -181,34 +181,39 @@ function summary(st){
 function keepCopy(st,d){try{localStorage.setItem("polyglot-cache:"+user.uid,JSON.stringify({t:Date.now(),data:st,s:syncAt,d}));}catch{}}
 const cache=st=>keepCopy(st,1),mark=()=>{const c=kept(user.uid);if(c?.data)keepCopy(c.data,0);};
 /* The server's record as last seen or written here. */
-/* sent: the dates of what this page wrote itself. An answer can get lost on the way: its own record is not another device's. */
+/* A record is known by its date and its text: two devices that answer the same news can write in the same millisecond. */
+const markOf=(text,at)=>{let h=0;for(let i=0;i<text.length;i++)h=Math.imul(h,31)+text.charCodeAt(i)|0;return at+":"+text.length+":"+h;};
+/* sent: what this page wrote itself. An answer can get lost on the way: its own record is not another device's. */
 let syncText="",syncAt=0;const sent=new Set();
-/* past: the dates of every record this page has already known. The news of an older one can come late, after a newer one was
+/* past: every record this page has already known. The news of an older one can come late, after a newer one was
    saved from here: taking that for another device's work would undo what was just done. */
-const past=new Set(),known=(text,at)=>{syncText=text;syncAt=at;past.add(at);};
+const past=new Set(),known=(text,at)=>{syncText=text;syncAt=at;past.add(markOf(text,at));};
 function queue(st){queued=st;if(!timer)timer=setTimeout(write,Math.max(0,2000-(Date.now()-last)));}
 function save(st){if(!user)return;cache(st);if(hold)queued=st;else if(stateRef)queue(st);}
 /* Another device has written: its record is taken in and what was done here since the last common record goes on top. */
 function adopt(text,at){
- if(at!==syncAt&&(past.has(at)||sent.has(at)&&sent.has(syncAt)&&at<syncAt))return;
- if(at===syncAt||text===syncText||sent.has(at)){known(text,at);return;}const base=syncText?JSON.parse(syncText):null;known(text,at);
+ const k=markOf(text,at),own=sent.has(k);if(text!==syncText&&(past.has(k)||own&&sent.has(markOf(syncText,syncAt))&&at<syncAt))return;
+ if(text===syncText||own){known(text,at);return;}const base=syncText?JSON.parse(syncText):null;known(text,at);
  take(text,base);
 }
-function take(text,base){const r=onFresh?.(JSON.parse(text),base);if(r)keepCopy(r.state,r.unsent?1:0);}
+/* What was waiting to be sent is the record from before they were put together: sending that would undo the other device's work. */
+function take(text,base){const r=onFresh?.(JSON.parse(text),base);if(!r)return;if(queued)queued=r.unsent?r.state:null;keepCopy(r.state,r.unsent?1:0);}
 let stop=null;
 function listen(){
  stop?.();stop=stateRef.onSnapshot(s=>{const v=s.data();if(!v||hold||writing||s.metadata.hasPendingWrites||s.metadata.fromCache)return;adopt(v.data||"{}",v.updatedAt||0);},()=>{});
 }
-/* quick: the page is being closed, there is no time to ask first. */
+/* quick: the page is being closed, there is no time to ask first. Not right after the page or the connection came back: what
+   another device did meanwhile may not have arrived yet. Then it is asked first, and at worst sent from here the next time. */
+let awake=0;const woke=()=>{awake=Date.now();};addEventListener("online",woke);document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")woke();});
 async function write(quick){
  timer=null;if(hold||!queued||!stateRef)return;if(writing){timer=setTimeout(write,500);return;}
- const st=queued,text=JSON.stringify(st),at=Date.now(),doc={data:text,summary:summary(st),updatedAt:at};queued=null;last=at;writing=true;sent.add(at);const my=db;let other=null;
+ const st=queued,text=JSON.stringify(st),at=Date.now(),doc={data:text,summary:summary(st),updatedAt:at};queued=null;last=at;writing=true;sent.add(markOf(text,at));const my=db;let other=null;
  try{
-  if(quick===true)await stateRef.set(doc);
-  else other=await db.runTransaction(async t=>{const d=await t.get(stateRef),v=d.exists?d.data():null;if(v&&(v.updatedAt||0)!==syncAt&&(v.data||"{}")!==syncText&&!sent.has(v.updatedAt))return v;t.set(stateRef,doc);return null;});
+  if(quick===true&&navigator.onLine&&Date.now()-awake>10000)await stateRef.set(doc);
+  else other=await db.runTransaction(async t=>{const d=await t.get(stateRef),v=d.exists?d.data():null;if(v&&(v.data||"{}")!==syncText&&!sent.has(markOf(v.data||"{}",v.updatedAt||0)))return v;t.set(stateRef,doc);return null;});
   if(my!==db)return;/* given up meanwhile (reopen) */
   document.querySelector(".sync-error")?.remove();
-  if(!other){known(text,at);if(!queued)keepCopy(st,0);}
+  if(!other){known(text,at);if(!queued)keepCopy(st,JSON.stringify(st)===text?0:1);}/* st is the living record: it may have changed meanwhile */
  }
  catch(e){console.warn(e);if(my!==db)return;if(!queued)queued=st;if(DEAD.test(e?.message))setTimeout(reopen,0);if(!document.querySelector(".sync-error")){const n=document.createElement("button");n.className="sync-error";n.textContent="학습 기록 저장 대기 중 · 다시 시도";n.onclick=()=>{clearTimeout(timer);write();};document.body.append(n);}timer=setTimeout(write,8000);}
  finally{if(my===db)writing=false;}
