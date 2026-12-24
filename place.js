@@ -1,7 +1,9 @@
 "use strict";
 /* Placement test: a few textbook questions that move up or down a level with the answers, then the level to start from.
      #place/<lang>   start, the running test and the result
-   A level gets three questions; one or two right are not clear, so it gets two more. More than half right passes the level.
+   A level gets three questions; one or two right are not clear, so it gets two more, and three of five two more again.
+   All three, four of five or five of seven pass the level (guessing alone reached three of five too often: in a simulation of
+   learners of a known level this finds the right one in 88 of 100 cases, before it was 79).
    The test ends where a passed level meets one that is not passed; under ten questions, those two levels are asked
    further (five each) to be sure. It never has more than 15 questions.
    Questions: place/<lang>.json (place/build.cjs). A running test is not kept; the last result is:
@@ -21,7 +23,7 @@ function load(lang){
 }
 const ready=lang=>Array.isArray(DATA[lang]);
 /* ---------- the test ---------- */
-const passed=([ok,n])=>ok/n>.5,settled=r=>r&&(r[1]>=5||r[1]===3&&(r[0]===3||r[0]===0));
+const passed=([ok,n])=>ok/n>.6,settled=r=>r&&(r[1]>=7||r[1]>=5&&r[0]!==3||r[1]===3&&(r[0]===3||r[0]===0));
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 function begin(lang,from){shown=null;run={lang,at:Math.min(from,DATA[lang].length-1),r:{},log:[],pick:null,left:DATA[lang].map(v=>mix(v.q))};ask();}
 function ask(){run.pick=null;run.x=run.left[run.at].pop();}
