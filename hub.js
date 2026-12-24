@@ -93,7 +93,8 @@ const SCRIPT_NAME={ja:"히라가나·가타카나",ko:"한글 기초",en:"알파
 function nextStudy(code){
  const today=globalThis.PolyglotPlan?.next(code);if(today)return today;
  const s=langStats(code),n=s.next,B=globalThis.PolyglotBook,bk=B?.nextBook(code);
- if(bk&&bk.no!=null&&(bk.opened||!n))return {label:(bk.exam==="HSK"?"":bk.exam+" ")+bk.label+" 교재",title:(bk.head?bk.head+" · ":"")+bk.title,pct:bk.pct,href:bk.href,btn:bk.started?"이어서 공부하기":"첫 단원 시작하기",more:"#book/"+code+"/"+bk.level};
+ /* Who has done no lesson yet begins with the textbook: the menu and the way up to the next level follow it. */
+ if(bk&&bk.no!=null&&(bk.opened||!n||!s.done&&!n.started))return {label:(bk.exam==="HSK"?"":bk.exam+" ")+bk.label+" 교재",title:(bk.head?bk.head+" · ":"")+bk.title,pct:bk.pct,href:bk.href,btn:bk.started?"이어서 공부하기":"첫 단원 시작하기",more:"#book/"+code+"/"+bk.level};
  if(n)return {label:n.label,title:n.title,pct:s.pct,href:n.href,btn:n.started?"이어서 학습하기":"학습 시작하기",more:"#book/"+code};
  return s.loaded?{label:"",title:"모든 레슨을 마쳤습니다",pct:100,href:"#review",btn:"복습 노트",more:"#book/"+code}:null;
 }
