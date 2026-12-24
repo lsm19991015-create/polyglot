@@ -2664,4 +2664,5 @@ globalThis.POLYGLOT_I18N={"유형별 문제":"Practice by question type",
 "앞 카드 다시 평가하기":"Rate the last card again",
 "고칠 곳 없음으로 보내기":"Send back: nothing to correct",
 "TOEIC {0} 교재":"TOEIC {0} textbook",
-"HSK {0} {1}급 제{2}회":"HSK {0} Level {1} · Test {2}"};
+"HSK {0} {1}급 제{2}회":"HSK {0} Level {1} · Test {2}",
+"저장 공간이 거의 차서 가장 잘 아는 단어 {0}개를 복습 노트에서 정리했습니다.":"Storage was almost full, so the {0} words you know best were removed from your review notes."};

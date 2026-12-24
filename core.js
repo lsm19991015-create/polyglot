@@ -74,8 +74,16 @@ function persist(){
   const [field,key]=JSON.parse(id);pending.set(id,next.has(id)?{field,key,value:JSON.parse(next.get(id))}:{field,key,remove:true});}
  baseline=next;clearTimeout(saveTimer);if(pending.size)saveTimer=setTimeout(flush,350);
 }
+/* After years of saved words a record comes near the 1 MB a server record may have, and could then not be saved any more.
+   The words known longest (last stage, due farthest away) leave the review notes first, a few hundred at a time. */
+let roomAt=0;function makeRoom(){
+ const size=globalThis.PolyglotAccount?.size?.()||0;if(size<9e5||size===roomAt)return;roomAt=size;/* once for each saved record */
+ const known=Object.entries(state.cards).filter(([,v])=>v?.type==="word").sort((a,b)=>(b[1].stage||0)-(a[1].stage||0)||String(b[1].due).localeCompare(String(a[1].due)));let free=size-8e5,n=0;
+ for(const [k,v] of known){if(free<=0)break;free-=new Blob([JSON.stringify([k,v])]).size;delete state.cards[k];n++;}
+ if(n){baseline=snapshot();toast(globalThis.PolyglotI18n?.tr("저장 공간이 거의 차서 가장 잘 아는 단어 "+n+"개를 복습 노트에서 정리했습니다.")??"");}
+}
 async function flush(){
- if(!pending.size)return;pending.clear();globalThis.PolyglotAccount?.save(state);return;
+ if(!pending.size)return;makeRoom();pending.clear();globalThis.PolyglotAccount?.save(state);return;
  if(saving||!pending.size)return;saving=true;const batch=Array.from(pending).slice(0,25);
  try{const r=await fetch("/api/state",{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify({ops:batch.map(x=>x[1])}),keepalive:true});
   if(r.status===401||r.status===403){location.replace("/");return;}if(!r.ok)throw Error();

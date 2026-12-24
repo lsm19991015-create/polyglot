@@ -322,6 +322,8 @@ function connect(){
  isOpened();
 }
 globalThis.PolyglotAccount={
+ /* The size of the learner's record on the server in bytes; it can not be larger than 1 MB there. */
+ size:()=>syncText.length<3e5?syncText.length:new Blob([syncText]).size,
  /* The next members() reads everything again. */
  again(){recFull=-1;},
  async start(ready,fresh){
