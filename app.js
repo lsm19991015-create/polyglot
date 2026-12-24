@@ -237,6 +237,7 @@ window.addEventListener("hashchange",()=>{
  /* Lists that draw a moment later (lesson lists, a textbook still loading) are followed for a short while. */
  put();if(y)for(const t of [60,250,700])setTimeout(()=>{if(routeNow()===to&&Math.abs(scrollY-y)>40&&document.documentElement.scrollHeight>=y+innerHeight*.5&&!moved)window.scrollTo(0,y);},t);moved=false;
 });
+let usedAt=0;for(const e of ["pointerdown","keydown","wheel"])addEventListener(e,()=>{usedAt=Date.now();},{passive:true,capture:true});
 let moved=false;for(const e of ["wheel","touchstart","keydown"])addEventListener(e,()=>{moved=true;},{passive:true});
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"){stopSpeech();flush();}});
 window.addEventListener("pagehide",flush);
@@ -248,9 +249,10 @@ function fresh(theirs,base){
  state=opened(viewer,PolyglotSync.merge(base,mine,theirs));persist();const unsent=pending.size>0;
  /* The language on this screen stays, whatever the other device was used for; it is not a change to send. */
  if(lang&&state.settings.lang!==lang){state.settings.lang=lang;baseline=snapshot();}
- /* A unit, test or review under way is left as it is; its page shows the merged record from the next page on. */
- const under=performance.now()>8000&&studyOf(currentRoute);
- if(!under&&!document.querySelector("dialog[open],.sidebar.open")&&!document.activeElement?.matches("input,textarea"))render(false);checkBadges();return {state,unsent};
+ /* The page is drawn again only when nobody is in the middle of something on it; otherwise the next page shows the record.
+    Right after opening it always is, unless something was opened on it already. */
+ const early=performance.now()<8000,busy=document.querySelector("dialog[open],.sidebar.open,.lang-pick[open],.m-more[open]")||document.activeElement?.matches("input,textarea,select")||!early&&(studyOf(currentRoute)||Date.now()-usedAt<4000);
+ if(!busy)render(false);checkBadges();return {state,unsent};
 }
 async function boot(){
  try{PolyglotAccount.start(({viewer:v,saved})=>{viewer=v;saved=saved&&typeof saved==="object"?saved:{};
