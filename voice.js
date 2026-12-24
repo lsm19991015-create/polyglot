@@ -26,6 +26,30 @@ function pick(lang,who=""){
  if(!who||!first||sex(first)===who)return first;
  return vs.find(v=>sex(v)===who&&!ODD.test(v.name))||first;
 }
+/* ---------- spoken dialogues ----------
+   The dialogues of some textbooks are spoken by a neural voice, one sound file a unit: voice/<lang>-<level>/<unit>.mp3, made
+   and checked by voice/make (README there). voice/<lang>-<level>.json = {unit: {f: file with its date, l: [[text, from, to] …]}} lists
+   the lines whose sound is good. Every other text, and every text once the learner has chosen a voice, is read by the device. */
+const SPOKEN=globalThis.PolyglotVoiceBooks||[],clips=new Map(),got=new Map(),sound=new Map();let player=null;
+function prepare(route){
+ const [p,lang,level]=String(route).split("/"),k=lang+"-"+level;if(!SPOKEN.includes(k)||got.has(k)||!/^(book|dictation|speaking|record)$/.test(p))return;
+ got.set(k,fetch("voice/"+k+".json").then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{for(const u of Object.values(d))for(const [t,a,b] of u.l)clips.set(lang+"\t"+t,{f:"voice/"+k+"/"+u.f,a,b});}).catch(()=>{got.delete(k);}));
+}
+const clipOf=(lang,t)=>saved()[lang]?null:clips.get(lang+"\t"+t)||null;
+const load=f=>{if(!sound.has(f)){if(sound.size>7){const [k,v]=sound.entries().next().value;sound.delete(k);v.then(u=>u!==player?.src&&URL.revokeObjectURL(u)).catch(()=>{});}sound.set(f,fetch(f).then(r=>r.ok?r.blob():Promise.reject(r.status)).then(b=>URL.createObjectURL(b)));sound.get(f).catch(()=>sound.delete(f));}return sound.get(f);};
+/* Plays one line; done(false) when it can not be played. The same player is used all the time: a phone allows sound only to
+   a player that was started by a touch. */
+function playClip(c,speed,run,done){
+ const a=player??=new Audio();let over=false,watch=0;const end=ok=>{if(over)return;over=true;clearInterval(watch);a.onerror=null;if(run===speechRun)a.pause();done(ok);};
+ if(!a.src){a.src=SILENT;a.play().catch(()=>{});}
+ load(c.f).then(async u=>{
+  if(run!==speechRun)return end(true);a.onerror=()=>end(false);
+  if(a.src!==u){a.src=u;await new Promise((ok,no)=>{a.onloadedmetadata=ok;setTimeout(no,8000);});}
+  if(run!==speechRun)return end(true);a.preservesPitch=true;a.playbackRate=Math.min(4,Math.max(.25,speed));a.currentTime=c.a;await a.play();
+  watch=setInterval(()=>{if(run!==speechRun||a.ended||a.currentTime>=c.b)end(true);},30);
+ }).catch(e=>end(e?.name==="AbortError"&&run!==speechRun));
+}
+const SILENT="data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==";
 /* Man or woman, from the speaker's name; other speakers take turns. */
 function roles(lines){
  const out=new Map();let n=0;
@@ -38,13 +62,16 @@ const FAIL={ja:"일본어",ko:"한국어",en:"영어",zh:"중국어"};
 const sentences=t=>String(t).split(/\n+/).flatMap(p=>p.match(/[^.!?。！？]+[.!?。！？]*["'”’」』)）]*\s*/g)||[p]).map(x=>x.trim()).filter(Boolean);
 /* step(text): called with each sentence as it is read, and with null once nothing is being read any more. */
 function play(lang,lines,{rate,end,fail,step}={}){
- if(!("speechSynthesis" in window)){toast("이 브라우저에서는 음성 재생을 지원하지 않습니다.");fail?.();return;}
+ const all1=(Array.isArray(lines)?lines:[lines]).filter(Boolean),spoken=all1.length>0&&all1.every(l=>typeof l==="string"?l.split("\n").every(x=>clipOf(lang,x.split("\t").at(-1))):clipOf(lang,l.t));
+ if(!("speechSynthesis" in window)&&!spoken){toast("이 브라우저에서는 음성 재생을 지원하지 않습니다.");fail?.();return;}
  stopSpeech();const run=speechRun;lines=(Array.isArray(lines)?lines:[lines]).filter(Boolean).flatMap(l=>typeof l==="string"&&l.includes("\t")?l.split("\n").map(x=>{const [s,...t]=x.split("\t");return {s,t:t.join(" ")};}):l);
- if(all().length&&!list(lang).length){toast("기기에서 "+FAIL[lang]+" 음성을 추가하면 발음을 들을 수 있습니다.");fail?.();return;}
+ if(!spoken&&all().length&&!list(lang).length){toast("기기에서 "+FAIL[lang]+" 음성을 추가하면 발음을 들을 수 있습니다.");fail?.();return;}
  const who=roles(lines),talk=[...who.keys()].filter(Boolean).length>1;
- const q=lines.flatMap(l=>{const s=typeof l==="string"?"":String(l.s||""),c=(step?sentences:chunks)(typeof l==="string"?l:l.t);return c.map((t,i)=>({t,who:talk||s?who.get(s):"",gap:i===c.length-1?(talk?450:350):60}));});
+ const q=lines.flatMap(l=>{const s=typeof l==="string"?"":String(l.s||""),text=typeof l==="string"?l:l.t,clip=clipOf(lang,text),c=clip?[text]:(step?sentences:chunks)(text);return c.map((t,i)=>({t,clip,who:talk||s?who.get(s):"",gap:i===c.length-1?(talk?450:350):60}));});
  const speed=rate?Math.max(SPEED_MIN,rate*speechRate()):speechRate();
- const go=i=>{if(run!==speechRun)return;if(i>=q.length){step?.(null);end?.();return;}const x=q[i],u=new SpeechSynthesisUtterance(x.t),v=pick(lang,x.who);u.lang=TAG[lang];if(v)u.voice=v;u.rate=speed;
+ const go=i=>{if(run!==speechRun)return;if(i>=q.length){step?.(null);end?.();return;}const x=q[i];
+  if(x.clip){step?.(x.t);playClip(x.clip,speed,run,ok=>{if(run!==speechRun){step?.(null);return;}if(!ok){x.clip=null;go(i);return;}setTimeout(()=>go(i+1),x.gap);});return;}
+  const u=new SpeechSynthesisUtterance(x.t),v=pick(lang,x.who);u.lang=TAG[lang];if(v)u.voice=v;u.rate=speed;
   /* Only one voice on the device: two speakers still sound different. */
   if(talk&&x.who&&(!v||sex(v)!==x.who))u.pitch=x.who==="m"?.75:1.2;
   if(step)u.onstart=()=>run===speechRun&&step(x.t);u.onend=()=>{if(run===speechRun)setTimeout(()=>go(i+1),x.gap);else step?.(null);};u.onerror=e=>{step?.(null);if(!["interrupted","canceled"].includes(e.error)&&run===speechRun)toast(FAIL[lang]+" 음성을 재생하지 못했습니다. 기기의 음성 설정을 확인해 주세요.");if(run===speechRun&&!["interrupted","canceled"].includes(e.error))fail?.();};speechSynthesis.speak(u);};
@@ -82,5 +109,7 @@ const missing=lang=>!("speechSynthesis" in window)||all().length>0&&!list(lang).
 const words=lang=>missing(lang)?'<p class="vo-none">'+ic("volume",15)+'<span>'+esc((globalThis.PolyglotI18n?.tr??(x=>x))("이 기기에는 "+FAIL[lang]+" 음성이 없어 발음과 듣기 문제를 들을 수 없습니다. 크롬이나 엣지로 열거나 기기 설정에서 음성을 추가해 주세요."))+'</span></p>':"";
 const note=lang=>'<div data-vo-note="'+lang+'">'+words(lang)+'</div>';
 if("speechSynthesis" in window)speechSynthesis.addEventListener?.("voiceschanged",()=>document.querySelectorAll("[data-vo-note]").forEach(e=>{e.innerHTML=words(e.dataset.voNote);}));
-globalThis.PolyglotVoice={note,missing,play,follow,pick,list,picker,roles};
+/* stopSpeech (core.js) */
+const hush=()=>player?.pause();
+globalThis.PolyglotVoice={prepare,hush,clipOf,note,missing,play,follow,pick,list,picker,roles};
 })();

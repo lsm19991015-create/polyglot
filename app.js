@@ -40,7 +40,7 @@ function render(scroll=true){
  let content;
  const code=langOfRoute(route);
  if(code&&state.settings.lang!==code){state.settings.lang=code;persist();}
- P.keep(state.settings.lang);
+ P.keep(state.settings.lang);globalThis.PolyglotVoice?.prepare(route);
  /* Before the page is built: cards and icons take their colours from the language's theme. */
  globalThis.PolyglotLook?.apply(route);
  if(page==="studio"&&(!a||(["ko","en","zh"].includes(a)&&!b))){location.replace("#"+(a||"ja"));return;}

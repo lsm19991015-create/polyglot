@@ -124,7 +124,7 @@ function speedControl(compact){const v=speechRate();
   (compact?'':'<div class="spd-presets">'+SPEED_PRESETS.map(([x,t])=>'<button type="button" data-speed-set="'+x+'" class="'+(x===v?"on":"")+'"><span>'+t+'</span></button>').join("")+'</div>')+'</div>';}
 document.addEventListener("click",e=>{const s=e.target.closest("[data-speed-step],[data-speed-set]");if(!s)return;e.preventDefault();
  if(s.dataset.speedSet)setSpeechRate(s.dataset.speedSet);else setSpeechRate(speechRate()+Number(s.dataset.speedStep)*.1);});
-function stopSpeech(){speechRun++;if("speechSynthesis" in window)window.speechSynthesis.cancel();}
+function stopSpeech(){speechRun++;globalThis.PolyglotVoice?.hush();if("speechSynthesis" in window)window.speechSynthesis.cancel();}
 if("speechSynthesis" in window)window.speechSynthesis.getVoices();
 function speak(value){PolyglotVoice.play("ja",String(value).split(/\n+/));}
 function courseDone(c){return (DATABASE[c]||[]).filter((l,i)=>state.done[keyFor(c,i)]).length;}
