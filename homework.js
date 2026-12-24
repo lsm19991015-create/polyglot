@@ -68,9 +68,10 @@ function mine(){
 }
 
 /* On the home page: the homework due first, with its next item one tap away. */
-function banner(){
+/* next: the card below for going on with the textbook. When it leads to the same unit, one button is enough. */
+function banner(next=""){
  const l=open();if(!l.length)return "";const h=l[0],s=status(h,state),i=s.p.findIndex(x=>!x.done),n=itemName(h.items[i]),more=l.reduce((k,h)=>{const s=status(h,state);return k+s.all-s.done;},0)-1;
- return '<section class="panel hw-now"><a href="#homework" class="grow"><small>'+S("숙제")+dueText(h,s)+'</small><b>'+S(n.name)+' · '+S(n.part)+(n.kind&&n.kind!=="교재"?' '+S(n.kind):'')+'</b>'+(more?'<span class="muted">'+S("그 밖에 "+more+"개")+'</span>':'')+'</a><a class="btn primary" href="#'+attr(h.items[i])+'">'+S("숙제 하기")+ic("arrow",15)+'</a></section>';
+ return '<section class="panel hw-now"><a href="#homework" class="grow"><small>'+S("숙제")+dueText(h,s)+'</small><b>'+S(n.name)+' · '+S(n.part)+(n.kind&&n.kind!=="교재"?' '+S(n.kind):'')+'</b>'+(more?'<span class="muted">'+S("그 밖에 "+more+"개")+'</span>':'')+'</a>'+(next.includes('href="#'+attr(h.items[i])+'"')?'':'<a class="btn primary" href="#'+attr(h.items[i])+'">'+S("숙제 하기")+ic("arrow",15)+'</a>')+'</section>';
 }
 /* ---------- teacher ---------- */
 let people=null,failed="",busy=false;
