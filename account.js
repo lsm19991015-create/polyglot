@@ -182,11 +182,15 @@ function keepCopy(st,d){try{localStorage.setItem("polyglot-cache:"+user.uid,JSON
 const cache=st=>keepCopy(st,1),mark=()=>{const c=kept(user.uid);if(c?.data)keepCopy(c.data,0);};
 /* The server's record as last seen or written here. */
 /* sent: the dates of what this page wrote itself. An answer can get lost on the way: its own record is not another device's. */
-let syncText="",syncAt=0;const sent=new Set();const known=(text,at)=>{syncText=text;syncAt=at;};
+let syncText="",syncAt=0;const sent=new Set();
+/* past: the dates of every record this page has already known. The news of an older one can come late, after a newer one was
+   saved from here: taking that for another device's work would undo what was just done. */
+const past=new Set(),known=(text,at)=>{syncText=text;syncAt=at;past.add(at);};
 function queue(st){queued=st;if(!timer)timer=setTimeout(write,Math.max(0,2000-(Date.now()-last)));}
 function save(st){if(!user)return;cache(st);if(hold)queued=st;else if(stateRef)queue(st);}
 /* Another device has written: its record is taken in and what was done here since the last common record goes on top. */
 function adopt(text,at){
+ if(at!==syncAt&&(past.has(at)||sent.has(at)&&sent.has(syncAt)&&at<syncAt))return;
  if(at===syncAt||text===syncText||sent.has(at)){known(text,at);return;}const base=syncText?JSON.parse(syncText):null;known(text,at);
  take(text,base);
 }
