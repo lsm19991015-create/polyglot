@@ -5081,5 +5081,5 @@ globalThis.POLYGLOT_I18N={
 "앞 카드 다시 평가하기": {"en": "Rate the last card again", "ja": "前のカードを評価し直す", "zh": "重新评价上一张卡片"},
 "고칠 곳 없음으로 보내기": {"en": "Send back: nothing to correct", "ja": "直すところなしで返す", "zh": "无需修改，直接返回"},
 "TOEIC {0} 교재": {"en": "TOEIC {0} textbook", "ja": "TOEIC {0} 教材", "zh": "TOEIC {0} 教材"},
-"HSK {0}.{1} {2}급 제{3}회": {"en": "HSK {0}.{1} Level {2}, round {3}", "ja": "HSK {0}.{1} {2}級 第{3}回", "zh": "HSK {0}.{1} {2}级 第{3}套"},
+"HSK {0} {1}급 제{2}회": {"en": "HSK {0} Level {1} · Test {2}", "ja": "HSK {0} {1}級 第{2}回", "zh": "HSK {0} {1}级 第{2}回"},
 };

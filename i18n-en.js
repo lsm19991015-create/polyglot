@@ -2664,4 +2664,4 @@ globalThis.POLYGLOT_I18N={"유형별 문제":"Practice by question type",
 "앞 카드 다시 평가하기":"Rate the last card again",
 "고칠 곳 없음으로 보내기":"Send back: nothing to correct",
 "TOEIC {0} 교재":"TOEIC {0} textbook",
-"HSK {0}.{1} {2}급 제{3}회":"HSK {0}.{1} Level {2}, round {3}"};
+"HSK {0} {1}급 제{2}회":"HSK {0} Level {1} · Test {2}"};
