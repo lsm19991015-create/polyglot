@@ -75,7 +75,7 @@ function render(scroll=true){
  else if(page==="download"&&globalThis.PolyglotApp)content=PolyglotApp.page();
  else content=home();
  const chartOpen=document.querySelector("#kana-chart")?.open;const prev=window.scrollY;
- const study=lockPage?null:studyOf(route);
+ const study=lockPage?null:studyOf(route);shownDay=todayKey();if(menuWatch)watchMenu(false);
  if(study)document.querySelector(".cheer")?.remove();/* studying begins: the badge card makes room */
  document.querySelector("#layout").innerHTML=study?'<div class="main-shell study-shell">'+(reviewRun?'':studyBar(study)+'<div class="spd-pop" id="spd-pop" hidden>'+speedControl()+'</div>')+'<main id="main" tabindex="-1"'+(scroll?' class="enter"':'')+'>'+content+'</main></div>':sidebar(route)+'<button class="scrim" data-do="menu" aria-label="메뉴 닫기"></button><div class="main-shell">'+(globalThis.PolyglotLook?.ornament(route)||"")+'<div class="mobile-bar">'+langPick(currentLang(route))+'<button class="bar-icon" data-do="search" aria-label="검색">'+ic("search",21)+'</button><button class="bar-icon" data-do="settings" aria-label="설정">'+ic("settings",21)+'</button></div><main id="main" tabindex="-1"'+(scroll?' class="enter"':'')+'>'+content+'</main></div>'+tabbar(route);
  watchWait(content);
@@ -90,6 +90,12 @@ function render(scroll=true){
  if(page==="admin"&&(viewer.role==="owner"||viewer.role==="teacher"))loadMembers();
 }
 addEventListener("hashchange",()=>{if(location.hash==="#reports"&&viewer?.role==="owner")globalThis.PolyglotReport?.load();});
+/* The back button of a phone closes the open menu instead of leaving the page (dialogs do so by themselves). */
+let menuWatch=null;
+function watchMenu(on){
+ menuWatch?.destroy();menuWatch=null;if(!on||!globalThis.CloseWatcher)return;
+ try{const w=menuWatch=new CloseWatcher();w.onclose=()=>{if(menuWatch===w)menuWatch=null;if(document.querySelector(".sidebar.open"))handleAction("menu");};}catch{}
+}
 function openDialog(html){const d=document.querySelector("#modal");d.innerHTML=html;if(!d.open)d.showModal();}
 function closeDialog(){document.querySelector("#modal").close();}
 function settings(){
@@ -205,7 +211,7 @@ async function applyMember(btn){
 }
 function handleAction(act){
  if(act==="speed"){const pop=document.querySelector("#spd-pop");if(pop){pop.hidden=!pop.hidden;document.querySelector('.study-bar [data-do="speed"]')?.setAttribute("aria-expanded",String(!pop.hidden));}return;}
- if(act==="menu"){const el=document.querySelector(".sidebar"),on=el.classList.toggle("open");document.querySelector(".scrim").classList.toggle("shown",on);document.querySelector('.tabs-bottom [data-do="menu"]')?.setAttribute("aria-expanded",String(on));if(on)el.querySelector("a")?.focus({preventScroll:true});}
+ if(act==="menu"){const el=document.querySelector(".sidebar"),on=el.classList.toggle("open");document.querySelector(".scrim").classList.toggle("shown",on);document.querySelector('.tabs-bottom [data-do="menu"]')?.setAttribute("aria-expanded",String(on));watchMenu(on);if(on)el.querySelector("a")?.focus({preventScroll:true});}
  if(act==="display"){closeDialog();go("display/"+currentLang(currentRoute));}
  if(act==="translate"){closeDialog();document.querySelector(".tr-fab")?.click();}
  if(act==="search"){if(document.querySelector(".sidebar.open"))handleAction("menu");openSearch();}
@@ -290,6 +296,10 @@ let newsTimer=0;function drawNews(){
  if(Date.now()-usedAt>4000&&!document.querySelector("dialog[open],.sidebar.open,.lang-pick[open],.m-more[open]")&&!document.activeElement?.matches("input,textarea,select"))return render(false);
  newsTimer=setTimeout(()=>{if(currentRoute===at)drawNews();},1500);
 }
+/* Left open overnight: when the day has changed, the page shows the new day's date, cards and words. */
+let shownDay=todayKey();
+const newDay=()=>{if(viewer&&document.visibilityState==="visible"&&todayKey()!==shownDay)drawNews();};
+document.addEventListener("visibilitychange",newDay);addEventListener("pageshow",newDay);setInterval(newDay,6e4);
 async function boot(){
  try{PolyglotAccount.start(({viewer:v,saved})=>{viewer=v;saved=saved&&typeof saved==="object"?saved:{};
  state=opened(v,saved);trail.push(routeNow());spotAt=routeNow();baseline=snapshot();PolyglotPacks.keep(state.settings.lang);render();checkBadges();{const has=(o,c)=>Object.keys(o||{}).some(k=>k.startsWith(c+"/")||k.startsWith(c+":")),mine=LANG_CODES.filter(c=>c===state.settings.lang||has(state.book,c)||has(state.lang,c)||has(state.lt,c)||c==="ja"&&Object.keys(state.done).length);PolyglotPacks.rest(mine);globalThis.PolyglotBook?.warm(state.settings.lang);}setTimeout(async()=>{await globalThis.PolyglotLT?.fillCards();globalThis.PolyglotGiven?.apply();},3000);},fresh);
