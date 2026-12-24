@@ -246,7 +246,8 @@ let bootBase=new Map();
    whatever was done here in the meantime goes on top. */
 function fresh(saved){
  const now=snapshot(),mine=[];for(const id of new Set([...bootBase.keys(),...now.keys()]))if(bootBase.get(id)!==now.get(id))mine.push([...JSON.parse(id),now.get(id)]);
- state=opened(viewer,saved);baseline=snapshot();
+ /* The language on this screen stays, whatever the other device was used for. */
+ const lang=state.settings.lang;state=opened(viewer,saved);baseline=snapshot();if(lang)state.settings.lang=lang;
  for(const [f,k,v] of mine){if(f==="last"){if(v!==undefined)state.last=JSON.parse(v);continue;}const o=state[f]||(state[f]={});if(v===undefined)delete o[k];else o[k]=JSON.parse(v);}
  if(mine.length)persist();if(!document.querySelector("dialog[open]")&&!document.activeElement?.matches("input,textarea"))render(false);checkBadges();
 }
