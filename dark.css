@@ -1083,6 +1083,8 @@ button.tag-class:hover{text-decoration:underline}
 .set-gloss .bk-gloss label{color:var(--ink)}
 .vo-none{background:color-mix(in srgb,var(--red) 9%,transparent)}
 .vo-none svg{color:color-mix(in oklab,var(--red) 56%,#fff)}
+.hw-set-x{border:1px solid var(--line);border-left:0;background:var(--paper);color:var(--muted)}
+.hw-set-x:hover{color:color-mix(in oklab,var(--red) 56%,#fff)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

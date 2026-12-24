@@ -8,3 +8,6 @@ an answer of the server about a target that is no longer listened to is ignored,
 In 10.14.1 it ended in "INTERNAL ASSERTION FAILED: Unexpected state", after which nothing more was read or saved.
 
     const t=this.Ge(e);switch(n.state)  →  const t=this.Be.get(e);if(!t)return;switch(n.state)
+
+`tap/hant.txt` (outside this folder): pairs of a traditional character and its simplified form, taken from
+`TSCharacters.txt` of OpenCC (https://github.com/BYVoid/OpenCC), Apache License 2.0.

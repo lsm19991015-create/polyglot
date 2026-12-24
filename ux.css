@@ -370,3 +370,6 @@ body:has(.cheer) #status{bottom:calc(210px + var(--safe))}
 
 /* This device can not read the language aloud (voice.js). */
 .vo-none{display:flex;gap:9px;align-items:flex-start;margin:0 0 16px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--red) 9%,transparent);font-size:14px;line-height:1.55}.vo-none svg{flex:none;margin-top:3px;color:var(--red)}
+.hw-sets{margin:0 0 16px}.hw-set{display:inline-flex}.hw-set .btn:first-child{border-radius:999px 0 0 999px;padding-right:10px;max-width:16em;overflow:hidden}.hw-set-x{min-width:38px;border:1px solid var(--line);border-left:0;border-radius:0 999px 999px 0;background:var(--paper);color:var(--muted);cursor:pointer}.hw-set-x:hover{color:var(--red)}
+.hw-keep{margin:0 0 14px}.hw-setform{display:grid;gap:14px}.hw-setform .btn{justify-self:start}
+.hw-inbox{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.hw-inbox>*{margin:0}.hw-inbox:empty{display:none}

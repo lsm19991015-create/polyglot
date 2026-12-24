@@ -105,6 +105,20 @@ function suggest(){
  for(const c of LANG_CODES){const l=m.study.bookLast?.[c]?.l,x=l&&globalThis.PolyglotBookIndex[c+"/"+l];if(!x)continue;for(let n=1;n<=x.units&&out.length<4;n++){const r="book/"+c+"/"+l+"/"+n;if(!m.study.book?.[r.slice(5)]&&!form.items.includes(r)){out.push(r);break;}}}
  return out.length?'<div class="hw-next"><span>'+S("다음 단원")+'</span>'+out.map(r=>{const n=itemName(r);return '<button type="button" class="btn" data-hw-next="'+attr(r)+'">'+ic("plusbox",15)+S(n.name)+' '+S(n.part)+'</button>';}).join("")+'</div>':"";
 }
+/* Selections kept under a name, in the teacher's own record: state.sets[id] = {n: name, i: items, m: note}. */
+const SETS=30,sets=()=>Object.entries(state.sets||{}).filter(([,s])=>s&&Array.isArray(s.i)).sort((a,b)=>String(a[1].n).localeCompare(String(b[1].n),"ko"));
+function kept(){
+ const l=sets();return l.length?'<div class="hw-next hw-sets"><span>저장한 묶음</span>'+l.map(([id,s])=>'<span class="hw-set"><button type="button" class="btn" data-hw-set="'+attr(id)+'"><span translate="no">'+esc(s.n)+'</span> '+S(s.i.length+"개")+'</button><button type="button" class="hw-set-x" data-hw-unset="'+attr(id)+'" aria-label="묶음 지우기">'+ic("close",12)+'</button></span>').join("")+'</div>':"";
+}
+function keepSet(){
+ openDialog('<div class="modal-top"><h2>묶음으로 저장</h2><button class="round" data-dismiss aria-label="닫기">'+ic("close",15)+'</button></div><form class="hw-setform"><label class="field"><span>묶음 이름</span><input type="text" name="n" maxlength="40" required autocomplete="off"></label><p class="muted">고른 과제와 전할 말이 함께 저장됩니다. 같은 이름으로 저장하면 바뀝니다.</p><button class="btn primary">저장</button></form>');
+ document.querySelector(".hw-setform input").focus();
+}
+document.addEventListener("submit",e=>{
+ if(!e.target.matches(".hw-setform"))return;e.preventDefault();const n=e.target.n.value.trim();if(!n)return;
+ const same=sets().find(([,s])=>s.n===n);if(!same&&sets().length>=SETS){toast(T8("묶음은 "+SETS+"개까지 저장할 수 있습니다."));return;}
+ (state.sets||(state.sets={}))[same?.[0]||Date.now().toString(36)]={n,i:[...form.items],m:form.note.trim().slice(0,200)};persist();closeDialog();render(false);toast(T8("묶음을 저장했습니다."));
+});
 /* What "숙제 내기" sends: the list, or simply what is chosen above when nothing was put in the list. */
 const chosen=()=>form.items.length?form.items:routes();
 function now(){const r=routes();if(!r.length)return "";const a=itemName(r[0]),b=itemName(r.at(-1));return '<p class="hw-pick">'+ic("pen",15)+'<span>'+S(a.lang)+' '+S(a.name)+' · '+(form.kind==="kanji"?S(a.part.split("~")[0]+"~"+b.part.split("~")[1]):S(a.part)+(r.length>1?' ~ '+S(b.part):''))+(a.kind&&a.kind!=="교재"?' '+S(a.kind):'')+'</span></p>';}
@@ -117,7 +131,7 @@ function maker(){
  const max=maxOf();form.from=Math.min(form.from,max||1);form.to=Math.min(form.to,max||1);
  const nums=Array.from({length:max},(_,i)=>i+1),unit={review:"복습 ",test:"모의고사 "}[form.kind]||"",tail=unit?"":form.kind==="story"?"화":"과",num=n=>form.kind==="kanji"?span(form.lang,form.level,n):form.kind==="sound"?X("sound")[form.lang][n-1]:unit+n+tail;
  const shown=people.filter(m=>!form.q||m.name.toLowerCase().includes(form.q.toLowerCase())||m.email.toLowerCase().includes(form.q.toLowerCase()));
- return '<section class="panel hw-make"><h2>숙제 내기</h2><div class="hw-grid">'+
+ return '<section class="panel hw-make"><h2>숙제 내기</h2>'+kept()+'<div class="hw-grid">'+
   '<label class="field"><span>언어</span><select data-hw="lang">'+LANG_CODES.map(c=>opt(c,LMETA[c].name,form.lang)).join("")+'</select></label>'+
   '<label class="field"><span>종류</span><select data-hw="kind">'+kindsOf(form.lang).map(([v,t])=>opt(v,t,form.kind)).join("")+'</select></label>'+
   (lv.length?'<label class="field"><span>레벨</span><select data-hw="level">'+lv.map(([v,t])=>opt(v,t,form.level)).join("")+'</select></label>':'')+
@@ -125,7 +139,7 @@ function maker(){
   (tasks.length?'<label class="field"><span>과제</span><select data-hw="task">'+tasks.map(w=>opt(w[1],w[2],form.task)).join("")+'</select></label>':'')+
   (max?'<label class="field"><span>시작</span><select data-hw="from">'+nums.map(n=>opt(n,num(n),form.from)).join("")+'</select></label><label class="field"><span>끝</span><select data-hw="to">'+nums.map(n=>opt(n,num(n),form.to)).join("")+'</select></label>':'')+
   '<button type="button" class="btn" data-hw-do="add"'+(routes().length?"":" disabled")+'>'+ic("plusbox",16)+'<span>목록에 넣기</span></button></div>'+
-  (form.items.length?'<ul class="hw-chips">'+form.items.map((r,i)=>{const n=itemName(r);return '<li>'+S(n.lang)+' '+S(n.name)+' · '+S(n.part)+(n.kind&&n.kind!=="교재"?' '+S(n.kind):'')+'<button type="button" data-hw-del="'+i+'" aria-label="빼기">'+ic("close",12)+'</button></li>';}).join("")+'</ul>':now()+'<p class="muted hw-hint">여러 가지를 함께 내려면 고를 때마다 목록에 넣으세요.</p>')+
+  (form.items.length?'<ul class="hw-chips">'+form.items.map((r,i)=>{const n=itemName(r);return '<li>'+S(n.lang)+' '+S(n.name)+' · '+S(n.part)+(n.kind&&n.kind!=="교재"?' '+S(n.kind):'')+'<button type="button" data-hw-del="'+i+'" aria-label="빼기">'+ic("close",12)+'</button></li>';}).join("")+'</ul><button type="button" class="text-link hw-keep" data-hw-do="keep">'+ic("bookmark",14)+'<span>묶음으로 저장</span></button>':now()+'<p class="muted hw-hint">여러 가지를 함께 내려면 고를 때마다 목록에 넣으세요.</p>')+
   '<div class="hw-grid"><label class="field"><span>기한</span><input type="date" data-hw="due" min="'+todayKey()+'" value="'+attr(form.due)+'"><span class="hw-days">'+[[1,"내일"],[3,"3일 뒤"],[7,"일주일 뒤"]].map(([n,t])=>{const d=todayKey(dayShift(n));return '<button type="button" data-hw-due="'+d+'" class="'+(form.due===d?"on":"")+'" aria-pressed="'+(form.due===d)+'">'+t+'</button>';}).join("")+'</span></label><label class="field hw-wide"><span>전할 말 (선택)</span><input type="text" data-hw="note" maxlength="200" value="'+attr(form.note)+'"></label></div>'+
   suggest()+'<fieldset class="hw-who"><legend>'+S("학생 "+form.who.size+"명 선택")+'</legend>'+(people.length>8?'<input type="search" data-hw="q" placeholder="이름 또는 이메일" aria-label="이름 또는 이메일" value="'+attr(form.q)+'">':'')+
   classChips()+'<div class="hw-people">'+(shown.length?shown.map(m=>'<label><input type="checkbox" data-hw-who="'+attr(m.id)+'"'+(form.who.has(m.id)?" checked":"")+'><span translate="no">'+esc(m.name)+'</span></label>').join(""):'<p class="empty-small">학생이 없습니다.</p>')+'</div>'+(shown.length>1?'<button type="button" class="plain" data-hw-do="all">모두 선택</button>':'')+'</fieldset>'+
@@ -159,7 +173,7 @@ function weakness(){
 function board(){
  if(!people){loadPeople();return '<section class="panel"><p class="empty-small">학생 목록을 불러오는 중입니다…</p></section>';}
  if(failed)return '<section class="panel"><p class="empty-small">'+(failed==="perm"?'학생 기록을 볼 권한이 아직 설정되지 않았습니다. 관리자에게 문의하세요.':'학생 목록을 불러오지 못했습니다.')+'</p><button type="button" class="btn" data-hw-do="reload">다시 시도</button></section>';
- return '<div class="hw">'+(globalThis.PolyglotFix?.notice(people)||"")+(globalThis.PolyglotAsk?.notice(people)||"")+maker()+weakness()+overview()+'</div>';
+ return '<div class="hw">'+'<div class="hw-inbox">'+(globalThis.PolyglotFix?.notice(people)||"")+(globalThis.PolyglotAsk?.notice(people)||"")+'</div>'+maker()+weakness()+overview()+'</div>';
 }
 function page(){return '<div class="hw-page">'+(staff()?pageHead("숙제 관리","교재 단원, 시험, 연습을 숙제로 내고 학생별 완료 여부와 점수를 확인하세요.",'<button type="button" class="btn" data-hw-do="reload">'+ic("repeat",15)+'<span>새로 고침</span></button>')+board():mine())+'</div>';}
 
@@ -176,6 +190,9 @@ document.addEventListener("click",async e=>{
  if(wk){const r=wk.dataset.hwWeak;if(!form.items.includes(r)&&form.items.length<60)form.items.push(r);form.who.add(wk.dataset.id);render(false);toast(T8("숙제 목록에 넣었습니다. 위에서 숙제 내기를 누르세요."));return;}
  const nx=e.target.closest("[data-hw-next]"),du=e.target.closest("[data-hw-due]");
  if(nx){if(form.items.length<60)form.items.push(nx.dataset.hwNext);render(false);return;}
+ const st=e.target.closest("[data-hw-set]"),un=e.target.closest("[data-hw-unset]");
+ if(st){const s=state.sets?.[st.dataset.hwSet];if(!s)return;for(const i of s.i)if(!form.items.includes(i)&&form.items.length<60)form.items.push(i);if(!form.note)form.note=s.m||"";render(false);return;}
+ if(un){if(confirm(T8("이 묶음을 지울까요? 이미 낸 숙제는 그대로 남습니다."))){delete state.sets?.[un.dataset.hwUnset];persist();render(false);}return;}
  if(du){e.preventDefault();form.due=form.due===du.dataset.hwDue?"":du.dataset.hwDue;render(false);return;}
  const cl=e.target.closest("[data-hw-class]");if(cl){const m=people.filter(m=>m.groups?.includes(cl.dataset.hwClass)),on=m.every(m=>form.who.has(m.id));m.forEach(m=>on?form.who.delete(m.id):form.who.add(m.id));render(false);return;}
  if(x){form.items.splice(Number(x.dataset.hwDel),1);render(false);return;}
@@ -184,6 +201,7 @@ document.addEventListener("click",async e=>{
  if(!d)return;
  if(d.dataset.hwDo==="add"){for(const i of routes())if(!form.items.includes(i)&&form.items.length<60)form.items.push(i);render(false);}
  if(d.dataset.hwDo==="all"){people.forEach(m=>{if(!form.q||m.name.toLowerCase().includes(form.q.toLowerCase())||m.email.toLowerCase().includes(form.q.toLowerCase()))form.who.add(m.id);});render(false);}
+ if(d.dataset.hwDo==="keep")keepSet();
  if(d.dataset.hwDo==="give")give();
  if(d.dataset.hwDo==="reload"){people=null;A().again();render(false);}
 });

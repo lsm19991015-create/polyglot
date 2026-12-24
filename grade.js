@@ -1,7 +1,7 @@
 "use strict";
 /* Compares what a learner typed or said with a sentence (tools.js: dictation and speaking).
      PolyglotGrade(lang, {t: sentence, p?: pinyin}, answer) → {pct: 0–100, hit: [per letter or word of the sentence], extra, pinyin?}
-   What sounds the same counts as the same: marks, spaces and capitals; I'm = I am, 2 = two; 2시 = 두 시; 3点 = 三点, 他 = 她;
+   What sounds the same counts as the same: marks, spaces and capitals; I'm = I am, 2 = two; 2시 = 두 시; 3点 = 三点, 他 = 她, 說 = 说;
    and Japanese is compared by its reading, as speech recognition writes 私は学生です for わたしは がくせいです. */
 (()=>{
 const PUNCT=/[\s\p{P}\p{S}]/gu,HAN=/[一-鿿々]/,KANA="[ぁ-ゖー]";
@@ -55,16 +55,20 @@ function letters(lang,t,loose){
   if(typeof p!=="string")for(const c of kana(p[1]))u.push([c,own]);}
  return u;
 }
-const units=(lang,t,loose)=>{t=t.normalize("NFKC");return lang==="en"?words(t):letters(lang,t,loose);};
+const units=(lang,t,loose)=>{t=t.normalize("NFKC");if(lang==="zh")t=simple(t);return lang==="en"?words(t):letters(lang,t,loose);};
 /* Readings of Japanese words, from the word list of the tapped meanings (tapword.js); fetched when Japanese is practised. */
 const YOMI=new Map();let asked=null;
-const ready=lang=>lang!=="ja"?Promise.resolve():asked??=fetch("tap/ja.txt").then(r=>r.ok?r.text():Promise.reject(r.status)).then(t=>{learn(t);}).catch(()=>{asked=null;});
+/* Traditional characters count as their simplified form (tap/hant.txt: pairs of both, from OpenCC, Apache License 2.0). */
+const HANT=new Map();let hantAsked=null;
+const simple=t=>t.replace(/[\u3400-\u9fff]/g,c=>HANT.get(c)||c);
+const hant=()=>hantAsked??=fetch("tap/hant.txt").then(r=>r.ok?r.text():Promise.reject(r.status)).then(t=>{for(let i=0;i<t.length-1;i+=2)HANT.set(t[i],t[i+1]);}).catch(()=>{hantAsked=null;});
+const ready=lang=>lang==="zh"?hant():lang!=="ja"?Promise.resolve():asked??=fetch("tap/ja.txt").then(r=>r.ok?r.text():Promise.reject(r.status)).then(t=>{learn(t);}).catch(()=>{asked=null;});
 function learn(t){for(const l of t.split("\n")){const [w,y]=l.split("\t");if(w&&y&&HAN.test(w)){const k=kana(y).replace(/\(.*?\)/g,"");YOMI.has(w)?YOMI.get(w).push(k):YOMI.set(w,[k]);}}}
 /* Everyday words the textbooks write in kana, so the list above lacks their kanji. */
 learn("犬 いぬ|猫 ねこ|鳥 とり|朝 あさ|昼 ひる|夜 よる|晩 ばん|春 はる|夏 なつ|秋 あき|冬 ふゆ|雨 あめ|雪 ゆき|風 かぜ|空 そら|海 うみ|山 やま|川 かわ|花 はな|木 き|森 もり|石 いし|目 め|耳 みみ|口 くち|手 て|足 あし|頭 あたま|顔 かお|体 からだ|父 ちち|母 はは|兄 あに|姉 あね|弟 おとうと|妹 いもうと|男 おとこ|女 おんな|人 ひと|子 こ|友 とも|車 くるま|駅 えき|道 みち|店 みせ|家 いえ|家 うち|部屋 へや|窓 まど|机 つくえ|椅子 いす|傘 かさ|靴 くつ|服 ふく|帽子 ぼうし|時計 とけい|鍵 かぎ|本 ほん|紙 かみ|字 じ|絵 え|歌 うた|色 いろ|赤 あか|青 あお|白 しろ|黒 くろ|水 みず|茶 ちゃ|酒 さけ|肉 にく|魚 さかな|卵 たまご|米 こめ|塩 しお|砂糖 さとう|野菜 やさい|果物 くだもの|国 くに|町 まち|村 むら|外 そと|中 なか|上 うえ|下 した|前 まえ|後 あと|後 うしろ|右 みぎ|左 ひだり|東 ひがし|西 にし|南 みなみ|北 きた|今 いま|今日 きょう|明日 あした|明日 あす|昨日 きのう|私 わたし|私 わたくし|僕 ぼく|彼 かれ|彼女 かのじょ|誰 だれ|何 なに|何 なん|薬 くすり|病気 びょうき|仕事 しごと|休み やすみ|荷物 にもつ|切符 きっぷ|写真 しゃしん|映画 えいが|音楽 おんがく|天気 てんき|元気 げんき|会社 かいしゃ|銀行 ぎんこう|病院 びょういん|公園 こうえん|図書館 としょかん|郵便局 ゆうびんきょく|辞書 じしょ|鉛筆 えんぴつ|手帳 てちょう|眼鏡 めがね|鋏 はさみ|名刺 めいし".replace(/ /g,"\t").replace(/\|/g,"\n"));
 /* ---------- the same? ---------- */
-const S=new Set(["is","has","us"]),D=new Set(["would","had","did"]),TA=new Set([..."他她它"]);
-const eq=(lang,a,b)=>a===b||lang==="en"&&(a==="'s"&&S.has(b)||b==="'s"&&S.has(a)||a==="'d"&&D.has(b)||b==="'d"&&D.has(a))||lang==="zh"&&TA.has(a)&&TA.has(b);
+const S=new Set(["is","has","us"]),D=new Set(["would","had","did"]),TA=new Set([..."他她它"]),ZHE=new Set([..."着著"]);
+const eq=(lang,a,b)=>a===b||lang==="en"&&(a==="'s"&&S.has(b)||b==="'s"&&S.has(a)||a==="'d"&&D.has(b)||b==="'d"&&D.has(a))||lang==="zh"&&(TA.has(a)&&TA.has(b)||ZHE.has(a)&&ZHE.has(b));
 /* What stands between two matching places: one word written as two, a number, a kanji without a known reading. */
 function alike(lang,x,y){
  if(x===y)return true;if(lang!=="en"&&(forms(lang,x).includes(y)||forms(lang,y).includes(x)))return true;
