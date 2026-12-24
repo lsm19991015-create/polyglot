@@ -241,19 +241,18 @@ let moved=false;for(const e of ["wheel","touchstart","keydown"])addEventListener
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"){stopSpeech();flush();}});
 window.addEventListener("pagehide",flush);
 const opened=(v,saved)=>({...structuredClone(EMPTY),...saved,settings:{...EMPTY.settings,name:v.name||EMPTY.settings.name,...saved.settings}});
-let bootBase=new Map();
-/* The page was opened from the device and the server has a newer record (another device was used): it takes its place, and
-   whatever was done here in the meantime goes on top. */
-function fresh(saved){
- const now=snapshot(),mine=[];for(const id of new Set([...bootBase.keys(),...now.keys()]))if(bootBase.get(id)!==now.get(id))mine.push([...JSON.parse(id),now.get(id)]);
- /* The language on this screen stays, whatever the other device was used for. */
- const lang=state.settings.lang;state=opened(viewer,saved);baseline=snapshot();if(lang)state.settings.lang=lang;
- for(const [f,k,v] of mine){if(f==="last"){if(v!==undefined)state.last=JSON.parse(v);continue;}const o=state[f]||(state[f]={});if(v===undefined)delete o[k];else o[k]=JSON.parse(v);}
- if(mine.length)persist();if(!document.querySelector("dialog[open]")&&!document.activeElement?.matches("input,textarea"))render(false);checkBadges();
+/* The server has a record written by another device: it takes the place of this one, with what was done here since the record
+   both had in common (base) on top (sync.js). Returns the record as it is now and whether anything in it is still to be sent. */
+function fresh(theirs,base){
+ const mine=state,lang=mine.settings.lang;state=opened(viewer,structuredClone(theirs));baseline=snapshot();
+ state=opened(viewer,PolyglotSync.merge(base,mine,theirs));persist();const unsent=pending.size>0;
+ /* The language on this screen stays, whatever the other device was used for; it is not a change to send. */
+ if(lang&&state.settings.lang!==lang){state.settings.lang=lang;baseline=snapshot();}
+ if(!document.querySelector("dialog[open]")&&!document.activeElement?.matches("input,textarea"))render(false);checkBadges();return {state,unsent};
 }
 async function boot(){
  try{PolyglotAccount.start(({viewer:v,saved})=>{viewer=v;saved=saved&&typeof saved==="object"?saved:{};
- state=opened(v,saved);trail.push(routeNow());spotAt=routeNow();baseline=bootBase=snapshot();PolyglotPacks.keep(state.settings.lang);render();checkBadges();{const has=(o,c)=>Object.keys(o||{}).some(k=>k.startsWith(c+"/")||k.startsWith(c+":")),mine=LANG_CODES.filter(c=>c===state.settings.lang||has(state.book,c)||has(state.lang,c)||has(state.lt,c)||c==="ja"&&Object.keys(state.done).length);PolyglotPacks.rest(mine);globalThis.PolyglotBook?.warm(state.settings.lang);}setTimeout(async()=>{await globalThis.PolyglotLT?.fillCards();globalThis.PolyglotGiven?.apply();},3000);},fresh);
+ state=opened(v,saved);trail.push(routeNow());spotAt=routeNow();baseline=snapshot();PolyglotPacks.keep(state.settings.lang);render();checkBadges();{const has=(o,c)=>Object.keys(o||{}).some(k=>k.startsWith(c+"/")||k.startsWith(c+":")),mine=LANG_CODES.filter(c=>c===state.settings.lang||has(state.book,c)||has(state.lang,c)||has(state.lt,c)||c==="ja"&&Object.keys(state.done).length);PolyglotPacks.rest(mine);globalThis.PolyglotBook?.warm(state.settings.lang);}setTimeout(async()=>{await globalThis.PolyglotLT?.fillCards();globalThis.PolyglotGiven?.apply();},3000);},fresh);
  }catch{document.querySelector("#layout").innerHTML='<main><section class="empty-panel"><h1>학습실을 열지 못했습니다</h1><p>연결을 확인한 뒤 다시 시도해 주세요.</p><a class="btn" href="./">다시 열기</a></section></main>';}
 }
 globalThis.KotobaStudioSync={get:()=>state.studio,write(key,value){if(!viewer)return;if(value===undefined)delete state.studio[key];else state.studio[key]=value;persist();},activity(){if(viewer)activity();}};

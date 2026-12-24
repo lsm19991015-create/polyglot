@@ -80,9 +80,9 @@ let hold=false,onFresh=null,isReady,ready=new Promise(ok=>isReady=ok);
 const viewerOf=(u,m)=>({id:u.uid,role:admin?"owner":m.teacher===true?"teacher":"member",name:m.name,email:u.email||"",levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},reports:m.reports||{},...given(m)});
 function openKept(){
  const v=me(),c=v&&kept(v.id);if(!v||!c?.data)return false;
- hold=true;started=true;user={uid:v.id,email:v.email,kept:true};admin=v.role==="owner";current=v;first=c.data;firstText=JSON.stringify(c.data);firstTime=c.t;onReady({viewer:v,saved:c.data});return true;
+ hold=true;started=true;user={uid:v.id,email:v.email,kept:true};admin=v.role==="owner";current=v;first=c.data;firstText=JSON.stringify(c.data);firstTime=c.t;firstSync=c.s||0;firstDirty=!!c.d;onReady({viewer:v,saved:c.data});return true;
 }
-let first=null,firstText="",firstTime=0,tries=0;
+let first=null,firstText="",firstTime=0,firstSync=0,firstDirty=false,tries=0;
 /* A suspended or removed member may not read their record any more: that is an answer, not a failed connection. */
 const barred=e=>{if(e?.code==="permission-denied")return null;throw e;};
 /* The check behind a page opened from the device. */
@@ -96,9 +96,15 @@ async function verify(u){
   ref.update({lastSeen:firebase.firestore.FieldValue.serverTimestamp()}).catch(()=>{});
   lastSummary=doc.exists&&doc.data().summary||{};
   const text=doc.exists?doc.data().data||"{}":"",at=doc.exists?doc.data().updatedAt||0:0;let newer=false;
-  if(text&&text!==firstText&&at>firstTime){try{const d=JSON.parse(text);try{localStorage.setItem("polyglot-cache:"+u.uid,JSON.stringify({t:at,data:d}));}catch{}onFresh?.(d);newer=true;}catch(e){console.warn(e);}}
-  else if(text!==firstText&&!queued)queued=first;
-  hold=false;isReady();if(queued)queue(queued);watch(ref,"left");
+  if(text===firstText||!text||firstSync&&at===firstSync||!firstSync&&at<=firstTime){
+   /* Nobody else has written since: what is here is the newest. */
+   known(text,at);if(text!==firstText&&!queued&&(firstDirty||!firstSync))queued=first;
+  }else{
+   /* Another device was used. What was done here goes on top: since the page opened, or, when earlier work had not been sent
+      either, everything that is here. */
+   newer=true;known(text,at);take(text,firstSync&&firstDirty?null:JSON.parse(firstText));
+  }
+  hold=false;isReady();if(queued)queue(queued);else if(!newer)mark();watch(ref,"left");listen();
   if(!newer&&was!==JSON.stringify(current)&&typeof render==="function"&&!document.activeElement?.matches("input,textarea"))render(false);
  }catch(e){
   /* No connection: the page goes on from the device and the check is made again. */
@@ -123,7 +129,7 @@ async function enter(u){
   ref.update({lastSeen:firebase.firestore.FieldValue.serverTimestamp()}).catch(()=>{});
   stateRef=mine;
   const saved=await loadState(record);
-  watch(ref,"left");isReady();
+  watch(ref,"left");isReady();listen();
   /* role: owner (the admin), teacher (a member the admin gave teacher rights: teacher prints and answer keys) or member. */
   const viewer=viewerOf(u,m);current=viewer;remember(viewer);
   if(!started){started=true;onReady({viewer,saved});}else location.reload();
@@ -149,13 +155,13 @@ function watch(ref,kind){
   if(kind==="left"&&current&&JSON.stringify(d?.missed||{})!==JSON.stringify(current.missed||{})){current.missed=d?.missed||{};if(started)globalThis.PolyglotGiven?.apply();}},()=>{});
 }
 async function loadState(got){
- const cacheKey="polyglot-cache:"+user.uid;let server=null,cache=null;
- const doc=got||await stateRef.get();lastSummary=doc.exists&&doc.data().summary||{};
- if(doc.exists){try{server={t:doc.data().updatedAt||0,data:JSON.parse(doc.data().data||"{}")};}catch{}}
- try{cache=JSON.parse(localStorage.getItem(cacheKey)||"null");}catch{}
- if(cache&&(!server||cache.t>server.t)){queue(cache.data);return cache.data;}
- /* Kept on the device for the next visit. */
- if(server){try{localStorage.setItem(cacheKey,JSON.stringify(server));}catch{}return server.data;}
+ const doc=got||await stateRef.get(),here=kept(user.uid);let server=null;lastSummary=doc.exists&&doc.data().summary||{};
+ if(doc.exists){const v=doc.data();try{server={t:v.updatedAt||0,data:JSON.parse(v.data||"{}")};known(v.data||"{}",server.t);}catch{}}
+ if(here?.data){
+  if(!server||(here.s?here.d&&here.s===server.t:here.t>server.t)){queue(here.data);return here.data;}
+  if(here.s&&here.d){const both=PolyglotSync.merge(null,here.data,server.data);cache(both);queue(both);return both;}
+ }
+ if(server){keepCopy(server.data,0);return server.data;}
  /* First sign-in: bring over records kept in this browser before accounts existed. */
  try{const old=JSON.parse(localStorage.getItem(LEGACY)||"null");if(old&&typeof old==="object"){cache(old);queue(old);localStorage.removeItem(LEGACY);return old;}}catch{}
  return {};
@@ -171,17 +177,39 @@ function summary(st){
  const days=Object.keys(st.activity||{}).sort();out.lastDay=days[days.length-1]||"";
  return lastSummary=out;
 }
-function cache(st){try{localStorage.setItem("polyglot-cache:"+user.uid,JSON.stringify({t:Date.now(),data:st}));}catch{}}
+/* The copy on this device: s is the date of the server's record it is based on, d that something in it was not sent yet. */
+function keepCopy(st,d){try{localStorage.setItem("polyglot-cache:"+user.uid,JSON.stringify({t:Date.now(),data:st,s:syncAt,d}));}catch{}}
+const cache=st=>keepCopy(st,1),mark=()=>{const c=kept(user.uid);if(c?.data)keepCopy(c.data,0);};
+/* The server's record as last seen or written here. */
+let syncText="",syncAt=0;const known=(text,at)=>{syncText=text;syncAt=at;};
 function queue(st){queued=st;if(!timer)timer=setTimeout(write,Math.max(0,2000-(Date.now()-last)));}
 function save(st){if(!user)return;cache(st);if(hold)queued=st;else if(stateRef)queue(st);}
-async function write(){
+/* Another device has written: its record is taken in and what was done here since the last common record goes on top. */
+function adopt(text,at){
+ if(at===syncAt||text===syncText){known(text,at);return;}const base=syncText?JSON.parse(syncText):null;known(text,at);
+ take(text,base);
+}
+function take(text,base){const r=onFresh?.(JSON.parse(text),base);if(r)keepCopy(r.state,r.unsent?1:0);}
+let stop=null;
+function listen(){
+ stop?.();stop=stateRef.onSnapshot(s=>{const v=s.data();if(!v||hold||writing||s.metadata.hasPendingWrites||s.metadata.fromCache)return;adopt(v.data||"{}",v.updatedAt||0);},()=>{});
+}
+/* quick: the page is being closed, there is no time to ask first. */
+async function write(quick){
  timer=null;if(hold||!queued||!stateRef)return;if(writing){timer=setTimeout(write,500);return;}
- const st=queued;queued=null;last=Date.now();writing=true;
- try{await stateRef.set({data:JSON.stringify(st),summary:summary(st),updatedAt:Date.now()});document.querySelector(".sync-error")?.remove();}
+ const st=queued,text=JSON.stringify(st),at=Date.now(),doc={data:text,summary:summary(st),updatedAt:at};queued=null;last=at;writing=true;let other=null;
+ try{
+  if(quick===true)await stateRef.set(doc);
+  else other=await db.runTransaction(async t=>{const d=await t.get(stateRef),v=d.exists?d.data():null;if(v&&(v.updatedAt||0)!==syncAt&&(v.data||"{}")!==syncText)return v;t.set(stateRef,doc);return null;});
+  document.querySelector(".sync-error")?.remove();
+  if(!other){known(text,at);if(!queued)keepCopy(st,0);}
+ }
  catch(e){console.warn(e);if(!queued)queued=st;if(!document.querySelector(".sync-error")){const n=document.createElement("button");n.className="sync-error";n.textContent="학습 기록 저장 대기 중 · 다시 시도";n.onclick=()=>{clearTimeout(timer);write();};document.body.append(n);}timer=setTimeout(write,8000);}
  finally{writing=false;}
+ /* Another device was faster: its record is taken in, and what remains to be sent is saved again from there. */
+ if(other)adopt(other.data||"{}",other.updatedAt||0);
 }
-function flushNow(){if(queued){clearTimeout(timer);write();}}
+function flushNow(){if(queued){clearTimeout(timer);write(true);}}
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")flushNow();});
 addEventListener("pagehide",flushNow);
 
