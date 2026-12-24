@@ -249,10 +249,14 @@ function fresh(theirs,base){
  state=opened(viewer,PolyglotSync.merge(base,mine,theirs));persist();const unsent=pending.size>0;
  /* The language on this screen stays, whatever the other device was used for; it is not a change to send. */
  if(lang&&state.settings.lang!==lang){state.settings.lang=lang;baseline=snapshot();}
- /* The page is drawn again only when nobody is in the middle of something on it; otherwise the next page shows the record.
-    Right after opening it always is, unless something was opened on it already. */
- const early=performance.now()<8000,busy=document.querySelector("dialog[open],.sidebar.open,.lang-pick[open],.m-more[open]")||document.activeElement?.matches("input,textarea,select")||!early&&(studyOf(currentRoute)||Date.now()-usedAt<4000);
- if(!busy)render(false);checkBadges();return {state,unsent};
+ drawNews();checkBadges();return {state,unsent};
+}
+/* A page showing records is drawn again once nobody is in the middle of something on it. A unit, test or review under way is
+   left alone, except right after opening the site. */
+let newsTimer=0;function drawNews(){
+ clearTimeout(newsTimer);const at=currentRoute;if(performance.now()>8000&&studyOf(at))return;
+ if(Date.now()-usedAt>4000&&!document.querySelector("dialog[open],.sidebar.open,.lang-pick[open],.m-more[open]")&&!document.activeElement?.matches("input,textarea,select"))return render(false);
+ newsTimer=setTimeout(()=>{if(currentRoute===at)drawNews();},1500);
 }
 async function boot(){
  try{PolyglotAccount.start(({viewer:v,saved})=>{viewer=v;saved=saved&&typeof saved==="object"?saved:{};
