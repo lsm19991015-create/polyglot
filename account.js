@@ -79,7 +79,15 @@ async function checkAdmin(){try{await db.collection("members").limit(1).get();re
    to the server before that: what is done in those seconds is put on top of the newer record (app.js, onFresh). */
 const ME="polyglot-me",me=()=>{try{const x=JSON.parse(localStorage.getItem(ME));return x?.id?x:null;}catch{return null;}};
 const kept=id=>{try{return JSON.parse(localStorage.getItem("polyglot-cache:"+id)||"null");}catch{return null;}};
-const remember=v=>{try{localStorage.setItem(ME,JSON.stringify(v));}catch{}},forget=()=>{try{localStorage.removeItem(ME);}catch{}};
+/* What the owner and teachers have read of the learners' records stays on their device (IndexedDB) until they sign out, so the
+   next visit fetches only the records written since. All are read again twice a day and with "새로 고침". form: the shape they
+   were kept in, from the program text of members(). */
+let recs=new Map(),recFull=0,recAt=0;const BOX="polyglot-members";
+const recBox=f=>new Promise((ok,no)=>{const r=indexedDB.open(BOX,1);r.onupgradeneeded=()=>r.result.createObjectStore("m");r.onerror=()=>no(r.error);r.onsuccess=()=>{const d=r.result,t=d.transaction("m","readwrite"),q=f(t.objectStore("m"));t.oncomplete=()=>{d.close();ok(q.result);};t.onerror=t.onabort=()=>{d.close();no(t.error);};};});
+const keepRecs=v=>recBox(m=>m.put(v,"all")).then(()=>localStorage.setItem(BOX,"1")).catch(()=>{});
+async function keptRecs(form){try{const v=localStorage.getItem(BOX)&&await recBox(m=>m.get("all"));if(v&&v.id===user.uid&&v.form===form&&!recFull){recs=new Map(v.l);recFull=v.full;recAt=v.at;}}catch{}}
+const dropRecs=()=>{recs.clear();recFull=0;try{if(localStorage.getItem(BOX)){localStorage.removeItem(BOX);recBox(m=>m.clear()).catch(()=>{});}}catch{}};
+const remember=v=>{try{localStorage.setItem(ME,JSON.stringify(v));}catch{}},forget=()=>{dropRecs();try{localStorage.removeItem(ME);}catch{}};
 let hold=false,onFresh=null,isReady,ready=new Promise(ok=>isReady=ok);
 const viewerOf=(u,m)=>({id:u.uid,role:admin?"owner":m.teacher===true?"teacher":"member",name:m.name,email:u.email||"",levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},reports:m.reports||{},...given(m)});
 function openKept(){
@@ -104,7 +112,7 @@ async function verify(u){
   const m=snap?.exists?snap.data():null;if(!m||m.status!=="approved"&&!isAdmin){forget();location.reload();return;}
   if(!doc)throw Error("no record");
   user=u;admin=isAdmin;stateRef=db.collection("states").doc(u.uid);
-  const v=viewerOf(u,m),was=JSON.stringify(current);Object.assign(current,v);remember(v);
+  const v=viewerOf(u,m),was=JSON.stringify(current);Object.assign(current,v);remember(v);if(v.role==="member")dropRecs();
   seen(ref,m);
   lastSummary=doc.exists&&doc.data().summary||{};
   const text=doc.exists?doc.data().data||"{}":"",at=doc.exists?doc.data().updatedAt||0:0;let newer=false;
@@ -313,10 +321,9 @@ function connect(){
   auth.onAuthStateChanged(u=>{if(u)enter(u);else{user=null;forget();unwatch?.();if(started){location.reload();return;}if(!document.querySelector("#acc-form"))show(loginPanel());}});
  isOpened();
 }
-const recs=new Map();let recAt=0,recFull=0,recDb=null;
 globalThis.PolyglotAccount={
  /* The next members() reads everything again. */
- again(){recFull=0;},
+ again(){recFull=-1;},
  async start(ready,fresh){
   onReady=ready;onFresh=fresh;const here=openKept();
   if(!here&&!document.querySelector("#acc-form"))loading("학습실을 여는 중입니다…");
@@ -337,9 +344,10 @@ globalThis.PolyglotAccount={
  /* The records of all learners are large (some 60 KB each). They are read whole at first and every ten minutes; in between only
     those written since the last look are asked for (with ten minutes to spare, as the date comes from the learner's device). */
  async members(){await ready;
-  const now=Date.now(),part=recFull&&now-recFull<6e5&&recDb===db,states=db.collection("states");
-  const [ms,ss]=await Promise.all([db.collection("members").get(),(part?states.where("updatedAt",">",recAt-6e5):states).get()]);
-  if(!part){recs.clear();recFull=now;recDb=db;}recAt=now;
+  const form=markOf(this.members.toString(),0);if(recFull===0)await keptRecs(form);
+  const now=Date.now(),part=recFull>0&&now-recFull<432e5,states=db.collection("states");
+  const [ms,ss]=await Promise.all([db.collection("members").get(),(part?states.where("updatedAt",">",recAt-36e5):states).get()]);
+  if(!part){recs.clear();recFull=now;}recAt=now;
   /* Of the practices of plus.js only the scores homework shows, not what learners wrote there. */
   const scores=p=>Object.fromEntries(Object.entries(p||{}).filter(([k])=>/^(kanji|sound|idiom|story)\//.test(k)));
   /* A record is written by its learner, so it is not trusted here: marks that could become part of a page are taken out of
@@ -360,6 +368,7 @@ globalThis.PolyglotAccount={
      types:Object.fromEntries(Object.entries(rows(x.types,{})).map(([k,r])=>[k,values(r,"s")])),bookLast:rows(x.bookLast,{l:"s",no:"s"}),place:rows(x.place,{l:"s",d:"s",s:"n",n:"n",t:"n"}),activity:values(x.activity,"n"),time:values(x.time,"n"),
      sent:written(x.sent,{l:"s"},r=>({l:kind.s(plain(r.l)),t:kind.s(r.t),n:kind.s(r.n),at:kind.n(r.at)})),settings:{tz:Number.isFinite(x.settings?.tz)?x.settings.tz:undefined},noticeSeen:kind.n(x.noticeSeen?.at||0)},
     written(x.reports,{n:"n",a:"n",p:"n"},r=>({r:kind.s(plain(r.r)),q:kind.s(r.q),m:kind.s(r.m),e:kind.s(r.e),o:kind.l(r.o).map(kind.s),k:kind.l(r.k).map(kind.s),t:kind.n(r.t)})),v.updatedAt||0,v.summary?fields(v.summary):null]);}
+  keepRecs({id:user.uid,form,at:recAt,full:recFull,l:[...recs]});
   return ms.docs.filter(d=>admin||d.data().owner!==true).map(d=>{const m=d.data(),[study,reports,,sum]=recs.get(d.id)||[];return {reports:reports||{},handled:m.reports||{},id:d.id,name:m.name||"",email:m.email||"",status:m.status||"pending",teacher:m.teacher===true,provider:m.provider||"",created:m.createdAt?.toMillis?.()||0,seen:m.lastSeen?.toMillis?.()||0,summary:sum,levels:m.levels||{},homework:m.homework||{},missed:m.missed||{},...given(m),sent:study?.sent||{},noticeSeen:study?.noticeSeen||0,study:study||{lt:{},book:{},lang:{},studio:{},drill:{},bank:{},types:{},bookLast:{}}};}).sort((a,b)=>({pending:0,approved:1,revoked:2,declined:3}[a.status]-{pending:0,approved:1,revoked:2,declined:3}[b.status])||b.created-a.created);
  },
  async setStatus(id,to){await ready;await db.collection("members").doc(id).update({status:to});},
