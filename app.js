@@ -109,10 +109,12 @@ function memberCsv(){
  const rows=[["이름","이메일","상태","교사","가입 신청일","최근 학습일","반","마친 교재 단원·시험","완료 레슨"],...adminItems.map(m=>[m.name,m.email,STATUS_NAME[m.status],m.teacher?"예":"",m.created?todayKey(new Date(m.created)):"",m.summary?.lastDay||"",(m.groups||[]).join(", "),memberUnits(m),memberLessons(m)])];
  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+rows.map(r=>r.map(q).join(",")).join("\r\n")],{type:"text/csv"}));a.download="polyglot-members-"+todayKey()+".csv";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
 }
-async function loadMembers(){
+/* again: only the filters, the order or the search changed, so the records read when the page was opened are used. */
+let adminAll=null;
+async function loadMembers(again){
  const id=++adminLoad;const area=document.querySelector("#member-list");if(!area)return;
  globalThis.KotobaStudio?.ensure?.("ko");/* TOPIK course lessons, for the open level of Korean learners */
- try{const all=await PolyglotAccount.members();if(viewer.role==="owner")globalThis.PolyglotDesk?.take(all);if(id!==adminLoad||!area.isConnected)return;
+ try{const all=again&&adminAll||await PolyglotAccount.members();adminAll=all;if(viewer.role==="owner"&&!again)globalThis.PolyglotDesk?.take(all);if(id!==adminLoad||!area.isConnected)return;
   if(viewer.role==="teacher"){adminItems=all.filter(m=>m.status==="approved"&&!m.teacher&&m.id!==viewer.id);
    area.innerHTML=adminItems.length?adminItems.map((m,i)=>'<div class="member-row"><div class="grow"><b>'+esc(m.name)+'</b><small>'+esc(m.email)+'</small>'+memberProgress(m)+memberLevels(m)+'</div><div class="group"><button class="btn" data-levels="'+i+'">레벨 보기</button><a class="btn" href="#monthly/'+attr(m.id)+'">보고서</a></div></div>').join(""):'<div class="empty-small">학생이 없습니다.</div>';return;}
   const counts={};all.forEach(m=>counts[m.status]=(counts[m.status]||0)+1);
@@ -201,7 +203,7 @@ document.addEventListener("click",e=>{
  else if(x.reviewFilter){reviewFilter=x.reviewFilter;reviewLimit=40;render(false);}
  else if(x.remove!==undefined){const k=x.remove,old=state.cards[k];if(!old)return;delete state.cards[k];persist();render(false);toast("복습 노트에서 뺐습니다.",()=>{state.cards[k]=old;persist();render(false);});}
  else if(x.rating&&reviewRun)reviewRate(x.rating);
- else if(x.memberStat){adminView.status=adminView.status===x.memberStat?"all":x.memberStat;const f=document.querySelector("#member-filter");if(f)f.value=[...f.options].some(o=>o.value===adminView.status)?adminView.status:"all";loadMembers();}
+ else if(x.memberStat){adminView.status=adminView.status===x.memberStat?"all":x.memberStat;const f=document.querySelector("#member-filter");if(f)f.value=[...f.options].some(o=>o.value===adminView.status)?adminView.status:"all";loadMembers(true);}
  else if(x.member!==undefined)statusConfirm(Number(x.member),x.to);
  else if(x.teacher!==undefined)toggleTeacher(t);
  else if(x.levels!==undefined)levelDialog(Number(x.levels));
@@ -212,8 +214,8 @@ document.addEventListener("change",e=>{
  if(t.id==="translations"){showTranslation=t.checked;render(false);}
  if(t.id==="transcript"){showTranscript=t.checked;render(false);}
  if(t.dataset.criterion!==undefined){const s=session(currentKey);s.checks[t.dataset.criterion]=t.checked;persist();document.querySelector('[data-do="finish"]').disabled=!canFinish(itemFor(currentKey),s);}
- if(t.id==="member-filter"){adminView.status=t.value;adminView.page=0;loadMembers();}
- if(t.id==="member-sort"){adminView.sort=t.value;loadMembers();}
+ if(t.id==="member-filter"){adminView.status=t.value;adminView.page=0;loadMembers(true);}
+ if(t.id==="member-sort"){adminView.sort=t.value;loadMembers(true);}
  if(t.dataset.levelSet!==undefined)setMemberLevel(t);
 });
 document.addEventListener("input",e=>{if(e.target.id==="draft"){const s=session(currentKey);s.draft=e.target.value;persist();const b=document.querySelector('[data-do="sample"]');if(b)b.disabled=!s.draft.trim();const f=document.querySelector('[data-do="finish"]');if(f)f.disabled=!canFinish(itemFor(currentKey),s);}});
@@ -257,7 +259,7 @@ globalThis.KotobaStudioSync={get:()=>state.studio,write(key,value){if(!viewer)re
 boot();
 /* Member list: a class name shows that class only; an open menu closes when something else is pressed. */
 document.addEventListener("click",e=>{
- const g=e.target.closest("[data-member-q]");if(g){const q=document.querySelector("#member-query");adminView.q=adminView.q===g.dataset.memberQ?"":g.dataset.memberQ;adminView.page=0;if(q)q.value=adminView.q;loadMembers();}
+ const g=e.target.closest("[data-member-q]");if(g){const q=document.querySelector("#member-query");adminView.q=adminView.q===g.dataset.memberQ?"":g.dataset.memberQ;adminView.page=0;if(q)q.value=adminView.q;loadMembers(true);}
  document.querySelectorAll(".m-more[open]").forEach(d=>{if(!d.contains(e.target)||e.target.closest(".m-more button"))d.open=false;});
 });
 /* The name and the weekly goal are kept as soon as they are changed, like everything else in the settings. */
@@ -267,4 +269,4 @@ document.addEventListener("change",e=>{
 });
 /* The member list follows what is typed. */
 let memberTyped=0;
-document.addEventListener("input",e=>{if(e.target.id!=="member-query")return;clearTimeout(memberTyped);const v=e.target.value.trim();memberTyped=setTimeout(()=>{adminView.q=v;loadMembers();},180);});
+document.addEventListener("input",e=>{if(e.target.id!=="member-query")return;clearTimeout(memberTyped);const v=e.target.value.trim();memberTyped=setTimeout(()=>{adminView.q=v;loadMembers(true);},180);});
