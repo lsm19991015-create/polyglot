@@ -341,3 +341,4 @@ body:has(.cheer) #status{bottom:calc(210px + var(--safe))}
 /* ---------- the practices opened last (hub.js) ---------- */
 .pr-recent{max-width:1080px;margin-bottom:24px}.pr-recent h2{margin-bottom:8px;font-size:14px;color:var(--muted)}.pr-recent>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.pr-recent a{display:grid;gap:2px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}.pr-recent a:hover{border-color:var(--red)}.pr-recent small{color:var(--muted);font-size:12.5px}.pr-recent b{font-size:14.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:760px){.pr-recent{margin-bottom:18px}.pr-recent>div{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}.pr-recent a{flex:0 0 62%;padding:12px 14px}.pr-recent a:only-child{flex:1}}
+@media(max-width:760px){#member-search{padding:0 14px 14px}}

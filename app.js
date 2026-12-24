@@ -83,7 +83,7 @@ function settings(){
 function adminPage(){
  if(viewer.role==="teacher")return pageHead("학생 레벨","학생별 레벨 테스트 결과와 열린 레벨을 확인하세요.")+'<section class="panel list-panel member-panel"><div id="member-list"><p class="empty-small">회원 목록을 불러오는 중입니다.</p></div></section>';
  return pageHead("회원 관리","가입 신청을 승인하고, 회원별 학습 진도를 확인하세요. 교사 권한을 받은 회원은 교사용·정답지를 인쇄할 수 있습니다.",'<div class="group"><button class="btn" data-do="copy-link">'+ic("share",15)+'<span>학습실 주소 복사</span></button><button class="btn" data-do="member-csv">'+ic("download",15)+'<span>엑셀용 파일 저장</span></button></div>')+
- '<div id="member-counts" class="stat-grid"></div><div id="member-reports"></div><section class="panel list-panel member-panel"><div class="table-head"><h2>회원 목록</h2><div class="member-filters"><select id="member-filter" aria-label="회원 상태">'+[["all","전체 상태"],...Object.entries(STATUS_NAME),["idle","2주 넘게 학습하지 않음"]].map(([v,t])=>'<option value="'+v+'" '+(adminView.status===v?"selected":"")+'>'+t+'</option>').join("")+'</select><select id="member-sort" aria-label="정렬">'+[["","승인 대기 먼저"],["recent","최근 학습한 순"],["done","많이 완료한 순"],["name","이름순"]].map(([v,t])=>'<option value="'+v+'" '+(adminView.sort===v?"selected":"")+'>'+t+'</option>').join("")+'</select></div></div><form id="member-search"><input id="member-query" type="search" placeholder="이름, 이메일, 반" aria-label="이름, 이메일, 반" value="'+attr(adminView.q)+'"><button class="btn">검색</button></form><div id="member-list"><p class="empty-small">회원 목록을 불러오는 중입니다.</p></div></section>';
+ '<div id="member-counts" class="stat-grid"></div><div id="member-reports"></div><section class="panel list-panel member-panel"><div class="table-head"><h2>회원 목록</h2><div class="member-filters"><select id="member-filter" aria-label="회원 상태">'+[["all","전체 상태"],...Object.entries(STATUS_NAME),["idle","2주 넘게 학습하지 않음"]].map(([v,t])=>'<option value="'+v+'" '+(adminView.status===v?"selected":"")+'>'+t+'</option>').join("")+'</select><select id="member-sort" aria-label="정렬">'+[["","승인 대기 먼저"],["recent","최근 학습한 순"],["done","많이 완료한 순"],["name","이름순"]].map(([v,t])=>'<option value="'+v+'" '+(adminView.sort===v?"selected":"")+'>'+t+'</option>').join("")+'</select></div></div><form id="member-search"><input id="member-query" type="search" placeholder="이름, 이메일, 반" aria-label="이름, 이메일, 반" value="'+attr(adminView.q)+'"></form><div id="member-list"><p class="empty-small">회원 목록을 불러오는 중입니다.</p></div></section>';
 }
 const LANG_SHORT=[["ja","일본어"],["ko","한국어"],["en","영어"],["zh","중국어"]];
 /* What a learner has really done, from their own record: textbook units, tests and lessons. */
@@ -219,7 +219,7 @@ document.addEventListener("change",e=>{
 document.addEventListener("input",e=>{if(e.target.id==="draft"){const s=session(currentKey);s.draft=e.target.value;persist();const b=document.querySelector('[data-do="sample"]');if(b)b.disabled=!s.draft.trim();const f=document.querySelector('[data-do="finish"]');if(f)f.disabled=!canFinish(itemFor(currentKey),s);}});
 document.addEventListener("submit",e=>{
  if(e.target.id==="settings-form"){e.preventDefault();const name=document.querySelector("#user-name").value.trim();if(!name)return;Object.assign(state.settings,{name,days:Number(document.querySelector("#goal-days").value)});persist();globalThis.PolyglotAccount?.rename(name);closeDialog();render(false);toast("학습 설정을 저장했습니다.");}
- if(e.target.id==="member-search"){e.preventDefault();adminView.q=document.querySelector("#member-query").value.trim();adminView.page=0;loadMembers();}
+ if(e.target.id==="member-search")e.preventDefault();
 });
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.querySelector(".sidebar.open"))handleAction("menu");});
 /* Going back to the page one came from (a long list, say) finds it where it was left; every other page starts at the top. */
@@ -265,3 +265,6 @@ document.addEventListener("change",e=>{
  if(e.target.id==="goal-days"){state.settings.days=Number(e.target.value);persist();}
  if(e.target.id==="user-name"){const name=e.target.value.trim();if(name&&name!==state.settings.name){state.settings.name=name;persist();globalThis.PolyglotAccount?.rename(name);}}
 });
+/* The member list follows what is typed. */
+let memberTyped=0;
+document.addEventListener("input",e=>{if(e.target.id!=="member-query")return;clearTimeout(memberTyped);const v=e.target.value.trim();memberTyped=setTimeout(()=>{adminView.q=v;loadMembers();},180);});

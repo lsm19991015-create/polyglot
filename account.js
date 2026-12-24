@@ -227,6 +227,8 @@ function connect(){
   auth.onAuthStateChanged(u=>{if(u)enter(u);else{user=null;forget();unwatch?.();if(started){location.reload();return;}if(!document.querySelector("#acc-form"))show(loginPanel());}});
  isOpened();
 }
+let roll=null,rollAt=0;
+document.addEventListener("click",e=>{if(e.target.closest?.('[data-hw-do="reload"],[data-do="reload-members"],[data-cl="load"],[data-fx="load"],[data-rp="load"]'))roll=null;},true);
 globalThis.PolyglotAccount={
  async start(ready,fresh){
   onReady=ready;onFresh=fresh;const here=openKept();
@@ -245,7 +247,13 @@ globalThis.PolyglotAccount={
  async rename(name){await ready;if(user)await db.collection("members").doc(user.uid).update({name}).catch(()=>{});},
  async resetPassword(){await ready;await auth.sendPasswordResetEmail(user.email);},
  async signOut(){flushNow();await new Promise(r=>setTimeout(r,300));forget();await lib;if(auth)await auth.signOut();else location.reload();},
- async members(){await ready;
+ /* Everyone's records, for the teacher's pages. They are large, so moving between those pages or filtering the list uses what
+    was read in the last half minute; anything saved there, and the refresh buttons, ask the server again. */
+ async members(){
+  if(!roll||Date.now()-rollAt>3e4){rollAt=Date.now();roll=this.readMembers();roll.catch(()=>{roll=null;});}
+  return structuredClone(await roll);
+ },
+ async readMembers(){await ready;
   const [ms,ss]=await Promise.all([db.collection("members").get(),db.collection("states").get()]);
   const sums=Object.fromEntries(ss.docs.map(d=>[d.id,d.data().summary||null]));
   /* Of the practices of plus.js only the scores homework shows, not what learners wrote there. */
@@ -267,6 +275,8 @@ globalThis.PolyglotAccount={
  /* The level a learner may study up to in one language (index into the exam's levels); null returns it to automatic. */
  async setLevel(id,lang,idx){await ready;await db.collection("members").doc(id).update({["levels."+lang]:idx==null?firebase.firestore.FieldValue.delete():idx});}
 };
+/* What was read before a change is out of date once it has been written. */
+for(const k of ["setStatus","setHomework","setMissed","setReport","setField","setTeacher","setLevel"]){const f=PolyglotAccount[k];PolyglotAccount[k]=async(...a)=>{try{return await f(...a);}finally{roll=null;}};}
 /* Someone new sees the sign-in form as soon as this file is here, before the rest of the program; where a record is kept,
    the learner is probably still signed in, and the mark stays until that is known. */
 try{if(!me()&&!Object.keys(localStorage).some(k=>k.startsWith("polyglot-cache:")))show(loginPanel());}catch(e){console.warn(e);}
