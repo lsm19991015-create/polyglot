@@ -17,6 +17,11 @@ const NOTE={ko:[[/(\d[^\s~]*)\s*[~～–]\s*(?=\S)/g,'$1에서 '],[/\s*\/\s*/g,'
 const PAREN=[[/^\s*-+\s*/,''],[/\([^)]*\)(?=[가-힣ㄱ-ㅎ])/g,''],[/\s*\(/g,', '],[/\)(?=\s*(?:[:.,!?]|$))/g,''],[/\)/g,',']];
 /* Characters with two readings that the book uses as two words: which one is meant can not be heard from the word alone. */
 const TWO=new Set(['长','还','过']),NAR={ko:['Sohee','Ryan'],ja:['Ono_Anna','Aiden'],en:['Serena','Aiden'],zh:['Serena','Dylan']};
+/* 1,290,000원: written out, long figures are misread. */
+const SINO=n=>{let o='';for(const [u,w] of [[1e8,'억 '],[1e4,'만 '],[1,'']]){const q=Math.floor(n/u);n%=u;if(q)o+=(q===1&&w==='만 '?'':[...String(q)].map((d,i,a)=>d==='0'?'':(d==='1'&&i<a.length-1?'':'영일이삼사오육칠팔구'[d])+['','십','백','천'][a.length-1-i]).join(''))+w;}return o.trim();};
+/* Who speaks in a small dialogue, and the numbers of a list. */
+for(const l in NOTE)NOTE[l].unshift([/(^|\s)[AB]\s*[:：]\s*/g,'$1'],[/[①-⑳]/g,''],[/[【】]/g,' ']);
+NOTE.ko.push([/\d{1,3}(?:,\d{3})+/g,x=>SINO(Number(x.replace(/,/g,'')))]);
 const put=(t,rules)=>rules.reduce((x,[a,b])=>x.replace(a,b),t),out=[];
 const add=(k,u,lang,p,v,t,say)=>{say=say.replace(/\s+/g,' ').replace(/^[\s,、，]+/,'').trim();if(/[\p{L}\p{N}]/u.test(say))out.push({k,u,lang,p,v,t,say,id:crypto.createHash('sha1').update(lang+'|'+v+'|'+say).digest('hex').slice(0,12)});};
 for(const k of want.length?want:books){const lang=k.slice(0,2),U=PolyglotBooks[k].units;

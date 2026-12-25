@@ -19,25 +19,65 @@ KAN={c:str(i) for i,c in enumerate('〇一二三四五六七八九')}
 def sound(s):
     s=re.sub(r'([一二三四五六七八九]?)十([一二三四五六七八九]?)',lambda m:KAN.get(m[1],'1')+KAN.get(m[2],'0'),unicodedata.normalize('NFKC',s))
     return norm(hira(''.join((m.feature.kana or m.surface) if not m.surface.isdigit() else m.surface for m in tag(re.sub('[〇一二三四五六七八九]+(?=[時分円人月日年歳階枚本冊個番度回])',lambda m:''.join(KAN[c] for c in m[0]),s)))))
-EN={w:str(i) for i,w in enumerate('oh one two three four five six seven eight nine'.split())}
-def digits(lang,s):
-    if lang=='en': return norm(re.sub(r'\b('+'|'.join(EN)+r')\b',lambda m:EN[m[0].lower()],s,flags=re.I))
-    return ''.join(KAN.get(c,c) for c in norm(s))
+# Numbers are written in figures or in words by the book and by the recogniser: both sides get figures (Korean: words).
+EN={w:i for i,w in enumerate('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split())}
+EN.update({w:10*i+20 for i,w in enumerate('twenty thirty forty fifty sixty seventy eighty ninety'.split())});EN['oh']=0
+def en(s):
+    s=re.sub(r'[$€£%]|\b(dollars?|percent)\b',' ',re.sub(r'(?<=\d),(?=\d{3})','',s.lower()));out=[];cur=None
+    for w in re.findall(r"[a-z']+|\d+|[^a-z\d\s]",s):
+        if w in EN:
+            v=EN[w]
+            if cur and (cur%100==0 or cur%10==0 and 20<=cur%100 and 0<v<10): cur+=v
+            else:
+                if cur is not None: out.append(str(cur))
+                cur=v
+            continue
+        if cur is not None and w in ('hundred','thousand'): cur*=100 if w=='hundred' else 1000;continue
+        if w in ('and','-'): continue
+        if cur is not None: out.append(str(cur));cur=None
+        out.append(w)
+    if cur is not None: out.append(str(cur))
+    return norm(''.join(out))
+def han(m):
+    t=m[0];big=0;sec=0;d=None
+    if not re.search('[十百千万億亿]',t): return ''.join(KAN.get(c,c) for c in t)
+    for c in t:
+        if c in KAN: d=int(KAN[c])
+        elif c.isdigit(): d=(d or 0)*10+int(c)
+        elif c in '十百千': sec+=(1 if d is None else d)*{'十':10,'百':100,'千':1000}[c];d=None
+        else: big=(big+(sec+(d or 0) or 1))*{'万':10**4,'億':10**8,'亿':10**8}[c];sec=0;d=None
+    return str(big+sec+(d or 0))
+hans=lambda s:re.sub('[〇一二三四五六七八九十百千万億亿0-9]+',han,re.sub(r'(?<=\d),(?=\d{3})','',unicodedata.normalize('NFKC',s)).replace('两','二'))
+def sino(n):
+    n=int(n);o='';
+    if n==0: return '영'
+    for u,w in ((10**8,'억'),(10**4,'만'),(1,'')):
+        q=n//u;n%=u
+        if q: o+=('' if q==1 and w=='만' else ''.join(('' if x=='1' and k else '영일이삼사오육칠팔구'[int(x)])+['','십','백','천'][k] for k,x in zip(range(len(str(q))-1,-1,-1),str(q)) if x!='0'))+w
+    return o
+def native(n):
+    n=int(n);return ['','열','스물','서른','마흔','쉰','예순','일흔','여든','아흔'][n//10]+['','한','두','세','네','다섯','여섯','일곱','여덟','아홉'][n%10] if 0<n<100 else sino(n)
+def ko(s,f):
+    s=re.sub(r'\d+',lambda m:f(m[0]) if len(m[0])<13 and m[0][0]!='0' else ''.join('공일이삼사오육칠팔구'[int(c)] for c in m[0]),re.sub(r'(?<=\d),(?=\d{3})','',unicodedata.normalize('NFKC',s)))
+    return norm(unicodedata.normalize('NFC',unicodedata.normalize('NFD',s.replace('붙이','부치').replace('스물 ','스무 ')).translate({0x1162:0x1166,0x1164:0x1168,0x116b:0x116c,0x1170:0x116c})))
+def ways(lang,s):
+    if lang=='ko': return [ko(s,sino),ko(s,native)]
+    if lang=='en': return [norm(s),en(s)]
+    if lang=='zh': return [norm(s),norm(hans(s))]
+    return [norm(s),sound(s),sound(hans(s))]
 # Seconds a letter takes. Much longer: noises or words that are not in the text; much shorter: something is missing.
 RATE={'ko':.19,'ja':.166,'en':.087,'zh':.207}
 # A digit is said with several letters.
 def most(lang,say): t=re.sub(r'\s','',say);return (len(t)+sum(c.isdigit() for c in t)*(4 if lang=='en' else 1.5)+t.count(',')+t.count('.'))*RATE[lang]
 def odd(lang,say,d): return d>1.6*most(lang,say)+1.4 or d<.4*len(re.sub(r'\s','',say))*RATE[lang]-.2
-def alike(lang,a,b):
-    q=lambda x,y:difflib.SequenceMatcher(None,x,y,autojunk=False).ratio()
-    return max(q(norm(a),norm(b)),q(digits(lang,a),digits(lang,b)) if lang in ('en','zh') else 0,q(sound(a),sound(b)) if lang=='ja' else 0)
+def alike(lang,a,b): return max(difflib.SequenceMatcher(None,x,y,autojunk=False).ratio() for x,y in zip(ways(lang,a),ways(lang,b)))
 def info(i):
     try: return json.load(open(f'clips/{i}.json'))
     except Exception: return None
 def worth(l,h,d): return round(alike(l['lang'],l['say'],h)*(.7 if odd(l['lang'],l['say'],d) else 1),3)
 for i,l in L.items():
     c=info(i)
-    if c and c['s']!=worth(l,c['h'],c['d']): c['s']=worth(l,c['h'],c['d']);json.dump(c,open(f'clips/{i}.json','w'),ensure_ascii=False)
+    if c and not c['h'].startswith('3x ') and c['s']!=worth(l,c['h'],c['d']): c['s']=worth(l,c['h'],c['d']);json.dump(c,open(f'clips/{i}.json','w'),ensure_ascii=False)
 torch.set_num_threads(4);torch.manual_seed(int(time.time()))
 m=Qwen3TTSModel.from_pretrained('./m',device_map='cpu',dtype=torch.bfloat16);sv=glob.glob('../tts/sherpa*sense*/')[0]
 ears={}
@@ -54,13 +94,27 @@ def trim(x,sr):
         q=0 if v else q+1
         if q<=35: keep.append(x[k*w:(k+1)*w])
     return np.concatenate(keep)
+# A short word alone often comes out badly: after three tries it is said three times in a row and the one in the middle is taken.
+def middle(x,sr):
+    w=int(.01*sr);e=[np.abs(x[i:i+w]).max()>.02 for i in range(0,len(x),w)];part=[];gap=99
+    for k,v in enumerate(e):
+        if v:
+            if gap>=12: part.append([k,k])
+            part[-1][1]=k;gap=0
+        else: gap+=1
+    if len(part)!=3: return None
+    a,b=part[1];return x[max(0,(a-4)*w):(b+10)*w]
 def work(ids):
-    ls=[L[i] for i in ids];limit=max(most(l['lang'],l['say']) for l in ls)
+    ls=[L[i] for i in ids];thrice=[l['p']=='w' and (info(l['id']) or {'n':0})['n']>=3 for l in ls];ls=[{**l,'say':(l['say']+{'ja':'。','zh':'。'}.get(l['lang'],'. '))*3} if t else l for l,t in zip(ls,thrice)];limit=max(most(l['lang'],l['say']) for l in ls)
     t1=time.time();w,sr=m.generate_custom_voice(text=[l['say'] for l in ls],language=[NAME[l['lang']] for l in ls],speaker=[l['v'] for l in ls],max_new_tokens=min(700,24+int(limit*12.5*1.7)))
     t2=time.time();raw=[len(x)/sr for x in w]
     for i,l,x in zip(ids,ls,w):
         old=info(i);n=(old['n'] if old else 0)+1;x=trim(np.asarray(x,dtype=np.float32),sr);h='';s=0
         if x is not None: h=hear(l['lang'],x,sr);s=worth(l,h,len(x)/sr)
+        if l is not L[i]:
+            x=middle(x,sr) if x is not None else None
+            if x is None or s<.85: s=0
+            else: s=max(.8,worth(L[i],hear(l['lang'],x,sr),len(x)/sr));h='3x '+h
         if old and old['s']>=s: old['n']=n;json.dump(old,open(f'clips/{i}.json','w'),ensure_ascii=False);continue
         if x is None: x=np.zeros(10,dtype=np.float32)
         x=np.clip(x*min(6,.13/max(1e-4,float(np.sqrt((x**2).mean())))),-.98,.98);sf.write(f'clips/{i}.wav',x,sr,subtype='PCM_16');json.dump({'s':s,'h':h,'n':n,'d':round(len(x)/sr,2)},open(f'clips/{i}.json','w'),ensure_ascii=False)
@@ -74,7 +128,7 @@ for b in books:
             for i,l in L.items():
                 if (l['k'],l['p'])!=b: continue
                 c=info(i)
-                if (c is None) if not again else (c and c['s']<.8 and c['n']<(3 if b[1]=='w' else TRIES)): todo.append(i)
+                if (c is None) if not again else (c and c['s']<.8 and c['n']<(7 if b[1]=='w' else TRIES)): todo.append(i)
             if not todo: break
             # lines of about the same length go together; a stretch of the book at a time, so that it is written often
             part=sorted(todo[:N*24],key=lambda i:len(L[i]['say']))
