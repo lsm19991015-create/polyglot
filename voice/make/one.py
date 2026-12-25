@@ -1,5 +1,5 @@
 # one.py id…: says a line eight times in one go and keeps the best
-import sys,json,re
+import os,sys,json,re;os.environ['MALLOC_ARENA_MAX']='2'
 ids=sys.argv[1:];sys.argv=['gen.py','0'];src=open('gen.py').read();exec(src[:src.index('made=0;sec=0')])
 for i in ids:
     l=L[i];w,sr=m.generate_custom_voice(text=[l['say']]*8,language=[NAME[l['lang']]]*8,speaker=[l['v']]*8,max_new_tokens=60)

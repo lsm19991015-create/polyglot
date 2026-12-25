@@ -108,7 +108,7 @@ def told(lang,n,h):
             p+=len(g.lstrip('0') or '0')
         else: return True
     return False
-def worth(l,h,d): s=round(alike(l['lang'],l['say'],h)*(.7 if odd(l['lang'],l['say'],d) else 1),3);return s if s<.8 or told(l['lang'],l.get('n',[]),h) else .79
+def worth(l,h,d): s=round(max(alike(l['lang'],x,h) for x in ([l['say'],l['t']] if l['lang']=='en' and l.get('n') else [l['say']]))*(.7 if odd(l['lang'],l['say'],d) else 1),3);return s if s<.8 or told(l['lang'],l.get('n',[]),h) else .79
 for i,l in L.items():
     c=info(i)
     if c and not c['h'].startswith('3x ') and c['s']!=worth(l,c['h'],c['d']): c['s']=worth(l,c['h'],c['d']);json.dump(c,open(f'clips/{i}.json','w'),ensure_ascii=False)

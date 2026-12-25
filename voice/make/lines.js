@@ -25,7 +25,7 @@ const CAST={};for(const k of books)for(const u of PolyglotBooks[k].units)for(con
 const SELF={ko:/(?:저는|제 이름은|나는|내 이름은)\s*(?:[가-힣]+\s+){0,3}?([가-힣]{1,6}?)\s*(?:예요|이에요|입니다|라고|이라고)/g,ja:/(?:わたしは|私は|ぼくは|僕は|はじめまして。)\s*(?:[^。、]{0,12}の)?\s*([^\s。、の]{1,8}?)(?:と|です|といいます)/g,en:/(?:[Mm]y name is|I am|I'm|[Tt]his is)\s+([A-Z][\w-]+)/g,zh:/我(?:叫|是)([\u4e00-\u9fff]{2,3})/g};
 const MORE={'카를라':'f','김미경':'f','바야르':'m','노바크':'f','リン・メイ':'f','つま':'m'};
 const who=(lang,t)=>{for(const m of t.matchAll(SELF[lang])){const n=m[1];if(MORE[n])return MORE[n];if([...CAST[lang]].some(x=>x===n||lang==='en'&&x.split(' ')[0]===n))return sex(lang,n);}return '';};
-const add=(k,u,lang,p,v,t,f)=>{const n=figures(lang,t),x=phones(lang,t);let say=f(x);say=numbers(lang,say).replace(/\s+/g,' ').replace(/^[\s,、，]+/,'').trim();if(/[\p{L}\p{N}]/u.test(say))out.push({k,u,lang,p,v,t,say,...(n.length?{n}:{}),id:crypto.createHash('sha1').update(lang+'|'+v+'|'+say).digest('hex').slice(0,12)});};
+const add=(k,u,lang,p,v,t,f)=>{const n=figures(lang,f(t)),x=phones(lang,t);let say=f(x);say=numbers(lang,say).replace(/\s+/g,' ').replace(/^[\s,、，]+/,'').trim();if(/[\p{L}\p{N}]/u.test(say))out.push({k,u,lang,p,v,t,say,...(n.length?{n}:{}),id:crypto.createHash('sha1').update(lang+'|'+v+'|'+say).digest('hex').slice(0,12)});};
 for(const k of want.length?want:books){const lang=k.slice(0,2),U=PolyglotBooks[k].units;
  for(const u of U){const L=u.dialogue?.lines||[],v=voiceOf(lang,L.map(l=>l.s));for(const l of L)add(k,u.no,lang,'d',v.get(l.s),l.t,x=>put(x,SAY[lang]));}
  for(const u of U){const text=u.reading?.text||'',g=who(lang,text),v=NAR[lang][g?'fm'.indexOf(g):u.no%2];for(const t of new Set(sentences(text)))add(k,u.no,lang,'r',v,t,x=>put(put(x,NOTE[lang]),lang==='ko'?PAREN:SAY[lang]));}

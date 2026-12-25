@@ -24,7 +24,7 @@ const EN=[
  [new RegExp('\\b('+MONTH+') (\\d{1,2})\\s*(?:[–-]|to|and)\\s*(\\d{1,2})\\b(?![:,.]\\d| ?[ap]\\.m)','g'),(m,a,b,c)=>a+' '+nth(+b)+(/and/.test(m)?' and ':' to ')+nth(+c)],
  [new RegExp('\\b('+MONTH+') (\\d{1,2})(?:st|nd|rd|th)?\\b(?!:)','g'),(_,m,d)=>m+' '+nth(+d)],[/\b(\d+)(?:st|nd|rd|th)\b/g,(_,n)=>nth(+n)],
  [/\b((?:1[5-9]|20)\d\d|\d0)(?:'?s)\b/g,(_,n)=>plural(pair(n))],[/(\d)\s*°\s*F/g,'$1 degrees Fahrenheit'],[/(\d)\s*°\s*C/g,'$1 degrees Celsius'],[/(\d)\s*%/g,'$1 percent'],
- [/\b(\d+) (kg|km|cm|mm|ml|GB|g)\b/g,(_,n,u)=>n+' '+{kg:'kilogram',km:'kilometer',cm:'centimeter',mm:'millimeter',ml:'milliliter',GB:'gigabyte',g:'gram'}[u]+(n==='1'?'':'s')],
+ [/(?<![\d.,])(\d[\d,]*(?:\.\d+)?) (kg|km|cm|mm|ml|GB|g)\b/g,(_,n,u)=>n+' '+{kg:'kilogram',km:'kilometer',cm:'centimeter',mm:'millimeter',ml:'milliliter',GB:'gigabyte',g:'gram'}[u]+(n==='1'?'':'s')],
  [/\b([A-Z]{2,3})(?:-| |(?=\d))(\d+)(?:-([A-Z])\b)?/g,(m,a,n,b)=>/^(OR|AND|THE|FOR|TO|OF|IN)$/.test(a)?m:[...a].join(' ')+' '+pair(n)+(b?' '+b:'')],[/\b([A-Z])-?(\d+)(?=\D|$)/g,(_,a,n)=>a+' '+pair(n)],[/\b(\d+)-?([A-Z])\b/g,(_,n,a)=>pair(n)+' '+a],
  [/\b((?:[Rr]ooms?|Suite|[Ee]xtension|[Ff]light|[Tt]rain|[Oo]rder|ORDER|[Ii]nvoice|No\.|[Nn]umbers?|[Tt]icket|Batch|Lots?|ISO|[Pp]olicy|[Cc]ode|call) )(\d{3,})(?:( to | through )(\d{3,}))?\b(?![,.]\d)/g,(_,w,a,t,b)=>w+pair(a)+(t?t+pair(b):'')],
  [/(?<![\d,.])((?:1[5-9]|20)\d\d)(?![\d,]*\d|\.\d)/g,(_,n)=>pair(n)],[/(?<![\d,.])(\d{4,})(?![,.]?\d)/g,(_,n)=>n.length===4?pair(n):each(n)],
