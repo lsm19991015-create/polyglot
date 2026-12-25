@@ -10,7 +10,7 @@ for lang in ('ko','ja','en','zh'):
         k='kk' if lang=='zh' else 'st'
         if k not in T: T.clear();T[k]=kokoro(1) if k=='kk' else supertonic(1)
         if lang not in E: E.clear();E[lang]=ear(lang)
-        t=l['t'];t=re.sub(r'[ \u3000]+','',t) if lang in('ja','zh') else t;best=None
+        t=l.get('say',l['t']);t=re.sub(r'[ \u3000]+','',t) if lang in('ja','zh') else t;best=None
         for n in range(6 if AGAIN else 3):
             sid=l['sid'] if n<2 or AGAIN else l['alt'][(l['alt'].index(l['sid'])+1)%len(l['alt'])]
             if k=='kk': r=T[k].generate(t,sid=sid,speed=(.92,.85,.8,.97,.75,1.05)[n])
