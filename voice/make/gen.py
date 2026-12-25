@@ -1,15 +1,37 @@
 # gen.py <minutes> [batch]: speaks the lines of lines.jsonl that have no sound yet, in this order, for so many minutes; run it again to go on.
 # Every line is heard by a recogniser; clips/<id>.wav and <id>.json {s: how much was understood, h: heard, n: tries, d: seconds}.
-# When all are there, lines understood badly are said again (up to 4 tries), the best one stays.
+# When a book is complete, its lines understood badly are said again (up to 8 tries), the best one stays; then the next book.
 import json,os,sys,time,re,difflib,unicodedata,numpy as np,torch,soundfile as sf,sherpa_onnx as so,glob
 from qwen_tts import Qwen3TTSModel
-END=time.time()+60*float(sys.argv[1]);N=int(sys.argv[2]) if len(sys.argv)>2 else 8;TRIES=4
+END=time.time()+60*float(sys.argv[1]);N=int(sys.argv[2]) if len(sys.argv)>2 else 8;TRIES=8
 NAME={'ko':'Korean','ja':'Japanese','en':'English','zh':'Chinese'};os.makedirs('clips',exist_ok=True)
+# lines in one go: twice as many when they are single words
 L={};[L.setdefault(x['id'],x) for x in map(json.loads,open('lines.jsonl'))]
 norm=lambda s:''.join(c for c in unicodedata.normalize('NFKC',s).lower() if c.isalnum())
+# Japanese is compared by its sound: the book writes much in kana that the recogniser writes in kanji (pip install fugashi unidic-lite).
+import fugashi
+tag=fugashi.Tagger();hira=lambda s:''.join(chr(ord(c)-96) if 'ァ'<=c<='ヶ' else c for c in s)
+KAN={c:str(i) for i,c in enumerate('〇一二三四五六七八九')}
+def sound(s):
+    s=re.sub(r'([一二三四五六七八九]?)十([一二三四五六七八九]?)',lambda m:KAN.get(m[1],'1')+KAN.get(m[2],'0'),unicodedata.normalize('NFKC',s))
+    return norm(hira(''.join((m.feature.kana or m.surface) if not m.surface.isdigit() else m.surface for m in tag(re.sub('[〇一二三四五六七八九]+(?=[時分円人月日年歳階枚本冊個番度回])',lambda m:''.join(KAN[c] for c in m[0]),s)))))
+EN={w:str(i) for i,w in enumerate('oh one two three four five six seven eight nine'.split())}
+def digits(lang,s):
+    if lang=='en': return norm(re.sub(r'\b('+'|'.join(EN)+r')\b',lambda m:EN[m[0].lower()],s,flags=re.I))
+    return ''.join(KAN.get(c,c) for c in norm(s))
+# Seconds a letter takes. Much longer: noises or words that are not in the text; much shorter: something is missing.
+RATE={'ko':.19,'ja':.166,'en':.087,'zh':.207}
+def odd(lang,say,d): n=len(re.sub(r'\s','',say))*RATE[lang];return d>1.6*n+1.5 or d<.4*n-.2
+def alike(lang,a,b):
+    q=lambda x,y:difflib.SequenceMatcher(None,x,y,autojunk=False).ratio()
+    return max(q(norm(a),norm(b)),q(digits(lang,a),digits(lang,b)) if lang in ('en','zh') else 0,q(sound(a),sound(b)) if lang=='ja' else 0)
 def info(i):
     try: return json.load(open(f'clips/{i}.json'))
     except Exception: return None
+def worth(l,h,d): return round(alike(l['lang'],l['say'],h)*(.7 if odd(l['lang'],l['say'],d) else 1),3)
+for i,l in L.items():
+    c=info(i)
+    if c and c['s']!=worth(l,c['h'],c['d']): c['s']=worth(l,c['h'],c['d']);json.dump(c,open(f'clips/{i}.json','w'),ensure_ascii=False)
 torch.set_num_threads(4);torch.manual_seed(int(time.time()))
 m=Qwen3TTSModel.from_pretrained('./m',device_map='cpu',dtype=torch.bfloat16);sv=glob.glob('../tts/sherpa*sense*/')[0]
 ears={}
@@ -28,27 +50,30 @@ def trim(x,sr):
     return np.concatenate(keep)
 def work(ids):
     ls=[L[i] for i in ids];limit=max(len(l['say'].encode()) for l in ls)
-    w,sr=m.generate_custom_voice(text=[l['say'] for l in ls],language=[NAME[l['lang']] for l in ls],speaker=[l['v'] for l in ls],max_new_tokens=min(600,60+int(limit*1.6)))
+    t1=time.time();w,sr=m.generate_custom_voice(text=[l['say'] for l in ls],language=[NAME[l['lang']] for l in ls],speaker=[l['v'] for l in ls],max_new_tokens=min(600,60+int(limit*1.6)))
+    t2=time.time();raw=[len(x)/sr for x in w]
     for i,l,x in zip(ids,ls,w):
         old=info(i);n=(old['n'] if old else 0)+1;x=trim(np.asarray(x,dtype=np.float32),sr);h='';s=0
-        if x is not None: h=hear(l['lang'],x,sr);s=difflib.SequenceMatcher(None,norm(l['say']),norm(h)).ratio()
+        if x is not None: h=hear(l['lang'],x,sr);s=worth(l,h,len(x)/sr)
         if old and old['s']>=s: old['n']=n;json.dump(old,open(f'clips/{i}.json','w'),ensure_ascii=False);continue
         if x is None: x=np.zeros(10,dtype=np.float32)
-        x=np.clip(x*min(6,.13/max(1e-4,float(np.sqrt((x**2).mean())))),-.98,.98);sf.write(f'clips/{i}.wav',x,sr,subtype='PCM_16');json.dump({'s':round(s,3),'h':h,'n':n,'d':round(len(x)/sr,2)},open(f'clips/{i}.json','w'),ensure_ascii=False)
-made=0;sec=0;t0=time.time();books=list(dict.fromkeys(l['k'] for l in L.values()))
-for again in (False,True):
-    for b in books:
+        x=np.clip(x*min(6,.13/max(1e-4,float(np.sqrt((x**2).mean())))),-.98,.98);sf.write(f'clips/{i}.wav',x,sr,subtype='PCM_16');json.dump({'s':s,'h':h,'n':n,'d':round(len(x)/sr,2)},open(f'clips/{i}.json','w'),ensure_ascii=False)
+    print('  batch',len(ids),'made in',round(t2-t1,1),'heard in',round(time.time()-t2,1),'sound',round(sum(raw),1),'longest',round(max(raw),1),'letters',max(len(l['say']) for l in ls),flush=True)
+made=0;sec=0;t0=time.time();books=list(dict.fromkeys((l['k'],l['p']) for l in L.values()))
+for b in books:
+    for again in (False,True):
         while time.time()<END:
             todo=[]
             for i,l in L.items():
-                if l['k']!=b: continue
+                if (l['k'],l['p'])!=b: continue
                 c=info(i)
-                if (c is None) if not again else (c and c['s']<.8 and c['n']<TRIES): todo.append(i)
+                if (c is None) if not again else (c and c['s']<.8 and c['n']<(3 if b[1]=='w' else TRIES)): todo.append(i)
             if not todo: break
             # lines of about the same length go together; a stretch of the book at a time, so that it is written often
-            part=sorted(todo[:N*8],key=lambda i:len(L[i]['say']))
-            for a in range(0,len(part),N):
+            part=sorted(todo[:N*24],key=lambda i:len(L[i]['say']))
+            K=N*2 if b[1]=='w' else N
+            for a in range(0,len(part),K):
                 if time.time()>=END: break
-                work(part[a:a+N]);made+=len(part[a:a+N]);sec+=sum(info(i)['d'] for i in part[a:a+N])
-                if made%40<N: print(b,'again' if again else '',made,'lines',round(sec/60,1),'min in',round((time.time()-t0)/60,1),flush=True)
+                work(part[a:a+K]);made+=len(part[a:a+K]);sec+=sum(info(i)['d'] for i in part[a:a+K])
+                if made%40<K: print(*b,'again' if again else '',made,'lines',round(sec/60,1),'min in',round((time.time()-t0)/60,1),flush=True)
 left=sum(info(i) is None for i in L);bad=sum((info(i) or {'s':1})['s']<.8 for i in L);print('left',left,'doubtful',bad,'made',made,round(sec/60,1),'min in',round((time.time()-t0)/60,1))

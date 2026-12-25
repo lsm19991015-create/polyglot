@@ -26,17 +26,25 @@ function pick(lang,who=""){
  if(!who||!first||sex(first)===who)return first;
  return vs.find(v=>sex(v)===who&&!ODD.test(v.name))||first;
 }
-/* ---------- spoken dialogues ----------
-   The dialogues of some textbooks are spoken by a neural voice, one sound file a unit: voice/<lang>-<level>/<unit>.mp3, made
-   and checked as voice/make/README.md tells. voice/<lang>-<level>.json = {unit: {f: file with its date, l: [[text, from, to] …]}} lists
-   the lines whose sound is good. Every other text, and every text once the learner has chosen a voice, is read by the device. */
-const SPOKEN=["ja-N5","ko-TOPIK1","en-A1","zh-HSK1"],clips=new Map(),got=new Map(),sound=new Map();let player=null;
+/* ---------- texts with a sound of their own ----------
+   The dialogues of the textbooks, and more and more of their readings, examples and words, are spoken by a neural voice: a sound
+   file for each part of a unit, made and checked as voice/make/README.md tells. voice/<lang>-<level>.json = {unit: {f: file of the
+   dialogue with its date, l: [[text, from, to] …], r: {f, l} reading by sentences, e: {f, l} examples, w: {f, l} words}} lists what
+   sounds good. Every other text, and every text once the learner has chosen a voice, is read by the device. */
+const SPOKEN=["ja-N5","ko-TOPIK1","en-A1","zh-HSK1"],clips=new Map(),got=new Map(),sound=new Map();let player=null,webm=null;
 function prepare(route){
  const [p,lang,level]=String(route).split("/"),k=lang+"-"+level;if(!SPOKEN.includes(k)||got.has(k)||!/^(book|dictation|speaking|record)$/.test(p))return;
- got.set(k,fetch("voice/"+k+".json").then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{for(const u of Object.values(d))for(const [t,a,b] of u.l)clips.set(lang+"\t"+t,{f:"voice/"+k+"/"+u.f,a,b});}).catch(()=>{got.delete(k);}));
+ webm??=!!new Audio().canPlayType('audio/webm; codecs="opus"');
+ got.set(k,fetch("voice/"+k+".json").then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{for(const u of Object.values(d))for(const x of [u.w,u.e,u.r,u])if(x?.f&&(webm||!x.f.includes(".webm")))for(const [t,a,b] of x.l)clips.set(lang+"\t"+t,{f:"voice/"+k+"/"+x.f,a,b});}).catch(()=>{got.delete(k);}));
 }
-const clipOf=(lang,t)=>saved()[lang]?null:clips.get(lang+"\t"+t)||null;
-const load=f=>{if(!sound.has(f)){if(sound.size>7){const [k,v]=sound.entries().next().value;sound.delete(k);v.then(u=>u!==player?.src&&URL.revokeObjectURL(u)).catch(()=>{});}sound.set(f,fetch(f).then(r=>r.ok?r.blob():Promise.reject(r.status)).then(b=>URL.createObjectURL(b)));sound.get(f).catch(()=>sound.delete(f));}return sound.get(f);};
+const clipOf=(lang,t)=>saved()[lang]?null:clips.get(lang+"\t"+t)||clips.get(lang+"\t"+plain(t))||null;
+/* A text as the pieces that have a sound: itself, or all its sentences; null when one is missing, so that the voice does not change
+   in the middle of a text. */
+function pieces(lang,t){
+ const c=clipOf(lang,t);if(c)return [{t,clip:c}];if(!clips.size)return null;
+ const out=String(t).split(/\n+/).flatMap(p=>cut(p).map((s,i,a)=>({t:s,clip:clipOf(lang,s),gap:i===a.length-1?600:250})));return out.length&&out.every(x=>x.clip)?out:null;
+}
+const load=f=>{if(!sound.has(f)){if(sound.size>7){const [k,v]=sound.entries().next().value;sound.delete(k);v.then(u=>u!==player?.src&&URL.revokeObjectURL(u)).catch(()=>{});}sound.set(f,fetch(f).then(r=>r.ok?r.blob():Promise.reject(r.status)).then(b=>URL.createObjectURL(f.includes(".webm")?b.slice(0,b.size,"audio/webm"):b)));sound.get(f).catch(()=>sound.delete(f));}return sound.get(f);};
 /* Plays one line; done(false) when it can not be played. The same player is used all the time: a phone allows sound only to
    a player that was started by a touch. */
 function playClip(c,speed,run,done){
@@ -59,15 +67,20 @@ function roles(lines){
 }
 const chunks=t=>String(t).split(/\n+/).flatMap(p=>p.length<=160?[p]:(p.match(/[^.!?。！？]+[.!?。！？]*["'”’」』)）]*\s*/g)||[p]).reduce((a,x)=>{if(a.length&&(a.at(-1)+x).length<=160)a[a.length-1]+=x;else a.push(x);return a;},[])).map(x=>x.trim()).filter(Boolean);
 const FAIL={ja:"일본어",ko:"한국어",en:"영어",zh:"중국어"};
-const sentences=t=>String(t).split(/\n+/).flatMap(p=>p.match(/[^.!?。！？]+[.!?。！？]*["'”’」』)）]*\s*/g)||[p]).map(x=>x.trim()).filter(Boolean);
+/* A stop that does not end the sentence: 8:30 a.m., Mr. Lee, www.example.com, 3.5; and 「…。」と言った. */
+const MID=/(?:\b(?:Mr|Mrs|Ms|Dr|Prof|St|No|vs|Inc|Ltd|Co|Corp|Dept|Ave|Rd|Ext|approx|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\.|\b[A-Z]\.)\s*$/;
+const plain=w=>String(w).replace(/[（(\[][^）)\]]*[）)\]]/g,"").replace(/[~～〜…]/g," ").trim();
+const joined=(a,b)=>MID.test(a)||/^\s*(?:\(?\d{1,2}|[가나다라마바사]|[A-Da-d])[.)]\s*$/.test(a)||/[.!?]["'”’)]*$/.test(a)&&/^[\p{L}\p{N}_/-]/u.test(b)||/[a-z][.!?]["'”’)]*\s+$/.test(a)&&/^[a-z]/.test(b)||/[」』”"’')]\s*$/.test(a)&&/^(と|って|という|라고|이라고|라는|하고|고 )/.test(b)||!/[\p{L}\p{N}]/u.test(b);
+const cut=p=>(p.match(/[^.!?。！？]*[.!?。！？]+["'”’」』)）]*\s*|[^.!?。！？]+/g)||[p]).reduce((a,x)=>{if(a.length&&joined(a.at(-1),x))a[a.length-1]+=x;else a.push(x);return a;},[]).map(x=>x.trim()).filter(x=>/[\p{L}\p{N}]/u.test(x));
+const sentences=t=>String(t).split(/\n+/).flatMap(cut);
 /* step(text): called with each sentence as it is read, and with null once nothing is being read any more. */
 function play(lang,lines,{rate,end,fail,step}={}){
- const all1=(Array.isArray(lines)?lines:[lines]).filter(Boolean),spoken=all1.length>0&&all1.every(l=>typeof l==="string"?l.split("\n").every(x=>clipOf(lang,x.split("\t").at(-1))):clipOf(lang,l.t));
+ const all1=(Array.isArray(lines)?lines:[lines]).filter(Boolean),spoken=all1.length>0&&all1.every(l=>typeof l==="string"?l.includes("\t")?l.split("\n").every(x=>pieces(lang,x.split("\t").at(-1))):pieces(lang,l):pieces(lang,l.t));
  if(!("speechSynthesis" in window)&&!spoken){toast("이 브라우저에서는 음성 재생을 지원하지 않습니다.");fail?.();return;}
  stopSpeech();const run=speechRun;lines=(Array.isArray(lines)?lines:[lines]).filter(Boolean).flatMap(l=>typeof l==="string"&&l.includes("\t")?l.split("\n").map(x=>{const [s,...t]=x.split("\t");return {s,t:t.join(" ")};}):l);
  if(!spoken&&all().length&&!list(lang).length){toast("기기에서 "+FAIL[lang]+" 음성을 추가하면 발음을 들을 수 있습니다.");fail?.();return;}
  const who=roles(lines),talk=[...who.keys()].filter(Boolean).length>1;
- const q=lines.flatMap(l=>{const s=typeof l==="string"?"":String(l.s||""),text=typeof l==="string"?l:l.t,clip=clipOf(lang,text),c=clip?[text]:(step?sentences:chunks)(text);return c.map((t,i)=>({t,clip,who:talk||s?who.get(s):"",gap:i===c.length-1?(talk?450:350):60}));});
+ const q=lines.flatMap(l=>{const s=typeof l==="string"?"":String(l.s||""),text=typeof l==="string"?l:l.t,c=pieces(lang,text)||(step?sentences:chunks)(text).map(t=>({t}));return c.map(({t,clip,gap},i)=>({t,clip,who:talk||s?who.get(s):"",gap:i===c.length-1?(talk?450:350):gap||60}));});
  const speed=rate?Math.max(SPEED_MIN,rate*speechRate()):speechRate();
  const go=i=>{if(run!==speechRun)return;if(i>=q.length){step?.(null);end?.();return;}const x=q[i];
   if(x.clip){step?.(x.t);playClip(x.clip,speed,run,ok=>{if(run!==speechRun){step?.(null);return;}if(!ok){x.clip=null;go(i);return;}setTimeout(()=>go(i+1),x.gap);});return;}
@@ -111,5 +124,5 @@ const note=lang=>'<div data-vo-note="'+lang+'">'+words(lang)+'</div>';
 if("speechSynthesis" in window)speechSynthesis.addEventListener?.("voiceschanged",()=>document.querySelectorAll("[data-vo-note]").forEach(e=>{e.innerHTML=words(e.dataset.voNote);}));
 /* stopSpeech (core.js) */
 const hush=()=>player?.pause();
-globalThis.PolyglotVoice={prepare,hush,clipOf,note,missing,play,follow,pick,list,picker,roles};
+globalThis.PolyglotVoice={sentences,plain,prepare,hush,clipOf,note,missing,play,follow,pick,list,picker,roles};
 })();
