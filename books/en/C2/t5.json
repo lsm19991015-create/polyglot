@@ -1,0 +1,864 @@
+{
+ "no": "t5",
+ "title": "모의고사 5",
+ "title_en": "Mock Test 5",
+ "minutes": 75,
+ "sections": [
+  {
+   "name": "Listening (LC)",
+   "exercises": [
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 경기가 열리지 않는 날의 야구장. 관중석의 좌석이 줄마다 모두 비어 있고, 경기장에도 사람이 없다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 3,
+     "explain": "관중석이 모두 비어 있으므로 empty를 unoccupied로 바꾼 (D) 'Rows of seats are unoccupied.'가 정답입니다. (B) 'Some seats are being installed.'는 진행 수동태라 누군가 지금 좌석을 설치하는 중이라는 뜻인데, 사진에는 사람이 없습니다.",
+     "script": [
+      {
+       "t": "(A) Spectators are filing into a stadium."
+      },
+      {
+       "t": "(B) Some seats are being installed."
+      },
+      {
+       "t": "(C) Water is being sprayed on a field."
+      },
+      {
+       "t": "(D) Rows of seats are unoccupied."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 안전 조끼를 입은 한 여자가 길가에서 삼각대 위에 놓인 측량 기기를 들여다보고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 1,
+     "explain": "측량 기기를 instrument로, 삼각대를 stand로 바꾸어 말한 (B) 'A woman is looking through an instrument on a stand.'가 정답입니다. (A) 'A woman is folding up a tripod.'는 삼각대를 접는 동작을 뜻하는데, 사진에서는 기기가 삼각대 위에 놓여 있고 여자는 그것을 들여다보고 있습니다.",
+     "script": [
+      {
+       "t": "(A) A woman is folding up a tripod."
+      },
+      {
+       "t": "(B) A woman is looking through an instrument on a stand."
+      },
+      {
+       "t": "(C) A woman is directing traffic at a busy intersection."
+      },
+      {
+       "t": "(D) A woman is taking off a safety vest."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 두 남자가 트랙터에 연결된 트레일러에서 건초 더미를 내려 헛간 옆에 쌓고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 2,
+     "explain": "두 남자가 트레일러에서 건초 더미(bales)를 내리고 있으므로 (C) 'Some bales are being unloaded from a trailer.'가 정답입니다. (A) 'A trailer is being attached to a tractor.'는 트레일러와 트랙터가 모두 나오지만, 트레일러는 이미 연결되어 있고 연결하는 동작은 보이지 않습니다.",
+     "script": [
+      {
+       "t": "(A) A trailer is being attached to a tractor."
+      },
+      {
+       "t": "(B) Some animals are being led into a barn."
+      },
+      {
+       "t": "(C) Some bales are being unloaded from a trailer."
+      },
+      {
+       "t": "(D) The men are sweeping the floor of a barn."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 실험실 작업대 위에 현미경 여러 대가 비닐 덮개가 씌워진 채 놓여 있고, 둥근 의자들은 작업대 밑에 들어가 있으며, 사람은 없다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 0,
+     "explain": "현미경에 덮개가 씌워져 있으므로 microscopes를 equipment로 바꾼 (A) 'Some equipment has been covered.'가 정답입니다. (D) 'A cover is being removed from a machine.'는 덮개가 나오지만 진행 수동태라 지금 덮개를 벗기는 동작을 뜻하는데, 사진에는 사람이 없습니다.",
+     "script": [
+      {
+       "t": "(A) Some equipment has been covered."
+      },
+      {
+       "t": "(B) A scientist is adjusting a microscope."
+      },
+      {
+       "t": "(C) Some stools are being stacked in a corner."
+      },
+      {
+       "t": "(D) A cover is being removed from a machine."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "At half past three, I think.",
+      "They rowed for nearly an hour.",
+      "There are about a dozen of them.",
+      "They've asked to postpone the trip."
+     ],
+     "answer": 3,
+     "explain": "방문단을 어디서 만나느냐는 질문의 전제를 뒤집어, 방문을 미루자고 했다고 답한 'They've asked to postpone the trip.'이 정답입니다. 'At half past three, I think.'는 시간을 말해 When 질문의 답이고, 'They rowed for nearly an hour.'는 rowing과 비슷한 rowed를 반복한 함정입니다.",
+     "script": [
+      {
+       "t": "Where are we meeting the visitors from the rowing federation?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "They came in second.",
+      "No, the batteries are flat.",
+      "There's a storm over the mountains.",
+      "I'll relay your message to him."
+     ],
+     "answer": 2,
+     "explain": "계주 팀이 오늘 밤 비행기로 오지 않느냐는 질문에, 산악 지대에 폭풍이 있다며 오기 어렵다는 뜻을 돌려 말한 'There's a storm over the mountains.'가 정답입니다. 'I'll relay your message to him.'은 relay를 '전달하다'라는 다른 뜻으로 쓴 함정입니다.",
+     "script": [
+      {
+       "t": "Isn't the relay team flying in tonight?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "The neighbors will have something to say about that.",
+      "It was a very grand gesture.",
+      "They've generated a great deal of interest among fans.",
+      "I stood there for nearly an hour."
+     ],
+     "answer": 0,
+     "explain": "발전기를 관중석 뒤에 두자는 제안에, 이웃들이 한마디 할 것이라며 소음에 대한 항의를 걱정하는 'The neighbors will have something to say about that.'이 정답입니다. 'They've generated a great deal of interest among fans.'는 generators와 어근이 같은 generated를 이용한 함정입니다.",
+     "script": [
+      {
+       "t": "Let's put the generators behind the grandstand."
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Yes, the pump's been replaced.",
+      "It's the key to our success.",
+      "I was hoping you could tell me.",
+      "Behind the main house, by the river."
+     ],
+     "answer": 2,
+     "explain": "열쇠를 누가 가지고 있느냐는 질문에, 오히려 당신이 알려 주기를 바랐다며 자신도 모른다고 답한 'I was hoping you could tell me.'가 정답입니다. 'Behind the main house, by the river.'는 house를 반복해 위치를 말할 뿐 열쇠를 가진 사람을 밝히지 않습니다.",
+     "script": [
+      {
+       "t": "Who's got the key to the pump house?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "It seats nine people comfortably.",
+      "Just leave the mileage log on the front seat.",
+      "Yes, I reminded them yesterday.",
+      "He took it back to the store."
+     ],
+     "answer": 1,
+     "explain": "밴을 하루 일찍 반납해도 되느냐는 말에, 주행 기록부만 앞 좌석에 두라고 하여 괜찮다는 뜻을 돌려 말한 'Just leave the mileage log on the front seat.'가 정답입니다. 'Yes, I reminded them yesterday.'는 mind와 소리가 비슷한 reminded를 이용한 함정입니다.",
+     "script": [
+      {
+       "t": "Would you mind if I returned the van a day early?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "You haven't seen the headlines?",
+      "The pilot has twenty years' experience.",
+      "At eight o'clock on Thursdays.",
+      "I'd be happy to criticize it."
+     ],
+     "answer": 0,
+     "explain": "평론가들의 반응을 묻는 말에, 기사 제목을 못 봤느냐고 되물어 이미 평이 널리 알려졌음을 나타낸 'You haven't seen the headlines?'가 정답입니다. 'The pilot has twenty years' experience.'는 pilot을 '조종사'라는 다른 뜻으로 받은 함정입니다.",
+     "script": [
+      {
+       "t": "What did the critics think of the pilot episode?"
+      }
+     ]
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man mean when he says, \"You and everyone else in the building\"?",
+     "options": [
+      "All employees have to attend a hearing.",
+      "Many people are having the same difficulty.",
+      "A file has already been shown to everyone.",
+      "The building is about to be closed."
+     ],
+     "answer": 1,
+     "explain": "기록 창구에 연락이 닿지 않는다는 말에 대한 대답이고 이어서 서류의 절반이 창고에 가 있다고 설명하므로, 다른 사람들도 같은 어려움을 겪고 있다는 뜻의 'Many people are having the same difficulty.'가 정답입니다. 'A file has already been shown to everyone.'은 everyone과 file이라는 단어를 섞은 함정으로, 서류철은 아직 찾지 못했습니다.",
+     "script": [
+      {
+       "s": "Woman",
+       "t": "Sorry to bother you. I've been trying to get through to the records desk all morning. I need the file on the Otter Lane footpath."
+      },
+      {
+       "s": "Man",
+       "t": "You and everyone else in the building. They started scanning on Monday, so half the shelves are sitting in a warehouse in Stanmere."
+      },
+      {
+       "s": "Woman",
+       "t": "But the hearing's at three. They promised us that anything with an open application would stay here."
+      },
+      {
+       "s": "Man",
+       "t": "It was supposed to. Try the blue cart outside room 12. That's where they've been leaving the ones they pulled back at the last minute."
+      },
+      {
+       "s": "Woman",
+       "t": "And if it isn't there?"
+      },
+      {
+       "s": "Man",
+       "t": "Then ask the surveyor. She'll have kept copies of the drawings, at least."
+      }
+     ],
+     "k": "여자: 귀찮게 해서 죄송해요. 아침 내내 기록 보관 창구에 연락하려고 했는데요. 오터 레인 보행로 관련 서류철이 필요해요.\n남자: 이 건물에 있는 사람 모두가 그래요. 월요일에 스캔 작업을 시작해서 선반 절반이 스탠미어에 있는 창고에 가 있거든요.\n여자: 그런데 공청회가 3시예요. 신청이 진행 중인 건은 전부 여기 남겨 두겠다고 약속했었는데요.\n남자: 원래는 그래야 했죠. 12호실 앞에 있는 파란 수레를 한번 보세요. 막판에 도로 빼낸 서류를 거기에 두고 있어요.\n여자: 거기에도 없으면요?\n남자: 그럼 측량사에게 물어보세요. 적어도 도면 사본은 가지고 있을 거예요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow many buses will the speakers most likely book?",
+     "options": [
+      "Five",
+      "Seven",
+      "Four",
+      "Six"
+     ],
+     "answer": 3,
+     "explain": "걸어오는 38명을 빼면 252 − 38 = 214명이라 다섯 대면 되지만, 대기가 안 된다는 말에 여자가 예비 한 대도 'book it'이라고 했으므로 모두 'Six'가 정답입니다. 'Five'는 예비 버스를 더하지 않은 수입니다.",
+     "script": [
+      {
+       "s": "Man",
+       "t": "For the shuttle to the swimming finals, I've got two hundred and twelve athletes and forty coaches."
+      },
+      {
+       "s": "Woman",
+       "t": "The buses hold fifty each, so that's six, and the last one would be nearly empty."
+      },
+      {
+       "s": "Man",
+       "t": "Hang on. The two teams at the lakeside hotel are going to walk over. That's thirty-eight people, coaches included."
+      },
+      {
+       "s": "Woman",
+       "t": "Then five would do. But I'd like a spare on standby. One broke down last year, remember?"
+      },
+      {
+       "s": "Man",
+       "t": "The company doesn't do standby. A bus is either booked or it isn't."
+      },
+      {
+       "s": "Woman",
+       "t": "In that case, book it. I'd rather pay for an empty bus than explain to a finalist why she missed her race."
+      }
+     ],
+     "k": "남자: 수영 결승전 셔틀버스 말인데요, 선수가 212명, 코치가 40명이에요.\n여자: 버스 한 대에 50명씩 타니까 여섯 대인데, 마지막 한 대는 거의 비겠네요.\n남자: 잠깐만요. 호숫가 호텔에 있는 두 팀은 걸어서 올 거예요. 코치까지 합쳐서 38명이에요.\n여자: 그럼 다섯 대면 되겠네요. 그런데 예비로 한 대를 대기시키고 싶어요. 작년에 한 대가 고장 났잖아요.\n남자: 버스 회사가 대기는 안 해 줘요. 예약하거나 안 하거나 둘 중 하나예요.\n여자: 그럼 예약하세요. 결승 진출 선수에게 왜 경기를 놓쳤는지 설명하느니 빈 버스에 돈을 내는 편이 나아요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman require before she supports a proposal?",
+     "options": [
+      "Written commitments from two businesses",
+      "A formal vote by the residents of the town",
+      "Photographs of a stretch of beach",
+      "A lower estimate from a contractor"
+     ],
+     "answer": 0,
+     "explain": "'Sounding willing isn't a signature. Get me a letter from each'라고 하여 두 호텔이 비용을 내겠다는 서면 약속을 요구했으므로 'Written commitments from two businesses'가 정답입니다. 'Photographs of a stretch of beach'는 다들 그 구간의 사진을 찍는다는 말에서 나온 함정입니다.",
+     "script": [
+      {
+       "s": "Man 1",
+       "t": "If we bury the cables along the beach instead of hanging them from poles, the whole town will be on our side by Christmas."
+      },
+      {
+       "s": "Woman",
+       "t": "They'd love it. But going underground triples the cost, and it's our customers who pay for that, not the town."
+      },
+      {
+       "s": "Man 2",
+       "t": "Could we split the difference? Bury the stretch in front of the hotels, and leave the rest overhead."
+      },
+      {
+       "s": "Man 1",
+       "t": "Well, that is the part everybody photographs."
+      },
+      {
+       "s": "Woman",
+       "t": "I could live with that if the hotels put something in. They'd gain the most from the view."
+      },
+      {
+       "s": "Man 2",
+       "t": "Both of them sounded willing when I spoke to them."
+      },
+      {
+       "s": "Woman",
+       "t": "Sounding willing isn't a signature. Get me a letter from each, and I'll take it to the directors."
+      }
+     ],
+     "k": "남자 1: 해변을 따라 전선을 전봇대에 거는 대신 땅에 묻으면, 크리스마스쯤에는 온 마을이 우리 편이 될 거예요.\n여자: 아주 좋아하겠죠. 하지만 지하로 넣으면 비용이 세 배가 되고, 그 비용은 마을이 아니라 우리 고객이 내요.\n남자 2: 절충하면 어떨까요? 호텔 앞 구간만 묻고 나머지는 그대로 공중에 두는 거예요.\n남자 1: 하긴, 거기가 다들 사진을 찍는 곳이죠.\n여자: 호텔들이 비용을 좀 낸다면 저는 받아들일 수 있어요. 전망 덕을 가장 많이 볼 테니까요.\n남자 2: 제가 이야기했을 때 두 곳 다 그럴 마음이 있는 것 같았어요.\n여자: 그럴 마음이 있어 보이는 게 서명은 아니에요. 각각 서한을 받아다 주시면 제가 이사회에 올릴게요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the woman suggest dating an agreement April 1?",
+     "options": [
+      "To avoid a seasonal drop in sales",
+      "To give the man time to find a new site",
+      "To let an employee finish a course",
+      "To wait for a loan to be approved"
+     ],
+     "answer": 2,
+     "explain": "딸의 자격 과정이 3월 중순에 있고 'She'll have her certificate by then'이라고 했으므로 'To let an employee finish a course'가 정답입니다. 'To give the man time to find a new site'는 새 매장 이야기에서 떠올리기 쉽지만, 장소를 찾을 시간이 필요하다는 말은 없습니다.",
+     "script": [
+      {
+       "s": "Woman",
+       "t": "Mr. Falcone, it's Ifeoma from the franchise office at Silver Whisk. Your application for a second café has been approved, on one condition."
+      },
+      {
+       "s": "Man",
+       "t": "I'm listening."
+      },
+      {
+       "s": "Woman",
+       "t": "Your first shop has to have a full-time manager who isn't you. We've seen too many owners split their week between two kitchens and lose both."
+      },
+      {
+       "s": "Man",
+       "t": "My daughter's been running the mornings since last summer. On paper, she's only a shift leader."
+      },
+      {
+       "s": "Woman",
+       "t": "Has she done the certification course?"
+      },
+      {
+       "s": "Man",
+       "t": "She's signed up. The next one with a free place is in the middle of March."
+      },
+      {
+       "s": "Woman",
+       "t": "Then let's date the agreement April first. She'll have her certificate by then, and you won't be paying rent on an empty unit."
+      }
+     ],
+     "k": "여자: 팔코네 씨, 실버 위스크 가맹점 사무실의 이페오마입니다. 두 번째 카페 신청이 승인되었는데 조건이 하나 있어요.\n남자: 말씀하세요.\n여자: 첫 번째 매장에 점주님이 아닌 전임 매니저가 있어야 해요. 일주일을 주방 두 곳에 나눠 쓰다가 둘 다 잃는 점주를 너무 많이 봤거든요.\n남자: 제 딸이 작년 여름부터 오전 영업을 맡고 있어요. 서류상으로는 근무조장일 뿐이지만요.\n여자: 따님이 자격 과정은 마쳤나요?\n남자: 신청은 해 뒀어요. 자리가 있는 다음 과정이 3월 중순이에요.\n여자: 그럼 계약일을 4월 1일로 하시죠. 그때까지는 따님이 자격증을 받을 테고, 점주님도 빈 매장에 임대료를 내지 않으셔도 되니까요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat was the problem with the original trial?",
+     "options": [
+      "Conditions differed from one tank to another.",
+      "It was stopped before thirty days had passed.",
+      "The filters had been installed the wrong way.",
+      "Its results were submitted after a deadline."
+     ],
+     "answer": 0,
+     "explain": "'the tanks weren't all at the same temperature'라고 했으므로 수조마다 조건이 달랐다는 뜻의 'Conditions differed from one tank to another.'가 정답입니다. 'It was stopped before thirty days had passed.'는 'We only ran it for thirty days.'에서 나온 함정으로, 30일은 채웠습니다.",
+     "script": [
+      {
+       "s": "Man",
+       "t": "Dr. Varnavides, the journal's sent back our paper on the algae filters. Two reviewers like it. The third wants the saltwater trial done again."
+      },
+      {
+       "s": "Woman",
+       "t": "Done again, or extended? We only ran it for thirty days."
+      },
+      {
+       "s": "Man",
+       "t": "Done again. The review says the tanks weren't all at the same temperature, and, to be fair, tank 4 was right by the window."
+      },
+      {
+       "s": "Woman",
+       "t": "How far would that set us back?"
+      },
+      {
+       "s": "Man",
+       "t": "Five weeks, if we can have the tanks. The deadline for changes is eight weeks off."
+      },
+      {
+       "s": "Woman",
+       "t": "The fisheries group has them until the ninth, but they owe us a favor. I'll have a word. Meanwhile, get some blinds up in that room."
+      }
+     ],
+     "k": "남자: 바르나비데스 박사님, 학술지에서 조류 필터 논문을 돌려보냈어요. 심사위원 두 명은 마음에 들어 하는데, 세 번째가 해수 실험을 다시 하기를 원해요.\n여자: 다시요, 아니면 연장이요? 겨우 30일만 했잖아요.\n남자: 다시 하라는 거예요. 심사평에 따르면 수조의 온도가 모두 같지는 않았다는데, 사실 4번 수조는 바로 창가에 있었거든요.\n여자: 일정이 얼마나 늦어질까요?\n남자: 수조를 쓸 수 있으면 5주요. 수정 마감은 8주 남았어요.\n여자: 9일까지는 수산팀이 쓰는데, 우리한테 신세 진 게 있어요. 제가 이야기해 볼게요. 그동안 그 방에 블라인드를 달아 주세요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman recommend doing with the introduction?",
+     "options": [
+      "Rewriting it for younger listeners",
+      "Making it available online instead",
+      "Moving it to the end of the episode",
+      "Having the guest read it aloud"
+     ],
+     "answer": 1,
+     "explain": "도입부의 벌집 설명을 두고 'Put it on the website, with pictures'라고 했으므로 'Making it available online instead'가 정답입니다. 'Moving it to the end of the episode'는 방송 끝부분(at the end) 이야기를 섞은 함정인데, 그것은 빼기로 한 날씨 소식에 관한 말입니다.",
+     "script": [
+      {
+       "s": "Woman",
+       "t": "Thaddeus, I've just listened to tomorrow's episode. The interview with the beekeeper is lovely, but the whole thing runs to thirty-one minutes."
+      },
+      {
+       "s": "Man",
+       "t": "I know, and we've got twenty-six. I've tried to trim it three times, and every cut leaves a hole."
+      },
+      {
+       "s": "Woman",
+       "t": "What about the introduction? You explain what a hive is for four minutes before she says a word."
+      },
+      {
+       "s": "Man",
+       "t": "The editor asked for that. City listeners would get lost, apparently."
+      },
+      {
+       "s": "Woman",
+       "t": "Put it on the website, with pictures, and mention that at the top. Then you're only looking for one more minute."
+      },
+      {
+       "s": "Man",
+       "t": "The weather story at the end could go. It'll be out of date by tomorrow anyway."
+      }
+     ],
+     "k": "여자: 새디어스, 방금 내일 방송분을 들어 봤어요. 양봉가 인터뷰는 정말 좋은데, 전체 길이가 31분이에요.\n남자: 알아요, 우리한테 주어진 건 26분이죠. 세 번이나 줄여 보려고 했는데 자를 때마다 구멍이 생겨요.\n여자: 도입부는 어때요? 양봉가가 한마디 하기도 전에 벌집이 무엇인지 4분이나 설명하잖아요.\n남자: 편집자가 넣어 달라고 했어요. 도시 청취자들은 이해하지 못할 거라면서요.\n여자: 사진과 함께 웹사이트에 올리고 방송 첫머리에서 그렇다고 알려 주세요. 그러면 1분만 더 줄이면 돼요.\n남자: 마지막의 날씨 소식을 빼면 되겠네요. 어차피 내일이면 지난 이야기가 되니까요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker say about items with a red tag?",
+     "options": [
+      "They come with a guarantee.",
+      "They were described incorrectly.",
+      "They might not be sold.",
+      "They must be paid for by Friday."
+     ],
+     "answer": 2,
+     "explain": "빨간 꼬리표는 최저 가격이 있다는 뜻이고 'If the bidding stops short of it, the item goes home with its owner.'라고 했으므로 'They might not be sold.'가 정답입니다. 'They come with a guarantee.'는 트랙터에만, 'They were described incorrectly.'는 40번부터 52번 물품에만 해당하는 내용입니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Good morning. Welcome, all, to the Burnfoot farm equipment auction. A few house rules. Everything is sold as seen, with the exception of the tractors, which come with a thirty-day guarantee on the engine alone. Payment is due today, unless you have an account with us, in which case you have until Friday. A red tag means that the seller has set a minimum price. If the bidding stops short of it, the item goes home with its owner. Lots 40 through 52 are listed in your catalog as hay rakes. They are, in fact, plows, and they'll be sold after lunch instead of before. Now, the coffee's at the back, and the bidding starts in ten minutes. If you need to scratch your nose, please do it before then."
+      }
+     ],
+     "k": "화자: 좋은 아침입니다. 번풋 농기계 경매에 오신 것을 환영합니다. 몇 가지 규칙을 알려 드리겠습니다. 모든 물품은 보이는 상태 그대로 판매하며, 트랙터만 예외로 엔진에 한해 30일 보증이 있습니다. 대금은 오늘 내셔야 하지만, 저희와 거래 계정이 있으시면 금요일까지 내시면 됩니다. 빨간 꼬리표는 판매자가 최저 가격을 정해 두었다는 뜻입니다. 입찰가가 거기에 미치지 못하면 물품은 주인이 도로 가져갑니다. 40번부터 52번 물품은 목록에 건초 갈퀴로 나와 있습니다. 실제로는 쟁기이며, 점심 전이 아니라 점심 후에 판매합니다. 자, 커피는 뒤쪽에 있고 입찰은 10분 뒤에 시작합니다. 코를 긁으실 분은 그 전에 긁어 주세요."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat can be concluded about the revised plan for the park?",
+     "options": [
+      "It costs more than the earlier version.",
+      "It no longer includes a new playground.",
+      "It begins with the construction of a small café.",
+      "It gives priority to making visitors feel safe."
+     ],
+     "answer": 3,
+     "explain": "5시 이후에 있고 싶지 않다는 의견에 따라 조명, 생울타리 정리, 늘 사람이 있게 하는 카페를 먼저 하기로 했으므로 'It gives priority to making visitors feel safe.'가 정답입니다. 'It begins with the construction of a small café.'는 산책로 공사가 카페보다 먼저(before then) 끝난다고 했으므로 틀리고, 'It no longer includes a new playground.'는 놀이터가 1년 미뤄졌을 뿐이라 틀립니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "When we asked what was wrong with Millrace Park, we expected to hear about the playground. What two thousand of you told us, in one way or another, was that you don't like being there after five. So we've turned the plan upside down. The new playground can wait a year. The first money will go into lighting the paths, cutting back the hedges along the south side, and putting a café where the tool shed is now, so that there's always somebody about. The total cost is the same. Only the order has changed. Construction of the café begins in May. The paths will be finished before then, while the trees are bare and the crews can see what they're doing."
+      }
+     ],
+     "k": "화자: 밀레이스 공원의 문제가 무엇이냐고 여쭈었을 때 저희는 놀이터 이야기가 나올 줄 알았습니다. 그런데 2천 분이 이런저런 말로 들려주신 것은 5시 이후에는 그곳에 있고 싶지 않다는 이야기였습니다. 그래서 계획을 거꾸로 뒤집었습니다. 새 놀이터는 1년 기다릴 수 있습니다. 첫 예산은 산책로에 조명을 달고, 남쪽의 생울타리를 쳐내고, 지금 공구 창고가 있는 자리에 카페를 들여 늘 누군가가 있게 하는 데 쓰입니다. 전체 비용은 같습니다. 순서만 바뀌었습니다. 카페 공사는 5월에 시작합니다. 산책로는 그 전에, 나무에 잎이 없어 작업자들이 잘 볼 수 있을 때 끝냅니다."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWho is advised to put their name on a list?",
+     "options": [
+      "Passengers who are changing to a train",
+      "Passengers who are holding meal vouchers",
+      "Passengers who left a car on the lower deck",
+      "Passengers who had planned to take a bus"
+     ],
+     "answer": 3,
+     "explain": "마지막 버스를 타기 어려울 것이라고 한 뒤 택시를 함께 탈 사람은 명단에 이름을 적으라고 했으므로 'Passengers who had planned to take a bus'가 정답입니다. 'Passengers who are changing to a train'은 'The train waits for this ship'이라며 걱정하지 않아도 된다고 했으므로 틀립니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "Good evening from the bridge. As you'll have noticed, we left Port Cassel forty minutes behind schedule. The wind is now behind us, so I expect to make up about half of that. If you're joining the night train at Vell Harbor, you needn't worry. The train waits for this ship, not the other way around. For everyone else, the last city bus leaves at eleven fifteen, which, on tonight's timing, you're unlikely to catch. The purser has a list for those who'd like to share a taxi into town, so do put your name down before the desk closes at ten. If you have a meal voucher, please use it before we dock, as it can't be exchanged for cash."
+      }
+     ],
+     "k": "화자: 함교에서 저녁 인사 드립니다. 이미 아시겠지만 저희 배는 포트 카셀을 예정보다 40분 늦게 출발했습니다. 이제 바람이 뒤에서 불고 있어 그중 절반쯤은 만회할 것으로 예상합니다. 벨 하버에서 야간열차로 갈아타시는 분은 걱정하지 않으셔도 됩니다. 배가 열차를 기다리는 것이 아니라 열차가 이 배를 기다립니다. 그 밖의 분들은, 마지막 시내버스가 11시 15분에 떠나는데 오늘 밤 일정으로는 타기 어려울 것 같습니다. 택시를 함께 타고 시내로 가실 분을 위한 명단이 사무장에게 있으니, 창구가 10시에 문을 닫기 전에 이름을 적어 주세요. 식사 쿠폰이 있으신 분은 현금으로 바꿀 수 없으니 배가 닿기 전에 사용하시기 바랍니다."
+    },
+    {
+     "type": "listening-script",
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nAccording to the speaker, why did the number of installations fall?",
+     "options": [
+      "Customers lost interest in the product.",
+      "The company lost skilled workers.",
+      "The price of fuel went up sharply.",
+      "The company cut its advertising budget."
+     ],
+     "answer": 1,
+     "explain": "'eleven installers left us for a rival'과 'the orders are there. The hands are not.'이라는 말로 보아 'The company lost skilled workers.'가 정답입니다. 'Customers lost interest in the product.'는 업계 신문의 주장인데, 화자는 'I don't buy it. Inquiries are up.'이라며 받아들이지 않았습니다.",
+     "script": [
+      {
+       "s": "Speaker",
+       "t": "So, heat pumps. Last year this company installed nine hundred. This year we're on course for about six hundred. You'll read in the trade press that people have gone off them. I don't buy it. Inquiries are up. What has collapsed is the share of inquiries we answer within a week, and that's because eleven installers left us for a rival that pays for their vans. In other words, the orders are there. The hands are not. So, from next month, vans are on us, fuel included. That'll cost roughly what we spent on advertising last spring, and that's where the money will come from. We hardly need more people to call us. We need somebody to turn up when they do."
+      }
+     ],
+     "k": "화자: 자, 열펌프 이야기입니다. 작년에 우리 회사는 900대를 설치했습니다. 올해는 이대로라면 600대쯤 될 것 같습니다. 업계 신문에는 사람들이 열펌프에 흥미를 잃었다고 나올 겁니다. 저는 그 말을 믿지 않습니다. 문의는 늘었습니다. 뚝 떨어진 것은 우리가 일주일 안에 답하는 문의의 비율이고, 그것은 설치 기사 열한 명이 차량 비용을 대 주는 경쟁사로 옮겨 갔기 때문입니다. 다시 말해 주문은 있습니다. 일손이 없을 뿐입니다. 그래서 다음 달부터 차량은 연료비까지 회사가 부담합니다. 비용은 지난봄에 광고에 쓴 금액과 비슷한데, 그 돈을 여기로 돌리겠습니다. 전화하는 사람이 더 필요한 것이 아닙니다. 전화가 왔을 때 찾아갈 사람이 필요합니다."
+    }
+   ]
+  },
+  {
+   "name": "Reading (RC)",
+   "passages": [
+    {
+     "text": "Dear Runners,\n\nWe are sorry to inform you that the Cloudberry Trail Race, [1] ------- for this Saturday, has been shortened from 42 to 30 kilometers. Heavy rain has washed away part of the path above Lake Tverrin, and the park service will not reopen it until repairs [2] -------.\n\nStart times, medals and the lunch at the finish line are unaffected. [3] -------. If you would rather run the full distance, you may transfer your entry to next year's race at no charge.\n\n[4] ------- option you choose, please let us know by noon on Thursday so that we can plan the aid stations.\n\nWith apologies,\nSigrun Tveit, Race Director",
+     "p": "",
+     "k": "참가 선수 여러분께,\n\n이번 주 토요일로 예정된 클라우드베리 트레일 경주의 거리가 42킬로미터에서 30킬로미터로 줄었음을 알려 드리게 되어 유감입니다. 폭우로 트베린 호수 위쪽 길 일부가 쓸려 나갔고, 공원 관리소는 보수가 끝날 때까지 그 길을 다시 열지 않을 예정입니다.\n\n출발 시간과 메달, 결승선에서 제공하는 점심은 변동이 없습니다. 하지만 많은 분이 더 긴 코스에 맞추어 훈련해 오셨다는 점을 잘 알고 있습니다. 전체 거리를 달리고 싶으시면 참가 자격을 추가 비용 없이 내년 대회로 옮기실 수 있습니다.\n\n어느 쪽을 선택하시든, 저희가 보급소를 계획할 수 있도록 목요일 정오까지 알려 주시기 바랍니다.\n\n사과의 말씀을 드리며,\n시그룬 트베이트, 대회 운영 책임자"
+    },
+    {
+     "text": "Municipality of Carrowdene\nStreet Trading Office\nSeptember 8\n\nDear Mr. Adomako,\n\nYour flower stall has stood at the corner of Cooper Street since before I joined this office, and I would have preferred to bring you this news over your counter rather than by letter.\n\nAs you may have read, the new tram stop will be built on that corner. Work is to start on November 3, and the sidewalk must be clear by the end of October. We are not, however, asking you to give up trading. Two alternatives are open to you. The first is the covered passage beside the library, which is available immediately. The second is a place on the tram platform itself once the stop opens, which we expect to be in June. It would be smaller than your present stall, though everyone who boards or leaves a tram would pass it.\n\nShould you want both, the first until June and the second thereafter, I see no obstacle, and in that event this office would bear the cost of the second move. Your license fee will not be charged for any month in which you are unable to trade.\n\nPlease tell me your preference by September 19. Two other traders have already asked about the passage, and I cannot hold it beyond that date. I am at my desk most mornings. On Friday afternoons you will find me, as usual, in the line at your stall.\n\nYours sincerely,\nAnnelie Brink",
+     "p": "",
+     "k": "캐로딘시\n노점 영업 관리과\n9월 8일\n\n아도마코 씨께,\n\n선생님의 꽃 가판대는 제가 이 부서에 오기 전부터 쿠퍼가 모퉁이에 있었습니다. 이 소식을 편지가 아니라 가판대 앞에서 직접 전해 드렸으면 더 좋았을 것입니다.\n\n읽으셨을지도 모르지만, 새 전차 정류장이 그 모퉁이에 들어섭니다. 공사는 11월 3일에 시작될 예정이고 10월 말까지는 보도를 비워야 합니다. 하지만 장사를 그만두시라는 말씀은 아닙니다. 두 가지 대안이 있습니다. 첫째는 도서관 옆 지붕 있는 통로로, 바로 쓰실 수 있습니다. 둘째는 정류장이 문을 연 뒤 전차 승강장에 자리를 얻는 것인데, 개통은 6월로 예상합니다. 지금 가판대보다는 작겠지만 전차를 타고 내리는 사람은 모두 그 앞을 지나게 됩니다.\n\n6월까지는 첫째 자리를, 그 뒤에는 둘째 자리를 쓰는 식으로 둘 다 원하시더라도 문제는 없어 보이며, 그럴 경우 두 번째 이전 비용은 저희 부서가 부담하겠습니다. 영업하지 못하시는 달에는 허가 요금이 부과되지 않습니다.\n\n9월 19일까지 어느 쪽을 원하시는지 알려 주십시오. 다른 상인 두 분이 이미 통로 자리를 문의하셔서 그날 이후로는 비워 둘 수 없습니다. 저는 오전에는 대개 사무실에 있습니다. 금요일 오후에는 늘 그렇듯 선생님 가판대 앞에 줄을 서 있을 것입니다.\n\n안넬리 브링크 드림"
+    },
+    {
+     "text": "SANDHOLLOW BAY CORPORATE GAMES – Saturday, September 20\n\nRowing relay (6 per team): $240\nTug-of-war (8 per team): $200\nBeach volleyball (4 per team): $160\nEvening quiz (5 per team): $100\n\nCompanies entering three or more events receive $75 off the total. No one may compete in more than two events; the quiz does not count toward this limit.\n\nEntries close on August 29. Until then, names may be changed at no charge. Afterward, each change costs $15, except where an injury is confirmed by a doctor.\n\nIf the sea is too rough, the relay will be held on rowing machines in the sports hall.\n\n-----\n\nTo: Sandhollow Bay Corporate Games\nFrom: Thora Brandt, Ondine Textiles\nDate: September 4\nSubject: Changes to our teams\n\nHello,\n\nOndine Textiles has entered the rowing relay, the tug-of-war and the quiz, and I need to make two changes.\n\nGaspard Leroux has sprained his wrist, so Mina Farrokhzad will row in his place. A letter from his doctor is attached. In the tug-of-war, Priya Raghavan will take over from Fergus Daly, who has to visit a supplier abroad that weekend. Please let me know how to pay for that change.\n\nMs. Farrokhzad is already on our tug-of-war and quiz teams. As I read your rules, that should not be a problem, but do correct me if I am wrong.\n\nKind regards,\nThora Brandt",
+     "p": "",
+     "k": "샌드홀로 베이 기업 체육 대회 – 9월 20일 토요일\n\n조정 계주(팀당 6명): 240달러\n줄다리기(팀당 8명): 200달러\n비치 발리볼(팀당 4명): 160달러\n저녁 퀴즈(팀당 5명): 100달러\n\n세 종목 이상 참가하는 회사는 총액에서 75달러를 할인받습니다. 한 사람이 두 종목을 초과해 출전할 수 없으며, 퀴즈는 이 제한에 포함되지 않습니다.\n\n참가 신청은 8월 29일에 마감합니다. 그때까지는 명단을 무료로 바꿀 수 있습니다. 그 뒤에는 변경할 때마다 15달러가 부과되며, 의사가 부상을 확인해 준 경우는 예외입니다.\n\n파도가 너무 거칠면 계주는 체육관에서 로잉 머신으로 진행합니다.\n\n-----\n\n받는 사람: 샌드홀로 베이 기업 체육 대회\n보내는 사람: 토라 브란트, 온딘 텍스타일\n날짜: 9월 4일\n제목: 팀 명단 변경\n\n안녕하세요.\n\n온딘 텍스타일은 조정 계주, 줄다리기, 퀴즈에 참가 신청을 했는데 두 가지를 변경해야 합니다.\n\n가스파르 르루 씨가 손목을 삐어서 미나 파로흐자드 씨가 대신 노를 젓습니다. 의사의 확인서를 첨부합니다. 줄다리기에서는 그 주말에 해외 공급업체를 방문해야 하는 퍼거스 데일리 씨를 대신해 프리야 라가반 씨가 나갑니다. 이 변경에 대한 비용을 어떻게 내면 되는지 알려 주세요.\n\n파로흐자드 씨는 이미 저희 줄다리기 팀과 퀴즈 팀에 들어 있습니다. 제가 규정을 읽은 바로는 문제가 없을 것 같은데, 틀렸다면 바로잡아 주세요.\n\n감사합니다.\n토라 브란트"
+    },
+    {
+     "text": "Ewan Strachan [4:48]: There's a frost warning for tonight. Minus three by four in the morning.\nAmparo Ruiz [4:49]: And the lower orchard's in full blossom. How many heaters do we have?\nEwan Strachan [4:50]: Thirty that work. We'd need fifty to cover all of it.\nFarouk Rahimi [4:52]: The Garveys lent us theirs two years ago.\nAmparo Ruiz [4:53]: They've got blossom of their own this time. What about the sprinklers? A coat of ice would protect the buds.\nEwan Strachan [4:54]: The pump only reaches the top half.\nFarouk Rahimi [4:56]: So run the sprinklers up there, and put the heaters in the bottom half.\nAmparo Ruiz [4:57]: That could actually work. Can we have it all running by midnight?\nEwan Strachan [4:58]: If somebody gets me a hose connector. Ours split last week, and the shop in town closes at half past five.\nFarouk Rahimi [4:59]: I'm by the truck now. Which size?\nEwan Strachan [5:00]: Fifty millimeters.",
+     "p": "",
+     "k": "유언 스트라칸 [4:48]: 오늘 밤 서리 경보가 떴어요. 새벽 4시쯤이면 영하 3도래요.\n암파로 루이스 [4:49]: 게다가 아래쪽 과수원은 꽃이 활짝 폈잖아요. 난방기가 몇 대 있죠?\n유언 스트라칸 [4:50]: 작동하는 건 서른 대요. 전체를 덮으려면 쉰 대가 필요해요.\n파루크 라히미 [4:52]: 2년 전에는 가비네가 자기들 것을 빌려줬어요.\n암파로 루이스 [4:53]: 이번에는 그 집도 꽃이 폈어요. 스프링클러는 어때요? 얼음이 한 겹 덮이면 꽃눈을 보호할 수 있어요.\n유언 스트라칸 [4:54]: 펌프가 위쪽 절반까지만 닿아요.\n파루크 라히미 [4:56]: 그럼 거기는 스프링클러를 돌리고, 난방기는 아래쪽 절반에 놓죠.\n암파로 루이스 [4:57]: 그거 정말 되겠는데요. 자정까지 전부 돌릴 수 있을까요?\n유언 스트라칸 [4:58]: 누가 호스 연결구만 구해다 주면요. 우리 것은 지난주에 갈라졌고, 시내 가게는 5시 반에 문을 닫아요.\n파루크 라히미 [4:59]: 저 지금 트럭 옆에 있어요. 어떤 크기요?\n유언 스트라칸 [5:00]: 50밀리미터요."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBy leaving the gates unlocked overnight, the stadium risked ------- its insurance cover.",
+     "options": [
+      "losing",
+      "to lose",
+      "lose",
+      "loss"
+     ],
+     "answer": 0,
+     "explain": "risk는 동명사를 목적어로 받는 동사이므로 'losing'이 정답입니다. 'to lose'는 앞으로 일어날 일이라는 느낌 때문에 고르기 쉽지만 risk는 to부정사를 목적어로 받지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDrivers must ------- instructions from the yard office before entering the quay.",
+     "options": [
+      "wait",
+      "look",
+      "await",
+      "respond"
+     ],
+     "answer": 2,
+     "explain": "빈칸 뒤에 목적어 instructions가 전치사 없이 바로 이어지므로 타동사 'await'가 정답입니다. 'wait'는 뜻이 같지만 자동사라 wait for instructions처럼 for가 필요합니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- of the arena's four entrances is fitted with a ramp and an automatic door.",
+     "options": [
+      "All",
+      "Each",
+      "Both",
+      "Every"
+     ],
+     "answer": 1,
+     "explain": "동사가 단수 is이고 뒤에 of the arena's four entrances가 있으므로 'Each'가 정답입니다. 'All'은 복수 명사를 가리켜 are를 써야 하고, 'Every'는 of 앞에 단독으로 쓸 수 없습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNow that its surface has been replaced, the velodrome is ------- the fastest track in the region.",
+     "options": [
+      "far more",
+      "even more",
+      "very",
+      "by far"
+     ],
+     "answer": 3,
+     "explain": "최상급 the fastest를 앞에서 강조하는 말은 'by far'이므로 이것이 정답입니다. 'very'는 the very fastest처럼 the 뒤에 놓여야 최상급을 강조할 수 있습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOn match days, the north stand opens at five o'clock and the south stand ------- six.",
+     "options": [
+      "opens",
+      "will",
+      "for",
+      "at"
+     ],
+     "answer": 3,
+     "explain": "뒷부분은 반복되는 동사 opens가 생략된 구조로 'the south stand (opens) at six'가 되어야 하므로 'at'이 정답입니다. 'opens'는 동사를 되살린 것처럼 보이지만 시각 앞의 전치사 at이 빠져 틀립니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTenants must notify the city of any change in the use of the building or any part -------.",
+     "options": [
+      "thereby",
+      "thereof",
+      "hereby",
+      "therein"
+     ],
+     "answer": 1,
+     "explain": "'그 건물의 일부'를 뜻하는 any part of the building을 줄인 말이므로 of it에 해당하는 'thereof'가 정답입니다. 'therein'은 '그 안에'라는 뜻이라 any part of ~의 of를 대신하지 못합니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new power cable lies ------- beneath the harbor floor, well out of reach of ships' anchors.",
+     "options": [
+      "deeply",
+      "depth",
+      "deep",
+      "deepen"
+     ],
+     "answer": 2,
+     "explain": "'(위치가) 깊은 곳에'라는 실제 깊이를 나타내는 부사는 -ly가 없는 형태이므로 'deep'이 정답입니다. 'deeply'는 deeply grateful처럼 '몹시'라는 정도를 나타내므로 케이블이 놓인 깊이를 말하는 문장에 맞지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe harbor authority has ------- the ferry company a two-year extension of its lease.",
+     "options": [
+      "granted",
+      "conferred",
+      "endowed",
+      "entrusted"
+     ],
+     "answer": 0,
+     "explain": "'사람 + 사물' 순서로 목적어 두 개를 받아 연장을 '승인해 주다'라는 뜻이 되는 'granted'가 정답입니다. 'conferred'는 confer A on B처럼 받는 쪽 앞에 on이 있어야 합니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWeeks of calm weather have cut the wind farm's ------- to a third of what it normally generates.",
+     "options": [
+      "capacity",
+      "reserve",
+      "output",
+      "resource"
+     ],
+     "answer": 2,
+     "explain": "바람이 없어 실제로 생산하는 전력량이 평소의 3분의 1로 줄었다는 뜻이므로 'output'이 정답입니다. 'capacity'는 최대로 생산할 수 있는 능력을 뜻하므로 날씨 때문에 줄어들지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBiologists have yet to ------- a link between the new algae and the fall in shellfish numbers.",
+     "options": [
+      "install",
+      "establish",
+      "assemble",
+      "appoint"
+     ],
+     "answer": 1,
+     "explain": "a link between A and B와 어울려 '관련성을 입증하다'라는 뜻이 되는 동사는 establish이므로 'establish'가 정답입니다. 'install'은 '(장비를) 설치하다'라는 뜻이라 추상적인 link를 목적어로 받지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nA stretch of low sand dunes ------- the new golf course from the sea.",
+     "options": [
+      "separates",
+      "separate",
+      "separating",
+      "have separated"
+     ],
+     "answer": 0,
+     "explain": "a stretch of는 하나로 이어진 구간을 뜻하여 동사를 단수 stretch에 맞추므로 'separates'가 정답입니다. 'separate'는 바로 앞의 복수 명사 dunes에 맞춘 함정입니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAfter a decade of organizing marathons, the company has ------- out into cycling tours.",
+     "options": [
+      "turned",
+      "carried",
+      "given",
+      "branched"
+     ],
+     "answer": 3,
+     "explain": "out into와 함께 '(새로운 분야로) 사업을 넓히다'라는 뜻이 되는 'branched'가 정답입니다. 'turned'는 turn out이 '~로 드러나다'라는 뜻이라 새 사업을 시작한다는 문맥에 맞지 않습니다."
+    },
+    {
+     "type": "grammar",
+     "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n(1) We are sorry to inform you that the Cloudberry Trail Race, ------- for this Saturday, has been shortened from 42 to 30 kilometers.",
+     "options": [
+      "scheduling",
+      "scheduled",
+      "is scheduled",
+      "to schedule"
+     ],
+     "answer": 1,
+     "explain": "문장의 동사 has been shortened가 이미 있으므로 콤마 사이에는 수식어가 와야 하고, 경주는 '예정되는' 대상이므로 과거분사 'scheduled'가 정답입니다. 'is scheduled'는 동사가 되어 한 문장에 접속사 없이 동사가 둘이 됩니다.",
+     "passage": 0
+    },
+    {
+     "type": "grammar",
+     "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n(2) Heavy rain has washed away part of the path above Lake Tverrin, and the park service will not reopen it until repairs -------.",
+     "options": [
+      "will be completed",
+      "had been completed",
+      "have been completed",
+      "completing"
+     ],
+     "answer": 2,
+     "explain": "until이 이끄는 시간 부사절에서는 미래의 일을 현재나 현재완료로 나타내므로 'have been completed'가 정답입니다. 'will be completed'는 미래의 일이라서 고르기 쉽지만 시간 부사절에는 will을 쓰지 않습니다.",
+     "passage": 0
+    },
+    {
+     "type": "vocab",
+     "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 문장을 고르세요.\n(3) 빈칸 [3]에 들어갈 문장",
+     "options": [
+      "Medals will be given only to those who complete 42 kilometers.",
+      "The repairs were finished well ahead of schedule.",
+      "Lake Tverrin is one of the deepest lakes in the park.",
+      "We do recognize, however, that many of you have trained for the longer course."
+     ],
+     "answer": 3,
+     "explain": "뒤 문장이 'If you would rather run the full distance'라며 긴 코스를 원하는 사람을 위한 방법을 알려 주므로, 그들의 사정을 먼저 언급한 'We do recognize, however, that many of you have trained for the longer course.'가 정답입니다. 'Medals will be given only to those who complete 42 kilometers.'는 42킬로미터 경주가 열리지 않고 메달도 변동이 없다는 앞 문장과 모순됩니다.",
+     "passage": 0
+    },
+    {
+     "type": "vocab",
+     "q": "Part 6 · 글의 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n(4) ------- option you choose, please let us know by noon on Thursday so that we can plan the aid stations.",
+     "options": [
+      "Whichever",
+      "However",
+      "Whenever",
+      "Whoever"
+     ],
+     "answer": 0,
+     "explain": "뒤의 명사 option을 꾸미면서 '어느 ~을 …하든'이라는 양보절을 이끄는 'Whichever'가 정답입니다. 'However'는 however difficult처럼 형용사나 부사와 함께 쓰므로 명사 option을 바로 꾸밀 수 없습니다.",
+     "passage": 0
+    },
+    {
+     "type": "reading",
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat is suggested about Ms. Brink?",
+     "options": [
+      "She once had a stall on Cooper Street.",
+      "She helped to design the tram stop.",
+      "She spends Friday afternoons at the library.",
+      "She often buys flowers from Mr. Adomako."
+     ],
+     "answer": 3,
+     "explain": "편지 끝에서 'On Friday afternoons you will find me, as usual, in the line at your stall.'이라고 했으므로 평소 꽃 가판대에 줄을 서는 손님임을 알 수 있어 'She often buys flowers from Mr. Adomako.'가 정답입니다. 'She once had a stall on Cooper Street.'는 'since before I joined this office'에서 부서 근무만 언급했을 뿐 장사를 했다는 근거가 없습니다.",
+     "passage": 1
+    },
+    {
+     "type": "reading",
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat will happen if Mr. Adomako chooses both of the places offered?",
+     "options": [
+      "He will receive a larger stall in June.",
+      "One of his moves will be paid for.",
+      "His license fee will be lowered for a year.",
+      "The construction work will be postponed."
+     ],
+     "answer": 1,
+     "explain": "둘 다 원할 경우 'this office would bear the cost of the second move'라고 했으므로 'One of his moves will be paid for.'가 정답입니다. 'He will receive a larger stall in June.'은 승강장 자리가 'smaller than your present stall'이라고 했으므로 틀립니다.",
+     "passage": 1
+    },
+    {
+     "type": "reading",
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nThe word \"bear\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "endure",
+      "produce",
+      "cover",
+      "deliver"
+     ],
+     "answer": 2,
+     "explain": "뒤에 the cost of the second move가 목적어로 와서 비용을 '부담하다'라는 뜻이므로 'cover'가 정답입니다. 'endure'는 bear의 흔한 뜻인 '견디다'에 해당하지만 비용을 대신 내 준다는 이 문맥에는 맞지 않습니다.",
+     "passage": 1
+    },
+    {
+     "type": "reading",
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nHow much did Ondine Textiles most likely pay for its original entry?",
+     "options": [
+      "$465",
+      "$540",
+      "$425",
+      "$480"
+     ],
+     "answer": 0,
+     "explain": "조정 계주 240 + 줄다리기 200 + 퀴즈 100 = 540달러이고, 세 종목이라 75달러를 할인받아 '$465'입니다. '$540'는 할인을 빠뜨린 값이고, '$480'는 나중에 생긴 변경 수수료 15달러를 더한 값입니다.",
+     "passage": 2
+    },
+    {
+     "type": "reading",
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhy will Ondine Textiles have to pay a fee of $15?",
+     "options": [
+      "A team member has hurt his wrist.",
+      "The company missed the deadline for entries.",
+      "The company has withdrawn from an event.",
+      "A team member is going on a business trip."
+     ],
+     "answer": 3,
+     "explain": "데일리 씨가 해외 공급업체를 방문해야 해서 줄다리기 명단을 바꾸는 것은 마감 뒤의 변경이라 15달러가 부과되므로 'A team member is going on a business trip.'이 정답입니다. 'A team member has hurt his wrist.'는 의사가 부상을 확인해 준 경우라 수수료가 붙지 않습니다.",
+     "passage": 2
+    },
+    {
+     "type": "reading",
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat is true about Ms. Farrokhzad?",
+     "options": [
+      "She will have to give up her place in the quiz.",
+      "She may take part in all three events.",
+      "She will replace a colleague in the tug-of-war.",
+      "She may row only if the sea is calm."
+     ],
+     "answer": 1,
+     "explain": "한 사람이 두 종목까지 나갈 수 있지만 'the quiz does not count toward this limit'이므로, 조정과 줄다리기에 퀴즈까지 나갈 수 있어 'She may take part in all three events.'가 정답입니다. 'She will replace a colleague in the tug-of-war.'는 데일리 씨를 대신하는 라가반 씨에 관한 내용입니다.",
+     "passage": 2
+    },
+    {
+     "type": "reading",
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nAt 4:53, what does Ms. Ruiz suggest when she writes, \"They've got blossom of their own this time\"?",
+     "options": [
+      "The Garveys' orchard has better trees.",
+      "The Garveys have bought new sprinklers.",
+      "The Garveys will need their heaters themselves.",
+      "The Garveys were unhappy about an earlier loan."
+     ],
+     "answer": 2,
+     "explain": "2년 전에 가비네가 난방기를 빌려주었다는 말에 이번에는 그 집도 꽃이 폈다고 답했으므로, 서리를 막느라 빌려줄 수 없을 것이라는 뜻의 'The Garveys will need their heaters themselves.'가 정답입니다. 'The Garveys were unhappy about an earlier loan.'은 예전에 빌려준 일이 언급될 뿐 불만이 있었다는 근거가 없습니다.",
+     "passage": 3
+    },
+    {
+     "type": "reading",
+     "q": "Part 7 · 글을 읽고 질문에 답하세요.\nWhat will Mr. Rahimi most likely do next?",
+     "options": [
+      "Drive to a shop to buy a part",
+      "Carry heaters to the orchard",
+      "Repair a hose that has split",
+      "Call the owners of a nearby farm"
+     ],
+     "answer": 0,
+     "explain": "호스 연결구를 구해다 달라는 말에 라히미 씨가 'I'm by the truck now. Which size?'라고 물었으므로 'Drive to a shop to buy a part'가 정답입니다. 'Repair a hose that has split'은 스트라칸 씨가 갈라진 연결구를 고치는 것이 아니라 새로 구해 달라고 했으므로 틀립니다.",
+     "passage": 3
+    }
+   ]
+  }
+ ]
+}

@@ -9,9 +9,9 @@ const ipa=new Map(c.KotobaStudioPacks.en.words.split("\n").map(l=>l.split("\t"))
 /* Without "(명)", "(동)": in a quiz they would give the answer away, as only a part of the words has them. */
 const plain=k=>clean(k).replace(/^\(([^()]{1,6})\)\s*/,(m,p)=>/^[명동형부전접구대감,·\s/]+$/.test(p)?"":m).replace(/[\s,;·/]*\(([명동형부전접구대감,·\s/]{1,6})\)\s*/g,", ");
 const add=(w,r,l,k,x,y)=>{w=clean(w);const key=w.toLowerCase();if(!w||!k||seen.has(key))return;seen.set(key,[w,r||ipa.get(key)||"",l,plain(k),clean(x),clean(y)]);count[l]=(count[l]||0)+1;};
-/* A sentence of the book that uses the word: the shortest one of 5 to 18 words. */
+/* A sentence of the book that uses the word: the shortest one of 5 to 18 words (28 in the two hardest books). */
 const forms=w=>{const e=w.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,"\\$&");if(/ /.test(w))return new RegExp("\\b"+e+"\\b","i");const s=e.replace(/e$/,"").replace(/y$/,"(?:y|i)");return new RegExp("\\b(?:"+e+"|"+s+"(?:e?s|e?d|ing|es)?)\\b","i");};
-for(const l of LV){const b=c.PolyglotBooks["en/"+l],lines=b.units.map(u=>[...u.dialogue.lines,...u.grammar.flatMap(g=>g.examples)].filter(x=>x.t&&x.k).map(x=>[x.t,x.k]).filter(([t])=>{const n=t.split(" ").length;return n>4&&n<19;}).sort((a,b)=>a[0].length-b[0].length));
+for(const l of LV){const b=c.PolyglotBooks["en/"+l],lines=b.units.map(u=>[...u.dialogue.lines,...u.grammar.flatMap(g=>g.examples)].filter(x=>x.t&&x.k).map(x=>[x.t,x.k]).filter(([t])=>{const n=t.split(" ").length;return n>4&&n<(l<"C"?19:29);}).sort((a,b)=>a[0].length-b[0].length));
  b.units.forEach((u,i)=>u.vocab.forEach(v=>{const w=v.w.replace(/\s*\(.*?\)/g,"").replace(/\s*(~|A |B ).*$/,"")||v.w,re=forms(w),hit=lines[i].find(x=>re.test(x[0]))||lines.flat().find(x=>re.test(x[0]));add(v.w,v.r,l,v.k,...(hit||["",""]));}));}
 for(const l of LV){const f=path.join(ROOT,"plus","words-en-"+l+".json");if(fs.existsSync(f))for(const v of JSON.parse(fs.readFileSync(f,"utf8")))add(v[0],v[1],l,v[2],v[3],v[4]);}
 const all=[...seen.values()].sort((a,b)=>LV.indexOf(a[2])-LV.indexOf(b[2]));

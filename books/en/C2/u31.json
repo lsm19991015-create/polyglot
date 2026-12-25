@@ -1,0 +1,428 @@
+{
+ "no": 31,
+ "title": "단서 두 개로 추론하기",
+ "title_en": "Inference From Two Clues",
+ "goal": "흩어진 단서를 합쳐 지문에 직접 쓰이지 않은 사실을 추론할 수 있다.",
+ "grammar": [
+  {
+   "pattern": "두 단서를 합쳐야 나오는 결론 (A이고 B이므로 C)",
+   "meaning": "지문에 떨어져 있는 두 사실을 겹쳐 놓았을 때만 성립하는 결론을 찾는 추론 방식",
+   "explain": "만점을 가르는 추론 문제는 한 문장만 읽어서는 답이 나오지 않고, 규칙을 말하는 문장(A)과 상대의 상황을 말하는 문장(B)을 합쳐야 합니다. 예를 들어 '열 대 이상 산 고객에게는 조율이 무료다'와 '귀하는 이미 무료 조율을 받고 있다'를 합치면 '이 고객은 열 대 이상 샀다'가 됩니다. A에는 any customer who, only, not until 같은 조건·제한 표현이, B에는 since, already, as you know처럼 당연한 듯 지나가는 말이 자주 쓰입니다. 날짜도 마찬가지여서 '6일에 연주회, 7일에 교환'이라면 연주회에서는 교환 전의 악기를 쓴 것입니다. 대표적인 함정은 A나 B 한쪽만 보고 만든 보기와, 규칙을 거꾸로 뒤집은 보기입니다. 결론을 고른 뒤에는 근거 문장 두 개에 각각 밑줄을 그을 수 있는지 확인하십시오.",
+   "examples": [
+    {
+     "t": "Refunds over $500 need a manager's signature, and yours was approved by the front desk alone.",
+     "p": "",
+     "k": "500달러가 넘는 환불에는 관리자 서명이 필요한데, 고객님의 환불은 안내 데스크에서 단독으로 승인했습니다. (→ 환불액은 500달러 이하)"
+    },
+    {
+     "t": "Only members may book before June 1. Ms. Adeyinka reserved her seats on May 20.",
+     "p": "",
+     "k": "6월 1일 이전에는 회원만 예약할 수 있습니다. 아데잉카 씨는 5월 20일에 좌석을 예약했습니다. (→ 아데잉카 씨는 회원)"
+    },
+    {
+     "t": "The Copperfold store is closed on Mondays, so the parcel you collected there cannot have been picked up on March 3, a Monday.",
+     "p": "",
+     "k": "코퍼폴드 매장은 월요일에 쉬므로, 거기서 찾으신 소포를 월요일인 3월 3일에 찾으셨을 리는 없습니다."
+    },
+    {
+     "t": "Since the warranty lasts two years and yours ran out last month, we can infer when the machine was bought.",
+     "p": "",
+     "k": "보증 기간이 2년인데 고객님의 보증이 지난달에 끝났으니, 기계를 언제 구입했는지 추론할 수 있습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "is suggested vs is indicated vs is most likely true (질문별 근거의 강도)",
+   "meaning": "질문의 동사가 요구하는 근거의 강도를 구별해, 직접 쓰인 사실인지 합리적 추론인지 정하는 요령",
+   "explain": "What is indicated about ~?는 지문에 거의 그대로 쓰인 사실을 묻는 질문이므로, 바꿔 쓴 문장을 찾으면 됩니다. What is suggested/implied about ~?는 직접 쓰이지 않았지만 지문이 뒷받침하는 내용을 묻습니다. What is most likely true about ~?는 단서를 합쳤을 때 가장 그럴듯한 결론을 고르라는 뜻이며, 100퍼센트의 증명은 필요하지 않습니다. 그렇다고 상식이나 상상으로 답해도 되는 것은 아니어서, 근거 문장이 전혀 없는 보기는 아무리 그럴듯해도 오답입니다. 한국인 학습자는 suggested 문제에서 지문에 그대로 나온 단어가 든 보기에 끌리기 쉬운데, 그 보기는 단어만 같고 내용이 다른 경우가 많습니다. 또 동사 imply는 글이나 필자가 '암시하다', infer는 독자가 '추론하다'이므로 ×The letter infers that ~처럼 주어를 바꾸어 쓰면 안 됩니다.",
+   "examples": [
+    {
+     "t": "The invoice indicates that the bench was shipped separately.",
+     "p": "",
+     "k": "송장에는 의자가 따로 발송되었다고 나와 있습니다."
+    },
+    {
+     "t": "Her remark about 'last time' suggests that the hall has been rented before.",
+     "p": "",
+     "k": "'지난번'이라는 그분의 말은 그 홀을 전에도 빌린 적이 있음을 암시합니다."
+    },
+    {
+     "t": "The writer implies, but never states, that the first agent was careless.",
+     "p": "",
+     "k": "필자는 첫 상담원이 부주의했다고 암시하지만 직접 말하지는 않습니다."
+    },
+    {
+     "t": "Readers may infer from the two dates that the shipment arrived late.",
+     "p": "",
+     "k": "독자는 두 날짜를 보고 화물이 늦게 도착했다고 추론할 수 있습니다."
+    }
+   ]
+  },
+  {
+   "pattern": "수신자의 직책과 거래 이력 읽어 내기 (편지 속 숨은 관계)",
+   "meaning": "편지에서 지나가듯 언급되는 말로 받는 사람의 직책, 과거 경력, 거래 이력을 알아내는 독해 기술",
+   "explain": "사과문이나 감사 편지에서는 서로 아는 사이이기 때문에 관계를 설명하지 않고 지나가듯 언급합니다. 그래서 from your own years at our shipping desk 같은 부사구 하나가 '이 사람은 전에 우리 회사에서 일했다'는 유일한 근거가 되기도 합니다. as you know, as in previous years, your predecessor, once again 같은 표현이 나오면 잠시 멈추고 두 사람의 과거를 정리하십시오. 주소란과 서명란의 직책, 소유격(your students, our showroom)도 누가 어느 쪽 사람인지 알려 주는 단서입니다. 가장 흔한 함정은 편지를 쓴 사람의 정보를 받는 사람의 정보로 바꾸어 놓은 보기입니다. 편지를 읽을 때 보낸 사람, 받는 사람, 제삼자를 한 줄씩 적어 두면 이런 보기를 빨리 지울 수 있습니다.",
+   "examples": [
+    {
+     "t": "As in previous years, your team will have the corner booth.",
+     "p": "",
+     "k": "예년과 마찬가지로 귀사 팀은 모퉁이 부스를 쓰시게 됩니다. (→ 전에도 참가한 업체)"
+    },
+    {
+     "t": "Your predecessor, Mr. Quarshie, always asked for paper invoices; please tell us if you would rather not.",
+     "p": "",
+     "k": "전임자이신 콰시 씨는 늘 종이 청구서를 요청하셨습니다. 원하지 않으시면 알려 주십시오. (→ 받는 사람은 후임자)"
+    },
+    {
+     "t": "I still have the thank-you card you sent when you left our design team.",
+     "p": "",
+     "k": "저희 디자인팀을 떠나실 때 보내 주신 감사 카드를 아직 가지고 있습니다. (→ 전 직장 동료)"
+    },
+    {
+     "t": "We look forward to welcoming your guests to the inn once again this autumn.",
+     "p": "",
+     "k": "올가을에도 귀사의 손님들을 다시 저희 여관에 모시기를 기대합니다. (→ 거래가 이어져 온 고객)"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "infer",
+   "r": "",
+   "k": "(동) 추론하다"
+  },
+  {
+   "w": "allude to",
+   "r": "",
+   "k": "(구동사) ~을 넌지시 언급하다"
+  },
+  {
+   "w": "dissuade",
+   "r": "",
+   "k": "(동) (설득해서) 단념시키다"
+  },
+  {
+   "w": "disregard",
+   "r": "",
+   "k": "(동) 무시하다, 신경 쓰지 않다"
+  },
+  {
+   "w": "reiterate",
+   "r": "",
+   "k": "(동) 거듭 말하다"
+  },
+  {
+   "w": "presume",
+   "r": "",
+   "k": "(동) (~일 것으로) 추정하다"
+  },
+  {
+   "w": "patronize",
+   "r": "",
+   "k": "(동) (가게 등을) 애용하다; 아랫사람 대하듯 하다"
+  },
+  {
+   "w": "long-standing",
+   "r": "",
+   "k": "(형) 오랜, 오래된"
+  },
+  {
+   "w": "valued",
+   "r": "",
+   "k": "(형) 소중한"
+  },
+  {
+   "w": "regrettably",
+   "r": "",
+   "k": "(부) 유감스럽게도"
+  },
+  {
+   "w": "heartfelt",
+   "r": "",
+   "k": "(형) 진심 어린"
+  },
+  {
+   "w": "apologetic",
+   "r": "",
+   "k": "(형) 사과하는, 미안해하는"
+  },
+  {
+   "w": "attentive",
+   "r": "",
+   "k": "(형) 세심한, 주의 깊은"
+  },
+  {
+   "w": "gesture of goodwill",
+   "r": "",
+   "k": "(구) 호의의 표시"
+  },
+  {
+   "w": "patronage",
+   "r": "",
+   "k": "(명) 애용, (고객의) 성원"
+  },
+  {
+   "w": "clientele",
+   "r": "",
+   "k": "(명) 고객층, 고객들"
+  },
+  {
+   "w": "inference",
+   "r": "",
+   "k": "(명) 추론"
+  },
+  {
+   "w": "mix-up",
+   "r": "",
+   "k": "(명) 혼동, 착오"
+  },
+  {
+   "w": "gift certificate",
+   "r": "",
+   "k": "(명) 상품권"
+  },
+  {
+   "w": "recurrence",
+   "r": "",
+   "k": "(명) 재발"
+  }
+ ],
+ "dialogue": {
+  "scene": "피아노 회사 오크헤이븐 피아노(Oakhaven Pianos)에서 고객 관계 관리자 비비엔 라크루아(Vivienne Lacroix)와 상담원 타렉 만수리(Tarek Mansouri)가 오랜 고객에게 보낼 사과 편지의 초안을 다듬는다",
+  "lines": [
+   {
+    "s": "Vivienne",
+    "t": "Tarek, before I finish the letter to Ms. Brennecke, how did she sound on the phone?",
+    "p": "",
+    "k": "타렉, 브레네케 씨에게 보낼 편지를 마무리하기 전에, 통화할 때 어떤 분위기였나요?"
+   },
+   {
+    "s": "Tarek",
+    "t": "Calm, but I could infer from the long pauses that she wasn't impressed. The first agent had simply told her to be patient.",
+    "p": "",
+    "k": "차분하셨지만, 말이 오래 끊기는 걸 보니 달가워하지 않으신다는 걸 짐작할 수 있었어요. 첫 상담원이 그저 기다리시라고만 했거든요."
+   },
+   {
+    "s": "Vivienne",
+    "t": "Then the letter should be apologetic without making excuses. She's a valued client, and she knows this business from the inside.",
+    "p": "",
+    "k": "그럼 편지는 변명 없이 사과하는 투여야겠네요. 소중한 고객이고, 이 업계를 안에서 겪어 본 분이니까요."
+   },
+   {
+    "s": "Tarek",
+    "t": "She does. She even alluded to it: \"In my day, we read out the whole tag number.\"",
+    "p": "",
+    "k": "맞아요. 그 얘기도 넌지시 하셨어요. \"제가 일할 때는 꼬리표 번호를 전부 소리 내어 읽었는데요.\"라고요."
+   },
+   {
+    "s": "Vivienne",
+    "t": "Ouch. She has a point, though. Did the recital suffer?",
+    "p": "",
+    "k": "뜨끔하네요. 그래도 맞는 말씀이에요. 연주회에 지장은 없었나요?"
+   },
+   {
+    "s": "Tarek",
+    "t": "Not at all. It was on October 6, and we didn't swap the pianos until the next morning. I'll let you draw the inference.",
+    "p": "",
+    "k": "전혀요. 연주회는 10월 6일이었고 저희는 다음 날 아침에야 피아노를 바꿨어요. 어떤 뜻인지는 짐작해 보세요."
+   },
+   {
+    "s": "Vivienne",
+    "t": "So the students played the Hotel Miravelle's concert grand! I presume the hotel has been told.",
+    "p": "",
+    "k": "그러니까 학생들이 미라벨 호텔의 콘서트 그랜드로 연주한 거네요! 호텔에는 알렸겠죠?"
+   },
+   {
+    "s": "Tarek",
+    "t": "It has. The manager laughed and asked whether anyone had made a recording.",
+    "p": "",
+    "k": "알렸어요. 지배인이 웃으면서 혹시 녹음한 사람이 있느냐고 묻던데요."
+   },
+   {
+    "s": "Vivienne",
+    "t": "That's a relief. As for compensation, I was thinking of a year of free tuning.",
+    "p": "",
+    "k": "다행이네요. 보상으로는 1년 무료 조율을 생각하고 있었어요."
+   },
+   {
+    "s": "Tarek",
+    "t": "She already gets that, along with the rest of our clientele who have bought ten or more pianos. A gift certificate would look more attentive.",
+    "p": "",
+    "k": "그건 이미 받고 계세요. 피아노를 열 대 이상 구입한 저희 고객은 다 그렇잖아요. 상품권이 더 세심해 보일 거예요."
+   },
+   {
+    "s": "Vivienne",
+    "t": "Good catch. Six hundred dollars, then, and we'll refund the $180 delivery fee.",
+    "p": "",
+    "k": "잘 짚어 줬어요. 그럼 600달러로 하고, 배송료 180달러도 환불하죠."
+   },
+   {
+    "s": "Tarek",
+    "t": "That sounds right. And I'd put the new scanning system near the top. What she really wants to hear is that this won't happen again.",
+    "p": "",
+    "k": "그게 좋겠어요. 그리고 새 스캔 시스템 얘기를 앞쪽에 넣겠어요. 정말 듣고 싶어 하시는 건 이런 일이 다시 없을 거라는 말이니까요."
+   }
+  ]
+ },
+ "reading": {
+  "title": "편지: 배송 착오에 대한 사과",
+  "text": "Oakhaven Pianos\nOctober 14\n\nMs. Odalys Brennecke\nDirector, Tamarack School of Music\n\nDear Ms. Brennecke,\n\nPlease accept our heartfelt apology for the mix-up that brought the wrong instrument to your recital hall on October 3. You had ordered a studio upright in walnut; what our drivers unloaded was a concert grand bound for the lobby of the Hotel Miravelle. Regrettably, your first call was met with a request for patience rather than a solution. Let me reiterate what my colleague Tarek Mansouri told you afterward: the fault was entirely ours.\n\nThe cause was simple. Both crates carried tags ending in 47, and the full number was not checked before loading. You will remember those tags from your own years at our shipping desk, so you may be surprised, as I was, that the system has hardly changed since. It is changing now. From November 1, every crate will be scanned at the warehouse door and again at the delivery address, which should prevent any recurrence.\n\nMr. Mansouri tells me that your students' recital on October 6 went ahead as planned and that several parents complimented the sound of the piano. We were glad to hear it. As you know, the two instruments were exchanged the following morning, and the hotel, whose lobby does not open until December, was not inconvenienced.\n\nLong-standing clients deserve more than words. Ordinarily, our gesture of goodwill in such cases is a year of free tuning. That would be an empty offer to you, however, since the service is already included for any customer who has bought ten or more instruments from us. I have therefore enclosed a gift certificate for $600, which may be used toward sheet music, benches or repairs at any of our three showrooms. In addition, the $180 delivery fee on your September invoice has been refunded. If you receive a reminder about that fee, please disregard it.\n\nYou mentioned to Mr. Mansouri that you plan to replace two practice-room pianos next summer. This letter is not meant to influence that decision, and should you wish to look at other makers, I will not try to dissuade you. I would only ask for the chance to show you our new models in person before you decide.\n\nYour school's patronage has meant a great deal to us, and we hope to remain worthy of it.\n\nSincerely,\n\nVivienne Lacroix\nClient Relations Manager\nEnclosure",
+  "p": "",
+  "k": "오크헤이븐 피아노\n10월 14일\n\n태머랙 음악학교\n교장 오달리스 브레네케 님\n\n브레네케 님께\n\n10월 3일 귀교 연주회장에 다른 악기를 배달한 착오에 대해 진심 어린 사과를 드립니다. 주문하신 것은 호두나무 스튜디오 업라이트였는데, 저희 기사들이 내려놓은 것은 미라벨 호텔 로비로 갈 콘서트 그랜드였습니다. 유감스럽게도 처음 전화하셨을 때 저희는 해결책이 아니라 기다려 달라는 말씀만 드렸습니다. 이후 제 동료 타렉 만수리가 드린 말씀을 거듭 전합니다. 잘못은 전적으로 저희에게 있습니다.\n\n원인은 단순했습니다. 두 상자 모두 47로 끝나는 꼬리표를 달고 있었는데, 싣기 전에 전체 번호를 확인하지 않았습니다. 저희 발송 부서에서 일하시던 시절의 그 꼬리표를 기억하실 테니, 그 후로 시스템이 거의 바뀌지 않았다는 사실에 저처럼 놀라실지도 모르겠습니다. 이제는 바뀝니다. 11월 1일부터 모든 상자를 창고 문에서 한 번, 배송지에서 다시 한 번 스캔하므로 재발을 막을 수 있을 것입니다.\n\n만수리 씨에게서 10월 6일 학생 연주회가 예정대로 열렸고 여러 학부모께서 피아노 소리를 칭찬하셨다고 들었습니다. 반가운 소식이었습니다. 아시다시피 두 악기는 다음 날 아침에 교환했으며, 로비가 12월에야 문을 여는 호텔 측에는 불편이 없었습니다.\n\n오랜 고객께는 말 이상의 것을 드려야 마땅합니다. 보통 이런 경우 저희는 호의의 표시로 1년 무료 조율을 제공합니다. 그러나 이 서비스는 저희 악기를 열 대 이상 구입하신 모든 고객께 이미 포함되어 있으므로 귀하께는 의미 없는 제안이 될 것입니다. 그래서 저희 전시장 세 곳 어디서나 악보, 의자, 수리에 쓰실 수 있는 600달러 상품권을 동봉했습니다. 아울러 9월 청구서의 배송료 180달러도 환불해 드렸습니다. 그 요금에 관한 독촉장을 받으시더라도 무시해 주십시오.\n\n만수리 씨에게 내년 여름 연습실 피아노 두 대를 교체할 계획이라고 말씀하셨다고 들었습니다. 이 편지는 그 결정에 영향을 주려는 것이 아니며, 다른 제조사를 살펴보고 싶으시다면 만류하지 않겠습니다. 다만 결정하시기 전에 저희 신모델을 직접 보여 드릴 기회를 주시기를 부탁드립니다.\n\n귀교의 성원은 저희에게 큰 의미가 있었으며, 앞으로도 그 성원에 걸맞은 회사로 남고 싶습니다.\n\n고객 관계 관리자\n비비엔 라크루아 드림\n동봉물 있음"
+ },
+ "exercises": [
+  {
+   "type": "listening-script",
+   "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+   "options": [
+    "It's good at all three showrooms.",
+    "Yes, she goes out to see them quite often.",
+    "I'm still waiting for a signature.",
+    "No, it was a birthday gift."
+   ],
+   "answer": 2,
+   "explain": "상품권을 고객에게 이미 보냈는지 묻는 말에 'I'm still waiting for a signature.'는 '서명을 못 받아 아직 못 보냈다'는 간접 응답입니다. 'It's good at all three showrooms.'는 상품권을 쓸 수 있는 곳을 말할 뿐 발송 여부에 답하지 않으며, 'Yes, she goes out to see them quite often.'은 gone out의 소리와 뜻을 이용한 함정입니다.",
+   "script": [
+    {
+     "t": "Has the gift certificate gone out to the client yet?"
+    }
+   ]
+  },
+  {
+   "type": "listening-script",
+   "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat is most likely true about the man's company?",
+   "options": [
+    "It has bought from this supplier before.",
+    "It will put off the opening of its new branch.",
+    "It has just joined a trade program.",
+    "It sells lamps to other businesses."
+   ],
+   "answer": 0,
+   "explain": "남자는 'Our last two branches have your lamps'라고 하고, 여자는 배송비가 무료인 거래처 회원이라고 말하므로 'It has bought from this supplier before.'가 두 단서를 합친 결론입니다. 'It has just joined a trade program.'은 회원이라는 사실만 맞고 최근에 가입했다는 근거가 없어 오답입니다.",
+   "script": [
+    {
+     "s": "Woman",
+     "t": "Lumenwick Lighting, how can I help?"
+    },
+    {
+     "s": "Man",
+     "t": "Hi. We ordered twelve desk lamps for our new branch, but the boxes that came this morning have floor lamps in them. And we open on Thursday."
+    },
+    {
+     "s": "Woman",
+     "t": "I'm so sorry about the mix-up. I can put the right ones on tomorrow's van, and the driver will take the others away."
+    },
+    {
+     "s": "Man",
+     "t": "That works. Is there a charge for the second delivery?"
+    },
+    {
+     "s": "Woman",
+     "t": "No, you're on our trade plan, so shipping's always free."
+    },
+    {
+     "s": "Man",
+     "t": "Great. Our last two branches have your lamps, and this is the first problem we've had."
+    }
+   ],
+   "k": "여자: 루먼윅 조명입니다. 무엇을 도와드릴까요?\n남자: 안녕하세요. 새 지점에 쓸 탁상 램프 열두 개를 주문했는데, 오늘 아침에 온 상자에는 바닥에 세우는 장스탠드가 들어 있어요. 저희가 목요일에 문을 열거든요.\n여자: 착오가 있었네요. 정말 죄송합니다. 맞는 제품을 내일 나가는 차에 실어 드리고, 잘못 간 것은 기사가 가져오게 하겠습니다.\n남자: 그러면 되겠네요. 두 번째 배송에 요금이 붙나요?\n여자: 아니요, 거래처 회원이셔서 배송은 늘 무료입니다.\n남자: 좋네요. 저희 최근 지점 두 곳도 그쪽 램프를 쓰는데, 문제가 생긴 건 이번이 처음이에요."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nFrom the wording of the complaint, one may reasonably ------- that the writer has dealt with the company for years.",
+   "options": [
+    "imply",
+    "allude",
+    "inform",
+    "infer"
+   ],
+   "answer": 3,
+   "explain": "독자가 글의 표현에서(From the wording) 결론을 끌어내는 것이므로 'infer'가 알맞습니다. 'imply'는 글이나 필자가 암시한다는 뜻이라 주어 one과 From 구문에 맞지 않고, 'allude'는 that절이 아니라 to + 명사를, 'inform'은 사람 목적어를 받습니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nReminders mailed before your refund was processed may safely be -------.",
+   "options": [
+    "disposed",
+    "disregarded",
+    "dispensed",
+    "dissuaded"
+   ],
+   "answer": 1,
+   "explain": "환불 처리 전에 발송된 독촉장은 '무시해도 된다'는 뜻이므로 'disregarded'가 정답입니다. 'disposed'는 '버리다'의 뜻으로 보여 끌리지만 disposed of로, 'dispensed'는 '없이 지내다'의 뜻이면 dispensed with로 써야 하고, 'dissuaded'는 사람에게 쓰는 말입니다."
+  },
+  {
+   "type": "vocab",
+   "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nEven the offer of a full refund could not ------- Mr. Obuya from taking his business elsewhere.",
+   "options": [
+    "refrain",
+    "persuade",
+    "dissuade",
+    "presume"
+   ],
+   "answer": 2,
+   "explain": "'A가 ~하지 못하게 설득하다'는 dissuade A from -ing이므로 'dissuade'가 정답입니다. 'refrain'은 from -ing와 함께 쓰지만 자동사라 Mr. Obuya를 목적어로 받을 수 없고, 'persuade'는 to부정사나 into -ing와 함께 써서 뜻이 반대가 됩니다."
+  },
+  {
+   "type": "grammar",
+   "q": "Part 6 · 문맥상 빈칸에 들어갈 가장 알맞은 문장을 고르세요.\nDear Mr. Dabrowicz,\n\nWe have learned that the blinds delivered to your café on Tuesday were cut to another customer's measurements. -------. Our fitter will bring it on Friday morning and take the first one away at the same time. As you patronize our store regularly, we have also credited $75 to your account.",
+   "options": [
+    "Thank you for returning them so promptly",
+    "Your order will ship once payment is received",
+    "We hope the café has been busy this week",
+    "A correct set is now being made"
+   ],
+   "answer": 3,
+   "explain": "뒤 문장의 it과 the first one이 가리킬 새 제품이 빈칸에서 먼저 나와야 하므로 'A correct set is now being made'가 알맞습니다. 'Thank you for returning them so promptly'는 사과문에 어울려 보이지만, 잘못 온 블라인드를 금요일에야 가져간다는 뒤 내용과 모순됩니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 편지를 읽고 질문에 답하세요.\nWhat is suggested about Ms. Brennecke?",
+   "options": [
+    "She used to work for Oakhaven Pianos.",
+    "She performed at the October recital.",
+    "She manages the Hotel Miravelle.",
+    "She canceled part of her order."
+   ],
+   "answer": 0,
+   "explain": "'You will remember those tags from your own years at our shipping desk'에서 our는 오크헤이븐 피아노이므로 'She used to work for Oakhaven Pianos.'를 추론할 수 있습니다. 10월 연주회는 학생들의 연주회(your students' recital)이므로 'She performed at the October recital.'은 근거가 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 편지를 읽고 질문에 답하세요.\nWhat is most likely true about the Tamarack School of Music?",
+   "options": [
+    "It has recently stopped using a free tuning service.",
+    "It has bought at least ten Oakhaven instruments.",
+    "It was billed twice for one delivery.",
+    "It is moving to a new recital hall in December."
+   ],
+   "answer": 1,
+   "explain": "무료 조율은 'any customer who has bought ten or more instruments from us'에게 이미 포함되어 있고, 그래서 이 학교에는 의미 없는 제안(an empty offer to you)이라고 했으므로 'It has bought at least ten Oakhaven instruments.'가 결론입니다. 12월은 호텔 로비가 문을 여는 때이고, 배송료는 두 번 청구된 것이 아니라 환불되었습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 편지를 읽고 질문에 답하세요.\nWhat is implied about the October 6 recital?",
+   "options": [
+    "It took place in a hotel lobby.",
+    "It started an hour later than scheduled.",
+    "It was attended by Mr. Mansouri.",
+    "It featured a piano meant for a hotel."
+   ],
+   "answer": 3,
+   "explain": "콘서트 그랜드는 10월 3일에 잘못 배달되었고 연주회 'the following morning'에야 교환되었으므로, 연주회에서는 호텔로 갈 피아노를 쓴 것입니다. 따라서 'It featured a piano meant for a hotel.'이 정답입니다. 연주회는 'went ahead as planned'이므로 'It started an hour later than scheduled.'는 틀리고, 만수리 씨는 소식을 전했을 뿐 참석했다는 말은 없습니다."
+  },
+  {
+   "type": "reading",
+   "q": "Part 7 · 편지를 읽고 질문에 답하세요.\nWhat does Ms. Lacroix ask Ms. Brennecke to do?",
+   "options": [
+    "See some new pianos before making a purchase",
+    "Ignore the brochures sent by other piano makers",
+    "Settle a delivery fee from September",
+    "Have two practice-room pianos repaired"
+   ],
+   "answer": 0,
+   "explain": "'I would only ask for the chance to show you our new models in person before you decide'를 바꿔 쓴 'See some new pianos before making a purchase'가 정답입니다. disregard는 배송료 독촉장에 쓰인 말이며, 다른 제조사를 보는 것은 만류하지 않겠다고 했으므로 'Ignore the brochures sent by other piano makers'는 반대되는 내용입니다."
+  }
+ ]
+}

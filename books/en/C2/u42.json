@@ -1,0 +1,434 @@
+{
+  "no": 42,
+  "title": "실전 세트: 제조 현장",
+  "title_en": "Full Set: Manufacturing",
+  "goal": "제조 분야의 혼합 세트에서 공정 순서와 책임자를 정확히 연결할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "점검 보고서·작업 지시서·이메일 연결하기 (제조 세트)",
+      "meaning": "보고서의 원인, 지시서의 담당자와 기한, 이메일의 변경 사항을 하나의 공정표로 합쳐 읽는 방법",
+      "explain": "제조 세트에서 점검 보고서는 '무엇이 왜 잘못됐는가', 작업 지시서는 '누가 언제 무엇을 하는가', 이메일은 '계획이 어떻게 틀어졌는가'를 말합니다. 먼저 지시서에서 작업·담당자·요일을 짝지어 적고, 이메일의 지연을 그 위에 덮어쓰면 대부분의 연계 문제가 풀립니다. 이메일에는 바뀐 날짜가 직접 나오지 않고 slip by a day처럼 '얼마나 밀렸는지'만 나오는 일이 많으므로 계산은 읽는 사람의 몫입니다. 보고서의 숫자는 분모를 확인하세요. 검사한 전체 수량에 대한 비율과 불량품 안에서의 비율은 전혀 다르며, 출제자는 이 둘을 바꾼 보기를 즐겨 씁니다. 사람 이름 대신 the machinist, the foreman 같은 직책으로 묻는 문제도 많으니 이름과 직책을 함께 기억해야 합니다.",
+      "examples": [
+        {
+          "t": "The report blames the drill; the work order says who will replace it.",
+          "p": "",
+          "k": "보고서는 드릴을 원인으로 지목하고, 작업 지시서는 누가 그것을 교체할지 알려 줍니다."
+        },
+        {
+          "t": "Of the 80 units rejected, 60 had the same fault, so three in four share one cause.",
+          "p": "",
+          "k": "불합격품 80개 중 60개가 같은 결함이었으므로 넷 중 셋은 원인이 같습니다."
+        },
+        {
+          "t": "If every step slips by a day, the inspection set for Tuesday falls on Wednesday.",
+          "p": "",
+          "k": "모든 단계가 하루씩 밀리면 화요일로 잡힌 점검은 수요일이 됩니다."
+        },
+        {
+          "t": "The e-mail never names the machinist, but the work order does.",
+          "p": "",
+          "k": "이메일에는 기계공의 이름이 나오지 않지만 작업 지시서에는 나옵니다."
+        }
+      ]
+    },
+    {
+      "pattern": "prior to/once/only then (흩어진 단서로 공정 순서 재구성하기)",
+      "meaning": "prior to(~하기 전에), once(일단 ~하면), only then(그제야) 같은 말로 흩어진 작업의 실제 순서를 다시 세우는 방법",
+      "explain": "공정 문제에서 글에 적힌 순서와 실제 작업 순서는 일부러 다르게 되어 있습니다. prior to A, ahead of A는 'A보다 먼저', once A·following A는 'A가 끝난 뒤', not until A는 'A가 된 다음에야'이므로 두 작업씩 짝지어 화살표로 적으세요. only then은 앞 단계를 모두 받는 말이며, 문장 맨 앞에 오면 Only then can the line restart처럼 주어와 조동사가 도치됩니다. once 뒤에는 미래의 일이라도 현재나 현재완료를 쓰고(×once the parts will arrive), 주어가 같으면 once installed처럼 줄여 쓸 수 있습니다. 시험에서는 글에 먼저 나온 작업이 첫 단계라고 믿게 만드는 보기가 가장 강한 오답입니다. first, last라는 말보다 접속사와 전치사가 순서의 진짜 단서입니다.",
+      "examples": [
+        {
+          "t": "Prior to painting, each frame is washed and dried.",
+          "p": "",
+          "k": "도색하기 전에 각 프레임을 씻고 말립니다."
+        },
+        {
+          "t": "Once the glue has set, the clamps can be removed.",
+          "p": "",
+          "k": "접착제가 굳고 나면 고정 장치를 떼어 낼 수 있습니다."
+        },
+        {
+          "t": "The inspector signs the form; only then may the crate leave the building.",
+          "p": "",
+          "k": "검사원이 서식에 서명하며, 그제야 상자가 건물을 나갈 수 있습니다."
+        },
+        {
+          "t": "The guards are not refitted until the blades have been sharpened.",
+          "p": "",
+          "k": "날을 간 다음에야 보호 덮개를 다시 끼웁니다."
+        }
+      ]
+    },
+    {
+      "pattern": "Part 5 혼합 10문항 (비교·생략·병렬 재점검)",
+      "meaning": "섞여 나온 열 문항에서 비교의 짝, 생략된 말, 나란히 놓인 말의 형태를 확인하는 점검법",
+      "explain": "비교 문항은 짝부터 찾습니다. as가 보이면 뒤에 as가, 비교급이 보이면 than이 있는지 보고, 배수는 '배수 + as ~ as' 순서로 놓습니다(twice as many as). 이때 double은 double the number처럼 명사 앞에 쓰고 ×double as many as로는 쓰지 않습니다. 생략 문항은 once, when, if, as 뒤에 주어와 be동사가 빠진 자리이므로 의미상 주어가 '하는' 쪽이면 -ing, '되는' 쪽이면 과거분사를 고릅니다. 병렬 문항은 and, or 앞뒤의 품사와 모양을 맞추되, 비교급 세 개가 나란히 오는 식의 의미상 병렬까지 확인해야 합니다. 빈칸 가까이에 있는 단어만 보고 고르면 짝이 문장 반대편에 있는 문제에서 틀리므로, 답을 고른 뒤 문장 전체를 한 번 훑으세요.",
+      "examples": [
+        {
+          "t": "The second shift assembled half as many wheels as the first.",
+          "p": "",
+          "k": "두 번째 근무조는 첫 번째 근무조의 절반만큼 바퀴를 조립했습니다."
+        },
+        {
+          "t": "When heated, the metal expands slightly.",
+          "p": "",
+          "k": "그 금속은 가열되면 약간 팽창합니다."
+        },
+        {
+          "t": "The new paint is brighter, tougher, and quicker to dry.",
+          "p": "",
+          "k": "새 페인트는 더 선명하고 더 튼튼하며 더 빨리 마릅니다."
+        },
+        {
+          "t": "This press uses less power than the older model did.",
+          "p": "",
+          "k": "이 압착기는 예전 모델보다 전력을 덜 씁니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "automate",
+      "r": "",
+      "k": "(동) 자동화하다"
+    },
+    {
+      "w": "weld",
+      "r": "",
+      "k": "(동) 용접하다 (명) 용접 부위"
+    },
+    {
+      "w": "fabricate",
+      "r": "",
+      "k": "(동) (부품 등을) 제작하다"
+    },
+    {
+      "w": "retool",
+      "r": "",
+      "k": "(동) (설비를) 새 공구로 바꾸다, 개편하다"
+    },
+    {
+      "w": "solder",
+      "r": "",
+      "k": "(동) 납땜하다"
+    },
+    {
+      "w": "fine-tune",
+      "r": "",
+      "k": "(동) 미세 조정하다"
+    },
+    {
+      "w": "optimize",
+      "r": "",
+      "k": "(동) 최적화하다"
+    },
+    {
+      "w": "state-of-the-art",
+      "r": "",
+      "k": "(형) 최첨단의"
+    },
+    {
+      "w": "robotic",
+      "r": "",
+      "k": "(형) 로봇의, 로봇식의"
+    },
+    {
+      "w": "labor-saving",
+      "r": "",
+      "k": "(형) 노동력을 덜어 주는"
+    },
+    {
+      "w": "high-volume",
+      "r": "",
+      "k": "(형) 대량의"
+    },
+    {
+      "w": "just-in-time",
+      "r": "",
+      "k": "(형) (재고 없이) 필요할 때 맞춰 공급하는, 적시의"
+    },
+    {
+      "w": "hands-on",
+      "r": "",
+      "k": "(형) 직접 해 보는, 실습의"
+    },
+    {
+      "w": "assembly line",
+      "r": "",
+      "k": "(명) 조립 라인"
+    },
+    {
+      "w": "foreman",
+      "r": "",
+      "k": "(명) 현장 감독, 작업반장"
+    },
+    {
+      "w": "defect rate",
+      "r": "",
+      "k": "(명) 불량률"
+    },
+    {
+      "w": "machinist",
+      "r": "",
+      "k": "(명) 기계공"
+    },
+    {
+      "w": "changeover",
+      "r": "",
+      "k": "(명) (생산 라인의) 전환 작업"
+    },
+    {
+      "w": "work order",
+      "r": "",
+      "k": "(명) 작업 지시서"
+    },
+    {
+      "w": "alloy",
+      "r": "",
+      "k": "(명) 합금"
+    }
+  ],
+  "dialogue": {
+    "scene": "팰컨리지 자전거(Falconridge Bicycles)의 공장장 오톨린 크루거(Ottoline Kruger)와 로봇 기술자 백승우(Seung-woo Baek)가 2번 라인의 전환 작업 순서를 짠다",
+    "lines": [
+      {
+        "s": "Ottoline",
+        "t": "Seung-woo, have you seen the defect report? Fifty-four frames rejected in a single week.",
+        "p": "",
+        "k": "승우 씨, 불량 보고서 봤어요? 한 주에 프레임 쉰네 개가 불합격이에요."
+      },
+      {
+        "s": "Seung-woo",
+        "t": "I have. Two-thirds of those were cracked welds, and every one came from Station 3. It's still running the program we wrote for the old tubing.",
+        "p": "",
+        "k": "봤습니다. 그중 3분의 2가 용접 부위 균열이고 전부 3번 작업대에서 나왔어요. 아직도 예전 튜브용으로 짠 프로그램을 쓰고 있거든요."
+      },
+      {
+        "s": "Ottoline",
+        "t": "So couldn't you just fine-tune the program? The Merlin goes into high-volume production on May 5.",
+        "p": "",
+        "k": "그럼 프로그램만 미세 조정하면 안 되나요? 멀린이 5월 5일에 대량 생산에 들어가잖아요."
+      },
+      {
+        "s": "Seung-woo",
+        "t": "I could, but the clamps let the tubes shift by a millimeter. Unless we retool the station first, I'd only be optimizing around the real problem.",
+        "p": "",
+        "k": "할 수는 있지만 고정 장치 때문에 튜브가 1밀리미터씩 움직여요. 작업대 공구부터 바꾸지 않으면 진짜 문제는 놔두고 최적화하는 셈이죠."
+      },
+      {
+        "s": "Ottoline",
+        "t": "Then Zoltan can fit the new clamps on Monday, and you can start on Tuesday.",
+        "p": "",
+        "k": "그럼 졸탄이 월요일에 새 고정 장치를 달고, 승우 씨가 화요일에 시작하면 되겠네요."
+      },
+      {
+        "s": "Seung-woo",
+        "t": "Not quite. The sensor cables run underneath, so Noemi has to solder those before Zoltan touches anything.",
+        "p": "",
+        "k": "그게 좀 다릅니다. 센서 케이블이 그 밑으로 지나가서, 졸탄이 손대기 전에 노에미가 먼저 납땜을 해야 해요."
+      },
+      {
+        "s": "Ottoline",
+        "t": "I see. Cables, clamps, program, and only then the trial run. I'll put it all in one work order.",
+        "p": "",
+        "k": "알겠어요. 케이블, 고정 장치, 프로그램, 그다음에야 시험 가동이군요. 작업 지시서 하나에 다 담을게요."
+      },
+      {
+        "s": "Seung-woo",
+        "t": "That's a four-day changeover, assuming the clamps turn up. With just-in-time delivery, we're cutting it close.",
+        "p": "",
+        "k": "고정 장치가 제때 온다면 나흘짜리 전환 작업이에요. 적시 납품 방식이라 빠듯합니다."
+      },
+      {
+        "s": "Ottoline",
+        "t": "And the operators? Half of them suspect we're out to automate their jobs away.",
+        "p": "",
+        "k": "작업자들은요? 절반은 우리가 자동화로 일자리를 없애려 한다고 의심하고 있어요."
+      },
+      {
+        "s": "Seung-woo",
+        "t": "I'd like them at the station all week. Even a state-of-the-art machine is only labor-saving if people get hands-on practice with it.",
+        "p": "",
+        "k": "한 주 내내 작업대에 함께 있으면 좋겠어요. 최첨단 기계도 사람들이 직접 다뤄 봐야 일손을 덜어 주니까요."
+      },
+      {
+        "s": "Ottoline",
+        "t": "Good. It'll do them no harm to see who's really in charge.",
+        "p": "",
+        "k": "좋아요. 진짜 주인이 누구인지 보는 것도 나쁘지 않겠네요."
+      },
+      {
+        "s": "Seung-woo",
+        "t": "Judging by that report, it certainly isn't the robot.",
+        "p": "",
+        "k": "그 보고서를 보면 로봇은 확실히 아니네요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "복합 지문: 불량 보고서, 작업 지시서, 기술자의 이메일",
+    "text": "FALCONRIDGE BICYCLES\nDEFECT REPORT: Assembly Line 2, week of April 14\nPrepared by: Dagny Quill, foreman\n\nFrames inspected: 1,200\nFrames rejected: 54 (defect rate 4.5%; target 1.5%)\nCracked welds: 36\nTubes out of line: 11\nDamaged paint: 7\n\nAll of the cracked welds came from Robotic Station 3, and none appeared before the line switched to the thinner alloy tubing. The paint damage occurred in storage and has already been dealt with.\n\nWORK ORDER 2208: Line 2 changeover\nIssued by: Ottoline Kruger, plant manager, April 22\n\nWork begins on Monday, April 28. Each task takes one full day, and no two may overlap. Tasks are listed by department, not in the order in which they are to be done.\n\nEngineering (Seung-woo Baek): Load and fine-tune the new welding program, once the clamps are in place.\nMachine shop (Zoltan Bartha, machinist): Retool Station 3 with the new clamps, which are being fabricated by an outside supplier.\nElectrical (Noemi Varga): Solder the new sensor cables. This must be done prior to the fitting of the clamps, which will cover them.\nProduction (Dagny Quill): Weld 50 trial frames. If no more than one is rejected, and only then, normal production may resume.\n\nTo: Ottoline Kruger\nFrom: Seung-woo Baek\nDate: Tuesday, April 29\nSubject: Work order 2208\n\nOttoline,\n\nNoemi finished the cables yesterday, exactly as planned. Unfortunately, the clamps we were expecting this morning are still on the road, and the supplier now promises them for first thing tomorrow. Everything that remains will therefore slip by a day. We can absorb that, as the Merlin is not due to go into production until the following Monday, but we cannot absorb a second delay.\n\nMay I also ask you to reconsider one figure in the order? Last time, three frames in every hundred had cracked welds. At that rate we would expect only one or two among 50, so even if I changed nothing at all, the line might pass by sheer luck. With 200 frames, a fault of that kind could hardly escape us. The larger trial would still fit into a single day, and Dagny has no objection.\n\nLastly, thank you for letting the operators stay at the station. Two of them noticed this morning that the cooling fan was fitted backward. No program of mine would have told us that.\n\nSeung-woo",
+    "p": "",
+    "k": "팰컨리지 자전거\n불량 보고서: 조립 2번 라인, 4월 14일 주간\n작성자: 대그니 퀼, 현장 감독\n\n검사한 프레임: 1,200개\n불합격 프레임: 54개 (불량률 4.5%, 목표 1.5%)\n용접 부위 균열: 36개\n튜브 어긋남: 11개\n도장 손상: 7개\n\n용접 균열은 모두 로봇 3번 작업대에서 나왔으며, 라인이 더 얇은 합금 튜브로 바뀌기 전에는 한 건도 없었습니다. 도장 손상은 보관 중에 생긴 것으로 이미 조치했습니다.\n\n작업 지시서 2208: 2번 라인 전환\n발행: 공장장 오톨린 크루거, 4월 22일\n\n작업은 4월 28일 월요일에 시작합니다. 각 작업은 꼬박 하루가 걸리며 두 작업을 겹쳐 할 수 없습니다. 작업은 실제 순서가 아니라 부서별로 적었습니다.\n\n기술부(백승우): 고정 장치가 설치되면 새 용접 프로그램을 올리고 미세 조정할 것.\n기계실(졸탄 버르터, 기계공): 외부 업체가 제작 중인 새 고정 장치로 3번 작업대를 개편할 것.\n전기부(노에미 바르가): 새 센서 케이블을 납땜할 것. 고정 장치가 케이블을 덮게 되므로 반드시 고정 장치를 달기 전에 마쳐야 함.\n생산부(대그니 퀼): 시험 프레임 50개를 용접할 것. 불합격이 1개 이하일 경우에만 정상 생산을 재개할 수 있음.\n\n받는 사람: 오톨린 크루거\n보낸 사람: 백승우\n날짜: 4월 29일 화요일\n제목: 작업 지시서 2208\n\n오톨린 공장장님께\n\n노에미가 어제 계획대로 케이블 작업을 마쳤습니다. 안타깝게도 오늘 아침에 오기로 한 고정 장치는 아직 운송 중이며, 업체는 이제 내일 아침 일찍 도착한다고 약속합니다. 따라서 남은 작업이 모두 하루씩 밀립니다. 멀린은 그다음 월요일에야 생산에 들어가므로 이 정도는 감당할 수 있지만, 한 번 더 늦어지면 감당할 수 없습니다.\n\n지시서의 숫자 하나도 다시 생각해 주실 수 있을까요? 지난번에는 프레임 100개 중 3개꼴로 용접 균열이 있었습니다. 그 비율이면 50개 중에는 한두 개만 나올 것이므로, 제가 아무것도 바꾸지 않아도 순전히 운으로 합격할 수 있습니다. 200개라면 그런 결함이 우리 눈을 피하기 어려울 것입니다. 시험 규모를 늘려도 하루 안에 끝낼 수 있고, 대그니도 반대하지 않습니다.\n\n마지막으로 작업자들이 작업대에 함께 있게 해 주셔서 감사합니다. 오늘 아침 그중 두 명이 냉각 팬이 거꾸로 달린 것을 발견했습니다. 제 프로그램으로는 절대 알 수 없었을 일입니다.\n\n백승우 드림"
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 보호면을 쓴 작업자가 작업대에 고정된 금속 프레임을 용접하고 있고, 불꽃이 튀고 있다. 벽에는 공구가 걸려 있다.",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "answer": 1,
+      "explain": "프레임을 용접하며 불꽃이 튀고 있으므로 (B) 'Sparks are flying from a metal frame.'이 정답입니다. (A)는 보호면을 이미 쓰고 있어 '쓰는 중'인 동작이 아니며, (C)는 공구가 벽에 걸려 있을 뿐인데 are being taken down이라고 하여 '내리는 중'이라고 말한 함정입니다.",
+      "script": [
+        {
+          "t": "(A) A worker is putting on a face shield."
+        },
+        {
+          "t": "(B) Sparks are flying from a metal frame."
+        },
+        {
+          "t": "(C) Tools are being taken down from a wall."
+        },
+        {
+          "t": "(D) A bicycle is being wheeled out of a workshop."
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "No, he hasn't changed a bit.",
+        "Over by the loading dock.",
+        "I'd rather have it in coins.",
+        "We're still short one part."
+      ],
+      "answer": 3,
+      "explain": "작업이 끝났어야 하지 않느냐는 물음에 아직 안 끝난 이유를 대는 We're still short one part.가 정답입니다. No, he hasn't changed a bit.은 changeover의 change를 되풀이한 함정으로 he가 가리킬 사람이 없고, Over by the loading dock.은 장소를 묻는 말에 맞는 대답입니다.",
+      "script": [
+        {
+          "t": "Shouldn't the changeover on Line 6 have been finished by now?"
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat must happen before the ovens are switched on?",
+      "options": [
+        "The filters must be replaced.",
+        "The staff must be trained.",
+        "The floor must be repainted.",
+        "An inspector must sign a form."
+      ],
+      "answer": 0,
+      "explain": "여자가 'Fit the new ones first'라고 하며 new ones는 필터를 가리키므로 The filters must be replaced.가 정답입니다. 직원 교육은 'while everything warms up', 즉 오븐을 켠 뒤의 일이고, 검사원은 오븐이 이미 돌아가는 상태를 보러 오므로 순서가 반대입니다.",
+      "script": [
+        {
+          "s": "Man",
+          "t": "The bakery line's nearly ready. Can we switch on the ovens this afternoon?"
+        },
+        {
+          "s": "Woman",
+          "t": "Hold on. The inspector's coming on Thursday, and she'll want to see them already running."
+        },
+        {
+          "s": "Man",
+          "t": "All the more reason to start now, then."
+        },
+        {
+          "s": "Woman",
+          "t": "Except that the filters are still the old ones. If we heat them up, we'll fill the place with smoke. Fit the new ones first, and we can train the staff while everything warms up."
+        }
+      ],
+      "k": "남자: 제빵 라인이 거의 준비됐어요. 오늘 오후에 오븐을 켜도 될까요?\n여자: 잠깐만요. 검사원이 목요일에 오는데, 그때는 이미 돌아가고 있는 걸 보고 싶어 할 거예요.\n남자: 그럼 더더욱 지금 시작해야겠네요.\n여자: 그런데 필터가 아직 예전 거예요. 그대로 가열하면 온통 연기로 가득 찰 거예요. 새 필터부터 끼우세요. 예열되는 동안 직원 교육을 하면 돼요."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nSince it was retooled, the line has turned out ------- as many frames per shift as it did last year.",
+      "options": [
+        "double",
+        "twofold",
+        "twice",
+        "second"
+      ],
+      "answer": 2,
+      "explain": "'배수 + as many ~ as' 구조이므로 배수 부사 twice가 정답입니다. double은 뜻이 같아 가장 끌리지만 double the number of frames처럼 명사구 앞에 쓰고 as ~ as 앞에는 오지 않습니다. twofold는 increase twofold처럼 동사 뒤에 쓰며, second는 순서를 나타냅니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nOnce -------, the sensors must not be adjusted without written approval from the engineering department.",
+      "options": [
+        "installing",
+        "installed",
+        "installation",
+        "they install"
+      ],
+      "answer": 1,
+      "explain": "once 뒤에 the sensors are가 생략된 구조이고 센서는 '설치되는' 대상이므로 과거분사 installed가 정답입니다. installing은 센서가 무언가를 설치한다는 뜻이 되고, they install은 타동사 install의 목적어가 없으며, once는 installation 같은 명사 하나만을 이끌 수 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTests showed that the new alloy is lighter than steel, cheaper to transport, and ------- to weld.",
+      "options": [
+        "no harder",
+        "hardest",
+        "hardness",
+        "so hard"
+      ],
+      "answer": 0,
+      "explain": "lighter, cheaper와 나란히 놓이는 비교 표현이 필요하고, 장점을 나열하는 문맥이므로 '용접하기 더 어렵지도 않다'는 no harder가 정답입니다. hardest는 최상급이라 병렬이 깨지고, hardness는 명사여서 to weld와 연결되지 않으며, so hard는 뒤에 that이나 비교 대상이 없어 문장이 끝나지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 문맥상 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTo: Night shift\nThe cutting machine will be cleaned tonight. First, shut off the power at the main panel and wait for the green light to go out. ------- should the side cover be opened, as the blades keep turning for several minutes. If in doubt, call the shift supervisor.",
+      "options": [
+        "By then",
+        "Since then",
+        "Until then",
+        "Only then"
+      ],
+      "answer": 3,
+      "explain": "전원을 끄고 불이 꺼지기를 기다린 뒤에야 덮개를 열라는 순서이고, 뒤가 should the side cover be opened로 도치되어 있으므로 Only then이 정답입니다. Until then은 '그때까지'라는 뜻으로 그럴듯하지만 도치를 일으키지 않고, 꺼지기 전에 열라는 반대 뜻이 됩니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 불량 보고서, 작업 지시서, 이메일을 읽고 질문에 답하세요.\nWho was scheduled to work on Tuesday, April 29?",
+      "options": [
+        "A foreman",
+        "A machinist",
+        "A robotics engineer",
+        "An electrician"
+      ],
+      "answer": 1,
+      "explain": "지시서는 케이블을 고정 장치보다 'prior to', 프로그램은 고정 장치 'once ~ in place' 이후라고 하므로 순서는 케이블(월), 고정 장치(화), 프로그램(수), 시험(목)입니다. 화요일의 고정 장치 담당은 졸탄 버르터이므로 A machinist가 정답입니다. 지시서에 맨 먼저 적힌 로봇 기술자를 고르기 쉽지만 목록은 부서별로 적은 것입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 불량 보고서, 작업 지시서, 이메일을 읽고 질문에 답하세요.\nWhen will the new welding program most likely be loaded?",
+      "options": [
+        "On April 28",
+        "On April 30",
+        "On May 1",
+        "On May 5"
+      ],
+      "answer": 2,
+      "explain": "원래 프로그램 작업은 세 번째 단계로 4월 30일 수요일이었는데, 이메일에서 남은 작업이 모두 'slip by a day'라고 하므로 On May 1이 정답입니다. On April 30은 밀리기 전의 날짜이고, On May 5는 정상 생산이 시작되는 월요일입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 불량 보고서, 작업 지시서, 이메일을 읽고 질문에 답하세요.\nWhy does Mr. Baek propose a trial of 200 frames?",
+      "options": [
+        "A small sample might conceal a fault that is still there.",
+        "The operators need more practice with the station.",
+        "The supplier has sent more tubing than was ordered.",
+        "A larger trial would make up for the day that was lost."
+      ],
+      "answer": 0,
+      "explain": "백승우 씨는 50개로는 균열이 한두 개만 예상되어 'the line might pass by sheer luck'이라고 했으므로 A small sample might conceal a fault that is still there.가 정답입니다. 작업자 이야기는 냉각 팬을 발견한 일에 관한 것이고, 시험을 늘려도 하루 안에 끝난다고 했을 뿐 잃은 하루를 만회한다고 하지는 않았습니다."
+    }
+  ]
+}

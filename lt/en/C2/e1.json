@@ -1,0 +1,809 @@
+{
+ "n": 1,
+ "sections": [
+  {
+   "id": "lc",
+   "name": "Listening (LC)",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 사람이 없는 봉제 작업장. 가운데 마네킹 위에 무늬 있는 천이 걸쳐져 있고, 벽 쪽 재봉틀에는 덮개가 씌워져 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 2,
+     "explain": "마네킹 위에 천이 걸쳐져 있으므로 'A piece of fabric has been draped over a mannequin.'이 정답입니다. 'Covers are being removed from some machines.'는 덮개가 등장하지만, 진행 수동은 지금 누군가 벗기고 있다는 뜻이라 사람이 없는 사진과 맞지 않습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) Some cloth is being cut at a workbench."
+      },
+      {
+       "s": "W",
+       "t": "(B) Covers are being removed from some machines."
+      },
+      {
+       "s": "M",
+       "t": "(C) A piece of fabric has been draped over a mannequin."
+      },
+      {
+       "s": "W",
+       "t": "(D) Some garments are hanging from a rack."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 사람이 없는 야외 식사 공간. 탁자마다 접시와 포크, 나이프가 가지런히 놓여 있고 파라솔이 활짝 펼쳐져 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 0,
+     "explain": "접시와 포크, 나이프를 한데 묶어 place settings라고 한 'Place settings have been arranged on some tables.'가 정답입니다. 'Some umbrellas are being taken down.'은 누군가 파라솔을 걷는 동작이 있어야 하는데 파라솔은 펼쳐져 있고 사람도 없습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) Place settings have been arranged on some tables."
+      },
+      {
+       "s": "W",
+       "t": "(B) Some umbrellas are being taken down."
+      },
+      {
+       "s": "M",
+       "t": "(C) Diners are being led to their seats."
+      },
+      {
+       "s": "W",
+       "t": "(D) Chairs have been stacked beside a doorway."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 기차역 승강장에서 작업복을 입은 직원 한 명이 긴 빗자루로 바닥을 쓸고 있다. 선로에는 기차가 없다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 3,
+     "explain": "직원이 승강장을 쓸고 있는 장면을 장소를 주어로 바꿔 말한 'A train platform is being swept.'가 정답입니다. 'A broom is leaning against a ticket machine.'은 빗자루(broom)가 그대로 들리지만, 빗자루는 기대어 있는 것이 아니라 사용되고 있습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) A worker is boarding a train with a toolbox."
+      },
+      {
+       "s": "W",
+       "t": "(B) A broom is leaning against a ticket machine."
+      },
+      {
+       "s": "M",
+       "t": "(C) A sign is being mounted above some tracks."
+      },
+      {
+       "s": "W",
+       "t": "(D) A train platform is being swept."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Yes, the rooms were spotless.",
+      "Wasn't that put off until June?",
+      "The train leaves from track six.",
+      "About a dozen uniforms, I think."
+     ],
+     "answer": 1,
+     "explain": "누가 교육하느냐는 질문에 'Wasn't that put off until June?'으로 교육이 6월로 미뤄졌다며 전제를 뒤집은 반문이 정답입니다. 'The train leaves from track six.'는 training과 소리가 비슷한 train을 이용한 함정입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Who's training the new housekeeping staff this week?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "They've run out of navy blue, I heard.",
+      "No, only for a short run.",
+      "In the top drawer of my desk.",
+      "We signed a new one yesterday."
+     ],
+     "answer": 3,
+     "explain": "계약이 언제 끝나느냐는 질문에 'We signed a new one yesterday.'로 이미 새로 계약했으니 걱정할 필요가 없다고 간접적으로 답했습니다. 'They've run out of navy blue, I heard.'는 run out을 '다 떨어지다'라는 다른 뜻으로 반복한 함정입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "When does the dye supplier's contract run out?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Rajiv's been at it since lunch.",
+      "I'll back the van up to the door.",
+      "She broke the school record twice.",
+      "It's dated the ninth of May."
+     ],
+     "answer": 0,
+     "explain": "업데이트 전에 학생 기록을 백업해야 하지 않느냐는 말에 'Rajiv's been at it since lunch.'로 라지브가 점심때부터 이미 하고 있다고 답했습니다. be at it은 '그 일을 하고 있다'는 뜻입니다. 'I'll back the van up to the door.'는 back up을 '후진하다'로 쓴 함정입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Shouldn't we back up the student records before the update?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "He waited in the lobby for a while.",
+      "The reviews were mostly positive.",
+      "The position's been filled internally.",
+      "Yes, I'd like that very much."
+     ],
+     "answer": 2,
+     "explain": "이력서를 오늘 볼지 기다릴지 묻는 선택 의문문에 'The position's been filled internally.'로 내부에서 이미 충원되어 검토 자체가 필요 없다고 답했습니다. 'Yes, I'd like that very much.'는 둘 중 하나를 고르는 질문에 Yes로 답해 무엇을 원하는지 알 수 없습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Would you rather go over the résumés today or wait for the last few to come in?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "I washed it earlier this morning.",
+      "He's much stronger than he looks.",
+      "The sample size was two hundred people.",
+      "That's what the focus group told us, too."
+     ],
+     "answer": 3,
+     "explain": "샴푸 향이 지난번보다 훨씬 강하다는 말에 'That's what the focus group told us, too.'로 평가단도 같은 말을 했다고 동의했습니다. 'The sample size was two hundred people.'은 sample을 '표본'이라는 다른 뜻으로 반복했을 뿐 향에 대한 반응이 아닙니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "These shampoo samples smell a lot stronger than the last batch."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "The 8:15 train, more often than not.",
+      "Today's session is online.",
+      "By practicing a little every day.",
+      "It takes forty people comfortably."
+     ],
+     "answer": 1,
+     "explain": "교육실로 가는 길을 묻는 질문에 'Today's session is online.'으로 오늘은 온라인이라 갈 필요가 없다고 답했습니다. 'It takes forty people comfortably.'는 교육실의 수용 인원에 관한 말이라 가는 방법에 대한 답이 되지 않습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "How do I get to the training room from here?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "You might want to look at the revised itinerary.",
+      "No, it isn't sharp enough to cut that.",
+      "I must have left it on the bus.",
+      "They recycle glass, for the most part."
+     ],
+     "answer": 0,
+     "explain": "셔틀이 9시 정각에 떠나느냐는 확인에 'You might want to look at the revised itinerary.'로 일정이 바뀌었으니 확인해 보라고 돌려 말했습니다. 'No, it isn't sharp enough to cut that.'은 '정각'의 sharp를 '날카로운'으로 바꾼 함정입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "The shuttle to the recycling plant leaves at nine sharp, doesn't it?"
+      }
+     ]
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman mean when she says, \"we don't exactly have them lining up outside the door\"?",
+     "options": [
+      "The hotel has attracted fewer guests than usual.",
+      "Deliveries should be made at another entrance.",
+      "There are few alternatives to a supplier.",
+      "The linen service is too busy to take on new work."
+     ],
+     "answer": 2,
+     "explain": "바로 앞에서 남자가 하나뿐인 다른 업체는 식탁보를 다루지 못한다고 했으므로, 업체들이 줄을 서 있지는 않다는 말은 대안이 거의 없다는 뜻입니다. 따라서 'There are few alternatives to a supplier.'가 정답입니다. 'The hotel has attracted fewer guests than usual.'은 them을 손님으로 잘못 이해한 오답입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Have you looked at the quote from the linen service? They want thirty percent more for the spring contract."
+      },
+      {
+       "s": "M",
+       "t": "I saw it. To be fair, they've thrown in weekend collection, and we've been paying a second company for that."
+      },
+      {
+       "s": "W",
+       "t": "Even so, housekeeping has sent back four deliveries since New Year because of stains, and I'm the one who hears about it from guests."
+      },
+      {
+       "s": "M",
+       "t": "Right, but Dorvik's, the only other firm in the valley, can't handle table linen, and banquet season starts in six weeks."
+      },
+      {
+       "s": "W",
+       "t": "So we don't exactly have them lining up outside the door."
+      },
+      {
+       "s": "M",
+       "t": "No. Let's sign, but for six months instead of two years, and write a quality clause into it."
+      },
+      {
+       "s": "W",
+       "t": "I can live with that. I'll draft the clause tonight."
+      }
+     ],
+     "k": "여자: 린넨 세탁 업체에서 온 견적 보셨어요? 봄 계약에 30퍼센트를 더 달라고 하네요.\n남자: 봤어요. 공정하게 말하면 주말 수거를 덤으로 넣어 줬고, 우리는 그것 때문에 다른 회사에 따로 돈을 내고 있었잖아요.\n여자: 그렇다 해도 객실 관리팀이 새해부터 얼룩 때문에 네 번이나 납품을 돌려보냈어요. 손님들 불평을 듣는 사람은 저고요.\n남자: 맞아요. 하지만 이 계곡에 하나뿐인 다른 업체인 도르빅스는 식탁보를 못 다루고, 연회 시즌은 6주 뒤에 시작돼요.\n여자: 그러니까 문밖에 업체들이 줄을 서 있는 건 아니라는 거네요.\n남자: 그렇죠. 계약하되 2년 대신 6개월로 하고, 품질 조항을 넣읍시다.\n여자: 그 정도면 받아들일 수 있어요. 오늘 밤에 조항 초안을 쓸게요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat do the men agree on?",
+     "options": [
+      "The offline mode should be left out of the release.",
+      "The user instructions need to be revised.",
+      "The new feature should be optional at first.",
+      "Older tablets should no longer be supported."
+     ],
+     "answer": 1,
+     "explain": "한 남자가 도움말 페이지가 그대로라고 하자 다른 남자도 'That's true whichever way we go.'라고 동의했으므로 'The user instructions need to be revised.'가 정답입니다. 'The offline mode should be left out of the release.'는 첫 번째 남자만의 의견이고, 다른 남자는 꺼진 상태로 출시하자고 했습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Before we lock the release date, how do you both feel about shipping the offline mode in version four?"
+      },
+      {
+       "s": "M",
+       "t": "I'd hold it back. The sync errors only turn up on older tablets, but that's what most of our school customers use."
+      },
+      {
+       "s": "M2",
+       "t": "Hmm, I'm less worried about that. We could ship it switched off and let people opt in. What does bother me is that the help pages haven't been touched."
+      },
+      {
+       "s": "M",
+       "t": "That's true whichever way we go. Half the screenshots still show version two."
+      },
+      {
+       "s": "W",
+       "t": "So, if I'm following you both, you don't see eye to eye on the offline mode, but the help pages have to be redone before anything goes out."
+      },
+      {
+       "s": "M2",
+       "t": "Exactly. Give the writers ten days, and we can argue about the rest later."
+      }
+     ],
+     "k": "여자: 출시일을 확정하기 전에, 버전 4에 오프라인 모드를 넣는 것에 대해 두 분은 어떻게 생각하세요?\n남자1: 저라면 보류하겠어요. 동기화 오류는 구형 태블릿에서만 나타나지만, 우리 학교 고객 대부분이 그걸 쓰거든요.\n남자2: 음, 저는 그건 덜 걱정돼요. 꺼진 상태로 출시하고 원하는 사람만 켜게 하면 되니까요. 정말 신경 쓰이는 건 도움말 페이지가 전혀 손대지 않은 상태라는 거예요.\n남자1: 어느 쪽으로 하든 그건 맞는 말이에요. 스크린샷 절반이 아직 버전 2 화면이에요.\n여자: 제가 이해한 게 맞다면, 오프라인 모드에 대해서는 의견이 다르지만 무엇이든 내보내기 전에 도움말 페이지는 다시 만들어야 한다는 거군요.\n남자2: 바로 그거예요. 작성자들에게 열흘을 주고, 나머지는 나중에 논의하면 됩니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow much will the woman's group pay for the outbound trip?",
+     "options": [
+      "$424",
+      "$440",
+      "$396",
+      "$280"
+     ],
+     "answer": 0,
+     "explain": "가는 편은 4인실 280달러에 일반 침대 두 개(80달러 x 2 = 160달러)의 10퍼센트 할인가 144달러를 더해 424달러입니다. 따라서 '$424'가 정답입니다. '$396'은 할인이 안 되는 4인실까지 10퍼센트를 뺀 값이고, '$440'은 할인을 빠뜨린 값입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "I'm booking our team on the night train to Port Allery for the trade fair. There are six of us going out, but only four coming back."
+      },
+      {
+       "s": "M",
+       "t": "A standard berth is eighty dollars per person each way. Or you can take a whole four-berth cabin for two hundred and eighty, also each way."
+      },
+      {
+       "s": "W",
+       "t": "Then let's do one cabin and two standard berths on the way there, and just a cabin on the way back."
+      },
+      {
+       "s": "M",
+       "t": "Sure. And since you're traveling on business, there's ten percent off the berths. I'm afraid that doesn't extend to cabins."
+      },
+      {
+       "s": "W",
+       "t": "That's fine. Can I hold the return until tomorrow and pay for the outbound trip now?"
+      },
+      {
+       "s": "M",
+       "t": "Of course. I'll keep the cabin for you until noon."
+      }
+     ],
+     "k": "여자: 무역 박람회 때문에 우리 팀이 포트 앨러리로 가는 야간열차를 예약하려고 해요. 갈 때는 여섯 명인데 올 때는 네 명뿐이에요.\n남자: 일반 침대는 편도 1인당 80달러입니다. 아니면 4인실 하나를 통째로 편도 280달러에 쓰실 수도 있어요.\n여자: 그럼 갈 때는 4인실 하나와 일반 침대 두 개로 하고, 올 때는 4인실 하나만 할게요.\n남자: 알겠습니다. 그리고 출장이시니 일반 침대는 10퍼센트 할인됩니다. 죄송하지만 4인실에는 적용되지 않아요.\n여자: 괜찮아요. 돌아오는 편은 내일까지 잡아 두고 가는 편만 지금 결제해도 될까요?\n남자: 물론입니다. 내일 정오까지 4인실을 잡아 두겠습니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman imply when she says, \"Tell me about it\"?",
+     "options": [
+      "She would like to hear a full explanation.",
+      "She doubts that a color is wrong.",
+      "She believes the man made an error.",
+      "She already knows about a problem."
+     ],
+     "answer": 3,
+     "explain": "'Tell me about it'은 '내 말이 그 말이에요'라는 공감 표현이고, 이어서 그 일로 한 시간이나 통화했다고 했으므로 'She already knows about a problem.'이 정답입니다. 'She would like to hear a full explanation.'은 표현을 문자 그대로 '말해 달라'로 해석한 오답입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "I've just come from the finishing room. Those curtain panels for the theater came out two shades darker than the sample again."
+      },
+      {
+       "s": "W",
+       "t": "Tell me about it. I was on the phone with their architect for an hour this morning."
+      },
+      {
+       "s": "M",
+       "t": "Oh, so they know?"
+      },
+      {
+       "s": "W",
+       "t": "They spotted it in the photos we sent. Luckily, she'd rather have panels that all match than wait for the perfect shade. As long as the last twelve come out like these, she'll take them."
+      },
+      {
+       "s": "M",
+       "t": "Then we'd better not switch to the new dye until they're done."
+      },
+      {
+       "s": "W",
+       "t": "That's just what I was going to ask. I'll have the rest of the old batch set aside with the order number on it."
+      }
+     ],
+     "k": "남자: 방금 마무리 작업실에서 왔어요. 극장에 보낼 커튼이 또 견본보다 두 단계 어둡게 나왔어요.\n여자: 말도 마세요. 오늘 아침에 그쪽 건축가와 한 시간이나 통화했어요.\n남자: 아, 그럼 그쪽도 아나요?\n여자: 우리가 보낸 사진을 보고 알아챘어요. 다행히 완벽한 색을 기다리기보다 커튼끼리 색이 똑같은 쪽이 낫대요. 남은 열두 장이 이것들처럼만 나오면 받아 주겠대요.\n남자: 그럼 다 끝날 때까지 새 염료로 바꾸지 않는 게 좋겠네요.\n여자: 제가 부탁하려던 게 바로 그거예요. 남은 예전 염료를 주문 번호를 붙여서 따로 빼 두게 할게요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the man most likely do next?",
+     "options": [
+      "Drive to a store in another town",
+      "Look for some product samples",
+      "Call a branch manager",
+      "Meet with a photographer"
+     ],
+     "answer": 1,
+     "explain": "남자는 정오 택배에 맞추려고 'I'd better see what's left in the cabinet.'이라고 했으므로 새 색상 테스터를 찾으러 갈 것입니다. 따라서 'Look for some product samples'가 정답입니다. 'Drive to a store in another town'은 남자가 제안했지만 여자가 거리와 약속을 들어 말렸고, 'Call a branch manager'는 여자가 하겠다고 한 일입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "The store in Lindfeld called. Customers keep opening the lipsticks on the shelf because there are no testers."
+      },
+      {
+       "s": "M",
+       "t": "We sent testers to every branch in the first week. I packed Lindfeld's box myself."
+      },
+      {
+       "s": "W",
+       "t": "They got it, but the testers turned out to be last season's shades. None of the five new colors is in there."
+      },
+      {
+       "s": "M",
+       "t": "Ah. That'll be my mistake; the two boxes looked identical. I could drive the right ones over this afternoon."
+      },
+      {
+       "s": "W",
+       "t": "It's two hours each way, and you've got the photographer at three. The courier picks up at noon, so if they're downstairs by then, the store will have them tomorrow."
+      },
+      {
+       "s": "M",
+       "t": "That gives me twenty minutes. I'd better see what's left in the cabinet."
+      },
+      {
+       "s": "W",
+       "t": "And I'll let the branch know they're on the way."
+      }
+     ],
+     "k": "여자: 린드펠트 매장에서 전화가 왔어요. 테스터가 없어서 손님들이 진열대의 립스틱을 자꾸 연대요.\n남자: 첫 주에 모든 지점에 테스터를 보냈는데요. 린드펠트 상자는 제가 직접 포장했고요.\n여자: 받기는 했는데 테스터가 지난 시즌 색상이더래요. 새 색상 다섯 가지는 하나도 없대요.\n남자: 아, 제 실수네요. 두 상자가 똑같이 생겼거든요. 오늘 오후에 제가 맞는 걸 차로 가져다줄 수 있어요.\n여자: 편도 두 시간이고, 3시에 사진작가와 약속이 있잖아요. 택배가 정오에 가지러 오니까 그때까지 아래층에 내려놓으면 매장은 내일 받을 거예요.\n남자: 20분 남았네요. 보관장에 뭐가 남아 있는지 보는 게 좋겠어요.\n여자: 저는 지점에 곧 간다고 알릴게요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy were the loads of cardboard rejected?",
+     "options": [
+      "They had been left in the rain.",
+      "They weighed less than expected.",
+      "They contained unwanted material.",
+      "They had been shredded too finely."
+     ],
+     "answer": 2,
+     "explain": "보고서에 'there was plastic tape all through them'이라고 나왔다고 했으므로 이를 바꿔 말한 'They contained unwanted material.'이 정답입니다. 'They had been left in the rain.'은 여자의 처음 짐작일 뿐이고, 남자가 무게를 잴 때 바싹 말라 있었다고 바로잡았습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Did you see that the paper mill's turned down our last two loads of cardboard?"
+      },
+      {
+       "s": "W",
+       "t": "I did. I assumed it was the rain. Those bales sat in the open yard for a week."
+      },
+      {
+       "s": "M",
+       "t": "That's what I thought, but they were bone dry when they were weighed. The report says there was plastic tape all through them."
+      },
+      {
+       "s": "W",
+       "t": "From the furniture stores, I'd bet. We stopped asking them to strip it off when we bought the new shredder."
+      },
+      {
+       "s": "M",
+       "t": "And the shredder's supposed to catch it. It does, but only with the fine screen fitted, and that was taken off in March to speed things up."
+      },
+      {
+       "s": "W",
+       "t": "Then let's put it back, even if it costs us an hour a day."
+      }
+     ],
+     "k": "남자: 제지 공장에서 우리가 보낸 마지막 골판지 두 차분을 거절한 거 봤어요?\n여자: 봤어요. 비 때문이라고 생각했어요. 그 꾸러미들이 일주일 동안 야외 마당에 있었잖아요.\n남자: 저도 그렇게 생각했는데 무게를 잴 때는 바싹 말라 있었대요. 보고서에는 비닐 테이프가 곳곳에 섞여 있었다고 나와요.\n여자: 분명 가구점에서 온 걸 거예요. 새 파쇄기를 사면서 테이프를 떼어 달라는 요청을 그만뒀으니까요.\n남자: 원래 파쇄기가 걸러 내야 하죠. 걸러 내긴 하는데 고운 체를 끼웠을 때만 그래요. 그런데 속도를 높이려고 3월에 그걸 뺐어요.\n여자: 그럼 하루에 한 시간이 더 걸리더라도 다시 끼웁시다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat are the listeners encouraged to do?",
+     "options": [
+      "Contact students who have been absent",
+      "Submit an attendance list every Friday",
+      "Review earlier material in week four",
+      "Ask the office to follow up with students"
+     ],
+     "answer": 0,
+     "explain": "수업에 한 번 빠진 수강생 이야기에 이어 'Write to them yourself, the same day.'라고 했으므로 'Contact students who have been absent'가 정답입니다. 'Submit an attendance list every Friday'는 명단을 보내는 쪽이 사무실이고, 'Ask the office to follow up with students'는 사무실을 기다리지 말라고 한 말과 반대입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Welcome to the spring workshop for new instructors at Hadleigh Evening College. I'm Anton Breck, and I look after the adult programs. Most of you have taught before, so I won't tell you how to plan a lesson."
+      },
+      {
+       "s": "M",
+       "t": "What I do want to talk about is week four, because that's when we lose people. Not in week one, when everything's new, and not at exam time. So why does that matter to you? Because in almost every case, the student missed one class and then felt too embarrassed to come back. A two-line message from the instructor is often all it takes."
+      },
+      {
+       "s": "M",
+       "t": "The office will send you an attendance list every Friday. Please don't wait for us to chase anyone. Write to them yourself, the same day."
+      }
+     ],
+     "k": "해들리 야간 대학의 신임 강사를 위한 봄 워크숍에 오신 것을 환영합니다. 저는 성인 과정을 맡고 있는 안톤 브렉입니다. 대부분 가르쳐 본 경험이 있으시니 수업 계획을 세우는 법은 말씀드리지 않겠습니다.\n제가 정말 이야기하고 싶은 것은 4주 차입니다. 그때 수강생이 떠나기 때문입니다. 모든 것이 새로운 첫 주도 아니고 시험 기간도 아닙니다. 그게 왜 여러분에게 중요할까요? 거의 모든 경우에 수강생은 수업을 한 번 빠지고 나서 다시 오기가 민망해진 것이기 때문입니다. 강사가 보낸 두 줄짜리 메시지면 충분할 때가 많습니다.\n사무실에서 매주 금요일에 출석 명단을 보내 드립니다. 저희가 연락하기를 기다리지 마시고, 그날 바로 직접 써 보내세요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker say about the sunrise climb?",
+     "options": [
+      "It has been canceled this weekend.",
+      "It can be joined without a reservation.",
+      "It is not covered by the room price.",
+      "It begins at an old boathouse."
+     ],
+     "answer": 2,
+     "explain": "산책은 모두 숙박에 포함되지만 'with the exception of the sunrise climb'이라며 따로 비용을 내야 한다고 했으므로 'It is not covered by the room price.'가 정답입니다. 'It can be joined without a reservation.'은 오늘 밤 8시까지 예약해야 한다는 말과 어긋나고, 보트 창고는 서재의 옛 용도입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Good evening, everyone, and thank you for choosing Tarnbrook Lodge. Before you head up to your rooms, a word about the weekend."
+      },
+      {
+       "s": "W",
+       "t": "All of our guided walks are included in your stay, with the exception of the sunrise climb, which has to be booked and paid for at the desk by eight tonight. The spa closes at ten as usual, unless you've reserved a late treatment, in which case someone will stay on for you."
+      },
+      {
+       "s": "W",
+       "t": "And a small piece of history. The library behind me used to be a boathouse, which is why its floor slopes toward the windows. Please mind your step in there, particularly with hot drinks."
+      }
+     ],
+     "k": "안녕하세요, 여러분. 탄브룩 로지를 찾아 주셔서 감사합니다. 방으로 올라가시기 전에 주말 일정에 대해 말씀드리겠습니다.\n가이드와 함께하는 산책은 모두 숙박에 포함되어 있습니다. 다만 해돋이 등반은 예외로, 오늘 밤 8시까지 데스크에서 예약하고 비용을 내셔야 합니다. 스파는 평소처럼 10시에 문을 닫지만, 늦은 시간 관리를 예약하신 경우에는 직원이 남아 있을 것입니다.\n그리고 역사 이야기 하나 드리겠습니다. 제 뒤에 있는 서재는 예전에 보트 창고였습니다. 그래서 바닥이 창문 쪽으로 기울어 있습니다. 특히 뜨거운 음료를 들고 들어가실 때는 발밑을 조심해 주세요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker need from Mr. Lindgren?",
+     "options": [
+      "Proof of purchase for a train ticket",
+      "A completed report form",
+      "An address to which an item can be sent",
+      "A more detailed description of an item"
+     ],
+     "answer": 3,
+     "explain": "가방을 내주기 전에 수리한 바퀴가 어느 것이고 어떤 모양인지 알려 달라고 했으므로 'A more detailed description of an item'이 정답입니다. 'A completed report form'은 'You wrote on the form'에서 알 수 있듯 이미 제출했고, 가방은 집이 아니라 역으로 보내 주겠다고 했습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Hello, Mr. Lindgren, this is Liesbeth Bloem from the lost property desk at Varnholt Central. You reported a gray suitcase missing from the 4:10 to Marsfield last Thursday."
+      },
+      {
+       "s": "W",
+       "t": "I have two suitcases here that could be yours, but neither one has a name tag, and I can't release anything on the color alone. You wrote on the form that one of the wheels had been repaired. Could you tell me which one, and what the repair looks like?"
+      },
+      {
+       "s": "W",
+       "t": "If you catch me before five, I can put the case on this evening's train and you could collect it at Marsfield, so you wouldn't have to come all this way. I'm on extension thirty-one."
+      }
+     ],
+     "k": "안녕하세요, 린드그렌 씨. 바른홀트 중앙역 분실물 센터의 리스베트 블룸입니다. 지난 목요일 4시 10분 마스필드행 열차에서 회색 여행 가방을 잃어버렸다고 신고하셨지요.\n고객님 것일 수 있는 가방이 두 개 있는데 둘 다 이름표가 없고, 색깔만으로는 내어 드릴 수가 없습니다. 신고서에 바퀴 하나를 수리했다고 쓰셨던데, 어느 바퀴이고 수리한 자리가 어떻게 생겼는지 알려 주시겠어요?\n5시 전에 연락이 되면 오늘 저녁 열차에 가방을 실어 보내 드릴 수 있습니다. 그러면 마스필드에서 찾으실 수 있으니 여기까지 오지 않으셔도 됩니다. 제 내선 번호는 31번입니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nAccording to the speaker, what contributed most to the improvement?",
+     "options": [
+      "Hiring more experienced engineers",
+      "Reducing the number of on-screen controls",
+      "Surveying additional restaurant managers",
+      "Offering free training sessions"
+     ],
+     "answer": 1,
+     "explain": "'what helped most was throwing things out'이라고 한 뒤 버튼을 41개에서 6개로 줄였다고 했으므로 'Reducing the number of on-screen controls'가 정답입니다. 'Hiring more experienced engineers'는 'clever engineering'을 떠올리게 하지만, 화자는 그것이 전부가 아니라고 했습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Good morning. I'm Tancredi Falkner, head of product here at Nettlepath Software. When we started on this scheduling tool, we asked two hundred restaurant managers how long it took them to write next week's shift plan. The average answer was five hours."
+      },
+      {
+       "s": "M",
+       "t": "With the version you'll see today, our test group needed eleven minutes. Now, I'd love to tell you it's all down to clever engineering. In fact, what helped most was throwing things out. The old screen had forty-one buttons, and this one has six. What this means is that a manager can learn it over a cup of coffee, with no course and no manual."
+      },
+      {
+       "s": "M",
+       "t": "In a moment, Yasmin will build a schedule live, using names that you call out, so get thinking."
+      }
+     ],
+     "k": "안녕하세요. 저는 네틀패스 소프트웨어의 제품 총괄 탄크레디 포크너입니다. 이 일정 관리 도구를 만들기 시작할 때 레스토랑 매니저 200명에게 다음 주 근무표를 짜는 데 얼마나 걸리는지 물었습니다. 평균 답변은 다섯 시간이었습니다.\n오늘 보실 버전으로는 테스트 참가자들이 11분밖에 걸리지 않았습니다. 이게 전부 뛰어난 기술 덕분이라고 말하고 싶습니다만, 사실 가장 도움이 된 것은 덜어 내는 일이었습니다. 예전 화면에는 버튼이 41개 있었는데 지금은 6개입니다. 즉, 매니저가 강좌나 설명서 없이도 커피 한잔 마시는 동안 익힐 수 있다는 뜻입니다.\n잠시 후 야스민이 여러분이 불러 주시는 이름으로 직접 근무표를 만들어 보일 테니 생각해 두세요."
+    }
+   ]
+  },
+  {
+   "id": "rc",
+   "name": "Reading (RC)",
+   "group": "read",
+   "passages": [
+    {
+     "text": "Dear Ms. Abernathy,\n\nThank you for your inquiry about our organic cotton range. We regret that the heavyweight twill you requested is (1) ------- unavailable, as two of our looms are being overhauled. We expect to resume weaving on May 6, and orders placed now will be filled in the sequence in which they were received. (2) -------. The first, our midweight twill, differs from the original only in thickness and comes in all but one of the same colors. The second is a linen blend that, (3) ------- slightly more expensive, has proved popular with makers of aprons and workwear. I have enclosed swatches of both. Should either of them (4) ------- your needs, we would be happy to ship a trial length of ten meters at no charge.\n\nSincerely,\nPiers Wetherly\nSkelmore Weavers",
+     "k": "애버내시 씨께,\n\n저희 유기농 면 제품에 대해 문의해 주셔서 감사합니다. 직기 두 대를 정비하고 있어, 요청하신 두꺼운 능직 원단은 유감스럽게도 일시적으로 구하실 수 없습니다. 5월 6일에 직조를 재개할 예정이며, 지금 주문하시면 접수된 순서대로 처리됩니다. 그동안 두 가지 대안을 고려해 보셔도 좋겠습니다. 첫 번째인 중간 두께 능직은 원래 제품과 두께만 다르며, 한 가지를 뺀 모든 색상이 똑같이 나옵니다. 두 번째는 리넨 혼방으로, 조금 더 비싸지만 앞치마와 작업복을 만드는 분들에게 인기를 얻었습니다. 두 원단의 견본을 동봉합니다. 둘 중 하나가 필요에 맞으시면 시험용 10미터를 무료로 보내 드리겠습니다.\n\n피어스 웨더리 드림\n스켈모어 위버스"
+    },
+    {
+     "text": "BRINDLE HILL INSTITUTE — Autumn Certificate Courses\n\nAll courses meet once a week for ten weeks, beginning the week of September 8.\n\nBookkeeping Essentials: Mondays, 6:00–8:00 p.m., $340\nProject Management: Tuesdays, 6:30–9:00 p.m., $460*\nBusiness Writing (online): Wednesdays, 12:15–1:45 p.m., $280\nData Analysis: Thursdays, 6:00–8:30 p.m., $520*\n\n*Includes the fee for the external certification exam. Participants who already hold the certificate, or who do not wish to take the exam, may deduct $90.\n\nDiscounts: Anyone who registers by August 15 receives 10 percent off. Employers that enroll three or more people in the same course receive 20 percent off for each of them. The two offers cannot be combined, and either discount is calculated after any exam fee has been deducted.\n\nWithdrawals: A full refund is given up to seven days before the first class. After that, participants may transfer once to another course in the same term, space permitting, but no money is returned.\n\n--------------------\n\nTo: Registration Office, Brindle Hill Institute\nFrom: Leticia Varga, Varga & Toller Architects\nDate: August 19\nSubject: Enrollment\n\nHello,\n\nI would like to enroll four members of my staff for the autumn term. Three of them, Owen Nwosu, Mai Tran and Stella Kruse, will take Project Management. Stella passed the certification exam two years ago and only wants to refresh her knowledge. The fourth, Harun Yildiz, collects his children at half past five and cannot manage evenings, so I assume only one of your courses would work for him.\n\nIf possible, I would like to settle all of this with a single invoice. I should also mention that we are waiting to hear whether a large hospital project will go ahead. If it does, Owen will have to be on-site every Tuesday evening from the first week of October, and I would need to know what could be done at that point.\n\nRegards,\nLeticia Varga",
+     "k": "브린들 힐 인스티튜트 — 가을 자격증 과정\n\n모든 과정은 9월 8일이 있는 주부터 10주 동안 주 1회 진행됩니다.\n\n기초 부기: 월요일 오후 6:00–8:00, 340달러\n프로젝트 관리: 화요일 오후 6:30–9:00, 460달러*\n비즈니스 글쓰기(온라인): 수요일 오후 12:15–1:45, 280달러\n데이터 분석: 목요일 오후 6:00–8:30, 520달러*\n\n*외부 자격시험 응시료가 포함되어 있습니다. 이미 자격증이 있거나 시험을 보지 않으려는 분은 90달러를 빼실 수 있습니다.\n\n할인: 8월 15일까지 등록하면 10퍼센트 할인됩니다. 같은 과정에 세 명 이상을 등록시키는 고용주는 1인당 20퍼센트를 할인받습니다. 두 혜택은 함께 받을 수 없으며, 어느 할인이든 응시료를 뺀 다음 계산합니다.\n\n수강 취소: 첫 수업 7일 전까지는 전액 환불됩니다. 그 이후에는 자리가 있으면 같은 학기의 다른 과정으로 한 번 옮길 수 있지만 수강료는 돌려드리지 않습니다.\n\n--------------------\n\n받는 사람: 브린들 힐 인스티튜트 등록처\n보내는 사람: 레티시아 바르가, 바르가 앤드 톨러 건축사무소\n날짜: 8월 19일\n제목: 수강 등록\n\n안녕하세요,\n\n가을 학기에 저희 직원 네 명을 등록시키고 싶습니다. 그중 오언 은와수, 마이 쩐, 스텔라 크루제 세 사람은 프로젝트 관리를 듣습니다. 스텔라는 2년 전에 자격시험에 합격했고, 지식을 새로 다지고 싶어 할 뿐입니다. 네 번째인 하룬 일디즈는 5시 반에 아이들을 데리러 가야 해서 저녁 수업을 들을 수 없으니, 맞는 과정은 하나뿐인 것 같습니다.\n\n가능하면 이 모두를 청구서 한 장으로 결제하고 싶습니다. 또 저희가 큰 병원 프로젝트가 진행될지 소식을 기다리고 있다는 점도 말씀드립니다. 진행된다면 오언은 10월 첫째 주부터 화요일 저녁마다 현장에 있어야 하는데, 그때는 어떻게 할 수 있는지 알고 싶습니다.\n\n레티시아 바르가 드림"
+    },
+    {
+     "text": "COASTWAY RAIL — Engineering Work, June 14 and 15\n\nTrack will be replaced between Elmsworth and Pender Cove. The following arrangements apply on both days.\n\n• No trains will run between the two stations. Replacement buses will leave from outside each station every 20 minutes. The trip takes about 35 minutes (by rail: 12 minutes).\n• Folding bicycles are allowed on the buses, but full-size bicycles are not.\n• Seat reservations for trains scheduled to leave Pender Cove before noon have been canceled and will be refunded automatically within five working days. Tickets themselves remain valid.\n• Passengers who decide not to travel may claim a ticket refund online, provided they do so before the departure time printed on the ticket.\n\n--------------------\n\nFrom: Rhiannon Castell\nTo: Coastway Rail Customer Relations\nDate: June 16\nSubject: Trip on June 14\n\nOn Saturday, my sister and I traveled from Pender Cove to Northwick. We had tickets and reserved seats for the 10:05. We had seen your notice and set out in good time for the bus. What the notice did not mention was that the stop had been moved to the harbor because of a street market, and by the time we found it, a bus had just left. As a result, we missed our connection at Elmsworth and reached Northwick more than two hours late.\n\nTo their credit, your staff at Elmsworth could not have been kinder. One of them, Mr. Dacosta, even carried my sister's folding bicycle over the footbridge. Still, I would like to know what compensation is due. I would also like the $12 we paid for our seat reservations to be returned.\n\n--------------------\n\nFrom: Emre Solak, Coastway Rail\nTo: Rhiannon Castell\nDate: June 18\nSubject: Re: Trip on June 14\n\nThank you for your message, and for your kind words, which I have passed on to Mr. Dacosta's supervisor. You are quite right about the stop. We knew about the market weeks in advance and should have put up signs.\n\nPassengers who arrive between one and two hours late receive half of the ticket price, and those delayed by more than two hours receive all of it. I have therefore arranged for $58 to be returned to the card you used. There is no need to submit a claim for the other amount you mention, which will reach you separately within the period stated in our notice.",
+     "k": "코스트웨이 레일 — 6월 14일, 15일 선로 공사\n\n엘름스워스와 펜더 코브 사이의 선로를 교체합니다. 이틀 모두 다음과 같이 운영합니다.\n\n• 두 역 사이에는 열차가 다니지 않습니다. 대체 버스가 각 역 앞에서 20분 간격으로 출발합니다. 약 35분이 걸립니다(열차로는 12분).\n• 접이식 자전거는 버스에 실을 수 있지만 일반 자전거는 실을 수 없습니다.\n• 정오 이전에 펜더 코브를 출발할 예정이던 열차의 좌석 예약은 취소되었으며, 영업일 5일 이내에 자동으로 환불됩니다. 승차권 자체는 그대로 유효합니다.\n• 여행하지 않기로 하신 승객은 승차권에 인쇄된 출발 시각 전에 신청하는 경우에 한해 온라인으로 승차권 환불을 받을 수 있습니다.\n\n--------------------\n\n보내는 사람: 리애넌 캐스텔\n받는 사람: 코스트웨이 레일 고객상담실\n날짜: 6월 16일\n제목: 6월 14일 여행\n\n토요일에 언니와 저는 펜더 코브에서 노스윅까지 여행했습니다. 10시 5분 열차의 승차권과 예약석이 있었습니다. 공지를 보았기 때문에 버스 시간에 맞춰 일찍 나섰습니다. 그런데 거리 시장 때문에 정류장이 항구로 옮겨졌다는 사실은 공지에 없었고, 정류장을 찾았을 때는 버스가 막 떠난 뒤였습니다. 그 결과 엘름스워스에서 연결편을 놓쳐 노스윅에 두 시간 넘게 늦게 도착했습니다.\n\n그래도 칭찬할 점은, 엘름스워스 직원들이 더없이 친절했다는 것입니다. 그중 다코스타 씨는 언니의 접이식 자전거를 들고 육교를 건너 주기까지 했습니다. 하지만 어떤 보상을 받을 수 있는지 알고 싶습니다. 좌석 예약에 낸 12달러도 돌려받고 싶습니다.\n\n--------------------\n\n보내는 사람: 엠레 솔락, 코스트웨이 레일\n받는 사람: 리애넌 캐스텔\n날짜: 6월 18일\n제목: Re: 6월 14일 여행\n\n메시지와 따뜻한 말씀 감사합니다. 그 말씀은 다코스타 씨의 상사에게 전했습니다. 정류장에 관해서는 고객님 말씀이 맞습니다. 저희는 시장이 열린다는 것을 몇 주 전부터 알고 있었으므로 안내판을 세웠어야 했습니다.\n\n한 시간에서 두 시간 사이로 늦게 도착한 승객에게는 승차권 값의 절반을, 두 시간 넘게 지연된 승객에게는 전액을 드립니다. 따라서 결제하신 카드로 58달러를 돌려드리도록 처리했습니다. 말씀하신 다른 금액은 따로 청구하실 필요가 없으며, 공지에 적힌 기간 안에 별도로 받으시게 됩니다."
+    }
+   ],
+   "exercises": [
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTravelers who buy a nonrefundable ticket risk ------- the entire fare if they miss their train.",
+     "options": [
+      "to forfeit",
+      "forfeiting",
+      "forfeited",
+      "forfeit"
+     ],
+     "answer": 1,
+     "explain": "risk는 목적어로 동명사를 받아 '~할 위험을 무릅쓰다'라는 뜻이 되므로 'forfeiting'이 정답입니다. 'to forfeit'은 '앞으로 잃게 될' 일이라 자연스러워 보이지만 risk는 to부정사를 목적어로 받지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe revised timetable has, -------, made the morning commute slower rather than faster.",
+     "options": [
+      "if any",
+      "if so",
+      "if only",
+      "if anything"
+     ],
+     "answer": 3,
+     "explain": "'오히려, 어느 쪽인가 하면'이라는 뜻으로 예상과 반대되는 사실을 끼워 넣는 말은 'if anything'입니다. 'if any'는 'few, if any'처럼 수나 양의 말 뒤에서 '있다 해도'라는 뜻으로 쓰므로 여기에는 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe new filter rids the dye-house wastewater ------- nearly all traces of metal.",
+     "options": [
+      "of",
+      "from",
+      "with",
+      "by"
+     ],
+     "answer": 0,
+     "explain": "'rid A of B'는 'A에서 B를 없애다'라는 구조이므로 'of'가 정답입니다. 'from'은 remove A from B처럼 없애는 대상이 목적어일 때 쓰는 전치사라 우리말 '~에서'에 이끌리기 쉬운 함정입니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThree senior developers resigned ------- the merger, leaving the software firm's support team badly understaffed.",
+     "options": [
+      "in lieu of",
+      "on the verge of",
+      "in the wake of",
+      "with the exception of"
+     ],
+     "answer": 2,
+     "explain": "합병 '이후 그 여파로' 사직했다는 뜻이므로 'in the wake of'가 정답입니다. 'on the verge of'는 '~하기 직전인'이라는 뜻으로 be동사 뒤에 상태를 나타낼 때 쓰므로 resigned와 이어지지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe night cream owes much of its appeal to a ------- scent that regular users can identify with their eyes closed.",
+     "options": [
+      "distinguished",
+      "instinctive",
+      "distinctive",
+      "indistinct"
+     ],
+     "answer": 2,
+     "explain": "눈을 감고도 알아볼 만큼 '독특한' 향이라는 뜻이므로 'distinctive'가 정답입니다. 'distinguished'는 철자가 비슷하지만 사람이나 경력이 '저명한, 뛰어난'이라는 뜻이라 향에 쓰지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe university has ------- the parking permits of several drivers who repeatedly ignored the posted rules.",
+     "options": [
+      "revoked",
+      "repealed",
+      "refuted",
+      "relinquished"
+     ],
+     "answer": 0,
+     "explain": "이미 준 허가나 면허를 '취소하다'라는 뜻의 'revoked'가 정답입니다. 'repealed'도 '폐지하다'로 비슷해 보이지만 법률이나 규정에 쓰고, 'relinquished'는 가진 쪽이 스스로 '포기하다'라는 뜻입니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nBuyers have ten days to inspect the fabric, after which the shipment is ------- to have been accepted.",
+     "options": [
+      "seemed",
+      "treated",
+      "convinced",
+      "deemed"
+     ],
+     "answer": 3,
+     "explain": "기한이 지나면 받아들인 것으로 '간주된다'는 약관 표현은 'be deemed to'이므로 'deemed'가 정답입니다. 'treated'도 뜻이 비슷하지만 'be treated as'의 형태로 쓰며 뒤에 to부정사를 받지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe hotel returns deposits within a week unless a guest fails to arrive, ------- the full amount is kept.",
+     "options": [
+      "in that case",
+      "in which case",
+      "in case",
+      "for which"
+     ],
+     "answer": 1,
+     "explain": "손님이 오지 않는 상황을 받으면서 두 절을 이어야 하므로 관계사가 들어 있는 'in which case'가 정답입니다. 'in that case'는 뜻은 같지만 접속 기능이 없어 콤마만으로는 절을 이을 수 없습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDespite two difficult years, the railway remains financially -------, with enough cash in reserve to cover twelve months of operations.",
+     "options": [
+      "sound",
+      "sane",
+      "due",
+      "keen"
+     ],
+     "answer": 0,
+     "explain": "현금이 충분해 재정이 '튼튼하다, 건전하다'라는 뜻이므로 'sound'가 정답입니다. 'sane'도 '건전한'으로 옮길 수 있지만 사람의 정신이나 판단에 쓰는 말이라 financially와 어울리지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nWith three new sorting plants under construction, the recycling firm is ------- to become the largest in the country.",
+     "options": [
+      "posed",
+      "opposed",
+      "poised",
+      "composed"
+     ],
+     "answer": 2,
+     "explain": "'be poised to'는 '막 ~할 태세이다'라는 뜻으로 전망을 나타내므로 'poised'가 정답입니다. 'opposed'는 뒤의 to가 전치사라 동명사가 와야 하고, 성장하고 있다는 내용과도 맞지 않습니다."
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "formerly",
+      "deliberately",
+      "respectively",
+      "temporarily"
+     ],
+     "answer": 3,
+     "explain": "직기를 정비하는 동안만이고 5월 6일에 재개한다고 했으므로 '일시적으로'라는 뜻의 'temporarily'가 정답입니다. 'formerly'는 '예전에'라는 뜻이라 현재 구할 수 없다는 is와 맞지 않습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (2)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "Both of the looms were installed more than ten years ago.",
+      "In the meantime, you may wish to consider two alternatives.",
+      "We are therefore unable to accept any orders until the summer.",
+      "Unfortunately, neither of these fabrics contains any cotton."
+     ],
+     "answer": 1,
+     "explain": "뒤에서 'The first, our midweight twill'과 'The second is a linen blend'로 두 가지 원단을 소개하므로 'In the meantime, you may wish to consider two alternatives.'가 정답입니다. 'Both of the looms were installed more than ten years ago.'도 둘을 언급하지만, 뒤의 The first는 직기가 아니라 원단입니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (3)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "though",
+      "despite",
+      "however",
+      "even"
+     ],
+     "answer": 0,
+     "explain": "'(it is) slightly more expensive'에서 주어와 동사가 생략된 형태를 이끌 수 있는 접속사는 'though'입니다. 'despite'는 전치사라 뒤에 형용사구가 아니라 명사나 동명사가 와야 합니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (4)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "suits",
+      "suited",
+      "suit",
+      "to suit"
+     ],
+     "answer": 2,
+     "explain": "'If either of them should suit'에서 If가 빠지고 Should가 앞으로 나간 도치 구문이므로 동사원형 'suit'이 정답입니다. 'suits'는 either가 단수라는 점 때문에 끌리기 쉽지만, 조동사 Should가 있어 -s를 붙일 수 없습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow much will Ms. Varga's company be charged for Ms. Kruse's course?",
+     "options": [
+      "$333",
+      "$296",
+      "$368",
+      "$370"
+     ],
+     "answer": 1,
+     "explain": "크루제 씨는 이미 시험에 합격했으므로 460달러에서 응시료 90달러를 뺀 370달러가 기준이고, 같은 과정에 세 명이 등록하므로 20퍼센트를 할인해 296달러입니다. 따라서 '$296'이 정답입니다. '$333'은 10퍼센트 조기 할인을 적용한 값인데 이메일 날짜(8월 19일)는 마감일인 8월 15일을 지났습니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is suggested about Mr. Nwosu?",
+     "options": [
+      "He will take the certification exam a year later.",
+      "He cannot attend evening classes because of his children.",
+      "He can withdraw in October and get his money back.",
+      "He may have to switch courses without receiving a refund."
+     ],
+     "answer": 3,
+     "explain": "병원 프로젝트가 진행되면 10월부터 화요일 수업에 갈 수 없는데, 안내문은 개강 후에는 다른 과정으로 옮길 수만 있고 'no money is returned'라고 합니다. 따라서 'He may have to switch courses without receiving a refund.'가 정답입니다. 'He cannot attend evening classes because of his children.'은 일디즈 씨에 대한 설명입니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nIn the e-mail, the word \"settle\" in the second paragraph is closest in meaning to",
+     "options": [
+      "pay for",
+      "calm down",
+      "move into",
+      "agree on"
+     ],
+     "answer": 0,
+     "explain": "'settle all of this with a single invoice'는 청구서 한 장으로 비용을 치른다는 뜻이므로 'pay for'가 정답입니다. 'agree on'은 분쟁이나 조건을 '합의하다'일 때의 뜻이라 청구서로 처리한다는 문맥과 맞지 않습니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is most likely true about the $58?",
+     "options": [
+      "It is half of the price of the tickets.",
+      "It includes the cost of the seat reservations.",
+      "It will be issued in the form of vouchers.",
+      "It is the full amount paid for the tickets."
+     ],
+     "answer": 3,
+     "explain": "이메일에서 'more than two hours late'라고 했고 답장에서 두 시간 넘게 지연되면 승차권 값 전액을 준다고 했으므로 'It is the full amount paid for the tickets.'가 정답입니다. 'It includes the cost of the seat reservations.'는 다른 금액이 따로 지급된다('separately')는 말과 어긋납니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is indicated about the $12?",
+     "options": [
+      "It should have been claimed before 10:05.",
+      "It would have been refunded without a request.",
+      "It cannot be refunded because the tickets were used.",
+      "It was returned to Ms. Castell before June 16."
+     ],
+     "answer": 1,
+     "explain": "10시 5분 열차는 정오 이전에 펜더 코브를 떠나는 열차이므로 공지에 따라 좌석 예약금이 'automatically' 환불되고, 답장도 청구할 필요가 없다고 했습니다. 따라서 'It would have been refunded without a request.'가 정답입니다. 'It should have been claimed before 10:05.'는 여행을 포기한 승객의 승차권 환불 규정과 섞은 오답입니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat does Mr. Solak acknowledge?",
+     "options": [
+      "A street market opened without the company's knowledge.",
+      "A bus left Pender Cove earlier than scheduled.",
+      "Passengers were not directed to a relocated stop.",
+      "An employee was not permitted to carry a bicycle."
+     ],
+     "answer": 2,
+     "explain": "솔락 씨는 정류장에 관한 지적이 옳다며 'should have put up signs'라고 인정했으므로 'Passengers were not directed to a relocated stop.'이 정답입니다. 'A street market opened without the company's knowledge.'는 몇 주 전부터 알고 있었다('We knew about the market weeks in advance')는 말과 반대입니다.",
+     "passage": 2
+    }
+   ]
+  }
+ ]
+}

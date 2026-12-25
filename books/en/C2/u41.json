@@ -1,0 +1,421 @@
+{
+  "no": 41,
+  "title": "실전 세트: 항공과 여행",
+  "title_en": "Full Set: Air Travel",
+  "goal": "여행 분야의 혼합 세트를 제한 시간 안에 풀고 조건을 승객별로 적용할 수 있다.",
+  "grammar": [
+    {
+      "pattern": "운임 규정·변경 공지·항의 이메일 연결하기 (여행 세트)",
+      "meaning": "운임 규정에서 조건을, 변경 공지에서 바뀐 시각을, 항의 이메일에서 승객의 처지를 찾아 하나의 답으로 잇는 방법",
+      "explain": "여행 세트의 세 지문은 역할이 다릅니다. 운임 규정은 '원칙', 변경 공지는 '이번에 달라진 것', 이메일은 '한 승객에게 실제로 일어난 일'을 담습니다. 어려운 문제의 답은 한 지문에 통째로 적혀 있지 않으므로, 이메일에서 운임 종류와 날짜를 찾은 뒤 규정으로 돌아가 금액이나 기한을 계산해야 합니다. 이때 공지의 예외(whatever their fare, free of charge)가 규정의 일반 원칙보다 우선한다는 점을 놓치지 마세요. 가장 흔한 함정은 이메일에 그대로 적힌 숫자를 보기로 내놓는 것입니다. 승객이 '실제로 낸 돈'과 규정상 '냈어야 할 돈'은 다를 수 있으니, 질문의 시제와 조동사(did pay / should have paid)를 먼저 확인합니다.",
+      "examples": [
+        {
+          "t": "The fare rules set the fee; the notice explains when it is waived.",
+          "p": "",
+          "k": "운임 규정은 수수료를 정하고, 공지는 그것이 언제 면제되는지 설명합니다."
+        },
+        {
+          "t": "Because the airline moved the flight, the passenger owed nothing, regardless of the ticket type.",
+          "p": "",
+          "k": "항공사가 항공편을 옮겼으므로 승객은 항공권 종류와 관계없이 낼 돈이 없었습니다."
+        },
+        {
+          "t": "The e-mail mentions a ticket class only once, yet the refund depends on it.",
+          "p": "",
+          "k": "이메일은 항공권 등급을 단 한 번 언급하지만 환불 여부는 거기에 달려 있습니다."
+        },
+        {
+          "t": "She paid $80 at the counter, although the rules put the fee at $40.",
+          "p": "",
+          "k": "그분은 창구에서 80달러를 냈지만 규정상 수수료는 40달러였습니다."
+        }
+      ]
+    },
+    {
+      "pattern": "회원 등급·연결편·수하물 조건을 승객별로 적용하기",
+      "meaning": "여러 승객에게 똑같아 보이는 조건을 등급, 연결 시간, 수하물 수에 따라 한 사람씩 따로 적용하는 방법",
+      "explain": "조건이 두 겹 이상이면 표를 만들 듯 승객별로 적용합니다. 순서는 ① 운임 종류로 기본 권리를 정하고, ② 회원 등급으로 할인이나 면제를 더하고, ③ 연결 시간이나 지연 시간이 기준을 넘는지 계산하는 것입니다. 기준을 나타내는 말은 경계값까지 읽어야 합니다. three hours or more는 3시간을 포함하지만 more than three hours는 포함하지 않으며, under 90 minutes는 90분을 포함하지 않습니다. any, whatever, regardless of가 나오면 앞의 등급 구분이 그 문장에서는 사라진다는 뜻입니다. 자주 나오는 오답은 다른 등급의 혜택(예: 골드 회원의 면제)을 실버 회원에게 적용한 금액입니다.",
+      "examples": [
+        {
+          "t": "Gold members check a second bag free; Silver members pay half the usual charge.",
+          "p": "",
+          "k": "골드 회원은 두 번째 가방을 무료로 부치고, 실버 회원은 통상 요금의 절반을 냅니다."
+        },
+        {
+          "t": "A connection of exactly 60 minutes still qualifies, since only those under an hour are refused.",
+          "p": "",
+          "k": "1시간 미만만 거절되므로 정확히 60분인 연결편은 여전히 인정됩니다."
+        },
+        {
+          "t": "Whatever fare they hold, travelers delayed overnight are entitled to a hotel room.",
+          "p": "",
+          "k": "어떤 운임이든, 밤새 지연된 여행객은 호텔 객실을 받을 권리가 있습니다."
+        },
+        {
+          "t": "The rule covers delays of two hours or more, so a delay of 1 hour 55 minutes falls just short.",
+          "p": "",
+          "k": "그 규정은 2시간 이상의 지연에 적용되므로 1시간 55분 지연은 아슬아슬하게 못 미칩니다."
+        }
+      ]
+    },
+    {
+      "pattern": "Part 5 혼합 10문항 (동사 패턴·한정사 재점검)",
+      "meaning": "섞여 나온 열 문항에서 동사 뒤의 구조와 명사 앞의 한정사를 빠르게 확인하는 점검법",
+      "explain": "혼합 문항은 해석하기 전에 '무엇을 묻는 자리인가'를 먼저 분류하면 한 문항을 10~20초에 풀 수 있습니다. 동사 자리라면 뒤의 모양을 봅니다. assure·inform·notify는 '사람 + that절'을 바로 받지만, explain·announce·mention은 '(to 사람) that절'이어서 ×explained passengers that은 틀립니다. 한정사 자리라면 뒤 명사의 수를 봅니다. any·each·every·another 뒤에는 단수 가산명사가, other·all·several 뒤에는 복수명사가 옵니다(all과 other는 불가산명사도 가능). 다만 another two hours처럼 숫자와 함께 한 덩어리로 볼 때는 복수명사가 올 수 있습니다. 뜻만 맞추면 두세 개가 모두 그럴듯해 보이므로, 만점을 노린다면 구조로 먼저 지우고 뜻으로 확정하세요.",
+      "examples": [
+        {
+          "t": "The purser informed us that the in-flight meal would be served after takeoff.",
+          "p": "",
+          "k": "사무장은 기내식이 이륙 후에 제공된다고 우리에게 알려 주었습니다."
+        },
+        {
+          "t": "The captain explained to the passengers that fog had closed the runway.",
+          "p": "",
+          "k": "기장은 안개 때문에 활주로가 폐쇄되었다고 승객들에게 설명했습니다."
+        },
+        {
+          "t": "Every connecting passenger was given a meal voucher.",
+          "p": "",
+          "k": "모든 환승 승객이 식사 쿠폰을 받았습니다."
+        },
+        {
+          "t": "We had to wait another two hours before we could embark.",
+          "p": "",
+          "k": "우리는 탑승하기까지 두 시간을 더 기다려야 했습니다."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "w": "disembark",
+      "r": "",
+      "k": "(동) (배·비행기에서) 내리다"
+    },
+    {
+      "w": "alight",
+      "r": "",
+      "k": "(동) (버스·열차 등에서) 하차하다"
+    },
+    {
+      "w": "stop over",
+      "r": "",
+      "k": "(구) (여행 도중에) 잠시 머물다"
+    },
+    {
+      "w": "inaugurate",
+      "r": "",
+      "k": "(동) (노선·시설을) 개통하다, 개시하다"
+    },
+    {
+      "w": "reclaim",
+      "r": "",
+      "k": "(동) (수하물 등을) 되찾다"
+    },
+    {
+      "w": "see off",
+      "r": "",
+      "k": "(구) 배웅하다"
+    },
+    {
+      "w": "sightsee",
+      "r": "",
+      "k": "(동) 관광하다"
+    },
+    {
+      "w": "transcontinental",
+      "r": "",
+      "k": "(형) 대륙을 횡단하는"
+    },
+    {
+      "w": "prebooked",
+      "r": "",
+      "k": "(형) 미리 예약된"
+    },
+    {
+      "w": "bound for",
+      "r": "",
+      "k": "(구) ~행의, ~로 향하는"
+    },
+    {
+      "w": "jet-lagged",
+      "r": "",
+      "k": "(형) 시차로 피곤한"
+    },
+    {
+      "w": "in-flight",
+      "r": "",
+      "k": "(형) 기내의"
+    },
+    {
+      "w": "connecting",
+      "r": "",
+      "k": "(형) (교통편이) 연결되는, 환승의"
+    },
+    {
+      "w": "port of entry",
+      "r": "",
+      "k": "(명) 입국 심사지, 입국항"
+    },
+    {
+      "w": "quarantine",
+      "r": "",
+      "k": "(명) 검역, 격리"
+    },
+    {
+      "w": "overhead compartment",
+      "r": "",
+      "k": "(명) (기내) 머리 위 짐칸"
+    },
+    {
+      "w": "low-cost carrier",
+      "r": "",
+      "k": "(명) 저비용 항공사"
+    },
+    {
+      "w": "legroom",
+      "r": "",
+      "k": "(명) 다리를 뻗을 공간"
+    },
+    {
+      "w": "lodge",
+      "r": "",
+      "k": "(동) (항의·청구 등을) 정식으로 제기하다"
+    },
+    {
+      "w": "embark",
+      "r": "",
+      "k": "(동) (배·비행기에) 탑승하다"
+    }
+  ],
+  "dialogue": {
+    "scene": "스카이라크 애틀랜틱(Skylark Atlantic)의 고객 상담원 로저먼드 차발랄라(Rosamund Tshabalala)가 보스턴에서 연결편을 놓친 여행객 이그나시오 페레르(Ignacio Ferrer)의 전화를 받아 그날 저녁 항공편으로 다시 예약해 준다",
+    "lines": [
+      {
+        "s": "Rosamund",
+        "t": "Skylark customer care, Rosamund Tshabalala speaking. How can I help you this evening?",
+        "p": "",
+        "k": "스카이라크 고객 상담실, 로저먼드 차발랄라입니다. 오늘 저녁 무엇을 도와드릴까요?"
+      },
+      {
+        "s": "Ignacio",
+        "t": "I've just disembarked in Boston, and my connecting flight to Denver left without me. The desk has put me on tomorrow morning's flight and charged me $120.",
+        "p": "",
+        "k": "방금 보스턴에서 내렸는데 덴버행 연결편이 저를 두고 떠났어요. 창구에서는 내일 아침 항공편으로 바꿔 주면서 120달러를 받았고요."
+      },
+      {
+        "s": "Rosamund",
+        "t": "I'm sorry, Mr. Ferrer. Flight 412 now lands at 4:10, which leaves just 35 minutes before Flight 77. You should have been moved to Flight 79 automatically.",
+        "p": "",
+        "k": "죄송합니다, 페레르 씨. 412편은 이제 4시 10분에 착륙하기 때문에 77편까지 35분밖에 남지 않습니다. 자동으로 79편으로 옮겨졌어야 했어요."
+      },
+      {
+        "s": "Ignacio",
+        "t": "They told me that one was full.",
+        "p": "",
+        "k": "그 편은 만석이라고 하던데요."
+      },
+      {
+        "s": "Rosamund",
+        "t": "It was, until a couple decided to stop over in Boston for the weekend. I can see a seat with extra legroom, leaving at 8:20 tonight.",
+        "p": "",
+        "k": "그랬는데, 한 부부가 주말 동안 보스턴에 머물기로 했어요. 다리 공간이 넓은 좌석이 하나 보이네요. 오늘 밤 8시 20분 출발입니다."
+      },
+      {
+        "s": "Ignacio",
+        "t": "I'll take it. I'm far too jet-lagged to sightsee, and my daughter, who saw me off in Porto, won't sleep until I'm home.",
+        "p": "",
+        "k": "그걸로 할게요. 시차 때문에 너무 피곤해서 관광은 무리고, 포르투에서 배웅해 준 딸이 제가 집에 갈 때까지 잠을 못 잘 거예요."
+      },
+      {
+        "s": "Rosamund",
+        "t": "Done. Take the terminal shuttle and alight at the second stop. The overhead compartments fill up early on that aircraft, so be at the gate in good time.",
+        "p": "",
+        "k": "처리되었습니다. 터미널 셔틀을 타고 두 번째 정류장에서 내리세요. 그 기종은 머리 위 짐칸이 일찍 차니까 여유 있게 탑승구로 가시고요."
+      },
+      {
+        "s": "Ignacio",
+        "t": "And the $120? I never asked for any of this.",
+        "p": "",
+        "k": "그럼 120달러는요? 저는 이런 걸 요청한 적이 없어요."
+      },
+      {
+        "s": "Rosamund",
+        "t": "You don't owe it. But a fee taken at the airport isn't something I can reverse from here. You'd have to lodge a claim in writing within 21 days.",
+        "p": "",
+        "k": "내실 필요가 없는 돈입니다. 다만 공항에서 받은 수수료는 제가 여기서 취소할 수 없어요. 21일 이내에 서면으로 청구하셔야 합니다."
+      },
+      {
+        "s": "Ignacio",
+        "t": "That's a lot of trouble to go to over your mistake.",
+        "p": "",
+        "k": "그쪽 실수인데 제가 할 일이 많네요."
+      },
+      {
+        "s": "Rosamund",
+        "t": "I can't argue with that. I'll note on your file that the change was ours, so whoever reads your claim will see it at once.",
+        "p": "",
+        "k": "맞는 말씀입니다. 저희 쪽 변경이었다고 기록에 남겨 둘게요. 그러면 청구서를 읽는 사람이 바로 알 수 있을 거예요."
+      }
+    ]
+  },
+  "reading": {
+    "title": "복합 지문: 운임 규정, 운항 시각 변경 공지, 승객 이메일",
+    "text": "SKYLARK ATLANTIC: FARE RULES\n\nLite – No changes or refunds. Cabin bag only.\nClassic – Changes permitted for $120 plus any difference in fare. One checked bag.\nFlex – Unlimited free changes. Two checked bags. Fully refundable.\n\nSilver members of our Meridian Club pay half of any change fee. Gold members pay none and may choose seats with extra legroom at no charge.\n\nIf Skylark moves a departure by three hours or more, passengers may claim a full refund, whatever their fare. All claims must be lodged in writing within 21 days of the date of travel.\n\nNOTICE OF SCHEDULE CHANGE\n\nFrom March 2, Flight 412 from Porto to Boston, a route inaugurated last spring, will depart at 1:30 p.m. instead of 10:50 a.m. and arrive at 4:10 p.m. local time. Flight 77, our transcontinental service to Denver, will still leave Boston at 4:45 p.m.\n\nBoston is the port of entry on this route. Passengers must reclaim their bags there, and any fresh food is subject to quarantine inspection. We therefore consider a connection of under 90 minutes too short. Passengers bound for Denver who are left with such a connection will be moved to Flight 79, departing at 8:20 p.m., free of charge and whatever their fare. Those who prefer to travel on a different day should consult the fare rules above.\n\nTo: Skylark Atlantic Claims\nFrom: Ignacio Ferrer\nDate: March 24\nSubject: Change fee, March 9\n\nI am a Silver member and held a Classic ticket from Porto to Denver on March 9. I learned of the new timetable only as I was about to embark, when I was assured that my connecting flight would wait. It did not. By the time I had stood in line and collected my suitcase, the gate was closed.\n\nThe desk agent, who said that Flight 79 was full, booked me on a flight the next morning and charged me $120. When I telephoned customer care, Ms. Tshabalala found me a seat on Flight 79 within minutes. She could not have been more helpful, but she explained that a fee taken at the airport can be returned only through a written claim. This is that claim.\n\nI am not asking to be compensated for a missed dinner, nor am I about to defect to a low-cost carrier. I would simply like my $120 back, since your own notice makes it clear that nothing was due. Indeed, even if the change had been my idea, the amount would have been wrong.\n\nIgnacio Ferrer",
+    "p": "",
+    "k": "스카이라크 애틀랜틱: 운임 규정\n\n라이트 – 변경 및 환불 불가. 기내 수하물만 허용.\n클래식 – 120달러와 운임 차액을 내면 변경 가능. 위탁 수하물 1개.\n플렉스 – 무제한 무료 변경. 위탁 수하물 2개. 전액 환불 가능.\n\n메리디언 클럽 실버 회원은 모든 변경 수수료의 절반을 냅니다. 골드 회원은 수수료를 내지 않으며, 다리 공간이 넓은 좌석을 무료로 선택할 수 있습니다.\n\n스카이라크가 출발 시각을 3시간 이상 옮기는 경우, 승객은 운임 종류와 관계없이 전액 환불을 청구할 수 있습니다. 모든 청구는 여행일로부터 21일 이내에 서면으로 제기해야 합니다.\n\n운항 시각 변경 공지\n\n지난봄에 개통한 포르투발 보스턴행 412편은 3월 2일부터 오전 10시 50분이 아니라 오후 1시 30분에 출발하여 현지 시각 오후 4시 10분에 도착합니다. 대륙 횡단 노선인 덴버행 77편은 종전대로 오후 4시 45분에 보스턴을 출발합니다.\n\n보스턴은 이 노선의 입국 심사지입니다. 승객은 그곳에서 수하물을 찾아야 하며, 신선 식품은 검역 검사를 받습니다. 따라서 저희는 90분 미만의 연결 시간은 너무 짧다고 봅니다. 연결 시간이 그렇게 짧아진 덴버행 승객은 운임 종류와 관계없이 무료로 오후 8시 20분에 출발하는 79편으로 옮겨집니다. 다른 날 여행하기를 원하시는 분은 위의 운임 규정을 참고하시기 바랍니다.\n\n받는 사람: 스카이라크 애틀랜틱 청구 담당\n보낸 사람: 이그나시오 페레르\n날짜: 3월 24일\n제목: 3월 9일 변경 수수료\n\n저는 실버 회원이며 3월 9일 포르투발 덴버행 클래식 항공권을 가지고 있었습니다. 새 시간표는 탑승하기 직전에야 알았고, 그때 연결편이 기다려 줄 것이라는 확답을 들었습니다. 그러나 기다려 주지 않았습니다. 줄을 서서 여행 가방을 찾았을 때는 이미 탑승구가 닫혀 있었습니다.\n\n창구 직원은 79편이 만석이라며 다음 날 아침 항공편으로 예약해 주고 120달러를 받았습니다. 제가 고객 상담실에 전화하자 차발랄라 씨가 몇 분 만에 79편 좌석을 찾아 주었습니다. 더할 나위 없이 친절했지만, 공항에서 받은 수수료는 서면 청구로만 돌려받을 수 있다고 설명해 주었습니다. 이 글이 바로 그 청구서입니다.\n\n놓친 저녁 식사를 보상해 달라는 것도 아니고, 저비용 항공사로 옮기려는 것도 아닙니다. 귀사의 공지에 낼 돈이 없다고 분명히 나와 있으니 120달러를 돌려받고 싶을 뿐입니다. 사실 제가 원해서 바꾼 것이었더라도 그 금액은 틀린 것이었습니다.\n\n이그나시오 페레르"
+  },
+  "exercises": [
+    {
+      "type": "listening-script",
+      "q": "Part 2 · 질문을 듣고, 가장 알맞은 응답을 고르세요.",
+      "options": [
+        "No, I haven't seen him today.",
+        "The ten-fifteen to Oslo.",
+        "He's taking the train, actually.",
+        "It's just off the main road."
+      ],
+      "answer": 2,
+      "explain": "누가 배웅하느냐는 질문에 '사실 기차로 갑니다'라고 답해 공항에 배웅 갈 필요가 없음을 알려 주는 He's taking the train, actually.가 정답입니다. The ten-fifteen to Oslo.는 항공편을 묻는 말에 맞는 대답이고, It's just off the main road.는 off의 소리만 되풀이한 함정입니다.",
+      "script": [
+        {
+          "t": "Who's seeing Mr. Delacour off at the airport tomorrow?"
+        }
+      ]
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man imply when he says, \"I've got a layover of five hours\"?",
+      "options": [
+        "He can afford to give up his place in line.",
+        "He would like a hotel voucher.",
+        "He has missed his original flight.",
+        "He wants to change his seat."
+      ],
+      "answer": 0,
+      "explain": "여자가 시간이 없다고 하자 남자가 대기 시간이 길다고 말하고, 여자가 'would you really not mind?'라고 고마워하므로 차례를 양보하겠다는 뜻입니다. 따라서 He can afford to give up his place in line.이 정답입니다. 대기 시간이 길다고 해서 호텔을 요구하거나 비행기를 놓쳤다는 말은 아닙니다.",
+      "script": [
+        {
+          "s": "Woman",
+          "t": "Excuse me, is this the line for passport control? My flight to Calgary starts boarding in twenty minutes, and there must be sixty people ahead of us."
+        },
+        {
+          "s": "Man",
+          "t": "It is, and it's barely moved. I've got a layover of five hours."
+        },
+        {
+          "s": "Woman",
+          "t": "Oh, would you really not mind? That's so kind of you."
+        },
+        {
+          "s": "Man",
+          "t": "Not at all. And try the officer at the far end. She's been calling people with tight connections to the front."
+        }
+      ],
+      "k": "여자: 실례합니다. 여기가 입국 심사 줄인가요? 캘거리행 탑승이 20분 뒤에 시작되는데 앞에 예순 명은 있는 것 같아요.\n남자: 맞아요. 거의 움직이지 않네요. 저는 환승 대기가 다섯 시간이에요.\n여자: 아, 정말 괜찮으시겠어요? 정말 친절하시네요.\n남자: 그럼요. 그리고 맨 끝의 직원에게 말해 보세요. 연결 시간이 촉박한 사람들을 앞으로 부르고 있더라고요."
+    },
+    {
+      "type": "listening-script",
+      "q": "Part 4 · 안내 방송을 듣고 질문에 답하세요.\nWhat must passengers traveling on to Winnipeg do in Toronto?",
+      "options": [
+        "Remain in their seats",
+        "Collect a new boarding pass",
+        "Buy a meal in the terminal",
+        "Pick up their suitcases"
+      ],
+      "answer": 3,
+      "explain": "화자가 'you'll need to reclaim your checked luggage'라고 했으므로 이를 바꿔 말한 Pick up their suitcases가 정답입니다. 탑승권은 'remain valid'라고 했으므로 Collect a new boarding pass는 틀리고, 간식은 나누어 준다고 했으므로 살 필요가 없습니다.",
+      "script": [
+        {
+          "s": "Speaker",
+          "t": "Ladies and gentlemen, we'll shortly be landing in Toronto, where the local time is ten past six. If Toronto is your final destination, we hope you enjoy your stay. If you're continuing to Winnipeg, please note that Toronto is your port of entry, so you'll need to reclaim your checked luggage and hand it in again after customs, even if it carries a Winnipeg tag. Your boarding passes remain valid. As the in-flight meal was not available today, light snacks will be handed out at the Winnipeg gate."
+        }
+      ],
+      "k": "승객 여러분, 우리 비행기는 곧 토론토에 착륙하며 현지 시각은 6시 10분입니다. 토론토가 최종 목적지이신 분들은 즐거운 시간 보내시기 바랍니다. 위니펙으로 계속 가시는 분들은 토론토가 입국 심사지이므로, 위니펙 꼬리표가 붙어 있더라도 위탁 수하물을 찾아 세관 통과 후 다시 맡기셔야 합니다. 탑승권은 그대로 유효합니다. 오늘은 기내식이 제공되지 못했으므로 위니펙행 탑승구에서 간단한 간식을 나누어 드립니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nGate staff ------- the passengers that the ferry would wait until the last suitcase had been unloaded.",
+      "options": [
+        "explained",
+        "assured",
+        "announced",
+        "mentioned"
+      ],
+      "answer": 1,
+      "explain": "빈칸 뒤가 '사람 + that절'이므로 이 구조를 바로 받는 assured가 정답입니다. explained와 announced는 뜻은 어울려도 explained to the passengers that처럼 to가 필요하고, mentioned도 사람을 바로 목적어로 받아 that절을 이을 수 없습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nDamaged luggage may be reported at ------- airport the airline serves, not merely the one where the journey ended.",
+      "options": [
+        "other",
+        "all",
+        "several",
+        "any"
+      ],
+      "answer": 3,
+      "explain": "뒤에 단수 가산명사 airport가 오고 '어느 공항이든'이라는 뜻이므로 any가 정답입니다. other는 관사나 한정사 없이 단수 가산명사 앞에 올 수 없고, all과 several은 복수명사 airports가 필요합니다."
+    },
+    {
+      "type": "vocab",
+      "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nVisitors to the observatory should ------- at Harbor Street, the last tram stop, and walk two blocks north.",
+      "options": [
+        "alight",
+        "embark",
+        "evacuate",
+        "dismantle"
+      ],
+      "answer": 0,
+      "explain": "종점에서 전차를 내려 걸어가라는 내용이므로 '하차하다'라는 뜻의 alight가 정답입니다. embark는 배나 비행기에 '타다'라는 반대 방향의 말이고, evacuate는 '대피시키다', dismantle은 '해체하다'라서 정류장에서 내리는 동작과 맞지 않습니다."
+    },
+    {
+      "type": "grammar",
+      "q": "Part 6 · 문맥상 빈칸에 들어갈 가장 알맞은 문장을 고르세요.\nTo all cabin crew:\nFrom June 1, passengers on our Reykjavik route may bring two cabin bags instead of one. On a full flight, however, there will not be room for all of them overhead. -------. Bags collected in this way are returned at the aircraft door on arrival, not at the baggage belt.",
+      "options": [
+        "Passengers may now weigh their suitcases at the check-in desk",
+        "The Reykjavik route has proved popular with families",
+        "Please offer to store the second one in the hold free of charge",
+        "Meals on this route should be prebooked at least a day ahead"
+      ],
+      "answer": 2,
+      "explain": "뒤 문장의 'Bags collected in this way'는 바로 앞에서 가방을 걷는 방법이 나왔음을 뜻하므로, 두 번째 가방을 화물칸에 무료로 실어 주겠다고 제안하라는 Please offer to store the second one in the hold free of charge가 정답입니다. Passengers may now weigh their suitcases at the check-in desk는 가방 이야기이지만 걷는 내용이 없어 this way가 가리킬 것이 없습니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 운임 규정, 변경 공지, 이메일을 읽고 질문에 답하세요.\nFare differences aside, how much would Mr. Ferrer have owed if the change had been his own idea?",
+      "options": [
+        "Nothing",
+        "$60",
+        "$120",
+        "$240"
+      ],
+      "answer": 1,
+      "explain": "이메일에서 페레르 씨는 'a Silver member'이고 'a Classic ticket'을 가졌다고 했습니다. 규정상 클래식의 변경 수수료는 120달러이고 실버 회원은 그 절반을 내므로 $60가 정답입니다. $120는 창구에서 실제로 낸 금액이고, Nothing은 항공사 사정으로 바뀐 경우나 골드 회원에게 해당합니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 운임 규정, 변경 공지, 이메일을 읽고 질문에 답하세요.\nWhy would Mr. Ferrer NOT have been entitled to a full refund of his ticket under the fare rules?",
+      "options": [
+        "He had bought the most restrictive type of fare.",
+        "He wrote to the airline after the deadline had passed.",
+        "He had already accepted a free seat with extra legroom.",
+        "His flight was moved by less than three hours."
+      ],
+      "answer": 3,
+      "explain": "규정은 출발이 'three hours or more' 옮겨진 경우에 환불하는데, 공지에 따르면 출발은 오전 10시 50분에서 오후 1시 30분으로 2시간 40분 늦춰졌습니다. 따라서 His flight was moved by less than three hours.가 정답입니다. 3월 9일 여행의 21일 기한은 3월 30일이므로 3월 24일 이메일은 늦지 않았고, 가장 제한이 많은 운임은 클래식이 아니라 라이트입니다."
+    },
+    {
+      "type": "reading",
+      "q": "Part 7 · 운임 규정, 변경 공지, 이메일을 읽고 질문에 답하세요.\nWhat does Mr. Ferrer indicate about Ms. Tshabalala?",
+      "options": [
+        "She did all that she was permitted to do.",
+        "She misread the airline's own notice.",
+        "She told him that his connection would wait.",
+        "She returned part of the fee over the telephone."
+      ],
+      "answer": 0,
+      "explain": "페레르 씨는 'She could not have been more helpful'이라고 칭찬하면서, 공항에서 받은 수수료는 서면 청구로만 돌려받을 수 있어 그 자리에서 처리하지 못했다고 했습니다. 따라서 She did all that she was permitted to do.가 정답입니다. could not만 보고 부정적인 평가로 읽으면 안 되며, 연결편이 기다릴 것이라는 말은 탑승 직전에 다른 사람에게 들은 것입니다."
+    }
+  ]
+}

@@ -1,0 +1,853 @@
+{
+ "n": 5,
+ "sections": [
+  {
+   "id": "lc",
+   "name": "Listening (LC)",
+   "group": "listen",
+   "exercises": [
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 한 여자가 물레 앞에 앉아 점토로 그릇을 빚고 있다. 여자 뒤쪽의 선반마다 완성된 항아리가 줄지어 놓여 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 1,
+     "explain": "여자 뒤의 선반에 항아리가 줄지어 놓인 장면이므로 'Some shelves are lined with pottery.'가 정답입니다. 'A woman is reaching for a jar on a shelf.'는 사진 속 여자와 선반을 이용했지만, 여자는 손을 뻗는 것이 아니라 물레로 그릇을 빚고 있습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) A woman is reaching for a jar on a shelf."
+      },
+      {
+       "s": "W",
+       "t": "(B) Some shelves are lined with pottery."
+      },
+      {
+       "s": "M",
+       "t": "(C) A bowl is being decorated with a brush."
+      },
+      {
+       "s": "W",
+       "t": "(D) Some pottery is being packed into a crate."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 사람이 없는 연회장에서, 접힌 의자 여러 개가 벽에 비스듬히 기대어 있다. 식탁보가 깔린 둥근 탁자들 위에는 아무것도 없다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 3,
+     "explain": "접힌 의자들이 벽에 기대어 있으므로 'Some folding chairs are propped against a wall.'이 정답입니다. 'Some tablecloths are being folded in half.'는 folding과 비슷한 folded를 썼지만 식탁보는 이미 깔려 있고 접는 사람도 없습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) Some chairs have been arranged around a table."
+      },
+      {
+       "s": "W",
+       "t": "(B) Some tablecloths are being folded in half."
+      },
+      {
+       "s": "M",
+       "t": "(C) Some dishes have been left on a table."
+      },
+      {
+       "s": "W",
+       "t": "(D) Some folding chairs are propped against a wall."
+      }
+     ]
+    },
+    {
+     "q": "Part 1 · 사진 설명을 읽고, 들리는 문장 중 사진을 가장 잘 묘사한 것을 고르세요.\n사진: 은행 대기석에 두 사람이 나란히 앉아 있다. 한 사람은 무릎 위의 서류를 읽고 있고, 다른 사람은 창밖을 내다보고 있다.",
+     "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D)"
+     ],
+     "answer": 0,
+     "explain": "한 사람이 무릎 위의 서류를 읽고 있으므로 'One of the people is looking over some paperwork.'가 정답입니다. 'They are filling out some forms at a counter.'는 서류와 관련된 말이지만 두 사람은 창구가 아니라 대기석에 앉아 있고 아무도 서류를 작성하지 않습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "(A) One of the people is looking over some paperwork."
+      },
+      {
+       "s": "W",
+       "t": "(B) One of the people is standing by a window."
+      },
+      {
+       "s": "M",
+       "t": "(C) They are facing each other across a desk."
+      },
+      {
+       "s": "W",
+       "t": "(D) They are filling out some forms at a counter."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "In the bride's favorite color, I heard.",
+      "Yes, it was a lovely ceremony.",
+      "The couple asked for a later date.",
+      "She put in for a transfer in May."
+     ],
+     "answer": 2,
+     "explain": "시식용 음식이 아직 준비되지 않았느냐는 질문에 'The couple asked for a later date.'로 시식 날짜가 미뤄져 서두를 필요가 없음을 돌려 말했습니다. 'Yes, it was a lovely ceremony.'는 wedding에서 연상되는 말이지만 아직 열리지 않은 결혼식을 이미 끝난 일처럼 말하고 있습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Aren't the samples for the Prendergast wedding tasting ready yet?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "That's what their Web site says, too.",
+      "It's a little closer to the post office, I think.",
+      "Nine of them, if I remember correctly.",
+      "I suppose I could shut the window."
+     ],
+     "answer": 0,
+     "explain": "은행이 9시에 열지 않느냐는 말에 'That's what their Web site says, too.'라고 하여, 자신도 그렇게 알고 있는데 문이 닫혀 있어 이상하다고 맞장구친 응답입니다. 'I suppose I could shut the window.'는 supposed와 소리가 비슷한 suppose를 이용한 함정입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Isn't the bank supposed to open at nine?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "They bought six of them last year.",
+      "Yes, she's a gifted photographer.",
+      "By the front entrance, I'd imagine.",
+      "The studio lights are still being repaired."
+     ],
+     "answer": 3,
+     "explain": "구매자들이 오기 전에 사진을 찍어 달라는 부탁에 'The studio lights are still being repaired.'로 지금은 촬영하기 어렵다고 간접적으로 답했습니다. 'Yes, she's a gifted photographer.'는 Yes로 시작하지만 she가 가리킬 사람이 없고 부탁에 대한 답도 아닙니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Could you have the glaze samples photographed before the buyers get here?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "It'll be served a little after seven.",
+      "The client's still working on the guest list.",
+      "No, the museum's closed to the public on Mondays.",
+      "They were extremely helpful last time."
+     ],
+     "answer": 1,
+     "explain": "서빙 직원이 몇 명 필요하냐는 질문에 'The client's still working on the guest list.'로 손님 수가 정해지지 않아 아직 알 수 없다고 답했습니다. 'It'll be served a little after seven.'은 servers와 비슷한 served를 썼지만 시각을 말하고 있습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "How many servers will we need for the museum gala?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "It's fully charged now, thanks.",
+      "And that's after they lowered the fee.",
+      "She was transferred to the Denver branch.",
+      "The wires are behind the cabinet."
+     ],
+     "answer": 1,
+     "explain": "송금 수수료가 너무 비싸다는 불평에 'And that's after they lowered the fee.'로 그나마 내린 요금이라며 맞장구친 응답입니다. 'It's fully charged now, thanks.'는 charged를 '충전된'이라는 다른 뜻으로 쓴 함정입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "I can't believe how much the bank charged us to wire those funds."
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Yes, that would be perfectly fine.",
+      "It was already broken when I got it.",
+      "I thought Anders was doing that part.",
+      "At just under four percent a year."
+     ],
+     "answer": 2,
+     "explain": "쉬는 시간 전후 중 언제 발표하겠느냐는 질문에 'I thought Anders was doing that part.'로 자신이 발표한다는 전제 자체를 바로잡았습니다. 'Yes, that would be perfectly fine.'은 둘 중 하나를 고르는 질문에 Yes로 답해 어울리지 않습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Would you rather present the loan figures before the break or after it?"
+      }
+     ]
+    },
+    {
+     "q": "Part 2 · 질문이나 말을 듣고 가장 알맞은 응답을 고르세요.",
+     "options": [
+      "Could I have it without the cream?",
+      "The author's signing copies downstairs.",
+      "Sure, I'll bring you one right away.",
+      "As far as I know, it's still the lemon tart."
+     ],
+     "answer": 3,
+     "explain": "누가 디저트 변경을 승인했느냐는 질문에 'As far as I know, it's still the lemon tart.'로 자신이 알기로는 바뀐 것이 없다고 전제를 뒤집었습니다. 'The author's signing copies downstairs.'는 authorized와 소리가 비슷한 author를 이용한 함정입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Who authorized the change to the dessert menu?"
+      }
+     ]
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy does the woman say, \"And your summary has it in a footnote\"?",
+     "options": [
+      "To suggest that a point be made more prominent",
+      "To praise the thoroughness of a document",
+      "To indicate that a date is incorrect",
+      "To explain why an application was turned down"
+     ],
+     "answer": 0,
+     "explain": "위원장이 중요하게 보는 임대 기간 문제가 각주에만 있다고 짚자 남자가 'I'll put a paragraph on the first page'라고 했으므로, 눈에 잘 띄게 다루라는 뜻입니다. 따라서 정답은 'To suggest that a point be made more prominent'입니다. 'To praise the thoroughness of a document'는 각주까지 달았다는 칭찬으로 들은 것인데, 바로 고치겠다는 남자의 반응과 맞지 않습니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "I've finished the summary of the Ogilvie Street bakery's application. Two pages, as you asked."
+      },
+      {
+       "s": "W",
+       "t": "I read it on the train. The sales figures are strong, and you make a good case for the second oven."
+      },
+      {
+       "s": "M",
+       "t": "So can it go up to the loan committee today?"
+      },
+      {
+       "s": "W",
+       "t": "Well, Judith's chairing this month. She's the one who sent back the florist's application in March."
+      },
+      {
+       "s": "M",
+       "t": "Because there were only a few months left on the shop's... ah. The bakery's lease is up next August."
+      },
+      {
+       "s": "W",
+       "t": "And your summary has it in a footnote."
+      },
+      {
+       "s": "M",
+       "t": "Give me an hour. I'll put a paragraph on the first page about how the talks with the landlord are going."
+      }
+     ],
+     "k": "남자: 오길비가 제과점의 대출 신청서 요약을 끝냈어요. 말씀하신 대로 두 쪽이에요.\n여자: 기차에서 읽었어요. 매출 수치가 좋고, 두 번째 오븐이 필요한 이유도 잘 설명했더군요.\n남자: 그럼 오늘 대출 심사 위원회에 올려도 될까요?\n여자: 음, 이번 달 위원장은 주디스예요. 3월에 꽃집 신청서를 돌려보낸 사람이죠.\n남자: 그 가게는 남은 기간이 몇 달밖에 안 되는… 아. 제과점 임대 계약이 내년 8월에 끝나네요.\n여자: 그런데 요약에는 그 내용이 각주에 들어 있고요.\n남자: 한 시간만 주세요. 건물주와의 협의가 어떻게 되어 가는지 첫 쪽에 한 단락 넣을게요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat will the woman most likely ask the gallery to do?",
+     "options": [
+      "Postpone the opening of an exhibition",
+      "Provide additional storage space",
+      "Accept an order in two shipments",
+      "Choose a simpler glaze"
+     ],
+     "answer": 2,
+     "explain": "30개를 먼저 보내고 'the rest in the middle of the following month'에 보내자는 여자의 제안에 모두 동의했고, 여자가 갤러리에 전화하기로 했으므로 'Accept an order in two shipments'가 정답입니다. 'Postpone the opening of an exhibition'은 개막일이 언급되었을 뿐 미루자는 말은 없었습니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "The gallery wants sixty of the blue serving bowls by the thirtieth. With one kiln, I don't see how."
+      },
+      {
+       "s": "M",
+       "t": "We could fire at night. The kiln just sits there from seven until morning."
+      },
+      {
+       "s": "M2",
+       "t": "It sits there because it has to cool. Open it too early, and the glaze cracks. What about renting time at the community studio?"
+      },
+      {
+       "s": "M",
+       "t": "Theirs is smaller than ours, and it's forty minutes away over a very bumpy road."
+      },
+      {
+       "s": "W",
+       "t": "Then what if we send thirty on the thirtieth and the rest in the middle of the following month?"
+      },
+      {
+       "s": "M",
+       "t": "It's their opening night, though. They'll want full tables."
+      },
+      {
+       "s": "W",
+       "t": "They'd have them. Half of those bowls were going straight into the storeroom anyway."
+      },
+      {
+       "s": "M2",
+       "t": "I'd be a lot more comfortable with that."
+      },
+      {
+       "s": "M",
+       "t": "All right, I've no objection. You'll call them?"
+      },
+      {
+       "s": "W",
+       "t": "Right after lunch."
+      }
+     ],
+     "k": "여자: 갤러리에서 파란색 서빙 볼 60개를 30일까지 달래요. 가마 하나로는 어떻게 해야 할지 모르겠어요.\n남자1: 밤에 구울 수도 있어요. 가마가 7시부터 아침까지 그냥 놀고 있잖아요.\n남자2: 식혀야 하니까 그냥 두는 거예요. 너무 일찍 열면 유약이 갈라져요. 지역 공방의 가마를 시간제로 빌리는 건 어때요?\n남자1: 거기 가마는 우리 것보다 작고, 아주 울퉁불퉁한 길로 40분이나 가야 해요.\n여자: 그럼 30일에 30개를 보내고 나머지는 다음 달 중순에 보내면 어떨까요?\n남자1: 하지만 그날이 전시 개막일이에요. 탁자를 가득 채우고 싶어 할 거예요.\n여자: 채울 수 있어요. 어차피 그 볼의 절반은 바로 창고로 들어갈 예정이었거든요.\n남자2: 저는 그 편이 훨씬 마음이 놓여요.\n남자1: 좋아요, 저도 반대하지 않아요. 전화해 주실 거죠?\n여자: 점심 먹고 바로 할게요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nHow much does the woman's company still have to pay?",
+     "options": [
+      "$378",
+      "$450",
+      "$525",
+      "$375"
+     ],
+     "answer": 3,
+     "explain": "35개 x 15달러 = 525달러에서 이미 낸 보증금 150달러를 빼면 375달러이므로 정답은 '$375'입니다. '$378'은 32개를 16달러 50센트에 주문했을 때(528달러)의 잔액이고, '$525'는 보증금을 빼지 않은 금액입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Hi, it's Ms. Ikeda from Fallon Optics. You're doing forty boxed lunches for us on the ninth, at fifteen dollars each."
+      },
+      {
+       "s": "M",
+       "t": "That's right, and we've already received your deposit of a hundred and fifty."
+      },
+      {
+       "s": "W",
+       "t": "Well, a few people have dropped out, so there'll be thirty-two of us."
+      },
+      {
+       "s": "M",
+       "t": "That's no trouble. I should mention, though, that the fifteen-dollar price is for thirty-five boxes or more. Below that, they're sixteen fifty."
+      },
+      {
+       "s": "W",
+       "t": "Hold on. Then thirty-two would actually come to more than thirty-five."
+      },
+      {
+       "s": "M",
+       "t": "By three dollars, yes. Shall I put you down for thirty-five?"
+      },
+      {
+       "s": "W",
+       "t": "Please. Somebody's always hungry again by four o'clock."
+      }
+     ],
+     "k": "여자: 안녕하세요, 팰런 옵틱스의 이케다입니다. 9일에 저희에게 도시락 40개를 개당 15달러에 해 주시기로 했죠.\n남자: 맞습니다. 보증금 150달러도 이미 받았습니다.\n여자: 그런데 몇 사람이 빠져서 32명이 될 것 같아요.\n남자: 문제없습니다. 다만 15달러는 35개 이상일 때의 가격이라는 점을 말씀드려야겠네요. 그보다 적으면 16달러 50센트입니다.\n여자: 잠깐만요. 그럼 32개가 35개보다 오히려 더 비싸네요.\n남자: 네, 3달러 더 비쌉니다. 35개로 해 드릴까요?\n여자: 그렇게 해 주세요. 4시쯤 되면 꼭 다시 배고픈 사람이 있거든요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the man imply when he says, \"In 2016\"?",
+     "options": [
+      "A dining room was renovated some time ago.",
+      "A restaurant may no longer deserve its reputation.",
+      "He used to eat at a restaurant regularly.",
+      "The woman is thinking of a different restaurant."
+     ],
+     "answer": 1,
+     "explain": "여자가 수상 경력을 근거로 감싸자 남자는 오래전 일임을 짚어, 지금은 그 명성만큼 좋지 않다고 말한 것입니다. 따라서 정답은 'A restaurant may no longer deserve its reputation.'입니다. 'The woman is thinking of a different restaurant.'은 상장이 그 식당 로비에 걸려 있다고 했으므로 틀립니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "You were going to try the Harborview Room at lunchtime, weren't you? Would it do for Mr. Lindahl's retirement dinner?"
+      },
+      {
+       "s": "M",
+       "t": "The view is every bit as good as the brochure says."
+      },
+      {
+       "s": "W",
+       "t": "And the food?"
+      },
+      {
+       "s": "M",
+       "t": "My soup came out lukewarm. I sent it back, and eleven minutes later, it came out lukewarm again."
+      },
+      {
+       "s": "W",
+       "t": "Maybe it was an off day. They've won awards for their cooking, you know."
+      },
+      {
+       "s": "M",
+       "t": "In 2016. The certificates are hanging in the lobby."
+      },
+      {
+       "s": "W",
+       "t": "I see. Well, we could always rent the room and bring in our own caterer."
+      },
+      {
+       "s": "M",
+       "t": "Now you're talking. I'll find out whether they'd allow it."
+      }
+     ],
+     "k": "여자: 점심때 하버뷰 룸에 가 본다고 하셨죠? 린달 씨 은퇴 만찬 장소로 괜찮을까요?\n남자: 전망은 안내 책자에 나온 것만큼 정말 좋아요.\n여자: 음식은요?\n남자: 수프가 미지근하게 나왔어요. 돌려보냈더니 11분 뒤에 또 미지근하게 나오더라고요.\n여자: 그날만 그랬을 수도 있죠. 요리로 상도 여러 번 받은 곳이잖아요.\n남자: 2016년에요. 상장이 로비에 걸려 있더군요.\n여자: 그렇군요. 그럼 공간만 빌리고 따로 출장 요리 업체를 부르는 방법도 있어요.\n남자: 바로 그거예요. 허용해 주는지 알아볼게요."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhat does the woman ask the man to provide?",
+     "options": [
+      "The location of a branch",
+      "An updated version of a form",
+      "An original identity document",
+      "A list of upcoming bills"
+     ],
+     "answer": 0,
+     "explain": "'Just tell me which one's handiest for her'에서 one은 은행 지점을 가리키므로 'The location of a branch'가 정답입니다. 'An updated version of a form'은 여자가 직접 새 양식에 옮겨 적겠다고 했고, 'An original identity document'는 남자가 아니라 딸이 지점에 가져갈 것입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "I'd like my daughter to be able to pay bills from my account while I'm working overseas."
+      },
+      {
+       "s": "W",
+       "t": "We could make her a joint owner, but then the money would be hers as much as yours. Most people in your position name an authorized signer. She could write checks for you, and that's all."
+      },
+      {
+       "s": "M",
+       "t": "That's what I had in mind. I printed the form from your Web site, and here's a copy of her passport."
+      },
+      {
+       "s": "W",
+       "t": "Let's see. This is last year's form, but don't worry, I can copy everything onto the new one. The only thing is, she'll have to sign it in front of one of us."
+      },
+      {
+       "s": "M",
+       "t": "She lives in Aberdeen, and I fly out on Saturday."
+      },
+      {
+       "s": "W",
+       "t": "That needn't hold you up. Any of our offices can witness a signature. Just tell me which one's handiest for her, and I'll send the paperwork there. She'll need to take her passport along, of course."
+      }
+     ],
+     "k": "남자: 제가 해외에서 일하는 동안 딸이 제 계좌로 공과금을 낼 수 있게 하고 싶습니다.\n여자: 따님을 공동 소유자로 할 수도 있지만, 그러면 그 돈은 고객님 것인 동시에 따님 것이기도 합니다. 고객님 같은 상황에서는 대부분 서명 권한자를 지정하세요. 따님은 고객님을 대신해 수표를 쓸 수 있을 뿐입니다.\n남자: 제가 생각한 게 그거예요. 웹사이트에서 양식을 출력해 왔고, 이건 딸의 여권 사본입니다.\n여자: 어디 볼까요. 이건 작년 양식이지만 걱정하지 마세요. 제가 새 양식에 모두 옮겨 적으면 됩니다. 다만 따님이 저희 직원 앞에서 서명하셔야 해요.\n남자: 딸은 애버딘에 살고, 저는 토요일에 출국합니다.\n여자: 그것 때문에 일정이 늦어지지는 않을 거예요. 저희 지점 어디서나 서명을 확인해 드릴 수 있습니다. 따님이 가기 가장 편한 지점이 어디인지만 알려 주시면 그쪽으로 서류를 보내겠습니다. 물론 따님은 여권을 가져가셔야 합니다."
+    },
+    {
+     "q": "Part 3 · 대화를 듣고 질문에 답하세요.\nWhy was the second batch of tiles rejected?",
+     "options": [
+      "It does not match an approved sample.",
+      "Some of the tiles arrived with chipped edges.",
+      "It differs from tiles that have already been laid.",
+      "The tiles were cut to the wrong size."
+     ],
+     "answer": 2,
+     "explain": "이미 바닥에 깔린 첫 번째 물량이 'a shade darker'여서 둘 사이에 경계선이 보인다고 했으므로 'It differs from tiles that have already been laid.'가 정답입니다. 'It does not match an approved sample.'은 두 번째 물량이 견본판과 완벽하게 일치한다고 했으므로 틀립니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Bad news from the Belvoir Hotel. The architect has turned down the second batch of tiles for the lobby."
+      },
+      {
+       "s": "W",
+       "t": "On what grounds? I had every crate checked for chips after what happened with the first one."
+      },
+      {
+       "s": "M",
+       "t": "There isn't a chip in them, and they're the right size to the millimeter."
+      },
+      {
+       "s": "W",
+       "t": "Don't tell me it's the color. She approved that green herself, from the sample board."
+      },
+      {
+       "s": "M",
+       "t": "She did, and these match the board perfectly. The trouble is that the first batch came out a shade darker, and it's been on the floor since Tuesday. You can see a line across the lobby where one stops and the other starts."
+      },
+      {
+       "s": "W",
+       "t": "So we have to redo the batch we got right."
+      },
+      {
+       "s": "M",
+       "t": "It's either that or tear up half a floor."
+      }
+     ],
+     "k": "남자: 벨보아 호텔에서 나쁜 소식이 왔어요. 건축가가 로비용 타일 두 번째 물량을 퇴짜 놓았어요.\n여자: 무슨 이유로요? 첫 번째 물량에서 그런 일이 있고 나서 모든 상자에 깨진 게 없는지 확인시켰는데요.\n남자: 깨진 건 하나도 없고, 크기도 1밀리미터까지 정확해요.\n여자: 설마 색깔 때문은 아니겠죠. 그 초록색은 건축가가 견본판을 보고 직접 승인했잖아요.\n남자: 맞아요. 그리고 이번 타일은 견본판과 완벽하게 일치해요. 문제는 첫 번째 물량이 한 톤 어둡게 나왔는데, 그게 화요일부터 바닥에 깔려 있다는 거예요. 로비를 가로질러 한쪽이 끝나고 다른 쪽이 시작되는 선이 보여요.\n여자: 그럼 제대로 만든 물량을 다시 만들어야 하네요.\n남자: 그러든지 아니면 바닥 절반을 뜯어내든지 해야죠."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat will happen to a transfer to another bank that is requested today?",
+     "options": [
+      "It will be processed at the airport branch.",
+      "It will be sent on the following day.",
+      "It will be completed by two o'clock.",
+      "It will have to be requested again."
+     ],
+     "answer": 1,
+     "explain": "'anything going to another bank will leave tomorrow morning'이라고 했으므로 오늘 신청한 타행 이체는 'It will be sent on the following day.'가 맞습니다. 'It will be completed by two o'clock.'은 공항 지점의 영업 마감 시각인 2시를 이용한 함정입니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Thank you for calling Cobblegate Community Bank. All of our branches are closed today for staff training, with the exception of our airport branch, which is open until two."
+      },
+      {
+       "s": "W",
+       "t": "Cards and cash machines are working as usual. Transfers between Cobblegate accounts will go through right away, but anything going to another bank will leave tomorrow morning, unless it was set up before noon yesterday."
+      },
+      {
+       "s": "W",
+       "t": "If your card has been lost or stolen, don't wait for us to reopen. Press one, and somebody will answer, day or night."
+      },
+      {
+       "s": "W",
+       "t": "For everything else, you'll want to try us again tomorrow. The lines are usually quietest after four."
+      }
+     ],
+     "k": "코블게이트 지역 은행에 전화해 주셔서 감사합니다. 오늘은 직원 교육으로 모든 지점이 문을 닫습니다. 단, 공항 지점은 2시까지 영업합니다.\n카드와 현금 인출기는 평소처럼 이용하실 수 있습니다. 코블게이트 계좌 간 이체는 바로 처리되지만, 다른 은행으로 보내는 이체는 어제 정오 전에 신청하신 경우가 아니라면 내일 아침에 나갑니다.\n카드를 잃어버렸거나 도난당하셨다면 영업이 재개될 때까지 기다리지 마십시오. 1번을 누르시면 밤낮없이 직원이 받습니다.\n그 밖의 용무는 내일 다시 전화해 주시는 것이 좋습니다. 보통 4시 이후에 통화 대기가 가장 적습니다."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nTwo friends enroll together in May, and each makes four pieces. How much will each of them pay?",
+     "options": [
+      "$189",
+      "$221",
+      "$226",
+      "$205"
+     ],
+     "answer": 3,
+     "explain": "수강료 210달러에서 10퍼센트를 할인하면 189달러이고, 두 점은 포함되어 있으므로 추가 두 점의 소성 비용 16달러를 더해 정답은 '$205'입니다. '$221'은 네 점 모두에 소성 비용을 낸다고 계산한 금액이고, '$226'은 할인을 빠뜨린 금액입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Ever wanted to eat breakfast out of a bowl you made yourself? At Slipstone Studio, our six-week evening course takes you from a lump of clay to a finished set."
+      },
+      {
+       "s": "M",
+       "t": "The course is two hundred and ten dollars. That covers your clay, your glazes, and the firing of two pieces. Most people get carried away and make more, and each extra piece costs eight dollars to fire."
+      },
+      {
+       "s": "M",
+       "t": "Sign up with a friend by the end of May, and you'll both get ten percent off the course fee."
+      },
+      {
+       "s": "M",
+       "t": "Classes are kept to nine people, and the spring one filled up in four days, so don't sit on this too long."
+      }
+     ],
+     "k": "직접 만든 그릇에 아침을 먹고 싶다고 생각해 본 적 있으신가요? 슬립스톤 스튜디오의 6주 저녁 강좌에서는 점토 한 덩어리로 시작해 완성된 그릇 세트까지 만들어 봅니다.\n수강료는 210달러입니다. 여기에는 점토, 유약, 그리고 작품 두 점의 소성 비용이 포함됩니다. 대부분은 재미에 빠져 더 만드시는데, 추가 작품은 한 점당 소성 비용이 8달러입니다.\n5월 말까지 친구와 함께 등록하시면 두 분 모두 수강료에서 10퍼센트를 할인받습니다.\n수업은 9명까지만 받고, 봄 강좌는 나흘 만에 마감되었으니 너무 오래 망설이지 마세요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat does the speaker ask the listener to do?",
+     "options": [
+      "Approve a different menu",
+      "Delay the start of a reception",
+      "Speak to a building manager",
+      "Join her for a tour of a venue"
+     ],
+     "answer": 2,
+     "explain": "관리인 알다나 씨가 입주자의 요청만 들어준다며 'Would you have a word with her?'라고 부탁했으므로 'Speak to a building manager'가 정답입니다. 'Approve a different menu'는 관리인이 거절했을 때의 대안으로 찬 음식을 언급했을 뿐 지금 부탁하는 일이 아닙니다.",
+     "script": [
+      {
+       "s": "W",
+       "t": "Hello, Mr. Kessler. It's Maeve from Larder Nine Catering, about the reception at your office on Friday. I have your final menu here, and the kitchen's happy with all of it."
+      },
+      {
+       "s": "W",
+       "t": "Here's my difficulty. When you showed me around, you told me we'd have the freight elevator from four o'clock. I've just learned that a film crew on the ninth floor has it until six, and I can't have two ovens carried up seven flights of stairs."
+      },
+      {
+       "s": "W",
+       "t": "I did call the manager, Ms. Aldana, but she'll only move a booking for a tenant, and that's you, not us. Would you have a word with her?"
+      },
+      {
+       "s": "W",
+       "t": "If she says no, we could serve everything cold, but I'd be sorry to lose the lamb. It was your idea, after all."
+      }
+     ],
+     "k": "안녕하세요, 케슬러 씨. 라더 나인 케이터링의 메이브입니다. 금요일에 귀사 사무실에서 열리는 연회 건으로 전화드렸습니다. 확정된 메뉴를 받아 보았고, 주방에서도 모두 문제없다고 합니다.\n그런데 곤란한 일이 있습니다. 저를 안내해 주실 때 4시부터 화물 엘리베이터를 쓸 수 있다고 하셨는데, 9층의 촬영팀이 6시까지 쓴다는 걸 방금 알았습니다. 오븐 두 대를 계단으로 7층이나 올릴 수는 없습니다.\n관리인인 알다나 씨에게 전화해 봤지만 입주자가 요청할 때만 예약을 옮겨 준다고 합니다. 그건 저희가 아니라 케슬러 씨죠. 그분께 말씀 좀 해 주시겠어요?\n안 된다고 하면 모두 찬 음식으로 낼 수도 있지만, 양고기 요리를 못 내면 아쉬울 것 같습니다. 케슬러 씨가 내신 아이디어니까요."
+    },
+    {
+     "q": "Part 4 · 담화를 듣고 질문에 답하세요.\nWhat is the speaker's main point about the app?",
+     "options": [
+      "Offering fewer features made it more useful.",
+      "Customers asked for a wider range of features.",
+      "It was less expensive to build than expected.",
+      "Each department should have its own section."
+     ],
+     "answer": 0,
+     "explain": "기능이 31개일 때는 별점이 낮았지만 버튼을 네 개로 줄이자 전화보다 앱으로 잔액을 확인하는 고객이 많아졌다고 했으므로 'Offering fewer features made it more useful.'이 정답입니다. 'Customers asked for a wider range of features.'는 고객이 필요로 한 것이 두 가지뿐이었다는 내용과 반대입니다.",
+     "script": [
+      {
+       "s": "M",
+       "t": "Five years ago, our bank spent four million dollars on an app that could do everything. It could split a dinner bill. It could count your steps. I'm not joking. Our customers gave it two stars."
+      },
+      {
+       "s": "M",
+       "t": "So we asked them what they actually opened it for, and there were two answers. \"Did my pay come in?\" and \"Can I afford this?\" We'd built thirty-one features to answer questions nobody was asking."
+      },
+      {
+       "s": "M",
+       "t": "Which brings me to this year's version. It has four buttons. It took longer to build than the first one, mostly because every department wanted a fifth."
+      },
+      {
+       "s": "M",
+       "t": "And last month, for the first time ever, more customers checked their balance on their phones than called us to ask about it."
+      }
+     ],
+     "k": "5년 전 저희 은행은 모든 것을 할 수 있는 앱에 400만 달러를 썼습니다. 저녁값을 나눠 계산할 수도 있었고, 걸음 수를 셀 수도 있었습니다. 농담이 아닙니다. 고객들은 별점 두 개를 주었습니다.\n그래서 고객들에게 실제로 무엇 때문에 앱을 여는지 물었더니 답은 두 가지였습니다. '월급이 들어왔나?'와 '이걸 살 돈이 있나?'였죠. 저희는 아무도 묻지 않는 질문에 답하려고 기능을 31개나 만들었던 것입니다.\n그래서 올해 버전 이야기로 넘어가겠습니다. 버튼은 네 개입니다. 첫 번째 앱보다 만드는 데 더 오래 걸렸는데, 주된 이유는 모든 부서가 다섯 번째 버튼을 원했기 때문입니다.\n그리고 지난달, 사상 처음으로 전화로 잔액을 묻는 고객보다 휴대전화로 확인하는 고객이 더 많아졌습니다."
+    }
+   ]
+  },
+  {
+   "id": "rc",
+   "name": "Reading (RC)",
+   "group": "read",
+   "passages": [
+    {
+     "text": "To: All Kitchen and Event Staff\nFrom: Baldwin Wetherell, Operations Manager, Gather & Graze Catering\nSubject: Ingredient cards\n\nAt a dinner last month, a guest who cannot eat nuts was served a sauce that contained them, although the card on the table said otherwise. Fortunately, she noticed before taking a bite. The mistake (1) ------- if somebody had compared the card with the recipe. (2) -------. The first will check the wording in our kitchen, and the second will do the same at the venue, just before the doors open. (3) ------- the two do not agree, the dish is not to be served until the head chef has been consulted. We realize that this will add a few minutes to the busiest part of the evening. It is, however, a small price to pay for the trust that our clients (4) ------- in us.",
+     "k": "받는 사람: 주방 및 행사 담당 전 직원\n보내는 사람: 볼드윈 웨더럴, 운영 관리자, 개더 앤드 그레이즈 케이터링\n제목: 재료 안내 카드\n\n지난달 한 만찬에서 견과류를 먹지 못하는 손님에게 견과류가 든 소스가 나갔습니다. 테이블 위의 카드에는 그렇지 않다고 적혀 있었는데도 말입니다. 다행히 그 손님은 한 입 먹기 전에 알아차렸습니다. 누군가 카드를 조리법과 대조했더라면 이 실수는 막을 수 있었을 것입니다. 따라서 앞으로는 모든 카드에 두 사람이 서명합니다. 첫 번째 사람은 우리 주방에서 문구를 확인하고, 두 번째 사람은 행사장에서 문을 열기 직전에 같은 확인을 합니다. 두 사람의 의견이 일치하지 않는 경우에는 주방장과 상의할 때까지 그 요리를 내지 않습니다. 이 때문에 저녁 중 가장 바쁜 시간에 몇 분이 더 걸리리라는 것을 알고 있습니다. 그러나 고객이 우리에게 보내는 신뢰를 생각하면 작은 대가입니다."
+    },
+    {
+     "text": "MERRIDEN BANK\nBusiness Accounts at a Glance\n\nSTARTER: No monthly fee. 20 free transactions a month, then $0.50 each. Free cash deposits up to $2,000 a month.*\nGROWTH: $15 a month (waived in any month in which the balance never falls below $5,000). 150 free transactions a month, then $0.30 each. Free cash deposits up to $10,000 a month.*\nPREMIER: $40 a month (waived in any month in which the balance never falls below $25,000). Unlimited free transactions. Free cash deposits up to $30,000 a month.*\n\n* Cash deposited above the limit is subject to a fee of 0.5 percent of the excess amount.\n\nChanging accounts: The first change in a calendar year is free; each further change costs $25. A change requested on or before the 20th takes effect on the first day of the next month. A change requested after the 20th takes effect one month later than that.\n\n--------------------\n\nFrom: Ottilie Crane\nTo: Merriden Bank, Business Services\nDate: September 23\nSubject: Account change\n\nHello,\n\nI own a small shop that sells handmade pottery. We opened in 2022 with a Growth account, but this January, hoping to save a little money, I moved us down to Starter. It has turned out to be a false economy. In August alone, we had 170 transactions and deposited $9,000 in cash, and I was startled by the charges on the statement.\n\nPlease move us back to Growth. Our balance did dip to $3,800 for a few days in August, but that is unusual, and it should stay above $6,000 for the rest of the year. November and December are our busiest months, and we may well go over the transaction limit then. At thirty cents apiece, that is something I can live with.\n\nThank you,\nOttilie Crane",
+     "k": "메리든 은행\n한눈에 보는 기업 계좌\n\n스타터: 월 수수료 없음. 월 20건 무료 거래, 이후 건당 0.50달러. 현금 입금 월 2,000달러까지 무료.*\n그로스: 월 15달러(잔액이 한 번도 5,000달러 밑으로 내려가지 않은 달은 면제). 월 150건 무료 거래, 이후 건당 0.30달러. 현금 입금 월 10,000달러까지 무료.*\n프리미어: 월 40달러(잔액이 한 번도 25,000달러 밑으로 내려가지 않은 달은 면제). 무제한 무료 거래. 현금 입금 월 30,000달러까지 무료.*\n\n* 한도를 초과해 입금한 현금에는 초과 금액의 0.5퍼센트가 수수료로 부과됩니다.\n\n계좌 변경: 한 해의 첫 번째 변경은 무료이며, 이후 변경은 건당 25달러입니다. 20일까지 신청한 변경은 다음 달 1일부터 적용됩니다. 20일이 지나 신청한 변경은 그보다 한 달 늦게 적용됩니다.\n\n--------------------\n\n보내는 사람: 오틸리 크레인\n받는 사람: 메리든 은행 기업 서비스팀\n날짜: 9월 23일\n제목: 계좌 변경\n\n안녕하세요,\n\n저는 수공예 도자기를 파는 작은 가게를 운영합니다. 2022년에 그로스 계좌로 문을 열었는데, 올해 1월에 돈을 조금 아껴 보려고 스타터로 낮췄습니다. 결국 아끼려다 손해를 본 셈이 되었습니다. 8월 한 달에만 거래가 170건이었고 현금 9,000달러를 입금했는데, 명세서의 수수료를 보고 깜짝 놀랐습니다.\n\n다시 그로스로 옮겨 주십시오. 8월에 며칠 동안 잔액이 3,800달러까지 내려가기는 했지만 드문 일이고, 연말까지는 6,000달러 이상을 유지할 것입니다. 11월과 12월은 가장 바쁜 달이라 그때는 거래 한도를 넘을 수도 있습니다. 건당 30센트라면 그 정도는 감수할 수 있습니다.\n\n감사합니다.\n오틸리 크레인"
+    },
+    {
+     "text": "PLATE & PALATE\nNewsletter for the Catering Trade, May issue\n\nWhen Maren Falkirk opened Saltglaze Works in an old fish market in 2009, she sold mugs to tourists. Now in its second decade, the pottery supplies tableware to some forty caterers and hotels. Success has not come without its cracks. Last autumn, several customers complained that plates in the popular Tidal range chipped in the dishwasher. The company maintains that this happened only where plates had been stacked while they were still hot. Either way, Ms. Falkirk has replaced Tidal with a new range, Breakwater, which is fired twice. \"It's heavier than Tidal, and it isn't as pretty,\" she admits, \"but it comes back from a wedding in one piece.\"\n\n--------------------\n\nFrom: Casimir Sandoz, Sandoz Banquets\nTo: Maren Falkirk, Saltglaze Works\nDate: May 14\nSubject: Trial set\n\nDear Ms. Falkirk,\n\nI read about Breakwater with interest. We bought 300 Tidal plates two years ago, and about a fifth of them have had to be thrown away. In fairness, not everyone on my staff has the patience to let plates cool. Before I order again, I would like to try 24 dinner plates at an anniversary party on June 7. My servers carry four at a time, so your comment about the weight does worry me.\n\nCasimir Sandoz\n\n--------------------\n\nFrom: Maren Falkirk\nTo: Casimir Sandoz\nDate: May 15\nSubject: Re: Trial set\n\nDear Mr. Sandoz,\n\nThank you for being so frank. I would be happy to send you a set. The next dinner plates come out of the kiln on June 4, and our van will be in your area the day after, so you will have them in time.\n\nAs for your worry, the newsletter went to press before we made the rim thinner. A Breakwater dinner plate now weighs exactly the same as the ones you have. If you decide to keep the set, you will pay the trade price. If not, return it within 30 days and you will owe us nothing, chips or no chips.\n\nMaren Falkirk",
+     "k": "플레이트 앤드 팰럿\n케이터링 업계 소식지, 5월호\n\n머렌 폴커크가 2009년 낡은 어시장에 솔트글레이즈 웍스를 열었을 때는 관광객에게 머그잔을 팔았다. 이제 창업 후 두 번째 10년을 보내고 있는 이 도자기 공방은 40곳가량의 케이터링 업체와 호텔에 식기를 공급한다. 성공에 금이 가지 않은 것은 아니다. 지난가을, 인기 제품군인 타이들 접시가 식기세척기에서 이가 빠진다고 여러 고객이 불만을 제기했다. 회사는 아직 뜨거운 상태로 접시를 쌓아 둔 곳에서만 그런 일이 생겼다고 주장한다. 어느 쪽이든 폴커크 씨는 타이들을 두 번 굽는 새 제품군 브레이크워터로 교체했다. \"타이들보다 무겁고 그만큼 예쁘지도 않아요.\" 그녀는 인정한다. \"하지만 결혼식에 나갔다가 멀쩡하게 돌아옵니다.\"\n\n--------------------\n\n보내는 사람: 카시미르 산도즈, 산도즈 연회\n받는 사람: 머렌 폴커크, 솔트글레이즈 웍스\n날짜: 5월 14일\n제목: 시험용 세트\n\n폴커크 님께,\n\n브레이크워터에 관한 기사를 관심 있게 읽었습니다. 저희는 2년 전에 타이들 접시 300개를 샀는데, 그중 5분의 1가량을 버려야 했습니다. 솔직히 말하면 저희 직원 모두가 접시가 식을 때까지 기다릴 만큼 참을성이 있는 것은 아닙니다. 다시 주문하기 전에 6월 7일 기념일 파티에서 디너 접시 24개를 시험해 보고 싶습니다. 저희 서빙 직원은 한 번에 네 개씩 나르기 때문에 무게에 관한 말씀이 마음에 걸립니다.\n\n카시미르 산도즈\n\n--------------------\n\n보내는 사람: 머렌 폴커크\n받는 사람: 카시미르 산도즈\n날짜: 5월 15일\n제목: Re: 시험용 세트\n\n산도즈 님께,\n\n솔직하게 말씀해 주셔서 감사합니다. 기꺼이 한 세트를 보내 드리겠습니다. 다음 디너 접시는 6월 4일에 가마에서 나오고, 그다음 날 저희 배송차가 그 지역에 가니 시간에 맞춰 받으실 수 있습니다.\n\n걱정하신 점에 대해 말씀드리면, 그 소식지는 저희가 접시 테두리를 더 얇게 만들기 전에 인쇄되었습니다. 이제 브레이크워터 디너 접시는 가지고 계신 접시와 무게가 똑같습니다. 세트를 계속 쓰기로 하시면 도매가로 내시면 됩니다. 그렇지 않다면 30일 안에 돌려보내 주십시오. 이가 빠졌든 빠지지 않았든 내실 돈은 없습니다.\n\n머렌 폴커크"
+    }
+   ],
+   "exercises": [
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAshgrove Ceramics has ------- the hotel with six hundred hand-glazed tiles for its new lobby.",
+     "options": [
+      "delivered",
+      "installed",
+      "donated",
+      "furnished"
+     ],
+     "answer": 3,
+     "explain": "furnish A with B는 'A에게 B를 공급하다'이므로 받는 쪽인 the hotel을 목적어로 취하는 'furnished'가 정답입니다. 'delivered'는 deliver B to A처럼 물건을 목적어로 취하므로 이 어순에 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNow that the old ovens have been removed, the kitchen has ------- for two more preparation stations.",
+     "options": [
+      "room",
+      "a room",
+      "rooms",
+      "any room"
+     ],
+     "answer": 0,
+     "explain": "여기서 room은 '방'이 아니라 '공간, 여유'라는 뜻의 셀 수 없는 명사이므로 관사 없는 'room'이 정답입니다. 'a room'은 '방 하나'라는 뜻이 되어 작업대 두 개를 더 놓을 여유가 생겼다는 문맥과 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAt last year's awards banquet, the main course was served in the atrium and dessert ------- the rooftop terrace.",
+     "options": [
+      "was",
+      "where",
+      "on",
+      "having"
+     ],
+     "answer": 2,
+     "explain": "and 뒤에서 앞과 같은 동사 was served가 생략되고 장소만 대조한 문장이므로 전치사 'on'이 정답입니다. 'was'는 동사가 필요해 보여 고르기 쉽지만, 디저트가 곧 테라스였다는 뜻이 되고 장소를 나타내는 전치사도 빠집니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\n------- section 9 of the rental agreement, the caterer must return all table linens within two business days.",
+     "options": [
+      "In lieu of",
+      "Pursuant to",
+      "On behalf of",
+      "In the wake of"
+     ],
+     "answer": 1,
+     "explain": "계약 조항에 '따라' 반납해야 한다는 뜻이므로 계약서 문체의 'Pursuant to'가 정답입니다. 'In lieu of'는 '~ 대신에'라는 뜻이라 조항을 근거로 의무를 말하는 문장에 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nNobody has confirmed it yet, but the crates were ------- mislabeled at the depot, since the packing list itself is correct.",
+     "options": [
+      "presumably",
+      "admittedly",
+      "accordingly",
+      "respectively"
+     ],
+     "answer": 0,
+     "explain": "아직 확인되지 않았지만('Nobody has confirmed it yet') 목록이 정확하다는 근거로 추측하는 문장이므로 '아마도'라는 뜻의 'presumably'가 정답입니다. 'admittedly'는 이미 아는 불리한 사실을 인정할 때 쓰므로 확인되지 않은 일에는 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAlthough it had spent thirty years in storage, the porcelain dinner set was in ------- condition, without a single scratch.",
+     "options": [
+      "lavish",
+      "opulent",
+      "ornate",
+      "pristine"
+     ],
+     "answer": 3,
+     "explain": "흠집 하나 없다('without a single scratch')고 했으므로 '새것처럼 깨끗한'이라는 뜻의 'pristine'이 정답입니다. 'ornate'는 장식이 화려하다는 뜻으로 그릇 자체는 꾸밀 수 있지만 condition과는 어울리지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nThe head office will ------- the full cost of the training, so the branches will not be charged.",
+     "options": [
+      "hold",
+      "bear",
+      "run",
+      "draw"
+     ],
+     "answer": 1,
+     "explain": "'비용을 부담하다'는 bear the cost이므로 'bear'가 정답입니다. 'hold'는 '붙잡다, 보유하다'라는 뜻이라 cost와 함께 부담한다는 의미를 나타내지 못합니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nAfter three years of failed attempts to collect the money, the bank ------- the loan as a loss.",
+     "options": [
+      "took out",
+      "paid off",
+      "wrote off",
+      "ran up"
+     ],
+     "answer": 2,
+     "explain": "회수하지 못한 대출금을 손실로 '처리했다'는 뜻이므로 'wrote off'가 정답입니다. 'paid off'는 돈을 빌린 쪽이 빚을 다 갚는다는 뜻이라 회수에 실패한 은행이 주어인 문장과 맞지 않습니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nA host of small catering firms ------- submitted bids for the harvest festival contract.",
+     "options": [
+      "has",
+      "was",
+      "having",
+      "have"
+     ],
+     "answer": 3,
+     "explain": "a host of는 '많은'이라는 뜻으로 뒤의 복수명사 firms가 동사의 수를 결정하므로 'have'가 정답입니다. 'has'는 host를 단수 주어로 잘못 보았을 때 고르기 쉬운 오답입니다."
+    },
+    {
+     "q": "Part 5 · 빈칸에 들어갈 가장 알맞은 말을 고르세요.\nTalks between the hotel group and its caterers have reached an -------, with neither side willing to make another offer.",
+     "options": [
+      "accord",
+      "impasse",
+      "alliance",
+      "understanding"
+     ],
+     "answer": 1,
+     "explain": "어느 쪽도 새 제안을 하지 않으려 한다('neither side willing')고 했으므로 '교착 상태'인 'impasse'가 정답입니다. 'accord'와 'understanding'도 reach와 함께 쓰지만 합의에 이르렀다는 뜻이라 뒤의 내용과 모순됩니다."
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (1)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "will have been avoided",
+      "had been avoided",
+      "could have been avoided",
+      "could be avoiding"
+     ],
+     "answer": 2,
+     "explain": "뒤에 'if somebody had compared'가 있어 과거 사실의 반대를 가정하므로 주절은 '조동사 과거형 + have p.p.'이고, 실수는 막아지는 대상이라 수동인 'could have been avoided'가 정답입니다. 'had been avoided'는 조동사가 없어 가정의 결과를 나타내지 못합니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (2)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "From now on, therefore, two people will sign every card.",
+      "The guest has since written to thank the serving staff.",
+      "Our new menus, in contrast, are printed on heavier paper.",
+      "The head chef will be back from his vacation next week."
+     ],
+     "answer": 0,
+     "explain": "바로 뒤에 'The first'와 'the second'가 이어져 두 사람을 소개하는 문장이 필요하므로 'From now on, therefore, two people will sign every card.'가 정답입니다. 'The guest has since written to thank the serving staff.'는 앞의 손님 이야기와는 이어지지만 The first가 가리킬 대상이 없습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (3)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "Unless",
+      "Whether",
+      "Lest",
+      "Where"
+     ],
+     "answer": 3,
+     "explain": "'두 사람의 의견이 일치하지 않는 경우에는'이라는 뜻으로 절을 이끄는 'Where'가 정답입니다. 규정이나 업무 지침에서 where는 '~인 경우에'라는 뜻으로 자주 쓰입니다. 'Unless'는 뒤의 not과 함께 이중 부정이 되어 의견이 일치할 때 요리를 내지 말라는 반대 뜻이 됩니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 6 · 지문의 빈칸 (4)에 들어갈 가장 알맞은 말을 고르세요.",
+     "options": [
+      "rely",
+      "place",
+      "believe",
+      "assure"
+     ],
+     "answer": 1,
+     "explain": "place trust in은 '~을 신뢰하다'이고 여기서는 the trust를 관계절이 꾸미는 구조이므로 'place'가 정답입니다. 'rely'는 뜻이 비슷해 보이지만 rely on으로 쓰며 trust를 목적어로 취할 수 없습니다.",
+     "passage": 0
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nHow much would Ms. Crane have been charged for August if she had had a Growth account?",
+     "options": [
+      "$6.00",
+      "$15.00",
+      "$21.00",
+      "$110.00"
+     ],
+     "answer": 2,
+     "explain": "8월 잔액이 3,800달러까지 내려가 월 수수료 15달러가 면제되지 않고, 무료 150건을 넘은 20건에 0.30달러씩 6달러가 붙어 '$21.00'입니다. 현금 9,000달러는 한도 안입니다. '$6.00'은 월 수수료가 면제된다고 잘못 본 금액이고, '$110.00'은 스타터 계좌에서 나온 수수료입니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhen will Ms. Crane's request most likely take effect?",
+     "options": [
+      "On November 1",
+      "On September 30",
+      "On October 1",
+      "On January 1"
+     ],
+     "answer": 0,
+     "explain": "9월 23일에 신청해 20일을 넘겼으므로 다음 달 1일보다 'one month later than that', 곧 11월 1일부터 적용됩니다. 따라서 정답은 'On November 1'입니다. 'On October 1'은 20일까지 신청했을 때의 적용일입니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is suggested about the account change that Ms. Crane requests?",
+     "options": [
+      "It must be made in person.",
+      "It will cost her $25.",
+      "It will lower her limit on free cash deposits.",
+      "It cannot be made until next year."
+     ],
+     "answer": 1,
+     "explain": "한 해의 첫 변경만 무료인데('The first change in a calendar year is free') 크레인 씨는 올해 1월에 이미 한 번 바꾸었으므로 'It will cost her $25.'가 정답입니다. 'It cannot be made until next year.'는 추가 변경도 수수료를 내면 가능하므로 틀립니다.",
+     "passage": 1
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat is suggested about Mr. Sandoz's staff?",
+     "options": [
+      "They were among the first to use Breakwater plates.",
+      "They have stopped using Tidal plates altogether.",
+      "Some of them complained about the weight of Tidal plates.",
+      "Some of them may have contributed to the chipping of plates."
+     ],
+     "answer": 3,
+     "explain": "회사는 뜨거운 접시를 쌓아 둔 곳에서만 이가 빠졌다고 주장하고, 산도즈 씨는 'not everyone on my staff has the patience to let plates cool'이라고 인정했으므로 'Some of them may have contributed to the chipping of plates.'가 정답입니다. 'Some of them complained about the weight of Tidal plates.'는 산도즈 씨가 걱정한 것이 새 제품인 브레이크워터의 무게라서 틀립니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nWhat information in the newsletter is no longer accurate?",
+     "options": [
+      "That Breakwater plates are heavier than Tidal plates",
+      "That Tidal plates have been replaced by a new range",
+      "That Saltglaze Works supplies about forty businesses",
+      "That Breakwater plates are fired twice"
+     ],
+     "answer": 0,
+     "explain": "답장에서 테두리를 얇게 만들어 이제 산도즈 씨가 가진 타이들 접시와 'weighs exactly the same'이라고 했으므로 'That Breakwater plates are heavier than Tidal plates'가 정답입니다. 'That Breakwater plates are fired twice'는 이후 문서에서 바뀌었다는 말이 없습니다.",
+     "passage": 2
+    },
+    {
+     "q": "Part 7 · 지문을 읽고 질문에 답하세요.\nAccording to the second e-mail, what may Mr. Sandoz do?",
+     "options": [
+      "Keep the trial set free of charge",
+      "Pick up the plates at the pottery on June 4",
+      "Return damaged plates without paying for them",
+      "Exchange his older plates for new ones"
+     ],
+     "answer": 2,
+     "explain": "30일 안에 돌려보내면 'you will owe us nothing, chips or no chips'라고 했으므로 이가 빠진 접시도 돈을 내지 않고 반품할 수 있다는 'Return damaged plates without paying for them'이 정답입니다. 'Keep the trial set free of charge'는 계속 쓰려면 도매가를 내야 하므로 틀립니다.",
+     "passage": 2
+    }
+   ]
+  }
+ ]
+}
