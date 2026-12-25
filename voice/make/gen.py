@@ -1,7 +1,11 @@
 # gen.py <minutes> [batch]: speaks the lines of lines.jsonl that have no sound yet, in this order, for so many minutes; run it again to go on.
 # Every line is heard by a recogniser; clips/<id>.wav and <id>.json {s: how much was understood, h: heard, n: tries, d: seconds}.
 # When a book is complete, its lines understood badly are said again (up to 8 tries), the best one stays; then the next book.
-import json,os,sys,time,re,difflib,unicodedata,numpy as np,torch,soundfile as sf,sherpa_onnx as so,glob
+# The memory grows with every new length of a batch unless little is kept: small cache of oneDNN, few arenas, given back after each batch.
+import os
+os.environ.setdefault('ONEDNN_PRIMITIVE_CACHE_CAPACITY','32')
+if os.environ.get('MALLOC_ARENA_MAX')!='2': os.environ['MALLOC_ARENA_MAX']='2';import sys;os.execv(sys.executable,[sys.executable,'-u']+sys.argv)
+import ctypes,json,os,sys,time,re,difflib,unicodedata,numpy as np,torch,soundfile as sf,sherpa_onnx as so,glob
 from qwen_tts import Qwen3TTSModel
 END=time.time()+60*float(sys.argv[1]);N=int(sys.argv[2]) if len(sys.argv)>2 else 8;TRIES=8
 NAME={'ko':'Korean','ja':'Japanese','en':'English','zh':'Chinese'};os.makedirs('clips',exist_ok=True)
@@ -21,7 +25,9 @@ def digits(lang,s):
     return ''.join(KAN.get(c,c) for c in norm(s))
 # Seconds a letter takes. Much longer: noises or words that are not in the text; much shorter: something is missing.
 RATE={'ko':.19,'ja':.166,'en':.087,'zh':.207}
-def odd(lang,say,d): n=len(re.sub(r'\s','',say))*RATE[lang];return d>1.6*n+1.5 or d<.4*n-.2
+# A digit is said with several letters.
+def most(lang,say): t=re.sub(r'\s','',say);return (len(t)+sum(c.isdigit() for c in t)*(4 if lang=='en' else 1.5)+t.count(',')+t.count('.'))*RATE[lang]
+def odd(lang,say,d): return d>1.6*most(lang,say)+1.4 or d<.4*len(re.sub(r'\s','',say))*RATE[lang]-.2
 def alike(lang,a,b):
     q=lambda x,y:difflib.SequenceMatcher(None,x,y,autojunk=False).ratio()
     return max(q(norm(a),norm(b)),q(digits(lang,a),digits(lang,b)) if lang in ('en','zh') else 0,q(sound(a),sound(b)) if lang=='ja' else 0)
@@ -49,8 +55,8 @@ def trim(x,sr):
         if q<=35: keep.append(x[k*w:(k+1)*w])
     return np.concatenate(keep)
 def work(ids):
-    ls=[L[i] for i in ids];limit=max(len(l['say'].encode()) for l in ls)
-    t1=time.time();w,sr=m.generate_custom_voice(text=[l['say'] for l in ls],language=[NAME[l['lang']] for l in ls],speaker=[l['v'] for l in ls],max_new_tokens=min(600,60+int(limit*1.6)))
+    ls=[L[i] for i in ids];limit=max(most(l['lang'],l['say']) for l in ls)
+    t1=time.time();w,sr=m.generate_custom_voice(text=[l['say'] for l in ls],language=[NAME[l['lang']] for l in ls],speaker=[l['v'] for l in ls],max_new_tokens=min(700,24+int(limit*12.5*1.7)))
     t2=time.time();raw=[len(x)/sr for x in w]
     for i,l,x in zip(ids,ls,w):
         old=info(i);n=(old['n'] if old else 0)+1;x=trim(np.asarray(x,dtype=np.float32),sr);h='';s=0
@@ -58,7 +64,8 @@ def work(ids):
         if old and old['s']>=s: old['n']=n;json.dump(old,open(f'clips/{i}.json','w'),ensure_ascii=False);continue
         if x is None: x=np.zeros(10,dtype=np.float32)
         x=np.clip(x*min(6,.13/max(1e-4,float(np.sqrt((x**2).mean())))),-.98,.98);sf.write(f'clips/{i}.wav',x,sr,subtype='PCM_16');json.dump({'s':s,'h':h,'n':n,'d':round(len(x)/sr,2)},open(f'clips/{i}.json','w'),ensure_ascii=False)
-    print('  batch',len(ids),'made in',round(t2-t1,1),'heard in',round(time.time()-t2,1),'sound',round(sum(raw),1),'longest',round(max(raw),1),'letters',max(len(l['say']) for l in ls),flush=True)
+    ctypes.CDLL('libc.so.6').malloc_trim(0);mem=int(open('/proc/self/statm').read().split()[1])*4096/1e9
+    print('  batch',len(ids),'memory',round(mem,1),'made in',round(t2-t1,1),'heard in',round(time.time()-t2,1),'sound',round(sum(raw),1),'longest',round(max(raw),1),'letters',max(len(l['say']) for l in ls),flush=True)
 made=0;sec=0;t0=time.time();books=list(dict.fromkeys((l['k'],l['p']) for l in L.values()))
 for b in books:
     for again in (False,True):
