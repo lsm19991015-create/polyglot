@@ -28,9 +28,9 @@ function pick(lang,who=""){
 }
 /* ---------- spoken dialogues ----------
    The dialogues of some textbooks are spoken by a neural voice, one sound file a unit: voice/<lang>-<level>/<unit>.mp3, made
-   and checked by voice/make (README there). voice/<lang>-<level>.json = {unit: {f: file with its date, l: [[text, from, to] …]}} lists
+   and checked as voice/make/README.md tells. voice/<lang>-<level>.json = {unit: {f: file with its date, l: [[text, from, to] …]}} lists
    the lines whose sound is good. Every other text, and every text once the learner has chosen a voice, is read by the device. */
-const SPOKEN=globalThis.PolyglotVoiceBooks||[],clips=new Map(),got=new Map(),sound=new Map();let player=null;
+const SPOKEN=["ja-N5","ko-TOPIK1","en-A1","zh-HSK1"],clips=new Map(),got=new Map(),sound=new Map();let player=null;
 function prepare(route){
  const [p,lang,level]=String(route).split("/"),k=lang+"-"+level;if(!SPOKEN.includes(k)||got.has(k)||!/^(book|dictation|speaking|record)$/.test(p))return;
  got.set(k,fetch("voice/"+k+".json").then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{for(const u of Object.values(d))for(const [t,a,b] of u.l)clips.set(lang+"\t"+t,{f:"voice/"+k+"/"+u.f,a,b});}).catch(()=>{got.delete(k);}));

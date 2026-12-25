@@ -2801,4 +2801,6 @@ globalThis.POLYGLOT_I18N={"유형별 문제":"Practice by question type",
 "잘 읽었다고 보내기":"Send \"Well read\"",
 "읽은 글 보기":"Show the text",
 "답이 왔습니다":"Answered",
-"녹음":"Recording"};
+"녹음":"Recording",
+"대화는 누가 읽어 주나요?":"Who reads the dialogues?",
+"첫 급수 교재의 대화는 AI가 만든 음성으로 들려줍니다. 그 밖의 문장은 기기에 있는 음성이 읽습니다. 설정의 듣기 목소리에서 직접 고르면 모두 그 목소리로 읽습니다.":"The dialogues of the first-level textbooks are spoken by AI-generated voices. Everything else is read by the voice on your device. If you choose a voice in the settings, that voice reads everything."};
