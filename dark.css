@@ -1118,6 +1118,18 @@ button.tag-class:hover{text-decoration:underline}
 .rc-lines b{color:var(--muted)}
 .rc-bar{box-shadow:0 8px 30px #00000031}
 .rc-go.on{background:var(--green);border-color:var(--green)}
+.pic{background:#282e33}
+.pic-s{border:1px solid #3a4047}
+.pics .bk-opt:has(.pic-o)>.bk-n{box-shadow:0 0 0 2px var(--paper)}
+.cm-bar .on{border-color:#638a77;background:#2a312c}
+.cm-p{border:1px solid #3d444a;background:var(--paper)}
+.cm-n{background:#272d33}
+.cm-n small{color:var(--muted)}
+.cm-s{border:1.5px solid #8d9489;background:#1e2329}
+.cm-s:last-child::after{border:solid #8d9489;border-width:0 1.5px 1.5px 0;background:inherit}
+.cm-r{color:var(--muted)}
+.cm-k{color:var(--muted)}
+.cm-show{border:0;background:none;color:var(--muted)}
 /* look.css */
 .sidebar{background:var(--side,#191e22)}
 .study-bar{background:color-mix(in srgb,var(--bg) 96%,transparent)}

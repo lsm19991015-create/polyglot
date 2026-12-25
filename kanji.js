@@ -73,7 +73,7 @@ function one(lang,lv,no){
   (lang==="ja"?row("음독",x[3][0].map(r=>T(lang,r)).join(", "))+row("훈독",x[3][1].map(r=>T(lang,kun(r))).join(", ")):row("병음",x[3].map(r=>'<span lang="zh-Latn" translate="no">'+esc(r)+'</span>').join(", ")))+row("획수",x[4]?S(x[4]+"획"):"")+'</dl>'+
   '<button type="button" class="btn'+(on?" primary":"")+'" data-kj="known" aria-pressed="'+on+'">'+ic("check",15)+S(on?"외웠어요":"외운 한자로 표시")+'</button></div></section>'+
   (c.s?'<section class="panel bk-sec"><div class="bk-sec-head"><h2>'+S("획순")+'</h2></div>'+steps(c.s)+'</section>':'')+
-  '<section class="panel bk-sec"><div class="bk-sec-head"><h2>'+S("이 한자가 들어가는 단어")+'</h2></div><div class="bk-vocab">'+x[5].map(w=>'<div class="bk-word"><div class="grow">'+T(lang,w[0],"kj-w")+(w[1]?'<small translate="no" data-no-furi>'+esc(w[1])+'</small>':'')+'<span>'+esc(w[2])+'</span></div>'+D().say(lang,w[0])+bookmarkButton(w[0],w[1],w[2],lang)+'</div>').join("")+'</div></section>'+
+  '<section class="panel bk-sec"><div class="bk-sec-head"><h2>'+S("이 한자가 들어가는 단어")+'</h2></div><div class="bk-vocab">'+x[5].map(w=>'<div class="bk-word"><div class="grow">'+T(lang,w[0],"kj-w")+(w[1]?'<small translate="no" data-no-furi>'+esc(w[1])+'</small>':'')+'<span>'+esc(w[2])+'</span></div>'+(globalThis.PolyglotPic?.word(lang,w[0],w[2])||"")+D().say(lang,w[0])+bookmarkButton(w[0],w[1],w[2],lang)+'</div>').join("")+'</div></section>'+
   '<div class="group kj-nav">'+(c.i?'<a class="btn" href="'+at+c.i+'">'+ic("left",15)+S("이전 한자")+'</a>':'')+'<a class="btn" href="#kanji/'+lang+'/'+lv+'">'+S("목록으로")+'</a>'+(c.i+1<c.n?'<a class="btn primary" href="'+at+(c.i+2)+'">'+S("다음 한자")+ic("arrow",15)+'</a>':'')+'</div></div>';
 }
 document.addEventListener("click",e=>{

@@ -9,7 +9,7 @@ const PACKS={
  ja:["beginner","advanced","practice","practice-more","studio-curriculum","studio-extra-curriculum","studio-third-curriculum","studio-annotations","studio-more-ja"],
  ko:["lang-practice-ko","lang-more-ko"],en:["lang-en","lang-practice-en","lang-more-en"],zh:["lang-zh","lang-practice-zh","lang-more-zh"],
  "hero-ja":["scenes-hero-ja","scenes-hero-ja-b","scenes-day"],"hero-ko":["scenes-hero-ko","scenes-hero-ko-b","scenes-day"],"hero-en":["scenes-hero-en","scenes-hero-en-b","scenes-day"],"hero-zh":["scenes-hero-zh","scenes-hero-zh-b","scenes-day"],
- pictures:["scenes-levels","scene-compose","scene-specs"],words:["studio-pictograms","studio-semantic-art"],script:["script-data","script-ko-gloss"]};
+ pictures:["scenes-levels","scene-compose","scene-specs"],art:["scene-compose","scene-art-work","scene-art-life","scene-art-places","scene-art-extra"],words:["studio-pictograms","studio-semantic-art"],script:["script-data","script-ko-gloss"]};
 const CODES=["ja","ko","en","zh"],KEY="polyglot-lang";
 /* Pages that show neither lesson pictures nor lesson lists. */
 const PLAIN=["home","practice","place","display","download","reports","monthly","classes","fixes","listen","cert","view","help","kanji","sound","idiom","story"],ALL=["records","review","admin","homework"];
@@ -41,7 +41,7 @@ let resting=false;
 function rest(mine=CODES){
  if(resting)return;resting=true;if(navigator.connection?.saveData)return;
  const idle=f=>globalThis.requestIdleCallback?requestIdleCallback(f,{timeout:3000}):setTimeout(f,300);
- const left=[...wants(saved||"home"),"pictures","words","script",...mine,...mine.map(c=>"hero-"+c)].flatMap(k=>PACKS[k]);
+ const left=[...wants(saved||"home"),"pictures","art","words","script",...mine,...mine.map(c=>"hero-"+c)].flatMap(k=>PACKS[k]);
  const step=()=>{const f=left.shift();if(!f)return;if(files[f]==="on")return step();fetchFile(f).catch(()=>{}).then(()=>{arrived();idle(step);});};
  setTimeout(()=>idle(step),1500);
 }

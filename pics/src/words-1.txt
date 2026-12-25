@@ -1,0 +1,693 @@
+# food and drink
+apple|apple|사과=apple|apple=사과|りんご=사과|苹果=사과
+banana|banana|바나나=banana|-|バナナ=바나나|香蕉=바나나
+orange|orange|-|orange=오렌지|-|橙子=오렌지
+tangerine|orange|귤=tangerine|-|みかん=귤|-
+watermelon|watermelon|수박=watermelon|-|すいか=수박|西瓜=수박
+grapes|grapes|포도=grapes|-|ぶどう=포도|葡萄=포도
+strawberry|strawberry|딸기=strawberry|strawberry=딸기|いちご=딸기|草莓=딸기
+peach|peach|-|-|もも=복숭아|桃=복숭아
+pear|pear|배=pear|-|-|梨=배
+lemon|lemon|-|-|レモン=레몬|-
+tomato|tomato|토마토=tomato|tomato=토마토|トマト=토마토|西红柿=토마토;番茄=토마토
+carrot|carrot|당근=carrot|-|にんじん=당근|-
+cabbage|cabbage|-|-|キャベツ=양배추|-
+napa cabbage|napa-cabbage|배추=napa cabbage|-|-|白菜=배추
+onion|onion|양파=onion|onion=양파|たまねぎ=양파|-
+garlic|garlic|마늘=garlic|garlic=마늘|-|-
+potato|potato|감자=potato|-|-|土豆=감자
+corn|corn|-|-|-|玉米=옥수수
+chili|chili|고추=chili pepper|-|-|辣椒=고추
+green onion|green-onion|대파=green onion;쪽파=green onion|-|-|-
+meat|meat|고기=meat;육류=meat|meat=고기|にく=고기|肉=고기
+chicken meat|chicken-leg|치킨=fried chicken|chicken=닭고기|とりにく=닭고기|鸡肉=닭고기
+fish (food)|fish|생선=fish|-|魚=생선|鱼=물고기
+grilled fish|fish-dish|생선구이=grilled fish|-|-|-
+squid|squid|오징어=squid|-|-|-
+tofu|tofu|두부=tofu|-|-|豆腐=두부
+kimbap|kimbap|김밥=gimbap|-|-|-
+bibimbap|bibimbap|비빔밥=bibimbap|-|-|-
+tteokbokki|tteokbokki|떡볶이=tteokbokki|-|-|-
+rice cake|rice-cake|떡=rice cake|-|もち=떡|-
+hot pot|hotpot|-|-|-|火锅=훠궈
+mooncake|mooncake|-|-|-|月饼=월병
+steamed bun|baozi|-|-|-|包子=찐빵
+fish-shaped bun|taiyaki|붕어빵=bungeoppang|-|-|-
+cookies|cookies|-|-|クッキー=쿠키;おかし=과자|饼干=과자
+candy|candy|-|candy=사탕|-|糖果=사탕
+chocolate|chocolate|-|chocolate=초콜릿|チョコレート=초콜릿|巧克力=초콜릿
+honey|honey-jar|꿀=honey|honey=꿀|-|蜂蜜=벌꿀
+salt|salt|소금=salt|salt=소금|しお=소금|盐=소금
+cooking oil|cooking-oil|식용유=cooking oil|-|あぶら=기름|油=기름
+bread|bread|빵=bread|bread=빵|パン=빵|面包=빵
+bowl of rice|rice-bowl|공깃밥=bowl of rice|-|-|饭=밥;米饭=쌀밥
+ramen|ramen|라면=ramyeon|-|ラーメン=라면|方便面=라면
+sushi|sushi|-|-|すし=초밥|-
+packed lunch|bento|도시락=packed lunch|-|おべんとう=도시락|盒饭=도시락
+noodles|noodles|국수=noodles|noodles=국수|-|面条=국수;面条儿=국수
+dumplings|dumplings|만두=dumplings|-|-|饺子=만두
+fruit|fruit|과일=fruit|fruit=과일|くだもの=과일|水果=과일
+ice cream|ice-cream|-|-|-|冰激凌=아이스크림
+rice ball|onigiri|삼각김밥=triangle kimbap|-|おにぎり=주먹밥|饭团=주먹밥
+pizza|pizza|-|pizza=피자|-|-
+soup|soup|-|soup=수프|スープ=수프|汤=국
+salad|salad|-|salad=샐러드|-|-
+sandwich|sandwich|-|sandwich=샌드위치|サンドイッチ=샌드위치|-
+skewers|skewers|닭꼬치=chicken skewer|-|-|-
+popcorn|popcorn|팝콘=popcorn|-|-|-
+egg|egg|달걀=egg|-|たまご=달걀|鸡蛋=달걀
+milk|milk|-|milk=우유|ぎゅうにゅう=우유;ミルク=우유|牛奶=우유
+water|water|물=water|-|水=물|水=물
+coffee|coffee|커피=coffee|coffee=커피|コーヒー=커피|咖啡=커피
+tea|tea|-|tea=차|おちゃ=차|茶=차
+juice|juice|-|juice=주스|ジュース=주스|果汁=주스
+beer|beer|-|-|ビール=맥주|啤酒=맥주
+wine|wine|-|-|ワイン=와인|红酒=레드 와인;葡萄酒=와인
+rice wine|sake|-|-|おさけ=술|酒=술
+soda|soda|탄산음료=soda|-|-|汽水=탄산음료
+bubble tea|bubble-tea|-|-|-|奶茶=밀크티
+cake|cake|케이크=cake|cake=케이크|ケーキ=케이크|蛋糕=케이크
+vegetables|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"carrot","x":231,"y":102,"s":1.17},{"id":"tomato","x":330,"y":102,"s":2.07},{"id":"onion","x":231,"y":172,"s":1.65},{"id":"green-onion","x":330,"y":172,"s":1.04}]}|채소=vegetable|vegetable=채소|やさい=채소|蔬菜=채소
+food|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"chicken-leg","x":231,"y":102,"s":1.75},{"id":"pizza","x":330,"y":91,"s":1.5},{"id":"bread","x":231,"y":168,"s":1.68},{"id":"salad","x":330,"y":172,"s":2}]}|음식=food|food=음식|食べもの=음식|食物=음식물;食品=식품
+drinks|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"coffee","x":231,"y":102,"s":1.27},{"id":"juice","x":330,"y":102,"s":1.33},{"id":"soda","x":231,"y":172,"s":1.33},{"id":"beer","x":330,"y":172,"s":1.47}]}|음료수=drink|beverage=음료|のみもの=음료;飲みもの=음료|饮料=음료
+dessert|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"cake","x":212,"y":135,"s":1.5},{"id":"ice-cream","x":280,"y":157,"s":2.53},{"id":"cookies","x":348,"y":126,"s":1.2}]}|디저트=dessert|dessert=후식|-|甜点=디저트;甜品=디저트
+seafood|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"fish","x":231,"y":94,"s":1.4},{"id":"crab","x":330,"y":100,"s":1.45},{"id":"squid","x":231,"y":172,"s":1.04},{"id":"shell","x":330,"y":172,"s":1.87}]}|해산물=seafood;수산물=seafood|-|-|海鲜=해산물;水产品=수산물
+# table and kitchen
+glass|glass-empty|-|-|コップ=컵|杯子=컵
+paper cup|cup|-|-|紙コップ=종이컵|-
+bottle|bottle|물병=water bottle|bottle=병|ペットボトル=페트병|瓶子=병
+bowl|bowl-empty|그릇=bowl|bowl=그릇|器=그릇;おわん=공기|碗=그릇
+plate|plate-empty|앞접시=small plate|plate=접시|取り皿=앞접시;さら=접시|盘子=접시
+spoon|spoon|숟가락=spoon|-|-|-
+fork|fork|-|fork=포크|-|叉子=포크;叉=포크
+chopsticks|chopsticks|젓가락=chopsticks|-|はし=젓가락|筷子=젓가락
+knife|knife|칼=knife|knife=칼|ほうちょう=부엌칼|刀=칼
+pot|pot|냄비=pot|-|-|锅=냄비
+frying pan|pan|프라이팬=frying pan|-|フライパン=프라이팬|-
+kettle|kettle|-|-|-|壶=주전자
+cutting board|knife-board|-|-|まないた=도마|案板=도마
+dishes|dishes|-|-|しょっき=식기|-
+tumbler|thermos|텀블러=tumbler|-|すいとう=텀블러|-
+baby bottle|baby-bottle|젖병=baby bottle|-|-|-
+# furniture and house
+chair|chair|의자=chair|chair=의자|いす=의자|椅子=의자
+desk|office-desk|책상=desk|desk=책상|つくえ=책상|桌子=책상;书桌=책상
+table|table|테이블=table|table=테이블|テーブル=테이블|饭桌=식탁
+sofa|sofa|소파=sofa|couch=소파;sofa=소파|ソファ=소파|沙发=소파
+bed|bed|침대=bed|-|ベッド=침대|床=침대
+wardrobe|wardrobe|옷장=wardrobe|wardrobe=옷장|たんす=옷장|衣柜=옷장
+drawer|drawer|서랍=drawer|drawer=서랍|ひきだし=서랍|抽屉=서랍
+carpet|carpet|-|carpet=카펫|カーペット=카펫|地毯=카펫
+blanket|blanket|이불=blanket;담요=blanket|blanket=담요|もうふ=담요;ふとん=이불|被子=이불
+pillow|bed-pillow|베개=pillow|pillow=베개|まくら=베개|枕头=베개
+cushion|cushion|방석=floor cushion|-|ざぶとん=방석|-
+curtain|curtain|커튼=curtain|curtain=커튼|カーテン=커튼|窗帘=커튼
+blinds|blinds|-|-|ブラインド=블라인드|-
+window|window|창문=window|window=창문|まど=창문|窗户=창문;窗=창문
+door|door|문=door|door=문|門=문;ドア=문|门=문
+gate|gate|정문=main gate;대문=front gate|-|-|大门=정문
+stairs|stairs|계단=stairs|stairs=계단|かいだん=계단|楼梯=계단;台阶=계단
+mirror|mirror|거울=mirror|mirror=거울|かがみ=거울|镜子=거울
+clock|clock|시계=clock|clock=시계|とけい=시계|-
+alarm clock|alarm-clock|-|-|めざまし時計=자명종 시계|闹钟=알람 시계
+floor lamp|lamp|-|lamp=램프|ランプ=램프|灯=등
+desk lamp|desk-lamp|-|-|-|台灯=탁상 조명
+bookcase|bookshelf|책장=bookshelf|-|本だな=책장|书架=책장
+shelf|wall-shelf|선반=shelf|shelf=선반|たな=선반|-
+vase|vase|-|vase=꽃병|-|花瓶=꽃병
+potted plant|plant|화분=flowerpot|-|うえき=화분에 심은 나무|-
+picture frame|picture-frame|-|frame=액자|額縁=액자|-
+painting|painting|그림=picture|painting=그림;drawing=그림|絵画=그림;え=그림|画=그림;绘画=그림;图画=그림
+trash can|trash-bin|쓰레기통=trash can;휴지통=trash can|-|-|垃圾桶=쓰레기통
+candle|candle|초=candle|candle=양초|ろうそく=초|蜡烛=양초
+matches|matches|-|-|-|火柴=성냥
+light bulb|light-bulb|전구=light bulb|-|-|-
+key|key|열쇠=key|-|かぎ=열쇠|钥匙=열쇠
+bathtub|bathtub|-|-|おふろ=욕조|-
+shower|shower|-|shower=샤워|シャワー=샤워|-
+toilet bowl|toilet|변기=toilet|toilet=변기|-|-
+restroom|toilet-sign|화장실=restroom|restroom=화장실|トイレ=화장실;お手あらい=화장실|洗手间=화장실;卫生间=화장실;厕所=화장실
+toothbrush|toothbrush|-|-|はブラシ=칫솔|牙刷=칫솔
+toothpaste|toothpaste|-|-|-|牙膏=치약
+soap|soap|-|soap=비누|-|肥皂=비누
+shampoo|shampoo|샴푸=shampoo|-|-|-
+towel|towel|수건=towel|towel=수건|タオル=수건|毛巾=수건
+tissue|tissue|휴지=tissue|tissue=휴지|-|纸巾=휴지
+perfume|perfume|-|perfume=향수|-|香水=향수
+hair dryer|hair-dryer|-|-|ドライヤー=드라이어|-
+broom|broom|-|broom=빗자루|-|-
+mop|mop|-|-|-|拖把=대걸레
+bucket|bucket|-|bucket=양동이|-|水桶=양동이
+rag|rag|걸레=rag|-|雑巾=걸레|抹布=걸레
+laundry|laundry|빨래=laundry|laundry=세탁물|せんたく=빨래;せんたくもの=빨랫감|-
+iron|iron|-|-|アイロン=다리미|-
+sewing machine|sewing-machine|-|sewing machine=재봉틀|-|-
+needle|needle|-|needle=바늘|-|针=바늘
+rope|rope|-|rope=밧줄|-|绳子=밧줄
+refrigerator|fridge|냉장고=refrigerator|-|れいぞうこ=냉장고|冰箱=냉장고
+washing machine|washing-machine|세탁기=washing machine|-|せんたくき=세탁기|洗衣机=세탁기
+microwave|microwave|전자레인지=microwave oven|microwave=전자레인지|電子レンジ=전자레인지|-
+rice cooker|rice-cooker|-|-|炊飯器=밥솥|电饭锅=전기밥솥
+vacuum cleaner|vacuum|청소기=vacuum cleaner|-|そうじき=청소기|吸尘器=청소기
+electric fan|fan|선풍기=electric fan|-|-|-
+air conditioner|air-conditioner|에어컨=air conditioner|air conditioning=에어컨;air conditioner=에어컨|エアコン=에어컨|空调=에어컨
+television|tv|-|-|テレビ=텔레비전|电视=텔레비전
+radio|radio|라디오=radio|-|ラジオ=라디오|-
+computer|monitor|컴퓨터=computer|computer=컴퓨터|パソコン=컴퓨터|电脑=컴퓨터;计算机=컴퓨터
+laptop|laptop|노트북=laptop|laptop=노트북 컴퓨터|ノートパソコン=노트북 컴퓨터|笔记本=노트북
+keyboard|keyboard|-|keyboard=키보드|キーボード=키보드|键盘=키보드
+computer mouse|mouse|마우스=mouse|mouse=마우스|-|鼠标=마우스
+printer|printer|프린터=printer|printer=프린터|プリンター=프린터|打印机=프린터
+telephone|phone|전화=telephone|phone=전화;telephone=전화|電話=전화|电话=전화
+smartphone|smartphone|휴대폰=mobile phone;스마트폰=smartphone|mobile phone=휴대전화|スマートフォン=스마트폰;スマホ=스마트폰|手机=휴대폰
+tablet|tablet|-|tablet=태블릿 컴퓨터|-|-
+camera|camera|-|camera=카메라|カメラ=카메라|相机=카메라
+calculator|calculator|-|-|でんたく=계산기|-
+headphones|headphones|-|-|-|耳机=헤드폰
+microphone|microphone|마이크=microphone|microphone=마이크|マイク=마이크|话筒=마이크;麦克风=마이크
+speaker|speaker|스피커=speaker|-|-|-
+megaphone|megaphone|-|loudspeaker=확성기|-|-
+flashlight|flashlight|손전등=flashlight|-|かいちゅうでんとう=손전등|手电筒=손전등
+furniture|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"sofa","x":231,"y":94,"s":0.68},{"id":"chair","x":330,"y":102,"s":0.88},{"id":"wardrobe","x":231,"y":172,"s":0.47},{"id":"table","x":330,"y":162,"s":0.72}]}|-|furniture=가구|かぐ=가구|家具=가구
+home appliances|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"fridge","x":231,"y":102,"s":0.52},{"id":"tv","x":330,"y":102,"s":0.93},{"id":"washing-machine","x":231,"y":172,"s":0.82},{"id":"fan","x":330,"y":172,"s":0.7}]}|-|-|家電=가전제품|电器=가전제품;家电=가전제품
+# clothes and worn things
+T-shirt|shirt|티셔츠=T-shirt|-|Tシャツ=티셔츠|-
+dress|dress|원피스=dress|-|-|-
+skirt|skirt|치마=skirt|-|スカート=치마|裙子=치마
+trousers|trousers|바지=trousers|pants=바지|ズボン=바지|裤子=바지
+shorts|shorts|-|-|-|短裤=반바지
+coat|coat|코트=coat|coat=코트|コート=코트|大衣=코트
+sweater|sweater|스웨터=sweater|sweater=스웨터|セーター=스웨터|毛衣=스웨터
+necktie|tie|-|tie=넥타이|ネクタイ=넥타이|领带=넥타이
+belt|belt|-|belt=벨트|-|-
+socks|socks|-|-|くつした=양말|袜子=양말
+shoes|shoes|-|-|くつ=신발|鞋=신발
+boots|boots|-|-|ブーツ=부츠|-
+rain boots|rain-boots|-|-|長ぐつ=장화|-
+high heels|high-heels|구두=dress shoes|-|-|-
+sandals|sandals|-|-|サンダル=샌들|-
+slippers|slippers|-|-|-|拖鞋=슬리퍼
+hat|hat|모자=hat|-|ぼうし=모자|帽子=모자
+gloves|gloves|장갑=gloves|gloves=장갑;glove=장갑|てぶくろ=장갑|手套=장갑
+scarf|scarf|목도리=scarf|scarf=목도리|マフラー=목도리|围巾=목도리
+glasses|glasses|안경=glasses|glasses=안경|めがね=안경|眼镜=안경
+ring|ring|반지=ring|-|-|戒指=반지
+necklace|necklace|-|necklace=목걸이|ネックレス=목걸이|项链=목걸이
+wristwatch|watch|-|-|-|手表=손목시계
+face mask|mask|마스크=face mask|-|-|-
+hard hat|hard-hat|헬멧=helmet;안전모=safety helmet|helmet=안전모|ヘルメット=헬멧|-
+goggles|safety-goggles|-|goggles=보안경|-|-
+vest|safety-vest|조끼=vest|vest=조끼|-|背心=조끼
+hanbok|hanbok|한복=hanbok|-|-|-
+kimono|kimono|-|-|きもの=기모노|-
+handbag|handbag|가방=bag|bag=가방;purse=핸드백|かばん=가방|包=가방
+backpack|backpack|배낭=backpack|backpack=배낭|リュック=배낭|背包=배낭
+school bag|school-bag|책가방=school bag|-|-|书包=책가방
+suitcase|suitcase|캐리어=suitcase|-|スーツケース=캐리어|行李箱=캐리어
+wallet|wallet|지갑=wallet|wallet=지갑|さいふ=지갑|钱包=지갑
+umbrella|umbrella-open|우산=umbrella|umbrella=우산|かさ=우산|雨伞=우산;伞=우산
+clothes|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"shirt","x":231,"y":101,"s":1.5},{"id":"trousers","x":330,"y":102,"s":0.97},{"id":"skirt","x":231,"y":172,"s":1.47},{"id":"socks","x":330,"y":172,"s":1.56}]}|-|clothes=옷;clothing=옷;outfit=옷;apparel=의류|ようふく=옷|衣服=옷
+jewelry|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"ring","x":212,"y":148,"s":2.61},{"id":"necklace","x":280,"y":139,"s":1.36},{"id":"rings","x":348,"y":135,"s":1.88}]}|-|jewelry=보석류|-|珠宝=보석류
+# stationery, post, money, papers
+book|book-open|책=book|-|本=책|书=책;书籍=책
+notebook|notebook|공책=notebook|notebook=공책|ノート=공책|本子=공책
+textbook|textbook|교과서=textbook;교재=textbook|textbook=교과서|きょうかしょ=교과서|课本=교과서
+diary|diary|일기=diary;일기장=diary|-|にっき=일기|日记=일기
+pencil|pencil|연필=pencil|pencil=연필|えんぴつ=연필|铅笔=연필
+pen|pen|볼펜=ballpoint pen|-|ボールペン=볼펜|笔=펜
+scissors|scissors|가위=scissors|-|はさみ=가위|剪刀=가위
+stapler|stapler|-|stapler=스테이플러|ホチキス=스테이플러|-
+clipboard|clipboard|-|clipboard=클립보드|-|-
+sticky note|sticky-notes|-|sticky note=붙임쪽지|-|-
+folder|folder|-|folder=폴더|-|-
+documents|documents|서류=documents|document=서류|しょるい=서류|文件=문서;文档=문서
+file cabinet|file-cabinet|-|filing cabinet=서류 캐비닛|-|-
+calendar|calendar|달력=calendar|calendar=달력|-|日历=달력
+map|map|지도=map|map=지도|ちず=지도|地图=지도
+whiteboard|whiteboard|-|whiteboard=화이트보드|-|-
+seal|stamp|-|-|印鑑=도장;はんこ=도장|-
+business card|business-card|명함=business card|business card=명함|めいし=명함|名片=명함
+name badge|id-badge|명찰=name tag|employee card=직원증;name tag=명찰;badge=명찰|なふだ=명찰;しゃいんしょう=사원증|-
+envelope|envelope|봉투=envelope|envelope=봉투|封筒=봉투|信封=편지 봉투
+letter|letter|편지=letter|letter=편지|てがみ=편지|信=편지
+parcel|parcel|소포=parcel|package=소포;parcel=소포|小包=소포|包裹=소포
+box|box|상자=box|box=상자;carton=상자|段ボール=골판지 상자;ダンボール=골판지 상자;はこ=상자|箱子=상자;纸箱=종이 상자;盒子=상자
+mailbox|mailbox|우편함=mailbox|-|-|-
+newspaper|newspaper|신문=newspaper|newspaper=신문|新聞=신문|报纸=신문
+poster|poster|-|poster=포스터|ポスター=포스터|海报=포스터
+notice board|notice-board|게시판=bulletin board|-|掲示板=게시판|-
+menu|menu|메뉴=menu;메뉴판=menu|menu=메뉴|メニュー=메뉴|菜单=메뉴판
+receipt|receipt|영수증=receipt|receipt=영수증|レシート=영수증|发票=영수증
+ticket|ticket|표=ticket;승차권=ticket|ticket=표|きっぷ=표;チケット=티켓|票=표;门票=입장권
+passport|passport|여권=passport|passport=여권|旅券=여권;パスポート=여권|护照=여권
+boarding pass|boarding-pass|탑승권=boarding pass|boarding pass=탑승권|-|登机牌=탑승권
+credit card|credit-card|-|credit card=신용카드|-|信用卡=신용 카드
+coins|coins|동전=coin|coin=동전|-|硬币=동전
+banknotes|cash|현금=cash;지폐=banknote|cash=현금|現金=현금;おさつ=지폐|现金=현금
+price tag|price-tag|가격표=price tag|tag=가격표;price tag=가격표|値札=가격표|-
+certificate|certificate|증명서=certificate;졸업장=diploma|certificate=상장;diploma=졸업장|-|证书=증서
+trophy|trophy|-|trophy=트로피|-|-
+photo|old-photo|사진=photo|photo=사진;photograph=사진|しゃしん=사진|照片=사진
+line graph|graph-line|-|line graph=꺾은선 그래프|-|-
+bar graph|graph-bar|-|bar graph=막대그래프|-|-
+pie chart|pie-chart|-|pie chart=원그래프|-|-
+floor plan|floor-plan|-|floor plan=평면도|-|-
+blueprint|blueprint|-|blueprint=청사진|-|图纸=도면
+barcode scanner|barcode-scanner|-|scanner=스캐너|-|-
+scale|scale|저울=scale|scale=저울|-|-
+globe|globe|-|-|-|地球=지구
+ink brush|ink-brush|붓=brush|brush=붓|筆=붓|画笔=붓;毛笔=붓
+stationery|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"pencil","x":231,"y":102,"s":1.56},{"id":"scissors","x":330,"y":102,"s":1.56},{"id":"notebook","x":231,"y":172,"s":1.4},{"id":"stapler","x":330,"y":165,"s":1.62}]}|-|stationery=문구류|-|文具=문구
+# medicine, body
+medicine|medicine|약=medicine|medicine=약;medication=약|くすり=약|药=약;药物=약물;药品=약품
+pills|pills|알약=pill|pill=알약|錠剤=알약|-
+thermometer|thermometer|-|-|たいおんけい=체온계|-
+bandage|bandage|붕대=bandage|-|-|-
+first-aid kit|first-aid|구급상자=first-aid kit|-|-|-
+X-ray|x-ray|-|X-ray=엑스레이 촬영|-|-
+stethoscope|stethoscope|-|stethoscope=청진기|-|-
+wheelchair|wheelchair|휠체어=wheelchair|wheelchair=휠체어|車いす=휠체어|轮椅=휠체어
+eye|eye|-|-|目=눈|眼睛=눈;眼=눈
+ear|ear|-|-|-|耳朵=귀
+nose|nose|-|nose=코|-|鼻子=코
+mouth|mouth|-|-|口=입|嘴=입;嘴巴=입
+hand|hand-open|-|hand=손|-|手=손
+foot|foot|-|-|-|脚=발
+tooth|tooth|이=tooth;치아=teeth|tooth=이|は=이|牙=이;牙齿=이
+brain|brain|-|-|-|大脑=뇌
+bone|bone|-|-|-|骨头=뼈
+# toys, play, music, sport
+doll|doll|인형=doll|-|-|-
+teddy bear|teddy|-|-|ぬいぐるみ=봉제 인형|-
+toys|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"blocks","x":231,"y":102,"s":1.33},{"id":"toy-car","x":330,"y":99,"s":1.68},{"id":"spinning-top","x":231,"y":172,"s":1.56},{"id":"teddy","x":330,"y":172,"s":1.4}]}|장난감=toy|-|おもちゃ=장난감|玩具=장난감
+balloon|balloon|풍선=balloon|-|ふうせん=풍선|气球=풍선
+kite|kite|연=kite|-|-|-
+present|gift|선물=present|gift=선물|土産=선물;おくりもの=선물;おみやげ=선물;プレゼント=선물|礼物=선물
+puzzle|jigsaw|-|puzzle=퍼즐|-|-
+baduk|baduk-board|-|-|-|围棋=바둑
+game console|game-controller|게임기=game console|-|ゲーム機=게임기|-
+soccer|ball|축구=soccer|soccer=축구|サッカー=축구|足球=축구
+basketball|basketball|농구=basketball|basketball=농구|バスケットボール=농구|篮球=농구
+baseball|baseball|야구=baseball|baseball=야구|やきゅう=야구|棒球=야구
+tennis|tennis-racket|테니스=tennis|tennis=테니스|テニス=테니스|网球=테니스
+badminton|badminton|배드민턴=badminton|-|-|羽毛球=배드민턴
+table tennis|ping-pong|탁구=table tennis|-|-|乒乓球=탁구
+skiing|skis|스키=skiing|-|スキー=스키|-
+ball|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"ball","x":212,"y":139,"s":2.14},{"id":"basketball","x":280,"y":139,"s":2},{"id":"baseball","x":348,"y":146,"s":1.33}]}|-|-|-|球=공
+fishing|{"place":"river-bank","view":[150,50,240,170],"people":[{"pose":"sit","look":14,"at":[225,212,1.05],"chair":"stool"}],"things":[{"id":"fishing-rod","x":300,"y":185,"s":1.2,"front":true,"air":true}]}|낚시=fishing|-|つり=낚시|-
+swimming|{"place":"swimming-pool","view":[150,45,270,180],"people":[{"pose":"swim","look":31,"at":[270,175,1],"air":true}]}|수영=swimming|swimming=수영|すいえい=수영|-
+tent|tent|텐트=tent|tent=텐트|テント=텐트|帐篷=텐트
+telescope|telescope|-|telescope=망원경|-|-
+guitar|guitar|기타=guitar|-|ギター=기타|-
+piano|piano|피아노=piano|-|ピアノ=피아노|钢琴=피아노
+violin|violin|-|-|-|小提琴=바이올린
+drum|drum|-|-|太鼓=북|鼓=북
+musical instruments|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"guitar","x":231,"y":102,"s":0.72},{"id":"violin","x":330,"y":102,"s":0.7},{"id":"drum","x":231,"y":172,"s":1.22},{"id":"trumpet","x":330,"y":164,"s":1.17}]}|악기=musical instrument|instrument=악기|がっき=악기|乐器=악기
+fireworks|fireworks|-|fireworks=불꽃놀이|はなび=불꽃놀이|-
+festival lantern|lantern|-|-|提灯=등롱|灯笼=등롱
+folding fan|folding-fan|-|-|-|扇子=부채
+red envelope|red-envelope|-|-|おとしだま=세뱃돈|红包=세뱃돈;压岁钱=세뱃돈
+crown|crown|금관=gold crown|-|-|-
+sword|sword|-|-|-|剑=검
+shield|shield|-|-|盾=방패|-
+bow and arrow|bow-and-arrow|-|-|-|箭=화살
+bell|hand-bell|-|bell=종|かね=종|-
+flag|flag|-|flag=깃발|-|旗=깃발
+arrow sign|big-arrow-right|화살표=arrow|arrow=화살표|-|-
+treasure|treasure-chest|-|-|-|宝贝=보물;宝=보물
+statue|statue|-|statue=조각상|-|-
+christmas|christmas-tree|크리스마스=Christmas|-|クリスマス=크리스마스|-
+# tools and work
+hammer|hammer|망치=hammer|hammer=망치|-|-
+screwdriver|screwdriver|드라이버=screwdriver|-|ドライバー=드라이버|-
+tools|tool-set|공구=tool;도구=tool|tool=도구|工具=공구;どうぐ=도구|工具=도구
+ladder|ladder|-|ladder=사다리|はしご=사다리|-
+shovel|shovel|삽=shovel|shovel=삽|-|-
+wheelbarrow|wheelbarrow|-|wheelbarrow=외바퀴 손수레|-|-
+paint|paint-can|-|paint=페인트|ペンキ=페인트|-
+tire|tire|-|tire=타이어|-|轮胎=타이어
+bricks|bricks|-|brick=벽돌|-|砖=벽돌
+fire extinguisher|fire-extinguisher|소화기=fire extinguisher|extinguisher=소화기|しょうかき=소화기|-
+machine|machine|-|machine=기계|きかい=기계|机器=기계;机械=기계
+robot arm|robot-arm|-|robot=로봇|-|机器人=로봇
+pipes|pipes|배관=pipes|pipe=파이프|-|管=파이프;管道=파이프
+forklift|forklift|-|forklift=지게차|-|-
+crane|crane|-|crane=크레인|-|-
+conveyor belt|conveyor-boxes|-|conveyor belt=컨베이어 벨트|-|-
+pallet|pallet|-|pallet=팔레트|-|-
+scaffolding|scaffolding|비계=scaffolding|scaffolding=비계|-|-
+wind turbine|wind-turbine|-|wind farm=풍력 발전 단지|-|-
+microscope|microscope|-|-|-|显微镜=현미경
+drone|drone|-|drone=드론|-|-
+copier|copier|-|copy machine=복사기|コピーき=복사기|-
+projector|projector|-|projector=프로젝터|プロジェクター=프로젝터|-
+vending machine|vending-machine|-|-|じどうはんばいき=자동판매기|-
+ATM|atm|현금인출기=ATM|-|-|-
+elevator|elevator|엘리베이터=elevator;승강기=elevator|elevator=엘리베이터;lift=엘리베이터|エレベーター=엘리베이터|电梯=엘리베이터
+escalator|escalator|에스컬레이터=escalator|escalator=에스컬레이터|エスカレーター=에스컬레이터|-
+bench|bench|벤치=bench|bench=벤치|ベンチ=벤치|-
+streetlight|streetlight|-|lamppost=가로등 기둥|-|路灯=가로등
+traffic light|traffic-light|신호등=traffic light|traffic light=신호등|しんごう=신호등|红绿灯=신호등
+road sign|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"road-sign","x":212,"y":157,"s":0.8},{"id":"signpost","x":280,"y":149,"s":0.79},{"id":"stop-sign","x":348,"y":157,"s":0.83}]}|표지판=signpost;이정표=signpost|signage=표지판|-|标志=표지판
+billboard|billboard|-|billboard=옥외 광고판|-|-
+fence|fence|-|fence=울타리|-|-
+railing|railing|-|railing=난간|-|栏杆=난간
+fountain|fountain|분수=fountain|fountain=분수|-|-
+bridge|bridge|-|bridge=다리|-|桥=다리;桥梁=다리
+pedestrian overpass|footbridge|육교=pedestrian overpass|-|-|-
+emergency exit|exit-sign|비상구=emergency exit|emergency exit=비상구|ひじょうぐち=비상구|-
+shopping cart|cart|-|cart=카트|-|-
+basket|basket|바구니=basket|basket=바구니|-|篮子=바구니
+shopping bag|shopping-bag|장바구니=shopping bag|-|-|-
+reception desk|reception-desk|접수처=reception desk|front desk=안내 데스크|うけつけ=접수처;フロント=프런트|前台=프런트;服务台=안내 데스크
+# vehicles
+car|car-side|-|auto=자동차;automobile=자동차|車=자동차|车=차;机动车=자동차;汽车=자동차
+taxi|taxi|택시=taxi|taxi=택시|タクシー=택시|出租车=택시
+bus|bus|-|-|バス=버스|公共汽车=버스;公交车=버스;客车=버스
+train|train-car|기차=train;열차=train|-|電車=기차|火车=기차;列车=열차
+bullet train|express-train|-|-|しんかんせん=신칸센|高铁=고속철도;动车=고속 열차
+subway|subway-front|지하철=subway|subway=지하철;metro=지하철|ちかてつ=지하철|地铁=지하철
+truck|truck|트럭=truck|truck=트럭;lorry=트럭|-|货车=트럭
+ambulance|ambulance|구급차=ambulance|ambulance=구급차|きゅうきゅうしゃ=구급차|救护车=구급차
+motorcycle|motorbike|오토바이=motorcycle|motorcycle=오토바이|-|摩托=오토바이;摩托车=오토바이
+bicycle|bicycle|자전거=bicycle|bicycle=자전거;bike=자전거|じてんしゃ=자전거|自行车=자전거
+airplane|airplane|비행기=airplane|plane=비행기;airplane=비행기|ひこうき=비행기|飞机=비행기
+helicopter|helicopter|헬기=helicopter|-|-|-
+yacht|sailboat|-|yacht=요트|-|-
+ship|ferry|-|-|ふね=배|船=배;轮船=여객선
+container ship|cargo-ship|-|container ship=컨테이너선|-|-
+tractor|tractor|-|tractor=트랙터|-|拖拉机=트랙터
+stroller|stroller|유모차=stroller|-|ベビーカー=유모차|-
+# nature
+mountain|mountain|산=mountain|-|山=산|山=산
+volcano|volcano|화산=volcano|volcano=화산|-|-
+hill|hill|언덕=hill|-|-|-
+river|river|-|-|川=강|河=강;江=강;河流=강
+waterfall|waterfall|폭포=waterfall|-|-|-
+island|island|섬=island|-|しま=섬|海岛=섬;岛=섬
+wave|wave|파도=wave|-|なみ=파도|海浪=파도;波浪=파도
+sea|sea-view|바다=sea|-|うみ=바다|海=바다
+cloud|cloud|구름=cloud|-|-|云=구름
+rain|rain-cloud|비=rain|rain=비|雨=비|雨=비
+snow|snow-cloud|눈=snow|snow=눈|ゆき=눈|雪=눈
+lightning|lightning|번개=lightning|-|稲妻=번개|闪电=번개
+rainbow|rainbow|-|-|-|彩虹=무지개
+sun|sun|-|-|-|太阳=해
+moon|moon|-|-|-|月亮=달;月球=달
+full moon|full-moon|보름달=full moon|-|-|-
+star|star-shape|-|-|ほし=별|星星=별
+wind|wind|바람=wind|wind=바람|-|风=바람
+leaf|leaf-green|-|foliage=잎;leaf=잎|-|树叶=나뭇잎;叶子=잎
+autumn leaves|leaf-red|단풍=autumn leaves|-|こうよう=단풍|-
+bamboo|bamboo|-|-|-|竹子=대나무
+pine tree|pine-tree|-|-|-|松树=소나무
+cherry blossoms|cherry-tree|벚꽃=cherry blossoms|-|さくら=벚꽃|-
+tree|tree|나무=tree|-|-|树=나무;木头=나무;树木=나무
+rose|rose|-|-|-|玫瑰=장미
+flower|flower|-|flower=꽃|花=꽃;はな=꽃|花=꽃;鲜花=꽃;花朵=꽃
+bouquet|bouquet|꽃다발=bouquet|-|花たば=꽃다발|-
+grass|grass|잡초=weed|grass=풀|-|草=풀
+sprout|sprout|모종=seedling|-|苗=모종|-
+rice plant|rice-plant|-|-|-|水稻=벼
+stone|stone|바위=rock|-|岩=바위;いし=돌|石头=돌
+fire|fire|모닥불=campfire|fire=불|-|火=불;篝火=모닥불
+puddle|puddle|-|-|水たまり=물웅덩이|水坑=물웅덩이
+ice|ice|-|-|-|冰=얼음
+icicle|icicles|고드름=icicle|-|-|-
+seashell|shell|조개=clam|-|-|贝壳=조개껍데기
+well|well|-|-|-|水井=우물;井=우물
+castle|castle|-|-|おしろ=성|-
+lighthouse|lighthouse|-|-|-|灯塔=등대
+house|house-model|집=house;주택=house|housing=주택|-|家=집;房子=집;房屋=집;住宅=주택;住房=주택
+factory|factory|-|factory=공장|こうじょう=공장|厂=공장;工厂=공장
+office building|office-building|건물=building|building=건물|ビル=빌딩;たてもの=건물|大楼=빌딩;大厦=빌딩;建筑=건축물;建筑物=건축물
+street stall|canopy-stall|노점=street stall;포장마차=covered street stall|stall=가판대|やたい=노점|摊位=가판대
+footprints|footprints|발자국=footprint|-|-|脚印=발자국
+# animals
+dog|dog|-|-|いぬ=개|狗=개
+puppy|puppy|-|-|子犬=강아지|小狗=강아지
+cat|cat|-|-|ねこ=고양이|猫=고양이
+bird|bird-flying|-|-|-|鸟=새
+horse|horse|-|-|-|马=말
+cow|cow|-|-|-|牛=소
+pig|pig|-|-|-|猪=돼지
+sheep|sheep|-|-|-|羊=양
+hen|chicken|-|-|-|鸡=닭
+duck|duck|-|-|-|鸭子=오리
+rabbit|rabbit|-|-|-|兔=토끼;兔子=토끼
+mouse (animal)|mouse-animal|-|-|-|老鼠=쥐
+tiger|tiger|-|-|-|虎=호랑이;老虎=호랑이
+lion|lion|-|-|-|狮子=사자
+elephant|elephant|-|-|-|大象=코끼리
+monkey|monkey|-|-|-|猴子=원숭이
+bear|bear|-|-|-|熊=곰
+panda|panda|-|-|-|熊猫=판다
+wolf|wolf|-|-|-|狼=늑대
+deer|deer|사슴=deer|-|-|鹿=사슴
+turtle|turtle|-|-|-|乌龟=거북
+snake|snake|-|-|-|蛇=뱀
+whale|whale|-|-|-|鲸=고래
+butterfly|butterfly|-|-|-|蝴蝶=나비
+bee|bee|-|-|-|蜜蜂=꿀벌
+ant|ant|-|-|-|蚂蚁=개미
+dragon|dragon|-|-|-|龙=용
+insects|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"butterfly","x":231,"y":102,"s":1.56},{"id":"bee","x":330,"y":102,"s":1.87},{"id":"ant","x":231,"y":170,"s":2.33},{"id":"dragonfly","x":330,"y":172,"s":1.56}]}|벌레=bug|insect=벌레|むし=벌레|虫子=벌레;昆虫=곤충
+animals|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"elephant","x":231,"y":102,"s":0.54},{"id":"rabbit","x":330,"y":102,"s":1.12},{"id":"monkey","x":231,"y":172,"s":0.93},{"id":"horse","x":330,"y":172,"s":0.54}]}|-|wildlife=야생 동물|-|动物=동물
+pets|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"dog","x":232,"y":142,"s":1.48},{"id":"cat","x":329,"y":159,"s":2.39}]}|반려동물=pet|-|ペット=반려동물|宠物=반려동물
+# places
+kitchen|{"place":"kitchen","view":[100,0,345,230]}|부엌=kitchen;주방=kitchen|kitchen=주방|-|厨房=주방
+bedroom|{"place":"bedroom","view":[190,0,345,230]}|-|bedroom=침실|-|卧室=침실
+living room|{"place":"home-living","view":[70,0,345,230]}|거실=living room|-|-|客厅=거실
+bathroom|{"place":"bathroom","view":[215,0,345,230]}|욕실=bathroom|bathroom=욕실|-|浴室=욕실
+cafe|{"place":"cafe","view":[205,0,345,230]}|카페=café|-|きっさてん=카페|咖啡馆=카페;咖啡厅=커피숍
+restaurant|{"place":"restaurant","view":"mid","people":[{"pose":"sit-eat","look":3},{"pose":"sit-eat","look":0},{"pose":"stand","look":33}]}|식당=restaurant|restaurant=식당|レストラン=레스토랑;しょくどう=식당|饭店=식당;饭馆=식당;餐馆=음식점;餐厅=식당
+convenience store|{"place":"convenience-store","view":[215,0,345,230]}|편의점=convenience store|-|コンビニ=편의점|便利店=편의점
+supermarket|{"place":"supermarket","view":[10,0,345,230]}|마트=supermarket;대형 마트=large supermarket|supermarket=슈퍼마켓|スーパー=슈퍼마켓|超市=슈퍼마켓
+market|{"place":"market-street","view":[100,0,345,230]}|시장=market;전통 시장=traditional market|market=시장;marketplace=시장|市場=시장|市场=시장
+crosswalk|{"place":"crosswalk","view":[100,0,345,230]}|횡단보도=crosswalk|-|おうだんほどう=횡단보도|-
+park|{"place":"park","view":[100,0,345,230]}|공원=park|park=공원|こうえん=공원|公园=공원
+station platform|{"place":"station-platform","view":[100,0,345,230]}|승강장=platform|platform=승강장|ホーム=승강장|站台=승강장
+bus stop|{"place":"bus-stop","view":[100,0,345,230]}|정거장=stop;정류장=stop|bus stop=버스 정류장|-|车站=정류장
+airport|{"place":"airport-gate","view":[210,0,345,230]}|공항=airport|airport=공항|くうこう=공항|机场=공항
+hospital|{"place":"hospital-reception","view":[210,0,345,230]}|병원=hospital|hospital=병원|びょういん=병원|医院=병원
+pharmacy|{"place":"pharmacy","view":[200,0,345,230]}|약국=pharmacy|pharmacy=약국|やっきょく=약국|药店=약국
+post office|{"place":"post-office","view":[215,0,345,230]}|우체국=post office|post office=우체국|ゆうびんきょく=우체국|邮局=우체국
+bank|{"place":"bank-counter","view":[205,0,345,230]}|은행=bank|bank=은행|ぎんこう=은행|银行=은행
+classroom|{"place":"classroom","view":[100,0,345,230]}|교실=classroom|classroom=교실|教室=교실|教室=교실
+library|{"place":"library","view":[10,0,345,230]}|도서관=library|library=도서관|としょかん=도서관|图书馆=도서관
+meeting room|{"place":"meeting-room","view":[100,0,345,230]}|회의실=meeting room|meeting room=회의실;conference room=회의실|かいぎしつ=회의실|-
+warehouse|{"place":"warehouse","view":[100,0,345,230]}|-|storage room=창고;warehouse=창고|-|库=창고;仓库=창고
+beach|{"place":"beach","view":[100,0,345,230]}|바닷가=beach;해변=beach|-|-|海边=바닷가;沙滩=모래사장
+festival|{"place":"festival-night","view":[100,0,345,230]}|축제=festival|festival=축제|祭り=축제;おまつり=축제|-
+gym|{"place":"gym","view":[215,20,315,210],"people":[{"pose":"lift","item":"dumbbell","look":17,"at":[290,214,0.95]}]}|헬스장=gym|-|ジム=헬스장|健身房=헬스장
+hair salon|{"place":"hair-salon","view":[100,0,345,230]}|미용실=hair salon|salon=미용실|美容院=미용실|-
+cinema|{"place":"cinema","view":[100,0,345,230]}|영화관=movie theater|cinema=영화관|えいがかん=영화관|电影院=영화관
+museum|{"place":"museum","view":[130,0,345,230],"things":[{"id":"statue","x":290,"y":205,"s":1.3}]}|박물관=museum|museum=박물관|はくぶつかん=박물관|博物馆=박물관
+karaoke|{"place":"karaoke","view":[100,0,345,230]}|노래방=karaoke room|-|カラオケ=노래방|-
+balcony|{"place":"balcony","view":[100,0,345,230]}|베란다=balcony|balcony=발코니|-|-
+apartment building|{"place":"apartment-front","view":[100,0,345,230]}|아파트=apartment|apartment=아파트|アパート=아파트|公寓=아파트
+countryside|{"place":"country-village","view":[100,0,345,230]}|시골=the countryside|countryside=시골|いなか=시골|乡村=시골;乡=시골
+hanok|{"place":"hanok-yard","view":[100,0,345,230]}|한옥=hanok|-|-|-
+police box|{"place":"police-box","view":[100,0,345,230]}|파출소=police box|-|こうばん=파출소|派出所=파출소
+plaza|{"place":"plaza-fountain","view":[100,0,345,230]}|-|plaza=광장|広場=광장|广场=광장
+school|{"place":"school-yard","view":[100,0,345,230]}|학교=school|-|学校=학교|学校=학교
+hallway|{"place":"school-corridor","view":[100,0,345,230]}|복도=hallway|hallway=복도;corridor=복도|-|走廊=복도;楼道=복도
+playground|{"place":"playground","view":[150,0,345,230]}|놀이터=playground|playground=놀이터|-|-
+bakery|{"place":"bakery","view":[100,0,345,230]}|빵집=bakery|-|パン屋=빵집|-
+flower shop|{"place":"flower-shop","view":[100,0,345,230]}|꽃집=flower shop|-|-|-
+bookstore|{"place":"bookstore","view":[100,0,345,230]}|서점=bookstore|-|本や=서점|书店=서점
+garage|{"place":"garage","view":[170,0,345,230]}|-|garage=차고|-|车库=차고
+construction site|{"place":"construction-site","view":[100,0,345,230]}|-|construction=공사|工事=공사|工程=공사;工地=공사 현장
+gas station|{"place":"gas-station","view":[100,0,345,230]}|-|-|-|加油站=주유소
+office|{"place":"office-open","view":[100,0,345,230]}|사무실=office|office=사무실|じむしつ=사무실;じむしょ=사무실;オフィス=사무실|办公室=사무실
+laboratory|{"place":"laboratory","view":[100,0,345,230]}|-|laboratory=실험실|-|实验室=실험실
+hospital room|{"place":"hospital-ward","view":[215,0,345,230]}|-|ward=병동|-|病房=병실
+lobby|{"place":"hotel-lobby","view":[100,0,345,230]}|로비=lobby|lobby=로비|ロビー=로비|大厅=로비
+stage|{"place":"theatre-stage","view":[100,0,345,230]}|무대=stage|stage=무대|舞台=무대|舞台=무대
+field|{"place":"farm-field","view":[100,0,345,230]}|-|-|畑=밭|田=밭;农田=농경지
+forest|{"place":"forest","view":[100,0,345,230]}|숲=forest|-|-|森林=숲;树林=숲
+desert|{"place":"desert-road","view":[100,0,345,230]}|-|-|-|沙漠=사막
+starry sky|{"place":"starry-hill","view":[100,0,345,230]}|-|-|星空=별이 총총한 하늘|-
+riverside|{"place":"river-bank","view":[100,0,345,230]}|강가=riverside;강변=riverside|-|-|-
+lake|{"place":"lake-boats","view":[100,0,345,230]}|호수=lake|-|みずうみ=호수|湖=호수
+harbor|{"place":"harbor","view":[100,0,345,230]}|항구=port;포구=harbor|harbor=항구|みなと=항구|港口=항구
+deck|{"place":"ship-deck","view":[100,0,345,230]}|갑판=deck|-|-|甲板=갑판
+swimming pool|{"place":"swimming-pool","view":[100,0,345,230]}|수영장=swimming pool|pool=수영장|プール=수영장|游泳池=수영장
+stadium|{"place":"stadium","view":[100,0,345,230]}|-|-|-|球场=경기장;赛场=경기장;场馆=경기장
+parking lot|{"place":"parking-lot","view":[100,0,345,230]}|주차장=parking lot|parking lot=주차장;car park=주차장|ちゅうしゃじょう=주차장|停车场=주차장
+night view|{"place":"rooftop-night","view":[100,0,345,230]}|야경=night view|-|やけい=야경|-
+wedding hall|{"place":"wedding-hall","view":[100,0,345,230]}|예식장=wedding hall|-|式場=예식장|-
+fog|{"place":"city-street","weather":"fog","view":[100,0,345,230]}|안개=fog|fog=안개|きり=안개|大雾=짙은 안개;雾=안개
+# people
+doctor|{"place":"clinic-room","view":[169,70,228,152],"people":[{"pose":"hold","look":9,"at":[280,215,1.1],"item":"clipboard"}]}|의사=doctor|doctor=의사;physician=의사|医師=의사;いしゃ=의사|医生=의사;大夫=의사 선생님
+nurse|{"place":"hospital-ward","view":[169,70,228,152],"people":[{"pose":"hold","look":19,"at":[280,215,1.1],"item":"medicine"}]}|간호사=nurse|nurse=간호사|かんごし=간호사|护士=간호사
+cook|{"place":"kitchen","view":[169,70,228,152],"people":[{"pose":"hold","item":"spoon","look":18,"at":[265,215,1.1],"mood":"smile"}],"things":[{"id":"pan","x":355,"y":122,"s":1.1},{"id":"pot","x":205,"y":122,"s":1.1}]}|요리사=cook|chef=요리사|板前=요리사;コック=요리사|厨师=요리사
+police officer|{"place":"police-box","view":[169,70,228,152],"people":[{"pose":"stand","look":26,"at":[280,215,1.1]}]}|경찰=police officer|police=경찰|けいさつかん=경찰관|警察=경찰
+firefighter|{"place":"plain","view":[165,40,270,180],"things":[{"id":"fire-engine","x":345,"y":205,"s":1.1}],"people":[{"pose":"stand","look":27,"at":[225,208,1]}]}|소방관=firefighter|-|消防士=소방관|-
+teacher|{"place":"classroom","view":[169,70,228,152],"people":[{"pose":"point","look":41,"at":[280,215,1.1]}]}|선생님=teacher|teacher=선생님|先生=선생님|老师=선생님;教师=교사
+student|{"place":"school-yard","view":[169,70,228,152],"people":[{"pose":"hold","look":15,"at":[280,215,1.1],"item":"textbook"}]}|학생=student|student=학생;pupil=학생|学生=학생|学生=학생
+farmer|{"place":"farm-field","view":[169,70,228,152],"people":[{"pose":"hold","look":28,"at":[280,215,1.1],"item":"rake-held"}]}|농민=farmer|farmer=농부|-|农民=농민
+pilot|{"place":"airport-gate","view":[169,70,228,152],"people":[{"pose":"stand","look":32,"at":[280,215,1.1]}]}|-|-|パイロット=파일럿|飞行员=비행사
+waiter|{"place":"restaurant","view":[169,70,228,152],"people":[{"pose":"hold","look":33,"at":[280,215,1.1],"item":"tray"}]}|-|server=종업원|従業員=종업원|服务员=종업원
+cleaner|{"place":"school-corridor","view":[169,70,228,152],"people":[{"pose":"sweep","look":34,"at":[280,215,1.1]}]}|-|cleaner=청소부|-|-
+scientist|{"place":"laboratory","view":[169,70,228,152],"people":[{"pose":"hold","look":30,"at":[280,215,1.1],"item":"flask"}]}|과학자=scientist|scientist=과학자|-|-
+construction worker|{"place":"construction-site","view":[169,70,228,152],"people":[{"pose":"hold","look":25,"at":[280,215,1.1],"item":"hammer"}]}|-|worker=작업자|労働者=노동자|工人=노동자
+delivery person|{"place":"apartment-front","view":[169,70,228,152],"people":[{"pose":"carry","look":29,"at":[280,215,1.1],"item":"parcel"}]}|배달원=delivery person|courier=배달원|-|邮递员=우편배달부
+singer|{"place":"theatre-stage","view":[169,70,228,152],"people":[{"pose":"sing","look":20,"at":[280,215,1.1]}]}|가수=singer|singer=가수|かしゅ=가수|歌手=가수
+photographer|{"place":"park","view":[169,70,228,152],"people":[{"pose":"photo","look":3,"at":[280,215,1.1]}]}|-|photographer=사진작가|-|-
+painter|{"place":"plain","view":[160,60,240,158],"things":[{"id":"easel-chart","x":345,"y":212,"s":0.9},{"id":"painting","x":345,"y":165,"s":1.1,"air":true}],"people":[{"pose":"hold","item":"paint-brush","look":20,"at":[245,212,1.1]}]}|-|painter=화가|-|画家=화가
+hairdresser|{"place":"hair-salon","view":[160,40,240,160],"people":[{"pose":"sit","look":0},{"pose":"hold","item":"scissors","look":2,"at":[215,196,1]}]}|미용사=hairdresser|-|美容師=미용사|-
+office worker|{"place":"office-open","view":[169,70,228,152],"people":[{"pose":"hold","look":6,"at":[280,215,1.1],"item":"documents"}]}|회사원=office worker;직장인=office worker|-|かいしゃいん=회사원|上班族=직장인
+pharmacist|{"place":"pharmacy","view":[245,45,240,165],"people":[{"pose":"hold","item":"medicine","look":9}]}|약사=pharmacist|-|薬剤師=약사|-
+baby|{"place":"plain","view":[169,70,228,152],"people":[{"pose":"stand","look":24,"at":[280,215,1.35],"mood":"smile"}]}|-|baby=아기;infant=아기|あかちゃん=아기|宝宝=아기;婴儿=아기
+child|{"place":"playground","view":[155,55,250,166],"people":[{"pose":"wave","look":11,"mood":"laugh","at":[235,212,1.3]},{"pose":"cheer","look":12,"mood":"laugh","at":[325,212,1.3]}]}|어린이=child|child=아이|子ども=아이|小孩=아이;儿童=아동;孩子=아이;小朋友=어린이;小孩儿=어린아이;少儿=어린이
+grandfather|{"place":"home-living","view":[169,70,228,152],"people":[{"pose":"stand","look":14,"at":[280,215,1.1],"mood":"smile"}]}|외할아버지=grandfather;할아버지=grandfather|grandpa=할아버지|-|爷爷=할아버지;祖父=할아버지;姥爷=외할아버지;外公=외할아버지
+grandmother|{"place":"home-living","view":[169,70,228,152],"people":[{"pose":"stand","look":13,"at":[280,215,1.1],"mood":"smile"}]}|외할머니=grandmother;할머니=grandmother|-|-|奶奶=할머니;祖母=할머니;姥姥=외할머니;外婆=외할머니
+family|family-photo|가족=family|family=가족|かぞく=가족|亲人=가족;家人=가족;家属=가족
+pregnant woman|{"place":"plain","view":[169,70,228,152],"people":[{"pose":"stand","look":40,"at":[280,215,1.1]}]}|임산부=pregnant woman|-|-|-
+# whole scenes and small groups
+shrine|{"place":"temple-garden","view":[80,20,240,160]}|-|-|じんじゃ=신사|-
+temple|{"place":"temple-garden","view":[285,10,275,184]}|-|-|おてら=절|-
+checkout counter|cash-register|계산대=checkout counter|checkout=계산대;checkout counter=계산대|レジ=계산대|-
+key card|hotel-key|카드키=key card|key card=카드 키|カードキー=카드 키|房卡=객실 카드키
+route map|route-map|노선도=route map|-|-|-
+timetable|timetable|시간표=timetable|timetable=시간표|じかんわり=시간표|时间表=시간표
+street|{"place":"city-street","view":[100,0,345,230]}|-|street=거리|通り=거리|街=거리;街道=거리
+alley|{"place":"old-alley-china","view":[100,0,345,230]}|골목=alley|alley=골목|-|胡同=골목
+laundry room|{"place":"laundry-room","view":[170,0,345,230]}|세탁실=laundry room|-|-|-
+izakaya|{"place":"izakaya-bar","view":[100,0,345,230]}|-|-|いざかや=이자카야|酒吧=술집
+fast food|tray|-|-|-|快餐=패스트푸드
+ticket gate|{"place":"ticket-gate","view":[0,0,345,230]}|개찰구=ticket gate|turnstile=회전식 개찰구|改札=개찰구|-
+room|{"place":"empty-room","view":[100,0,345,230]}|방=room|-|へや=방|房间=방
+wedding|{"place":"wedding-hall","view":"mid","people":[{"pose":"stand","look":6,"mood":"smile"},{"pose":"hold","item":"bouquet","look":0,"mood":"smile"}]}|결혼식=wedding|wedding=결혼식|けっこんしき=결혼식|婚礼=결혼식
+band|{"place":"presentation-stage","view":[110,20,315,210],"people":[{"pose":"sing","look":20,"at":[190,205,0.95]},{"pose":"hold","item":"guitar","look":3,"at":[380,205,0.95]}],"things":[{"id":"drum-kit","x":285,"y":190,"s":0.8}]}|-|band=밴드|-|乐队=악단
+meeting|{"place":"meeting-room","view":"mid","people":[{"pose":"sit","look":7},{"pose":"write","look":6},{"pose":"sit","look":3}]}|회의=meeting|meeting=회의;conference=회의|かいぎ=회의;ミーティング=회의|会议=회의
+video conference|{"place":"video-call","view":[100,0,345,230]}|영상 통화=video call;화상 회의=video conference|-|-|-
+presentation|{"place":"presentation-stage","view":"mid","people":[{"pose":"present","look":7}]}|발표=presentation|presentation=발표|発表=발표|-
+class|{"place":"classroom","view":"mid","people":[{"pose":"point","look":41},{"pose":"write","look":15},{"pose":"write","look":23}]}|수업=class|class=수업;lesson=수업|じゅぎょう=수업|课=수업
+exam|exam-sheet|시험=exam|test=시험;exam=시험|試験=시험;テスト=시험|考试=시험
+party|{"place":"party-room","view":"mid","people":[{"pose":"toast","look":4,"mood":"laugh"},{"pose":"cheer","look":17,"mood":"laugh"},{"pose":"applaud","look":2,"mood":"laugh"}]}|파티=party|-|パーティー=파티|晚会=파티;聚会=파티
+picnic|{"place":"park","view":[110,30,300,200],"things":[{"id":"picnic-basket","x":262,"y":212,"s":0.9,"front":true}],"people":[{"pose":"sit-eat","look":0,"at":[200,208,0.9],"chair":"none","mood":"smile"},{"pose":"sit-toast","look":1,"facing":"left","at":[325,208,0.9],"chair":"none","mood":"laugh"}]}|소풍=picnic;피크닉=picnic|picnic=소풍|-|野餐=소풍
+camping|{"place":"forest","view":[110,20,315,210],"things":[{"id":"tent","x":215,"y":205,"s":1.6},{"id":"fire","x":320,"y":212,"s":0.7}],"people":[{"pose":"sit","look":1,"at":[375,210,0.85],"facing":"left","chair":"stool","mood":"smile"}]}|캠핑=camping|-|キャンプ=캠핑|-
+hiking|{"place":"mountain-trail","view":[169,70,228,152],"people":[{"pose":"walk","look":4,"at":[280,215,1.1],"item":"backpack"}]}|-|-|山のぼり=등산;ハイキング=하이킹|登山=등산
+walk|{"place":"park","view":[130,30,290,195],"people":[{"pose":"walk","look":0,"at":[230,208,1],"mood":"smile"}],"things":[{"id":"dog","x":325,"y":210,"s":0.8}]}|-|-|散策=산책;さんぽ=산책|-
+shopping|{"place":"clothes-shop","view":[169,70,228,152],"people":[{"pose":"hold","look":0,"at":[280,215,1.1],"item":"shopping-bag","mood":"smile"}]}|-|shopping=쇼핑|かいもの=쇼핑;買いもの=쇼핑|-
+driving|{"place":"highway-car-inside","view":[80,0,345,230],"people":[{"pose":"drive","look":1}]}|운전=driving|-|ドライブ=드라이브|-
+tourist|{"place":"plaza-fountain","view":[150,60,240,160],"people":[{"pose":"hold","item":"map","look":3,"at":[225,212,1]},{"pose":"photo","look":4,"at":[325,212,1]}]}|관광객=tourist|tourist=관광객;traveler=여행자|観光客=관광객|游客=관광객;游人=관광객
+marathon|{"place":"city-street","view":[120,30,300,200],"people":[{"pose":"run","look":1,"at":[180,212,0.9]},{"pose":"run","look":4,"at":[270,208,0.9]},{"pose":"run","look":3,"at":[360,212,0.9]}]}|마라톤=marathon|marathon=마라톤|マラソン=마라톤|马拉松=마라톤
+jogging|{"place":"park","view":[169,70,228,152],"people":[{"pose":"run","look":17,"at":[280,215,1.1]}]}|달리기=running|-|ランニング=달리기;ジョギング=조깅|-
+dance|{"place":"plain","view":"mid","people":[{"pose":"dance","look":23,"mood":"laugh"},{"pose":"dance","look":17,"mood":"laugh"}]}|춤=dance|-|ダンス=춤|舞蹈=춤
+cleaning|{"place":"home-living","view":[169,70,228,152],"people":[{"pose":"sweep","look":1,"at":[280,215,1.1]}]}|청소=cleaning|-|清掃=청소;そうじ=청소|-
+washing the dishes|{"place":"kitchen","view":[180,40,240,160],"people":[{"pose":"wash-hands","item":"plate-empty","look":3}]}|설거지=washing the dishes|-|洗いもの=설거지|-
+queue|{"place":"bus-stop","view":[80,20,315,210],"people":[{"pose":"stand","look":6,"at":[330,208,0.85]},{"pose":"stand","look":0,"at":[275,208,0.85]},{"pose":"stand","look":14,"at":[220,208,0.85]},{"pose":"stand","look":23,"at":[165,208,0.85]}]}|줄=line|queue=줄|ぎょうれつ=줄;れつ=줄|队伍=대열;排=줄
+athlete|{"place":"stadium","view":[169,70,228,152],"people":[{"pose":"hold","look":17,"at":[280,215,1.1],"item":"ball"}]}|선수=player|player=선수;athlete=운동선수|せんしゅ=선수|运动员=운동선수;选手=선수
+passenger|{"place":"train-inside","view":"mid","people":[{"pose":"sit-phone","look":0},{"pose":"sit-read","look":14},{"pose":"sit","look":6}]}|승객=passenger|passenger=승객|乗客=승객|乘客=승객;旅客=승객
+driver|{"place":"highway-car-inside","view":[215,20,240,160],"people":[{"pose":"drive","look":10}]}|기사님=driver|driver=운전기사|-|司机=운전기사
+shop assistant|{"place":"convenience-store","view":"mid","people":[{"pose":"stand","look":8,"mood":"smile"}]}|점원=shop assistant|clerk=점원|店員=점원|售货员=판매원;店员=점원
+journalist|{"place":"city-street","view":[130,20,300,200],"people":[{"pose":"hold","item":"microphone","look":7,"at":[225,212,0.95]},{"pose":"stand","look":3,"at":[355,212,0.95],"facing":"left"}],"things":[{"id":"shoulder-camera","x":335,"y":145,"s":0.8,"front":true,"air":true,"flip":true}]}|기자=journalist|journalist=기자;reporter=기자|-|记者=기자
+flight attendant|{"place":"plane-cabin","view":[169,70,228,152],"people":[{"pose":"hold","look":22,"at":[280,215,1.1],"item":"coffee","mood":"smile"}]}|승무원=flight attendant|flight attendant=객실 승무원|-|乘务员=승무원
+tour guide|{"place":"plaza-fountain","view":[110,20,315,210],"people":[{"pose":"hold","item":"flag","look":22,"at":[190,212,0.95],"mood":"smile"},{"pose":"photo","look":13,"at":[295,212,0.9],"facing":"left"},{"pose":"stand","look":5,"at":[360,212,0.9],"facing":"left"}]}|가이드=tour guide|tour guide=관광 안내원|添乗員=가이드;ガイド=가이드|导游=가이드
+woman|{"place":"plain","view":[169,70,228,152],"people":[{"pose":"stand","look":0,"at":[280,215,1.1]}]}|-|woman=여자|-|女士=여성분;女人=여자;妇女=여성;女子=여자
+man|{"place":"plain","view":[169,70,228,152],"people":[{"pose":"stand","look":1,"at":[280,215,1.1]}]}|-|-|-|男士=남성분;男人=남자;男子=남자
+boy|{"place":"plain","view":[169,70,228,152],"people":[{"pose":"stand","look":11,"at":[280,215,1.35]}]}|-|-|-|男孩儿=남자아이;少年=소년
+girl|{"place":"plain","view":[169,70,228,152],"people":[{"pose":"stand","look":12,"at":[280,215,1.35]}]}|-|-|-|女孩儿=여자아이
+mother|{"place":"home-living","view":"mid","people":[{"pose":"hug","look":0,"at":[250,205,1],"mood":"smile"},{"pose":"hug","look":12,"facing":"left","at":[296,205,0.9],"mood":"smile"}]}|어머니=mother;엄마=mom;어머님=mother|mother=어머니|母=어머니;お母さん=어머니|妈妈=엄마;母亲=어머니;母=어머니
+father|{"place":"home-living","view":"mid","people":[{"pose":"stand","look":5,"at":[250,205,1.05],"mood":"smile"},{"pose":"stand","look":24,"facing":"left","at":[305,205,1],"mood":"laugh"}]}|아버지=father;아빠=dad;아버님=father|father=아버지|父=아버지;お父さん=아버지|爸爸=아빠;父亲=아버지
+twins|{"place":"plain","view":[160,55,240,160],"people":[{"pose":"stand","look":12,"mood":"smile","at":[240,205,1.4]},{"pose":"stand","look":12,"mood":"smile","at":[320,205,1.4]}]}|쌍둥이=twins|-|-|-
+smile|face-smile|미소=smile|-|-|笑容=웃는 얼굴
+face|face-neutral|-|face=얼굴|かお=얼굴|脸=얼굴;面部=얼굴
+question|question-mark|질문=question|question=질문|質問=질문|问题=질문
+prohibition|no-sign|금지=prohibition|prohibition=금지|きんし=금지|-
+conversation|{"place":"cafe-table","view":"mid","people":[{"pose":"sit","look":0,"mood":"laugh"},{"pose":"sit","look":2,"mood":"smile"}],"bubble":{"from":0,"icon":"speech"}}|회화=conversation;대화=conversation|conversation=대화|-|对话=대화
+contract|contract|계약서=contract|contract=계약서|契約書=계약서|合同=계약서
+server|server-rack|서버=server|-|-|-
+container|container|-|container=컨테이너|-|-
+display case|display-case|-|display case=진열장|-|-
+banner|banner|-|banner=현수막|-|-
+easel|easel-chart|-|easel=이젤|-|-
+chart|chart-board|-|chart=도표|-|图表=도표
+luggage|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"suitcase","x":212,"y":155,"s":1.58},{"id":"backpack","x":280,"y":144,"s":1.67},{"id":"handbag","x":348,"y":136,"s":1.67}]}|짐=luggage;수하물=luggage|luggage=짐;baggage=짐|手荷物=수하물;にもつ=짐|行李=짐
+vehicles|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"car","x":231,"y":93,"s":0.71},{"id":"bus","x":330,"y":93,"s":0.33},{"id":"bicycle","x":231,"y":170,"s":0.98},{"id":"airplane","x":330,"y":157,"s":0.31}]}|차량=vehicle|vehicle=탈것|乗り物=탈것|车辆=차량
+spoon and chopsticks|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"spoon","x":232,"y":161,"s":2.26},{"id":"chopsticks","x":329,"y":161,"s":2}]}|수저=spoon and chopsticks|-|-|-
+cutlery|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"fork","x":212,"y":157,"s":2.09},{"id":"knife","x":280,"y":157,"s":1.85},{"id":"spoon","x":348,"y":157,"s":2.09}]}|-|cutlery=나이프|-|-
+snacks|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"candy","x":212,"y":125,"s":1.43},{"id":"cookies","x":280,"y":126,"s":1.2},{"id":"chocolate","x":348,"y":153,"s":2}]}|간식=snack|snack=간식|間食=간식;おやつ=간식|零食=간식;小吃=간식;点心=간식
+breakfast|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"fried-egg","x":231,"y":89,"s":1.91},{"id":"bread","x":330,"y":98,"s":1.68},{"id":"milk","x":231,"y":172,"s":1.33},{"id":"coffee","x":330,"y":172,"s":1.27}]}|조식=breakfast|breakfast=아침 식사|朝食=아침 식사;あさごはん=아침밥|早饭=아침 식사;早餐=아침 식사
+spray|spray-bottle|-|spray=스프레이|-|-
+hiking boots|boots|등산화=hiking boots|-|-|-
+summit|{"place":"plain","view":[80,0,400,230],"things":[{"id":"flag","x":255,"y":62,"s":0.7,"air":true},{"id":"mountain","x":280,"y":215,"s":1.8}]}|정상=summit|-|山頂=산꼭대기|山顶=산 정상;山峰=산봉우리
+studio|{"place":"radio-studio","view":[100,0,345,230]}|-|studio=스튜디오|-|-
+hotel|{"place":"hotel-front","view":[215,20,315,210],"people":[{"pose":"stand","look":22},{"pose":"hold","item":"suitcase","look":0,"at":[275,214,0.95]}]}|호텔=hotel|hotel=호텔|ホテル=호텔|酒店=호텔;宾馆=호텔
+hotel room|{"place":"hotel-room","view":[170,0,345,230]}|-|room=객실|きゃくしつ=객실|-
+plane cabin|{"place":"plane-cabin","view":[100,0,345,230]}|기내=inside the plane|-|機内=기내|-
+train carriage|{"place":"train-inside","view":[100,0,345,230]}|객실=passenger car|carriage=객차|しゃない=차내|车厢=객차
+seat|{"place":"plane-cabin","view":[268,75,165,115]}|좌석=seat|seat=좌석|座席=좌석;せき=좌석|座位=좌석
+swing|{"place":"playground","view":[120,40,255,170]}|그네=swing|-|-|-
+blackboard|{"place":"classroom","view":[125,10,240,160]}|칠판=blackboard|-|-|黑板=칠판
+copy room|{"place":"copy-room","view":[100,0,345,230]}|-|copy room=복사실|-|-
+moving house|{"place":"apartment-front","view":[120,20,315,210],"people":[{"pose":"carry","look":1,"at":[175,214,0.95]}],"things":[{"id":"truck-open","x":300,"y":214,"s":1.1},{"id":"box-pile","x":400,"y":214,"s":0.7}]}|-|-|転居=이사;ひっこし=이사|-
+traffic jam|{"place":"city-street","view":[60,0,345,230],"things":[{"id":"car-side","x":118,"y":214,"s":0.7},{"id":"bus","x":215,"y":214,"s":0.8},{"id":"taxi","x":308,"y":214,"s":0.7},{"id":"car","x":375,"y":214,"s":0.6}]}|정체=traffic congestion|gridlock=교통마비|じゅうたい=교통 정체|-
+fire (disaster)|{"place":"plain","view":[120,0,315,210],"things":[{"id":"smoke","x":292,"y":100,"s":1.3,"air":true},{"id":"house-model","x":275,"y":200,"s":2.6},{"id":"fire","x":252,"y":143,"s":0.8,"front":true,"air":true},{"id":"fire","x":318,"y":204,"s":1.1,"front":true},{"id":"fire","x":235,"y":204,"s":0.8,"front":true}]}|화재=fire|-|火災=화재;火事=화재|火灾=화재
+king|{"place":"plain","view":[169,70,222,148],"people":[{"pose":"stand","look":14,"at":[280,210,1.05]}],"things":[{"id":"crown","x":280,"y":99,"s":0.5,"front":true,"air":true},{"id":"treasure-chest","x":350,"y":212,"s":0.9}]}|왕=king|-|-|皇帝=황제;国王=국왕
+magic|magic-hat|-|-|-|魔术=마술
+veterinarian|{"place":"clinic-room","view":[130,30,290,195],"people":[{"pose":"kneel","item":"stethoscope","look":9,"at":[220,208,1]}],"things":[{"id":"dog","x":320,"y":210,"s":1}]}|수의사=veterinarian|-|-|-
+patient|{"place":"hospital-ward","view":[180,0,345,230],"people":[{"pose":"sleep","look":14}]}|환자=patient|patient=환자|患者=환자|病人=환자;患者=환자
+fisherman|{"place":"harbor","view":[169,70,228,152],"people":[{"pose":"hold","look":28,"at":[280,215,1.1],"item":"fish"}]}|어민=fisherman|-|-|-
+carpenter|{"place":"repair-shop","view":[169,70,228,152],"people":[{"pose":"hold","look":5,"at":[280,215,1.1],"item":"saw"}]}|-|carpenter=목수|-|-
+mechanic|{"place":"garage","view":[169,70,228,152],"people":[{"pose":"hold","look":17,"at":[280,215,1.1],"item":"wrench"}]}|-|service technician=수리 기사;mechanic=정비사|-|-
+security guard|{"place":"apartment-front","view":[169,70,228,152],"people":[{"pose":"hold","look":10,"at":[280,215,1.1],"item":"walkie-talkie"}]}|경비원=security guard|security guard=보안 요원;guard=경비원|警備員=경비원|保安=경비원
+music record|record-player|-|-|-|唱片=음반
+Wi-Fi|wifi-sign|와이파이=Wi-Fi|Wi-Fi=와이파이|-|无线网=와이파이
+movie|clapper|-|movie=영화|えいが=영화|电影=영화;影片=영화
+paper|paper-stack|종이=paper|paper=종이|-|纸=종이
+birthday|cake-candles|생일=birthday;생신=birthday|birthday=생일|たんじょうび=생일|生日=생일
+money|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"coins","x":232,"y":143,"s":2.87},{"id":"cash","x":329,"y":135,"s":1.87}]}|-|-|お金=돈|钱=돈;金钱=돈;款=돈
+weather|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"sun","x":231,"y":102,"s":0.88},{"id":"cloud","x":330,"y":95,"s":0.97},{"id":"rain-cloud","x":231,"y":172,"s":0.86},{"id":"snow-cloud","x":330,"y":172,"s":0.84}]}|날씨=weather|weather=날씨|天候=날씨;天気=날씨|天气=날씨
+seasons|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"cherry-tree","x":231,"y":102,"s":0.54},{"id":"sunflower","x":330,"y":102,"s":0.68},{"id":"leaf-red","x":231,"y":172,"s":1.22},{"id":"snowman","x":330,"y":172,"s":0.93}]}|-|season=계절|きせつ=계절|季节=계절;季=계절
+spring|{"place":"park","weather":"petals","view":[130,20,300,200],"things":[{"id":"cherry-tree","x":235,"y":205,"s":1.7},{"id":"tulip","x":330,"y":208,"s":0.7},{"id":"tulip","x":355,"y":210,"s":0.7},{"id":"butterfly","x":345,"y":120,"s":0.5,"air":true}]}|봄=spring|spring=봄|はる=봄|春天=봄;春季=봄철
+summer|{"place":"beach","weather":"heat","view":[130,20,300,200],"things":[{"id":"parasol","x":240,"y":208,"s":1.5},{"id":"watermelon-slice","x":320,"y":212,"s":0.7},{"id":"sun","x":370,"y":80,"s":0.8,"air":true}]}|여름=summer|summer=여름|なつ=여름|夏天=여름;夏季=여름철
+autumn|{"place":"park","weather":"leaves","view":[130,20,300,200],"things":[{"id":"leaves-fallen","x":250,"y":210,"s":1.4},{"id":"leaf-red","x":330,"y":150,"s":0.8,"air":true}]}|가을=autumn|autumn=가을|あき=가을|秋天=가을;秋季=가을철
+winter|{"place":"snow-field","weather":"snow","view":[130,20,300,200],"things":[{"id":"snowman","x":270,"y":208,"s":1.4}]}|겨울=winter|winter=겨울|ふゆ=겨울|冬天=겨울;冬季=겨울철
+night|{"place":"plain-night","view":[172.5,37,216,144],"things":[{"id":"moon","x":325,"y":105,"s":0.9,"air":true},{"id":"house-model","x":250,"y":170,"s":1}]}|밤=night|night=밤|-|夜=밤;夜晚=밤
+sunset|{"place":"beach","time":"evening","view":[130,10,300,200],"things":[{"id":"sun","x":280,"y":118,"s":1.1,"air":true}]}|노을=sunset glow;일몰=sunset|-|夕焼け=저녁노을;夕日=석양|夕阳=석양
+zoo|{"place":"park","view":[100,0,345,230],"things":[{"id":"giraffe","x":190,"y":190,"s":1},{"id":"elephant","x":320,"y":195,"s":1.2},{"id":"fence","x":200,"y":218,"s":1.5,"front":true},{"id":"fence","x":335,"y":218,"s":1.5,"front":true}]}|-|-|どうぶつえん=동물원|动物园=동물원
+art museum|{"place":"plain","view":[120,20,300,200],"things":[{"id":"painting","x":190,"y":115,"s":1.1,"air":true},{"id":"painting","x":280,"y":115,"s":1.1,"air":true},{"id":"statue","x":365,"y":205,"s":1.5}],"people":[{"pose":"look-up","look":2,"at":[240,210,0.85]}]}|미술관=art museum|-|びじゅつかん=미술관|-
+theater (building)|{"place":"theatre-stage","view":[100,0,345,230],"people":[{"pose":"present","look":36},{"pose":"kneel","look":6}]}|-|theater=극장|-|剧场=극장;话剧=연극;剧院=극장;戏=연극;戏剧=연극
+city|{"place":"plain","view":[90,10,330,218],"things":[{"id":"office-building","x":150,"y":205,"s":0.75},{"id":"office-building","x":225,"y":205,"s":1},{"id":"office-building","x":300,"y":205,"s":0.85},{"id":"office-building","x":365,"y":205,"s":0.6},{"id":"bus","x":255,"y":218,"s":0.5,"front":true}]}|도시=city|-|都市=도시;都会=도시|城市=도시;市=도시;城=도시;都市=도시
+village|{"place":"plain","view":[120,40,276,184],"things":[{"id":"house-model","x":175,"y":130,"s":1.5},{"id":"tree","x":255,"y":130,"s":0.8},{"id":"house-model","x":335,"y":128,"s":1.5},{"id":"hut","x":205,"y":210,"s":1.1},{"id":"house-model","x":300,"y":210,"s":1.8},{"id":"tree","x":362,"y":208,"s":0.7}]}|-|-|村=마을;まち=마을|村子=마을;村庄=마을;村=마을
+campsite|{"place":"forest","view":[100,0,345,230],"things":[{"id":"tent","x":190,"y":180,"s":1.2},{"id":"tent","x":350,"y":185,"s":1.3},{"id":"fire","x":275,"y":210,"s":0.7}]}|캠핑장=campsite|-|キャンプ場=캠핑장|-
+spectators|{"place":"stadium","view":[150,15,180,120]}|관중=spectators|-|観衆=관중|-
+handshake|{"place":"plain","view":[160,65,240,155],"people":[{"pose":"shake-hands","look":6,"at":[234,212,1.05]},{"pose":"shake-hands","look":7,"facing":"left","at":[330,212,1.05]}]}|-|-|握手=악수|-
+# more
+facial expression|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"face-happy","x":231,"y":102,"s":1.27},{"id":"face-sad","x":330,"y":102,"s":1.27},{"id":"face-angry","x":231,"y":172,"s":1.27},{"id":"face-surprised","x":330,"y":172,"s":1.27}]}|표정=facial expression|-|表情=표정|表情=표정
+wheel|tire|-|wheel=바퀴|-|轮子=바퀴
+heavy machinery|excavator|-|heavy machinery=중장비|-|-
+safety barrier|barrier|-|safety barrier=안전 방호벽|-|-
+boxes for moving|box-pile|이삿짐=things to be moved|-|-|-
+teacup|teacup|찻잔=teacup|-|-|-
+elderly people|{"place":"park","view":[150,60,240,160],"people":[{"pose":"stand","look":14,"at":[235,212,1.05],"mood":"smile"},{"pose":"stand","look":13,"at":[325,212,1.05],"mood":"smile"}]}|어르신=elderly person|-|高齢者=고령자;お年より=노인|老人=노인
+reading|{"place":"library","view":[169,70,228,152],"people":[{"pose":"read","look":23,"at":[280,215,1.1]}]}|독서=reading|-|読書=독서|阅读=독서
+brushing teeth|{"place":"bathroom","view":[169,70,228,152],"people":[{"pose":"brush-teeth","look":11,"at":[280,215,1.35]}]}|-|-|歯磨き=양치질|-
+washing hands|{"place":"bathroom","view":[169,70,228,152],"people":[{"pose":"wash-hands","look":12,"at":[280,215,1.35]}]}|-|-|手洗い=손 씻기|-
+cough|{"place":"plain","view":[169,70,228,152],"people":[{"pose":"cough","look":1,"at":[280,215,1.1]}]}|기침=cough|-|-|-
+applause|{"place":"plain","view":[150,60,260,160],"people":[{"pose":"applaud","look":7,"at":[215,212,1],"mood":"smile"},{"pose":"applaud","look":3,"at":[285,212,1],"mood":"smile"},{"pose":"applaud","look":13,"at":[355,212,1],"mood":"smile"}]}|박수=applause|applause=박수|拍手=박수|掌声=박수 소리
+toast (cheers)|{"place":"izakaya-bar","view":[150,60,260,160],"people":[{"pose":"toast","look":39,"at":[230,212,1.05],"mood":"laugh"},{"pose":"toast","look":4,"at":[330,212,1.05],"facing":"left","mood":"laugh"}]}|건배=cheers|-|かんぱい=건배|-
+hug|{"place":"plain","view":[165,60,230,160],"people":[{"pose":"hug","look":20,"at":[253,212,1.05]},{"pose":"hug","look":2,"facing":"left","at":[307,212,1.05]}]}|-|-|-|拥抱=포옹
+bow|{"place":"plain","view":[169,70,228,152],"people":[{"pose":"bow","look":7,"at":[280,215,1.1]}]}|-|-|おじぎ=절|-
+stretching|{"place":"gym","view":[169,70,228,152],"people":[{"pose":"stretch","look":4,"at":[280,215,1.1]}]}|스트레칭=stretching|-|ストレッチ=스트레칭|-
+concert|{"place":"presentation-stage","view":[110,20,315,210],"people":[{"pose":"sing","look":23,"at":[285,200,1.05]}],"things":[{"id":"spotlight","x":165,"y":190,"s":1},{"id":"speaker","x":385,"y":200,"s":1}]}|콘서트=concert|concert=콘서트|コンサート=콘서트|演唱会=콘서트
+pedestrian|{"place":"crosswalk","view":[150,50,260,178],"people":[{"pose":"walk","look":7,"at":[230,216,1]},{"pose":"walk","look":17,"at":[330,212,1],"facing":"left"}]}|보행자=pedestrian|pedestrian=보행자|-|路人=행인;行人=보행자
+travel|{"place":"plain","view":[172.5,37,216,144],"things":[{"id":"suitcase","x":231,"y":102,"s":0.97},{"id":"airplane","x":330,"y":87,"s":0.31},{"id":"camera","x":231,"y":172,"s":1.65},{"id":"map","x":330,"y":172,"s":1.4}]}|여행=travel|trip=여행|りょこう=여행|-
+medical staff|{"place":"hospital-ward","view":[150,60,240,160],"people":[{"pose":"hold","item":"clipboard","look":9,"at":[230,212,1.05]},{"pose":"stand","look":19,"at":[325,212,1.05]}]}|의료진=medical staff|-|-|-
+peanuts|peanut|-|peanut=땅콩|-|花生=땅콩
+postage stamp|postage-stamp|우표=stamp|stamp=우표|-|邮票=우표
+seagull|seagull|갈매기=seagull|-|-|-
+stew|stew-pot|김치찌개=kimchi stew;된장찌개=soybean paste stew;순두부찌개=soft tofu stew|-|なべ=냄비 요리|-
+postcard|postcard|엽서=postcard|postcard=엽서|-|-
+rubbish|rubbish-bag|쓰레기=trash;쓰레기봉투=garbage bag;음식물 쓰레기=food waste|trash=쓰레기;garbage=쓰레기;litter=쓰레기|ごみ=쓰레기|垃圾=쓰레기
+portable shrine|mikoshi|-|-|神輿=가마|-
+shutter|shutter|셔터=shutter|-|シャッター=셔터|-
+shop curtain|noren|-|-|暖簾=포렴|-
+canned food|food-can|-|-|-|罐=깡통
+beans|beans|-|bean=콩|まめ=콩|-
+nail|nail|못=nail|nail=못|-|-
+Korean pancake|pajeon|해물파전=seafood and green-onion pancake;전=Korean pancake|-|-|-

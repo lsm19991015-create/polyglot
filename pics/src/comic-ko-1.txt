@@ -1,0 +1,378 @@
+# TOPIK1
+@bap-meogeosseoyo|TOPIK1|밥 먹었어요?|Have you eaten?|ご飯、食べましたか|吃饭了吗？
+V {"place":"apartment-front","view":"mid","people":[{"pose":"wave","look":13,"mood":"smile","at":[215,208,1.2],"facing":"right"},{"pose":"stand","look":3,"mood":"surprised","at":[335,208,1.2],"facing":"left"}]}
+B 0|밥 먹었어요?|Bap meogeosseoyo?|Have you eaten?|ご飯、食べましたか。|吃饭了吗？
+B 1|네? 아니요…….|Ne? Aniyo…….|Huh? No…|えっ？いいえ……。|啊？还没……
+V {"place":"school-corridor","view":"mid","people":[{"pose":"think","look":3,"at":[215,208,1.25],"facing":"right"},{"pose":"stand","look":2,"mood":"laugh","at":[335,208,1.25],"facing":"left"}]}
+B 0|옆집 할머니가 매일 물어요. ‘밥 먹었어요?’|Yeopjip halmeoniga maeil mureoyo. ‘Bap meogeosseoyo?’|The lady next door asks me every day: “Have you eaten?”|隣のおばあさんが毎日聞くんです。「ご飯食べた？」って。|隔壁奶奶每天都问我：“吃饭了吗？”
+B 1|그건 인사예요. ‘안녕하세요?’하고 같아요.|Geugeon insayeyo. ‘Annyeonghaseyo?’hago gatayo.|That’s a greeting. It’s the same as “Hello!”|それはあいさつですよ。「こんにちは」と同じです。|那是打招呼，跟“你好”一样。
+V {"place":"apartment-front","view":"mid","people":[{"pose":"stand","look":13,"mood":"smile","at":[215,208,1.2],"facing":"right"},{"pose":"wave","look":3,"mood":"laugh","at":[335,208,1.2],"facing":"left"}]}
+N 다음 날|Daeum nal|The next day|次の日|第二天
+B 0|밥 먹었어요?|Bap meogeosseoyo?|Have you eaten?|ご飯、食べましたか。|吃饭了吗？
+B 1|네! 안녕하세요?|Ne! Annyeonghaseyo?|Yes! Hello!|はい！こんにちは！|吃了！您好！
+V {"place":"apartment-front","view":"mid","people":[{"pose":"give","item":"kimbap","look":13,"mood":"laugh","at":[210,208,1.25],"facing":"right"},{"pose":"cheer","look":3,"mood":"surprised","at":[345,208,1.2],"facing":"left"}]}
+B 0|오늘은 인사가 아니에요. 김밥이 많아요!|Oneureun insaga anieyo. Gimbabi manayo!|Today it’s not a greeting. I have lots of gimbap!|今日はあいさつじゃないの。のり巻きがたくさんあるのよ！|今天不是打招呼。我做了好多紫菜包饭！
+B 1|아! 안 먹었어요!|A! An meogeosseoyo!|Oh! I haven’t eaten!|あっ！食べてません！|啊！我还没吃！
+W 밥|bap|meal; cooked rice|ご飯|饭
+W 먹다|meokda|to eat|食べる|吃
+W 옆집|yeopjip|the house next door|隣の家|隔壁、邻居家
+W 매일|maeil|every day|毎日|每天
+W 인사|insa|greeting|あいさつ|问候、打招呼
+W 많다|manta|to be many, a lot|多い|多
+Q 친구가 말했어요. ‘밥 먹었어요?’는 뭐예요?|인사|음식 이름|숙제|노래|The friend says “그건 인사예요” (That’s a greeting). When you ask an older person, say “식사하셨어요?”|友だちは「그건 인사예요」（それはあいさつです）と言いました。目上の人には「식사하셨어요?」と聞きます。|朋友说“그건 인사예요”（那是打招呼）。问长辈时要说“식사하셨어요?”
+Q 넷째 그림에서 할머니는 왜 물었어요?|김밥을 주고 싶어서|인사만 하고 싶어서|김밥을 사고 싶어서|길을 몰라서|She says “오늘은 인사가 아니에요. 김밥이 많아요!” – this time she really wants to know, because she has food to share.|「오늘은 인사가 아니에요. 김밥이 많아요!」と言っています。今日は本当に、のり巻きを分けたくて聞いたのです。|她说“오늘은 인사가 아니에요. 김밥이 많아요!”这次是真的问，因为想分紫菜包饭给他。
+Q 남자는 오늘 밥을 먹었어요?|아니요, 안 먹었어요.|네, 김밥을 먹었어요.|네, 친구하고 먹었어요.|네, 할머니 집에서 먹었어요.|First he says “네!” only as a greeting. The truth comes in the last panel: “안 먹었어요!”|3コマ目の「네!」はあいさつのつもりでした。本当のことは最後の「안 먹었어요!」です。|第三格的“네!”只是打招呼，最后一句“안 먹었어요!”才是真话。
+
+@uri-goyangi|TOPIK1|우리 고양이|Our cat?|うちの猫？私たちの猫？|我们的猫？
+V {"place":"entrance-genkan","view":"mid","people":[{"pose":"stand","look":16,"mood":"smile","at":[205,205,1.15],"facing":"right"},{"pose":"wave","look":2,"mood":"laugh","at":[330,205,1.15],"facing":"left"}]}
+B 1|어서 와요! 여기가 우리 집이에요.|Eoseo wayo! Yeogiga uri jibieyo.|Come in! This is our home.|いらっしゃい！ここがうちです。|快进来！这就是我们家。
+B 0|수진 씨, 집이 예뻐요!|Sujin ssi, jibi yeppeoyo!|Sujin, your home is lovely!|スジンさん、すてきなおうちですね！|秀珍，你家真漂亮！
+V {"place":"home-living","view":[130,30,300,200],"people":[{"pose":"think","look":16,"at":[180,212,1.1],"facing":"right"},{"pose":"point","look":2,"mood":"smile","at":[285,212,1.1],"facing":"right"}],"things":[{"id":"family-photo","x":388,"y":166,"s":1.25,"air":true}]}
+B 1|우리 엄마, 우리 아빠예요.|Uri eomma, uri appayeyo.|This is our mom and our dad.|うちの母と、うちの父です。|这是我们妈妈，我们爸爸。
+B 0|‘우리’……?|‘Uri’……?|“Our”…?|「私たちの」……？|“我们”……？
+V {"place":"home-living","view":"mid","people":[{"pose":"stand","look":16,"mood":"surprised","at":[210,212,1.1],"facing":"right"},{"pose":"hold","look":2,"mood":"smile","at":[325,212,1.1],"facing":"left","item":"cat"}],"bubble":{"from":0,"icon":"heart","kind":"think"}}
+B 1|그리고 우리 고양이예요.|Geurigo uri goyangiyeyo.|And this is our cat.|それから、うちの猫です。|还有，这是我们的猫。
+B 0|우리 고양이요? 정말요?|Uri goyangiyo? Jeongmallyo?|Our cat? Really?|私たちの猫？本当ですか。|我们的猫？真的吗？
+V {"place":"entrance-genkan","view":"mid","people":[{"pose":"hold","look":16,"mood":"laugh","at":[205,205,1.15],"facing":"left","item":"cat"},{"pose":"point","look":2,"mood":"surprised","at":[335,205,1.15],"facing":"left"}]}
+B 0|안녕히 계세요. 우리 고양이도 같이 가요!|Annyeonghi gyeseyo. Uri goyangido gachi gayo!|Goodbye! Our cat is coming with me!|さようなら。私たちの猫も一緒に帰ります！|再见！我们的猫也跟我一起走！
+B 1|아니요! ‘우리 고양이’는 제 고양이예요!|Aniyo! ‘Uri goyangi’neun je goyangiyeyo!|No! “Our cat” means my cat!|だめ！「ウリ猫」は私の猫です！|不行！“我们的猫”就是我的猫！
+W 우리|uri|we, our; often “my” (home, family)|私たち（の）、うちの|我们（的）；也常指“我的”
+W 집|jip|house, home|家|家
+W 고양이|goyangi|cat|猫|猫
+W 같이|gachi|together|一緒に|一起
+W 제|je|my (polite)|私の（丁寧）|我的（谦称）
+W 안녕히 계세요|annyeonghi gyeseyo|goodbye (to the one who stays)|さようなら（残る人に）|再见（对留下的人说）
+Q 수진 씨의 “우리 집”은 누구 집이에요?|수진 씨 집|손님 집|선생님 집|옆집|Sujin welcomes her guest with “여기가 우리 집이에요”. Koreans say 우리 집 for “my home”.|スジンさんが客を迎えて「여기가 우리 집이에요」と言います。「우리 집」は「うち」のことです。|秀珍迎接客人时说“여기가 우리 집이에요”。韩国人说自己家时用“우리 집”。
+Q 손님은 왜 고양이하고 같이 가요?|두 사람의 고양이라고 생각해서|고양이가 아파서|수진 씨가 고양이를 줘서|고양이가 배고파서|She took “우리 고양이” literally: “the cat of both of us” – so why not take it home?|「우리 고양이」を文字どおり「私たち二人の猫」だと思ったからです。|她把“우리 고양이”按字面理解成“我们俩的猫”了。
+Q 수진 씨의 “우리 고양이”는 무슨 뜻이에요?|제 고양이|옆집 고양이|예쁜 고양이|작은 고양이|Sujin explains: “‘우리 고양이’는 제 고양이예요!” 우리 is a warm way to say “my” for family, home and pets.|「‘우리 고양이’는 제 고양이예요!」と説明しています。家族・家・ペットには「私の」の代わりに「우리」をよく使います。|秀珍说“‘우리 고양이’는 제 고양이예요!”。说家人、家、宠物时，常用“우리”表示“我的”，听起来更亲切。
+
+@bel-nureuji-maseyo|TOPIK1|벨을 누르지 마세요|Please don’t ring the bell|ベルを押さないでください|请不要按门铃
+V {"place":"home-living","time":"night","view":[140,30,300,200],"people":[{"pose":"phone","look":1,"mood":"smile","at":[215,212,1.1],"facing":"right"},{"pose":"lie","look":24,"at":[355,166,1.35],"facing":"left","air":true}],"bubble":{"from":1,"icon":"sleep-zzz"}}
+B 0|치킨 한 마리 주세요.|Chikin han mari juseyo.|One fried chicken, please.|フライドチキンを一つお願いします。|请给我一只炸鸡。
+B 0|아기가 자요. 벨을 누르지 마세요.|Agiga jayo. Bereul nureuji maseyo.|The baby is sleeping. Please don’t ring the bell.|赤ちゃんが寝ています。ベルを押さないでください。|宝宝在睡觉，请不要按门铃。
+V {"place":"apartment-front","time":"night","view":"mid","people":[{"pose":"carry","item":"box","look":29,"mood":"worried","at":[270,208,1.3],"facing":"right"}]}
+B 0|조용히, 조용히…….|Joyonghi, joyonghi…….|Quietly, quietly…|静かに、静かに……。|轻一点，轻一点……
+V {"place":"entrance-genkan","time":"night","view":"mid","people":[{"pose":"give","look":29,"mood":"smile","at":[205,205,1.15],"facing":"right","item":"box"},{"pose":"stand","look":1,"mood":"smile","at":[335,205,1.15],"facing":"left"}]}
+B 0|(작은 소리로) 맛있게 드세요.|(Jageun soriro) Masitge deuseyo.|(softly) Enjoy your meal.|（小さな声で）おいしく召し上がってください。|（小声）请慢用。
+B 1|(작은 소리로) 감사합니다.|(Jageun soriro) Gamsahamnida.|(softly) Thank you.|（小さな声で）ありがとうございます。|（小声）谢谢。
+V {"place":"home-living","time":"night","view":[140,30,300,200],"people":[{"pose":"lift","look":1,"mood":"laugh","at":[215,214,1.1],"facing":"right","item":"chicken-leg"},{"pose":"sit","look":24,"mood":"cry","at":[350,172,1.5],"facing":"left","chair":"none","air":true}]}
+B 0|와! 치킨이다!|Wa! Chikinida!|Yay! Chicken!|わーい！チキンだ！|哇！炸鸡来啦！
+B 1|으앙!|Euang!|Waaah!|おぎゃあ！|哇——！
+W 치킨|chikin|fried chicken|フライドチキン|炸鸡
+W 한 마리|han mari|one (animal, whole chicken)|一匹、一羽|一只
+W 아기|agi|baby|赤ちゃん|宝宝、婴儿
+W 벨을 누르다|bereul nureuda|to ring the bell|ベルを押す|按门铃
+W 조용히|joyonghi|quietly|静かに|安静地
+W 맛있게 드세요|masitge deuseyo|enjoy your meal|おいしく召し上がれ|请慢用
+Q 왜 벨을 누르면 안 돼요?|아기가 자서|벨이 없어서|집에 사람이 없어서|문이 열려 있어서|The father asks: “아기가 자요. 벨을 누르지 마세요.”|父親が「아기가 자요. 벨을 누르지 마세요.」と頼みました。|爸爸说了：“아기가 자요. 벨을 누르지 마세요.”
+Q 배달하는 사람은 어떻게 말했어요?|작은 소리로|큰 소리로|전화로|영어로|He speaks “작은 소리로” (in a low voice), because of the baby.|赤ちゃんのために「작은 소리로」（小さな声で）話しました。|为了宝宝，他“작은 소리로”（小声地）说话。
+Q 아기는 왜 울어요?|아빠 소리가 커서|벨 소리가 커서|치킨이 매워서|배달하는 사람이 가서|Everyone was so quiet – and then the father himself shouts “와! 치킨이다!”|みんな静かにしていたのに、最後にお父さんが自分で「와! 치킨이다!」と叫びました。|大家都那么安静，最后却是爸爸自己大喊“와! 치킨이다!”
+
+@eoneu-bae|TOPIK1|어느 배요?|Which “bae”?|どっちの「ペ」？|哪个“배”？
+V {"place":"dining-room","view":"mid","people":[{"pose":"sit","look":17,"mood":"worried","at":[190,210,1.15],"facing":"right"},{"pose":"sit-eat","look":15,"at":[370,210,1.15],"facing":"left"},{"pose":"stand","look":41,"mood":"smile","at":[280,190,1.1],"facing":"left","back":true}],"things":[{"id":"table","x":280,"y":214,"s":1.3,"front":true},{"id":"rice-bowl","x":245,"y":160,"s":0.8,"front":true,"air":true},{"id":"kimchi","x":310,"y":160,"s":0.8,"front":true,"air":true}]}
+B 2|더 먹어요!|Deo meogeoyo!|Have some more!|もっと食べて！|再吃一点！
+B 0|아, 제 배가…….|A, je baega…….|Oh, my stomach is…|あの、私のおなかが……。|啊，我的肚子……
+V {"place":"dining-room","view":"mid","people":[{"pose":"sit","look":17,"mood":"surprised","at":[190,210,1.15],"facing":"right"},{"pose":"sit-eat","look":15,"at":[370,210,1.15],"facing":"left"},{"pose":"stand","look":41,"mood":"laugh","at":[280,190,1.1],"facing":"left","back":true}],"things":[{"id":"table","x":280,"y":214,"s":1.3,"front":true},{"id":"rice-bowl","x":245,"y":160,"s":0.8,"front":true,"air":true},{"id":"kimchi","x":310,"y":160,"s":0.8,"front":true,"air":true}],"bubble":{"from":2,"icon":"pear"}}
+B 2|배? 네, 배도 있어요!|Bae? Ne, baedo isseoyo!|Pear? Yes, we have pears, too!|ペ（梨）？ええ、梨もありますよ！|배（梨）？有，梨也有！
+B 0|네?|Ne?|Pardon?|えっ？|啊？
+V {"place":"dining-room","view":"mid","people":[{"pose":"sit","look":17,"mood":"tired","at":[190,210,1.15],"facing":"right"},{"pose":"sit","look":15,"mood":"laugh","at":[370,210,1.15],"facing":"left"},{"pose":"stand","look":41,"mood":"smile","at":[280,190,1.1],"facing":"left","back":true}],"things":[{"id":"table","x":280,"y":214,"s":1.3,"front":true},{"id":"pear","x":240,"y":160,"s":0.8,"front":true,"air":true},{"id":"pear","x":280,"y":160,"s":0.8,"front":true,"air":true},{"id":"pear","x":320,"y":160,"s":0.8,"front":true,"air":true}]}
+B 2|이 배가 아주 달아요. 많이 먹어요!|I baega aju darayo. Mani meogeoyo!|These pears are very sweet. Eat a lot!|この梨、とても甘いですよ。たくさん食べて！|这梨特别甜，多吃点！
+B 0|저는 배가 부른데…….|Jeoneun baega bureunde…….|But I’m full…|私、おなかがいっぱいなんですが……。|可是我肚子饱了……
+V {"place":"home-living","view":"mid","people":[{"pose":"give","look":17,"mood":"laugh","at":[215,208,1.2],"facing":"right","item":"pear"},{"pose":"stand","look":15,"mood":"smile","at":[345,208,1.2],"facing":"left"}]}
+B 1|배 어때요?|Bae eottaeyo?|How’s the bae?|ペはどう？|배怎么样？
+B 0|어느 배요? 이 배는 맛있고, 제 배는 불러요!|Eoneu baeyo? I baeneun masitgo, je baeneun bulleoyo!|Which one? This pear is delicious, and my belly is full!|どっちのペ？この梨はおいしいし、私のおなかはいっぱいです！|哪个배？这个梨很好吃，我的肚子很饱！
+W 배|bae|belly; pear (also: ship)|おなか；梨（船の意味も）|肚子；梨（也指船）
+W 배가 부르다|baega bureuda|to be full|おなかがいっぱいだ|吃饱了
+W 더|deo|more|もっと|再、更
+W 달다|dalda|to be sweet|甘い|甜
+W 어느|eoneu|which|どの|哪个
+W 맛있다|masitda|to be delicious|おいしい|好吃
+Q 남자는 처음에 무슨 말을 하고 싶었어요?|배가 불러요.|배가 고파요.|배를 주세요.|배가 아파요.|He only got as far as “제 배가…….” In panel 3 he finishes the thought: “저는 배가 부른데…….”|最初は「제 배가…….」までしか言えませんでした。3コマ目で「저는 배가 부른데…….」と言っています。|一开始只说了“제 배가…….”，第三格才说完：“저는 배가 부른데…….”
+Q 어머니는 무엇을 줬어요?|과일|밥|물|약|She heard 배 as the fruit: “배도 있어요!”|お母さんは「배」を果物の梨だと思い、「배도 있어요!」と言いました。|妈妈以为他说的“배”是梨，所以说“배도 있어요!”
+Q “제 배는 불러요.” 여기에서 ‘배’는 뭐예요?|몸의 배|먹는 배|바다의 배|그림의 배|불러요 (부르다) goes with the belly: 배가 부르다 = to be full. The pear is 맛있어요.|「불러요(부르다)」と一緒に使うのは体の「배」です。果物の「배」は「맛있어요」。|和“불러요(부르다)”搭配的是肚子；水果“배”要说“맛있어요”。
+
+# TOPIK2
+@siwonhada|TOPIK2|아, 시원하다!|Ah, so refreshing!|ああ、シウォナダ！|啊，真“시원하다”！
+V {"place":"city-street","weather":"heat","view":"mid","people":[{"pose":"walk","look":5,"mood":"tired","at":[215,208,1.25],"facing":"right"},{"pose":"point","look":39,"mood":"smile","at":[335,208,1.25],"facing":"right"}]}
+B 0|너무 더워요. 시원한 거 먹고 싶어요.|Neomu deowoyo. Siwonhan geo meokgo sipeoyo.|It’s so hot. I want something cool to eat.|暑すぎます。冷たいものが食べたいです。|太热了，想吃点凉快的。
+B 1|시원한 거요? 좋은 식당을 알아요!|Siwonhan geoyo? Joeun sikdangeul arayo!|Something “siwonhan”? I know just the place!|「シウォナン」ものですか。いい店を知ってますよ！|“시원한”的？我知道一家好店！
+V {"place":"restaurant","view":"mid","people":[{"pose":"sit","look":5,"mood":"surprised","at":[190,210,1.15],"facing":"right"},{"pose":"sit","look":39,"mood":"smile","at":[370,210,1.15],"facing":"left"}],"things":[{"id":"table","x":280,"y":214,"s":1.3,"front":true},{"id":"soup","x":250,"y":160,"s":1,"front":true,"air":true},{"id":"soup","x":310,"y":160,"s":1,"front":true,"air":true}]}
+B 0|어, 이거 뜨거운데요?|Eo, igeo tteugeoundeyo?|Um, this is boiling hot…|あれ、これ熱いですけど。|咦，这个很烫啊？
+B 1|네, 콩나물국이에요. 드셔 보세요.|Ne, kongnamulgugieyo. Deusyeo boseyo.|Yes, it’s bean sprout soup. Try it.|ええ、豆もやしのスープです。食べてみてください。|对，是豆芽汤。您尝尝。
+V {"place":"restaurant","view":"mid","people":[{"pose":"sit","look":5,"mood":"worried","at":[190,210,1.15],"facing":"right"},{"pose":"sit-eat","look":39,"mood":"laugh","at":[370,210,1.15],"facing":"left"}],"things":[{"id":"table","x":280,"y":214,"s":1.3,"front":true},{"id":"soup","x":250,"y":160,"s":1,"front":true,"air":true},{"id":"soup","x":310,"y":160,"s":1,"front":true,"air":true}],"bubble":{"from":0,"icon":"ice","kind":"think"}}
+B 1|아, 시원하다!|A, siwonhada!|Ah, that hits the spot!|ああ、しみるなあ！|啊，真舒服！
+B 0|이게 시원해요? 땀이 나는데요?|Ige siwonhaeyo? Ttami naneundeyo?|You call this cool? You’re sweating!|これが冷たい？汗が出てますよ。|这叫凉快？您都出汗了！
+V {"place":"restaurant","view":"mid","people":[{"pose":"sit-eat","look":5,"mood":"laugh","at":[190,210,1.15],"facing":"right"},{"pose":"sit","look":39,"mood":"surprised","at":[370,210,1.15],"facing":"left"}],"things":[{"id":"table","x":280,"y":214,"s":1.3,"front":true},{"id":"bowl-empty","x":250,"y":160,"s":1,"front":true,"air":true},{"id":"soup","x":310,"y":160,"s":1,"front":true,"air":true}],"bubble":{"from":0,"icon":"air-conditioner"}}
+B 0|아, 정말 시원하네요!|A, jeongmal siwonhaneyo!|Ah, it really does hit the spot!|ああ、本当にしみますね！|啊，真的好舒服！
+B 0|그런데 에어컨 좀 켜 주세요. 너무 더워요!|Geureonde eeokeon jom kyeo juseyo. Neomu deowoyo!|But please turn on the air conditioner. I’m so hot!|でも、エアコンをつけてください。暑すぎます！|不过，请开一下空调，太热了！
+W 시원하다|siwonhada|cool; also soothing, hitting the spot|涼しい、冷たい；すっきりする|凉快；也指（喝热汤后）舒服、痛快
+W 덥다|deopda|to be hot (weather, body)|暑い|热（天气、身体）
+W 뜨겁다|tteugeopda|to be hot (to touch)|熱い|烫
+W 콩나물국|kongnamulguk|bean sprout soup|豆もやしのスープ|豆芽汤
+W 땀이 나다|ttami nada|to sweat|汗が出る|出汗
+W 켜다|kyeoda|to turn on|つける（電源）|打开（电器）
+Q 수염이 있는 남자는 처음에 무엇을 먹고 싶었어요?|차가운 음식|뜨거운 국|매운 음식|콩나물|The weather is hot and he says “시원한 거 먹고 싶어요” – he means something cold.|暑いので「시원한 거 먹고 싶어요」、つまり冷たいものが食べたかったのです。|天气热，他说“시원한 거 먹고 싶어요”，意思是想吃冰凉的东西。
+Q 동료는 뜨거운 국을 먹고 “시원하다”고 했어요. 무슨 뜻이에요?|먹으니까 속이 풀리고 기분이 좋다|국이 얼음처럼 차갑다|국이 너무 맵다|식당 안이 춥다|With hot soup (or a hot bath) 시원하다 means the good feeling inside: soothing, relieving.|熱いスープやお風呂の「시원하다」は、体がすっきりして気持ちいいという意味です。|喝热汤或泡热水澡时说“시원하다”，指身体舒坦、痛快。
+Q 마지막에 남자는 왜 에어컨을 켜 달라고 했어요?|국을 먹고 몸이 더워져서|국이 너무 차가워서|동료가 부탁해서|식당에서 나가고 싶어서|He now understands 시원하다 – but the soup was hot all the same: “너무 더워요!”|「시원하다」の意味は分かりましたが、スープはやはり熱かったので「너무 더워요!」と言っています。|他明白了“시원하다”的意思，可汤毕竟是烫的，所以说“너무 더워요!”
+
+@an-janda|TOPIK2|안 잔다|I’m not asleep|寝てないぞ|我没睡
+V {"place":"home-living","view":[118,5,337,225],"people":[{"pose":"whisper","look":20,"at":[205,216,1.05],"facing":"right"},{"pose":"stand","look":4,"mood":"smile","at":[290,216,1.05],"facing":"left"},{"pose":"sit","look":14,"mood":"tired","at":[380,190,0.92],"facing":"left","chair":"none","back":true}],"bubble":{"from":2,"icon":"sleep-zzz"}}
+B 0|할아버지가 자요?|Harabeojiga jayo?|Is Grandpa sleeping?|おじいさん、寝てる？|爷爷在睡觉吗？
+B 1|할아버지께는 ‘주무세요’라고 해요.|Harabeojikkeneun ‘jumuseyo’rago haeyo.|For Grandpa we say “jumuseyo”.|おじいさんには「お休みです」と言いますよ。|对爷爷要说“주무세요”（敬语）。
+V {"place":"home-living","view":[165,45,277,185],"people":[{"pose":"point","look":20,"mood":"smile","at":[205,212,1.1],"facing":"right"},{"pose":"stand","look":4,"mood":"laugh","at":[345,212,1.1],"facing":"left"}],"things":[{"id":"dog-lying","x":275,"y":218,"s":1,"front":true}]}
+B 0|그럼 강아지도 주무세요?|Geureom gangajido jumuseyo?|So is the dog “jumuseyo”, too?|じゃあ、犬も「お休み」ですか。|那小狗也“주무세요”吗？
+B 1|하하, 아니요. 강아지는 그냥 자요.|Haha, aniyo. Gangajineun geunyang jayo.|Haha, no. The dog just sleeps.|ハハ、いいえ。犬はただ「寝てる」です。|哈哈，不是。小狗就说“자요”。
+V {"place":"home-living","view":[118,5,337,225],"people":[{"pose":"point","look":4,"mood":"smile","at":[268,216,1.05],"facing":"left"},{"pose":"sit","look":14,"mood":"tired","at":[380,190,0.92],"facing":"left","chair":"none","back":true}],"things":[{"id":"tv","x":180,"y":216,"s":1.15}],"bubble":{"from":1,"icon":"sleep-zzz"}}
+B 1|할아버지가 주무시니까 텔레비전을 끌게요.|Harabeojiga jumusinikka tellebijeoneul kkeulgeyo.|Grandpa is sleeping, so I’ll turn off the TV.|おじいさんがお休みだから、テレビを消しますね。|爷爷睡着了，我把电视关了吧。
+V {"place":"home-living","view":[120,25,307,205],"people":[{"pose":"look-back","look":4,"mood":"surprised","at":[268,216,1.05],"facing":"left"},{"pose":"sit","look":14,"mood":"tired","at":[380,190,0.92],"facing":"left","chair":"none","back":true}],"things":[{"id":"tv","x":180,"y":216,"s":1.15}]}
+B 1|끄지 마라. 안 잔다. 보고 있다.|Kkeuji mara. An janda. Bogo itda.|Leave it on. I’m not asleep. I’m watching.|消すな。寝てない。見てるんだ。|别关。我没睡，在看呢。
+B 0|눈을 감고요?|Nuneul gamgoyo?|With your eyes closed?|目をつぶって？|闭着眼睛看？
+W 주무시다|jumusida|to sleep (honorific)|お休みになる（「寝る」の尊敬語）|睡觉（敬语）
+W 자다|jada|to sleep|寝る|睡
+W 그냥|geunyang|just, simply|ただ、そのまま|就、只是
+W 끄다|kkeuda|to turn off|消す（電源）|关（电器）
+W 눈을 감다|nuneul gamda|to close one’s eyes|目を閉じる|闭眼
+W -지 마라|-ji mara|don’t … (to someone younger)|〜するな（目下に）|别……（对晚辈）
+Q 할아버지가 자고 있어요. 어떻게 말해요?|할아버지가 주무세요.|할아버지가 자요.|할아버지가 잔다.|할아버지가 그냥 자요.|The friend explains: “할아버지께는 ‘주무세요’라고 해요.” 주무시다 is the respectful word for 자다.|友だちが「할아버지께는 ‘주무세요’라고 해요.」と教えています。「주무시다」は「자다」の尊敬語です。|朋友说“할아버지께는 ‘주무세요’라고 해요.”，“주무시다”是“자다”的敬语。
+Q 친구는 왜 텔레비전을 끄려고 했어요?|할아버지가 주무시는 것 같아서|텔레비전이 고장 나서|할아버지가 부탁해서|강아지가 시끄러워서|“할아버지가 주무시니까 텔레비전을 끌게요.” -(으)니까 gives the reason.|「할아버지가 주무시니까 텔레비전을 끌게요.」「-(으)니까」が理由です。|“할아버지가 주무시니까 텔레비전을 끌게요.”，“-(으)니까”表示原因。
+Q 친구는 왜 “눈을 감고요?”라고 물었어요?|눈을 감으면 텔레비전을 볼 수 없어서|할아버지 눈이 아파서|친구도 자고 싶어서|방이 너무 어두워서|Grandpa insists “안 잔다. 보고 있다.” – but his eyes were shut.|おじいさんは「안 잔다. 보고 있다.」と言い張りますが、目は閉じていました。|爷爷坚持说“안 잔다. 보고 있다.”，可他的眼睛是闭着的。
+
+@sajangnim|TOPIK2|사장님!|Boss!|社長！|老板！
+V {"place":"city-street","view":"mid","people":[{"pose":"think","look":3,"at":[215,208,1.25],"facing":"right"},{"pose":"wave","look":2,"mood":"smile","at":[340,208,1.25],"facing":"left"}]}
+B 0|가게 주인을 어떻게 불러요?|Gage juineul eotteoke bulleoyo?|How do I call a shop owner?|お店の主人は何と呼びますか。|店主该怎么称呼？
+B 1|‘사장님!’ 하고 부르면 돼요.|‘Sajangnim!’ hago bureumyeon dwaeyo.|Just call out “Sajangnim!” (boss).|「サジャンニム（社長さん）！」と呼べばいいですよ。|叫一声“사장님（老板）！”就行。
+V {"place":"fruit-shop","view":[190,30,300,200],"people":[{"pose":"point","look":3,"mood":"smile","at":[255,212,1.15],"facing":"right"},{"pose":"stand","look":8,"mood":"laugh","facing":"left"}]}
+B 0|사장님, 사과 얼마예요?|Sajangnim, sagwa eolmayeyo?|Boss, how much are the apples?|社長さん、りんごはいくらですか。|老板，苹果多少钱？
+B 1|다섯 개에 만 원이에요, 사장님!|Daseot gaee man wonieyo, sajangnim!|Five for 10,000 won, boss!|5個で1万ウォンですよ、社長さん！|五个一万韩元，老板！
+V {"place":"fruit-shop","view":[190,30,300,200],"people":[{"pose":"stand","look":3,"mood":"surprised","at":[265,212,1.15],"facing":"right"},{"pose":"stand","look":8,"mood":"laugh","facing":"left"}]}
+B 0|네? 저는 학생인데요.|Ne? Jeoneun haksaengindeyo.|Me? I’m a student.|えっ？私は学生ですけど。|啊？我是学生啊。
+B 1|하하, 시장에서는 손님도 사장님이에요.|Haha, sijangeseoneun sonnimdo sajangnimieyo.|Haha, at the market customers are bosses, too.|ハハ、市場ではお客さんも社長さんですよ。|哈哈，在市场里，客人也是老板。
+V {"place":"market-street","view":[85,30,300,200],"people":[{"pose":"hold","look":8,"mood":"worried","at":[345,212,1],"facing":"left","item":"wallet"},{"pose":"look-back","look":3,"mood":"surprised","at":[252,212,1],"facing":"left"},{"pose":"look-back","look":14,"mood":"surprised","at":[187,212,1],"facing":"left"},{"pose":"look-back","look":6,"mood":"surprised","at":[125,212,1],"facing":"left"}]}
+B 0|사장님! 지갑 놓고 가셨어요!|Sajangnim! Jigap noko gasyeosseoyo!|Boss! You left your wallet!|社長さん！お財布、お忘れですよ！|老板！您的钱包落下了！
+B 1|네?|Ne?|Yes?|はい？|啊？
+B 2|저요?|Jeoyo?|Me?|私？|我吗？
+W 사장님|sajangnim|boss, owner; polite call for owners and customers|社長（さん）；店主や客への呼びかけ|老板；也用来称呼店主和客人
+W 주인|juin|owner|主人、持ち主|主人、店主
+W 부르다|bureuda|to call|呼ぶ|叫、称呼
+W 얼마예요?|eolmayeyo?|how much is it?|いくらですか|多少钱？
+W 손님|sonnim|customer, guest|お客さん|客人
+W 놓고 가다|noko gada|to leave behind|置き忘れて行く|落下、忘了带走
+Q 사과 다섯 개는 얼마예요?|만 원|오천 원|오만 원|천 원|The owner says “다섯 개에 만 원이에요”.|店主が「다섯 개에 만 원이에요」と言っています。|店主说“다섯 개에 만 원이에요”。
+Q 가게 주인은 왜 학생을 ‘사장님’이라고 불렀어요?|손님을 친절하게 부르는 말이라서|학생이 회사 사장이라서|학생이 가게 주인이라서|학생의 이름을 알아서|“시장에서는 손님도 사장님이에요.” It is a friendly, polite way to call a customer.|「시장에서는 손님도 사장님이에요.」お客への親しみをこめた丁寧な呼び方です。|“시장에서는 손님도 사장님이에요.”这是对客人亲切、客气的叫法。
+Q 마지막에 왜 여러 사람이 돌아봤어요?|모두 자기를 부른다고 생각해서|모두 같은 회사 사람이라서|모두 사과를 사고 싶어서|모두 그 주인의 친구라서|“사장님!” can be anyone here – even the student answers “네?” now.|ここでは誰でも「사장님」なので、みんなが自分のことだと思いました。学生までもう「네?」と答えています。|在这里谁都可以是“사장님”，所以大家都以为在叫自己，连学生也回答“네?”了。
+
+@naeryeoyo|TOPIK2|내려요? 내려요!|Get off? Get off!|降りる？降りる！|下车？下车！
+V {"place":"bus-inside","view":"mid","people":[{"pose":"whisper","look":38,"mood":"shy","at":[215,212,1.15],"facing":"right"},{"pose":"sit","look":13,"mood":"smile","at":[320,205,1.15],"facing":"left","chair":"none"}]}
+B 0|(작은 소리로) 시청…… 여기에서 내려요?|(Jageun soriro) Sicheong…… yeogieseo naeryeoyo?|(softly) City Hall… do I get off here?|（小さな声で）市役所……ここで降りますか。|（小声）市政厅……是在这里下车吗？
+B 1|응? 내려요?|Eung? Naeryeoyo?|Hm? Getting off?|うん？降りるの？|嗯？要下车？
+V {"place":"bus-inside","view":"mid","people":[{"pose":"stand","look":38,"mood":"surprised","at":[215,212,1.15],"facing":"right"},{"pose":"point","look":13,"mood":"surprised","at":[320,208,1.15],"facing":"right"}]}
+B 1|기사님! 이 학생 내려요!|Gisanim! I haksaeng naeryeoyo!|Driver! This student is getting off!|運転手さん！この学生さん、降りますよ！|司机！这个学生要下车！
+B 0|아, 저는…….|A, jeoneun…….|Oh, I just…|あ、私は……。|啊，我是……
+V {"place":"bus-inside","view":[110,30,300,200],"people":[{"pose":"stand","look":38,"mood":"worried","at":[258,214,1.1],"facing":"right"},{"pose":"wave","look":6,"mood":"surprised","at":[165,210,1.1],"facing":"right"},{"pose":"wave","look":23,"mood":"surprised","at":[352,210,1.1],"facing":"left"}]}
+B 1|문 좀 열어 주세요!|Mun jom yeoreo juseyo!|Open the door, please!|ドアを開けてください！|请开一下门！
+B 2|잠깐만요! 아직 안 내렸어요!|Jamkkanmanyo! Ajik an naeryeosseoyo!|Wait! She hasn’t got off yet!|待って！まだ降りてません！|等一下！她还没下呢！
+V {"place":"bus-stop","view":[90,30,300,200],"people":[{"pose":"stand","look":38,"mood":"tired","at":[335,212,1.15],"facing":"left"}],"things":[{"id":"bus","x":165,"y":205,"s":0.8,"flip":true}]}
+B 0|‘내려요!’가 아니고 ‘내려요?’였는데…….|‘Naeryeoyo!’ga anigo ‘Naeryeoyo?’yeonneunde…….|It wasn’t “Getting off!” It was “Getting off?”…|「降ります！」じゃなくて「降りますか？」だったのに……。|不是“下车！”，是“下车吗？”啊……
+W 내리다|naerida|to get off|降りる|下车
+W 기사님|gisanim|driver (polite)|運転手さん|司机师傅
+W 시청|sicheong|city hall|市役所|市政厅
+W 열다|yeolda|to open|開ける|打开
+W 잠깐만요|jamkkanmanyo|just a moment|ちょっと待ってください|等一下
+W 아직|ajik|(not) yet, still|まだ|还（没）
+Q 학생은 할머니에게 무엇을 묻고 싶었어요?|여기가 시청 정류장이에요?|할머니도 시청에 가요?|버스가 언제 와요?|이 자리에 앉아도 돼요?|She asks softly: “시청…… 여기에서 내려요?” – is this the stop for City Hall?|「시청…… 여기에서 내려요?」、つまり市役所で降りるのはここかと聞きたかったのです。|她小声问“시청…… 여기에서 내려요?”，想知道去市政厅是不是在这站下。
+Q 할머니는 왜 기사님을 불렀어요?|학생이 내린다고 생각해서|할머니가 내리고 싶어서|버스가 너무 빨라서|학생이 아파서|Grandma heard “내려요!” (I’m getting off) and kindly helped: “이 학생 내려요!”|おばあさんは「내려요!」（降ります）と聞いて、親切に「이 학생 내려요!」と言ってくれました。|奶奶听成了“내려요!”（我要下车），就好心帮忙喊“이 학생 내려요!”
+Q 학생의 마지막 말은 무슨 뜻이에요?|묻는 말이었어요. 내리고 싶지 않았어요.|여기가 시청이에요. 잘 내렸어요.|버스를 타고 싶지 않았어요.|할머니하고 같이 내리고 싶었어요.|내려요 is the same word in a question and in a statement. Only the voice – up or down – makes the difference.|「내려요」は質問でも普通の文でも同じ形です。語尾を上げるか下げるかだけで意味が変わります。|“내려요”在问句和陈述句里形式一样，只靠句尾语调上扬还是下降来区分。
+
+# TOPIK3
+@eonje-hanbeon|TOPIK3|언제 한번 밥 먹어요|Let’s have a meal sometime|今度ご飯でも|改天一起吃饭
+V {"place":"city-street","view":"mid","people":[{"pose":"wave","look":7,"mood":"laugh","at":[210,208,1.25],"facing":"right"},{"pose":"stand","look":4,"mood":"smile","at":[340,208,1.25],"facing":"left"}]}
+B 0|진짜 오랜만이에요! 언제 한번 밥 먹어요.|Jinjja oraenmanieyo! Eonje hanbeon bap meogeoyo.|It’s been ages! Let’s have a meal sometime.|本当に久しぶり！今度ご飯でも食べましょう。|真是好久不见！改天一起吃个饭吧。
+B 1|좋아요! 언제요?|Joayo! Eonjeyo?|Great! When?|いいですね！いつですか。|好啊！什么时候？
+V {"place":"city-street","view":"mid","people":[{"pose":"stand","look":7,"mood":"worried","at":[210,212,1.1],"facing":"right"},{"pose":"hold","look":4,"mood":"smile","at":[325,212,1.1],"facing":"left","item":"smartphone"}],"bubble":{"from":1,"icon":"calendar"}}
+B 0|네? 아…… 조만간요.|Ne? A…… jomanganyo.|Huh? Oh… one of these days.|えっ？ああ……近いうちに。|啊？呃……过几天吧。
+B 1|조만간이면 화요일이에요, 수요일이에요?|Jomanganimyeon hwayoirieyo, suyoirieyo?|“One of these days” – is that Tuesday or Wednesday?|近いうちって、火曜日ですか、水曜日ですか。|“过几天”是星期二还是星期三？
+V {"place":"city-street","view":"mid","people":[{"pose":"sorry","look":7,"mood":"shy","at":[215,208,1.25],"facing":"right"},{"pose":"stand","look":4,"mood":"shy","at":[340,208,1.25],"facing":"left"}]}
+B 0|사실은 그냥 인사로 한 말이었는데…….|Sasireun geunyang insaro han marieonneunde…….|Actually, I only said it as a greeting…|実は、あいさつのつもりで言ったんですが……。|其实我只是客气一下……
+B 1|아, 약속인 줄 알았어요. 저 지금 시간 있는데…….|A, yaksogin jul arasseoyo. Jeo jigeum sigan inneunde…….|Oh, I thought we were making plans. I’m free right now, actually…|あ、約束だと思いました。私、今なら時間があるんですけど……。|啊，我还以为是约好了。其实我现在就有空……
+V {"place":"restaurant","view":"mid","people":[{"pose":"sit","look":7,"mood":"laugh","at":[190,210,1.15],"facing":"right"},{"pose":"sit","look":4,"mood":"laugh","at":[370,210,1.15],"facing":"left"}],"things":[{"id":"table","x":280,"y":214,"s":1.3,"front":true},{"id":"bibimbap","x":250,"y":160,"s":1,"front":true,"air":true},{"id":"bibimbap","x":310,"y":160,"s":1,"front":true,"air":true}]}
+B 0|이렇게 먹으니까 정말 좋네요. 언제 또 봐요!|Ireoke meogeunikka jeongmal jonneyo. Eonje tto bwayo!|It’s so nice to eat like this. Let’s meet again sometime!|こうして食べると本当にいいですね。いつかまた会いましょう！|这样一起吃饭真好。改天再见面吧！
+B 1|그건 인사예요, 약속이에요?|Geugeon insayeyo, yaksogieyo?|Is that a greeting or a plan?|それはあいさつですか、約束ですか。|这是客气话，还是约定？
+B 0|약속이에요. 화요일!|Yaksogieyo. Hwayoil!|A plan. Tuesday!|約束です。火曜日！|约定。星期二！
+W 오랜만이다|oraenmanida|it’s been a long time|久しぶりだ|好久不见
+W 언제 한번|eonje hanbeon|sometime (no fixed date)|いつか一度、今度|改天、什么时候
+W 조만간|jomangan|sooner or later, one of these days|近いうちに|早晚、过几天
+W 사실은|sasireun|actually, to tell the truth|実は|其实
+W 약속|yaksok|appointment, promise|約束|约定、约会
+W -(으)ㄴ/는 줄 알다|-(eu)n/neun jul alda|to think (wrongly) that …|〜だと思う（思い違い）|以为……
+Q 정장을 입은 여자가 처음에 한 말은 어떤 말이었어요?|반가워서 인사로 한 말|오늘 밥을 사겠다는 약속|배가 고프다는 말|식당을 소개해 달라는 부탁|She admits: “그냥 인사로 한 말이었는데…….” 언제 한번 without a date is often a warm goodbye, not an invitation.|「그냥 인사로 한 말이었는데…….」と打ち明けています。日にちのない「언제 한번」は、好意を伝えるあいさつであることが多いです。|她承认“그냥 인사로 한 말이었는데…….”。没有具体日期的“언제 한번”多半是表示好意的客气话。
+Q 머리를 묶은 여자는 왜 화요일인지 수요일인지 물었어요?|정말로 약속을 정하고 싶어서|요일을 잊어버려서|수요일에는 바빠서|상대방의 말을 믿지 않아서|“약속인 줄 알았어요.” She took the words as a real invitation.|「약속인 줄 알았어요.」本当の誘いだと思っていました。|“약속인 줄 알았어요.”她当成真的邀请了。
+Q 마지막에 “화요일!”이라고 한 것은 무슨 뜻이에요?|이번에는 진짜로 만나자는 뜻|오늘이 화요일이라는 뜻|화요일에는 만날 수 없다는 뜻|이번에도 그냥 인사라는 뜻|A fixed day turns a greeting into a plan: “약속이에요. 화요일!”|日にちが決まれば、あいさつが約束になります。「약속이에요. 화요일!」|定下日子，客气话就成了约定：“약속이에요. 화요일!”
+
+@bin-tong|TOPIK3|빈 통은 돌아오지 않는다|The box never comes back empty|空では返せない|从不空着回来的盒子
+V {"place":"plain","view":"mid","things":[{"id":"door-open","x":340,"y":212,"s":1.15}],"people":[{"pose":"give","look":41,"mood":"smile","at":[210,212,1.1],"facing":"right","item":"lunchbox"},{"pose":"stand","look":3,"mood":"laugh","at":[335,212,1.1],"facing":"left"}],"bubble":{"from":0,"icon":"kimchi"}}
+B 0|김치를 좀 많이 담갔어요. 맛 좀 보세요.|Gimchireul jom mani damgasseoyo. Mat jom boseyo.|I made a bit too much kimchi. Please try some.|キムチをちょっと多めに漬けたんです。味見してみて。|泡菜腌得有点多，您尝尝。
+B 1|감사합니다! 통은 씻어서 돌려드릴게요.|Gamsahamnida! Tongeun ssiseoseo dollyeodeurilgeyo.|Thank you! I’ll wash the box and give it back.|ありがとうございます！容器は洗ってお返しします。|谢谢！盒子我洗好了还您。
+V {"place":"kitchen","view":[130,0,320,213],"people":[{"pose":"hold","look":3,"mood":"worried","at":[280,206,1.1],"facing":"left","item":"lunchbox"}],"bubble":{"from":0,"icon":"cookies","kind":"think"}}
+B 0|빈 통만 돌려드리기는 좀 미안한데……. 그래, 쿠키!|Bin tongman dollyeodeurigineun jom mianhande……. Geurae, kuki!|I’d feel bad giving back just an empty box… I know, cookies!|空の容器だけ返すのは、ちょっと悪いな……。そうだ、クッキー！|只还个空盒子，有点不好意思……对了，饼干！
+V {"place":"home-living","view":[130,17,320,213],"people":[{"pose":"hold","look":41,"mood":"surprised","at":[220,212,1.1],"facing":"right","item":"lunchbox"}],"things":[{"id":"table","x":350,"y":214,"s":1.3,"front":true},{"id":"cookies","x":350,"y":160,"s":1.1,"front":true,"air":true}],"bubble":{"from":0,"icon":"rice-cake","kind":"think"}}
+B 0|어머, 쿠키를 넣었네! 그럼 나도 그냥 돌려줄 수는 없지.|Eomeo, kukireul neoeonne! Geureom nado geunyang dollyeojul suneun eopji.|Oh my, he put cookies in! Then I can’t just give it back, either.|あら、クッキーが入ってる！じゃあ私も、そのまま返すわけにはいかないわね。|哎呀，里面装了饼干！那我也不能就这么还回去。
+V {"place":"plain","view":[130,30,300,200],"things":[{"id":"watermelon","x":160,"y":216,"s":1},{"id":"door-open","x":340,"y":212,"s":1.15}],"people":[{"pose":"give","look":41,"mood":"laugh","at":[215,212,1.1],"facing":"right","item":"lunchbox"},{"pose":"carry","look":3,"mood":"laugh","at":[338,212,1.1],"facing":"left","item":"bread"}]}
+N 한 달 뒤|Han dal dwi|A month later|一か月後|一个月后
+B 1|이번에는 제가 먼저 드리려고 했는데요!|Ibeoneneun jega meonjeo deuriryeogo haenneundeyo!|This time I wanted to be first!|今回は私が先にお渡しするつもりだったのに！|这次我本来想先给您的！
+B 0|하하, 이 통은 쉬는 날이 없네요!|Haha, i tongeun swineun nari eomneyo!|Haha, this box never gets a day off!|ハハ、この容器、休む日がありませんね！|哈哈，这盒子一天都休息不了！
+W 김치를 담그다|gimchireul damgeuda|to make kimchi|キムチを漬ける|腌泡菜
+W 통|tong|container, box|容器、入れ物|盒子、容器
+W 비다|bida|to be empty (빈 통: empty box)|空だ（빈 통：空の容器）|空（빈 통：空盒子）
+W 돌려드리다|dollyeodeurida|to give back (humble)|お返しする|归还（谦让语）
+W 그냥|geunyang|as it is, without doing anything|そのまま、何もせずに|就那样、什么都不加
+W -(으)ㄹ 수는 없다|-(eu)l suneun eopda|can’t very well …|〜するわけにはいかない|总不能……
+Q 남자는 왜 통에 쿠키를 넣었어요?|빈 통만 돌려주기가 미안해서|이웃이 쿠키를 부탁해서|김치가 입에 안 맞아서|쿠키가 너무 많이 남아서|“빈 통만 돌려드리기는 좀 미안한데…….”|「빈 통만 돌려드리기는 좀 미안한데…….」と考えています。|他想：“빈 통만 돌려드리기는 좀 미안한데…….”
+Q “그냥 돌려줄 수는 없지”에서 ‘그냥’은 무슨 뜻이에요?|아무것도 넣지 않고|돈을 받지 않고|깨끗하게 씻지 않고|인사를 하지 않고|He put cookies in, so she won’t return the box “just like that”, with nothing in it.|クッキーを入れてくれたので、何も入れずに「そのまま」返すことはできない、という意味です。|对方装了饼干，所以她也不能“什么都不装”就还回去。
+Q “이 통은 쉬는 날이 없네요”는 무슨 뜻이에요?|서로 계속 음식을 주고받는다는 뜻|통이 낡아서 새로 사야 한다는 뜻|두 사람이 일이 많아 바쁘다는 뜻|이제 음식을 그만 주라는 뜻|The box goes back and forth all the time, always full. A joke that shows how close the neighbours have become.|容器がいつも中身入りで行ったり来たりしているという冗談です。二人が親しくなったことが分かります。|盒子总是装着吃的来来回回，这句玩笑说明两家越来越亲近了。
+
+@geoui-da-wasseo|TOPIK3|거의 다 왔어|Almost there|もうすぐ着くよ|我快到了
+V {"place":"bathroom","view":"mid","people":[{"pose":"phone","look":0,"mood":"smile","at":[215,208,1.25],"facing":"right"}],"things":[{"id":"toothbrush","x":150,"y":130,"s":1}]}
+B 0|응, 거의 다 왔어! 오 분만 기다려.|Eung, geoui da wasseo! O bunman gidaryeo.|Yeah, I’m almost there! Just five minutes.|うん、もうすぐ着く！あと5分だけ待って。|嗯，我快到了！再等五分钟。
+V {"place":"plain","view":"mid","things":[{"id":"bed","x":280,"y":205,"s":1.4}],"people":[{"pose":"lie","item":"smartphone","look":17,"mood":"smile","at":[284,170,1.1],"air":true}]}
+B 0|천천히 와. 난 벌써 도착했어.|Cheoncheonhi wa. Nan beolsseo dochakhaesseo.|Take your time. I’m already here.|ゆっくり来て。俺はもう着いてるから。|慢慢来，我已经到了。
+V {"place":"city-street","view":[130,30,300,200],"people":[{"pose":"run","look":0,"mood":"worried","at":[205,210,1.15],"facing":"right"},{"pose":"run","look":17,"mood":"worried","at":[350,210,1.15],"facing":"left"}]}
+B 0|큰일 났다! 기다리겠다!|Keunil natda! Gidarigetda!|Oh no! He must be waiting!|大変！待ってるよね！|糟了！他肯定在等我！
+B 1|망했다! 먼저 오겠다!|Manghaetda! Meonjeo ogetda!|I’m done for! She’ll get there first!|やばい！先に着かれる！|完了！她要先到了！
+V {"place":"plaza-fountain","view":"mid","people":[{"pose":"stand","look":0,"mood":"tired","at":[215,208,1.25],"facing":"right"},{"pose":"stand","look":17,"mood":"tired","at":[335,208,1.25],"facing":"left"}]}
+B 1|헉헉, 왜 이렇게 늦었어? 한참 기다렸잖아.|Heokheok, wae ireoke neujeosseo? Hancham gidaryeotjana.|(panting) Why so late? I’ve been waiting for ages.|ハアハア、なんでこんなに遅いの？ずいぶん待ったよ。|呼呼，怎么这么晚？我等了好久。
+B 0|기다린 사람이 왜 숨이 차?|Gidarin sarami wae sumi cha?|You were waiting, so why are you out of breath?|待ってた人が、なんで息を切らしてるの？|等人的人怎么会喘成这样？
+B 1|……그러는 너는?|……Geureoneun neoneun?|…And what about you?|……そういうお前は？|……那你呢？
+W 거의|geoui|almost|ほとんど、もう少しで|几乎、快要
+W 벌써|beolsseo|already|もう、すでに|已经
+W 도착하다|dochakhada|to arrive|到着する|到达
+W 큰일 나다|keunil nada|to be in big trouble|大変なことになる|出大事、糟了
+W 한참|hancham|for a long while|ずいぶん長い間|好一阵子
+W 숨이 차다|sumi chada|to be out of breath|息が切れる|气喘吁吁
+Q 전화할 때 여자는 어디에 있었어요?|집 욕실|약속 장소 근처|지하철 안|남자의 집 앞|She says “거의 다 왔어!” – but the picture shows her at home in the bathroom.|「거의 다 왔어!」と言いますが、絵ではまだ家の洗面所にいます。|她说“거의 다 왔어!”，可图里她还在家里的浴室。
+Q “난 벌써 도착했어”라고 한 남자는 사실 어땠어요?|아직 침대에 누워 있었다|약속 장소에서 기다리고 있었다|길에서 뛰고 있었다|버스를 타고 가고 있었다|He tells her he has arrived, but he is still lying in bed.|着いたと言いながら、まだベッドで寝転がっています。|他说已经到了，其实还躺在床上。
+Q 여자는 왜 “기다린 사람이 왜 숨이 차?”라고 물었어요?|남자도 방금 뛰어온 것을 눈치채서|남자가 어디 아픈지 걱정돼서|남자가 운동하고 온 것이 부러워서|남자를 오래 기다린 것이 화나서|Someone who has been waiting would not be panting. “그러는 너는?” – both of them were fibbing.|待っていた人が息を切らすはずがありません。「그러는 너는?」で、二人ともうそだったと分かります。|等人的人不该喘气。一句“그러는 너는?”，两个人都露馅了。
+
+# TOPIK4
+@majimak-mandu|TOPIK4|마지막 만두|The last dumpling|最後のギョーザ|最后一个饺子
+V {"place":"empty-room","wall":["menu-board"],"view":[120,22,312,208],"people":[{"pose":"stand","look":21,"mood":"smile","at":[175,196,1.05],"facing":"right","back":true},{"pose":"stand","look":39,"mood":"smile","at":[245,196,1.05],"facing":"left","back":true},{"pose":"stand","look":7,"mood":"smile","at":[315,196,1.05],"facing":"left","back":true},{"pose":"stand","look":5,"mood":"calm","at":[385,196,1.05],"facing":"left","back":true}],"things":[{"id":"long-table","x":280,"y":220,"s":1.35,"front":true},{"id":"plate-empty","x":280,"y":156,"s":1,"front":true,"air":true},{"id":"baozi","x":280,"y":150,"s":0.6,"front":true,"air":true}]}
+B 1|딱 하나 남았네요. 팀장님 드세요.|Ttak hana namanneyo. Timjangnim deuseyo.|Just one left. Please have it, sir.|ちょうど一つ残りましたね。チーム長、どうぞ。|就剩一个了，组长您吃吧。
+B 0|난 배불러. 젊은 사람이 먹어야지.|Nan baebulleo. Jeolmeun sarami meogeoyaji.|I’m full. The young ones should eat.|私は満腹だよ。若い人が食べなきゃ。|我饱了，年轻人该多吃。
+V {"place":"empty-room","wall":["menu-board"],"view":"mid","people":[{"pose":"stand","look":7,"mood":"smile","at":[215,208,1.2],"facing":"right"},{"pose":"think","look":5,"mood":"worried","at":[340,208,1.2],"facing":"left"}]}
+B 0|저도 아까 많이 먹었어요. 제임스 씨 드세요.|Jeodo akka mani meogeosseoyo. Jeimseu ssi deuseyo.|I had plenty, too. You have it, James.|私もさっきたくさん食べました。ジェームズさん、どうぞ。|我刚才也吃了很多。詹姆斯，你吃吧。
+B 1|(다들 먹고 싶은 눈치인데…….)|(Dadeul meokgo sipeun nunchiinde…….)|(They all look as if they want it…)|（みんな食べたそうな様子だけど……。）|（看样子大家都想吃……）
+V {"place":"empty-room","wall":["menu-board"],"view":[120,22,312,208],"people":[{"pose":"stand","look":21,"mood":"calm","at":[175,196,1.05],"facing":"right","back":true},{"pose":"stand","look":39,"mood":"worried","at":[245,196,1.05],"facing":"right","back":true},{"pose":"stand","look":7,"mood":"calm","at":[315,196,1.05],"facing":"left","back":true},{"pose":"stand","look":5,"mood":"shy","at":[385,196,1.05],"facing":"left","back":true}],"things":[{"id":"long-table","x":280,"y":220,"s":1.35,"front":true},{"id":"plate-empty","x":280,"y":156,"s":1,"front":true,"air":true},{"id":"baozi","x":280,"y":150,"s":0.6,"front":true,"air":true}]}
+N 오 분 뒤|O bun dwi|Five minutes later|五分後|五分钟后
+B 3|그럼 눈치 없이 제가 먹…….|Geureom nunchi eopsi jega meok…….|Then, tactless as it is, I’ll ea…|じゃあ、空気を読まずに、私が食べ……。|那我就不客气，我来吃……
+V {"place":"empty-room","wall":["menu-board"],"view":[115,0,345,230],"people":[{"pose":"stand","look":21,"mood":"surprised","at":[150,196,1.05],"facing":"right","back":true},{"pose":"stand","look":39,"mood":"surprised","at":[212,196,1.05],"facing":"right","back":true},{"pose":"stand","look":7,"mood":"surprised","at":[270,196,1.05],"facing":"right","back":true},{"pose":"stand","look":5,"mood":"cry","at":[326,196,1.05],"facing":"right","back":true},{"pose":"give","look":33,"mood":"smile","at":[385,214,1.05],"facing":"right","item":"plate-empty"}],"things":[{"id":"long-table","x":220,"y":220,"s":1.35,"front":true},{"id":"baozi","x":431,"y":160,"s":0.6,"front":true,"air":true}]}
+B 4|다 드셨죠? 치워 드릴게요!|Da deusyeotjyo? Chiwo deurilgeyo!|All finished? I’ll clear this away!|お済みですね？お下げします！|都用好了吧？我帮您收走！
+B 3|아……!|A……!|Ah…!|ああ……！|啊……！
+B 0|여기요! 만두 네 접시 더 주세요!|Yeogiyo! Mandu ne jeopsi deo juseyo!|Excuse me! Four more plates of dumplings!|すみません！ギョーザ、あと四皿！|服务员！再来四盘饺子！
+W 눈치|nunchi|sense of what others feel; the look of wanting sth.|気配、空気を読む力、そぶり|眼力见儿；看得出来的神色
+W 눈치를 보다|nunchireul boda|to watch others’ reactions|顔色をうかがう|看别人脸色
+W 눈치가 없다|nunchiga eopda|to miss the mood, be tactless|空気が読めない|没眼色
+W 딱 하나|ttak hana|just one|たった一つ|就一个
+W 젊다|jeomda|to be young|若い|年轻
+W 치우다|chiuda|to clear away|片づける|收拾、撤走
+Q 사람들이 마지막 만두를 먹지 않은 진짜 이유는 무엇입니까?|서로 눈치를 보며 양보하느라고|모두 배가 불러서|만두가 식어서 맛이 없어서|제임스 씨를 위해 남겨 두려고|They say “배불러”, but James sees that “다들 먹고 싶은 눈치”. Each is waiting politely for the others.|口では「배불러」と言いますが、「다들 먹고 싶은 눈치」です。互いに遠慮していました。|嘴上说“배불러”，其实“다들 먹고 싶은 눈치”，大家都在互相谦让。
+Q ‘먹고 싶은 눈치’는 무슨 뜻입니까?|말은 안 해도 먹고 싶어 하는 것 같다|먹고 싶다고 솔직하게 말한다|먹고 싶지만 돈이 없다|먹기 싫은데 억지로 먹는다|Here 눈치 is what you can read from someone’s face or manner without words.|ここの「눈치」は、言葉にしなくても顔や態度から分かる気持ちのことです。|这里的“눈치”指不说出口、但从表情和举止看得出来的心思。
+Q 팀장이 만두를 네 접시나 시킨 이유로 알맞은 것은 무엇입니까?|사실은 모두 더 먹고 싶어 했기 때문에|종업원에게 미안했기 때문에|손님 네 명이 더 올 것이기 때문에|만두를 포장해 가고 싶었기 때문에|Four people, four plates: the “full” boss gives himself away, and nobody has to be polite about the last one any more.|四人で四皿。「배불러」と言っていたチーム長の本音が出ました。もう誰も遠慮しなくて済みます。|四个人四盘：说“배불러”的组长也露了馅，这下谁都不用再让了。
+
+@dulleobogo-olgeyo|TOPIK4|둘러보고 올게요|I’ll have a look around|ほかも見てきます|我再逛逛
+V {"place":"clothes-shop","view":"mid","people":[{"pose":"wave","look":2,"mood":"shy","at":[205,208,1.2],"facing":"left"},{"pose":"hold","look":22,"mood":"smile","at":[320,208,1.2],"facing":"left","item":"coat"}]}
+B 0|예쁘긴 한데…… 좀 더 둘러보고 올게요.|Yeppeugin hande…… jom deo dulleobogo olgeyo.|It is pretty, but… I’ll look around a bit more and come back.|すてきなんですけど……もう少しほかも見てきます。|好看是好看……我再逛逛就回来。
+B 1|네, 천천히 보고 오세요.|Ne, cheoncheonhi bogo oseyo.|Of course, take your time.|はい、ごゆっくりどうぞ。|好的，您慢慢看。
+V {"place":"clothes-shop","view":"mid","people":[{"pose":"stand","look":16,"mood":"surprised","at":[205,208,1.2],"facing":"right"},{"pose":"whisper","look":22,"at":[320,208,1.2],"facing":"left"}]}
+B 1|저 말은 대개 안 사겠다는 뜻이에요.|Jeo mareun daegae an sagetdaneun tteusieyo.|That usually means “I’m not buying it”.|あれはたいてい「買いません」という意味ですよ。|这话多半是“不买了”的意思。
+B 0|아, 거절을 돌려서 말한 거군요. 코트는 치울게요.|A, geojeoreul dollyeoseo malhan geogunyo. Koteuneun chiulgeyo.|I see, a roundabout “no”. I’ll put the coat away.|ああ、遠回しに断ったんですね。コートは片づけます。|哦，是委婉的拒绝啊。那我把大衣收起来。
+V {"place":"clothes-shop","view":"mid","people":[{"pose":"run","look":2,"mood":"laugh","at":[200,208,1.2],"facing":"right"},{"pose":"stand","look":22,"mood":"surprised","at":[330,208,1.2],"facing":"left"}]}
+N 삼십 분 뒤|Samsip bun dwi|Thirty minutes later|三十分後|三十分钟后
+B 0|아까 그 코트 아직 있죠?|Akka geu koteu ajik itjyo?|You still have that coat, right?|さっきのコート、まだありますよね？|刚才那件大衣还在吧？
+B 1|어머, 진짜로 둘러보고 오셨네요!|Eomeo, jinjjaro dulleobogo osyeonneyo!|Oh! You really did look around and come back!|まあ、本当に見て戻ってこられたんですね！|哎呀，您真的逛完回来了！
+V {"place":"clothes-shop","view":[140,30,300,200],"people":[{"pose":"stand","look":2,"mood":"surprised","at":[190,208,1.1],"facing":"right"},{"pose":"hold","look":16,"mood":"laugh","at":[290,208,1.1],"facing":"left","item":"coat"},{"pose":"stand","look":22,"mood":"shy","at":[385,208,1.1],"facing":"left"}]}
+B 0|온다고 했잖아요.|Ondago haetjanayo.|I said I would.|戻るって言ったじゃないですか。|我不是说了会回来嘛。
+B 1|한국어는 정말 어렵네요.|Hangugeoneun jeongmal eoryeomneyo.|Korean really is hard.|韓国語って本当に難しいですね。|韩语真难啊。
+B 2|오늘은 저도 어렵네요.|Oneureun jeodo eoryeomneyo.|Today it’s hard for me, too.|今日は私にも難しいです。|今天我也觉得难。
+W 둘러보다|dulleoboda|to look around|見て回る|逛、四处看看
+W 대개|daegae|usually, mostly|たいてい|大多、一般
+W 거절|geojeol|refusal|断ること|拒绝
+W 돌려서 말하다|dollyeoseo malhada|to say in a roundabout way|遠回しに言う|委婉地说、绕弯子说
+W -긴 한데|-gin hande|it is …, but|〜ことは〜けど|……是……，不过
+W -잖아요|-janayo|as you know; I told you|〜じゃないですか|不是……嘛
+Q 점원은 손님의 말을 어떻게 이해했습니까?|코트를 사지 않겠다는 말로|코트를 꼭 사겠다는 말로|코트를 싸게 해 달라는 말로|다른 색을 보여 달라는 말로|The assistant explains: “대개 안 사겠다는 뜻이에요.”|店員は「대개 안 사겠다는 뜻이에요」と説明しています。|店员解释说：“대개 안 사겠다는 뜻이에요.”
+Q 손님은 실제로 어떻게 했습니까?|말한 대로 둘러보고 돌아왔다|다른 가게에서 코트를 샀다|코트가 비싸다고 화를 냈다|전화로 코트를 주문했다|“진짜로 둘러보고 오셨네요!” She meant exactly what she said.|「진짜로 둘러보고 오셨네요!」、お客さんは言葉どおりにしました。|“진짜로 둘러보고 오셨네요!”客人说的就是字面意思。
+Q 점원이 “오늘은 저도 어렵네요”라고 한 이유는 무엇입니까?|돌려서 한 말인 줄 알았는데 그대로의 뜻이어서|손님이 외국어로 말해서 알아듣지 못해서|코트를 어디에 두었는지 잊어버려서|새로 온 직원에게 일을 가르치기가 힘들어서|She had just explained the hidden meaning – and this time there was none. Even a native speaker can guess wrong.|裏の意味を教えたばかりなのに、今回は言葉どおりでした。母語話者でも読み違えることがあります。|她刚教完“言外之意”，结果这次根本没有。母语者也会猜错。
+
+# TOPIK5
+@malsseum-natchuseyo|TOPIK5|말씀 낮추세요|Please speak casually to me|敬語はやめてください|您别对我用敬语
+V {"place":"park","view":"mid","people":[{"pose":"sit","look":1,"mood":"smile","at":[205,210,1.15],"facing":"right","chair":"stool"},{"pose":"sit","look":14,"mood":"laugh","at":[355,210,1.15],"facing":"left","chair":"stool"}],"things":[{"id":"baduk-board","x":280,"y":212,"s":1.3,"front":true}]}
+B 0|제가 한참 어리니까 말씀 낮추세요.|Jega hancham eorinikka malsseum natchuseyo.|I’m much younger, so please speak casually to me.|私のほうがずっと年下ですから、敬語はおやめください。|我比您小很多，您跟我说话别用敬语了。
+B 1|허허, 차차 그러지요.|Heoheo, chacha geureojiyo.|Ho ho, I will, in time.|ほほ、おいおいそうしましょう。|呵呵，慢慢来吧。
+V {"place":"park","weather":"leaves","view":"mid","people":[{"pose":"walk","look":1,"mood":"smile","at":[215,208,1.25],"facing":"right"},{"pose":"walk","look":14,"mood":"smile","at":[340,208,1.25],"facing":"right"}]}
+N 일 년 뒤|Il nyeon dwi|One year later|一年後|一年后
+B 0|이제 정말 말 놓으시라니까요.|Ije jeongmal mal noeusiranikkayo.|I keep telling you, do drop the formalities.|もう本当に、ため口でいいんですってば。|都说了，您真的别再用敬语了。
+B 1|예, 조만간 그러겠습니다.|Ye, jomangan geureogetseumnida.|Yes, I certainly will, before long.|はい、近いうちにそういたします。|好的，过些日子一定照办。
+V {"place":"mountain-trail","view":"mid","people":[{"pose":"walk","look":1,"mood":"laugh","at":[215,208,1.25],"facing":"right"},{"pose":"walk","look":14,"mood":"smile","at":[340,208,1.25],"facing":"right"}],"things":[{"id":"puddle","x":275,"y":222,"s":0.9}]}
+N 삼 년 뒤|Sam nyeon dwi|Three years later|三年後|三年后
+B 1|길이 미끄러우니 발밑을 조심하십시오.|Giri mikkeureouni balmiteul josimhasipsio.|The path is slippery, so do mind your step, please.|道が滑りますので、足元にお気をつけください。|路滑，请您留意脚下。
+B 0|삼 년째 한결같으시네요.|Sam nyeonjjae hangyeolgateusineyo.|Three years, and you haven’t changed a bit.|三年たっても変わりませんね。|三年了，您还是老样子。
+V {"place":"mountain-trail","view":[130,30,300,200],"people":[{"pose":"fall","look":1,"mood":"laugh","at":[215,205,1.15],"facing":"right"},{"pose":"push","look":14,"mood":"surprised","at":[375,210,1.15],"facing":"left"}],"things":[{"id":"puddle","x":250,"y":222,"s":1.1}]}
+B 1|야, 조심해!|Ya, josimhae!|Hey, watch out!|おい、危ない！|喂，小心！
+B 0|방금…… 말 놓으신 거죠?|Banggeum…… mal noeusin geojyo?|Did you just… drop the formalities?|今……ため口でしたよね？|刚才……您没用敬语吧？
+B 1|……못 들은 걸로 하십시오.|……Mot deureun geollo hasipsio.|…Kindly consider that unheard.|……聞かなかったことにしてください。|……请您当作没听见。
+W 말씀을 낮추다|malsseumeul natchuda|to use casual speech (said respectfully)|（目上の人が）敬語をやめて話す|（长辈）不用敬语说话
+W 말을 놓다|mareul nota|to drop polite speech|ため口で話す|不用敬语、说平语
+W 차차|chacha|gradually, in time|おいおい、だんだん|慢慢地、渐渐
+W 미끄럽다|mikkeureopda|to be slippery|滑りやすい|滑
+W 한결같다|hangyeolgatda|to be constant, unchanging|ずっと変わらない|始终如一
+W -(으)ㄴ 걸로 하다|-(eu)n geollo hada|to treat as if …|〜たことにする|就当作……
+Q 젊은 남자가 삼 년 동안 바란 것은 무엇입니까?|상대방이 자신에게 편하게 말하는 것|상대방이 자신에게 존댓말을 쓰는 것|상대방과 바둑을 그만두는 것|상대방에게 자신이 말을 놓는 것|“말씀 낮추세요”, “말 놓으시라니까요” – he, the younger one, asks the older man to speak casually to him.|「말씀 낮추세요」「말 놓으시라니까요」、年上の人に、自分には気楽に話してほしいと頼んでいます。|“말씀 낮추세요”“말 놓으시라니까요”，他一直希望年长者对自己随意些说话。
+Q 어르신이 말을 놓은 것은 언제입니까?|젊은 남자가 넘어지는 것을 보고 놀랐을 때|젊은 남자가 바둑에서 이겼을 때|처음 만나서 인사를 나누었을 때|산길이 미끄럽다고 알려 주었을 때|Startled, he shouts “야, 조심해!” – just before that, his warning was still the very formal “조심하십시오”.|とっさに「야, 조심해!」と叫びました。その直前の注意はまだ「조심하십시오」と丁寧でした。|情急之下他喊出“야, 조심해!”，而之前提醒时还是很正式的“조심하십시오”。
+Q “못 들은 걸로 하십시오”가 재미있는 이유는 무엇입니까?|말을 놓은 것이 쑥스러워 곧바로 존댓말로 돌아갔기 때문에|젊은 남자가 귀가 어두워 정말로 듣지 못했기 때문에|어르신이 화가 나서 다시는 만나지 않으려 하기 때문에|어르신이 조심하라는 말을 하지 않았기 때문에|After three years, one casual sentence slips out – and he takes it back in the most formal style there is.|三年目にして出たひと言のため口を、いちばん丁寧な言い方で取り消しています。|三年来头一回脱口说了句平语，马上又用最正式的敬语收了回去。
+
+@binson|TOPIK5|빈손으로 오세요|Come empty-handed|手ぶらで来てください|空着手来就行
+V {"place":"phone-call","view":[125,20,315,210],"people":[{"pose":"phone","look":13,"mood":"smile","at":[200,212,1.2],"facing":"right"},{"pose":"phone","look":0,"mood":"laugh","at":[360,212,1.2],"facing":"left"}]}
+B 0|그냥 빈손으로 와요. 집에 있는 걸로 간단히 먹읍시다.|Geunyang binsoneuro wayo. Jibe inneun geollo gandanhi meogeupsida.|Just come empty-handed. We’ll have something simple with what’s in the house.|手ぶらで来てくださいね。家にあるもので簡単に食べましょう。|空着手来就行，家里有什么随便吃点。
+B 1|네, 선생님! 그럼 빈손으로 갈게요.|Ne, seonsaengnim! Geureom binsoneuro galgeyo.|Yes, ma’am! Then we’ll come empty-handed.|はい、先生！では手ぶらで伺います。|好的，老师！那我们就空着手去了。
+V {"place":"fruit-shop","view":[125,30,300,200],"people":[{"pose":"stand","look":0,"mood":"worried","at":[195,212,1.2],"facing":"right"},{"pose":"carry","look":1,"mood":"smile","at":[315,212,1.2],"facing":"left","item":"fruit"}]}
+B 0|분명히 빈손으로 오라고 하셨는데?|Bunmyeonghi binsoneuro orago hasyeonneunde?|But she clearly said to come empty-handed.|確かに手ぶらでっておっしゃったのに？|老师明明说空着手来的呀？
+B 1|그 말을 곧이곧대로 믿으면 안 되지.|Geu mareul gojigotdaero mideumyeon an doeji.|You can’t take that at face value.|その言葉を真に受けちゃだめだよ。|这话可不能当真。
+V {"place":"dining-room","view":"mid","people":[{"pose":"sit","look":0,"mood":"surprised","at":[165,210,1.15],"facing":"right"},{"pose":"sit","look":1,"mood":"laugh","at":[395,210,1.15],"facing":"left"},{"pose":"stand","look":13,"mood":"smile","at":[280,186,1.05],"facing":"left","back":true}],"things":[{"id":"table","x":280,"y":214,"s":1.6,"front":true},{"id":"bibimbap","x":220,"y":146,"s":0.75,"front":true,"air":true},{"id":"fish-dish","x":252,"y":146,"s":0.75,"front":true,"air":true},{"id":"hotpot","x":284,"y":146,"s":0.75,"front":true,"air":true},{"id":"kimchi","x":316,"y":146,"s":0.75,"front":true,"air":true},{"id":"dumplings","x":341,"y":146,"s":0.75,"front":true,"air":true}]}
+B 2|차린 건 없지만 많이 들어요.|Charin geon eopjiman mani deureoyo.|It isn’t much, but please help yourselves.|何もありませんが、たくさん召し上がってね。|没准备什么菜，多吃点啊。
+B 0|이게…… 차린 게 없는 상이에요?|Ige…… charin ge eomneun sangieyo?|This… is what “not much” looks like?|これが……「何もない」食卓ですか。|这……就叫“没准备什么”？
+V {"place":"entrance-genkan","view":[120,30,300,200],"people":[{"pose":"carry","look":0,"mood":"laugh","at":[175,205,1.1],"facing":"right","item":"box"},{"pose":"hold","look":1,"mood":"laugh","at":[262,205,1.1],"facing":"right","item":"shopping-bag"},{"pose":"wave","look":13,"mood":"smile","at":[370,205,1.1],"facing":"left"}],"things":[{"id":"parcel","x":215,"y":216,"s":0.9,"front":true}]}
+B 2|별거 아니에요. 남은 것 좀 쌌어요.|Byeolgeo anieyo. Nameun geot jom ssasseoyo.|It’s nothing. I just packed some leftovers.|大したものじゃないのよ。残り物を少し包んだだけ。|没什么，就是包了点剩下的。
+B 1|빈손으로 오라시더니, 빈손으로는 안 보내시네요.|Binsoneuro orasideoni, binsoneuroneun an bonaesineyo.|You told us to come empty-handed, but you won’t let us leave empty-handed.|手ぶらで来いとおっしゃったのに、手ぶらでは帰してくださらないんですね。|您让我们空着手来，却不让我们空着手走啊。
+W 빈손|binson|empty hands; without a gift|手ぶら|空手
+W 분명히|bunmyeonghi|clearly, definitely|確かに|分明、明明
+W 곧이곧대로|gojigotdaero|literally, at face value|真に受けて、言葉どおりに|照字面、不打折扣地（相信）
+W 상을 차리다|sangeul charida|to set the table, prepare a meal|食卓を整える、食事を用意する|摆饭菜
+W 별거 아니다|byeolgeo anida|it’s nothing special|大したことではない|没什么
+W -더니|-deoni|… and yet, … and now (contrast with before)|〜たのに、〜と思ったら|之前……，现在却……
+Q 남자가 과일을 사 간 이유는 무엇입니까?|빈손으로 오라는 말이 인사치레라고 생각해서|선생님이 과일을 사 오라고 부탁해서|과일을 좋아해서 자기가 먹으려고|집에 먹을 것이 없다고 들어서|“그 말을 곧이곧대로 믿으면 안 되지.” He reads the words as kindness, not as an instruction.|「그 말을 곧이곧대로 믿으면 안 되지.」気を使わせまいとする言葉だと受け取っています。|“그 말을 곧이곧대로 믿으면 안 되지.”他认为那是体贴的客气话，不是真的要求。
+Q “차린 건 없지만”이라는 말과 실제 상차림은 어떻습니까?|말과 달리 음식이 아주 많다|말한 대로 음식이 거의 없다|음식은 많지만 모두 배달시킨 것이다|음식이 아직 준비되지 않았다|The table is full – the wife wonders “이게…… 차린 게 없는 상이에요?” It is a set, modest phrase of hosts.|食卓はごちそうでいっぱいです。「차린 건 없지만」は、もてなす側の謙遜の決まり文句です。|桌上摆得满满的。“차린 건 없지만”是主人表示谦虚的惯用语。
+Q 남자의 마지막 말에 담긴 뜻은 무엇입니까?|넉넉히 챙겨 주셔서 고맙다|선물을 안 가져와서 부끄럽다|짐이 무거워서 가져가기 싫다|다음에는 꼭 빈손으로 오겠다|He plays with 빈손: come with nothing – leave with plenty. It is a warm, joking thank-you.|「빈손」をかけて、手ぶらで来いと言いながら山ほど持たせてくれることへの感謝を冗談めかして言っています。|他拿“빈손”开玩笑：让人空手来，却让人满载而归，其实是在道谢。
+
+# TOPIK6
+@siwonseopseop|TOPIK6|시원섭섭하다|Glad and sad at once|ほっとしたような、寂しいような|又轻松又不舍
+V {"place":"office-open","view":"mid","people":[{"pose":"give","item":"bouquet","look":3,"mood":"smile","at":[205,210,1.2],"facing":"right"},{"pose":"stand","look":21,"mood":"smile","at":[335,210,1.2],"facing":"left"}]}
+B 0|드디어 정년퇴직이시네요. 기분이 어떠세요?|Deudieo jeongnyeontoejigisineyo. Gibuni eotteoseyo?|So you’re finally retiring. How does it feel?|いよいよ定年退職ですね。お気持ちはいかがですか。|您终于要退休了，心情怎么样？
+B 1|시원섭섭하지, 뭐.|Siwonseopseopaji, mwo.|Well, glad and sad at once.|まあ、ほっとしたような、寂しいような。|怎么说呢，又轻松又不舍吧。
+V {"place":"office-open","view":"mid","people":[{"pose":"stand","look":3,"mood":"smile","at":[210,212,1.1],"facing":"right"},{"pose":"hold","look":21,"mood":"laugh","at":[325,212,1.1],"facing":"left","item":"bouquet"}],"bubble":{"from":1,"icon":"alarm-clock"}}
+B 0|어느 쪽이 더 크신데요?|Eoneu jjogi deo keusindeyo?|Which of the two is bigger?|どちらのほうが大きいんですか。|哪种心情更多一些呢？
+B 1|시원한 게 구 할이지. 당장 내일부터 알람을 꺼 버릴 걸세.|Siwonhan ge gu hariji. Dangjang naeilbuteo allameul kkeo beoril geolse.|Ninety percent glad. As of tomorrow, that alarm is off for good.|ほっとしたのが九割だね。さっそく明日から目覚ましを止めてやるよ。|九成是轻松。明天起我就把闹钟关掉。
+V {"place":"entrance-genkan","view":"mid","people":[{"pose":"hold","look":21,"mood":"shy","at":[205,205,1.15],"facing":"left","item":"folder"},{"pose":"stand","look":13,"mood":"surprised","at":[325,205,1.15],"facing":"left"}],"things":[{"id":"clock-face","x":265,"y":78,"s":0.6,"air":true,"v":"7:00"}]}
+N 다음 월요일, 아침 일곱 시|Daeum woryoil, achim ilgop si|The following Monday, seven in the morning|次の月曜日、朝七時|下个星期一，早上七点
+B 1|여보, 그 차림으로 어디 가세요?|Yeobo, geu charimeuro eodi gaseyo?|Dear, where are you going dressed like that?|あなた、そんな格好でどちらへ？|老伴儿，你穿成这样要去哪儿？
+B 0|글쎄, 정신을 차려 보니 넥타이를 매고 있더라고.|Geulsse, jeongsineul charyeo boni nektaireul maego itdeorago.|Well, before I knew it, I was putting on a tie.|いやあ、気がついたらネクタイを締めていてね。|唉，等我回过神来，已经在打领带了。
+V {"place":"elevator-hall","view":"mid","people":[{"pose":"stand","look":3,"mood":"laugh","at":[215,212,1.2],"facing":"right"},{"pose":"stand","look":21,"mood":"shy","at":[340,212,1.2],"facing":"left"}]}
+B 0|섭섭한 건 일 할뿐이라고 하셨잖아요.|Seopseopan geon il halppunirago hasyeotjanayo.|You said only ten percent of you was sad.|寂しいのは一割だけだとおっしゃったじゃないですか。|您不是说不舍只有一成吗？
+B 1|그 일 할이 걸음은 제일 빠르더구먼.|Geu il hari georeumeun jeil ppareudeogumeon.|It turns out that ten percent walks the fastest.|その一割が、足はいちばん速くてね。|可偏偏这一成，腿脚最快啊。
+W 시원섭섭하다|siwonseopseopada|to feel relieved and sad at the same time|ほっとする一方で名残惜しい|既轻松又舍不得
+W 정년퇴직|jeongnyeontoejik|retirement at the set age|定年退職|（到龄）退休
+W 할|hal|tenth, ten percent (구 할: 90%)|割（구 할：九割）|成（구 할：九成）
+W 차림|charim|dress, outfit|身なり、格好|穿着、打扮
+W 정신을 차리다|jeongsineul charida|to come to one’s senses|我に返る|回过神来
+W -더구먼|-deogumeon|(as I found) it turned out that … (older style)|〜だったよ、〜でね（年配の言い方）|（我发现）……呢（年长者口吻）
+Q 퇴직하는 날 상사가 말한 ‘구 할’은 어떤 마음입니까?|일에서 벗어나 홀가분한 마음|직장을 떠나기 아쉬운 마음|후배들이 걱정되는 마음|앞날이 막막한 마음|“시원한 게 구 할이지.” In 시원섭섭하다, 시원 is the relief and 섭섭 the sadness of parting.|「시원한 게 구 할이지.」「시원섭섭하다」の「시원」は解放感、「섭섭」は名残惜しさです。|“시원한 게 구 할이지.”“시원섭섭하다”中“시원”是轻松，“섭섭”是不舍。
+Q 월요일 아침 상사가 넥타이를 맨 까닭은 무엇입니까?|오랜 출근 습관이 몸에 배어 있어서|새 직장의 면접을 보러 가야 해서|아내와 외식을 하기로 약속해서|후배가 회사로 와 달라고 부탁해서|“정신을 차려 보니 넥타이를 매고 있더라고.” He did it without thinking, out of many years’ habit.|「정신을 차려 보니 넥타이를 매고 있더라고.」長年の習慣で、無意識に締めていたのです。|“정신을 차려 보니 넥타이를 매고 있더라고.”多年的习惯让他不知不觉就打上了领带。
+Q “그 일 할이 걸음은 제일 빠르더구먼”에 담긴 속마음은 무엇입니까?|작다고 했던 아쉬움이 실은 자신을 회사로 이끌었다|건강이 좋아져서 예전보다 빨리 걸을 수 있게 되었다|회사까지 걸어서 다니니 출근 시간이 줄어들었다|후배들이 자신을 반기지 않아 서운하고 화가 난다|He makes the ten percent of 섭섭함 into a person with quick feet: the feeling he played down is what brought him back.|一割の「섭섭함」を足の速い人にたとえています。小さいと言っていた名残惜しさが、彼を会社まで連れてきたのです。|他把那一成“섭섭함”比作腿脚最快的人：嘴上说很少的不舍，恰恰把他带回了公司。

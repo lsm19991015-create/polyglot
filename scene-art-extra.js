@@ -1,0 +1,48 @@
+/* A few more things for the pictures (see scene-compose.js): colour variants and what the first sets lacked. */
+"use strict";
+PolyglotCompose.extend(k=>{const {rect,circ,ell,path,W,layer,rep,rot,def,PROPS,red,butter,orange,brown,tan,white,ivory,grey,slate,leaf,mint,rose,blue,dark,steamUp}=k;
+const P=PROPS,vary=(id,from,f,o={})=>{const b=P[from];def(id,b.slots,b.w,b.h,(...a)=>f(b.draw(...a)),{...Object.fromEntries(Object.entries(b).filter(([x])=>!["id","slots","w","h","draw"].includes(x))),...o});};
+/* the frame of a bicycle is line work: a coloured line is laid over it */
+vary("bicycle-red","bicycle",m=>m+W("M-25-17 -6-17 10-38H-14L-6-17M10-38l15 21M-14-38l-3-7",4.2,"#5a3a3e")+W("M-25-17 -6-17 10-38H-14L-6-17M10-38l15 21M-14-38l-3-7",2.6,red));
+vary("cat-yellow","cat",m=>m.replace(/#d6dce4/gi,"#efc168").replace(/#8e9aac/gi,"#c98a3a"));
+vary("cat-collar","cat",m=>m+W("M-7-20q7 4 14 0",3,blue)+circ(0,-17,2,butter));
+vary("dog-white","dog",m=>m.replace(/#e8c391/gi,"#fdfbf6").replace(/#a3785e/gi,"#e3ded4"));
+def("hat-red","th",44,24,()=>path("M-22-4q22-8 44 0-22 9-44 0Z",red)+path("M-13-5q-1-17 13-17t13 17q-13 5-26 0Z",red)+path("M-13-7q13 5 26 0v-4q-13 5-26 0Z",ivory),{});
+def("persimmon","th",34,32,()=>path("M-16-12q0-13 16-13t16 13q0 12-16 12t-16-12Z",orange)+path("M-9-25q4-6 9-3 5-3 9 3-4 5-9 2-5 3-9-2Z",leaf)+path("M0-26v-5"));
+def("ginkgo","f",96,120,()=>path("M-6 0-4-52h8l3 52Z",tan)+path("M-36-46c-14-4-12-26 4-26-4-22 20-30 30-18 8-14 34-8 32 12 18 2 18 30 0 32-8 12-26 12-34 4-12 8-28 6-32-4Z","#f2c94f")+rep(7,i=>ell(-34+i*11,-2-(i%2)*4,3.4,2,"#e3b23c","none")));
+def("coffee-machine","tf",56,62,()=>rect(-26,-62,52,62,slate,6)+rect(-20,-55,40,14,dark,3)+circ(12,-48,2.6,mint,"none")+path("M-10-36h20v6h-6v5h-8v-5h-6Z",grey)+rect(-20,-5,40,5,grey,2)+path("M-8-20h14l-2 14h-10Z",white)+path("M6-17q6 0 5 5-1 4-6 4"));
+def("peanut","th",40,24,()=>path("M-18-11q0-11 10-11 5 0 8 3 3-3 8-3 10 0 10 11T8 0Q3 0 0-3q-3 3-8 3-10 0-10-11Z","#d9a867")+path("M-12-15l3 3m-5 2 3 3M6-16l3 3m2-1-2 4m-3 1 3 3"));
+def("postage-stamp","tw",40,46,()=>path("M-19-45"+rep(6,()=>"q3.2 4 6.4 0")+rep(7,()=>"q-4 3.2 0 6.4")+rep(6,()=>"q-3.2-4-6.4 0")+rep(7,()=>"q4-3.2 0-6.4")+"Z",white)+rect(-13,-39,26,33,blue,2)+path("M-13-14l9-10 7 7 5-5 5 6v10h-26Z",leaf)+circ(5,-31,4,butter,"none"));
+def("seagull","wfh",64,34,()=>path("M-30-20q14-14 26-2 10-14 30-10-14 4-20 16 8 2 12 8-22 8-34-4-2-6-14-8Z",white)+path("M16-28l12-5-9 10Z",grey)+circ(12,-10,1.6,dark,"none")+path("M18-9l9 2-9 3Z",orange));
+def("stew-pot","t",62,40,()=>path("M-27-22h54l-4 20q-23 5-46 0Z",dark)+ell(0,-22,27,6,"#d9604c")+rect(-9,-26,9,6,white,1.5)+rect(4,-25,8,5,white,1.5)+path("M-16-24q4-4 8 0M12-22q4-3 7 0","none",leaf)+path("M-31-20h6m50 0h6")+steamUp(-10,-32)+steamUp(4,-32),{});
+def("postcard","thw",48,34,()=>rect(-23,-34,46,34,white,3)+path("M0-29v24")+rect(10,-30,9,10,rose,1.5)+path("M5-15h13M5-10h11M-18-26h13m-13 6h13m-13 6h10"));
+def("rubbish-bag","f",44,46,()=>path("M-20-2q-6-20 12-32l-5-9q13 5 26 0l-5 9q18 12 12 32-20 5-40 0Z",slate)+path("M-8-34q8 3 16 0","none",ivory)+path("M-10-24q-6 8-5 16","none","#8a97a8"));
+def("mikoshi","f",110,86,()=>rect(-54,-26,108,7,k.wood,3)+rect(-30,-34,60,9,red,2)+rect(-20,-58,40,25,"#e7bf5a",2)+rect(-12,-54,24,17,"#8c4a3f",1.5)+path("M-34-56q10-3 14-14h40q4 11 14 14Z",dark)+path("M-34-56q-3-4-6-2m74 0q3-4 6-2")+path("M-4-70h8v-6h-8Z",butter)+path("M-9-80q9-8 18 0-9 3-18 0Z","#e7bf5a")+rect(-46,-19,6,5,brown,1)+rect(40,-19,6,5,brown,1));
+def("shutter","wf",120,92,()=>rect(-60,-92,120,12,grey,3)+rect(-56,-80,112,78,"#c5ccd6",2)+path(rep(8,i=>"M-56 "+(-71+i*9)+"h112"),"none","#8e9aac")+rect(-7,-8,14,5,slate,2));
+def("noren","w",110,54,()=>path("M-56-50h112","none",brown)+rep(4,i=>path("M"+(-52+i*26)+"-48h25v40q-12 5-25 0Z",i%2?"#4f6aa0":"#5b77af"))+circ(-13,-28,9,ivory,"none")+circ(13,-28,9,ivory,"none"));
+def("camel","f",104,92,()=>path("M-34-4v-34m12 34v-32m44 32v-32m12 32v-34","none")+W("M-34-3v-34m12 34v-32m44 32v-32m12 32v-34",7,"#8a6a48")+W("M-34-3v-34m12 34v-32m44 32v-32m12 32v-34",4,"#d9b077")+path("M-44-44q4-14 16-14 4-16 13-16t12 16q5-14 13-14t11 16q10 2 12 12-4 12-14 13h-48q-13-1-15-13Z","#d9b077")+path("M30-46q12 2 13-14l1-14q0-9 9-8l8 3q3 5-3 7l-7 1-1 16q-1 18-20 20Z","#d9b077")+circ(51,-76,1.6,dark,"none")+path("M-44-44q-6 6-4 14","none"));
+def("stump","f",74,42,()=>path("M-26-34-31-4q-6 2-8 4h78q-3-3-8-4l-5-30Z","#b98d67")+ell(0,-34,26,7,"#ecd0a0")+ell(0,-34,16,4,"none")+ell(0,-34,7,1.8,"none")+path("M-14-22v12m12-10v14m13-15v9"));
+def("blue-moon","wh",52,52,()=>circ(0,-26,25,"#8fb4e0")+[[-9,-34,5],[8,-20,6],[-6,-14,3],[10,-37,3]].map(c=>circ(c[0],c[1],c[2],"#7599c9","none")).join(""));
+def("toilet-paper","th",44,40,()=>path("M8-34q14 1 14 16V0H6",white)+rect(-20,-34,30,30,white,2)+ell(-5,-34,15,5.5,ivory)+ell(-5,-34,5,2,tan)+path("M6-6v6"));
+def("food-can","th",32,42,()=>path("M-14-37v33q14 7 28 0v-33Z",grey)+path("M-14-29v18q14 6 28 0v-18q-14 6-28 0Z",red)+ell(0,-37,14,4,"#eef2f6")+path("M-4-38q4-3 8 0","none")+circ(0,-17,4.5,butter,"none"));
+def("beans","th",40,24,()=>[[-11,-8,20],[3,-7,-15],[12,-10,40],[-3,-17,5]].map(([x,y,a])=>rot(a,x,y,path("M"+(x-7)+" "+y+"q0-7 7-6 8 0 7 7-2 5-6 3-3-2-5 0-3 1-3-4Z","#a5674c"))).join(""));
+def("loaf","th",58,36,()=>path("M-27-2v-14q-4-14 9-16h36q13 2 9 16v14Z","#dfae72")+path("M-15-26l4 8m8-9 4 8m9-9 4 8","none","#a8733f"));
+def("nail","th",16,48,()=>path("M-3-42h6L1.6-6 0 0-1.6-6Z",grey)+rect(-7,-47,14,5,"#b7c0cc",2));
+/* worn on the head like the hat of the first set */
+const hatK=()=>ell(0,0,33,6,"#3a4152")+path("M-17-1q0-19 17-19t17 19Z","#3a4152")+path("M-17-6q17 5 34 0v5q-17 5-34 0Z","#8a94a6");
+def("hat-black","th",66,28,()=>layer(0,-7,1,hatK()),{worn:()=>layer(0,-14,1,hatK())});k.WEAR["hat-black"]="head";
+def("coat-blue","thwf",62,66,()=>path("M-9-65-20-60q-9 18-11 40l9 2 6-20-2 38h36l-2-38 6 20 9-2q-2-22-11-40L9-65Z","#5f86c2")+path("M-9-65 0-50 9-65l5 6-8 12-6 6-6-6-8-12Z","#4a6ea8")+path("M0-41V0")+[[-5,-34],[5,-34],[-5,-24],[5,-24]].map(c=>circ(c[0],c[1],1.7,ivory,"none")).join("")+path("M-15-15h8m14 0h8"),{hang:"hanger"});
+def("umbrella-yellow","fh",80,84,()=>path("M0-60V-6q0 6 6 6t6-6")+path("M-38-58q4-22 38-22t38 22q-6-5-12-4-6-6-13 0-6-5-13 0-6-5-13 0-7-6-13 0-6-1-12 4Z","#f3cc55")+path("M0-80v-3m-13 25q2-16 13-22 11 6 13 22"),{g:"up",hs:.95});
+def("pajeon","t",66,22,()=>ell(0,-8,33,8,white)+ell(0,-11,26,6.5,"#e8b75c")+path("M-18-12l12 3m-4-6 14 4m-2-6 14 5m-16 2 12 2","none",leaf)+[[-10,-9],[6,-13],[13,-9]].map(c=>circ(c[0],c[1],1.5,red,"none")).join(""));
+def("frame-empty","wt",70,56,()=>rect(-35,-56,70,56,"#b98d67",3)+rect(-28,-49,56,42,"#f6f3ea",1));
+/* for the photographs of the TOEIC listening part */
+def("pans-hanging","w",300,124,()=>rect(-150,-122,300,8,grey,4)+[[-122,22],[-66,19.5],[-14,17],[33,14.5],[75,12.5],[112,10.5]].map(([x,r],i)=>path("M"+x+"-116q-5 5 0 9","none")+rect(x-2.6,-108,5.2,r*1.5,brown,2)+(i%2?circ(x,-108+r*2.35,r,slate)+circ(x,-108+r*2.35,r*.74,dark,"none"):circ(x,-108+r*2.35,r,grey)+circ(x,-108+r*2.35,r*.74,"#eef0f3","none"))+path("M"+(x-r*.5)+" "+(-108+r*2.1)+"q"+r*.12+"-"+r*.5+" "+r*.55+"-"+r*.6,"none",white)).join(""));
+def("towels-line","f",300,132,()=>[-146,146].map(x=>rect(x-3,-130,6,130,tan,2)+path("M"+(x-12)+"-124h24")).join("")+path("M-146-122q146 14 292 0","none")+[[-118,rose],[-68,white],[-18,blue],[32,butter],[82,mint]].map(([x,c],i)=>{const y=-120+[3,5,6,6,4][i];return path("M"+x+" "+y+"h38v66q-10 3-19 0t-19 0Z",c)+path("M"+x+" "+(y+52)+"q10 3 19 0t19 0M"+x+" "+(y+57)+"q10 3 19 0t19 0","none")+path("M"+(x+6)+" "+(y-4)+"v9m26-9v9");}).join(""));
+def("wood-stove","f",96,190,()=>rect(-9,-190,18,96,slate,2)+rect(-13,-128,26,7,dark,2)+path("M-40 0v-12m80 12v-12",slate)+rect(-46,-96,92,86,slate,7)+rect(-50,-102,100,9,dark,3)+rect(-33,-84,66,56,"#3a2b2b",5)+path("M-20-32q-10-20 6-34 0 10 6 12 0-16 12-24-1 12 8 20 4-4 3-9 12 16 3 35Z",orange)+path("M-8-32q-6-12 6-22 2 8 8 10 4 6 0 12Z",butter)+rect(-26,-35,52,7,brown,3)+rect(-24,-23,48,7,dark,2));
+def("rail-curve","f",330,112,()=>{const N=17,P=t=>[-160+300*t+18*t*t,-2-96*Math.pow(t,1.9)],q=[];for(let i=0;i<=N;i++){const t=i/N,[x,y]=P(t),[a,b]=P(t+.01),l=Math.hypot(a-x,b-y),w=(21*(1-t)+6*t);q.push([x,y,-(b-y)/l*w,(a-x)/l*w]);}const f=n=>n.toFixed(1);
+ return path("M"+q.map(([x,y,u,v])=>f(x+u*1.7)+" "+f(y+v*1.7)).join("L")+"L"+[...q].reverse().map(([x,y,u,v])=>f(x-u*1.7)+" "+f(y-v*1.7)).join("L")+"Z","#d9d2c6","none")+q.map(([x,y,u,v],i)=>W("M"+f(x-u*1.4)+" "+f(y-v*1.4)+"L"+f(x+u*1.4)+" "+f(y+v*1.4),6-3.6*i/N,"#a58362")).join("")+[1,-1].map(s=>W("M"+q.map(([x,y,u,v])=>f(x+s*u)+" "+f(y+s*v)).join("L"),3,"#5d6876")).join("");});
+def("card-reader","w",34,50,()=>rect(-17,-50,34,50,white,5)+rect(-11,-44,22,14,dark,3)+circ(0,-37,3,mint,"none")+path("M-7-20q7-7 14 0m-11 4q4-4 8 0","none")+circ(0,-11,1.8,dark,"none"));
+def("fishing-net","wf",230,96,()=>{const n=11,top=i=>-92+Math.sin(i/n*Math.PI)*5,low=i=>-18-Math.abs(Math.sin(i*1.05))*20,X=i=>-110+i*20;let o="M-110-92";for(let i=1;i<=n;i++)o+="L"+X(i)+" "+top(i).toFixed(1);for(let i=n;i>=0;i--)o+="L"+(X(i)*.96).toFixed(1)+" "+low(i).toFixed(1);let m="";for(let r=0;r<6;r++)for(const s of [1,-1])for(let i=0;i<n;i++){const y=(j,a)=>top(j)+(low(j)-top(j))*a/6,a=s>0?r:r+1,b=s>0?r+1:r;m+="M"+X(i)+" "+y(i,a).toFixed(1)+"L"+X(i+1)+" "+y(i+1,b).toFixed(1);}
+ return path(o+"Z","rgba(120,160,150,.28)","none")+W(m,1.5,"#4f7f78")+W("M-110-92"+Array.from({length:n},(_,i)=>"L"+X(i+1)+" "+top(i+1).toFixed(1)).join(""),4,"#c9a06b")+[0,2,4,6,8,10].map(i=>ell(X(i)+10,-91+(i?4:1),7,4.6,i%4?orange:red)).join("");});
+def("firewood","thf",64,22,()=>rect(-31,-19,58,18,"#a5764f",8)+ell(26,-10,6,9,"#e9cda3")+ell(26,-10,3,4.6,"none",brown)+path("M-22-14h26M-14-6h24","none"));
+});
