@@ -81,10 +81,13 @@ def spoken(s):
         if i and isinstance(y[i-1],list): c={'ㄲ':'ㄱ','ㄸ':'ㄷ','ㅃ':'ㅂ','ㅆ':'ㅅ','ㅉ':'ㅈ'}.get(c,c)
         out+=c+chr(0x314f+v)+j
     return out
+# Chinese: 她 and 他 sound alike, so the syllables with their tones are compared as well (pip install pypinyin).
+from pypinyin import lazy_pinyin,Style
+pin=lambda s:lazy_pinyin(norm(hans(s)),style=Style.TONE3,errors=list)
 def ways(lang,s):
     if lang=='ko': return [ko(s,sino),ko(s,native),spoken(ko(s,sino)),spoken(ko(s,native))]
     if lang=='en': return [norm(s),en(s)]
-    if lang=='zh': return [norm(s),norm(hans(s))]
+    if lang=='zh': return [norm(s),norm(hans(s)),pin(s)]
     return [norm(s),sound(s),sound(hans(s))]
 # Seconds a letter takes. Much longer: noises or words that are not in the text; much shorter: something is missing.
 RATE={'ko':.19,'ja':.166,'en':.087,'zh':.207}
