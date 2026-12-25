@@ -6,5 +6,5 @@
 const fs=require("fs"),path=require("path"),crypto=require("crypto"),out={};
 {const box={};require("vm").runInNewContext("globalThis.window=globalThis;"+fs.readFileSync(path.join(__dirname,"i18n-dict.js"),"utf8"),box);const D=box.POLYGLOT_I18N;
  for(const l of ["en","ja","zh"])fs.writeFileSync(path.join(__dirname,"i18n-"+l+".js"),"/* Made by files.cjs from i18n-dict.js. */\nglobalThis.POLYGLOT_I18N="+JSON.stringify(Object.fromEntries(Object.entries(D).filter(([,v])=>v[l]).map(([k,v])=>[k,v[l]]))).replace(/","/g,'",\n"')+";\n");}
-for(const d of ["","why","plus","drill","tap","place","views","vendor"])for(const f of fs.readdirSync(path.join(__dirname,d)).sort())if(/\.(js|css|json|txt)$/.test(f)&&!["sw.js","files.json"].includes(f)){const p=d?d+"/"+f:f;out[p]=crypto.createHash("sha1").update(fs.readFileSync(path.join(__dirname,p))).digest("hex").slice(0,10);}
+for(const d of ["","why","plus","drill","tap","place","views","pics","vendor"])for(const f of fs.readdirSync(path.join(__dirname,d)).sort())if(/\.(js|css|json|txt)$/.test(f)&&!["sw.js","files.json"].includes(f)){const p=d?d+"/"+f:f;out[p]=crypto.createHash("sha1").update(fs.readFileSync(path.join(__dirname,p))).digest("hex").slice(0,10);}
 fs.writeFileSync(path.join(__dirname,"files.json"),JSON.stringify(out));console.log(Object.keys(out).length+" files");

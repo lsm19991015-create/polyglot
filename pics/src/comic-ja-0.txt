@@ -1,0 +1,17 @@
+@umbrella|N5|かさが ない|우산이 없어요
+V {"place":"entrance-genkan","view":"mid","people":[{"pose":"wave","look":15,"mood":"smile","at":[205,205,1.15],"facing":"right"},{"pose":"stand","look":13,"at":[330,205,1.15],"facing":"left"}]}
+B 0|行ってきます！|いってきます！|다녀오겠습니다!
+B 1|かさは？|かさは？|우산은?
+V {"place":"city-street","view":"mid","people":[{"pose":"walk","look":15,"mood":"laugh","at":[270,208,1.3],"facing":"right"}]}
+B 0|だいじょうぶ。いい天気だよ。|だいじょうぶ。いいてんきだよ。|괜찮아. 날씨 좋은걸.
+V {"place":"city-street","weather":"rain","view":"mid","people":[{"pose":"run","look":15,"mood":"surprised","at":[270,208,1.3],"facing":"left"}]}
+B 0|えっ、雨？|えっ、あめ？|앗, 비?
+V {"place":"entrance-genkan","view":"mid","people":[{"pose":"stand","look":15,"mood":"shy","at":[210,205,1.15],"facing":"right"},{"pose":"hold","item":"umbrella","look":13,"mood":"laugh","at":[335,205,1.15],"facing":"left"}]}
+B 1|はい、かさ。|はい、かさ。|자, 우산.
+B 0|ありがとう……。|ありがとう……。|고마워…….
+W かさ|かさ|우산
+W 行ってきます|いってきます|다녀오겠습니다
+W 天気|てんき|날씨
+W 雨|あめ|비
+Q お母さんは はじめに 何を 聞きましたか。|かさ|くつ|かばん|ぼうし|어머니는 처음에 「かさは？」(우산은?) 하고 물었습니다.
+Q 学生は どうして 家に 帰りましたか。|雨が ふったから|おなかが すいたから|学校が 休みだから|お母さんが よんだから|거리에서 비가 내리기 시작해 집으로 뛰어 돌아왔습니다.

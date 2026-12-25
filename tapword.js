@@ -96,7 +96,7 @@ function place(el,x,y){
 let card=null,shown="",turn=0,top0=0;
 const close=()=>{turn++;card?.remove();card=null;shown="";};
 /* One entry: the word, its reading and meaning, a button to hear it and one to keep it for review. */
-function wordRow(lang,v){const g=lang==="ko"?B().glossLang():"ko",tag=g==="zh"?"zh-CN":g;return '<div class="tw-word"><div class="grow"><b lang="'+ATTR[lang]+'" translate="no" data-no-furi>'+esc(v.w)+'</b>'+(v.r&&v.r!==v.w?' <small translate="no" lang="'+(lang==="zh"?"zh-Latn":ATTR[lang])+'">'+esc(v.r)+'</small>':'')+'<p'+(lang==="ko"?' lang="'+tag+'"':'')+'>'+esc(v.k)+'</p></div><button type="button" class="round" data-hub-say="'+attr(v.w)+'" data-hub-lang="'+lang+'" aria-label="듣기" title="듣기">'+ic("volume",16)+'</button>'+bookmarkButton(v.w,v.r||"",v.k,lang)+'</div>';}
+function wordRow(lang,v){const g=lang==="ko"?B().glossLang():"ko",tag=g==="zh"?"zh-CN":g;return '<div class="tw-word"><div class="grow"><b lang="'+ATTR[lang]+'" translate="no" data-no-furi>'+esc(v.w)+'</b>'+(v.r&&v.r!==v.w?' <small translate="no" lang="'+(lang==="zh"?"zh-Latn":ATTR[lang])+'">'+esc(v.r)+'</small>':'')+'<p'+(lang==="ko"?' lang="'+tag+'"':'')+'>'+esc(v.k)+'</p></div>'+(globalThis.PolyglotPic?.word(lang,v.w,v.k)||"")+'<button type="button" class="round" data-hub-say="'+attr(v.w)+'" data-hub-lang="'+lang+'" aria-label="듣기" title="듣기">'+ic("volume",16)+'</button>'+bookmarkButton(v.w,v.r||"",v.k,lang)+'</div>';}
 function open(lang,f,x,y){
  close();shown=f.tok;top0=scrollY;card=document.createElement("div");card.className="tw";card.setAttribute("role","dialog");card.setAttribute("aria-label","단어 뜻");
  card.innerHTML=f.all.length?f.all.map(v=>wordRow(lang,v)).join("")

@@ -131,12 +131,14 @@ let begun="";document.addEventListener("click",e=>{const b=e.target.closest("[da
 const left=(t,run)=>Math.max(0,Math.round(t.minutes*60-(Date.now()-run.start)/1000));
 /* Korean tests cannot be translated (translate="no" on questions, options, scripts and passages);
    only the explanations on the result page (the answer sheet) stay translatable. */
+/* The question, with its picture when it asks about one (pic.js). */
+const QT=(lang,x,html)=>globalThis.PolyglotPic?PolyglotPic.asked(lang,x,html):html(x.q);
 const NT=lang=>lang==="ko"?' translate="no"':"";
 function question(lang,key,x,si,qi,no,run,review){
  const k=si+"-"+qi,picked=run?.a?.[k],why=review&&picked!=null&&picked!==x.answer?globalThis.PolyglotWhy?.about("lt/"+lang+"/"+key,x,explainOf(lang,x),picked):null;
  const listen=x.script?'<div class="lt-listen"><button type="button" class="btn" data-lt-say="'+si+'-'+qi+'">'+ic("volume",15)+'듣기</button>'+(review?'<div class="lt-script" lang="'+ATTR[lang]+'"'+NT(lang)+'>'+x.script.map(l=>'<p><b>'+esc(l.s||"")+'</b> '+esc(l.t)+'</p>').join("")+(x.k?'<p class="muted" lang="ko">'+esc(x.k)+'</p>':'')+'</div>':'')+'</div>':'';
- return '<li class="bk-q'+(review?(picked===x.answer?" good":" bad"):"")+'" value="'+no+'"'+(review?' id="lt-q-'+no+'"':'')+' data-no-furi>'+listen+'<p class="bk-qtext" lang="'+ATTR[lang]+'"'+NT(lang)+'>'+esc(x.q)+'</p><div class="bk-options"'+NT(lang)+'>'+
-  x.options.map((o,j)=>'<button type="button" class="bk-opt'+(review?(j===x.answer?" right":j===picked?" wrong":""):j===picked?" chosen":"")+'"'+(review?" disabled":' data-lt-pick="'+k+'" data-lt-opt="'+j+'"')+' aria-pressed="'+(j===picked)+'"><span class="bk-n">'+(j+1)+'</span><span lang="'+ATTR[lang]+'">'+esc(o)+'</span></button>').join("")+'</div>'+
+ return '<li class="bk-q'+(review?(picked===x.answer?" good":" bad"):"")+'" value="'+no+'"'+(review?' id="lt-q-'+no+'"':'')+' data-no-furi>'+listen+''+QT(lang,x,t=>'<p class="bk-qtext" lang="'+ATTR[lang]+'"'+NT(lang)+'>'+esc(t)+'</p>')+'<div class="bk-options'+(globalThis.PolyglotPic?.box(lang,x)||"")+'"'+NT(lang)+'>'+
+  x.options.map((o,j)=>'<button type="button" class="bk-opt'+(review?(j===x.answer?" right":j===picked?" wrong":""):j===picked?" chosen":"")+'"'+(review?" disabled":' data-lt-pick="'+k+'" data-lt-opt="'+j+'"')+' aria-pressed="'+(j===picked)+'"><span class="bk-n">'+(j+1)+'</span>'+(globalThis.PolyglotPic?.option(lang,x,o)||"")+'<span lang="'+ATTR[lang]+'">'+esc(o)+'</span></button>').join("")+'</div>'+
   (review?'<p class="bk-explain"><b>'+(picked===x.answer?"정답입니다.":"정답은 "+(x.answer+1)+"번입니다.")+'</b> <span'+(lang==="ko"?' lang="'+gl()+'"':'')+'>'+esc(why?why.main:explainOf(lang,x))+'</span>'+(why?PolyglotWhy.box(x.options[picked],picked,why,lang==="ko"?' lang="'+gl()+'"':''):'')+'</p>'+(globalThis.PolyglotReport?.button({...x,explain:explainOf(lang,x)},picked)||''):'')+'</li>';
 }
 function sheet(lang,id,n,exam,run,review){

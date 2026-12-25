@@ -1,0 +1,332 @@
+@free-chair|A1|Is This Chair Free?|이 의자 비어 있나요?
+V {"place":"cafe","view":"mid","people":[{"pose":"wave","look":17,"mood":"smile","at":[205,207,1.15],"facing":"right"},{"pose":"sit","look":4,"mood":"smile","at":[380,207,1.15],"facing":"left"}],"things":[{"id":"chair","x":300,"y":207,"s":1.1}]}
+B 0|Hi! Is this chair free?||안녕하세요! 이 의자 비어 있나요?
+V {"place":"cafe","view":[280,55,225,150],"people":[{"pose":"sit","look":4,"mood":"shy","at":[380,207,1.15],"facing":"left"}]}
+B 0|Yes! Yes, it's free!||네! 네, 비어 있어요!
+V {"place":"cafe","view":[110,0,345,230],"people":[{"pose":"push","look":17,"at":[235,210,1.1],"facing":"left","mood":"laugh"},{"pose":"sit","look":4,"at":[375,210,1.1],"facing":"left","mood":"surprised"}],"things":[{"id":"chair","x":165,"y":168,"s":1,"front":true,"air":true}]}
+B 0|Great! Thank you!||잘됐네요! 고마워요!
+V {"place":"cafe","view":[85,0,345,230],"people":[{"pose":"sit","look":4,"at":[385,212,1.2],"facing":"left","mood":"sad"},{"pose":"sit","look":17,"at":[225,205,0.95],"facing":"left","mood":"laugh"},{"pose":"sit","look":20,"at":[125,205,0.95],"facing":"right","mood":"laugh"}]}
+B 0|Oh. He only wants the chair.||아. 의자만 필요했구나.
+W free||(자리가) 비어 있는
+W chair||의자
+W Is this chair free?||이 의자 비어 있나요?
+W only||오직, ~만
+W want||원하다
+Q What does the man want?|A chair|A coffee|A menu|A new friend|마지막 칸에서 여자가 “He only wants the chair.”(의자만 필요했구나.)라고 합니다.
+Q What does "free" mean here?|Nobody is using it.|It costs no money.|It is new.|It is very big.|여기서 free는 ‘공짜’가 아니라 ‘쓰는 사람이 없는, 비어 있는’이라는 뜻입니다. “Is this chair free?”는 자리가 비었는지 묻는 말입니다.
+Q Why is the woman sad?|The man doesn't sit with her.|The man doesn't say thank you.|Her coffee is cold.|She has no chair.|여자는 남자가 같이 앉으려는 줄 알고 기뻐했지만, 남자는 “Great! Thank you!” 하고 의자만 들고 갔습니다.
+
+@love-monday|A1|I Love Monday|나는 먼데이가 정말 좋아
+V {"place":"park","view":"mid","people":[{"pose":"stand","look":1,"mood":"tired","at":[215,207,1.2],"facing":"right"},{"pose":"stand","look":2,"mood":"smile","at":[345,207,1.2],"facing":"left"}]}
+B 0|It's Sunday. Tomorrow is Monday. Oh no.||오늘 일요일이네. 내일은 월요일. 아, 싫다.
+B 1|I love Monday!||난 먼데이가 정말 좋아!
+V {"place":"park","view":"mid","people":[{"pose":"stand","look":1,"mood":"surprised","at":[215,207,1.2],"facing":"right"},{"pose":"cheer","look":2,"mood":"laugh","at":[345,207,1.2],"facing":"left"}]}
+B 0|Really? Why?||정말? 왜?
+B 1|Monday is small and very cute!||먼데이는 작고 정말 귀여워!
+V {"place":"park","view":[102,55,225,150],"people":[{"pose":"think","look":1,"mood":"worried","at":[215,207,1.2],"facing":"right"}]}
+B 0|Small? Cute? Monday?||작아? 귀여워? 월요일이?
+V {"place":"home-living","view":"mid","people":[{"pose":"crouch","look":1,"mood":"laugh","at":[205,207,1.2],"facing":"right"},{"pose":"stand","look":2,"mood":"smile","at":[365,207,1.2],"facing":"left"}],"things":[{"id":"cat","x":287,"y":209,"s":1.3,"front":true}]}
+B 1|This is Monday. She's my cat!||얘가 먼데이야. 내 고양이!
+B 0|Hello, Monday!||안녕, 먼데이!
+W Monday||월요일 (여기서는 고양이 이름)
+W tomorrow||내일
+W small||작은
+W cute||귀여운
+W This is ...||이 아이는 …예요 (소개할 때)
+Q What day is it in the park?|Sunday|Monday|Friday|Saturday|“It's Sunday. Tomorrow is Monday.”(오늘 일요일이네. 내일은 월요일.)라고 했습니다.
+Q Who is Monday?|The woman's cat|The man's dog|The woman's sister|The man's teacher|“This is Monday. She's my cat!”(얘가 먼데이야. 내 고양이!)라고 소개합니다.
+Q Why is the man surprised in the park?|He thinks Monday is only a day.|He doesn't like the park.|He doesn't like cats.|He has no work tomorrow.|남자는 Monday를 ‘월요일’로만 생각해서 “Small? Cute? Monday?” 하고 놀랐습니다.
+
+@long-breakfast|A1|A Three-Hour Breakfast|세 시간짜리 아침 식사
+V {"place":"hotel-lobby","view":"mid","people":[{"pose":"stand","look":14,"mood":"surprised","at":[205,207,1.15],"facing":"right"},{"pose":"stand","look":22,"mood":"smile","at":[325,207,1.15],"facing":"left"}],"things":[{"id":"suitcase","x":150,"y":209,"s":1.1}]}
+B 1|Breakfast is from seven to ten.||아침 식사는 7시부터 10시까지입니다.
+B 0|Three hours? Wow!||세 시간이나요? 와!
+V {"place":"restaurant","view":[125,0,345,230],"people":[{"pose":"sit-eat","look":14,"at":[225,207,1.15],"facing":"right","mood":"laugh"}],"things":[{"id":"clock-face","x":355,"y":95,"s":1,"air":true,"v":"7:00"},{"id":"long-table","x":345,"y":212,"s":0.9,"front":true},{"id":"fried-egg","x":310,"y":166,"s":0.8,"front":true,"air":true},{"id":"bread","x":375,"y":166,"s":0.9,"front":true,"air":true}]}
+B 0|Eggs, please! And bread! And soup!||달걀 주세요! 빵도요! 수프도요!
+V {"place":"restaurant","view":[125,0,345,230],"people":[{"pose":"sit","look":14,"at":[225,207,1.15],"facing":"right","mood":"tired"}],"things":[{"id":"clock-face","x":355,"y":95,"s":1,"air":true,"v":"9:00"},{"id":"long-table","x":345,"y":212,"s":0.9,"front":true},{"id":"dishes","x":325,"y":166,"s":1,"front":true,"air":true},{"id":"dishes","x":385,"y":166,"s":1,"front":true,"air":true}]}
+B 0|I'm so full. One more hour...||너무 배불러. 한 시간 더…….
+V {"place":"restaurant","view":"mid","people":[{"pose":"sit","look":14,"at":[205,207,1.15],"facing":"right","mood":"surprised"},{"pose":"stand","look":33,"at":[365,207,1.15],"facing":"left","mood":"worried"}],"things":[{"id":"clock-face","x":285,"y":75,"s":0.8,"air":true,"v":"9:30"},{"id":"long-table","x":285,"y":212,"s":0.45,"front":true},{"id":"dishes","x":285,"y":189,"s":1,"front":true,"air":true}]}
+B 1|Sir, you can stop. It's not a job!||손님, 그만 드셔도 돼요. 일이 아니잖아요!
+B 0|Oh! Really?||아! 정말요?
+W breakfast||아침 식사
+W from seven to ten||7시부터 10시까지
+W hour||시간
+W I'm full.||배불러요.
+W stop||멈추다, 그만하다
+W job||일, 직업
+Q When does breakfast start?|At seven|At eight|At nine|At ten|“Breakfast is from seven to ten.”(7시부터 10시까지)이므로 시작은 7시입니다.
+Q How does the man feel at nine?|Very full|Very hungry|Very cold|Very angry|9시에 “I'm so full.”(너무 배불러.)이라고 말합니다.
+Q What does the man think?|"I have to eat for three hours."|"I have to pay for three people."|"The food is very bad."|"There is no breakfast today."|7시부터 10시 사이 아무 때나 먹으면 되는데, 남자는 세 시간 내내 먹어야 하는 줄 알고 “One more hour...” 하고 견뎠습니다.
+
+@no-carrots|A1|No Carrots, Please!|당근은 싫어요!
+V {"place":"kitchen","view":"mid","people":[{"pose":"cross-arms","look":11,"mood":"angry","at":[215,209,1.35],"facing":"right"},{"pose":"hold","item":"carrot","look":13,"mood":"smile","at":[340,209,1.15],"facing":"left"}]}
+B 0|No carrots, please! I don't like them.||당근은 싫어요! 안 좋아해요.
+V {"place":"kitchen","view":"mid","people":[{"pose":"cheer","look":11,"mood":"laugh","at":[215,209,1.35],"facing":"right"},{"pose":"think","look":13,"mood":"smile","at":[340,209,1.15],"facing":"left"}]}
+B 1|OK. Do you like cake?||알았어. 케이크는 좋아하니?
+B 0|Yes! I love cake!||네! 케이크 정말 좋아해요!
+V {"place":"dining-room","view":"mid","people":[{"pose":"sit","look":11,"at":[250,207,1.45],"facing":"right","mood":"laugh"}],"things":[{"id":"long-table","x":300,"y":214,"s":0.9,"front":true},{"id":"cake","x":310,"y":168,"s":1.1,"front":true,"air":true}]}
+B 0|Mmm! This is so good! More, please!||음! 정말 맛있어요! 더 주세요!
+V {"place":"kitchen","view":"mid","people":[{"pose":"stand","look":11,"mood":"surprised","at":[215,209,1.35],"facing":"right"},{"pose":"hold","item":"carrot","look":13,"mood":"laugh","at":[340,209,1.15],"facing":"left"}]}
+B 1|It's carrot cake!||그거 당근 케이크야!
+B 0|Oh! I like carrots... in cake.||아! 당근 좋아요……. 케이크에 들어 있으면요.
+W carrot||당근
+W I don't like them.||저는 그거 안 좋아해요.
+W cake||케이크
+W More, please!||더 주세요!
+W carrot cake||당근 케이크
+Q What does the boy not like?|Carrots|Cake|Milk|Eggs|“No carrots, please! I don't like them.”(당근은 싫어요! 안 좋아해요.)라고 했습니다.
+Q What is in the cake?|Carrots|Apples|Chocolate|Bananas|할머니가 “It's carrot cake!”(그거 당근 케이크야!)라고 밝힙니다.
+Q Why is the boy surprised?|The cake is good, but it has carrots in it.|The cake is very small.|His grandmother eats all the cake.|There is no more cake.|싫어하는 당근이 든 줄 모르고 “This is so good!” 하며 먹었기 때문에 놀랐습니다.
+
+@on-my-way|A2|I'm on My Way!|지금 가는 중이야!
+V {"place":"plain","view":"mid","people":[{"pose":"lie","look":0,"at":[284,170,0.95],"facing":"right","mood":"smile","item":"smartphone","air":true}],"things":[{"id":"bed","x":280,"y":200,"s":1.2},{"id":"window","x":345,"y":100,"s":0.8,"air":true}]}
+N Saturday, 10:00 a.m.||토요일 오전 10시
+B 0|Hi, Ben! I'm at the café. Where are you?||안녕, 벤! 나 카페야. 넌 어디야?
+V {"place":"plain","view":"mid","people":[{"pose":"lie","look":3,"at":[276,170,0.95],"facing":"left","mood":"worried","item":"smartphone","air":true}],"things":[{"id":"bed","x":280,"y":200,"s":1.2,"flip":true},{"id":"guitar","x":178,"y":203,"s":1},{"id":"poster","x":210,"y":110,"s":1,"air":true}]}
+B 0|I'm on my way! I'm almost there!||지금 가는 중이야! 거의 다 왔어!
+V {"place":"bathroom","view":"mid","people":[{"pose":"brush-teeth","look":0,"at":[270,207,1.2],"facing":"right"}]}
+B 0|Great! Take your time!||좋아! 천천히 와!
+V {"place":"city-street","view":"mid","people":[{"pose":"run","look":0,"mood":"surprised","at":[210,207,1.15],"facing":"right"},{"pose":"run","look":3,"mood":"surprised","at":[350,207,1.15],"facing":"left"}]}
+N 10:45 a.m.||오전 10시 45분
+B 0|You said you were almost there!||너 거의 다 왔다며!
+B 1|And you said you were at the café!||너는 카페에 있다며!
+W I'm on my way.||지금 가는 중이야.
+W almost there||거의 다 온
+W Take your time.||천천히 해. / 서두르지 않아도 돼.
+W You said ...||네가 …라고 했잖아
+W café||카페
+Q Where is Ben when he says, "I'm on my way"?|In bed|On the bus|At the café|On the street|벤은 침대에 누운 채로 “I'm on my way! I'm almost there!”(가는 중이야! 거의 다 왔어!)라고 말합니다.
+Q What does "I'm on my way" usually mean?|"I'm coming now."|"I can't come."|"I'm lost."|"I'm still at home."|I'm on my way는 ‘지금 가고 있다’는 뜻입니다. 이 만화에서는 두 사람의 실제 모습과 반대라서 웃깁니다.
+Q Why are they both surprised at the end?|Neither of them was telling the truth.|The café is closed today.|They went to different cafés.|It is not Saturday.|“You said you were almost there!”, “And you said you were at the café!” – 둘 다 집에 있으면서 거짓말을 한 것이 길에서 들통났습니다.
+
+@help-yourself|A2|Help Yourself!|마음껏 드세요!
+V {"place":"dining-room","view":"mid","people":[{"pose":"stand","look":23,"at":[200,207,1.2],"facing":"right","mood":"smile"},{"pose":"stand","look":20,"at":[360,207,1.2],"facing":"left","mood":"laugh"}],"things":[{"id":"long-table","x":280,"y":214,"s":1,"front":true},{"id":"pizza","x":250,"y":162,"s":1,"front":true,"air":true},{"id":"salad","x":320,"y":162,"s":0.9,"front":true,"air":true}]}
+B 1|Dinner is ready. Help yourself!||저녁 다 됐어. Help yourself!
+V {"place":"dining-room","view":[102,55,225,150],"people":[{"pose":"think","look":23,"mood":"calm","at":[215,207,1.2],"facing":"right"}]}
+B 0|Help? Oh, she needs help! OK!||Help? 아, 도움이 필요하시구나! 좋아!
+V {"place":"kitchen","view":"mid","people":[{"pose":"wash-hands","item":"plate-empty","look":23,"mood":"smile","at":[215,207,1.2],"facing":"left"},{"pose":"stand","look":20,"mood":"surprised","at":[345,207,1.2],"facing":"left"}]}
+B 1|What are you doing? You're our guest!||뭐 하는 거야? 넌 손님이잖아!
+B 0|I'm helping!||돕고 있어요!
+V {"place":"dining-room","view":"mid","people":[{"pose":"sit","look":23,"at":[200,207,1.2],"facing":"right","mood":"laugh"},{"pose":"sit","look":20,"at":[360,207,1.2],"facing":"left","mood":"laugh"}],"things":[{"id":"long-table","x":280,"y":214,"s":1,"front":true},{"id":"pizza","x":250,"y":162,"s":1,"front":true,"air":true},{"id":"salad","x":320,"y":162,"s":0.9,"front":true,"air":true}]}
+B 1|"Help yourself" means "Please eat"!||‘Help yourself’는 ‘어서 먹어’라는 뜻이야!
+B 0|Oh! I'm good at that, too!||아! 그것도 잘해요!
+W Help yourself!||마음껏 드세요. / 편하게 가져다 드세요.
+W ready||준비된
+W guest||손님
+W mean||~라는 뜻이다
+W be good at||~을 잘하다
+Q What does the girl do before dinner?|She washes the dishes.|She makes a pizza.|She goes home.|She sets the table.|부엌에서 설거지를 하며 “I'm helping!”(돕고 있어요!)이라고 말합니다.
+Q What does the woman mean by "Help yourself"?|"Take some food and eat."|"Please help me in the kitchen."|"Do your homework alone."|"Call me if you need help."|“"Help yourself" means "Please eat"!”라고 직접 설명합니다. 음식을 권할 때 쓰는 말입니다.
+Q What is the girl good at, too?|Eating|Cooking|Cleaning|Speaking|“I'm good at that, too!”의 that은 바로 앞에 나온 ‘먹는 것’(Please eat)입니다.
+
+@where-to|A2|Where To?|어디로 모실까요?
+V {"place":"highway-car-inside","view":[140,20,270,180],"people":[{"pose":"drive","look":5,"mood":"smile"},{"pose":"sit","look":7,"mood":"surprised"}]}
+B 0|Good morning! Where to?||안녕하세요! 어디로 모실까요?
+B 1|Two? No, just one person.||두 명이요? 아뇨, 한 명인데요.
+V {"place":"highway-car-inside","view":[140,20,270,180],"people":[{"pose":"drive","look":5,"mood":"laugh"},{"pose":"sit","look":7,"mood":"shy"}]}
+B 0|I mean, where are you going?||그러니까, 어디까지 가시냐고요.
+B 1|Oh! To the airport, please.||아! 공항으로 가 주세요.
+V {"place":"highway-car-inside","view":[140,20,270,180],"people":[{"pose":"drive","look":5,"mood":"calm"},{"pose":"sit","look":7,"mood":"smile"}]}
+B 0|Sure. Which terminal?||네. 몇 터미널이요?
+B 1|Two.||2터미널이요.
+V {"place":"highway-car-inside","view":[140,20,270,180],"people":[{"pose":"drive","look":5,"mood":"laugh"},{"pose":"sit","look":7,"mood":"laugh"}]}
+B 0|Two? But you said just one!||둘이요? 한 명이라고 하셨잖아요!
+W Where to?||어디로 가세요? (택시에서)
+W just||단지, 겨우
+W I mean, ...||그러니까 제 말은 …
+W airport||공항
+W Which terminal?||몇 번 터미널이요?
+Q Where is the woman going?|To the airport|To the train station|To her office|To a hotel|“To the airport, please.”(공항으로 가 주세요.)라고 말합니다.
+Q What does the woman hear at first?|"Two?"|"Who?"|"Taxi?"|"Today?"|to와 two는 소리가 같습니다. “Where to?”를 ‘두 명?’으로 듣고 “No, just one person.”이라고 답했습니다.
+Q Why does the driver say, "But you said just one"?|He is making a joke.|He doesn't know the airport.|He wants more money.|He is waiting for another person.|손님은 2터미널이라는 뜻으로 “Two.”라고 했고, 기사는 처음의 오해를 떠올려 농담으로 받은 것입니다.
+
+@what-is-lol|A2|Come to My Office|내 방으로 오세요
+V {"place":"office-open","view":"mid","people":[{"pose":"hold","item":"smartphone","look":39,"mood":"worried","at":[215,207,1.2],"facing":"right"},{"pose":"stand","look":4,"mood":"surprised","at":[340,207,1.2],"facing":"left"}]}
+B 0|The boss wrote, "Come to my office. Now."||부장님이 “내 방으로 오세요. 지금.”이래요.
+B 1|Uh-oh. What did you do?||어떡해요. 뭐 잘못했어요?
+V {"place":"plain","view":"mid","people":[{"pose":"think","look":39,"mood":"worried","at":[215,207,1.2],"facing":"right"}],"things":[{"id":"door","x":330,"y":209,"s":1.15}]}
+B 0|Did I make a mistake? Am I in trouble?||내가 실수했나? 혼나는 건가?
+V {"place":"office-desk","view":"mid","people":[{"pose":"cross-arms","look":21,"mood":"calm","at":[280,207,1.3],"facing":"left"}]}
+B 0|Close the door, please. This is important.||문 좀 닫아 주세요. 중요한 일입니다.
+V {"place":"office-desk","view":"mid","people":[{"pose":"stand","look":39,"mood":"laugh","at":[215,207,1.2],"facing":"right"},{"pose":"hold","item":"smartphone","look":21,"mood":"worried","at":[340,207,1.2],"facing":"left"}]}
+B 1|My daughter wrote "LOL." Is she angry with me?||딸이 “LOL”이라고 보냈는데, 나한테 화난 건가?
+B 0|No, sir. She's laughing!||아니요, 부장님. 웃는 거예요!
+W boss||상사
+W make a mistake||실수하다
+W be in trouble||곤란해지다, 혼날 상황이다
+W important||중요한
+W LOL||ㅋㅋㅋ (laughing out loud)
+W be angry with||~에게 화나다
+Q Why is the young man worried?|His boss wants to see him right away.|He can't find his phone.|His daughter is angry with him.|He is late for work.|“Come to my office. Now.”(내 방으로 오세요. 지금.)라는 메시지를 받고 “Am I in trouble?” 하고 걱정합니다.
+Q What does the boss really need?|Help with a word in a message|Help with a new door|A report about a mistake|The young man's phone number|부장님은 딸이 보낸 “LOL”의 뜻을 몰라 물어보려고 불렀습니다.
+Q What did the daughter mean?|She thought something was funny.|She was very angry.|She was in trouble.|She wanted to come to the office.|LOL은 laughing out loud의 줄임말로 “She's laughing!”(웃는 거예요!) – 한국어의 ㅋㅋㅋ와 같습니다.
+
+@my-umbrella|B1|Who Took My Umbrella?|누가 내 우산을 가져갔지?
+V {"place":"elevator-hall","view":"mid","people":[{"pose":"stand","look":6,"at":[215,207,1.2],"facing":"right","mood":"angry"},{"pose":"hold","look":2,"at":[340,207,1.2],"facing":"left","mood":"worried","item":"umbrella"}]}
+B 0|Somebody took my umbrella! Who does that?||누가 제 우산을 가져갔어요! 대체 누가 그런 짓을 하죠?
+B 1|That's awful. We can share mine.||너무하네요. 제 거 같이 써요.
+V {"place":"city-street","weather":"rain","view":"mid","people":[{"pose":"stand","look":6,"mood":"smile","at":[230,209,1.1],"facing":"right"},{"pose":"hold","item":"umbrella-open","look":2,"mood":"laugh","at":[320,209,1.1],"facing":"left"}]}
+B 0|You're so kind. Nice umbrella, by the way.||정말 친절하시네요. 그나저나 우산 좋은데요.
+B 1|Thanks!||고마워요!
+V {"place":"city-street","weather":"rain","view":[160,55,232,155],"people":[{"pose":"hold","item":"umbrella-open","look":2,"mood":"surprised","at":[320,209,1.1],"facing":"left"},{"pose":"stand","look":6,"mood":"sad","at":[230,209,1.1],"facing":"right"}]}
+B 1|Mine looked just like it. It had my name on the handle.||제 것도 딱 이렇게 생겼었어요. 손잡이에 제 이름이 있었고요.
+V {"place":"city-street","weather":"rain","view":"mid","people":[{"pose":"stand","look":6,"mood":"surprised","at":[230,209,1.1],"facing":"right"},{"pose":"hold","item":"umbrella-open","look":2,"mood":"shy","at":[320,209,1.1],"facing":"left"}]}
+B 1|Um... it still does.||저기……. 지금도 있네요.
+W share||함께 쓰다, 나누다
+W by the way||그런데, 그나저나
+W just like||~와 똑같은
+W handle||손잡이
+W still||아직도, 여전히
+W awful||끔찍한, 너무한
+Q Why does the man have to share an umbrella?|His umbrella is gone.|His umbrella is broken.|He left his umbrella at home.|He gave his umbrella to a friend.|“Somebody took my umbrella!”(누가 제 우산을 가져갔어요!)라고 했습니다.
+Q What does "it still does" mean here?|The man's name is on this umbrella.|The rain hasn't stopped yet.|The woman still likes the umbrella.|The umbrella still works well.|“It had my name on the handle.”을 받아 “it still does (= still has your name)”, 즉 지금도 그 이름이 있다는 말입니다.
+Q What did the woman find out in the end?|She had taken his umbrella by mistake.|Somebody had stolen her umbrella, too.|The man had borrowed her umbrella before.|They had bought their umbrellas in the same store.|손잡이의 이름을 보고, 우산을 가져간 사람이 바로 자신이었다는 것을 알았습니다.
+
+@anything-is-fine|B1|Anything Is Fine|아무거나 괜찮아
+V {"place":"city-street","time":"evening","view":"mid","people":[{"pose":"stand","look":17,"mood":"smile","at":[215,207,1.2],"facing":"right"},{"pose":"stand","look":0,"mood":"smile","at":[340,207,1.2],"facing":"left"}]}
+B 0|What do you feel like eating?||뭐 먹고 싶어?
+B 1|Anything is fine.||아무거나 괜찮아.
+V {"place":"city-street","time":"evening","view":"mid","people":[{"pose":"hold","item":"smartphone","look":17,"mood":"laugh","at":[215,207,1.2],"facing":"right"},{"pose":"cross-arms","look":0,"mood":"calm","at":[340,207,1.2],"facing":"left"}]}
+B 0|How about pizza?||피자는 어때?
+B 1|Anything except pizza.||피자만 빼고 아무거나.
+V {"place":"city-street","time":"night","view":"mid","people":[{"pose":"hold","item":"smartphone","look":17,"mood":"worried","at":[215,207,1.2],"facing":"right"},{"pose":"think","look":0,"mood":"calm","at":[340,207,1.2],"facing":"left"}]}
+B 0|Then noodles?||그럼 국수는?
+B 1|Again? I had noodles yesterday.||또? 어제도 국수 먹었어.
+V {"place":"dining-room","view":"mid","people":[{"pose":"sit","look":17,"at":[200,207,1.2],"facing":"right","mood":"tired"},{"pose":"sit","look":0,"at":[360,207,1.2],"facing":"left","mood":"laugh"}],"things":[{"id":"long-table","x":280,"y":214,"s":1,"front":true},{"id":"ramen","x":240,"y":162,"s":1,"front":true,"air":true},{"id":"ramen","x":322,"y":162,"s":1,"front":true,"air":true}],"time":"night"}
+N 11:30 p.m. All the restaurants are closed.||밤 11시 30분. 식당은 모두 문을 닫았다.
+B 1|Instant noodles? Perfect! See? Anything is fine!||인스턴트 라면? 딱 좋아! 거봐, 아무거나 괜찮다니까!
+W feel like -ing||~하고 싶다
+W Anything is fine.||아무거나 괜찮아.
+W except||~을 제외하고
+W How about ...?||…은 어때?
+W instant noodles||인스턴트 라면
+Q Why doesn't the woman want noodles at first?|She ate them the day before.|She thinks they are too expensive.|She is allergic to them.|She wants pizza instead.|“Again? I had noodles yesterday.”(또? 어제도 국수 먹었어.)라고 했습니다.
+Q Why do they eat at home?|They took too long to decide.|They wanted to save money.|The man wanted to cook for her.|The restaurants were all full.|고르지 못하고 헤매는 사이에 “All the restaurants are closed.”(식당이 모두 문을 닫았다) 상태가 되었습니다.
+Q What is funny about the last line?|She ends up happily eating what she had turned down.|She still hasn't chosen anything to eat.|She thinks the noodles are pizza.|She doesn't notice that the man cooked pizza.|국수는 싫다던 사람이 결국 라면을 먹으면서 “See? Anything is fine!”이라고 말하는 점이 웃깁니다.
+
+@six-pounds-over|B1|Six Pounds Over|6파운드 초과
+V {"place":"airport-counter","view":"mid","people":[{"pose":"stand","look":1,"mood":"surprised","at":[215,207,1.15],"facing":"right"},{"pose":"stand","look":10,"mood":"calm","at":[340,207,1.15],"facing":"left"}],"things":[{"id":"suitcase","x":278,"y":209,"s":1.2,"front":true}]}
+B 1|Your suitcase is six pounds over the limit.||가방이 제한 무게를 6파운드 초과했습니다.
+B 0|Six pounds? Give me five minutes!||6파운드요? 5분만 주세요!
+V {"place":"airport-gate","view":"mid","people":[{"pose":"kneel","item":"sweater","look":1,"mood":"smile","at":[230,207,1.2],"facing":"right"}],"things":[{"id":"suitcase","x":325,"y":209,"s":1.2}]}
+B 0|I'm not paying extra. I have a better idea.||추가 요금은 안 낼 거야. 더 좋은 생각이 있어.
+V {"place":"airport-counter","view":"mid","people":[{"pose":"stand","look":37,"mood":"tired","at":[215,207,1.2],"facing":"right"},{"pose":"stand","look":10,"mood":"surprised","at":[340,207,1.15],"facing":"left"}],"things":[{"id":"suitcase","x":278,"y":209,"s":1.2,"front":true}]}
+B 1|Now it's... just right, sir.||이제…… 딱 맞네요, 손님.
+B 0|Is it hot in here, or is it just me?||여기 더운가요, 아니면 저만 더운 건가요?
+V {"place":"airport-gate","view":"mid","people":[{"pose":"sit","look":37,"at":[215,207,1.2],"facing":"right","mood":"tired"},{"pose":"sit","look":13,"at":[345,207,1.2],"facing":"left","mood":"smile"}]}
+B 1|Are you flying to Alaska?||알래스카에 가시나 봐요?
+B 0|No, ma'am. Hawaii.||아니요. 하와이요.
+W over the limit||제한을 넘은
+W pay extra||추가 요금을 내다
+W just right||딱 맞는
+W Is it just me?||저만 그런가요?
+W suitcase||여행 가방
+Q What is the problem with the suitcase?|It is too heavy.|It is too old.|It is broken.|It is empty.|“Your suitcase is six pounds over the limit.”(제한 무게를 6파운드 초과했습니다.)라고 했습니다.
+Q How does the man solve the problem?|He wears the clothes from his suitcase.|He pays for a second suitcase.|He throws his clothes away.|He gives his clothes to the woman.|추가 요금을 내는 대신 옷을 꺼내 껴입었습니다. 그래서 “Is it hot in here, or is it just me?”라고 합니다.
+Q Why does the old woman think of Alaska?|He is dressed for very cold weather.|He told her about his trip.|He has a map of Alaska.|She can't find her gate.|두꺼운 코트와 목도리 차림이라 추운 알래스카에 가는 줄 알았지만, 실제로는 더운 하와이에 갑니다.
+
+@just-one-question|B1|Just One Question|질문은 하나뿐
+V {"place":"home-living","view":"mid","people":[{"pose":"type","look":41,"at":[270,207,1.25],"facing":"right","mood":"laugh"}]}
+B 0|...and that's my whole plan! Any questions?||……이상이 제 계획 전부입니다! 질문 있으세요?
+V {"place":"kitchen","view":"mid","people":[{"pose":"type","look":3,"at":[290,207,1.25],"facing":"left","mood":"shy"}]}
+B 0|Just one. Could you say that again?||딱 하나요. 다시 한번 말해 주시겠어요?
+V {"place":"home-living","view":"mid","people":[{"pose":"type","look":41,"at":[270,207,1.25],"facing":"right","mood":"smile"}]}
+B 0|Of course! Which part?||물론이죠! 어느 부분이요?
+V {"place":"phone-call","view":[107,0,345,230],"people":[{"pose":"type","look":41,"at":[185,207,1.15],"facing":"right","mood":"surprised"},{"pose":"type","look":3,"at":[375,207,1.15],"facing":"left","mood":"worried"}]}
+B 1|All of it. You were on mute.||전부요. 음소거 상태였어요.
+W Any questions?||질문 있으세요?
+W Could you say that again?||다시 한번 말해 주시겠어요?
+W which part||어느 부분
+W all of it||전부
+W on mute||음소거 상태인
+Q What does the woman do first?|She presents her plan.|She asks for help with her computer.|She listens to the man's plan.|She ends the meeting.|“...and that's my whole plan!”(이상이 제 계획 전부입니다!)이라며 발표를 마칩니다.
+Q What did the others hear of her plan?|Nothing at all|Only the last part|Everything except one word|Only the first part|“All of it. You were on mute.”(전부요. 음소거 상태였어요.) – 아무것도 들리지 않았습니다.
+Q Why does the woman ask, "Which part?"|She thinks he missed only a small part.|She has already forgotten her plan.|She doesn't want to answer him.|She thinks he disagrees with her.|“Could you say that again?”을 한 부분만 다시 말해 달라는 뜻으로 받아들였지만, 실제로는 “All of it.”(전부)이었습니다.
+
+@quick-question|B2|A Quick Question|간단한 질문 하나
+V {"place":"office-open","view":"mid","people":[{"pose":"type","look":39,"mood":"smile","at":[225,207,1.15],"facing":"right"},{"pose":"wave","look":5,"mood":"smile","at":[355,207,1.15],"facing":"left"}]}
+N 2:00 p.m.||오후 2시
+B 1|Do you have a second? It's just a quick question.||잠깐 시간 돼요? 간단한 질문 하나만요.
+B 0|Sure, go ahead.||네, 말씀하세요.
+V {"place":"office-open","view":"mid","people":[{"pose":"sit","look":39,"mood":"calm","at":[225,207,1.15],"facing":"right"},{"pose":"hold","item":"coffee","look":5,"mood":"laugh","at":[355,207,1.15],"facing":"left"}]}
+N 3:00 p.m.||오후 3시
+B 1|But first, you need some background. It all started in 2019.||그런데 먼저 배경을 좀 알아야 해요. 모든 건 2019년에 시작됐죠.
+V {"place":"office-open","view":"mid","people":[{"pose":"sit","look":39,"mood":"tired","at":[225,207,1.15],"facing":"right"},{"pose":"cheer","look":5,"mood":"laugh","at":[355,207,1.15],"facing":"left"}]}
+N 4:30 p.m.||오후 4시 30분
+B 1|...and that's how my cousin ended up buying a boat!||……그래서 우리 사촌이 결국 배를 사게 된 거예요!
+V {"place":"office-open","time":"night","view":"mid","people":[{"pose":"sleep","look":39,"at":[225,207,1.15],"facing":"right"},{"pose":"think","look":5,"mood":"worried","at":[355,207,1.15],"facing":"left"}]}
+N 6:15 p.m.||오후 6시 15분
+B 1|Anyway, I won't keep you. Now, what was my question?||아무튼, 더 붙잡지 않을게요. 그런데 내 질문이 뭐였더라?
+W Do you have a second?||잠깐 시간 돼요?
+W Go ahead.||어서 하세요. / 말씀하세요.
+W background||배경 (정보)
+W end up -ing||결국 ~하게 되다
+W anyway||아무튼
+W I won't keep you.||더 붙잡지 않을게요.
+Q What did the man in the shirt and tie expect?|A short conversation|A story about a boat|An invitation to dinner|A long meeting|“It's just a quick question.”(간단한 질문 하나만요.)이라는 말을 듣고 “Sure, go ahead.”라고 했습니다.
+Q What does "I won't keep you" mean?|"I'll let you go now."|"I'm going to fire you."|"I don't trust you anymore."|"I'll answer you later."|I won't keep you는 ‘더 붙잡지 않겠다’는 인사말입니다. 이미 네 시간 넘게 붙잡아 둔 뒤라서 웃깁니다.
+Q What makes the ending ironic?|After four hours, he hasn't even asked his question.|The answer turns out to be very simple.|The listener has known the answer all along.|He decides to ask somebody else.|마지막에 “Now, what was my question?”이라고 합니다. ‘간단한 질문’은 끝내 나오지도 않았습니다.
+
+@back-on-hold|B2|Please Hold|잠시만 기다려 주세요
+V {"place":"home-living","view":"mid","people":[{"pose":"phone","look":20,"mood":"worried","at":[270,207,1.25],"facing":"right"}]}
+N "Your call is important to us. Please stay on the line."||“고객님의 전화는 저희에게 소중합니다. 끊지 말고 기다려 주십시오.”
+B 0|This had better be quick.||빨리 연결돼야 할 텐데.
+V {"place":"home-living","view":"mid","people":[{"pose":"sit-phone","look":20,"at":[270,209,1.05],"facing":"right","mood":"tired"}],"bubble":{"from":0,"icon":"music","kind":"think"}}
+N Forty minutes later||40분 뒤
+B 0|If I hear this song one more time, I'll scream.||이 노래 한 번만 더 들으면 소리 지를 거야.
+V {"place":"home-living","view":"mid","people":[{"pose":"dance","look":20,"at":[270,207,1.2],"facing":"right","mood":"laugh"}]}
+N After an hour and a half||한 시간 반이 지났을 때
+B 0|Actually, it's pretty catchy!||근데 이거 은근히 중독성 있네!
+V {"place":"phone-call","view":[107,0,345,230],"people":[{"pose":"phone","look":20,"at":[190,207,1.2],"facing":"right","mood":"laugh"},{"pose":"phone","look":22,"at":[370,207,1.2],"facing":"left","mood":"surprised"}]}
+B 1|Thank you for holding. How may I help you?||기다려 주셔서 감사합니다. 무엇을 도와드릴까요?
+B 0|Could you put me back on hold? It's the best part!||다시 대기 상태로 돌려주실래요? 지금 제일 좋은 부분이거든요!
+W stay on the line||(전화를) 끊지 않고 기다리다
+W had better||~하는 게 좋다, ~해야 할 텐데
+W catchy||귀에 쏙 들어오는, 중독성 있는
+W put someone on hold||(전화에서) ~를 대기시키다
+W Thank you for holding.||기다려 주셔서 감사합니다.
+Q How did the woman feel after forty minutes?|She was sick of the music.|She was enjoying the music.|She was sorry that she had called.|She was worried about the phone bill.|“If I hear this song one more time, I'll scream.”(한 번만 더 들으면 소리 지를 거야.) – 음악에 질려 있었습니다.
+Q What does "catchy" say about the song?|It is easy to remember and enjoy.|It is hard to understand.|It is too loud.|It is old-fashioned.|catchy는 ‘귀에 쏙 들어와 자꾸 흥얼거리게 되는’이라는 뜻입니다.
+Q Why does she want to be put back on hold?|She wants to hear the rest of the song.|She has to answer the door.|She has forgotten her question.|She wants to speak to someone else.|“It's the best part!”(지금 제일 좋은 부분이거든요!) – 기다리던 상담원보다 대기 음악이 더 좋아졌습니다.
+
+@gentle-reminder|C1|Just a Gentle Reminder|그저 가벼운 알림일 뿐
+V {"place":"office-open","view":"mid","people":[{"pose":"type","look":16,"mood":"angry","at":[225,207,1.15],"facing":"right"},{"pose":"stand","look":6,"mood":"worried","at":[355,207,1.15],"facing":"left"}]}
+B 0|This is the fourth time I've had to chase him down for those figures!||그 수치 달라고 재촉하는 게 벌써 네 번째예요!
+B 1|So tell him exactly how you feel.||그럼 기분을 그대로 전하세요.
+V {"place":"office-open","view":[125,55,225,150],"people":[{"pose":"type","look":16,"mood":"smile","at":[225,207,1.15],"facing":"right"}]}
+B 0|"Just a gentle reminder. Whenever you get a chance..."||“가볍게 다시 한번 알려 드립니다. 시간 되실 때…….”
+V {"place":"office-desk","view":"mid","people":[{"pose":"hold","look":3,"at":[240,207,1.2],"facing":"right","mood":"laugh","item":"coffee"}],"things":[{"id":"suitcase","x":325,"y":209,"s":1.1},{"id":"swim-ring","x":366,"y":209,"s":1}]}
+B 0|"Whenever I get a chance"? How considerate! No rush, then.||“시간 될 때”라고? 배려심도 깊지! 그럼 급할 거 없네.
+V {"place":"office-open","view":"mid","people":[{"pose":"type","look":16,"mood":"cry","at":[225,207,1.15],"facing":"right"},{"pose":"stand","look":6,"mood":"calm","at":[355,207,1.15],"facing":"left"}]}
+B 0|"I'm on vacation until the 30th. Thank you for your patience."||“30일까지 휴가입니다. 기다려 주셔서 감사합니다.”
+B 1|Well, at least he's noticed how patient you are.||뭐, 적어도 당신이 얼마나 참을성 있는지는 알아줬네요.
+W a gentle reminder||(정중한) 재촉, 독촉 메일의 상투어
+W chase someone down for||~을 받으려고 …를 쫓아다니다
+W figures||수치
+W whenever you get a chance||시간 되실 때 (사실은 ‘빨리’라는 뜻일 때도 많음)
+W considerate||사려 깊은
+W Thank you for your patience.||기다려 주셔서 감사합니다. (늦어짐을 알릴 때)
+Q What does the woman actually mean by "a gentle reminder"?|"Send them to me now, please!"|"There is no need to hurry."|"I have already received the figures."|"Forget what I asked you before."|“This is the fourth time I've had to chase him down…”(재촉이 벌써 네 번째)라고 화를 낸 직후에 쓴 메일이므로, 부드러운 표현 뒤의 속뜻은 ‘제발 빨리 보내 달라’입니다.
+Q Where does the communication go wrong?|He takes a polite phrase at face value.|He never opens her message.|He finds her message rude.|He sends her the wrong figures.|“Whenever I get a chance”를 글자 그대로 받아들여 “No rush, then.”(그럼 급할 거 없네.)이라고 생각했습니다.
+Q What is the tone of the colleague's last remark?|Dryly humorous|Openly hostile|Deeply impressed|Genuinely confused|“at least he's noticed how patient you are”는 상투어 “Thank you for your patience”를 일부러 진짜 칭찬처럼 받은 담담한 농담입니다.
+
+@full-of-character|C1|Full of Character|개성이 넘치는 집
+V {"place":"empty-room","view":"mid","people":[{"pose":"stand","look":4,"at":[215,209,1.35],"facing":"right","mood":"worried"},{"pose":"stand","look":21,"at":[345,209,1.35],"facing":"left","mood":"laugh"}]}
+B 1|It's a cozy little studio. Everything's within easy reach.||아늑한 원룸이죠. 모든 게 손 닿는 곳에 있어요.
+B 0|Cozy, as in tiny?||아늑하다는 게, 코딱지만 하다는 뜻인가요?
+V {"place":"empty-room","view":"mid","people":[{"pose":"look-up","look":4,"mood":"worried","at":[215,209,1.15],"facing":"right"},{"pose":"point","look":21,"mood":"smile","at":[380,209,1.15],"facing":"left"}],"things":[{"id":"broken-window","x":295,"y":120,"s":1.1,"air":true},{"id":"spider-web","x":190,"y":62,"s":0.8,"air":true}]}
+B 1|It's full of character, and there's never any shortage of fresh air.||개성이 넘치고, 신선한 공기가 부족할 일은 절대 없답니다.
+V {"place":"empty-room","view":"mid","people":[{"pose":"cover-ears","look":4,"mood":"worried","at":[205,209,1.15],"facing":"right"},{"pose":"cheer","look":21,"mood":"laugh","at":[355,209,1.15],"facing":"left"}],"things":[{"id":"drum","x":250,"y":62,"s":0.9,"air":true},{"id":"trumpet","x":312,"y":62,"s":0.9,"air":true}]}
+B 1|And the neighbors are wonderfully lively!||게다가 이웃들이 정말 활기차답니다!
+V {"place":"empty-room","view":"mid","people":[{"pose":"cross-arms","look":4,"mood":"smile","at":[215,209,1.2],"facing":"right"},{"pose":"stand","look":21,"mood":"surprised","at":[345,209,1.2],"facing":"left"}]}
+B 0|Lovely. I should mention that my budget is rather cozy, too.||좋네요. 참고로 제 예산도 꽤 아늑하답니다.
+B 1|Ah. As in tiny?||아. 코딱지만 하다는 뜻이군요?
+W cozy||아늑한 (부동산 광고에서는 흔히 ‘좁은’)
+W within easy reach||손쉽게 닿는 곳에 있는
+W full of character||개성 있는 (광고에서는 흔히 ‘낡은’)
+W a shortage of||~의 부족
+W as in||~라는 뜻의, ~라고 할 때의
+W lively||활기찬 (여기서는 ‘시끄러운’)
+Q What is the agent doing throughout the visit?|Presenting flaws as advantages|Warning the woman about problems|Comparing several apartments|Trying to lower the rent|좁음은 “cozy”, 깨진 창문은 “never any shortage of fresh air”, 소음은 “wonderfully lively” – 단점을 모두 장점처럼 돌려 말합니다.
+Q What does the picture tell us about the "fresh air"?|It comes in through a broken window.|It comes from a new air conditioner.|It comes from a nearby park.|It comes in through the open door.|“there's never any shortage of fresh air”라고 하지만 그림 속 창문은 깨져 있습니다.
+Q What does the woman mean by "my budget is rather cozy, too"?|She can't pay much.|She is ready to sign the contract.|She has saved plenty of money.|She wants a warmer apartment.|중개인의 “cozy”(= tiny)를 그대로 돌려주어 예산이 아주 적다고 말한 것입니다. 그래서 중개인도 “As in tiny?”라고 되묻습니다.

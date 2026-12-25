@@ -1,0 +1,309 @@
+# Hear and choose the picture (format: ../hear.cjs). 14 groups of ten, from easy to harder.
+
+@doing-out|공원에서 무엇을 하고 있어요?|What are they doing in the park?|公園で何をしていますか|他们在公园里做什么？
+V {"place":"park","view":[130,20,300,200],"people":[{"pose":"run","look":1,"at":[285,208,1.15]}]}
+S 남자가 달리고 있어요.|Namjaga dalligo isseoyo.|A man is running.|男の人が走っています。|おとこのひとがはしっています。|一个男人在跑步。|Yí ge nánrén zài pǎobù.
+V {"place":"park","view":[200,65,225,150],"people":[{"pose":"sit-read","item":"book-open","look":2}]}
+S 여자가 책을 읽고 있어요.|Yeojaga chaegeul ilkgo isseoyo.|A woman is reading a book.|女の人が本を読んでいます。|おんなのひとがほんをよんでいます。|一个女人在看书。|Yí ge nǚrén zài kàn shū.
+V {"place":"park","view":[130,20,300,200],"things":[{"id":"bicycle","x":280,"y":210,"s":1.35}],"people":[{"pose":"ride","look":1,"at":[280,210,1.08]}]}
+S 남자가 자전거를 타고 있어요.|Namjaga jajeongeoreul tago isseoyo.|A man is riding a bicycle.|男の人が自転車に乗っています。|おとこのひとがじてんしゃにのっています。|一个男人在骑自行车。|Yí ge nánrén zài qí zìxíngchē.
+V {"place":"park","view":[130,20,300,200],"people":[{"pose":"photo","look":2,"at":[270,208,1.15]}]}
+S 여자가 사진을 찍고 있어요.|Yeojaga sajineul jjikgo isseoyo.|A woman is taking a photo.|女の人が写真を撮っています。|おんなのひとがしゃしんをとっています。|一个女人在拍照。|Yí ge nǚrén zài pāizhào.
+V {"place":"park","view":[130,20,300,200],"people":[{"pose":"phone","look":1,"at":[280,208,1.15]}]}
+S 남자가 전화하고 있어요.|Namjaga jeonhwahago isseoyo.|A man is talking on the phone.|男の人が電話しています。|おとこのひとがでんわしています。|一个男人在打电话。|Yí ge nánrén zài dǎ diànhuà.
+V {"place":"park","view":[130,20,300,200],"people":[{"pose":"sing","look":2,"at":[280,208,1.15]}]}
+S 여자가 노래하고 있어요.|Yeojaga noraehago isseoyo.|A woman is singing.|女の人が歌を歌っています。|おんなのひとがうたをうたっています。|一个女人在唱歌。|Yí ge nǚrén zài chànggē.
+V {"place":"park","view":[130,20,300,200],"people":[{"pose":"toast","look":11,"mood":"laugh","item":"ice-cream","at":[270,208,1.4]}],"things":[{"id":"ice-cream","x":306,"y":130,"s":1.6,"rot":8,"front":true,"air":true}]}
+S 아이가 아이스크림을 먹고 있어요.|Aiga aiseukeurimeul meokgo isseoyo.|A child is eating an ice cream.|子どもがアイスクリームを食べています。|こどもがアイスクリームをたべています。|一个孩子在吃冰淇淋。|Yí ge háizi zài chī bīngqílín.
+V {"place":"park","view":[130,20,300,200],"people":[{"pose":"walk","look":1,"at":[215,206,1.15]}],"things":[{"id":"dog","x":330,"y":208,"s":1.35}]}
+S 남자가 개하고 산책하고 있어요.|Namjaga gaehago sanchaekago isseoyo.|A man is walking his dog.|男の人が犬と散歩しています。|おとこのひとがいぬとさんぽしています。|一个男人在遛狗。|Yí ge nánrén zài liú gǒu.
+V {"place":"park","view":[130,20,300,200],"people":[{"pose":"dance","look":2,"at":[280,208,1.15]}]}
+S 여자가 춤을 추고 있어요.|Yeojaga chumeul chugo isseoyo.|A woman is dancing.|女の人が踊っています。|おんなのひとがおどっています。|一个女人在跳舞。|Yí ge nǚrén zài tiàowǔ.
+V {"place":"park","view":[200,65,225,150],"people":[{"pose":"sleep","look":1}]}
+S 남자가 벤치에서 자고 있어요.|Namjaga benchieseo jago isseoyo.|A man is sleeping on a bench.|男の人がベンチで寝ています。|おとこのひとがベンチでねています。|一个男人在长椅上睡觉。|Yí ge nánrén zài chángyǐ shang shuìjiào.
+
+@how-many|몇 개 있어요?|How many are there?|いくつありますか|有几个？
+V {"place":"plain","view":"mid","count":[{"id":"apple","n":3}]}
+S 사과가 세 개 있어요.|Sagwaga se gae isseoyo.|There are three apples.|りんごが三つあります。|りんごがみっつあります。|有三个苹果。|Yǒu sān ge píngguǒ.
+V {"place":"plain","view":"mid","count":[{"id":"apple","n":5}]}
+S 사과가 다섯 개 있어요.|Sagwaga daseot gae isseoyo.|There are five apples.|りんごが五つあります。|りんごがいつつあります。|有五个苹果。|Yǒu wǔ ge píngguǒ.
+V {"place":"plain","view":"mid","count":[{"id":"textbook","n":2}]}
+S 책이 두 권 있어요.|Chaegi du gwon isseoyo.|There are two books.|本が二冊あります。|ほんがにさつあります。|有两本书。|Yǒu liǎng běn shū.
+V {"place":"plain","view":"mid","count":[{"id":"textbook","n":4}]}
+S 책이 네 권 있어요.|Chaegi ne gwon isseoyo.|There are four books.|本が四冊あります。|ほんがよんさつあります。|有四本书。|Yǒu sì běn shū.
+V {"place":"plain","view":"mid","count":[{"id":"cat","n":2}]}
+S 고양이가 두 마리 있어요.|Goyangiga du mari isseoyo.|There are two cats.|猫が二匹います。|ねこがにひきいます。|有两只猫。|Yǒu liǎng zhī māo.
+V {"place":"plain","view":"mid","count":[{"id":"cat","n":3}]}
+S 고양이가 세 마리 있어요.|Goyangiga se mari isseoyo.|There are three cats.|猫が三匹います。|ねこがさんびきいます。|有三只猫。|Yǒu sān zhī māo.
+V {"place":"plain","view":"mid","count":[{"id":"coffee","n":1}]}
+S 커피가 한 잔 있어요.|Keopiga han jan isseoyo.|There is one cup of coffee.|コーヒーが一杯あります。|コーヒーがいっぱいあります。|有一杯咖啡。|Yǒu yì bēi kāfēi.
+V {"place":"plain","view":"mid","count":[{"id":"coffee","n":4}]}
+S 커피가 네 잔 있어요.|Keopiga ne jan isseoyo.|There are four cups of coffee.|コーヒーが四杯あります。|コーヒーがよんはいあります。|有四杯咖啡。|Yǒu sì bēi kāfēi.
+V {"place":"plain","view":[122,20,315,210],"people":[{"pose":"stand","look":11,"at":[235,205,1.35]},{"pose":"stand","look":12,"at":[325,205,1.35]}]}
+S 아이가 두 명 있어요.|Aiga du myeong isseoyo.|There are two children.|子どもが二人います。|こどもがふたりいます。|有两个孩子。|Yǒu liǎng ge háizi.
+V {"place":"plain","view":[122,20,315,210],"people":[{"pose":"stand","look":12,"at":[156,200,0.95]},{"pose":"stand","look":11,"at":[218,200,0.95]},{"pose":"stand","look":12,"at":[280,200,0.95]},{"pose":"stand","look":11,"at":[342,200,0.95]},{"pose":"stand","look":12,"at":[404,200,0.95]}]}
+S 아이가 다섯 명 있어요.|Aiga daseot myeong isseoyo.|There are five children.|子どもが五人います。|こどもがごにんいます。|有五个孩子。|Yǒu wǔ ge háizi.
+
+@where-is-it|어디에 있어요?|Where is it?|どこにありますか|在哪儿？
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"table","x":280,"y":212,"s":1.7},{"id":"cat","x":280,"y":130,"s":1.6,"air":true}]}
+S 고양이가 탁자 위에 있어요.|Goyangiga takja wie isseoyo.|The cat is on the table.|猫がテーブルの上にいます。|ねこがテーブルのうえにいます。|猫在桌子上面。|Māo zài zhuōzi shàngmiàn.
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"table","x":280,"y":212,"s":1.9},{"id":"cat","x":280,"y":210,"s":1.3}]}
+S 고양이가 탁자 아래에 있어요.|Goyangiga takja araee isseoyo.|The cat is under the table.|猫がテーブルの下にいます。|ねこがテーブルのしたにいます。|猫在桌子下面。|Māo zài zhuōzi xiàmiàn.
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"sofa","x":280,"y":200,"s":1.9},{"id":"cat","x":280,"y":158,"s":1.6,"air":true}]}
+S 고양이가 소파 위에 있어요.|Goyangiga sopa wie isseoyo.|The cat is on the sofa.|猫がソファーの上にいます。|ねこがソファーのうえにいます。|猫在沙发上面。|Māo zài shāfā shàngmiàn.
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"sofa","x":280,"y":175,"s":1.7},{"id":"cat","x":280,"y":222,"s":1.6}]}
+S 고양이가 소파 앞에 있어요.|Goyangiga sopa ape isseoyo.|The cat is in front of the sofa.|猫がソファーの前にいます。|ねこがソファーのまえにいます。|猫在沙发前面。|Māo zài shāfā qiánmiàn.
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"cat","x":280,"y":116,"s":1.7,"air":true},{"id":"sofa","x":280,"y":208,"s":1.9}]}
+S 고양이가 소파 뒤에 있어요.|Goyangiga sopa dwie isseoyo.|The cat is behind the sofa.|猫がソファーの後ろにいます。|ねこがソファーのうしろにいます。|猫在沙发后面。|Māo zài shāfā hòumiàn.
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"cat","x":270,"y":162,"s":1.7,"air":true},{"id":"bathtub","x":280,"y":208,"s":1.7}]}
+S 고양이가 욕조 안에 있어요.|Goyangiga yokjo ane isseoyo.|The cat is in the bath.|猫がお風呂の中にいます。|ねこがおふろのなかにいます。|猫在浴缸里面。|Māo zài yùgāng lǐmiàn.
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"box","x":230,"y":205,"s":2},{"id":"cat","x":335,"y":206,"s":1.6}]}
+S 고양이가 상자 옆에 있어요.|Goyangiga sangja yeope isseoyo.|The cat is next to the box.|猫が箱の横にいます。|ねこがはこのよこにいます。|猫在箱子旁边。|Māo zài xiāngzi pángbiān.
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"chair","x":280,"y":212,"s":2.1},{"id":"school-bag","x":280,"y":146,"s":1.5,"air":true}]}
+S 가방이 의자 위에 있어요.|Gabangi uija wie isseoyo.|The bag is on the chair.|かばんがいすの上にあります。|かばんがいすのうえにあります。|书包在椅子上面。|Shūbāo zài yǐzi shàngmiàn.
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"door","x":280,"y":192,"s":1.15},{"id":"school-bag","x":280,"y":218,"s":1.5}]}
+S 가방이 문 앞에 있어요.|Gabangi mun ape isseoyo.|The bag is in front of the door.|かばんがドアの前にあります。|かばんがドアのまえにあります。|书包在门前面。|Shūbāo zài mén qiánmiàn.
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"table","x":205,"y":208,"s":1.3},{"id":"chair","x":385,"y":208,"s":1.6,"flip":true},{"id":"school-bag","x":315,"y":210,"s":1.4}]}
+S 가방이 탁자와 의자 사이에 있어요.|Gabangi takjawa uija saie isseoyo.|The bag is between the table and the chair.|かばんがテーブルといすの間にあります。|かばんがテーブルといすのあいだにあります。|书包在桌子和椅子中间。|Shūbāo zài zhuōzi hé yǐzi zhōngjiān.
+
+@my-day|몇 시에 무엇을 해요?|What do I do, and when?|何時に何をしますか|几点做什么？
+V {"place":"bedroom","time":"day","view":[190,20,300,200],"people":[{"pose":"stretch","look":1,"at":[260,212,1.1]}],"things":[{"id":"clock-face","v":"6:00","x":425,"y":108,"s":1.25,"air":true}]}
+S 저는 아침 여섯 시에 일어나요.|Jeoneun achim yeoseot sie ireonayo.|I get up at six in the morning.|朝六時に起きます。|あさろくじにおきます。|我早上六点起床。|Wǒ zǎoshang liù diǎn qǐchuáng.
+V {"place":"bedroom","time":"day","view":[190,20,300,200],"people":[{"pose":"stretch","look":1,"at":[260,212,1.1]}],"things":[{"id":"clock-face","v":"7:30","x":425,"y":108,"s":1.25,"air":true}]}
+S 저는 아침 일곱 시 반에 일어나요.|Jeoneun achim ilgop si bane ireonayo.|I get up at half past seven in the morning.|朝七時半に起きます。|あさしちじはんにおきます。|我早上七点半起床。|Wǒ zǎoshang qī diǎn bàn qǐchuáng.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"sit-toast","item":"milk-glass","look":1,"at":[205,212,1.1]}],"things":[{"id":"table","x":330,"y":214,"s":1.35},{"id":"bread","x":300,"y":149,"s":1.2,"air":true},{"id":"fried-egg","x":372,"y":149,"s":1.2,"air":true},{"id":"clock-face","v":"8:00","x":380,"y":105,"s":1.1,"air":true}]}
+S 저는 여덟 시에 아침을 먹어요.|Jeoneun yeodeol sie achimeul meogeoyo.|I have breakfast at eight.|八時に朝ご飯を食べます。|はちじにあさごはんをたべます。|我八点吃早饭。|Wǒ bā diǎn chī zǎofàn.
+V {"place":"plain","view":[150,20,300,200],"people":[{"pose":"type","look":1,"at":[220,214,1],"chair":"none"}],"things":[{"id":"office-chair","x":216,"y":214},{"id":"office-desk","x":324,"y":216,"front":true},{"id":"monitor","x":320,"y":159,"s":0.9,"air":true,"front":true},{"id":"clock-face","v":"9:00","x":392,"y":104,"s":1.15,"air":true}]}
+S 저는 아홉 시에 일을 시작해요.|Jeoneun ahop sie ireul sijakaeyo.|I start work at nine.|九時に仕事を始めます。|くじにしごとをはじめます。|我九点开始工作。|Wǒ jiǔ diǎn kāishǐ gōngzuò.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"sit-eat","look":1,"at":[205,212,1.1]}],"things":[{"id":"table","x":330,"y":214,"s":1.35},{"id":"fish-dish","x":300,"y":149,"s":1,"air":true},{"id":"soup","x":372,"y":149,"s":1,"air":true},{"id":"clock-face","v":"12:30","x":370,"y":105,"s":1.1,"air":true}]}
+S 저는 열두 시 반에 점심을 먹어요.|Jeoneun yeoldu si bane jeomsimeul meogeoyo.|I have lunch at half past twelve.|十二時半に昼ご飯を食べます。|じゅうにじはんにひるごはんをたべます。|我十二点半吃午饭。|Wǒ shí'èr diǎn bàn chī wǔfàn.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"hold","item":"coffee","look":1,"at":[225,212,1.15]}],"things":[{"id":"clock-face","v":"3:00","x":370,"y":120,"s":1.25,"air":true}]}
+S 저는 오후 세 시에 커피를 마셔요.|Jeoneun ohu se sie keopireul masyeoyo.|I drink coffee at three in the afternoon.|午後三時にコーヒーを飲みます。|ごごさんじにコーヒーをのみます。|我下午三点喝咖啡。|Wǒ xiàwǔ sān diǎn hē kāfēi.
+V {"place":"apartment-front","time":"evening","view":[130,20,300,200],"people":[{"pose":"walk","item":"handbag","look":1,"at":[225,212,1.15]}],"things":[{"id":"clock-face","v":"6:30","x":370,"y":120,"s":1.25,"air":true}]}
+S 저는 저녁 여섯 시 반에 집에 와요.|Jeoneun jeonyeok yeoseot si bane jibe wayo.|I get home at half past six in the evening.|夕方六時半に家に帰ります。|ゆうがたろくじはんにいえにかえります。|我晚上六点半回家。|Wǒ wǎnshang liù diǎn bàn huí jiā.
+V {"place":"park","time":"night","view":[130,20,300,200],"people":[{"pose":"run","look":1,"at":[235,212,1.15]}],"things":[{"id":"clock-face","v":"8:00","x":370,"y":120,"s":1.25,"air":true}]}
+S 저는 밤 여덟 시에 공원에서 달려요.|Jeoneun bam yeodeol sie gongwoneseo dallyeoyo.|I go running in the park at eight in the evening.|夜八時に公園を走ります。|よるはちじにこうえんをはしります。|我晚上八点在公园跑步。|Wǒ wǎnshang bā diǎn zài gōngyuán pǎobù.
+V {"place":"bedroom","time":"night","view":[190,20,300,200],"people":[{"pose":"sleep","look":1}],"things":[{"id":"clock-face","v":"10:00","x":425,"y":108,"s":1.25,"air":true}]}
+S 저는 밤 열 시에 자요.|Jeoneun bam yeol sie jayo.|I go to bed at ten at night.|夜十時に寝ます。|よるじゅうじにねます。|我晚上十点睡觉。|Wǒ wǎnshang shí diǎn shuìjiào.
+V {"place":"bedroom","time":"night","view":[190,20,300,200],"people":[{"pose":"sleep","look":1}],"things":[{"id":"clock-face","v":"11:30","x":425,"y":108,"s":1.25,"air":true}]}
+S 저는 밤 열한 시 반에 자요.|Jeoneun bam yeolhan si bane jayo.|I go to bed at half past eleven at night.|夜十一時半に寝ます。|よるじゅういちじはんにねます。|我晚上十一点半睡觉。|Wǒ wǎnshang shíyī diǎn bàn shuìjiào.
+
+@weather-seasons|날씨가 어때요?|What's the weather like?|どんな天気ですか|天气怎么样？
+V {"place":"park","weather":"rain","view":[130,20,300,200],"people":[{"pose":"hold","item":"umbrella-open","look":0,"at":[275,212,1.1]}]}
+S 비가 와서 우산을 쓰고 있어요.|Biga waseo usaneul sseugo isseoyo.|It's raining, so she has her umbrella up.|雨が降っているので、傘をさしています。|あめがふっているので、かさをさしています。|下雨了，她打着伞。|Xià yǔ le, tā dǎzhe sǎn.
+V {"place":"snow-field","weather":"snow","view":[130,20,300,200],"people":[{"pose":"cheer","look":38,"at":[230,212,1.1]}],"things":[{"id":"snowman","x":345,"y":210,"s":1.6}]}
+S 눈이 많이 와요.|Nuni mani wayo.|It's snowing a lot.|雪がたくさん降っています。|ゆきがたくさんふっています。|雪下得很大。|Xuě xià de hěn dà.
+V {"place":"park","weather":"wind","view":[130,20,300,200],"people":[{"pose":"reach","look":0,"mood":"surprised","at":[230,212,1.1]}],"things":[{"id":"hat","x":350,"y":90,"s":1.3,"rot":25,"air":true}]}
+S 바람이 너무 많이 불어요.|Barami neomu mani bureoyo.|It's very windy.|風がとても強いです。|かぜがとてもつよいです。|风很大。|Fēng hěn dà.
+V {"place":"city-street","weather":"fog","view":[130,20,300,200],"people":[{"pose":"walk","look":0,"mood":"worried","at":[280,212,1.1]}]}
+S 안개가 껴서 앞이 잘 안 보여요.|Angaega kkyeoseo api jal an boyeoyo.|It's foggy and hard to see ahead.|霧が出ていて、前がよく見えません。|きりがでていて、まえがよくみえません。|雾很大，前面看不清楚。|Wù hěn dà, qiánmiàn kàn bu qīngchu.
+V {"place":"park","weather":"heat","view":[130,20,300,200],"people":[{"pose":"hold","item":"folding-fan","look":0,"mood":"tired","at":[260,212,1.1]}],"things":[{"id":"sun","x":370,"y":100,"s":1.2,"air":true}]}
+S 오늘은 너무 더워요.|Oneureun neomu deowoyo.|It's so hot today.|今日はとても暑いです。|きょうはとてもあついです。|今天太热了。|Jīntiān tài rè le.
+V {"place":"city-street","view":[130,20,300,200],"people":[{"pose":"shiver","look":38,"at":[280,212,1.1]}]}
+S 추워서 떨고 있어요.|Chuwoseo tteolgo isseoyo.|She's so cold that she's shivering.|寒くて震えています。|さむくてふるえています。|她冷得发抖。|Tā lěng de fādǒu.
+V {"place":"park","weather":"petals","view":[130,20,300,200],"people":[{"pose":"look-up","look":0,"at":[225,212,1.1]}],"things":[{"id":"cherry-tree","x":350,"y":208,"s":1.6}]}
+S 봄이 와서 벚꽃이 피었어요.|Bomi waseo beotkkochi pieosseoyo.|Spring is here and the cherry trees are in bloom.|春になって、桜が咲きました。|はるになって、さくらがさきました。|春天来了，樱花开了。|Chūntiān lái le, yīnghuā kāi le.
+V {"place":"park","weather":"leaves","view":[170,20,300,200],"people":[{"pose":"walk","look":0,"at":[260,208,1.1]}],"things":[{"id":"bare-tree","x":395,"y":205,"s":1.55},{"id":"leaf-red","x":350,"y":85,"s":0.7,"rot":40,"air":true},{"id":"leaf-red","x":430,"y":95,"s":0.6,"rot":-20,"air":true},{"id":"leaf-red","x":330,"y":155,"s":0.6,"rot":-30,"air":true},{"id":"leaves-fallen","x":395,"y":212,"s":1.4,"air":true},{"id":"leaves-fallen","x":205,"y":216,"s":1.1,"air":true}]}
+S 가을이라서 나뭇잎이 떨어져요.|Gaeuriraseo namunnipi tteoreojyeoyo.|It's autumn and the leaves are falling.|秋になって、木の葉が落ちています。|あきになって、このはがおちています。|秋天到了，树叶都落下来了。|Qiūtiān dào le, shùyè dōu luò xiàlái le.
+V {"place":"soft-dark","view":[130,20,300,200],"people":[{"pose":"cover-ears","look":0,"mood":"worried","at":[225,212,1.1]}],"things":[{"id":"lightning","x":355,"y":135,"s":1.5,"air":true}]}
+S 천둥이 치고 번개가 번쩍여요.|Cheondungi chigo beongaega beonjjeogyeoyo.|There's thunder and lightning.|雷が鳴って、空が光っています。|かみなりがなって、そらがひかっています。|外面又打雷又闪电。|Wàimiàn yòu dǎléi yòu shǎndiàn.
+V {"place":"park","view":[130,20,300,200],"people":[{"pose":"point","look":0,"at":[215,212,1.1]}],"things":[{"id":"rainbow","x":340,"y":130,"s":1.5,"air":true},{"id":"puddle","x":350,"y":212,"s":0.9,"air":true}]}
+S 비가 그치고 무지개가 떴어요.|Biga geuchigo mujigaega tteosseoyo.|The rain has stopped and there's a rainbow.|雨がやんで、虹が出ました。|あめがやんで、にじがでました。|雨停了，天上出现了彩虹。|Yǔ tíng le, tiānshang chūxiànle cǎihóng.
+
+@doing-home|집에서 무엇을 하고 있어요?|What is he doing at home?|家で何をしていますか|他在家做什么？
+V {"place":"home-living","view":[130,20,300,200],"people":[{"pose":"sweep","look":17,"at":[260,212,1.1]}]}
+S 거실 바닥을 쓸고 있어요.|Geosil badageul sseulgo isseoyo.|He's sweeping the living room floor.|居間の床を掃いています。|いまのゆかをはいています。|他在扫客厅的地。|Tā zài sǎo kètīng de dì.
+V {"place":"kitchen","view":[130,20,300,200],"people":[{"pose":"wash-hands","item":"plate-empty","look":17,"at":[260,212,1.1]}],"things":[{"id":"dishes","x":375,"y":140,"s":1.2,"air":true}]}
+S 부엌에서 설거지를 하고 있어요.|Bueokeseo seolgeojireul hago isseoyo.|He's washing the dishes in the kitchen.|台所でお皿を洗っています。|だいどころでおさらをあらっています。|他在厨房里洗碗。|Tā zài chúfáng li xǐ wǎn.
+V {"place":"kitchen","view":[130,20,300,200],"people":[{"pose":"stir","look":17,"at":[275,212,1.1]}]}
+S 부엌에서 수프를 끓이고 있어요.|Bueokeseo supeureul kkeurigo isseoyo.|He's making soup in the kitchen.|台所でスープを作っています。|だいどころでスープをつくっています。|他在厨房里煮汤。|Tā zài chúfáng li zhǔ tāng.
+V {"place":"balcony","view":[130,20,300,200],"people":[{"pose":"reach","look":17,"at":[230,212,1.05]}],"things":[{"id":"shirt","x":300,"y":105,"s":1.1,"air":true},{"id":"trousers","x":365,"y":125,"s":1,"air":true},{"id":"laundry","x":320,"y":212,"s":1.1}]}
+S 베란다에서 빨래를 널고 있어요.|Berandaeseo ppallaereul neolgo isseoyo.|He's hanging out the washing on the balcony.|ベランダで洗濯物を干しています。|ベランダでせんたくものをほしています。|他在阳台上晾衣服。|Tā zài yángtái shang liàng yīfu.
+V {"place":"home-living","view":[130,20,300,200],"people":[{"pose":"stand","look":17,"at":[245,190,1.05],"back":true}],"things":[{"id":"ironing-board","x":290,"y":216,"s":1.4},{"id":"shirt","x":345,"y":144,"s":1,"air":true},{"id":"iron","x":283,"y":144,"s":0.9,"air":true}]}
+S 거실에서 셔츠를 다리고 있어요.|Geosireseo syeocheureul darigo isseoyo.|He's ironing a shirt in the living room.|居間でシャツにアイロンをかけています。|いまでシャツにアイロンをかけています。|他在客厅里熨衬衫。|Tā zài kètīng li yùn chènshān.
+V {"place":"balcony","view":[130,20,300,200],"people":[{"pose":"hold","item":"watering-can","look":17,"at":[230,212,1.1]}],"things":[{"id":"flower","x":335,"y":212,"s":1.4},{"id":"flower","x":385,"y":212,"s":1.4}]}
+S 베란다에서 꽃에 물을 주고 있어요.|Berandaeseo kkoche mureul jugo isseoyo.|He's watering the flowers on the balcony.|ベランダで花に水をやっています。|ベランダではなにみずをやっています。|他在阳台上浇花。|Tā zài yángtái shang jiāo huā.
+V {"place":"apartment-front","view":[130,20,300,200],"people":[{"pose":"hold","look":17,"at":[250,212,1.1]}],"things":[{"id":"trash-bin","x":297,"y":192,"s":1.15,"front":true,"air":true}]}
+S 쓰레기를 버리러 밖에 나왔어요.|Sseuregireul beorireo bakke nawasseoyo.|He's come outside to put out the rubbish.|ごみを捨てに外へ出ました。|ごみをすてにそとへでました。|他出来扔垃圾。|Tā chūlai rēng lājī.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"reach","item":"rag","look":17,"at":[240,214,1.1]}],"things":[{"id":"window","x":310,"y":150,"s":1.4,"air":true}]}
+S 창문을 깨끗하게 닦고 있어요.|Changmuneul kkaekkeutage dakgo isseoyo.|He's cleaning the window.|窓をきれいに拭いています。|まどをきれいにふいています。|他在擦窗户。|Tā zài cā chuānghu.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"climb","item":"light-bulb","look":17,"at":[262,180,0.95],"air":true}],"things":[{"id":"ladder","x":280,"y":222,"s":1.1}]}
+S 사다리에 올라가서 전구를 갈고 있어요.|Sadarie ollagaseo jeongureul galgo isseoyo.|He's up a ladder, changing a light bulb.|はしごに上って、電球を取り替えています。|はしごにのぼって、でんきゅうをとりかえています。|他在梯子上换灯泡。|Tā zài tīzi shang huàn dēngpào.
+V {"place":"home-living","view":[130,20,300,200],"people":[{"pose":"crouch","item":"hammer","look":17,"at":[240,212,1.2]}],"things":[{"id":"chair","x":330,"y":212,"s":1.3,"rot":-14}]}
+S 고장 난 의자를 고치고 있어요.|Gojang nan uijareul gochigo isseoyo.|He's repairing a broken chair.|壊れたいすを直しています。|こわれたいすをなおしています。|他在修坏了的椅子。|Tā zài xiū huàile de yǐzi.
+
+@ordering|무엇을 주문해요?|What are they ordering?|何を注文しますか|他点了什么？
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"wave","look":5,"at":[185,218,1.05]}],"things":[{"id":"table","x":330,"y":224,"s":1.75},{"id":"coffee","x":272,"y":140,"s":1.25,"air":true},{"id":"coffee","x":330,"y":140,"s":1.25,"air":true},{"id":"cake","x":391,"y":140,"s":1.4,"air":true}]}
+S 커피 두 잔하고 케이크 하나 주세요.|Keopi du janhago keikeu hana juseyo.|Two coffees and one piece of cake, please.|コーヒーを二つとケーキを一つください。|コーヒーをふたつとケーキをひとつください。|请给我两杯咖啡和一块蛋糕。|Qǐng gěi wǒ liǎng bēi kāfēi hé yí kuài dàngāo.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"wave","look":5,"at":[185,218,1.05]}],"things":[{"id":"table","x":330,"y":224,"s":1.75},{"id":"coffee","x":272,"y":140,"s":1.25,"air":true},{"id":"cake","x":332,"y":140,"s":1.4,"air":true},{"id":"cake","x":392,"y":140,"s":1.4,"air":true}]}
+S 커피 한 잔하고 케이크 두 개 주세요.|Keopi han janhago keikeu du gae juseyo.|One coffee and two pieces of cake, please.|コーヒーを一つとケーキを二つください。|コーヒーをひとつとケーキをふたつください。|请给我一杯咖啡和两块蛋糕。|Qǐng gěi wǒ yì bēi kāfēi hé liǎng kuài dàngāo.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"wave","look":5,"at":[185,218,1.05]}],"things":[{"id":"table","x":330,"y":224,"s":1.75},{"id":"burger","x":300,"y":140,"s":2,"air":true},{"id":"soda","x":370,"y":140,"s":1.6,"air":true}]}
+S 햄버거 하나하고 콜라 한 잔 주세요.|Haembeogeo hanahago kolla han jan juseyo.|A burger and a cola, please.|ハンバーガーを一つとコーラをください。|ハンバーガーをひとつとコーラをください。|我要一个汉堡和一杯可乐。|Wǒ yào yí ge hànbǎo hé yì bēi kělè.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"wave","look":5,"at":[185,218,1.05]}],"things":[{"id":"table","x":330,"y":224,"s":1.75},{"id":"burger","x":300,"y":140,"s":2,"air":true},{"id":"fries","x":370,"y":140,"s":1.8,"air":true}]}
+S 햄버거하고 감자튀김 주세요. 음료수는 괜찮아요.|Haembeogeohago gamjatwigim juseyo. Eumnyosuneun gwaenchanayo.|A burger and fries, please. No drink, thanks.|ハンバーガーとポテトをください。飲み物はいりません。|ハンバーガーとポテトをください。のみものはいりません。|我要一个汉堡和一份薯条，不要饮料。|Wǒ yào yí ge hànbǎo hé yí fèn shǔtiáo, bú yào yǐnliào.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"wave","look":5,"at":[185,218,1.05]}],"things":[{"id":"table","x":330,"y":224,"s":1.75},{"id":"ramen","x":290,"y":140,"s":1.5,"air":true},{"id":"dumplings","x":375,"y":140,"s":1.4,"air":true}]}
+S 라면하고 만두 주세요.|Ramyeonhago mandu juseyo.|A bowl of ramen and some dumplings, please.|ラーメンとギョーザをお願いします。|ラーメンとギョーザをおねがいします。|我要一碗拉面和一份饺子。|Wǒ yào yì wǎn lāmiàn hé yí fèn jiǎozi.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"wave","look":5,"at":[185,218,1.05]}],"things":[{"id":"table","x":330,"y":224,"s":1.75},{"id":"pizza","x":280,"y":140,"s":1.4,"air":true},{"id":"beer","x":347,"y":140,"s":1.4,"air":true},{"id":"beer","x":397,"y":140,"s":1.4,"air":true}]}
+S 피자 하나하고 맥주 두 잔 주세요.|Pija hanahago maekju du jan juseyo.|A pizza and two beers, please.|ピザを一枚とビールを二つお願いします。|ピザをいちまいとビールをふたつおねがいします。|我们要一个披萨和两杯啤酒。|Wǒmen yào yí ge pīsà hé liǎng bēi píjiǔ.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"wave","look":5,"at":[185,218,1.05]}],"things":[{"id":"table","x":330,"y":224,"s":1.75},{"id":"sandwich","x":300,"y":140,"s":1.8,"air":true},{"id":"juice","x":370,"y":140,"s":1.5,"air":true}]}
+S 저는 샌드위치하고 오렌지 주스로 할게요.|Jeoneun saendeuwichihago orenji juseuro halgeyo.|I'll have a sandwich and an orange juice.|私はサンドイッチとオレンジジュースにします。|わたしはサンドイッチとオレンジジュースにします。|我要一个三明治和一杯橙汁。|Wǒ yào yí ge sānmíngzhì hé yì bēi chéngzhī.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"wave","look":5,"at":[185,218,1.05]}],"things":[{"id":"table","x":330,"y":224,"s":1.75},{"id":"salad","x":295,"y":140,"s":1.7,"air":true},{"id":"soup","x":375,"y":140,"s":1.5,"air":true}]}
+S 저는 고기를 안 먹어요. 샐러드하고 수프 주세요.|Jeoneun gogireul an meogeoyo. Saelleodeuhago supeu juseyo.|I don't eat meat. Salad and soup, please.|肉は食べないので、サラダとスープをください。|にくはたべないので、サラダとスープをください。|我不吃肉，请给我沙拉和汤。|Wǒ bù chī ròu, qǐng gěi wǒ shālā hé tāng.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"wave","look":5,"at":[185,218,1.05]}],"things":[{"id":"table","x":330,"y":224,"s":1.75},{"id":"sushi","x":290,"y":140,"s":1.4,"air":true},{"id":"tea","x":380,"y":140,"s":1.3,"air":true}]}
+S 초밥 일 인분하고 따뜻한 차 주세요.|Chobap il inbunhago ttatteutan cha juseyo.|One sushi set and some hot tea, please.|お寿司を一人前と温かいお茶をお願いします。|おすしをいちにんまえとあたたかいおちゃをおねがいします。|请给我一份寿司和一壶热茶。|Qǐng gěi wǒ yí fèn shòusī hé yì hú rè chá.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"wave","look":5,"at":[185,218,1.05]}],"things":[{"id":"table","x":330,"y":224,"s":1.75},{"id":"ice-cream","x":285,"y":140,"s":1.7,"air":true},{"id":"ice-cream","x":335,"y":140,"s":1.7,"air":true},{"id":"ice-cream","x":385,"y":140,"s":1.7,"air":true}]}
+S 아이들이 먹을 아이스크림 세 개 주세요.|Aideuri meogeul aiseukeurim se gae juseyo.|Three ice creams for the children, please.|子どもたちに、アイスクリームを三つください。|こどもたちに、アイスクリームをみっつください。|请给孩子们来三个冰淇淋。|Qǐng gěi háizimen lái sān ge bīngqílín.
+
+@feelings|기분이 어때요?|How does she feel?|どんな気持ちですか|她的心情怎么样？
+V {"place":"soft-cool","view":[130,0,300,200],"people":[{"pose":"hold","item":"gift","look":2,"mood":"laugh","at":[270,198,1.3]}]}
+S 선물을 받아서 아주 기뻐요.|Seonmureul badaseo aju gippeoyo.|I'm so happy because I got a present.|プレゼントをもらって、とてもうれしいです。|プレゼントをもらって、とてもうれしいです。|收到了礼物，我很高兴。|Shōudàole lǐwù, wǒ hěn gāoxìng.
+V {"place":"soft-cool","view":[130,0,300,200],"people":[{"pose":"stand","look":2,"mood":"cry","at":[250,198,1.3]}],"bubble":{"from":0,"icon":"truck","kind":"think"}}
+S 친한 친구가 멀리 이사 가서 슬퍼요.|Chinhan chinguga meolli isa gaseo seulpeoyo.|I'm sad because my best friend has moved far away.|仲のいい友達が遠くへ引っ越して、悲しいです。|なかのいいともだちがとおくへひっこして、かなしいです。|好朋友搬到很远的地方去了，我很难过。|Hǎo péngyou bāndào hěn yuǎn de dìfang qù le, wǒ hěn nánguò.
+V {"place":"soft-cool","view":[130,0,300,200],"people":[{"pose":"cross-arms","look":2,"mood":"angry","at":[250,198,1.3]}],"bubble":{"from":0,"icon":"time"}}
+S 친구를 한 시간이나 기다려서 화가 났어요.|Chingureul han siganina gidaryeoseo hwaga nasseoyo.|I'm angry because I've been waiting for my friend for a whole hour.|友達に一時間も待たされて、怒っています。|ともだちにいちじかんもまたされて、おこっています。|我等朋友等了一个小时，很生气。|Wǒ děng péngyou děngle yí ge xiǎoshí, hěn shēngqì.
+V {"place":"soft-cool","view":[130,0,300,200],"people":[{"pose":"hold","item":"receipt","look":2,"mood":"surprised","at":[250,198,1.3]}],"bubble":{"from":0,"icon":"money"}}
+S 값이 너무 비싸서 깜짝 놀랐어요.|Gapsi neomu bissaseo kkamjjak nollasseoyo.|I was shocked at how expensive it was.|値段がとても高くて、びっくりしました。|ねだんがとてもたかくて、びっくりしました。|价钱这么贵，我吓了一跳。|Jiàqian zhème guì, wǒ xià le yí tiào.
+V {"place":"soft-dark","view":[130,0,300,200],"people":[{"pose":"stand","look":2,"mood":"tired","at":[250,198,1.3]}],"bubble":{"from":0,"icon":"laptop","kind":"think"}}
+S 밤늦게까지 일해서 너무 피곤해요.|Bamneutgekkaji ilhaeseo neomu pigonhaeyo.|I'm very tired because I worked late into the night.|夜遅くまで働いて、とても疲れました。|よるおそくまではたらいて、とてもつかれました。|工作到很晚，我累极了。|Gōngzuò dào hěn wǎn, wǒ lèi jí le.
+V {"place":"soft-cool","view":[130,0,300,200],"people":[{"pose":"think","look":2,"mood":"worried","at":[250,198,1.3]}],"bubble":{"from":0,"icon":"exam-sheet","kind":"think"}}
+S 내일 시험이 있어서 걱정돼요.|Naeil siheomi isseoseo geokjeongdwaeyo.|I'm worried because I have an exam tomorrow.|明日試験があるので、心配です。|あしたしけんがあるので、しんぱいです。|明天有考试，我很担心。|Míngtiān yǒu kǎoshì, wǒ hěn dānxīn.
+V {"place":"soft-cool","view":[130,0,300,200],"people":[{"pose":"stand","look":2,"mood":"shy","at":[250,198,1.3]}],"bubble":{"from":0,"icon":"heart","kind":"think"}}
+S 좋아하는 사람 앞에서는 너무 부끄러워요.|Joahaneun saram apeseoneun neomu bukkeureowoyo.|I get so shy in front of the person I like.|好きな人の前では、とても恥ずかしいです。|すきなひとのまえでは、とてもはずかしいです。|在喜欢的人面前，我很不好意思。|Zài xǐhuan de rén miànqián, wǒ hěn bù hǎoyìsi.
+V {"place":"soft-dark","view":[130,0,300,200],"people":[{"pose":"cover-ears","look":2,"mood":"worried","at":[250,198,1.3]}],"bubble":{"from":0,"icon":"lightning"}}
+S 천둥소리가 너무 무서워요.|Cheondungsoriga neomu museowoyo.|I'm really scared of the thunder.|雷の音がとても怖いです。|かみなりのおとがとてもこわいです。|我很怕打雷的声音。|Wǒ hěn pà dǎléi de shēngyīn.
+V {"place":"soft-cool","view":[130,0,300,200],"people":[{"pose":"sit","look":2,"mood":"calm","at":[250,196,1.3]}],"bubble":{"from":0,"icon":"dots"}}
+S 할 일이 없어서 심심해요.|Hal iri eopseoseo simsimhaeyo.|I'm bored because I have nothing to do.|することがなくて、退屈です。|することがなくて、たいくつです。|没有事做，我觉得很无聊。|Méiyǒu shì zuò, wǒ juéde hěn wúliáo.
+V {"place":"soft-cool","view":[130,0,300,200],"people":[{"pose":"dance","item":"headphones","look":2,"mood":"smile","at":[270,198,1.3]}]}
+S 좋아하는 노래를 들으면 기분이 좋아져요.|Joahaneun noraereul deureumyeon gibuni joajyeoyo.|Listening to my favourite songs puts me in a good mood.|好きな歌を聞くと、気分がよくなります。|すきなうたをきくと、きぶんがよくなります。|一听到喜欢的歌，我的心情就变好了。|Yì tīngdào xǐhuan de gē, wǒ de xīnqíng jiù biànhǎo le.
+
+@shopping|무엇을 사요?|At the shops|お店で|在商店里
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"point","look":23,"at":[205,214,1.1]}],"things":[{"id":"shirt","x":340,"y":175,"s":2.2,"air":true}]}
+S 이 파란색 티셔츠를 사고 싶어요.|I paransaek tisyeocheureul sago sipeoyo.|I'd like to buy this blue T-shirt.|この青いTシャツを買いたいです。|このあおいティーシャツをかいたいです。|我想买这件蓝色的T恤。|Wǒ xiǎng mǎi zhè jiàn lánsè de T xù.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"point","look":23,"at":[205,214,1.1]}],"things":[{"id":"sweater","x":345,"y":182,"s":2.1,"air":true}]}
+S 이 초록색 스웨터가 마음에 들어요.|I choroksaek seuweteoga maeume deureoyo.|I like this green sweater.|この緑のセーターが気に入りました。|このみどりのセーターがきにいりました。|我喜欢这件绿色的毛衣。|Wǒ xǐhuan zhè jiàn lǜsè de máoyī.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"point","look":23,"at":[205,214,1.1]}],"things":[{"id":"backpack","x":340,"y":192,"s":2.4,"air":true}]}
+S 저는 노란색 배낭을 찾고 있어요.|Jeoneun noransaek baenangeul chatgo isseoyo.|I'm looking for a yellow backpack.|黄色いリュックを探しています。|きいろいリュックをさがしています。|我在找一个黄色的背包。|Wǒ zài zhǎo yí ge huángsè de bēibāo.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"point","look":23,"at":[205,214,1.1]}],"things":[{"id":"scarf","x":340,"y":155,"s":2.2,"air":true},{"id":"price-card","v":"$13","x":340,"y":206,"s":1.3,"air":true}]}
+S 이 목도리는 십삼 달러예요.|I mokdorineun sipsam dalleoyeyo.|This scarf is thirteen dollars.|このマフラーは十三ドルです。|このマフラーはじゅうさんドルです。|这条围巾十三美元。|Zhè tiáo wéijīn shísān měiyuán.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"point","look":23,"at":[205,214,1.1]}],"things":[{"id":"scarf","x":340,"y":155,"s":2.2,"air":true},{"id":"price-card","v":"$30","x":340,"y":206,"s":1.3,"air":true}]}
+S 이 목도리는 삼십 달러예요.|I mokdorineun samsip dalleoyeyo.|This scarf is thirty dollars.|このマフラーは三十ドルです。|このマフラーはさんじゅうドルです。|这条围巾三十美元。|Zhè tiáo wéijīn sānshí měiyuán.
+V {"place":"plain","view":[145,30,285,190],"people":[{"pose":"stand","look":23,"mood":"worried","at":[285,214,1.2]}],"things":[{"id":"hat","x":285,"y":107,"s":2.5,"front":true,"air":true}]}
+S 이 모자는 저한테 너무 커요.|I mojaneun jeohante neomu keoyo.|This hat is too big for me.|この帽子は私には大きすぎます。|このぼうしはわたしにはおおきすぎます。|这顶帽子我戴太大了。|Zhè dǐng màozi wǒ dài tài dà le.
+V {"place":"plain","view":[145,30,285,190],"people":[{"pose":"stand","look":23,"mood":"worried","at":[285,214,1.2]}],"things":[{"id":"hat","x":285,"y":82,"s":0.75,"front":true,"air":true}]}
+S 이 모자는 저한테 너무 작아요.|I mojaneun jeohante neomu jagayo.|This hat is too small for me.|この帽子は私には小さすぎます。|このぼうしはわたしにはちいさすぎます。|这顶帽子我戴太小了。|Zhè dǐng màozi wǒ dài tài xiǎo le.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"point","look":23,"mood":"surprised","at":[205,214,1.1]}],"things":[{"id":"handbag","x":340,"y":155,"s":2.6,"air":true},{"id":"price-card","v":"-50%","x":340,"y":206,"s":1.3,"air":true}]}
+S 이 가방은 지금 반값에 팔아요.|I gabangeun jigeum bangapse parayo.|This bag is half price at the moment.|このかばんは今、半額です。|このかばんはいま、はんがくです。|这个包现在半价。|Zhège bāo xiànzài bànjià.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"hold","item":"credit-card","look":23,"at":[215,214,1.1]}],"things":[{"id":"cash-register","x":345,"y":206,"s":2.2}]}
+S 카드로 계산할게요.|Kadeuro gyesanhalgeyo.|I'll pay by card.|カードで払います。|カードではらいます。|我用信用卡付钱。|Wǒ yòng xìnyòngkǎ fù qián.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"hold","item":"cash","look":23,"at":[215,214,1.1]}],"things":[{"id":"cash-register","x":345,"y":206,"s":2.2}]}
+S 현금으로 계산할게요.|Hyeongeumeuro gyesanhalgeyo.|I'll pay in cash.|現金で払います。|げんきんではらいます。|我用现金付钱。|Wǒ yòng xiànjīn fù qián.
+
+@getting-around|어떻게 가요?|How do I get there?|どうやって行きますか|怎么去？
+V {"place":"city-street","view":[130,20,300,200],"people":[{"pose":"sit","look":4,"at":[258,198,0.6],"chair":"none","air":true,"back":true},{"pose":"drive","look":10,"at":[310,198,0.6],"chair":"none","air":true,"back":true}],"things":[{"id":"taxi","x":290,"y":216,"s":1.4}]}
+S 시간이 없어서 택시를 탔어요.|Sigani eopseoseo taeksireul tasseoyo.|I was short of time, so I took a taxi.|時間がなかったので、タクシーに乗りました。|じかんがなかったので、タクシーにのりました。|因为没有时间，我坐了出租车。|Yīnwèi méiyǒu shíjiān, wǒ zuòle chūzūchē.
+V {"place":"city-street","view":[120,20,315,210],"people":[{"pose":"stand","look":4,"at":[212,194,0.76],"air":true,"back":true},{"pose":"stand","look":14,"at":[308,194,0.76],"air":true,"back":true}],"things":[{"id":"bus","x":280,"y":214,"s":1.2}]}
+S 저는 매일 버스를 타고 회사에 가요.|Jeoneun maeil beoseureul tago hoesae gayo.|I take the bus to work every day.|毎日バスに乗って会社に行きます。|まいにちバスにのってかいしゃにいきます。|我每天坐公共汽车去上班。|Wǒ měi tiān zuò gōnggòng qìchē qù shàngbān.
+V {"place":"train-inside","view":[130,20,300,200],"people":[{"pose":"sit","look":14,"at":[168,196,0.95],"chair":"none","air":true},{"pose":"sit","look":7,"at":[230,196,0.95],"chair":"none","air":true},{"pose":"sit","look":3,"at":[352,196,0.95],"chair":"none","air":true},{"pose":"sit","look":13,"at":[400,196,0.95],"chair":"none","air":true},{"pose":"reach","look":4,"at":[296,216,1.1]}]}
+S 지하철에 자리가 없어서 서서 갔어요.|Jihacheore jariga eopseoseo seoseo gasseoyo.|There were no free seats on the subway, so I stood.|地下鉄は席が空いていなかったので、立っていました。|ちかてつはせきがあいていなかったので、たっていました。|地铁上没有座位，我一直站着。|Dìtiě shang méiyǒu zuòwèi, wǒ yìzhí zhànzhe.
+V {"place":"soft-cool","view":[120,20,315,210],"things":[{"id":"cloud","x":180,"y":90,"s":1.1,"air":true},{"id":"cloud","x":378,"y":215,"s":1.1,"air":true},{"id":"airplane","x":280,"y":170,"s":1,"air":true}]}
+S 비행기로 가면 세 시간쯤 걸려요.|Bihaenggiro gamyeon se siganjjeum geollyeoyo.|It takes about three hours by plane.|飛行機で行くと、三時間くらいかかります。|ひこうきでいくと、さんじかんくらいかかります。|坐飞机去大概要三个小时。|Zuò fēijī qù dàgài yào sān ge xiǎoshí.
+V {"place":"ship-deck","view":[120,20,315,210],"people":[{"pose":"wave","look":4,"at":[250,212,1.1]}],"things":[{"id":"island","x":365,"y":125,"s":0.7,"air":true}]}
+S 배를 타고 섬으로 여행을 가요.|Baereul tago seomeuro yeohaengeul gayo.|I'm going on a trip to an island by boat.|船に乗って、島へ旅行に行きます。|ふねにのって、しまへりょこうにいきます。|我坐船去岛上旅行。|Wǒ zuò chuán qù dǎo shang lǚxíng.
+V {"place":"school-yard","view":[130,20,300,200],"things":[{"id":"bicycle","x":280,"y":214,"s":1.35}],"people":[{"pose":"ride","look":4,"at":[280,214,1.08]}]}
+S 날씨가 좋으면 자전거로 학교에 가요.|Nalssiga joeumyeon jajeongeoro hakgyoe gayo.|When the weather is nice, I go to school by bike.|天気がいい日は、自転車で学校に行きます。|てんきがいいひは、じてんしゃでがっこうにいきます。|天气好的时候，我骑自行车去学校。|Tiānqì hǎo de shíhou, wǒ qí zìxíngchē qù xuéxiào.
+V {"place":"plain","view":[130,20,300,200],"things":[{"id":"traffic-light","x":205,"y":212,"s":2.6},{"id":"big-arrow-right","x":340,"y":160,"s":2.2,"air":true}]}
+S 저 신호등에서 오른쪽으로 가세요.|Jeo sinhodeungeseo oreunjjogeuro gaseyo.|Turn right at that traffic light.|あの信号を右に曲がってください。|あのしんごうをみぎにまがってください。|请在那个红绿灯往右拐。|Qǐng zài nàge hónglǜdēng wǎng yòu guǎi.
+V {"place":"plain","view":[130,20,300,200],"things":[{"id":"traffic-light","x":355,"y":212,"s":2.6},{"id":"big-arrow-left","x":220,"y":160,"s":2.2,"air":true}]}
+S 저 신호등에서 왼쪽으로 가세요.|Jeo sinhodeungeseo oenjjogeuro gaseyo.|Turn left at that traffic light.|あの信号を左に曲がってください。|あのしんごうをひだりにまがってください。|请在那个红绿灯往左拐。|Qǐng zài nàge hónglǜdēng wǎng zuǒ guǎi.
+V {"place":"desert-road","view":[130,20,300,200],"things":[{"id":"big-arrow-up","x":280,"y":195,"s":1.9,"air":true}]}
+S 이 길을 따라 쭉 가세요.|I gireul ttara jjuk gaseyo.|Go straight along this road.|この道をまっすぐ行ってください。|このみちをまっすぐいってください。|请沿着这条路一直走。|Qǐng yánzhe zhè tiáo lù yìzhí zǒu.
+V {"place":"plain","view":[140,0,300,230],"people":[{"pose":"walk","look":4,"at":[256,163,0.95],"air":true}],"things":[{"id":"stairs","x":280,"y":222},{"id":"stair-rail","x":280,"y":222,"front":true}]}
+S 이 계단으로 이 층까지 올라가세요.|I gyedaneuro i cheungkkaji ollagaseyo.|Go up these stairs to the second floor.|この階段で二階に上がってください。|このかいだんでにかいにあがってください。|请从这个楼梯上二楼。|Qǐng cóng zhège lóutī shàng èr lóu.
+
+@jobs|무슨 일을 해요?|What is their job?|どんな仕事をしていますか|他们做什么工作？
+V {"place":"restaurant","view":[130,20,300,200],"people":[{"pose":"stir","look":18,"at":[280,212,1.15]}]}
+S 식당에서 맛있는 음식을 만들어요.|Sikdangeseo masinneun eumsigeul mandeureoyo.|He cooks delicious food in a restaurant.|レストランでおいしい料理を作ります。|レストランでおいしいりょうりをつくります。|他在饭店里做好吃的菜。|Tā zài fàndiàn li zuò hǎochī de cài.
+V {"place":"hospital-ward","view":[215,20,300,200],"people":[{"pose":"stand","look":9,"at":[262,212,1.1]},{"pose":"sleep","look":14}]}
+S 병원에서 아픈 사람을 치료해요.|Byeongwoneseo apeun sarameul chiryohaeyo.|He treats sick people in a hospital.|病院で病気の人を診ます。|びょういんでびょうきのひとをみます。|他在医院给病人看病。|Tā zài yīyuàn gěi bìngrén kànbìng.
+V {"place":"country-village","view":[130,20,300,200],"people":[{"pose":"hold","look":27,"at":[195,214,1.1]}],"things":[{"id":"fire","x":352,"y":160,"s":1.9,"air":true},{"id":"hut","x":352,"y":212,"s":1.2},{"id":"hose-held","x":236,"y":168,"s":1.1,"front":true,"air":true}]}
+S 불이 나면 빨리 가서 불을 꺼요.|Buri namyeon ppalli gaseo bureul kkeoyo.|When there's a fire, he rushes there and puts it out.|火事のとき、急いで行って火を消します。|かじのとき、いそいでいってひをけします。|着火的时候，他马上赶去灭火。|Zháohuǒ de shíhou, tā mǎshàng gǎnqù mièhuǒ.
+V {"place":"classroom","view":[130,20,300,200],"people":[{"pose":"point","look":41,"at":[205,205,1.1]},{"pose":"stand","look":11,"at":[325,214,1]},{"pose":"stand","look":12,"at":[385,214,1]}]}
+S 학교에서 아이들을 가르쳐요.|Hakgyoeseo aideureul gareuchyeoyo.|She teaches children at a school.|学校で子どもたちに教えています。|がっこうでこどもたちにおしえています。|她在学校教孩子们。|Tā zài xuéxiào jiāo háizimen.
+V {"place":"soft-cool","view":[120,20,315,210],"people":[{"pose":"stand","look":32,"at":[190,220,1.2]}],"things":[{"id":"airplane","x":328,"y":150,"s":0.7,"air":true}]}
+S 비행기를 조종해서 여러 나라에 가요.|Bihaenggireul jojonghaeseo yeoreo narae gayo.|He flies planes to many different countries.|飛行機を操縦して、いろいろな国へ行きます。|ひこうきをそうじゅうして、いろいろなくにへいきます。|他开飞机去很多国家。|Tā kāi fēijī qù hěn duō guójiā.
+V {"place":"farm-field","view":[130,20,300,200],"people":[{"pose":"hold","item":"basket","look":28,"at":[230,212,1.15]}],"things":[{"id":"cabbage","x":330,"y":212,"s":1.2},{"id":"carrot","x":390,"y":214,"s":1.1}]}
+S 밭에서 채소를 키워요.|Bateseo chaesoreul kiwoyo.|He grows vegetables in the fields.|畑で野菜を育てています。|はたけでやさいをそだてています。|他在地里种菜。|Tā zài dì li zhòng cài.
+V {"place":"city-street","view":[130,20,300,200],"people":[{"pose":"ride","look":29,"at":[268,212,1.1]}],"things":[{"id":"motorbike","x":280,"y":214,"s":1.25}]}
+S 오토바이로 음식을 배달해요.|Otobairo eumsigeul baedalhaeyo.|He delivers food by motorbike.|バイクで料理を配達します。|バイクでりょうりをはいたつします。|他骑摩托车送外卖。|Tā qí mótuōchē sòng wàimài.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"sit","look":0,"at":[332,214,1.1]},{"pose":"point","look":8,"at":[200,212,1.1]}],"things":[{"id":"mirror","x":403,"y":214,"s":1.5},{"id":"scissors","x":277,"y":158,"s":1.4,"rot":80,"front":true,"air":true}]}
+S 손님의 머리를 예쁘게 잘라 줘요.|Sonnimui meorireul yeppeuge jalla jwoyo.|She cuts customers' hair.|お客さんの髪をきれいに切ります。|おきゃくさんのかみをきれいにきります。|她给客人剪头发。|Tā gěi kèrén jiǎn tóufa.
+V {"place":"construction-site","view":[130,20,300,200],"people":[{"pose":"hold","item":"hammer","look":25,"at":[230,212,1.15]}],"things":[{"id":"bricks","x":370,"y":214,"s":1.1}]}
+S 높은 건물을 지어요. 일할 때는 꼭 안전모를 써요.|Nopeun geonmureul jieoyo. Ilhal ttaeneun kkok anjeonmoreul sseoyo.|He puts up tall buildings. He always wears a hard hat at work.|高いビルを建てます。仕事のときは必ずヘルメットをかぶります。|たかいビルをたてます。しごとのときはかならずヘルメットをかぶります。|他盖高楼，工作的时候一定戴安全帽。|Tā gài gāolóu, gōngzuò de shíhou yídìng dài ānquánmào.
+V {"place":"garage","view":[190,20,300,200],"people":[{"pose":"hold","item":"wrench","look":17,"at":[270,214,1.1]}]}
+S 고장 난 자동차를 고쳐요.|Gojang nan jadongchareul gochyeoyo.|He repairs cars that have broken down.|故障した車を修理します。|こしょうしたくるまをしゅうりします。|他修坏了的汽车。|Tā xiū huàile de qìchē.
+
+@what-happened|무슨 일이 있었어요?|What happened?|何がありましたか|发生了什么事？
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"sorry","look":4,"at":[215,212,1.15]}],"things":[{"id":"broken-cup","x":350,"y":210,"s":1.9}]}
+S 컵을 떨어뜨려서 깨졌어요.|Keobeul tteoreotteuryeoseo kkaejyeosseoyo.|I dropped a cup and it broke.|カップを落として、割ってしまいました。|カップをおとして、わってしまいました。|杯子掉在地上，摔碎了。|Bēizi diào zài dìshang, shuāisuì le.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"stand","look":4,"mood":"surprised","at":[190,212,1.15]}],"things":[{"id":"table","x":335,"y":216,"s":1.5},{"id":"spilt-milk","x":335,"y":148,"s":1.8,"air":true}]}
+S 식탁에 우유를 쏟았어요.|Siktage uyureul ssodasseoyo.|I spilled milk on the table.|テーブルに牛乳をこぼしてしまいました。|テーブルにぎゅうにゅうをこぼしてしまいました。|我把牛奶洒在桌子上了。|Wǒ bǎ niúnǎi sǎ zài zhuōzi shang le.
+V {"place":"station-platform","view":[130,20,300,200],"people":[{"pose":"run","look":4,"mood":"worried","at":[250,212,1.05]}],"bubble":{"from":0,"icon":"time"}}
+S 늦게 와서 기차를 놓쳤어요.|Neutge waseo gichareul nochyeosseoyo.|I got there late and missed the train.|来るのが遅くて、電車に乗り遅れました。|くるのがおそくて、でんしゃにのりおくれました。|我来晚了，没赶上火车。|Wǒ láiwǎn le, méi gǎnshàng huǒchē.
+V {"place":"city-street","view":[130,20,300,200],"people":[{"pose":"think","look":4,"mood":"worried","at":[260,216,1.1]}],"bubble":{"from":0,"icon":"wallet","kind":"think"}}
+S 지갑을 잃어버려서 찾고 있어요.|Jigabeul ireobeoryeoseo chatgo isseoyo.|I've lost my wallet and I'm looking for it.|財布をなくしてしまって、探しています。|さいふをなくしてしまって、さがしています。|我的钱包丢了，正在找。|Wǒ de qiánbāo diū le, zhèngzài zhǎo.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"cheer","look":4,"mood":"laugh","at":[250,216,1.1]}],"things":[{"id":"key","x":345,"y":110,"s":2,"air":true}]}
+S 잃어버린 열쇠를 드디어 찾았어요.|Ireobeorin yeolsoereul deudieo chajasseoyo.|I've finally found the key I lost.|なくした鍵がやっと見つかりました。|なくしたかぎがやっとみつかりました。|丢了的钥匙终于找到了。|Diūle de yàoshi zhōngyú zhǎodào le.
+V {"place":"snow-field","view":[130,20,300,200],"people":[{"pose":"fall","look":4,"at":[275,212,1.15]}]}
+S 길이 미끄러워서 넘어졌어요.|Giri mikkeureowoseo neomeojyeosseoyo.|The path was slippery and I fell over.|道が滑りやすくて、転んでしまいました。|みちがすべりやすくて、ころんでしまいました。|路很滑，我摔倒了。|Lù hěn huá, wǒ shuāidǎo le.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"stand","look":11,"mood":"surprised","at":[185,212,1.2]},{"pose":"stand","look":12,"mood":"worried","at":[250,212,1.2]}],"things":[{"id":"broken-window","x":355,"y":145,"s":1.6,"air":true},{"id":"ball","x":330,"y":208,"s":1.1}]}
+S 아이들이 공놀이를 하다가 창문을 깼어요.|Aideuri gongnorireul hadaga changmuneul kkaesseoyo.|The children were playing with a ball and broke a window.|子どもたちがボールで遊んでいて、窓を割ってしまいました。|こどもたちがボールであそんでいて、まどをわってしまいました。|孩子们玩儿球的时候，把窗户打碎了。|Háizimen wánr qiú de shíhou, bǎ chuānghu dǎsuì le.
+V {"place":"city-street","weather":"rain","view":[130,20,300,200],"people":[{"pose":"run","look":4,"mood":"sad","at":[280,212,1.15]}]}
+S 우산이 없어서 비를 맞았어요.|Usani eopseoseo bireul majasseoyo.|I had no umbrella and got caught in the rain.|傘がなくて、雨にぬれてしまいました。|かさがなくて、あめにぬれてしまいました。|我没带伞，被雨淋湿了。|Wǒ méi dài sǎn, bèi yǔ línshī le.
+V {"place":"kitchen","view":[130,20,300,200],"people":[{"pose":"phone","look":4,"mood":"surprised","at":[210,212,1.1]}],"things":[{"id":"pan","x":350,"y":148,"s":1.6,"air":true},{"id":"smoke","x":340,"y":130,"s":1.1,"air":true}]}
+S 전화하다가 음식을 태웠어요.|Jeonhwahadaga eumsigeul taewosseoyo.|I was talking on the phone and burnt the food.|電話をしていて、料理を焦がしてしまいました。|でんわをしていて、りょうりをこがしてしまいました。|我打电话的时候，把菜烧焦了。|Wǒ dǎ diànhuà de shíhou, bǎ cài shāojiāo le.
+V {"place":"bedroom","view":[190,20,300,200],"people":[{"pose":"stand","look":4,"mood":"surprised","at":[250,212,1.15]}],"things":[{"id":"alarm-clock","x":400,"y":125,"s":2,"air":true}]}
+S 알람 소리를 못 들어서 늦잠을 잤어요.|Allam sorireul mot deureoseo neutjameul jasseoyo.|I didn't hear the alarm and overslept.|目覚まし時計の音が聞こえなくて、寝坊しました。|めざましどけいのおとがきこえなくて、ねぼうしました。|我没听见闹钟响，起晚了。|Wǒ méi tīngjiàn nàozhōng xiǎng, qǐwǎn le.
+
+@comparing|어떻게 달라요?|What's the difference?|どう違いますか|有什么不一样？
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"box","x":205,"y":208,"s":2.4},{"id":"box","x":370,"y":208,"s":1.2}]}
+S 왼쪽 상자가 오른쪽 상자보다 더 커요.|Oenjjok sangjaga oreunjjok sangjaboda deo keoyo.|The box on the left is bigger than the one on the right.|左の箱は右の箱より大きいです。|ひだりのはこはみぎのはこよりおおきいです。|左边的箱子比右边的大。|Zuǒbian de xiāngzi bǐ yòubian de dà.
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"box","x":190,"y":208,"s":1.2},{"id":"box","x":355,"y":208,"s":2.4}]}
+S 오른쪽 상자가 왼쪽 상자보다 더 커요.|Oreunjjok sangjaga oenjjok sangjaboda deo keoyo.|The box on the right is bigger than the one on the left.|右の箱は左の箱より大きいです。|みぎのはこはひだりのはこよりおおきいです。|右边的箱子比左边的大。|Yòubian de xiāngzi bǐ zuǒbian de dà.
+V {"place":"plain","view":[122,20,315,210],"people":[{"pose":"stand","look":23,"at":[220,212,1.25]},{"pose":"stand","look":20,"at":[340,212,1.25]}]}
+S 왼쪽 사람이 오른쪽 사람보다 머리가 더 길어요.|Oenjjok sarami oreunjjok saramboda meoriga deo gireoyo.|The person on the left has longer hair than the one on the right.|左の人は右の人より髪が長いです。|ひだりのひとはみぎのひとよりかみがながいです。|左边的人头发比右边的人长。|Zuǒbian de rén tóufa bǐ yòubian de rén cháng.
+V {"place":"plain","view":[122,20,315,210],"people":[{"pose":"stand","look":12,"at":[225,212,1.65]},{"pose":"stand","look":11,"at":[340,212,1.1]}]}
+S 여자아이가 남자아이보다 키가 더 커요.|Yeojaaiga namjaaiboda kiga deo keoyo.|The girl is taller than the boy.|女の子は男の子より背が高いです。|おんなのこはおとこのこよりせがたかいです。|女孩比男孩高。|Nǚhái bǐ nánhái gāo.
+V {"place":"plain","view":[122,20,315,210],"people":[{"pose":"stand","look":12,"at":[225,212,1.4]},{"pose":"stand","look":11,"at":[335,212,1.4]}]}
+S 여자아이하고 남자아이는 키가 같아요.|Yeojaaihago namjaaineun kiga gatayo.|The girl is as tall as the boy.|女の子と男の子は背の高さが同じです。|おんなのことおとこのこはせのたかさがおなじです。|女孩和男孩一样高。|Nǚhái hé nánhái yíyàng gāo.
+V {"place":"plain","view":[122,20,315,210],"people":[{"pose":"stand","look":3,"at":[190,212,0.95]},{"pose":"stand","look":1,"at":[280,212,1.4]},{"pose":"stand","look":5,"at":[370,212,1.05]}]}
+S 세 사람 중에서 가운데 사람이 제일 키가 커요.|Se saram jungeseo gaunde sarami jeil kiga keoyo.|Of the three, the man in the middle is the tallest.|三人の中で、真ん中の人が一番背が高いです。|さんにんのなかで、まんなかのひとがいちばんせがたかいです。|三个人里，中间的人最高。|Sān ge rén li, zhōngjiān de rén zuì gāo.
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"table","x":280,"y":216,"s":2.3},{"id":"apple","x":205,"y":106,"s":1.4,"air":true},{"id":"apple","x":290,"y":106,"s":1.4,"air":true},{"id":"apple","x":325,"y":106,"s":1.4,"air":true},{"id":"apple","x":360,"y":106,"s":1.4,"air":true},{"id":"apple","x":395,"y":106,"s":1.4,"air":true}]}
+S 왼쪽보다 오른쪽에 사과가 더 많아요.|Oenjjokboda oreunjjoge sagwaga deo manayo.|There are more apples on the right than on the left.|左より右のほうがりんごが多いです。|ひだりよりみぎのほうがりんごがおおいです。|右边的苹果比左边的多。|Yòubian de píngguǒ bǐ zuǒbian de duō.
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"hat","x":205,"y":135,"s":2.3,"air":true},{"id":"price-card","v":"$50","x":205,"y":195,"s":1.4,"air":true},{"id":"scarf","x":355,"y":140,"s":1.9,"air":true},{"id":"price-card","v":"$20","x":355,"y":195,"s":1.4,"air":true}]}
+S 모자가 목도리보다 더 비싸요.|Mojaga mokdoriboda deo bissayo.|The hat is more expensive than the scarf.|帽子はマフラーより高いです。|ぼうしはマフラーよりたかいです。|帽子比围巾贵。|Màozi bǐ wéijīn guì.
+V {"place":"plain","view":[122,20,315,210],"things":[{"id":"handbag","x":180,"y":135,"s":2,"air":true},{"id":"price-card","v":"$60","x":180,"y":190,"s":1.2,"air":true},{"id":"textbook","x":280,"y":135,"s":1.8,"air":true},{"id":"price-card","v":"$10","x":280,"y":190,"s":1.2,"air":true},{"id":"watch","x":380,"y":135,"s":1.7,"air":true},{"id":"price-card","v":"$90","x":380,"y":190,"s":1.2,"air":true}]}
+S 셋 중에서 책이 제일 싸요.|Set jungeseo chaegi jeil ssayo.|Of the three things, the book is the cheapest.|三つの中で、本が一番安いです。|みっつのなかで、ほんがいちばんやすいです。|这三样东西里，书最便宜。|Zhè sān yàng dōngxi li, shū zuì piányi.
+V {"place":"plain","view":[110,20,330,210],"things":[{"id":"car-side","x":340,"y":205,"s":1.05},{"id":"bicycle","x":175,"y":205,"s":1.1}],"people":[{"pose":"ride","look":1,"at":[175,205,0.88]}]}
+S 자동차가 자전거보다 더 빨라요.|Jadongchaga jajeongeoboda deo ppallayo.|The car is faster than the bicycle.|車は自転車より速いです。|くるまはじてんしゃよりはやいです。|汽车比自行车快。|Qìchē bǐ zìxíngchē kuài.
+
+@requests|무엇을 부탁해요?|Requests and offers|お願いと申し出|请求和帮助
+V {"place":"plain","view":[130,0,300,200],"people":[{"pose":"stand","look":13,"mood":"tired","at":[225,196,1.15]}],"things":[{"id":"window","x":365,"y":150,"s":1.2,"air":true}],"bubble":{"from":0,"icon":"sun"}}
+S 방이 너무 더운데 창문 좀 열어 주시겠어요?|Bangi neomu deounde changmun jom yeoreo jusigesseoyo?|It's very hot in here. Could you open the window, please?|部屋がとても暑いので、窓を開けていただけませんか。|へやがとてもあついので、まどをあけていただけませんか。|房间里太热了，您能打开窗户吗？|Fángjiān li tài rè le, nín néng dǎkāi chuānghu ma?
+V {"place":"plaza-fountain","view":[130,20,300,200],"people":[{"pose":"photo","look":17,"at":[180,214,1.05]},{"pose":"stand","look":13,"at":[300,212,1.05]},{"pose":"wave","look":14,"at":[362,212,1.05]}]}
+S 실례지만 저희 사진 좀 찍어 주시겠어요?|Sillyejiman jeohui sajin jom jjigeo jusigesseoyo?|Excuse me, could you take a photo of us?|すみませんが、写真を撮っていただけませんか。|すみませんが、しゃしんをとっていただけませんか。|不好意思，能帮我们拍张照吗？|Bù hǎoyìsi, néng bāng wǒmen pāi zhāng zhào ma?
+V {"place":"hotel-lobby","view":[130,20,300,200],"people":[{"pose":"hold","look":10,"at":[215,214,1.1]},{"pose":"stand","look":13,"mood":"tired","at":[365,214,1.05]}],"things":[{"id":"suitcase","x":280,"y":214,"s":1.4,"front":true}]}
+S 가방이 무거워 보이네요. 제가 들어 드릴까요?|Gabangi mugeowo boineyo. Jega deureo deurilkkayo?|Your suitcase looks heavy. Shall I carry it for you?|お荷物が重そうですね。お持ちしましょうか。|おにもつがおもそうですね。おもちしましょうか。|您的箱子看起来很重，我帮您拿吧？|Nín de xiāngzi kàn qǐlai hěn zhòng, wǒ bāng nín ná ba?
+V {"place":"train-inside","view":[130,20,300,200],"people":[{"pose":"point","look":15,"facing":"left","at":[375,214,1.05]},{"pose":"stand","look":40,"at":[180,214,1.05]}]}
+S 여기 앉으세요. 저는 다음 역에서 내려요.|Yeogi anjeuseyo. Jeoneun daeum yeogeseo naeryeoyo.|Please have my seat. I'm getting off at the next station.|どうぞ、ここに座ってください。私は次の駅で降ります。|どうぞ、ここにすわってください。わたしはつぎのえきでおります。|您坐这儿吧，我下一站就下车。|Nín zuò zhèr ba, wǒ xià yí zhàn jiù xià chē.
+V {"place":"city-street","weather":"rain","view":[130,20,300,200],"people":[{"pose":"hold","item":"umbrella-open","look":7,"at":[240,214,1.05]},{"pose":"stand","look":6,"mood":"sad","facing":"left","at":[365,214,1.05]}]}
+S 우산이 없으세요? 저하고 같이 쓰고 가요.|Usani eopseuseyo? Jeohago gachi sseugo gayo.|Don't you have an umbrella? Let's share mine.|傘がないんですか。よかったら、一緒に入りませんか。|かさがないんですか。よかったら、いっしょにはいりませんか。|你没带伞吗？我们一起打吧。|Nǐ méi dài sǎn ma? Wǒmen yìqǐ dǎ ba.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"cover-ears","look":0,"mood":"angry","at":[210,214,1.1]}],"things":[{"id":"speaker","x":355,"y":214,"s":1.6}]}
+S 음악 소리가 너무 커요. 소리 좀 줄여 주세요.|Eumak soriga neomu keoyo. Sori jom juryeo juseyo.|The music is too loud. Please turn it down a little.|音楽の音が大きすぎます。少し小さくしてください。|おんがくのおとがおおきすぎます。すこしちいさくしてください。|音乐声太大了，请把声音关小一点儿。|Yīnyuè shēng tài dà le, qǐng bǎ shēngyīn guān xiǎo yìdiǎnr.
+V {"place":"city-street","view":[130,20,300,200],"people":[{"pose":"hold","item":"map","look":16,"mood":"worried","at":[215,214,1.1]},{"pose":"point","look":26,"at":[330,214,1.1]}]}
+S 길을 잃었어요. 역까지 어떻게 가는지 가르쳐 주세요.|Gireul ireosseoyo. Yeokkkaji eotteoke ganeunji gareuchyeo juseyo.|I'm lost. Please tell me how to get to the station.|道に迷ってしまいました。駅までの行き方を教えてください。|みちにまよってしまいました。えきまでのいきかたをおしえてください。|我迷路了，请告诉我去火车站怎么走。|Wǒ mílù le, qǐng gàosu wǒ qù huǒchēzhàn zěnme zǒu.
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"reach","look":12,"mood":"worried","at":[225,214,1.1]}],"things":[{"id":"wardrobe","x":330,"y":214,"s":1.15},{"id":"box","x":325,"y":80,"s":1.05,"air":true}]}
+S 손이 안 닿아요. 저 상자 좀 내려 주시겠어요?|Soni an daayo. Jeo sangja jom naeryeo jusigesseoyo?|I can't reach it. Could you get that box down for me?|手が届きません。あの箱を取っていただけませんか。|てがとどきません。あのはこをとっていただけませんか。|我够不着，您能帮我把那个箱子拿下来吗？|Wǒ gòu bu zháo, nín néng bāng wǒ bǎ nàge xiāngzi ná xiàlai ma?
+V {"place":"plain","view":[130,20,300,200],"people":[{"pose":"hold","look":33,"at":[190,212,1.1]},{"pose":"sit","look":21,"facing":"left","at":[385,214,1.05]}],"things":[{"id":"table","x":300,"y":216,"s":0.9},{"id":"coffee","x":310,"y":172,"s":1.2,"air":true},{"id":"kettle","x":234,"y":186,"s":1.15,"front":true,"air":true}]}
+S 커피 한 잔 더 드릴까요?|Keopi han jan deo deurilkkayo?|Would you like another cup of coffee?|コーヒーをもう一杯いかがですか。|コーヒーをもういっぱいいかがですか。|您要再来一杯咖啡吗？|Nín yào zài lái yì bēi kāfēi ma?
+V {"place":"plain","view":[130,0,300,200],"people":[{"pose":"stand","look":23,"mood":"worried","at":[215,196,1.1]},{"pose":"stand","look":15,"at":[350,196,1.1]}],"bubble":{"from":0,"icon":"pen"}}
+S 펜을 안 가져왔어요. 하나만 빌려주시겠어요?|Peneul an gajyeowasseoyo. Hanaman billyeojusigesseoyo?|I didn't bring a pen. Could I borrow one?|ペンを忘れてしまいました。一本貸していただけませんか。|ペンをわすれてしまいました。いっぽんかしていただけませんか。|我忘了带笔，能借我一支吗？|Wǒ wàngle dài bǐ, néng jiè wǒ yì zhī ma?

@@ -1,6 +1,7 @@
 "use strict";
 /* The scenery of the day: the picture on a language home goes with the hour and the season, stays the same until the
    next part of the day, and can be opened to learn the words of the things in it.
+     #view/<lang>/p<n>    everyday places (kitchen, station …): views/places.txt, drawn from pics/places.json in a frame of 560 x 230
      #view/<lang>[/<n>]   the picture with a point on each thing: tap to hear and see its word, then find them by ear
    Words: views/<lang>.json (views/build.cjs), positions in the picture's own frame of 1200 x 400.
    State: state.view["<lang>/<n>"] = {s: best percent, d: day}. */
@@ -38,7 +39,7 @@ const say=(lang,t)=>V()?.play(lang,[t]);
 const key=()=>at.lang+"/"+at.n;
 function dots(sc){
  return sc.w.map((w,i)=>{const done=game&&!game.end&&game.q.indexOf(i)<game.i,on=!game&&at.w===i;
-  return '<button type="button" class="vw-dot'+(on?" on":"")+(done?" done":"")+(game?.wrong===i?" bad":"")+'" style="left:'+w[0]/12+'%;top:'+w[1]/4+'%" data-vw="'+i+'"'+(done?" disabled":"")+' aria-label="'+attr(game&&!game.end?T8("그림 속 물건")+" "+(i+1):w[2])+'">'+(done||on?'<span lang="'+ATTR[at.lang]+'" translate="no">'+esc(w[2])+'</span>':'')+'</button>';}).join("");
+  return '<button type="button" class="vw-dot'+(on?" on":"")+(done?" done":"")+(game?.wrong===i?" bad":"")+'" style="left:'+(sc.v?w[0]/5.6:w[0]/12)+'%;top:'+(sc.v?w[1]/2.3:w[1]/4)+'%" data-vw="'+i+'"'+(done?" disabled":"")+' aria-label="'+attr(game&&!game.end?T8("그림 속 물건")+" "+(i+1):w[2])+'">'+(done||on?'<span lang="'+ATTR[at.lang]+'" translate="no">'+esc(w[2])+'</span>':'')+'</button>';}).join("");
 }
 function panel(sc){
  const lang=at.lang,A=' lang="'+ATTR[lang]+'" translate="no" data-no-furi',R=r=>r?'<span class="vw-read" translate="no" lang="'+({zh:"zh-Latn",ko:"ko-Latn"}[lang]||ATTR[lang])+'">'+esc(r)+'</span>':'',snd=t=>'<button type="button" class="round" data-vw-say="'+attr(t)+'" aria-label="듣기" title="듣기">'+ic("volume",18)+'</button>';
@@ -51,14 +52,15 @@ function panel(sc){
   '<div class="vw-line">'+snd(sc.s[0])+'<div><p'+A+'>'+esc(sc.s[0])+'</p>'+R(sc.s[1])+mean(sc.s[2])+'</div></div><div class="group"><button type="button" class="btn primary" data-vw-do="game">'+ic("search",16)+'<span>듣고 찾기</span></button></div>';
 }
 function page(lang,no){
- if(!LANG_CODES.includes(lang))return home();const n=WHEN[lang][Number(no)-1]?Number(no):today(lang);
+ if(!LANG_CODES.includes(lang))return home();const n=/^p\d+$/.test(no||"")&&(!DATA[lang]||DATA[lang]==="…"||DATA[lang][no])?no:WHEN[lang][Number(no)-1]?Number(no):today(lang);
  const back='<div class="lx-top"><a href="#'+lang+'">'+ic("left",15)+S(LMETA[lang].name)+' 홈</a></div>';
  if(!DATA[lang]||DATA[lang]==="…"){if(failed===lang)return back+pageHead("그림으로 배우기","")+'<section class="panel"><p class="empty-small">자료를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.</p><button type="button" class="btn" data-vw-do="load">다시 시도</button></section>';load(lang);return back+pageHead("그림으로 배우기","자료를 불러오는 중입니다…");}
  if(at.lang!==lang||at.n!==n){at={lang,n,w:-1};game=null;}
- const sc=DATA[lang][n],done=k=>state.view?.[lang+"/"+k],all=WHEN[lang].map((_,i)=>i+1);
- return '<div class="vw">'+back+'<header class="page-head"><div><h1 lang="'+ATTR[lang]+'" translate="no" data-no-furi>'+esc(sc.n[lang])+'</h1><p>'+(ui()!==lang?place(lang,n):S("그림으로 배우기"))+'</p></div></header>'+
-  '<div class="vw-frame'+(game&&!game.end?" play":"")+'"><div class="vw-pic">'+sceneById(art(lang,n))+dots(sc)+'</div></div><p class="vw-slide">그림을 옆으로 밀면 더 볼 수 있습니다.</p><section class="panel vw-panel" aria-live="polite">'+panel(sc)+'</section>'+
-  '<section class="vw-more"><h2>'+S("다른 풍경")+' <small>'+S(all.filter(done).length+" / "+all.length)+'</small></h2><div class="vw-grid">'+all.map(k=>'<a href="#view/'+lang+'/'+k+'"'+(k===n?' aria-current="page"':'')+'><span class="vw-thumb" aria-hidden="true">'+sceneById(art(lang,k))+'</span><b>'+place(lang,k)+(done(k)?ic("check",14):'')+'</b></a>').join("")+'</div></section></div>';
+ const sc=DATA[lang][n],done=k=>state.view?.[lang+"/"+k],all=WHEN[lang].map((_,i)=>i+1),spots=Object.keys(DATA[lang]).filter(k=>k[0]==="p"),small=k=>k[0]==="p"?globalThis.PolyglotPic?.slot("places",k,{view:"wide"})||"":sceneById(art(lang,k));
+ const grid=(name,list)=>list.length?'<h2>'+S(name)+' <small>'+S(list.filter(done).length+" / "+list.length)+'</small></h2><div class="vw-grid">'+list.map(k=>'<a href="#view/'+lang+'/'+k+'"'+(k===n?' aria-current="page"':'')+'><span class="vw-thumb" aria-hidden="true">'+small(k)+'</span><b>'+place(lang,k)+(done(k)?ic("check",14):'')+'</b></a>').join("")+'</div>':"";
+ return '<div class="vw">'+back+'<header class="page-head"><div><h1 lang="'+ATTR[lang]+'" translate="no" data-no-furi>'+esc(sc.n[lang])+'</h1><p>'+(ui()!==lang?place(lang,n):S("그림으로 배우기"))+'</p></div></header>'+(globalThis.PolyglotMore?.tabs("view",lang)||"")+
+  '<div class="vw-frame'+(game&&!game.end?" play":"")+'"><div class="vw-pic'+(sc.v?" vw-spot":"")+'">'+(sc.v?globalThis.PolyglotPic?.slot("places",n,{view:"wide"})||"":sceneById(art(lang,n)))+dots(sc)+'</div></div><p class="vw-slide">그림을 옆으로 밀면 더 볼 수 있습니다.</p><section class="panel vw-panel" aria-live="polite">'+panel(sc)+'</section>'+
+  '<section class="vw-more">'+grid("생활 속 장소",spots)+grid("다른 풍경",all)+'</section></div>';
 }
 /* Only the picture's points and the panel change, so the picture keeps its place. */
 function paint(){
@@ -87,7 +89,7 @@ document.addEventListener("click",e=>{
 });
 addEventListener("hashchange",()=>{if(!location.hash.startsWith("#view/")){at={};game=null;}});
 /* On a phone, start where the things are. */
-new MutationObserver(()=>{const f=document.querySelector(".vw-frame:not([data-set])");if(!f)return;f.dataset.set="1";const sc=DATA[at.lang]?.[at.n];if(sc&&f.scrollWidth>f.clientWidth)f.scrollLeft=sc.w.reduce((n,w)=>n+w[0],0)/sc.w.length/1200*f.scrollWidth-f.clientWidth/2;}).observe(document.querySelector("#layout"),{childList:true,subtree:true});
+new MutationObserver(()=>{const f=document.querySelector(".vw-frame:not([data-set])");if(!f)return;f.dataset.set="1";const sc=DATA[at.lang]?.[at.n];if(sc&&!sc.v&&f.scrollWidth>f.clientWidth)f.scrollLeft=sc.w.reduce((n,w)=>n+w[0],0)/sc.w.length/1200*f.scrollWidth-f.clientWidth/2;}).observe(document.querySelector("#layout"),{childList:true,subtree:true});
 /* On a computer the card shows about two thirds of the picture: the part around its subject (middle, 0–1200). */
 const FOCUS={ja:[850,830,810,620,650,900,560,820,690,680],ko:[900,690,740,890,750,800,900,880,690,660],en:[850,640,780,720,820,560,800,620,720,640],zh:[830,810,840,770,860,700,730,680,640,700]};
 const framed=(lang,n)=>{const s=sceneById(art(lang,n));return matchMedia("(max-width:760px)").matches?s:s.replace('viewBox="0 0 1200 400"','viewBox="'+Math.min(440,Math.max(0,FOCUS[lang][n-1]-380))+' 0 760 400"');};

@@ -152,6 +152,8 @@ function contents(lang,level){
 /* ---------- one unit ---------- */
 /* Korean tests: questions, options and passages carry translate="no" so neither the site's translator nor the
    browser's can translate them; explanations become translatable only once every question of the set is answered. */
+/* The question, with its picture when it asks about one (pic.js). */
+const QT=(lang,x,html)=>globalThis.PolyglotPic?PolyglotPic.asked(lang,x,html):html(x.q);
 const NT=lang=>lang==="ko"?' translate="no"':"";
 /* mode: undefined = practice (graded on each click); {exam:true,no} = mock test before submitting (answers can be
    changed, nothing graded); {graded:true,no} = after submitting (right/wrong, explanations). */
@@ -163,8 +165,8 @@ function exercise(lang,key,x,i,passages,allDone,mode){
  const verdict=picked==null?'<b>풀지 않은 문제입니다. 정답은 '+(x.answer+1)+'번입니다.</b> ':ok?'<b>정답입니다.</b> ':'<b>정답은 '+(x.answer+1)+'번입니다.</b> '+(why?.why||why?.word?'':'<span class="bk-mine">(고른 답 '+(picked+1)+'번)</span> ');
  const listen=Array.isArray(x.script)&&x.script.length?'<div class="bk-listen">'+sayBtn(lang,x.script.map(l=>l.t).join(" "),"듣기")+'<span class="micro">듣기 문제 · 버튼을 눌러 들으세요</span></div>':'';
  const script=listen&&done?'<div class="bk-script" lang="'+BOOKS[lang].attr+'"'+NT(lang)+'>'+x.script.map(l=>'<p>'+(l.s?'<b>'+esc(l.s)+'</b> ':'')+esc(l.t)+'</p>').join("")+(x.k?'<p class="bk-k" lang="ko">'+esc(x.k)+'</p>':'')+'</div>':'';
- return '<li class="bk-q'+(done?(ok?" good":" bad"):"")+(graded&&picked==null?" skipped":"")+'"'+id+' data-no-furi>'+passage+listen+'<p class="bk-qtext" lang="'+BOOKS[lang].attr+'"'+NT(lang)+'>'+esc(x.q)+'</p><div class="bk-options"'+NT(lang)+'>'+
-  x.options.map((o,j)=>'<button type="button" class="bk-opt'+(done&&j===x.answer?" right":"")+(done&&j===picked&&j!==x.answer?" wrong":"")+(exam&&j===picked?" chosen":"")+'" data-bk-pick="'+i+'" data-bk-opt="'+j+'" data-bk-key="'+attr(key)+'"'+(exam?' aria-pressed="'+(j===picked)+'"':'')+(done?" disabled":"")+'><span class="bk-n">'+(j+1)+'</span><span lang="'+BOOKS[lang].attr+'">'+esc(o)+'</span></button>').join("")+
+ return '<li class="bk-q'+(done?(ok?" good":" bad"):"")+(graded&&picked==null?" skipped":"")+'"'+id+' data-no-furi>'+passage+listen+''+QT(lang,x,t=>'<p class="bk-qtext" lang="'+BOOKS[lang].attr+'"'+NT(lang)+'>'+esc(t)+'</p>')+'<div class="bk-options'+(globalThis.PolyglotPic?.box(lang,x)||"")+'"'+NT(lang)+'>'+
+  x.options.map((o,j)=>'<button type="button" class="bk-opt'+(done&&j===x.answer?" right":"")+(done&&j===picked&&j!==x.answer?" wrong":"")+(exam&&j===picked?" chosen":"")+'" data-bk-pick="'+i+'" data-bk-opt="'+j+'" data-bk-key="'+attr(key)+'"'+(exam?' aria-pressed="'+(j===picked)+'"':'')+(done?" disabled":"")+'><span class="bk-n">'+(j+1)+'</span>'+(globalThis.PolyglotPic?.option(lang,x,o)||"")+'<span lang="'+BOOKS[lang].attr+'">'+esc(o)+'</span></button>').join("")+
   '</div>'+script+(done?'<p class="bk-explain"'+(allDone?'':NT(lang))+'>'+verdict+'<span'+EX(lang)+'>'+esc(why?why.main:x.explain)+'</span>'+(why?PolyglotWhy.box(x.options[picked],picked,why,EX(lang)):'')+'</p>'+(globalThis.PolyglotReport?.button(x,picked)||''):'')+'</li>';
 }
 function quiz(lang,key,list,title,passages,boxes,mode){
@@ -210,7 +212,7 @@ function unitPage(lang,level,bk,u){
  const key=unitKey(lang,level,u.no),study=lang==="ja"?" study":"";
  const grammar=u.grammar.map((g,i)=>'<article class="bk-gram"><div class="bk-gram-head"><span class="bk-gno">'+(i+1)+'</span><div><h3>'+T(lang,g.pattern)+'</h3><p class="bk-meaning"'+EX(lang)+'>'+esc(g.meaning)+'</p></div></div><p class="bk-explain-text"'+EX(lang)+'>'+esc(g.explain)+'</p>'+
   '<ul class="bk-examples">'+g.examples.map(x=>'<li><div class="grow">'+T(lang,x.t)+P(x.p)+K(lang,x.k)+'</div>'+sayBtn(lang,x.t)+'</li>').join("")+'</ul>'+(globalThis.PolyglotAsk?.button('g:'+unitKey(lang,level,u.no)+'/'+(i+1),{q:g.pattern+' · '+g.meaning})||'')+'</article>').join("");
- const vocab='<div class="bk-vocab">'+u.vocab.map(v=>'<div class="bk-word"><div class="grow"><b lang="'+BOOKS[lang].attr+'" data-no-furi>'+esc(v.w)+'</b>'+(v.r&&v.r!==v.w?'<small lang="'+(lang==="zh"?"zh-Latn":BOOKS[lang].attr)+'">'+esc(v.r)+'</small>':'')+'<span'+EX(lang)+'>'+esc(v.k)+'</span></div>'+sayBtn(lang,v.w)+bookmarkButton(v.w,v.r||"",v.k,lang)+'</div>').join("")+'</div>';
+ const vocab='<div class="bk-vocab">'+u.vocab.map(v=>'<div class="bk-word"><div class="grow"><b lang="'+BOOKS[lang].attr+'" data-no-furi>'+esc(v.w)+'</b>'+(v.r&&v.r!==v.w?'<small lang="'+(lang==="zh"?"zh-Latn":BOOKS[lang].attr)+'">'+esc(v.r)+'</small>':'')+'<span'+EX(lang)+'>'+esc(v.k)+'</span></div>'+(globalThis.PolyglotPic?.word(lang,v.w,v.k)||"")+sayBtn(lang,v.w)+bookmarkButton(v.w,v.r||"",v.k,lang)+'</div>').join("")+'</div>';
  const d=u.dialogue,all=d.lines.map(l=>l.s+"\t"+l.t).join("\n");/* speaker, tab, line: voice.js gives each speaker a voice */
  const dialogue='<p class="bk-scene"'+EX(lang)+'>'+ic("info",14)+esc(d.scene)+'</p>'+(globalThis.PolyglotTap?.tip()||"")+'<ol class="bk-lines">'+d.lines.map(l=>'<li><span class="bk-speaker" lang="'+BOOKS[lang].attr+'">'+esc(l.s)+'</span><div class="grow">'+T(lang,l.t)+P(l.p)+K(lang,l.k)+'</div>'+sayBtn(lang,l.t)+'</li>').join("")+'</ol><div class="group bk-wtest">'+[["speaking","mic","따라 말하기"],["dictation","pen","받아쓰기"]].map(([k,i,t])=>'<a class="btn" href="#'+k+'/'+lang+'/'+level+'/'+u.no+'">'+ic(i,15)+'<span>'+t+'</span></a>').join("")+'</div>';
  const r=u.reading,tip=globalThis.PolyglotTap?.tip()||"";

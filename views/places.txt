@@ -1,0 +1,113 @@
+# Everyday places with words to tap: @id|한국어|English|日本語|中文, V {picture}, = sentence (한국어|romanization|English|日本語|かな|中文|pinyin), then x,y word;… (words.txt, words-places.txt)
+@p1|부엌|Kitchen|台所|厨房
+V {"place":"kitchen","people":[{"pose":"stand","look":4,"at":[250,149,0.72],"back":true,"mood":"smile"},{"pose":"hold","item":"plate-empty","look":11,"at":[70,212,0.95]}],"things":[{"id":"knife-board","x":250,"y":125,"s":1,"air":true},{"id":"pot","x":350,"y":123,"s":0.9,"air":true},{"id":"rice-cooker","x":420,"y":123,"s":1,"air":true},{"id":"kettle","x":170,"y":123,"s":0.95,"air":true}]}
+=엄마가 부엌에서 요리를 하고 아이는 접시를 나릅니다.|Eommaga bueokeseo yorireul hago aineun jeopsireul nareumnida.|Mum is cooking in the kitchen and the child is carrying a plate.|お母さんが台所で料理をしていて、子どもはお皿を運んでいます。|おかあさんがだいどころでりょうりをしていて、こどもはおさらをはこんでいます。|妈妈在厨房做饭，孩子在拿盘子。|Māma zài chúfáng zuòfàn, háizi zài ná pánzi.
+500,150 fridge;350,99 pot;250,115 cuttingboard;420,106 ricecooker;342,170 oven;205,47 cupboard;170,106 kettle;108,178 plate;345,42 hood;104,62 window
+@p2|거실|Living room|居間|客厅
+V {"place":"home-living","people":[{"pose":"sit-read","look":14}],"things":[{"id":"tv","x":190,"y":167,"s":0.95,"air":true},{"id":"lamp","x":515,"y":212,"s":1.25},{"id":"remote-control","x":126,"y":168,"s":0.7,"air":true},{"id":"cat-sleeping","x":150,"y":212,"s":1},{"id":"picture-frame","x":360,"y":84,"s":1.2,"air":true},{"id":"clock","x":225,"y":80,"s":1.1,"air":true}]}
+=할아버지가 소파에서 책을 읽고 고양이는 카펫에서 잡니다.|Harabeojiga sopaeseo chaegeul ilgo goyangineun kapeseseo jamnida.|Grandfather is reading on the sofa and the cat is asleep on the rug.|おじいさんがソファで本を読み、猫はカーペットで寝ています。|おじいさんがソファでほんをよみ、ねこはカーペットでねています。|爷爷在沙发上看书，猫在地毯上睡觉。|Yéye zài shāfā shang kànshū, māo zài dìtǎn shang shuìjiào.
+370,165 sofa;423,132 cushion;190,139 tv;360,58 picture;225,59 clock;515,115 floorlamp;150,197 cat;230,206 rug;126,157 remote;118,75 window
+@p3|침실|Bedroom|寝室|卧室
+V {"place":"bedroom","people":[{"pose":"stretch","look":0,"at":[175,210,0.85],"mood":"laugh"}],"things":[{"id":"wardrobe","x":42,"y":200,"s":0.98},{"id":"alarm-clock","x":236,"y":149,"s":0.8,"air":true},{"id":"desk-lamp","x":270,"y":149,"s":1,"air":true},{"id":"slippers","x":345,"y":216,"s":1.1},{"id":"teddy","x":395,"y":150,"s":1,"air":true}]}
+=아침에 일어나서 기지개를 켭니다.|Achime ireonaseo gijigaereul kyeomnida.|She gets up in the morning and has a stretch.|朝起きて、伸びをします。|あさおきて、のびをします。|早上起床后伸个懒腰。|Zǎoshang qǐchuáng hòu shēn ge lǎnyāo.
+350,178 bed;334,139 pillow;465,155 blanket;251,172 drawer;236,135 alarmclock;270,130 desklamp;42,142 wardrobe;345,208 slippers;395,130 teddy;175,150 stretching
+@p4|욕실|Bathroom|洗面所・浴室|浴室
+V {"place":"bathroom","people":[{"pose":"brush-teeth","look":1,"at":[215,208,0.88],"facing":"left"}],"things":[{"id":"soap","x":90,"y":120,"s":0.7,"air":true},{"id":"stool","x":330,"y":208,"s":1.2},{"id":"shampoo","x":382,"y":137,"s":0.95,"air":true},{"id":"towel","x":330,"y":169,"s":1.2,"air":true}]}
+=아침마다 거울 앞에서 이를 닦습니다.|Achimmada geoul apeseo ireul dakseumnida.|He brushes his teeth in front of the mirror every morning.|毎朝、鏡の前で歯を磨きます。|まいあさ、かがみのまえではをみがきます。|他每天早上在镜子前刷牙。|Tā měitiān zǎoshang zài jìngzi qián shuāyá.
+120,52 mirror;120,160 sink;45,160 toilet;455,165 bathtub;496,40 shower;90,110 soap;190,135 toothbrush;382,114 shampoo;330,156 towel;435,130 bubbles
+@p5|교실|Classroom|教室|教室
+V {"place":"classroom","people":[{"pose":"present","look":5,"at":[440,212,0.88],"facing":"left"},{"pose":"write","look":15,"spot":1},{"pose":"sit","look":23,"spot":2}],"things":[{"id":"globe","x":80,"y":150,"s":1.1,"air":true},{"id":"drawer","x":80,"y":212,"s":1},{"id":"school-bag","x":262,"y":216,"s":0.9},{"id":"textbook","x":320,"y":162,"s":0.7,"air":true}]}
+=선생님이 칠판 앞에서 수업을 하십니다.|Seonsaengnimi chilpan apeseo sueobeul hasimnida.|The teacher is giving a lesson in front of the blackboard.|先生が黒板の前で授業をしています。|せんせいがこくばんのまえでじゅぎょうをしています。|老师在黑板前上课。|Lǎoshī zài hēibǎn qián shàngkè.
+220,60 blackboard;70,40 clock;484,68 window;440,165 teacher;206,142 student;172,170 desk;80,123 globe;262,197 schoolbag;320,148 textbook
+@p6|사무실|Office|オフィス|办公室
+V {"place":"office-desk","people":[{"pose":"type","look":39},{"pose":"hold","item":"documents","look":7,"at":[430,212,0.88],"facing":"left"}],"things":[{"id":"monitor","x":212,"y":152,"s":0.9,"air":true},{"id":"phone","x":365,"y":152,"s":0.9,"air":true},{"id":"copier","x":60,"y":212,"s":0.95},{"id":"calendar","x":260,"y":80,"s":1,"air":true}]}
+=회사에서 컴퓨터로 일하고 있는데 동료가 서류를 가져왔습니다.|Hoesaeseo keompyuteoro ilhago inneunde dongnyoga seoryureul gajyeowatseumnida.|He is working at his computer when a colleague brings him some documents.|会社でパソコンで仕事をしていると、同僚が書類を持ってきました。|かいしゃでパソコンでしごとをしていると、どうりょうがしょるいをもってきました。|他正在用电脑工作，同事拿来了文件。|Tā zhèngzài yòng diànnǎo gōngzuò, tóngshì nálaile wénjiàn.
+212,128 screen;318,136 laptop;365,138 phone;60,165 copier;260,50 calendar;445,150 colleague;395,172 documents;500,150 bookshelf;507,80 plant;130,70 window
+@p7|카페|Café|カフェ|咖啡馆
+V {"place":"cafe","people":[{"pose":"stand","look":8,"at":[350,155,0.72],"back":true,"mood":"smile"},{"pose":"hold","item":"coffee","look":20,"at":[190,212,0.88]}],"things":[{"id":"menu-board","x":110,"y":90,"s":1.2,"air":true},{"id":"cake","x":322,"y":124,"s":0.8,"air":true},{"id":"table","x":70,"y":212,"s":1},{"id":"sandwich","x":70,"y":163,"s":1,"air":true}]}
+=바리스타가 만든 커피를 손님이 받았습니다.|Bariseutaga mandeun keopireul sonnimi badatseumnida.|The customer has picked up the coffee the barista made.|バリスタがいれたコーヒーをお客さんが受け取りました。|バリスタがいれたコーヒーをおきゃくさんがうけとりました。|顾客拿到了咖啡师做的咖啡。|Gùkè nádàole kāfēishī zuò de kāfēi.
+264,95 coffeemachine;350,95 barista;322,110 cake;110,55 menu;185,150 customer;224,182 coffee;70,152 sandwich;396,64 cups;415,112 bread;507,165 plant
+@p8|식당|Restaurant|レストラン|餐厅
+V {"place":"plain","people":[{"pose":"sit","look":2,"at":[165,196,1.05],"back":true,"mood":"smile"},{"pose":"sit","look":3,"at":[330,196,1.05],"back":true,"mood":"laugh","facing":"left"},{"pose":"hold","item":"menu","look":33,"at":[512,212,0.95],"facing":"left"}],"things":[{"id":"long-table","x":255,"y":222,"s":1.6,"front":true},{"id":"rice-bowl","x":84,"y":134,"s":1.1,"front":true,"air":true},{"id":"soup","x":124,"y":134,"s":1.1,"front":true,"air":true},{"id":"chopsticks","x":203,"y":134,"s":0.85,"front":true,"air":true},{"id":"fish-dish","x":252,"y":134,"s":1.1,"front":true,"air":true},{"id":"water","x":299,"y":134,"s":1.1,"front":true,"air":true},{"id":"salad","x":375,"y":134,"s":1.1,"front":true,"air":true},{"id":"noodles","x":427,"y":134,"s":0.9,"front":true,"air":true},{"id":"window","x":245,"y":100,"s":0.9,"air":true},{"id":"plate-empty","x":164,"y":134,"s":0.75,"front":true,"air":true},{"id":"plate-empty","x":332,"y":134,"s":0.75,"front":true,"air":true}]}
+=친구와 식당에서 점심을 먹습니다.|Chinguwa sikdangeseo jeomsimeul meokseumnida.|Two friends are having lunch at a restaurant.|友だちとレストランで昼ご飯を食べます。|ともだちとレストランでひるごはんをたべます。|和朋友在餐厅吃午饭。|Hé péngyou zài cāntīng chī wǔfàn.
+84,115 rice;124,113 soup;203,112 chopsticks;252,124 grilledfish;299,118 water;375,119 salad;427,122 noodles;515,165 waiter;477,176 menu;330,92 friend
+@p9|슈퍼마켓|Supermarket|スーパー|超市
+V {"place":"supermarket","people":[{"pose":"stand","look":8,"at":[490,159,0.72],"back":true,"mood":"smile"},{"pose":"push","look":13,"at":[205,212,0.88]}],"things":[{"id":"cart","x":292,"y":214,"s":1.15,"flip":true},{"id":"milk","x":400,"y":131,"s":0.9,"air":true},{"id":"eggs","x":450,"y":131,"s":0.8,"air":true},{"id":"table","x":80,"y":218,"s":1.2},{"id":"watermelon","x":45,"y":160,"s":1,"air":true},{"id":"banana","x":85,"y":160,"s":0.95,"air":true},{"id":"tomato","x":120,"y":160,"s":0.95,"air":true}]}
+=카트를 밀면서 장을 봅니다.|Kateureul milmyeonseo jangeul bomnida.|She is pushing a cart and doing her shopping.|カートを押しながら買い物をします。|カートをおしながらかいものをします。|推着购物车买东西。|Tuīzhe gòuwùchē mǎi dōngxi.
+292,182 cart;490,95 cashier;420,170 checkout;230,90 shelf;391,115 milk;450,119 eggs;45,141 watermelon;85,144 banana;120,147 tomato
+@p10|옷 가게|Clothes shop|洋服屋|服装店
+V {"place":"clothes-shop","people":[{"pose":"stand","look":1,"at":[396,165,0.72],"back":true,"mood":"smile"},{"pose":"hold","item":"handbag","look":4,"at":[312,214,0.88],"facing":"left"}],"things":[{"id":"pipe","x":330,"y":36,"s":0.8,"air":true},{"id":"mannequin","x":232,"y":214,"s":0.95},{"id":"table","x":80,"y":214,"s":1.1},{"id":"shoes","x":50,"y":161,"s":1.1,"air":true},{"id":"hat","x":112,"y":161,"s":1.1,"air":true},{"id":"trousers","x":300,"y":90,"s":1,"air":true},{"id":"coat","x":360,"y":90,"s":1,"air":true}]}
+=옷 가게에서 새 옷을 고릅니다.|Ot gageeseo sae oseul goreumnida.|She is choosing new clothes in the shop.|洋服屋で新しい服を選びます。|ようふくやであたらしいふくをえらびます。|在服装店挑选新衣服。|Zài fúzhuāngdiàn tiāoxuǎn xīn yīfu.
+38,62 tshirt;135,62 dress;232,155 mannequin;50,150 shoes;112,148 hat;300,61 trousers;360,57 coat;396,110 clerk;274,198 handbag;485,90 mirror
+@p11|병실|Hospital ward|病室|病房
+V {"place":"hospital-ward","people":[{"pose":"sleep","look":14,"spot":1},{"pose":"hold","item":"clipboard","look":9,"at":[180,212,0.88]},{"pose":"stand","look":19,"at":[430,214,0.88],"facing":"left","mood":"smile"}],"things":[{"id":"wheelchair","x":70,"y":214,"s":1.15},{"id":"vase","x":276,"y":141,"s":0.9,"air":true}]}
+=의사와 간호사가 환자를 보러 왔습니다.|Uisawa ganhosaga hwanjareul boreo watseumnida.|The doctor and the nurse have come to see the patient.|医者と看護師が患者の様子を見に来ました。|いしゃとかんごしがかんじゃのようすをみにきました。|医生和护士来看病人。|Yīshēng hé hùshi lái kàn bìngrén.
+180,165 doctor;430,165 nurse;335,140 patient;70,80 curtain;70,178 wheelchair;276,118 vase;459,60 heartmonitor;503,55 drip;242,65 window;380,182 bed
+@p12|약국|Pharmacy|薬局|药店
+V {"place":"pharmacy","people":[{"pose":"stand","look":30,"at":[352,155,0.72],"back":true,"mood":"smile"},{"pose":"cough","look":1,"at":[190,212,0.88],"mood":"tired"}],"things":[{"id":"pills","x":290,"y":125,"s":1.1,"air":true},{"id":"tissue","x":420,"y":125,"s":1,"air":true},{"id":"table","x":75,"y":214,"s":1.15},{"id":"first-aid","x":40,"y":159,"s":1,"air":true},{"id":"thermometer","x":80,"y":159,"s":1,"air":true},{"id":"mask","x":118,"y":159,"s":0.95,"air":true}]}
+=기침이 나서 약국에 약을 사러 왔습니다.|Gichimi naseo yakguge yageul sareo watseumnida.|He has a cough, so he has come to buy medicine.|咳が出るので、薬局に薬を買いに来ました。|せきがでるので、やっきょくにくすりをかいにきました。|他咳嗽，所以来药店买药。|Tā késou, suǒyǐ lái yàodiàn mǎi yào.
+352,95 pharmacist;290,112 pills;420,110 tissue;40,140 firstaid;80,139 thermometer;118,147 mask;230,151 cough;400,60 medicineshelf
+@p13|역 승강장|Station platform|駅のホーム|火车站台
+V {"place":"station-platform","people":[{"pose":"stand","look":0,"at":[200,214,0.88]},{"pose":"wave","look":10,"at":[330,214,0.88],"facing":"left"}],"things":[{"id":"vending-machine","x":45,"y":212,"s":0.85},{"id":"suitcase","x":245,"y":214,"s":0.95},{"id":"trash-bin","x":110,"y":212,"s":1.05},{"id":"timetable","x":499,"y":118,"s":0.85,"air":true}]}
+=여행객이 승강장에서 기차를 기다립니다.|Yeohaenggaegi seunggangjangeseo gichareul gidarimnida.|A traveller is waiting for the train on the platform.|旅行客がホームで電車を待っています。|りょこうきゃくがホームででんしゃをまっています。|旅客在站台上等火车。|Lǚkè zài zhàntái shang děng huǒchē.
+120,122 railcar;200,165 passenger;330,165 stationstaff;245,186 suitcase;45,152 vending;110,192 trashbin;499,89 timetable;522,29 sign;449,180 bench;270,161 yellowline
+@p14|버스 안|On the bus|バスの中|公交车里
+V {"place":"bus-inside","people":[{"pose":"sit","look":13,"spot":0},{"pose":"sit-phone","look":23,"spot":2},{"pose":"stand","look":6,"at":[455,214,0.88],"facing":"left"}],"things":[{"id":"backpack","x":215,"y":214,"s":0.9}]}
+=버스에서 할머니는 앉아 계시고 학생은 스마트폰을 봅니다.|Beoseueseo halmeonineun anja gyesigo haksaengeun seumateuponeul bomnida.|On the bus a grandmother is sitting and a student is looking at her phone.|バスでおばあさんが座っていて、学生はスマホを見ています。|バスでおばあさんがすわっていて、がくせいはスマホをみています。|公交车上，老奶奶坐着，学生在看手机。|Gōngjiāochē shang, lǎonǎinai zuòzhe, xuésheng zài kàn shǒujī.
+180,140 grandma;330,45 strap;250,155 seat;429,104 stopbell;108,60 pole;200,78 window;361,143 smartphone;215,195 backpack;455,170 passenger
+@p15|공항|Airport|空港|机场
+V {"place":"airport-counter","people":[{"pose":"stand","look":7,"at":[352,155,0.72],"back":true,"mood":"smile"},{"pose":"hold","item":"passport","look":3,"at":[205,214,0.88]},{"pose":"walk","look":32,"at":[515,216,0.88],"facing":"left"}],"things":[{"id":"suitcase","x":150,"y":214,"s":1},{"id":"luggage-cart","x":60,"y":216,"s":0.95},{"id":"window","x":130,"y":104,"s":1.05,"air":true},{"id":"airplane","x":130,"y":80,"s":0.34,"air":true}]}
+=공항 카운터에서 여권을 보여 줍니다.|Gonghang kaunteoeseo yeogwoneul boyeo jumnida.|He shows his passport at the airport desk.|空港のカウンターでパスポートを見せます。|くうこうのカウンターでパスポートをみせます。|在机场柜台出示护照。|Zài jīchǎng guìtái chūshì hùzhào.
+352,95 airlinestaff;340,55 flightboard;350,170 checkin;197,160 traveler;241,176 passport;150,185 suitcase;60,158 luggagecart;130,65 airplane;515,165 pilot
+@p16|횡단보도가 있는 거리|Street with a crossing|横断歩道のある通り|有斑马线的街道
+V {"place":"crosswalk","people":[{"pose":"walk","look":2,"at":[255,214,0.85]},{"pose":"point","look":26,"at":[395,205,0.85],"facing":"left"}],"things":[{"id":"taxi","x":72,"y":186,"s":0.76},{"id":"walk-signal","x":364,"y":88,"s":1.05,"air":true},{"id":"bicycle","x":495,"y":212,"s":1}]}
+=초록불이 켜지면 횡단보도를 건넙니다.|Chorokburi kyeojimyeon hoengdanbodoreul geonneomnida.|When the light turns green, you cross at the zebra crossing.|青信号になったら、横断歩道を渡ります。|あおしんごうになったら、おうだんほどうをわたります。|绿灯亮了就过斑马线。|Lǜdēng liàngle jiù guò bānmǎxiàn.
+364,74 trafficlight;312,205 crosswalk;72,153 taxi;255,165 pedestrian;395,150 police;495,185 bicycle;195,85 streettree;60,85 building;300,162 sidewalk
+@p17|공원|Park|公園|公园
+V {"place":"park","people":[{"pose":"push","look":0,"at":[42,214,0.88]},{"pose":"run","look":17,"at":[505,214,0.88],"facing":"left"}],"things":[{"id":"fountain","x":222,"y":168,"s":0.85},{"id":"dog","x":310,"y":214,"s":0.9},{"id":"stroller","x":126,"y":216,"s":1},{"id":"ball","x":370,"y":214,"s":0.9},{"id":"kite","x":350,"y":130,"s":0.9,"air":true},{"id":"bird","x":390,"y":148,"s":0.9,"air":true}]}
+=날씨가 좋아서 사람들이 공원에 나왔습니다.|Nalssiga joaseo saramdeuri gongwone nawatseumnida.|The weather is nice, so people have come out to the park.|天気がいいので、公園に人が集まっています。|てんきがいいので、こうえんにひとがあつまっています。|天气很好，人们来到了公园。|Tiānqì hěn hǎo, rénmen láidàole gōngyuán.
+222,121 fountain;310,194 dog;126,182 stroller;370,201 ball;350,60 kite;390,138 bird;505,165 jogging;320,150 bench;463,96 lamp;110,85 tree
+@p18|바닷가|Beach|海辺|海边
+V {"place":"beach","people":[{"pose":"sit","look":4,"at":[130,212,0.85],"chair":"none"},{"pose":"swim","look":31,"at":[330,138,0.6],"air":true}],"things":[{"id":"parasol","x":80,"y":212,"s":1.3},{"id":"swim-ring","x":230,"y":214,"s":1.1},{"id":"crab","x":310,"y":214,"s":0.9},{"id":"shell","x":385,"y":212,"s":1},{"id":"watermelon","x":180,"y":214,"s":0.8},{"id":"sailboat","x":215,"y":124,"s":0.42,"air":true},{"id":"palm-tree","x":500,"y":212,"s":1.5},{"id":"sandals","x":440,"y":216,"s":1}]}
+=여름에 바닷가에서 수영하고 쉽니다.|Yeoreume badatgaeseo suyeonghago swimnida.|In summer we swim and relax at the beach.|夏、海辺で泳いだり休んだりします。|なつ、うみべでおよいだりやすんだりします。|夏天在海边游泳、休息。|Xiàtiān zài hǎibiān yóuyǒng, xiūxi.
+80,102 parasol;345,126 swimming;230,190 swimring;310,198 crab;385,197 shell;180,199 watermelon;500,90 palm;440,208 sandals;215,95 sailboat;430,128 sea
+@p19|숲|Forest|森|森林
+V {"place":"forest","people":[{"pose":"hold","item":"binoculars","look":17,"at":[235,206,0.85]}],"things":[{"id":"tent","x":370,"y":190,"s":1.2},{"id":"fire","x":310,"y":212,"s":0.75},{"id":"deer","x":135,"y":196,"s":0.9},{"id":"squirrel","x":80,"y":214,"s":0.8},{"id":"owl","x":487,"y":95,"s":0.8,"air":true}]}
+=숲에서 텐트를 치고 하룻밤을 지냅니다.|Supeseo tenteureul chigo harutbameul jinaemnida.|He puts up a tent and spends a night in the forest.|森でテントを張って、一晩過ごします。|もりでテントをはって、ひとばんすごします。|在森林里搭帐篷过一夜。|Zài sēnlín li dā zhàngpeng guò yí yè.
+370,149 tent;310,190 campfire;135,154 deer;80,196 squirrel;487,77 owl;452,196 mushroom;228,160 hiker;264,164 binoculars;271,214 trail;40,45 tree
+@p20|농장|Farm|農場|农场
+V {"place":"farm-field","people":[{"pose":"dig","look":28,"at":[172,214,0.88]}],"things":[{"id":"cow","x":80,"y":216,"s":1},{"id":"tractor","x":347,"y":190,"s":0.85},{"id":"pig","x":432,"y":216,"s":1},{"id":"chicken","x":510,"y":216,"s":1},{"id":"scarecrow","x":243,"y":160,"s":0.8},{"id":"pumpkin","x":290,"y":216,"s":1}]}
+=농부가 농장에서 동물을 키우고 밭을 가꿉니다.|Nongbuga nongjangeseo dongmureul kiugo bateul gakkumnida.|The farmer keeps animals and works the field.|農夫が農場で動物を飼い、畑を耕しています。|のうふがのうじょうでどうぶつをかい、はたけをたがやしています。|农民在农场养动物、种地。|Nóngmín zài nóngchǎng yǎng dòngwù, zhòngdì.
+80,176 cow;347,142 tractor;432,191 pig;510,193 hen;243,122 scarecrow;290,201 pumpkin;170,170 farmer;470,120 barn;24,142 fence;350,205 field
+@p21|공사 현장|Construction site|工事現場|建筑工地
+V {"place":"construction-site","people":[{"pose":"push","look":25,"at":[185,214,0.85]},{"pose":"read","look":5,"item":"blueprint","at":[400,214,0.85],"facing":"left"}],"things":[{"id":"wheelbarrow","x":280,"y":214,"s":0.95,"front":true},{"id":"ladder-wall","x":345,"y":170,"s":0.65,"air":true},{"id":"hard-hat","x":400,"y":134.5,"s":0.73,"front":true,"air":true}]}
+=작업자들이 새 건물을 짓고 있습니다.|Jageopjadeuri sae geonmureul jitgo itseumnida.|The workers are putting up a new building.|作業員たちが新しい建物を建てています。|さぎょういんたちがあたらしいたてものをたてています。|工人们正在盖新楼。|Gōngrénmen zhèngzài gài xīn lóu.
+470,28 crane;400,130 helmet;80,172 bricks;27,205 cone;225,90 scaffold;345,108 ladder;280,187 wheelbarrow;470,178 sandpile;380,175 blueprint;185,165 worker
+@p22|놀이터|Playground|遊び場|儿童游乐场
+V {"place":"playground","people":[{"pose":"sit","look":12,"at":[222,198,0.9],"chair":"none","air":true,"mood":"laugh"},{"pose":"hold","item":"balloon","look":11,"at":[360,214,0.95]}],"things":[{"id":"ball","x":300,"y":214,"s":1},{"id":"bicycle","x":85,"y":214,"s":0.8},{"id":"bucket","x":420,"y":216,"s":0.8},{"id":"dog","x":160,"y":216,"s":0.8}]}
+=아이들이 놀이터에서 그네를 타고 놉니다.|Aideuri noriteoeseo geunereul tago nomnida.|The children are playing on the swings in the playground.|子どもたちが遊び場でブランコに乗って遊んでいます。|こどもたちがあそびばでブランコにのってあそんでいます。|孩子们在游乐场荡秋千。|Háizimen zài yóulèchǎng dàng qiūqiān.
+277,167 swing;495,170 slide;300,200 ball;85,192 bicycle;420,199 bucket;160,198 dog;390,110 balloon;360,175 child;530,95 tree;360,35 cloud
+@p23|세탁실|Laundry room|洗濯室|洗衣房
+V {"place":"laundry-room","people":[{"pose":"sweep","look":1,"at":[90,212,0.88]},{"pose":"hold","item":"laundry","look":2,"at":[300,212,0.88]}],"things":[{"id":"vacuum","x":510,"y":217,"s":1},{"id":"ironing-board","x":208,"y":208,"s":0.95},{"id":"iron","x":208,"y":158,"s":0.75,"air":true},{"id":"bucket","x":28,"y":214,"s":1}]}
+=주말에 빨래와 청소를 같이 합니다.|Jumare ppallaewa cheongsoreul gachi hamnida.|At the weekend they do the washing and the cleaning together.|週末にいっしょに洗濯と掃除をします。|しゅうまつにいっしょにせんたくとそうじをします。|周末一起洗衣服、打扫卫生。|Zhōumò yìqǐ xǐ yīfu, dǎsǎo wèishēng.
+381,157 washer;208,145 iron;208,182 ironingboard;387,55 detergent;333,180 laundrybasket;510,181 vacuum;120,190 broom;28,193 bucket;196,37 clothespin;225,65 towel
+@p24|생일 파티|Birthday party|誕生日パーティー|生日派对
+V {"place":"party-room","people":[{"pose":"cheer","look":12,"at":[238,190,0.95],"back":true,"mood":"laugh"},{"pose":"applaud","look":0,"at":[430,212,0.88],"facing":"left","mood":"smile"},{"pose":"photo","look":1,"at":[110,212,0.88]}],"things":[{"id":"cake-candles","x":300,"y":152,"s":0.9,"air":true},{"id":"juice","x":202,"y":152,"s":0.9,"air":true},{"id":"cookies","x":351,"y":152,"s":0.9,"air":true},{"id":"gift","x":200,"y":214,"s":1},{"id":"guitar","x":520,"y":214,"s":1.1}]}
+=친구들이 생일을 축하해 줍니다.|Chingudeuri saengireul chukahae jumnida.|Her friends are wishing her a happy birthday.|友だちが誕生日を祝ってくれます。|ともだちがたんじょうびをいわってくれます。|朋友们为她庆祝生日。|Péngyoumen wèi tā qìngzhù shēngrì.
+300,139 cake;300,107 candles;202,133 juice;351,139 cookies;200,194 gift;520,171 guitar;110,80 balloon;280,52 bunting;423,164 applause;140,125 camera
+@p25|우체국|Post office|郵便局|邮局
+V {"place":"post-office","people":[{"pose":"stand","look":8,"at":[352,155,0.72],"back":true,"mood":"smile"},{"pose":"hold","item":"parcel","look":14,"at":[190,212,0.88]}],"things":[{"id":"scale","x":285,"y":125,"s":1,"air":true},{"id":"stamp","x":425,"y":125,"s":0.9,"air":true},{"id":"table","x":75,"y":214,"s":1.15},{"id":"envelope","x":45,"y":159,"s":1.1,"air":true},{"id":"pen","x":105,"y":159,"s":1,"air":true}]}
+=우체국에서 가족에게 소포를 보냅니다.|Uchegukeseo gajogege soporeul bonaemnida.|He is sending a parcel to his family at the post office.|郵便局で家族に小包を送ります。|ゆうびんきょくでかぞくにこづつみをおくります。|在邮局给家人寄包裹。|Zài yóujú gěi jiārén jì bāoguǒ.
+504,150 postbox;45,144 envelope;225,170 parcel;285,107 scale;438,113 rubberstamp;352,95 postclerk;105,142 pen;420,55 mailslots
+@p26|축구 경기장|Football stadium|サッカースタジアム|足球场
+V {"place":"stadium","people":[{"pose":"run","look":17,"at":[330,214,0.88]},{"pose":"cross-arms","look":21,"at":[80,214,0.88]}],"things":[{"id":"soccer-ball","x":395,"y":214,"s":0.9},{"id":"digital-clock","x":280,"y":62,"s":1.2,"v":"2:1","air":true},{"id":"trophy","x":150,"y":214,"s":1.1}]}
+=선수가 골대를 향해 공을 몰고 갑니다.|Seonsuga goldaereul hyanghae gongeul molgo gamnida.|The player is running with the ball towards the goal.|選手がゴールに向かってドリブルしています。|せんしゅがゴールにむかってドリブルしています。|球员正带球奔向球门。|Qiúyuán zhèng dài qiú bēnxiàng qiúmén.
+490,162 goal;395,201 football;220,110 crowd;330,165 player;80,165 coach;40,16 floodlight;230,200 lawn;150,189 trophy;280,42 scoreboard
+@p27|항구|Harbour|港|港口
+V {"place":"harbor","people":[{"pose":"hold","item":"fishing-rod","look":28,"at":[230,214,0.88]}],"things":[{"id":"bird-flying","x":370,"y":82,"s":0.9,"air":true},{"id":"basket","x":330,"y":214,"s":1.1},{"id":"fish","x":330,"y":182,"s":0.9,"air":true},{"id":"cat","x":400,"y":216,"s":0.95},{"id":"anchor-rope","x":130,"y":214,"s":1.1},{"id":"container","x":500,"y":216,"s":0.55}]}
+=어부가 새벽에 잡은 생선을 항구로 가져왔습니다.|Eobuga saebyeoge jabeun saengseoneul hangguro gajyeowatseumnida.|The fisherman has brought the fish he caught at dawn to the harbour.|漁師が明け方にとった魚を港に持ってきました。|りょうしがあけがたにとったさかなをみなとにもってきました。|渔夫把清晨捕的鱼带到了港口。|Yúfū bǎ qīngchén bǔ de yú dàidàole gǎngkǒu.
+110,160 fishingboat;500,80 lighthouse;370,64 bird;230,165 fisherman;258,86 fishingrod;330,169 fishes;400,196 cat;130,192 rope;300,150 sea;500,194 container
+@p28|눈 오는 날|A snowy day|雪の日|下雪天
+V {"place":"snow-field","weather":"snow","people":[{"pose":"stand","look":38,"at":[250,212,0.88],"facing":"left","mood":"laugh"},{"pose":"dig","look":37,"at":[420,214,0.85]}],"things":[{"id":"snowman","x":165,"y":212,"s":1.25},{"id":"sled","x":320,"y":214,"s":0.9},{"id":"skis","x":90,"y":212,"s":0.8}]}
+=눈이 많이 와서 마당에 눈사람을 만들었습니다.|Nuni mani waseo madange nunsarameul mandeureotseumnida.|It has snowed a lot, so they made a snowman in the yard.|雪がたくさん降ったので、庭に雪だるまを作りました。|ゆきがたくさんふったので、にわにゆきだるまをつくりました。|雪下得很大，他们在院子里堆了雪人。|Xuě xià de hěn dà, tāmen zài yuànzi li duīle xuěrén.
+165,175 snowman;320,203 sled;90,170 skis;250,120 woolhat;450,110 cabin;481,68 chimney;45,130 pine;205,75 mountain;455,195 snowshovel;428,150 scarf
