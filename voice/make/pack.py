@@ -1,9 +1,10 @@
-# pack.py <site folder>: the lines of ok.json become one sound file a unit, voice/<book>/<unit>.mp3, and voice/<book>.json says where each line is
+# pack.py <site folder> [book …]: the lines of ok.json become one sound file a unit, voice/<book>/<unit>.mp3, and voice/<book>.json says where each line is
 import json,os,sys,subprocess,hashlib,numpy as np,soundfile as sf
 R,site=24000,sys.argv[1];L=[json.loads(x) for x in open('lines.jsonl')];ok=set(json.load(open('ok.json')));B={}
-for i,l in enumerate(L):
-    if i in ok: B.setdefault(l['k'],{}).setdefault(l['u'],[]).append((l['t'],i))
+for l in L:
+    if l['id'] in ok: B.setdefault(l['k'],{}).setdefault(l['u'],[]).append((l['t'],l['id']))
 for k,units in B.items():
+    if len(sys.argv)>2 and k not in sys.argv[2:]: continue
     name=k.replace('/','-');d=f'{site}/voice/{name}';os.makedirs(d,exist_ok=True);out={};size=0
     for u,lines in units.items():
         raw=b'';at=0;rows=[];seen=set()

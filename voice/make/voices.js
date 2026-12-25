@@ -1,0 +1,25 @@
+/* Which of the nine voices of Qwen3-TTS says a line. voiceOf(lang, speakers of a dialogue in order) → Map speaker → voice.
+   Man or woman is known from the name where it can be; a surname or a title alone may be either and is settled by its letters,
+   so the same person always sounds the same. The first woman and man of a dialogue have the best voice of the language. */
+const W=s=>new Set(s.split("|"));
+const EN=W("Jonas|Obi|Hyun-woo|Ahmed|Matteo|Femi|Callum|Rajesh|Stefan|Thomas|Martín|Kwabena|Pedro|Ravi|Brandon|Sung-min|Omar|Yusuf|Tobi|George|Dmitri|Arturo|Mark|Wen|Bilal|Henrik|Aliyu|Emeka|Takeshi|Benjamin|Ali|Jamal|Graham|Miguel|Darius|Hamza|Paolo|Sean|Hiroshi|Frank|Ian|Kenta|Hyun-jun|Leon|Richard|Babajide|Joel|Hoang|Javier|Olumide|Seo-jun|Rohan|Juan Pablo|Oscar|Isaac|Andile|Ryo|Lars|Giovanni|Sipho|Viktor|Rashid|Ade|Adrián|Connor|Thabo|Adam|Mohammed|Prakash|Benedikt|Edward|Charles|Raúl|Tomasz|Arif|Lorenzo|Johan|Philip|Oleksandr|Nathan|Kaveh|Haruto|Gareth|Florian|Mikael|Philippe|Søren|Jae-hyun|Bongani|Ricardo|Ibrahim|Tomas|Nils|Ahmad|Sebastian|Felipe|Babak|Moses|Tobias|Neil|Kwesi|Andreas|Mateus|Darnell|Hugo|Chidi|Bruno|Hamid|Ji-ho|Aleksander|Desmond|Kelechi|Mehmet|Ole|Haruki|Rajiv|Ottavio|Dominic|Pavel|Anders|Takumi|Lukas|Dev|Kunle|Mehdi|Marco|Kojo|Nnamdi|Hamish|Sanjay|Gunnar|Dylan|Kazuki|Chinedu|Bernard|Raj|Gideon|Ilya|Augustin|Kirill|Ruairí|Anil|Teodoro|Aurélien|Dele|Wim|Gwilym|Isamu|Oriol|Henare|Mandla|Struan|Rafi|Sven|Amadou|Bogdan|Rui|Dashiell|Lachlan|Fabrizio|Lennart|Oluwaseun|Quentin|Santiago|Dimitri|Tarek|Leopold|Joaquim|Mustafa|Bertrand|Radek|Finn|Curtis|Ignacio|Seung-woo|Emil|Clive|Haldor|Ramón|Piotr|Malik|Tetsuo|Daniel|Lucas|David|Ryan|Liam|Gustavo|Nikhil|Theo|Tomás|Owen|Luis|Kenji|Ben|Marcus|Arjun|Samuel|Peter|Jack|Carlos|Ethan|Oliver|Victor|Robert|Rahul|Kwame|Hiro|Jin Woo|Felix|Abdul|Tyler|Samir|Kofi|Rafael|Noah|Hassan|Patrick|Mateo|Joseph|Martin|Tunde|Kai|Gabriel|Tariq|Jae-min|Diego|Paul|Arash|Mr. Gupta|Mr. Tanaka|Akira");
+const KO=W("태민|도현|준서|하오|지호|성호|켄타|제임스|아딜|태현|잭|박영수|태호|민호|정훈|태준|페드로|디에고|미겔|아마드|동현|투하|재원|아미르|니키타|민석|토마스|성민|세진|민서|바트|루카스|준호|강동훈|박준호|고태식|아흐메드|정우진|배상우|오태준|라힘|왕리|현수|상민|정민|남호|민수|태양|재호|데이비드|석진|민철|레이|태영|현우|최민호|오태양|서진우|박도현|재우|한지훈|재현|민규|병철|승호|오민철|김재우|한도윤|박지훈|이도현|조민우|강태영|김태식|김민재|최준호|강도현|김재훈|이민호|김하준|이도윤|이서준|김태호|강지훈|이민재|고정우|안태현|태오|탄|서준호|박도윤|최도형|이태민|문지후|진우|서하준|정민철|박강우|최민수|한승우|정태호|백현수|문재석|한지호|윤성호|하민재|응우옌 투안|최도현|윤재호|케빈|임수호|장우진|정민재|석구|오태식|강도윤|오정우|알렉스|박민수|한지후|하준영|도윤|지훈|라시드|민재|리웨이|라훌|마르코|하준|아지즈|서준|카림|아마르|라울|카를로스|안드레이|하산|서진|루이스|비크람|아메드|박민호|최정우|다니엘|마테오|투안|오마르|올리버|정호|마크|톰|레오|정우|요나스|타오|타오|이준호|강태민|화|산책하던 사람|상인|장인|주인|이야기꾼");
+const KO_F=W("서윤|아마라|수아|지유|아야카|루시아|유나|소연|미경|혜린|나탈리아|지수|다니엘라|수민|하린|레일라|이자벨|아미나|채린|정희|박지은|예린|최민정|율리아|은정|서아|가은|마이|아멜리|딜노자|나래|유진|정숙|은영|혜원|최유진|하윤|박수아|유키|정다은|최민서|라헬|서지혜|윤소라|김은정|하은비|문정숙|박서윤|이소희|홍지민|한지수|볼로르|이하나|윤서진|지아|한유진|다은|서린|미란|하나|민지|소정|지원|이수진|윤하나|한지우|문아영|김민지|한서연|민아|정옥|나리|성희|명희|한서윤|이지아|정하늘|이수현|송민아|지안|미나|서다은|이수민|정은숙|윤미경|정하은|이수아|박소연|장미경|송지아|안유진|최나연|이하은|이민서|서미나|박지수|오서연|서하|한지민|이소라|송가영|김서윤|정은희|최은영|이소영|이서연|오은지|서하윤|강지수|강민서|박서연|에밀리|박서진|최민지|한소영|오유진|해린|한서진|안지혜|백소라|박은영|이서윤|리나|소라|정수아|응우옌 티 하|하은|오지원|이시영|엠마|소피|아이다|서연|은지|지민|클로이|다리야|나디아|사라|윤아|영숙|윤서|테레사|미숙|아나|엘레나|수진|흐엉|린|현정|아이게림|마리아|닛차|수지|소피아|지우|아이샤|리사|지현|누르|안나|투야|타냐|김수진|파티마|수빈|유이|올리비아|아이잔|니콜|란|알리나|메이|마리셀|카밀라");
+const JA=W("拓海|クマール|ガルシア|源治|大樹|ハサン|悠真|颯太|ヤン|レオン|ラウル|リアム|アニル|ホセ|翔太|大輝|ルカ|ベン|陽太|アルン|大輔|健|誠|ジョンホ|翼|マイク|ラフマ|拓也|ルイス|アリ|オマル|ジュン|トーマス|アミル|ひろし|ゆうた|父|ハリス|ムーア|ニールセン|ミラー|ロペス|カーン|王|グエン|ダニエル|チェン|パク|ラフル|ラジ|ジョン|健太|オリバー|ワン|ハン|ルーカス|アミール|ケン|マルコ|カルロス|アフメド|アフマド|パウロ|ソムチャイ|李|オコナー|ニコラ|管理人|係員");
+const JA_F=W("菜月|由美|奈央|ナディア|アマラ|美咲|恵子|遥|ダニエラ|ナタリア|アイシャ|美香|由紀|澄子|美穂|沙織|ミラ|由香|アイシェ|チャン|ジュリア|ハナ|理沙|母|さき|美和|アミラ|ゆみ|オリビア|ゆい|リナ|ゆみこ|フェレイラ|ベルナール|ノヴァク|ソウザ|ケリー|メーラ|受付|司書|アナ|エマ|ソフィア|ハンナ|サラ|キム|マリア|リサ|リン|ユナ|エミリー|奈々|ファティマ|さくら|ルーシー|アンナ|マイ|ラウラ|ミン");
+const hash=s=>{let x=7;for(const c of s)x=Math.imul(x,31)+c.codePointAt(0)|0;return (x>>>0)%1009;};
+function sex(lang,s){
+ const either=hash(s)%2?"m":"f";
+ if(lang==="en")return EN.has(s)||/^Mr\.? /.test(s)?"m":/^Dr\.? /.test(s)?either:"f";
+ if(lang==="ko"){if(/할머니|어머니|엄마|고모|이모|아주머니/.test(s))return "f";if(/할아버지|아버지|아저씨|노인|기사|경비/.test(s))return "m";const n=s.replace(/ (선생님|기자|대표)$/,"");return KO.has(n)?"m":KO_F.has(n)?"f":either;}
+ if(lang==="ja")return JA.has(s)?"m":JA_F.has(s)?"f":either;
+ if(/爸|爷|叔|伯|先生|师傅|老[刘王赵周葛芦岑鲍翟]|哥|团长|船工/.test(s))return "m";
+ if(/妈|奶|姨|姐|太太|女士|婶|婆|姑|护士|小姐/.test(s))return "f";
+ if(/^(爱|大[卫伟明勇鹏])$|小[刚明杰虎宇]$|[强刚军峰伟杰浩宇俊志建海涛磊亮飞鹏鸣凯哲博诚宽东帆舟远轩豪力]$/.test(s))return "m";
+ if(/[丽美玲静雪娜雅萍敏欣梅兰月琳雯怡洁蕾蓉彤琪岚菲英秀雨娟红云慧芳莎棠荷菱诗晴青心朵薇]/.test(s))return "f";
+ return either;
+}
+const POOL={ko:{f:["Sohee","Serena","Vivian","Ono_Anna"],m:["Ryan","Aiden","Uncle_Fu"]},ja:{f:["Ono_Anna","Serena","Sohee","Vivian"],m:["Aiden","Ryan","Uncle_Fu"]},
+ en:{f:["Serena","Vivian","Sohee","Ono_Anna"],m:["Aiden","Ryan","Uncle_Fu"]},zh:{f:["Serena","Vivian","Sohee"],m:["Dylan","Uncle_Fu","Aiden"]}};
+function voiceOf(lang,speakers){const out=new Map(),n={f:0,m:0};for(const s of speakers)if(!out.has(s)){const g=sex(lang,s),p=POOL[lang][g];out.set(s,p[n[g]++%p.length]);}return out;}
+module.exports={voiceOf,sex};
