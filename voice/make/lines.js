@@ -17,6 +17,9 @@ const NOTE={ko:[[/(\d[^\s~]*)\s*[~～–]\s*(?=\S)/g,'$1에서 '],[/\s*\/\s*/g,'
 const PAREN=[[/^\s*-+\s*/,''],[/\([^)]*\)(?=[가-힣ㄱ-ㅎ])/g,''],[/\s*\(/g,', '],[/\)(?=\s*(?:[:.,!?]|$))/g,''],[/\)/g,',']];
 /* Characters with two readings that the book uses as two words: which one is meant can not be heard from the word alone. */
 const TWO=new Set(['长','还','过']),NAR={ko:['Sohee','Ryan'],ja:['Ono_Anna','Aiden'],en:['Serena','Aiden'],zh:['Serena','Dylan']};
+/* Words and signs that are not said as they are written. */
+NOTE.ko.unshift([/TOPIK/g,'토픽'],[/(\w)@(\w+)\.com/g,'$1 골뱅이 $2 닷컴'],[/=(?=[가-힣])/g,', '],[/±\s*/g,'플러스마이너스 ']);SAY.ko.push([/±\s*/g,'플러스마이너스 '],[/·/g,'아래아']);
+NOTE.ja.unshift([/「[〜～](?=[^\d])/g,'「なになに']);NOTE.en.unshift([/\s*→\s*/g,' '],[/\s*×\s*/g,' times '],[/(\d)\s*=\s*(?=[A-Z])/g,'$1 means '],[/([.!?])\s*=\s/g,'$1 '],[/\s=\s/g,' equals '],[/#(?=[a-z])/g,''],[/\s+·\s+/g,', '],[/([A-Za-z])_(?=[A-Za-z])/g,'$1 ']);
 /* Who speaks in a small dialogue, and the numbers of a list. */
 for(const l in NOTE)NOTE[l].unshift([/(^|\s)[AB]\s*[:：]\s*/g,'$1'],[/[①-⑳]/g,''],[/[【】]/g,' ']);
 const put=(t,rules)=>rules.reduce((x,[a,b])=>x.replace(a,b),t),out=[];
