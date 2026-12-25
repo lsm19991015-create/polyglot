@@ -97,7 +97,18 @@ def alike(lang,a,b):
 def info(i):
     try: return json.load(open(f'clips/{i}.json'))
     except Exception: return None
-def worth(l,h,d): return round(alike(l['lang'],l['say'],h)*(.7 if odd(l['lang'],l['say'],d) else 1),3)
+# The figures of the text (n) must all be heard, one after the other: a wrong number hardly changes the rest of the comparison.
+def told(lang,n,h):
+    if lang=='ko': hs=[ko(h,sino),ko(h,native)];return all(any(ko(g,f) in x for f in (sino,native,str) for x in hs) or ko(' '.join(g),sino) in hs[0] or g=='20' and '스무' in hs[1] for g in n)
+    for d in ([h,en(h)] if lang=='en' else [hans(h),h]):
+        d=''.join(c for c in unicodedata.normalize('NFKC',d) if c in '0123456789');p=0
+        for g in n:
+            p=d.find(g.lstrip('0') or '0',p)
+            if p<0: break
+            p+=len(g.lstrip('0') or '0')
+        else: return True
+    return False
+def worth(l,h,d): s=round(alike(l['lang'],l['say'],h)*(.7 if odd(l['lang'],l['say'],d) else 1),3);return s if s<.8 or told(l['lang'],l.get('n',[]),h) else .79
 for i,l in L.items():
     c=info(i)
     if c and not c['h'].startswith('3x ') and c['s']!=worth(l,c['h'],c['d']): c['s']=worth(l,c['h'],c['d']);json.dump(c,open(f'clips/{i}.json','w'),ensure_ascii=False)
