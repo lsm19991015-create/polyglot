@@ -60,8 +60,29 @@ def native(n):
 def ko(s,f):
     s=re.sub(r'\d+',lambda m:f(m[0]) if len(m[0])<13 and m[0][0]!='0' else ''.join('공일이삼사오육칠팔구'[int(c)] for c in m[0]),re.sub(r'(?<=\d),(?=\d{3})','',unicodedata.normalize('NFKC',s)))
     return norm(unicodedata.normalize('NFC',unicodedata.normalize('NFD',s.replace('붙이','부치').replace('스물 ','스무 ')).translate({0x1162:0x1166,0x1164:0x1168,0x116b:0x116c,0x1170:0x116c})))
+# Korean as it is spoken: 닦다 = 닥다, 앞문 = 암문, 끊다 = 끈타. Tense sounds inside a word are not told apart (앉다 = 안다).
+CHO='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';JONG=['','ㄱ','ㄱ','ㄱㅅ','ㄴ','ㄴㅈ','ㄴㅎ','ㄷ','ㄹ','ㄹㄱ','ㄹㅁ','ㄹㅂ','ㄹㅅ','ㄹㅌ','ㄹㅍ','ㄹㅎ','ㅁ','ㅂ','ㅂㅅ','ㅅ','ㅆ','ㅇ','ㅈ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ']
+def spoken(s):
+    y=[[*divmod((ord(c)-0xac00)//28,21),JONG[(ord(c)-0xac00)%28]] if '가'<=c<='힣' else c for c in s];out=''
+    y=[[CHO[x[0]],x[1],x[2]] if isinstance(x,list) else x for x in y]
+    for i,x in enumerate(y):
+        if not isinstance(x,list): out+=x;continue
+        c,v,j=x;n=y[i+1] if i+1<len(y) and isinstance(y[i+1],list) else None
+        if n and n[0]=='ㅇ' and j and j!='ㅇ':
+            k=j[-1];j=j[:-1];n[0]='ㅇ' if k=='ㅎ' else 'ㅈ' if k=='ㄷ' and n[1]==20 else 'ㅊ' if k=='ㅌ' and n[1]==20 else k
+        elif n and j.endswith('ㅎ') and n[0] in 'ㄱㄷㅈ': n[0]={'ㄱ':'ㅋ','ㄷ':'ㅌ','ㅈ':'ㅊ'}[n[0]];j=j[:-1]
+        elif n and j.endswith('ㅎ') and n[0] in 'ㅋㅌㅊ': j=j[:-1]
+        elif n and n[0]=='ㅎ' and j[-1:] in ('ㄱ','ㄷ','ㅂ','ㅈ','ㅅ'): n[0]={'ㄱ':'ㅋ','ㄷ':'ㅌ','ㅂ':'ㅍ','ㅈ':'ㅊ','ㅅ':'ㅌ'}[j[-1]];j=j[:-1]
+        j={'ㄱㅅ':'ㄱ','ㄴㅈ':'ㄴ','ㄴㅎ':'ㄴ','ㄹㄱ':'ㄱ','ㄹㅁ':'ㅁ','ㄹㅂ':'ㄹ','ㄹㅅ':'ㄹ','ㄹㅌ':'ㄹ','ㄹㅍ':'ㅂ','ㄹㅎ':'ㄹ','ㅂㅅ':'ㅂ','ㅅ':'ㄷ','ㅆ':'ㄷ','ㅈ':'ㄷ','ㅊ':'ㄷ','ㅌ':'ㄷ','ㅋ':'ㄱ','ㅍ':'ㅂ','ㅎ':'ㄷ'}.get(j,j)
+        if n:
+            if n[0] in 'ㄴㅁ' or n[0]=='ㄹ' and j in ('ㄱ','ㄷ','ㅂ'): j={'ㄱ':'ㅇ','ㄷ':'ㄴ','ㅂ':'ㅁ'}.get(j,j)
+            if n[0]=='ㄹ' and j in ('ㅁ','ㅇ'): n[0]='ㄴ'
+            elif {n[0],j}=={'ㄴ','ㄹ'}: n[0]=j='ㄹ'
+        if i and isinstance(y[i-1],list): c={'ㄲ':'ㄱ','ㄸ':'ㄷ','ㅃ':'ㅂ','ㅆ':'ㅅ','ㅉ':'ㅈ'}.get(c,c)
+        out+=c+chr(0x314f+v)+j
+    return out
 def ways(lang,s):
-    if lang=='ko': return [ko(s,sino),ko(s,native)]
+    if lang=='ko': return [ko(s,sino),ko(s,native),spoken(ko(s,sino)),spoken(ko(s,native))]
     if lang=='en': return [norm(s),en(s)]
     if lang=='zh': return [norm(s),norm(hans(s))]
     return [norm(s),sound(s),sound(hans(s))]
@@ -70,7 +91,9 @@ RATE={'ko':.19,'ja':.166,'en':.087,'zh':.207}
 # A digit is said with several letters.
 def most(lang,say): t=re.sub(r'\s','',say);return (len(t)+sum(c.isdigit() for c in t)*(4 if lang=='en' else 1.5)+t.count(',')+t.count('.'))*RATE[lang]
 def odd(lang,say,d): return d>1.6*most(lang,say)+1.4 or d<.4*len(re.sub(r'\s','',say))*RATE[lang]-.2
-def alike(lang,a,b): return max(difflib.SequenceMatcher(None,x,y,autojunk=False).ratio() for x,y in zip(ways(lang,a),ways(lang,b)))
+def alike(lang,a,b):
+    r=[difflib.SequenceMatcher(None,x,y,autojunk=False).ratio() for x,y in zip(ways(lang,a),ways(lang,b))]
+    return max(r if lang!='ko' else r[:2]+[1-3*(1-x) for x in r[2:]])  # letters of a syllable: one wrong letter counts more
 def info(i):
     try: return json.load(open(f'clips/{i}.json'))
     except Exception: return None
