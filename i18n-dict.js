@@ -5246,5 +5246,5 @@ globalThis.POLYGLOT_I18N={
 "답이 왔습니다": {"en": "Answered", "ja": "返事が届きました", "zh": "已回复"},
 "녹음": {"en": "Recording", "ja": "録音", "zh": "录音"},
 "교재는 누가 읽어 주나요?": {"en": "Who reads the textbook aloud?", "ja": "教材は誰が読んでくれますか。", "zh": "教材是由谁朗读的？"},
-"첫 두 급수 교재의 대화와 읽기 지문, 예문, 단어는 AI가 만든 음성으로 들려줍니다. 그 밖의 문장은 기기에 있는 음성이 읽습니다. 설정의 듣기 목소리에서 직접 고르면 모두 그 목소리로 읽습니다.": {"en": "In the textbooks of the first two levels, the dialogues, readings, examples and words are spoken by AI-generated voices. Everything else is read by the voice on your device. If you choose a voice in the settings, that voice reads everything.", "ja": "最初の二つの級の教材の会話・読み物・例文・単語はAIが作った音声です。それ以外の文は端末の音声が読みます。設定の「聞く声」で選ぶと、すべてその声で読みます。", "zh": "前两级教材的对话、阅读短文、例句和单词由AI生成的语音朗读。其他句子由设备自带的语音朗读。如果在设置中选择了语音，则全部用该语音朗读。"},
+"첫 세 급수 교재의 대화와 읽기 지문, 예문, 단어는 AI가 만든 음성으로 들려줍니다. 그 밖의 문장은 기기에 있는 음성이 읽습니다. 설정의 듣기 목소리에서 직접 고르면 모두 그 목소리로 읽습니다.": {"en": "In the textbooks of the first three levels, the dialogues, readings, examples and words are spoken by AI-generated voices. Everything else is read by the voice on your device. If you choose a voice in the settings, that voice reads everything.", "ja": "最初の三つの級の教材の会話・読み物・例文・単語はAIが作った音声です。それ以外の文は端末の音声が読みます。設定の「聞く声」で選ぶと、すべてその声で読みます。", "zh": "前三级教材的对话、阅读短文、例句和单词由AI生成的语音朗读。其他句子由设备自带的语音朗读。如果在设置中选择了语音，则全部用该语音朗读。"},
 };
