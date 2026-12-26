@@ -31,7 +31,7 @@ function pick(lang,who=""){
    file for each part of a unit, made and checked as voice/make/README.md tells. voice/<lang>-<level>.json = {unit: {f: file of the
    dialogue with its date, l: [[text, from, to] …], r: {f, l} reading by sentences, e: {f, l} examples, w: {f, l} words}} lists what
    sounds good. Every other text, and every text once the learner has chosen a voice, is read by the device. */
-const SPOKEN=["ja-N5","ko-TOPIK1","en-A1","zh-HSK1"],clips=new Map(),got=new Map(),sound=new Map();let player=null,webm=null;
+const SPOKEN=["ja-N5","ko-TOPIK1","en-A1","zh-HSK1","ja-N4","ko-TOPIK2","en-A2","zh-HSK2"],clips=new Map(),got=new Map(),sound=new Map();let player=null,webm=null;
 function prepare(route){
  const [p,lang,level]=String(route).split("/"),k=lang+"-"+level;if(!SPOKEN.includes(k)||got.has(k)||!/^(book|dictation|speaking|record)$/.test(p))return;
  webm??=!!new Audio().canPlayType('audio/webm; codecs="opus"');
