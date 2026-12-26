@@ -57,7 +57,10 @@ def sino(n):
     return o
 def native(n):
     n=int(n);return ['','열','스물','서른','마흔','쉰','예순','일흔','여든','아흔'][n//10]+['','한','두','세','네','다섯','여섯','일곱','여덟','아홉'][n%10] if 0<n<100 else sino(n)
+# SNS is written 에스엔에스 by the recogniser.
+ABC=dict(zip('ABCDEFGHIJKLMNOPQRSTUVWXYZ','에이 비 씨 디 이 에프 지 에이치 아이 제이 케이 엘 엠 엔 오 피 큐 알 에스 티 유 브이 더블유 엑스 와이 제트'.split()))
 def ko(s,f):
+    s=re.sub('[A-Z]+',lambda m:''.join(ABC[c] for c in m[0]),unicodedata.normalize('NFKC',s))
     s=re.sub(r'\d+',lambda m:f(m[0]) if len(m[0])<13 and m[0][0]!='0' else ''.join('공일이삼사오육칠팔구'[int(c)] for c in m[0]),re.sub(r'(?<=\d),(?=\d{3})','',unicodedata.normalize('NFKC',s)))
     return norm(unicodedata.normalize('NFC',unicodedata.normalize('NFD',s.replace('붙이','부치').replace('스물 ','스무 ')).translate({0x1162:0x1166,0x1164:0x1168,0x116b:0x116c,0x1170:0x116c})))
 # Korean as it is spoken: 닦다 = 닥다, 앞문 = 암문, 끊다 = 끈타. Tense sounds inside a word are not told apart (앉다 = 안다).
@@ -111,7 +114,7 @@ def told(lang,n,h):
             p+=len(g.lstrip('0') or '0')
         else: return True
     return False
-def worth(l,h,d): s=round(max(alike(l['lang'],x,h) for x in ([l['say'],l['t']] if l['lang']=='en' and l.get('n') else [l['say']]))*(.7 if odd(l['lang'],l['say'],d) else 1),3);return s if s<.8 or told(l['lang'],l.get('n',[]),h) else .79
+def worth(l,h,d): s=round(max(alike(l['lang'],x,h) for x in ([l['say'],l['t']] if l['lang']=='en' and l.get('n') else [l['say']]))*(.7 if odd(l['lang'],l['say'],d) else 1),3);return s if s<.8 or told(l['lang'],[g for g in l.get('n',[]) if g!='0' or 'cent' not in l['say']],h) else .79  # $0.60 is said "sixty cents"
 for i,l in L.items():
     c=info(i)
     if c and not c['h'].startswith('3x ') and c['s']!=worth(l,c['h'],c['d']): c['s']=worth(l,c['h'],c['d']);json.dump(c,open(f'clips/{i}.json','w'),ensure_ascii=False)
