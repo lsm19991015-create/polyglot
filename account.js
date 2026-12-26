@@ -168,10 +168,10 @@ async function enter(u){
   seen(ref,m);
   stateRef=mine;
   const saved=await loadState(record);
-  watch(ref,"left",me);isReady();listen(own);
+  watch(ref,"left",me);isReady();
   /* role: owner (the admin), teacher (a member the admin gave teacher rights: teacher prints and answer keys) or member. */
   const viewer=viewerOf(u,m);current=viewer;remember(viewer);
-  if(!started){started=true;onReady({viewer,saved});try{if(sessionStorage.getItem("polyglot-joined")){sessionStorage.removeItem("polyglot-joined");toast("가입이 승인되었습니다. 이제 모든 학습을 이용할 수 있습니다.");}}catch{}}else location.reload();
+  if(!started){started=true;onReady({viewer,saved});listen(own);/* only now: another device may already have written, and its record is put on top of this one */try{if(sessionStorage.getItem("polyglot-joined")){sessionStorage.removeItem("polyglot-joined");toast("가입이 승인되었습니다. 이제 모든 학습을 이용할 수 있습니다.");}}catch{}}else location.reload();
  }catch(e){console.warn(e);ears.forEach(x=>x.stop());show('<h2>학습실을 열지 못했습니다</h2><p>'+h(msg(e))+'</p><div class="acc-actions"><button type="button" class="acc-secondary" data-acc="recheck">다시 시도</button><button type="button" class="acc-link" data-acc="logout">로그아웃</button></div>');}
 }
 /* What teachers and the admin leave for a learner: corrected texts (fix.js), a notice and classes (classes.js), comments
