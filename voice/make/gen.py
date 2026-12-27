@@ -114,7 +114,7 @@ def told(lang,n,h):
             p+=len(g.lstrip('0') or '0')
         else: return True
     return False
-def worth(l,h,d): s=round(max(alike(l['lang'],x,h) for x in ([l['say'],l['t']] if l['lang']=='en' and l.get('n') else [l['say']]))*(.7 if odd(l['lang'],l['say'],d) else 1),3);return s if s<.8 or told(l['lang'],[g for g in l.get('n',[]) if g!='0' or 'cent' not in l['say']],h) else .79  # $0.60 is said "sixty cents"
+def worth(l,h,d): s=round(max(alike(l['lang'],x,h) for x in ([l['say'],l['t']] if l['lang']=='en' and l.get('n') or l['lang']=='ja' and l['p']=='w' else [l['say']]))*(.7 if odd(l['lang'],l['say'],d) else 1),3);return s if s<.8 or told(l['lang'],[g for g in l.get('n',[]) if g!='0' or 'cent' not in l['say']],h) else .79  # $0.60 is said "sixty cents"
 for i,l in L.items():
     c=info(i)
     if c and not c['h'].startswith('3x ') and c['s']!=worth(l,c['h'],c['d']): c['s']=worth(l,c['h'],c['d']);json.dump(c,open(f'clips/{i}.json','w'),ensure_ascii=False)
