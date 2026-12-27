@@ -134,7 +134,8 @@ def trim(x,sr):
         q=0 if v else q+1
         if q<=35: keep.append(x[k*w:(k+1)*w])
     return np.concatenate(keep)
-# A short word alone often comes out badly: after three tries it is said three times in a row and the one in the middle is taken.
+# A short word alone often comes out badly: it gets a full stop and less chance (temperature .6: 12 instead of 7 of 16 bad words came
+# out well); the fourth and the sixth time it is said three times in a row and the one in the middle is taken.
 def middle(x,sr):
     w=int(.01*sr);e=[np.abs(x[i:i+w]).max()>.02 for i in range(0,len(x),w)];part=[];gap=99
     for k,v in enumerate(e):
@@ -145,13 +146,13 @@ def middle(x,sr):
     if len(part)!=3: return None
     a,b=part[1];return x[max(0,(a-4)*w):(b+10)*w]
 def work(ids):
-    ls=[L[i] for i in ids];thrice=[l['p']=='w' and (info(l['id']) or {'n':0})['n']>=3 for l in ls];ls=[{**l,'say':(l['say']+{'ja':'。','zh':'。'}.get(l['lang'],'. '))*3} if t else l for l,t in zip(ls,thrice)];limit=max(most(l['lang'],l['say']) for l in ls)
-    t1=time.time();w,sr=m.generate_custom_voice(text=[l['say'] for l in ls],language=[NAME[l['lang']] for l in ls],speaker=[l['v'] for l in ls],max_new_tokens=min(700,24+int(limit*12.5*1.7)))
+    ls=[L[i] for i in ids];thrice=[l['p']=='w' and (info(l['id']) or {'n':0})['n'] in (3,5) for l in ls];ls=[{**l,'say':(l['say']+{'ja':'。','zh':'。'}.get(l['lang'],'. '))*3} if t else {**l,'say':l['say']+('。' if l['lang'] in ('ja','zh') else '.')} if l['p']=='w' and l['say'][-1].isalnum() else l for l,t in zip(ls,thrice)];word=ls[0]['p']=='w';limit=max(most(l['lang'],l['say']) for l in ls)
+    t1=time.time();w,sr=m.generate_custom_voice(text=[l['say'] for l in ls],language=[NAME[l['lang']] for l in ls],speaker=[l['v'] for l in ls],max_new_tokens=min(700,24+int(limit*12.5*1.7)),**({'temperature':.6} if word else {}))
     t2=time.time();raw=[len(x)/sr for x in w]
     for i,l,x in zip(ids,ls,w):
         old=info(i);n=(old['n'] if old else 0)+1;x=trim(np.asarray(x,dtype=np.float32),sr);h='';s=0
-        if x is not None: h=hear(l['lang'],x,sr);s=worth(l,h,len(x)/sr)
-        if l is not L[i]:
+        if x is not None: h=hear(l['lang'],x,sr);s=worth(l if thrice[ids.index(i)] else L[i],h,len(x)/sr)
+        if thrice[ids.index(i)]:
             x=middle(x,sr) if x is not None else None
             if x is None or s<.85: s=0
             else: s=max(.8,worth(L[i],hear(l['lang'],x,sr),len(x)/sr));h='3x '+h
@@ -168,7 +169,7 @@ for b in books:
             for i,l in L.items():
                 if (l['k'],l['p'])!=b: continue
                 c=info(i)
-                if (c is None) if not again else (c and c['s']<.8 and c['n']<(7 if b[1]=='w' else TRIES)): todo.append(i)
+                if (c is None) if not again else (c and c['s']<.8 and c['n']<(14 if b[1]=='w' else TRIES)): todo.append(i)
             if not todo: break
             # lines of about the same length go together; a stretch of the book at a time, so that it is written often
             part=sorted(todo[:N*24],key=lambda i:len(L[i]['say']))

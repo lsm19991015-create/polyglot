@@ -2,7 +2,7 @@
 import os,sys,json,re;os.environ['MALLOC_ARENA_MAX']='2'
 ids=sys.argv[1:];sys.argv=['gen.py','0'];src=open('gen.py').read();exec(src[:src.index('made=0;sec=0')])
 for i in ids:
-    i,_,must=i.partition(':');top=-1 if must else (info(i) or {'s':-1})['s'];l=L[i];w,sr=m.generate_custom_voice(text=[l['say']]*8,language=[NAME[l['lang']]]*8,speaker=[l['v']]*8,max_new_tokens=60)
+    i,_,must=i.partition(':');top=-1 if must else (info(i) or {'s':-1})['s'];l=L[i];w,sr=m.generate_custom_voice(text=[l['say']]*8,language=[NAME[l['lang']]]*8,speaker=[l['v']]*8,max_new_tokens=60 if l['p']=='w' else 260,temperature=.6)
     for x in w:
         x=trim(np.asarray(x,dtype=np.float32),sr)
         if x is None: continue
