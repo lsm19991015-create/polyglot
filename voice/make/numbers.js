@@ -13,7 +13,7 @@ const plural=s=>s.replace(/(\w+)$/,w=>w.endsWith('y')?w.slice(0,-1)+'ies':w.ends
 const MONTH='(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan\\.?|Feb\\.?|Mar\\.?|Apr\\.?|Jun\\.?|Jul\\.?|Aug\\.?|Sept?\\.?|Oct\\.?|Nov\\.?|Dec\\.?)';
 const CUR={'$':['dollar','cent'],'€':['euro','cent'],'£':['pound','pence']};
 /* Before the dashes are taken for "from … to". */
-const PHONE=[[/\b1-(\d{3})-(\d{3})-(\d{4})\b/g,(_,a,b,c)=>'one, '+(a==='800'?'eight hundred':each(a))+', '+each(b)+', '+each(c)],[/\b(\d{3})-(\d{4})\b/g,(_,a,b)=>each(a)+', '+each(b)]];
+const PHONE=[[/\b1-(\d{3})-(\d{3})-(\d{4})\b/g,(_,a,b,c)=>'one, '+(a==='800'?'eight hundred':each(a))+', '+each(b)+', '+each(c)],[/\b(\d{3})-(\d{3})-(\d{4})\b/g,(_,a,b,c)=>each(a)+', '+each(b)+', '+each(c)],[/\b(\d{3})-(\d{4})\b/g,(_,a,b)=>each(a)+', '+each(b)]];
 const EN=[
  [/^\s*[–-]\s*(?=\d{1,2}(?::\d\d)?\s*[ap]\.m)/,'to '],[/(^|[\s(])[–−-](?=[$€£]?\d)/g,'$1minus '],[/\s+[–—-]\s+(?=[\w$€£])/g,', '],
  [/\b(an?|the|this|that|your|each|our|her|his|A|The|Our|Your) ([$€£])([\d,]+)(?:\.00)? (?!million|billion|thousand|we\b|you\b|they\b|he\b|she\b|I\b|it\b|out\b|to\b|for\b|from\b|in\b|on\b|at\b|per\b|and\b|or\b|is\b|was\b|that\b)(?=[a-z])/g,(_,d,c,n)=>d+' '+num(n)+' '+CUR[c][0]+' '],
