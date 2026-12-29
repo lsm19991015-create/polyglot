@@ -28,14 +28,15 @@ function pick(lang,who=""){
 }
 /* ---------- texts with a sound of their own ----------
    The dialogues of the textbooks, and more and more of their readings, examples and words, are spoken by a neural voice: a sound
-   file for each part of a unit, made and checked as voice/make/README.md tells. voice/<lang>-<level>.json = {unit: {f: file of the
+   file for each part of a unit, made and checked as voice/make/README.md tells. The files are too many for this site (700 MB; GitHub
+   Pages takes 1 GB), so they are published next to it by the repository polyglot-voice. There <lang>-<level>.json = {unit: {f: file of the
    dialogue with its date, l: [[text, from, to] …], r: {f, l} reading by sentences, e: {f, l} examples, w: {f, l} words}} lists what
    sounds good. Every other text, and every text once the learner has chosen a voice, is read by the device. */
-const SPOKEN=["ja-N5","ko-TOPIK1","en-A1","zh-HSK1","ja-N4","ko-TOPIK2","en-A2","zh-HSK2","ja-N3","ko-TOPIK3","en-B1","zh-HSK3","ja-N2","ko-TOPIK4","en-B2","zh-HSK4","ja-N1","ko-TOPIK5","en-C1","zh-HSK5","ko-TOPIK6","en-C2","zh-HSK6"],clips=new Map(),got=new Map(),sound=new Map();let player=null,webm=null;
+const HOME="../polyglot-voice/",SPOKEN=["ja-N5","ko-TOPIK1","en-A1","zh-HSK1","ja-N4","ko-TOPIK2","en-A2","zh-HSK2","ja-N3","ko-TOPIK3","en-B1","zh-HSK3","ja-N2","ko-TOPIK4","en-B2","zh-HSK4","ja-N1","ko-TOPIK5","en-C1","zh-HSK5","ko-TOPIK6","en-C2","zh-HSK6"],clips=new Map(),got=new Map(),sound=new Map();let player=null,webm=null;
 function prepare(route){
  const [p,lang,level]=String(route).split("/"),k=lang+"-"+level;if(!SPOKEN.includes(k)||got.has(k)||!/^(book|dictation|speaking|record)$/.test(p))return;
  webm??=!!new Audio().canPlayType('audio/webm; codecs="opus"');
- got.set(k,fetch("voice/"+k+".json").then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{for(const u of Object.values(d))for(const x of [u.w,u.e,u.r,u])if(x?.f&&(webm||!x.f.includes(".webm")))for(const [t,a,b] of x.l)clips.set(lang+"\t"+t,{f:"voice/"+k+"/"+x.f,a,b});}).catch(()=>{got.delete(k);}));
+ got.set(k,fetch(HOME+k+".json").then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{for(const u of Object.values(d))for(const x of [u.w,u.e,u.r,u])if(x?.f&&(webm||!x.f.includes(".webm")))for(const [t,a,b] of x.l)clips.set(lang+"\t"+t,{f:HOME+k+"/"+x.f,a,b});}).catch(()=>{got.delete(k);}));
 }
 const clipOf=(lang,t)=>saved()[lang]?null:clips.get(lang+"\t"+t)||clips.get(lang+"\t"+plain(t))||null;
 /* A text as the pieces that have a sound: itself, or all its sentences; null when one is missing, so that the voice does not change

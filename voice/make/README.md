@@ -7,4 +7,6 @@ Qwen3-TTS 0.6B CustomVoice(Apache 2.0, https://huggingface.co/Qwen/Qwen3-TTS-12H
    일본어 단어가 바뀌면 먼저 `node voice/make/kana.js words.json`, `python3 voice/make/kana.py words.json voice/make/kana.json` — 사전과 읽는 법이 다른 단어는 가나로 읽힙니다.
 2. `python3 gen.py <분> 16` — 정한 시간만큼 만듭니다. 이어서 하려면 다시 실행합니다. 한 부분이 끝날 때마다 잘못 들리거나 길이가 이상한 것을 여덟 번(단어는 세 번)까지 다시 만듭니다.
 3. `node voice/make/check.js <폴더> [확인한 id,…]` — 80% 이상 맞은 것을 고릅니다. 나머지는 눈으로 확인합니다.
-4. `python3 pack.py <사이트 폴더> [책[:부분] …]` — 대화는 과마다 mp3, 지문(r)·예문(e)·단어(w)는 과마다 webm(Opus)과 `voice/<언어>-<레벨>.json`. 새 책은 voice.js의 `SPOKEN`에 이름을 넣습니다. 고르지 못한 글은 기기 음성이 읽고, 지문은 한 문장이라도 없으면 전체를 기기 음성이 읽습니다(중간에 목소리가 바뀌지 않게).
+4. `python3 pack.py <polyglot-voice 폴더> [책[:부분] …]` — 대화는 과마다 mp3, 지문(r)·예문(e)·단어(w)는 과마다 webm(Opus)과 `<언어>-<레벨>.json`. 새 책은 voice.js의 `SPOKEN`에 이름을 넣습니다. 고르지 못한 글은 기기 음성이 읽고, 지문은 한 문장이라도 없으면 전체를 기기 음성이 읽습니다(중간에 목소리가 바뀌지 않게).
+
+만든 음성은 이 저장소가 아니라 https://github.com/lsm19991015-create/polyglot-voice 에 올립니다(700MB, GitHub Pages 한도는 사이트마다 1GB). 사이트는 `../polyglot-voice/`에서 받습니다(voice.js의 `HOME`, sw.js의 `VOICE`). 컴퓨터에서 시험할 때는 두 저장소를 같은 폴더 안에 나란히 둡니다.

@@ -1,4 +1,4 @@
-# pack.py <site folder> [book[:parts] …]: the texts of ok.json become one sound file for each part of a unit and voice/<book>.json says where
+# pack.py <folder of polyglot-voice> [book[:parts] …]: the texts of ok.json become one sound file for each part of a unit and <book>.json says where
 # each text is. Parts: d dialogue → <unit>.mp3 (32 or 24 kbps, plays everywhere), r reading, e examples, w words → <unit>r.webm … (Opus, 20 kbps).
 # A part is written when all its texts have been spoken; parts that are not named, or not ready, stay as they are.
 import json,os,re,sys,subprocess,hashlib,numpy as np,soundfile as sf
@@ -28,8 +28,8 @@ def unit(d,p,u,lines):
     subprocess.run(['ffmpeg','-v','error','-y','-f','s16le','-ar',str(R),'-ac','1','-i','-']+code+[f],input=b''.join(raw),check=True)
     b=open(f,'rb').read();return {'f':f'{name}?v='+hashlib.sha1(b).hexdigest()[:8],'l':rows},len(b)
 for k,parts in B.items():
-    name=k.replace('/','-');d=f'{site}/voice/{name}';os.makedirs(d,exist_ok=True);out={}
-    try: out=json.load(open(f'{site}/voice/{name}.json'))
+    name=k.replace('/','-');d=f'{site}/{name}';os.makedirs(d,exist_ok=True);out={}
+    try: out=json.load(open(f'{site}/{name}.json'))
     except Exception: pass
     for p,units in parts.items():
         if (k,p) in wait: print(k,p,'not ready');continue
@@ -39,4 +39,4 @@ for k,parts in B.items():
             if p=='d': o.update(r)
             else: o[p]=r
         print(k,p,len(units),'units',round(sum(n for _,n in done)/1e6,1),'MB')
-    json.dump(out,open(f'{site}/voice/{name}.json','w'),ensure_ascii=False,separators=(',',':'))
+    json.dump(out,open(f'{site}/{name}.json','w'),ensure_ascii=False,separators=(',',':'))

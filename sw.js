@@ -53,9 +53,19 @@ async function page(e,r){
  if(!old)return net;e.waitUntil(net.catch(()=>{}));
  return Promise.race([net.catch(()=>old),new Promise(f=>setTimeout(()=>{late=true;f(old);},WAIT))]);
 }
+/* The voices of the textbooks are published next to this site (voice.js). A sound has its fingerprint in its address, so a kept one is
+   always right; the lists are asked for again each time. Until December 2026 both were in voice/ here: what is kept from then is used. */
+const VOICE=new URL("../polyglot-voice/",self.registration.scope).href;
+async function voice(e,r,sound){
+ const c=await box(),old=new Request(new URL("voice/"+r.url.slice(VOICE.length),self.registration.scope));
+ const kept=async()=>{const hit=await c.match(r);if(hit)return hit;const was=await c.match(old);if(was&&sound)e.waitUntil(c.put(r,was.clone()).then(()=>c.delete(old)).catch(()=>{}));return was;};
+ const hit=sound&&await kept();if(hit)return hit;
+ return fetch(r,{cache:sound?"default":"no-cache"}).then(res=>{if(res.ok)e.waitUntil(c.put(r,res.clone()).catch(()=>{}));return res;},async()=>await kept()||Response.error());
+}
 self.addEventListener("fetch",e=>{
  const r=e.request;if(r.method!=="GET")return;
- const u=new URL(r.url);if(u.origin!==self.location.origin||!u.href.startsWith(self.registration.scope))return;
+ const u=new URL(r.url);if(u.href.startsWith(VOICE)&&!r.headers.has("range")&&/\.(json|mp3|webm)$/.test(u.pathname)){e.respondWith(voice(e,r,u.searchParams.has("v")));return;}
+ if(u.origin!==self.location.origin||!u.href.startsWith(self.registration.scope))return;
  /* Lecture videos stream in pieces (range requests): leave them to the browser, uncached. */
  if(r.headers.has("range")||u.pathname.endsWith(".mp4"))return;
  e.respondWith(r.mode==="navigate"&&/(\/|index\.html)$/.test(u.pathname)?page(e,r):file(e,r));
